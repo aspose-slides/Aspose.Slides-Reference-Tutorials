@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 在 .NET 中创建复合形状
 ## 介绍
 设计复杂的演示文稿通常需要将多个几何形状组合成一个整体的设计。使用 Aspose.Slides for .NET，创建复合自定义形状变得非常简单。这个功能丰富的库允许您无缝合并不同的几何路径，非常适合为商业或学术演示文稿制作引人注目的幻灯片。
@@ -131,11 +126,3 @@ pres.Save(resultPath, Aspose.Slides.Export.SaveFormat.Pptx);
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/slides/11)
 
 祝您编码愉快，并希望您的演示与您的想法一样充满活力和吸引力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

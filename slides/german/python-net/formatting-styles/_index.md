@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-Formatierungs- und Styling-Tutorials für Aspose.Slides Python
 
 Erfahren Sie mit unseren Aspose.Slides Python-Formatierungs-Tutorials, wie Sie professionell gestaltete PowerPoint-Präsentationen erstellen. Diese ausführlichen Anleitungen zeigen Ihnen, wie Sie Präsentationsthemen anwenden und verwalten, mit Folienmastern arbeiten, eine einheitliche Formatierung implementieren, Farbschemata anpassen und Text- und Objektstile steuern. Jedes Tutorial enthält funktionierende Python-Codebeispiele, die zeigen, wie Sie optisch ansprechende Präsentationen mit einheitlichem Stil erstellen, die die Lesbarkeit und visuelle Wirkung verbessern.
@@ -107,11 +102,3 @@ Erfahren Sie, wie Sie mit der Aspose.Slides-Bibliothek in Python einen durchgehe
 - [Laden Sie Aspose.Slides für Python-net herunter](https://releases.aspose.com/slides/python-net/)
 - [Kostenloser Support](https://forum.aspose.com/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

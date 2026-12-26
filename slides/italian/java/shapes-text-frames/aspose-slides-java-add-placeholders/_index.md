@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aggiungere segnaposto alle diapositive Java con Aspose.Slides: una guida completa per gli sviluppatori
 
 ## Introduzione
@@ -187,11 +182,3 @@ A5: Ottimizzare eliminando gli oggetti inutilizzati e gestendo la memoria in mod
 ## Risorse
 - **Documentazione**: [Documentazione Java di Aspose.Slides](https://reference.aspose.com/slides/java/)
 - **Scaricamento**: [Ottieni Aspose.Slides per Java](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

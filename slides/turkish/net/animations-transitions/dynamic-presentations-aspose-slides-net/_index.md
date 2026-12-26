@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET ile Dinamik Sunumlarda Ustalaşma: Slayt Oluşturmayı Otomatikleştirme
 ## giriiş
 Birden fazla PowerPoint slaydını manuel olarak oluşturmakta zorluk mu çekiyorsunuz? **.NET için Aspose.Slides** bu görevi verimli bir şekilde otomatikleştirmek için güçlü bir çözüm sunar. Bu eğitim, .NET ortamınızda Aspose.Slides'ı kurma ve C# kullanarak slaytları dinamik olarak ekleme konusunda size rehberlik edecektir. İster deneyimli bir geliştirici olun ister .NET'e yeni başlayan biri olun, bu beceriler üretkenliğinizi önemli ölçüde artırabilir.
@@ -165,11 +160,3 @@ Sonraki adımlar olarak, slayt içeriğini programlı olarak özelleştirme veya
 - **Satın almak**: [Aspose.Slides'ı satın al](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme**: [Aspose.Slides'ı Ücretsiz Deneyin](https://releases.aspose.com/slides/net/)
 - **Geçici Lisans**: [Geçici Lisans Talebinde Bulunun](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

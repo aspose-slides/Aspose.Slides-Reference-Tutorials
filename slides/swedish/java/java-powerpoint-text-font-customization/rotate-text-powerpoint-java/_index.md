@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rotera text i PowerPoint med Java
 
 ## Introduktion
@@ -83,11 +77,3 @@ Du kan ladda ner en gratis provversion av Aspose.Slides från [här](https://rel
 För detaljerad dokumentation, besök [Aspose.Slides för Java-dokumentation](https://reference.aspose.com/slides/java/)Du kan också få stöd från samhället på [Aspose.Slides-forumet](https://forum.aspose.com/c/slides/11).
 ### Hur får jag en tillfällig licens för Aspose.Slides?
 Du kan få en tillfällig licens från [här](https://purchase.aspose.com/temporary-license/) för att utvärdera Aspose.Slides utan begränsningar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

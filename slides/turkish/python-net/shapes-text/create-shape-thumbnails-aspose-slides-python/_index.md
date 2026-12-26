@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python için Aspose.Slides ile Şekil Küçük Resimleri Oluşturun
 
 ## Python için Aspose.Slides Kullanarak Şekil Küçük Resmi Nasıl Oluşturulur
@@ -163,11 +158,3 @@ Kendi şekil küçük resimlerinizi oluşturmaya hazır mısınız? Bu çözüm�
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for Python ile yolculuğunuza bugün başlayın ve PowerPoint sunumlarınızı yönetmede yeni verimliliklerin kilidini açın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

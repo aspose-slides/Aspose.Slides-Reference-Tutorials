@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides के साथ PowerPoint में चार्ट बनाना और उनकी स्थिति निर्धारित करना
 
 ## परिचय
@@ -163,11 +158,3 @@ pres.save(
 - **निःशुल्क परीक्षण और अस्थायी लाइसेंस**: निःशुल्क परीक्षण या अस्थायी लाइसेंस प्राप्त करके बिना किसी सीमा के सुविधाओं का परीक्षण करें [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/slides/python-net/) या [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/).
 
 चार्टिंग का आनंद लें! यदि आपके कोई प्रश्न हैं, तो कृपया यहाँ जाएँ [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11) सहायता के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

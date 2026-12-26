@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Collega le forme utilizzando i connettori in PowerPoint
 
 ## Introduzione
@@ -90,11 +84,3 @@ Sì, puoi connettere più forme utilizzando i connettori complessi forniti da As
 Certamente, puoi aggiungere facilmente testo a forme e connettori a livello di programmazione utilizzando Aspose.Slides per Java.
 ### Esiste un forum della community o un canale di supporto disponibile per gli utenti di Aspose.Slides per Java?
 Sì, puoi trovare risorse utili, porre domande e interagire con altri utenti sul forum Aspose.Slides [Qui](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

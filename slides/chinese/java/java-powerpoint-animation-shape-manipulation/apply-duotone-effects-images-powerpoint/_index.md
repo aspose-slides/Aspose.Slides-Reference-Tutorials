@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PowerPoint 中对图像应用双色调效果
 
 ## 介绍
@@ -94,11 +88,3 @@ Aspose.Slides for Java 是一个功能强大的库，允许开发人员以编程
 是的，您可以从 [Aspose.Slides 免费试用页面](https://releases。aspose.com/).
 ### 在哪里可以找到更多 Aspose.Slides for Java 的示例和文档？
 您可以在 [Aspose.Slides 文档页面](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

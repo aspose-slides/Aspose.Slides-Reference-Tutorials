@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία μικρογραφιών διαφανειών
-
 
 ## Εισαγωγή:
 
@@ -45,11 +38,3 @@
 Δημιουργήστε μικρογραφίες από διαφάνειες που περιλαμβάνουν σημειώσεις χρησιμοποιώντας το Aspose.Slides για .NET. Μάθετε βήμα προς βήμα πώς να εξάγετε σημειώσεις, να δημιουργείτε μικρογραφίες και να βελτιώνετε τον χειρισμό του PowerPoint. 
 ### [Δημιουργία μικρογραφίας με προσαρμοσμένες διαστάσεις](./generate-thumbnail-with-custom-dimensions/)
 Μάθετε πώς να δημιουργείτε μικρογραφίες προσαρμοσμένου μεγέθους σε διαφάνειες χρησιμοποιώντας το Aspose.Slides για .NET. Οδηγός βήμα προς βήμα με πηγαίο κώδικα. Βελτιώστε τις παρουσιάσεις σας με ελκυστικά γραφικά. 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

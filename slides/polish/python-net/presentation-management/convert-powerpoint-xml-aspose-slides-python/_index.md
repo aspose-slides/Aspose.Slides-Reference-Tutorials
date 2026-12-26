@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konwertuj PowerPoint do XML za pomocą Aspose.Slides w Pythonie: kompleksowy przewodnik
 
 ## Wstęp
@@ -174,11 +169,3 @@ Gotowy, aby spróbować? Zacznij wdrażać i zobacz, jak Aspose.Slides może usp
 - [Bezpłatna wersja próbna](https://releases.aspose.com/slides/python-net/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skuteczne stosowanie formatu wypełniania punktorów w programie PowerPoint Java
 
 ## Wstęp
@@ -98,11 +92,3 @@ Możesz zapoznać się ze szczegółową dokumentacją i przykładami [Tutaj](ht
 Tak, Aspose.Slides for Java oferuje interfejsy API umożliwiające integrację z rozwiązaniami w chmurze.
 ### Czy mogę wypróbować Aspose.Slides dla Java przed zakupem?
 Tak, możesz zacząć od [bezpłatny okres próbny](https://releases.aspose.com/) aby ocenić jego cechy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

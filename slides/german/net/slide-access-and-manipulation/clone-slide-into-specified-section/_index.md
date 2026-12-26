@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Folie in den dafür vorgesehenen Abschnitt innerhalb der Präsentation duplizieren
-
 
 In der Welt dynamischer Präsentationen ist Aspose.Slides für .NET ein zuverlässiges Tool für Entwickler. Ob Sie fesselnde Diashows erstellen oder die Folienbearbeitung automatisieren – Aspose.Slides für .NET bietet eine robuste Plattform zur Optimierung Ihrer Präsentationsprojekte. In diesem Tutorial erfahren Sie mehr über das Duplizieren von Folien innerhalb eines bestimmten Abschnitts einer Präsentation. Diese Schritt-für-Schritt-Anleitung hilft Ihnen, die Voraussetzungen zu verstehen, Namespaces zu importieren und den Prozess zu meistern.
 
@@ -117,11 +110,3 @@ Wenn Sie eine temporäre Lizenz für ein bestimmtes Projekt benötigen, besuchen
 ### 5. Wo erhalte ich Hilfe und Support für Aspose.Slides für .NET?
 
 Bei Fragen oder Problemen können Sie die [Aspose.Slides für .NET-Supportforum](https://forum.aspose.com/). Die Community und die Experten dort können Ihnen bei Ihren Fragen weiterhelfen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

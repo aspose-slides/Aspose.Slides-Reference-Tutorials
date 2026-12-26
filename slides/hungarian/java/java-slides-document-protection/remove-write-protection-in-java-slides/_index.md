@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Írásvédelem eltávolítása Java Slides-ben
-
 
 ## Bevezetés az írásvédelem eltávolításába Java Slides-ben
 
@@ -116,11 +109,3 @@ Igen, az írásvédelem programozott eltávolítását körültekintően és csa
 ### Hol találok további információt az Aspose.Slides for Java-ról?
 
 Az Aspose.Slides Java-hoz készült dokumentációját itt tekintheti meg: [itt](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

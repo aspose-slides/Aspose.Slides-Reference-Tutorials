@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการหมุนชื่อแกนของแผนภูมิใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Java: คำแนะนำทีละขั้นตอน
 ## การแนะนำ
 กำลังประสบปัญหาในการกำหนดทิศทางของชื่อแกนแผนภูมิในงานนำเสนอ PowerPoint ของคุณอยู่ใช่หรือไม่ การหมุนชื่อแกนแผนภูมิสามารถช่วยให้การนำเสนอของคุณอ่านง่ายขึ้นและสวยงามขึ้นได้อย่างมาก ในบทช่วยสอนนี้ เราจะมาเรียนรู้วิธีตั้งค่ามุมการหมุนสำหรับชื่อแกนแผนภูมิโดยใช้ Aspose.Slides สำหรับ Java ซึ่งจะช่วยให้คุณควบคุมแผนภูมิ PowerPoint ของคุณได้อย่างแม่นยำ
@@ -117,11 +112,3 @@ pres.save("YOUR_DOCUMENT_DIRECTORY/test.pptx", SaveFormat.Pptx);
 - [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 เราหวังว่าคู่มือนี้จะช่วยให้คุณเชี่ยวชาญศิลปะของการหมุนชื่อแกนของแผนภูมิใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Java ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 PowerPoint 프레젠테이션을 향상시키세요: 모양에 베벨 효과 적용
 
 ## 소개
@@ -185,12 +180,3 @@ pres.Save(dataDir + "Bevel_out.pptx", SaveFormat.Pptx);
 - **무료 체험:** 무료 체험판으로 시작하세요 [Aspose 시험](https://releases.aspose.com/slides/net/).
 - **임시 면허:** 임시 면허를 취득하다 [임시 면허 페이지](https://purchase.aspose.com/temporary-license/).
 - **지원 포럼:** 방문하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11) 도움이 필요하면.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

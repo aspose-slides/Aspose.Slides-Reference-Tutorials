@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Create and Add a Pie Chart to a Presentation Using Aspose.Slides for .NET
 ## Introduction
 Creating compelling presentations often involves more than just text; visual elements like charts can significantly enhance the impact of your data storytelling. If you're looking to add dynamic pie charts to your PowerPoint presentations programmatically, **Aspose.Slides for .NET** is a powerful tool that makes this task seamless and efficient. This tutorial will guide you through adding a pie chart to a presentation slide and configuring it with external data sources.
@@ -135,11 +130,3 @@ Explore further by customizing chart styles, adding more chart types, or integra
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/slides/11)
 Start integrating Aspose.Slides into your projects today to enhance and automate your PowerPoint presentations!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

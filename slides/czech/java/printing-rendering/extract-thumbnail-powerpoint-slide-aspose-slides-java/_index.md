@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak extrahovat miniaturu snímku PowerPointu pomocí Javy a Aspose.Slides
 
 ## Zavedení
@@ -168,11 +163,3 @@ A4: Aspose.Slides funguje primárně s formáty snímků, jako je PPTX. Pro PDF 
 
 **Otázka 5: Co když narazím na `MemoryLeakException` při zpracování velkých souborů?**
 A5: Ujistěte se, že správně likvidujete všechny zdroje, a zvažte zvětšení velikosti haldy přidělené vašemu JVM.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

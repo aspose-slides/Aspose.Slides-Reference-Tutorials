@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengatur Bahasa dalam Bentuk PowerPoint Menggunakan Aspose.Slides Python
 ## Perkenalan
 Apakah Anda lelah menyesuaikan pengaturan bahasa secara manual untuk teks dalam bentuk PowerPoint? Baik Anda sedang mengerjakan presentasi internasional atau memerlukan pemeriksaan ejaan yang konsisten di berbagai bahasa, mengotomatiskan proses ini dapat menghemat waktu dan meningkatkan akurasi. Panduan lengkap ini akan menunjukkan kepada Anda cara mengatur bahasa presentasi dan teks bentuk menggunakan Aspose.Slides Python, pustaka canggih yang menyederhanakan pengelolaan file PowerPoint secara terprogram.
@@ -137,11 +132,3 @@ A5: Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net
 - **Pembelian & Uji Coba Gratis:** Pertimbangkan langganan untuk akses penuh atau mulai dengan uji coba gratis dari [Aspose Pembelian](https://purchase.aspose.com/buy).
 - **Lisensi Sementara:** Dapatkan lisensi sementara melalui [Aspose Lisensi Sementara](https://purchase.aspose.com/temporary-license/).
 - **Mendukung:** Bergabunglah dalam diskusi dan cari bantuan di [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

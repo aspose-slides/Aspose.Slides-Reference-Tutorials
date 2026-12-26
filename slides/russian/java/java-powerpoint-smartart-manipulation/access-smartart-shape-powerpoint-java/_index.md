@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Доступ к фигуре SmartArt в PowerPoint с помощью Java
 
 ## Введение
@@ -92,11 +86,3 @@ finally {
 Да, вы можете получить поддержку от сообщества Aspose. [здесь](https://forum.aspose.com/c/slides/11).
 ### Как получить временную лицензию на Aspose.Slides для Java?  
 Вы можете получить временную лицензию [здесь](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

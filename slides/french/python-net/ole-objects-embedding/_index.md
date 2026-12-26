@@ -5,11 +5,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriels PowerPoint sur les objets OLE et le contenu intégré pour Aspose.Slides Python
 
 Nos tutoriels sur les objets OLE expliquent comment utiliser du contenu incorporé dans des présentations PowerPoint avec Aspose.Slides pour Python. Ces guides complets abordent l'insertion de feuilles de calcul Excel, de documents Word et d'autres types de fichiers sous forme d'objets incorporés, la gestion des fichiers liés et le contrôle programmatique du comportement des objets. Chaque tutoriel inclut des exemples pratiques de code Python pour des scénarios d'incorporation courants, vous aidant à créer des présentations riches intégrant parfaitement du contenu provenant de sources multiples.
@@ -47,11 +42,3 @@ Apprenez à modifier le texte des zones de texte, les légendes des boutons et l
 - [Télécharger Aspose.Slides pour Python-net](https://releases.aspose.com/slides/python-net/)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

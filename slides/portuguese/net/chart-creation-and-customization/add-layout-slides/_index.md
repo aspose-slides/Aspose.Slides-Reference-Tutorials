@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar slides de layout à apresentação
-
 
 Na era digital atual, fazer uma apresentação impactante é uma habilidade essencial. Uma apresentação bem estruturada e visualmente atraente pode transmitir sua mensagem de forma eficaz. O Aspose.Slides para .NET é uma ferramenta poderosa que pode ajudar você a criar apresentações impressionantes rapidamente. Neste guia passo a passo, exploraremos como usar o Aspose.Slides para .NET para adicionar slides de layout à sua apresentação. Dividiremos o processo em etapas fáceis de seguir, garantindo que você compreenda os conceitos completamente. Vamos começar!
 
@@ -112,11 +105,3 @@ Você pode obter uma licença temporária visitando [este link](https://purchase
 
 ### Onde posso obter suporte ou buscar ajuda com o Aspose.Slides para .NET?
 Se você tiver alguma dúvida ou precisar de ajuda, visite o fórum Aspose.Slides for .NET em [Fórum da Comunidade Aspose](https://forum.aspose.com/)A comunidade é ativa e prestativa no atendimento às dúvidas dos usuários.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách xuất văn bản PowerPoint sang HTML bằng Aspose.Slides & Python: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -180,11 +175,3 @@ Sẵn sàng để tìm hiểu sâu hơn? Hãy triển khai giải pháp này nga
 - **Diễn đàn hỗ trợ:** [Hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Hướng dẫn này cung cấp cho bạn kiến thức để tận dụng Aspose.Slides cho Python trong các dự án của bạn. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

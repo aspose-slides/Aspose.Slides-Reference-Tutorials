@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een tabel maken en opmaken in PowerPoint met Aspose.Slides voor Java
 Het maken van tabellen in PowerPoint-presentaties is een essentiële vaardigheid om gegevens duidelijk en effectief te ordenen. Met de kracht van Aspose.Slides voor Java kunt u dit proces programmatisch automatiseren, wat tijd bespaart en zorgt voor consistentie in uw presentaties. Deze stapsgewijze handleiding begeleidt u bij het maken van een tabel, het aanpassen van de randen en het opslaan ervan als een PPTX-bestand met Aspose.Slides.
 
@@ -167,11 +162,3 @@ Voor meer informatie kunt u de volgende bronnen raadplegen:
 - **Gratis proefperiode:** [Aspose gratis proefversie downloaden](https://releases.aspose.com/slides/java/)
 - **Tijdelijke licentie:** [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum:** [Aspose Slides-ondersteuning](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ url: /hu/java/animations-transitions/aspose-slides-java-animation-comparison-gui
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dinamikus PowerPoint Java létrehozása – Aspose.Slides animációtípusok útmutató
 
 ## Bevezetés
@@ -280,10 +276,3 @@ A: Használja újra az `EffectType` példányokat, szabadítsa fel a prezentáci
 - [Fly animáció hozzáadása PowerPointhoz Aspose Slides Java](/slides/java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-java/)
 - [PowerPoint animációk mesteri kezelése Aspose Slides Java](/slides/java/animations-transitions/master-powerpoint-animations-aspose-slides-java/)
 - [PowerPoint animációk lekérése Aspose Slides Java](/slides/java/animations-transitions/retrieve-powerpoint-animations-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

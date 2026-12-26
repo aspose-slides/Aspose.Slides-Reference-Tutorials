@@ -71,11 +71,6 @@ url: /tr/java/charts-graphs/aspose-slides-java-chart-creation-exportation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Grafiği Excel'e Aktar ve Aspose.Slides ile Grafikler Oluştur
 
 **Aspose.Slides for Java ile Veri Görselleştirme Tekniklerinde Uzmanlaşın**
@@ -304,17 +299,8 @@ public class Feature4 {
 }
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Java'da Aspose.Slides ile Grafik Oluştur – Grafik Ekle ve Doğrula Charts](/slides/java/charts-graphs/aspose-slides-java-create-validate-charts/)
 - [Aspose.Slides Java Kullanarak PowerPoint Grafiklerinden Çalışma Kitabı Verilerini Kurtar](/slides/java/charts-graphs/recover-workbook-data-powerpoint-charts-aspose-slides-java/)
 - [Aspose.Slides for Java Kullanarak PowerPoint Grafik Veri Aralığını Güncelleme](/slides/java/charts-graphs/aspose-slides-java-modify-chart-data-range/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドでプレゼンテーションプロパティを更新する
-
 
 ## Javaスライドでのプレゼンテーションプロパティの更新の概要
 
@@ -120,11 +113,3 @@ Aspose.Slides for Java では、作成者、タイトル、件名、キーワー
 ### Aspose.Slides for Java のドキュメントにアクセスするにはどうすればいいですか?
 
 Aspose.Slides for Java のドキュメントには、次のリンクからアクセスできます。 [Aspose.Slides for Java ドキュメント](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

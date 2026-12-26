@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java için Aspose.Slides'ı kullanarak Metin Çerçevesine Sütunlar Ekleyin
 
 ## giriiş
@@ -89,11 +83,3 @@ Evet, ücretsiz denemeyi indirebilirsiniz [Burada](https://releases.aspose.com/)
 Ayrıntılı dokümantasyon mevcuttur [Burada](https://reference.aspose.com/slides/java/).
 ### Aspose.Slides for Java için teknik destek nasıl alabilirim?
 Topluluktan destek alabilirsiniz [Burada](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحريك سلسلة مخططات PowerPoint باستخدام Python
 
 ## مقدمة
@@ -158,11 +153,3 @@ A4: تتطلب تحديثات الرسم البياني في الوقت الفع
 - **نسخة تجريبية مجانية:** ابدأ بفترة تجريبية مجانية في [تنزيلات Aspose](https://releases.aspose.com/slides/python-net/).
 - **رخصة مؤقتة:** التقدم بطلب للحصول على ترخيص مؤقت لهم [صفحة الترخيص المؤقت](https://purchase.aspose.com/temporary-license/).
 - **يدعم:** احصل على المساعدة من المجتمع على [منتدى أسبوزي](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

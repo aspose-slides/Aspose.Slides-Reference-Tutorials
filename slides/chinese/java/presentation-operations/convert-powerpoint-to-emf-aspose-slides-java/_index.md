@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides Java 将 PowerPoint 幻灯片转换为 EMF 格式
 
 ## 介绍
@@ -162,11 +157,3 @@ finally {
 - [支持论坛](https://forum.aspose.com/c/slides/11)
 
 从 Aspose.Slides for Java 开始您的旅程并提升您的演示处理能力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

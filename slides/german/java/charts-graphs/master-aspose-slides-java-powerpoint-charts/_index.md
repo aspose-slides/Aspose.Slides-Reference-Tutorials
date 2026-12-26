@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java meistern: PowerPoint-Präsentationen erstellen und verbessern
 
 ## Einführung
@@ -177,11 +172,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie PowerPoint-Präsentationen mit Jav
 - Erkunden Sie die Automatisierung der Folienerstellung für wiederkehrende Berichte oder Dashboards.
 
 Sind Sie bereit, Ihre Präsentationsfähigkeiten auf die nächste Stufe zu heben?
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

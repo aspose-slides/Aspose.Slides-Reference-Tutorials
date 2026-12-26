@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # प्रस्तुतियों में मेल मर्ज निष्पादित करें
 
 ## परिचय
@@ -158,11 +152,3 @@ static void FillPlanFact(Presentation pres, DataRow row, DataTable planFactTable
 ज़रूर! आप .NET के लिए Aspose.Slides का निःशुल्क परीक्षण प्राप्त कर सकते हैं [यहाँ](https://releases.aspose.com/).
 ## निष्कर्ष
 इस ट्यूटोरियल में, हमने प्रेजेंटेशन में मेल मर्ज करने में Aspose.Slides for .NET की रोमांचक क्षमताओं का पता लगाया। चरण-दर-चरण गाइड का पालन करके, आप आसानी से गतिशील और वैयक्तिकृत प्रेजेंटेशन बना सकते हैं। सहज प्रेजेंटेशन निर्माण के लिए Aspose.Slides के साथ अपने .NET विकास अनुभव को बढ़ाएँ।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

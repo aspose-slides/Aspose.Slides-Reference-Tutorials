@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 PowerPoint 形狀縮圖 - Aspose.Slides .NET
 
 ## 介紹
@@ -65,11 +59,3 @@ bitmap.Save(dataDir + "Shape_thumbnail_out.png", ImageFormat.Png);
 答：Aspose.Slides 可以靈活地創建各種形狀的縮圖，包括文字方塊、圖像等。
 ### Q：我可以自訂生成的縮圖的大小和解析度嗎？
 答：是的，您可以在呼叫時調整參數 `GetThumbnail` 方法來控制尺寸和解析度。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

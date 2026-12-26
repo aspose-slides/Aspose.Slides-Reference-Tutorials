@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างแผนภูมิโดนัทใน PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET
 การสร้างแผนภูมิที่ดึงดูดสายตาถือเป็นสิ่งสำคัญสำหรับการนำเสนอข้อมูลอย่างมีประสิทธิภาพ แผนภูมิโดนัทเหมาะอย่างยิ่งสำหรับการแสดงภาพส่วนต่างๆ ของข้อมูลทั้งหมด จึงเหมาะอย่างยิ่งสำหรับการแสดงภาพข้อมูลแบบเปอร์เซ็นต์ บทช่วยสอนนี้จะแนะนำคุณตลอดกระบวนการสร้างแผนภูมิโดนัทแบบไดนามิกใน PowerPoint โดยใช้ไลบรารี Aspose.Slides สำหรับ .NET ที่มีประสิทธิภาพ
 
@@ -238,11 +233,3 @@ class ConfigureDataLabels
 
 ## บทสรุป
 หากทำตามคำแนะนำนี้ คุณจะได้เรียนรู้วิธีสร้างแผนภูมิโดนัทแบบไดนามิกใน PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET ไลบรารีอันทรงพลังนี้ให้คุณปรับแต่งได้มากมาย ช่วยให้คุณปรับแต่งแผนภูมิให้ตรงตามความต้องการในการนำเสนอของคุณได้อย่างแม่นยำ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

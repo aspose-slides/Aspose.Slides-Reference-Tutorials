@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Personalização avançada de gráficos no Aspose.Slides
-
 
 Criar gráficos visualmente atraentes e informativos é uma parte essencial da apresentação de dados em muitas aplicações. O Aspose.Slides para .NET oferece ferramentas robustas para personalização de gráficos, permitindo que você ajuste cada aspecto dos seus gráficos. Neste tutorial, exploraremos técnicas avançadas de personalização de gráficos usando o Aspose.Slides para .NET.
 
@@ -312,11 +305,3 @@ Sim, o Aspose.Slides para .NET oferece opções para exportar sua apresentação
 
 ### Onde posso encontrar mais tutoriais e exemplos para Aspose.Slides para .NET?
 Você pode encontrar uma grande variedade de tutoriais, exemplos de código e documentação no Aspose.Slides [site](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

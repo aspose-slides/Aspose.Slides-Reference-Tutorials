@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ SmartArt trong PowerPoint bằng Aspose.Slides cho Python
 ## Giới thiệu
 PowerPoint là một công cụ quan trọng trong giao tiếp kinh doanh, cho phép trình bày ý tưởng một cách trực quan. Tuy nhiên, việc tạo ra các slide hấp dẫn có thể tốn nhiều thời gian. **Aspose.Slides cho Python** đơn giản hóa quá trình này bằng cách tự động hóa và nâng cao khả năng tạo slide của bạn với các hình dạng SmartArt.
@@ -181,11 +176,3 @@ A5: Sử dụng các khối try-except để phát hiện và quản lý các ng
 - **Dùng thử miễn phí**: [Nhận bản dùng thử miễn phí](https://releases.aspose.com/slides/python-net/)
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

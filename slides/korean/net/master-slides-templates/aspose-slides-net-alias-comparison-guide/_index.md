@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET에서 별칭 비교 마스터하기: 종합 가이드
 
 ## 소개
@@ -140,11 +135,3 @@ Console.WriteLine(type == EffectType.FloatUp);   // 예상: 참
 - **임시 면허:** [여기에서 요청하세요](https://purchase.aspose.com/temporary-license/)
 
 지금 당장 Aspose.Slides for .NET으로 여정을 시작하고 애니메이션 기술을 한 단계 업그레이드하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

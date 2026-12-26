@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memuat Gambar di Aspose.Slides dengan C#: Panduan Langkah demi Langkah untuk Pengembang .NET
 
 ## Perkenalan
@@ -160,11 +155,3 @@ Cobalah menerapkan solusi ini dan lihat bagaimana solusi ini mengubah proses pem
 - [Uji Coba Gratis](https://releases.aspose.com/slides/net/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εφαρμόσετε μεταβάσεις διαφανειών στο PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -146,11 +141,3 @@ presentation.Save(outputDir + "/SampleTransition_out.pptx", SaveFormat.Pptx);
 - **Απόδειξη με έγγραφα:** Οδηγοί πρόσβασης και αναφορές API στη διεύθυνση [Τεκμηρίωση Aspose](https://reference.aspose.com/slides/net/).
 - **Λήψεις:** Βρείτε τις πιο πρόσφατες κυκλοφορίες μέσω [Λήψεις Aspose](https://releases.aspose.com/slides/net/).
 - **Αγορά και δοκιμή:** Εξερευνήστε τις επιλογές αδειοδότησης στο [Αγορά Aspose](https://purchase.aspose.com/buy) ή ξεκινήστε μια δωρεάν δοκιμή στο [Δωρεάν δοκιμή Aspose](https://releases.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET के लिए पावरपॉइंट छवियाँ और मल्टीमीडिया ट्यूटोरियल
 
 हमारे इमेज और मल्टीमीडिया ट्यूटोरियल आपको दिखाते हैं कि .NET में Aspose.Slides का उपयोग करके रिच मीडिया के साथ PowerPoint प्रस्तुतियों को कैसे बढ़ाया जाए। ये व्यावहारिक गाइड चित्रों को सम्मिलित करने और उन्हें फ़ॉर्मेट करने, ऑडियो और वीडियो क्लिप जोड़ने, इमेज एल्बम बनाने और मीडिया प्लेबैक सेटिंग प्रबंधित करने के बारे में बताते हैं। प्रत्येक ट्यूटोरियल में सामान्य मल्टीमीडिया परिदृश्यों के लिए विस्तृत C# कोड उदाहरण शामिल हैं, जो आपको अधिक आकर्षक प्रस्तुति अनुप्रयोग बनाने में मदद करते हैं जो स्लाइड को दृश्य और ऑडियो तत्वों के साथ प्रभावी ढंग से जोड़ते हैं।
@@ -131,11 +126,3 @@ Aspose.Slides for .NET का उपयोग करके PowerPoint प्र�
 - [Aspose.Slides for Net डाउनलोड करें](https://releases.aspose.com/slides/net/)
 - [निःशुल्क सहायता](https://forum.aspose.com/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

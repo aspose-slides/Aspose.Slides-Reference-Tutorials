@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 检索演示文稿中的所有幻灯片
-
 
 ## Aspose.Slides for .NET简介
 
@@ -147,11 +140,3 @@ Install-Package Aspose.Slides
 ### 在哪里可以找到有关 Aspose.Slides for .NET 的更多信息？
 
 有关更多详细信息、API 参考和代码示例，您可以访问 [Aspose.Slides for .NET 文档](https://reference。aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

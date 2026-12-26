@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.Slides v Javě: Komplexní průvodce efektivní správou slidů a obrázků
 
 ## Zavedení
@@ -187,11 +182,3 @@ Nyní máte solidní základ pro správu snímků a obrázků pomocí Aspose.Sli
    - Ano, existující soubory PPTX můžete otevírat, upravovat a ukládat pomocí Aspose.Slides.
 3. **Jak mám zpracovat velké obrazové soubory?**
    - Optimalizujte obrázky změnou jejich velikosti pro zlepšení výkonu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

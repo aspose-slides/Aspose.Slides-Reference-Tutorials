@@ -7,14 +7,7 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod s možnostmi XPS v prezentaci Java
-
 
 ## Úvod do převodu s možnostmi XPS v prezentaci Java
 
@@ -122,12 +115,3 @@ Rozhodně! Aspose.Slides pro Javu podporuje širokou škálu exportních formát
 ### Jak mohu zpracovat výjimky při používání Aspose.Slides pro Javu?
 
 Pro zpracování výjimek můžete při práci s Aspose.Slides použít bloky try-catch kolem kódu. Konkrétní pokyny pro zpracování výjimek naleznete v dokumentaci.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

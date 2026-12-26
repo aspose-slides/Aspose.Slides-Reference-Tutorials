@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint alakzatok exportálása SVG-be az Aspose.Slides használatával Pythonban
 
 ## Bevezetés
@@ -164,11 +159,3 @@ Sikeresen megtanultad, hogyan exportálhatsz PowerPoint alakzatokat SVG-be az As
 - [Ingyenes próbaverzió és ideiglenes licenc](https://releases.aspose.com/slides/python-net/)
 
 További segítségért csatlakozzon a [Aspose Közösségi Fórum](https://forum.aspose.com/c/slides/11) hogy más fejlesztőkkel kapcsolatba léphess. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

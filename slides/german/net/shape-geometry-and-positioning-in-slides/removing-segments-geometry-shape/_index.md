@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formsegmente entfernen – Aspose.Slides .NET-Tutorial
 
 ## Einführung
@@ -76,11 +70,3 @@ Implementieren Sie eine ordnungsgemäße Fehlerbehandlung mithilfe von Try-Catch
 Nein, die Änderungen sind nach dem Speichern unwiderruflich. Erwägen Sie, vor der Änderung Sicherungskopien zu erstellen.
 ### Wo kann ich zusätzliche Unterstützung oder Hilfe erhalten?
 Besuchen Sie die [Aspose.Slides-Forum](https://forum.aspose.com/c/slides/11) für Community-Support und Diskussionen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

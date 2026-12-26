@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تكوين وضع Zip64 لعروض PowerPoint الكبيرة باستخدام Aspose.Slides Java
 
 قد تُشكّل إدارة عروض PowerPoint التقديمية الكبيرة تحديًا نظرًا لقيود حجم الملفات. يُرشدك هذا البرنامج التعليمي خلال تهيئة وضع Zip64 في ملفات PowerPoint باستخدام Aspose.Slides لـ Java، مما يضمن معالجة سلسة حتى للعروض التقديمية الأكبر حجمًا.
@@ -140,11 +135,3 @@ try {
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
 
 جرّب Aspose.Slides واكتشف الإمكانات الكاملة لعروضك التقديمية!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

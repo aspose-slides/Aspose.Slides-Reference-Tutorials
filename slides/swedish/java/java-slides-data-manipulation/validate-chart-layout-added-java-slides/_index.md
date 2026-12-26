@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Validera diagramlayout tillagd i Java Slides
-
 
 ## Introduktion till validering av diagramlayout i Aspose.Slides för Java
 
@@ -105,12 +98,3 @@ Ja, du kan anpassa diagramdata genom att lägga till och ändra dataserier, kate
 ### Vad händer om jag vill ändra andra diagramegenskaper?
 
 Du kan komma åt olika diagramegenskaper och anpassa dem efter dina behov. Utforska Aspose.Slides-dokumentationen för omfattande information om diagrammanipulation.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

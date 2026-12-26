@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cấp phép và Định dạng
-
 
 ## Giới thiệu
 
@@ -39,11 +32,3 @@ Tìm hiểu cách sử dụng Metered Licensing hiệu quả với Aspose.Slides
 Tìm hiểu cách tăng cường hình ảnh biểu đồ bằng Aspose.Slides cho .NET. Thêm màu động vào các điểm dữ liệu để có bài thuyết trình có sức tác động hơn.
 ### [Thêm Thanh Lỗi Tùy Chỉnh vào Biểu Đồ](./add-custom-error/)
 Tìm hiểu cách thêm thanh lỗi tùy chỉnh vào biểu đồ bằng Aspose.Slides cho .NET. Tạo, định dạng và tùy chỉnh thanh lỗi để trực quan hóa dữ liệu chính xác.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

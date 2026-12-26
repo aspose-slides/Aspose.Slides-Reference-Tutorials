@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser les graphiques à secteurs en Java avec Aspose.Slides
 
 ## Introduction
@@ -181,11 +176,3 @@ Vous maîtrisez désormais la création et la personnalisation de diagrammes à 
 - **Achat**: Acquérir une licence via [Page d'achat d'Aspose](https://purchase.aspose.com/buy).
 - **Essai gratuit et licence temporaire**:Commencez par un essai gratuit ou demandez une licence temporaire pour une utilisation prolongée.
 - **Soutien**: Cherchez de l'aide sur les forums Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

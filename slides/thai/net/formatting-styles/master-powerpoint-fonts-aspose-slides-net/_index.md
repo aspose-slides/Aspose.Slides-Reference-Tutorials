@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเรียนรู้ฟอนต์ PowerPoint ให้เชี่ยวชาญ: คู่มือฉบับสมบูรณ์ในการแก้ไขย่อหน้าด้วย Aspose.Slides .NET
 
 ## การแนะนำ
@@ -171,11 +166,3 @@ A: ตรวจสอบให้แน่ใจว่าแบบอักษ�
 - **สนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 เราหวังว่าบทช่วยสอนนี้จะเป็นประโยชน์ หากคุณมีคำถามหรือต้องการความช่วยเหลือเพิ่มเติม โปรดติดต่อเราผ่านฟอรัมสนับสนุน!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

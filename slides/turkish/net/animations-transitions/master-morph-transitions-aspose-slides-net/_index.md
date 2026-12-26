@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Slayt Geçişlerinde Ustalaşma: .NET için Aspose.Slides ile PPTX'te Morph Türlerini Ayarlama
 
 ## giriiş
@@ -172,11 +167,3 @@ Denemeye hazır mısınız? Bu değişiklikleri bir sonraki projenizde uygulayı
 - **Ücretsiz Deneme**: https://releases.aspose.com/slides/net/
 - **Geçici Lisans**: https://purchase.aspose.com/geçici-lisans/
 - **Destek**: https://forum.aspose.com/c/slaytlar/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

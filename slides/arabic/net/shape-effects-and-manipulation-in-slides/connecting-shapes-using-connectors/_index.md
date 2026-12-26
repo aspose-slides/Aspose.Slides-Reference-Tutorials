@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - ربط الأشكال بسلاسة في .NET
 
 ## مقدمة
@@ -85,11 +79,3 @@ input.Save(dataDir + "Connecting shapes using connectors_out.pptx", SaveFormat.P
 استكشف وثائق Aspose.Slides للتعرف على طرق تخصيص مظهر الموصل، مثل نمط الخط واللون.
 ### هل يوجد منتدى مجتمعي لدعم Aspose.Slides؟
 نعم، يمكنك العثور على المساعدة ومشاركة تجاربك في [منتدى Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Optimera PowerPoint-rutnät med Aspose.Slides Python: En steg-för-steg-guide
 ## Introduktion
 Vill du bryta dig loss från begränsningarna med standardavstånd i PowerPoint-bilder? Att uppnå optimala rutnätsegenskaper kan förbättra dina presentationer avsevärt, vilket gör dem mer slagkraftiga och professionella. Den här handledningen guidar dig genom att optimera rutnätsegenskaperna för bilder med Aspose.Slides för Python.
@@ -120,11 +115,3 @@ Redo att prova? Implementera dessa tekniker och se förvandlingen i dina bilder!
 - **Tillfällig licens**: [Begär tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 Dra nytta av dessa resurser för att förbättra dina kunskaper i PowerPoint-presentationer med Aspose.Slides Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

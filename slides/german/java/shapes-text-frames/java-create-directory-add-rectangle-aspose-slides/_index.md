@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So implementieren Sie Java: Erstellen Sie ein Verzeichnis und fügen Sie mit Aspose.Slides eine rechteckige Form hinzu
 
 ## Einführung
@@ -195,11 +190,3 @@ Bereit zum Ausprobieren? Tauchen Sie ein in die Dokumentation unter [Aspose-Doku
 - **Kauflizenz:** [Aspose.Slides kaufen](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion:** [Jetzt kostenlos testen](https://releases.aspose.com/slides/java/)
 - **Temporäre Lizenz:** [Beantragen Sie eine vorübergehende Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

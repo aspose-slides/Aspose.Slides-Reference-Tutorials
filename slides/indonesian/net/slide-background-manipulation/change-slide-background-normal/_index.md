@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengubah Latar Belakang Slide di Aspose.Slides .NET
-
 
 Dalam dunia desain presentasi, membuat slide yang menarik dan memikat sangatlah penting. Aspose.Slides for .NET adalah alat yang hebat yang memungkinkan Anda memanipulasi presentasi PowerPoint secara terprogram. Dalam panduan langkah demi langkah ini, kami akan menunjukkan kepada Anda cara mengubah latar belakang slide menggunakan Aspose.Slides for .NET. Ini dapat membantu Anda meningkatkan daya tarik visual presentasi Anda dan membuatnya lebih berkesan. 
 
@@ -107,11 +100,3 @@ Ya, Anda dapat mencoba Aspose.Slides untuk .NET dengan uji coba gratis. Anda dap
 ### 5. Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Slides for .NET?
 
 Jika Anda memerlukan lisensi sementara untuk proyek Anda, Anda bisa mendapatkannya dari [Di Sini](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

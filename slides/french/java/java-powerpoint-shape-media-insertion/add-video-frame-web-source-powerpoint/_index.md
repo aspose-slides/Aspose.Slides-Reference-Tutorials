@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter une image vidéo à partir d'une source Web dans PowerPoint
 
 ## Introduction
@@ -92,11 +86,3 @@ Absolument ! Aspose.Slides offre de nombreuses options pour personnaliser l'app
 Aspose.Slides prend en charge une large gamme de versions de PowerPoint, garantissant ainsi la compatibilité sur différentes plates-formes.
 ### Où puis-je trouver plus de ressources et d'assistance pour Aspose.Slides ?
 Vous pouvez visiter le [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) pour obtenir de l'aide, de la documentation et du soutien communautaire.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

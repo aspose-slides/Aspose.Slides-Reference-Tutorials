@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa fantastiska skissade former med Aspose.Slides
 
 ## Introduktion
@@ -82,11 +76,3 @@ För hjälp eller frågor, besök [Aspose.Slides-forum](https://forum.aspose.com
 För att köpa Aspose.Slides för .NET, besök [köpsida](https://purchase.aspose.com/buy).
 ### 5. Erbjuder ni tillfälliga licenser?
 Ja, tillfälliga licenser finns tillgängliga [här](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,11 +49,6 @@ url: /pt/java/charts-graphs/create-doughnut-charts-java-aspose-slides/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como adicionar um gráfico de rosca em Java com Aspose.Slides
 
 ## Introdução
@@ -349,11 +344,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/chart_presentation.pptx", SaveFormat.Pptx);
 - [Como adicionar gráfico ao PowerPoint usando Aspose.Slides para Java: Um guia passo a passo](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Como personalizar cores de gráfico de pizza em Java com Aspose.Slides – Um guia completo](/slides/java/charts-graphs/aspose-slides-java-pie-charts-tutorial/)
 - [Animar categorias de gráfico PowerPoint com Aspose.Slides para Java | Guia passo a passo](/slides/java/charts-graphs/animate-ppt-chart-categories-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här ställer du in diagramaxelskala med TimeUnitType i Aspose.Slides .NET för tidsbaserad datavisualisering
 
 ## Introduktion
@@ -154,11 +149,3 @@ Experimentera med olika `TimeUnitType` värden och utforska ytterligare funktion
 - **Gratis provperiod:** [Tillfällig licens](https://purchase.aspose.com/temporary-license/) 
 
 Nu när du har en gedigen förståelse för hur man ställer in skalor för diagramaxeln med hjälp av TimeUnitType i Aspose.Slides för .NET, kan du börja implementera den här kunskapen i dina projekt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

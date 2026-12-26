@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat & Mengisi Bentuk dengan Gambar di Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -174,11 +169,3 @@ A5: Verifikasi bahwa semua jalur file valid, direktori ada, dan pastikan Anda me
 - **Uji Coba Gratis:** [Memulai](https://releases.aspose.com/slides/net/)
 - **Lisensi Sementara:** [Dapatkan Disini](https://purchase.aspose.com/temporary-license/)
 - **Mendukung:** [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

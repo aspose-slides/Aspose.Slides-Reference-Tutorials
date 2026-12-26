@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint 메타데이터에 액세스: 개발자 가이드
 
 ## 소개
@@ -159,11 +154,3 @@ Aspose.Slides를 사용할 때 최적의 성능을 보장하려면:
 - **지원하다:** [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이러한 리소스를 탐색하고 Aspose.Slides for .NET을 사용하여 프레젠테이션 처리 역량을 향상시켜 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

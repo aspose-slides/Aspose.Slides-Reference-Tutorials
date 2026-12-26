@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Importar contenido PDF a presentaciones
-
 
 ## Introducción
 Incorporar contenido de diversas fuentes en tus presentaciones puede mejorar el aspecto visual e informativo de tus diapositivas. Aspose.Slides para .NET ofrece una solución robusta para importar contenido PDF a presentaciones, permitiéndote enriquecerlas con información externa. En esta guía completa, te guiaremos por el proceso de importación de contenido PDF con Aspose.Slides para .NET. Con instrucciones detalladas paso a paso y ejemplos de código fuente, podrás integrar fácilmente contenido PDF en tus presentaciones.
@@ -75,11 +68,3 @@ Por supuesto. Aspose.Slides ofrece una amplia gama de funciones para crear prese
 
 ## Conclusión
 Integrar contenido PDF en presentaciones con Aspose.Slides para .NET es una forma eficaz de enriquecer sus diapositivas con información externa. Siguiendo la guía paso a paso y utilizando los ejemplos de código fuente proporcionados, podrá importar contenido PDF sin problemas y crear presentaciones que combinen diversas fuentes de información.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

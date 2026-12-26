@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment ajouter du texte en exposant dans PowerPoint avec Aspose.Slides pour .NET
 
 ## Introduction
@@ -170,11 +165,3 @@ Oui, vous pouvez également implémenter du texte en indice, des styles gras ou 
 - **Essai gratuit**: Testez gratuitement les fonctionnalités grâce à la version d'essai disponible sur [Communiqués](https://releases.aspose.com/slides/net/).
 - **Permis temporaire**: Demandez un accès temporaire si nécessaire à [Licence temporaire Aspose](https://purchase.aspose.com/temporary-license/).
 - **Soutien**:Rejoignez les discussions et demandez de l'aide sur le [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

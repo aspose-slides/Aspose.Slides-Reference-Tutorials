@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 將 PowerPoint 簡報轉換為 TIFF
 
 ## 介紹
@@ -137,11 +132,3 @@ try {
 - **購買**：若要存取完整功能，請考慮購買許可證 [Aspose](https://purchase。aspose.com/buy).
 - **免費試用和臨時許可證**：從免費試用開始或透過提供的連結申請臨時許可證。
 - **支援**：參與討論並提出問題 [Aspose 論壇](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

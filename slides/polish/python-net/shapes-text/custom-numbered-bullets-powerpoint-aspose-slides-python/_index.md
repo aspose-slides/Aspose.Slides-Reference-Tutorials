@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Niestandardowe numerowane listy punktowane w programie PowerPoint przy użyciu Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -111,11 +106,3 @@ Na koniec zapisz skonfigurowaną prezentację:
 ```python
 # Zapisz prezentację\presentation.save("TWOJ_KATALOG_WYJŚCIOWY/text_set_custom_bullets_number_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

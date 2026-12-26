@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # مقارنة الشرائح الرئيسية في بايثون باستخدام Aspose.Slides
 
 ## مقدمة
@@ -157,11 +152,3 @@ def compare_master_slides(presentation1, presentation2):
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/slides/11)
 
 ابدأ رحلتك لإتقان مقارنة الشرائح اليوم وقم بتبسيط مهام إدارة PowerPoint الخاصة بك كما لم يحدث من قبل!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

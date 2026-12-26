@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Γεωμετρία Σχήματος και Τοποθέτηση σε Διαφάνειες χρησιμοποιώντας το Aspose.Slides
-
 
 ## Εισαγωγή
 
@@ -59,11 +52,3 @@
 Μάθετε πώς να βελτιώσετε τις διαφάνειες της παρουσίασής σας με αποτελεσματικά δεδομένα λοξοτομής χρησιμοποιώντας το Aspose.Slides. Ένας ολοκληρωμένος οδηγός με οδηγίες βήμα προς βήμα και δείγμα κώδικα.
 ### [Απόκρυψη σχημάτων σε διαφάνειες παρουσίασης με το Aspose.Slides](./hiding-shapes/)
 Μάθετε πώς να αποκρύπτετε σχήματα σε διαφάνειες παρουσίασης χρησιμοποιώντας το Aspose.Slides για .NET. Οδηγός βήμα προς βήμα με πηγαίο κώδικα, συχνές ερωτήσεις και βέλτιστες πρακτικές για δυναμικές παρουσιάσεις.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

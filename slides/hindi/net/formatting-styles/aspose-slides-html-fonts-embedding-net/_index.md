@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides में कस्टम HTML हेडर और फ़ॉन्ट एम्बेड करना
 
 ## परिचय
@@ -162,11 +157,3 @@ Aspose.Slides के साथ काम करते समय, प्रदर
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides के साथ दस्तावेज़ प्रस्तुतियों को बढ़ाने के लिए अपनी यात्रा शुरू करें और अपनी सामग्री को ऑनलाइन कैसे प्रदर्शित किया जाए इसका पूरा नियंत्रण रखें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

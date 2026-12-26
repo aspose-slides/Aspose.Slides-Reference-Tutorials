@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление стильного форматирования заметок с помощью Aspose.Slides для .NET
-
 
 В мире презентаций важен не только контент, который вы предоставляете, но и то, как вы его представляете. Стильное форматирование заметок может существенно повлиять на воздействие вашей презентации. С Aspose.Slides для .NET вы можете легко улучшить свои презентации PowerPoint, добавив стильные заметки с маркерами и символами. В этом пошаговом руководстве мы проведем вас через процесс добавления стильного форматирования заметок к слайдам PowerPoint.
 
@@ -117,11 +110,3 @@ Aspose.Slides for .NET — это коммерческая библиотека,
 
 ### Существует ли форум сообщества или поддержка для Aspose.Slides для .NET?
 Да, вы можете обратиться за помощью и принять участие в обсуждениях на форуме сообщества Aspose.Slides for .NET. [здесь](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

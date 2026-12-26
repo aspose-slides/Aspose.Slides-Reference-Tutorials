@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη κίνησης κειμένου ανά γράμμα στο PowerPoint με το Aspose.Slides για .NET
 
 Το Aspose.Slides για .NET παρέχει ισχυρές δυνατότητες για τη δημιουργία προηγμένων κινούμενων εικόνων σε παρουσιάσεις PowerPoint μέσω προγραμματισμού. Αυτό το παράδειγμα δείχνει πώς να δημιουργήσετε κινούμενες εικόνες κειμένου που αποκαλύπτουν κείμενο γράμμα προς γράμμα με προσαρμόσιμο χρονισμό μεταξύ της εμφάνισης κάθε γράμματος.
@@ -19,11 +13,6 @@
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/animate-text-type" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Οδηγίες εγκατάστασης
 
 1. Εγκαταστήστε το Aspose.Slides για .NET μέσω του NuGet Package Manager:
@@ -42,11 +31,3 @@
 
 - [Aspose.Slides για τεκμηρίωση .NET](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides για αναφορά API .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

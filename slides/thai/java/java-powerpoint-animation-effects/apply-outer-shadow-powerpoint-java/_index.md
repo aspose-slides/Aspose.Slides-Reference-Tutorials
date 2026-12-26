@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ใช้เงาภายนอกใน PowerPoint ด้วย Java
 
 ## การแนะนำ
@@ -129,11 +123,3 @@ presentation.save("output.pptx", SaveFormat.Pptx);
 
 ### ฉันสามารถหาทรัพยากรและการสนับสนุนเพิ่มเติมสำหรับ Aspose.Slides ได้จากที่ใด
 คุณสามารถอ้างอิงได้ที่ [เอกสารประกอบ](https://reference.aspose.com/slides/java/) สำหรับข้อมูลอ้างอิง API โดยละเอียดและสำรวจ [ฟอรั่ม Aspose.Slides](https://forum.aspose.com/c/slides/11) สำหรับการสนับสนุนและการหารือของชุมชน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

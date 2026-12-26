@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SmartArt gyermekcsomópontok elérése és kezelése az Aspose.Slides .NET-ben | Útmutató és oktatóanyag
 
 ## Hogyan lehet programozottan hozzáférni egy adott SmartArt gyermekcsomóponthoz az Aspose.Slides .NET használatával
@@ -167,11 +162,3 @@ V5: A méret ellenőrzésével győződjön meg arról, hogy az index a határok
 - **Támogatási fórum:** [Aspose Slides támogatás](https://forum.aspose.com/c/slides/11)
 
 Ezt az útmutatót követve hatékonyan elérheted és manipulálhatod a SmartArt gyermekcsomópontokat a prezentációidban az Aspose.Slides .NET használatával. Jó programozást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

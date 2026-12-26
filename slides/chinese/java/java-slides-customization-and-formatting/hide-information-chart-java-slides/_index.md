@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 隐藏 Java 幻灯片中的图表信息
-
 
 ## Java 幻灯片中隐藏图表信息的介绍
 
@@ -180,11 +173,3 @@ finally
 ### 如何以编程方式更改图表的标题和轴标签？
 
 您可以通过访问图表和轴各自的属性并设置所需的文本和格式来设置图表和轴的标题和标签。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

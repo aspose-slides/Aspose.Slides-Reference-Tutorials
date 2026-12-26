@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak animovat sérii grafů v PowerPointu pomocí Aspose.Slides pro Python
 
 ## Zavedení
@@ -171,11 +166,3 @@ Prozkoumejte další funkce Aspose.Slides, abyste si mohli dále přizpůsobit s
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Začněte vylepšovat své prezentace ještě dnes s Aspose.Slides pro Python a vdechněte svým datům život!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

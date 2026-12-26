@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تنسيق النص الرئيسي في جداول PowerPoint باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -156,11 +151,3 @@ pres.Save("YOUR_OUTPUT_DIRECTORY\\result.pptx", SaveFormat.Pptx);
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
 
 باتباع هذا الدليل، ستكون جاهزًا تمامًا لتنسيق النصوص في أعمدة الجدول باستخدام Aspose.Slides لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

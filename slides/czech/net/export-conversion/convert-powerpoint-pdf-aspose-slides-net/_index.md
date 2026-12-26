@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak převést PowerPoint do PDF pomocí Aspose.Slides .NET: Kompletní průvodce
 
 ## Zavedení
@@ -175,11 +170,3 @@ Jste připraveni vylepšit proces konverze dokumentů? Zkuste tyto techniky impl
 - **Bezplatná zkušební verze:** [Vyzkoušejte Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Dočasná licence:** [Žádost zde](https://purchase.aspose.com/temporary-license/)
 - **Podpora a fóra:** [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dostosuj przezroczystość cienia tekstu w programie PowerPoint za pomocą Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -150,11 +145,3 @@ Eksperymentuj dalej, eksperymentując z innymi efektami w Aspose.Slides lub inte
 - **Licencja tymczasowa**:Kup tutaj: [Licencja tymczasowa Aspose](https://purchase.aspose.com/temporary-license/)
 
 Ten przewodnik pomoże Ci skutecznie ulepszyć prezentacje PowerPoint za pomocą Aspose.Slides dla Pythona. Ciesz się tworzeniem oszałamiających wizualizacji z łatwością!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

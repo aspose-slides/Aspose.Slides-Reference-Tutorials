@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Handleiding voor het insluiten van OLE-objecten met Aspose.Slides voor .NET
 
 ## Invoering
@@ -91,11 +85,3 @@ Vanaf de nieuwste versie richt Aspose.Slides zich op het insluiten en weergeven 
 Zeker. U hebt volledige programmatische controle over OLE-objecten, zodat u hun eigenschappen en uiterlijk naar wens kunt aanpassen.
 ### Zijn er beperkingen aan de grootte van de ingesloten OLE-objecten?
 Hoewel er beperkingen zijn wat betreft de grootte, zijn deze over het algemeen ruim. Het is raadzaam om te testen met uw specifieke use case om optimale prestaties te garanderen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

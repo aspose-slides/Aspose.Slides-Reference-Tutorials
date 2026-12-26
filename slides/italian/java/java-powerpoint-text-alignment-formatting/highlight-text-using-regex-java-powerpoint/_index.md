@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Evidenziare il testo utilizzando Regex in Java PowerPoint
 
 ## Introduzione
@@ -70,11 +64,3 @@ Puoi esplorare esempi dettagliati e documentazione completa [Qui](https://refere
 Certamente, offre numerose funzionalità di manipolazione del testo, oltre all'evidenziazione, tra cui lo stile dei caratteri, l'allineamento e altro ancora.
 ### Posso provare Aspose.Slides per Java prima di acquistarlo?
 Sì, puoi iniziare con un [prova gratuita](https://releases.aspose.com/) per valutarne le capacità.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Osiągnięcie zgodności ze standardem PDF/A i PDF/UA za pomocą Aspose.Slides
-
 
 ## Wstęp
 
@@ -135,11 +128,3 @@ Aby zapewnić dostępność w dokumentach PDF/UA, możesz wykorzystać funkcje A
 ### Czy zgodność ze standardem PDF/UA jest konieczna dla wszystkich dokumentów?
 
 Zgodność z PDF/UA jest szczególnie ważna w przypadku dokumentów, które mają być dostępne dla użytkowników niepełnosprawnych. Jednak konieczność zgodności z PDF/UA zależy od konkretnych wymagań grupy docelowej.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

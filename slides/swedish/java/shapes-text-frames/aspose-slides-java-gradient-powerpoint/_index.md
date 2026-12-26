@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Slides för Java: Skapa fantastiska gradientbakgrunder i PowerPoint-bilder
 
 ## Introduktion
@@ -176,11 +171,3 @@ Besök [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/) 
 - **Tillfällig licens:** https://purchase.aspose.com/temporary-license/
 
 Vi hoppas att den här handledningen ger dig möjlighet att skapa mer engagerande och professionella presentationer. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

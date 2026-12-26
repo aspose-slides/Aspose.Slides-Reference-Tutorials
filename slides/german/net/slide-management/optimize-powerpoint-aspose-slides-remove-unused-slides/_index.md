@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So entfernen Sie nicht verwendete Master- und Layoutfolien in PowerPoint mit Aspose.Slides für .NET
 
 ## Einführung
@@ -177,11 +172,3 @@ Erwägen Sie die Erkundung weiterer Funktionen in der Aspose.Slides-Bibliothek, 
 - **Support-Forum:** [Treten Sie der Community bei](https://forum.aspose.com/c/slides/11)
 
 Bereit, Ihre PowerPoint-Präsentationen zu optimieren? Beginnen Sie noch heute mit der Implementierung dieser Lösungen mit Aspose.Slides für .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

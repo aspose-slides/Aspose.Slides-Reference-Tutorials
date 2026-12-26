@@ -59,11 +59,6 @@ url: /zh-hant/java/charts-graphs/aspose-slides-java-chart-creation-manipulation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在簡報中使用 Aspose.Slides 以 Java 建立區域圖表
 
 ## 簡介
@@ -312,17 +307,8 @@ A: Yes. You can set the chart’s locale or manually provide translated strings 
 **測試環境：** Aspose.Slides for Java 25.4 (JDK 16)  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [如何在 Java 中使用 Aspose.Slides 建立圖表 – 精通圖表建立與驗證](/slides/java/charts-graphs/aspose-slides-chart-creation-validation-java/)
 - [使用 Aspose.Slides for Java 儲存含圖表的簡報：完整指南](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
 - [在 Java 簡報中建立動態圖表：使用 Aspose.Slides 連結外部工作簿](/slides/java/charts-graphs/dynamic-charts-aspose-slides-java-external-workbook/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 在 .NET 中向幻燈片添加超鏈接
-
 
 在數位演示的世界中，互動性是關鍵。在幻燈片中添加超連結可以使您的簡報更具吸引力和資訊量。 Aspose.Slides for .NET 是一個功能強大的程式庫，可讓您以程式設計方式建立、修改和操作 PowerPoint 簡報。在本教學中，我們將向您展示如何使用 Aspose.Slides for .NET 為投影片新增超連結。 
 
@@ -114,11 +107,3 @@ Aspose.Slides 提供廣泛的互動功能，包括動作按鈕、多媒體元素
 ### 5. Aspose.Slides 是否適用於其他程式語言？
 
 是的，Aspose.Slides 適用於各種程式語言，包括 Java 和 Python。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hämta och visa duotonfärger med Aspose.Slides för Python
 
 ## Introduktion
@@ -150,11 +145,3 @@ Du har lärt dig hur man hämtar och visar effektiva duotonfärger med hjälp av
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/slides/11)
 
 Vi hoppas att den här handledningen har varit till hjälp! Testa att implementera lösningen för att se hur den kan förändra dina presentationer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

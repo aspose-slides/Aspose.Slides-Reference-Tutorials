@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter un nœud assistant à SmartArt dans Java PowerPoint
 
 ## Introduction
@@ -78,11 +72,3 @@ Aspose.Slides prend en charge les versions PowerPoint de 97 à 2003 jusqu'à la 
 Oui, vous pouvez personnaliser l’apparence à l’aide de diverses propriétés et méthodes fournies par Aspose.Slides.
 ### Existe-t-il une limite au nombre de nœuds dans un SmartArt ?
 SmartArt dans PowerPoint prend en charge un grand nombre de nœuds, mais il est recommandé de le garder raisonnable pour une meilleure lisibilité.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

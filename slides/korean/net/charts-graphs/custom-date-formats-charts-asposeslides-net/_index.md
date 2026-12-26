@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 차트의 범주 축에 날짜 형식을 사용자 지정하는 방법
 
 ## 소개
@@ -254,11 +249,3 @@ A3: 네, Excel이나 SQL 데이터베이스와 같은 시스템과 통합하여 
 - "차트의 날짜 형식 사용자 지정"
 - ".NET용 Aspose.Slides"
 - "차트 사용자 정의 튜토리얼"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Liczenie i usuwanie ramek obiektów OLE za pomocą Aspose.Slides dla języka Python
 
 W nowoczesnym cyfrowym krajobrazie skuteczne zarządzanie prezentacjami jest kluczowe. Ten samouczek nauczy Cię, jak używać **Aspose.Slides dla Pythona** do zliczania i usuwania ramek OLE (Object Linking and Embedding) w prezentacjach PowerPoint, co pozwala zoptymalizować jakość treści i wydajność pliku.
@@ -149,11 +144,3 @@ Następne kroki? Spróbuj zintegrować te funkcje z większym zautomatyzowanym p
 - [Pobierz Aspose.Slides dla Pythona](https://releases.aspose.com/slides/python-net/)
 - [Kup licencję](https://purchase.aspose.com/buy)
 - [Bezpłatna wersja próbna i licencja tymczasowa](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

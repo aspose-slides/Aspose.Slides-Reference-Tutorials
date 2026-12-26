@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Document Property Management with Aspose.Slides for Python
 
 ## Introduction
@@ -166,11 +161,3 @@ A5: Visit the [Aspose forum](https://forum.aspose.com/c/slides/11) for community
 - **Temporary License:** [Get Temporary License](https://purchase.aspose.com/temporary-license/)
 
 Embark on your journey to mastering Aspose.Slides for Python today and revolutionize the way you handle PowerPoint presentations!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

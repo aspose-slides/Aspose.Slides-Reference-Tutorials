@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usuń węzeł w określonej pozycji w SmartArt
 
 ## Wstęp
@@ -70,11 +64,3 @@ Tak, możesz uzyskać tymczasową licencję od [Tutaj](https://purchase.aspose.c
 Aby zakupić Aspose.Slides dla Java, odwiedź stronę zakupu [Tutaj](https://purchase.aspose.com/buy).
 ### Gdzie mogę znaleźć szczegółową dokumentację Aspose.Slides dla Java?
 Możesz uzyskać dostęp do pełnej dokumentacji [Tutaj](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

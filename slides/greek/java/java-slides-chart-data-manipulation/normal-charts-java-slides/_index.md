@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κανονικά Γραφήματα σε Διαφάνειες Java
-
 
 ## Εισαγωγή στα Κανονικά Γραφήματα σε Διαφάνειες Java
 
@@ -248,11 +241,3 @@ pres.save(dataDir + "AsposeChart_out.pptx", SaveFormat.Pptx);
 ### Πώς μπορώ να αποθηκεύσω το γράφημα σε διαφορετική μορφή αρχείου;
 
 Για να αποθηκεύσετε το γράφημα σε διαφορετική μορφή αρχείου, αλλάξτε την `SaveFormat` παράμετρος στο `pres.save()` μέθοδο στην επιθυμητή μορφή (π.χ. PDF, PNG, JPEG).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

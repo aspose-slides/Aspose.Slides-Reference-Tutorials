@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python をマスターする: PowerPoint PPT に画像の箇条書きを追加する方法
 
 ## 導入
@@ -184,11 +179,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/modified_slide.pptx", slides.export.Sav
 - **一時ライセンス:** [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 
 これらのリソースとこのガイドを使用すると、よりダイナミックで視覚的に魅力的なプレゼンテーションを作成できるようになります。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

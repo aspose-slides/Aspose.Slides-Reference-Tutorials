@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides para .NET - Tutorial de Extração de Dados de Objetos OLE
 
 ## Introdução
@@ -89,11 +83,3 @@ Explore a documentação do Aspose.Slides [aqui](https://reference.aspose.com/sl
 Sim, você pode obter uma versão de teste gratuita [aqui](https://releases.aspose.com/).
 ### Como posso obter suporte para dúvidas relacionadas ao Aspose.Slides?
 Visite o fórum de suporte do Aspose.Slides [aqui](https://forum.aspose.com/c/slides/11) para assistência.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

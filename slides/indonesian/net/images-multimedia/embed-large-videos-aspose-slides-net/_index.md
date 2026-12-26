@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memasukkan Video Besar ke PowerPoint Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -156,11 +151,3 @@ Sebagai langkah selanjutnya, jelajahi fitur lain seperti transisi slide atau int
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Mulailah perjalanan Anda untuk membuat presentasi yang menarik dan kaya multimedia hari ini dengan Aspose.Slides untuk .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

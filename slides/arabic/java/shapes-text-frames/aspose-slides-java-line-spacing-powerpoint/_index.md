@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان تباعد الأسطر في عروض PowerPoint باستخدام Aspose.Slides Java
 
 ## مقدمة
@@ -142,11 +137,3 @@ A5: مراقبة استخدام الذاكرة، وتحسين عدد الشرا�
 - **تحميل**:احصل على أحدث إصدارات المكتبة من [إصدارات Aspose.Slides](https://releases.aspose.com/slides/java/).
 - **شراء**:تعرف على المزيد حول خيارات الشراء في [شراء Aspose.Slides](https://purchase.aspose.com/buy).
 - **نسخة تجريبية مجانية وترخيص مؤقت**:اختبر الميزات باستخدام ترخيص مؤقت من خلال زيارة [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

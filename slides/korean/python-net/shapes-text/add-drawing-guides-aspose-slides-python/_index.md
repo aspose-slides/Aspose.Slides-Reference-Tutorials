@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides와 Python을 사용하여 PowerPoint에 세로 및 가로 그리기 안내선 추가
 ## 소개
 시각적으로 매력적인 프레젠테이션을 만들려면 정확한 정렬과 레이아웃 조정이 필요한 경우가 많습니다. Aspose.Slides for Python을 사용하면 슬라이드에 수직 및 수평 그리기 안내선을 프로그래밍 방식으로 추가하여 디자인 과정을 간소화할 수 있습니다. 이 튜토리얼에서는 이 기능을 설정하고 사용하는 방법을 안내합니다.
@@ -113,11 +108,3 @@ Python에서 Aspose.Slides를 사용할 때 다음 사항을 고려하세요.
 - [무료 체험판 액세스](https://releases.aspose.com/slides/python-net/)
 - [임시 면허 취득](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

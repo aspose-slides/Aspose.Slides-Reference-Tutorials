@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 PowerPoint에 VBA 매크로를 추가하는 방법: 단계별 가이드
 
 ## 소개
@@ -170,11 +165,3 @@ PowerPoint 프레젠테이션에 VBA를 추가하는 실제 사용 사례를 살
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이 가이드는 Aspose.Slides for .NET을 사용하여 VBA 매크로를 PowerPoint 프레젠테이션에 효과적으로 통합하는 방법을 안내합니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

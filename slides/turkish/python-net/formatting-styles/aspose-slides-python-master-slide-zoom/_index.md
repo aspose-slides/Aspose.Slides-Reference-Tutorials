@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python'da Aspose.Slides Kullanarak PowerPoint Slaytları İçin Yakınlaştırma Düzeyleri Nasıl Ayarlanır
 
 ## giriiş
@@ -151,11 +146,3 @@ Sunumları platformlar arasında sorunsuz bir şekilde bağlamak için API'leri 
 - [Ücretsiz Deneme](https://releases.aspose.com/slides/python-net/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

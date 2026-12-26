@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java をマスターする: PowerPoint プレゼンテーションの管理と最適化
 
 ## 導入
@@ -213,11 +208,3 @@ Aspose.Slides Java の実際の使用例をいくつか紹介します。
 
 1. **Q: Aspose.Slides を使用するときに例外を処理するにはどうすればよいですか?**
    - A: try-catch-finally ブロックを使用して例外を管理し、リソースが正しく破棄されるようにします。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

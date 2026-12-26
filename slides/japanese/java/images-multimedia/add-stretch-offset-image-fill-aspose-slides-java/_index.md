@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用して PowerPoint にストレッチ オフセット画像塗りつぶしを追加する方法
 
 ## 導入
@@ -173,11 +168,3 @@ Aspose.Slides for Java を使用して、PowerPoint スライドにストレッ�
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/slides/11)
 
 このガイドに従うことで、Aspose.Slides for Java を使って、動的な画像塗りつぶしを備えたパワフルなプレゼンテーションを作成できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

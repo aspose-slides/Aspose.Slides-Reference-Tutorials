@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان التعامل مع PowerPoint .NET باستخدام Aspose.Slides
 
 ## مقدمة
@@ -202,11 +197,3 @@ foreach (IShape shape in pres.Slides[0].Shapes)
 
 **س3: ما هي بعض حالات الاستخدام الشائعة لـ Aspose.Slides في .NET؟**
 أ3: تشمل حالات الاستخدام الشائعة أتمتة إنشاء التقارير وإنشاء قوالب العروض التقديمية وتحديث الشرائح باستخدام البيانات من قواعد البيانات وتحسين العروض التقديمية باستخدام SmartArt وعناصر مرئية أخرى.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

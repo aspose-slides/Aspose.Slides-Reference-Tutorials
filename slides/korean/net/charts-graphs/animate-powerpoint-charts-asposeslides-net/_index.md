@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint 차트 애니메이션 마스터하기: 개발자 가이드
 ## 소개
 특히 PowerPoint 파일에서 차트에 프로그래밍 방식으로 애니메이션을 적용할 때 역동적이고 시각적으로 매력적인 프레젠테이션을 만드는 것은 매우 중요합니다. **.NET용 Aspose.Slides**.NET 애플리케이션에서 직접 차트 범주에 애니메이션을 원활하게 통합할 수 있습니다. 이 튜토리얼에서는 Aspose.Slides를 사용하여 차트 애니메이션을 중심으로 PowerPoint 프레젠테이션을 로드, 조작, 애니메이션 적용 및 저장하는 방법을 안내합니다.
@@ -161,11 +156,3 @@ Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션의 차트�
 - **Aspose.Slides 다운로드**: 최신 버전을 받으세요 [Aspose 릴리스](https://releases.aspose.com/slides/net/).
 - **라이센스 구매**: 상업적 용도로는 다음을 방문하세요. [Aspose 구매](https://purchase.aspose.com/buy).
 - **무료 체험**: 무료 체험판으로 시작하세요 [Aspose 무료 체험판](https://releases.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

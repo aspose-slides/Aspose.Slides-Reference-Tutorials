@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java के साथ PowerPoint में चार्ट निर्माण और अनुकूलन में महारत हासिल करें
 ## परिचय
 प्रभावशाली डेटा प्रस्तुतियों के लिए आकर्षक चार्ट बनाना आवश्यक है। हालाँकि, मैन्युअल निर्माण समय लेने वाला और त्रुटि-प्रवण हो सकता है। Aspose.Slides for Java के साथ, अपने PowerPoint स्लाइड्स में चार्ट अनुकूलन को कुशलतापूर्वक स्वचालित करें। यह मार्गदर्शिका आपको Aspose.Slides का उपयोग करके क्लस्टर किए गए कॉलम चार्ट बनाने, उन्हें अनुकूलित करने और बढ़ाने के बारे में बताएगी।
@@ -175,11 +170,3 @@ try {
 - [लाइसेंस खरीदें](https://purchase.aspose.com/buy)
 - [निःशुल्क परीक्षण संस्करण](https://releases.aspose.com/slides/java/)
 - [अस्थायी लाइसेंस अनुरोध](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

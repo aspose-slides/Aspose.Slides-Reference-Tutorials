@@ -68,11 +68,6 @@ url: /hi/java/charts-graphs/aspose-slides-java-chart-creation-dotnet/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET में Aspose.Slides for Java का उपयोग करके चार्ट बनाएं
 
 ## परिचय
@@ -360,17 +355,8 @@ A: नहीं, Aspose.Slides for Java .NET रैपर स्वतः टा
 **परीक्षित संस्करण:** Aspose.Slides for Java 25.4  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.Slides का उपयोग करके .NET प्रस्तुतियों में चार्ट एम्बेड करने का तरीका – प्रभावी डेटा विज़ुअलाइज़ेशन](/slides/net/charts-graphs/embed-charts-net-presentations-aspose-slides/)
 - [Aspose.Slides for .NET का उपयोग करके चार्ट डेटा स्रोत प्रकार कैसे प्राप्त करें - चार्ट और ग्राफ़](/slides/net/charts-graphs/retrieve-chart-data-source-aspose-slides-dotnet/)
 - [Aspose.Slides .NET के साथ चार्ट श्रृंखला निर्माण और हेरफेर – प्रभावी डेटा विज़ुअलाइज़ेशन](/slides/net/charts-graphs/create-manipulate-chart-series-aspose-slides-net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

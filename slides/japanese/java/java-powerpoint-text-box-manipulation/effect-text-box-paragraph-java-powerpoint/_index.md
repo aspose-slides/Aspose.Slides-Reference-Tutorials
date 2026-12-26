@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPointでテキストボックスの段落に効果を適用する
 
 ## 導入
@@ -68,11 +62,3 @@ Aspose.Slides for Java は Java 6 以降をサポートしています。
 臨時免許証は以下から取得できます。 [ここ](https://purchase。aspose.com/temporary-license/).
 ### Aspose.Slides for Java は .pptx 以外の PowerPoint ファイル形式をサポートしていますか?
 はい、.ppt、.pptx、.pptm など、さまざまな PowerPoint 形式をサポートしています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

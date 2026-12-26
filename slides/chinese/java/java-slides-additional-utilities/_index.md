@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides for Java 教程解锁新的可能性
 
 您准备好将您的 Java Slides 演示文稿提升到一个新的水平了吗？Aspose.Slides for Java 提供了丰富的附加实用程序和功能，可以帮助您将幻灯片变成引人入胜的杰作。在本文中，我们将探索 Aspose.Slides for Java 提供的各种工具和技术，帮助您创建令人印象深刻的演示文稿。
@@ -56,11 +50,3 @@ Aspose.Slides for Java 是一个强大的库，它为 Java 开发人员提供了
 了解如何使用 Aspose.Slides 在 Java Slides 中设置访问权限，保护您的 PDF 文档。本分步指南涵盖密码保护等内容。
 ### [在 Java 幻灯片中验证演示文稿而无需加载](./verify-presentation-without-loading-in-java-slides/)
 学习如何使用 Aspose.Slides for Java 验证演示文稿，而无需将其加载到 Java Slides 中。本分步指南将帮助您高效地确保文件完整性。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

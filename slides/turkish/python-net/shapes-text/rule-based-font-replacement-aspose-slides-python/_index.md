@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python için Aspose.Slides Kullanılarak Sunumlarda Kural Tabanlı Yazı Tipi Değiştirme Nasıl Uygulanır
 
 ## giriiş
@@ -171,11 +166,3 @@ Bu kılavuzu takip ederek, Python için Aspose.Slides'ı kullanarak sunumların�
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Yeni becerilerinizi uygulamaya koymaya hazır mısınız? Bugün Aspose.Slides for Python'ın tüm potansiyelini keşfetmeye başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

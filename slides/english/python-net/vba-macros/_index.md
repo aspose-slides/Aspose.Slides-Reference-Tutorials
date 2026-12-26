@@ -5,11 +5,6 @@ weight: 21
 url: "/python-net/vba-macros/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint VBA Macro Management Tutorials for Aspose.Slides Python
 
 Master VBA macro handling with our detailed Aspose.Slides tutorials for Python developers. These comprehensive guides demonstrate how to extract, preserve, modify, and manage VBA projects and macros in PowerPoint presentations programmatically. Each tutorial includes working Python code examples for common macro management scenarios, helping you build applications that can effectively handle presentations containing automation code while maintaining appropriate security controls.
@@ -35,11 +30,3 @@ Learn how to remove VBA macros from PowerPoint presentations using Aspose.Slides
 - [Download Aspose.Slides for Python-net](https://releases.aspose.com/slides/python-net/)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak PowerPoint'e Gömülü Yazı Tipleri Ekleme
 
 ## giriiş
@@ -77,11 +71,3 @@ Evet, yazı tiplerini yerleştirmek sunumun dosya boyutunu biraz artırabilir, a
 Java için Aspose.Slides, sunumlarda yaygın olarak kullanılan geniş yelpazedeki yazı tiplerini kapsayan TrueType yazı tiplerinin gömülmesini destekler.
 ### Aspose.Slides for Java'yı kullanarak fontları program aracılığıyla gömebilir miyim?
 Evet, bu eğitimde gösterildiği gibi Aspose.Slides for Java API'sini kullanarak yazı tiplerini program aracılığıyla gömebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

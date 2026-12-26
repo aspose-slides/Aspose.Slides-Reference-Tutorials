@@ -7,14 +7,7 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 幻燈片中將整個簡報轉換為 HTML
-
 
 ## Java 投影片中將整個簡報轉換為 HTML 的簡介
 
@@ -125,11 +118,3 @@ finally
 ### 我可以轉換特定的幻燈片而不是整個簡報嗎？
 
 是的，您可以在儲存簡報之前透過在程式碼中選擇特定投影片來轉換它們。這使您可以控制哪些幻燈片轉換為 HTML。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

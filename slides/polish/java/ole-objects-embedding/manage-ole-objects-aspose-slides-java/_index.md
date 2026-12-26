@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Efektywne zarządzanie obiektami OLE w prezentacjach PowerPoint przy użyciu Aspose.Slides dla Java
 ## Wstęp
 Masz problemy z osadzonymi obiektami binarnymi w prezentacjach PowerPoint? Obsługa obiektów Object Linking and Embedding (OLE) może być skomplikowana, ale ten samouczek upraszcza ten proces. Poprowadzimy Cię przez wykorzystanie Aspose.Slides for Java do ładowania prezentacji, usuwania osadzonych plików binarnych i efektywnego liczenia ramek obiektów OLE.
@@ -155,11 +150,3 @@ Nauczyłeś się, jak ładować prezentacje z opcjami zarządzania osadzonymi pl
 - **Bezpłatna wersja próbna**: https://releases.aspose.com/slides/java/
 - **Licencja tymczasowa**: https://purchase.aspose.com/temporary-license/
 - **Wsparcie**: https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

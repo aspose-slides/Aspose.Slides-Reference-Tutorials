@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menyesuaikan Tumpang Tindih Seri Bagan di Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -175,11 +170,3 @@ Kami mendorong Anda untuk mencoba menerapkan solusi ini dalam proyek Anda!
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Panduan lengkap ini akan membantu Anda mengelola tumpang tindih rangkaian grafik secara efektif dalam presentasi Anda menggunakan Aspose.Slides for .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

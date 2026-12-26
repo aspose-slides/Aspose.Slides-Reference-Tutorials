@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides 在 .NET 演示文稿中创建和自定义饼图
 
 ## 介绍
@@ -241,11 +236,3 @@ public static void AddCustomLabelsToPieChart(IChart chart)
 为了进一步探索 Aspose.Slides for .NET 的功能，请考虑深入了解其他功能，例如创建其他图表类型或将更复杂的设计元素集成到幻灯片中。
 
 编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

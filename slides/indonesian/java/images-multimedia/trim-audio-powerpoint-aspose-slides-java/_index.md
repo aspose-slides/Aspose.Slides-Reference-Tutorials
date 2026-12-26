@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Memangkas Audio di PowerPoint Menggunakan Aspose.Slides untuk Java
 
 Sempurnakan presentasi PowerPoint Anda dengan memangkas klip audio secara efisien menggunakan Aspose.Slides untuk Java. Baik Anda sedang menyusun presentasi perusahaan atau materi pendidikan, mengelola audio dengan lancar adalah kunci untuk mempertahankan keterlibatan audiens.
@@ -163,11 +158,3 @@ A: Kunjungi [Situs web Aspose](https://purchase.aspose.com/temporary-license/) d
 - **Mendukung:** Kunjungi [Forum Aspose](https://forum.aspose.com/c/slides/11) untuk dukungan masyarakat dan resmi.
 
 Sekarang setelah Anda siap, pangkas klip audio dalam presentasi PowerPoint dengan percaya diri menggunakan Aspose.Slides untuk Java. Selamat berpresentasi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

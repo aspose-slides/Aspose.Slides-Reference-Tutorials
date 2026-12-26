@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gérez efficacement les en-têtes et pieds de page PowerPoint avec Aspose.Slides .NET
 
 ## Introduction
@@ -185,11 +180,3 @@ Nous vous encourageons à essayer de mettre en œuvre ces solutions dans vos pro
 - [Téléchargement d'essai gratuit](https://releases.aspose.com/slides/net/)
 - [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

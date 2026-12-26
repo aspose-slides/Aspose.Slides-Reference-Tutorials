@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स डेटा हेरफेर
-
 
 क्या आप जावा स्लाइड्स डेटा हेरफेर की कला में महारत हासिल करने के लिए तैयार हैं? आगे मत देखो। इस व्यापक गाइड में, हम आपको अपनी स्लाइड प्रस्तुतियों को बनाने, संशोधित करने और बढ़ाने के लिए जावा के लिए Aspose.Slides का उपयोग करने की जटिलताओं से अवगत कराएँगे। चाहे आप एक अनुभवी डेवलपर हों या जावा स्लाइड्स की दुनिया में अपनी यात्रा शुरू कर रहे हों, हमारे ट्यूटोरियल आपको आवश्यक ज्ञान और कौशल से लैस करेंगे।
 
@@ -104,11 +97,3 @@ Aspose.Slides for Java का उपयोग करके Java PowerPoint प�
 Aspose.Slides for Java में डेटा लेबल के लिए कॉलआउट सेट अप करना सीखें। स्रोत कोड के साथ चरण-दर-चरण मार्गदर्शिका।
 ### [जावा स्लाइड्स में श्रेणी अक्ष के लिए दिनांक प्रारूप सेट करना](./setting-date-format-category-axis-java-slides/)
 Aspose.Slides for Java का उपयोग करके PowerPoint चार्ट में श्रेणी अक्ष के लिए दिनांक प्रारूप सेट करना सीखें। स्रोत कोड के साथ चरण-दर-चरण मार्गदर्शिका।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

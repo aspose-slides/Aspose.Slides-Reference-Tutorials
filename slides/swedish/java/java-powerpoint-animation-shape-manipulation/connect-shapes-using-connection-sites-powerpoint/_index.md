@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Koppla samman former med hjälp av kopplingsplatser i PowerPoint
 
 ## Introduktion
@@ -78,11 +72,3 @@ Ja, du kan få support från Aspose communityforum [här](https://forum.aspose.c
 Ja, tillfälliga licenser finns tillgängliga för test- och utvärderingsändamål. Du kan skaffa en. [här](https://purchase.aspose.com/temporary-license/).
 ### Var kan jag köpa en licens för Aspose.Slides för Java?
 Du kan köpa en licens från Asposes webbplats [här](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

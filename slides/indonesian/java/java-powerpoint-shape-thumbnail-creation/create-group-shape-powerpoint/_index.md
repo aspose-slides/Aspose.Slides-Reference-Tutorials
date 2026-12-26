@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Bentuk Grup di PowerPoint
 
 ## Perkenalan
@@ -83,11 +77,3 @@ Tentu saja, Anda dapat menambahkan gambar beserta bentuk lain untuk mengelompokk
 Aspose.Slides untuk Java tidak memberlakukan batasan ketat pada jumlah bentuk yang dapat ditambahkan ke bentuk grup.
 ### Dapatkah saya menerapkan animasi untuk mengelompokkan bentuk menggunakan Aspose.Slides untuk Java?
 Ya, Aspose.Slides untuk Java menyediakan dukungan komprehensif untuk menerapkan animasi ke bentuk grup, yang memungkinkan presentasi dinamis.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

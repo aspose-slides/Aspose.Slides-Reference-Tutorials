@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak povolit přetáčení animace v PowerPointu pomocí Aspose.Slides pro Python
 
 ## Zvládnutí Aspose.Slides pro Python: Povolení přetáčení animace v PowerPointových slidech
@@ -112,11 +107,3 @@ Uložte změny do nového souboru.
 ```python
 # Uložte upravenou prezentaci\presentation.save(VÁŠ_VÝSTUPNÍ_ADRESÁŘ + "AnimationRewind-out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

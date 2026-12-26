@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine a conversão de PowerPoint para HTML com fontes incorporadas usando Aspose.Slides para .NET
 
 ## Introdução
@@ -168,11 +163,3 @@ Pronto para colocar esse conhecimento em prática? Experimente implementar essas
 - **Apoiar:** [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
 
 Transforme sua experiência de compartilhamento de apresentações com o Aspose.Slides .NET e entregue conteúdo consistente e de alta qualidade em todas as plataformas. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

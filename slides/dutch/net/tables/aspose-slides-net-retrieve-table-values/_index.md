@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Effectieve tabelwaarden ophalen met Aspose.Slides .NET: een uitgebreide handleiding voor ontwikkelaars
 
 Ontdek de basisprincipes van het gebruik van Aspose.Slides .NET voor het ophalen en bewerken van tabelwaarden in PowerPoint-presentaties, waarmee u uw vaardigheden voor presentatiebeheer kunt verbeteren.
@@ -182,11 +177,3 @@ A5: Efficiënt geheugenbeheer en resourcegebruik zijn cruciaal. Sluit presentati
 - **Documentatie:** [Aspose.Slides voor .NET-referentie](https://reference.aspose.com/slides/net/)
 - **Downloaden:** [Releases Aspose.Slides voor .NET](https://releases.aspose.com/slides/net/)
 - **Aankoop:** [Koop Aspose.Slides](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

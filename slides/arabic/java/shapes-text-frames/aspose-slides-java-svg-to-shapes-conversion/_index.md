@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحويل SVG إلى أشكال في Aspose.Slides Java: دليل كامل
 ## مقدمة
 هل ترغب في تحسين عروضك التقديمية من خلال دمج صور SVG كمجموعة من الأشكال القابلة للتعديل؟ مع Aspose.Slides لجافا، يمكنك بسهولة تحويل رسومات SVG المعقدة إلى مجموعات أشكال مرنة. سيرشدك هذا الدليل إلى كيفية تحويل صور SVG إلى مجموعات أشكال في تطبيقات العروض التقديمية القائمة على جافا.
@@ -146,11 +141,3 @@ for (int i = 0; i < slide.getShapes().size(); i++) {
 - **نسخة تجريبية مجانية:** [جرب النسخة المجانية](https://releases.aspose.com/slides/java/)
 - **رخصة مؤقتة:** [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم:** [منتديات أسبوزي](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

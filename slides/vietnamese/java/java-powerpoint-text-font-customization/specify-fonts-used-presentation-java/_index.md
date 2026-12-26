@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chỉ định Phông chữ được sử dụng trong Trình bày với Java
 
 ## Giới thiệu
@@ -79,11 +73,3 @@ Có, bạn có thể chỉ định phông chữ ở nhiều cấp độ khác nh
 Aspose.Slides không áp đặt giới hạn nghiêm ngặt về số lượng phông chữ tùy chỉnh; tuy nhiên, hãy cân nhắc đến tác động về hiệu suất.
 ### Tôi có thể tải phông chữ động khi chạy mà không cần nhúng chúng vào ứng dụng của mình không?
 Có, bạn có thể tải phông chữ từ các nguồn bên ngoài hoặc bộ nhớ như được trình bày trong hướng dẫn này.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

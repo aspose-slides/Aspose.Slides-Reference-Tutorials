@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java를 사용하여 PowerPoint 슬라이드의 텍스트 바꾸기 자동화
 **PowerPoint 자동화의 힘 활용하기: Aspose.Slides for Java를 사용하여 슬라이드의 텍스트를 효율적으로 바꾸는 방법 알아보기**
 
@@ -149,11 +144,3 @@ PowerPoint 슬라이드에서 텍스트 바꾸기를 자동화하는 기능은 �
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
 
 오늘부터 Aspose.Slides for Java를 사용하여 PowerPoint 작업을 자동화해보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Creación y formato de diapositivas con Aspose.Slides para Java
 
 ## Introducción
@@ -199,11 +194,3 @@ Para mayor exploración y resolución de problemas, consulte estos recursos:
 - **Prueba gratuita**: https://releases.aspose.com/slides/java/
 - **Licencia temporal**: https://purchase.aspose.com/licencia-temporal/
 - **Foro de soporte**: https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 11
 url: /java/java-powerpoint-font-management/font-properties-powerpoint-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Font Properties in PowerPoint with Java
 
 ## Introduction
@@ -89,11 +83,3 @@ Yes, Aspose.Slides for Java provides various text effects options to enhance you
 Yes, you can download a free trial version from [here](https://releases.aspose.com/).
 ### Where can I find more support and resources for Aspose.Slides for Java?
 You can visit the Aspose.Slides forum [here](https://forum.aspose.com/c/slides/11) for support and documentation [here](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

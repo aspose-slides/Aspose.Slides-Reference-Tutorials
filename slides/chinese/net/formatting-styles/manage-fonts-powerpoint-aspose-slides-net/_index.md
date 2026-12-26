@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 管理 PowerPoint 中的字体
 ## 格式和样式指南
 
@@ -157,11 +152,3 @@ EmbeddingLevel embeddingLevel = pres.FontsManager.GetFontEmbeddingLevel(bytes, f
 - [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 
 现在您已经掌握了所有工具和知识，请开始在您的.NET应用程序中实施Aspose.Slides，以简化PowerPoint演示文稿中的字体管理！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

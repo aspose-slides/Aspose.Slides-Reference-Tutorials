@@ -5,11 +5,6 @@
 "weight": 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial sulla gestione delle presentazioni PowerPoint con Aspose.Slides per Python
 
 I nostri tutorial sulla gestione delle presentazioni offrono una guida completa per la gestione dei file PowerPoint in Python. Seguite queste guide passo passo per imparare a creare nuove presentazioni, aprire file esistenti da diverse fonti, salvare in diversi formati e convertire tra i tipi di presentazione più diffusi. Questi tutorial pratici includono esempi di codice completi per la conversione di file, la gestione delle proprietà di presentazione e tecniche di ottimizzazione per creare solide applicazioni di elaborazione PowerPoint in Python.
@@ -164,11 +159,3 @@ Scopri come ridimensionare le diapositive di PowerPoint in formato A4 utilizzand
 - [Scarica Aspose.Slides per Python-net](https://releases.aspose.com/slides/python-net/)
 - [Supporto gratuito](https://forum.aspose.com/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

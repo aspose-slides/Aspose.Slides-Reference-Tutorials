@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन में Aspose.Slides का उपयोग करके पावरपॉइंट टेबल से पंक्ति और कॉलम कैसे निकालें
 
 ## परिचय
@@ -165,11 +160,3 @@ pres = slides.Presentation()
 - **सहयता मंच**: प्रश्नों के लिए, यहां जाएं [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11).
 
 पायथन के लिए Aspose.Slides का लाभ उठाकर आज ही पावरपॉइंट प्रेजेंटेशन संपादन को स्वचालित करने की अपनी यात्रा शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Seri Bagan Warna Otomatis di Java Slides
-
 
 ## Pengenalan Warna Seri Bagan Otomatis di Aspose.Slides untuk Java
 
@@ -198,11 +191,3 @@ Ya, Anda dapat memformat lebih lanjut bagan, seri, dan label sesuai kebutuhan. A
 ### Di mana saya dapat menemukan informasi lebih lanjut tentang bekerja dengan Aspose.Slides untuk Java?
 
 Untuk informasi lebih lanjut dan dokumentasi terperinci tentang Aspose.Slides untuk Java, Anda dapat mengunjungi dokumentasi referensi [Di Sini](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

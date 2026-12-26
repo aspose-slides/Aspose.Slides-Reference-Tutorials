@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tekst per letter animeren in PowerPoint met Aspose.Slides .NET
 
 ## Invoering
@@ -156,11 +151,3 @@ Het letter voor letter animeren van tekst met Aspose.Slides voor .NET kan je pre
 - **Gratis proefperiode**: Test functies met een gratis proefperiode op [Aspose gratis proefperiode](https://releases.aspose.com/slides/net/).
 - **Tijdelijke licentie**: Solliciteer hier: [Aspose Tijdelijke Licentie](https://purchase.aspose.com/temporary-license/).
 - **Steun**: Hulp nodig? Neem contact op via de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

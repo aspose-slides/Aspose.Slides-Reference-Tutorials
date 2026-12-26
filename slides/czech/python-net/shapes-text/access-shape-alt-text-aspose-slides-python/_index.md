@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Přístup k alternativnímu textu tvaru v PowerPointu pomocí Aspose.Slides pro Python
 
 ## Zavedení
@@ -164,11 +159,3 @@ Jste připraveni využít své nové dovednosti v praxi? Implementujte toto ře�
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Vydejte se na cestu k automatizaci a vylepšení svých prezentací s Aspose.Slides a neváhejte se obrátit na komunitu s žádostí o podporu nebo se podělte o své úspěšné příběhy!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

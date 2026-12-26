@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตัวเลือกการแสดงผลใน PowerPoint
 
 ## การแนะนำ
@@ -83,11 +77,3 @@ if (pres != null) pres.dispose();
 แน่นอน! Aspose.Slides ช่วยให้คุณกำหนดพื้นหลังให้กับสไลด์ได้ก่อนการเรนเดอร์
 ### มีวิธีในการเรนเดอร์สไลด์โดยตรงไปยังเอกสาร PDF หรือไม่
 ใช่ Aspose.Slides มีฟังก์ชันในการแปลงการนำเสนอ PowerPoint เป็นไฟล์ PDF โดยตรงด้วยความแม่นยำสูง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

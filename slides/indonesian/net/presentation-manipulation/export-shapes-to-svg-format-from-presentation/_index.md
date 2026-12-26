@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekspor Bentuk ke Format SVG dari Presentasi
-
 
 Dalam dunia digital saat ini, presentasi memegang peranan penting dalam menyampaikan informasi secara efektif. Namun, terkadang kita perlu mengekspor bentuk tertentu dari presentasi kita ke berbagai format untuk berbagai keperluan. Salah satu format tersebut adalah SVG (Scalable Vector Graphics), yang dikenal karena skalabilitas dan adaptabilitasnya. Dalam tutorial ini, kami akan memandu Anda melalui proses mengekspor bentuk ke format SVG dari presentasi menggunakan Aspose.Slides for .NET.
 
@@ -91,11 +84,3 @@ Anda dapat mengunjungi [Forum Aspose.Slides](https://forum.aspose.com/) untuk du
 Sekarang setelah Anda mempelajari cara mengekspor bentuk ke format SVG, Anda dapat menyempurnakan presentasi dan membuatnya lebih serbaguna untuk berbagai keperluan. Selamat membuat kode!
 
 Untuk detail lebih lanjut dan fitur lanjutan, lihat [Referensi API Aspose.Slides untuk .NET](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

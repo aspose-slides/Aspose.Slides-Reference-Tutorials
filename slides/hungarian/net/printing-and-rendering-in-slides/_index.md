@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nyomtatás és renderelés diákban
-
 
 ## Bevezetés:
 
@@ -49,11 +42,3 @@ Ismerd meg, hogyan teheted teljessé prezentációid diáit az Aspose.Slides for
 Ismerje meg, hogyan nyomtathat ki adott diákat PowerPoint-bemutatókból az Aspose.Slides for .NET segítségével. Lépésről lépésre útmutatónk bemutatja a telepítést, a testreszabást és a kivételek kezelését, zökkenőmentesen automatizálva a PowerPoint-feladatokat.
 ### [Digitális aláírások támogatása az Aspose.Slides-ban](./digital-signature-support/)
 Növeld a prezentációk biztonságát digitális aláírásokkal az Aspose.Slides for .NET segítségével. Tanuld meg, hogyan adhatsz hozzá és ellenőrizhetsz aláírásokat PowerPointban lépésről lépésre.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

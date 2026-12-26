@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Effectieve tekststijlgegevens uit PowerPoint-dia's ophalen met Aspose.Slides Java
 
 ## Invoering
@@ -186,11 +181,3 @@ Wij moedigen u aan om met deze technieken te experimenteren en de aanvullende mo
 - [Aankooplicentie](https://purchase.aspose.com/buy)
 - [Gratis proefversie en tijdelijke licenties](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

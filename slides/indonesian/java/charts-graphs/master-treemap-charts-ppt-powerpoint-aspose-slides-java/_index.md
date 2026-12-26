@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Grafik TreeMap di PowerPoint dengan Aspose.Slides untuk Java
 
 ## Perkenalan
@@ -194,11 +189,3 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara membuat dan menyesuai
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
 
 Dengan sumber daya ini, Anda diperlengkapi dengan baik untuk terus menjelajahi kemampuan Aspose.Slides untuk menyempurnakan presentasi PowerPoint Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

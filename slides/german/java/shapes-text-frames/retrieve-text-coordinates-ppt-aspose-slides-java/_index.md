@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Abrufen von Textabschnittskoordinaten in PowerPoint-Folien mit Aspose.Slides für Java
 
 ## Einführung
@@ -146,11 +141,3 @@ Das Abrufen von Textabschnittskoordinaten mit Aspose.Slides für Java ermöglich
 - **Herunterladen:** Holen Sie sich die Bibliothek von [Aspose.Slides-Veröffentlichungen](https://releases.aspose.com/slides/java/)
 - **Kauf und Lizenzierung:** Erfahren Sie mehr über Kauf und Lizenzierung unter [Aspose Kauf](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion:** Starten Sie eine kostenlose Testversion mit [Aspose Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

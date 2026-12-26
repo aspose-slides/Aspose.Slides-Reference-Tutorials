@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Definir fontes padrão em exportações HTML e PDF usando Aspose.Slides Python
 
 ## Introdução
@@ -175,11 +170,3 @@ R: O Aspose.Slides suporta vários formatos, incluindo PPT, PPS e ODP, o que o t
 - **Teste grátis**: [Comece com o teste gratuito](https://releases.aspose.com/slides/python-net/)
 - **Licença Temporária**: [Solicitar licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

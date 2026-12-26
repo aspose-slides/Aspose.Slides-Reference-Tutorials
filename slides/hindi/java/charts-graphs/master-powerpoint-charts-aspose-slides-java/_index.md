@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा में पावरपॉइंट चार्ट्स में महारत हासिल करना: गतिशील प्रस्तुति संवर्द्धन के लिए Aspose.Slides
 
 ## परिचय
@@ -187,11 +182,3 @@ Aspose.Slides के साथ काम करते समय, प्रदर
 - **खरीद और लाइसेंसिंग:** [Aspose.Slides खरीदें](https://purchase.aspose.com/buy) या [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - **मुफ्त परीक्षण:** [अब इसे आजमाओ](https://releases.aspose.com/slides/java/)
 - **सहायता:** [एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET でチャートシリーズの作成と操作をマスターし、効果的なデータ視覚化を実現
 
 ## 導入
@@ -152,11 +147,3 @@ Aspose.Slides .NET を使用したチャートシリーズの追加と操作に�
 - **無料トライアル**トライアルから始める [ここ](https://releases.aspose.com/slides/net/)
 - **一時ライセンス**から1つ入手 [Aspose 一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - **サポートフォーラム**ディスカッションに参加する [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

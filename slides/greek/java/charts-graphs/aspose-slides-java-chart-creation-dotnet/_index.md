@@ -68,11 +68,6 @@ url: /el/java/charts-graphs/aspose-slides-java-chart-creation-dotnet/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργία διαγραμμάτων σε .NET χρησιμοποιώντας το Aspose.Slides για Java
 
 ## Εισαγωγή
@@ -363,17 +358,8 @@ A: Όχι, το .NET wrapper του Aspose.Slides for Java διαχειρίζε�
 **Δοκιμάστηκε Με:** Aspose.Slides for Java 25.4  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Πώς να Ενσωματώσετε Διαγράμματα σε Παρουσιάσεις .NET Χρησιμοποιώντας το Aspose.Slides για Αποτελεσματική Οπτικοποίηση Δεδομένων](/slides/net/charts-graphs/embed-charts-net-presentations-aspose-slides/)
 - [Πώς να Ανακτήσετε τον Τύπο Πηγής Δεδομένων Διαγράμματος Χρησιμοποιώντας το Aspose.Slides για .NET - Διαγράμματα & Γραφήματα](/slides/net/charts-graphs/retrieve-chart-data-source-aspose-slides-dotnet/)
 - [Κατακτήστε τη Δημιουργία και Διαχείριση Σειρών Διαγράμματος με το Aspose.Slides .NET για Αποτελεσματική Οπτικοποίηση Δεδομένων](/slides/net/charts-graphs/create-manipulate-chart-series-aspose-slides-net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

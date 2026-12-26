@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 掌握 PowerPoint 中的投影片切換
 
 ## 介紹
@@ -140,11 +135,3 @@ Aspose.Slides for Python 會自動執行各種示範任務：
 - [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 
 使用 Aspose.Slides for Python 增強您的簡報並提升您的簡報等級！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

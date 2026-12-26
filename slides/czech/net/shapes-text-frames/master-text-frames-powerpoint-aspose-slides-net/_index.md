@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí textových rámečků v PowerPointu s Aspose.Slides .NET
 
 ## Vytváření a konfigurace textových rámců v PowerPointu pomocí Aspose.Slides .NET
@@ -150,11 +145,3 @@ A: Dodržujte osvědčené postupy, jako je likvidace nepoužívaných objektů 
 - **Fórum podpory**: [Podpora Aspose](https://forum.aspose.com/c/slides/11)
 
 Vydejte se na cestu k tvorbě propracovaných, automatizovaných prezentací v PowerPointu s Aspose.Slides pro .NET ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

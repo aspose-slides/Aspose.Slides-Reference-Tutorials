@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - Vytváření skupinových tvarů v .NET
 
 ## Zavedení
@@ -106,12 +100,3 @@ Navštivte Aspose.Slides [forum](https://forum.aspose.com/c/slides/11) pro podpo
 Můžete získat dočasnou licenci [zde](https://purchase.aspose.com/temporary-license/).
 ### Kde si mohu zakoupit plnou licenci pro Aspose.Slides?
 Licenci si můžete zakoupit od [stránka nákupu](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

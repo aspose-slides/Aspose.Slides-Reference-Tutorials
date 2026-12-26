@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Python 和 Aspose.Slides 在 .NET 演示文稿中进行字体管理
 ## 介绍
 您是否希望使用 Python 掌握 .NET PowerPoint 演示文稿中的字体管理？无论是从零开始创建演示文稿还是增强现有演示文稿，有效的字体管理都能改变内容的呈现方式。本教程将指导您使用 Aspose.Slides for Python（一个功能强大的库，可简化 PowerPoint 文件操作）管理 .NET 演示文稿中的字体。
@@ -142,11 +137,3 @@ def get_font_bytes_for_style():
 - **文档**： [Aspose.Slides Python参考](https://reference.aspose.com/slides/python-net/)
 - **下载**： [Aspose.Slides 发布](https://releases.aspose.com/slides/python-net/)
 - **购买**： [购买 Aspose.Slides](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

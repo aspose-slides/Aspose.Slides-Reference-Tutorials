@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint'te Aspose.Slides .NET ile Metin Çerçevelerini Döndürün
 
 ## giriiş
@@ -154,11 +149,3 @@ Bu kılavuzu takip ederek, Aspose.Slides .NET kullanarak PowerPoint'te metni etk
 - **Ücretsiz Deneme:** [Aspose.Slides Ücretsiz Deneme Sürümüne Başlayın](https://releases.aspose.com/slides/net/)
 - **Geçici Lisans:** [Geçici Lisans Talebinde Bulunun](https://purchase.aspose.com/temporary-license/)
 - **Destek:** [Slaytlar için Aspose Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

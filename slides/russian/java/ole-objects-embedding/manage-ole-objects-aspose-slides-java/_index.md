@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Эффективное управление объектами OLE в презентациях PowerPoint с использованием Aspose.Slides для Java
 ## Введение
 Боретесь со встроенными двоичными объектами в презентациях PowerPoint? Обработка объектов Object Linking and Embedding (OLE) может быть сложной, но это руководство упрощает процесс. Мы покажем вам, как использовать Aspose.Slides для Java для загрузки презентаций, удаления встроенных двоичных файлов и эффективного подсчета кадров объектов OLE.
@@ -155,11 +150,3 @@ public static int GetOleObjectFrameCount(ISlideCollection slides) {
 - **Бесплатная пробная версия**: https://releases.aspose.com/slides/java/
 - **Временная лицензия**: https://purchase.aspose.com/temporary-license/
 - **Поддерживать**: https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

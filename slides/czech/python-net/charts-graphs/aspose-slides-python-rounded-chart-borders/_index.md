@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vylepšení grafů PowerPointu zaoblenými okraji v Aspose.Slides
 
 ## Zavedení
@@ -166,11 +161,3 @@ Zkuste tyto techniky implementovat ve svém dalším prezentačním projektu!
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
 
 Začněte vylepšovat své prezentace v PowerPointu s Aspose.Slides pro Python ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

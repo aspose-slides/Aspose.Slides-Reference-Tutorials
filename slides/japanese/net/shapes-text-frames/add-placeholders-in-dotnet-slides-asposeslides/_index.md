@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides を使用して .NET スライドにプレースホルダーを追加する方法
 
 ## 導入
@@ -240,11 +235,3 @@ placeholderManager.AddTablePlaceholder(350, 350, 300, 200);
 // テーブルプレースホルダーを追加したプレゼンテーションを保存します。
 pres.Save(outFilePath, SaveFormat.Pptx);
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

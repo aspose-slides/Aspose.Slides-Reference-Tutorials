@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 PowerPoint 차트 자동화
 
 ## 소개
@@ -165,11 +160,3 @@ Aspose.Slides를 사용할 때 최적의 성능을 보장하려면 다음 팁을
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
 
 다음 리소스를 탐색하여 Aspose.Slides .NET에 대한 이해를 높이고 활용도를 높여 보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

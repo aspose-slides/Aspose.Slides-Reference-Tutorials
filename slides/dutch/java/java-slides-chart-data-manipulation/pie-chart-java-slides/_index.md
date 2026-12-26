@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cirkeldiagram in Java-dia's
-
 
 ## Inleiding tot het maken van een cirkeldiagram in Java Slides met Aspose.Slides
 
@@ -291,11 +284,3 @@ Ja, Aspose.Slides voor Java ondersteunt verschillende grafiektypen, waaronder st
 ### Waar kan ik meer informatie en voorbeelden vinden over het werken met Aspose.Slides voor Java?
 
 Voor meer informatie, gedetailleerde documentatie en extra voorbeelden kunt u terecht op de [Aspose.Slides voor Java-documentatie](https://reference.aspose.com/slides/java/)Het biedt uitgebreide bronnen om u te helpen de bibliotheek effectief te gebruiken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

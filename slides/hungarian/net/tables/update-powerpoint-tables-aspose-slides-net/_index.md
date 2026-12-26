@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-táblázatok hatékony frissítése az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -171,11 +166,3 @@ Ebben az oktatóanyagban megtanultad, hogyan frissítheted hatékonyan a PowerPo
 - **Támogatási fórum**: [Aspose támogatás](https://forum.aspose.com/c/slides/11)
 
 Ez az oktatóanyag átfogó útmutatót nyújt a PowerPoint-táblázatok frissítéséhez az Aspose.Slides segítségével .NET-ben, biztosítva a prezentációk tartalmának hatékony kezelését.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

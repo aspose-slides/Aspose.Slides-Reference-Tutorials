@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как добавить мозаичные изображения на слайды с помощью Aspose.Slides для Java
 
 ## Введение
@@ -186,11 +181,3 @@ A: Да, он поддерживает различные форматы, вкл
 - **Поддерживать**: [Форумы Aspose](https://forum.aspose.com/c/slides/11) 
 
 Попробуйте Aspose.Slides для Java уже сегодня и выведите свои презентации на новый уровень!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

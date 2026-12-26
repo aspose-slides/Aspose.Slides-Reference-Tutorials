@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn định dạng và tạo kiểu PowerPoint cho Aspose.Slides Python
 
 Tìm hiểu cách tạo các bài thuyết trình PowerPoint theo phong cách chuyên nghiệp với hướng dẫn định dạng Python Aspose.Slides của chúng tôi. Các hướng dẫn chi tiết này trình bày cách áp dụng và quản lý các chủ đề thuyết trình, làm việc với slide master, triển khai định dạng nhất quán, tùy chỉnh các lược đồ màu và kiểm soát kiểu văn bản và đối tượng. Mỗi hướng dẫn bao gồm các ví dụ mã Python hoạt động cho thấy cách tạo các bài thuyết trình hấp dẫn về mặt hình ảnh với kiểu dáng nhất quán giúp tăng khả năng đọc nội dung và tác động trực quan.
@@ -107,11 +102,3 @@ Tìm hiểu cách thiết lập nền xanh lam đặc trên các slide PowerPoin
 - [Tải xuống Aspose.Slides cho Python-net](https://releases.aspose.com/slides/python-net/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

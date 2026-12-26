@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κλωνοποίηση διαφάνειας μέσα στην ίδια παρουσίαση
 
 ## Εισαγωγή
@@ -75,11 +69,3 @@ if (pres != null) pres.dispose();
 Η τεκμηρίωση για το Aspose.Slides για Java είναι διαθέσιμη στο [Ιστότοπος Aspose](https://reference.aspose.com/slides/java/).
 ### Πώς μπορώ να αγοράσω το Aspose.Slides για Java;
 Μπορείτε να αγοράσετε το Aspose.Slides για Java μεταβαίνοντας στο [σελίδα αγοράς](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

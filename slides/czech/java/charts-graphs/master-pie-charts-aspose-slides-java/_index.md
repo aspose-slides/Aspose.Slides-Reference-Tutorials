@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí koláčových grafů v Javě s Aspose.Slides
 
 ## Zavedení
@@ -181,11 +176,3 @@ Nyní jste zvládli vytváření a úpravu koláčových grafů pomocí Aspose.S
 - **Nákup**Získejte licenci prostřednictvím [Nákupní stránka Aspose](https://purchase.aspose.com/buy).
 - **Bezplatná zkušební verze a dočasná licence**Začněte s bezplatnou zkušební verzí nebo si požádejte o dočasnou licenci pro delší používání.
 - **Podpora**Vyhledejte pomoc na fórech Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドのファネルチャート
-
 
 ## Javaスライドでのファネルチャートの紹介
 
@@ -152,11 +145,3 @@ finally
 ### Aspose.Slides for Java のその他の例やドキュメントはどこで入手できますか?
 
 Aspose.Slides for Javaの使用に関する詳細な例とドキュメントは、 [ドキュメント](https://docs。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

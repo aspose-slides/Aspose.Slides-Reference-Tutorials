@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Slides Kullanarak Sunumlarda Altbilgi Metni Nasıl Uygulanır
 
 Günümüzün rekabetçi iş ortamında, profesyonel sunumlar hazırlamak hayati önem taşır. Markalı bir alt bilgi, iletişim bilgileri veya oturum notları sağlayarak sunumunuzu geliştirebilir. Bu süreci Aspose.Slides ile otomatikleştirmek için Java kullanıyorsanız, alt bilgileri ayarlamak hiç bu kadar kolay olmamıştı. Bu eğitim, Java için Aspose.Slides'ta "Alt Bilgi Metni Ayarla" işlevini uygulama konusunda size rehberlik edecektir.
@@ -184,11 +179,3 @@ A5: Kapsamlı olanı keşfedin [Aspose.Slides belgeleri](https://reference.aspos
 - **Destek Forumu**: [Aspose Topluluk Desteği](https://forum.aspose.com/c/slides/11)
 
 Artık bu bilgiye sahip olduğunuza göre, neden bugün sunum altbilgilerinizi ayarlamaya başlamıyorsunuz? İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

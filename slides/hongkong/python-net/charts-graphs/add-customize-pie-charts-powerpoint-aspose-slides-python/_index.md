@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 在 PowerPoint 中新增和自訂圓餅圖
 
 ## 介紹
@@ -207,11 +202,3 @@ with slides.Presentation() as presentation:
 - “Aspose.Slides for Python”
 - “PowerPoint 圓餅圖”
 - “使用 Python 自動化 PowerPoint 圖表”
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

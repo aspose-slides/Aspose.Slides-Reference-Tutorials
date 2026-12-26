@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحقق من صحة تخطيط الرسم البياني المضاف في شرائح Java
-
 
 ## مقدمة للتحقق من صحة تخطيط المخطط في Aspose.Slides لـ Java
 
@@ -105,12 +98,3 @@ finally
 ### ماذا لو أردت تعديل خصائص الرسم البياني الأخرى؟
 
 يمكنك الوصول إلى خصائص متنوعة للمخططات وتخصيصها وفقًا لاحتياجاتك. اطلع على وثائق Aspose.Slides للحصول على معلومات شاملة حول التعامل مع المخططات.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java Sunularına Aspose.Slides for Java Kullanılarak Matematiksel Şekiller Nasıl Eklenir
 
 **Java Sunularınızı Aspose.Slides for Java ile Matematiksel İfadeler Ekleyerek Geliştirin**
@@ -197,11 +192,3 @@ Bu kılavuzu takip ederek, Aspose.Slides for Java kullanarak matematiksel içeri
 - [Lisans Satın Al](https://purchase.aspose.com/buy)
 - [Ücretsiz Deneme ve Geçici Lisans](https://releases.aspose.com/slides/java/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

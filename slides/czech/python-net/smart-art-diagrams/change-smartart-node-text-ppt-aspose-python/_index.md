@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Úprava textu uzlu SmartArt v PowerPointu pomocí Pythonu a Aspose.Slides
 
 ## Zavedení
@@ -133,11 +128,3 @@ A: Prozkoumejte další funkce, jako jsou animace, přechody a integrace multim�
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/slides/11)
 
 Implementace tohoto řešení nejen vylepší vaše prezentace v PowerPointu, ale také zefektivní proces aktualizace obsahu, což vám ušetří čas a úsilí. Vyzkoušejte to ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

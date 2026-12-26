@@ -6,17 +6,4 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET onder de knie krijgen: Effectieve tekstkaderopmaakgegevens in PowerPoint ophalen en beheren\n\n## Inleiding\nWilt u de extractie en het beheer van tekstkadereigenschappen in uw PowerPoint-dia's automatiseren? **Aspose.Slides voor .NET** maakt deze taak eenvoudig. In deze tutorial
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

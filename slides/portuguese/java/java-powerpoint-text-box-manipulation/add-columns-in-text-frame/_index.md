@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar colunas em um quadro de texto usando Aspose.Slides para Java
 
 ## Introdução
@@ -89,11 +83,3 @@ Sim, você pode baixar uma versão de teste gratuita [aqui](https://releases.asp
 Documentação detalhada está disponível [aqui](https://reference.aspose.com/slides/java/).
 ### Como posso obter suporte técnico para o Aspose.Slides para Java?
 Você pode buscar apoio na comunidade [aqui](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Omforma presentationsbilder med Aspose.Slides för .NET
 
 ## Introduktion
@@ -78,11 +72,3 @@ A: Ja, du kan utforska funktionerna med [gratis provperiod](https://releases.asp
 A: Besök [Aspose.Slides-forum](https://forum.aspose.com/c/slides/11) att få stöd och engagera sig i samhället.
 ### F: Hur kan jag få en tillfällig licens för Aspose.Slides för .NET?
 A: Du kan skaffa en [tillfällig licens](https://purchase.aspose.com/temporary-license/) för utvärderingsändamål.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

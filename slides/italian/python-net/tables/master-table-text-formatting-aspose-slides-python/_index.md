@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Formattazione di tabelle master e testo in PowerPoint con Aspose.Slides per Python
 
 ## Introduzione
@@ -240,11 +235,3 @@ I passaggi successivi prevedono la sperimentazione di diversi layout di tabella,
 
 2. **Posso formattare il testo all'interno delle forme?**
    - Sì, puoi aggiungere e formattare il testo in varie forme per sottolineare i punti importanti.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

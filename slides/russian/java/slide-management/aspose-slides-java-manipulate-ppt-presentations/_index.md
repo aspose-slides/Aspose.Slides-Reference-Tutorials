@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастер Aspose.Slides для Java: автоматизация работы с PowerPoint и редактирование SmartArt
 
 ## Введение
@@ -256,11 +251,3 @@ try {
 ## Заключение
 
 Следуя этому руководству, вы сможете эффективно автоматизировать манипуляции PowerPoint с помощью Aspose.Slides for Java. Это включает загрузку презентаций, доступ к определенным слайдам и фигурам, манипуляцию элементами SmartArt и извлечение текстовых данных. Эти возможности необходимы разработчикам, желающим оптимизировать свой рабочий процесс с помощью автоматизированного управления презентациями.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

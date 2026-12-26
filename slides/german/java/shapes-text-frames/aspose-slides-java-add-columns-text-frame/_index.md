@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So fügen Sie mit Aspose.Slides für Java Spalten in Textrahmen ein: Eine Schritt-für-Schritt-Anleitung
 
 In der dynamischen Welt der Präsentationen ist die Steigerung der Effizienz und Anpassung entscheidend. Die Anpassung des Textlayouts in PowerPoint kann die Effektivität Ihrer Präsentation deutlich steigern. Diese Anleitung führt Sie durch die Verwendung von **Aspose.Slides für Java** um einem Textrahmen innerhalb einer Präsentationsfolie Spalten hinzuzufügen und gleichzeitig durch die Entsorgung des Präsentationsobjekts eine ordnungsgemäße Ressourcenverwaltung sicherzustellen.
@@ -176,11 +171,3 @@ Bereit zur Umsetzung? Tauchen Sie ein, experimentieren Sie und sehen Sie, wie ve
 - **Unterstützung**: [Aspose-Foren](https://forum.aspose.com/c/slides/11)
 
 Mit diesem Handbuch sind Sie bereit, Ihre PowerPoint-Präsentationen mit Aspose.Slides für Java zu verbessern!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

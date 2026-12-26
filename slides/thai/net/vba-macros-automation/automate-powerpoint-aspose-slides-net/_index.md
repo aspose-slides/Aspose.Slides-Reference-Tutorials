@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างระบบอัตโนมัติให้กับ PowerPoint ด้วย Aspose.Slides .NET
 
 เชี่ยวชาญการจัดการสไลด์ PowerPoint ที่มีประสิทธิภาพโดยใช้ไลบรารี Aspose.Slides อันทรงพลังใน .NET บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการทำงานอัตโนมัติต่างๆ เช่น การเปิดงานนำเสนอที่มีอยู่เพื่อเรียกค้นจำนวนสไลด์และการสร้างสไลด์ใหม่ตั้งแต่ต้น
@@ -168,11 +163,3 @@ Presentation presentation = new Presentation();
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 เริ่มต้นการเดินทางของคุณเพื่อเชี่ยวชาญการทำงานอัตโนมัติของ PowerPoint ด้วย Aspose.Slides สำหรับ .NET และปรับปรุงประสิทธิภาพการทำงานของคุณวันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

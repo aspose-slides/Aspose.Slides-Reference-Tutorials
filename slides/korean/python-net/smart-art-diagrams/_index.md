@@ -5,11 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python을 위한 PowerPoint SmartArt 및 다이어그램 튜토리얼
 
 Aspose.Slides의 Python용 SmartArt 튜토리얼을 통해 시각적 다이어그램 제작을 완벽하게 익히세요. 이 단계별 가이드는 다양한 SmartArt 유형을 생성하고, 다이어그램 요소를 사용자 지정하고, 조직도를 구현하고, 프로그래밍 방식으로 프로세스 시각화를 만드는 방법을 보여줍니다. 각 튜토리얼에는 이러한 강력한 PowerPoint 기능을 활용하는 데 필요한 완전한 Python 코드 예제가 포함되어 있어, 시각적 다이어그램을 통해 복잡한 관계와 계층적 정보를 효과적으로 전달하는 프레젠테이션을 제작할 수 있습니다.
@@ -86,11 +81,3 @@ Aspose.Slides 라이브러리를 사용하여 Python으로 PowerPoint 프레젠�
 - [Python-net용 Aspose.Slides 다운로드](https://releases.aspose.com/slides/python-net/)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

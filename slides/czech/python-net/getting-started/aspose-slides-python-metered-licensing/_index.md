@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementace měřeného licencování v Aspose.Slides pro Python: Komplexní průvodce
 
 ## Zavedení
@@ -182,11 +177,3 @@ Pro další pomoc:
 - **Bezplatná zkušební verze:** Vyzkoušejte to z [Stránka s vydáními](https://releases.aspose.com/slides/python-net/)
 - **Dočasná licence:** Přihlaste se na [Stránka s dočasnou licencí společnosti Aspose](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory:** Zapojte se do diskusí na [Fóra podpory Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

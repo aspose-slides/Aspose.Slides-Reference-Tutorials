@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ligaturen in Java-Präsentationen mit Aspose.Slides verwalten
 
 Willkommen zu unserem umfassenden Leitfaden zur Verwaltung von Ligaturen in Java-Präsentationen mit **Aspose.Folien**Egal, ob Sie bereits erfahrener Entwickler sind oder gerade erst anfangen, dieses Tutorial führt Sie durch die Initialisierung und Anpassung von Präsentationen mit Ligatureinstellungen. Entdecken Sie, wie Sie diese Funktionen für verbesserte Präsentationsergebnisse nutzen können.
@@ -178,12 +173,3 @@ In dieser Anleitung haben Sie gelernt, wie Sie Ligaturen in Java-Präsentationen
 - **Support-Forum:** [Aspose Community-Unterstützung](https://forum.aspose.com/c/slides/11)
 
 Nachdem Sie die Handhabung von Ligaturen in Ihren Präsentationen gemeistert haben, können Sie diese Fähigkeiten jetzt auf die Probe stellen. Entdecken Sie die Möglichkeiten von Aspose.Slides und verbessern Sie Ihre Präsentationsfähigkeiten!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

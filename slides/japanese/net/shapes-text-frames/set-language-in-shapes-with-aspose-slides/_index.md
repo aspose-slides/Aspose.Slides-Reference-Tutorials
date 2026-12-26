@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して PowerPoint 図形の言語を設定する方法
 
 デジタルプレゼンテーションの世界では、コンテンツのアクセシビリティと適切なフォーマットを複数の言語間で確保することが困難な場合があります。Aspose.Slides for .NET を使えば、PowerPoint スライド内の図形内のテキストに言語属性を簡単に設定できます。この機能は、多言語ドキュメントの作成やグローバルなコミュニケーションにおける一貫性の確保に特に役立ちます。
@@ -108,11 +103,3 @@ shape.TextFrame.Paragraphs[0].Portions[0].PortionFormat.LanguageId = "en-EN";
 ```csharp
 pres.Save("YOUR_OUTPUT_DIRECTORY\	est1.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

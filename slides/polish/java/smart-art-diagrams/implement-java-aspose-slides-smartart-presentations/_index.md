@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementacja Aspose.Slides dla Java: Ulepsz prezentacje za pomocą grafiki SmartArt
 
 ## Wstęp
@@ -223,11 +218,3 @@ A3: Tak, dobrze integruje się zarówno z aplikacjami desktopowymi, jak i intern
 
 **P4: Czy istnieją alternatywy dla Aspose.Slides do tworzenia grafik SmartArt w języku Java?**
 A4: Chociaż Aspose.Slides jest zdecydowanie godny polecenia ze względu na rozbudowane funkcje i łatwość obsługi, warto rozważyć skorzystanie z innych bibliotek, jeśli pojawią się szczególne potrzeby.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

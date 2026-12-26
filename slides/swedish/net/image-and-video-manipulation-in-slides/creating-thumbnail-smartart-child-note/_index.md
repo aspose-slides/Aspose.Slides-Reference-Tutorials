@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa miniatyrbild för SmartArt-underanteckning i Aspose.Slides
 
 ## Introduktion
@@ -70,11 +64,3 @@ A: Ja, du kan få en tillfällig licens från [här](https://purchase.aspose.com
 A: Besök [Aspose.Slides-forum](https://forum.aspose.com/c/slides/11) att engagera sig i samhället, ställa frågor och hitta lösningar.
 ### F: Kan jag köpa Aspose.Slides för .NET?
 A: Absolut! Utforska köpalternativen [här](https://purchase.aspose.com/buy) för att frigöra Aspose.Slides fulla potential i dina projekt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

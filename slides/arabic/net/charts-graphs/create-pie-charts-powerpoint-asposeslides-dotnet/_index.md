@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء مخططات دائرية وتخصيصها في PowerPoint باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -192,11 +187,3 @@ presentation.Save(outputDir + "/Pie.pptx", Aspose.Slides.Export.SaveFormat.Pptx)
    - يستخدم `IsColorVaried` على `ParentSeriesGroup` لتمكين ألوان الشريحة المتنوعة.
 3. **ماذا لو كان عرضي التقديمي بطيئًا عند التعامل مع العديد من الرسوم البيانية؟**
    - قم بالتحسين عن طريق تقليل تعقيد البيانات وإعادة استخدام كائنات المخطط حيثما أمكن.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 Python 中使用 Aspose.Slides 从 PowerPoint 表格中删除行和列
 
 ## 介绍
@@ -165,11 +160,3 @@ pres = slides.Presentation()
 - **支持论坛**：如有疑问，请访问 [Aspose 支持论坛](https://forum。aspose.com/c/slides/11).
 
 立即利用 Aspose.Slides for Python 踏上自动化 PowerPoint 演示文稿编辑之旅！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

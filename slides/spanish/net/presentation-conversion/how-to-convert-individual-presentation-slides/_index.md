@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo convertir diapositivas individuales de una presentación
-
 
 ## Introducción de Aspose.Slides para .NET
 
@@ -149,11 +142,3 @@ Sí, puede encontrar documentación detallada y ejemplos de código en la págin
 ### ¿Puedo personalizar los diseños de diapositivas utilizando Aspose.Slides?
 
 Sí, puede personalizar diseños de diapositivas, agregar formas, imágenes y aplicar animaciones usando Aspose.Slides para .NET, lo que le brinda control total sobre sus presentaciones.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

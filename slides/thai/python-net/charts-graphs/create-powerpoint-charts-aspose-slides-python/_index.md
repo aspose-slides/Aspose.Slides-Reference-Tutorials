@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างและจัดการแผนภูมิใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Python
 
 การสร้างแผนภูมิที่ดึงดูดสายตาในงานนำเสนอ PowerPoint จะช่วยปรับปรุงการนำเสนอข้อมูลได้อย่างมาก ทำให้สามารถถ่ายทอดข้อมูลที่ซับซ้อนได้อย่างมีประสิทธิภาพมากขึ้น ด้วยไลบรารีอันทรงพลัง **Aspose.Slides สำหรับ Python**คุณสามารถสร้างและจัดการแผนภูมิโดยอัตโนมัติได้โดยตรงภายในสคริปต์ Python ของคุณ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการสร้างแผนภูมิคอลัมน์แบบคลัสเตอร์ การเพิ่มจุดข้อมูลชุด และการปรับแต่งคุณสมบัติ เช่น `invert_if_negative`-
@@ -168,11 +163,3 @@ A: แน่นอนครับ ใช้ `pres.save()` วิธีการ�
 - **ใบอนุญาตชั่วคราว:** [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 
 ด้วยทรัพยากรเหล่านี้และความรู้ที่ได้รับจากบทช่วยสอนนี้ คุณจะพร้อมแล้วสำหรับการเริ่มต้นสร้างการนำเสนอแบบไดนามิกโดยใช้ Aspose.Slides สำหรับ Python ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

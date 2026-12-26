@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # スライドでの画像と動画の操作
-
 
 ## Aspose.Slides での画像およびビデオ操作の概要
 
@@ -34,7 +27,6 @@
 - アニメーションとトランジション: アニメーションとトランジションの世界に飛び込み、画像とビデオを使用して魅力的なビジュアル シーケンスを作成する方法を確認します。
 
 このチュートリアルを終える頃には、Aspose.Slides を使ってプレゼンテーション内の画像や動画を操作し、コンテンツの視覚的な魅力とエンゲージメントを高めるための確かな基礎を身に付けているはずです。ビジネスプレゼンテーションの質を高めたい開発者の方にも、概念を伝える革新的な方法を探している教育者の方にも、このチュートリアルはスライドにおけるマルチメディアの可能性を解き放つための第一歩となるでしょう。
-
 
 ## スライドでの画像と動画の操作チュートリアル
 ### [Aspose.Slides で図形の境界付きサムネイルを作成する](./creating-thumbnail-bounds-shape/)
@@ -61,11 +53,3 @@ Aspose.Slides for .NET を使用して、埋め込みビデオフレームを追
 Aspose.Slides for .NET を使用して、PowerPoint プレゼンテーション内の OLE オブジェクトから埋め込まれたファイルデータを抽出する方法を学びます。ソースコード付きのこのステップバイステップガイドに従って、埋め込まれたデータをシームレスに取得および処理します。
 ### [Aspose.Slides を使用してプレゼンテーション スライドの図形をグラデーションで塗りつぶす](./filling-shapes-gradient/)
 Aspose.Slides for .NET を使って、魅力的なグラデーションでプレゼンテーションスライドを美しく仕上げる方法を学びましょう。このステップバイステップガイドと完全なソースコードに従って、線形から放射状まで、図形にグラデーションを適用し、奥行きと立体感を加えましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

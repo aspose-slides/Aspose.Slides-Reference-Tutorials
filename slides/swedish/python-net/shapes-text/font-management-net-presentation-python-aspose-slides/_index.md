@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Typsnittshantering i .NET-presentationer med hjälp av Python och Aspose.Slides
 ## Introduktion
 Vill du bemästra teckensnittshantering i dina .NET PowerPoint-presentationer med hjälp av Python? Oavsett om du skapar en presentation från grunden eller förbättrar en befintlig, kan effektiv teckensnittshantering förändra hur ditt innehåll uppfattas. Den här handledningen guidar dig genom att hantera teckensnitt i .NET-presentationer med Aspose.Slides för Python – ett kraftfullt bibliotek som förenklar hantering av PowerPoint-filer.
@@ -142,11 +137,3 @@ Du har nu bemästrat teckensnittshantering i .NET-presentationer med hjälp av A
 - **Dokumentation**: [Aspose.Slides Python-referens](https://reference.aspose.com/slides/python-net/)
 - **Ladda ner**: [Aspose.Slides-utgåvor](https://releases.aspose.com/slides/python-net/)
 - **Köpa**: [Köp Aspose.Slides](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

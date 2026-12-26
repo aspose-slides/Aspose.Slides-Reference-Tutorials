@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Impostazione del callout per l'etichetta dati in Java Slides
-
 
 ## Introduzione all'impostazione del callout per l'etichetta dati in Aspose.Slides per Java
 
@@ -211,11 +204,3 @@ lbl.getDataLabelFormat().getLeaderLinesFormat().getFormat().getLine().getFillFor
 ```
 
 Queste sono alcune opzioni di personalizzazione comuni per etichette dati e callout in Aspose.Slides per Java. È possibile personalizzare ulteriormente l'aspetto in base alle proprie esigenze specifiche.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

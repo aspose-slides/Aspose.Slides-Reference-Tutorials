@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Просмотр слайдов и манипуляции с макетом
-
 
 ## Введение
 
@@ -37,11 +30,3 @@
 Узнайте, как привязать видео к слайдам PowerPoint с помощью Aspose.Slides для .NET. Это пошаговое руководство включает исходный код и советы по созданию интерактивных и увлекательных презентаций со связанными видео.
 ### [Управление элементами управления ActiveX в презентации](./manage-activex-control/)
 Узнайте, как улучшить презентации PowerPoint с помощью элементов управления ActiveX с помощью Aspose.Slides для .NET. Наше пошаговое руководство охватывает вставку, манипуляцию, настройку, обработку событий и многое другое.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

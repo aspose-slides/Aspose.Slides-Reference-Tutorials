@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Slides Java: Ställa in standardteckensnitt och konvertera presentationer
 
 ## Introduktion
@@ -206,11 +201,3 @@ I den här handledningen har du lärt dig hur du ställer in standardteckensnitt
 - [Supportforum](https://forum.aspose.com/c/slides/11)
 
 Ge dig ut på din resa med Aspose.Slides för Java och förbättra dina presentationsmöjligheter idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

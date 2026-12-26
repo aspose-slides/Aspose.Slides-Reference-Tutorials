@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόδοση με εφεδρική γραμματοσειρά σε Java PowerPoint
 
 ## Εισαγωγή
@@ -96,11 +90,3 @@ try {
 Ναι, μπορείτε να προσθέσετε πολλούς εναλλακτικούς κανόνες για να χειριστείτε διαφορετικά εύρη και γραμματοσειρές Unicode.
 ### Πού μπορώ να λάβω υποστήριξη για το Aspose.Slides;
 Μπορείτε να λάβετε υποστήριξη από το [Φόρουμ υποστήριξης Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

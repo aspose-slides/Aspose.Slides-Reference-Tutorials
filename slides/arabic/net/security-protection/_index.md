@@ -5,11 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس تعليمية حول أمان وحماية PowerPoint لـ Aspose.Slides .NET
 
 تعلم كيفية تأمين مستندات PowerPoint من خلال دروسنا الشاملة حول أمان Aspose.Slides لمطوري .NET. توضح هذه الأدلة التفصيلية كيفية تطبيق حماية كلمة المرور، وتطبيق التوقيعات الرقمية، وإدارة تشفير المستندات، والتحكم في أذونات التحرير برمجيًا. يوفر كل درس أمثلة عملية لأكواد C# لحالات أمنية شائعة، مما يساعدك على بناء تطبيقات تحافظ على سرية البيانات وسلامتها، مع دعم التعاون المناسب في محتوى العروض التقديمية.
@@ -53,11 +48,3 @@
 - [تنزيل Aspose.Slides للشبكة](https://releases.aspose.com/slides/net/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

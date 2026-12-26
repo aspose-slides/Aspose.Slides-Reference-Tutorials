@@ -7,15 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opcje zapisywania slajdów Java
-
-
 
 W świecie dynamicznych prezentacji Java stała się wszechstronnym językiem, oferującym mnóstwo narzędzi i bibliotek do ulepszania pokazów slajdów. Jeśli chodzi o zarządzanie i dostosowywanie slajdów, Aspose.Slides for Java wyróżnia się jako potężne rozwiązanie. W tym artykule zagłębimy się w ekscytujący obszar opcji zapisywania slajdów Java przy użyciu Aspose.Slides for Java.
 
@@ -54,11 +46,3 @@ Dowiedz się, jak ustawić wstępnie zdefiniowane typy widoków w Java Slides pr
 Dowiedz się, jak zapisywać prezentacje PowerPoint jako tylko do odczytu w Javie za pomocą Aspose.Slides. Chroń swoją zawartość za pomocą instrukcji krok po kroku i przykładów kodu.
 ### [Zapisywanie właściwości w slajdach Java](./save-properties-in-java-slides/)
 Zoptymalizuj swoje prezentacje PowerPoint za pomocą Aspose.Slides dla Java. Naucz się ustawiać właściwości, wyłączać szyfrowanie, dodawać ochronę hasłem i oszczędzać bez wysiłku.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

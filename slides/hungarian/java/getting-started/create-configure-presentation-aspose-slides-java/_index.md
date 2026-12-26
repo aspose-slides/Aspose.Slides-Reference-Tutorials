@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan készítsünk és konfiguráljunk prezentációt Aspose.Slides Java használatával
 
 dinamikus prezentációk programozott létrehozása leegyszerűsítheti a munkafolyamatokat, különösen az adatvizualizációk, például diagramok kezelésekor. Ebben az oktatóanyagban megtanulod, hogyan hozhatsz létre és konfigurálhatsz prezentációkat az Aspose.Slides for Java használatával, lehetővé téve a vizuálisan vonzó és informatív prezentációk létrehozásának automatizálását.
@@ -194,11 +189,3 @@ V5: Győződjön meg arról, hogy minden erőforrás megfelelően megszabadult, 
 - **Ingyenes próbaverzió**: [Kezdje ingyenes próbaverzióval](https://releases.aspose.com/slides/java/)
 - **Ideiglenes engedély**: [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

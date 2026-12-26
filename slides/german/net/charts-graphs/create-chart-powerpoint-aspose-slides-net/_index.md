@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen und positionieren Sie Diagramme in PowerPoint mit Aspose.Slides für .NET
 
 ## Einführung
@@ -142,11 +137,3 @@ Im nächsten Schritt erkunden Sie weitere Diagrammtypen und erweiterte Funktione
 - [Kostenloser Testdownload](https://releases.aspose.com/slides/net/)
 - [Antrag auf eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

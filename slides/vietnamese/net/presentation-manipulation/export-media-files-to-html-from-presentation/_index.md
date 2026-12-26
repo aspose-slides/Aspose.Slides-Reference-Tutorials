@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất tệp phương tiện sang HTML từ bản trình bày
-
 
 Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn quy trình xuất tệp phương tiện sang HTML từ bản trình bày bằng Aspose.Slides cho .NET. Aspose.Slides là một API mạnh mẽ cho phép bạn làm việc với các bản trình bày PowerPoint theo chương trình. Đến cuối hướng dẫn này, bạn sẽ có thể dễ dàng chuyển đổi các bản trình bày của mình sang định dạng HTML. Vậy, hãy bắt đầu thôi!
 
@@ -92,11 +85,3 @@ A4: Bạn có thể tìm thấy sự hỗ trợ và đặt câu hỏi trên di�
 A5: Bạn có thể mua giấy phép từ [liên kết này](https://purchase.aspose.com/buy).
 
 Bây giờ bạn đã hoàn thành hướng dẫn này, bạn đã có kỹ năng xuất tệp phương tiện sang HTML từ bản trình bày PowerPoint bằng Aspose.Slides for .NET. Hãy tận hưởng việc chia sẻ các bản trình bày đa phương tiện trực tuyến của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

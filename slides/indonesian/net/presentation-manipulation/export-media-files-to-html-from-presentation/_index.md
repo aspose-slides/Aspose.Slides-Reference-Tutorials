@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekspor File Media ke HTML dari Presentasi
-
 
 Dalam tutorial ini, kami akan memandu Anda melalui proses mengekspor berkas media ke HTML dari presentasi menggunakan Aspose.Slides untuk .NET. Aspose.Slides adalah API canggih yang memungkinkan Anda bekerja dengan presentasi PowerPoint secara terprogram. Di akhir panduan ini, Anda akan dapat mengonversi presentasi Anda ke format HTML dengan mudah. Jadi, mari kita mulai!
 
@@ -92,11 +85,3 @@ A4: Anda dapat menemukan dukungan dan mengajukan pertanyaan di forum Aspose [Di 
 A5: Anda dapat membeli lisensi dari [tautan ini](https://purchase.aspose.com/buy).
 
 Setelah menyelesaikan tutorial ini, Anda memiliki keterampilan untuk mengekspor file media ke HTML dari presentasi PowerPoint menggunakan Aspose.Slides for .NET. Nikmati berbagi presentasi kaya multimedia Anda secara online!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

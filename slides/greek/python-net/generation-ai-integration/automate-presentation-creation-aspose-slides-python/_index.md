@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αυτοματοποίηση δημιουργίας παρουσίασης με το Aspose.Slides σε Python: Ένας ολοκληρωμένος οδηγός
 
 ## Εισαγωγή
@@ -178,11 +173,3 @@ picture_fill_format.tile_flip = slides.TileFlip.FLIP_BOTH
 - **Δωρεάν δοκιμή**: [Ξεκινήστε με τη Δωρεάν Δοκιμή](https://releases.aspose.com/slides/python-net/)
 - **Προσωρινή Άδεια**: [Αποκτήστε Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

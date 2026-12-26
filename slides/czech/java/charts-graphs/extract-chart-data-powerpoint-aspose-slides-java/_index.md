@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak extrahovat data grafů z prezentací v PowerPointu pomocí Aspose.Slides v Javě
 
 **Zvládněte extrakci dat z grafů přímo z prezentací v PowerPointu s Aspose.Slides v Javě pro vylepšenou analýzu dat a reporting.**
@@ -203,11 +198,3 @@ Jste připraveni posunout své dovednosti dále? Zkuste toto řešení implement
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 
 Ponořte se do světa extrakce dat s Aspose.Slides v Javě a transformujte způsob, jakým pracujete s prezentacemi v PowerPointu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

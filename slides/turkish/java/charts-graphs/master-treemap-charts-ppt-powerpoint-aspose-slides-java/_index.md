@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Slides ile PowerPoint'te TreeMap Grafiklerinde Ustalaşma
 
 ## giriiş
@@ -194,11 +189,3 @@ Bu öğreticiyi takip ederek, Aspose.Slides for Java kullanarak PowerPoint'te bi
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu kaynaklarla, PowerPoint sunumlarınızı geliştirmek için Aspose.Slides'ın yeteneklerini keşfetmeye devam etmek için iyi bir donanıma sahip olacaksınız.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere un fotogramma audio in PowerPoint
 
 ## Introduzione
@@ -83,11 +77,3 @@ Sì, è possibile creare presentazioni PowerPoint con frame audio incorporati co
 Aspose.Slides per Java offre ampie possibilità di personalizzazione, consentendoti di adattare l'aspetto del lettore audio alle tue preferenze.
 ### Esiste una versione di prova disponibile per Aspose.Slides per Java?
 Sì, puoi accedere a una prova gratuita di Aspose.Slides per Java dal loro [sito web](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

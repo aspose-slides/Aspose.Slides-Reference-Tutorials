@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 대규모 PowerPoint 프레젠테이션 마스터하기: Python용 Aspose.Slides
 
 ## 소개
@@ -160,11 +155,3 @@ A1: 네, 적절한 Blob 관리 옵션을 구성하면 Aspose.Slides는 메모리
 
 **질문 2: 이러한 기능을 사용하려면 유료 라이선스가 필요합니까?**
 A2: 무료 체험판을 통해 모든 기능을 사용할 수 있습니다. 장기간 사용하려면 구매를 고려해 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

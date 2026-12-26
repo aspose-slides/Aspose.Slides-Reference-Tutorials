@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Περιστροφή τίτλων αξόνων γραφήματος στο PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET: Οδηγός βήμα προς βήμα
 ## Εισαγωγή
 Η δημιουργία οπτικά ελκυστικών παρουσιάσεων συχνά περιλαμβάνει την προσαρμογή γραφημάτων για την καλύτερη απόδοση της ιστορίας των δεδομένων σας. Μια συνηθισμένη πρόκληση είναι η προσαρμογή του προσανατολισμού των τίτλων των αξόνων του γραφήματος, ειδικά όταν πρόκειται για περιορισμένο χώρο ή για μια συγκεκριμένη αισθητική σχεδιασμού. Αυτό το σεμινάριο εστιάζει στο πώς μπορείτε να ορίσετε εύκολα τη γωνία περιστροφής ενός τίτλου άξονα γραφήματος χρησιμοποιώντας το Aspose.Slides για .NET.
@@ -117,11 +112,3 @@ using (Presentation pres = new Presentation())
 - **Δωρεάν δοκιμή**: [Δωρεάν δοκιμές Aspose](https://releases.aspose.com/slides/net/)
 - **Προσωρινή Άδεια**: [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

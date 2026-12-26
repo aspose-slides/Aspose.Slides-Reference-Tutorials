@@ -5,11 +5,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samouczki optymalizacji wydajności programu PowerPoint dla Aspose.Slides .NET
 
 Dowiedz się, jak tworzyć wydajne aplikacje do przetwarzania w programie PowerPoint dzięki naszym samouczkom optymalizacji Aspose.Slides dla .NET. Te praktyczne przewodniki demonstrują techniki wydajnego zarządzania pamięcią, udoskonalenia czasu wykonywania i strategie efektywnego obsługiwania dużych prezentacji. Każdy samouczek zawiera szczegółowe przykłady kodu C# i najlepsze praktyki optymalizacji krytycznych aspektów wydajności, zapewniając, że Twoje aplikacje pozostaną responsywne i niezawodne nawet podczas pracy z dużymi ilościami danych prezentacyjnych.
@@ -38,11 +33,3 @@ Dowiedz się, jak optymalizować rozmiary slajdów za pomocą Aspose.Slides .NET
 - [Pobierz Aspose.Slides dla sieci](https://releases.aspose.com/slides/net/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

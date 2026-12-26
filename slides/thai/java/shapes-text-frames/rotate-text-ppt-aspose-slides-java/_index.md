@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # หมุนข้อความใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Java: คู่มือฉบับสมบูรณ์
 ## การแนะนำ
 ต้องการเพิ่มความคิดสร้างสรรค์ให้กับงานนำเสนอ PowerPoint หรือไม่ การหมุนข้อความสามารถทำให้สไลด์ของคุณน่าสนใจและน่ามองมากขึ้น โดยเฉพาะอย่างยิ่งเมื่อคุณต้องใส่ข้อมูลเพิ่มเติมในพื้นที่จำกัดหรือเน้นเฉพาะส่วนที่ต้องการ ในบทช่วยสอนนี้ เราจะแนะนำคุณเกี่ยวกับการหมุนข้อความใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Java
@@ -171,11 +166,3 @@ A5: แอปพลิเคชันสามารถทำงานบนแ�
 - **ทดลองใช้งานฟรี:** [ลองเลยตอนนี้](https://releases.aspose.com/slides/java/)
 - **ใบอนุญาตชั่วคราว:** [ขอคำร้องได้ที่นี่](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มการสนับสนุน:** [การสนับสนุนชุมชน Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

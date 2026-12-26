@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo biểu đồ động trong PowerPoint bằng Aspose.Slides cho Python
 
 Chào mừng bạn đến với hướng dẫn toàn diện về cách thêm hoạt ảnh động vào các thành phần biểu đồ trong bản trình bày PowerPoint với **Aspose.Slides cho Python**. Cho dù bạn là nhà phân tích dữ liệu, chuyên gia kinh doanh hay nhà giáo dục, việc thành thạo kỹ thuật này có thể biến các slide tĩnh của bạn thành công cụ kể chuyện hấp dẫn.
@@ -192,11 +187,3 @@ A5: Có bản dùng thử miễn phí, nhưng nếu sử dụng lâu dài có th
 - **Diễn đàn hỗ trợ**: Để được hỗ trợ, hãy truy cập [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11).
 
 Bằng cách làm theo hướng dẫn toàn diện này, giờ đây bạn đã có thể tạo các bài thuyết trình PowerPoint hoạt hình tuyệt đẹp với Aspose.Slides for Python. Chúc bạn tạo hoạt hình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sunumu PDF Formatına Dönüştür
-
 
 ## .NET için Aspose.Slides'a Giriş
 
@@ -115,11 +108,3 @@ Evet, Aspose.Slides dönüştürme sırasında birçok PowerPoint animasyonu ve 
 ### Deneme sürümü mevcut mu?
 
 Evet, Aspose.Slides for .NET'in ücretsiz deneme sürümünü şu adresten indirebilirsiniz: [Burada](https://products.aspose.com/slides/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

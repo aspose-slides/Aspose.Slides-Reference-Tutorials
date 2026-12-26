@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Ink Control in PDF Exports with Aspose.Slides for Python
 
 ## Introduction
@@ -161,11 +156,3 @@ By mastering ink control with Aspose.Slides for Python, you can significantly en
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Experiment with these features and explore further capabilities offered by Aspose.Slides for Python. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 차트에 데이터 범위를 설정하는 방법
 
 ## 소개
@@ -141,11 +136,3 @@ Aspose.Slides를 사용하면 다양한 시나리오에 맞게 차트를 동적�
 - **지원 포럼:** [Aspose.Slides 지원](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides와 함께 여정을 떠나 PowerPoint 프레젠테이션을 관리하는 방법을 혁신해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

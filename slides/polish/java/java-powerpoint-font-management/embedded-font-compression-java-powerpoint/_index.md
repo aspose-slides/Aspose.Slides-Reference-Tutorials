@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kompresja osadzonych czcionek w programie Java PowerPoint
 
 ## Wstęp
@@ -72,11 +66,3 @@ Tak, możesz uzyskać dostęp do bezpłatnej wersji próbnej Aspose.Slides z dos
 Oczywiście! Możesz szukać wsparcia w społeczności Aspose.Slides poprzez dedykowane [forum](https://forum.aspose.com/c/slides/11) lub rozważ nabycie tymczasowej licencji na pomoc priorytetową.
 ### Jak mogę zakupić licencjonowaną wersję Aspose.Slides dla Java?
 Możesz zakupić licencjonowaną wersję Aspose.Slides dla Java na stronie internetowej, korzystając z dostarczonego [kup link](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

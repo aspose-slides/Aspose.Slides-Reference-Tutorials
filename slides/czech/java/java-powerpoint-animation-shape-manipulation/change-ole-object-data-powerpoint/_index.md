@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Změna dat objektu OLE v PowerPointu
 
 ## Zavedení
@@ -108,11 +102,3 @@ Ano, pokud je objekt OLE tabulka aplikace Excel, budete k její úpravě potřeb
 Ano, můžete získat [bezplatná zkušební verze](https://releases.aspose.com/) otestovat funkce Aspose.Slides.
 ### Kde najdu dokumentaci k Aspose.Slides?
 Podrobnou dokumentaci naleznete na [Stránka s dokumentací k Aspose.Slides](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

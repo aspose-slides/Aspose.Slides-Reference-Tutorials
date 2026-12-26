@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengotomatiskan Bentuk PowerPoint dengan Aspose.Slides untuk .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -126,11 +121,3 @@ foreach (var adj in shape.Adjustments)
 {
     // Contoh: Console.WriteLine("\ Tipe untuk titik {0} adalah \"{1}\"\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

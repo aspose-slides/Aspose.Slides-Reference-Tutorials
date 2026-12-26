@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Växla rader och kolumner i diagram med Aspose.Slides för .NET
 
 ## Introduktion
@@ -183,11 +178,3 @@ A5: Du kan söka hjälp via [Aspose Supportforum](https://forum.aspose.com/c/sli
 - **Köp och provlicenser:** Information tillgänglig på [Aspose-köp](https://purchase.aspose.com/buy) och [Gratis provperioder](https://releases.aspose.com/slides/net/).
 
 Den här omfattande guiden bör hjälpa dig att effektivt växla rader och kolumner i diagram med Aspose.Slides för .NET, vilket förbättrar dina datapresentationsmöjligheter.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gat in de donutgrafiek in Java-dia's
-
 
 ## Inleiding tot donutdiagram met gat in Java-dia's
 
@@ -102,11 +95,3 @@ Ja, u kunt labels toevoegen aan de segmenten van het ringdiagram met behulp van 
 ### Is het mogelijk om een titel aan de grafiek toe te voegen?
 
 Zeker! Je kunt een titel aan de grafiek toevoegen met behulp van de `setTitle` methode op de `IChart` object en geef de gewenste titeltekst op.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

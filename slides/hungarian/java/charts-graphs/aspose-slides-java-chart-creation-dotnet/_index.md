@@ -68,11 +68,6 @@ url: /hu/java/charts-graphs/aspose-slides-java-chart-creation-dotnet/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET-ben diagramok létrehozása az Aspose.Slides for Java segítségével
 
 ## Bevezetés
@@ -363,17 +358,8 @@ A: Nem, az Aspose.Slides for Java .NET wrapper automatikusan kezeli a típuskonv
 **Tesztelve:** Aspose.Slides for Java 25.4  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Hogyan ágyazzunk be diagramokat .NET prezentációkba az Aspose.Slides segítségével a hatékony adatmegjelenítéshez](/slides/net/charts-graphs/embed-charts-net-presentations-aspose-slides/)
 - [Hogyan nyerjünk ki diagram adatforrás típust az Aspose.Slides for .NET használatával – Diagramok és grafikonok](/slides/net/charts-graphs/retrieve-chart-data-source-aspose-slides-dotnet/)
 - [Diagram sorozatok létrehozásának és manipulálásának mestersége az Aspose.Slides .NET segítségével a hatékony adatmegjelenítéshez](/slides/net/charts-graphs/create-manipulate-chart-series-aspose-slides-net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

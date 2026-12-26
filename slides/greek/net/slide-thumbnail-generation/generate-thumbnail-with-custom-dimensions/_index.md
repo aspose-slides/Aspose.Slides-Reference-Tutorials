@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία μικρογραφίας σε διαφάνειες με προσαρμοσμένες διαστάσεις
-
 
 Η δημιουργία προσαρμοσμένων μικρογραφιών των παρουσιάσεών σας στο PowerPoint μπορεί να αποτελέσει ένα πολύτιμο πλεονέκτημα, είτε δημιουργείτε μια διαδραστική εφαρμογή, είτε βελτιώνετε την εμπειρία χρήστη είτε βελτιστοποιείτε περιεχόμενο για διάφορες πλατφόρμες. Σε αυτό το σεμινάριο, θα σας καθοδηγήσουμε στη διαδικασία δημιουργίας προσαρμοσμένων μικρογραφιών από παρουσιάσεις PowerPoint χρησιμοποιώντας τη βιβλιοθήκη Aspose.Slides για .NET. Αυτή η ισχυρή βιβλιοθήκη σάς επιτρέπει να χειρίζεστε, να μετατρέπετε και να βελτιώνετε αρχεία PowerPoint μέσω προγραμματισμού σε εφαρμογές .NET.
 
@@ -123,11 +116,3 @@ bmp.Save(destFileName, System.Drawing.Imaging.ImageFormat.Jpeg);
 
 ### Είναι διαθέσιμη τεχνική υποστήριξη για το Aspose.Slides για .NET;
 Ναι, μπορείτε να έχετε πρόσβαση σε τεχνική υποστήριξη και σε φόρουμ κοινότητας [εδώ](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

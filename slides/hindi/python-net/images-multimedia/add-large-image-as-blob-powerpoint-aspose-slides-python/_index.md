@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में एक बड़ी छवि को ब्लॉब के रूप में कुशलतापूर्वक कैसे जोड़ें
 
 ## परिचय
@@ -134,11 +129,3 @@ A5: आप इसे स्वचालित स्लाइड अपडेट
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
 
 अधिक गहन जानकारी और सहायता के लिए इन संसाधनों का पता लगाने के लिए स्वतंत्र महसूस करें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

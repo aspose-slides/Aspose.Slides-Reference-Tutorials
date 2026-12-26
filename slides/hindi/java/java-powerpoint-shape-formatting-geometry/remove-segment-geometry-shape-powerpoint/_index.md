@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पावरपॉइंट में ज्यामिति आकार से खंड निकालें
 
 ## परिचय
@@ -79,11 +73,3 @@ Aspose.Slides for Java, पावरपॉइंट प्रस्तुति�
 हां, आपको पूर्ण कार्यक्षमता के लिए लाइसेंस की आवश्यकता है। आप इसे खरीद सकते हैं [यहाँ](https://purchase.aspose.com/buy) या अस्थायी लाइसेंस प्राप्त करें [यहाँ](https://purchase.aspose.com/temporary-license/).
 ### मैं Aspose.Slides for Java पर अधिक दस्तावेज़ कहां पा सकता हूं?
 व्यापक दस्तावेज उपलब्ध है [यहाँ](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

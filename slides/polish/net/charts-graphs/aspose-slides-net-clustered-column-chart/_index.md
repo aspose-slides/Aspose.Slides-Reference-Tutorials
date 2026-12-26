@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie i sprawdzanie poprawności wykresów kolumnowych klastrowanych za pomocą Aspose.Slides .NET
 
 W dynamicznym świecie prezentacji danych wykresy są niezbędnymi narzędziami, które skutecznie przekazują złożone informacje. Ten samouczek przeprowadzi Cię przez tworzenie i sprawdzanie poprawności wykresu kolumnowego klastrowanego przy użyciu **Aspose.Slides dla .NET**.
@@ -143,11 +138,3 @@ A5: Zapoznaj się z dokumentacją Aspose.Slides, aby dowiedzieć się więcej o 
 - **Forum wsparcia**: [Wsparcie Aspose Slides](https://forum.aspose.com/c/slides/11)
 
 Opanowując te techniki, możesz tworzyć wizualnie oszałamiające i funkcjonalne wykresy, które ulepszą Twoje prezentacje. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

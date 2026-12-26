@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPointで絵文字をレンダリングする
 
 ## 導入
@@ -60,11 +54,3 @@ Aspose.Slides for Java は、標準の Unicode 絵文字やカスタム絵文字
 はい、Aspose.Slides for Java はすべてのバージョンの PowerPoint と互換性があり、さまざまなプラットフォーム間で絵文字をシームレスにレンダリングできます。
 ### Aspose.Slides for Java の試用版はありますか?
 はい、Aspose.Slides for Javaの無料試用版を以下のサイトからダウンロードできます。 [Webサイト](https://releases.aspose.com/) 購入前に機能を調べてください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

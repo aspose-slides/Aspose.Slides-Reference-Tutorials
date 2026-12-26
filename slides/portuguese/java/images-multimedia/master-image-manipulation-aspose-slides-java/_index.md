@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando a manipulação de imagens e salvando apresentações com Aspose.Slides Java
 
 ## Introdução
@@ -213,11 +208,3 @@ Para mais exploração:
 - **Teste gratuito:** Experimente os recursos com um teste gratuito em [Lançamentos Aspose](https://releases.aspose.com/slides/java/).
 - **Licença temporária:** Obtenha uma versão de teste estendida em [Licença Temporária](https://purchase.aspose.com/temporary-license/).
 - **Fórum de suporte:** Participe da discussão no Aspose's [fórum de suporte](https://forum.aspose.com/) para quaisquer dúvidas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

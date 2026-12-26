@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak ustawić przezroczystość tabeli w programie PowerPoint za pomocą Aspose.Slides .NET
 
 ## Wstęp
@@ -153,11 +148,3 @@ Sprawdź indeksy kształtów, sprawdzając strukturę prezentacji programowo lub
 - **Bezpłatna wersja próbna:** [Rozpocznij bezpłatny okres próbny](https://releases.aspose.com/slides/net/)
 - **Licencja tymczasowa:** [Uzyskaj tymczasowo](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia:** [Społeczność Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

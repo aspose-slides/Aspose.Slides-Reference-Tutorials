@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint 文本和段落管理
 
 ## 介绍
@@ -63,11 +57,3 @@
 学习如何使用 Aspose.Slides for Java 以编程方式设置 PowerPoint 幻灯片中的段落缩进。轻松增强您的演示文稿格式。
 ### [使用 Java 在 PowerPoint 中对齐段落](./align-paragraphs-powerpoint-java/)
 学习如何使用 Aspose.Slides for Java 在 PowerPoint 演示文稿中对齐段落。按照我们的分步指南进行精确格式化。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

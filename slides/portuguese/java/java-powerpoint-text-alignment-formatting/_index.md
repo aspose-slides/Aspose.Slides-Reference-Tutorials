@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alinhamento e formatação de texto do PowerPoint em Java
 
 ## Introdução
@@ -53,11 +47,3 @@ Aprenda a substituir texto com eficiência em apresentações do PowerPoint usan
 Aprenda a extrair texto de nós SmartArt em apresentações do PowerPoint em Java usando o Aspose.Slides. Guia passo a passo fácil para desenvolvedores.
 ### [Destacar texto usando Regex no Java PowerPoint](./highlight-text-using-regex-java-powerpoint/)
 Aprenda a destacar texto no PowerPoint usando padrões regex com o Aspose.Slides para Java. Aprimore suas apresentações dinamicamente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser Aspose.Slides .NET : Ajout de graphiques et de formules aux présentations PowerPoint
 
 ## Introduction
@@ -194,11 +189,3 @@ Vous avez maintenant découvert comment utiliser Aspose.Slides pour .NET pour aj
   Oui, Aspose fournit des bibliothèques similaires pour Java, C++, Python et plus encore.
 - **Où puis-je trouver plus de ressources sur l’utilisation d’Aspose.Slides ?**
   Visitez le [Documentation Aspose](https://docs.aspose.com/slides/net/) ou rejoignez leurs forums communautaires pour obtenir de l'aide.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

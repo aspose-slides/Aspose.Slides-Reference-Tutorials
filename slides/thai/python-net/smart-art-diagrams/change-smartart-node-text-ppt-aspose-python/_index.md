@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ปรับเปลี่ยนข้อความโหนด SmartArt ใน PowerPoint โดยใช้ Python และ Aspose.Slides
 
 ## การแนะนำ
@@ -133,11 +128,3 @@ A: ใช่แล้ว รองรับแพลตฟอร์มต่า�
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11)
 
 การนำโซลูชันนี้ไปใช้ไม่เพียงแต่ช่วยเพิ่มประสิทธิภาพในการนำเสนอ PowerPoint ของคุณเท่านั้น แต่ยังช่วยปรับปรุงกระบวนการอัปเดตเนื้อหาอีกด้วย ช่วยให้คุณประหยัดเวลาและความพยายาม ลองใช้เลยวันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

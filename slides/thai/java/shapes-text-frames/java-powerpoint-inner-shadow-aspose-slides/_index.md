@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเรียนรู้ Java PowerPoint อย่างเชี่ยวชาญ: การใช้ Inner Shadow ให้กับข้อความด้วย Aspose.Slides
 
 ## การแนะนำ
@@ -192,11 +187,3 @@ A: ความท้าทายทั่วไป ได้แก่ การ
 - **เอกสารประกอบ**:สำรวจคำแนะนำโดยละเอียดได้ที่ [เอกสารประกอบ Aspose.Slides](https://reference-aspose.com/slides/java/).
 - **ดาวน์โหลด**: รับเวอร์ชันล่าสุดได้จาก [การเปิดตัว](https://releases-aspose.com/slides/java/).
 - **ซื้อ**:รับใบอนุญาตโดยตรงผ่าน [หน้าสั่งซื้อ Aspose](https://www-aspose.com/purchase/default.aspx).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

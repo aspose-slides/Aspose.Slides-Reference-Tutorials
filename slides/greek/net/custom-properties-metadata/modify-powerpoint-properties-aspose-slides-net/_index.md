@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να τροποποιήσετε τις ιδιότητες παρουσίασης PowerPoint με το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -167,11 +162,3 @@ A: Κυρίως PPTX. Ελέγξτε την τεκμηρίωση για άλλε
 - **Φόρουμ υποστήριξης:** [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Ξεκινήστε το ταξίδι σας για την αυτοματοποίηση και βελτίωση παρουσιάσεων PowerPoint με το Aspose.Slides για .NET σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

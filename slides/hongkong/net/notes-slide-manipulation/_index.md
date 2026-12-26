@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 註釋投影片操作
 
 ## 介紹
@@ -47,11 +41,3 @@
 了解如何使用 Aspose.Slides for .NET 從 PowerPoint 簡報中的特定投影片中刪除註解。按照我們的逐步指南和完整的原始程式碼以程式設計方式無縫操作您的投影片。
 ### [從所有投影片中刪除註釋](./remove-notes-from-all-slides/)
 了解如何使用 Aspose.Slides for .NET 從 PowerPoint 簡報的所有投影片中刪除註解。按照本逐步指南和完整的原始程式碼範例輕鬆實現您的目標。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

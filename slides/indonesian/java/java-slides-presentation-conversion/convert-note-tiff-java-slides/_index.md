@@ -7,14 +7,7 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi dengan Catatan ke TIFF di Java Slides
-
 
 ## Pengantar Konversi dengan Catatan ke TIFF di Java Slides
 
@@ -119,11 +112,3 @@ Ya, Aspose.Slides untuk Java adalah pustaka yang tangguh dan andal yang digunaka
 ### Apakah ada pertimbangan lisensi untuk menggunakan Aspose.Slides untuk Java di proyek saya?
 
 Ya, Aspose.Slides untuk Java memerlukan lisensi yang valid untuk penggunaan komersial. Anda dapat menemukan detail lisensi di situs web Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

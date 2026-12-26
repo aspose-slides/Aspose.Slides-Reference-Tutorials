@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Διαχείριση προσαρμοσμένων ιδιοτήτων εγγράφου στο PowerPoint με το Aspose.Slides για Java
 ## Εισαγωγή
 Βελτιώστε τις παρουσιάσεις PowerPoint προσθέτοντας, αποκτώντας πρόσβαση και αφαιρώντας προσαρμοσμένες ιδιότητες εγγράφων χρησιμοποιώντας το Aspose.Slides για Java. Αυτό το σεμινάριο θα σας καθοδηγήσει στην απρόσκοπτη διαδικασία διαχείρισης μεταδεδομένων παρουσίασης για την προσαρμογή του περιεχομένου σε συγκεκριμένες επιχειρηματικές ανάγκες.
@@ -144,11 +139,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 - **Δωρεάν δοκιμή:** [Δωρεάν δοκιμή Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Προσωρινή Άδεια:** [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη:** [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

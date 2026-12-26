@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo clonar una diapositiva y su patrón en otra presentación usando Aspose.Slides .NET
 
 ## Introducción
@@ -189,11 +184,3 @@ Siguiendo esta guía, ha aprendido a clonar eficazmente una diapositiva con su d
 - [Prueba gratuita](https://releases.aspose.com/slides/net/)
 - [Información sobre la licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

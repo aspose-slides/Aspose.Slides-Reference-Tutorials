@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء مخططات فقاعية ديناميكية مذهلة في PowerPoint باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -171,11 +166,3 @@ pres.save('dynamic_bubble_chart_scaling_out.pptx', slides.export.SaveFormat.PPTX
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
 
 بفضل هذا الدليل، أصبحتَ الآن جاهزًا لإنشاء مخططات فقاعية ديناميكية جذابة تُحسّن عروض بياناتك. استمتع برسم بياني ممتع!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

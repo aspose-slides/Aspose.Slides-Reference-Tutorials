@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer des puces à plusieurs niveaux dans Java PowerPoint
 
 ## Introduction
@@ -117,11 +111,3 @@ Aspose.Slides génère des présentations compatibles avec Microsoft PowerPoint 
 Oui, Aspose.Slides fournit des API pour automatiser la création, la modification et la manipulation de présentations PowerPoint.
 ### Où puis-je obtenir de l'aide pour Aspose.Slides pour Java ?
 Vous pouvez obtenir le soutien de la communauté Aspose.Slides et des experts à [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

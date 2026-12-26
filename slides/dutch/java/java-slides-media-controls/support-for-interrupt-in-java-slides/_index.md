@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ondersteuning voor Interrupt in Java Slides
 
 # Inleiding tot ondersteuning voor interrupt in Java-dia's met Aspose.Slides voor Java
@@ -141,11 +135,3 @@ Interruptverwerking is vooral handig in scenario's waarin u grote presentaties m
 ### Waar kan ik meer bronnen en documentatie voor Aspose.Slides voor Java vinden?
 
 Uitgebreide documentatie, tutorials en voorbeelden voor Aspose.Slides voor Java vindt u op de [Aspose-website](https://reference.aspose.com/slides/java/)Daarnaast kunt u contact opnemen met het Aspose-ondersteuningsteam voor hulp met uw specifieke use case.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

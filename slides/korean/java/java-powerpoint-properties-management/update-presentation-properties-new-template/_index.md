@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 새 템플릿으로 프레젠테이션 속성 업데이트
 
 ## 소개
@@ -83,11 +77,3 @@ updateByTemplate(dataDir + "doc3.ppt", template);
 물론, Aspose.Slides는 프레젠테이션 속성에 대한 광범위한 사용자 정의 옵션을 제공하므로 특정 요구 사항에 맞게 조정할 수 있습니다.
 ### Aspose.Slides에 대한 추가 지원과 리소스는 어디에서 찾을 수 있나요?
 Aspose.Slides 문서를 살펴보고, 커뮤니티 포럼에 가입하거나, Aspose 지원팀에 문의하여 도움이나 질문을 받을 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

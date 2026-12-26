@@ -5,11 +5,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-handledning för anpassade egenskaper och metadata för Aspose.Slides .NET
 
 Våra handledningar om anpassade egenskaper visar hur man hanterar dokumentmetadata med Aspose.Slides i .NET. Dessa praktiska guider visar hur du läser och skriver inbyggda dokumentegenskaper, skapar anpassade metadatafält, implementerar kategoriseringssystem och utnyttjar metadata för dokumenthantering. Varje handledning innehåller exempel på fungerande C#-kod för vanliga metadatascenarier, vilket hjälper dig att bygga applikationer som hanterar omfattande presentationsinformation för bättre organisation och sökbarhet.
@@ -59,11 +54,3 @@ Lär dig hur du programmatiskt uppdaterar PowerPoint-presentationsegenskaper som
 - [Ladda ner Aspose.Slides för nätet](https://releases.aspose.com/slides/net/)
 - [Gratis support](https://forum.aspose.com/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

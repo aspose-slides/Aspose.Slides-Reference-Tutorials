@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java 教學：設定、投影片格式和文件管理
 ## Aspose.Slides for Java 入門
 **使用 Aspose.Slides 在 Java 中自動建立 PowerPoint 簡報**
@@ -214,11 +209,3 @@ This is third line");
 ## 性能考慮
 處理大型簡報時：
 - **優化記憶體使用：** 使用記憶體高效的資料結構和技術來處理大型資料集。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

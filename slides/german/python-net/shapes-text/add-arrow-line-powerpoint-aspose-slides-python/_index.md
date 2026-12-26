@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Fügen Sie PowerPoint mit Aspose.Slides für Python eine Pfeillinie hinzu
 
 ## Einführung
@@ -170,11 +165,3 @@ Bereit, es auszuprobieren? Implementieren Sie diese Lösung in Ihrem nächsten P
 - [Kostenlose Testversion](https://releases.aspose.com/slides/python-net/)
 - [Informationen zur temporären Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose.Slides Support-Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

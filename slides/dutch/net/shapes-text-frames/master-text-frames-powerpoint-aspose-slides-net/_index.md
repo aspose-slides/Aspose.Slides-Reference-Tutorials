@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tekstkaders in PowerPoint onder de knie krijgen met Aspose.Slides .NET
 
 ## Tekstkaders maken en configureren in PowerPoint met Aspose.Slides .NET
@@ -150,11 +145,3 @@ A: Volg de aanbevolen procedures, zoals het weggooien van ongebruikte objecten e
 - **Ondersteuningsforum**: [Aspose-ondersteuning](https://forum.aspose.com/c/slides/11)
 
 Begin vandaag nog met het maken van gepolijste, geautomatiseerde PowerPoint-presentaties met Aspose.Slides voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

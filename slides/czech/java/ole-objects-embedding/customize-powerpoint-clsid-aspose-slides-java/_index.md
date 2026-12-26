@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak nastavit vlastní CLSID v PowerPointu pomocí Aspose.Slides pro Javu
 
 ## Zavedení
@@ -148,11 +143,3 @@ A: Při ukládání souborů ověřte cestu k souboru a oprávnění a pro zaji�
 - **Bezplatná zkušební verze**: [Začít](https://releases.aspose.com/slides/java/)
 - **Dočasná licence**: [Žádost zde](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

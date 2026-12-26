@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint PDF/A formátumba konvertálása Aspose.Slides for .NET segítségével
-
 
 # PDF-megfelelőség elérése az Aspose.Slides for .NET segítségével
 
@@ -107,11 +100,3 @@ Igen, a következő weboldalon tájékozódhat a licencelési lehetőségekről,
 
 ### Hol találok támogatást az Aspose.Slides for .NET-hez, ha bármilyen problémába ütközöm?
 Ha kérdése van, vagy problémába ütközik, segítséget és támogatást kérhet a [Aspose.Slides fórum](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

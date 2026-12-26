@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägga till bilder i tabellceller i PowerPoint med Aspose.Slides
 
 Den här guiden visar hur man programmatiskt lägger till bilder i tabellceller i PowerPoint-presentationer med hjälp av Aspose.Slides för .NET. Exemplet visar hur man skapar en presentation, lägger till en tabell med anpassade dimensioner, laddar en bild och placerar den i en tabellcell med korrekt formatering. Den här tekniken är användbar för att skapa professionella presentationer med rikt visuellt innehåll och organiserade tabelldata.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/tables/add-image-inside-table-cell" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanvisningar
 
 1. Installera Aspose.Slides för .NET med någon av dessa metoder:
@@ -38,11 +27,3 @@ Den här guiden visar hur man programmatiskt lägger till bilder i tabellceller 
 3. Ladda ner dokumentation och API-referens:
    - [Aspose.Slides för .NET-dokumentation](https://docs.aspose.com/slides/net/)
    - [Aspose.Slides för .NET API-referens](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

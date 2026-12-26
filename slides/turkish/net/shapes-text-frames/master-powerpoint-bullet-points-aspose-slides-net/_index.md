@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint Madde İşaretlerinde Ustalaşma: Aspose.Slides .NET Kullanımı
 
 Aspose.Slides for .NET kullanarak PowerPoint'te madde işaretleri oluşturma ve özelleştirme hakkında kapsamlı kılavuza hoş geldiniz. İster sunum oluşturmayı otomatikleştiren bir geliştirici olun, ister PowerPoint'in gelişmiş özelliklerinde ustalaşın, bu eğitim sizin için özel olarak hazırlanmıştır. Aspose.Slides'ın slaytlardaki madde işaretlerini ele alma yaklaşımınızı nasıl dönüştürebileceğini keşfedin.
@@ -193,12 +188,3 @@ Becerilerinizi geliştirmeye hazır mısınız? Farklı mermi stilleri deneyin v
    - Kullanmak `para.ParagraphFormat.Bullet.Char = Convert.ToChar(yourCharacterCode);` Neresi `yourCharacterCode` istediğiniz sembolün Unicode kodudur.
 3. **Dizin yolum boşluklar veya özel karakterler içeriyorsa ne yapmalıyım?**
    - Yolunuzu tırnak işaretleri içine alın, örneğin: `outputDir + "\Your Path Here\"`
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

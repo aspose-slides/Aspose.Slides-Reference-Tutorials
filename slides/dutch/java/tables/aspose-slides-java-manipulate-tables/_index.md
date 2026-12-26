@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastertabelmanipulatie in Java-presentaties met Aspose.Slides
 
 ## Invoering
@@ -208,11 +203,3 @@ Klaar om aan de slag te gaan? Probeer deze oplossingen eens in uw volgende proje
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Met deze gids bent u goed toegerust om uw presentaties te verbeteren met Aspose.Slides voor Java. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

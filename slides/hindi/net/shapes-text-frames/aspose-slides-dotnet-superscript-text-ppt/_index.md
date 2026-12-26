@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके PowerPoint में सुपरस्क्रिप्ट टेक्स्ट कैसे जोड़ें
 
 ## परिचय
@@ -170,11 +165,3 @@ textFrame.Paragraphs.Add(superPar);
 - **मुफ्त परीक्षण**: पर उपलब्ध परीक्षण संस्करण का उपयोग करके निःशुल्क सुविधाओं का परीक्षण करें [विज्ञप्ति](https://releases.aspose.com/slides/net/).
 - **अस्थायी लाइसेंस**: यदि आवश्यक हो तो अस्थायी पहुंच का अनुरोध करें [Aspose अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/).
 - **सहायता**: चर्चा में शामिल हों और मदद लें [एस्पोज फोरम](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

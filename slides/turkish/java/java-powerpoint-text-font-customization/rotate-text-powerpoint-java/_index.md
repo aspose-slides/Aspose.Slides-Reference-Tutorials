@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak PowerPoint'te Metni Döndürme
 
 ## giriiş
@@ -83,11 +77,3 @@ Aspose.Slides'ın ücretsiz deneme sürümünü şu adresten indirebilirsiniz: [
 Ayrıntılı belgeler için şu adresi ziyaret edin: [Java Belgeleri için Aspose.Slides](https://reference.aspose.com/slides/java/)Ayrıca topluluktan da destek alabilirsiniz. [Aspose.Slides Forum](https://forum.aspose.com/c/slides/11).
 ### Aspose.Slides için geçici lisansı nasıl alabilirim?
 Geçici lisansı şuradan alabilirsiniz: [Burada](https://purchase.aspose.com/temporary-license/) Aspose.Slides'ı sınırlama olmaksızın değerlendirmek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Aspose.Slides dla Pythona: Wyodrębnianie tekstu z SmartArt
 
 Odblokuj moc Aspose.Slides dla Pythona, aby bezproblemowo wyodrębnić tekst z grafik SmartArt w prezentacjach PowerPoint. Ten kompleksowy przewodnik przeprowadzi Cię przez skuteczne wdrażanie tej funkcjonalności, zapewniając, że Twoje projekty będą wydajne i profesjonalne.
@@ -146,11 +141,3 @@ Opanowałeś już wyodrębnianie tekstu z węzłów SmartArt w programie PowerPo
    - Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/) aby uzyskać szczegółowe wskazówki i przykłady.
 
 Rozpocznij przygodę z Aspose.Slides for Python już dziś i zmień sposób, w jaki programowo zarządzasz prezentacjami PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

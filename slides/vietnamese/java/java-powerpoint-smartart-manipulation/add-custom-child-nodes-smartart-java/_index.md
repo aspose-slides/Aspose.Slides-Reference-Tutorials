@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm các nút con tùy chỉnh trong SmartArt bằng Java
 
 ## Giới thiệu
@@ -87,11 +81,3 @@ Chắc chắn rồi! Với Aspose.Slides for Java, bạn có thể tùy chỉnh 
 Có, bạn có thể tìm thấy tài liệu toàn diện và quyền truy cập vào diễn đàn hỗ trợ cộng đồng trên trang web Aspose.
 ### Có phiên bản dùng thử nào cho Aspose.Slides dành cho Java không?
 Có, bạn có thể tải xuống phiên bản dùng thử miễn phí của Aspose.Slides for Java từ trang web để khám phá các tính năng và khả năng của nó trước khi mua [đây](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,17 +7,9 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo HTML với Bố cục đáp ứng từ Bản trình bày
 
-
 Trong thời đại kỹ thuật số ngày nay, việc tạo nội dung web phản hồi là một kỹ năng quan trọng đối với các nhà phát triển và thiết kế web. May mắn thay, các công cụ như Aspose.Slides cho .NET giúp bạn dễ dàng tạo HTML với bố cục phản hồi từ các bài thuyết trình. Trong hướng dẫn từng bước này, chúng tôi sẽ hướng dẫn bạn thực hiện quy trình này bằng cách sử dụng mã nguồn được cung cấp.
-
 
 ## 1. Giới thiệu
 Trong thời đại của các bài thuyết trình đa phương tiện, việc có thể chuyển đổi chúng thành HTML phản hồi để chia sẻ trực tuyến là điều cần thiết. Aspose.Slides for .NET là một công cụ mạnh mẽ cho phép các nhà phát triển tự động hóa quy trình này, tiết kiệm thời gian và đảm bảo trải nghiệm người dùng liền mạch trên nhiều thiết bị.
@@ -80,11 +72,3 @@ Mặc dù kiến thức lập trình cơ bản rất hữu ích, Aspose.Slides f
 Có, bạn có thể xin giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/).
 
 Bây giờ bạn đã có hướng dẫn toàn diện về cách tạo HTML phản hồi từ các bài thuyết trình, bạn đang trên đường cải thiện khả năng truy cập và sức hấp dẫn của nội dung web. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

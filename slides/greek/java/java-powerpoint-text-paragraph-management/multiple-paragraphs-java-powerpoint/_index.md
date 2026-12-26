@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πολλαπλές παράγραφοι σε Java PowerPoint
 
 ## Εισαγωγή
@@ -121,11 +115,3 @@ pres.save(dataDir + "multiParaPort_out.pptx", SaveFormat.Pptx);
 Ναι, μπορείτε να κατεβάσετε μια δωρεάν δοκιμαστική έκδοση [εδώ](https://releases.aspose.com/).
 ### Πώς μπορώ να λάβω τεχνική υποστήριξη εάν χρειαστώ;
 Μπορείτε να λάβετε υποστήριξη από την κοινότητα Aspose.Slides [εδώ](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

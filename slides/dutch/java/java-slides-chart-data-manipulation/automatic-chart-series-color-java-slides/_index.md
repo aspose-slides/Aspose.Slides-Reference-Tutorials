@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatische kleur van grafiekreeksen in Java-dia's
-
 
 ## Inleiding tot automatische kleuring van grafiekreeksen in Aspose.Slides voor Java
 
@@ -198,11 +191,3 @@ Ja, u kunt de grafiek, reeksen en labels naar wens verder opmaken. Aspose.Slides
 ### Waar kan ik meer informatie vinden over het werken met Aspose.Slides voor Java?
 
 Voor meer informatie en gedetailleerde documentatie over Aspose.Slides voor Java kunt u de referentiedocumentatie raadplegen [hier](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

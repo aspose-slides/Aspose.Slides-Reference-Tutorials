@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samouczki dotyczące funkcji komentarzy i recenzji programu PowerPoint dla Aspose.Slides .NET
 
 Nasze komentarze i samouczki dotyczące recenzji pokazują, jak wdrażać funkcje współpracy w dokumentach PowerPoint przy użyciu Aspose.Slides dla .NET. Te przewodniki krok po kroku obejmują tworzenie i zarządzanie komentarzami, wdrażanie przepływów pracy recenzji, kontrolowanie widoczności komentarzy i programową pracę z funkcjami znaczników. Każdy samouczek zawiera praktyczne przykłady kodu C#, które pokazują, jak ulepszyć prezentacje dzięki możliwościom współpracy adnotacyjnej w celu wsparcia procesów recenzji zespołowych.
@@ -41,11 +36,3 @@ Dowiedz się, jak bezproblemowo renderować komentarze do prezentacji jako obraz
 - [Pobierz Aspose.Slides dla sieci](https://releases.aspose.com/slides/net/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

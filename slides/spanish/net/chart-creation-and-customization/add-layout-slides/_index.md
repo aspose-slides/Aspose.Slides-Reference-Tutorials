@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar diapositivas de diseño a la presentación
-
 
 En la era digital actual, crear una presentación impactante es una habilidad esencial. Una presentación bien estructurada y visualmente atractiva puede transmitir tu mensaje eficazmente. Aspose.Slides para .NET es una potente herramienta que te ayuda a crear presentaciones impactantes en un abrir y cerrar de ojos. En esta guía paso a paso, exploraremos cómo usar Aspose.Slides para .NET para añadir diapositivas de diseño a tu presentación. Desglosaremos el proceso en pasos fáciles de seguir, para que comprendas los conceptos a fondo. ¡Comencemos!
 
@@ -112,11 +105,3 @@ Puede obtener una licencia temporal visitando [este enlace](https://purchase.asp
 
 ### ¿Dónde puedo obtener soporte o buscar ayuda con Aspose.Slides para .NET?
 Si tiene alguna pregunta o necesita ayuda, puede visitar el foro de Aspose.Slides para .NET en [Foro de la comunidad de Aspose](https://forum.aspose.com/)La comunidad es activa y útil para abordar las consultas de los usuarios.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

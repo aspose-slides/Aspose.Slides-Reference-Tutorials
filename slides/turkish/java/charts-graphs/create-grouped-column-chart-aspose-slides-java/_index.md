@@ -50,10 +50,6 @@ url: /tr/java/charts-graphs/create-grouped-column-chart-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te Aspose.Slides for Java kullanarak gruplanmış sütun grafiği ekleme
 
 ## Giriş
@@ -233,11 +229,3 @@ C5: Kütüphane **50'den fazla grafik türünü** destekler ve sürekli yeni tü
 - [Java'da Aspose.Slides ile Grafik Oluşturma Kılavuzu](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
 - [Aspose.Slides for Java Kullanarak PowerPoint'e Grafik Ekleme: Adım Adım Kılavuz](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Aspose.Slides for Java ile PowerPoint grafiğine animasyon ekleme – Adım Adım Kılavuz](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

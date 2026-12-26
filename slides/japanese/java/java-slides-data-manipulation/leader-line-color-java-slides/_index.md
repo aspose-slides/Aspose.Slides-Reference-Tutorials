@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドのリーダーラインの色
-
 
 ## Aspose.Slides for Java のリーダーラインの色について
 
@@ -124,11 +117,3 @@ Aspose.Slides for Java のテクニカルサポートは、Aspose サポート�
 ### Aspose.Slides for Java を他の Java ライブラリやフレームワークと一緒に使用できますか?
 
 はい、プロジェクトの必要に応じて、Aspose.Slides for Javaを他のJavaライブラリやフレームワークと統合できます。Aspose.Slidesは、さまざまなPowerPoint機能を操作するAPIを提供しているため、他のツールやテクノロジーと組み合わせて強力なアプリケーションを作成できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

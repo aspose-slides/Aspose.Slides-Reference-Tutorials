@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PowerPoint에 바깥쪽 그림자 적용
 
 ## 소개
@@ -129,11 +123,3 @@ presentation.save("output.pptx", SaveFormat.Pptx);
 
 ### Aspose.Slides에 대한 추가 리소스와 지원은 어디에서 찾을 수 있나요?
 참조할 수 있습니다 [선적 서류 비치](https://reference.aspose.com/slides/java/) 자세한 API 참조 및 탐색 [Aspose.Slides 포럼](https://forum.aspose.com/c/slides/11) 지역사회의 지원과 토론을 위해.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

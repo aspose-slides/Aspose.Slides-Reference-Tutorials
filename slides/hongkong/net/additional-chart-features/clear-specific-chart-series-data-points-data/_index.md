@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides .NET 清除特定圖表系列資料點
-
 
 Aspose.Slides for .NET 是一個功能強大的函式庫，可讓您以程式設計方式處理 PowerPoint 簡報。在本教學中，我們將指導您使用 Aspose.Slides for .NET 清除 PowerPoint 簡報中的特定圖表系列資料點的過程。在本教學結束時，您將能夠輕鬆地操作圖表資料點。
 
@@ -103,11 +96,3 @@ Aspose.Slides 主要針對 .NET 語言而設計。但是，也有適用於 Java 
 
 ### 是否有針對 Aspose.Slides for .NET 的社群或開發者社群？
 是的，您可以加入 Aspose 社群論壇進行討論、提問和分享您的經驗。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

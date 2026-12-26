@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη προσαρμοσμένων θυγατρικών κόμβων στο SmartArt χρησιμοποιώντας Java
 
 ## Εισαγωγή
@@ -87,11 +81,3 @@ pres.save(dataDir + "ModifiedPresentation.pptx", SaveFormat.Pptx);
 Ναι, μπορείτε να βρείτε ολοκληρωμένη τεκμηρίωση και πρόσβαση σε φόρουμ υποστήριξης της κοινότητας στον ιστότοπο Aspose.
 ### Υπάρχει διαθέσιμη δοκιμαστική έκδοση για το Aspose.Slides για Java;
 Ναι, μπορείτε να κατεβάσετε μια δωρεάν δοκιμαστική έκδοση του Aspose.Slides για Java από τον ιστότοπο για να εξερευνήσετε τις δυνατότητες και τις δυνατότητές του πριν κάνετε μια αγορά. [εδώ](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

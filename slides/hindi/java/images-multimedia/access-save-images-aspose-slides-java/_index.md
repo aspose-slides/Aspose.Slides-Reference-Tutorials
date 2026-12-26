@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java का उपयोग करके प्रस्तुतियों में छवियों तक पहुँचें और उन्हें सहेजें
 
 आज की डिजिटल दुनिया में, जानकारी को स्पष्ट और कुशलता से व्यक्त करने के लिए प्रस्तुति सामग्री को प्रभावी ढंग से प्रबंधित करना महत्वपूर्ण है। यह ट्यूटोरियल प्रस्तुतियों से छवियों तक पहुँचने, सहेजने और उन्हें अनुकूलित करने के लिए Aspose.Slides for Java का उपयोग करने पर एक व्यापक मार्गदर्शिका प्रदान करता है।
@@ -177,11 +172,3 @@ image.save(outputPath, ImageFormat.Jpeg, qualityLevel);
 - [मुफ्त परीक्षण](https://releases.aspose.com/slides/java/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatyzacja formuł wykresów w Pythonie za pomocą Aspose.Slides: kompleksowy przewodnik
 
 ## Wstęp
@@ -185,11 +180,3 @@ Aby dowiedzieć się więcej i rozwiązać problemy:
 - **Kup licencję:** [Kup Aspose.Slides](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna:** [Licencje tymczasowe](https://purchase.aspose.com/temporary-license/)
 - **Fora wsparcia:** [Forum społeczności Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

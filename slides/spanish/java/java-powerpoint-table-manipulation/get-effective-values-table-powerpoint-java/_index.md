@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenga valores efectivos de una tabla en PowerPoint con Java
 
 ## Introducción
@@ -69,11 +63,3 @@ Sí, puedes descargar una versión de prueba gratuita desde [aquí](https://rele
 Visita el foro de soporte de la comunidad [aquí](https://forum.aspose.com/c/slides/11) para obtener ayuda.
 ### ¿Puedo comprar una licencia temporal de Aspose.Slides para Java?
 Sí, puedes comprar una licencia temporal [aquí](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

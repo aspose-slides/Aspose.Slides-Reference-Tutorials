@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握幻灯片创建：使用 Aspose.Slides 在 .NET 幻灯片中添加和自定义文本
 
 ## 介绍
@@ -159,11 +154,3 @@ Aspose.Slides for .NET 不仅仅能添加文本。以下是一些实际应用：
 - **文档：** 详细指南请见 [Aspose 文档](https://reference。aspose.com/slides/net/).
 - **下载：** 访问最新版本 [发布页面](https://releases。aspose.com/slides/net/).
 - **购买和试用：** 详细了解许可选项和免费试用版 [购买页面](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

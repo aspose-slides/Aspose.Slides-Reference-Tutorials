@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Domyślne czcionki w programie PowerPoint z Aspose.Slides dla Java
 
 ## Wstęp
@@ -79,11 +73,3 @@ Wsparcie dla Aspose.Slides dla Java można uzyskać za pośrednictwem [Fora Aspo
 Tak, możesz wypróbować Aspose.Slides dla Java za pośrednictwem bezpłatnej wersji próbnej dostępnej pod adresem [wydania.aspose.com](https://releases.aspose.com/).
 ### Gdzie mogę uzyskać tymczasową licencję na Aspose.Slides dla Java?
 Tymczasową licencję na Aspose.Slides dla Java można uzyskać na stronie [strona zakupu](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

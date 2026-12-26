@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การพิมพ์และการเรนเดอร์ในสไลด์
-
 
 ## การแนะนำ:
 
@@ -49,11 +42,3 @@
 เรียนรู้วิธีพิมพ์สไลด์เฉพาะจากงานนำเสนอ PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET คำแนะนำทีละขั้นตอนของเราครอบคลุมถึงการติดตั้ง การปรับแต่ง และการจัดการข้อยกเว้น ซึ่งช่วยให้สามารถทำงานอัตโนมัติใน PowerPoint ได้อย่างราบรื่น
 ### [การรองรับลายเซ็นดิจิทัลใน Aspose.Slides](./digital-signature-support/)
 เพิ่มความปลอดภัยในการนำเสนอด้วยลายเซ็นดิจิทัลโดยใช้ Aspose.Slides สำหรับ .NET เรียนรู้การเพิ่มและตรวจสอบลายเซ็นใน PowerPoint ทีละขั้นตอน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

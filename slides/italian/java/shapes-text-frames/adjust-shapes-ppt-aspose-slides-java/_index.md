@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Regolazione delle forme in PowerPoint tramite Aspose.Slides per Java
 ## Padroneggia le tue capacità di personalizzazione di PowerPoint!
 Nell'attuale panorama digitale, creare presentazioni PowerPoint di grande impatto è fondamentale sia per i professionisti che per il mondo accademico. Personalizzare forme come rettangoli e frecce può migliorare significativamente l'aspetto visivo delle diapositive. Tuttavia, modificare manualmente questi elementi può essere noioso. Questa guida vi insegnerà come modificare senza sforzo le forme di rettangoli e frecce nelle presentazioni PowerPoint utilizzando Aspose.Slides per Java, semplificando il processo di personalizzazione per risultati dall'aspetto professionale.
@@ -160,11 +155,3 @@ In questo tutorial, hai imparato come modificare le forme di rettangoli e frecce
 ### Prossimi passi
 - Sperimenta altri tipi di forme e regolazioni.
 - Integrare le funzionalità di Aspose.Slides in progetti o sistemi più grandi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

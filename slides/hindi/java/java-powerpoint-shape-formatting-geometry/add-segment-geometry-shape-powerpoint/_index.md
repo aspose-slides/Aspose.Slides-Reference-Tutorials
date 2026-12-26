@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पावरपॉइंट में ज्यामिति आकार में खंड जोड़ें
 
 ## परिचय
@@ -86,11 +80,3 @@ Aspose.Slides for Java एक सशुल्क लाइब्रेरी ह
 आप आयत, दीर्घवृत्त, रेखाएँ और कस्टम ज्यामिति आकृतियों सहित विभिन्न आकृतियाँ जोड़ सकते हैं।
 ### मैं Java के लिए Aspose.Slides के लिए समर्थन कैसे प्राप्त कर सकता हूं?
 आप यहाँ से सहायता प्राप्त कर सकते हैं [Aspose.Slides फ़ोरम](https://forum.aspose.com/c/slides/11) जहां आप प्रश्न पूछ सकते हैं और समुदाय और डेवलपर्स से सहायता प्राप्त कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

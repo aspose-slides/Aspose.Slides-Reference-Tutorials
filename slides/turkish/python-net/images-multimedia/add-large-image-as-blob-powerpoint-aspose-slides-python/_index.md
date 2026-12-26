@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanarak PowerPoint'te Büyük Bir Görüntüyü Blob Olarak Etkili Bir Şekilde Nasıl Eklersiniz
 
 ## giriiş
@@ -134,11 +129,3 @@ C5: Otomatik slayt güncellemeleri için veritabanlarına veya içerik yönetim 
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Daha derinlemesine bilgi ve destek için bu kaynakları keşfetmekten çekinmeyin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

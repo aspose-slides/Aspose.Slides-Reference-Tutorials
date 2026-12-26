@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обычные диаграммы в Java Slides
-
 
 ## Введение в обычные диаграммы в Java Slides
 
@@ -248,11 +241,3 @@ pres.save(dataDir + "AsposeChart_out.pptx", SaveFormat.Pptx);
 ### Как сохранить диаграмму в другом формате файла?
 
 Чтобы сохранить диаграмму в другом формате файла, измените `SaveFormat` параметр в `pres.save()` метод в нужный формат (например, PDF, PNG, JPEG).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

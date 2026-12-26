@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan távolítsunk el sort és oszlopot egy PowerPoint táblázatból az Aspose.Slides használatával Pythonban
 
 ## Bevezetés
@@ -165,11 +160,3 @@ Most már megtanultad, hogyan távolíthatsz el bizonyos sorokat és oszlopokat 
 - **Támogatási fórum**Kérdések esetén látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11).
 
 Kezdje el a PowerPoint prezentációk szerkesztésének automatizálását még ma az Aspose.Slides Pythonhoz való felhasználásával!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

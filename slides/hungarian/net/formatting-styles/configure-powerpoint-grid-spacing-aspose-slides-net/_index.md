@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint rácsközök konfigurációjának automatizálása az Aspose.Slides .NET használatával
 
 ## Bevezetés
@@ -166,11 +161,3 @@ További olvasmányokért és eszközökért:
 - **Támogatási fórum:** Hozzáférés a közösségi segítséghez és megoldásokhoz.
 
 Ez az oktatóanyag célja, hogy a PowerPoint-prezentációk konfigurálását a lehető legzökkenőmentesebbé tegye. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Thêm hình ảnh vào bảng PowerPoint bằng Aspose.Slides & Python
 ## Giới thiệu
 Cải thiện bài thuyết trình PowerPoint của bạn bằng cách tích hợp hình ảnh vào các ô bảng bằng Aspose.Slides for Python. Hướng dẫn này sẽ hướng dẫn bạn cách thêm hình ảnh vào ô bảng trong slide PowerPoint, cho phép bạn tạo các slide động và hấp dẫn về mặt hình ảnh.
@@ -132,11 +127,3 @@ Bạn đã thành thạo cách thêm hình ảnh vào các ô bảng trong Power
 - **Dùng thử miễn phí**: [Bắt đầu dùng thử miễn phí](https://releases.aspose.com/slides/python-net/)
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ**: [Hỗ trợ cộng đồng Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

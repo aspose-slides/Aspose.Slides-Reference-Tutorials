@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างภาพย่อของบันทึกย่อสไลด์ PowerPoint โดยใช้ Aspose.Slides สำหรับ Java
 
 ในโลกดิจิทัลที่เปลี่ยนแปลงอย่างรวดเร็วในปัจจุบัน การสร้างงานนำเสนอที่ดึงดูดสายตาและให้ข้อมูลถือเป็นเรื่องสำคัญ แง่มุมหนึ่งที่มักถูกมองข้ามแต่สำคัญมากในการปรับปรุงสไลด์งานนำเสนอคือการใช้บันทึกย่อสไลด์เป็นภาพขนาดย่ออย่างมีประสิทธิภาพ บทช่วยสอนนี้จะอธิบายวิธีใช้ประโยชน์จาก Aspose.Slides สำหรับ Java เพื่อสร้างภาพขนาดย่อจากบันทึกย่อที่เกี่ยวข้องกับสไลด์ PowerPoint
@@ -158,11 +153,3 @@ A: ตรรกะการปรับขนาดจะช่วยให้�
 - **สนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 หากทำตามคำแนะนำนี้ คุณก็จะสามารถปรับปรุงการนำเสนอของคุณด้วย Aspose.Slides สำหรับ Java ได้เป็นอย่างดี ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

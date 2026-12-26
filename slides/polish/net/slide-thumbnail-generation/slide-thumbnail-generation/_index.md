@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generowanie miniatur slajdów w Aspose.Slides
-
 
 Jeśli chcesz generować miniatury slajdów w swoich aplikacjach .NET przy użyciu Aspose.Slides, jesteś we właściwym miejscu. Tworzenie miniatur slajdów może być cenną funkcją w różnych scenariuszach, takich jak tworzenie niestandardowych przeglądarek PowerPoint lub generowanie podglądów obrazów prezentacji. W tym kompleksowym przewodniku przeprowadzimy Cię przez proces krok po kroku. Omówimy wymagania wstępne, importowanie przestrzeni nazw i rozbicie każdego przykładu na wiele kroków, ułatwiając bezproblemową implementację generowania miniatur slajdów.
 
@@ -119,11 +112,3 @@ A: Tak, możesz dostosować wymiary, modyfikując parametry w `GetThumbnail` met
 A: Tak, Aspose.Slides to solidne rozwiązanie zarówno do zastosowań osobistych, jak i komercyjnych. Szczegóły dotyczące licencjonowania można znaleźć na stronie internetowej Aspose.
 
 W celu uzyskania dalszej pomocy lub w razie pytań prosimy o odwiedzenie strony [Forum wsparcia Aspose.Slides](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

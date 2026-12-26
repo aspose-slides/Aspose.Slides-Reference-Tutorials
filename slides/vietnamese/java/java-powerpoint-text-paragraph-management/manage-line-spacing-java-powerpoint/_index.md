@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý khoảng cách dòng trong Java PowerPoint
 
 ## Giới thiệu
@@ -70,11 +64,3 @@ Bạn có thể khám phá tài liệu chi tiết [đây](https://reference.aspo
 Có, bạn có thể tải xuống phiên bản dùng thử miễn phí từ [đây](https://releases.aspose.com/).
 ### Tôi có thể nhận được hỗ trợ kỹ thuật cho Aspose.Slides như thế nào?
 Để được hỗ trợ kỹ thuật, hãy truy cập Aspose.Slides [diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

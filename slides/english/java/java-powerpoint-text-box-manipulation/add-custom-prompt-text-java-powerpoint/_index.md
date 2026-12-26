@@ -7,12 +7,6 @@ weight: 12
 url: /java/java-powerpoint-text-box-manipulation/add-custom-prompt-text-java-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Custom Prompt Text in Java PowerPoint
 
 ## Introduction
@@ -79,11 +73,3 @@ Visit the [Aspose.Slides for Java documentation](https://reference.aspose.com/sl
 You can get a [temporary license](https://purchase.aspose.com/temporary-license/) to evaluate the full features of Aspose.Slides.
 ### Does Aspose.Slides for Java support adding custom animations to slides?
 Yes, Aspose.Slides provides APIs to manage slide animations programmatically.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

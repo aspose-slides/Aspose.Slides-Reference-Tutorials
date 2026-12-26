@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak używać punktów obrazkowych w programie PowerPoint z Aspose.Slides dla platformy .NET
 
 ## Wstęp
@@ -176,11 +171,3 @@ Nauczyłeś się, jak ulepszyć prezentacje PowerPoint za pomocą Aspose.Slides 
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
 
 Zacznij wdrażać te techniki i przenieś swoje umiejętności prezentacyjne na wyższy poziom dzięki Aspose.Slides dla .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java로 PowerPoint 차트 마스터하기: 동적 프레젠테이션 향상을 위한 Aspose.Slides
 
 ## 소개
@@ -187,11 +182,3 @@ A: 복잡한 애니메이션과 무거운 그래픽 사용을 최소화하고, �
 - **구매 및 라이센스:** [Aspose.Slides 구매](https://purchase.aspose.com/buy) 또는 [임시 면허](https://purchase.aspose.com/temporary-license/)
 - **무료 체험:** [지금 시도해보세요](https://releases.aspose.com/slides/java/)
 - **지원하다:** [Aspose 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

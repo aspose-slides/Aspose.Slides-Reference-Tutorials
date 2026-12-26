@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zmiana stylu koloru kształtu SmartArt za pomocą Java
 
 ## Wstęp
@@ -71,11 +65,3 @@ Oczywiście, możesz włączyć ten kod do skryptów przetwarzania wsadowego, ab
 Tak, Aspose.Slides obsługuje szeroką gamę wersji programu PowerPoint, zapewniając kompatybilność z większością plików prezentacji.
 ### Gdzie mogę uzyskać pomoc dotyczącą zapytań związanych z Aspose.Slides?
 Możesz odwiedzić [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) o pomoc ze strony społeczności i personelu pomocniczego Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

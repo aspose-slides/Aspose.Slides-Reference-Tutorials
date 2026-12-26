@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके PowerPoint में आस्पेक्ट रेशियो लॉक करें
 
 ## परिचय
@@ -69,11 +63,3 @@ pres.save(dataDir + "pres-out.pptx", SaveFormat.Pptx);
 आप Aspose.Slides समुदाय से सहायता ले सकते हैं [यहाँ](https://forum.aspose.com/c/slides/11).
 ### खरीदने से पहले मैं Aspose.Slides for Java को कैसे आज़मा सकता हूँ?
 आप निःशुल्क परीक्षण संस्करण प्राप्त कर सकते हैं [यहाँ](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

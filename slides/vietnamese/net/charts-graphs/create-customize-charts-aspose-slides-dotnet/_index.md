@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo và tùy chỉnh biểu đồ với Aspose.Slides .NET: Hiển thị phần trăm dưới dạng nhãn
 
 ## Giới thiệu
@@ -191,11 +186,3 @@ A2: Có, có thể tích hợp vào các ứng dụng ASP.NET. Đảm bảo phâ
 
 **Câu hỏi 3: Có thể xuất biểu đồ được tạo bằng Aspose.Slides sang các định dạng khác không?**
 A3: Hoàn toàn được! Bạn có thể xuất các bài thuyết trình có chứa biểu đồ tùy chỉnh của mình sang nhiều định dạng khác nhau như PDF và tệp hình ảnh bằng các chức năng của thư viện.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

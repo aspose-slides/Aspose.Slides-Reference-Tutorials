@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides 在 Java 中渲染带有注释和说明的幻灯片
 ## 介绍
 渲染带有注释和备注的幻灯片对于增强演示效果至关重要。Aspose.Slides for Java 允许您可视化所有演示元素，确保不会遗漏任何关键反馈或信息。无论是准备报告还是审查团队反馈，将注释和备注直接集成到幻灯片渲染中都可以简化您的流程。
@@ -132,11 +127,3 @@ public class Main {
 - **下载：** 获取最新版本 [Aspose.Slides下载](https://releases。aspose.com/slides/java/).
 - **购买和试用许可证：** 访问 [Aspose 购买页面](https://purchase.aspose.com/buy) 或开始免费试用 [Aspose 免费试用](https://releases。aspose.com/slides/java/).
 - **支持论坛：** 如有疑问，请查看 [Aspose 支持论坛](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

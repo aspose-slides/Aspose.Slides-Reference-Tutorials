@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как извлечь и сохранить шрифты из презентаций PowerPoint с помощью Aspose.Slides в Python
 
 ## Введение
@@ -163,11 +158,3 @@ with open("YOUR_OUTPUT_DIRECTORY/" + fonts[0].font_name + ".ttf", "wb") as f:
 - [Получить поддержку](https://forum.aspose.com/c/slides/11)
 
 С этими ресурсами вы хорошо подготовлены к более глубокому погружению в мир манипуляции PowerPoint с помощью Aspose.Slides для Python. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

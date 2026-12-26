@@ -7,17 +7,9 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # プレゼンテーションからレスポンシブレイアウトの HTML を作成する
 
-
 今日のデジタル時代において、レスポンシブなWebコンテンツを作成することは、Web開発者やデザイナーにとって不可欠なスキルです。幸いなことに、Aspose.Slides for .NETのようなツールを使えば、プレゼンテーションからレスポンシブなレイアウトのHTMLを簡単に生成できます。このステップバイステップのチュートリアルでは、提供されているソースコードを使って、これを実現するプロセスを解説します。
-
 
 ## 1. はじめに
 マルチメディアリッチなプレゼンテーションの時代において、オンラインで共有するためには、それらをレスポンシブなHTMLに変換することが不可欠です。Aspose.Slides for .NETは、開発者がこのプロセスを自動化し、時間を節約し、デバイス間でシームレスなユーザーエクスペリエンスを実現する強力なツールです。
@@ -80,11 +72,3 @@ Aspose.Slides for .NETは商用製品ですが、無料トライアルを試す�
 はい、臨時免許証を取得できます [ここ](https://purchase。aspose.com/temporary-license/).
 
 プレゼンテーションからレスポンシブHTMLを作成するための包括的なガイドが完成したので、Webコンテンツのアクセシビリティと魅力を高めるための準備は万端です。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python ile PowerPoint Sunumlarının Otomatikleştirilmesi: Python için Aspose.Slides Kullanarak Şekiller ve Animasyonlar Ekleme
 
 ## giriiş
@@ -229,11 +224,3 @@ def save_interactive_presentation():
 Bu eğitimde, Aspose.Slides for Python kullanarak PowerPoint sunumlarını nasıl otomatikleştireceğinizi öğrendiniz. Artık metinli şekiller ekleyebilir, animasyon efektleri uygulayabilir ve özel yol animasyonlarıyla etkileşimli öğeler oluşturabilirsiniz. Bu özellikleri daha fazla keşfetmek için farklı şekil türleri ve animasyon efektleriyle denemeler yapmayı düşünün.
 
 **Sonraki Adımlar**:Bu teknikleri kendi projelerinize uygulamayı deneyin ve deneyimlerinizi aşağıdaki yorumlarda paylaşın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # C#'da PowerPoint Otomasyonunda Ustalaşma: Aspose.Slides .NET ile Elips Şekli Ekleme
 
 ## giriiş
@@ -163,11 +158,3 @@ Bir sonraki adım olarak, Aspose.Slides'ın kapsamlı belgelerini inceleyerek da
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET ile ilgili anlayışınızı ve yeteneklerinizi derinleştirmek için bu kaynakları keşfedin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment sécuriser les présentations Aspose.Slides avec une protection en écriture à l'aide de Java
 
 Bienvenue dans ce guide complet sur la sécurisation de vos présentations grâce à la puissante bibliothèque Aspose.Slides en Java ! Aujourd'hui, nous allons explorer la configuration des répertoires, l'instanciation des objets de présentation, l'application de mots de passe de protection en écriture et l'enregistrement sécurisé de vos présentations. Que vous soyez un développeur expérimenté ou débutant, ce tutoriel vous permettra d'acquérir les compétences essentielles pour protéger les informations sensibles de vos présentations.
@@ -170,11 +165,3 @@ A5 : Assurez-vous que le répertoire existe et que vous disposez des droits d'�
 - **Licence d'achat**: [Acheter Aspose.Slides](https://purchase.aspose.com/buy)
 - **Essai gratuit**: [Essais gratuits d'Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Permis temporaire**: [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

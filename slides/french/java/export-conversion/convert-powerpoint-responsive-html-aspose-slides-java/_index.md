@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convertir des présentations PowerPoint en HTML réactif avec Aspose.Slides pour Java
 
 ## Introduction
@@ -162,11 +157,3 @@ R : Absolument ! Vous pouvez utiliser CSS pour styliser votre contenu HTML réac
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Lancez-vous dès aujourd'hui dans la création de présentations Web dynamiques et réactives avec Aspose.Slides pour Java !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

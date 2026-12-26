@@ -47,11 +47,6 @@ url: /ko/java/charts-graphs/aspose-slides-java-pie-charts-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java로 파이 차트 만들기: 완전 가이드
 
 ## 소개
@@ -278,17 +273,8 @@ A: 물론입니다—Aspose.Slides for Java는 플랫폼에 독립적이며 호�
 **Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.Slides를 사용한 Java 프레젠테이션에서 파이 차트 만들기: 종합 가이드](/slides/java/charts-graphs/creating-pie-charts-java-presentations-aspose-slides/)
 - [Aspose.Slides를 사용한 Java 파이 차트 마스터: 종합 가이드](/slides/java/charts-graphs/master-pie-charts-aspose-slides-java/)
 - [Aspose.Slides를 사용한 Java 차트 텍스트 회전: 종합 가이드](/slides/java/charts-graphs/rotate-chart-texts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

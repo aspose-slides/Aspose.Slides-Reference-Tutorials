@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zweryfikować hasła prezentacji PowerPoint za pomocą Aspose.Slides dla .NET
 
 ## Wstęp
@@ -164,11 +159,3 @@ A: Odwiedź oficjalną stronę [Dokumentacja Aspose](https://reference.aspose.co
 - **Forum wsparcia**: [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Spróbuj wdrożyć te kroki, aby wykorzystać potencjał Aspose.Slides for .NET w swoich projektach!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

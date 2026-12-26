@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zastosuj efekty cienia zewnętrznego w programie Java PowerPoint
 
 ## Wstęp
@@ -122,11 +116,3 @@ Tak, możesz używać Aspose.Slides for Java z dowolnym środowiskiem IDE Java, 
 Możesz uzyskać tymczasową licencję od [Strona internetowa Aspose](https://purchase.aspose.com/temporary-license/).
 ### Gdzie mogę znaleźć więcej przykładów i dokumentacji dla Aspose.Slides?
 Więcej przykładów i szczegółową dokumentację można znaleźć na stronie [Strona dokumentacji Aspose.Slides](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

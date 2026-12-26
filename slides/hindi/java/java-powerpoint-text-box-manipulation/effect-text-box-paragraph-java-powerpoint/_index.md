@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा पावरपॉइंट में टेक्स्ट बॉक्स पैराग्राफ को प्रभावी बनाना
 
 ## परिचय
@@ -68,11 +62,3 @@ Aspose.Slides for Java, Java 6 और उच्चतर संस्करण�
 आप यहां से अस्थायी लाइसेंस प्राप्त कर सकते हैं [यहाँ](https://purchase.aspose.com/temporary-license/).
 ### क्या Java के लिए Aspose.Slides .pptx के अलावा अन्य PowerPoint फ़ाइल स्वरूपों का समर्थन करता है?
 हां, यह .ppt, .pptx, .pptm आदि सहित विभिन्न पावरपॉइंट प्रारूपों का समर्थन करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

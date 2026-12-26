@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modyfikuj ścieżki geometryczne w kształtach programu PowerPoint za pomocą Aspose.Slides
 
 Aspose.Slides for .NET zapewnia potężne możliwości programowego modyfikowania prezentacji PowerPoint, w tym zaawansowaną manipulację kształtami. Ten przykład pokazuje, jak tworzyć niestandardowe kształty, modyfikując ścieżkę geometrii istniejącego kształtu — konkretnie poprzez usunięcie segmentu z kształtu serca, aby utworzyć unikalną odmianę.
@@ -19,11 +13,6 @@ Aspose.Slides for .NET zapewnia potężne możliwości programowego modyfikowani
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/geometry-shape-remove-segment" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrukcje instalacji
 
 1. Instalacja za pomocą Menedżera pakietów NuGet:
@@ -52,11 +41,3 @@ Aspose.Slides for .NET zapewnia potężne możliwości programowego modyfikowani
 ## Zasoby dokumentacji
 - [Dokumentacja Aspose.Slides dla .NET](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides dla .NET API Reference](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 PowerPoint 图表：使用 Aspose.Slides for Python 设置分类轴标签距离
 
 ## 介绍
@@ -185,11 +180,3 @@ save_presentation(presentation, "YOUR_OUTPUT_DIRECTORY/charts_set_category_axis_
 - [支持论坛](https://forum.aspose.com/c/slides/11)
 
 利用 Aspose.Slides 的强大功能来增强您的演示文稿，并随时探索这款多功能工具的更多可能性。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

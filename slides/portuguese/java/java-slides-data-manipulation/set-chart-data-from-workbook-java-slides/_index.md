@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir dados do gráfico da pasta de trabalho em slides Java
-
 
 ## Introdução aos dados do gráfico de conjuntos da pasta de trabalho em slides Java
 
@@ -150,11 +143,3 @@ Sim, você pode atualizar os dados do gráfico dinamicamente em uma apresentaç�
 ### Onde posso encontrar mais exemplos e recursos para trabalhar com o Aspose.Slides para Java?
 
 Você pode explorar exemplos e recursos adicionais no [Site Aspose](https://www.aspose.com/). Além disso, a documentação do Aspose.Slides para Java fornece orientação abrangente sobre como trabalhar com a biblioteca.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

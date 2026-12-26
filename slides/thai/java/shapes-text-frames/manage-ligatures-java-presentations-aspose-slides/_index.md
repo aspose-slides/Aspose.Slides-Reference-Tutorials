@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # จัดการ Ligatures ในงานนำเสนอ Java ด้วย Aspose.Slides
 
 ยินดีต้อนรับสู่คู่มือที่ครอบคลุมของเราเกี่ยวกับการจัดการลิเกเจอร์ในงานนำเสนอ Java โดยใช้ **แอสโพส สไลด์**ไม่ว่าคุณจะเป็นนักพัฒนาที่มีประสบการณ์หรือเพิ่งเริ่มต้น บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการเริ่มต้นและปรับแต่งการนำเสนอด้วยการตั้งค่าลิเกเจอร์ ค้นพบวิธีใช้ประโยชน์จากคุณลักษณะเหล่านี้เพื่อผลลัพธ์การนำเสนอที่ดีขึ้น
@@ -178,12 +173,3 @@ try {
 - **ฟอรั่มการสนับสนุน:** [การสนับสนุนชุมชน Aspose](https://forum.aspose.com/c/slides/11)
 
 ตอนนี้คุณได้เชี่ยวชาญการจัดการลิเกเจอร์ในงานนำเสนอของคุณแล้ว ทำไมไม่ลองนำทักษะเหล่านี้ไปใช้ล่ะ สำรวจสิ่งที่ Aspose.Slides นำเสนอเพิ่มเติมและยกระดับการนำเสนอของคุณ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

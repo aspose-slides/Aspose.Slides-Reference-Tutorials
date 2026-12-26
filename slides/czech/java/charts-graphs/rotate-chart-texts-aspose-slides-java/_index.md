@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Otáčení textů grafů v Javě pomocí Aspose.Slides: Komplexní průvodce
 
 ## Zavedení
@@ -172,11 +167,3 @@ A5: Zlikvidujte `Presentation` objekty správně a zpracovávat data v menších
 - **Podpora**: [Fórum Aspose pro prezentace](https://forum.aspose.com/c/slides/11)
 
 Jste připraveni začít transformovat své prezentace? Ponořte se do Aspose.Slides a odemkněte nové možnosti vizualizace dat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

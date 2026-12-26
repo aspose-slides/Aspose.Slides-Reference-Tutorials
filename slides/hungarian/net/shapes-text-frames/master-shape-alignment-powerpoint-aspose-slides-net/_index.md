@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Alakzatigazítás elsajátítása PowerPointban az Aspose.Slides for .NET segítségével
 
 ## Bevezetés
@@ -190,11 +185,3 @@ Készen állsz arra, hogy prezentációs készségeidet a következő szintre em
 - **Ingyenes próbaverzió**Kezdje egy ingyenes próbaverzióval, amely elérhető a weboldalukon [Kiadási oldal](https://releases.aspose.com/slides/net/)
 - **Ideiglenes engedély**Ideiglenes engedélyt igényeljen a következő címen: [Licencoldal](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: Csatlakozz a beszélgetésekhez és kérj segítséget a következő címen: [Aspose Fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Custom Numbered Bullet Points in PowerPoint Using Aspose.Slides for Java
 
 Creating engaging and well-organized PowerPoint presentations is essential, especially when dealing with complex data or detailed instructions. One powerful feature that can enhance your slides' clarity and professionalism is custom numbered bullet points. This tutorial will guide you through implementing this functionality using Aspose.Slides for Java.
@@ -204,11 +199,3 @@ A: Common issues include incorrect paragraph formatting or text frame access err
 - **Free Trial**: [Aspose Free Trial](https://releases.aspose.com/slides/java/)
 - **Temporary License**: [Obtain a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/slides/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

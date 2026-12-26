@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint에서 그룹 모양 만들기
 
 ## 소개
@@ -83,11 +77,3 @@ Java용 Aspose.Slides는 다양한 버전과 호환되는 PowerPoint 프레젠�
 Java용 Aspose.Slides는 그룹 모양에 추가할 수 있는 모양의 수에 엄격한 제한을 두지 않습니다.
 ### Java용 Aspose.Slides를 사용하여 그룹 모양에 애니메이션을 적용할 수 있나요?
 네, Aspose.Slides for Java는 그룹 모양에 애니메이션을 적용하여 동적인 프레젠테이션을 만드는 데 필요한 포괄적인 지원을 제공합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

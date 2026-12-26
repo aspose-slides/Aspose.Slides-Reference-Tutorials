@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man lägger till en digital signatur i PowerPoint-presentationer med hjälp av Aspose.Slides för Python
 
 ## Introduktion
@@ -175,11 +170,3 @@ Redo att testa det? Kasta dig in och börja säkra dina presentationer idag!
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Att implementera digitala signaturer med Aspose.Slides för Python är ett enkelt sätt att förbättra säkerheten och integriteten för dina PowerPoint-presentationer. Utforska, integrera och säkra dina dokument idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

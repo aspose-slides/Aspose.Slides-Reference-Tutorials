@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint'te Etkili Yazı Tipi Değerleri Alın
 
 ## giriiş
@@ -70,11 +64,3 @@ Alma işlemi sırasında oluşabilecek istisnaları zarif bir şekilde yönetmek
 Evet, Aspose.Slides, doğru kimlik bilgilerini sağladığınız takdirde parola korumalı sunumlardaki yazı tipi değerlerine erişmenize olanak tanır.
 ### Alınabilecek font özelliklerinde herhangi bir sınırlama var mı?
 Aspose.Slides, en yaygın biçimlendirme yönlerini kapsayan yazı tipi özelliği alma için kapsamlı yetenekler sunar. Ancak, belirli gelişmiş veya uzmanlaşmış yazı tipi özelliklerine bu yöntemle erişilemeyebilir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

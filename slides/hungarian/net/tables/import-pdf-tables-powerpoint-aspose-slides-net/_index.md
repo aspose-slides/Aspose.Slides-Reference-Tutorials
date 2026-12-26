@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF-táblázatok hatékony importálása PowerPointba az Aspose.Slides .NET használatával
 
 ## Bevezetés
@@ -159,11 +154,3 @@ Most már elsajátítottad a táblázatokat tartalmazó PDF-fájlok PowerPointba
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
 
 Kezdje el PDF-ből PowerPointba konvertálásainak automatizálását még ma, és tapasztalja meg első kézből a termelékenységnövekedést!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

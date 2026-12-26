@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automating PowerPoint Chart Manipulation with Aspose.Slides in Python
 
 Unlock the power of automated chart management within your PowerPoint presentations by leveraging Aspose.Slides for Python. Whether you're a data analyst or developer, this guide will show you how to efficiently access, modify, and enhance charts seamlessly in PPTX files.
@@ -193,11 +188,3 @@ A: Check for common pitfalls such as incorrect shape indices or mismatched data 
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Embrace the power of Aspose.Slides for Python and revolutionize your chart manipulation capabilities today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

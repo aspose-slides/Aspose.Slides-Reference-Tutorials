@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xoay văn bản trong PowerPoint bằng Java
 
 ## Giới thiệu
@@ -83,11 +77,3 @@ Bạn có thể tải xuống bản dùng thử miễn phí của Aspose.Slides 
 Để biết tài liệu chi tiết, hãy truy cập [Tài liệu Aspose.Slides cho Java](https://reference.aspose.com/slides/java/). Bạn cũng có thể nhận được sự hỗ trợ từ cộng đồng tại [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Slides?
 Bạn có thể xin giấy phép tạm thời từ [đây](https://purchase.aspose.com/temporary-license/) để đánh giá Aspose.Slides mà không có giới hạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Přístup k alternativnímu textu ve skupinových tvarech pomocí Aspose.Slides .NET: Podrobný návod
 
 ## Zavedení
@@ -157,11 +152,3 @@ Dále zkuste implementovat tyto techniky v reálném projektu nebo prozkoumejte 
 - **Bezplatná zkušební verze**: [Vyzkoušejte Aspose.Slides zdarma](https://releases.aspose.com/slides/net/)
 - **Dočasná licence**: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

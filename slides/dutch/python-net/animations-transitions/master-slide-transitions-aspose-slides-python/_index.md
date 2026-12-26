@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dia-overgangen in PowerPoint onder de knie krijgen met Aspose.Slides voor Python
 
 ## Invoering
@@ -202,11 +197,3 @@ Klaar om je presentatie naar een hoger niveau te tillen? Probeer deze overgangen
 - **Gratis proefperiode:** [Aspose.Slides gratis proefversie](https://releases.aspose.com/slides/python-net/)
 - **Tijdelijke licentie:** [Tijdelijke licentie verkrijgen](https://purchase.aspose.com/temporary-license/)
 - **Steun:** [Aspose Forum Ondersteuning]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

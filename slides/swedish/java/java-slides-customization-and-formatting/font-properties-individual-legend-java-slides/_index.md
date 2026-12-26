@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Teckensnittsegenskaper för individuella förklaringar i Java-bilder
-
 
 ## Introduktion till teckensnittsegenskaper för individuella förklaringar i Java-bilder
 
@@ -121,11 +114,3 @@ Kom ihåg att kassera presentationsobjektet när du är klar för att frigöra r
 ```java
 if (pres != null) pres.dispose();
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

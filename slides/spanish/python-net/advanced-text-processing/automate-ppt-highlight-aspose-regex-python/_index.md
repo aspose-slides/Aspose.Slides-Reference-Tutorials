@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizar el resaltado de texto en PowerPoint con Aspose.Slides y Regex con Python
 
 ## Introducción
@@ -156,11 +151,3 @@ Considere explorar otras funciones que ofrece Aspose.Slides para mejorar aún m�
 - **Apoyo**: [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 ¡Embárcate en tu viaje para automatizar presentaciones de PowerPoint y aprovechar al máximo tu tiempo con Aspose.Slides Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 擷取並存取投影片中的墨水形狀屬性
 
 ## 介紹
@@ -160,11 +155,3 @@ Aspose.Slides .NET 檢索和操作墨水形狀的能力開啟了幾個實際應�
 - [免費試用版](https://releases.aspose.com/slides/net/)
 - [申請臨時許可證](https://purchase.aspose.com/temporary-license/)
 - [Aspose 社群支援論壇](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

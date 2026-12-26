@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la sostituzione dei font nelle presentazioni Java con Aspose.Slides
 
 ## Introduzione
@@ -180,11 +175,3 @@ R5: La prova gratuita potrebbe imporre alcune limitazioni alle funzionalità, co
 - **Prova gratuita**: [Inizia qui](https://releases.aspose.com/slides/java/)
 - **Licenza temporanea**: [Richiedi uno](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

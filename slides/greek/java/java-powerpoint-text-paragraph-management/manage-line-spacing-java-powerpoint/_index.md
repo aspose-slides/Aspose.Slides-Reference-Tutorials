@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχείριση απόστασης γραμμών στο Java PowerPoint
 
 ## Εισαγωγή
@@ -70,11 +64,3 @@ presentation.save(dataDir + "LineSpacing_out.pptx", SaveFormat.Pptx);
 Ναι, μπορείτε να κατεβάσετε μια δωρεάν δοκιμαστική έκδοση από [εδώ](https://releases.aspose.com/).
 ### Πώς μπορώ να λάβω τεχνική υποστήριξη για το Aspose.Slides;
 Για τεχνική βοήθεια, επισκεφθείτε το Aspose.Slides [φόρουμ υποστήριξης](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

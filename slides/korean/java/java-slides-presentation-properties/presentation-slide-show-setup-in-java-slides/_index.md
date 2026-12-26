@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides에서 프레젠테이션 슬라이드 쇼 설정
-
 
 ## Java Slides에서 프레젠테이션 슬라이드 쇼 설정 소개
 
@@ -154,11 +147,3 @@ try {
 ### 슬라이드 쇼 설정을 더욱 세부적으로 사용자 지정하려면 어떻게 해야 하나요?
 
 Aspose.Slides for Java에서 제공하는 추가 슬라이드 쇼 설정을 활용하여 필요에 맞게 슬라이드 쇼 환경을 조정할 수 있습니다. 자세한 내용은 다음 문서를 참조하세요. [여기](https://reference.aspose.com/slides/java/) 사용 가능한 옵션과 구성에 대한 자세한 내용은 다음을 참조하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

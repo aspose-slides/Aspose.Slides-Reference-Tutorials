@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides kullanarak .NET'te Kümelenmiş Sütun Grafikleriyle Dinamik Sunumlar Oluşturun
 
 ## giriiş
@@ -192,11 +187,3 @@ Becerilerinizi geliştirmeye devam etmek için:
    - Kurulum bölümünde ayrıntılı olarak açıklandığı gibi, paketi projenize eklemek için NuGet Paket Yöneticisi'ni veya .NET CLI'yi kullanın.
 3. **Aspose.Slides'ı ticari uygulamalar için kullanabilir miyim?**
    - Evet, ticari kullanım için bir lisans satın alabilirsiniz. [Aspose'un Satın Alma Sayfası](https://purchase.aspose.com/slide).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

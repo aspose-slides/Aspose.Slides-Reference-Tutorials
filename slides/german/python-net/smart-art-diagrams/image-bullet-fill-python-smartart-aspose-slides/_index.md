@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementieren von Bildaufzählungszeichen in Python SmartArt mit Aspose.Slides
 
 ## Einführung
@@ -184,11 +179,3 @@ Um die Möglichkeiten weiter zu erkunden, experimentieren Sie mit verschiedenen 
 - **Kostenlose Testversion**: [Kostenlos testen](https://releases.aspose.com/slides/python-net/)
 - **Temporäre Lizenz**: [Temporäre Lizenz anfordern](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

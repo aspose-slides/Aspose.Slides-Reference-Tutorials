@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET ile Dinamik PowerPoint Radar Grafikleri Oluşturma
 
 ## giriiş
@@ -222,11 +217,3 @@ A5: [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11) Karşılaşabil
 - **Destek**: [Forumda Yardım Alın](https://forum.aspose.com/c/slides/11)
 
 Sunumlarınızı çarpıcı Radar grafikleri ve daha fazlasıyla bir üst seviyeye taşımak için Aspose.Slides for .NET'i keşfedin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

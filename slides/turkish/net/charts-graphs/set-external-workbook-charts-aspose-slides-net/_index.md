@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Harici Bir Çalışma Kitabını Grafik Veri Kaynağı Olarak Ayarlamak İçin Aspose.Slides .NET Nasıl Kullanılır
 ## giriiş
 Sunumlarda görsel olarak çekici grafikler oluşturmak, veri odaklı içgörüleri etkili bir şekilde iletmek için çok önemlidir. Grafik verilerini sunum dosyalarından ayrı olarak yönetmek zahmetli olabilir. Aspose.Slides for .NET ile, grafiklerinizin veri kaynağı olarak harici bir çalışma kitabını bağlayabilir, iş akışınızı kolaylaştırabilir ve verilerinizi düzenli tutabilirsiniz. Bu eğitim, Aspose.Slides .NET kullanarak "Harici Çalışma Kitabından Grafik Verilerini Ayarla" özelliğini uygulama konusunda size rehberlik edecektir.
@@ -143,11 +138,3 @@ Bu teknikleri projelerinizde uygulamaya çalışmanızı öneririz. Daha fazla b
 - [Değerlendirme için Ücretsiz Deneme](https://releases.aspose.com/slides/net/)
 - [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

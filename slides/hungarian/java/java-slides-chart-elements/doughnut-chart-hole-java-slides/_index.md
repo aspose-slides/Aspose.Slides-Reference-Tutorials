@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fánkdiagram-lyuk Java diákban
-
 
 ## Bevezetés a lyukas fánkdiagram használatába Java diákon
 
@@ -102,11 +95,3 @@ Igen, a fánkdiagram szegmenseihez hozzáadhat címkéket a `setDataPointsLabelV
 ### Lehetséges címet adni a diagramhoz?
 
 Természetesen! Címet adhatsz a diagramhoz a `setTitle` módszer a `IChart` objektumot, és megadja a kívánt címszöveget.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

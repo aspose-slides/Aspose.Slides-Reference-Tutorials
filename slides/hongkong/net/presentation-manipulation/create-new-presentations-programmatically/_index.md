@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 透過程式設計建立新的簡報
-
 
 如果您希望在 .NET 中以程式設計方式建立演示文稿，Aspose.Slides for .NET 是一個強大的工具，可協助您有效率地完成此任務。本逐步教學將引導您完成使用提供的原始程式碼建立新簡報的過程。
 
@@ -95,11 +88,3 @@ pres.Write("outAsposeSlides.ppt");
 
 4. ### 我可以在購買之前試用 Aspose.Slides for .NET 嗎？
    是的，您可以下載 Aspose.Slides for .NET 的免費試用版 [這裡](https://releases.aspose.com/)。試用版有限制，因此請務必檢查它是否符合您的要求。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

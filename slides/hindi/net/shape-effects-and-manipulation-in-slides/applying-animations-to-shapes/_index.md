@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides के साथ आकार एनिमेशन आसान बना दिया गया
 
 ## परिचय
@@ -89,11 +83,3 @@ Aspose.Slides विभिन्न पावरपॉइंट संस्क�
 हां, आप लाइसेंस प्राप्त कर सकते हैं [यहाँ](https://purchase.aspose.com/buy) Aspose.Slides की पूरी क्षमता को अनलॉक करने के लिए.
 ### क्या मैं खरीदने से पहले Aspose.Slides आज़मा सकता हूँ?
 ज़रूर! इसका उपयोग करें [मुफ्त परीक्षण](https://releases.aspose.com/) प्रतिबद्धता बनाने से पहले Aspose.Slides की क्षमताओं का अनुभव करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

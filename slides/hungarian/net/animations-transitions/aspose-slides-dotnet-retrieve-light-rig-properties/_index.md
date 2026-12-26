@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint Light Rig tulajdonságainak lekérése az Aspose.Slides .NET használatával
 
 ## Bevezetés
@@ -136,11 +131,3 @@ Készen állsz a prezentációid fejlesztésére? Próbáld ki ezeket a funkció
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
 
 Merülj el mélyebben az Aspose.Slides világában, és hozd ki PowerPoint prezentációidban rejlő összes lehetőséget!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

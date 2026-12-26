@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyodrębnić wideo ze slajdu za pomocą Aspose.Slides dla .NET
-
 
 Aspose.Slides for .NET to potężna biblioteka, która umożliwia pracę z prezentacjami PowerPoint w środowisku .NET. Jedną z przydatnych funkcji, jakie oferuje, jest możliwość wyodrębniania filmów ze slajdów. W tym przewodniku krok po kroku pokażemy, jak wyodrębnić film ze slajdu PowerPoint za pomocą Aspose.Slides for .NET.
 
@@ -118,11 +111,3 @@ Możesz poprosić o tymczasową licencję [ten link](https://purchase.aspose.com
 
 ### Gdzie mogę uzyskać pomoc dotyczącą Aspose.Slides dla .NET?
 Wsparcie znajdziesz na [Forum Aspose.Slides](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

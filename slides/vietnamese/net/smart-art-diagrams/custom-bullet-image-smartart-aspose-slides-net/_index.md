@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách triển khai hình ảnh Bullet tùy chỉnh trong SmartArt bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -167,11 +162,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã tùy chỉnh thành công
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Tận dụng sức mạnh của Aspose.Slides cho .NET để tạo các bài thuyết trình nổi bật và truyền tải thông điệp của bạn một cách hiệu quả. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

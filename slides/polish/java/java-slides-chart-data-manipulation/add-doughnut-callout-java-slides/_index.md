@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj wywołanie pierścieniowe w slajdach Java
-
 
 ## Wprowadzenie do dodawania wywołania pierścieniowego w slajdach Java przy użyciu Aspose.Slides dla Java
 
@@ -188,11 +181,3 @@ Tak, możesz dodać tyle punktów danych, ile potrzebujesz do wykresu pierścien
 ### Jak mogę dostosować położenie i rozmiar wykresu pierścieniowego na slajdzie?
 
 Możesz zmienić położenie i rozmiar wykresu pierścieniowego, modyfikując parametry w `addChart` metoda. Cztery liczby w tej metodzie odpowiadają współrzędnym X i Y lewego górnego rogu wykresu oraz jego szerokości i wysokości.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

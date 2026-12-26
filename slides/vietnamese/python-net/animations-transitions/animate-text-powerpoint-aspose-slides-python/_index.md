@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm động văn bản trong PowerPoint bằng Aspose.Slides cho Python: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -137,11 +132,3 @@ Cuối cùng, lưu bài thuyết trình của bạn vào một thư mục đư�
     # Lưu bài thuyết trình với hình ảnh động
 presentation.save("YOUR_OUTPUT_DIRECTORY/AnimateTextEffect_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Анимация текста по буквам в PowerPoint с помощью Aspose.Slides для .NET
 
 Aspose.Slides for .NET предоставляет мощные возможности для создания расширенных анимаций в презентациях PowerPoint программным путем. Этот пример демонстрирует, как создавать текстовые анимации, которые показывают текст по буквам с настраиваемым временем между появлением каждой буквы.
@@ -19,11 +13,6 @@ Aspose.Slides for .NET предоставляет мощные возможно�
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/animate-text-type" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Инструкция по установке
 
 1. Установите Aspose.Slides для .NET через диспетчер пакетов NuGet:
@@ -42,11 +31,3 @@ Aspose.Slides for .NET предоставляет мощные возможно�
 
 - [Документация Aspose.Slides для .NET](https://docs.aspose.com/slides/net/)
 - [Справочник API Aspose.Slides для .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

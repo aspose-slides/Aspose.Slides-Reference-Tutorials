@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # คู่มือทีละขั้นตอนในการสร้างและจัดรูปแบบงานนำเสนอด้วย Aspose.Slides สำหรับ Java
 
 ## การแนะนำ
@@ -228,11 +223,3 @@ public class SavePresentation {
 1. **การสร้างรายงานอัตโนมัติ**:สร้างและแจกจ่ายรายงานพร้อมข้อมูลแบบไดนามิกโดยอัตโนมัติ
 2. **เครื่องมือทางการศึกษา**:พัฒนาแอปพลิเคชันที่สร้างการนำเสนอแบบกำหนดเองเพื่อวัตถุประสงค์ทางการศึกษา
 3. **แคมเปญการตลาด**:ออกแบบการนำเสนอที่มีภาพดึงดูดใจเพื่อสนับสนุนความพยายามทางการตลาด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

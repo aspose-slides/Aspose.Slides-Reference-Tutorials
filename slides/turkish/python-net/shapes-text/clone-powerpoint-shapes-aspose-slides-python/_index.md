@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python'da Aspose.Slides Kullanarak PowerPoint Şekillerini Klonlama: Bir Geliştiricinin Kılavuzu
 
 ## giriiş
@@ -163,11 +158,3 @@ Daha dinamik sunumlar için Aspose.Slides'ın slayt geçişleri veya animasyonla
 - **Satın almak**: [Bugün bir lisans satın alın](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme ve Geçici Lisans**: Aspose'un resmi sitesinde mevcuttur
 - **Destek Forumu**Ziyaret etmek [Aspose Desteği](https://forum.aspose.com/c/slides/11) yardım için
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python ile PowerPoint Animasyonlarını Otomatikleştirin: Kolayca Yükleyin ve Çıkarın
 
 ## giriiş
@@ -154,11 +149,3 @@ Daha fazla araştırma için, bu işlevselliği günlük kullandığınız diğe
 - **Belgeleme**: Ayrıntılı API referansları için şu adresi ziyaret edin: [Aspose Belgeleri](https://reference.aspose.com/slides/python-net/).
 - **İndirmek**: Ücretsiz denemenizi şu adresten alın: [Aspose Slaytları Python Net'i Yayınlar](https://releases.aspose.com/slides/python-net/).
 - **Satın Alma ve Lisanslama**: Geçici bir lisans satın almak veya edinmek için şuraya gidin: [Aspose Mağazası](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή σε PDF με Ενημέρωση Προόδου σε Διαφάνειες Java
-
 
 ## Εισαγωγή στη μετατροπή του PowerPoint σε PDF με ενημερώσεις προόδου σε Java χρησιμοποιώντας το Aspose.Slides για Java
 
@@ -126,12 +119,3 @@ class ExportProgressHandler implements IProgressCallback
 ### Πώς μπορώ να προσαρμόσω τις επιλογές μετατροπής PDF;
 
 Μπορείτε να προσαρμόσετε τις επιλογές μετατροπής PDF τροποποιώντας το `PdfOptions` αντικείμενο πριν καλέσετε το `presentation.save` μέθοδος. Αυτό περιλαμβάνει τον ορισμό ιδιοτήτων όπως το μέγεθος σελίδας, η ποιότητα και άλλα.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

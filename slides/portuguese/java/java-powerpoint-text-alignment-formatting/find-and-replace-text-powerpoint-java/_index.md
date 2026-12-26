@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Localizar e substituir texto no PowerPoint usando Java
 
 ## Introdução
@@ -83,11 +77,3 @@ Explore documentação abrangente e exemplos em [Documentação Java do Aspose.S
 Sim, o Aspose.Slides suporta vários formatos de arquivo do PowerPoint, incluindo PPT, PPTX e outros.
 ### Posso testar o Aspose.Slides para Java antes de comprar?
 Sim, você pode baixar uma versão de teste gratuita em [aqui](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

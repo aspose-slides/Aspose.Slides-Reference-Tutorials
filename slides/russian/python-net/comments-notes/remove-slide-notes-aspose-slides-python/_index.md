@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Эффективное удаление заметок к слайдам из PowerPoint с помощью Aspose.Slides Python
 
 ## Введение
@@ -140,11 +135,3 @@ def remove_notes_from_specific_slide():
 - **Форум поддержки:** [Сообщество поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Мы надеемся, что этот урок был полезен для демонстрации того, как использовать Aspose.Slides с Python для ваших презентационных нужд. Начните внедрять сегодня и изучите обширные возможности этой мощной библиотеки!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere un fotogramma video in PowerPoint
 
 ## Introduzione
@@ -68,11 +62,3 @@ Sì, Aspose.Slides per Java è compatibile con le versioni JDK 6 e successive.
 Sì, puoi impostare la modalità di riproduzione e il volume del fotogramma video in base alle tue preferenze.
 ### Dove posso trovare ulteriore supporto e risorse per Aspose.Slides?
 Visita il [Forum di Aspose.Slides](https://forum.aspose.com/c/slides/11) per assistenza, documentazione e supporto della comunità.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

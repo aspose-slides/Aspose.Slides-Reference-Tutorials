@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเรขาคณิตแบบกำหนดเองใน PowerPoint
 
 ## การแนะนำ
@@ -114,11 +108,3 @@ Aspose.Slides สำหรับ Java นำเสนอรุ่นทดลอ
 ไม่จำเป็นต้องตั้งค่าพิเศษอื่นใด นอกจากการติดตั้ง JDK และรวมไลบรารี Aspose.Slides ไว้ในโปรเจ็กต์ของคุณ
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Slides ได้จากที่ไหน
 คุณสามารถรับการสนับสนุนได้จาก [ฟอรั่มสนับสนุน Aspose.Slides](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

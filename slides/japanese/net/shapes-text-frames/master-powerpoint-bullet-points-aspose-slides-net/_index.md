@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint の箇条書きをマスターする: Aspose.Slides .NET の使用
 
 Aspose.Slides for .NET を使用した PowerPoint の箇条書きの作成とカスタマイズに関する包括的なガイドへようこそ。プレゼンテーション作成の自動化を目指す開発者の方にも、PowerPoint の高度な機能を習得したい方にも、このチュートリアルはきっと役立つはずです。Aspose.Slides がスライド内の箇条書きの扱い方を変革する方法をご覧ください。
@@ -193,12 +188,3 @@ Aspose.Slides for .NET を使用して、PowerPoint で箇条書きを作成お�
    - 使用 `para.ParagraphFormat.Bullet.Char = Convert.ToChar(yourCharacterCode);` どこ `yourCharacterCode` は、必要なシンボルの Unicode コードです。
 3. **ディレクトリ パスにスペースや特殊文字が含まれている場合はどうなりますか?**
    - パスを引用符で囲みます。例: `outputDir + "\Your Path Here\"`
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

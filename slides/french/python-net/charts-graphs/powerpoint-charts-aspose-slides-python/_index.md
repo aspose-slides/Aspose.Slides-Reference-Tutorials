@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatiser la création de graphiques PowerPoint avec Aspose.Slides pour Python - Guide étape par étape
 
 Automatiser la création de graphiques dans PowerPoint peut améliorer considérablement l'impact visuel de votre présentation tout en vous faisant gagner du temps sur les tâches manuelles de visualisation de données. Ce guide complet se concentre sur l'utilisation d'Aspose.Slides pour Python pour créer et personnaliser des graphiques dans des présentations PowerPoint, idéal pour les développeurs souhaitant optimiser leur flux de travail.
@@ -185,11 +180,3 @@ Vous avez appris à initialiser une présentation PowerPoint, à ajouter et à m
 - [Télécharger Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - [Acheter une licence](https://purchase.aspose.com/buy)
 - [Version d'essai gratuite](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

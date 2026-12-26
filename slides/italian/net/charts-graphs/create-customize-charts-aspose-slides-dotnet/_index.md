@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare e personalizzare grafici con Aspose.Slides .NET: visualizzare le percentuali come etichette
 
 ## Introduzione
@@ -191,11 +186,3 @@ R2: Sì, può essere integrato nelle applicazioni ASP.NET. Assicurare la corrett
 
 **D3: È possibile esportare i grafici creati con Aspose.Slides in altri formati?**
 A3: Assolutamente! Puoi esportare le presentazioni contenenti i tuoi grafici personalizzati in vari formati, come PDF e file immagine, utilizzando le funzionalità della libreria.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

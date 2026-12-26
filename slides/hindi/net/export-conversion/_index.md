@@ -5,11 +5,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET के लिए पावरपॉइंट निर्यात और रूपांतरण ट्यूटोरियल
 
 हमारे निर्यात और रूपांतरण ट्यूटोरियल .NET में Aspose.Slides का उपयोग करके PowerPoint प्रस्तुतियों को विभिन्न आउटपुट स्वरूपों में बदलने के लिए व्यापक मार्गदर्शन प्रदान करते हैं। ये चरण-दर-चरण मार्गदर्शिकाएँ आउटपुट सेटिंग्स पर सटीक नियंत्रण के साथ PDF, HTML, SVG, छवि स्वरूपों, वीडियो और अन्य दस्तावेज़ प्रकारों में रूपांतरण को कवर करती हैं। प्रत्येक ट्यूटोरियल में सामान्य रूपांतरण परिदृश्यों के लिए कार्यशील C# कोड उदाहरण शामिल हैं, जो आपको लचीली निर्यात कार्यक्षमता बनाने में मदद करते हैं जो विभिन्न वितरण स्वरूपों में प्रस्तुति निष्ठा बनाए रखती है।
@@ -155,11 +150,3 @@ Aspose.Slides .NET का उपयोग करके प्रस्तुत�
 - [Aspose.Slides for Net डाउनलोड करें](https://releases.aspose.com/slides/net/)
 - [निःशुल्क सहायता](https://forum.aspose.com/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

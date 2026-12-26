@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides का उपयोग करके PowerPoint प्रस्तुतियों को स्वचालित करें पायथन: एक बैच प्रोसेसिंग गाइड
 
 ## परिचय
@@ -158,11 +153,3 @@ A5: पूर्ण कार्यक्षमता को अनलॉक क
 - **मुफ्त परीक्षण**: परीक्षण संस्करण का उपयोग करके मुफ्त में सुविधाएँ आज़माएँ [एस्पोज का रिलीज़ पेज](https://releases.aspose.com/slides/python-net/).
 - **अस्थायी लाइसेंस**: अस्थायी लाइसेंस प्राप्त करें [यहाँ](https://purchase.aspose.com/temporary-license/).
 - **सहायता**: Aspose के समर्थन मंच पर समुदाय से सहायता प्राप्त करें [एस्पोज फोरम](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

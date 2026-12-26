@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดรูปแบบแผนภูมิและแอนิเมชั่นใน Aspose.Slides
-
 
 การสร้างงานนำเสนอที่น่าสนใจด้วยแผนภูมิและแอนิเมชั่นแบบไดนามิกสามารถช่วยเพิ่มผลกระทบของข้อความของคุณได้อย่างมาก Aspose.Slides สำหรับ .NET ช่วยให้คุณบรรลุเป้าหมายดังกล่าวได้ ในบทช่วยสอนนี้ เราจะแนะนำคุณเกี่ยวกับกระบวนการสร้างแอนิเมชั่นและจัดรูปแบบแผนภูมิโดยใช้ Aspose.Slides สำหรับ .NET เราจะแบ่งขั้นตอนออกเป็นหลายส่วนเพื่อให้จัดการได้เพื่อให้แน่ใจว่าคุณเข้าใจแนวคิดอย่างถ่องแท้
 
@@ -179,13 +172,3 @@ Aspose.Slides สำหรับ .NET มอบเครื่องมืออ
 ### 5. ฉันจะได้รับการสนับสนุนหรือถามคำถามเกี่ยวกับ Aspose.Slides สำหรับ .NET ได้จากที่ไหน
 
 สำหรับการสนับสนุนและคำถาม โปรดไปที่ฟอรัม Aspose.Slides ได้ที่ [https://forum.aspose.com/](https://forum-aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

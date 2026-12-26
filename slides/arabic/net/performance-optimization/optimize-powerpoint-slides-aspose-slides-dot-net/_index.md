@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحسين شرائح PowerPoint باستخدام Aspose.Slides .NET
 
 ## مقدمة
@@ -171,11 +166,3 @@ Presentation presentation = new Presentation("path_to_your_presentation.pptx");
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
 
 الآن بعد أن أصبحت لديك المعرفة اللازمة لتحسين أحجام الشرائح باستخدام Aspose.Slides .NET، يمكنك المضي قدمًا وإنشاء عروض تقديمية مميزة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

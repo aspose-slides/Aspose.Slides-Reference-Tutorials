@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen einer Miniaturansicht mit Skalierungsfaktor für die Form in Aspose.Slides
 
 ## Einführung
@@ -63,11 +57,3 @@ Sie können eine temporäre Lizenz für Aspose.Slides erwerben, indem Sie [diese
 Bei Fragen oder für Hilfe besuchen Sie bitte das Aspose.Slides-Supportforum [Hier](https://forum.aspose.com/c/slides/11).
 ### F5: Kann ich Aspose.Slides für .NET kaufen?
 Sicher! Um Aspose.Slides für .NET zu kaufen, besuchen Sie bitte die Kaufseite [Hier](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

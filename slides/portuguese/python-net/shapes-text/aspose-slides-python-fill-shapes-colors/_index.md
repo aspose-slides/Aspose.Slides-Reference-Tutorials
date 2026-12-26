@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como preencher formas com cores sólidas usando Aspose.Slides para Python
 
 ## Introdução
@@ -153,11 +148,3 @@ Use o `save()` método com formato desejado como `SaveFormat.PPTX`.
 - **Teste grátis**: [Iniciar teste gratuito](https://releases.aspose.com/slides/python-net/)
 - **Licença Temporária**: [Obter licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: [Fórum da Comunidade Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

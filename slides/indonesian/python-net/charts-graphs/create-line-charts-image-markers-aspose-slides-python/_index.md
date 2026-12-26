@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat Grafik Garis dengan Penanda Gambar Menggunakan Aspose.Slides untuk Python: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -218,11 +213,3 @@ Kini Anda tahu cara membuat diagram garis dengan penanda gambar menggunakan Aspo
 - **Uji Coba Gratis**: [Mulai Uji Coba Gratis](https://releases.aspose.com/slides/python-net/)
 - **Lisensi Sementara**: [Minta Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

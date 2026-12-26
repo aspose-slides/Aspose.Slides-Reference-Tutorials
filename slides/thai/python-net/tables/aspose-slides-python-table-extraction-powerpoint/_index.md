@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # แยกค่าตารางจาก PowerPoint โดยใช้ Aspose.Slides Python
 
 ## การแนะนำ
@@ -157,11 +152,3 @@ with slides.Presentation("YOUR_DOCUMENT_DIRECTORY/tables.pptx") as pres:
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 หากปฏิบัติตามคำแนะนำนี้ คุณจะสามารถจัดการและดึงข้อมูลอันมีค่าจากการนำเสนอ PowerPoint ของคุณได้อย่างมีประสิทธิภาพโดยใช้ Aspose.Slides Python ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

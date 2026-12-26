@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Regelafstand in PowerPoint-dia's beheersen met Aspose.Slides voor .NET
 ## Invoering
 Verbeter de leesbaarheid van uw PowerPoint-presentaties door de regelafstand onder de knie te krijgen. Of u nu een professionele diavoorstelling of een educatieve presentatie maakt, een correcte tekstopmaak is essentieel voor een betere helderheid en meer betrokkenheid van het publiek. Deze tutorial begeleidt u bij het gebruik van Aspose.Slides voor .NET om de regelafstand naadloos aan te passen.
@@ -137,11 +132,3 @@ Bezoek de officiële [Aspose-documentatie](https://reference.aspose.com/slides/n
 ## Bronnen
 - **Documentatie**: Ontdek gedetailleerde API-documentatie op [Aspose.Slides .NET-referentie](https://reference.aspose.com/slides/net/).
 - **Download**: Krijg toegang tot de nieuwste versie van Aspose.Slides voor .NET vanuit NuGet of [Aspose-releases](https://releases.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

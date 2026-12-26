@@ -7,12 +7,6 @@ weight: 14
 url: /java/java-powerpoint-shape-media-insertion/add-plain-line-slide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Plain Line to Slide
 
 ## Introduction
@@ -70,11 +64,3 @@ Absolutely! Aspose.Slides offers a wide range of shape types, including rectangl
 Yes, you can add text, images, and other content to the slide using Aspose.Slides API.
 ### Is there a free trial available for Aspose.Slides?
 Yes, you can download a free trial of Aspose.Slides from [here](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

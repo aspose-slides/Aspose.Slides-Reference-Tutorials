@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python ile PowerPoint Grafik Serisi Renklerini Otomatikleştirin
 
 ## giriiş
@@ -194,11 +189,3 @@ A4: Döngü yinelemesi içinde önceden tanımlanmış veya özel mantığı kul
 
 **S5: Grafik verilerim veritabanı gibi harici bir kaynaktan geliyorsa ne olur?**
 C5: Verileri doğrudan grafiklere getirmek ve eklemek için Aspose.Slides'ı Python'un veritabanı bağlayıcılarıyla (örneğin SQLAlchemy, PyODBC) entegre edin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

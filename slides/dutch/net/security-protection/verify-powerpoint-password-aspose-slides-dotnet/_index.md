@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-presentatiewachtwoorden verifiëren met Aspose.Slides voor .NET
 
 ## Invoering
@@ -164,11 +159,3 @@ A: Bezoek de officiële [Aspose-documentatie](https://reference.aspose.com/slide
 - **Ondersteuningsforum**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Probeer deze stappen uit om het potentieel van Aspose.Slides voor .NET in uw projecten te benutten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

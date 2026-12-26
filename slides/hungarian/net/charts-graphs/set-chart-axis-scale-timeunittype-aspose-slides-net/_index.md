@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diagramtengely-skálázás beállítása a TimeUnitType használatával az Aspose.Slides .NET-ben időalapú adatvizualizációhoz
 
 ## Bevezetés
@@ -154,11 +149,3 @@ Kísérletezzen különböző `TimeUnitType` értékeket, és fedezze fel az Asp
 - **Ingyenes próbaverzió:** [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/) 
 
 Most, hogy alaposan ismered a diagramtengely-skálák beállítását a TimeUnitType használatával az Aspose.Slides for .NET-ben, alkalmazd ezt a tudást a projektjeidben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

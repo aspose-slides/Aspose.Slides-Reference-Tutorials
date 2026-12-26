@@ -67,11 +67,6 @@ url: /tr/java/charts-graphs/create-validate-chart-layouts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java ile PowerPoint Grafik Düzenleri Oluşturma
 
 Profesyonel görünen ve veri hikayenize uygun bir **PowerPoint grafiği oluşturma** manuel olarak yapıldığında zaman alıcı olabilir. **Aspose.Slides for Java** ile grafik düzenlerini programlı olarak oluşturabilir ve doğrulayabilirsiniz, büyük slayt desteleri arasında tutarlılığı garanti eder. Bu öğreticide, kütüphaneyi kurmaktan bir kümelenmiş sütun grafiği eklemeye, düzenini doğrulamaya ve ince ayar konumlandırma için çizim alanı boyutlarını çıkarmaya kadar tüm süreci adım adım gösteriyoruz.
@@ -255,12 +250,3 @@ C: Resmi Aspose.Slides dokümantasyonu kapsamlı örnekler ve API referansları 
 - [PowerPoint'e Grafik Ekleme Aspose.Slides for Java ile: Adım Adım Kılavuz](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Aspose.Slides for Java kullanarak PowerPoint'te kümelenmiş sütun grafiği ekleme](/slides/java/charts-graphs/create-grouped-column-chart-aspose-slides-java/)
 - [Aspose.Slides for Java ile PowerPoint Grafiklerini Canlandırma – Adım Adım Kılavuz](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

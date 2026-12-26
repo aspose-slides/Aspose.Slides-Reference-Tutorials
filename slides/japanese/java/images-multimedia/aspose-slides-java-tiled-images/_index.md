@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用してスライドにタイル画像を追加する方法
 
 ## 導入
@@ -186,11 +181,3 @@ A: はい、PPTX、PDF などさまざまな形式をサポートしています
 - **サポート**： [Aspose フォーラム](https://forum.aspose.com/c/slides/11) 
 
 今すぐ Aspose.Slides for Java を試して、プレゼンテーションのレベルを上げましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

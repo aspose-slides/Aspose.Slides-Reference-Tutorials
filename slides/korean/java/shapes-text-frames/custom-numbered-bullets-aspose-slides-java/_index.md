@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java를 사용하여 PowerPoint에서 사용자 지정 번호 매기기 글머리 기호 마스터하기
 
 매력적이고 체계적인 파워포인트 프레젠테이션을 만드는 것은 특히 복잡한 데이터나 자세한 지침을 다룰 때 필수적입니다. 슬라이드의 명확성과 전문성을 높여주는 강력한 기능 중 하나는 사용자 지정 번호가 매겨진 글머리 기호입니다. 이 튜토리얼에서는 Aspose.Slides for Java를 사용하여 이 기능을 구현하는 방법을 안내합니다.
@@ -199,11 +194,3 @@ A: 네, 시작 번호는 0을 포함한 모든 유효한 정수로 설정할 수
 - **무료 체험**: [Aspose 무료 체험판](https://releases.aspose.com/slides/java/)
 - **임시 면허**: [임시 면허 취득](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/slides/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

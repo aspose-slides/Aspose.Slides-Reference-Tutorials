@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κλωνοποίηση διαφάνειας στο τέλος μιας άλλης παρουσίασης σε συγκεκριμένη θέση
 
 ## Εισαγωγή
@@ -83,11 +77,3 @@ if (srcPres != null) srcPres.dispose();
 Για μεγάλες παρουσιάσεις, διασφαλίστε την αποτελεσματική διαχείριση μνήμης απορρίπτοντας τις παρουσιάσεις σωστά και εξετάζοντας το ενδεχόμενο χρήσης των προηγμένων λειτουργιών του Aspose για τον χειρισμό μεγάλων αρχείων.
 ### Μπορώ να προσαρμόσω τις κλωνοποιημένες διαφάνειες;
 Απολύτως. Μετά την κλωνοποίηση, μπορείτε να χειριστείτε τις διαφάνειες χρησιμοποιώντας το Aspose.Slides για το εκτεταμένο API της Java, ώστε να ταιριάζουν στις ανάγκες σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

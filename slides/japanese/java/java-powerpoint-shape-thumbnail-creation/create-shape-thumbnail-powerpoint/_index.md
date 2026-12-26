@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPointで図形のサムネイルを作成する
 
 ## 導入
@@ -68,11 +62,3 @@ ImageIO.write(bitmap, ".png", new File(dataDir + "Shape_thumbnail_out.png"));
 もちろんです！Aspose.Slidesの無料トライアル版は以下からダウンロードできます。 [ここ](https://releases.aspose.com/) その機能と能力を評価するため。
 ### Aspose.Slides のサポートはどこで受けられますか?
 Aspose.Slidesについてご質問やサポートが必要な場合は、 [Aspose.Slides フォーラム](https://forum.aspose.com/c/slides/11) サポートのため。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

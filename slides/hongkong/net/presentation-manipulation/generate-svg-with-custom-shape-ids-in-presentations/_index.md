@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在簡報中使用自訂形狀 ID 產生 SVG
-
 
 您是否希望利用 Aspose.Slides for .NET 的強大功能來產生具有自訂形狀 ID 的 SVG 檔案？您來對地方了！在本逐步教學中，我們將使用以下原始碼片段來引導您完成整個過程。最後，您將能夠在簡報中建立具有自訂形狀 ID 的 SVG 檔案。
 
@@ -86,12 +79,3 @@ using (FileStream stream = new FileStream(dataDir + "pptxFileName.svg", FileMode
    如需更多文檔，請訪問 [Aspose.Slides for .NET API 參考](https://reference。aspose.com/slides/net/).
 
 現在，繼續探索使用 Aspose.Slides for .NET 產生 SVG 的無限可能性。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

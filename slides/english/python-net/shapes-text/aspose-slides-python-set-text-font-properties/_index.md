@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Slides for Python: Set Text Font Properties in PowerPoint Presentations
 
 ## Introduction
@@ -189,11 +184,3 @@ Feel free to dive deeper by trying out more complex implementations or integrati
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Embark on your journey to create stunning presentations with Aspose.Slides and Python today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

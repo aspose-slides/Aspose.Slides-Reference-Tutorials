@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägga till ljudramar till presentationsbilder med Aspose.Slides
 
 ## Introduktion
@@ -71,11 +65,3 @@ Ja, du kan utforska funktionerna i Aspose.Slides för .NET med [gratis provperio
 Besök [Aspose.Slides-forum](https://forum.aspose.com/c/slides/11) att söka hjälp och engagera sig i samhället.
 ### Hur köper jag Aspose.Slides för .NET?
 Du kan köpa biblioteket från [Aspose-butik](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

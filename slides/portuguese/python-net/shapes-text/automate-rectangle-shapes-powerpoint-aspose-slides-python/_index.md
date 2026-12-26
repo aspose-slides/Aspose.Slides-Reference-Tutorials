@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como criar e formatar um retângulo no PowerPoint usando Aspose.Slides para Python
 ## Introdução
 Já se viu precisando adicionar formas personalizadas rapidamente às suas apresentações do PowerPoint, mas com dificuldades devido à falta de automação? Se você está cansado de formatar retângulos manualmente slide por slide, este tutorial está aqui para salvar o seu dia. Utilizando o "Aspose.Slides para Python", automatizaremos a adição e o estilo de um retângulo em apenas algumas linhas de código. Ao final deste guia, você dominará:
@@ -90,11 +85,3 @@ Em seguida, aplicaremos a formatação ao nosso retângulo, incluindo cor de pre
    ```python
    pres.save("YOUR_OUTPUT_DIRECTORY/shapes_formatted_rectangle_out.pptx\
    ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java：掌握 PowerPoint 中的表格儲存格格式
 
 ## 如何使用 Aspose.Slides for Java 設定表格單元格的字體高度、文字對齊方式和垂直類型
@@ -213,11 +208,3 @@ someTable.setTextFormat(textFrameFormat); // 在所有表格單元格內套用�
 
 1. **如何更改表格單元格中所有文字的字體大小？**
    - 使用 `PortionFormat.setFontHeight()` 設定所有儲存格所需的字體高度。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

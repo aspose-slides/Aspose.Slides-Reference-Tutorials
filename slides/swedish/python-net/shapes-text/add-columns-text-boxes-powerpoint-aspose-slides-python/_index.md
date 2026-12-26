@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man lägger till kolumner i textrutor i PowerPoint med hjälp av Aspose.Slides för Python
 
 ## Introduktion
@@ -166,11 +161,3 @@ För vidare utforskning, överväg att experimentera med andra funktioner som er
 - Stöd: [Aspose-forumet](https://forum.aspose.com/c/slides/11)
 
 Testa att implementera den här lösningen för att se hur den kan förvandla dina PowerPoint-presentationer!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

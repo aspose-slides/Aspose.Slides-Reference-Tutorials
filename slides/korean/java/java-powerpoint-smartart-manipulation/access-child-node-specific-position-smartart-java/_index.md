@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SmartArt의 특정 위치에서 자식 노드에 액세스
 
 ## 소개
@@ -106,11 +100,3 @@ Aspose.Slides는 목록형, 프로세스형, 순환형, 계층형 등 다양한 
 당신은에서 지원을 받을 수 있습니다 [Aspose 커뮤니티 포럼](https://forum.aspose.com/c/slides/11) 또는 광범위한 내용을 참조하십시오. [선적 서류 비치](https://reference.aspose.com/slides/java/).
 ### Aspose.Slides for Java에 대한 전체 라이선스를 구매할 수 있나요?
 네, 전체 라이센스를 구매할 수 있습니다. [구매 페이지](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

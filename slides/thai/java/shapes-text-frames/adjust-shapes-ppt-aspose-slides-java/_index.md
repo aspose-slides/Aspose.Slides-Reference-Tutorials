@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การปรับรูปร่างใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Java
 ## เชี่ยวชาญทักษะการปรับแต่ง PowerPoint ของคุณ!
 ในภูมิทัศน์ดิจิทัลของปัจจุบัน การสร้างงานนำเสนอ PowerPoint ที่มีประสิทธิภาพถือเป็นสิ่งสำคัญสำหรับทั้งผู้เชี่ยวชาญและนักวิชาการ การปรับแต่งรูปร่าง เช่น สี่เหลี่ยมผืนผ้าและลูกศร สามารถเพิ่มความสวยงามให้กับสไลด์ของคุณได้อย่างมาก อย่างไรก็ตาม การปรับแต่งองค์ประกอบเหล่านี้ด้วยตนเองอาจเป็นเรื่องน่าเบื่อ คู่มือนี้จะสอนวิธีการปรับแต่งรูปร่างสี่เหลี่ยมผืนผ้าและลูกศรในงานนำเสนอ PowerPoint ได้อย่างง่ายดายโดยใช้ Aspose.Slides สำหรับ Java ซึ่งจะช่วยปรับปรุงกระบวนการปรับแต่งเพื่อให้ได้ผลลัพธ์ที่ดูเป็นมืออาชีพ
@@ -160,11 +155,3 @@ demo pres.save(outFilePath, SaveFormat.Pptx);
 ### ขั้นตอนต่อไป
 - ทดลองใช้รูปร่างประเภทอื่นและการปรับแต่ง
 - รวมฟีเจอร์ Aspose.Slides เข้ากับโปรเจ็กต์หรือระบบที่ใหญ่ขึ้น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

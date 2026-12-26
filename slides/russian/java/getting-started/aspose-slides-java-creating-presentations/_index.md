@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание презентаций PowerPoint программным способом с помощью Aspose.Slides для Java
 
 ## Введение
@@ -182,11 +177,3 @@ Aspose.Slides для Java можно применять в различных с
 - **Бесплатная пробная версия:** Экспериментируйте с функциями, используя [бесплатная пробная версия](https://releases.aspose.com/slides/java/).
 - **Временная лицензия:** Подайте заявку на временную лицензию [Страница временной лицензии Aspose](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать:** Присоединяйтесь к обсуждению или обратитесь за помощью в [Форум Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

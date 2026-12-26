@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET 中的主图表定制：隐藏和增强图表元素
 
 ## 介绍
@@ -177,11 +172,3 @@ series.Format.Line.DashStyle = LineDashStyle.Solid;
 - [支持论坛](https://forum.aspose.com/c/slides/11)
 
 本指南将为您提供使用 Aspose.Slides for .NET 自定义演示文稿图表的全面方法。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

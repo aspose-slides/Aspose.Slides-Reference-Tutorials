@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τη διαχείριση αρχείων PowerPoint με το Aspose.Slides .NET: Εντοπισμός μορφών και εύκολη προσθήκη διαφανειών
 
 ## Εισαγωγή
@@ -198,11 +193,3 @@ Console.WriteLine("New slide added successfully.");
 - **Υποστήριξη:** [https://forum.aspose.com/c/slides/11](https://forum.aspose.com/c/slides/11)
 
 Με αυτόν τον ολοκληρωμένο οδηγό, είστε πλήρως εξοπλισμένοι για να αξιοποιήσετε το Aspose.Slides για .NET στα έργα σας. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

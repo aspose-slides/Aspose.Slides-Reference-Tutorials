@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo agregar comentarios modernos en diapositivas de PowerPoint con Aspose.Slides para Python
 
 ## Introducción
@@ -172,11 +167,3 @@ Explore características adicionales de Aspose.Slides, como agregar elementos mu
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 ¡Ahora, siga adelante y aplique estas técnicas para mejorar sus presentaciones con modernas capacidades de comentarios!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

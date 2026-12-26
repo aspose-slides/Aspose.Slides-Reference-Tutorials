@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Java 从 HTML 转换中排除默认字体
 ## 介绍
 将演示文稿转换为 HTML 时，由于默认字体设置，维护自定义字体至关重要。本指南演示了 Aspose.Slides for Java 如何帮助您排除这些默认字体，并确保跨平台的排版一致性。
@@ -123,11 +118,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/pres.html", SaveFormat.Html, htmlOptionsEmbed);
 - [免费试用](https://releases.aspose.com/slides/java/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

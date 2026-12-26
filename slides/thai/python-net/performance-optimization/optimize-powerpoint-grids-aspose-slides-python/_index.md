@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เพิ่มประสิทธิภาพตาราง PowerPoint ด้วย Aspose.Slides Python: คำแนะนำทีละขั้นตอน
 ## การแนะนำ
 คุณกำลังมองหาวิธีหลีกหนีจากข้อจำกัดของระยะห่างเริ่มต้นในสไลด์ PowerPoint หรือไม่ การบรรลุคุณสมบัติกริดที่เหมาะสมที่สุดสามารถปรับปรุงการนำเสนอของคุณได้อย่างมาก ทำให้มีประสิทธิภาพและเป็นมืออาชีพมากขึ้น บทช่วยสอนนี้จะแนะนำคุณตลอดกระบวนการเพิ่มประสิทธิภาพคุณสมบัติกริดของสไลด์โดยใช้ Aspose.Slides สำหรับ Python
@@ -120,11 +115,3 @@ Aspose.Slides สามารถบูรณาการเข้ากับเ
 - **ใบอนุญาตชั่วคราว**- [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 ใช้ประโยชน์จากทรัพยากรเหล่านี้เพื่อเพิ่มความเชี่ยวชาญของคุณในการนำเสนอ PowerPoint ด้วย Aspose.Slides Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 自动化 PowerPoint 演示文稿注释处理
 
 ## 介绍
@@ -156,11 +151,3 @@ using (Presentation pres = new Presentation(pptxFileName))
 - **支持论坛**： [Aspose 支持](https://forum.aspose.com/c/slides/11)
 
 按照本指南，您可以使用 Aspose.Slides 将 PowerPoint 自动化功能无缝集成到您的 .NET 应用程序中。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

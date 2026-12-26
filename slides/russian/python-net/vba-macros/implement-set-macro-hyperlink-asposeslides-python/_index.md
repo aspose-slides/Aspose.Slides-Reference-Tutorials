@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как реализовать Set Macro Hyperlink Click в Aspose.Slides с помощью Python: пошаговое руководство
 
 ## Введение
@@ -162,11 +157,3 @@ A5: Aspose.Slides поддерживает широкий спектр форм�
 - **Поддерживать:** По вопросам присоединяйтесь к форуму сообщества по адресу [Форум Aspose](https://forum.aspose.com/c/slides/11).
 
 Мы надеемся, что это руководство поможет вам сделать ваши презентации более интерактивными и эффективными. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markdown formátumra konvertálás Java Slides-ben
-
 
 ## Bevezetés Markdown formátumra konvertálás Java diákban
 
@@ -144,11 +137,3 @@ Igen, az Aspose.Slides Java-hoz készült, kis és nagyméretű konverziókhoz e
 ### Hol találok további dokumentációt és forrásokat?
 
 Az Aspose.Slides Java dokumentációját itt tekintheti meg: [Aspose.Slides Java API-hivatkozásokhoz](https://reference.aspose.com/slides/java/) részletes információkért és további példákért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

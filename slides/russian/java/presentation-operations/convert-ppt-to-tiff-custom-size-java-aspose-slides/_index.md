@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Конвертируйте PowerPoint в TIFF с пользовательским размером в Java с помощью Aspose.Slides
 ## Операции по презентации
 ### Введение
@@ -136,11 +131,3 @@ try {
 ## Ресурсы
 - [Документация Aspose.Slides](https://reference.aspose.com/slides/java/)
 - [Загрузить Aspose.Slides для Java](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

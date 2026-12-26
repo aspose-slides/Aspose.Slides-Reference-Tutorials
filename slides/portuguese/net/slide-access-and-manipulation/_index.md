@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Acesso e manipulação de slides
 
 ## Introdução:
@@ -52,11 +46,3 @@ Aprenda a ajustar a posição dos slides em apresentações usando o Aspose.Slid
 Aprenda a apagar slides do PowerPoint passo a passo usando o Aspose.Slides para .NET. Nosso guia fornece instruções claras e código-fonte completo para ajudar você a remover slides programaticamente por índice sequencial.
 ### [Excluir slide via referência](./remove-slide-using-reference/)
 Aprenda a excluir slides programaticamente em apresentações do PowerPoint usando o Aspose.Slides para .NET. Simplifique a manipulação de apresentações com este guia passo a passo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

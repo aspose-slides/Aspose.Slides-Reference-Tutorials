@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí správy komentářů v PowerPointu s Aspose.Slides v Javě
 
 **Efektivní přidávání a odebírání nadřazených komentářů v prezentacích PowerPointu pomocí Aspose.Slides v Javě**
@@ -191,11 +186,3 @@ Tento tutoriál vás provedl přidáváním a odebíráním nadřazených koment
    - Navštivte [Fórum Aspose](https://forum.aspose.com/c/slides/11) pro podporu komunity nebo kontaktujte jejich zákaznický servis, kde vám pomohou.
 
 ## Zdroje
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

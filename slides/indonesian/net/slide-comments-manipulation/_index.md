@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulasi Komentar Slide
-
 
 ## Perkenalan
 
@@ -35,11 +28,3 @@ Pelajari cara menyempurnakan presentasi Anda dengan elemen interaktif dengan men
 Tambahkan kedalaman dan interaksi ke presentasi Anda dengan Aspose.Slides API. Pelajari cara mudah mengintegrasikan komentar ke dalam slide Anda menggunakan .NET. Tingkatkan keterlibatan dan buat audiens Anda terpikat.
 ### [Manajemen Komentar Modern](./modern-comments/)
 Tingkatkan proses kolaborasi dan umpan balik dengan manajemen komentar modern menggunakan Aspose.Slides. Pelajari cara menyederhanakan komunikasi dalam presentasi Anda dan memaksimalkan produktivitas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-indeling controleren zonder te laden met Aspose.Slides voor .NET
 
 ## Invoering
@@ -167,11 +162,3 @@ Overweeg om andere functies van Aspose.Slides te verkennen, zoals het bewerken e
 - **Gratis proefperiode**: Begin met de gratis proefperiode die beschikbaar is op [Aspose-downloads](https://releases.aspose.com/slides/net/).
 - **Tijdelijke licentie**: Verkrijg een tijdelijke licentie voor uitgebreide tests van [Aspose Tijdelijke Licentie](https://purchase.aspose.com/temporary-license/).
 - **Steun**: Voor vragen of problemen kunt u terecht op de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

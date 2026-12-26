@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تعيين خلفية الشريحة الرئيسية في PowerPoint باستخدام Aspose.Slides لـ .NET: دليل شامل
 
 ## مقدمة
@@ -136,11 +131,3 @@ pres.Save(outputDir + "SetSlideBackgroundMaster_out.pptx");
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 الآن بعد أن أصبحت مجهزًا بهذه المعرفة، يمكنك المضي قدمًا وتطبيق هذه التقنيات في مشروع العرض التقديمي التالي الخاص بك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

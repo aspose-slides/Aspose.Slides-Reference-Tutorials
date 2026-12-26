@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET を使用して PowerPoint のグラフ ラベルをカスタマイズする: 包括的なガイド
 
 ## 導入
@@ -170,11 +165,3 @@ Aspose.Slides for .NET を使って、PowerPoint プレゼンテーションの�
 - **サポート**さらに詳しいヘルプが必要な場合は、 [Asposeフォーラム](https://forum。aspose.com/c/slides/11).
 
 ダイナミックで視覚的に魅力的なプレゼンテーションを作成する旅に、今すぐ出発しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

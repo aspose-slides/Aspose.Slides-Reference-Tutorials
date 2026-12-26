@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 在 PowerPoint 中建立橢圓形
 
 Aspose.Slides for .NET 是一個強大的 API，它使開發人員無需 Microsoft PowerPoint 即可建立、讀取、編寫、修改和轉換 PowerPoint 簡報。此範例示範如何在簡報中建立橢圓形，套用包括填滿色彩和線條屬性在內的格式，以及如何將結果儲存為 PPTX 檔案。該程式碼展示了 Aspose.Slides 透過精確控制形狀的外觀和位置來操縱形狀的能力。
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/formatted-ellipse" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安裝說明
 
 1. 透過 NuGet 套件管理器安裝：
@@ -53,11 +42,3 @@ Aspose.Slides for .NET 是一個強大的 API，它使開發人員無需 Microso
 
 - [Aspose.Slides for .NET 文檔](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides for .NET API 參考](https://reference.aspose.com/slides/net/)
- 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

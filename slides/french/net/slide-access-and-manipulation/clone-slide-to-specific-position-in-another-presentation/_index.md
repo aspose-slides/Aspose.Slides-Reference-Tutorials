@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copier la diapositive à un emplacement précis dans une présentation différente
-
 
 ## Introduction à Aspose.Slides pour .NET
 
@@ -102,11 +95,3 @@ Oui, Aspose.Slides vous permet de manipuler par programmation le contenu des dia
 ### Où puis-je trouver plus de documentation et d'exemples pour Aspose.Slides ?
 
 Vous pouvez trouver une documentation complète et des exemples pour Aspose.Slides pour .NET dans la documentation : [Documentation Aspose.Slides pour .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

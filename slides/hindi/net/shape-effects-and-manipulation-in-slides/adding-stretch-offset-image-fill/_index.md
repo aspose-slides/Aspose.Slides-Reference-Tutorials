@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पावरपॉइंट प्रेजेंटेशन में इमेज भरने के लिए स्ट्रेच ऑफसेट जोड़ना
 
 ## परिचय
@@ -79,11 +73,3 @@ Aspose.Slides for .NET के साथ अपने PowerPoint प्रेज�
 देखें [प्रलेखन](https://reference.aspose.com/slides/net/) विस्तृत जानकारी के लिए.
 ### क्या मैं .NET के लिए Aspose.Slides खरीद सकता हूँ?
 हां, आप उत्पाद खरीद सकते हैं [यहाँ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

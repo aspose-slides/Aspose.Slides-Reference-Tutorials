@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Notatki Manipulacja slajdami
 
 ## Wstęp
@@ -47,11 +41,3 @@ Dowiedz się, jak dostosować nagłówek i stopkę w slajdach notatek za pomocą
 Dowiedz się, jak usuwać notatki z określonego slajdu w prezentacjach PowerPoint za pomocą Aspose.Slides dla .NET. Postępuj zgodnie z naszym przewodnikiem krok po kroku z pełnym kodem źródłowym, aby płynnie manipulować slajdami programowo.
 ### [Usuń notatki ze wszystkich slajdów](./remove-notes-from-all-slides/)
 Dowiedz się, jak usuwać notatki ze wszystkich slajdów w prezentacjach PowerPoint za pomocą Aspose.Slides dla .NET. Postępuj zgodnie z tym przewodnikiem krok po kroku z kompletnymi przykładami kodu źródłowego, aby łatwo osiągnąć swój cel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

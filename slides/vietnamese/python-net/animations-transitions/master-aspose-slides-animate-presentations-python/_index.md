@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Aspose.Slides: Làm hoạt hình cho bài thuyết trình PowerPoint bằng Python
 
 ## Giới thiệu
@@ -173,11 +168,3 @@ Bây giờ bạn đã trang bị cho mình kiến thức để khai thác Aspose
 ### Các bước tiếp theo
 - Thử nghiệm bằng cách thêm hình ảnh động và hiệu ứng vào slide của bạn.
 - Khám phá thêm các khả năng của Aspose.Slides để nâng cao bài thuyết trình của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

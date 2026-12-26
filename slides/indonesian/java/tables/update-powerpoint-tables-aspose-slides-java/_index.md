@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memuat dan Memperbarui Tabel PowerPoint Menggunakan Aspose.Slides di Java
 
 ## Perkenalan
@@ -181,11 +176,3 @@ Siap untuk memulai? Terapkan solusi ini dalam proyek Anda dan lihat perbedaannya
 - **Unduh Aspose.Slides**:Dapatkan versi terbaru dari [Di Sini](https://releases.aspose.com/slides/java/).
 - **Pembelian & Lisensi**:Untuk pilihan pembelian, kunjungi [Aspose Pembelian](https://purchase.aspose.com/buy)Dapatkan uji coba gratis atau lisensi sementara untuk memulai.
 - **Mendukung**: Butuh bantuan? Bergabunglah dalam diskusi di [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

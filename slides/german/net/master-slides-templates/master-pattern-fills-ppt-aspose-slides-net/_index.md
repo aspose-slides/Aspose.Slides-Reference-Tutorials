@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Musterfüllungen in PowerPoint mit Aspose.Slides .NET meistern
 
 ## Einführung
@@ -177,11 +172,3 @@ Um die Möglichkeiten von Aspose.Slides weiter zu erkunden, sollten Sie mit ande
 - **Support-Forum**: [Aspose-Foren - Folien](https://forum.aspose.com/c/slides/11)
 
 Begeben Sie sich noch heute auf die Reise, um mit Aspose.Slides für .NET beeindruckende Präsentationen zu erstellen, und lassen Sie Ihrer Kreativität auf eine Weise freien Lauf, die Sie nie für möglich gehalten hätten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

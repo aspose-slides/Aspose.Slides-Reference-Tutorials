@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen Sie Miniaturansichten von PowerPoint-Foliennotizen mit Aspose.Slides für Java
 
 In der heutigen schnelllebigen digitalen Welt ist die Erstellung optisch ansprechender und informativer Präsentationen entscheidend. Ein oft übersehener, aber wichtiger Aspekt bei der Optimierung von Präsentationsfolien ist die effektive Verwendung von Foliennotizen als Miniaturansichten. Dieses Tutorial zeigt, wie Sie mit Aspose.Slides für Java ein Miniaturbild aus den Notizen einer PowerPoint-Folie erstellen können.
@@ -158,11 +153,3 @@ A: Überprüfen Sie die Kompatibilität in der Aspose.Slides-Dokumentation auf s
 - **Unterstützung**: [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Wenn Sie dieser Anleitung folgen, sind Sie auf dem besten Weg, Ihre Präsentationen mit Aspose.Slides für Java zu verbessern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

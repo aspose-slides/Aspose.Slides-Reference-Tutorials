@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áp dụng hiệu ứng vát cho hình dạng trong PowerPoint
 
 ## Giới thiệu
@@ -100,11 +94,3 @@ Bạn có thể thêm nhiều hình dạng khác nhau như hình chữ nhật, h
 Có, Aspose.Slides for Java cho phép bạn áp dụng nhiều hiệu ứng 3D khác nhau, bao gồm hiệu ứng chiều sâu, ánh sáng và máy ảnh.
 ### Tôi có thể nhận hỗ trợ cho Aspose.Slides for Java ở đâu?
 Bạn có thể nhận được sự hỗ trợ từ cộng đồng Aspose và nhóm hỗ trợ của họ [diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie tworzenia prezentacji i przesyłania strumieniowego za pomocą Aspose.Slides Java
 
 ## Wstęp
@@ -167,11 +162,3 @@ A: Oczywiście. Możesz przesyłać strumieniowo prezentację bezpośrednio do s
 ## Zasoby
 W celu dalszych poszukiwań i uzyskania wsparcia:
 - **Dokumentacja:** [Aspose.Slides dla Java Reference](https://reference.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

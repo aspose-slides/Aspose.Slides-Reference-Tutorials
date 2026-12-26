@@ -5,11 +5,6 @@ weight: 10
 url: "/python-net/headers-footers/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint Headers and Footers Tutorials for Aspose.Slides Python
 
 Our headers and footers tutorials show you how to implement consistent branding and information across slides using Aspose.Slides in Python. These comprehensive guides demonstrate how to add company logos, page numbers, date/time information, and custom metadata to presentations programmatically. Each tutorial provides working Python code examples for common header and footer scenarios, helping you build applications that produce professionally branded presentations with consistent information displayed across all slides.
@@ -38,11 +33,3 @@ Learn how to efficiently manage headers and footers in PowerPoint presentations 
 - [Download Aspose.Slides for Python-net](https://releases.aspose.com/slides/python-net/)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

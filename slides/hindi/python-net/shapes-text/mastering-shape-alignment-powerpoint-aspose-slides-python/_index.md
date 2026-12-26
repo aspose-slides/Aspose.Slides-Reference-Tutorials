@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में मास्टर आकार संरेखण
 
 ## परिचय
@@ -236,11 +231,3 @@ Aspose.Slides को अन्य प्रणालियों, जैसे C
 
 **प्रश्न 3: क्या कोई निःशुल्क संस्करण उपलब्ध है?**
 उत्तर: Aspose.Slides अपनी विशेषताओं का पता लगाने के लिए एक निःशुल्क परीक्षण लाइसेंस प्रदान करता है। दीर्घकालिक उपयोग के लिए, लाइसेंस खरीदने की अनुशंसा की जाती है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

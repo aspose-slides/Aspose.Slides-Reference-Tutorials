@@ -61,11 +61,6 @@ url: /zh-hant/java/charts-graphs/automate-histogram-charts-ppt-aspose-slides-jav
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 PowerPoint 中使用 Aspose.Slides 添加直方圖圖表
 
 ## 簡介
@@ -296,17 +291,8 @@ A: Aspose.Slides 能讀寫 `.ppt` 與 `.pptx` 兩種格式。只要在 `save` �
 **Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [如何使用 Aspose.Slides for Java 在 PowerPoint 中添加圖表：逐步指南](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [如何使用 Aspose.Slides for Java 在 PowerPoint 中添加圓餅圖](/slides/java/charts-graphs/aspose-slides-java-create-pie-chart/)
 - [使用 Aspose.Slides for Java 為 PowerPoint 圖表添加動畫 – 逐步指南](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

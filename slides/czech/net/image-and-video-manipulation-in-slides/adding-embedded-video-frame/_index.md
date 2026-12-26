@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - Přidávání vložených videí do prezentací .NET
 
 ## Zavedení
@@ -83,11 +77,3 @@ Rozhodně! Upravte parametry v `AddVideoFrame(x, y, width, height, video)` podle
 Počet vložených videí je obvykle omezen kapacitou vašeho prezentačního softwaru.
 ### Jak mohu vyhledat další pomoc nebo se podělit o své zkušenosti?
 Navštivte [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) pro podporu a diskuze v komunitě.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

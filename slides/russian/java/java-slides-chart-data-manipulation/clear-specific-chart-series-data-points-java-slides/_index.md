@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Очистить данные определенных точек данных серии диаграмм в слайдах Java
-
 
 ## Введение в очистку определенных точек данных серии диаграмм в слайдах Java
 
@@ -129,11 +122,3 @@ finally
 ### Где я могу найти более подробную информацию об Aspose.Slides для Java?
 
 Подробную документацию и примеры вы можете найти в [Aspose.Slides для документации Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

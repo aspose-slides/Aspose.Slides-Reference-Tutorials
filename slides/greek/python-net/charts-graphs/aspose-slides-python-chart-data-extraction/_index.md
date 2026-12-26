@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αυτοματοποιήστε την εξαγωγή δεδομένων γραφήματος PowerPoint με το Aspose.Slides σε Python
 
 ## Εισαγωγή
@@ -176,11 +171,3 @@ A5: Ελέγξτε τη δομή της παρουσίασής σας, βεβα�
 - **Δωρεάν δοκιμή**Ξεκινήστε με μια δωρεάν δοκιμή για να εξερευνήσετε τις δυνατότητες.
 - **Προσωρινή Άδεια**Αποκτήστε μια προσωρινή άδεια χρήσης για να ξεκλειδώσετε όλες τις λειτουργίες.
 - **Υποστήριξη**Επισκεφθείτε τα φόρουμ της κοινότητας Aspose για υποστήριξη και συζητήσεις.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

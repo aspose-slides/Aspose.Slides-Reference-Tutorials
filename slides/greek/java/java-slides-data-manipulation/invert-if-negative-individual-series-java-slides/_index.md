@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αντιστροφή αν είναι αρνητικό για μεμονωμένες σειρές σε διαφάνειες Java
-
 
 ## Εισαγωγή στην Αντιστροφή Αν Αρνητικού για Μεμονωμένες Σειρές σε Διαφάνειες Java
 
@@ -139,11 +132,3 @@ finally
 ### Πού μπορώ να έχω πρόσβαση στην τεκμηρίωση του Aspose.Slides για Java;
 
 Μπορείτε να αποκτήσετε πρόσβαση στην τεκμηρίωση για το Aspose.Slides για Java στη διεύθυνση [εδώ](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

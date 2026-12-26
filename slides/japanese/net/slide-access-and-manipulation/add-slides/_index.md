@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # プレゼンテーションに追加のスライドを挿入する
-
 
 ## プレゼンテーションに追加のスライドを挿入する方法の紹介
 
@@ -115,11 +108,3 @@ Aspose.Slides API を使って新しいスライドの図形やプロパティ�
 ### Aspose.Slides for .NET の詳細情報はどこで入手できますか?
 
 詳細なドキュメントと例については、 [Aspose.Slides for .NET ドキュメント](https://reference。aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

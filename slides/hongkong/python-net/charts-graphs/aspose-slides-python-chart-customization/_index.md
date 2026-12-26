@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握使用 Aspose.Slides for Python 進行圖表自訂：隱藏資訊與樣式系列
 
 ## 介紹
@@ -207,11 +202,3 @@ def customize_series_style():
 - **優化資源**：確保您的程式碼能夠有效處理大型資料集，而不會出現效能問題。
 - **錯誤處理**：實作錯誤處理來管理文件存取或資料操作的潛在問題。
 - **可擴展性**：設計腳本以便能夠滿足未來的需求，例如額外的圖表自訂。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

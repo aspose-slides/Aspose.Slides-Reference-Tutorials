@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o preenchimento de formas com Aspose.Slides para .NET
 
 ## Introdução
@@ -157,11 +152,3 @@ Agora você domina o preenchimento de formas com cores sólidas usando o Aspose.
 - **Apoiar**: [Fórum Aspose Slides](https://forum.aspose.com/c/slides/11)
 
 Com este guia, você estará bem equipado para aprimorar suas apresentações usando o Aspose.Slides para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

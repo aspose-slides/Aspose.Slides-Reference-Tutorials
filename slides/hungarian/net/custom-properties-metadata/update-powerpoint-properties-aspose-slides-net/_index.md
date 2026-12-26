@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-tulajdonságok frissítése az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -199,11 +194,3 @@ Megtanultad, hogyan frissítheted hatékonyan a PowerPoint tulajdonságait az As
 - **Ingyenes próbaverzió:** Próbáld ki a [Aspose ingyenes próbaverzió](https://releases.aspose.com/slides/net/)
 - **Ideiglenes engedély:** Kérjen egyet a következő címen: [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum:** Csatlakozz a beszélgetésekhez a következőn: [Aspose Fórumok](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

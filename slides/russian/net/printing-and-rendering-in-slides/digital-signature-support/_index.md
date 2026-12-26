@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавляйте цифровые подписи в PowerPoint с помощью Aspose.Slides
 
 ## Введение
@@ -70,11 +64,3 @@ Aspose.Slides предоставляет методы программной п�
 Документация доступна. [здесь](https://reference.aspose.com/slides/net/).
 ### Нужна поддержка или у вас есть дополнительные вопросы?
 Посетите [Форум Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

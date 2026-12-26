@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Fő tábla manipuláció PowerPoint PPTX fájlokban az Aspose.Slides for Java használatával
 Engedd szabadjára a prezentációidban rejlő lehetőségeket a PowerPoint (PPTX) fájlok táblázatkezelésének elsajátításával az Aspose.Slides for Java segítségével. Ez a részletes útmutató végigvezet a PPTX dokumentumokban található táblázatok létrehozásán, elérésén és módosításán.
 
@@ -175,11 +170,3 @@ Most már megtanultad, hogyan használhatod az Aspose.Slides Java-verzióját a 
 - **Támogatás:** https://forum.aspose.com/c/slides/11
 
 Indulj el az utazásodra még ma az Aspose.Slides for Java segítségével, és alakítsd át a prezentációs fájlok kezelését a projektjeidben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

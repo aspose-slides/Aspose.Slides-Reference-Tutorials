@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengkloning Slide PowerPoint Menggunakan Aspose.Slides untuk Python
 
 ## Cara Mengkloning Slide dari Satu Presentasi ke Presentasi Lain dengan Aspose.Slides di Python
@@ -157,11 +152,3 @@ Siap untuk melangkah ke tahap berikutnya? Bereksperimenlah dengan konfigurasi ya
 - **Mendukung**: [Dukungan Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Dengan menguasai teknik-teknik ini, Anda akan meningkatkan kemampuan Anda untuk mengelola presentasi secara efisien dan tepat. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

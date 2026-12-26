@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare Aspose.Slides Python: come aggiungere punti elenco immagine nelle presentazioni PowerPoint
 
 ## Introduzione
@@ -184,11 +179,3 @@ Pronti a provarci? Implementate queste tecniche nel vostro prossimo progetto di 
 - **Licenza temporanea:** [Richiedi una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 
 Grazie a queste risorse e a questa guida, sarai sulla buona strada per creare presentazioni più dinamiche e visivamente accattivanti!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la mise en forme des tableaux PowerPoint avec Aspose.Slides Java : un guide complet
 
 Exploitez la puissance d'Aspose.Slides pour Java pour extraire et appliquer facilement des formats de tableau efficaces dans vos présentations PowerPoint. Ce guide fournit des instructions complètes sur la récupération des propriétés de mise en forme, telles que les formats de remplissage, pour des présentations visuellement époustouflantes et professionnelles.
@@ -174,11 +169,3 @@ Optimisez l'allocation des ressources, utilisez le traitement sélectif des diap
 - **Télécharger**: [Aspose.Slides pour les versions Java](https://releases.aspose.com/slides/java/)
 - **Achat**: [Acheter Aspose.Slides](https://purchase.aspose.com/buy)
 - **Essai gratuit**: [Commencez par un essai gratuit](https://downloads.aspose.com/slides/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

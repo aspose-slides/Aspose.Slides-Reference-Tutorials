@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κλωνοποίηση διαφάνειας από διαφορετική παρουσίαση σε καθορισμένη θέση
-
 
 ## Εισαγωγή στην κλωνοποίηση διαφανειών από διαφορετική παρουσίαση σε καθορισμένη θέση
 
@@ -145,11 +138,3 @@ namespace SlideCloningDemo
 ### Πού μπορώ να βρω περισσότερες πληροφορίες σχετικά με το Aspose.Slides για .NET;
 
 Μπορείτε να ανατρέξετε στο [απόδειξη με έγγραφα](https://reference.aspose.com/slides/net/) για λεπτομερείς πληροφορίες, παραδείγματα και αναφορές API που σχετίζονται με το Aspose.Slides για .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

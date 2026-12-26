@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python を使って PowerPoint のテキスト配置をマスターする
 
 ## 導入
@@ -229,11 +224,3 @@ pres.save(output_path, slides.export.SaveFormat.PPTX)
 - **サポート：** [Asposeフォーラム](https://forum.aspose.com/c/slides/11)
 
 このガイドに従えば、PythonでAspose.Slidesを使ってPowerPointのテキスト配置をマスターできます。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

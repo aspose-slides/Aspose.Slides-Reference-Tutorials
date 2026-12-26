@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samengevoegde cellen in PowerPoint-tabellen identificeren met Aspose.Slides voor .NET
 
 ## Invoering
@@ -168,11 +163,3 @@ Klaar om het uit te proberen? Implementeer deze oplossing in uw volgende project
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Door deze handleiding te volgen, bent u nu in staat om met vertrouwen samengevoegde cellen in PowerPoint-tabellen aan te pakken. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

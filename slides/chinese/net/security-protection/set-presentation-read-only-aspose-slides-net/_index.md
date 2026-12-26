@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 将演示文稿设置为只读模式
 
 ## 介绍
@@ -142,11 +137,3 @@ pres.Save(outPptxPath, SaveFormat.Pptx);
 - **支持论坛：** [Aspose 支持](https://forum.aspose.com/c/slides/11)
 
 通过了解这些步骤和资源，您将能够使用 Aspose.Slides for .NET 有效地管理演示文稿的安全性。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Uitgebreide handleiding: Implementatie van schrijfbeveiligingscontroles voor presentaties met Aspose.Slides Java
 
 ## Invoering
@@ -171,12 +166,3 @@ Je hebt nu geleerd hoe je de schrijfbeveiliging van een presentatie kunt control
    U kunt het toevoegen als een Maven- of Gradle-afhankelijkheid, of de JAR-bestanden rechtstreeks downloaden van hun releasepagina.
 3. **Kan ik de wachtwoordbeveiliging voor open- en opslagacties apart inschakelen?**  
    Ja, gebruik `IPresentationInfo` voor open wachtwoorden en `IProtectionManager` om schrijfbeveiliging voor opslaan te beheren.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

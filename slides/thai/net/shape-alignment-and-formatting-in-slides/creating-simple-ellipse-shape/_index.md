@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างรูปทรงวงรีได้อย่างง่ายดายด้วย Aspose.Slides .NET
 
 ## การแนะนำ
@@ -73,11 +67,3 @@ pres.Save(dataDir + "EllipseShp1_out.pptx", SaveFormat.Pptx);
 ติดตาม [ลิงค์ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/) เพื่อขอใบอนุญาตชั่วคราวเพื่อวัตถุประสงค์ในการทดสอบ
 ### ต้องการความช่วยเหลือหรือมีคำถามเฉพาะหรือไม่?
 เยี่ยมชม [ฟอรั่มสนับสนุน Aspose.Slides](https://forum.aspose.com/c/slides/11) เพื่อรับความช่วยเหลือจากชุมชนและผู้เชี่ยวชาญ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

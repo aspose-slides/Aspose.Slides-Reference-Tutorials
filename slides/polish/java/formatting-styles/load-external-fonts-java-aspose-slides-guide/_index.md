@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak ładować zewnętrzne czcionki w Javie za pomocą Aspose.Slides: przewodnik krok po kroku
 
 ## Wstęp
@@ -177,11 +172,3 @@ Pracując z zasobami zewnętrznymi, takimi jak czcionki, należy wziąć pod uwa
 
 ## Wniosek
 Teraz wiesz, jak ładować zewnętrzne fonty do Aspose.Slides dla Java, zwiększając atrakcyjność wizualną prezentacji. Postępując zgodnie z tymi krokami, możesz bezproblemowo integrować niestandardowe fonty, dodając profesjonalny akcent do swoich dokumentów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

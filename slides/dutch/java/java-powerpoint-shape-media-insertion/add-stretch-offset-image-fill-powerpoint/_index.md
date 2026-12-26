@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rekoffset toevoegen voor het invullen van afbeeldingen in PowerPoint
 
 ## Invoering
@@ -72,11 +66,3 @@ Aspose.Slides voor Java kan afbeeldingen van verschillende formaten verwerken, m
 Ja, u kunt een breed scala aan effecten en transformaties toepassen op afbeeldingen met behulp van Aspose.Slides voor de uitgebreide API van Java.
 ### Waar kan ik meer bronnen en ondersteuning vinden voor Aspose.Slides voor Java?
 kunt de [Aspose.Slides voor Java-documentatie](https://reference.aspose.com/slides/java/) voor gedetailleerde gidsen en verken de [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) voor steun van de gemeenschap.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

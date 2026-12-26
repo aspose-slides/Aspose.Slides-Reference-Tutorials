@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So entfernen Sie Folien mit Aspose.Slides für Python: Eine umfassende Anleitung
 
 Willkommen zu unserem ausführlichen Leitfaden über **Verwenden von Aspose.Slides für Python** Folien programmgesteuert per Referenz aus einer Präsentation entfernen. Egal, ob Sie die PowerPoint-Folienverwaltung automatisieren oder in andere Systeme integrieren, diese Funktion ist unverzichtbar.
@@ -152,11 +147,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Slides für Python eine
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Wir hoffen, dass diese Anleitung Ihnen beim Entfernen von Folien mit Aspose.Slides für Python geholfen hat. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

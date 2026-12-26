@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Overlappende grafiekreeksen in PowerPoint beheersen met Aspose.Slides voor Python
 
 **Invoering**
@@ -145,11 +140,3 @@ Klaar om je presentaties te verbeteren? Probeer het vandaag nog!
 - Gratis proefperiode: [Aspose Dia's Release Downloads](https://releases.aspose.com/slides/python-net/)
 - Tijdelijke licentie: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - Steun: [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

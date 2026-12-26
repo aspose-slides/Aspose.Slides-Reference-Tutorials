@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρωματισμός γραφημάτων με Aspose.Slides για .NET
-
 
 Σε αυτόν τον οδηγό βήμα προς βήμα, θα σας καθοδηγήσουμε στη διαδικασία προσθήκης χρώματος σε σημεία δεδομένων σε ένα γράφημα χρησιμοποιώντας το Aspose.Slides για .NET. Το Aspose.Slides είναι μια ισχυρή βιβλιοθήκη για εργασία με παρουσιάσεις PowerPoint σε εφαρμογές .NET. Η προσθήκη χρώματος σε σημεία δεδομένων σε ένα γράφημα μπορεί να κάνει τις παρουσιάσεις σας πιο ελκυστικές οπτικά και πιο εύκολες στην κατανόηση.
 
@@ -39,7 +32,6 @@
 using Aspose.Slides.Export;
 using Aspose.Slides;
 ```
-
 
 Σε αυτό το παράδειγμα, θα προσθέσουμε χρώμα στα σημεία δεδομένων σε ένα γράφημα χρησιμοποιώντας τον τύπο γραφήματος Sunburst.
 
@@ -123,11 +115,3 @@ pres.Save(dataDir + "AddColorToDataPoints.pptx", SaveFormat.Pptx);
 
 ### Πώς μπορώ να λάβω υποστήριξη για το Aspose.Slides για .NET;
    Για υποστήριξη και συζητήσεις, επισκεφθείτε την [Φόρουμ Aspose.Slides](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

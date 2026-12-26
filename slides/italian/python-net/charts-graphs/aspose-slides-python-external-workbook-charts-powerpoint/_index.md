@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come implementare Aspose.Slides Python: creare grafici di cartelle di lavoro esterne in PowerPoint
 
 ## Introduzione
@@ -186,11 +181,3 @@ Pronti a provare questa soluzione? Immergetevi nel codice e iniziate a creare pr
 
 5. **Come posso ottenere una licenza temporanea per l'accesso a tutte le funzionalità?**
    - Visita [Pagina della licenza temporanea di Aspose](https://purchase.aspose.com/temporary-license/) per richiederne uno, ottenendo più tempo per valutare le capacità del prodotto.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

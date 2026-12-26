@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить аудиокадр в PowerPoint
 
 ## Введение
@@ -83,11 +77,3 @@ pres.save(dataDir + "AudioFrameEmbed_out.pptx", SaveFormat.Pptx);
 Aspose.Slides для Java предлагает обширные возможности настройки, позволяя вам адаптировать внешний вид аудиоплеера в соответствии с вашими предпочтениями.
 ### Существует ли пробная версия Aspose.Slides для Java?
 Да, вы можете получить доступ к бесплатной пробной версии Aspose.Slides для Java на их сайте [веб-сайт](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

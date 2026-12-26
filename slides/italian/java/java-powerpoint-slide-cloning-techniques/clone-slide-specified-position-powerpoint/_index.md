@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Clona la diapositiva nella posizione specificata in PowerPoint
 
 ## Introduzione
@@ -88,11 +82,3 @@ Assolutamente sì! Aspose.Slides supporta vari formati, tra cui PPTX, PPT e altr
 Aspose.Slides offre funzionalità affidabili, una documentazione completa e un supporto eccellente, rendendolo la scelta ideale per le manipolazioni di PowerPoint.
 ### Dove posso trovare altri tutorial su Aspose.Slides?
 Dai un'occhiata al [documentazione](https://reference.aspose.com/slides/java/) per tutorial ed esempi completi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

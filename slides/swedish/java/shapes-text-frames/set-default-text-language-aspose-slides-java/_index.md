@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man implementerar standardtextspråk i Java-presentationer med hjälp av Aspose.Slides
 
 ## Introduktion
@@ -186,12 +181,3 @@ I den här handledningen har du lärt dig hur du använder Aspose.Slides för Ja
 - [Supportforum](https://forum.aspose.com/c/slides/11)
 
 Hör gärna av dig om du har några frågor eller dela dina erfarenheter av Aspose.Slides i kommentarerna nedan. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

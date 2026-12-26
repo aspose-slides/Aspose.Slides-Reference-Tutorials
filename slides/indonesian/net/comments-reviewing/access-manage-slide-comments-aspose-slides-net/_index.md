@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengakses dan Mengelola Komentar Slide PowerPoint Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -161,11 +156,3 @@ Untuk terus menjelajah, pertimbangkan untuk mengintegrasikan fungsionalitas ini 
 - **Uji Coba Gratis**: Mulailah dengan uji coba gratis di [Halaman Rilis](https://releases.aspose.com/slides/net/)
 - **Lisensi Sementara**: Minta lisensi sementara dari [Halaman Lisensi Sementara Aspose](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: Bergabunglah dalam diskusi dan cari bantuan di [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

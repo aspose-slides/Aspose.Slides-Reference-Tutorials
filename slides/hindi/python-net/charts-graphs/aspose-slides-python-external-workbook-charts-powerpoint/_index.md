@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python को कैसे लागू करें: PowerPoint में बाहरी कार्यपुस्तिका चार्ट बनाएँ
 
 ## परिचय
@@ -186,11 +181,3 @@ def create_presentation_with_external_chart():
 
 5. **मैं पूर्ण-सुविधा पहुँच के लिए अस्थायी लाइसेंस कैसे प्राप्त कर सकता हूँ?**
    - मिलने जाना [Aspose का अस्थायी लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/) अनुरोध करने से उत्पाद की क्षमताओं का मूल्यांकन करने के लिए अतिरिक्त समय मिल जाएगा।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

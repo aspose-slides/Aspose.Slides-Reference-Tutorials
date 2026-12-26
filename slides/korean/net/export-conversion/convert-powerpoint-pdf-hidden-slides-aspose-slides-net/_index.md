@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 숨겨진 슬라이드를 포함한 PowerPoint를 PDF로 변환
 
 ## 소개
@@ -153,11 +148,3 @@ PdfOptions를 사용자 정의하고 Aspose.Slides가 제공하는 다른 기능
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
 
 오늘부터 이 솔루션을 구현하여 프레젠테이션 관리 프로세스를 간소화해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

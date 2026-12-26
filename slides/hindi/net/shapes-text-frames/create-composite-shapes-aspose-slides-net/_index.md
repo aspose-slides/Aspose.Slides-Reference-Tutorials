@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides का उपयोग करके .NET में समग्र आकृतियाँ बनाएँ
 ## परिचय
 जटिल प्रस्तुतियों को डिज़ाइन करने के लिए अक्सर कई ज्यामितीय आकृतियों को एक साथ जोड़कर एक सुसंगत डिज़ाइन बनाने की आवश्यकता होती है। .NET के लिए Aspose.Slides के साथ, मिश्रित कस्टम आकृतियाँ बनाना सरल हो जाता है। यह सुविधा-समृद्ध लाइब्रेरी आपको अलग-अलग ज्यामिति पथों को सहजता से मर्ज करने की अनुमति देती है, जो व्यवसाय या शैक्षणिक प्रस्तुतियों के लिए आकर्षक स्लाइड तैयार करने के लिए एकदम सही है।
@@ -131,11 +126,3 @@ pres.Save(resultPath, Aspose.Slides.Export.SaveFormat.Pptx);
 - **सहायता**: [Aspose फ़ोरम](https://forum.aspose.com/c/slides/11)
 
 कोडिंग का आनंद लें, और आपकी प्रस्तुतियाँ आपके विचारों की तरह ही गतिशील और आकर्षक हों!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

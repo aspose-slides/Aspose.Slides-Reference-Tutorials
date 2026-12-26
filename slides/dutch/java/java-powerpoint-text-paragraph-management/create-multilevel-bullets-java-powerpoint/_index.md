@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Meervoudige opsommingstekens maken in Java PowerPoint
 
 ## Invoering
@@ -117,11 +111,3 @@ Aspose.Slides genereert presentaties die compatibel zijn met Microsoft PowerPoin
 Ja, Aspose.Slides biedt API's waarmee u automatisch PowerPoint-presentaties kunt maken, wijzigen en manipuleren.
 ### Waar kan ik ondersteuning krijgen voor Aspose.Slides voor Java?
 U kunt ondersteuning krijgen van de Aspose.Slides-community en experts op [Aspose.Slides Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

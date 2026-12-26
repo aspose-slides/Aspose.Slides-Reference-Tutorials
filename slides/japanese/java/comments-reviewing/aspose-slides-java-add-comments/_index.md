@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java を使用してプレゼンテーションにコメントを追加する方法
 
 ## 導入
@@ -255,11 +250,3 @@ try {
 ## 結論
 
 Aspose.Slides Java を使ってプレゼンテーションにコメントを追加すると、コラボレーションとフィードバックの仕組みを強化できます。このガイドに従うことで、プレゼンテーションのコメントを効率的に管理するために必要なツールを習得できます。Aspose.Slides の機能をさらに活用して、プレゼンテーションのワークフローをさらに改善しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

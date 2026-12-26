@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 将 FODP 转换为 PPTX 并返回
 
 在快节奏的数字世界中，演示文稿文件在不同格式之间的无缝转换对于提高生产力和协作至关重要。无论您是将文件转换功能集成到应用程序中的开发人员，还是高效管理文档的商务专业人士，Aspose.Slides for .NET 都能为您提供最佳解决方案。本指南将指导您如何使用 Aspose.Slides for .NET 将 FODP 文件转换为 PPTX 格式，反之亦然。
@@ -139,11 +134,3 @@ pres.Save(fodpOutputPath, SaveFormat.Fodp);
 - [免费试用](https://releases.aspose.com/slides/net/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

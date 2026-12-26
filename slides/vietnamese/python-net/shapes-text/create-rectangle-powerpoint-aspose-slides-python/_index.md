@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo và lưu hình chữ nhật đơn giản trong PowerPoint bằng Aspose.Slides Python
 ## Giới thiệu
 Bạn đã bao giờ cần tự động tạo hình dạng trong bài thuyết trình PowerPoint chưa? Cho dù là chuẩn bị trình chiếu cho các cuộc họp kinh doanh hay mục đích giáo dục, việc thêm các yếu tố thiết kế nhất quán như hình chữ nhật có thể tăng đáng kể sức hấp dẫn trực quan của bài thuyết trình. Hướng dẫn này sẽ hướng dẫn bạn cách tạo và lưu hình chữ nhật đơn giản trên trang trình bày đầu tiên của bài thuyết trình PowerPoint mới bằng Aspose.Slides for Python.
@@ -117,11 +112,3 @@ Hãy cân nhắc tìm hiểu sâu hơn về tài liệu Aspose.Slides, tại đ�
 - [Tải xuống dùng thử miễn phí](https://releases.aspose.com/slides/python-net/)
 - [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ cộng đồng Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

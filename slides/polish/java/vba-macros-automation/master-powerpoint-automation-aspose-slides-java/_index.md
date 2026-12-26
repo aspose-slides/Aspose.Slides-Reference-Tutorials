@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mistrzostwo w automatyzacji programu PowerPoint z Aspose.Slides Java
 
 ## Wstęp
@@ -232,11 +227,3 @@ Spróbuj zastosować te techniki w prawdziwym projekcie lub zapoznaj się z bard
 
 **Pytanie 5:** Czy można zautomatyzować przejścia między slajdami za pomocą Aspose.Slides Java?
 - **A:** Tak, możesz programowo ustawiać i automatyzować przejścia slajdów, korzystając z funkcji Aspose.Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

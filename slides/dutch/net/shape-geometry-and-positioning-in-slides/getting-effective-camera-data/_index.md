@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Effectieve cameradata-extractie onder de knie krijgen met Aspose.Slides
 
 ## Invoering
@@ -76,11 +70,3 @@ Bezoek de [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) voor onder
 Er kan een tijdelijke vergunning worden verkregen [hier](https://purchase.aspose.com/temporary-license/).
 ### Waar kan ik Aspose.Slides voor .NET kopen?
 Om Aspose.Slides te kopen, bezoek de [aankooppagina](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

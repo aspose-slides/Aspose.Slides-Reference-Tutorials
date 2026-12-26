@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-tabellen efficiënt bijwerken met Aspose.Slides voor .NET
 
 ## Invoering
@@ -171,11 +166,3 @@ In deze tutorial heb je geleerd hoe je PowerPoint-tabellen efficiënt kunt bijwe
 - **Ondersteuningsforum**: [Aspose-ondersteuning](https://forum.aspose.com/c/slides/11)
 
 Deze tutorial biedt een uitgebreide handleiding voor het bijwerken van PowerPoint-tabellen met behulp van Aspose.Slides in .NET, zodat u de inhoud van uw presentaties efficiënt kunt beheren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

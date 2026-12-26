@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint में आकृतियों में एनिमेशन जोड़ें
 
 ## परिचय
@@ -116,11 +110,3 @@ Aspose.Slides Java SE 6 और इसके बाद के संस्कर�
 आप प्रत्येक आकृति के लिए चरणों को दोहराकर और आवश्यकतानुसार विभिन्न प्रभाव निर्दिष्ट करके एकाधिक आकृतियों में भिन्न एनिमेशन जोड़ सकते हैं।
 ### मैं और अधिक उदाहरण और दस्तावेज कहां पा सकता हूं?
 इसकी जाँच पड़ताल करो [प्रलेखन](https://reference.aspose.com/slides/java/) और [सहयता मंच](https://forum.aspose.com/c/slides/11) अधिक उदाहरण और सहायता के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

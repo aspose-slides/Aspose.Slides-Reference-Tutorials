@@ -5,11 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET के लिए PowerPoint VBA मैक्रोज़ और स्वचालन ट्यूटोरियल
 
 .NET में VBA और मैक्रो हैंडलिंग के लिए हमारे Aspose.Slides ट्यूटोरियल के साथ प्रेजेंटेशन ऑटोमेशन में महारत हासिल करें। ये व्यापक गाइड मौजूदा मैक्रोज़ के साथ काम करने, प्रेजेंटेशन ऑटोमेशन को लागू करने, स्क्रिप्टेड अनुक्रम बनाने और प्रोग्रामेटिक रूप से PowerPoint व्यवहार को नियंत्रित करने का तरीका प्रदर्शित करते हैं। प्रत्येक ट्यूटोरियल में सामान्य ऑटोमेशन परिदृश्यों के लिए विस्तृत C# कोड उदाहरण शामिल हैं, जो आपको ऐसे एप्लिकेशन बनाने में मदद करते हैं जो मौजूदा PowerPoint ऑटोमेशन का लाभ उठा सकते हैं जबकि मूल PowerPoint सीमाओं से परे क्षमताओं का विस्तार कर सकते हैं।
@@ -50,11 +45,3 @@ Aspose.Slides for .NET का उपयोग करके PowerPoint में 
 - [Aspose.Slides for Net डाउनलोड करें](https://releases.aspose.com/slides/net/)
 - [निःशुल्क सहायता](https://forum.aspose.com/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides Java 将 PowerPoint 转换为带有讲义布局的 PDF
 
 ## 介绍
@@ -163,11 +158,3 @@ if (pres != null) pres.dispose();
 - **支持论坛：** [Aspose 社区支持](https://forum.aspose.com/c/slides/11)
 
 本教程将帮助您掌握使用 Aspose.Slides for Java 实现复杂演示文稿转换功能的知识。立即开始尝试并将这些功能集成到您的项目中！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

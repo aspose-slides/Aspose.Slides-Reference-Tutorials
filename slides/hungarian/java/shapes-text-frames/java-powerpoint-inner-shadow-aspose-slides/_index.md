@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java PowerPoint elsajátítása: Belső árnyék alkalmazása szövegre az Aspose.Slides segítségével
 
 ## Bevezetés
@@ -192,11 +187,3 @@ V: Látogassa meg a [Aspose.Slides dokumentáció](https://reference.aspose.com/
 - **Dokumentáció**Részletes útmutató itt található: [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/).
 - **Letöltés**: Szerezd meg a legújabb verziót innen: [Kiadások](https://releases.aspose.com/slides/java/).
 - **Vásárlás**: Szerezzen be licencet közvetlenül a következőn keresztül: [Aspose Vásárlási Oldal](https://www.aspose.com/purchase/default.aspx).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

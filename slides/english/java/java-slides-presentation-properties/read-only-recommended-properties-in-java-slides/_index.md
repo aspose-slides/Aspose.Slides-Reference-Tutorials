@@ -7,14 +7,7 @@ weight: 17
 url: /java/presentation-properties/read-only-recommended-properties-in-java-slides/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Read-Only Recommended Properties in Java Slides
-
 
 ## Introduction to Enabling Read-Only Recommended Properties in Java Slides
 
@@ -96,11 +89,3 @@ pres.getProtectionManager().setPassword("YourPassword");
 ```
 
 Remember to replace `"YourPassword"` with your desired password.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 자바 파워포인트 스마트아트 조작
-
 
 ## 소개
 
@@ -79,11 +72,3 @@ Java와 Aspose.Slides를 사용하여 SmartArt에서 차트 레이아웃 유형�
 Aspose.Slides for Java를 사용하여 효율적이고 프로그래밍 방식으로 PowerPoint 프레젠테이션의 SmartArt에서 노드를 제거하는 방법을 알아보세요.
 ### [SmartArt에서 특정 위치의 노드 제거](./remove-node-specific-position-smartart-java/)
 Aspose.Slides for Java를 사용하여 SmartArt의 특정 위치에서 노드를 제거하는 방법을 알아보세요. 프레젠테이션을 손쉽게 사용자 지정하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में चार्ट कैसे बनाएं और उनमें हेरफेर करें
 
 पावरपॉइंट प्रेजेंटेशन में आकर्षक चार्ट बनाने से डेटा प्रेजेंटेशन में उल्लेखनीय वृद्धि हो सकती है, जिससे जटिल जानकारी को प्रभावी ढंग से व्यक्त करना आसान हो जाता है। शक्तिशाली लाइब्रेरी के साथ **पायथन के लिए Aspose.Slides**, आप सीधे अपने पायथन स्क्रिप्ट के भीतर चार्ट निर्माण और हेरफेर को स्वचालित कर सकते हैं। यह ट्यूटोरियल आपको क्लस्टर्ड कॉलम चार्ट बनाने, श्रृंखला डेटा बिंदु जोड़ने और गुणों को अनुकूलित करने के माध्यम से मार्गदर्शन करता है जैसे कि `invert_if_negative`.
@@ -168,11 +163,3 @@ series.data_points[2].invert_if_negative = True
 - **अस्थायी लाइसेंस:** [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 
 इन संसाधनों और इस ट्यूटोरियल से प्राप्त ज्ञान के साथ, आप पायथन के लिए Aspose.Slides का उपयोग करके गतिशील प्रस्तुतियाँ बनाना शुरू करने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

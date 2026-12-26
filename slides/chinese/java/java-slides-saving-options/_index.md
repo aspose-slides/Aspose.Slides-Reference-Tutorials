@@ -7,15 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 幻灯片保存选项
-
-
 
 在动态演示领域，Java 已成为一种多功能语言，提供丰富的工具和库来增强您的幻灯片效果。在管理和自定义幻灯片方面，Aspose.Slides for Java 是一款功能强大的解决方案。在本文中，我们将深入探讨使用 Aspose.Slides for Java 的 Java 幻灯片保存选项的精彩之处。
 
@@ -54,11 +46,3 @@ Aspose.Slides for Java 支持一系列其他格式，如 PPTX、PPT、ODP 和 HT
 学习如何使用 Aspose.Slides 在 Java 中将 PowerPoint 演示文稿保存为只读。通过分步说明和代码示例保护您的内容。
 ### [在 Java 幻灯片中保存属性](./save-properties-in-java-slides/)
 使用 Aspose.Slides for Java 优化您的 PowerPoint 演示文稿。学习如何轻松设置属性、禁用加密、添加密码保护以及保存。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

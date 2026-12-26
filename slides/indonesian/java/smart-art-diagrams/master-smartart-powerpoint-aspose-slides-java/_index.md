@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai SmartArt di PowerPoint dengan Aspose.Slides Java
 
 ## Membuat Presentasi Menarik Menggunakan Aspose.Slides Java: Mengotomatiskan Grafik SmartArt di PowerPoint
@@ -265,11 +260,3 @@ Perintah ini menyimpan presentasi yang dimodifikasi dalam format PPTX di jalur y
 Dengan mengikuti tutorial ini, Anda telah mempelajari cara mengotomatiskan dan menyempurnakan presentasi PowerPoint menggunakan Aspose.Slides untuk Java. Kini Anda dapat membuat grafik SmartArt secara terprogram, menyesuaikannya dengan teks dan warna, serta menyimpan pekerjaan Anda secara efisien. Jelajahi fitur Aspose.Slides lebih lanjut untuk memperluas fungsionalitas aplikasi Anda.
 
 Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

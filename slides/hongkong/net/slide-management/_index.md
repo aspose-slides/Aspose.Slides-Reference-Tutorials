@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET 的 PowerPoint 投影片管理教學
 
 透過我們詳細的 Aspose.Slides .NET 教學掌握投影片操作。這些逐步指南示範如何建立新投影片、在簡報之間複製投影片、管理投影片版面和母版投影片以及以程式設計方式組織 PowerPoint 簡報。每個教學課程都包含可用的 C# 程式碼範例、實作說明和最佳實踐，以協助您建立使用乾淨、可維護的程式碼有效管理多投影片簡報的應用程式。
@@ -74,11 +69,3 @@
 - [下載 Aspose.Slides for Net](https://releases.aspose.com/slides/net/)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ładowanie i wyświetlanie danych wykresu za pomocą Aspose.Slides .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -149,11 +144,3 @@ W tym samouczku nauczysz się, jak ładować i wyświetlać punkty danych wykres
 - **Forum wsparcia**: [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Dzięki wdrożeniu tych kroków i zasobów jesteś na dobrej drodze do opanowania manipulacji wykresami w prezentacjach PowerPoint przy użyciu Aspose.Slides dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -76,11 +76,6 @@ url: /id/java/charts-graphs/creating-pie-charts-java-presentations-aspose-slides
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat Diagram Pai dalam Presentasi Java Menggunakan Aspose.Slides
 
 ## Pendahuluan
@@ -260,12 +255,3 @@ J: Integrasikan Aspose.Slides dengan sumber data (misalnya kueri SQL) dan bangun
 - [Cara Menambahkan dan Mengonfigurasi Diagram dalam Presentasi Menggunakan Aspose.Slides untuk Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Buat dan Sesuaikan Diagram dalam Presentasi Java Menggunakan Aspose.Slides](/slides/java/charts-graphs/java-charts-aspose-slides-setup-chart-percentage-saving/)
 - [Cara Membuat dan Mengonfigurasi Presentasi dengan Aspose.Slides Java: Panduan Langkah‑per‑Langkah](/slides/java/getting-started/create-configure-presentation-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

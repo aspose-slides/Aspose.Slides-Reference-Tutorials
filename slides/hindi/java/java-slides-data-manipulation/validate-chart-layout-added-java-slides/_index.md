@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में चार्ट लेआउट को मान्य करें
-
 
 ## Aspose.Slides for Java में चार्ट लेआउट को मान्य करने का परिचय
 
@@ -105,12 +98,3 @@ finally
 ### यदि मैं अन्य चार्ट गुणधर्मों को संशोधित करना चाहूँ तो क्या होगा?
 
 आप विभिन्न चार्ट प्रॉपर्टी तक पहुँच सकते हैं और उन्हें अपनी आवश्यकताओं के अनुसार अनुकूलित कर सकते हैं। चार्ट हेरफेर पर व्यापक जानकारी के लिए Aspose.Slides दस्तावेज़ देखें।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

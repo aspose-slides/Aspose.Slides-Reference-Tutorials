@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET Kullanarak PowerPoint'te Grafik Serisi Rengi Nasıl Değiştirilir
 
 ## giriiş
@@ -165,11 +160,3 @@ Sonraki adımlar arasında etiket ekleme, grafik türlerini değiştirme veya et
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides'ı öğrenerek, özel ihtiyaçlarınıza göre uyarlanmış dinamik ve görsel olarak çekici sunumlar oluşturmak için iyi bir donanıma sahip olursunuz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการฟอนต์ Java PowerPoint และการแทนที่ข้อความ
 
 ## การแนะนำ
@@ -43,11 +37,3 @@
 เปลี่ยนแบบอักษรในงานนำเสนอ PowerPoint ได้อย่างง่ายดายโดยใช้ Java กับ Aspose.Slides ปฏิบัติตามคำแนะนำโดยละเอียดของเราเพื่อกระบวนการเปลี่ยนแบบอักษรที่ราบรื่น
 ### [แทนที่ข้อความใน PowerPoint โดยใช้ Java](./replace-text-powerpoint-java/)
 เรียนรู้วิธีการแทนที่ข้อความในงานนำเสนอ PowerPoint โดยใช้ Aspose.Slides สำหรับ Java ปฏิบัติตามคำแนะนำทีละขั้นตอนนี้เพื่ออัปเดตงานนำเสนอของคุณโดยอัตโนมัติ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

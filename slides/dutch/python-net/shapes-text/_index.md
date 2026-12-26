@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-vormen en tekstmanipulatiehandleidingen voor Aspose.Slides Python
 
 Onze tutorials over vormen en tekst bieden gedetailleerde begeleiding bij het bewerken van visuele elementen in PowerPoint-presentaties met Python. Volg deze praktische handleidingen om te leren hoe u verschillende vormen kunt maken, opmaken en positioneren, tekst in vormen kunt toevoegen en stylen, met tekstvakken kunt werken en geavanceerde tekstopmaak kunt implementeren. Deze tutorials bevatten complete Python-codevoorbeelden voor veelvoorkomende vorm- en tekstbewerkingen, waarmee u applicaties kunt bouwen die de inhoud van presentaties nauwkeurig kunnen beheren, tot aan de individuele visuele elementen toe.
@@ -257,11 +252,3 @@ Leer hoe u taalinstellingen voor tekst in PowerPoint-vormen kunt automatiseren m
 - [Download Aspose.Slides voor Python-net](https://releases.aspose.com/slides/python-net/)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

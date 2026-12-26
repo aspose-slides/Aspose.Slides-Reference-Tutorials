@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 识别 PowerPoint 表格中的合并单元格
 
 ## 介绍
@@ -75,11 +69,3 @@ Aspose.Slides for Java 是一个功能强大的库，可使用 Java 以编程方
 文档可以找到 [这里](https://reference。aspose.com/slides/java/).
 ### 如何获得 Aspose.Slides for Java 的支持？
 如需支持，请访问 Aspose.Slides 论坛 [这里](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

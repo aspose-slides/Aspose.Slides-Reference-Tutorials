@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo và tùy chỉnh bảng trong PowerPoint bằng Aspose.Slides cho Java
 
 Trong môi trường kỹ thuật số phát triển nhanh như hiện nay, việc tạo các bài thuyết trình động một cách nhanh chóng là rất quan trọng đối với các chuyên gia trong nhiều ngành. Việc thêm bảng có thể cải thiện đáng kể tính rõ ràng của dữ liệu trong cả báo cáo kinh doanh và bài thuyết trình giáo dục. Tuy nhiên, việc chèn và định dạng bảng thủ công trong PowerPoint có thể tốn nhiều thời gian. Hướng dẫn này tận dụng Aspose.Slides for Java để tự động tạo và tùy chỉnh các bảng trong bài thuyết trình PowerPoint, giúp bạn tiết kiệm thời gian và công sức.
@@ -199,11 +194,3 @@ Thử nghiệm với nhiều kiểu bảng và bố cục khác nhau, tích hợ
 - "Aspose.Slides cho Java"
 - "Tạo bảng PowerPoint"
 - "Tùy chỉnh bài thuyết trình PowerPoint theo chương trình"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

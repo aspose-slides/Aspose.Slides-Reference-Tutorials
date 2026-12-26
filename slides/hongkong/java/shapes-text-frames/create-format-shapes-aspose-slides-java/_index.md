@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides 在 Java 中建立和格式化形狀
 
 **使用 Aspose.Slides for Java 掌握簡報自動化：有效率地建立目錄、實例化簡報並新增專業格式的橢圓形狀**
@@ -213,11 +208,3 @@ Aspose.Slides可以整合到各種實際場景中：
 - “Aspose.Slides for Java”
 - “在 Java 中建立目錄”
 - “使用 Aspose.Slides 格式化形狀”
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

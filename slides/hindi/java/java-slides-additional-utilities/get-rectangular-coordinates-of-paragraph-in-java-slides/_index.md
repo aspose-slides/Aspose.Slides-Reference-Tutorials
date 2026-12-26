@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में पैराग्राफ के आयताकार निर्देशांक प्राप्त करें
-
 
 ## Aspose.Slides for Java में पैराग्राफ के आयताकार निर्देशांक प्राप्त करने का परिचय
 
@@ -120,11 +113,3 @@ Aspose.Slides for Java का उपयोग करके PowerPoint स्ल�
 ### क्या मुझे Java के लिए Aspose.Slides का उपयोग करने के लिए लाइसेंस की आवश्यकता है?
 
 हां, आपको आमतौर पर उत्पादन वातावरण में Aspose.Slides for Java का उपयोग करने के लिए वैध लाइसेंस की आवश्यकता होती है। आप Aspose वेबसाइट से लाइसेंस प्राप्त कर सकते हैं। हालांकि, वे परीक्षण और मूल्यांकन उद्देश्यों के लिए एक परीक्षण संस्करण प्रदान कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

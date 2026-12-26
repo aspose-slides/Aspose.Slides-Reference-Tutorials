@@ -7,12 +7,6 @@ weight: 13
 url: /java/java-powerpoint-animation-effects/apply-outer-shadow-powerpoint-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Apply Outer Shadow in PowerPoint with Java
 
 ## Introduction
@@ -129,11 +123,3 @@ Yes, you can apply effects not only to shapes but also to individual text portio
 
 ### Where can I find more resources and support for Aspose.Slides?
 You can refer to the [documentation](https://reference.aspose.com/slides/java/) for detailed API references and explore the [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) for community support and discussions.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

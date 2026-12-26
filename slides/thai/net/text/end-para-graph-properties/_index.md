@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสร้างงานนำเสนอ PowerPoint ด้วยข้อความที่จัดรูปแบบ
 
 Aspose.Slides สำหรับ .NET เป็น API ที่มีประสิทธิภาพที่ช่วยให้นักพัฒนาสามารถสร้าง จัดการ และแปลงงานนำเสนอ PowerPoint ได้โดยไม่ต้องใช้ Microsoft PowerPoint ตัวอย่างนี้แสดงวิธีการสร้างงานนำเสนอที่เรียบง่ายที่มีรูปทรงสี่เหลี่ยมผืนผ้าพร้อมข้อความในรูปแบบย่อหน้า
@@ -19,11 +13,6 @@ Aspose.Slides สำหรับ .NET เป็น API ที่มีประ�
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/end-para-graph-properties" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## คำแนะนำในการติดตั้ง
 
 1. ติดตั้งผ่านตัวจัดการแพ็กเกจ NuGet:
@@ -53,11 +42,3 @@ Aspose.Slides สำหรับ .NET เป็น API ที่มีประ�
 - [เอกสาร Aspose.Slides สำหรับ .NET](https://docs.aspose.com/slides/net/)
 - [เอกสารอ้างอิง Aspose.Slides สำหรับ API ของ .NET](https://reference.aspose.com/slides/net/)
 - [ดาวน์โหลดทดลองใช้งานฟรี](https://releases.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

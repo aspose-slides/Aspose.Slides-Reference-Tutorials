@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบสไลด์ผ่านการอ้างอิง
-
 
 ในฐานะนักเขียน SEO ที่เชี่ยวชาญ ฉันอยู่ที่นี่เพื่อให้คำแนะนำที่ครอบคลุมแก่คุณเกี่ยวกับการใช้ Aspose.Slides สำหรับ .NET เพื่อลบสไลด์ออกจากการนำเสนอ PowerPoint ในบทช่วยสอนทีละขั้นตอนนี้ เราจะแบ่งกระบวนการออกเป็นขั้นตอนที่จัดการได้ เพื่อให้แน่ใจว่าคุณสามารถทำตามได้อย่างง่ายดาย ดังนั้น มาเริ่มกันเลย!
 
@@ -109,11 +102,3 @@ Aspose.Slides สำหรับ .NET เป็นไลบรารีเชิ
 
 ### ฉันสามารถเลิกทำการลบสไลด์โดยใช้ Aspose.Slides สำหรับ .NET ได้หรือไม่
 เมื่อนำสไลด์ออกแล้ว ไม่สามารถนำกลับคืนมาได้ง่ายนัก ขอแนะนำให้สำรองข้อมูลการนำเสนอของคุณไว้ก่อนทำการเปลี่ยนแปลงดังกล่าว
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

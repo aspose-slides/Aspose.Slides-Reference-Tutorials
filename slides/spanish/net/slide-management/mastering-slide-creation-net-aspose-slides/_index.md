@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando la creación de diapositivas en .NET con Aspose.Slides
 
 ## Introducción
@@ -250,11 +245,3 @@ Ya has explorado cómo usar Aspose.Slides para .NET para crear y personalizar pr
 
 3. **¿Existe soporte para otros lenguajes de programación además de C#?**  
    Aunque está diseñado principalmente para usarse con C#, Aspose.Slides se puede integrar en proyectos que utilizan otros lenguajes compatibles como VB.NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

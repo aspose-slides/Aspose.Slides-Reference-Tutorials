@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχείριση στοιχείων ελέγχου ActiveX στο PowerPoint
 
 Τα στοιχεία ελέγχου ActiveX είναι ισχυρά στοιχεία που μπορούν να βελτιώσουν τη λειτουργικότητα και την αλληλεπίδραση των παρουσιάσεών σας στο PowerPoint. Αυτά τα στοιχεία ελέγχου σάς επιτρέπουν να ενσωματώνετε και να χειρίζεστε αντικείμενα όπως προγράμματα αναπαραγωγής πολυμέσων, φόρμες εισαγωγής δεδομένων και άλλα απευθείας μέσα στις διαφάνειές σας. Σε αυτό το άρθρο, θα εξερευνήσουμε πώς να διαχειρίζεστε τα στοιχεία ελέγχου ActiveX στο PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET, μια ευέλικτη βιβλιοθήκη που επιτρέπει την απρόσκοπτη ενσωμάτωση και χειρισμό αρχείων PowerPoint στις εφαρμογές .NET σας.
@@ -157,11 +151,3 @@ presentation.Save("modified.pptx", SaveFormat.Pptx);
 ### Μπορώ να καταργήσω ένα στοιχείο ελέγχου ActiveX από μια διαφάνεια;
 
 Ναι, μπορείτε να καταργήσετε ένα στοιχείο ελέγχου ActiveX από μια διαφάνεια χρησιμοποιώντας το `Remove` μέθοδος του `Shapes` συλλογή. Μεταβιβάστε την αναφορά στο `IOleObjectFrame` αναπαριστώντας τον έλεγχο ως όρισμα στο `Remove` μέθοδος και το στοιχείο ελέγχου θα αφαιρεθεί από τη διαφάνεια.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

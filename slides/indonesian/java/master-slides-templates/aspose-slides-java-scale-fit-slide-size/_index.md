@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Penyesuaian Ukuran dan Skala Slide di Aspose.Slides untuk Java
 ## Perkenalan
 Kesulitan menyesuaikan konten presentasi dengan dimensi slide tertentu? Dengan Aspose.Slides for Java, Anda dapat dengan mudah mengatur ukuran slide dan menggunakan fitur "Scale Fit" untuk memastikan konten Anda pas dengan sempurna. Panduan lengkap ini akan menunjukkan kepada Anda cara menerapkan pengaturan ini secara efektif dalam presentasi Anda.
@@ -128,11 +123,3 @@ A5: Ya, selama Anda telah mengonfigurasi proyek Anda dengan benar dengan Aspose.
 - **Opsi Pembelian**: Pertimbangkan untuk membeli lisensi untuk akses tanpa gangguan di [Aspose Pembelian](https://purchase.aspose.com/buy).
 - **Uji Coba dan Lisensi Gratis**: Mulailah dengan uji coba gratis atau minta lisensi sementara melalui [Uji Coba Gratis Aspose](https://releases.aspose.com/slides/java/) Dan [Lisensi Sementara](https://purchase.aspose.com/temporary-license/).
 - **Dukung Komunitas**: Bergabunglah dalam diskusi dan cari bantuan di [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

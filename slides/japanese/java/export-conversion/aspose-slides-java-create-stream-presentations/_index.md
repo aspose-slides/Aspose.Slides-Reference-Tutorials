@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java を使用したプレゼンテーション作成とストリーミングの習得
 
 ## 導入
@@ -167,11 +162,3 @@ A: もちろんです。Javaのネットワーク機能を使えば、プレゼ�
 ## リソース
 さらに詳しい調査とサポートについては、以下をご覧ください。
 - **ドキュメント:** [Aspose.Slides for Java リファレンス](https://reference.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Külső betűtípusok betöltése Python prezentációkban az Aspose.Slides segítségével
 
 A betűtípusok testreszabása jelentősen növelheti prezentációid vizuális hatását. Ez az átfogó útmutató megtanítja, hogyan tölthetsz be külső betűtípusokat az Aspose.Slides for Python használatával, biztosítva, hogy diáid professzionálisak és egyediek legyenek.
@@ -141,11 +136,3 @@ Következő lépésként érdemes lehet az Aspose.Slides egyéb fejlett funkció
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
 
 Az útmutató követésével felkészítheted magad arra, hogy egyéni betűtípusokkal gazdagítsd prezentációidat, kihasználva az Aspose.Slides for Python teljes potenciálját. Próbáld ki, és nézd meg, hogyan alakítja át a projektjeidet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

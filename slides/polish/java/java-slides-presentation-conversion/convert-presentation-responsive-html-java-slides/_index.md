@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj prezentację do responsywnego HTML w slajdach Java
-
 
 ## Wprowadzenie do konwersji prezentacji do responsywnego HTML w slajdach Java
 
@@ -116,11 +109,3 @@ Oczywiście! Aspose.Slides oferuje potężne funkcje przetwarzania wsadowego, co
 ### Czy mogę konwertować prezentacje również do innych formatów?
 
 Tak, Aspose.Slides obsługuje szeroki zakres formatów wyjściowych, w tym PDF, obrazy i inne. Możesz przejrzeć dokumentację, aby uzyskać dodatkowe opcje konwersji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides を使用した PowerPoint 折れ線グラフのカスタム画像マーカー
 
 Aspose.Slides for .NET は、機能豊富な PowerPoint プレゼンテーションをプログラムで作成するための包括的な機能を提供します。この例では、カスタム画像マーカー付きの折れ線グラフを作成する方法を紹介します。これにより、標準マーカーの代わりに、ブランド画像や意味のある画像を使用することで、データの視覚化を強化できます。このライブラリはグラフ要素を完全に制御できるため、開発者は最小限の労力でプロフェッショナルなプレゼンテーションを作成できます。
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/charts/chart-marker-options-on-data-point" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## インストール手順
 
@@ -44,11 +32,3 @@ PM> Install-Package Aspose.Slides.NET
 ## 追加リソース
 - [Aspose.Slides for .NET ドキュメント](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides for .NET API リファレンス](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

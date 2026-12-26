@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint에서 텍스트 그림자 투명도를 조정하는 방법
 
 ## 소개
@@ -36,7 +31,6 @@
 - Visual Studio와 같이 C#을 지원하는 개발 환경.
 - 프로젝트 요구 사항에 따라 .NET Core 또는 .NET Framework를 사용할 수 있습니다.
   
-
 ### 지식 전제 조건
 - C# 프로그래밍과 객체 지향 원칙에 대한 기본적인 이해가 있습니다.
 - PowerPoint 파일을 프로그래밍 방식으로 작업한 경험이 있으면 좋지만 필수는 아닙니다.
@@ -83,11 +77,3 @@ Aspose.Slides for .NET을 사용하여 PowerPoint 파일을 로드합니다.
 ```csharp
 string dataDir = Path.Combine("YOUR_DOCUMENT_DIRECTORY\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

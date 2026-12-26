@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare Java PowerPoint: applicare l'ombra interna al testo con Aspose.Slides
 
 ## Introduzione
@@ -192,11 +187,3 @@ A: Visita il [Documentazione di Aspose.Slides](https://reference.aspose.com/slid
 - **Documentazione**: Esplora la guida dettagliata su [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/java/).
 - **Scaricamento**: Ottieni l'ultima versione da [Comunicati stampa](https://releases.aspose.com/slides/java/).
 - **Acquistare**: Acquisisci una licenza direttamente tramite [Pagina di acquisto Aspose](https://www.aspose.com/purchase/default.aspx).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

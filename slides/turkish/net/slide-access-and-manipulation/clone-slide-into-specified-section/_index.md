@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sunumdaki Belirlenen Bölüme Slayt Kopyala
-
 
 Dinamik sunumlar dünyasında, Aspose.Slides for .NET geliştiriciler için güvenilir bir araç olarak öne çıkıyor. İster büyüleyici slayt gösterileri oluşturuyor olun, ister slayt manipülasyonunu otomatikleştiriyor olun, Aspose.Slides for .NET sunum projelerinizi kolaylaştırmak için sağlam bir platform sunar. Bu eğitimde, bir sunumun belirli bir bölümünde slaytları çoğaltma sürecine dalacağız. Bu adım adım kılavuz, ön koşulları anlamanıza, ad alanlarını içe aktarmanıza ve süreçte ustalaşmanıza yardımcı olacaktır.
 
@@ -117,11 +110,3 @@ Belirli bir proje için geçici bir lisansa ihtiyacınız varsa, şu adresi ziya
 ### 5. Aspose.Slides for .NET için yardım ve desteği nereden alabilirim?
 
 Herhangi bir soru veya sorununuz varsa, şu adresi ziyaret edebilirsiniz: [Aspose.Slides for .NET destek forumu](https://forum.aspose.com/)Oradaki topluluk ve uzmanlar sorularınıza yanıt verebilir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

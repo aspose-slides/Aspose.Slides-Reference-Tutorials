@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ฝังไฟล์ Excel ลงในสไลด์ PowerPoint โดยใช้ Aspose.Slides สำหรับ Java
 
 ในโลกปัจจุบันที่เน้นข้อมูลเป็นหลัก การผสานรวมสเปรดชีตเข้ากับงานนำเสนออย่างมีประสิทธิผลถือเป็นสิ่งสำคัญ คู่มือนี้จะแสดงวิธีการฝังไฟล์ Microsoft Excel เป็นอ็อบเจ็กต์ Object Linking and Embedding (OLE) โดยใช้ไลบรารี Aspose.Slides for Java อันทรงพลัง
@@ -191,11 +186,3 @@ oof.setSubstitutePictureTitle("Caption example");
 - **ทดลองใช้งานฟรี**:เริ่มต้นด้วยการทดลองใช้ฟรีเพื่อทดสอบ Aspose.Slides
 - **ใบอนุญาตชั่วคราว**:รับใบอนุญาตชั่วคราวได้ที่นี่: [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**:เข้าร่วมชุมชนเพื่อรับความช่วยเหลือได้ที่ [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

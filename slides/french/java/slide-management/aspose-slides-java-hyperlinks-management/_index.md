@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gestion efficace des hyperliens dans les présentations Java avec Aspose.Slides
 
 ## Introduction
@@ -130,11 +125,3 @@ A : Parcourez toutes les formes et parties de texte pour extraire les données 
 - **Essai gratuit :** https://releases.aspose.com/slides/java/
 - **Licence temporaire :** https://purchase.aspose.com/temporary-license/
 - **Soutien:** https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

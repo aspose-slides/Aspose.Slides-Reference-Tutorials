@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odblokowywanie nowych możliwości dzięki samouczkom Aspose.Slides dla języka Java
 
 Czy jesteś gotowy, aby przenieść swoje prezentacje Java Slides na wyższy poziom? Aspose.Slides for Java oferuje skarbnicę dodatkowych narzędzi i funkcji, które mogą przekształcić Twoje slajdy w urzekające arcydzieła. W tym artykule przyjrzymy się różnorodnemu zakresowi narzędzi i technik udostępnianych przez Aspose.Slides for Java, które umożliwiają tworzenie prezentacji, które pozostawiają trwałe wrażenie.
@@ -56,11 +50,3 @@ Dowiedz się, jak otwierać prezentacje PowerPoint w Javie przy użyciu Aspose.S
 Dowiedz się, jak zabezpieczyć dokumenty PDF uprawnieniami dostępu w Java Slides przy użyciu Aspose.Slides. Ten przewodnik krok po kroku obejmuje ochronę hasłem i nie tylko.
 ### [Weryfikacja prezentacji bez ładowania slajdów Java](./verify-presentation-without-loading-in-java-slides/)
 Dowiedz się, jak weryfikować prezentacje bez ładowania ich do Java Slides za pomocą Aspose.Slides for Java. Zapewnij integralność plików wydajnie dzięki temu przewodnikowi krok po kroku.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

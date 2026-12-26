@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Aspose.Slides Java: Dodawanie i stylizowanie tła slajdów za pomocą efektów duotone
 
 ## Wstęp
@@ -204,11 +199,3 @@ public class GetEffectiveDuotoneColors {
 
 ## Wniosek
 Dzięki temu przewodnikowi nauczyłeś się, jak ulepszyć swoje prezentacje za pomocą Aspose.Slides for Java. Teraz możesz dodawać niestandardowe obrazy jako tła slajdów i stosować stylowe efekty duotone, aby tworzyć wizualnie atrakcyjne slajdy. Eksperymentuj z różnymi kolorami i obrazami, aby znaleźć idealną kombinację dla swoich prezentacji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

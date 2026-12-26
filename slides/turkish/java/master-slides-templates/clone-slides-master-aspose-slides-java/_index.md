@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java Kullanarak PowerPoint Slaytlarını ve Ana Düzenlerini Klonlayın
 
 ## giriiş
@@ -32,7 +27,6 @@ Başlamadan önce geliştirme ortamınızın doğru şekilde ayarlandığından 
 ### Gerekli Kütüphaneler ve Sürümler
 - **Java için Aspose.Slides** sürüm 25.4 veya üzeri.
   
-
 ### Çevre Kurulum Gereksinimleri
 - Maven veya Gradle'ın yapılandırıldığından emin olun veya JAR'ı doğrudan indirmeye hazır olun.
 
@@ -180,12 +174,3 @@ Bu çözümü uygulamaya hazır mısınız? Bugün projenizde Aspose.Slides'ı k
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides kullanarak Java uygulamalarınızın yeteneklerini genişletmek ve anlayışınızı derinleştirmek için bu kaynakları keşfedin. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

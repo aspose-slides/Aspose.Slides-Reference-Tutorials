@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dia-achtergronden onder de knie krijgen met Aspose.Slides voor Python
 Benut de mogelijkheden van PowerPoint-presentaties door te leren hoe u de achtergrondwaarden van dia's kunt openen en bewerken met Aspose.Slides voor Python. Deze uitgebreide tutorial begeleidt u door elke stap die nodig is om deze functie effectief te implementeren, zodat uw presentatie opvalt.
 
@@ -150,11 +145,3 @@ Je beheerst nu hoe je de achtergrondwaarden van dia's kunt benaderen en bewerken
 - [Gratis proefperiode](https://releases.aspose.com/slides/python-net/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

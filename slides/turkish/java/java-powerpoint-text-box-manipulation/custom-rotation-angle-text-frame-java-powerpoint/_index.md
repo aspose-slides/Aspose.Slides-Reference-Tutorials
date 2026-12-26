@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint'te Metin Çerçevesi için Özel Döndürme Açısı
 
 ## giriiş
@@ -72,11 +66,3 @@ Java için Aspose.Slides için ayrıntılı belgeler mevcuttur [Burada](https://
 Evet, Aspose.Slides, PowerPoint sunumları oluşturma ve yönetmeye ilişkin kurumsal düzeydeki gereksinimleri karşılamak üzere tasarlanmıştır.
 ### Java için Aspose.Slides desteğini nasıl alabilirim?
 Teknik destek ve topluluk etkileşimi için şu adresi ziyaret edin: [Aspose.Slides forumu](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

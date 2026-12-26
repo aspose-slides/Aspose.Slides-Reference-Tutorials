@@ -5,11 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python के लिए PowerPoint छवियाँ और मल्टीमीडिया ट्यूटोरियल
 
 हमारे इमेज और मल्टीमीडिया ट्यूटोरियल प्रदर्शित करते हैं कि पायथन में Aspose.Slides का उपयोग करके PowerPoint प्रस्तुतियों को कैसे बेहतर बनाया जाए। ये चरण-दर-चरण मार्गदर्शिकाएँ चित्रों को सम्मिलित और स्वरूपित करना, ऑडियो और वीडियो सामग्री जोड़ना, मीडिया संपीड़न का प्रबंधन करना और प्रोग्रामेटिक रूप से प्लेबैक सेटिंग को नियंत्रित करना शामिल करती हैं। प्रत्येक ट्यूटोरियल में सामान्य मीडिया एकीकरण परिदृश्यों के लिए संपूर्ण पायथन कोड उदाहरण शामिल हैं, जो आपको आकर्षक प्रस्तुतियाँ बनाने में मदद करते हैं जो दृश्य तत्वों को समृद्ध मल्टीमीडिया सामग्री के साथ प्रभावी ढंग से जोड़ती हैं।
@@ -122,11 +117,3 @@ Python के लिए शक्तिशाली Aspose.Slides लाइब�
 - [Python-net के लिए Aspose.Slides डाउनलोड करें](https://releases.aspose.com/slides/python-net/)
 - [निःशुल्क सहायता](https://forum.aspose.com/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

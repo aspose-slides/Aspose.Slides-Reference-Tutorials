@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak osadzać pliki jako obiekty OLE w programie PowerPoint za pomocą języka Python i Aspose.Slides
 
 ## Wstęp
@@ -84,11 +79,3 @@ Odczytaj zawartość binarną pliku, który chcesz osadzić. Wiąże się to z o
 ```python
 test_zip_path = os.path.join("YOUR_DOCUMENT_DIRECTORY\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

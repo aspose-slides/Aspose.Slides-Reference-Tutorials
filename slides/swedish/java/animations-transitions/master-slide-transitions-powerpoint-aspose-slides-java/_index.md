@@ -77,10 +77,6 @@ url: /sv/java/animations-transitions/master-slide-transitions-powerpoint-aspose-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara PowerPoint med övergångar med Aspose.Slides för Java
 ## Steg‑för‑steg‑guide
 
@@ -263,10 +259,3 @@ A: Säkerställ att bildindexet finns (t.ex. undvik att åtkomma index 2 när 
 - [Hur man ställer in övergångar i PowerPoint‑bilder med Aspose.Slides för Java](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
 - [aspose slides maven – Avancerade bildanimationer i Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [java powerpoint‑bibliotek: bildövergångar med Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

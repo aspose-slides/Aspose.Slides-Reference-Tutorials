@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 將 PowerPoint 簡報轉換為 PDF（包括隱藏投影片）
 
 ## 介紹
@@ -128,11 +123,3 @@ presentation.save(f"{target_directory}/convert_to_pdf_hidden_slides_out.pdf", \
 - [支援論壇](https://forum.aspose.com/c/slides/11)
 
 透過利用 Aspose.Slides for Python，您可以輕鬆處理複雜的簡報處理任務。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

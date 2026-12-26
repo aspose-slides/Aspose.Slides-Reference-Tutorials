@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menyimpan PPTX sebagai Slide Master dengan Aspose.Slides untuk Python
 
 Dalam dunia presentasi, efisiensi dan kontrol adalah yang terpenting. Baik Anda sedang mempersiapkan proposal bisnis atau kuliah pendidikan, kemampuan memanipulasi slide secara terprogram dapat menghemat waktu dan memastikan konsistensi. Tutorial ini akan memandu Anda menggunakan Aspose.Slides untuk Python guna menyimpan presentasi PowerPoint dalam tampilan Slide Master. Sempurna bagi pengembang yang ingin mengotomatiskan proses manajemen slide mereka.
@@ -130,11 +125,3 @@ A: Berinteraksi dengan komunitas melalui [Forum Aspose](https://forum.aspose.com
 - **Lisensi Sementara**: [Minta Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 
 Terjunlah ke dunia manajemen presentasi otomatis dengan Aspose.Slides untuk Python dan ubah cara Anda menangani slide. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convertir des fichiers PPT en HTML/PDF avec des polices personnalisées à l'aide d'Aspose.Slides pour Java
 
 Bienvenue dans ce guide complet sur l'utilisation d'Aspose.Slides pour Java pour convertir des présentations PowerPoint aux formats HTML et PDF tout en spécifiant une police standard par défaut. Que vous souhaitiez une typographie cohérente sur toutes les plateformes ou optimiser votre flux de gestion documentaire, ce tutoriel vous aidera à exploiter pleinement la puissance d'Aspose.Slides.
@@ -146,11 +141,3 @@ Essayez d’implémenter ces conversions dans vos projets ou explorez des foncti
 - **Télécharger:** Obtenez la bibliothèque à partir de [Communiqués de presse d'Aspose.Slides](https://releases.aspose.com/slides/java/).
 - **Licences d'achat et d'essai :** Visite [Page d'achat d'Aspose](https://purchase.aspose.com/buy) pour plus de détails.
 - **Soutien:** Contactez-nous via le [Forum d'assistance](https://forum.aspose.com/c/slides/11) si vous avez besoin d'aide.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

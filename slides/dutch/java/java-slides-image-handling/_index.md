@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides-afbeeldingsverwerking met Aspose.Slides voor Java
-
 
 Ben je klaar om je Java-dia's te verbeteren met verbluffende afbeeldingen? In dit artikel duiken we in de wereld van beeldverwerking met behulp van Aspose.Slides voor Java-tutorials. Of je nu een ervaren ontwikkelaar bent of net begint, deze uitgebreide gids leidt je stap voor stap door het proces.
 
@@ -50,11 +43,3 @@ Leer hoe je SVG-afbeeldingen toevoegt aan Java Slides met Aspose.Slides voor Jav
 Leer hoe je vectorgebaseerde SVG-afbeeldingen van externe bronnen toevoegt aan Java-dia's met Aspose.Slides. Maak verbluffende presentaties met hoogwaardige beelden.
 ### [SVG-afbeeldingsobject converteren naar een groep vormen in Java-dia's](./convert-svg-image-object-into-group-of-shapes-in-java-slides/)
 Leer hoe je SVG-afbeeldingen converteert naar een groep vormen in Java Slides met Aspose.Slides voor Java. Stapsgewijze handleiding met codevoorbeelden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

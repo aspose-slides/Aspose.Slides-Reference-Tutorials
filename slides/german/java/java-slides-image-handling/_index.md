@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java-Folienbildverarbeitung mit Aspose.Slides für Java
-
 
 Sind Sie bereit, Ihre Java-Folien mit beeindruckenden Bildern zu verbessern? In diesem Artikel tauchen wir mit Aspose.Slides für Java-Tutorials in die Welt der Bildbearbeitung ein. Egal, ob Sie ein erfahrener Entwickler sind oder gerade erst anfangen, dieser umfassende Leitfaden führt Sie Schritt für Schritt durch den Prozess.
 
@@ -50,11 +43,3 @@ Erfahren Sie, wie Sie mit Aspose.Slides für Java SVG-Bilder zu Java-Folien hinz
 Erfahren Sie, wie Sie mit Aspose.Slides vektorbasierte SVG-Bilder aus externen Ressourcen zu Java-Folien hinzufügen. Erstellen Sie beeindruckende Präsentationen mit hochwertigen Grafiken.
 ### [Konvertieren Sie SVG-Bildobjekte in eine Gruppe von Formen in Java-Folien](./convert-svg-image-object-into-group-of-shapes-in-java-slides/)
 Erfahren Sie, wie Sie SVG-Bilder mit Aspose.Slides für Java in eine Gruppe von Formen in Java Slides konvertieren. Schritt-für-Schritt-Anleitung mit Codebeispielen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

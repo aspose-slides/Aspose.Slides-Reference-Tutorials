@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menganimasikan Elemen Kategori di Slide Java
-
 
 ## Pengenalan Elemen Kategori Animasi di Slide Java
 
@@ -73,7 +66,6 @@ presentation.save(dataDir + "AnimatingCategoriesElements_out.pptx", SaveFormat.P
 
 Terakhir, simpan presentasi yang dimodifikasi dengan diagram animasi ke file baru. Ganti `"AnimatingCategoriesElements_out.pptx"` dengan nama file keluaran yang Anda inginkan.
 
-
 ## Source Code Lengkap Untuk Animasi Elemen Kategori di Java Slides
 ```java
 // Jalur ke direktori dokumen.
@@ -125,12 +117,3 @@ Ya, Anda dapat menerapkan animasi serupa ke jenis grafik lain dengan memodifikas
 ### Bagaimana cara mempelajari lebih lanjut tentang Aspose.Slides untuk Java?
 
 Untuk dokumentasi lengkap dan sumber daya tambahan, kunjungi [Referensi API Aspose.Slides untuk Java](https://reference.aspose.com/slides/java/)Anda juga dapat mengunduh perpustakaan dari [Di Sini](https://releases.aspose.com/slides/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

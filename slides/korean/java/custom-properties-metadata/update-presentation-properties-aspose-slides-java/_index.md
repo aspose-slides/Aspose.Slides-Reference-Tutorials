@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java를 사용하여 프레젠테이션 속성을 업데이트하는 방법
 
 ## 소개
@@ -209,11 +204,3 @@ Aspose.Slides를 사용할 때 최적의 성능을 보장하려면 다음 팁을
 ## 결론
 
 이 가이드를 따르면 Aspose.Slides Java를 사용하여 프레젠테이션 속성을 효율적으로 업데이트할 수 있습니다. 몇 개의 프레젠테이션을 관리하든 대량의 프레젠테이션을 처리하든, 이 도구는 프로세스를 간소화하여 시간을 절약하고 문서 전체의 일관성을 보장합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

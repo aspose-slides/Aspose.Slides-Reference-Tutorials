@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Klonování hlavních tvarů v PowerPointu pomocí Aspose.Slides pro .NET: Průvodce pro vývojáře
 
 ## Zavedení
@@ -193,11 +188,3 @@ Pro další čtení a zdroje:
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/slides/11)
 
 Nyní, když máte tyto znalosti, můžete začít klonovat tvary ve svých prezentacích v PowerPointu jako profesionál!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء مخططات الهيستوغرام في PowerPoint باستخدام Aspose.Slides لـ .NET
 ## مقدمة
 يُعد إنشاء تمثيلات مرئية للبيانات أمرًا أساسيًا في العروض التقديمية، وتُعدّ المدرجات التكرارية أدوات ممتازة لعرض توزيعات التكرار. قد يستغرق إنشاء هذه المخططات يدويًا في PowerPoint وقتًا طويلاً. يستفيد هذا البرنامج التعليمي من **Aspose.Slides لـ .NET**مكتبة فعّالة تُؤتمت إنشاء مخططات الهيستوغرام في عروض PowerPoint التقديمية. بدمج Aspose.Slides في سير عملك، ستوفر الوقت وتُحسّن جودة عرضك التقديمي.
@@ -129,11 +124,3 @@ series.DataPoints.AddDataPointForHistogramSeries(wb.GetCell(0, "A1", "Category 1
 - **نسخة تجريبية مجانية**:ابدأ بفترة تجريبية مجانية عبر [صفحة الإصدارات](https://releases.aspose.com/slides/net/)
 - **رخصة مؤقتة**:الحصول على ترخيص مؤقت للتقييم الموسع من خلال هذا [وصلة](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم**:التواصل مع المطورين الآخرين على [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

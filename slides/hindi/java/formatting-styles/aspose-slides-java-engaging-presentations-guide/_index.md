@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java का उपयोग करके आकर्षक प्रस्तुतियाँ बनाएँ: एक व्यापक मार्गदर्शिका
 
 ## परिचय
@@ -208,11 +203,3 @@ Aspose.Slides का उपयोग करते समय इष्टतम �
 ## अक्सर पूछे जाने वाले प्रश्न अनुभाग
 **प्रश्न 1: Java के लिए Aspose.Slides क्या है?**
 A1: यह एक मजबूत लाइब्रेरी है जो जावा अनुप्रयोगों को माइक्रोसॉफ्ट पावरपॉइंट की आवश्यकता के बिना प्रस्तुति दस्तावेजों को बनाने, हेरफेर करने और परिवर्तित करने में सक्षम बनाती है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

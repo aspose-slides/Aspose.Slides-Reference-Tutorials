@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Set Slide Sizes Using Aspose.Slides for Python
 
 Are you looking to programmatically customize the slide sizes of your PowerPoint presentations using Python? This comprehensive guide will walk you through setting slide sizes in PowerPoint files using Aspose.Slides for Python. By following this tutorial, you'll be able to tailor your presentation layouts precisely to your needs.
@@ -146,11 +141,3 @@ This tutorial covered setting slide sizes in PowerPoint using Aspose.Slides for 
 - [Free Trial and Temporary License](https://releases.aspose.com/slides/python-net/)
 
 Explore these resources to further enhance your presentation automation skills with Aspose.Slides for Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับข้อมูลที่มีประสิทธิภาพเกี่ยวกับรูปร่างและมุมเอียงใน PowerPoint
 
 ## การแนะนำ
@@ -66,11 +60,3 @@ Aspose.Slides รับประกันความเข้ากันได
 แน่นอนว่าคุณมีการควบคุมเต็มรูปแบบเหนือคุณสมบัติของเอฟเฟกต์เอียงและสามารถปรับแต่งได้ตามความต้องการของคุณ
 ### ฉันสามารถหาทรัพยากรและการสนับสนุนเพิ่มเติมสำหรับ Aspose.Slides ได้จากที่ใด
 คุณสามารถเยี่ยมชม [ฟอรั่ม Aspose.Slides](https://forum.aspose.com/c/slides/11) สำหรับคำถาม การสนับสนุน หรือแหล่งข้อมูลเพิ่มเติม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

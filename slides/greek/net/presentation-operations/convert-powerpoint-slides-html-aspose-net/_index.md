@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Μετατροπή PowerPoint σε HTML με το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -201,11 +196,3 @@ class CustomFormattingController : IHtmlFormattingController
 - Λήψη: [Σελίδα κυκλοφοριών](https://releases.aspose.com/slides/net/)
 - Αγορά: [Αγοράστε τώρα](https://purchase.aspose.com/buy)
 - Δωρεάν δοκιμή: [Δοκιμάστε το δωρεάν](https://purchase.aspose.com/trial)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

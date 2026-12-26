@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Μετατροπή PPTX σε HTML με σημειώσεις ομιλητή χρησιμοποιώντας το Aspose.Slides για Java: Ένας πλήρης οδηγός
 ## Εισαγωγή
 Μετατρέψτε τις παρουσιάσεις PowerPoint σας σε δυναμικές, διαδραστικές σελίδες HTML διατηρώντας παράλληλα τις σημειώσεις του ομιλητή άθικτες χρησιμοποιώντας το Aspose.Slides για Java. Αυτό το σεμινάριο θα σας καθοδηγήσει στη μετατροπή ενός αρχείου .pptx σε μορφή HTML που διατηρεί ενημερωτικές σχολιασμούς στο κάτω μέρος κάθε διαφάνειας.
@@ -110,11 +105,3 @@ A5: Ελέγξτε το `HtmlOptions` ρυθμίσεις και βεβαιωθε
 - **Υποστήριξη:** [Φόρουμ Κοινότητας Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 Με αυτόν τον οδηγό, είστε πλέον εξοπλισμένοι για να μετατρέψετε τις παρουσιάσεις σας απρόσκοπτα, διατηρώντας παράλληλα όλες τις κρίσιμες σημειώσεις άθικτες. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

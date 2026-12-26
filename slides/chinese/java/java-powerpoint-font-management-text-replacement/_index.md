@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint 字体管理和文本替换
 
 ## 介绍
@@ -43,11 +37,3 @@
 使用 Java 和 Aspose.Slides 轻松替换 PowerPoint 演示文稿中的字体。按照我们详细的指南，实现无缝的字体转换。
 ### [使用 Java 在 PowerPoint 中替换文本](./replace-text-powerpoint-java/)
 了解如何使用 Aspose.Slides for Java 替换 PowerPoint 演示文稿中的文本。按照本分步指南，自动更新您的演示文稿。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Výukové programy pro tvorbu grafů a diagramů v PowerPointu s Aspose.Slides v Pythonu
 
 Vizualizace dat v PowerPointu s našimi komplexními tutoriály o grafech Aspose.Slides pro Python. Tyto praktické průvodce vám ukážou, jak vytvářet různé typy grafů, přizpůsobovat prvky grafů, formátovat vizuální komponenty a pracovat s dynamickými zdroji dat. Každý tutoriál poskytuje podrobné příklady kódu v Pythonu pro implementaci profesionálně vypadajících grafů, které efektivně vizualizují vaše data a vylepšují analytické možnosti vašich aplikací v Pythonu založených na PowerPointu.
@@ -251,11 +246,3 @@ Naučte se, jak efektivně načítat zdroje dat grafů z prezentací v PowerPoin
 - [Stáhnout Aspose.Slides pro Python-net](https://releases.aspose.com/slides/python-net/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

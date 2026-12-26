@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie prezentacji PowerPoint z TextBox w Aspose.Slides dla .NET
 
 Aspose.Slides dla .NET to potężne API, które pozwala deweloperom tworzyć, modyfikować i konwertować prezentacje PowerPoint bez konieczności korzystania z programu Microsoft PowerPoint. Ten przykład pokazuje, jak utworzyć prezentację z niestandardowym polem tekstowym, zastosować formatowanie i zapisać ją jako plik PPTX.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/apply-inner-shadow" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrukcje instalacji
 
 1. Instalacja za pomocą Menedżera pakietów NuGet:
@@ -42,11 +31,3 @@ Aspose.Slides dla .NET to potężne API, które pozwala deweloperom tworzyć, mo
 
 - [Dokumentacja Aspose.Slides dla .NET](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides dla .NET API Reference](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ url: /ru/java/animations-transitions/
 weight: 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание анимации текста в стиле машинки и установка уровня масштабирования в Java
 
 Если вам нужно программно добавить привлекающие внимание эффекты текста в стиле машинки **и** управлять масштабом просмотра PowerPoint‑файла, вы попали по нужному руководству. В этом гайде мы пройдемся по тому, как Aspose.Slides for Java позволяет анимировать текст посимвольно, регулировать масштаб слайда и связывать эти действия плавными переходами между слайдами — всё без ручного открытия PowerPoint.
@@ -257,11 +253,3 @@ for (IChartSeries series : chart.getChartData().getSeries()) {
 - [Как анимировать текст по буквам в Java с Aspose.Slides – полное руководство](/slides/java/animations-transitions/animate-text-by-letter-aspose-slides-java/)
 - [Установка уровней масштабирования PowerPoint Aspose Slides Java](/slides/java/animations-transitions/set-zoom-levels-powerpoint-aspose-slides-java/)
 - [Продвинутые анимации слайдов Aspose Slides Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

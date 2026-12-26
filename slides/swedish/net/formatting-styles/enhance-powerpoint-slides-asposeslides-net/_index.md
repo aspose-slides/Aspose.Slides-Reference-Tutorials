@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Förbättra PowerPoint-bilder med Aspose.Slides .NET: Lägg till och formatera bildramar
 
 ## Hur man lägger till och formaterar en bildram i PowerPoint med hjälp av Aspose.Slides för .NET
@@ -173,11 +168,3 @@ För vidare lärande och stöd:
 - **Gratis provperiod:** [Kom igång](https://releases.aspose.com/slides/net/)
 - **Tillfällig licens:** [Ansök om en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum:** [Aspose Community Support](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

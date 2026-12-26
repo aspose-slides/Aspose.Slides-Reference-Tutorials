@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Benutzerdefinierte nummerierte Aufzählungslisten in PowerPoint mit Aspose.Slides für Python
 
 ## Einführung
@@ -111,11 +106,3 @@ Speichern Sie abschließend Ihre konfigurierte Präsentation:
 ```python
 # Speichern Sie die Präsentation\presentation.save("IHR_AUSGABEVERZEICHNIS/text_set_custom_bullets_number_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

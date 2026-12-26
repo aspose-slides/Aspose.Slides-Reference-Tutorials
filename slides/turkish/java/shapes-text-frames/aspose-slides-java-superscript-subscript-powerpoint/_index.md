@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java Kullanarak PowerPoint'te Üst Simge ve Alt Simge Metninde Ustalaşma
 
 ## giriiş
@@ -219,12 +214,3 @@ Sunumlarınızı bir üst seviyeye taşımaya hazır mısınız? Bir sonraki pro
 ## Ek Kaynaklar
 - [Aspose.Slides Belgeleri](https://docs.aspose.com/slides/java/)
 - [Java Geliştirme Ortamı Kurulum Kılavuzu](https://www.oracle.com/java/technologies/javase-jdk11-downloads.html)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

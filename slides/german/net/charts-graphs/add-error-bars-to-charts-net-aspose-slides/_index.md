@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So fügen Sie mit Aspose.Slides Fehlerbalken zu .NET-Diagrammen hinzu
 
 ## Einführung
@@ -155,11 +150,3 @@ In diesem Tutorial haben wir untersucht, wie Sie mit Aspose.Slides Fehlerbalken 
 - **Herunterladen:** Holen Sie sich die neueste Version von [Aspose-Veröffentlichungen](https://releases.aspose.com/slides/net/)
 - **Kauf oder kostenlose Testversion:** Starten Sie mit einer kostenlosen Testversion unter [Aspose Kauf](https://purchase.aspose.com/buy)
 - **Unterstützung:** Brauchen Sie Hilfe? Besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

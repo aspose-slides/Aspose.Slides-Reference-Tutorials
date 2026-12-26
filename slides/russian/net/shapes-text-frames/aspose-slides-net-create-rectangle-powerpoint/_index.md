@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание прямоугольника в PowerPoint с помощью Aspose.Slides .NET: пошаговое руководство
 
 ## Введение
@@ -199,11 +194,3 @@ license.SetLicense("Path to your license file");
 - **Бесплатная пробная версия**: [Получите бесплатную пробную версию Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Временная лицензия**: [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум Aspose.Slides](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

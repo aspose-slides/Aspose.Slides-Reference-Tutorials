@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides – Eingebettete Videos in .NET-Präsentationen hinzufügen
 
 ## Einführung
@@ -83,11 +77,3 @@ Absolut! Passen Sie die Parameter in `AddVideoFrame(x, y, width, height, video)`
 Die Anzahl der eingebetteten Videos wird normalerweise durch die Kapazität Ihrer Präsentationssoftware begrenzt.
 ### Wie kann ich weitere Hilfe erhalten oder meine Erfahrungen teilen?
 Besuchen Sie die [Aspose.Slides-Forum](https://forum.aspose.com/c/slides/11) für Community-Support und Diskussionen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

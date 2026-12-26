@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides .NET 在簡報中新增散佈圖：逐步指南
 
 ## 介紹
@@ -190,11 +185,3 @@ pres.Save(YOUR_DOCUMENT_DIRECTORY + "\AsposeChart_out.pptx", SaveFormat.Pptx);
 
 ## 結論
 現在，您已成功使用 Aspose.Slides for .NET 將散佈圖新增至您的簡報。繼續探索庫中可用的其他功能和自訂功能，以增強您的資料視覺化技能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

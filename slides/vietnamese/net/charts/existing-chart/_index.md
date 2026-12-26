@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sửa đổi biểu đồ trong PowerPoint bằng Aspose.Slides
 
 Aspose.Slides for .NET cung cấp các API mạnh mẽ để tạo và sửa đổi các bài thuyết trình PowerPoint theo chương trình. Ví dụ này trình bày cách làm việc với biểu đồ trong các bài thuyết trình hiện có bằng cách cập nhật dữ liệu biểu đồ, thêm chuỗi mới và thay đổi loại biểu đồ - tất cả mà không cần cài đặt Microsoft PowerPoint.
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/charts/existing-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Hướng dẫn cài đặt
 
@@ -45,11 +33,3 @@ Aspose.Slides for .NET cung cấp các API mạnh mẽ để tạo và sửa đ�
 
 - [Aspose.Slides cho Tài liệu .NET](https://docs.aspose.com/slides/net/)
 - [Tài liệu tham khảo API Aspose.Slides cho .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

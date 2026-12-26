@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında GIF'e Dönüştürme
-
 
 ## Java Slaytlarında GIF'e Dönüştürmeye Giriş
 
@@ -119,11 +112,3 @@ Evet, Java için Aspose.Slides toplu dönüştürme görevleri için oldukça uy
 ### Aspose.Slides for Java kütüphanesine nereden ulaşabilirim?
 
 Aspose.Slides for Java'yı Aspose web sitesinden indirebilirsiniz: [Java için Aspose.Slides'ı indirin](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

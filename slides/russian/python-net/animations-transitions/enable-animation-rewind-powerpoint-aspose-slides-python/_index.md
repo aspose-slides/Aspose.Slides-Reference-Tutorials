@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как включить перемотку анимации в PowerPoint с помощью Aspose.Slides для Python
 
 ## Освоение Aspose.Slides для Python: включение перемотки анимации на слайдах PowerPoint
@@ -112,11 +107,3 @@ effect.timing.rewind = True
 ```python
 # Сохраните измененную презентацию\presentation.save(YOUR_OUTPUT_DIRECTORY + "AnimationRewind-out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

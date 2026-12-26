@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Export HTML Text from PowerPoint Slides with Aspose.Slides .NET
 
 ## Introduction
@@ -173,11 +168,3 @@ A: Check the text formatting and styling in your original presentation. Some sty
 - **Support Forum**: [Ask Questions](https://forum.aspose.com/c/slides/11)
 
 Explore these resources to enhance your understanding and capabilities with Aspose.Slides. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать форматированный эллипс в PowerPoint
 
 ## Введение
@@ -103,11 +97,3 @@ Aspose.Slides для Java — это мощная библиотека, кото
 Подробную документацию вы можете найти на Aspose.Slides для Java. [страница документации](https://reference.aspose.com/slides/java/).
 ### Доступна ли поддержка для Aspose.Slides?
 Да, Aspose предлагает поддержку через своих [форум](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java で魅力的なプレゼンテーションを作成する
 
 今日のデジタル世界では、視覚的に魅力的でインタラクティブなプレゼンテーションを作成することが、聴衆を効果的に惹きつけるために不可欠です。この包括的なガイドでは、 **Aspose.Slides for Java** プレゼンテーション プロジェクトにアニメーションや図形を追加して、よりダイナミックで魅力的なものにすることができます。
@@ -229,11 +224,3 @@ try {
 - 「Aspose.Slides for Java」
 - 「Javaプレゼンテーション」
 - 「ダイナミックスライド」
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

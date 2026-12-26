@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用して PowerPoint スライドのノートのサムネイルを作成する
 
 今日のめまぐるしく変化するデジタル世界では、視覚的に魅力的で情報量の多いプレゼンテーションを作成することが不可欠です。プレゼンテーションスライドの効果を高める上で、見落とされがちですが、非常に重要な要素の一つが、スライドノートをサムネイルとして効果的に活用することです。このチュートリアルでは、Aspose.Slides for Java を活用して、PowerPoint スライドに関連付けられたノートからサムネイル画像を作成する方法を説明します。
@@ -158,11 +153,3 @@ A: 特定のバージョン要件については、Aspose.Slides ドキュメン
 - **サポート**： [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 このガイドに従えば、Aspose.Slides for Java を使ってプレゼンテーションを効果的に活用できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

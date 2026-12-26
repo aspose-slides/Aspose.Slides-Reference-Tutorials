@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir les valeurs de hauteur de police locales dans PowerPoint à l'aide de Java
 
 ## Introduction
@@ -73,11 +67,3 @@ Oui, vous pouvez obtenir un essai gratuit [ici](https://releases.aspose.com/).
 Pour obtenir de l'aide, visitez le [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### Où puis-je acheter une licence pour Aspose.Slides pour Java ?
 Vous pouvez acheter une licence [ici](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

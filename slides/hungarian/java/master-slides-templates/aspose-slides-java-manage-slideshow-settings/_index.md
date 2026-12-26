@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides mesterképzés Java-hoz: Diavetítés-beállítások és -sablonok hatékony kezelése
 
 ## Bevezetés
@@ -193,11 +188,3 @@ Az Aspose.Slides használatakor az optimális teljesítmény érdekében vegye f
 
 ## Következtetés
 Ebben az oktatóanyagban megtanultad, hogyan kezelheted hatékonyan a diavetítés beállításait az Aspose.Slides for Java segítségével. Az időzítések és tollszínek konfigurálásától a diák klónozásán át a meghatározott megjelenítési tartományok beállításáig ezek a technikák lehetővé teszik a fejlesztők számára a prezentációk minőségének és az automatizálás javítását.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

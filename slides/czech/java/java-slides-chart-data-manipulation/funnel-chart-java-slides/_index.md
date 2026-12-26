@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trychtýřový graf v Javě Slides
-
 
 ## Úvod do vytváření trychtýřového grafu v Aspose.Slides pro Javu
 
@@ -145,11 +138,3 @@ Polohu a velikost trychtýřového grafu můžete upravit úpravou souřadnic a 
 ### Mohu exportovat graf do různých formátů, například PDF nebo obrázku?
 
 Ano, Aspose.Slides pro Javu umožňuje exportovat prezentaci s trychtýřovým grafem do různých formátů, včetně PDF, obrazových formátů a dalších. Můžete použít `SaveFormat` možnosti pro určení požadovaného výstupního formátu při ukládání prezentace.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

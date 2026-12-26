@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides Bölümü Yakınlaştırma - Sunumlarınızı Geliştirin
 
 ## giriiş
@@ -78,11 +72,3 @@ Kesinlikle! Bölüm yakınlaştırma çerçevesinin boyutları, konumu ve stili 
 Evet, Aspose.Slides'ın özelliklerini kullanarak keşfedebilirsiniz. [ücretsiz deneme](https://releases.aspose.com/).
 ### Aspose.Slides ile ilgili sorgular için desteği nereden alabilirim?
 Herhangi bir destek veya soru için şu adresi ziyaret edin: [Aspose.Slides forumu](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

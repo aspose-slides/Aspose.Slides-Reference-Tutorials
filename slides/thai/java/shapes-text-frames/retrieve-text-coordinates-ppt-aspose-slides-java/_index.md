@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ดึงข้อมูลพิกัดส่วนข้อความในสไลด์ PowerPoint โดยใช้ Aspose.Slides สำหรับ Java
 
 ## การแนะนำ
@@ -146,11 +141,3 @@ if (presentation != null) presentation.dispose();
 - **ดาวน์โหลด:** เข้าถึงห้องสมุดได้จาก [การเปิดตัว Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **การซื้อและการออกใบอนุญาต:** เรียนรู้เพิ่มเติมเกี่ยวกับการซื้อและใบอนุญาตได้ที่ [การซื้อ Aspose](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี:** เริ่มทดลองใช้งานฟรีด้วย [ใบอนุญาตชั่วคราว Aspose](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

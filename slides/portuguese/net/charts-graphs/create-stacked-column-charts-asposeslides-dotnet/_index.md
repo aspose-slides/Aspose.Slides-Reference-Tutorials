@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como criar um gráfico de colunas empilhadas baseado em porcentagem usando Aspose.Slides para .NET
 
 ## Introdução
@@ -186,11 +181,3 @@ R2: Ele suporta vários gráficos, como pizza, barras, colunas, linhas e muito m
 
 **T3: Como começar a usar o Aspose.Slides para .NET?**
 R3: Instale a biblioteca usando o NuGet ou a CLI .NET conforme descrito acima. Siga nossa documentação para criar seu primeiro gráfico.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -45,11 +45,6 @@ url: /hu/java/charts-graphs/aspose-slides-java-chart-creation-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Klaszterezett oszlopdiagram létrehozása Java-ban az Aspose.Slides segítségével
 
 ## Hogyan hozzunk létre diagramot Java-ban: Bevezetés
@@ -258,12 +253,3 @@ A: Töltse be újra a prezentációt a `new Presentation("file.pptx")` segítsé
 - [Hogyan hozzunk létre halmozott oszlopdiagramot Java-ban az Aspose.Slides segítségével – Átfogó útmutató](/slides/java/charts-graphs/aspose-slides-java-stacked-column-charts/)
 - [Hogyan hozzunk létre diagramot Java-ban az Aspose.Slides segítségével – A diagramkészítés és validálás elsajátítása](/slides/java/charts-graphs/aspose-slides-chart-creation-validation-java/)
 - [Diagramok létrehozása és formázása Java-ban az Aspose.Slides használatával: Átfogó útmutató](/slides/java/charts-graphs/create-format-charts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

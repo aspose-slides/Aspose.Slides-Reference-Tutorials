@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Blob-afbeelding toevoegen aan presentatie in Java-dia's
-
 
 ## Inleiding tot het toevoegen van een blob-afbeelding aan een presentatie in Java-dia's
 
@@ -141,11 +134,3 @@ U kunt de positie en de grootte van de toegevoegde Blob-afbeelding aanpassen doo
 ### Is Aspose.Slides geschikt voor geavanceerde PowerPoint-automatiseringstaken?
 
 Absoluut! Aspose.Slides biedt geavanceerde mogelijkheden voor PowerPoint-automatisering, waaronder het maken, wijzigen en extraheren van dia's. Het is een krachtige tool voor het stroomlijnen van je PowerPoint-taken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

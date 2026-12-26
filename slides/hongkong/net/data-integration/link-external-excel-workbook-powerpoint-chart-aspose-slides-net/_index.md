@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides .NET 將外部 Excel 工作簿連結到 PowerPoint 圖表
 
 ## 介紹
@@ -173,11 +168,3 @@ A4：常見問題包括檔案路徑錯誤或資料未更新。檢查路徑的正
 
 **問題 5：如何處理連結到簡報的包含許多資料集的大型 Excel 檔案？**
 A5：為了優化效能，請考慮將大量資料集拆分到多個工作簿中，並且僅將必要的工作表連結到每個圖表。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

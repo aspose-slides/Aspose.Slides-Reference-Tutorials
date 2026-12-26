@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Nastavení prezentace do režimu pouze pro čtení pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -142,11 +137,3 @@ Připraveni na další? Zkuste implementovat další nastavení ochrany pomocí 
 - **Fórum podpory:** [Podpora Aspose](https://forum.aspose.com/c/slides/11)
 
 Pochopením těchto kroků a zdrojů budete dobře vybaveni k efektivní správě zabezpečení prezentací s Aspose.Slides pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

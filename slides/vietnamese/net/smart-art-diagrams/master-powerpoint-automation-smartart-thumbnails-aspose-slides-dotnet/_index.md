@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động tạo hình thu nhỏ SmartArt của PowerPoint với Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -162,11 +157,3 @@ Bạn đã sẵn sàng nâng cao kỹ năng tự động hóa PowerPoint của m
 - **Diễn đàn hỗ trợ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Hãy bắt đầu tự động hóa bài thuyết trình PowerPoint của bạn ngay hôm nay và khai thác toàn bộ tiềm năng của Aspose.Slides dành cho .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

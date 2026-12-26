@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak převést PowerPoint do PDF se specifickými požadavky pomocí Aspose.Slides v Javě
 
 V dnešní digitální krajině je převod prezentací PowerPoint (PPTX) do univerzálně dostupných formátů PDF nezbytný. Ať už zajišťujete shodu s předpisy nebo kompatibilitu napříč platformami, tato příručka vám ukáže, jak pomocí nástroje Aspose.Slides pro Javu převést soubory PPTX do kompatibilních PDF.
@@ -171,11 +166,3 @@ Nyní jste se naučili, jak převádět prezentace PowerPointu do PDF s určitý
 - **Bezplatná zkušební verze**https://releases.aspose.com/slides/java/
 - **Dočasná licence**https://purchase.aspose.com/temporary-license/
 - **Podpora**https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

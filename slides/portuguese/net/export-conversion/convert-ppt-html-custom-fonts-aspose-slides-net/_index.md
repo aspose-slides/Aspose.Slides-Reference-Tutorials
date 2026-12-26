@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como salvar uma apresentação em HTML com fontes personalizadas usando Aspose.Slides .NET
 
 ## Introdução
@@ -154,11 +149,3 @@ Pronto para experimentar? Explore os recursos abaixo e comece a implementar suas
 - [Fórum de Suporte](https://forum.aspose.com/c/slides/11)
 
 Embarque em sua jornada com o Aspose.Slides para .NET hoje mesmo e transforme a maneira como você gerencia conversões de apresentações com confiança!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

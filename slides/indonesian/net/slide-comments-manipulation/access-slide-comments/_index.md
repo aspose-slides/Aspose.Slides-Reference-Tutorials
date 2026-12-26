@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengakses Komentar Slide menggunakan Aspose.Slides
-
 
 Dalam dunia presentasi yang dinamis dan interaktif, mengelola komentar dalam slide Anda dapat menjadi bagian penting dari proses kolaborasi. Aspose.Slides untuk .NET menyediakan solusi yang tangguh dan serbaguna untuk mengakses dan memanipulasi komentar slide, sehingga meningkatkan alur kerja presentasi Anda. Dalam panduan langkah demi langkah ini, kita akan mempelajari proses mengakses komentar slide menggunakan Aspose.Slides untuk .NET.
 
@@ -120,11 +113,3 @@ Anda dapat mengakses dokumentasi di [referensi.aspose.com/slides/net/](https://r
 
 ### Bisakah saya membeli lisensi Aspose.Slides untuk .NET?
 Ya, Anda dapat membeli lisensi untuk Aspose.Slides untuk .NET dari [tautan ini](https://purchase.aspose.com/buy) untuk membuka potensi penuh perpustakaan dalam proyek Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

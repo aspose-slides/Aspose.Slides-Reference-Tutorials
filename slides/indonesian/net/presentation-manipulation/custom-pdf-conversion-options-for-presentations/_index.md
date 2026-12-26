@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opsi Konversi PDF Kustom untuk Presentasi
-
 
 Dalam dunia manajemen dan manipulasi dokumen, Aspose.Slides for .NET menonjol sebagai alat yang hebat untuk bekerja dengan presentasi. Alat ini memungkinkan Anda mengonversi presentasi ke berbagai format, termasuk PDF, dengan tingkat kustomisasi yang tinggi. Dalam tutorial langkah demi langkah ini, kita akan menjelajahi cara menggunakan Aspose.Slides for .NET untuk melakukan konversi PDF kustom. Jadi, ambil perlengkapan pengkodean Anda, dan mari kita mulai!
 
@@ -102,11 +95,3 @@ Ya, lisensi sementara tersedia untuk kenyamanan Anda. Temukan informasi lebih la
 Untuk pertanyaan teknis atau terkait penggunaan, Anda dapat mengunjungi forum komunitas Aspose untuk mendapatkan dukungan [Di Sini](https://forum.aspose.com/).
 
 Sekarang setelah Anda memiliki pengetahuan untuk melakukan konversi PDF khusus, lanjutkan dan buka kemungkinan baru dalam manajemen dokumen dengan Aspose.Slides untuk .NET! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

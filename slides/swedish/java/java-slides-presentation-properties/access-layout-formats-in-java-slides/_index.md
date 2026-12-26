@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Åtkomst till layoutformat i Java Slides
-
 
 ## Introduktion till Access-layoutformat i Java Slides
 
@@ -146,11 +139,3 @@ IShape shape = layoutSlide.getShapes().get_Item(0); // Åtkomst till den första
 ```
 
 Du kan sedan använda `IFillFormat` och `ILineFormat` metoder som visas i de tidigare svaren för att ändra formens fyllnings- och linjeformat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

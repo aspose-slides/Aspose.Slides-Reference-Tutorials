@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export HTML textu v PowerPointu pomocí Javy
 
 ## Zavedení
@@ -86,11 +80,3 @@ Ano, pro exportní operace můžete snímky specifikovat podle indexu nebo rozsa
 Ano, k používání Aspose.Slides v komerčních aplikacích potřebujete platnou licenci.
 ### Kde najdu další příklady a dokumentaci k Aspose.Slides?
 Navštivte [Dokumentace k Aspose.Slides pro Javu](https://reference.aspose.com/slides/java/) pro komplexní průvodce a reference API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

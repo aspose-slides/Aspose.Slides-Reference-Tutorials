@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить режим макета в Java Slides
-
 
 ## Введение в установку режима макета в Java Slides
 
@@ -103,11 +96,3 @@ finally
 ### Где я могу найти более подробную информацию об Aspose.Slides для Java?
 
 Более подробную информацию об Aspose.Slides для Java можно найти в [документация](https://reference.aspose.com/slides/java/). Он содержит подробные справочные материалы по API и примеры, которые помогут вам эффективно работать со слайдами и диаграммами в Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

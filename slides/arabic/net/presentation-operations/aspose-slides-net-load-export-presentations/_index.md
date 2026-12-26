@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Slides .NET: تحميل وتصدير العروض التقديمية بكفاءة
 ## مقدمة
 قد تكون إدارة ملفات العروض التقديمية أمرًا صعبًا، خاصةً عند التعامل مع أنماط خطوط غير متناسقة عبر أنظمة مختلفة. يوضح هذا البرنامج التعليمي كيفية استخدام **Aspose.Slides لـ .NET** لتحميل العروض التقديمية بخطوط افتراضية محددة وتصديرها بتنسيقات متنوعة بسلاسة. سواء كنت تُعدّ شرائح لجمهور عالمي أو تضمن الاتساق عبر منصات متعددة، ستُحسّن هذه الميزات سير عملك.
@@ -154,11 +149,3 @@ pptx.Save(xpsOutputDir + "/output_out.xps", SaveFormat.Xps);
 - **منتدى الدعم**: [دعم مجتمع Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 ابدأ رحلتك لإتقان إدارة العروض التقديمية باستخدام Aspose.Slides لـ .NET اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

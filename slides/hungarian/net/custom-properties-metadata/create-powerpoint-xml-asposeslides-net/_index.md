@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint prezentációk létrehozása és exportálása XML formátumban az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -102,11 +97,3 @@ using (Presentation pres = new Presentation())
     // Mentse el a prezentációt egy fájlba
     pres.Save("output.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanarak PowerPoint Sunumlarını Özel Boyutlarla TIFF'e Dönüştürün
 
 PowerPoint sunumlarını yüksek çözünürlüklü TIFF görüntülerine dönüştürmek, paylaşma, arşivleme ve yazdırma amaçları için önemlidir. Bu eğitim, sunumlarınızı özel boyutlarla TIFF formatına dönüştürmek için Aspose.Slides for Python'ı kullanmanızda size rehberlik eder. Görüntü kalitesini yönetmeyi, düzen notları ve yorumları eklemeyi ve dönüştürme performansını optimize etmeyi öğreneceksiniz.
@@ -105,11 +100,3 @@ Son olarak sununuzu TIFF dosyası olarak kaydedin:
         # Çıktı dizinini ve dosya adını belirtin
         pres.save("YOUR_OUTPUT_DIRECTORY/convert_to_tiff_custom_size_out.tiff\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

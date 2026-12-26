@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vkládání ZIP souborů do PowerPointu pomocí Aspose.Slides v Javě
 
 dnešním světě založeném na datech může bezproblémová integrace souborů do prezentací zefektivnit pracovní postupy a zlepšit spolupráci. Tato komplexní příručka vás provede procesem vkládání souboru ZIP jako objektu OLE do snímku aplikace PowerPoint pomocí Aspose.Slides pro Javu – výkonné knihovny, která poskytuje rozsáhlé funkce pro práci se soubory PowerPoint v aplikacích Java.
@@ -205,12 +200,3 @@ Ujistěte se, že je použita správná cesta k souboru a typ MIME, a zkontroluj
 - [Bezplatná zkušební verze](https://releases.aspose.com/slides/java/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license)
 - [Prozkoumejte funkce](https://products.aspose.com/slides)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

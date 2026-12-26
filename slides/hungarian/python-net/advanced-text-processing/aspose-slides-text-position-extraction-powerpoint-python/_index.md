@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Szövegpozíciók kinyerése PowerPointból az Aspose.Slides használatával Pythonban
 
 ## Bevezetés
@@ -162,11 +157,3 @@ Készen állsz a mélyebb elmélyülésre? Próbáld ki ezt a megoldást egy Pow
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Ezzel az oktatóanyaggal hatékonyan kezelheted a szövegpozíciókat a PowerPoint diákon. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

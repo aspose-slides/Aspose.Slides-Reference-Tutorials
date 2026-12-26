@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagram entitások Java diákban
-
 
 ## Bevezetés a Java diák diagramentitásaiba
 
@@ -309,11 +302,3 @@ Igen, az Aspose.Slides Java-ban támogatja a 3D-s diagramok létrehozását. Be�
 ### Kompatibilis az Aspose.Slides for Java a legújabb Java verziókkal?
 
 Igen, az Aspose.Slides for Java rendszeresen frissül, hogy támogassa a legújabb Java verziókat, és kompatibilitást biztosít a Java környezetek széles skáláján.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

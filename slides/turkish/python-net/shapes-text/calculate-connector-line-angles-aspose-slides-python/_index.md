@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanarak PowerPoint'te Bağlayıcı Çizgi Açılarını Hesaplayın
 ## giriiş
 Bir PowerPoint sunumunda bağlayıcı çizgilerin kesin açılarını belirleme zorluğuyla hiç karşılaştınız mı? İster slayt tasarımlarını otomatikleştirin ister dinamik sunumlar oluşturun, doğru araçlar olmadan bu açıları doğru bir şekilde hesaplamak göz korkutucu olabilir. **Python için Aspose.Slides**—bu süreci kolaylıkla basitleştiren sağlam bir kütüphane.
@@ -155,11 +150,3 @@ Bu öğreticiyi takip ederek, Python için Aspose.Slides ile bağlayıcı çizgi
    - Bu eğitimde çizgiler ve bağlayıcılar üzerinde duruluyor; diğer şekiller farklı yaklaşımlar gerektirebilir.
 4. **Bunu diğer sistemlerle nasıl entegre edebilirim?**
    - Python kütüphanelerini şu şekilde kullanın: `requests` veya `smtplib` Hesaplanan verileri dış uygulamalarla paylaşmak.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

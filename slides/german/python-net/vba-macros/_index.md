@@ -5,11 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint VBA-Makroverwaltungs-Tutorials für Aspose.Slides Python
 
 Meistern Sie die VBA-Makroverarbeitung mit unseren ausführlichen Aspose.Slides-Tutorials für Python-Entwickler. Diese umfassenden Anleitungen zeigen, wie Sie VBA-Projekte und Makros in PowerPoint-Präsentationen programmatisch extrahieren, speichern, ändern und verwalten. Jedes Tutorial enthält funktionierende Python-Codebeispiele für gängige Makroverwaltungsszenarien. So erstellen Sie Anwendungen, die Präsentationen mit Automatisierungscode effektiv verarbeiten und gleichzeitig die erforderlichen Sicherheitskontrollen gewährleisten.
@@ -35,11 +30,3 @@ Erfahren Sie, wie Sie VBA-Makros aus PowerPoint-Präsentationen mit Aspose.Slide
 - [Laden Sie Aspose.Slides für Python-net herunter](https://releases.aspose.com/slides/python-net/)
 - [Kostenloser Support](https://forum.aspose.com/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

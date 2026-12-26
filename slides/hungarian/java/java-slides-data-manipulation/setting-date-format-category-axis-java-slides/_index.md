@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dátumformátum beállítása a kategóriatengelyhez Java diákban
-
 
 ## Bevezetés a kategóriatengely dátumformátumának beállításába Java diákban
 
@@ -147,11 +140,3 @@ Igen, ugyanazon prezentáción belül különböző diagramokban különböző d
 ### Hogyan adhatok hozzá több adatpontot a diagramhoz?
 
 További adatpontok hozzáadásához a diagramhoz használja a `getDataPoints().addDataPointForLineSeries` metódust az adatsorokon, és adja meg az adatértékeket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

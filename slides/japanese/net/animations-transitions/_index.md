@@ -5,11 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET 向け PowerPoint アニメーションとトランジションのチュートリアル
 
 アニメーションチュートリアルでは、Aspose.Slides for .NET を用いたダイナミックなプレゼンテーションの作成方法を解説します。スライドのトランジションの実装、開始・終了エフェクトの適用、カスタムアニメーションシーケンスの作成、タイミングとトリガーのプログラムによる制御など、詳細なガイドが用意されています。各チュートリアルには、一般的なアニメーションシナリオに対応した実用的な C# コード例が含まれており、プロフェッショナルなモーションエフェクトを備えた魅力的でインタラクティブな PowerPoint プレゼンテーションを作成するアプリケーションの構築に役立ちます。
@@ -71,11 +66,3 @@ Aspose.Slides for .NET を使用して PowerPoint プレゼンテーションで
 - [Aspose.Slides for Net をダウンロード](https://releases.aspose.com/slides/net/)
 - [無料サポート](https://forum.aspose.com/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

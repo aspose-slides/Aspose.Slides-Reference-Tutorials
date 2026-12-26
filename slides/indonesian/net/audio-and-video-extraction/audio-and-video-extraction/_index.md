@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai Ekstraksi Audio dan Video dengan Aspose.Slides untuk .NET
-
 
 ## Perkenalan
 
@@ -143,12 +136,3 @@ Untuk dukungan teknis dan diskusi komunitas, Anda dapat mengunjungi Aspose.Slide
 
 ### Tugas apa lagi yang dapat saya lakukan dengan Aspose.Slides untuk .NET?
 Aspose.Slides untuk .NET menyediakan berbagai fitur, termasuk membuat, memodifikasi, dan mengonversi presentasi PowerPoint. Anda dapat menjelajahi dokumentasi untuk detail selengkapnya: [Dokumentasi Aspose.Slides untuk .NET](https://reference.aspose.com/slides/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

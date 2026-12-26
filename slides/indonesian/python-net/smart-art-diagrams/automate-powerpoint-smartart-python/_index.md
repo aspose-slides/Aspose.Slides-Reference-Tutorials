@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Otomatiskan Pembuatan dan Modifikasi SmartArt PowerPoint dengan Python Menggunakan Aspose.Slides
 ## Perkenalan
 Ingin meningkatkan presentasi PowerPoint Anda dengan mengotomatiskan grafik SmartArt? Tutorial ini akan memandu Anda menggunakan Aspose.Slides untuk Python, pustaka canggih yang menyederhanakan otomatisasi Microsoft Office. Di akhir panduan ini, Anda akan mengetahui cara menambahkan dan memodifikasi simpul dalam diagram SmartArt dengan mudah.
@@ -135,11 +130,3 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengotomatiskan pembua
 - **Uji Coba Gratis:** [Uji Coba Gratis Aspose](https://releases.aspose.com/slides/python-net/)
 - **Lisensi Sementara:** [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung:** [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Toegang tot en identificatie van SmartArt-indelingen in PowerPoint met behulp van Java met Aspose.Slides
 
 ## Invoering
@@ -166,11 +161,3 @@ A: Optimaliseer door bronnen zorgvuldig te beheren en overweeg waar mogelijk bat
 - **Gratis proefperiode**: [Gratis proefperiode starten](https://releases.aspose.com/slides/java/)
 - **Tijdelijke licentie**: [Tijdelijke licentie verkrijgen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

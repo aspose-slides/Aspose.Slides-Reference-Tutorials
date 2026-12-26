@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställa in datumformat för kategoriaxeln i Java Slides
-
 
 ## Introduktion till att ställa in datumformat för kategoriaxeln i Java-bilder
 
@@ -147,11 +140,3 @@ Ja, du kan ställa in olika datumformat för kategoriaxlar i olika diagram inom 
 ### Hur lägger jag till fler datapunkter i diagrammet?
 
 För att lägga till fler datapunkter i diagrammet, använd `getDataPoints().addDataPointForLineSeries` metoden på dataserien och ange datavärdena.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

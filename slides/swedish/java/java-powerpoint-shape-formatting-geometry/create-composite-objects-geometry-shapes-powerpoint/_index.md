@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa sammansatta objekt i geometriska former
 
 ## Introduktion
@@ -103,11 +97,3 @@ Ja, men du måste köpa en licens. Du hittar mer information på [köpsida](http
 Ja, du kan ladda ner en gratis provversion från [här](https://releases.aspose.com/).
 ### Var kan jag hitta mer dokumentation och support?
 Kolla in [dokumentation](https://reference.aspose.com/slides/java/) och [supportforum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

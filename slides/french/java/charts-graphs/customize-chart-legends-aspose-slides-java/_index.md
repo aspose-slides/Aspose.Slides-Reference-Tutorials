@@ -71,11 +71,6 @@ url: /fr/java/charts-graphs/customize-chart-legends-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment modifier la couleur de police de la légende dans Aspose.Slides for Java
 
 ## Introduction
@@ -258,12 +253,3 @@ R : Un graphique peut contenir jusqu'à 256 entrées de légende, limité uniq
 - [Améliorer les graphiques PowerPoint : personnalisation des polices et des axes avec Aspose.Slides for Java](/slides/java/charts-graphs/enhance-powerpoint-charts-aspose-slides-java/)
 - [Aspose.Slides for Java : guide des cadres de texte dynamiques et de la personnalisation des polices](/slides/java/shapes-text-frames/aspose-slides-java-dynamic-text-frames-fonts/)
 - [Animer les graphiques PowerPoint avec Aspose.Slides for Java – guide étape par étape](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,12 +7,6 @@ weight: 10
 url: /net/image-and-video-manipulation-in-slides/creating-thumbnail-bounds-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creating Thumbnail with Bounds for Shape in Aspose.Slides
 
 ## Introduction
@@ -68,11 +62,3 @@ Yes, you can access a free trial [here](https://releases.aspose.com/) to explore
 Visit the [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) to connect with the community and seek assistance from experienced developers.
 ### Can I obtain a temporary license for Aspose.Slides?
 Yes, you can obtain a temporary license [here](https://purchase.aspose.com/temporary-license/) for short-term project needs.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

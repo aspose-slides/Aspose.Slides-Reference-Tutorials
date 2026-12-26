@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hasilkan Thumbnail Slide dengan Aspose.Slides untuk .NET
-
 
 Dalam dunia presentasi digital, membuat gambar mini slide yang menarik dan informatif merupakan bagian penting untuk menarik perhatian audiens Anda. Aspose.Slides for .NET adalah pustaka canggih yang memungkinkan Anda membuat gambar mini dari slide dalam aplikasi .NET Anda. Dalam panduan langkah demi langkah ini, kami akan menunjukkan cara melakukannya dengan Aspose.Slides for .NET.
 
@@ -114,12 +107,3 @@ Ya, Anda bisa mendapatkan uji coba gratis Aspose.Slides untuk .NET dari [Aspose 
 
 ### Bagaimana saya bisa mendapatkan dukungan untuk Aspose.Slides for .NET jika saya mengalami masalah atau punya pertanyaan?
 Anda dapat mencari bantuan dan bergabung dalam diskusi di forum dukungan komunitas Aspose [Di Sini](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как добавлять комментарии к слайдам в PowerPoint с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -181,11 +176,3 @@ IComment comment = author.Comments.AddComment(para, slide, DateTime.Now);
 - **Варианты покупки**: [Купить Aspose.Slides](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия и временная лицензия**: [Попробуйте бесплатно](https://releases.aspose.com/slides/net/), [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки**: Взаимодействуйте с сообществом на [форумах поддержки Aspose]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

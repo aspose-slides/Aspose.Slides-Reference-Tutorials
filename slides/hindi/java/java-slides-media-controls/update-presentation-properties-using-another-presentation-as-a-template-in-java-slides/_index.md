@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में टेम्पलेट के रूप में किसी अन्य प्रेजेंटेशन का उपयोग करके प्रेजेंटेशन गुण अपडेट करें
-
 
 ## जावा स्लाइड्स में टेम्पलेट के रूप में किसी अन्य प्रेजेंटेशन का उपयोग करके प्रेजेंटेशन गुण अपडेट करने का परिचय
 
@@ -130,11 +123,3 @@ private static void updateByTemplate(String path, IDocumentProperties template)
 ### क्या अद्यतन किये जा सकने वाले प्रस्तुतीकरण के प्रकार पर कोई सीमा है?
 
 नहीं, आप PPTX, ODP और PPT सहित विभिन्न प्रारूपों में प्रस्तुतियों के लिए गुणधर्मों को अद्यतन कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

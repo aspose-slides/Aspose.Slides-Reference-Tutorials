@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างและปรับขนาดภาพ PowerPoint โดยใช้ Aspose.Slides .NET
 
 **การแนะนำ**
@@ -31,7 +26,6 @@
 ### ไลบรารีและเวอร์ชันที่จำเป็น
 - **Aspose.Slides สำหรับ .NET**:ไลบรารีหลักสำหรับจัดการไฟล์ PowerPoint โปรดตรวจสอบว่าติดตั้งเวอร์ชัน 22.10 ขึ้นไป
   
-
 ### ข้อกำหนดการตั้งค่าสภาพแวดล้อม
 - **สภาพแวดล้อมการพัฒนา**:ใช้สภาพแวดล้อมการพัฒนา .NET เช่น Visual Studio (2019 หรือใหม่กว่า)
 
@@ -167,11 +161,3 @@ img.Save(Path.Combine(outputDir, "Thumbnail2_out.jpg"), System.Drawing.Imaging.I
 - [เวอร์ชันทดลองใช้งานฟรี](https://releases.aspose.com/slides/net/)
 - [ใบสมัครใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

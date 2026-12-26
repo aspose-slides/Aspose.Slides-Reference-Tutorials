@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Contoh Cek Password di Java Slides
-
 
 ## Pengenalan Contoh Cek Password di Java Slides
 
@@ -107,11 +100,3 @@ presentationInfo.removePassword("current_password");
 ### Di mana saya dapat menemukan dokumentasi lebih lanjut untuk Aspose.Slides untuk Java?
 
 Anda dapat menemukan dokumentasi lengkap untuk Aspose.Slides untuk Java di situs web Aspose [Di Sini](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

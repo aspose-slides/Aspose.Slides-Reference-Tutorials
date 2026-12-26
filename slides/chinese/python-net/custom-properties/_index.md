@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint Aspose.Slides Python 自定义属性教程
 
 我们的自定义属性教程提供了使用 Python 中的 Aspose.Slides 管理演示文稿元数据的全面指导。这些实用指南演示了如何添加、编辑和检索标准和自定义文档属性，如何实现文档跟踪系统，以及如何将元数据与外部系统集成。每个教程都包含常见元数据管理场景的完整 Python 代码示例，帮助您构建强大的应用程序，并在 PowerPoint 文件的整个生命周期内维护其关键信息。
@@ -50,11 +45,3 @@
 - [下载适用于 Python-net 的 Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

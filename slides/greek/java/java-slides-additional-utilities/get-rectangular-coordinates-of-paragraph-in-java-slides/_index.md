@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη ορθογώνιων συντεταγμένων παραγράφου σε διαφάνειες Java
-
 
 ## Εισαγωγή στην ανάκτηση ορθογώνιων συντεταγμένων μιας παραγράφου στο Aspose.Slides για Java
 
@@ -120,11 +113,3 @@ finally
 ### Χρειάζομαι άδεια χρήσης για να χρησιμοποιήσω το Aspose.Slides για Java;
 
 Ναι, συνήθως χρειάζεστε μια έγκυρη άδεια χρήσης για να χρησιμοποιήσετε το Aspose.Slides για Java σε περιβάλλον παραγωγής. Μπορείτε να αποκτήσετε μια άδεια χρήσης από τον ιστότοπο της Aspose. Ωστόσο, ενδέχεται να προσφέρουν μια δοκιμαστική έκδοση για σκοπούς δοκιμών και αξιολόγησης.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

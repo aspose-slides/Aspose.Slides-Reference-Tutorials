@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertieren Sie Folien mit Notizen in Java Slides in PDF
-
 
 ## Einführung in die Konvertierung von Folien in PDF mit Notizen in Java
 
@@ -132,11 +125,3 @@ Natürlich! Sie können die Folien Ihrer Präsentation durchlaufen und in die ne
 ### Wo finde ich weitere Dokumentation zu Aspose.Slides für Java?
 
 Eine ausführliche Dokumentation zu Aspose.Slides für Java finden Sie auf der Site: [Aspose.Slides für Java API-Referenz](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přidat sloupce do textových rámců pomocí Aspose.Slides pro Javu: Podrobný návod
 
 dynamickém světě prezentací je zvýšení efektivity a přizpůsobení klíčové. Úprava rozvržení textu v PowerPointu může výrazně zlepšit efektivitu vaší prezentace. Tato příručka vás provede používáním **Aspose.Slides pro Javu** přidat sloupce do textového rámečku v rámci snímku prezentace a zároveň zajistit správnou správu zdrojů odstraněním objektu prezentace.
@@ -176,11 +171,3 @@ Jste připraveni implementovat? Pusťte se do toho, experimentujte a uvidíte, j
 - **Podpora**: [Fóra Aspose](https://forum.aspose.com/c/slides/11)
 
 S touto příručkou jste připraveni vylepšit své prezentace v PowerPointu pomocí Aspose.Slides pro Javu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

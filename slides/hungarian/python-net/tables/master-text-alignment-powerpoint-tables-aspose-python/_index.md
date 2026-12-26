@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Szöveg függőleges igazításának elsajátítása PowerPoint-táblázatokban az Aspose.Slides Pythonhoz segítségével
 
 ## Bevezetés
@@ -162,11 +157,3 @@ További információkért tekintse meg az alábbi linkeket:
 - **Támogatási fórum**: [Aspose támogatás](https://forum.aspose.com/c/slides/11)
 
 Kezdje el az útját, hogy még ma lenyűgöző prezentációkat készítsen az Aspose.Slides Pythonhoz segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

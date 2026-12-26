@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # A betűtípusok testreszabásának mesteri beállítása PowerPoint-diagramokban az Aspose.Slides for .NET használatával
 
 ## Betűtípus-tulajdonságok beállítása diagramszövegekhez az Aspose.Slides .NET használatával
@@ -189,11 +184,3 @@ V: Az Aspose.Slides nem tartalmaz semmilyen korlátozást, de nagyon nagy fájlo
 - **Ingyenes próbaverzió**: Próbálja ki a funkciókat a [Ingyenes próbaverzió](https://releases.aspose.com/slides/net/).
 - **Ideiglenes engedély**: Több időt nyerhet a képességek felfedezésére a következők révén: [Ideiglenes engedélyek](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**: Csatlakozz a beszélgetésekhez, vagy tegyél fel kérdéseket a [Aspose Fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

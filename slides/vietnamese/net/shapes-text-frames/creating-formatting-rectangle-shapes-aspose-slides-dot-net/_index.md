@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo và định dạng hình chữ nhật trong PowerPoint bằng Aspose.Slides cho .NET
 ## Giới thiệu
 Tạo các bài thuyết trình hấp dẫn về mặt thị giác có thể tăng cường đáng kể tác động của thông điệp, cho dù bạn đang trình bày một bài giới thiệu doanh nghiệp hay trình bày dữ liệu phức tạp. Một cách để làm cho các slide của bạn nổi bật là kết hợp các hình dạng tùy chỉnh với định dạng chính xác—như hình chữ nhật bắt mắt với màu sắc và kiểu đường viền của chúng.
@@ -131,11 +126,3 @@ Hãy thử nghiệm với nhiều màu sắc và kiểu đường viền khác n
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Hãy bắt đầu hành trình tự động hóa việc tạo và định dạng PowerPoint với Aspose.Slides cho .NET ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

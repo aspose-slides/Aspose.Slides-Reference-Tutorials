@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء مخططات الرادار وتخصيصها في PowerPoint باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -248,11 +243,3 @@ with Presentation() as pres:
 ### خاتمة
 
 باتباع هذا الدليل، ستتعلم كيفية إنشاء مخططات الرادار وتكوينها وتخصيصها في PowerPoint باستخدام Aspose.Slides للغة بايثون. ستساعدك هذه المهارات على عرض البيانات المعقدة بفعالية أكبر، مما يجعل عروضك التقديمية أكثر جاذبية وإثراءً بالمعلومات. لمزيد من خيارات التخصيص، استكشف [توثيق Aspose.Slides](https://docs.aspose.com/slides/python/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

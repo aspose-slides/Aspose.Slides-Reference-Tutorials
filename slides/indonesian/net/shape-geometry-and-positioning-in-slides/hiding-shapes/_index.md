@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyembunyikan Bentuk di PowerPoint dengan Tutorial Aspose.Slides .NET
 
 ## Perkenalan
@@ -81,11 +75,3 @@ Jelajahi dokumentasi [Di Sini](https://reference.aspose.com/slides/net/) untuk i
 Ya, Anda bisa mendapatkan lisensi sementara [Di Sini](https://purchase.aspose.com/temporary-license/) untuk tujuan pengujian.
 ### Bagaimana saya bisa mendapatkan dukungan komunitas untuk Aspose.Slides?
 Bergabunglah dengan komunitas Aspose.Slides di [forum](https://forum.aspose.com/c/slides/11) untuk diskusi dan bantuan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

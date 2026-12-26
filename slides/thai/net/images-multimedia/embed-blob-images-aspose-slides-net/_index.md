@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ฝังภาพ Blob ใน PowerPoint โดยใช้ Aspose.Slides .NET
 
 ## การแนะนำ
@@ -179,11 +174,3 @@ pres.Save(Path.Combine(dataDir, "presentationWithLargeImage.pptx"), SaveFormat.P
 - **เอกสารประกอบ**- [เอกสารประกอบ Aspose.Slides .NET](https://reference.aspose.com/slides/net/)
 - **ดาวน์โหลด**- [Aspose.Slides สำหรับการเปิดตัว .NET](https://releases.aspose.com/slides/net/)
 - **ซื้อ**- [ซื้อ Aspose.Slides](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

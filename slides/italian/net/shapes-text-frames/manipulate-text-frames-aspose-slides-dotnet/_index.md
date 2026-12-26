@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la manipolazione delle cornici di testo in PowerPoint con Aspose.Slides per .NET
 ## Introduzione
 Hai mai affrontato la sfida di modificare le cornici di testo in una presentazione di PowerPoint tramite programmazione? Che si tratti di automatizzare la generazione di report o di personalizzare modelli, la manipolazione delle presentazioni può far risparmiare tempo e migliorare l'efficienza. Questo tutorial ti guiderà nell'utilizzo di **Aspose.Slides per .NET** per caricare un file PowerPoint e regolare senza problemi le proprietà della cornice di testo.
@@ -120,11 +115,3 @@ Prendi in considerazione l'idea di approfondire Aspose.Slides per scoprire funzi
 - **Prova gratuita**: [Inizia la prova gratuita](https://releases.aspose.com/slides/net/)
 - **Licenza temporanea**: [Ottieni la licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum della comunità Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

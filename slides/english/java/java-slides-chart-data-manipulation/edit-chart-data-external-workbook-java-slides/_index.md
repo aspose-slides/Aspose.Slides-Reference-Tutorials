@@ -7,14 +7,7 @@ weight: 17
 url: /java/chart-data-manipulation/edit-chart-data-external-workbook-java-slides/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Edit Chart Data in External Workbook in Java Slides
-
 
 ## Introduction to Edit Chart Data in External Workbook in Java Slides
 
@@ -111,11 +104,3 @@ You can adapt the code to handle different external workbook formats by using th
 ### How can I automate this process for multiple presentations?
 
 You can create a loop to process multiple presentations, loading each one, making the desired changes, and saving the modified presentations one by one.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

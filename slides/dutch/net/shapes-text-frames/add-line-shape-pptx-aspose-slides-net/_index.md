@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een lijnvorm toevoegen aan PowerPoint-dia's met Aspose.Slides .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -116,11 +111,3 @@ Sla ten slotte uw presentatie op met de nieuw toegevoegde vorm.
 ```csharp
 pres.Save(dataDir + "/LineShape1_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

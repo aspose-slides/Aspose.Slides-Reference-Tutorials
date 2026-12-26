@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So rendern Sie Folien mit Kommentaren und Notizen in Java mit Aspose.Slides
 ## Einführung
 Das Rendern von Folien mit Kommentaren und Notizen ist entscheidend für die Verbesserung von Präsentationen. Aspose.Slides für Java ermöglicht Ihnen die Visualisierung aller Präsentationsaspekte und stellt sicher, dass kein wichtiges Feedback oder Informationen übersehen wird. Ob bei der Erstellung eines Berichts oder der Überprüfung von Team-Feedback – die direkte Integration von Kommentaren und Notizen in die Foliendarstellung kann Ihren Prozess optimieren.
@@ -132,11 +127,3 @@ Um die Funktionen von Aspose.Slides weiter zu erkunden, sollten Sie mit verschie
 - **Herunterladen:** Holen Sie sich die neueste Version von [Aspose.Slides Downloads](https://releases.aspose.com/slides/java/).
 - **Kauf- und Testlizenzen:** Besuchen [Aspose-Kaufseite](https://purchase.aspose.com/buy) oder starten Sie mit einer kostenlosen Testversion unter [Kostenlose Aspose-Testversion](https://releases.aspose.com/slides/java/).
 - **Support-Forum:** Bei Fragen schauen Sie bitte im [Aspose Support Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Verbessern der Präsentationsästhetik mit benutzerdefinierten Schriftarten in Aspose.Slides für Python
 
 ## Einführung
@@ -169,11 +164,3 @@ Durch die Beherrschung dieser Techniken verbessern Sie die visuelle Qualität Ih
 - [Kostenlose Testversion](https://releases.aspose.com/slides/python-net/)
 - [Antrag auf eine vorübergehende Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

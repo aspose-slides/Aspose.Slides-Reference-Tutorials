@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hubungkan Bentuk menggunakan Situs Koneksi di PowerPoint
 
 ## Perkenalan
@@ -78,11 +72,3 @@ Ya, Anda bisa mendapatkan dukungan dari forum komunitas Aspose [Di Sini](https:/
 Ya, lisensi sementara tersedia untuk tujuan pengujian dan evaluasi. Anda dapat memperolehnya [Di Sini](https://purchase.aspose.com/temporary-license/).
 ### Di mana saya dapat membeli lisensi Aspose.Slides untuk Java?
 Anda dapat membeli lisensi dari situs web Aspose [Di Sini](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

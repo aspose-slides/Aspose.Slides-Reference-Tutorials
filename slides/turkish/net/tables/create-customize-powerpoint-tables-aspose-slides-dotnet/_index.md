@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak PowerPoint Tabloları Oluşturun ve Özelleştirin
 
 ## giriiş
@@ -127,11 +122,3 @@ Son olarak, sunumunuzu diskteki bir dosyaya kaydedin. Bu adım tüm değişiklik
 // Sunuyu belirtilen dosya adı ve formatıyla kaydedin.
 pres.Save("StandardTables_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

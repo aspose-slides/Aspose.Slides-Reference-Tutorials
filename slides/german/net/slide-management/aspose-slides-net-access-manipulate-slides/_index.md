@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Aspose.Slides .NET: Effizienter Zugriff und Bearbeitung von Präsentationsfolien
 
 ## Einführung
@@ -171,11 +166,3 @@ Weitere Informationen und ausführliche Dokumentation finden Sie unter:
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
 
 Mit diesem Leitfaden sind Sie bestens gerüstet, die Funktionen von Aspose.Slides für .NET zu nutzen und die Arbeit mit Präsentationsdateien in Ihren Anwendungen zu transformieren. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

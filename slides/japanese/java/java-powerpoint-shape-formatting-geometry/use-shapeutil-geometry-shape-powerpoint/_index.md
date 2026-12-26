@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint のジオメトリ図形に ShapeUtil を使用する
 
 ## 導入
@@ -83,11 +77,3 @@ Aspose.Slidesは無料試用版を提供しており、こちらからダウン�
 その `ShapeUtil` Aspose.Slides のクラスは、グラフィカル パスをジオメトリ パスに変換するなど、図形を操作するためのユーティリティ メソッドを提供します。
 ### Aspose.Slides のサポートはどこで受けられますか?
 サポートを受けるには [Aspose.Slides フォーラム](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

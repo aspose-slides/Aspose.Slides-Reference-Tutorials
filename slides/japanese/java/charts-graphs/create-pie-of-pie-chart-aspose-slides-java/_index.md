@@ -68,11 +68,6 @@ url: /ja/java/charts-graphs/create-pie-of-pie-chart-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPointにチャートを追加 – Aspose.Slides for Javaでパイ・オブ・パイチャートを作成
 
 ## チャートとグラフ
@@ -265,11 +260,3 @@ A: ファイルを保存した後、`HttpServletResponse` を使用し、`Conten
 - [動的チャート作成 Java – Aspose.Slides の PowerPoint チャートチュートリアル](/slides/java/charts-graphs/)
 - [Aspose.Slides for JavaでPowerPointに円グラフを追加する方法](/slides/java/charts-graphs/aspose-slides-java-create-pie-chart/)
 - [Aspose.Slides for Javaを使用してPowerPointにチャートを追加する方法：ステップバイステップガイド](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

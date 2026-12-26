@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw kąt linii łącznika w programie PowerPoint
 
 ## Wstęp
@@ -88,11 +82,3 @@ Aspose.Slides stara się obsługiwać większość funkcji programu PowerPoint. 
 Oczywiście! Aspose.Slides oferuje rozbudowane opcje dostosowywania linii łączników, w tym style, grubość i punkty końcowe, co pozwala tworzyć atrakcyjne wizualnie prezentacje.
 ### Gdzie mogę znaleźć pomoc dotyczącą zapytań związanych z Aspose.Slides?
 Możesz odwiedzić [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) aby uzyskać pomoc w przypadku pytań lub problemów, jakie napotkasz w trakcie procesu rozwoju.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

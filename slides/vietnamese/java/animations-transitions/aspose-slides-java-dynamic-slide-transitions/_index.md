@@ -81,10 +81,6 @@ url: /vi/java/animations-transitions/aspose-slides-java-dynamic-slide-transition
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thiết lập hiệu ứng chuyển tiếp trong Java với Aspose.Slides
 
 ## Giới thiệu
@@ -307,11 +303,3 @@ Bây giờ bạn đã biết cách **thêm phụ thuộc Aspose Slides Maven**, 
 - [thư viện powerpoint java: chuyển tiếp slide với Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
 - [Hoạt ảnh slide nâng cao Aspose Slides Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [Cách thiết lập chuyển tiếp trong slide PowerPoint bằng Aspose.Slides cho Java](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

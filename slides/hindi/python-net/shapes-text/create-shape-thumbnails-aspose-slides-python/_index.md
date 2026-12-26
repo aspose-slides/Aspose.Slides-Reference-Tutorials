@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides के साथ आकार थंबनेल बनाएँ
 
 ## पायथन के लिए Aspose.Slides का उपयोग करके आकृति थंबनेल कैसे बनाएं
@@ -163,11 +158,3 @@ presentation = slides.Presentation("your-pptx-file.pptx")
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 आज ही Python के लिए Aspose.Slides के साथ अपनी यात्रा शुरू करें और PowerPoint प्रस्तुतियों के प्रबंधन में नई दक्षताएं अनलॉक करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

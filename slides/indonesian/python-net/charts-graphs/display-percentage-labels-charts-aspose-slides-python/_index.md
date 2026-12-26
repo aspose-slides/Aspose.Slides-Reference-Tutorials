@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menampilkan Label Persentase pada Grafik Menggunakan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -135,11 +130,3 @@ def save_presentation(presentation, output_directory):
     # Simpan presentasi Anda dengan modifikasi
     presentation.save(f"{output_directory}/charts_display_percentage_as_labels_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

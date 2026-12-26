@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar chamada de rosca em slides Java
-
 
 ## Introdução à adição de uma chamada de rosca em slides Java usando Aspose.Slides para Java
 
@@ -188,11 +181,3 @@ Sim, você pode adicionar quantos pontos de dados forem necessários ao gráfico
 ### Como posso ajustar a posição e o tamanho do gráfico de rosca no slide?
 
 Você pode alterar a posição e o tamanho do gráfico de rosca modificando os parâmetros no `addChart` método. Os quatro números nesse método correspondem às coordenadas X e Y do canto superior esquerdo do gráfico e à sua largura e altura, respectivamente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

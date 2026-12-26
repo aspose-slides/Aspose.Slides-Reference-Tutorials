@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा के साथ PowerPoint में टेक्स्ट फ़ॉन्ट गुण सेट करें
 
 ## परिचय
@@ -93,11 +87,3 @@ if (presentation != null) {
 हां, Aspose.Slides पीडीएफ सहित विभिन्न प्रारूपों में प्रस्तुतियों को निर्यात करने की अनुमति देता है।
 ### मैं Aspose.Slides के लिए अधिक सहायता और समर्थन कहां पा सकता हूं?
 मिलने जाना [Aspose.Slides फ़ोरम](https://forum.aspose.com/c/slides/11) सामुदायिक सहायता और मार्गदर्शन के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

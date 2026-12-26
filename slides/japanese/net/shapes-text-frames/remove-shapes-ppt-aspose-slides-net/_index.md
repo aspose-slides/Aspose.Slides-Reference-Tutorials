@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して PowerPoint スライドから図形を削除する方法
 
 ## 導入
@@ -190,11 +185,3 @@ Aspose.Slides for .NET を使用して、PowerPoint スライドから図形を�
 - **無料トライアル**無料トライアルから始めましょう [Aspose ダウンロード](https://releases.aspose.com/slides/net/)
 - **一時ライセンス**一時ライセンスを取得する [Aspose 一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - **サポート**議論に参加する [Aspose フォーラム](https://forum.aspose.com/c/slides/11) 追加のヘルプが必要な場合は、
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

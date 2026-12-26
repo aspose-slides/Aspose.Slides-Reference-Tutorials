@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Slides för Python: Skapa och anpassa dina presentationsbilder
 
 ## Introduktion
@@ -183,11 +178,3 @@ A: Absolut. Aspose.Slides kan integreras sömlöst med dataanalys- eller visuali
 - **Ladda ner**: [Aspose Slides-utgåvor](https://releases.aspose.com/slides/python-net/)
 - **Köpa**: [Köp Aspose-licens](https://purchase.aspose.com/buy)
 - **Gratis provperiod**: [Starta din gratis provperiod](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

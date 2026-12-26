@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Eksportuj filmy i pliki audio z prezentacji PowerPoint za pomocą Aspose.Slides .NET
 
 ## Wstęp
@@ -192,11 +187,3 @@ Gotowy, aby zacząć wyodrębniać media z prezentacji PowerPoint? Spróbuj wdro
    - Solidne API z obszerną dokumentacją.
 2. **Czy mogę wyodrębnić inne typy multimediów z prezentacji?**
    - Obecnie ten samouczek koncentruje się na filmach i plikach audio. Jednak Aspose.Slides obsługuje wyodrębnianie różnych typów mediów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

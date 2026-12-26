@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Presentatieregels opmaken met Aspose.Slides .NET-zelfstudie
 
 ## Invoering
@@ -83,11 +77,3 @@ Bezoek de [Aspose.Slides Forum](https://forum.aspose.com/c/slides/11) voor onder
 U kunt een tijdelijke vergunning krijgen van [Aspose.Slides tijdelijke licentie](https://purchase.aspose.com/temporary-license/).
 ### V5: Waar kan ik Aspose.Slides voor .NET kopen?
 U kunt het product kopen bij [Aspose.Slides Aankoop](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

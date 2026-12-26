@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET에서 SmartArt 자식 노드에 접근하고 조작하기 | 가이드 및 튜토리얼
 
 ## Aspose.Slides .NET을 사용하여 특정 SmartArt 자식 노드에 프로그래밍 방식으로 액세스하는 방법
@@ -167,11 +162,3 @@ A5: 인덱스 크기를 확인하여 인덱스가 범위 내에 있는지 확인
 - **지원 포럼:** [Aspose 슬라이드 지원](https://forum.aspose.com/c/slides/11)
 
 이 가이드를 따르면 Aspose.Slides .NET을 사용하여 프레젠테이션에서 SmartArt 자식 노드에 효과적으로 접근하고 조작할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

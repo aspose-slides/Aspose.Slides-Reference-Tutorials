@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides Python 掌握 PowerPoint 中的文字對齊
 
 ## 介紹
@@ -229,11 +224,3 @@ pres.save(output_path, slides.export.SaveFormat.PPTX)
 - **支持：** [Aspose 論壇](https://forum.aspose.com/c/slides/11)
 
 遵循本指南，您可以順利掌握使用 Python 中的 Aspose.Slides 進行 PowerPoint 文字對齊的方法。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

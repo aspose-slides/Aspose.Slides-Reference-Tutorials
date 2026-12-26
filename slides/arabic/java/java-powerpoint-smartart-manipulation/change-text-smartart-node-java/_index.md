@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تغيير النص على عقدة SmartArt باستخدام Java
 
 ## مقدمة
@@ -68,11 +62,3 @@ presentation.save(dataDir + "ChangeText_On_SmartArt_Node_out.pptx", SaveFormat.P
 نعم، يدعم Aspose.Slides مجموعة واسعة من تخطيطات SmartArt، مما يسمح لك باختيار التخطيط الذي يناسب احتياجات العرض التقديمي لديك بشكل أفضل.
 ### أين يمكنني العثور على المزيد من الموارد والدعم لـ Aspose.Slides؟
 يمكنك زيارة [توثيق Aspose.Slides](https://reference.aspose.com/slides/java/) للحصول على مراجع مفصلة لواجهة برمجة التطبيقات (API) ودروس تعليمية. بالإضافة إلى ذلك، يمكنك طلب المساعدة من [منتدى Aspose.Slides](https://forum.aspose.com/c/slides/11) أو فكر في شراء [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/) للحصول على الدعم المهني.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

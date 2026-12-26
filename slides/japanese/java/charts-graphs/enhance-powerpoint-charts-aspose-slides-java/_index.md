@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint グラフの強化: Aspose.Slides for Java によるフォントと軸のカスタマイズ
 
 視覚的に魅力的なグラフを作成することは、データを提示する際に非常に重要ですが、読みやすく、意図したメッセージを正確に伝えることも同様に重要です。 **Aspose.Slides for Java**凡例のフォントサイズを調整したり、軸の値を設定したりすることで、PowerPointプレゼンテーションのグラフを簡単にカスタマイズできます。このチュートリアルでは、これらの機能を使ってグラフの見栄えを向上させる方法を説明します。
@@ -184,11 +179,3 @@ try {
 - サポートフォーラム: [Aspose.Slides サポート](https://forum.aspose.com/c/slides/11)
 
 ぜひこれらの機能を試して、Aspose.Slides for Java が提供するさらなる機能強化をお試しください。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz miniaturę współczynnika skalowania
 
 ## Wstęp
@@ -74,11 +68,3 @@ Pomoc dotyczącą Aspose.Slides dla języka Java można znaleźć na stronie [Fo
 Aspose.Slides dla Javy można zakupić w sklepie [strona zakupu](https://purchase.aspose.com/buy).
 ### Czy potrzebuję tymczasowej licencji, aby korzystać z Aspose.Slides dla Java?
 Tak, możesz uzyskać tymczasową licencję od [tymczasowa strona licencji](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

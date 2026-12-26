@@ -96,10 +96,6 @@ url: /es/java/charts-graphs/clear-data-points-ppt-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo borrar puntos de datos en gráficos de PowerPoint usando Aspose.Slides para Java
 
 ## Introducción
@@ -271,11 +267,3 @@ Con estos recursos estás listo para comenzar a borrar puntos de datos del gráf
 - [Cómo editar datos de gráficos de PowerPoint usando Aspose.Slides para Java: Guía completa](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
 - [Cómo agregar un gráfico a PowerPoint usando Aspose.Slides para Java: Guía paso a paso](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Borrar datos de puntos de series de gráficos específicos en Java Slides](/slides/java/java-slides-chart-data-manipulation/clear-specific-chart-series-data-points-java-slides/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

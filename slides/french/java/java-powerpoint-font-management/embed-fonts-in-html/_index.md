@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Intégrer des polices dans HTML avec Aspose.Slides pour Java
 
 ## Introduction
@@ -66,11 +60,3 @@ Oui, vous pouvez télécharger une version d'essai gratuite à partir de [ici](h
 Vous pouvez visiter le [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) pour le soutien communautaire ou contactez le support Aspose pour une assistance professionnelle.
 ### Puis-je acheter une licence temporaire pour Aspose.Slides pour Java ?
 Oui, vous pouvez acquérir une licence temporaire auprès du [page d'achat](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

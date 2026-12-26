@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 掌握 PowerPoint 中的图表创建
 
 ## 介绍
@@ -32,7 +27,6 @@
 ### 所需库
 - **Aspose.Slides for Python**：您需要 22.10 或更高版本才能遵循本教程。
   
-
 ### 环境设置要求
 - Python 开发环境（建议使用 3.7+ 版本）。
 - 对 Python 编程有基本的了解。
@@ -112,11 +106,3 @@ cchart.chart_data.switch_row_column()
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/charts_switching_rows_and_columns_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

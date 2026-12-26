@@ -77,10 +77,6 @@ url: /pt/java/animations-transitions/master-slide-transitions-powerpoint-aspose-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar PowerPoint com transições usando Aspose.Slides para Java
 ## Guia passo a passo
 
@@ -265,11 +261,3 @@ A: Certifique‑se de que o índice do slide existe (ex.: evite acessar o índic
 - [Como definir transições em slides PowerPoint usando Aspose.Slides para Java](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
 - [aspose slides maven - Animações avançadas de slides mestre em Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [biblioteca Java PowerPoint: transições de slide com Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

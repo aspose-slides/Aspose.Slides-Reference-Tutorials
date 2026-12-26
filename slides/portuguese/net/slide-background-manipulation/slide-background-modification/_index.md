@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modificação do plano de fundo do slide no Aspose.Slides
-
 
 Quando se trata de criar apresentações visualmente cativantes, o plano de fundo desempenha um papel crucial. O Aspose.Slides para .NET permite que você personalize os planos de fundo dos slides com facilidade. Neste tutorial, exploraremos como modificar os planos de fundo dos slides usando o Aspose.Slides para .NET. 
 
@@ -131,12 +124,3 @@ O Aspose.Slides para .NET oferece uma ampla gama de recursos, incluindo criaçã
 ### 5. Posso personalizar o plano de fundo de vários slides em uma apresentação?
 
 Sim, você pode modificar o plano de fundo de qualquer slide de uma apresentação usando o Aspose.Slides para .NET. Basta selecionar o slide que deseja personalizar e seguir os mesmos passos descritos neste tutorial.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

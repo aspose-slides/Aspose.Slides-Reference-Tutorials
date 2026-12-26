@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การแปลงงานนำเสนอ Java ด้วย Aspose.Slides
 ## การแนะนำ
 ในสภาพแวดล้อมดิจิทัลที่เปลี่ยนแปลงอย่างรวดเร็วในปัจจุบัน การจัดการไฟล์งานนำเสนออย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญสำหรับทั้งธุรกิจและบุคคล ไม่ว่าคุณจะแปลงงานนำเสนอเป็นรูปแบบต่างๆ หรือเพิ่มประสิทธิภาพการใช้ทรัพยากร เครื่องมือที่เหมาะสมสามารถสร้างความแตกต่างได้ คู่มือฉบับสมบูรณ์นี้จะแนะนำคุณเกี่ยวกับการใช้งาน **Aspose.Slides สำหรับ Java** เพื่อเริ่มต้นวัตถุการนำเสนอจากไฟล์และบันทึกในรูปแบบอื่น ซึ่งทำให้เวิร์กโฟลว์ของคุณคล่องตัวขึ้นในขณะที่ยังรับรองการจัดการทรัพยากรที่เหมาะสมที่สุด
@@ -121,11 +116,3 @@ try (Presentation pres = new Presentation("YOUR_DOCUMENT_DIRECTORY/Convert_XPS.p
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/slides/java/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

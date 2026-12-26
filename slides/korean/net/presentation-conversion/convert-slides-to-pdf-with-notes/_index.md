@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 슬라이드를 노트와 함께 PDF로 변환
-
 
 # Aspose.Slides for .NET을 사용하여 슬라이드를 노트가 포함된 PDF로 변환하는 방법에 대한 단계별 튜토리얼 가이드 작성
 
@@ -106,11 +99,3 @@ auxPresentation.Save(outPath + "PDFnotes_out.pdf", SaveFormat.Pdf, pdfOptions);
 네, 임시 라이센스를 구매할 수 있습니다. [https://purchase.aspose.com/temporary-license/](https://purchase.aspose.com/temporary-license/).
 
 결론적으로, Aspose.Slides for .NET을 사용하면 PowerPoint 슬라이드를 노트를 그대로 유지한 채 PDF 형식으로 쉽게 변환할 수 있습니다. 동료 및 고객과 프레젠테이션을 공유하면서 중요한 맥락을 놓치지 않아야 하는 전문가에게 유용한 도구입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

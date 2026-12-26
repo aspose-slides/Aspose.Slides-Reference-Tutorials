@@ -7,15 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir une diapositive spécifique au format PDF
-
-
 
 Si vous souhaitez convertir des diapositives spécifiques d'une présentation PowerPoint au format PDF avec Aspose.Slides pour .NET, vous êtes au bon endroit. Dans ce tutoriel complet, nous vous guiderons pas à pas pour atteindre facilement votre objectif.
 
@@ -90,11 +82,3 @@ Oui, Aspose.Slides pour .NET nécessite une licence valide pour une utilisation 
 Pour des ressources et de la documentation supplémentaires[Aspose.Slides pour la référence API](https://reference.aspose.com/slides/net/).
 
 Maintenant que vous maîtrisez la conversion de diapositives spécifiques au format PDF avec Aspose.Slides pour .NET, vous êtes prêt à optimiser vos tâches d'automatisation PowerPoint. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

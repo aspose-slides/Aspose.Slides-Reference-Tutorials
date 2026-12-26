@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides Python：使用項目符號縮排和段落格式增強投影片效果
 
 ## 介紹
@@ -203,11 +198,3 @@ Aspose.Slides 用途極為廣泛。以下是該庫在一些真實場景中大放
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/slides/11)
 
 立即開始使用 Aspose.Slides 創建令人驚嘆的簡報的旅程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

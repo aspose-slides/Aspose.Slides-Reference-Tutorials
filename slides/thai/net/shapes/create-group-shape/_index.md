@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างรูปร่างกลุ่มใน PowerPoint ด้วย Aspose.Slides
 
 Aspose.Slides สำหรับ .NET มี API ที่ครอบคลุมสำหรับการสร้างและจัดการการนำเสนอ PowerPoint ด้วยโปรแกรม ตัวอย่างนี้แสดงวิธีการสร้างรูปร่างกลุ่ม เพิ่มรูปร่างสี่เหลี่ยมผืนผ้าหลาย ๆ รูปภายในรูปร่างนั้น จัดตำแหน่งรูปร่างให้เหมาะสม เพิ่มกรอบ และบันทึกการนำเสนอ รูปร่างกลุ่มมีความจำเป็นสำหรับการจัดระเบียบรูปร่างที่เกี่ยวข้องซึ่งจำเป็นต้องจัดการเป็นหน่วยเดียว ซึ่งจะทำให้มีโครงสร้างและการควบคุมองค์ประกอบการนำเสนอของคุณมากขึ้น
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/shapes/create-group-shape" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## คำแนะนำในการติดตั้ง
 
@@ -59,11 +47,3 @@ Aspose.Slides สำหรับ .NET มี API ที่ครอบคลุ�
 
 - [เอกสาร Aspose.Slides สำหรับ .NET](https://docs.aspose.com/slides/net/)
 - [เอกสารอ้างอิง Aspose.Slides สำหรับ API ของ .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

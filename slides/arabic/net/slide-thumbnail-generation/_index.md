@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء صورة مصغرة للشريحة
-
 
 ## مقدمة:
 
@@ -45,11 +38,3 @@
 أنشئ صورًا مصغّرة من شرائح تتضمن ملاحظات باستخدام Aspose.Slides لـ .NET. تعلّم خطوة بخطوة كيفية استخراج الملاحظات، وإنشاء صور مصغّرة، وتحسين عرضك التقديمي على PowerPoint. 
 ### [إنشاء صورة مصغرة بأبعاد مخصصة](./generate-thumbnail-with-custom-dimensions/)
 تعرّف على كيفية إنشاء صور مصغّرة بأحجام مخصصة في الشرائح باستخدام Aspose.Slides لـ .NET. دليل خطوة بخطوة مع الكود المصدري. عزّز عروضك التقديمية بمؤثرات بصرية جذابة. 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET ile PowerPoint Sunum Özellikleri Nasıl Değiştirilir
 
 ## giriiş
@@ -167,11 +162,3 @@ A: Geçerli dosya yollarından emin olun ve yaygın sorunlar için belgelere vey
 - **Destek Forumu:** [Aspose Destek Forumları](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET ile PowerPoint sunumlarınızı otomatikleştirme ve geliştirme yolculuğunuza bugün başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

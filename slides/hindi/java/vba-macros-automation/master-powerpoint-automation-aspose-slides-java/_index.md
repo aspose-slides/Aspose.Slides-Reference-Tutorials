@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java के साथ पावरपॉइंट ऑटोमेशन महारत
 
 ## परिचय
@@ -232,11 +227,3 @@ Aspose.Slides का उपयोग विभिन्न परिदृश्
 
 **प्रश्न 5:** क्या Aspose.Slides Java के साथ स्लाइड संक्रमण को स्वचालित करना संभव है?
 - **ए:** हां, आप Aspose.Slides सुविधाओं का उपयोग करके प्रोग्रामेटिक रूप से स्लाइड ट्रांज़िशन सेट और स्वचालित कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

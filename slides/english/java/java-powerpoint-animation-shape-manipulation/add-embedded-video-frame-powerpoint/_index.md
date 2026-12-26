@@ -7,12 +7,6 @@ weight: 21
 url: /java/java-powerpoint-animation-shape-manipulation/add-embedded-video-frame-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Embedded Video Frame in PowerPoint
 
 ## Introduction
@@ -101,11 +95,3 @@ Aspose.Slides supports various video formats including MP4, AVI, and WMV.
 Yes, you need a valid license to use Aspose.Slides. You can obtain a temporary license for evaluation.
 ### Can I customize the size and position of the video frame?
 Yes, you can customize the size and position by setting the appropriate parameters when adding the video frame.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

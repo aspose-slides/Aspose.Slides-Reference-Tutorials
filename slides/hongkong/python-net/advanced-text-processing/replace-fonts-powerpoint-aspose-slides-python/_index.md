@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 在 PowerPoint 中自動取代字體
 ## 如何使用 Aspose.Slides for Python 取代 PowerPoint 檔案中的字體
 ### 介紹
@@ -122,11 +117,3 @@ presentation.save(YOUR_OUTPUT_DIRECTORY + "text_updated_font_out.pptx")
 - [購買許可證](https://purchase.aspose.com/buy)
 - [免費試用和臨時許可證](https://releases.aspose.com/slides/python-net/)
 探索這些資源以加深您對 Aspose.Slides for Python 的理解和能力。如果您遇到問題， [Aspose 支援論壇](https://forum.aspose.com/c/slides/11) 是個尋求幫助的好地方。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

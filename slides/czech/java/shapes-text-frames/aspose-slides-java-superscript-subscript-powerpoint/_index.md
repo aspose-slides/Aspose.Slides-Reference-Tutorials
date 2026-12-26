@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí horního a dolního indexu textu v PowerPointu pomocí Aspose.Slides pro Javu
 
 ## Zavedení
@@ -219,12 +214,3 @@ Jste připraveni posunout své prezentace na další úroveň? Začněte tyto te
 ## Další zdroje
 - [Dokumentace k Aspose.Slides](https://docs.aspose.com/slides/java/)
 - [Průvodce nastavením vývojového prostředí Java](https://www.oracle.com/java/technologies/javase-jdk11-downloads.html)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

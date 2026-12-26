@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint에서 이미지 채우기에 스트레치 오프셋 추가
 
 ## 소개
@@ -72,11 +66,3 @@ Java용 Aspose.Slides는 다양한 크기의 이미지를 처리할 수 있지�
 네, Aspose.Slides for Java의 광범위한 API를 사용하여 다양한 효과와 변형을 이미지에 적용할 수 있습니다.
 ### Java용 Aspose.Slides에 대한 추가 리소스와 지원은 어디에서 찾을 수 있나요?
 방문할 수 있습니다 [Java용 Aspose.Slides 문서](https://reference.aspose.com/slides/java/) 자세한 가이드를 보려면 다음을 탐색하세요. [Aspose.Slides 포럼](https://forum.aspose.com/c/slides/11) 지역사회 지원을 위해.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

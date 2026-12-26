@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Преобразование PowerPoint в адаптивный HTML с помощью Aspose.Slides .NET: пошаговое руководство
 
 ## Введение

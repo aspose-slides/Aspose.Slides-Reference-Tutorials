@@ -7,12 +7,6 @@ weight: 17
 url: /java/java-powerpoint-shape-thumbnail-creation/create-zoom-frame-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Zoom Frame in PowerPoint
 
 ## Introduction
@@ -121,11 +115,3 @@ Yes, Aspose.Slides allows you to customize various properties of Zoom Frames, su
 Absolutely! You can add custom images to Zoom Frames by reading image files and adding them to the presentation.
 ### Where can I find more examples and documentation?
 You can find comprehensive documentation and examples on the [Aspose.Slides for Java documentation page](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

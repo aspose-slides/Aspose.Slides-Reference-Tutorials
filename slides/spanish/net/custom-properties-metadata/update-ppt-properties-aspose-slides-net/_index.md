@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo actualizar las propiedades de una presentación de PowerPoint con Aspose.Slides para .NET
 
 ## Introducción
@@ -140,11 +135,3 @@ Actualizar las propiedades de una presentación con Aspose.Slides para .NET pued
 - [Descarga de prueba gratuita](https://releases.aspose.com/slides/net/)
 - [Adquisición de Licencia Temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

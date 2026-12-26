@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estrarre l'audio dai collegamenti ipertestuali di PowerPoint con Aspose.Slides
-
 
 Nel mondo delle presentazioni multimediali, l'audio gioca un ruolo fondamentale nel migliorare l'impatto complessivo delle diapositive. Vi è mai capitato di imbattervi in una presentazione PowerPoint con collegamenti ipertestuali audio e di chiedervi come estrarne l'audio per altri usi? Con Aspose.Slides per .NET, potete svolgere questo compito senza problemi. In questa guida dettagliata, vi guideremo attraverso il processo di estrazione dell'audio da un collegamento ipertestuale in una presentazione PowerPoint.
 
@@ -113,12 +106,3 @@ Sì, puoi ottenere una licenza temporanea per Aspose.Slides per .NET per soddisf
 
 ### Oltre all'MPG, sono supportati altri formati audio per l'estrazione?
 Aspose.Slides per .NET consente di estrarre l'audio in vari formati, non solo MPG. Dopo l'estrazione, è possibile convertirlo nel formato desiderato.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

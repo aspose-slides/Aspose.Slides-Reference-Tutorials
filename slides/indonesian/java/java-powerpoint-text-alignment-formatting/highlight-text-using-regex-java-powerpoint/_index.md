@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyorot Teks menggunakan Regex di Java PowerPoint
 
 ## Perkenalan
@@ -70,11 +64,3 @@ Anda dapat menjelajahi contoh terperinci dan dokumentasi yang komprehensif [Di S
 Tentu saja, ia menawarkan fitur manipulasi teks yang luas di luar penyorotan, termasuk gaya font, perataan, dan banyak lagi.
 ### Dapatkah saya mencoba Aspose.Slides untuk Java sebelum membeli?
 Ya, Anda bisa memulai dengan [uji coba gratis](https://releases.aspose.com/) untuk mengevaluasi kemampuannya.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

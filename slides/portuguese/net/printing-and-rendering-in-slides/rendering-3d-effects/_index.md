@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dominando efeitos 3D - Tutorial Aspose.Slides
 
 ## Introdução
@@ -85,11 +79,3 @@ Explore a documentação do Aspose.Slides [aqui](https://reference.aspose.com/sl
 Sim, você pode baixar uma versão de teste gratuita do Aspose.Slides [aqui](https://releases.aspose.com/).
 ### Como posso obter suporte se tiver problemas?
 Visite o fórum Aspose.Slides [aqui](https://forum.aspose.com/c/slides/11) para apoio e assistência da comunidade.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

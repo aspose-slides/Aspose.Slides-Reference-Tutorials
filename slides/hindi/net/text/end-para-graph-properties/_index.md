@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्वरूपित पाठ के साथ पावरपॉइंट प्रस्तुतियाँ बनाना
 
 Aspose.Slides for .NET एक शक्तिशाली API है जो डेवलपर्स को Microsoft PowerPoint की आवश्यकता के बिना PowerPoint प्रस्तुतियों को बनाने, हेरफेर करने और परिवर्तित करने की अनुमति देता है। यह उदाहरण दर्शाता है कि स्वरूपित पाठ पैराग्राफ के साथ एक आयताकार आकार वाली एक सरल प्रस्तुति कैसे बनाई जाए।
@@ -19,11 +13,6 @@ Aspose.Slides for .NET एक शक्तिशाली API है जो ड�
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/end-para-graph-properties" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## स्थापना निर्देश
 
 1. NuGet पैकेज मैनेजर के माध्यम से इंस्टॉल करें:
@@ -53,11 +42,3 @@ Aspose.Slides for .NET एक शक्तिशाली API है जो ड�
 - [.NET दस्तावेज़ीकरण के लिए Aspose.Slides](https://docs.aspose.com/slides/net/)
 - [.NET API संदर्भ के लिए Aspose.Slides](https://reference.aspose.com/slides/net/)
 - [निःशुल्क परीक्षण डाउनलोड करें](https://releases.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

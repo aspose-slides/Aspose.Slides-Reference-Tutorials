@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แสดงความคิดเห็นใน PowerPoint
 
 ## การแนะนำ
@@ -80,11 +74,3 @@ try {
 ใช่ คุณสามารถแสดงความเห็นในรูปภาพได้โดยไม่ต้องเปิดแอปพลิเคชัน PowerPoint โดยใช้ Aspose.Slides
 ### มีวิธีแสดงความคิดเห็นโดยตรงในเอกสาร PDF หรือไม่
 ใช่ Aspose.Slides มีฟังก์ชันในการแสดงความคิดเห็นโดยตรงในเอกสาร PDF ช่วยให้บูรณาการกับเวิร์กโฟลว์เอกสารของคุณได้อย่างราบรื่น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

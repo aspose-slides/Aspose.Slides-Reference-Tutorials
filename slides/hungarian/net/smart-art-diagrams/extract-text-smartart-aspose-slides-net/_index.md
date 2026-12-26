@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan lehet szöveget kinyerni SmartArt-csomópontokból az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -157,11 +152,3 @@ Az alkalmazás további fejlesztéséhez érdemes lehet az Aspose.Slides tovább
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Az útmutató követésével most már képes leszel automatizálni a szöveg kinyerését a SmartArt csomópontokból PowerPoint-bemutatókban az Aspose.Slides for .NET használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

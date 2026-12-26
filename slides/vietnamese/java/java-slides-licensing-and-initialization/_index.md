@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cấp phép và khởi tạo Java Slides
-
 
 Trong thế giới Java Slides, cấp phép và khởi tạo là những bước đầu tiên quan trọng. Aspose.Slides for Java cung cấp một nền tảng mạnh mẽ để tạo các bài thuyết trình và trình chiếu tuyệt đẹp. Trong bài viết này, chúng tôi sẽ hướng dẫn bạn quy trình cấp phép và khởi tạo Aspose.Slides for Java, đảm bảo bạn có tất cả các công cụ cần thiết để tạo các bài thuyết trình hấp dẫn.
 
@@ -46,11 +39,3 @@ Tóm lại, cấp phép và khởi tạo Aspose.Slides for Java là những bư�
 ## Hướng dẫn cấp phép và khởi tạo Java Slides
 ### [Cấp phép theo mét trong Java Slides](./metered-licensing-java-slides/)
 Tối ưu hóa việc sử dụng Aspose.Slides cho Java của bạn với Metered Licensing. Tìm hiểu cách thiết lập và theo dõi mức sử dụng API của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

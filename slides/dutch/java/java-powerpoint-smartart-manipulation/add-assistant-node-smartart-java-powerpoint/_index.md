@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Assistentknooppunt toevoegen aan SmartArt in Java PowerPoint
 
 ## Invoering
@@ -78,11 +72,3 @@ Aspose.Slides ondersteunt PowerPoint-versies van 97-2003 tot de nieuwste versie.
 Ja, u kunt het uiterlijk aanpassen met behulp van verschillende eigenschappen en methoden van Aspose.Slides.
 ### Is er een limiet aan het aantal knooppunten in een SmartArt?
 SmartArt in PowerPoint ondersteunt een groot aantal knooppunten, maar voor een betere leesbaarheid raden we u aan het aantal knooppunten redelijk te houden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

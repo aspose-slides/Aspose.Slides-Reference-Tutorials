@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear gráficos circulares dinámicos en PowerPoint con Aspose.Slides para .NET
 
 ## Introducción
@@ -190,11 +185,3 @@ Ya dominas la creación de gráficos PieOfPie con Aspose.Slides para .NET. Esta 
 - [Foro de soporte](https://forum.aspose.com/c/slides/11)
 
 Explora estos recursos para profundizar tu comprensión y ampliar tus capacidades con Aspose.Slides. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

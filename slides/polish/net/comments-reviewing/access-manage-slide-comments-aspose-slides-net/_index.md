@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak uzyskać dostęp i zarządzać komentarzami do slajdów programu PowerPoint za pomocą Aspose.Slides dla platformy .NET
 
 ## Wstęp
@@ -161,11 +156,3 @@ Aby kontynuować eksplorację, rozważ integrację tej funkcjonalności z więks
 - **Bezpłatna wersja próbna**:Rozpocznij bezpłatny okres próbny na [Strona wydań](https://releases.aspose.com/slides/net/)
 - **Licencja tymczasowa**:Poproś o tymczasową licencję od [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**:Dołącz do dyskusji i poszukaj pomocy na [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

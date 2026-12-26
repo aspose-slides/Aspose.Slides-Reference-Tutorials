@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างระบบอัตโนมัติในการแทนที่ข้อความในสไลด์ PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -185,11 +180,3 @@ foreach (ISlide slide in pres.Slides)
 - [ฟอรั่มการสนับสนุนชุมชน](https://forum.aspose.com/c/slides/11)
 
 สัมผัสพลังแห่งการทำงานอัตโนมัติด้วย Aspose.Slides สำหรับ .NET และเปลี่ยนแปลงวิธีการจัดการการนำเสนอของคุณวันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

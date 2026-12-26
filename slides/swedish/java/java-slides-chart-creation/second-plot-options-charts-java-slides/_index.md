@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Andra plottalternativ för diagram i Java Slides
-
 
 ## Introduktion till andra plottalternativ för diagram i Java Slides
 
@@ -101,11 +94,3 @@ De `PieSplitBy` egenskapen styr hur cirkeldiagrammet delas. Du kan ställa in de
 ### Hur ställer jag in positionen för delningen i ett cirkeldiagram?
 
 Du kan ange positionen för delningen i ett cirkeldiagram med hjälp av `setPieSplitPosition` metod. Justera värdet för att ange önskad position.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

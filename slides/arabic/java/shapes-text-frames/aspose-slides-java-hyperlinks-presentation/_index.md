@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Slides للغة Java: إضافة ارتباطات تشعبية في العروض التقديمية
 
 أهلاً بكم في دليلكم الشامل حول كيفية الاستفادة من إمكانيات Aspose.Slides لجافا لإنشاء وتنسيق الروابط التشعبية ضمن عروض PowerPoint التقديمية. سواءً كنتم مطورين محترفين أو مبتدئين، سيزودكم هذا البرنامج التعليمي بكل ما تحتاجونه لتحسين عروضكم التقديمية برمجياً.
@@ -210,11 +205,3 @@ try {
 
 **س: أين يمكنني العثور على المزيد من الأمثلة لاستخدام Aspose.Slides لـ Java؟**
 أ: قم بزيارة الموقع الرسمي [وثائق Aspose](https://reference.aspose.com/slides/java/) للحصول على أدلة شاملة وعينات التعليمات البرمجية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

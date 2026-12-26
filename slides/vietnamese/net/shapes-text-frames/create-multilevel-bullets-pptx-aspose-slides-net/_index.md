@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo các điểm đầu dòng nhiều cấp trong PowerPoint bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -197,11 +192,3 @@ Bạn đã học thành công cách tạo bản trình bày PowerPoint với cá
 - **Diễn đàn hỗ trợ:** [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Bạn đã sẵn sàng đưa bài thuyết trình của mình lên một tầm cao mới chưa? Hãy khám phá Aspose.Slides dành cho .NET và bắt đầu sáng tạo ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

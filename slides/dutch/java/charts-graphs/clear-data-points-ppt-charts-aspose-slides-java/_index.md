@@ -96,10 +96,6 @@ url: /nl/java/charts-graphs/clear-data-points-ppt-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe gegevenspunten in PowerPoint‑grafieken te wissen met Aspose.Slides voor Java
 
 ## Introductie
@@ -271,11 +267,3 @@ Met deze bronnen ben je klaar om grafiek‑gegevenspunten in je Java‑applicati
 - [Hoe PowerPoint‑grafiekgegevens te bewerken met Aspose.Slides voor Java: Een uitgebreide gids](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
 - [Hoe een grafiek toe te voegen aan PowerPoint met Aspose.Slides voor Java: Een stap‑voor‑stap‑gids](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Specifieke grafiek‑seriedata‑punten wissen in Java Slides](/slides/java/java-slides-chart-data-manipulation/clear-specific-chart-series-data-points-java-slides/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

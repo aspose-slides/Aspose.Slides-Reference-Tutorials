@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้าง Word Art ที่สวยงามใน PowerPoint ด้วย Aspose.Slides สำหรับ Python: คำแนะนำทีละขั้นตอน
 
 ในยุคดิจิทัลทุกวันนี้ การสร้างงานนำเสนอที่ดึงดูดสายตาถือเป็นสิ่งสำคัญในการสร้างความโดดเด่น ไม่ว่าคุณจะเป็นมืออาชีพทางธุรกิจ นักการศึกษา หรือผู้ที่ชื่นชอบความคิดสร้างสรรค์ การเรียนรู้การออกแบบงานนำเสนอสามารถเสริมข้อความของคุณให้โดดเด่นยิ่งขึ้นได้ คู่มือนี้จะแสดงวิธีการสร้างงานศิลปะคำใน PowerPoint ที่มีสไตล์และมีชีวิตชีวาโดยใช้ Aspose.Slides สำหรับ Python โดยใช้ประโยชน์จากไลบรารีอันทรงพลังนี้เพื่อเพิ่มเอฟเฟกต์ข้อความที่น่าสนใจ
@@ -202,11 +197,3 @@ A: ใช่ คุณสามารถกำหนดค่าเอฟเฟ�
 
 **ถาม: สามารถเปลี่ยนสีเอฟเฟกต์เงาได้หรือไม่?**
 A: แน่นอนครับ! ปรับแต่งสีเงาได้ด้วย `shadow_color-color`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

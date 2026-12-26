@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастер создания пользовательских нумерованных маркеров в PowerPoint с помощью Aspose.Slides для Java
 
 Создание увлекательных и хорошо организованных презентаций PowerPoint имеет важное значение, особенно при работе со сложными данными или подробными инструкциями. Одной из мощных функций, которая может повысить ясность и профессионализм ваших слайдов, являются настраиваемые нумерованные маркеры. Это руководство проведет вас через реализацию этой функции с помощью Aspose.Slides для Java.
@@ -199,11 +194,3 @@ A: Распространенные проблемы включают непра
 - **Бесплатная пробная версия**: [Бесплатная пробная версия Aspose](https://releases.aspose.com/slides/java/)
 - **Временная лицензия**: [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/slides/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

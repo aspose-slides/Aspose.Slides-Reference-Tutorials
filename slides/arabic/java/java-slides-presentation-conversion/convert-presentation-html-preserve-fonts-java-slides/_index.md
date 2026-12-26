@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل العرض التقديمي إلى HTML مع الحفاظ على الخطوط الأصلية في Java Slides
-
 
 ## مقدمة لتحويل العرض التقديمي إلى HTML مع الحفاظ على الخطوط الأصلية في شرائح Java
 
@@ -119,11 +112,3 @@ finally
 ### كيف يمكنني تخصيص إخراج HTML بشكل أكبر؟
 
 يمكنك استكشاف `HtmlOptions` فئة لتخصيص جوانب مختلفة من مخرجات HTML، مثل حجم الشريحة وجودة الصورة والمزيد.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động định dạng khung văn bản PowerPoint với Aspose.Slides
 
 ## Làm chủ tùy chỉnh Slide trong Python: Trích xuất dữ liệu định dạng khung văn bản hiệu quả
@@ -167,11 +162,3 @@ Thư viện xử lý hiệu quả các bài thuyết trình lớn, nhưng hãy l
 - **Truy cập dùng thử miễn phí**: [Bắt đầu dùng thử miễn phí](https://releases.aspose.com/slides/python-net/)
 - **Thông tin giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ**: [Cộng đồng hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

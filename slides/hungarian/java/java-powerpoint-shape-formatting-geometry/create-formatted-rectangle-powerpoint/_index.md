@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formázott téglalap létrehozása PowerPointban
 
 ## Bevezetés
@@ -99,11 +93,3 @@ Letöltheti az Aspose.Slides Java-hoz készült ingyenes próbaverzióját innen
 Igen, a `Presentation` Az objektum segít felszabadítani az erőforrásokat és elkerülni a memóriaszivárgásokat.
 ### Hol találom az Aspose.Slides Java-hoz készült dokumentációját?
 A dokumentáció elérhető [itt](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

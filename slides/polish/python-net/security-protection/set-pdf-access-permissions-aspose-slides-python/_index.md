@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak ustawić uprawnienia dostępu do pliku PDF za pomocą Aspose.Slides w Pythonie
 
 W dzisiejszej erze cyfrowej zabezpieczanie dokumentów jest ważniejsze niż kiedykolwiek. Niezależnie od tego, czy jesteś profesjonalistą biznesowym, czy freelancerem, zapewnienie, że poufne informacje pozostaną poufne, a jednocześnie umożliwią niezbędny dostęp, może być trudne. Ten kompleksowy przewodnik przeprowadzi Cię przez ustawianie uprawnień dostępu do dokumentu PDF utworzonego z prezentacji PowerPoint przy użyciu Aspose.Slides w Pythonie.
@@ -167,11 +162,3 @@ Gotowy wdrożyć te techniki w swoich projektach? Wypróbuj je już dziś i zabe
 - **Pobierać**:Uzyskaj dostęp do najnowszej wersji na [Wydania Aspose](https://releases.aspose.com/slides/python-net/).
 - **Zakup i licencjonowanie**:Przeglądaj opcje zakupu lub poproś o tymczasową licencję na [Zakup Aspose](https://purchase.aspose.com/buy) I [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/), odpowiednio.
 - **Wsparcie**: Aby uzyskać dodatkową pomoc, zapoznaj się z forum pomocy technicznej Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

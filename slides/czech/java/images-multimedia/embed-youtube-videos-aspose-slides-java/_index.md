@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vkládání videí z YouTube do PowerPointu pomocí Aspose.Slides pro Javu
 
 V dnešní digitální době může začlenění multimediálních prvků, jako jsou videa, do prezentací výrazně zvýšit zapojení a porozumění publika. Pokud chcete bezproblémově integrovat videa z YouTube do svých PowerPointových slidů pomocí Aspose.Slides pro Javu, je tento komplexní tutoriál navržen speciálně pro vás.
@@ -158,11 +153,3 @@ Nyní byste měli mít solidní představu o tom, jak vkládat videa z YouTube d
 - [Bezplatná zkušební verze a dočasná licence](https://releases.aspose.com/slides/java/)
 
 Dodržováním tohoto návodu budete dobře vybaveni k vylepšení svých prezentací dynamickým video obsahem pomocí Aspose.Slides pro Javu. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

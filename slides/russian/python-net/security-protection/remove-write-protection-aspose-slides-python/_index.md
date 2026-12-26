@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Удалить защиту от записи из PowerPoint с помощью Aspose.Slides в Python
 
 ## Введение
@@ -147,11 +142,3 @@ presentation.save(output_directory + 'save_remove_write_protection_out.pptx', sl
 - **Бесплатная пробная версия**: Начните с бесплатной пробной версии на [Бесплатная пробная версия Aspose](https://releases.aspose.com/slides/python-net/).
 - **Временная лицензия**: Получите временную лицензию от [Временная лицензия Aspose](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать**: Получите помощь по [Форум Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

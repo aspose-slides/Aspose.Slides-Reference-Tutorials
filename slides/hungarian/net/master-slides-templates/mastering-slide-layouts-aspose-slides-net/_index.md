@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diaelrendezések elsajátítása az Aspose.Slides .NET segítségével: Teljes körű útmutató fejlesztőknek
 
 ## Bevezetés
@@ -232,11 +227,3 @@ További felfedezéshez érdemes lehet mélyebben belemerülni az Aspose.Slides 
 
 **3. kérdés: Hogyan kezelhetem a különböző diaelrendezéseket egy prezentáció különböző szakaszaiban?**
 A3: Az Aspose.Slides segítségével programozottan választhatja ki és alkalmazhatja a megfelelő elrendezési típusokat a szakaszkövetelmények alapján, biztosítva ezzel a prezentációban az egységes formázást.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

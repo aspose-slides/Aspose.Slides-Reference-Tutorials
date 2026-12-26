@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Oblicz kąty linii łączących w programie PowerPoint za pomocą Aspose.Slides dla języka Python
 ## Wstęp
 Czy kiedykolwiek stanąłeś przed wyzwaniem określenia dokładnych kątów linii łączących w prezentacji PowerPoint? Niezależnie od tego, czy automatyzujesz projekty slajdów, czy tworzysz dynamiczne prezentacje, dokładne obliczenie tych kątów może być zniechęcające bez odpowiednich narzędzi. Wprowadź **Aspose.Slides dla Pythona**—solidna biblioteka, która z łatwością upraszcza ten proces.
@@ -155,11 +150,3 @@ Dzięki temu samouczkowi nauczyłeś się, jak skutecznie obliczać kąty linii 
    - W tym samouczku skupimy się na liniach i łącznikach; inne kształty mogą wymagać innego podejścia.
 4. **Jak zintegrować to z innymi systemami?**
    - Użyj bibliotek Pythona takich jak `requests` Lub `smtplib` celu udostępniania obliczonych danych aplikacjom zewnętrznym.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

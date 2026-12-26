@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποτελεσματική εξαγωγή δεδομένων κάμερας με το Aspose.Slides
 
 ## Εισαγωγή
@@ -76,11 +70,3 @@ Console.WriteLine("Zoom: " + threeDEffectiveData.Camera.Zoom);
 Μπορεί να ληφθεί προσωρινή άδεια [εδώ](https://purchase.aspose.com/temporary-license/).
 ### Πού μπορώ να αγοράσω το Aspose.Slides για .NET;
 Για να αγοράσετε Aspose.Slides, επισκεφθείτε το [σελίδα αγοράς](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

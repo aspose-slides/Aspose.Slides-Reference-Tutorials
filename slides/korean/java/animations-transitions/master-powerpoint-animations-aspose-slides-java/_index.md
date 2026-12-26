@@ -76,10 +76,6 @@ url: /ko/java/animations-transitions/master-powerpoint-animations-aspose-slides-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java와 Aspose.Slides를 사용한 PowerPoint 애니메이션 마스터하기
 
 ## 소개
@@ -324,12 +320,3 @@ A: 본질적인 제한은 없으며, 성능은 프레젠테이션 크기와 사�
 - [Aspose.Slides for Java를 사용한 PowerPoint 슬라이드 전환 설정 방법](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
 - [Fly 애니메이션 추가 PowerPoint Aspose Slides Java](/slides/java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-java/)
 - [동적 PowerPoint Java 만들기 – Aspose.Slides 애니메이션 유형 가이드](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

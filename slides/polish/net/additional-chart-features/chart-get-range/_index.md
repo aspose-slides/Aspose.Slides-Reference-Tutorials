@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uzyskać zakres danych wykresu w Aspose.Slides dla .NET
-
 
 Czy chcesz wyodrębnić zakres danych z wykresu w prezentacji PowerPoint za pomocą Aspose.Slides dla .NET? Jesteś we właściwym miejscu. W tym przewodniku krok po kroku przeprowadzimy Cię przez proces uzyskiwania zakresu danych wykresu z prezentacji. Aspose.Slides dla .NET to potężna biblioteka, która umożliwia programową pracę z dokumentami PowerPoint, a uzyskanie zakresu danych wykresu to tylko jedno z wielu zadań, które może Ci pomóc wykonać.
 
@@ -101,11 +94,3 @@ Możesz poprosić o tymczasową licencję [Tutaj](https://purchase.aspose.com/te
 
 ### Jakie opcje wsparcia są dostępne dla użytkowników Aspose.Slides for .NET?
 Możesz uzyskać wsparcie i pomoc od społeczności Aspose na ich stronie [forum wsparcia](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

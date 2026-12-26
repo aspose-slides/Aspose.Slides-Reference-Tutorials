@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा पावरपॉइंट में फ़ॉन्ट को स्पष्ट रूप से बदलें
 
 ## परिचय
@@ -94,11 +88,3 @@ Aspose.Slides for Java एक व्यावसायिक लाइब्र�
 नहीं, एक बार जब आपने Aspose.Slides लाइब्रेरी को डाउनलोड करके अपने प्रोजेक्ट में शामिल कर लिया, तो आप इसका ऑफ़लाइन उपयोग कर सकते हैं।
 ### यदि मुझे Aspose.Slides के साथ कोई समस्या आती है तो मुझे सहायता कहां से मिल सकती है?
 आप यहाँ से सहायता प्राप्त कर सकते हैं [Aspose.Slides समर्थन फ़ोरम](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

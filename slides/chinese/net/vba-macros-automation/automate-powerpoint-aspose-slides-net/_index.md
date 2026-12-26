@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides .NET 实现 PowerPoint 自动化
 
 使用 .NET 中强大的 Aspose.Slides 库，掌握高效的 PowerPoint 幻灯片管理。本教程将指导您自动执行各种任务，例如打开现有演示文稿以检索幻灯片计数，以及从头开始创建新演示文稿。
@@ -168,11 +163,3 @@ Presentation presentation = new Presentation();
 - [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 
 踏上使用 Aspose.Slides for .NET 掌握 PowerPoint 自动化的旅程，立即提高您的工作效率！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo eliminar una fila y una columna de una tabla de PowerPoint usando Aspose.Slides en Python
 
 ## Introducción
@@ -165,11 +160,3 @@ Ya aprendió a eliminar filas y columnas específicas de tablas en PowerPoint co
 - **Foro de soporte**:Para consultas, visite el [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11).
 
 ¡Embárquese hoy mismo en su viaje para automatizar la edición de presentaciones de PowerPoint aprovechando Aspose.Slides para Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

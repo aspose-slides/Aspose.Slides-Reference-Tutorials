@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドで個々のスライドを変換する
-
 
 ## Javaスライドで個々のスライドを変換する方法の紹介
 
@@ -178,11 +171,3 @@ HTML出力をカスタマイズするには、 `CustomFormattingController` ク�
 ### スライド内の図形やテキストの追加の書式設定をどのように処理すればよいですか?
 
 延長することができます `CustomFormattingController` 図形固有の書式設定を処理するクラスを実装することで `writeShapeStart` そして `writeShapeEnd` メソッドを作成し、その中でカスタム書式設定ロジックを適用します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

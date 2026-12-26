@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare l'automazione delle presentazioni con Aspose.Slides per .NET: una guida completa
 
 ## Introduzione
@@ -189,11 +184,3 @@ A3: Assolutamente! Puoi creare e impostare effetti di animazione sulle forme nel
 
 **D4: Posso integrare Aspose.Slides in un'applicazione web?**
 A4: Sì, Aspose.Slides è compatibile con le applicazioni ASP.NET, consentendo un'integrazione solida.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

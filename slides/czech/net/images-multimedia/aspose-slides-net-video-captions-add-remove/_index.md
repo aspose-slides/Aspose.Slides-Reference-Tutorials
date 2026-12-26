@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Přidávání a odebírání titulků k videím v Aspose.Slides .NET: Komplexní průvodce
 
 dnešní digitální době je upoutání pozornosti publika během prezentací důležitější než kdy jindy. Přidání titulků k videím ve slidech může výrazně zvýšit zapojení a přístupnost. Ať už jste vývojář nebo návrhář prezentací, zvládnutí správy titulků k videím pomocí Aspose.Slides pro .NET je nezbytné.
@@ -192,11 +187,3 @@ A5: I když Aspose.Slides efektivně zpracovává velké soubory, zvažte optima
 - **Zakoupit licenci**: [Koupit nyní](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze**: [Zahájit bezplatnou zkušební verzi](https://releases.aspose.com/slides/net/)
 - **Dočasná licence**: [Získat dočasnou licenci](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

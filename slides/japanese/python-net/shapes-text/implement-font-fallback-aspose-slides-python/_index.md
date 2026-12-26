@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用してプレゼンテーションにフォントフォールバックを実装する方法
 ## 導入
 プレゼンテーションを作成する際には、異なる言語や文字セットでもテキストが正しく表示されるようにすることが重要です。特定のフォントが特定のUnicode範囲をサポートしていない場合、これは困難になることがあります。 **Python 用 Aspose.Slides**を使用すると、使用される文字に関係なく、スライドの視覚的な整合性を維持するためにフォント フォールバック ルールを効果的に管理できます。
@@ -106,11 +101,3 @@ Aspose.Slides for Python を使用する際のパフォーマンスを最適化�
 - [無料トライアル](https://releases.aspose.com/slides/python-net/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

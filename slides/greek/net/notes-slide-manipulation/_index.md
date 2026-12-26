@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χειρισμός διαφανειών σημειώσεων
 
 ## Εισαγωγή
@@ -47,11 +41,3 @@
 Μάθετε πώς να αφαιρείτε σημειώσεις από μια συγκεκριμένη διαφάνεια σε παρουσιάσεις PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET. Ακολουθήστε τον αναλυτικό οδηγό μας με τον πλήρη πηγαίο κώδικα για να χειρίζεστε απρόσκοπτα τις διαφάνειές σας μέσω προγραμματισμού.
 ### [Αφαίρεση σημειώσεων από όλες τις διαφάνειες](./remove-notes-from-all-slides/)
 Μάθετε πώς να αφαιρείτε σημειώσεις από όλες τις διαφάνειες στις παρουσιάσεις PowerPoint σας χρησιμοποιώντας το Aspose.Slides για .NET. Ακολουθήστε αυτόν τον οδηγό βήμα προς βήμα με πλήρη παραδείγματα πηγαίου κώδικα για να επιτύχετε εύκολα τον στόχο σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

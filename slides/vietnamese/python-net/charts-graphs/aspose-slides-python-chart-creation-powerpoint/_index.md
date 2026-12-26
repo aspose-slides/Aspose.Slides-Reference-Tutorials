@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc tạo biểu đồ trong PowerPoint bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -32,7 +27,6 @@ Trước khi bắt đầu, hãy đảm bảo bạn có những điều sau:
 ### Thư viện bắt buộc
 - **Aspose.Slides cho Python**: Bạn cần sử dụng phiên bản 22.10 trở lên để làm theo hướng dẫn này.
   
-
 ### Yêu cầu thiết lập môi trường
 - Môi trường phát triển Python (khuyến nghị phiên bản 3.7 trở lên).
 - Hiểu biết cơ bản về lập trình Python.
@@ -112,11 +106,3 @@ Sau khi thực hiện thay đổi cho biểu đồ, hãy lưu bản trình bày 
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/charts_switching_rows_and_columns_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

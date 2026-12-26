@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Incorpore o Excel no PowerPoint usando o Aspose.Slides para .NET: um guia passo a passo
 
 ## Introdução
@@ -177,11 +172,3 @@ Seguindo este tutorial, você aprendeu a incorporar quadros de objetos OLE em ap
 - [Fórum de Suporte](https://forum.aspose.com/c/slides/11)
 
 Ao concluir este tutorial, você estará no caminho certo para dominar a automação de apresentações usando o Aspose.Slides para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

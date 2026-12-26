@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint'te Tabloya Hücre Kenarlıkları Ekleme
 
 ## giriiş
@@ -104,11 +98,3 @@ Kesinlikle! Aspose.Slides kullanarak tablo hücrelerine resim ekleyebilirsiniz.
 Evet, slaytlar arasında döngü oluşturarak ve tablo oluşturma mantığını her bir slayda uygulayarak süreci otomatikleştirebilirsiniz.
 ### Aspose.Slides hangi dosya formatlarını destekler?
 Aspose.Slides, PPT, PPTX, PDF ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

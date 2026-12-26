@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriales de encabezados y pies de página de PowerPoint para Aspose.Slides Python
 
 Nuestros tutoriales de encabezados y pies de página te muestran cómo implementar una imagen de marca e información consistentes en todas las diapositivas usando Aspose.Slides en Python. Estas guías completas muestran cómo agregar logotipos de empresa, números de página, información de fecha y hora y metadatos personalizados a las presentaciones mediante programación. Cada tutorial proporciona ejemplos de código Python prácticos para escenarios comunes de encabezados y pies de página, lo que te ayuda a crear aplicaciones que generan presentaciones con una imagen de marca profesional y una información consistente en todas las diapositivas.
@@ -38,11 +33,3 @@ Aprenda a gestionar eficientemente encabezados y pies de página en presentacion
 - [Descargar Aspose.Slides para Python-net](https://releases.aspose.com/slides/python-net/)
 - [Soporte gratuito](https://forum.aspose.com/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

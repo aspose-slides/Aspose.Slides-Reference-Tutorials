@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare e personalizzare grafici a torta in PowerPoint utilizzando Aspose.Slides per .NET
 
 ## Introduzione
@@ -192,11 +187,3 @@ Ora hai imparato le basi per creare e configurare grafici a torta in PowerPoint 
    - Utilizzo `IsColorVaried` sul `ParentSeriesGroup` per abilitare vari colori di fette.
 3. **Cosa succede se la mia presentazione risulta lenta quando gestisco molti grafici?**
    - Ottimizza riducendo la complessità dei dati e riutilizzando gli oggetti del grafico ove possibile.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

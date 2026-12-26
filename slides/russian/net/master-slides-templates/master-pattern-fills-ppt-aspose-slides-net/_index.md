@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение узорных заливок в PowerPoint с использованием Aspose.Slides .NET
 
 ## Введение
@@ -177,11 +172,3 @@ pres.Save(Path.Combine(dataDir, "RectShpPatt_out.pptx"), SaveFormat.Pptx);
 - **Форум поддержки**: [Форумы Aspose - Слайды](https://forum.aspose.com/c/slides/11)
 
 Начните свой путь по созданию потрясающих презентаций с помощью Aspose.Slides для .NET уже сегодня и дайте волю своему творчеству так, как вы никогда не считали возможным!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

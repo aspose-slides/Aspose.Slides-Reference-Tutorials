@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een interactieve kaartgrafiek maken in PowerPoint met Aspose.Slides .NET
 
 ## Invoering
@@ -158,11 +153,3 @@ Klaar om je presentaties naar een hoger niveau te tillen? Begin vandaag nog met 
 - **Steun**: https://forum.aspose.com/c/slides/11
 
 Begin vandaag nog met het maken van dynamische en informatieve kaartgrafieken met Aspose.Slides voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

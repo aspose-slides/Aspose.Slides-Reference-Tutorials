@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python में महारत हासिल करना: PowerPoint से लेआउट स्लाइड प्रारूप निकालना
 
 ## परिचय
@@ -148,11 +143,3 @@ Aspose.Slides को अन्य प्रणालियों के सा�
 - **अस्थायी लाइसेंस:** [अस्थायी लाइसेंस के लिए आवेदन करें](https://purchase.aspose.com/temporary-license/)
 
 इस गाइड का पालन करके, आप प्रोग्रामेटिक एक्सेस और लेआउट स्लाइड प्रारूपों के हेरफेर के माध्यम से अपने पावरपॉइंट प्रस्तुतियों को बढ़ाने के लिए अच्छी तरह से सुसज्जित होंगे।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

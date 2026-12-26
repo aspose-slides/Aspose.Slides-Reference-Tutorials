@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การเปลี่ยนสไลด์อย่างเชี่ยวชาญด้วย Aspose.Slides สำหรับ Python
 
 ยินดีต้อนรับสู่คู่มือที่ครอบคลุมนี้สำหรับการปรับปรุงการนำเสนอ PowerPoint ของคุณโดยใช้ Aspose.Slides สำหรับ Python บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้การเปลี่ยนสไลด์ต่างๆ ซึ่งเหมาะอย่างยิ่งสำหรับการทำให้สไลด์ของคุณมีชีวิตชีวาและน่าสนใจยิ่งขึ้น
@@ -86,11 +81,3 @@ def apply_circle_transition():
         # บันทึกการนำเสนอ
         pres.save("YOUR_OUTPUT_DIRECTORY/transition_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

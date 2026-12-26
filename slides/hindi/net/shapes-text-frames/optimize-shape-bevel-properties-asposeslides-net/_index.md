@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके आकार बेवल गुणों को कैसे प्राप्त और अनुकूलित करें
 
 ## परिचय
@@ -150,11 +145,3 @@ double height = threeDEffectiveData.BevelTop.Height;
 - **सहायता:** [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 हमें उम्मीद है कि यह ट्यूटोरियल आपको अपनी परियोजनाओं में .NET के लिए Aspose.Slides का प्रभावी ढंग से उपयोग करने में सक्षम बनाएगा। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

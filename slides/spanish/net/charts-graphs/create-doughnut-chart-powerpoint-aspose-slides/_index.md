@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear un gráfico de anillos en PowerPoint con Aspose.Slides para .NET
 Crear gráficos visualmente atractivos es esencial para una presentación de datos eficaz. Los gráficos de anillos son perfectos para ilustrar partes de un todo, lo que los hace ideales para la visualización de datos porcentuales. Este tutorial le guiará en la creación de un gráfico de anillos dinámico en PowerPoint con la potente biblioteca Aspose.Slides para .NET.
 
@@ -238,11 +233,3 @@ class ConfigureDataLabels
 
 ## Conclusión
 Siguiendo esta guía, ha aprendido a crear un gráfico de anillos dinámico en PowerPoint con Aspose.Slides para .NET. Esta potente biblioteca permite una amplia personalización, lo que le permite adaptar sus gráficos con precisión a las necesidades de su presentación.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

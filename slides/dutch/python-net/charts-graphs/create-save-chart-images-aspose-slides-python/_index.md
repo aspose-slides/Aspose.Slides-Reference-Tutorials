@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Grafiekafbeeldingen maken en opslaan met Aspose.Slides in Python: een stapsgewijze handleiding
 
 ## Invoering
@@ -174,11 +169,3 @@ A5: Aspose.Slides ondersteunt het exporteren van presentaties in verschillende f
 ## Bronnen
 - **Documentatie**: [Aspose.Slides voor Python](https://reference.aspose.com/slides/python-net/)
 - **Download**: [Releases-pagina](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

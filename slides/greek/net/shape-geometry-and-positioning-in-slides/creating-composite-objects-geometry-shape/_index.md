@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κατανόηση Σύνθετων Γεωμετρικών Σχήματων σε Παρουσιάσεις
 
 ## Εισαγωγή
@@ -92,11 +86,3 @@ pres.Save(resultPath, SaveFormat.Pptx);
 Επισκεφθείτε το [Φόρουμ Aspose.Slides](https://forum.aspose.com/c/slides/11) για υποστήριξη και βοήθεια από την κοινότητα.
 ### Ε: Μπορώ να αγοράσω μια προσωρινή άδεια;
 Ναι, μπορείτε να αποκτήσετε προσωρινή άδεια [εδώ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

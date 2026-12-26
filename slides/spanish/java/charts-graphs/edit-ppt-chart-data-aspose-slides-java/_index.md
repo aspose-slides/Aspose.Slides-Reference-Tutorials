@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo editar datos de gráficos de PowerPoint con Aspose.Slides para Java
 
 ## Introducción
@@ -87,11 +82,3 @@ class ChartEditor {
         // Guardar la presentación después de editarla
         pres.save("YOUR_OUTPUT_DIRECTORY/presentation_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

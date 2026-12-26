@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thay thế phông chữ trong bài thuyết trình PowerPoint bằng Aspose.Slides Java
 
 ## Giới thiệu
@@ -169,11 +164,3 @@ Chúng tôi khuyến khích bạn thử triển khai giải pháp này vào dự
 - **Ủng hộ**: https://forum.aspose.com/c/slides/11
 
 Hãy thoải mái liên hệ trên diễn đàn Aspose nếu bạn có bất kỳ câu hỏi hoặc cần hỗ trợ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

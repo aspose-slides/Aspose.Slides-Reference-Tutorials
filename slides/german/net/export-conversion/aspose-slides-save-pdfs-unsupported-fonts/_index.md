@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Umgang mit nicht unterstützten Schriftarten beim Speichern von Präsentationen als PDFs mit Aspose.Slides .NET
 ## Einführung
 In der heutigen digitalen Welt sind Präsentationen entscheidend für die effektive Kommunikation von Ideen. Beim Exportieren von Präsentationen ins PDF-Format ergeben sich jedoch häufig Herausforderungen aufgrund nicht unterstützter Schriftarten. Diese Probleme können zu Formatierungsinkonsistenzen führen, die die Lesbarkeit der Inhalte beeinträchtigen. Dieses Tutorial zeigt, wie Sie dieses Problem mit Aspose.Slides .NET lösen können, indem Sie Folgendes verwenden: `PdfOptions.RasterizeUnsupportedFontStyles` Eigenschaft, um sicherzustellen, dass alle nicht unterstützten Schriftarten im resultierenden PDF als Bitmaps gerastert werden.
@@ -120,11 +115,3 @@ Bereit für die Implementierung dieser Lösung? Testen Sie sie noch heute in Ihr
 - **Kostenlose Testversion**: [Kostenlose Testversion testen](https://releases.aspose.com/slides/net/)
 - **Temporäre Lizenz**: [Temporäre Lizenz anfordern](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

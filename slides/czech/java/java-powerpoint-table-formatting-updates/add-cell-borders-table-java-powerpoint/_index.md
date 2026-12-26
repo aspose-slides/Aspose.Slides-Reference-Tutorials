@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání ohraničení buněk do tabulky v aplikaci Java PowerPoint
 
 ## Zavedení
@@ -104,11 +98,3 @@ Rozhodně! Obrázky můžete vkládat do buněk tabulky pomocí Aspose.Slides.
 Ano, proces můžete automatizovat procházením snímků a aplikací logiky vytváření tabulek na každý snímek.
 ### Jaké formáty souborů podporuje Aspose.Slides?
 Aspose.Slides podporuje různé formáty včetně PPT, PPTX, PDF a dalších.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

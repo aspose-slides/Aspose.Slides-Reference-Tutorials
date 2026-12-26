@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Převod PowerPoint PPT do TIFF s poznámkami pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -141,11 +136,3 @@ A: Ano, umístění not a další možnosti rozvržení můžete upravit pomocí
 - **Fórum podpory:** [Podpora komunity Aspose](https://forum.aspose.com/c/slides/11)
 
 Dodržováním tohoto návodu jste na dobré cestě k efektivní správě a distribuci prezentací s Aspose.Slides pro .NET. Přeji vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

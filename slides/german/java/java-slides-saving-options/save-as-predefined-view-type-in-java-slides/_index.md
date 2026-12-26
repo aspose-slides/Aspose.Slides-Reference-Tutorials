@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Als vordefinierten Ansichtstyp in Java-Folien speichern
-
 
 ## Einführung in „Als vordefinierten Ansichtstyp speichern“ in Java-Folien
 
@@ -117,11 +110,3 @@ Ja, Aspose.Slides für Java eignet sich gut für Stapelverarbeitungsaufgaben. Si
 ### Wo finde ich weitere Informationen und Dokumentation zu Aspose.Slides für Java?
 
 Umfassende Dokumentation und Referenzen zu Aspose.Slides für Java finden Sie auf der Dokumentationswebsite: [Aspose.Slides für Java-Dokumentation](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

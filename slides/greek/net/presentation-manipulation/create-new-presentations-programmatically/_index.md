@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία νέων παρουσιάσεων μέσω προγραμματισμού
-
 
 Αν θέλετε να δημιουργήσετε παρουσιάσεις μέσω προγραμματισμού σε .NET, το Aspose.Slides για .NET είναι ένα ισχυρό εργαλείο που θα σας βοηθήσει να ολοκληρώσετε αυτήν την εργασία αποτελεσματικά. Αυτό το βήμα προς βήμα σεμινάριο θα σας καθοδηγήσει στη διαδικασία δημιουργίας νέων παρουσιάσεων χρησιμοποιώντας τον παρεχόμενο πηγαίο κώδικα.
 
@@ -95,11 +88,3 @@ pres.Write("outAsposeSlides.ppt");
 
 4. ### Μπορώ να δοκιμάσω το Aspose.Slides για .NET πριν το αγοράσω;
    Ναι, μπορείτε να κατεβάσετε μια δωρεάν δοκιμαστική έκδοση του Aspose.Slides για .NET [εδώ](https://releases.aspose.com/)Η δοκιμαστική έκδοση έχει περιορισμούς, οπότε φροντίστε να ελέγξετε αν πληροί τις απαιτήσεις σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

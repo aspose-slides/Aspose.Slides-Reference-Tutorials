@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thực hiện trộn thư trong bài thuyết trình
 
 ## Giới thiệu
@@ -158,11 +152,3 @@ Aspose.Slides for .NET hỗ trợ nhiều loại biểu đồ, bao gồm biểu 
 Chắc chắn rồi! Bạn có thể tận dụng bản dùng thử miễn phí Aspose.Slides cho .NET từ [đây](https://releases.aspose.com/).
 ## Phần kết luận
 Trong hướng dẫn này, chúng tôi đã khám phá các khả năng thú vị của Aspose.Slides cho .NET trong việc thực hiện trộn thư trong các bài thuyết trình. Bằng cách làm theo hướng dẫn từng bước, bạn có thể dễ dàng tạo các bài thuyết trình năng động và được cá nhân hóa. Nâng cao trải nghiệm phát triển .NET của bạn với Aspose.Slides để tạo bài thuyết trình liền mạch.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

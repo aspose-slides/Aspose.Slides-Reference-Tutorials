@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Slides 中預覽簡報的列印輸出
 
 ## 介紹
@@ -79,11 +73,3 @@ pres.Print(printerSettings);
 訪問 [臨時執照](https://purchase.aspose.com/temporary-license/) 獲得臨時測試許可證。
 ### 需要支援或有更多問題？
 訪問 [Aspose.Slides 論壇](https://forum.aspose.com/c/slides/11) 獲得協助並與社區建立聯繫。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

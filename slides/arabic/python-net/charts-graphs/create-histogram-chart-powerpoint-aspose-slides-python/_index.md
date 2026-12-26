@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء مخطط هيستوجرام في PowerPoint باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -177,11 +172,3 @@ def create_histogram_chart():
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
 
 يوفر هذا البرنامج التعليمي نهجًا منظمًا لإنشاء مخططات الهيستوجرام في PowerPoint باستخدام Aspose.Slides لـ Python، مما يمكّنك من الحصول على الأدوات اللازمة لإنشاء عروض تقديمية جذابة تعتمد على البيانات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

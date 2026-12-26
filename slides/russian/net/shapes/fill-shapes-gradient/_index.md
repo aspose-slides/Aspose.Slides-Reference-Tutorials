@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание эллиптических фигур с градиентной заливкой в PowerPoint с помощью Aspose.Slides
 
 В этом примере показано, как программно создать презентацию PowerPoint, содержащую эллипс с пользовательским эффектом градиентной заливки. Код создает новую презентацию, добавляет эллипс к первому слайду и применяет линейную градиентную заливку с красными и фиолетовыми цветовыми точками. Aspose.Slides для .NET предоставляет комплексный API для создания и управления презентациями PowerPoint с точным контролем над формами, форматированием и эффектами.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/fill-shapes-gradient" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Инструкция по установке
 
 1. Установите Aspose.Slides для .NET одним из следующих способов:
@@ -39,11 +28,3 @@
 
 - [Документация Aspose.Slides для .NET](https://docs.aspose.com/slides/net/)
 - [Справочник API Aspose.Slides для .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

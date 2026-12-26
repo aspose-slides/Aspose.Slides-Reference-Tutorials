@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Khám phá Đường xu hướng biểu đồ trong Aspose.Slides cho .NET
-
 
 Trong thế giới trực quan hóa và trình bày dữ liệu, việc kết hợp biểu đồ có thể là một cách mạnh mẽ để truyền tải thông tin hiệu quả. Aspose.Slides for .NET cung cấp một bộ công cụ giàu tính năng để làm việc với biểu đồ, bao gồm khả năng thêm đường xu hướng vào biểu đồ của bạn. Trong hướng dẫn này, chúng ta sẽ đi sâu vào quy trình thêm đường xu hướng vào biểu đồ theo từng bước bằng cách sử dụng Aspose.Slides for .NET. 
 
@@ -153,11 +146,3 @@ Có, bạn có thể dùng thử Aspose.Slides cho .NET miễn phí bằng cách
 
 ### Tôi có cần giấy phép tạm thời cho Aspose.Slides dành cho .NET không?
 Bạn có thể lấy giấy phép tạm thời cho Aspose.Slides cho .NET từ [liên kết này](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

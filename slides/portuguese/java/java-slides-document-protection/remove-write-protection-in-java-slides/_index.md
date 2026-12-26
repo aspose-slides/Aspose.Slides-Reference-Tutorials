@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remover proteção contra gravação em slides Java
-
 
 ## Introdução à remoção da proteção contra gravação em slides Java
 
@@ -116,11 +109,3 @@ Sim, a remoção programática da proteção contra gravação deve ser feita co
 ### Onde posso encontrar mais informações sobre o Aspose.Slides para Java?
 
 Você pode consultar a documentação do Aspose.Slides para Java em [aqui](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

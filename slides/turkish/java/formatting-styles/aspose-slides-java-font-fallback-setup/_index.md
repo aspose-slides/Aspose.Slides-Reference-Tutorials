@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java'da Font Fallback'i Ustalaştırma: Adım Adım Kılavuz
 
 Özellikle çeşitli karakter kümeleriyle uğraşırken sunumlarınızın doğru yazı tiplerini görüntülemesini sağlamakta zorluk mu çekiyorsunuz? Aspose.Slides for Java ile, belirli Unicode aralıklarına göre uyarlanmış özel yazı tipi yedek kurallarını uygulayabilir ve sorunsuz metin oluşturma sağlayabilirsiniz. Bu kapsamlı kılavuzda, Aspose.Slides for Java içinde bu güçlü özellikleri nasıl kuracağınızı ve kullanacağınızı inceleyeceğiz.
@@ -170,11 +165,3 @@ C: Evet, Aspose.Slides'ın API'sini kullanarak toplu işlemlerde kuralları komu
 - **İndirmek**: En son sürümü şu adresten edinin: [Java sürümleri için Aspose.Slides](https://releases.aspose.com/slides/java/).
 - **Satın Alma ve Deneme**Lisans veya deneme sürümünün nasıl edinileceğini öğrenin [satınalma.aspose.com/satınal](https://purchase.aspose.com/buy) Ve [geçici lisans bağlantısı](https://purchase.aspose.com/temporary-license/).
 - **Destek**: Topluluk tartışmalarına katılın [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

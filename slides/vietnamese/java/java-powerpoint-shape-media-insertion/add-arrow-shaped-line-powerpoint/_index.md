@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Đường Hình Mũi Tên trong PowerPoint
 
 ## Giới thiệu
@@ -84,11 +78,3 @@ Bạn có thể khám phá tài liệu, tải xuống thư viện và truy cập
 Tài liệu: [Tài liệu Aspose.Slides cho Java](https://reference.aspose.com/slides/java/)
 Tải xuống: [Tải xuống Aspose.Slides cho Java](https://releases.aspose.com/slides/java/)
 Ủng hộ: [Diễn đàn hỗ trợ Aspose.Slides cho Java](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

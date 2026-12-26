@@ -5,11 +5,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java için PowerPoint VBA Makroları ve Otomasyon Eğitimleri
 
 Java'da VBA ve makro işleme için Aspose.Slides eğitimlerimizle sunum otomasyonunda ustalaşın. Bu kapsamlı kılavuzlar, mevcut makrolarla nasıl çalışılacağını, sunum otomasyonunun nasıl uygulanacağını, betikli dizilerin nasıl oluşturulacağını ve PowerPoint davranışının programatik olarak nasıl kontrol edileceğini gösterir. Her eğitim, mevcut PowerPoint otomasyonundan yararlanırken yerel PowerPoint sınırlamalarının ötesine geçebilen uygulamalar oluşturmanıza yardımcı olan yaygın otomasyon senaryoları için ayrıntılı Java kod örnekleri içerir.
@@ -50,11 +45,3 @@ Aspose.Slides Java ile PowerPoint sunumlarını nasıl otomatikleştireceğinizi
 - [Java için Aspose.Slides'ı indirin](https://releases.aspose.com/slides/java/)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memuat Font Eksternal di PowerPoint dengan Java
 
 ## Perkenalan
@@ -71,11 +65,3 @@ Ya, Anda dapat memuat beberapa font eksternal dengan mengulangi proses untuk set
 Selama berkas font berformat TrueType (.ttf) dan dalam batas ukuran wajar, Anda seharusnya dapat memuatnya dengan sukses.
 ### Apakah memuat font eksternal memengaruhi kompatibilitas presentasi dengan versi PowerPoint yang berbeda?
 Tidak, presentasi tetap kompatibel di berbagai versi PowerPoint selama font disematkan atau dimuat secara eksternal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

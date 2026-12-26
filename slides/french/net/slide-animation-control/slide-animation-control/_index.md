@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animations de diapositives principales avec Aspose.Slides pour .NET
 
 ## Introduction
@@ -85,11 +79,3 @@ Visitez le [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) pour le s
 Vous pouvez obtenir un permis temporaire auprès de [ici](https://purchase.aspose.com/temporary-license/).
 ### Où puis-je acheter Aspose.Slides pour .NET ?
 Acheter la bibliothèque [ici](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 在 PowerPoint 中创建动态 PieOfPie 图表
 
 ## 介绍
@@ -190,11 +185,3 @@ chart.ChartData.Series[0].ParentSeriesGroup.PieSplitPosition = 53;
 - [支持论坛](https://forum.aspose.com/c/slides/11)
 
 探索这些资源，加深您对 Aspose.Slides 的理解，并扩展您的使用能力。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zichtbaarheid van hoofdvoetteksten in PowerPoint met Aspose.Slides voor .NET
 
 ## Invoering
@@ -186,11 +181,3 @@ We raden u aan deze oplossingen in uw eigen projecten te implementeren. Ontdek m
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Met deze hulpmiddelen bent u goed toegerust om uw PowerPoint-presentaties te verbeteren met Aspose.Slides voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

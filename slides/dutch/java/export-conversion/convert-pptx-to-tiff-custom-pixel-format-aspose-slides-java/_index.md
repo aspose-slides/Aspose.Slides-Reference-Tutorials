@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PPTX naar TIFF converteren in Java: aangepast pixelformaat met Aspose.Slides
 
 ## Invoering
@@ -169,11 +164,3 @@ Klaar om deze oplossingen te implementeren? Probeer vandaag nog een paar van uw 
    - Pas de pixelindeling of resolutie-instellingen aan in `TiffOptions` voor kleinere bestanden.
 4. **Hoe ga ik om met uitzonderingen tijdens de conversie?**
    - Implementeer try-catch-blokken om uitzonderingen effectief te beheren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

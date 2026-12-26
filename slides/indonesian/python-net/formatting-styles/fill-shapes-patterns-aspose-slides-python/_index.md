@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengisi Bentuk dengan Pola di Aspose.Slides untuk Python
 
 Selamat datang di panduan lengkap kami tentang meningkatkan presentasi dengan mengisi bentuk dengan pola menggunakan **Aspose.Slides untuk Python**! Baik Anda seorang pengembang berpengalaman atau baru mengenal otomatisasi presentasi, tutorial ini akan memandu Anda melalui setiap langkah prosesnya. Temukan cara membuat slide yang menarik secara visual dengan mudah.
@@ -151,11 +146,3 @@ Kami mendorong Anda untuk menerapkan keterampilan ini dalam proyek Anda berikutn
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Jelajahi sumber daya ini untuk memperdalam pemahaman Anda tentang Aspose.Slides untuk Python, dan jangan ragu untuk bergabung dengan forum komunitas jika Anda memerlukan bantuan lebih lanjut. Nikmati pembuatan presentasi yang memukau!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

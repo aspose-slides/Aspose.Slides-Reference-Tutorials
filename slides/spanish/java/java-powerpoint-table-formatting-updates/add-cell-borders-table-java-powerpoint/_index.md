@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar bordes de celda a una tabla en PowerPoint con Java
 
 ## Introducción
@@ -104,11 +98,3 @@ Sí, Aspose.Slides te permite fusionar celdas tanto horizontal como verticalment
 Sí, puede automatizar el proceso recorriendo las diapositivas y aplicando la lógica de creación de tablas a cada diapositiva.
 ### ¿Qué formatos de archivos admite Aspose.Slides?
 Aspose.Slides admite varios formatos, incluidos PPT, PPTX, PDF y más.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

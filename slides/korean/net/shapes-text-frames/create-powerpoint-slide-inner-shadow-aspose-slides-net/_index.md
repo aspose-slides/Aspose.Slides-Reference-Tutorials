@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 내부 그림자 텍스트가 있는 PowerPoint 슬라이드 만들기 마스터하기
 ## 소개
 시각적으로 매력적인 프레젠테이션을 만드는 것은 필수적이며, 특히 슬라이드를 돋보이게 하고 싶을 때 더욱 그렇습니다. 내부 그림자와 같은 정교한 텍스트 효과를 추가하면 슬라이드의 시각적 매력을 크게 향상시킬 수 있습니다. 이 튜토리얼에서는 Aspose.Slides for .NET을 사용하여 PowerPoint 슬라이드를 만들고 텍스트에 인상적인 내부 그림자 효과를 적용하는 방법을 안내합니다.
@@ -152,11 +147,3 @@ A4: 물론입니다. Aspose.Slides를 사용하면 슬라이드 생성 스크립
 
 **질문 5: 확장 기능에 대한 라이선스는 어떻게 구매합니까?**
 A5: 방문하세요 [구매 페이지](https://purchase.aspose.com/buy) 귀하의 필요에 맞는 라이선싱 옵션을 살펴보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

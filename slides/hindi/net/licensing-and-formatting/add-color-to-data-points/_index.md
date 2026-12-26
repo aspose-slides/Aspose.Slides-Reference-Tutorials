@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Slides के साथ चार्ट रंगीकरण
-
 
 इस चरण-दर-चरण मार्गदर्शिका में, हम आपको .NET के लिए Aspose.Slides का उपयोग करके चार्ट में डेटा बिंदुओं में रंग जोड़ने की प्रक्रिया से परिचित कराएँगे। Aspose.Slides .NET अनुप्रयोगों में PowerPoint प्रस्तुतियों के साथ काम करने के लिए एक शक्तिशाली लाइब्रेरी है। चार्ट में डेटा बिंदुओं में रंग जोड़ने से आपकी प्रस्तुतियाँ अधिक आकर्षक और समझने में आसान हो सकती हैं।
 
@@ -39,7 +32,6 @@
 using Aspose.Slides.Export;
 using Aspose.Slides;
 ```
-
 
 इस उदाहरण में, हम सनबर्स्ट चार्ट प्रकार का उपयोग करके चार्ट में डेटा बिंदुओं में रंग जोड़ेंगे।
 
@@ -123,11 +115,3 @@ pres.Save(dataDir + "AddColorToDataPoints.pptx", SaveFormat.Pptx);
 
 ### मैं .NET के लिए Aspose.Slides का समर्थन कैसे प्राप्त करूं?
    समर्थन और चर्चा के लिए, यहां जाएं [Aspose.Slides फ़ोरम](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

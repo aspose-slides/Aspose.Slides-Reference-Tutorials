@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fyll former med mönster i PowerPoint
 
 ## Introduktion
@@ -102,11 +96,3 @@ Ja, du kan få en gratis provperiod från [här](https://releases.aspose.com/).
 Ja, Aspose.Slides för Java låter dig öppna, redigera och spara befintliga PowerPoint-presentationer.
 ### Var kan jag få support för Aspose.Slides för Java?
 Du kan få stöd från [Aspose.Slides supportforum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

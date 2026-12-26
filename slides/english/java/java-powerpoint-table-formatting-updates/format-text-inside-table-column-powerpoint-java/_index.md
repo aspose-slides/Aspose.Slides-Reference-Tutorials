@@ -7,12 +7,6 @@ weight: 11
 url: /java/java-powerpoint-table-formatting-updates/format-text-inside-table-column-powerpoint-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Format Text Inside Table Column in PowerPoint using Java
 
 ## Introduction
@@ -96,11 +90,3 @@ Absolutely! Aspose.Slides allows for extensive formatting options, including fon
 You can download a free trial from the [Aspose free trial page](https://releases.aspose.com/).
 ### Where can I find more examples and documentation?
 Check out the [Aspose.Slides documentation](https://reference.aspose.com/slides/java/) for detailed examples and guides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

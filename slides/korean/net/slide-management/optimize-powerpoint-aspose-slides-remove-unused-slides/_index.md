@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint에서 사용하지 않는 마스터 및 레이아웃 슬라이드를 제거하는 방법
 
 ## 소개
@@ -177,11 +172,3 @@ Aspose.Slides 라이브러리의 추가 기능을 탐색하여 프레젠테이�
 - **지원 포럼:** [커뮤니티에 가입하세요](https://forum.aspose.com/c/slides/11)
 
 PowerPoint 프레젠테이션을 최적화할 준비가 되셨나요? 지금 바로 Aspose.Slides for .NET으로 이 솔루션을 구현해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

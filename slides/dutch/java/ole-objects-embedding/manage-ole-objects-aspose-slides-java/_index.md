@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Efficiënt beheer van OLE-objecten in PowerPoint-presentaties met Aspose.Slides voor Java
 ## Invoering
 Heb je moeite met ingebedde binaire objecten in je PowerPoint-presentaties? Het verwerken van Object Linking and Embedding (OLE)-objecten kan complex zijn, maar deze tutorial vereenvoudigt het proces. We begeleiden je bij het gebruik van Aspose.Slides voor Java om presentaties te laden, ingebedde binaire bestanden te verwijderen en OLE-objectframes effectief te tellen.
@@ -155,11 +150,3 @@ Je hebt geleerd hoe je presentaties laadt met opties voor het beheren van ingesl
 - **Gratis proefperiode**: https://releases.aspose.com/slides/java/
 - **Tijdelijke licentie**: https://purchase.aspose.com/tijdelijke-licentie/
 - **Steun**: https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

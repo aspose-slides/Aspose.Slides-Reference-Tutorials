@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lay-outmodus instellen in Java-dia's
-
 
 ## Inleiding tot de lay-outmodus in Java-dia's
 
@@ -103,11 +96,3 @@ Ja, u kunt de positie en de grootte van het diagram binnen de dia aanpassen met 
 ### Waar kan ik meer informatie vinden over Aspose.Slides voor Java?
 
 Meer informatie over Aspose.Slides voor Java vindt u in de [documentatie](https://reference.aspose.com/slides/java/)Het bevat gedetailleerde API-referenties en voorbeelden waarmee u effectief met dia's en grafieken in Java kunt werken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

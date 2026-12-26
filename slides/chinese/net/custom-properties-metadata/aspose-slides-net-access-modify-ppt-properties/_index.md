@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides .NET 访问和修改 PowerPoint 属性
 
 在当今的数字时代，有效管理演示文稿文档对于各行各业的专业人士至关重要。无论您是致力于文档工作流程自动化的开发人员，还是追求效率的商务人士，了解如何访问和修改文档属性都能显著提升生产力。本指南将向您展示如何使用 Aspose.Slides for .NET 无缝管理演示文稿元数据。
@@ -230,11 +225,3 @@ documentInfo.WriteBindedPresentation(resultPath);
 
 **Q4：如何高效地处理大型演示文稿？**
 - 分批处理并确保适当的资源管理。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

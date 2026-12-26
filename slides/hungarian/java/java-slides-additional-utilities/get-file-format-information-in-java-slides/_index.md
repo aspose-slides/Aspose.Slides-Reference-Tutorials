@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fájlformátum-információk lekérése Java diákban
-
 
 ## Bevezetés a fájlformátum-információk lekéréséhez Java Slides-ben
 
@@ -121,11 +114,3 @@ Az Aspose.Slides for Java egy kereskedelmi forgalomban kapható könyvtár, de i
 ### Hogyan vehetem fel a kapcsolatot az Aspose ügyfélszolgálatával segítségért?
 
 Az Aspose ügyfélszolgálatát a weboldalukon keresztül érheted el. Dedikált támogatási csatornákat biztosítanak, hogy segítsenek a termékeik használata során felmerülő kérdésekben vagy problémákban.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

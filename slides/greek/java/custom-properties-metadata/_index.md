@@ -5,11 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εκπαιδευτικά βίντεο για προσαρμοσμένες ιδιότητες και μεταδεδομένα PowerPoint για το Aspose.Slides Java
 
 Τα εκπαιδευτικά μας σεμινάρια για τις προσαρμοσμένες ιδιότητες δείχνουν πώς να διαχειρίζεστε μεταδεδομένα εγγράφων χρησιμοποιώντας το Aspose.Slides σε Java. Αυτοί οι πρακτικοί οδηγοί σάς δείχνουν πώς να διαβάζετε και να γράφετε ενσωματωμένες ιδιότητες εγγράφων, να δημιουργείτε προσαρμοσμένα πεδία μεταδεδομένων, να εφαρμόζετε συστήματα κατηγοριοποίησης και να αξιοποιείτε μεταδεδομένα για τη διαχείριση εγγράφων. Κάθε εκπαιδευτικό σεμινάριο περιλαμβάνει λειτουργικά παραδείγματα κώδικα Java για συνηθισμένα σενάρια μεταδεδομένων, βοηθώντας σας να δημιουργήσετε εφαρμογές που διατηρούν ολοκληρωμένες πληροφορίες παρουσίασης για καλύτερη οργάνωση και δυνατότητα αναζήτησης.
@@ -53,11 +48,3 @@
 - [Λήψη Aspose.Slides για Java](https://releases.aspose.com/slides/java/)
 - [Δωρεάν Υποστήριξη](https://forum.aspose.com/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configurar el ajuste automático del marco de texto en PowerPoint con Java
 
 ## Introducción
@@ -94,11 +88,3 @@ Sí, puedes obtener una prueba gratuita de Aspose.Slides para Java desde [aquí]
 Puede encontrar documentación detallada de Aspose.Slides para Java [aquí](https://reference.aspose.com/slides/java/).
 ### ¿Cómo puedo obtener soporte para Aspose.Slides para Java?
 Puede obtener soporte comunitario y profesional para Aspose.Slides para Java en [aquí](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

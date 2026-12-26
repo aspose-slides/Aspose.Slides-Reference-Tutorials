@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alakzatanimációk egyszerűvé téve az Aspose.Slides segítségével
 
 ## Bevezetés
@@ -89,11 +83,3 @@ Fedezze fel a [dokumentáció](https://reference.aspose.com/slides/net/) és ké
 Igen, szerezhetsz jogosítványt [itt](https://purchase.aspose.com/buy) hogy kiaknázd az Aspose.Slides teljes potenciálját.
 ### Kipróbálhatom az Aspose.Slides-t vásárlás előtt?
 Természetesen! Használd a [ingyenes próba](https://releases.aspose.com/) hogy elköteleződés előtt megtapasztalja az Aspose.Slides képességeit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

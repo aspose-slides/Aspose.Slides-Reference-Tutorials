@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi đối tượng hình ảnh SVG thành nhóm hình dạng trong Java Slides
-
 
 ## Giới thiệu về Chuyển đổi Đối tượng Hình ảnh SVG thành Nhóm Hình dạng trong Java Slides
 
@@ -137,11 +130,3 @@ Có, Aspose.Slides yêu cầu giấy phép hợp lệ để sử dụng thương
 ### Tôi có thể tùy chỉnh giao diện của hình dạng đã chuyển đổi không?
 
 Chắc chắn rồi! Bạn có thể tùy chỉnh giao diện, kích thước và vị trí của các hình dạng đã chuyển đổi theo yêu cầu của bạn. Aspose.Slides cung cấp các API mở rộng để thao tác hình dạng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java Kullanarak PowerPoint'te Dikdörtgen Şekli Oluşturma ve Biçimlendirme
 
 ## giriiş
@@ -202,11 +197,3 @@ A: Dizin yollarının geçerli ve yazılabilir olduğundan emin olun. Kullanın 
 
 **S: Java için Aspose.Slides'ı kullanırken herhangi bir sınırlama var mı?**
 C: Kütüphane özellik açısından zengindir, ancak kullanım kısıtlamaları için her zaman en son belgeleri inceleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

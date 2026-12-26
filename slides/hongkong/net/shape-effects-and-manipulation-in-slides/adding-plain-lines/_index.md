@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 在簡報幻燈片中新增純線
 
 ## 介紹
@@ -75,11 +69,3 @@ pres.Save(dataDir + "LineShape1_out.pptx", SaveFormat.Pptx);
 答：參觀 [這裡](https://purchase.aspose.com/temporary-license/) 申請臨時執照。
 ### Q：遇到問題了嗎？我可以在哪裡獲得支援？
 答：尋求協助 [Aspose.Slides 論壇](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

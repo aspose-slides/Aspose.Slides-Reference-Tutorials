@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytları Veri İşleme
-
 
 Java Slides veri manipülasyonu sanatında ustalaşmaya hazır mısınız? Başka yere bakmayın. Bu kapsamlı kılavuzda, slayt sunumlarınızı oluşturmak, değiştirmek ve geliştirmek için Aspose.Slides for Java'yı kullanmanın inceliklerini size anlatacağız. İster deneyimli bir geliştirici olun, ister Java Slides dünyasına yolculuğunuza yeni başlıyor olun, eğitimlerimiz size ihtiyaç duyduğunuz bilgi ve becerileri kazandıracaktır.
 
@@ -104,11 +97,3 @@ Java PowerPoint sunumlarında Aspose.Slides for Java kullanarak otomatik dilim r
 Aspose.Slides for Java'da Veri Etiketleri için Çağrıların Nasıl Ayarlanacağını Öğrenin. Kaynak kodlu adım adım kılavuz.
 ### [Java Slaytlarında Kategori Ekseninin Tarih Biçimini Ayarlama](./setting-date-format-category-axis-java-slides/)
 Aspose.Slides for Java kullanarak bir PowerPoint grafiğindeki kategori ekseni için tarih biçiminin nasıl ayarlanacağını öğrenin. Kaynak kodlu adım adım kılavuz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

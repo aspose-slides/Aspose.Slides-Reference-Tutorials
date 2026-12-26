@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gapbreedte instellen in Java-dia's
-
 
 ## Inleiding tot het instellen van de spleetbreedte in Aspose.Slides voor Java
 
@@ -166,11 +159,3 @@ Ja, Aspose.Slides voor Java biedt uitgebreide mogelijkheden voor het aanpassen v
 ### Waar kan ik meer bronnen en documentatie vinden?
 
 Uitgebreide documentatie en aanvullende bronnen vindt u op Aspose.Slides voor Java op de [Aspose-website](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

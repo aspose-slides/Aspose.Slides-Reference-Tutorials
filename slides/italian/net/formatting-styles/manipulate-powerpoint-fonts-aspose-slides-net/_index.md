@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come manipolare le proprietà dei caratteri di PowerPoint utilizzando Aspose.Slides .NET
 
 ## Introduzione
@@ -163,11 +158,3 @@ Sperimenta diversi stili di carattere e colori per vedere quale funziona meglio 
 - [Forum di supporto](https://forum.aspose.com/c/slides/11)
 
 Sfrutta la potenza di Aspose.Slides per .NET per portare le tue capacità di presentazione a un livello superiore!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

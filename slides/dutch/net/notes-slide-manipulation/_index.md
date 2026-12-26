@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Notities Diamanipulatie
 
 ## Invoering
@@ -47,11 +41,3 @@ Leer hoe u de kop- en voettekst in notitiedia's kunt aanpassen met Aspose.Slides
 Leer hoe je notities uit een specifieke dia in PowerPoint-presentaties verwijdert met Aspose.Slides voor .NET. Volg onze stapsgewijze handleiding met volledige broncode om je dia's naadloos programmatisch te bewerken.
 ### [Notities uit alle dia's verwijderen](./remove-notes-from-all-slides/)
 Leer hoe u notities uit alle dia's in uw PowerPoint-presentaties verwijdert met Aspose.Slides voor .NET. Volg deze stapsgewijze handleiding met complete broncodevoorbeelden om uw doel eenvoudig te bereiken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

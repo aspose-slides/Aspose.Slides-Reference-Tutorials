@@ -5,29 +5,11 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 ## Wstęp 
  
 Tabele w programie PowerPoint są niezbędne do prezentowania uporządkowanych danych w przejrzysty i zorganizowany sposób. Umożliwiają wyświetlanie informacji, takich jak statystyki, porównania lub szczegółowe punkty, w wizualnie atrakcyjnym formacie. Program PowerPoint oferuje wszechstronne narzędzia do projektowania tabel, które pozwalają dostosowywać kolory, obramowania i style do motywu prezentacji. Niezależnie od tego, czy tworzysz raporty biznesowe, prezentacje akademickie czy harmonogramy projektów, opanowanie tabel może znacznie poprawić przejrzystość i wpływ slajdów.  
 
 Od wstawiania prostej siatki po projektowanie złożonych tabel danych, PowerPoint oferuje potężne funkcje, które spełnią Twoje potrzeby. Możesz łatwo dodawać nagłówki, dostosowywać odstępy między komórkami, scalać komórki i stosować formatowanie w celu poprawy czytelności. Wykorzystując te narzędzia, możesz zapewnić, że Twoje tabele są zarówno informacyjne, jak i wizualnie angażujące, pomagając odbiorcom bez wysiłku uchwycić kluczowe spostrzeżenia.
-
-{{< tutorial-card link="./add-image-inside-table-cell/" title="Dodawanie obrazów do komórek tabeli w programie PowerPoint za pomocą Aspose.Slides" imgSrc="./add-image-inside-table-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./merge-cell/" title="Tworzenie i formatowanie tabel w programie PowerPoint za pomocą Aspose.Slides" imgSrc="./merge-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./standard-tables/" title="Tworzenie standardowych tabel w programie PowerPoint za pomocą Aspose.Slides" imgSrc="./standard-tables/images/thumb.png" >}}
-
-{{< tutorial-card link="./table-transparency/" title="Ustaw przezroczystość tabeli w programie PowerPoint za pomocą Aspose.Slides" imgSrc="./table-transparency/images/thumb.png" >}}
-
-{{< tutorial-card link="./table-with-cell-borders/" title="Tworzenie tabel bez obramowań w prezentacjach programu PowerPoint" imgSrc="./table-with-cell-borders/images/thumb.png" >}}
-
-{{< tutorial-card link="./vertically-align-text/" title="Tworzenie tabel z tekstem pionowym w prezentacjach PowerPoint" imgSrc="./vertically-align-text/images/thumb.png" >}}
 
 ## Więcej samouczków
 
@@ -104,11 +86,3 @@ Dowiedz się, jak opanować formatowanie tekstu w tabelach programu PowerPoint p
 - [Pobierz Aspose.Slides dla sieci](https://releases.aspose.com/slides/net/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -57,11 +57,6 @@ url: /el/java/charts-graphs/aspose-slides-java-save-presentations-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργία Διαγράμματος PowerPoint Java: Αποθήκευση Παρουσιάσεων με Διαγράμματα Χρησιμοποιώντας το Aspose.Slides
 
 ## Εισαγωγή
@@ -184,12 +179,3 @@ pres.save(YOUR_DOCUMENT_DIRECTORY + "AsposeChart_out.pptx", SaveFormat.Pptx);
 - [Πώς να δημιουργήσετε διάγραμμα PowerPoint με το Aspose.Slides for Java](/slides/java/charts-graphs/aspose-slides-java-add-charts-formulas/)
 - [Δημιουργία διαγράμματος σε Java με το Aspose.Slides – Προσθήκη & Επικύρωση Διαγραμμάτων](/slides/java/charts-graphs/aspose-slides-java-create-validate-charts/)
 - [Δημιουργία Δυναμικών Διαγραμμάτων σε Παρουσιάσεις Java: Σύνδεση με Εξωτερικά Φύλλα Εργασίας με το Aspose.Slides](/slides/java/charts-graphs/dynamic-charts-aspose-slides-java-external-workbook/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

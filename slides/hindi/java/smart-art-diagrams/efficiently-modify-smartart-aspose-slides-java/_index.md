@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Slides में महारत हासिल करना: पावरपॉइंट प्रेजेंटेशन में स्मार्टआर्ट को कुशलतापूर्वक संशोधित करना
 
 आज की तेज़-रफ़्तार दुनिया में, जटिल विचारों को प्रभावी ढंग से व्यक्त करने और दर्शकों को आकर्षित करने के लिए प्रस्तुतियाँ आवश्यक उपकरण हैं। हालाँकि, इन प्रस्तुतियों को प्रोग्रामेटिक रूप से संशोधित करना एक चुनौती हो सकती है। Aspose.Slides for Java के साथ, आप PowerPoint प्रस्तुतियों को आसानी से लोड, हेरफेर और सहेज सकते हैं। यह ट्यूटोरियल आपको Aspose.Slides का उपयोग करके अपनी प्रस्तुतियों में SmartArt ग्राफ़िक्स को कुशलतापूर्वक संशोधित करने के बारे में मार्गदर्शन करेगा।
@@ -201,11 +196,3 @@ Aspose.Slides की अन्य विशेषताओं के साथ �
 - **मुफ्त परीक्षण**: [निःशुल्क परीक्षण शुरू करें](https://releases.aspose.com/slides/java/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: [Aspose फ़ोरम](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

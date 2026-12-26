@@ -5,11 +5,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Руководства по началу работы для разработчиков .NET
 
 Начните свой путь с этих основных учебных пособий Aspose.Slides, которые проведут вас через установку, настройку лицензирования и создание ваших первых презентаций PowerPoint в .NET. Наши руководства для новичков покажут, как настроить среду разработки, инициализировать библиотеку Aspose.Slides и выполнить основные операции с презентациями. Следуйте этим учебным пособиям, чтобы быстро освоить основы и подготовиться к более сложным задачам автоматизации презентаций в ваших приложениях .NET.
@@ -41,11 +36,3 @@
 - [Загрузить Aspose.Slides для Net](https://releases.aspose.com/slides/net/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ανακτήσετε συντεταγμένες τμήματος κειμένου χρησιμοποιώντας το Aspose.Slides .NET: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -170,11 +165,3 @@ A5: Ενώ το Aspose.Slides είναι ισχυρό, τα πολύ μεγάλ�
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
 
 Ξεκινήστε να εφαρμόζετε αυτές τις λύσεις στα έργα σας και εξερευνήστε όλες τις δυνατότητες του Aspose.Slides για .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

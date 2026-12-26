@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออกย่อหน้าคณิตศาสตร์ไปยัง MathML ในงานนำเสนอ
-
 
 ในโลกของงานนำเสนอสมัยใหม่ เนื้อหาทางคณิตศาสตร์มักมีบทบาทสำคัญในการถ่ายทอดแนวคิดและข้อมูลที่ซับซ้อน หากคุณกำลังใช้ Aspose.Slides สำหรับ .NET คุณโชคดีแล้ว! บทช่วยสอนนี้จะแนะนำคุณตลอดกระบวนการส่งออกย่อหน้าคณิตศาสตร์ไปยัง MathML ช่วยให้คุณผสานเนื้อหาทางคณิตศาสตร์เข้ากับงานนำเสนอของคุณได้อย่างราบรื่น มาเจาะลึกโลกของ MathML และ Aspose.Slides กันเลย
 
@@ -81,12 +74,3 @@ using (Presentation pres = new Presentation())
 ใช่ คุณสามารถรวมเนื้อหา MathML เข้ากับงานนำเสนอที่มีอยู่ของคุณได้อย่างง่ายดายโดยใช้ Aspose.Slides สำหรับ .NET
 
 ตอนนี้คุณได้เรียนรู้วิธีการส่งออกย่อหน้าคณิตศาสตร์ไปยัง MathML ด้วย Aspose.Slides สำหรับ .NET แล้ว คุณก็พร้อมที่จะสร้างการนำเสนอแบบไดนามิกและน่าสนใจด้วยเนื้อหาทางคณิตศาสตร์แล้ว นำเสนอให้สนุกนะ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Matematikai alakzatok létrehozása Pythonban az Aspose.Slides használatával: Fejlesztői útmutató
 
 ## Bevezetés
@@ -178,11 +173,3 @@ Most már szilárd alapokkal rendelkezel ahhoz, hogy matematikai alakzatokat hoz
 - **Ingyenes próbaverzió**: [Próbáld ki az Aspose.Slides-t ingyen](https://releases.aspose.com/slides/python-net/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Fórum Támogatás](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

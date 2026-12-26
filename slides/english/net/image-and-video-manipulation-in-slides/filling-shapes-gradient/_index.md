@@ -7,12 +7,6 @@ weight: 21
 url: /net/image-and-video-manipulation-in-slides/filling-shapes-gradient/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Stunning Gradients in PowerPoint with Aspose.Slides
 
 ## Introduction
@@ -81,11 +75,3 @@ A: Yes, you can access a free trial [here](https://releases.aspose.com/).
 A: Seek assistance and engage with the community on the [Aspose.Slides forum](https://forum.aspose.com/c/slides/11).
 ### Q: Can I purchase a temporary license for Aspose.Slides for .NET?
 A: Certainly, you can obtain a temporary license [here](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

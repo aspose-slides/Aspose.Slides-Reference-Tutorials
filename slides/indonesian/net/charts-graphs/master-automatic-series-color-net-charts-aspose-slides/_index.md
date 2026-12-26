@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pengisian Warna Seri Otomatis dalam Bagan .NET dengan Aspose.Slides
 
 ## Perkenalan
@@ -108,11 +103,3 @@ Simpan presentasi dengan konfigurasi bagan baru:
 ```csharp
 // Simpan dalam format PPTX\presentasi.Save(dataDir + "AutoFillSeries_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

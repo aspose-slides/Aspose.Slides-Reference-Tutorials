@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Truy cập và thao tác SmartArt trong PowerPoint bằng Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -180,11 +175,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tận dụng 
 - Tài liệu: [Tài liệu tham khảo Java API Aspose.Slides](https://reference.aspose.com/slides/java/)
 - Tải xuống: [Tải xuống bản phát hành mới nhất](https://releases.aspose.com/slides/java/)
 - Mua: [Có được giấy phép](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

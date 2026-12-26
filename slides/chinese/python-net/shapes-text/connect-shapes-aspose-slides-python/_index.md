@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 在 Python 中将形状与连接器连接起来
 
 ## 介绍
@@ -161,11 +156,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/shapes_connect_shapes_using_connectors_out.pptx
 - **支持**： [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 
 掌握这些知识后，您就能开始使用 Aspose.Slides for Python 创建精美的演示文稿了。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

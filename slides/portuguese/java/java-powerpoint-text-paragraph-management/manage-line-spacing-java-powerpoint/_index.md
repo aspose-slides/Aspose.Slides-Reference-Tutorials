@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gerenciar espaçamento de linhas no Java PowerPoint
 
 ## Introdução
@@ -70,11 +64,3 @@ Você pode explorar a documentação detalhada [aqui](https://reference.aspose.c
 Sim, você pode baixar uma versão de teste gratuita em [aqui](https://releases.aspose.com/).
 ### Como posso obter suporte técnico para o Aspose.Slides?
 Para assistência técnica, visite o Aspose.Slides [fórum de suporte](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

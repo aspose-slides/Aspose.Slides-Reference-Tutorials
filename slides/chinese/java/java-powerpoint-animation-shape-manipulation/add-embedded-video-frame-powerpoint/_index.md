@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PowerPoint 中添加嵌入式视频帧
 
 ## 介绍
@@ -101,11 +95,3 @@ Aspose.Slides 支持各种视频格式，包括 MP4、AVI 和 WMV。
 是的，您需要有效的许可证才能使用 Aspose.Slides。您可以获取临时许可证进行评估。
 ### 我可以自定义视频帧的大小和位置吗？
 是的，您可以在添加视频帧时通过设置适当的参数来自定义大小和位置。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

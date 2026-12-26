@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides के साथ .NET स्लाइड्स में प्लेसहोल्डर्स कैसे जोड़ें
 
 ## परिचय
@@ -240,11 +235,3 @@ placeholderManager.AddTablePlaceholder(350, 350, 300, 200);
 // अतिरिक्त तालिका प्लेसहोल्डर के साथ प्रस्तुति को सहेजना।
 pres.Save(outFilePath, SaveFormat.Pptx);
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استنساخ الأشكال في PowerPoint
 
 ## مقدمة
@@ -65,11 +59,3 @@ srcPres.save(dataDir + "CloneShape_out.pptx", SaveFormat.Pptx);
 نعم، يمكنك استنساخ الشرائح والنصوص والصور والعناصر الأخرى داخل عرض تقديمي في PowerPoint باستخدام Aspose.Slides for Java.
 ### هل هناك نسخة تجريبية متاحة لـ Aspose.Slides لـ Java؟
 نعم، يمكنك تنزيل نسخة تجريبية مجانية من Aspose.Slides for Java من [موقع إلكتروني](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

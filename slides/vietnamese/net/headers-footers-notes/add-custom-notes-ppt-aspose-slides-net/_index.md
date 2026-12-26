@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Thêm ghi chú tùy chỉnh vào slide PowerPoint bằng Aspose.Slides cho .NET: Hướng dẫn toàn diện
 ## Giới thiệu
 Cải thiện bài thuyết trình PowerPoint của bạn bằng cách thêm ghi chú tùy chỉnh một cách liền mạch. Cho dù bạn là nhà phát triển dày dạn kinh nghiệm hay mới bắt đầu, hướng dẫn này sẽ giúp bạn nhúng ghi chú được cá nhân hóa bằng Aspose.Slides cho .NET.
@@ -124,11 +119,3 @@ Bạn đã học cách thêm ghi chú tùy chỉnh vào slide PowerPoint bằng 
 - [Tải xuống dùng thử miễn phí](https://releases.aspose.com/slides/net/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

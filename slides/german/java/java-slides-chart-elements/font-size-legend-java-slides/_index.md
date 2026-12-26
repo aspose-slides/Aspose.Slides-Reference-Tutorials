@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schriftgrößenlegende in Java-Folien
-
 
 ## Einführung in die Schriftgrößenlegende in Java Slides
 
@@ -143,11 +136,3 @@ Hier deaktivieren wir die automatische Achsenskalierung und legen die Minimal- u
 ### Wo finde ich weitere Informationen und Dokumentation zu Aspose.Slides?
 
 Ausführliche Dokumentation und API-Referenzen zu Aspose.Slides für Java finden Sie auf der Aspose-Dokumentationswebsite. Besuchen Sie [Hier](https://reference.aspose.com/slides/java/) für detaillierte Informationen zur Bibliotheksnutzung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκτέλεση συγχώνευσης αλληλογραφίας σε παρουσιάσεις
 
 ## Εισαγωγή
@@ -158,11 +152,3 @@ static void FillPlanFact(Presentation pres, DataRow row, DataTable planFactTable
 Σίγουρα! Μπορείτε να επωφεληθείτε από μια δωρεάν δοκιμαστική έκδοση του Aspose.Slides για .NET από [εδώ](https://releases.aspose.com/).
 ## Σύναψη
 Σε αυτό το σεμινάριο, εξερευνήσαμε τις συναρπαστικές δυνατότητες του Aspose.Slides για .NET στην εκτέλεση συγχώνευσης αλληλογραφίας σε παρουσιάσεις. Ακολουθώντας τον αναλυτικό οδηγό, μπορείτε να δημιουργήσετε δυναμικές και εξατομικευμένες παρουσιάσεις χωρίς κόπο. Αναβαθμίστε την εμπειρία ανάπτυξης .NET με το Aspose.Slides για απρόσκοπτη δημιουργία παρουσιάσεων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

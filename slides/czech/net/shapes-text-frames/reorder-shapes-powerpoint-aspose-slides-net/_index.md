@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Změna pořadí tvarů v PowerPointu pomocí Aspose.Slides pro .NET
 ## Zavedení
 Vylepšete své prezentace v PowerPointu dynamickou změnou pořadí tvarů pomocí Aspose.Slides pro .NET, výkonné knihovny pro programovou správu prezentačních souborů.
@@ -123,11 +118,3 @@ Prozkoumejte dále experimentováním s dalšími technikami manipulace s tvary 
 - **Bezplatná zkušební verze:** [Vyzkoušejte Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Dočasná licence:** [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora:** [Fórum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

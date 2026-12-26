@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vázlatos alakzatok létrehozása .NET-ben az Aspose.Slides segítségével: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -195,11 +190,3 @@ Készen állsz egyedi vázlatos formák létrehozására? Próbáld ki ezt a meg
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
 
 Ezen források felhasználásával tovább fejlesztheted készségeidet, és felfedezheted az Aspose.Slides for .NET teljes potenciálját. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

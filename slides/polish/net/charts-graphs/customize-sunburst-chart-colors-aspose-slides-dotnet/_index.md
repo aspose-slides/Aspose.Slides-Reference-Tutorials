@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dostosuj kolory wykresu Sunburst w .NET za pomocą Aspose.Slides
 
 ## Wstęp
@@ -183,11 +178,3 @@ O: Tak, Aspose.Slides jest aplikacją wieloplatformową i można jej używać z 
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Wykorzystując Aspose.Slides dla .NET, możesz odblokować nowe możliwości w prezentacji i wizualizacji danych. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

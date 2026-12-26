@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java का उपयोग करके PowerPoint को TIFF में बदलें: एक व्यापक गाइड
 ## परिचय
 क्या आपको कभी पावरपॉइंट प्रेजेंटेशन को TIFF जैसे उच्च-गुणवत्ता वाले इमेज फ़ॉर्मेट में बदलने की ज़रूरत पड़ी है? चाहे वह आर्काइविंग के लिए हो, PPTX फ़ाइलों का समर्थन न करने वाले प्लेटफ़ॉर्म पर शेयर करने के लिए हो, या प्रिंट फ़ॉर्मेट में एकरूपता सुनिश्चित करने के लिए हो, प्रेजेंटेशन को बदलना ज़रूरी हो सकता है। यह गाइड आपको Aspose.Slides for Java का उपयोग करके अपने पावरपॉइंट स्लाइड को आसानी से TIFF इमेज में बदलने के बारे में बताएगी।
@@ -141,11 +136,3 @@ A5: उपयोग करें [Aspose का समर्थन मंच](ht
 ## संसाधन
 - **प्रलेखन**: [Aspose.Slides जावा दस्तावेज़ीकरण](https://docs.aspose.com/slides/java/)
 - **सहयता मंच**: [स्लाइड्स के लिए Aspose सहायता फ़ोरम](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

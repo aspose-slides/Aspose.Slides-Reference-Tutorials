@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java Sunularında Aspose.Slides for Java Kullanılarak Slaytlar Nasıl Klonlanır
 
 ## giriiş
@@ -167,11 +162,3 @@ C: Evet, kaynak slayt koleksiyonunda gezinin ve gerektiğinde hedefinize klonlar
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for Java ile yolculuğunuza başlayın ve sunum yönetiminizi bugün geliştirin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

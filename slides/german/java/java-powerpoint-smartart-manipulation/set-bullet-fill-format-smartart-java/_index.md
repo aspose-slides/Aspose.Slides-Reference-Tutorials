@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Legen Sie das Aufzählungszeichen-Füllformat in SmartArt mit Java fest
 
 ## Einführung
@@ -79,11 +73,3 @@ Tatsächlich ermöglicht Ihnen Aspose.Slides, jeden Aspekt von SmartArt-Formen a
 Ja, Sie können die Funktionen von Aspose.Slides mit einer kostenlosen Testversion erkunden. Laden Sie es einfach von der [Webseite](https://releases.aspose.com/slides/java/) und beginnen Sie mit der Erkundung.
 ### Wo finde ich Unterstützung für Aspose.Slides für Java?
 Bei Fragen oder Hilfe können Sie das Aspose.Slides-Forum unter besuchen. [dieser Link](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

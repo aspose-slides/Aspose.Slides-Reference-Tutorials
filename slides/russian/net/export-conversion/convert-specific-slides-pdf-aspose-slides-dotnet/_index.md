@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Конвертируйте определенные слайды в PDF с помощью Aspose.Slides для .NET: пошаговое руководство
 
 ## Введение
@@ -149,11 +144,3 @@ A5: Да, вы можете настроить параметры PDF, таки�
 - **Форум поддержки**: [Поддержка Aspose](https://forum.aspose.com/c/slides/11)
 
 Отправьтесь в путешествие с Aspose.Slides .NET и измените способ обработки презентаций в своих приложениях!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

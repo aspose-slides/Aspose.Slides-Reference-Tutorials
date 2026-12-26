@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides के साथ PowerPoint आकृतियों में ज्यामिति पथ संशोधित करें
 
 Aspose.Slides for .NET पावरपॉइंट प्रेजेंटेशन को प्रोग्रामेटिक रूप से संशोधित करने के लिए शक्तिशाली क्षमताएं प्रदान करता है, जिसमें उन्नत आकार हेरफेर भी शामिल है। यह उदाहरण दर्शाता है कि मौजूदा आकार के ज्यामिति पथ को संशोधित करके कस्टम आकार कैसे बनाएं - विशेष रूप से एक अद्वितीय संस्करण बनाने के लिए दिल के आकार से एक खंड को हटाकर।
@@ -19,11 +13,6 @@ Aspose.Slides for .NET पावरपॉइंट प्रेजेंटे�
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/geometry-shape-remove-segment" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## स्थापना निर्देश
 
 1. NuGet पैकेज मैनेजर के माध्यम से इंस्टॉल करें:
@@ -52,11 +41,3 @@ Aspose.Slides for .NET पावरपॉइंट प्रेजेंटे�
 ## दस्तावेज़ीकरण संसाधन
 - [.NET दस्तावेज़ीकरण के लिए Aspose.Slides](https://docs.aspose.com/slides/net/)
 - [.NET API संदर्भ के लिए Aspose.Slides](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

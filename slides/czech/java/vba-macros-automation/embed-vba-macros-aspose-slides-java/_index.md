@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vložení maker VBA do PowerPointu pomocí Aspose.Slides pro Javu
 
 dnešním rychle se měnícím obchodním prostředí může automatizace opakujících se úkolů výrazně zvýšit produktivitu a ušetřit čas. Jedním z efektivních způsobů, jak toho dosáhnout, je vložení maker Visual Basic for Applications (VBA) do vašich snímků v PowerPointu pomocí Aspose.Slides pro Javu. Tento tutoriál vás provede procesem vytvoření prezentačního objektu, přidání projektů VBA, jejich konfigurace s potřebnými odkazy a uložení výsledné prezentace s podporou maker ve formátu PPTM.
@@ -108,11 +103,3 @@ import com.aspose.slides.*;
 VbaReferenceOleTypeLib stdoleReference = new VbaReferenceOleTypeLib(
         "stdole\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

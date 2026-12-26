@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Улучшение диаграмм PowerPoint: настройка шрифтов и осей с помощью Aspose.Slides для Java
 
 Создание визуально привлекательных диаграмм имеет решающее значение при представлении данных, но не менее важно, чтобы они были читабельными и точно передавали предполагаемое сообщение. **Aspose.Slides для Java**, вы можете легко настроить свои диаграммы в презентациях PowerPoint, настроив размеры шрифтов легенд и значения осей. Это руководство поможет вам улучшить эстетику диаграммы с помощью этих функций.
@@ -184,11 +179,3 @@ try {
 - Форум поддержки: [Поддержка Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 Мы призываем вас поэкспериментировать с этими функциями и изучить дальнейшие усовершенствования, которые предлагает Aspose.Slides для Java. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

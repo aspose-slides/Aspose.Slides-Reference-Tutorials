@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้ Aspose.Slides สำหรับ Java: จัดการการตั้งค่าและเทมเพลตสไลด์โชว์อย่างมีประสิทธิภาพ
 
 ## การแนะนำ
@@ -193,11 +188,3 @@ Aspose.Slides สำหรับ Java สามารถรวมเข้าก
 
 ## บทสรุป
 ในบทช่วยสอนนี้ คุณจะได้เรียนรู้วิธีจัดการการตั้งค่าสไลด์โชว์อย่างมีประสิทธิภาพโดยใช้ Aspose.Slides สำหรับ Java ตั้งแต่การกำหนดค่าเวลาและสีปากกาไปจนถึงการโคลนสไลด์และการตั้งค่าช่วงการแสดงผลเฉพาะ เทคนิคเหล่านี้ช่วยให้ผู้พัฒนาสามารถปรับปรุงคุณภาพและการทำงานอัตโนมัติของงานนำเสนอได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

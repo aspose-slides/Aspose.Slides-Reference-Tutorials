@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanarak PowerPoint'i HTML'ye Dönüştürme: Gömülü Resimlerle veya Gömülü Resimsiz
 
 ## giriiş
@@ -190,11 +185,3 @@ C1: Evet, Python için Aspose.Slides, PPTX dosyalarını çeşitli seçeneklerle
 
 **S2: Dönüştürme sırasında büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
 C2: Dönüştürmeden önce görüntüleri optimize edin ve mümkün olduğunda toplu işlemeyi kullanın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

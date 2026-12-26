@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Licencias e inicialización de Java Slides
-
 
 En el mundo de Java Slides, el licenciamiento y la inicialización son los primeros pasos cruciales. Aspose.Slides para Java ofrece una potente plataforma para crear presentaciones y pases de diapositivas impresionantes. En este artículo, le guiaremos a través del proceso de licenciamiento e inicialización de Aspose.Slides para Java, asegurándose de que disponga de todas las herramientas necesarias para crear presentaciones atractivas.
 
@@ -46,11 +39,3 @@ En conclusión, obtener la licencia e inicializar Aspose.Slides para Java son lo
 ## Tutoriales de licencias e inicialización de Java Slides
 ### [Diapositivas sobre licencias medidas en Java](./metered-licensing-java-slides/)
 Optimice el uso de Aspose.Slides para Java con licencias medidas. Aprenda a configurarlo y a supervisar el consumo de su API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

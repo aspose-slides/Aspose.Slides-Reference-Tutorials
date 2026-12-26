@@ -7,12 +7,6 @@ weight: 15
 url: /java/java-powerpoint-table-manipulation/identify-merged-cells-powerpoint-table-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Identify Merged Cells in PowerPoint Table using Java
 
 ## Introduction
@@ -75,11 +69,3 @@ Yes, you can obtain a free trial from [here](https://releases.aspose.com/).
 The documentation can be found [here](https://reference.aspose.com/slides/java/).
 ### How can I get support for Aspose.Slides for Java?
 For support, visit the Aspose.Slides forum [here](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

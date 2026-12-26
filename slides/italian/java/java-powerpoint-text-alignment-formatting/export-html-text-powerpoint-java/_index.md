@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esportare testo HTML in PowerPoint utilizzando Java
 
 ## Introduzione
@@ -86,11 +80,3 @@ Sì, è possibile specificare le diapositive in base all'indice o all'intervallo
 Sì, è necessaria una licenza valida per utilizzare Aspose.Slides in applicazioni commerciali.
 ### Dove posso trovare altri esempi e documentazione per Aspose.Slides?
 Visita il [Documentazione di Aspose.Slides per Java](https://reference.aspose.com/slides/java/) per guide complete e riferimenti API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

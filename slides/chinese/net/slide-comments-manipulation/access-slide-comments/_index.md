@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 访问幻灯片注释
-
 
 在动态交互式演示领域，管理幻灯片中的注释是协作过程中至关重要的一部分。Aspose.Slides for .NET 提供了一个强大而灵活的解决方案来访问和操作幻灯片注释，从而增强您的演示工作流程。在本分步指南中，我们将深入探讨如何使用 Aspose.Slides for .NET 访问幻灯片注释。
 
@@ -120,11 +113,3 @@ Aspose.Slides for .NET 是一个功能强大的库，允许开发人员以编程
 
 ### 我可以购买 Aspose.Slides for .NET 的许可证吗？
 是的，您可以从以下位置购买 Aspose.Slides for .NET 许可证 [此链接](https://purchase.aspose.com/buy) 在您的项目中充分发挥库的潜力。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

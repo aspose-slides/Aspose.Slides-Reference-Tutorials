@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tùy chỉnh và định dạng Java Slides
-
 
 Trong bài viết này, chúng ta sẽ đi sâu vào thế giới tùy chỉnh và định dạng slide Java bằng Aspose.Slides for Java. Cho dù bạn là một nhà phát triển dày dạn kinh nghiệm hay chỉ mới bắt đầu với các bài thuyết trình Java, danh sách hướng dẫn của chúng tôi sẽ là hướng dẫn để bạn khai thác toàn bộ tiềm năng của Aspose.Slides. |
 
@@ -57,11 +50,3 @@ Tìm hiểu cách thiết lập thuộc tính phông chữ trong Java slide bằ
 Cải thiện biểu đồ của bạn với Aspose.Slides cho Java. Tìm hiểu cách thiết lập trục vị trí trong các slide Java, tạo các bài thuyết trình ấn tượng và tùy chỉnh bố cục biểu đồ một cách dễ dàng.
 ### [Thiết lập góc quay trong Java Slides](./setting-rotation-angle-java-slides/)
 Tối ưu hóa các slide Java của bạn với Aspose.Slides for Java. Tìm hiểu cách thiết lập góc xoay cho các thành phần văn bản. Hướng dẫn từng bước với mã nguồn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

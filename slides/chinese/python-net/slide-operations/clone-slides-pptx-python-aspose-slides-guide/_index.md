@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 和 Python 掌握 PowerPoint PPTX 中的幻灯片克隆
 
 ## 介绍
@@ -153,11 +148,3 @@ pres.save('YOUR_OUTPUT_DIRECTORY/crud_add_clone3_out.pptx', slides.export.SaveFo
 - **支持**： [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 
 踏上 Aspose.Slides for Python 之旅，改变您处理 PowerPoint 演示文稿的方式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

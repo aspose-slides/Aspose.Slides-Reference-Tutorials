@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # แผนภูมิฟองแบบไดนามิกใน .NET ด้วย Aspose.Slides: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -150,11 +145,3 @@ using (Presentation pres = new Presentation())
 - **ฟอรั่มสนับสนุน**- [เข้าร่วมชุมชน](https://forum.aspose.com/c/slides/11)
 
 ก้าวสู่การสร้างแผนภูมิแบบไดนามิกด้วย Aspose.Slides และปลดล็อคความเป็นไปได้ใหม่ๆ ในด้านการแสดงภาพข้อมูลวันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

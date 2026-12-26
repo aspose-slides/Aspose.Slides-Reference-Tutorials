@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment définir l'échelle des axes d'un graphique à l'aide de TimeUnitType dans Aspose.Slides .NET pour la visualisation temporelle des données
 
 ## Introduction
@@ -154,11 +149,3 @@ Expérimentez avec différents `TimeUnitType` valeurs et explorez les fonctionna
 - **Essai gratuit :** [Permis temporaire](https://purchase.aspose.com/temporary-license/) 
 
 Maintenant que vous avez une solide compréhension de la définition des échelles des axes des graphiques à l’aide de TimeUnitType dans Aspose.Slides pour .NET, allez-y et implémentez ces connaissances dans vos projets !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

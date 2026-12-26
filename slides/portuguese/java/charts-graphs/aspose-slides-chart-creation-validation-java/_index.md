@@ -60,11 +60,6 @@ url: /pt/java/charts-graphs/aspose-slides-chart-creation-validation-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como criar gráfico com Aspose.Slides for Java
 
 Criar apresentações profissionais com gráficos dinâmicos é essencial para quem precisa de visualização de dados rápida e eficaz — seja você um desenvolvedor automatizando a geração de relatórios ou um analista apresentando conjuntos de dados complexos. Neste tutorial você aprenderá **como criar gráfico** objetos, adicionar um gráfico de colunas agrupadas a um slide do PowerPoint e validar o layout usando Aspose.Slides for Java.
@@ -276,11 +271,3 @@ A: Certifique‑se de que o índice do slide exista (`pres.getSlides().get_Item(
 - [Como Adicionar Gráficos ao PowerPoint Usando Aspose.Slides for Java: Um Guia Passo a Passo](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Criar PowerPoint Animado em Java – Animar Gráficos do PowerPoint com Aspose.Slides](/slides/java/animations-transitions/animate-powerpoint-charts-aspose-slides-java/)
 - [Como criar gráfico de colunas agrupadas em Java com Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-clustered-column-charts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

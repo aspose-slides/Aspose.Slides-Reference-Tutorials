@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
- 
 # Maak een treemapdiagram in PowerPoint met Aspose.Slides
   
 Het maken van een treemapdiagram in PowerPoint is moeiteloos met Aspose.Slides voor .NET. Met deze krachtige API kunt u verbluffende visuele presentaties ontwerpen met behulp van code. In deze tutorial leert u hoe u een treemapdiagram maakt met hiërarchische takken, stammen en bladeren om gegevens effectief weer te geven. Of u nu dynamische rapporten genereert of complexe datasets visualiseert, Aspose.Slides maakt het eenvoudig en efficiënt. Volg de onderstaande stapsgewijze handleiding om deze oplossing in uw .NET-applicatie te implementeren.  
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/charts/tree-map-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Installatie-instructies:  
 Om aan de slag te gaan met Aspose.Slides voor .NET, volgt u deze stappen:  
@@ -46,11 +34,3 @@ Om aan de slag te gaan met Aspose.Slides voor .NET, volgt u deze stappen:
 [Aspose.Slides voor .NET API-referentie](https://reference.aspose.com/slides/net/)
 
 Voor ondersteuning en vragen kunt u terecht op de [Aspose.Slides Ondersteuningsforum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

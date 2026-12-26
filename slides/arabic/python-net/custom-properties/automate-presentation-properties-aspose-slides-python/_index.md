@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # أتمتة خصائص العرض التقديمي باستخدام Aspose.Slides في Python
 
 ## مقدمة
@@ -156,11 +151,3 @@ def update_by_template(path, template):
 - **منتدى الدعم**: [دعم مجتمع Aspose](https://forum.aspose.com/c/slides/11)
 
 باتباع هذا الدليل الشامل، يمكنك إدارة وتحديث خصائص العرض التقديمي بكفاءة باستخدام Aspose.Slides لـ Python. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

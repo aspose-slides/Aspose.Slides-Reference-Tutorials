@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí extrakce formátu Bullet Fill v PowerPointu s Aspose.Slides pro vývojáře v Pythonu
 
 ## Zavedení
@@ -171,11 +166,3 @@ A4: Rozhodně. Aspose.Slides umožňuje nastavení a aktualizaci stylů odráže
 
 **Q5: Existuje omezení počtu diapozitivů, které mohu touto metodou zpracovat?**
 A5: Praktický limit závisí na systémové paměti a výkonu, zejména u velmi rozsáhlých prezentací.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

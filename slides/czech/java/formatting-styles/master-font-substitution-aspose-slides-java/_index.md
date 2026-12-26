@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí substituce písem v prezentacích v Javě s Aspose.Slides
 
 ## Zavedení
@@ -180,11 +175,3 @@ A5: Bezplatná zkušební verze může mít určitá omezení funkcí, jako je v
 - **Bezplatná zkušební verze**: [Začněte zde](https://releases.aspose.com/slides/java/)
 - **Dočasná licence**: [Žádost o jednu](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

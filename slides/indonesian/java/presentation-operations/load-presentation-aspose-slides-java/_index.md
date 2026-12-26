@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memuat Presentasi Menggunakan Aspose.Slides untuk Java
 
 ## Perkenalan
@@ -150,11 +145,3 @@ Anda telah mempelajari cara memuat presentasi menggunakan Aspose.Slides untuk Ja
 - **Dokumentasi:** Panduan lengkap dan referensi API di [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/).
 - **Unduh:** Akses versi terbaru Aspose.Slides dari [Rilis Aspose](https://releases.aspose.com/slides/java/).
 - **Pembelian:** Jelajahi opsi pembelian untuk penggunaan komersial [Di Sini](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

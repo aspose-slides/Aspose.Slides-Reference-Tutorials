@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java를 사용하여 PowerPoint 표에서 병합된 셀을 식별하는 방법
 
 ## 소개
@@ -196,11 +191,3 @@ if (pres != null) pres.dispose();
 - **무료 체험**: 무료 체험판을 통해 기능을 평가해보세요. [Aspose 무료 체험판](https://releases.aspose.com/slides/java/).
 - **임시 면허**: 확장 평가를 위한 임시 라이센스를 요청하세요. [Aspose 임시 면허](https://purchase.aspose.com/temporary-license/).
 - **지원하다**: 커뮤니티 토론에 참여하거나 도움을 요청하세요. [Aspose 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

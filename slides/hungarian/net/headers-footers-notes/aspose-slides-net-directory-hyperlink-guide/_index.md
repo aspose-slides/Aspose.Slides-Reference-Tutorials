@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET elsajátítása: Prezentációk készítése címtár- és hiperhivatkozás-funkciókkal
 
 ## Bevezetés
@@ -175,11 +170,3 @@ Javasoljuk, hogy mélyedj el az Aspose.Slides dokumentációjában, és alkalmaz
 ## GYIK szekció
 **1. Hogyan telepíthetem az Aspose.Slides .NET-hez készült verzióját?**
    - Telepítheted a .NET CLI-n, a Package Manager konzolon vagy a NuGet Package Manager felhasználói felületén keresztül.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

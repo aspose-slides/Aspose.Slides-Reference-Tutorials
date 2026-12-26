@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将渐变背景应用于幻灯片
-
 
 在演示文稿设计领域，创建视觉震撼的幻灯片对于吸引观众至关重要。实现这一点的方法之一是在幻灯片上应用渐变背景。Aspose.Slides for .NET 使这项任务无缝衔接，让您能够创建专业的演示文稿。在本分步指南中，我们将引导您完成使用 Aspose.Slides for .NET 在幻灯片上应用渐变背景的过程。
 
@@ -107,12 +100,3 @@ pres.Save(dataDir + "ContentBG_Grad_out.pptx", SaveFormat.Pptx);
 
 ### Aspose.Slides for .NET 还为演示设计提供了哪些其他功能？
 Aspose.Slides for .NET 提供了广泛的功能，包括幻灯片创建、编辑和操作、图表和表格管理以及导出为各种格式。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

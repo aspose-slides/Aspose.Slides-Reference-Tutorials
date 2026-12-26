@@ -5,11 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial PowerPoint SmartArt dan Diagram untuk Aspose.Slides Python
 
 Kuasai pembuatan diagram visual dengan tutorial SmartArt Aspose.Slides terperinci kami untuk Python. Panduan langkah demi langkah ini menunjukkan cara membuat berbagai jenis SmartArt, menyesuaikan elemen diagram, menerapkan bagan organisasi, dan membuat visualisasi proses secara terprogram. Setiap tutorial menyertakan contoh kode Python lengkap untuk bekerja dengan fitur PowerPoint yang hebat ini, membantu Anda membuat presentasi yang mengomunikasikan hubungan kompleks dan informasi hierarkis secara efektif melalui diagram visual.
@@ -86,11 +81,3 @@ Pelajari cara mengubah teks simpul SmartArt dalam presentasi PowerPoint mengguna
 - [Unduh Aspose.Slides untuk Python-net](https://releases.aspose.com/slides/python-net/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

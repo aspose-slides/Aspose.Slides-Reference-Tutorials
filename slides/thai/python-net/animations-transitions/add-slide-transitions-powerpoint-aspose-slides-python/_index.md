@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการใช้การเปลี่ยนสไลด์แบบง่ายใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Python
 
 ## การแนะนำ
@@ -140,11 +135,3 @@ Aspose.Slides ได้รับการออกแบบมาให้ทำ
 - **ฟอรั่มสนับสนุน**- [การสนับสนุนชุมชน Aspose](https://forum.aspose.com/c/slides/11)
 
 คู่มือฉบับสมบูรณ์นี้จะให้ข้อมูลทุกอย่างที่คุณต้องการเพื่อเริ่มต้นใช้งาน Aspose.Slides สำหรับ Python และสร้างการนำเสนอที่โดดเด่น ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

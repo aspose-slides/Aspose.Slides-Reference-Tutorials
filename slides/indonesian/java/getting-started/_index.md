@@ -5,11 +5,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Tutorial Memulai untuk Pengembang Java
 
 Mulailah perjalanan Anda dengan tutorial Aspose.Slides penting ini yang memandu Anda melalui penginstalan, konfigurasi lisensi, dan pembuatan presentasi PowerPoint pertama Anda dalam Java. Panduan yang mudah dipahami bagi pemula kami menunjukkan cara menyiapkan lingkungan pengembangan Anda, menginisialisasi pustaka Aspose.Slides, dan melakukan operasi presentasi mendasar. Ikuti tutorial ini untuk menguasai dasar-dasar dengan cepat dan mempersiapkan diri untuk tugas-tugas otomatisasi presentasi yang lebih canggih dalam aplikasi Java Anda.
@@ -71,11 +66,3 @@ Pelajari cara mengotomatiskan pembukaan dan manipulasi presentasi PowerPoint di 
 - [Unduh Aspose.Slides untuk Java](https://releases.aspose.com/slides/java/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 在 PowerPoint 中修剪音频
 
 使用 Aspose.Slides for Java 高效修剪音频片段，增强您的 PowerPoint 演示文稿。无论您是制作公司演示文稿还是教育材料，无缝管理音频都是保持观众参与度的关键。
@@ -163,11 +158,3 @@ pres.save("output_path/AudioFrameTrim_out.pptx", SaveFormat.Pptx);
 - **支持：** 访问 [Aspose 论坛](https://forum.aspose.com/c/slides/11) 获得社区和官方支持。
 
 现在您已掌握相关知识，可以自信地使用 Aspose.Slides for Java 在 PowerPoint 演示文稿中修剪音频片段了。祝您演示愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animacje i efekty Java PowerPoint
 
 ## Wstęp
@@ -43,11 +37,3 @@ Dowiedz się, jak łatwo stosować efekty zewnętrznego cienia w prezentacjach P
 Dowiedz się, jak stosować efekty wewnętrznego cienia do kształtów w prezentacjach PowerPoint w Javie przy użyciu Aspose.Slides. Ulepsz swoje slajdy dzięki temu przewodnikowi krok po kroku.
 ### [Zastosuj cień zewnętrzny w programie PowerPoint za pomocą języka Java](./apply-outer-shadow-powerpoint-java/)
 Dowiedz się, jak zastosować efekt cienia zewnętrznego w programie PowerPoint za pomocą języka Java z Aspose.Slides. Ulepsz swoje prezentacje dzięki głębi i atrakcyjności wizualnej.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

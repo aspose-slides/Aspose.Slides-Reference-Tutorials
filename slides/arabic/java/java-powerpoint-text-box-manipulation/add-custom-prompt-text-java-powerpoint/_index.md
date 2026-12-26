@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة نص موجه مخصص في Java PowerPoint
 
 ## مقدمة
@@ -79,11 +73,3 @@ try {
 يمكنك الحصول على [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/) لتقييم الميزات الكاملة لـ Aspose.Slides.
 ### هل يدعم Aspose.Slides for Java إضافة رسوم متحركة مخصصة إلى الشرائح؟
 نعم، يوفر Aspose.Slides واجهات برمجة التطبيقات لإدارة رسوم متحركة للشرائح برمجيًا.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

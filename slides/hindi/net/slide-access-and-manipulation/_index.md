@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्लाइड एक्सेस और मैनिपुलेशन
 
 ## परिचय:
@@ -52,11 +46,3 @@ Aspose.Slides for .NET का उपयोग करके एक ही PowerPo
 Aspose.Slides for .NET का उपयोग करके PowerPoint स्लाइड्स को चरण दर चरण मिटाना सीखें। हमारा गाइड आपको उनके अनुक्रमिक इंडेक्स द्वारा प्रोग्रामेटिक रूप से स्लाइड्स को हटाने में मदद करने के लिए स्पष्ट निर्देश और पूर्ण स्रोत कोड प्रदान करता है।
 ### [संदर्भ के माध्यम से स्लाइड हटाएं](./remove-slide-using-reference/)
 Aspose.Slides for .NET का उपयोग करके PowerPoint प्रस्तुतियों में प्रोग्रामेटिक रूप से स्लाइड्स को हटाने का तरीका जानें। इस चरण-दर-चरण मार्गदर्शिका के साथ प्रस्तुति हेरफेर को सरल बनाएँ।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحويل PPT إلى TIFF باستخدام تنسيقات البكسل المخصصة باستخدام Aspose.Slides .NET
 
 ## مقدمة
@@ -161,11 +156,3 @@ presentation.Save(dataDir + "/Tiff_With_Custom_Image_Pixel_Format_out.tiff", Sav
 - **تحميل**: [تنزيلات Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **شراء**: [شراء Aspose.Slides](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية**: [ابدأ التجربة المجانية](https://releases.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

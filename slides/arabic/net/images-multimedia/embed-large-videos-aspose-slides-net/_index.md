@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تضمين مقاطع فيديو كبيرة في PowerPoint باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -156,11 +151,3 @@ pres.Slides[0].Shapes.AddVideoFrame(0, 0, 480, 270, video);
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 ابدأ رحلتك لإنشاء عروض تقديمية جذابة وغنية بالوسائط المتعددة اليوم مع Aspose.Slides لـ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

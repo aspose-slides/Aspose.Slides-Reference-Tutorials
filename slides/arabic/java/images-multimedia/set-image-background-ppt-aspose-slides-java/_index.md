@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تعيين صورة كخلفية في PowerPoint باستخدام Aspose.Slides لـ Java
 
 ## مقدمة
@@ -161,11 +156,3 @@ pres.save(outputDir + "/ContentBG_Img_out.pptx", SaveFormat.Pptx);
 - **يدعم:** [انضم إلى منتدى المجتمع للحصول على المساعدة](https://forum.aspose.com/c/slides/11)
 
 مع هذا الدليل، أنت الآن جاهز لتحسين عروض PowerPoint التقديمية باستخدام Aspose.Slides لـ Java. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

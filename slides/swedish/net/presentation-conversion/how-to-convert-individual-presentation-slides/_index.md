@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man konverterar enskilda presentationsbilder
-
 
 ## Introduktion av Aspose.Slides för .NET
 
@@ -149,11 +142,3 @@ Ja, du kan hitta detaljerad dokumentation och kodexempel på dokumentationssidan
 ### Kan jag anpassa bildlayouter med Aspose.Slides?
 
 Ja, du kan anpassa bildlayouter, lägga till former, bilder och använda animationer med Aspose.Slides för .NET, vilket ger dig full kontroll över dina presentationer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

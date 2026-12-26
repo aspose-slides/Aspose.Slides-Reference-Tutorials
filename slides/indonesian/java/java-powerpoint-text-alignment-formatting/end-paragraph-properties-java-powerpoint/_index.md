@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Properti Akhir Paragraf di Java PowerPoint
 
 ## Perkenalan
@@ -93,11 +87,3 @@ Tentu saja, Aspose.Slides menyediakan API untuk menambahkan dan memanipulasi bag
 Ya, Anda dapat menambahkan animasi dan transisi ke slide melalui Aspose.Slides API.
 ### Di mana saya dapat menemukan dukungan jika saya mengalami masalah atau memiliki pertanyaan?
 Anda dapat mengunjungi [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) untuk dukungan dan diskusi komunitas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

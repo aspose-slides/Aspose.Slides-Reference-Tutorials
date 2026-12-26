@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Параметры второго графика для диаграмм в слайдах Java
-
 
 ## Введение в параметры второго графика для диаграмм в слайдах Java
 
@@ -101,11 +94,3 @@ The `PieSplitBy` свойство управляет тем, как раздел
 ### Как задать положение разделения в круговой диаграмме?
 
 Вы можете задать положение разделения в круговой диаграмме с помощью `setPieSplitPosition` Метод. Отрегулируйте значение, чтобы указать желаемую позицию.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη εικόνας από αντικείμενο SVG από εξωτερικό πόρο σε διαφάνειες Java
-
 
 ## Εισαγωγή στην Προσθήκη Εικόνας από Αντικείμενο SVG από Εξωτερικό Πόρο σε Διαφάνειες Java
 
@@ -126,11 +119,3 @@ p.save(outPptxPath, SaveFormat.Pptx);
 ### Μπορώ να εφαρμόσω κινούμενα σχέδια σε εικόνες SVG που προστίθενται σε διαφάνειες;
 
 Ναι, μπορείτε να εφαρμόσετε κινούμενα σχέδια σε εικόνες SVG στις διαφάνειές σας χρησιμοποιώντας το Aspose.Slides για να δημιουργήσετε δυναμικές παρουσιάσεις.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

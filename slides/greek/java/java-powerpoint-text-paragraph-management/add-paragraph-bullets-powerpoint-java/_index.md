@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη κουκκίδων παραγράφων στο PowerPoint χρησιμοποιώντας Java
 
 ## Εισαγωγή
@@ -97,11 +91,3 @@ if (pres != null) {
 Ναι, το Aspose.Slides υποστηρίζει Java 11 και νεότερες εκδόσεις.
 ### Πού μπορώ να βρω περισσότερα παραδείγματα και τεκμηρίωση;
 Επίσκεψη [Aspose.Slides για τεκμηρίωση Java](https://reference.aspose.com/slides/java/) για αναλυτικούς οδηγούς και παραδείγματα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

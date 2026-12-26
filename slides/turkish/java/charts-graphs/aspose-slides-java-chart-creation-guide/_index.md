@@ -45,11 +45,6 @@ url: /tr/java/charts-graphs/aspose-slides-java-chart-creation-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java ile Aspose.Slides Kullanarak Küme Sütun Grafiği Oluşturma
 
 ## Java'da Grafik Oluşturma: Giriş
@@ -258,12 +253,3 @@ try {
 - [Java ile Aspose.Slides Kullanarak Yığılmış Sütun Grafiği Nasıl Oluşturulur – Kapsamlı Rehber](/slides/java/charts-graphs/aspose-slides-java-stacked-column-charts/)
 - [Java ile Aspose.Slides Kullanarak Grafik Oluşturma – Grafik Oluşturma ve Doğrulama Uzmanlığı](/slides/java/charts-graphs/aspose-slides-chart-creation-validation-java/)
 - [Aspose.Slides Kullanarak Java’da Grafik Oluşturma ve Biçimlendirme: Kapsamlı Rehber](/slides/java/charts-graphs/create-format-charts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

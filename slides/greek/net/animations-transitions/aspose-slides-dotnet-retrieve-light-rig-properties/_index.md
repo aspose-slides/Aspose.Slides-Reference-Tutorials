@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ανακτήσετε τις ιδιότητες του PowerPoint Light Rig χρησιμοποιώντας το Aspose.Slides .NET
 
 ## Εισαγωγή
@@ -136,11 +131,3 @@ IThreeDFormatEffectiveData threeDEffectiveData = pres.Slides[0].Shapes[0].ThreeD
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
 
 Βυθιστείτε βαθύτερα στο Aspose.Slides και ξεκλειδώστε όλες τις δυνατότητες των παρουσιάσεών σας στο PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides cho Java: Hướng dẫn đầy đủ về việc tạo bài thuyết trình và quản lý slide
 
 Chào mừng bạn đến với hướng dẫn toàn diện của bạn về cách sử dụng **Aspose.Slides cho Java**, một thư viện mạnh mẽ được thiết kế để đơn giản hóa việc tạo và thao tác các bài thuyết trình trong các ứng dụng Java. Nếu bạn đã từng vật lộn với việc quản lý các slide theo chương trình hoặc cần một giải pháp mạnh mẽ để nâng cao các tính năng thuyết trình, hướng dẫn này được tạo ra dành riêng cho bạn.
@@ -181,11 +176,3 @@ Bạn đã sẵn sàng đưa việc quản lý bài thuyết trình của mình 
 - [Truy cập dùng thử miễn phí](https://releases.aspose.com/slides/java/)
 - [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

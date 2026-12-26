@@ -55,10 +55,6 @@ url: /de/java/animations-transitions/mastering-3d-camera-retrieval-powerpoint-as
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man das Sichtfeld einstellt und die 3D‑Kamera in PowerPoint mit Aspose.Slides Java manipuliert
 
 Entsperren Sie die Möglichkeit, **das Sichtfeld einzustellen** und **die 3D‑Kamera** in PowerPoint über Java‑Anwendungen zu manipulieren. Dieser ausführliche Leitfaden erklärt, wie Sie 3D‑Kameraeigenschaften aus Formen in PowerPoint‑Folien extrahieren, anpassen und wiederverwenden, wobei Aspose.Slides für Java verwendet wird.
@@ -205,11 +201,3 @@ A: Verwenden Sie eine lizenzierte Version, halten Sie die Bibliothek aktuell, en
 - [Wie man Übergänge in PowerPoint‑Folien mit Aspose.Slides für Java einstellt](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
 - [Folien‑Zoom in PowerPoint mit Aspose.Slides für Java festlegen – Anleitung](/slides/java/animations-transitions/set-zoom-levels-powerpoint-aspose-slides-java/)
 - [Wie man die Folienmaster‑Ansicht in PowerPoint programmgesteuert mit Aspose.Slides für Java ändert](/slides/java/animations-transitions/set-presentation-view-type-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

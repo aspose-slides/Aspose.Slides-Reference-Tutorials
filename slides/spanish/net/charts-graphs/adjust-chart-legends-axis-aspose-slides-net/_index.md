@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo ajustar las leyendas de los gráficos y los valores de los ejes con Aspose.Slides .NET
 
 ¿Quieres mejorar el aspecto visual de tus presentaciones de PowerPoint ajustando las leyendas de los gráficos y los valores de los ejes? Tanto si eres un desarrollador que busca crear informes dinámicos como si te encargas de mejorar la estética de las presentaciones, dominar estas funciones de Aspose.Slides para .NET puede ser transformador. Este tutorial te guiará en el uso de Aspose.Slides .NET para ajustar el tamaño de fuente de las leyendas y configurar los valores mínimos y máximos del eje vertical en tus gráficos.
@@ -173,11 +168,3 @@ Aprendió a ajustar las leyendas de los gráficos y los valores de los ejes con 
 - [Prueba gratuita](https://releases.aspose.com/slides/net/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belső árnyék alkalmazása Java PowerPoint prezentációkban
 
 ## Bevezetés
@@ -102,11 +96,3 @@ Különböző formákat adhatsz hozzá a segítségével `addAutoShape` metódus
 Igen, testreszabhatja az árnyékeffektus különböző paramétereit, például az elmosódás sugarát, irányát, távolságát és színét, az igényeinek megfelelően.
 ### Hol találok részletesebb dokumentációt?
 Hivatkozhat a [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/) részletes információkért és példákért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

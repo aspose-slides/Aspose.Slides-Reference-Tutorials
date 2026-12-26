@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alignement et formatage du texte dans Java PowerPoint
 
 ## Introduction
@@ -53,11 +47,3 @@ Apprenez à remplacer efficacement du texte dans vos présentations PowerPoint a
 Apprenez à extraire du texte des nœuds SmartArt dans des présentations PowerPoint Java avec Aspose.Slides. Guide simple et étape par étape pour les développeurs.
 ### [Surligner du texte à l'aide d'expressions régulières dans Java PowerPoint](./highlight-text-using-regex-java-powerpoint/)
 Apprenez à surligner du texte dans PowerPoint à l'aide de modèles d'expressions régulières avec Aspose.Slides pour Java. Améliorez vos présentations de manière dynamique.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή προβολής διαφανειών σημειώσεων σε μορφή PDF
-
 
 Σε αυτόν τον ολοκληρωμένο οδηγό, θα σας καθοδηγήσουμε στη διαδικασία μετατροπής της προβολής διαφανειών Notes σε μορφή PDF χρησιμοποιώντας το Aspose.Slides για .NET. Θα βρείτε λεπτομερείς οδηγίες και αποσπάσματα κώδικα για να ολοκληρώσετε αυτήν την εργασία χωρίς κόπο.
 
@@ -86,11 +79,3 @@ presentation.Save(dataDir + "Pdf_Notes_out.pdf", SaveFormat.Pdf, pdfOptions);
 Μπορείτε να εξερευνήσετε επιπλέον εκπαιδευτικά βίντεο και παραδείγματα στο [Aspose.Slides για τεκμηρίωση .NET API](https://reference.aspose.com/slides/net/).
 
 Τώρα που έχετε μετατρέψει με επιτυχία την προβολή διαφανειών σημειώσεων σε μορφή PDF, μπορείτε να εξερευνήσετε περισσότερες λειτουργίες και δυνατότητες του Aspose.Slides για .NET για να βελτιώσετε τις εργασίες αυτοματοποίησης του PowerPoint. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

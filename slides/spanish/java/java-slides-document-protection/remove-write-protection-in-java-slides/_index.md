@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eliminar la protección contra escritura en diapositivas de Java
-
 
 ## Introducción a la eliminación de la protección contra escritura en Java (diapositivas)
 
@@ -116,11 +109,3 @@ Sí, la eliminación de la protección contra escritura mediante programación d
 ### ¿Dónde puedo encontrar más información sobre Aspose.Slides para Java?
 
 Puede consultar la documentación de Aspose.Slides para Java en [aquí](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

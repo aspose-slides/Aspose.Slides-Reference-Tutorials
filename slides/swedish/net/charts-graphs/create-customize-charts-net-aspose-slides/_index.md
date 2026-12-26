@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar och anpassar diagram i .NET-presentationer med hjälp av Aspose.Slides för .NET
 
 ## Introduktion
@@ -190,11 +185,3 @@ Du har nu lärt dig hur du skapar och anpassar diagram i .NET-presentationer med
 - **Stöd:** [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Med den här guiden är du väl rustad att börja använda Aspose.Slides för att skapa professionella presentationer med dynamiska diagram i .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint animált GIF-gé konvertálásának automatizálása az Aspose.Slides for Python segítségével
 
 ## Bevezetés
@@ -139,11 +134,3 @@ A következő lépések közé tartozik az Aspose.Slides további funkcióinak f
 - **Letöltés:** [Aspose.Slides kiadások](https://releases.aspose.com/slides/python-net/)
 - **Vásárlás és licencelés:** [Vásárolja meg az Aspose.Slides-t](https://purchase.aspose.com/buy), [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - **Támogatás:** [Aspose Fórumok](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

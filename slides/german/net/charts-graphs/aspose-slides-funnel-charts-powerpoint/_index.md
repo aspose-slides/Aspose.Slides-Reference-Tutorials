@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen Sie Trichterdiagramme in PowerPoint mit Aspose.Slides für .NET
 
 ## Einführung
@@ -161,11 +156,3 @@ A5: Obwohl sie robust sind, kann für den vollständigen Zugriff auf einige Funk
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Dieses Tutorial vermittelt Ihnen die notwendigen Werkzeuge und Kenntnisse, um mit Aspose.Slides für .NET wirkungsvolle Trichterdiagramme in PowerPoint zu erstellen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

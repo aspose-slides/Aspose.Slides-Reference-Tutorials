@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie tworzenia i dostosowywania wykresów w programie PowerPoint za pomocą Aspose.Slides Java
 ## Wstęp
 Tworzenie atrakcyjnych wizualnie wykresów jest niezbędne do efektownych prezentacji danych. Jednak ręczne tworzenie może być czasochłonne i podatne na błędy. Dzięki Aspose.Slides for Java możesz sprawnie automatyzować dostosowywanie wykresów w slajdach programu PowerPoint. Ten przewodnik przeprowadzi Cię przez proces tworzenia, dostosowywania i ulepszania wykresów kolumnowych klastrowanych za pomocą Aspose.Slides.
@@ -175,11 +170,3 @@ Gotowy, aby to wypróbować? Zacznij wdrażać te rozwiązania w swoich projekta
 - [Kup licencję](https://purchase.aspose.com/buy)
 - [Bezpłatna wersja próbna](https://releases.aspose.com/slides/java/)
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

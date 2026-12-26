@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คำนวณสูตรในสไลด์ Java
-
 
 ## บทนำเกี่ยวกับการคำนวณสูตรในสไลด์ Java โดยใช้ Aspose.Slides
 
@@ -122,12 +115,3 @@ try {
 ### ฉันจะคำนวณสูตรในสมุดงานได้อย่างไร?
 
 คุณสามารถคำนวณสูตรในสมุดงานได้โดยใช้ `calculateFormulas` วิธีการของ `IChartDataWorkbook` ใน Aspose.Slides
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

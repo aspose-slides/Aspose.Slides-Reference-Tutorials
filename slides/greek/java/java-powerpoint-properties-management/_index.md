@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχείριση ιδιοτήτων Java PowerPoint
-
 
 ## Εισαγωγή
 
@@ -46,11 +39,3 @@
 Μάθετε πώς να τροποποιείτε ενσωματωμένες ιδιότητες σε παρουσιάσεις PowerPoint χρησιμοποιώντας το Aspose.Slides για Java. Βελτιώστε τις παρουσιάσεις σας μέσω προγραμματισμού.
 ### [Ενημέρωση ιδιοτήτων παρουσίασης με νέο πρότυπο](./update-presentation-properties-new-template/)
 Μάθετε πώς να ενημερώνετε τις ιδιότητες παρουσίασης χρησιμοποιώντας το Aspose.Slides για Java. Βελτιώστε τα έργα Java σας με απρόσκοπτη τροποποίηση μεταδεδομένων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

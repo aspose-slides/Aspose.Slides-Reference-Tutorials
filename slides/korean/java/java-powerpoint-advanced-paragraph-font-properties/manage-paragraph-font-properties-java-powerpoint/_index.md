@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint에서 단락 글꼴 속성 관리
 
 ## 소개
@@ -121,11 +115,3 @@ if (presentation != null) presentation.dispose();
 네, Aspose.Slides for Java는 텍스트에 대한 그라데이션 채우기를 지원합니다.
 ### 변경 사항을 취소하고 싶다면 어떻게 해야 하나요?
 변경하기 전에 원본 프레젠테이션을 다시 로드하거나 백업해 두세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

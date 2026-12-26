@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके PowerPoint में स्लाइड टिप्पणियाँ कैसे जोड़ें
 
 ## परिचय
@@ -181,11 +176,3 @@ IComment comment = author.Comments.AddComment(para, slide, DateTime.Now);
 - **खरीद विकल्प**: [Aspose.Slides खरीदें](https://purchase.aspose.com/buy)
 - **निःशुल्क परीक्षण और अस्थायी लाइसेंस**: [मुफ्त में प्रयास करें](https://releases.aspose.com/slides/net/), [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच**[Aspose सहायता फ़ोरम] पर समुदाय के साथ जुड़ें
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man tar bort hyperlänkar från bilder med Aspose.Slides .NET
-
 
 I professionella presentationer är det viktigt att se till att dina bilder ser prydliga och prydliga ut. Ett vanligt element som ofta rör till bilder är hyperlänkar. Oavsett om du har hyperlänkar till webbplatser, dokument eller andra bilder i din presentation kanske du vill ta bort dem för ett renare och mer fokuserat utseende. Med Aspose.Slides för .NET kan du enkelt åstadkomma detta. I den här steg-för-steg-guiden guidar vi dig genom processen att ta bort hyperlänkar från bilder med Aspose.Slides för .NET.
 
@@ -92,11 +85,3 @@ Ja, Aspose.Slides för .NET erbjuder ett brett utbud av funktioner, inklusive at
 
 ### Finns teknisk support tillgänglig för Aspose.Slides för .NET?
 Ja, du kan söka teknisk support och interagera med Aspose-communityn på [Aspose-forumet](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

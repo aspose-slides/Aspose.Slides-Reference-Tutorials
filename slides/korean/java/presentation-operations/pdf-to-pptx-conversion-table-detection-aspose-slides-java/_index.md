@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides를 사용하여 테이블 감지 기능을 갖춘 간편한 PDF-PPTX 변환
 
 ## 소개
@@ -185,11 +180,3 @@ Aspose.Slides는 복잡한 구조를 감지하고 유지하기 위해 최선을 
 - **지원 포럼**: [Aspose 지원](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for Java를 사용하여 PDF 변환을 완벽하게 익히고, PowerPoint 프레젠테이션에서 문서의 잠재력을 최대한 활용해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

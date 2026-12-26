@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Propojení grafů PowerPointu s Excelem pomocí Aspose.Slides pro Python
 
 ## Zavedení
@@ -169,11 +164,3 @@ Díky tomuto tutoriálu jste se naučili, jak nastavit externí sešit pro data 
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Využitím síly Aspose.Slides pro Python můžete zefektivnit svůj pracovní postup a vytvářet prezentace založené na datech, které vyniknou. Zkuste toto řešení implementovat ve svém dalším projektu a uvidíte, jak promění vaše prezentační schopnosti!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

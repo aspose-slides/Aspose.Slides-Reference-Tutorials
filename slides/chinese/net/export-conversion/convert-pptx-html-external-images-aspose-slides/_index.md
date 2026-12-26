@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 将 PPTX 转换为包含外部图像的 HTML
 
 ## 介绍
@@ -163,11 +158,3 @@ pres.Save(Path.Combine(outFilePath, "pres.html"), SaveFormat.Html5, options);
 - **支持论坛：** [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 
 在您的项目中实施此解决方案，以增强 Web 平台上演示文稿的可访问性和可用性。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

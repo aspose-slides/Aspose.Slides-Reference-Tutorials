@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Éléments de diagramme de diapositives Java
-
 
 Prêt à améliorer vos compétences en présentation ? Plongez dans l'univers des graphiques dynamiques dans les diapositives Java avec Aspose.Slides pour Java. Dans ce guide complet, nous vous expliquerons tout ce que vous devez savoir pour maîtriser les éléments graphiques et faire de vos présentations un véritable succès.
 
@@ -66,11 +59,3 @@ Découvrez Aspose.Slides pour Java avec des tutoriels pas à pas. Créez de supe
 Créez de superbes cartes graphiques dans des présentations PowerPoint avec Aspose.Slides pour Java. Guide étape par étape et code source pour les développeurs Java.
 ### [Diagramme en rayons de soleil dans les diapositives Java](./sunburst-chart-java-slides/)
 Créez de superbes graphiques en forme de soleil dans Java Slides avec Aspose.Slides. Apprenez étape par étape la création de graphiques et la manipulation de données.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

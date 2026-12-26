@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz program PowerPoint do strumieniowania
 
 ## Wstęp
@@ -73,11 +67,3 @@ Oczywiście! Dzięki Aspose.Slides for Java możesz manipulować układami slajd
 Tak, możesz pobrać bezpłatną wersję próbną ze strony [strona internetowa](https://releases.aspose.com/).
 ### Gdzie mogę znaleźć pomoc techniczną dotyczącą Aspose.Slides dla Java?
 Aby uzyskać pomoc techniczną i wsparcie społeczności, odwiedź stronę [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

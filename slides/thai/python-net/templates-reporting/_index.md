@@ -5,11 +5,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เทมเพลต PowerPoint และบทช่วยสอนการสร้างรายงานสำหรับ Aspose.Slides Python
 
 เรียนรู้การสร้างโซลูชันการรายงานที่มีประสิทธิภาพด้วยบทช่วยสอนเทมเพลต Aspose.Slides สำหรับ Python คำแนะนำโดยละเอียดเหล่านี้จะแสดงวิธีการสร้างและใช้เทมเพลต PowerPoint การนำการผูกข้อมูลไปใช้ การสร้างการนำเสนอแบบไดนามิก และสร้างระบบการรายงานอัตโนมัติด้วยโปรแกรม บทช่วยสอนแต่ละบทประกอบด้วยตัวอย่างโค้ด Python ที่ใช้งานได้จริงสำหรับสถานการณ์การรายงานทั่วไป ช่วยให้คุณสร้างระบบการสร้างเอกสารที่ยืดหยุ่นได้ซึ่งสร้างรายงาน PowerPoint ที่ดูเป็นมืออาชีพและสอดคล้องกันจากข้อมูลแอปพลิเคชันของคุณ
@@ -26,11 +21,3 @@
 - [ดาวน์โหลด Aspose.Slides สำหรับ Python-net](https://releases.aspose.com/slides/python-net/)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

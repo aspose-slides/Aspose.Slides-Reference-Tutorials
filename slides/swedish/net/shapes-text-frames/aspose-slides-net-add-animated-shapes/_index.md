@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Lägg till animerade former i presentationer med Aspose.Slides för .NET
 
 ## Introduktion
@@ -223,11 +218,3 @@ Vid det här laget bör du vara utrustad med kunskapen för att skapa kataloger,
 
 5. **Var kan jag hitta fler resurser eller support för Aspose.Slides?**
    - Besök [Aspose community forum](https://forum.aspose.com/c/slides/11) att ställa frågor och dela erfarenheter med andra användare.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

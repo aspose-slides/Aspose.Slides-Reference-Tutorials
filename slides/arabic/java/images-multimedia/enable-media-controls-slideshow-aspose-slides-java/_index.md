@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تفعيل عناصر التحكم في الوسائط في وضع عرض الشرائح باستخدام Aspose.Slides لـ Java: دليل شامل
 
 ## مقدمة
@@ -161,11 +156,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 - **يدعم:** [منتدى أسبوزي](https://forum.aspose.com/c/slides/11)
 
 نأمل أن يكون هذا الدليل مفيدًا. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

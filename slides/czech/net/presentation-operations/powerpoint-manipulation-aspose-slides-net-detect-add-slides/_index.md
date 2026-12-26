@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí správy souborů PowerPointu s Aspose.Slides .NET: Snadná detekce formátů a přidávání snímků
 
 ## Zavedení
@@ -198,11 +193,3 @@ Jste připraveni posunout správu PowerPointu na další úroveň? Začněte imp
 - **Podpora:** [https://forum.aspose.com/c/slides/11](https://forum.aspose.com/c/slides/11)
 
 S tímto komplexním průvodcem jste dobře vybaveni k využití Aspose.Slides pro .NET ve vašich projektech. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

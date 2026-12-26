@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان النقاط المرقمة المخصصة في PowerPoint باستخدام Aspose.Slides لـ Java
 
 يُعد إنشاء عروض PowerPoint جذابة ومنظمة أمرًا بالغ الأهمية، خاصةً عند التعامل مع بيانات معقدة أو تعليمات مفصلة. ومن الميزات الفعّالة التي تُحسّن وضوح شرائحك واحترافيتها، النقاط المرقمة المخصصة. سيرشدك هذا البرنامج التعليمي إلى كيفية تطبيق هذه الوظيفة باستخدام Aspose.Slides لجافا.
@@ -199,11 +194,3 @@ presentation.save(outputDir + "/CustomNumberedBullets-slides.pptx", SaveFormat.P
 - **نسخة تجريبية مجانية**: [نسخة تجريبية مجانية من Aspose](https://releases.aspose.com/slides/java/)
 - **رخصة مؤقتة**: [الحصول على ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/slides/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

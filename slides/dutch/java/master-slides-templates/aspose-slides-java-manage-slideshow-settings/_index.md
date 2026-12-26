@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Aspose.Slides voor Java: beheer diavoorstellingsinstellingen en sjablonen efficiënt
 
 ## Invoering
@@ -193,11 +188,3 @@ Houd bij het werken met Aspose.Slides rekening met de volgende tips voor optimal
 
 ## Conclusie
 In deze tutorial heb je geleerd hoe je diavoorstellingsinstellingen effectief kunt beheren met Aspose.Slides voor Java. Van het configureren van timing en penkleuren tot het klonen van dia's en het instellen van specifieke weergavebereiken: met deze technieken kunnen ontwikkelaars de presentatiekwaliteit en -automatisering verbeteren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

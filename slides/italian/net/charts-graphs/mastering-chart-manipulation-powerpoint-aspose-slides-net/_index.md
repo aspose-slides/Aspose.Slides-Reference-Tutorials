@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la manipolazione dei grafici in PowerPoint utilizzando Aspose.Slides per .NET
 
 ## Introduzione
@@ -163,11 +158,3 @@ Esplora altre funzionalità come le transizioni tra le diapositive o le animazio
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Intraprendi oggi stesso il tuo viaggio per padroneggiare la manipolazione dei grafici in PowerPoint con Aspose.Slides .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

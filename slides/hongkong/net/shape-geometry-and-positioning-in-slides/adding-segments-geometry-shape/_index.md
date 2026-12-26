@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 掌握視覺效果 - 使用 .NET 中的 Aspose.Slides 加入片段
 
 ## 介紹
@@ -80,11 +74,3 @@ Aspose.Slides for .NET 使開發人員能夠透過進階簡報建立功能來增
 探索 [文件](https://reference.aspose.com/slides/net/) 以獲得全面的指南和範例。
 ### 我可以在購買之前免費試用 Aspose.Slides 嗎？
 是的，您可以從下載免費試用版 [這裡](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

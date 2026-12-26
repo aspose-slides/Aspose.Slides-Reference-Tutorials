@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So klonen Sie Folien in .NET mit Aspose.Slides: Eine vollständige Anleitung
 
 ## Einführung
@@ -169,11 +164,3 @@ A: Modularisieren Sie Ihren Code, verwenden Sie nach Möglichkeit asynchrone Vor
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Mit Aspose.Slides für .NET können Sie Ihre Präsentationsmöglichkeiten deutlich verbessern und Arbeitsabläufe optimieren. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

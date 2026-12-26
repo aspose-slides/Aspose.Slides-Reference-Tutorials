@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SmartArt in Python mit Aspose.Slides meistern: Dynamische Präsentationen erstellen
 
 ## Einführung
@@ -158,11 +153,3 @@ A: Stellen Sie sicher, dass Sie die Ausnahmebehandlung in Python (Try-Except-Bl�
 - **Temporäre Lizenz**: Erwerben Sie eine temporäre Lizenz, um das Produkt vollständig zu testen.
 
 **Support-Forum**: Wenn Sie auf Probleme stoßen, besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/slides/11) um Hilfe.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

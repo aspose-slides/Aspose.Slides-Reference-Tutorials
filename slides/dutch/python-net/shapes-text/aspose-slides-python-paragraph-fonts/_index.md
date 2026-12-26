@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # De eigenschappen van alinealettertypen in PowerPoint onder de knie krijgen met Aspose.Slides voor Python
 
 Verbeter uw PowerPoint-presentaties door alinea-lettertypen dynamisch aan te passen met Python. Deze tutorial begeleidt u bij het beheren van alinea-lettertype-eigenschappen in PowerPoint-dia's met behulp van de krachtige Aspose.Slides-bibliotheek, zodat u moeiteloos visueel aantrekkelijke en professioneel vormgegeven presentaties kunt maken.
@@ -190,11 +185,3 @@ A: Hoewel dit voorbeeld specifieke dia's wijzigt, kunt u met een lus over alle d
 - **Ondersteuningsforum**: [Aspose-ondersteuning](https://forum.aspose.com/c/slides/11)
 
 Nu u deze tutorial hebt voltooid, kunt u gaan experimenteren met Aspose.Slides om de inhoud van uw presentatie tot leven te brengen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

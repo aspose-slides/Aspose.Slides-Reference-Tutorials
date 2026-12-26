@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 设置主幻灯片背景
 
 ## 介绍
@@ -170,11 +165,3 @@ pres.save(dataDir + "/SetSlideBackgroundMaster_out.pptx", SaveFormat.Pptx);
 - **免费试用：** 从免费试用开始测试 Aspose.Slides [这里](https://releases。aspose.com/slides/java/).
 - **临时执照：** 申请临时许可证 [Aspose 许可](https://purchase。aspose.com/temporary-license/).
 - **支持论坛：** 加入社区以获得支持 [Aspose 支持](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

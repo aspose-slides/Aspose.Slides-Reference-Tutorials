@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Folienübergangseffekte
-
 
 ## Einführung:
 
@@ -45,11 +38,3 @@ Erfahren Sie, wie Sie mit Aspose.Slides für .NET beeindruckende Übergangseffek
 Erfahren Sie, wie Sie mit Aspose.Slides für .NET den Übergangsmorph-Typ auf Folien festlegen. Schritt-für-Schritt-Anleitung mit Codebeispielen. Optimieren Sie jetzt Ihre Präsentationen! 
 ### [Einfache Folienübergänge](./simple-slide-transitions/)
 Erfahren Sie, wie Sie Ihre PowerPoint-Präsentationen mit Aspose.Slides für .NET durch einfache Folienübergänge optimieren. Schritt-für-Schritt-Anleitung mit Quellcode. Begeistern Sie Ihr Publikum mit fesselnden Bildern!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

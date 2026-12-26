@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Kullanarak .NET'te Özelleştirilmiş PowerPoint Grafikleri
 
 ## giriiş
@@ -226,11 +221,3 @@ Bu kılavuzu takip ederek, Aspose.Slides for .NET kullanarak PowerPoint sunumlar
 
 5. **Aspose.Slides'ı ticari bir projede kullanmak için lisanslama seçenekleri nelerdir?**
    - Ücretsiz deneme veya geçici lisansla başlayabilir ve ticari kullanım için tam lisans satın alabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

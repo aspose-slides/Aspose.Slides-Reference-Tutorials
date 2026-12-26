@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengonversi Catatan PowerPoint ke TIFF Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -160,11 +155,3 @@ Anda telah mempelajari cara mengonversi catatan PowerPoint ke TIFF menggunakan A
 - **Forum Dukungan**: [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Dengan panduan lengkap ini, Anda akan siap untuk mulai mengonversi catatan PowerPoint menjadi gambar TIFF menggunakan Aspose.Slides for .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

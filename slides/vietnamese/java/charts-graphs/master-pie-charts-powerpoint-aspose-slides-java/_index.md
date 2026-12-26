@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo và tùy chỉnh biểu đồ hình tròn trong PowerPoint với Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -189,11 +184,3 @@ A3: Tối ưu hóa việc xử lý dữ liệu và xem xét các kỹ thuật qu
 
 **Câu hỏi 4: Có thể xuất biểu đồ hình tròn sang các định dạng khác không?**
 A4: Có, Aspose.Slides hỗ trợ xuất biểu đồ sang nhiều định dạng hình ảnh và tài liệu khác nhau để có khả năng tương thích rộng hơn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

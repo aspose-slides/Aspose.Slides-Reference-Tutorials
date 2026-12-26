@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides ile Java'da Slayt Karşılaştırmalarında Ustalaşma
 
 ## giriiş
@@ -155,11 +150,3 @@ Büyük veri kümelerini etkili bir şekilde yönetmek için bellek yönetimi uy
 - **Ücretsiz Deneme**: [Aspose.Slides'ı Ücretsiz Deneyin](https://releases.aspose.com/slides/java/)
 - **Geçici Lisans**: [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

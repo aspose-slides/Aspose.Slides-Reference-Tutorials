@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment changer les lignes et les colonnes d'un graphique dans Aspose.Slides .NET : Guide expert pour une visualisation améliorée des données
 
 ## Introduction
@@ -184,11 +179,3 @@ L'utilisation d'Aspose.Slides pour .NET pour changer de ligne ou de colonne dans
 - **Essai gratuit**: [Commencez votre essai gratuit](https://releases.aspose.com/slides/net/)
 - **Permis temporaire**: [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance**: [Assistance communautaire Aspose.Slides](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

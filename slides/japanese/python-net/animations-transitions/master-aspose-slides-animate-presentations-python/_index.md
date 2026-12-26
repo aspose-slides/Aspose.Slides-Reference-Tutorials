@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides をマスター: Python で PowerPoint プレゼンテーションをアニメーション化する
 
 ## 導入
@@ -173,11 +168,3 @@ Aspose.Slides for Python を効果的に活用するための知識が身につ�
 ### 次のステップ
 - スライドにアニメーションや効果を追加して実験してみましょう。
 - Aspose.Slides のさらなる機能を調べて、プレゼンテーションを強化します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

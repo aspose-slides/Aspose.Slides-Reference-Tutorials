@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحويل شرائح PowerPoint إلى SVG باستخدام Aspose.Slides لـ Java
 
 ## مقدمة
@@ -191,11 +186,3 @@ A1: Aspose.Slides Java هي مكتبة قوية لإنشاء وتعديل وتح
 
 **س5: كيف يمكنني ضمان الأداء العالي مع Aspose.Slides؟**
 أ5: استخدم ممارسات إدارة الذاكرة الفعالة، مثل التخلص من الكائنات عند الانتهاء منها واستخدام التدفقات المخزنة مؤقتًا لعمليات الملفات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

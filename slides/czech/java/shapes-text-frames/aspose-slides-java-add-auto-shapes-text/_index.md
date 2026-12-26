@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.Slides v Javě: Přidávání automatických tvarů a textu do slidů v PowerPointu
 
 ## Zavedení
@@ -198,11 +193,3 @@ Prozkoumejte pokročilejší funkce Aspose.Slides, jako jsou animace a přechody
 - **Bezplatná zkušební verze:** [Bezplatná zkušební verze Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Dočasná licence:** [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora:** [Fórum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

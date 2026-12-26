@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Klonuj slajd w tej samej prezentacji
 
 ## Wstęp
@@ -75,11 +69,3 @@ Tak, możesz uzyskać dostęp do bezpłatnej wersji próbnej Aspose.Slides dla J
 Dokumentacja Aspose.Slides dla języka Java jest dostępna na stronie [Strona internetowa Aspose](https://reference.aspose.com/slides/java/).
 ### Jak mogę zakupić Aspose.Slides dla Java?
 Możesz zakupić Aspose.Slides dla Java, odwiedzając stronę [strona zakupu](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

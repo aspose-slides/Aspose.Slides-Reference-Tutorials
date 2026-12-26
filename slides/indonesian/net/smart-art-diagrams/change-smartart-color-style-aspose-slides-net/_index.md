@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengubah Gaya Warna Bentuk SmartArt Menggunakan Aspose.Slides .NET
 
 ## Perkenalan
@@ -170,11 +165,3 @@ A3: Gunakan `SmartArtColorType` enumerasi untuk tema yang telah ditentukan sebel
 - **Forum Dukungan:** [Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Mulailah meningkatkan presentasi PowerPoint Anda dengan Aspose.Slides hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

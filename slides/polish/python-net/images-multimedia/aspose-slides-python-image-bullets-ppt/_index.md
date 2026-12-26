@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Aspose.Slides Python: Jak dodawać punkty graficzne w prezentacjach PowerPoint PPT
 
 ## Wstęp
@@ -184,11 +179,3 @@ Gotowy, aby spróbować? Wdróż te techniki w swoim kolejnym projekcie prezenta
 - **Licencja tymczasowa:** [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 
 Korzystając z tych zasobów i tego przewodnika, będziesz na dobrej drodze do tworzenia bardziej dynamicznych i atrakcyjnych wizualnie prezentacji!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

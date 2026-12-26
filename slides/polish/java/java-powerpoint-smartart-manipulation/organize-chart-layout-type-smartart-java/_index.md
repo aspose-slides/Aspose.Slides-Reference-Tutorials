@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Organizuj układ wykresu Typ w SmartArt przy użyciu Java
 
 ## Wstęp
@@ -63,11 +57,3 @@ Tak, programiści mogą zapoznać się ze szczegółową dokumentacją Aspose.Sl
 Tak, możesz skorzystać z bezpłatnej wersji próbnej Aspose.Slides, aby zapoznać się z jej funkcjami przed podjęciem decyzji o zakupie.
 ### Gdzie mogę szukać pomocy w kwestiach związanych z Aspose.Slides?
 W przypadku pytań lub pomocy dotyczącej Aspose.Slides możesz odwiedzić forum pomocy technicznej [Tutaj](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

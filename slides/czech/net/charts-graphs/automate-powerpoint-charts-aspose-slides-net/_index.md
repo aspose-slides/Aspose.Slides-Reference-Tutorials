@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizujte grafy v PowerPointu pomocí Aspose.Slides .NET
 
 ## Zavedení
@@ -165,11 +160,3 @@ Pro další zkoumání zvažte integraci dalších funkcí, jako je přidání n
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
 
 Prozkoumejte tyto zdroje, abyste prohloubili své znalosti a rozšířili své využití Aspose.Slides .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

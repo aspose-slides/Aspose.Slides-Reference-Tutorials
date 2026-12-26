@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Festlegen von Zugriffsberechtigungen für PDF in Java-Folien
-
 
 ## Einführung in das Festlegen von Zugriffsberechtigungen für PDF in Java-Folien
 
@@ -112,11 +105,3 @@ Aspose.Slides für Java bietet verschiedene Sicherheitsfunktionen, darunter Vers
 ### Wo finde ich weitere Ressourcen und Dokumentation für Aspose.Slides für Java?
 
 Sie können auf die umfassende Dokumentation für Aspose.Slides für Java zugreifen unter [Hier](https://reference.aspose.com/slides/java/). Zusätzlich können Sie die Bibliothek herunterladen von [Hier](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

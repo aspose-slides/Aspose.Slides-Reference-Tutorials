@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mantener el texto plano en PowerPoint con Java
 
 ## Introducción
@@ -72,11 +66,3 @@ Visita [aquí](https://releases.aspose.com/) para descargar una prueba gratuita.
 Sí, puedes comprar una licencia [aquí](https://purchase.aspose.com/buy).
 ### ¿Dónde puedo obtener soporte de la comunidad para Aspose.Slides para Java?
 Únase al foro de la comunidad Aspose.Slides [aquí](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

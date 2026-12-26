@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer et personnaliser des tableaux dans PowerPoint avec Aspose.Slides pour Java
 
 Dans l'environnement numérique actuel en constante évolution, créer rapidement des présentations dynamiques est crucial pour les professionnels de tous les secteurs. L'ajout de tableaux peut améliorer considérablement la clarté des données, tant dans les rapports commerciaux que dans les présentations pédagogiques. Cependant, l'insertion et la mise en forme manuelles de tableaux dans PowerPoint peuvent être chronophages. Ce tutoriel utilise Aspose.Slides pour Java pour automatiser la création et la personnalisation de tableaux dans les présentations PowerPoint, vous faisant ainsi gagner un temps précieux.
@@ -199,11 +194,3 @@ Expérimentez différents styles et mises en page de tableaux, intégrez des gra
 - « Aspose.Slides pour Java »
 - « Créer des tableaux PowerPoint »
 - « Personnaliser les présentations PowerPoint par programmation »
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

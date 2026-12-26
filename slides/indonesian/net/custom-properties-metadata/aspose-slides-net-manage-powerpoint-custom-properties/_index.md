@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kelola Properti Kustom PowerPoint dengan Aspose.Slides untuk .NET
 
 ## Mengakses dan Memodifikasi Properti Kustom Presentasi Menggunakan Aspose.Slides untuk .NET
@@ -167,11 +162,3 @@ Cobalah menerapkan teknik ini dalam proyek Anda berikutnya dan lihat bagaimana m
 - [Uji Coba Gratis](https://releases.aspose.com/slides/net/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

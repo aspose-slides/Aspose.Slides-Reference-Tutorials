@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master PowerPoint Properties με Aspose.Slides σε Python: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -186,11 +181,3 @@ def use_ipresentationinfo_to_modify_properties():
    - Χρήση `pip install aspose.slides` για να το προσθέσετε στο έργο σας.
 3. **Μπορώ να χρησιμοποιήσω το Aspose.Slides χωρίς να αγοράσω άδεια χρήσης;**
    - Ναι, μπορείτε να ξεκινήσετε με μια δωρεάν δοκιμαστική έκδοση ή να αποκτήσετε μια προσωρινή άδεια χρήσης για πλήρη πρόσβαση.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tentukan Bahasa Teks Default di PowerPoint Java
 
 ## Perkenalan
@@ -74,11 +68,3 @@ Anda dapat menjelajahi dokumentasi lengkap dan contoh tambahan di [Halaman dokum
 Ya, Aspose.Slides untuk Java menyediakan API yang mendukung integrasi dengan platform cloud populer.
 ### Dapatkah saya mengevaluasi Aspose.Slides untuk Java sebelum membeli?
 Ya, Anda bisa mendapatkan uji coba gratis Aspose.Slides untuk Java dari [Di Sini](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

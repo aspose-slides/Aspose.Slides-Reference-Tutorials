@@ -44,11 +44,6 @@ url: /ar/java/charts-graphs/aspose-slides-java-chart-creation-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء مخطط عمودي متجمع في Java باستخدام Aspose.Slides
 
 ## كيفية إنشاء مخطط في Java: مقدمة
@@ -257,12 +252,3 @@ try {
 - [كيفية إنشاء مخطط عمودي مكدس في Java باستخدام Aspose.Slides – دليل شامل](/slides/java/charts-graphs/aspose-slides-java-stacked-column-charts/)
 - [كيفية إنشاء مخطط في Java باستخدام Aspose.Slides – إتقان إنشاء المخططات والتحقق](/slides/java/charts-graphs/aspose-slides-chart-creation-validation-java/)
 - [إنشاء وتنسيق المخططات في Java باستخدام Aspose.Slides: دليل شامل](/slides/java/charts-graphs/create-format-charts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

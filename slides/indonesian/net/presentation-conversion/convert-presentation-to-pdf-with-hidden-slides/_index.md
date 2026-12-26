@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi Presentasi ke PDF dengan Slide Tersembunyi
-
 
 ## Pengantar Aspose.Slides untuk .NET
 
@@ -103,11 +96,3 @@ Anda dapat mengunduh pustaka Aspose.Slides untuk .NET dari [Di Sini](https://rel
 ### Apakah ada dokumentasi untuk Aspose.Slides untuk .NET?
 
 Ya, Anda dapat menemukan dokumentasi dan contoh penggunaan Aspose.Slides untuk .NET di [Di Sini](https://reference.aspose.com/slides/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

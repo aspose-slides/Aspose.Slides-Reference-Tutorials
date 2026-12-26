@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samling av reservregler i Java PowerPoint
 
 ## Introduktion
@@ -81,11 +75,3 @@ Ja, du kan få en gratis testversion [här](https://releases.aspose.com/).
 Detaljerad dokumentation finns tillgänglig [här](https://reference.aspose.com/slides/java/).
 ### Hur får jag stöd för Aspose.Slides för Java?
 För support, besök Aspose.Slides-forumet [här](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

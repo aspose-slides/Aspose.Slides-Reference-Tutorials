@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides for Java 在段落中添加动画效果
 
 ## 介绍
@@ -89,11 +83,3 @@ Aspose.Slides 支持各种动画，包括进入、退出、强调和运动路径
 是的，Aspose.Slides 设计用于处理在各种版本的 PowerPoint 中创建的演示文稿。
 ### 如果我遇到问题，我可以在哪里获得帮助？
 您可以访问 [支持论坛](https://forum.aspose.com/c/slides/11) 寻求 Aspose.Slides 社区和支持团队的帮助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

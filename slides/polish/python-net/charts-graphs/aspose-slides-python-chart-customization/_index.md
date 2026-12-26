@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie dostosowywania wykresów za pomocą Aspose.Slides dla języka Python: seria o ukrywaniu informacji i stylizowaniu
 
 ## Wstęp
@@ -207,11 +202,3 @@ Zaznacz pierwszą serię, aby zmienić styl znacznika i właściwości linii.
 - **Optymalizacja zasobów**:Upewnij się, że Twój kod jest wydajny i umożliwia obsługę dużych zbiorów danych bez problemów z wydajnością.
 - **Obsługa błędów**:Wdrożenie obsługi błędów w celu zarządzania potencjalnymi problemami związanymi z dostępem do plików lub manipulacją danymi.
 - **Skalowalność**: Projektuj swoje skrypty tak, aby były skalowalne i dostosowane do przyszłych potrzeb, np. do dodatkowych dostosowań wykresów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

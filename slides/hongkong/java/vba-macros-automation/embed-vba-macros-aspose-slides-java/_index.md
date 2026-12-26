@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 在 PowerPoint 中嵌入 VBA 宏
 
 在當今快節奏的商業環境中，自動執行重複性任務可以顯著提高生產力並節省時間。實現此目的的有效方法是使用 Aspose.Slides for Java 將 Visual Basic for Applications (VBA) 巨集嵌入到 PowerPoint 投影片中。本教學將引導您完成建立簡報物件、新增 VBA 專案、使用必要的引用配置它們以及以 PPTM 格式儲存最終啟用巨集的簡報的過程。
@@ -108,11 +103,3 @@ import com.aspose.slides.*;
 VbaReferenceOleTypeLib stdoleReference = new VbaReferenceOleTypeLib(
         "stdole\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

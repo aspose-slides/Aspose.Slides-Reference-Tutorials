@@ -72,10 +72,6 @@ url: /hu/java/charts-graphs/create-bubble-charts-powerpoint-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buborékdiagram PowerPoint létrehozása Aspose.Slides for Java
 
 ## Bevezetés
@@ -252,11 +248,3 @@ A: Természetesen. A diagram `ChartSeries` és `ChartTitle` objektumain kereszt�
 - [Hogyan adjunk hozzá diagramot a PowerPointhoz az Aspose.Slides for Java segítségével: Lépésről‑lépésre útmutató](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Java PowerPoint diagram létrehozása az Aspose.Slides használatával](/slides/java/charts-graphs/aspose-slides-java-chart-manipulation/)
 - [PowerPoint diagram létrehozása Java‑ban – Prezentációk mentése diagramokkal az Aspose.Slides használatával](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

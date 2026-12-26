@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python を使用して PowerPoint からスライドのメモを効率的に削除する
 
 ## 導入
@@ -140,11 +135,3 @@ Aspose.Slides を Python で使用する場合は、次の点を考慮してく�
 - **サポートフォーラム:** [Aspose サポートコミュニティ](https://forum.aspose.com/c/slides/11)
 
 このチュートリアルが、プレゼンテーション作成に必要なAspose.SlidesをPythonで活用する方法をご紹介する上でお役に立てば幸いです。ぜひ今日から導入を始め、この強力なライブラリの豊富な機能をお試しください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

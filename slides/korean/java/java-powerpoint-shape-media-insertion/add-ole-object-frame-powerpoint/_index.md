@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint에 OLE 개체 프레임 추가
 
 ## 소개
@@ -88,11 +82,3 @@ Aspose.Slides는 다양한 PowerPoint 버전과의 호환성을 제공하여 원
 네, 무료 평가판을 다운로드할 수 있습니다. [여기](https://releases.aspose.com/).
 ### Java용 Aspose.Slides에 대한 지원은 어디에서 찾을 수 있나요?
 Aspose.Slides 포럼에서 지원과 도움을 요청할 수 있습니다. [여기](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

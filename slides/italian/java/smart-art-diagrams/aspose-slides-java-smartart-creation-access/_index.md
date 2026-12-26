@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare e accedere a SmartArt in Java utilizzando Aspose.Slides
 
 ## Introduzione
@@ -205,11 +200,3 @@ Come passo successivo, prova a integrare queste tecniche nei tuoi progetti e spe
    - È una potente libreria per la gestione dei file di presentazione in Java.
 2. **Come faccio a installare Aspose.Slides?**
    - Seguire i passaggi di configurazione utilizzando Maven, Gradle o il download diretto come descritto sopra.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

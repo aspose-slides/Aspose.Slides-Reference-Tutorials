@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crea impresionantes presentaciones de PowerPoint con Aspose.Slides para Python: guía paso a paso
 
 En la era digital actual, crear presentaciones visualmente atractivas es crucial para destacar. Ya seas un profesional, un educador o un entusiasta creativo, dominar el diseño de presentaciones puede mejorar tu mensaje. Esta guía te muestra cómo crear Word Art dinámico y elegante en PowerPoint con Aspose.Slides para Python, aprovechando esta potente biblioteca para añadir efectos de texto atractivos.
@@ -202,11 +197,3 @@ R: Sí, puedes configurar efectos 3D para partes de texto individualmente.
 
 **P: ¿Es posible cambiar el color de un efecto de sombra?**
 A: ¡Por supuesto! Personaliza el color de la sombra usando `shadow_color.color`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

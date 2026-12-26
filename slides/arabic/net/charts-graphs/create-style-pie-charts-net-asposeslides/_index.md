@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء مخططات دائرية وتخصيصها في عروض .NET التقديمية باستخدام Aspose.Slides
 
 ## مقدمة
@@ -241,11 +236,3 @@ public static void AddCustomLabelsToPieChart(IChart chart)
 لاستكشاف قدرات Aspose.Slides لـ .NET بشكل أكبر، فكر في الغوص في ميزات إضافية مثل إنشاء أنواع أخرى من المخططات أو دمج عناصر تصميم أكثر تعقيدًا في الشرائح الخاصة بك.
 
 برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

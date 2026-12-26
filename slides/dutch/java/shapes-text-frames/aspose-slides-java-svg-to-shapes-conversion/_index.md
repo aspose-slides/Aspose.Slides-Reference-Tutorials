@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SVG converteren naar vormen in Aspose.Slides Java: een complete handleiding
 ## Invoering
 Wilt u uw presentaties verbeteren door SVG-afbeeldingen te integreren als een groep bewerkbare vormen? Met Aspose.Slides voor Java kunt u complexe SVG-afbeeldingen eenvoudig omzetten in flexibele vormgroepen. Deze handleiding begeleidt u bij het converteren van SVG-afbeeldingen naar vormverzamelingen in Java-gebaseerde presentatietoepassingen.
@@ -146,11 +141,3 @@ Door deze handleiding te volgen, hebt u geleerd hoe u SVG-afbeeldingen kunt conv
 - **Gratis proefperiode:** [Probeer de gratis versie](https://releases.aspose.com/slides/java/)
 - **Tijdelijke licentie:** [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Steun:** [Aspose Forums](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

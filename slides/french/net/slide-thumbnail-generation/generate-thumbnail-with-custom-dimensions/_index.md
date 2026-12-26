@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Générer une miniature dans les diapositives avec des dimensions personnalisées
-
 
 Créer des vignettes personnalisées pour vos présentations PowerPoint peut s'avérer précieux, que vous souhaitiez créer une application interactive, améliorer l'expérience utilisateur ou optimiser du contenu pour différentes plateformes. Dans ce tutoriel, nous vous guiderons dans la création de vignettes personnalisées à partir de présentations PowerPoint à l'aide de la bibliothèque Aspose.Slides pour .NET. Cette puissante bibliothèque vous permet de manipuler, convertir et améliorer vos fichiers PowerPoint par programmation dans des applications .NET.
 
@@ -123,11 +116,3 @@ Bien qu'une certaine connaissance de la programmation .NET soit bénéfique, Asp
 
 ### Un support technique est-il disponible pour Aspose.Slides pour .NET ?
 Oui, vous pouvez accéder au support technique et aux forums communautaires [ici](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

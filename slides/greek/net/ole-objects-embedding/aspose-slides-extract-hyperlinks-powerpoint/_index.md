@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με την εξαγωγή υπερσυνδέσμων στο PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET
 
 Ανακαλύψτε τις τεχνικές για την απρόσκοπτη εξαγωγή τόσο των εμφανιζόμενων (ψεύτικων) URL όσο και των πραγματικών υπερσυνδέσμων που είναι ενσωματωμένοι σε διαφάνειες PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET. Αυτό το σεμινάριο είναι ο οριστικός οδηγός σας για την εξειδίκευση στην εξαγωγή υπερσυνδέσμων, την ενίσχυση του αυτοματισμού εγγράφων και τη βελτίωση της ακρίβειας των δεδομένων.
@@ -169,11 +164,3 @@ string realHyperlink = portion.PortionFormat.AsIHyperlinkContainer.HyperlinkClic
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
 
 Αυτό το σεμινάριο παρέχει μια δομημένη προσέγγιση για την εξοικείωση με την εξαγωγή υπερσυνδέσμων σε αρχεία PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET, επιτρέποντάς σας να χειρίζεστε αποτελεσματικά σύνθετες εργασίες αυτοματοποίησης εγγράφων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

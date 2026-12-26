@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samouczek formatowania kształtów eliptycznych za pomocą Aspose.Slides dla .NET
 
 ## Wstęp
@@ -89,11 +83,3 @@ Odwiedzać [ten link](https://purchase.aspose.com/temporary-license/) aby uzyska
 Zwróć się o pomoc do społeczności [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### Czy istnieje możliwość bezpośredniego zakupu Aspose.Slides dla .NET?
 Tak, możesz kupić bibliotekę bezpośrednio [Tutaj](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

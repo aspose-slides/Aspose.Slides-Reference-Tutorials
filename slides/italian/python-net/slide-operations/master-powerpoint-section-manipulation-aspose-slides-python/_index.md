@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gestione efficiente delle sezioni di PowerPoint utilizzando Aspose.Slides in Python
 
 Scopri come gestire senza problemi le sezioni nelle presentazioni PowerPoint utilizzando Aspose.Slides per Python. Questa guida dettagliata illustra come caricare, riordinare, rimuovere, aggiungere, rinominare sezioni e salvare la presentazione in modo efficace.
@@ -156,11 +151,3 @@ A5: Assicurarsi che gli indici delle sezioni siano correttamente referenziati. E
 - **Supporto**: [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Con questa guida, sarai pronto a gestire le sezioni di PowerPoint utilizzando Aspose.Slides in Python. Prova a implementare queste soluzioni nei tuoi progetti oggi stesso!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java용 PowerPoint 이미지 및 멀티미디어 튜토리얼
 
 이미지 및 멀티미디어 튜토리얼은 Java 기반 Aspose.Slides를 사용하여 리치 미디어로 PowerPoint 프레젠테이션을 개선하는 방법을 보여줍니다. 이 실용적인 가이드는 그림 삽입 및 서식 지정, 오디오 및 비디오 클립 추가, 이미지 앨범 생성, 미디어 재생 설정 관리 방법을 안내합니다. 각 튜토리얼에는 일반적인 멀티미디어 시나리오에 대한 자세한 Java 코드 예제가 포함되어 있어 슬라이드와 시각적 및 오디오 요소를 효과적으로 결합하는 더욱 매력적인 프레젠테이션 애플리케이션을 구축하는 데 도움이 됩니다.
@@ -113,11 +108,3 @@ Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션에 비디�
 - [Java용 Aspose.Slides 다운로드](https://releases.aspose.com/slides/java/)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 幻燈片列印和渲染
-
 
 ## 介紹：
 
@@ -49,11 +42,3 @@
 了解如何使用 Aspose.Slides for .NET 從 PowerPoint 簡報中列印特定投影片。我們的逐步指南涵蓋安裝、自訂和處理異常，提供一種無縫的方式來自動執行 PowerPoint 任務。
 ### [Aspose.Slides 支援數位簽名](./digital-signature-support/)
 使用 Aspose.Slides for .NET 透過數位簽章增強簡報的安全性。學習如何逐步在 PowerPoint 中新增和驗證簽名。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

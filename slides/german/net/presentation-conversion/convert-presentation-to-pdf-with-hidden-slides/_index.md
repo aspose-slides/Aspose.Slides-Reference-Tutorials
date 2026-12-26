@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertieren Sie Präsentationen mit ausgeblendeten Folien in PDF
-
 
 ## Einführung in Aspose.Slides für .NET
 
@@ -103,11 +96,3 @@ Sie können die Aspose.Slides für .NET-Bibliothek herunterladen von [Hier](http
 ### Gibt es eine Dokumentation für Aspose.Slides für .NET?
 
 Ja, Sie finden die Dokumentation und Anwendungsbeispiele für Aspose.Slides für .NET unter [Hier](https://reference.aspose.com/slides/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

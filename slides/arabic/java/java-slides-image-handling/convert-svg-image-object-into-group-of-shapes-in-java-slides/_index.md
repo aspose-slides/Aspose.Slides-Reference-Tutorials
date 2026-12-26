@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل كائن صورة SVG إلى مجموعة من الأشكال في شرائح Java
-
 
 ## مقدمة لتحويل كائنات صورة SVG إلى مجموعة من الأشكال في شرائح Java
 
@@ -137,11 +130,3 @@ finally
 ### هل يمكنني تخصيص مظهر الأشكال المحولة؟
 
 بالتأكيد! يمكنك تخصيص مظهر وحجم وموضع الأشكال المُحوّلة حسب احتياجاتك. يوفر Aspose.Slides واجهات برمجة تطبيقات شاملة لمعالجة الأشكال.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

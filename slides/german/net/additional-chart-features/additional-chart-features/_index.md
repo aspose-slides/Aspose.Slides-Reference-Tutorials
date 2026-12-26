@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erkunden erweiterter Diagrammfunktionen mit Aspose.Slides für .NET
-
 
 In der Welt der Datenvisualisierung und des Präsentationsdesigns ist Aspose.Slides für .NET ein leistungsstarkes Tool zur Erstellung beeindruckender Diagramme und zur Optimierung Ihrer PowerPoint-Präsentationen. Diese Schritt-für-Schritt-Anleitung führt Sie durch die verschiedenen erweiterten Diagrammfunktionen von Aspose.Slides für .NET. Egal, ob Sie Entwickler oder Präsentations-Enthusiast sind, dieses Tutorial hilft Ihnen, das volle Potenzial dieser Bibliothek auszuschöpfen.
 
@@ -156,11 +149,3 @@ Ja, Sie können die Bibliothek mit einer kostenlosen Testversion erkunden, die u
 ### Wie kann ich Support oder Hilfe zu Aspose.Slides für .NET erhalten?
 
 Bei technischen Fragen oder für Support besuchen Sie bitte die [Aspose.Slides-Forum](https://forum.aspose.com/), wo Sie Antworten auf häufig gestellte Fragen finden und Hilfe von der Community erhalten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

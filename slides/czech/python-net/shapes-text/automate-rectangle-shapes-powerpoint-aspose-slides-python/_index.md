@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvořit a formátovat obdélníkový tvar v PowerPointu pomocí Aspose.Slides pro Python
 ## Zavedení
 Už jste někdy zjistili, že potřebujete do svých prezentací v PowerPointu rychle přidat vlastní tvary, ale potýkáte se s nedostatkem automatizace? Pokud vás unavuje ruční formátování obdélníků snímek po snímku, pak je tu tento tutoriál, který vám pomůže. Využitím kódu „Aspose.Slides for Python“ automatizujeme přidávání a stylování obdélníkového tvaru v několika řádcích kódu. Do konce tohoto průvodce zvládnete:
@@ -90,11 +85,3 @@ Dále použijeme formátování na náš obdélníkový tvar, včetně barvy vý
    ```python
    pres.save("YOUR_OUTPUT_DIRECTORY/shapes_formatted_rectangle_out.pptx\
    ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

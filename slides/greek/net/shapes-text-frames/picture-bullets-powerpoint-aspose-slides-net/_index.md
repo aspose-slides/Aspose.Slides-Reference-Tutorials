@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να χρησιμοποιήσετε κουκκίδες εικόνας στο PowerPoint με το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -176,11 +171,3 @@ presentation.Save("YOUR_OUTPUT_DIRECTORY/ParagraphPictureBulletsPPT_out.ppt", Sa
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
 
 Ξεκινήστε να εφαρμόζετε αυτές τις τεχνικές και βελτιώστε τις δεξιότητές σας στην παρουσίαση με το Aspose.Slides για .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

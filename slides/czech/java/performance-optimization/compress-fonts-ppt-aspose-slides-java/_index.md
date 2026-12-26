@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Komprimace písem PowerPointu pomocí Aspose.Slides v Javě pro menší velikosti souborů
 
 ## Zavedení
@@ -167,11 +162,3 @@ Dodržováním tohoto návodu jste se naučili, jak komprimovat vložená písma
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Jste připraveni implementovat toto řešení ve svých vlastních prezentacích? Ponořte se do Aspose.Slides pro Javu a prozkoumejte plný potenciál automatizované komprese písem!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

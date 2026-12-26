@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ekspor PowerPoint PPTX ke SVG Kustom Menggunakan Aspose.Slides untuk Java: Panduan Langkah demi Langkah
 
 Dalam lanskap digital saat ini, presentasi sering kali memerlukan format yang melampaui format tradisional. Baik untuk pengembangan web maupun visualisasi data, ekspor SVG kustom dapat meningkatkan daya tarik visual dan fungsionalitas secara signifikan. Panduan ini akan menunjukkan kepada Anda cara mengekspor slide PowerPoint sebagai file SVG dengan kontrol yang tepat atas pemformatan menggunakan Aspose.Slides untuk Java.
@@ -173,11 +168,3 @@ Ekspor SVG khusus memiliki berbagai tujuan praktis:
 Saat bekerja dengan presentasi PowerPoint yang rumit:
 - **Mengoptimalkan Sumber Daya**: Kelola sumber daya secara efektif untuk memastikan kinerja yang lancar dan menghindari masalah memori.
 - **Praktik Pengkodean yang Efisien**: Tulis kode yang efisien untuk meminimalkan waktu pemrosesan dan penggunaan sumber daya selama ekspor SVG.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

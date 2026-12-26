@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Lägg till bilder i PowerPoint-tabeller med hjälp av Aspose.Slides och Python
 ## Introduktion
 Förbättra dina PowerPoint-presentationer genom att integrera bilder i tabellceller med hjälp av Aspose.Slides för Python. Den här handledningen guidar dig genom att lägga till en bild i en tabellcell i en PowerPoint-bild, så att du kan skapa dynamiska och visuellt tilltalande bilder.
@@ -132,11 +127,3 @@ Du har bemästrat hur man lägger till bilder i tabellceller i PowerPoint med hj
 - **Gratis provperiod**: [Starta en gratis provperiod](https://releases.aspose.com/slides/python-net/)
 - **Tillfällig licens**: [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum**: [Aspose Community Support](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

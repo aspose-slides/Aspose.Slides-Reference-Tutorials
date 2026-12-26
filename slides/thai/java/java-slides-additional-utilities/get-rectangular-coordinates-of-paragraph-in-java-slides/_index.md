@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับพิกัดสี่เหลี่ยมของย่อหน้าใน Java Slides
-
 
 ## บทนำเกี่ยวกับการดึงพิกัดสี่เหลี่ยมของย่อหน้าใน Aspose.Slides สำหรับ Java
 
@@ -120,11 +113,3 @@ finally
 ### ฉันต้องมีใบอนุญาตเพื่อใช้ Aspose.Slides สำหรับ Java หรือไม่
 
 ใช่ โดยทั่วไปแล้ว คุณต้องมีใบอนุญาตที่ถูกต้องเพื่อใช้ Aspose.Slides สำหรับ Java ในสภาพแวดล้อมการผลิต คุณสามารถขอรับใบอนุญาตได้จากเว็บไซต์ Aspose อย่างไรก็ตาม พวกเขาอาจเสนอเวอร์ชันทดลองใช้งานเพื่อวัตถุประสงค์ในการทดสอบและประเมินผล
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konversi PPT ke TIFF dengan Format Pixel Kustom Menggunakan Aspose.Slides .NET
 
 ## Perkenalan
@@ -161,11 +156,3 @@ A5: Meskipun tidak ada batasan yang jelas, kinerja dapat menurun jika jumlah sli
 - **Unduh**: [Unduhan Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Pembelian**: [Beli Aspose.Slides](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis**: [Mulai Uji Coba Gratis](https://releases.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

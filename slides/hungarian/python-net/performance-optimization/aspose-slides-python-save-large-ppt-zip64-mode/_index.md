@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan mentsünk nagyméretű PowerPoint prezentációkat Pythonban az Aspose.Slides ZIP64 mód használatával
 
 ## Bevezetés
@@ -160,11 +155,3 @@ Készen állsz kipróbálni? Alkalmazd a megoldást a következő projektedben, 
 - **Támogatás:** Csatlakozz a beszélgetéshez és kérj segítséget a [Aspose Fórum](https://forum.aspose.com/c/slides/11).
 
 Használd ki az Aspose.Slides erejét Python projektjeidben még ma, és alakítsd át a PowerPoint prezentációk kezelését!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

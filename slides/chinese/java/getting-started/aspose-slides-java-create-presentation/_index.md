@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Java 演示文稿创建：Aspose.Slides 添加和自定义幻灯片教程
 
 制作专业的演示文稿可能充满挑战，但有了像 Aspose.Slides for Java 这样的合适工具，一切将变得顺畅无阻。本指南涵盖了如何添加幻灯片、自定义背景、插入文本框、应用缩放框以及高效保存您的工作。
@@ -235,11 +230,3 @@ Aspose.Slides for Java 功能多样，可用于各种场景：
 
 ## 结论
 遵循本指南，您可以有效地使用 Aspose.Slides for Java 来简化演示文稿的创建。无论是添加幻灯片、自定义布局，还是集成到更大的系统，这些技巧都能提高工作效率并确保专业的成果。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master-Fußzeilensichtbarkeit in PowerPoint mit Aspose.Slides für .NET
 
 ## Einführung
@@ -186,11 +181,3 @@ Wir empfehlen Ihnen, diese Lösungen in Ihren eigenen Projekten zu implementiere
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Mit diesen Ressourcen sind Sie bestens gerüstet, um Ihre PowerPoint-Präsentationen mit Aspose.Slides für .NET zu verbessern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

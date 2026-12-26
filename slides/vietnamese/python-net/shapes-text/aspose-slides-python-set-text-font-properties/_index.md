@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Slides cho Python: Thiết lập Thuộc tính Phông chữ Văn bản trong Bài thuyết trình PowerPoint
 
 ## Giới thiệu
@@ -184,11 +179,3 @@ Hãy thoải mái tìm hiểu sâu hơn bằng cách thử nghiệm các triển
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Hãy bắt đầu hành trình tạo ra những bài thuyết trình ấn tượng với Aspose.Slides và Python ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

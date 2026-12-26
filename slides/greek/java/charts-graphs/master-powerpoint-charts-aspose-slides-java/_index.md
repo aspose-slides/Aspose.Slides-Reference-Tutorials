@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τα γραφήματα PowerPoint σε Java: Aspose.Slides για βελτιώσεις δυναμικών παρουσιάσεων
 
 ## Εισαγωγή
@@ -187,11 +182,3 @@ try {
 - **Αγορά & Άδεια Χρήσης:** [Αγοράστε το Aspose.Slides](https://purchase.aspose.com/buy) ή [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - **Δωρεάν δοκιμή:** [Δοκιμάστε το τώρα](https://releases.aspose.com/slides/java/)
 - **Υποστήριξη:** [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να αποδώσετε διαφάνειες με σχόλια και σημειώσεις σε Java χρησιμοποιώντας το Aspose.Slides
 ## Εισαγωγή
 Η απόδοση διαφανειών με σχόλια και σημειώσεις είναι ζωτικής σημασίας για τη βελτίωση των παρουσιάσεων. Το Aspose.Slides για Java σάς επιτρέπει να οπτικοποιήσετε όλες τις πτυχές της παρουσίασης, διασφαλίζοντας ότι δεν παραβλέπονται κρίσιμα σχόλια ή πληροφορίες. Είτε προετοιμάζετε μια αναφορά είτε εξετάζετε τα σχόλια της ομάδας, η ενσωμάτωση σχολίων και σημειώσεων απευθείας στις αποδόσεις διαφανειών μπορεί να βελτιστοποιήσει τη διαδικασία σας.
@@ -132,11 +127,3 @@ public class Main {
 - **Λήψη:** Αποκτήστε την τελευταία έκδοση από [Λήψεις Aspose.Slides](https://releases.aspose.com/slides/java/).
 - **Αγορά και δοκιμαστικές άδειες χρήσης:** Επίσκεψη [Σελίδα Αγοράς Aspose](https://purchase.aspose.com/buy) ή ξεκινήστε με μια δωρεάν δοκιμή στο [Δωρεάν δοκιμή Aspose](https://releases.aspose.com/slides/java/).
 - **Φόρουμ υποστήριξης:** Για ερωτήσεις, δείτε το [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,11 +50,6 @@ url: /sv/java/charts-graphs/create-bubble-chart-error-bars-java-aspose-slides/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man initierar Presentation Aspose Slides och skapar ett bubbeldiagram med anpassade felstaplar i Java
 
 ## Introduktion
@@ -322,12 +317,3 @@ I den här handledningen har du lärt dig hur du **initierar presentation aspose
 - [Hur man skapar bubbeldiagram i PowerPoint med Aspose.Slides för Java (Handledning)](/slides/java/charts-graphs/create-bubble-charts-powerpoint-aspose-slides-java/)
 - [Skapa diagram i Java med Aspose.Slides – Lägg till & validera diagram](/slides/java/charts-graphs/aspose-slides-java-create-validate-charts/)
 - [Hur man skapar diagram i Java med Aspose.Slides: En omfattande guide](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

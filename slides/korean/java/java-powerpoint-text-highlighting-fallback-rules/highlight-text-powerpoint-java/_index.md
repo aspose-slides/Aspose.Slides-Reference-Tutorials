@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PowerPoint에서 텍스트 강조 표시
 
 ## 소개
@@ -70,11 +64,3 @@ Aspose.Slides for Java는 개발자가 Microsoft Office나 PowerPoint를 설치�
 Aspose.Slides for Java는 PPTX, PPT, PDF 등 다양한 형식으로 프레젠테이션을 저장할 수 있습니다.
 ### Java용 Aspose.Slides는 Java SE Development Kit과 호환됩니까?
 네, Aspose.Slides for Java는 Java SE Development Kit과 호환됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

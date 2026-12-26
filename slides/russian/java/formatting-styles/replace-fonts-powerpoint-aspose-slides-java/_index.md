@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как заменить шрифты в презентациях PowerPoint с помощью Aspose.Slides Java
 
 ## Введение
@@ -169,11 +164,3 @@ presentation.save(dataDir + "/UpdatedFont_out.pptx", SaveFormat.Pptx);
 - **Поддерживать**: https://forum.aspose.com/c/slides/11
 
 Если у вас возникнут какие-либо вопросы или вам понадобится помощь, смело обращайтесь на форум Aspose!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

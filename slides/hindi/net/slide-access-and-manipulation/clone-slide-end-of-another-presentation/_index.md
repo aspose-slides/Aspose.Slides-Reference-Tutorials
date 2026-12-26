@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # अलग प्रस्तुति के अंत में स्लाइड की प्रतिकृति बनाएं
-
 
 ## .NET के लिए Aspose.Slides का परिचय
 
@@ -111,11 +104,3 @@ Aspose.Slides for .NET एक लाइब्रेरी है जो .NET ड
 ### क्या Aspose.Slides for .NET केवल स्लाइड्स के साथ काम करता है?
 
 नहीं, Aspose.Slides for .NET स्लाइड्स से परे व्यापक क्षमताएं प्रदान करता है। आप आकृतियों, चार्ट, एनिमेशन के साथ काम कर सकते हैं और यहां तक कि प्रस्तुतियों से टेक्स्ट और इमेज भी निकाल सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

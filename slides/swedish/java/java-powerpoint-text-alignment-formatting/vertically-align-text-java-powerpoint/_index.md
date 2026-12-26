@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Justera text vertikalt i Java PowerPoint
 
 ## Introduktion
@@ -99,11 +93,3 @@ Aspose.Slides stöder generering av presentationer som är kompatibla med alla s
 Besök [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/) för omfattande guider, API-referenser och kodexempel.
 ### Hur kan jag få support för Aspose.Slides?
 För teknisk hjälp och stöd från communityt, besök [Aspose.Slides-forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # मास्टर के साथ स्लाइड को दूसरे प्रेजेंटेशन में क्लोन करें
 
 ## परिचय
@@ -91,11 +85,3 @@ Aspose.Slides for Java एक निःशुल्क परीक्षण स
 आप अस्थायी लाइसेंस प्राप्त कर सकते हैं [Aspose खरीद पृष्ठ](https://purchase.aspose.com/temporary-license/).
 ### मैं और अधिक उदाहरण और दस्तावेज कहां पा सकता हूं?  
 दौरा करना [Aspose.Slides for Java दस्तावेज़](https://reference.aspose.com/slides/java/) अधिक उदाहरण और विस्तृत जानकारी के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

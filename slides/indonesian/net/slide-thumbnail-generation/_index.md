@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pembuatan Gambar Mini Slide
-
 
 ## Perkenalan:
 
@@ -45,11 +38,3 @@ Pelajari cara membuat gambar mini dari slide PowerPoint menggunakan Aspose.Slide
 Buat gambar mini dari slide yang menyertakan catatan menggunakan Aspose.Slides for .NET. Pelajari langkah demi langkah cara mengekstrak catatan, membuat gambar mini, dan menyempurnakan manipulasi PowerPoint Anda. 
 ### [Hasilkan Gambar Mini dengan Dimensi Kustom](./generate-thumbnail-with-custom-dimensions/)
 Pelajari cara membuat gambar mini berukuran khusus dalam slide menggunakan Aspose.Slides untuk .NET. Panduan langkah demi langkah dengan kode sumber. Sempurnakan presentasi Anda dengan visual yang menarik. 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menambahkan Placeholder ke Slide Java dengan Aspose.Slides: Panduan Lengkap untuk Pengembang
 
 ## Perkenalan
@@ -187,11 +182,3 @@ A5: Optimalkan dengan membuang objek yang tidak digunakan dan mengelola memori s
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Java Aspose.Slides](https://reference.aspose.com/slides/java/)
 - **Unduh**: [Dapatkan Aspose.Slides untuk Java](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

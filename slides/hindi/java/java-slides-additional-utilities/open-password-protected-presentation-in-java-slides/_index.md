@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में पासवर्ड-संरक्षित प्रस्तुति खोलें
-
 
 ## जावा स्लाइड्स में पासवर्ड-संरक्षित प्रस्तुति खोलने का परिचय
 
@@ -121,11 +114,3 @@ Aspose.Slides किसी प्रेजेंटेशन के लिए �
 ### मैं Aspose.Slides for Java के लिए और अधिक उदाहरण और दस्तावेज़ कहां पा सकता हूं?
 
 आप विस्तृत दस्तावेज और अतिरिक्त उदाहरण यहां पा सकते हैं [Aspose.Slides for Java दस्तावेज़](https://reference.aspose.com/slides/java/) और पर [Aspose.Slides फ़ोरम](https://forum.aspose.com/c/slides).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

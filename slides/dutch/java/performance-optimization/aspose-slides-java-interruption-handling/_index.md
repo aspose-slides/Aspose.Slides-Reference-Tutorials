@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Het beheersen van onderbrekingstokenverwerking met Aspose.Slides Java
 
 ## Invoering
@@ -168,11 +163,3 @@ Experimenteer verder door te experimenteren met verschillende onderbrekingsscena
 - **Aankoop:** [Koop Aspose.Slides](https://purchase.aspose.com/buy)
 - **Gratis proefperiode:** [Aan de slag met Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Tijdelijke licentie:** [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

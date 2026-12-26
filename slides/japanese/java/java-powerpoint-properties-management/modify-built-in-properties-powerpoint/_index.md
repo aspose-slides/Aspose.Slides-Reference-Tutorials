@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPointの組み込みプロパティを変更する
 
 ## 導入
@@ -73,11 +67,3 @@ Aspose.Slides は、PPT、PPTX、PPS などさまざまな PowerPoint 形式を�
 Aspose.Slides は広範な機能を提供しますが、PowerPoint の形式とバージョンによっては、一部の高度な機能に制限がある場合があります。
 ### Aspose.Slides のテクニカル サポートは受けられますか?
 はい、支援を求めたり、議論に参加したりすることができます。 [Aspose.Slides フォーラム](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides के साथ PowerPoint में आकार संरेखण में महारत हासिल करें
 
 ## परिचय
@@ -190,11 +185,3 @@ Aspose.Slides for .NET के साथ आकार संरेखण मे�
 - **मुफ्त परीक्षण**: उनके पास उपलब्ध निःशुल्क परीक्षण के साथ शुरुआत करें [रिलीज साइट](https://releases.aspose.com/slides/net/)
 - **अस्थायी लाइसेंस**के माध्यम से अस्थायी लाइसेंस के लिए आवेदन करें [लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: चर्चा में शामिल हों और मदद मांगें [एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Улучшение презентаций: добавление математических фигур на слайды с помощью Aspose.Slides для Java
 
 ## Введение
@@ -199,11 +194,3 @@ private static void forEachMathElement(IMathElement root) {
 - **Документация:** [Aspose.Slides для документации Java](https://reference.aspose.com/slides/java/)
 - **Скачать:** [Последние релизы](https://releases.aspose.com/slides/java/)
 - **Покупка:** [Купить Aspose.Slides для Java](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

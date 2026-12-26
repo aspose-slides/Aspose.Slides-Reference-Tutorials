@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beräkna formler i Java-presentationer
-
 
 ## Introduktion till att beräkna formler i Java-presentationer med Aspose.Slides
 
@@ -122,12 +115,3 @@ Du kan ange värden för diagramdataceller med hjälp av `setValue` metod för `
 ### Hur beräknar jag formler i en arbetsbok?
 
 Du kan beräkna formler i en arbetsbok med hjälp av `calculateFormulas` metod för `IChartDataWorkbook` i Aspose.Slides.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

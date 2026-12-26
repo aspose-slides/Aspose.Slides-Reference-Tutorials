@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak exportovat prezentace s poznámkami do HTML5 pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -174,11 +169,3 @@ Experimentujte s dalšími konfiguracemi a prozkoumejte složitější případy
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/slides/11)
 
 Šťastné programování a prezentování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

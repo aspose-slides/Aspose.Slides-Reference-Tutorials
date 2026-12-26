@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exportera PowerPoint-presentationer till responsiv HTML med hjälp av Aspose.Slides för Java
 
 ## Introduktion
@@ -176,11 +171,3 @@ För att ytterligare förbättra din implementering, utforska ytterligare anpass
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Med den här omfattande guiden är du redo att börja exportera dina presentationer till responsiva HTML-format. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

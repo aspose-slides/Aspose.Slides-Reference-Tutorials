@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment utiliser Aspose.Slides .NET pour définir un classeur externe comme source de données de graphique
 ## Introduction
 Créer des graphiques attrayants dans les présentations est essentiel pour communiquer efficacement des informations basées sur les données. Gérer les données des graphiques séparément des fichiers de présentation peut s'avérer fastidieux. Avec Aspose.Slides pour .NET, vous pouvez lier un classeur externe comme source de données pour vos graphiques, simplifiant ainsi votre flux de travail et organisant vos données. Ce tutoriel vous guidera dans la mise en œuvre de la fonctionnalité « Définir les données du graphique à partir d'un classeur externe » avec Aspose.Slides pour .NET.
@@ -143,11 +138,3 @@ Nous vous encourageons à essayer d'appliquer ces techniques dans vos projets. P
 - [Essai gratuit pour évaluation](https://releases.aspose.com/slides/net/)
 - [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zarządzanie rodziną czcionek w programie Java PowerPoint
 
 ## Wstęp
@@ -74,11 +68,3 @@ Tak, Aspose.Slides pozwala na osadzanie niestandardowych czcionek w prezentacjac
 Tak, Aspose.Slides udostępnia interfejsy API umożliwiające tworzenie, modyfikowanie i manipulowanie prezentacjami PowerPoint wyłącznie przy użyciu kodu.
 ### Czy jest dostępna wersja próbna Aspose.Slides dla Java?
 Tak, możesz pobrać bezpłatną wersję próbną Aspose.Slides dla Java ze strony [Tutaj](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kloningstekniker för Java PowerPoint-bilder
 
 ##  Introduktion
@@ -57,11 +51,3 @@ Lär dig hur du klonar bilder mellan presentationer i Java med Aspose.Slides. St
 Klona bilder inom samma presentation med hjälp av Aspose.Slides för Java med vår guide. Perfekt för utvecklare som vill effektivisera PowerPoint-manipulationer.
 ### [Klona bild till slutet inom samma presentation](./clone-slide-end-within-same-presentation-powerpoint/)
 Lär dig hur du klonar en bild till slutet av en presentation med Aspose.Slides för Java med den här steg-för-steg-guiden. Perfekt för Java-utvecklare.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

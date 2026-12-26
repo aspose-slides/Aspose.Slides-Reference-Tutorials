@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dostosowywanie czcionek głównych w slajdach programu PowerPoint przy użyciu Aspose.Slides dla języka Python
 Odkryj moc bezproblemowego ulepszania stylów tekstu prezentacji za pomocą biblioteki Aspose.Slides dla języka Python. Ten kompleksowy przewodnik przeprowadzi Cię przez ustawianie właściwości czcionek w kształtach, aby Twoje slajdy były wizualnie atrakcyjne.
 
@@ -171,11 +166,3 @@ Spróbuj wdrożyć to, czego się nauczyłeś, dostosowując prezentację do rze
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - [Pobierz Aspose.Slides dla Pythona](https://downloads.aspose.com/slides/python)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

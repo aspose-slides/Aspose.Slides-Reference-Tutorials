@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Modificar texto do nó SmartArt no PowerPoint usando Python e Aspose.Slides
 
 ## Introdução
@@ -133,11 +128,3 @@ R: Explore recursos adicionais como animações, transições e integração mul
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/slides/11)
 
 Implementar esta solução não só aprimora suas apresentações em PowerPoint, como também agiliza o processo de atualização de conteúdo, economizando tempo e esforço. Experimente hoje mesmo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -70,11 +70,6 @@ url: /vi/java/charts-graphs/aspose-slides-java-pie-chart-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Thêm Excel vào PowerPoint: Bản trình bày động với biểu đồ tròn sử dụng Aspose.Slides cho Java
 
 Trong môi trường dựa trên dữ liệu ngày nay, **thêm Excel vào PowerPoint** nhanh chóng và đáng tin cậy để khán giả của bạn có thể nhìn thấy các con số dưới dạng hình ảnh. Hướng dẫn này sẽ chỉ cho bạn cách tạo một PowerPoint từ Excel, tạo biểu đồ tròn bằng Java, và cấu hình phạm vi dữ liệu của biểu đồ — tất cả đều sử dụng Aspose.Slides cho Java. Khi hoàn thành, bạn sẽ có một bản trình bày sẵn sàng sử dụng, lấy dữ liệu trực tiếp từ một workbook Excel.
@@ -302,17 +297,8 @@ A: Có – sau khi lấy series, bạn có thể đặt `series.getDataPoints().
 **Được kiểm tra với:** Aspose.Slides 25.4 for Java (JDK 16) & Aspose.Cells 25.4  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Cách Cập nhật Phạm vi Dữ liệu Biểu đồ PowerPoint bằng Aspose.Slides cho Java](/slides/java/charts-graphs/aspose-slides-java-modify-chart-data-range/)
 - [Cách thêm biểu đồ tròn vào PowerPoint với Aspose.Slides cho Java](/slides/java/charts-graphs/aspose-slides-java-create-pie-chart/)
 - [Cách Thêm Biểu đồ vào PowerPoint bằng Aspose.Slides cho Java: Hướng dẫn Từng Bước](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

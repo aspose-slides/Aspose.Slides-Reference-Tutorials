@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tabelwaarden uit PowerPoint extraheren met Aspose.Slides Python
 
 ## Invoering
@@ -157,11 +152,3 @@ Probeer deze technieken in uw volgende project toe te passen en ontdek nieuwe mo
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Door deze handleiding te volgen, kunt u waardevolle gegevens efficiënt beheren en extraheren uit uw PowerPoint-presentaties met Aspose.Slides Python. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

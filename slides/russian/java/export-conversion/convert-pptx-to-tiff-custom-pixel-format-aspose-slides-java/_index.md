@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Конвертируйте PPTX в TIFF в Java: пользовательский формат пикселей с Aspose.Slides
 
 ## Введение
@@ -169,11 +164,3 @@ presentation.save("YOUR_DOCUMENT_DIRECTORY/Tiff_With_Notes_And_Comments_Out.tiff
    - Отрегулируйте формат пикселей или настройки разрешения в `TiffOptions` для файлов меньшего размера.
 4. **Как обрабатывать исключения во время конвертации?**
    - Реализуйте блоки try-catch для эффективного управления исключениями.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konvertieren Sie PowerPoint-Folien mit Aspose.Slides für .NET in SVG
 
 ## Einführung
@@ -188,11 +183,3 @@ Sind Sie bereit, SVGs aus Ihren Präsentationen zu erstellen? Tauchen Sie ein un
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Wenn Sie dieser Anleitung folgen, sind Sie auf dem besten Weg, Aspose.Slides für .NET effektiv in Ihren Projekten zu nutzen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

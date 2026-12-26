@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 在簡報中實現基於規則的字體替換
 
 ## 介紹
@@ -171,11 +166,3 @@ img.save("YOUR_OUTPUT_DIRECTORY/text_rule_based_font_replacement_out.jpg", slide
 - [支援論壇](https://forum.aspose.com/c/slides/11)
 
 準備好將您的新技能付諸實踐了嗎？立即開始探索 Aspose.Slides for Python 的全部潛力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

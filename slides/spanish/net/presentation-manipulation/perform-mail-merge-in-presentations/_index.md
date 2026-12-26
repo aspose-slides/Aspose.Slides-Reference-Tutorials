@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Realizar la combinación de correspondencia en presentaciones
 
 ## Introducción
@@ -158,11 +152,3 @@ Para obtener ayuda y asistencia, puede visitar el [Foro de Aspose.Slides](https:
 ¡Por supuesto! Puedes obtener una prueba gratuita de Aspose.Slides para .NET desde [aquí](https://releases.aspose.com/).
 ## Conclusión
 En este tutorial, exploramos las interesantes funciones de Aspose.Slides para .NET para combinar correspondencia en presentaciones. Siguiendo la guía paso a paso, podrá crear presentaciones dinámicas y personalizadas sin esfuerzo. Mejore su experiencia de desarrollo .NET con Aspose.Slides para una generación de presentaciones fluida.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides에서 사용하지 않는 레이아웃 마스터 제거
-
 
 ## Java Slides에서 사용하지 않는 레이아웃 마스터 제거 소개
 
@@ -131,11 +124,3 @@ Aspose.Slides for Java는 다음에서 라이브러리를 다운로드하여 설
 ### 이 기사에 사용된 소스 코드는 어디에서 볼 수 있나요?
 
 이 문서에 사용된 소스 코드는 각 단계에 제공된 코드 조각에서 확인할 수 있습니다. 이 코드를 Java 프로젝트에 복사하여 붙여넣기만 하면 프레젠테이션에서 사용되지 않는 레이아웃 마스터를 제거하는 기능을 구현할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

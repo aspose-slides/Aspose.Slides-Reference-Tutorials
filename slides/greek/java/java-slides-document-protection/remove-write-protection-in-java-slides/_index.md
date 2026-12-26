@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αφαίρεση προστασίας εγγραφής σε διαφάνειες Java
-
 
 ## Εισαγωγή στην κατάργηση προστασίας εγγραφής σε διαφάνειες Java
 
@@ -116,11 +109,3 @@ finally
 ### Πού μπορώ να βρω περισσότερες πληροφορίες σχετικά με το Aspose.Slides για Java;
 
 Μπορείτε να ανατρέξετε στην τεκμηρίωση για το Aspose.Slides για Java στη διεύθυνση [εδώ](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

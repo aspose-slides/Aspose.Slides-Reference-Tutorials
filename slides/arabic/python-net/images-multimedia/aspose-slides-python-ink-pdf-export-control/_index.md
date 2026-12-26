@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان التحكم بالحبر في تصدير ملفات PDF باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -156,11 +151,3 @@ pres.save(output_directory / 'ROPInkDemo.pdf', slides.export.SaveFormat.PDF, pdf
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/slides/11)
 
 جرّب هذه الميزات واستكشف المزيد من الإمكانيات التي يوفرها Aspose.Slides لبايثون. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java का उपयोग करके टेबल डिटेक्शन के साथ सरल PDF से PPTX रूपांतरण
 
 ## परिचय
@@ -185,11 +180,3 @@ Aspose.Slides जटिल संरचनाओं का पता लगा�
 - **सहयता मंच**: [Aspose समर्थन](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for Java के साथ PDF रूपांतरण में महारत हासिल करने की अपनी यात्रा शुरू करें, और PowerPoint प्रस्तुतियों में अपने दस्तावेज़ों की पूरी क्षमता को अनलॉक करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

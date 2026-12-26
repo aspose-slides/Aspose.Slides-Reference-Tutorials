@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 存取 PowerPoint 元資料：開發人員指南
 
 ## 介紹
@@ -159,11 +154,3 @@ Console.WriteLine("Title : " + documentProperties.Title);
 - **支持：** [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 
 歡迎隨意探索這些資源並使用 Aspose.Slides for .NET 增強您的簡報處理能力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

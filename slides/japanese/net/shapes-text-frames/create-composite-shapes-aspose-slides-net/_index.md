@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides を使用して .NET で複合図形を作成する
 ## 導入
 複雑なプレゼンテーションをデザインする際には、複数の幾何学的図形を組み合わせて統一感のあるデザインを作成することがよくあります。Aspose.Slides for .NET を使えば、複合カスタム図形の作成が簡単になります。この機能豊富なライブラリを使えば、異なる幾何学的パスをシームレスに結合できるため、ビジネスや学術的なプレゼンテーションで目を引くスライドを作成するのに最適です。
@@ -131,11 +126,3 @@ Aspose.Slides をコンテンツ管理プラットフォームや自動レポー
 - **サポート**： [Aspose フォーラム](https://forum.aspose.com/c/slides/11)
 
 楽しいコーディングを。そして、あなたのプレゼンテーションがあなたのアイデアと同じくらいダイナミックで魅力的なものになりますように!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python で Aspose.Slides を使用して PowerPoint の図形を複製する: 開発者ガイド
 
 ## 導入
@@ -163,11 +158,3 @@ PythonでAspose.Slidesを使ってPowerPointの図形を複製する方法を学
 - **購入**： [今すぐライセンスを購入](https://purchase.aspose.com/buy)
 - **無料トライアルと一時ライセンス**Asposeの公式サイトから入手可能
 - **サポートフォーラム**： 訪問 [Aspose サポート](https://forum.aspose.com/c/slides/11) 援助のために
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

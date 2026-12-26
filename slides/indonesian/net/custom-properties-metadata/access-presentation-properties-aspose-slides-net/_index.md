@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengakses Metadata Presentasi Tanpa Kata Sandi Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -158,11 +153,3 @@ Jangan ragu untuk mencoba menerapkan pendekatan ini dalam proyek Anda berikutnya
 - **Uji Coba Gratis**: [Dapatkan Uji Coba Gratis Anda](https://releases.aspose.com/slides/net/)
 - **Lisensi Sementara**: [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Forum Dukungan**: [Dukungan Aspose Slides](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

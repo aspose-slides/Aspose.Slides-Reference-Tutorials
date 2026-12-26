@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí správy záhlaví a zápatí v PowerPointu s Aspose.Slides pro Python
 
 dnešní digitální době je tvorba profesionálních prezentací klíčová. Ať už připravujete obchodní prezentaci nebo přednášíte vzdělávací přednášku, propracované snímky s vhodnými záhlavími a zápatími jsou nezbytné. Tento tutoriál vás provede používáním Aspose.Slides pro Python pro efektivní správu záhlaví a zápatí v poznámkách k snímkům v PowerPointu.
@@ -180,11 +175,3 @@ Zkuste tyto techniky správy záhlaví a zápatí implementovat ve svém další
 - **Dokumentace:** [Referenční příručka k Pythonu API pro Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - **Stáhnout knihovnu:** [Aspose.Slides ke stažení](https://releases.aspose.com/slides/python-net/)
 - **Licence k zakoupení:** [Koupit Aspose.Slides](https://purchase.aspose.com/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

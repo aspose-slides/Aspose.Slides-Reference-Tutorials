@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установка угла поворота в слайдах Java
-
 
 ## Введение в настройку угла поворота в Java Slides
 
@@ -108,11 +101,3 @@ Aspose.Slides for Java предоставляет различные парам�
 ### Можно ли анимировать вращение текста в заголовке оси диаграммы?
 
 Да, вы можете добавлять эффекты анимации к текстовым элементам, включая заголовки осей диаграммы, используя Aspose.Slides для Java. Обратитесь к документации за информацией о добавлении анимации в ваши презентации.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

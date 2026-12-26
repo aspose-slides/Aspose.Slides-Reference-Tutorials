@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पावरपॉइंट में कनेक्टर लाइन कोण सेट करें
 
 ## परिचय
@@ -88,11 +82,3 @@ Aspose.Slides अधिकांश PowerPoint सुविधाओं का �
 निश्चित रूप से! Aspose.Slides कनेक्टर लाइनों को अनुकूलित करने के लिए व्यापक विकल्प प्रदान करता है, जिसमें स्टाइल, मोटाई और समापन बिंदु शामिल हैं, जिससे आप आकर्षक प्रस्तुतियाँ बना सकते हैं।
 ### मैं Aspose.Slides-संबंधित प्रश्नों के लिए समर्थन कहां पा सकता हूं?
 आप यहां जा सकते हैं [Aspose.Slides फ़ोरम](https://forum.aspose.com/c/slides/11) विकास प्रक्रिया के दौरान आपके सामने आने वाली किसी भी समस्या या प्रश्न के लिए सहायता हेतु हमसे संपर्क करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

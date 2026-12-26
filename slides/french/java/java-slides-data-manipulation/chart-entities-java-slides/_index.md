@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagrammes d'entités dans les diapositives Java
-
 
 ## Introduction aux entités graphiques en Java (diapositives)
 
@@ -309,11 +302,3 @@ Oui, Aspose.Slides pour Java prend en charge la création de graphiques 3D. Vous
 ### Aspose.Slides pour Java est-il compatible avec les dernières versions de Java ?
 
 Oui, Aspose.Slides pour Java est régulièrement mis à jour pour prendre en charge les dernières versions de Java et offre une compatibilité avec une large gamme d'environnements Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

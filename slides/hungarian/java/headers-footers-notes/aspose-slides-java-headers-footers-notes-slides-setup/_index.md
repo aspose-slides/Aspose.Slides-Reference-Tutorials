@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Fejlécek és láblécek beállítása jegyzetdiákhoz Java-ban az Aspose.Slides segítségével
 
 Üdvözlünk ebben az átfogó útmutatóban, amely bemutatja a fejlécek és láblécek beállítását jegyzetdiákhoz az Aspose.Slides for Java segítségével. Akár a csapatodnak, akár az ügyfeleidnek készítesz prezentációkat, a fejléc- és láblécadatok egységessége az összes dián jelentősen javíthatja a dokumentumok professzionalizmusát.
@@ -177,11 +172,3 @@ A: Optimalizálja a teljesítményt úgy, hogy csak a szükséges diákat tölti
 - **Letöltés**: [Aspose.Slides Java kiadásokhoz](https://releases.aspose.com/slides/java/)
 - **Vásárlás**: [Vásárolja meg az Aspose.Slides-t](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió**: [Próbáld ki az Aspose.Slides-t ingyen](https://releases.aspose.com/slides/java/download)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET onder de knie krijgen: hyperlinkkleuren aanpassen in PowerPoint
 
 ## Invoering
@@ -193,11 +188,3 @@ Ontdek andere functies van Aspose.Slides om je PowerPoint-dia's verder aan te pa
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Door deze uitgebreide handleiding te volgen, bent u nu in staat om uw PowerPoint-presentaties te verbeteren met levendige hyperlinks met Aspose.Slides voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

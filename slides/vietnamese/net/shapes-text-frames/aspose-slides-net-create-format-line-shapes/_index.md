@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo và định dạng hình dạng đường trong Aspose.Slides .NET: Hướng dẫn từng bước
 
 Trong thế giới kỹ thuật số ngày nay, việc tạo ra các bài thuyết trình hấp dẫn về mặt hình ảnh là vô cùng quan trọng. Cho dù bạn là chuyên gia kinh doanh, nhà giáo dục hay nhà thiết kế, việc tạo các slide động với định dạng tùy chỉnh có thể cải thiện đáng kể thông điệp của bạn. Với Aspose.Slides for .NET, việc thêm và tạo kiểu cho các hình dạng đường trong bài thuyết trình của bạn trở nên dễ dàng. Hướng dẫn này sẽ hướng dẫn bạn từng bước để đảm bảo bạn có được kinh nghiệm thực tế với thư viện mạnh mẽ này.
@@ -189,11 +184,3 @@ Các bước tiếp theo có thể bao gồm khám phá các tính năng nâng c
 
 3. **Làm thế nào để quản lý các bài thuyết trình lớn một cách hiệu quả?**
    - Sử dụng cấu trúc dữ liệu hiệu quả, xử lý hàng loạt và loại bỏ các đối tượng sau khi sử dụng để tối ưu hóa hiệu suất.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

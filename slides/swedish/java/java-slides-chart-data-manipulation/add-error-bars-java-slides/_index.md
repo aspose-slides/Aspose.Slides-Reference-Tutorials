@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till felstaplar i Java Slides
-
 
 ## Introduktion till att lägga till felstaplar i Java Slides med hjälp av Aspose.Slides
 
@@ -136,11 +129,3 @@ Du kan styra diagrammets position och dimensioner genom att justera parametrarna
 ### Var kan jag hitta mer information om Aspose.Slides för Java?
 
 Du kan hänvisa till [Aspose.Slides för Java-dokumentation](https://reference.aspose.com/slides/java/) för detaljerad information om hur man använder biblioteket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

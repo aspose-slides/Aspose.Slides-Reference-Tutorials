@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 将 PowerPoint 图表链接到 Excel
 
 ## 介绍
@@ -169,11 +164,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/charts_set_external_workbook_with_update_chart_
 - [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 
 利用 Aspose.Slides for Python 的强大功能，您可以简化工作流程并创建出众的数据驱动演示文稿。在您的下一个项目中尝试实施此解决方案，看看它如何提升您的演示能力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

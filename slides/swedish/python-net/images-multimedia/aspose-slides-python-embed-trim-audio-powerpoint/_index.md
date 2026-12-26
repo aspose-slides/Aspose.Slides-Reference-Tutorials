@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bädda in och trimma ljud i PowerPoint med Aspose.Slides för Python
 
 ## Introduktion
@@ -149,11 +144,3 @@ Nästa steg inkluderar att utforska ytterligare funktioner i Aspose.Slides, som 
   - Tillfällig licens: [Sida för tillfällig licens](https://purchase.aspose.com/temporary-license/)
 
 Ge dig ut på din resa för att skapa dynamiska, multimediarika presentationer med Aspose.Slides Python idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

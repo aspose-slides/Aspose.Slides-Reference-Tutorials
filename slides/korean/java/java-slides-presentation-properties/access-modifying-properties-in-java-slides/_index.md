@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides에서 속성 수정하기
-
 
 ## Java 슬라이드에서 Access 속성 수정 소개
 
@@ -125,11 +118,3 @@ Java의 예외 처리 메커니즘을 사용하여 오류를 처리할 수 있�
 ### 더 많은 문서와 예제는 어디에서 찾을 수 있나요?
 
 Java용 Aspose.Slides에 대한 포괄적인 설명서와 코드 예제는 다음에서 찾을 수 있습니다. [여기](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

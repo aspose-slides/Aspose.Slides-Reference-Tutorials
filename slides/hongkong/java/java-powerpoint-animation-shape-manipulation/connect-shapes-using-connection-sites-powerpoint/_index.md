@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 PowerPoint 中的連接站點連接形狀
 
 ## 介紹
@@ -78,11 +72,3 @@ Aspose.Slides for Java 是一個商業庫，但您可以透過免費試用來探
 是的，臨時許可證可用於測試和評估目的。您可以獲得一個 [這裡](https://purchase。aspose.com/temporary-license/).
 ### 我可以在哪裡購買 Aspose.Slides for Java 的授權？
 您可以從 Aspose 網站購買許可證 [這裡](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

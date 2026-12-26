@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pemformatan dan Pembaruan Tabel PowerPoint Java
-
 
 ## Perkenalan
 
@@ -44,11 +37,3 @@ Pelajari cara memformat teks di dalam kolom tabel di PowerPoint menggunakan Aspo
 Pelajari cara memformat teks di dalam baris tabel di PowerPoint menggunakan Aspose.Slides untuk Java. Sempurnakan presentasi Anda dengan panduan langkah demi langkah kami.
 ### [Memperbarui Tabel yang Ada di PowerPoint menggunakan Java](./update-existing-table-powerpoint-java/)
 Pelajari cara memperbarui tabel yang ada di PowerPoint menggunakan Java dengan Aspose.Slides. Panduan langkah demi langkah, petunjuk terperinci, dan FAQ disertakan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

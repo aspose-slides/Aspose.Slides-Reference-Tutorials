@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menerapkan Isian Gradien ke Bentuk Menggunakan Aspose.Slides Java
 Membuat presentasi yang menarik secara visual sangatlah penting, baik saat Anda menyampaikan ide atau memamerkan karya Anda. Salah satu cara untuk menyempurnakan slide PowerPoint Anda adalah dengan menerapkan isian gradien pada bentuk. Dalam tutorial ini, kita akan membahas cara menggunakan pustaka Aspose.Slides for Java untuk menerapkan isian gradien yang memukau pada bentuk elips dalam presentasi PowerPoint.
 
@@ -168,11 +163,3 @@ A5: Jangkau melalui [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11
 - **Dokumentasi:** Pelajari lebih lanjut tentang fitur Aspose.Slides di [Dokumentasi Aspose](https://reference.aspose.com/slides/java/).
 - **Unduh:** Dapatkan versi terbaru dari [Rilis](https://releases.aspose.com/slides/java/).
 - **Beli Lisensi:** Beli lisensi untuk penggunaan komersial di [Halaman pembelian Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

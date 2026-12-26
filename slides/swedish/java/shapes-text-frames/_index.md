@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-handledningar om former och textmanipulation för Aspose.Slides Java
 
 Våra handledningar för form- och textmanipulation ger detaljerad vägledning för att skapa och modifiera presentationselement med Java. Följ dessa praktiska guider för att lära dig hur du lägger till olika former, skapar och formaterar textramar, tillämpar texteffekter och implementerar dynamiskt textinnehåll. Dessa handledningar innehåller kompletta Java-kodexempel för vanliga form- och textoperationer, vilket hjälper dig att bygga applikationer som exakt kan styra PowerPoint-innehåll med professionell typografi och designelement.
@@ -269,11 +264,3 @@ Lär dig hur du roterar text i PowerPoint-bilder med Aspose.Slides för Java. F�
 - [Ladda ner Aspose.Slides för Java](https://releases.aspose.com/slides/java/)
 - [Gratis support](https://forum.aspose.com/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,17 +6,4 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 "# Menguasai Aspose.Slides .NET: Mengambil dan Mengelola Data Format Bingkai Teks yang Efektif di PowerPoint\n\n## Pendahuluan\nApakah Anda ingin mengotomatiskan ekstraksi dan pengelolaan properti bingkai teks dalam slide PowerPoint Anda? **Aspose.Slides untuk .NET** membuat tugas ini menjadi mudah. Dalam tutorial ini
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

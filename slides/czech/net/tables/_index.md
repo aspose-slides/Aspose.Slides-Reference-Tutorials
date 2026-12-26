@@ -5,29 +5,11 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 ## Zavedení 
  
 Tabulky v PowerPointu jsou nezbytné pro prezentaci strukturovaných dat přehledným a uspořádaným způsobem. Umožňují zobrazit informace, jako jsou statistiky, srovnání nebo podrobné body, ve vizuálně atraktivním formátu. PowerPoint nabízí všestranné nástroje pro návrh tabulek, které vám umožňují přizpůsobit barvy, ohraničení a styly tak, aby odpovídaly tématu vaší prezentace. Ať už vytváříte obchodní zprávy, akademické prezentace nebo časové osy projektů, zvládnutí tabulek může výrazně zlepšit přehlednost a působivost vašich snímků.  
 
 Od vkládání jednoduché mřížky až po navrhování složitých datových tabulek nabízí PowerPoint výkonné funkce, které splní vaše potřeby. Můžete snadno přidávat záhlaví, upravovat rozteč buněk, slučovat buňky a používat formátování pro lepší čitelnost. Využitím těchto nástrojů můžete zajistit, aby vaše tabulky byly informativní i vizuálně poutavé, což pomůže vašemu publiku snadno pochopit klíčové informace.
-
-{{< tutorial-card link="./add-image-inside-table-cell/" title="Přidávání obrázků do buněk tabulky v PowerPointu pomocí Aspose.Slides" imgSrc="./add-image-inside-table-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./merge-cell/" title="Vytvářejte a formátujte tabulky v PowerPointu pomocí Aspose.Slides" imgSrc="./merge-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./standard-tables/" title="Vytvořte standardizované tabulky v PowerPointu pomocí Aspose.Slides" imgSrc="./standard-tables/images/thumb.png" >}}
-
-{{< tutorial-card link="./table-transparency/" title="Nastavení průhlednosti tabulky v PowerPointu pomocí Aspose.Slides" imgSrc="./table-transparency/images/thumb.png" >}}
-
-{{< tutorial-card link="./table-with-cell-borders/" title="Vytváření tabulek bez okrajů v prezentacích PowerPointu" imgSrc="./table-with-cell-borders/images/thumb.png" >}}
-
-{{< tutorial-card link="./vertically-align-text/" title="Vytváření tabulek se svislým textem v prezentacích v PowerPointu" imgSrc="./vertically-align-text/images/thumb.png" >}}
 
 ## Další návody
 
@@ -104,11 +86,3 @@ Naučte se, jak zvládnout formátování textu v tabulkách PowerPointu pomocí
 - [Stáhněte si Aspose.Slides pro internet](https://releases.aspose.com/slides/net/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderizar comentários no PowerPoint
 
 ## Introdução
@@ -80,11 +74,3 @@ Sim, além de PNG, você pode renderizar comentários em outros formatos de imag
 Sim, usando o Aspose.Slides, você pode renderizar comentários em imagens sem abrir o aplicativo PowerPoint.
 ### Existe uma maneira de renderizar comentários diretamente em um documento PDF?
 Sim, o Aspose.Slides fornece funcionalidade para renderizar comentários diretamente em documentos PDF, permitindo integração perfeita ao seu fluxo de trabalho de documentos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

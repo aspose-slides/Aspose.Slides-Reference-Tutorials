@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ẩn thông tin khỏi biểu đồ trong Java Slides
-
 
 ## Giới thiệu về Ẩn thông tin khỏi biểu đồ trong Java Slides
 
@@ -180,11 +173,3 @@ Có, bạn có thể thay đổi loại biểu đồ một cách linh hoạt b�
 ### Làm thế nào tôi có thể thay đổi tiêu đề biểu đồ và nhãn trục theo chương trình?
 
 Bạn có thể đặt tiêu đề và nhãn cho biểu đồ và trục bằng cách truy cập vào các thuộc tính tương ứng của chúng và đặt văn bản và định dạng mong muốn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

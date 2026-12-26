@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So ändern Sie Text in einem SmartArt-Knoten mit Aspose.Slides für Java
 
 Entdecken Sie, wie Sie mühelos den Text innerhalb eines bestimmten Knotens einer SmartArt-Grafik in einer PowerPoint-Präsentation ändern können, indem Sie **Aspose.Slides für Java**.
@@ -173,11 +168,3 @@ Sind Sie bereit, Ihre Präsentationsbearbeitung zu automatisieren? Implementiere
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Nutzen Sie die Leistungsfähigkeit von Aspose.Slides für Java, um Ihre PowerPoint-Automatisierungsfähigkeiten auf ein neues Niveau zu heben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

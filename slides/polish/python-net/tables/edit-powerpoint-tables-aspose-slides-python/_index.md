@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak usunąć wiersz i kolumnę z tabeli programu PowerPoint za pomocą Aspose.Slides w Pythonie
 
 ## Wstęp
@@ -165,11 +160,3 @@ Teraz wiesz, jak usuwać określone wiersze i kolumny z tabel w programie PowerP
 - **Forum wsparcia**:W przypadku pytań odwiedź stronę [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11).
 
 Rozpocznij już dziś automatyzację edycji prezentacji PowerPoint, wykorzystując Aspose.Slides for Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

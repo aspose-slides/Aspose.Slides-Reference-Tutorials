@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides를 사용하여 PowerPoint 비밀번호 확인
 
 ## 소개
@@ -182,11 +177,3 @@ Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션 비밀번�
 - **지원하다:** [Aspose 포럼](https://forum.aspose.com/c/slides/11)
 
 이제 지식과 리소스가 있으니, 이 솔루션을 Java 프로젝트에 구현해보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como identificar células mescladas em tabelas do PowerPoint usando Aspose.Slides Java
 
 ## Introdução
@@ -196,11 +191,3 @@ Concentre-se no gerenciamento eficiente de memória e simplifique a lógica do s
 - **Teste grátis**: Comece com um teste gratuito para avaliar os recursos em [Teste gratuito do Aspose](https://releases.aspose.com/slides/java/).
 - **Licença Temporária**: Solicite uma licença temporária para avaliação estendida de [Licença Temporária Aspose](https://purchase.aspose.com/temporary-license/).
 - **Apoiar**: Participe das discussões da comunidade ou procure ajuda no [Fórum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

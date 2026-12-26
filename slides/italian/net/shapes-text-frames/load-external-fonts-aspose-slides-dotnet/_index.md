@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come caricare font esterni nelle presentazioni utilizzando Aspose.Slides per .NET: una guida passo passo
 
 ## Introduzione
@@ -125,12 +120,3 @@ Esplora altre funzionalità di Aspose.Slides o integra altri elementi personaliz
 - **Prova gratuita:** [Prove gratuite di Aspose](https://releases.aspose.com/slides/net/)
 - **Licenza temporanea:** [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto:** [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint VBA makrók és automatizálási oktatóanyagok az Aspose.Slides .NET-hez
 
 Sajátítsd el a prezentációk automatizálását Aspose.Slides oktatóanyagainkkal, amelyek VBA és makrókezelést ismertetnek .NET-ben. Ezek az átfogó útmutatók bemutatják, hogyan dolgozhatsz meglévő makrókkal, hogyan valósíthatsz meg prezentációk automatizálását, hogyan hozhatsz létre szkriptelt szekvenciákat, és hogyan vezérelheted programozottan a PowerPoint viselkedését. Minden oktatóanyag részletes C# kódpéldákat tartalmaz a gyakori automatizálási forgatókönyvekhez, segítve olyan alkalmazások létrehozásában, amelyek kihasználhatják a meglévő PowerPoint automatizálást, miközben a képességeket a natív PowerPoint korlátain túl is bővítik.
@@ -50,11 +45,3 @@ Tanulja meg, hogyan állíthat be programozottan makróhivatkozásokat alakzatok
 - [Aspose.Slides letöltése netre](https://releases.aspose.com/slides/net/)
 - [Ingyenes támogatás](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

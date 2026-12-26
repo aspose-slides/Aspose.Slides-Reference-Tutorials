@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να αποκτήσετε πρόσβαση και να διαχειριστείτε σχόλια διαφανειών PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -161,11 +156,3 @@ foreach (var comment1 in author.Comments)
 - **Δωρεάν δοκιμή**Ξεκινήστε με μια δωρεάν δοκιμή στο [Σελίδα κυκλοφοριών](https://releases.aspose.com/slides/net/)
 - **Προσωρινή Άδεια**: Αίτημα προσωρινής άδειας από [Σελίδα Προσωρινής Άδειας Χρήσης Aspose](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: Συμμετέχετε σε συζητήσεις και ζητήστε βοήθεια σχετικά με [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

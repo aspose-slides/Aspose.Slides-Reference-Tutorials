@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak PowerPoint'te Slayt Geçişleri Nasıl Uygulanır
 
 ## giriiş
@@ -146,11 +141,3 @@ Artık Aspose.Slides for .NET kullanarak slayt geçişlerini uygulama becerisine
 - **Belgeler:** Erişim kılavuzlarına ve API referanslarına şu adresten ulaşabilirsiniz: [Aspose Belgeleri](https://reference.aspose.com/slides/net/).
 - **İndirmeler:** En son sürümleri şu şekilde bulun: [Aspose İndirmeleri](https://releases.aspose.com/slides/net/).
 - **Satın Alma ve Deneme:** Lisanslama seçeneklerini keşfedin [Aspose Satın Alma](https://purchase.aspose.com/buy) veya ücretsiz denemeye başlayın [Aspose Ücretsiz Deneme](https://releases.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

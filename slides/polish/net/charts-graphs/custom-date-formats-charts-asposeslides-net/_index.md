@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dostosować formaty dat na osiach kategorii na wykresach przy użyciu Aspose.Slides dla .NET
 
 ## Wstęp
@@ -254,11 +249,3 @@ A3: Tak, można zintegrować go z systemami typu Excel lub bazy danych SQL, aby 
 - „Dostosuj formaty dat na wykresach”
 - „Aspose.Slides dla .NET”
 - „Samouczek dostosowywania wykresu”
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

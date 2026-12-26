@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer et enregistrer une présentation PowerPoint avec Aspose.Slides pour Python
 
 Dans le monde des affaires actuel, où tout va très vite, créer rapidement des présentations professionnelles est crucial. Que vous prépariez un pitch ou rédigiez un rapport, automatiser ce processus permet de gagner du temps et de garantir la cohérence. Ce tutoriel vous guidera dans l'utilisation d'« Aspose.Slides pour Python » pour créer une présentation PowerPoint en forme d'ellipse et l'enregistrer facilement.
@@ -147,11 +142,3 @@ Essayez d’incorporer des diapositives supplémentaires ou d’intégrer ce cod
 - [Acheter une licence](https://purchase.aspose.com/buy)
 - [Essai gratuit et licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

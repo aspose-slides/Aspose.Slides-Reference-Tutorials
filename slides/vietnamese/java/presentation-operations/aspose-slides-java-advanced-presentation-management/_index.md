@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Slides Java: Kỹ thuật quản lý văn bản và trình bày nâng cao
 
 ## Giới thiệu
@@ -233,11 +228,3 @@ Việc lưu bản trình bày sẽ đảm bảo rằng mọi thay đổi đều 
    ```
 
 **Tham số và mục đích của phương pháp:** Các `SaveFormat` liệt kê chỉ định định dạng để lưu bản trình bày, chẳng hạn như PPTX hoặc PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

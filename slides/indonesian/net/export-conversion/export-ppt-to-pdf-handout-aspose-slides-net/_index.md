@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengekspor Presentasi ke PDF dalam Tata Letak Handout Menggunakan Aspose.Slides .NET
 
 ## Perkenalan
@@ -166,12 +161,3 @@ A5: Ya, Anda dapat menyesuaikan keluaran PDF Anda dengan tanda air menggunakan o
 - **Forum Dukungan**: [Komunitas Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Panduan lengkap ini akan membantu Anda menerapkan Aspose.Slides: Ekspor PPT ke PDF Handout dalam C# secara efektif. Cobalah dan lihat perbedaannya!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

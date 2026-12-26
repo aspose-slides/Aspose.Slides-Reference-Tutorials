@@ -70,11 +70,6 @@ url: /pl/java/charts-graphs/aspose-slides-java-pie-chart-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dodaj Excel do PowerPoint: Dynamiczna prezentacja z wykresem kołowym przy użyciu Aspose.Slides dla Java
 
 W dzisiejszym środowisku napędzanym danymi, **add Excel to PowerPoint** szybko i niezawodnie, aby Twoja publiczność mogła zobaczyć liczby w formacie wizualnym. Ten samouczek przeprowadzi Cię przez generowanie prezentacji PowerPoint z Excela, tworzenie wykresu kołowego w Javie oraz konfigurowanie zakresu danych wykresu — wszystko przy użyciu Aspose.Slides dla Java. Po zakończeniu będziesz mieć gotową prezentację, która pobiera aktualne dane bezpośrednio z skoroszytu Excel.
@@ -302,17 +297,8 @@ O: Tak — po pobraniu serii możesz ustawić `series.getDataPoints().get_Item(i
 **Testowano z:** Aspose.Slides 25.4 dla Java (JDK 16) & Aspose.Cells 25.4  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Jak zaktualizować zakres danych wykresu PowerPoint przy użyciu Aspose.Slides dla Java](/slides/java/charts-graphs/aspose-slides-java-modify-chart-data-range/)
 - [Jak dodać wykres kołowy do PowerPoint przy użyciu Aspose.Slides dla Java](/slides/java/charts-graphs/aspose-slides-java-create-pie-chart/)
 - [Jak dodać wykresy do PowerPoint przy użyciu Aspose.Slides dla Java: Przewodnik krok po kroku](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

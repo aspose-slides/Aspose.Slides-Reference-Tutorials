@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formato y actualizaciones de tablas de PowerPoint en Java
-
 
 ## Introducción
 
@@ -44,11 +37,3 @@ Aprenda a formatear texto dentro de las columnas de una tabla en PowerPoint usan
 Aprenda a dar formato al texto dentro de las filas de una tabla en PowerPoint con Aspose.Slides para Java. Mejore sus presentaciones con nuestra guía paso a paso.
 ### [Actualizar una tabla existente en PowerPoint usando Java](./update-existing-table-powerpoint-java/)
 Aprenda a actualizar tablas existentes en PowerPoint usando Java con Aspose.Slides. Incluye una guía paso a paso, instrucciones detalladas y preguntas frecuentes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

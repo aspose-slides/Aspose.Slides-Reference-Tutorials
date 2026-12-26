@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение преобразования презентаций Java с помощью Aspose.Slides
 ## Введение
 В сегодняшней быстро меняющейся цифровой среде эффективное управление файлами презентаций имеет решающее значение как для предприятий, так и для отдельных лиц. Независимо от того, конвертируете ли вы презентации в различные форматы или оптимизируете использование ресурсов, правильные инструменты могут иметь решающее значение. Это всеобъемлющее руководство проведет вас через использование **Aspose.Slides для Java** инициализировать объект презентации из файла и сохранить его в другом формате, оптимизируя рабочий процесс и обеспечивая оптимальное управление ресурсами.
@@ -121,11 +116,3 @@ try (Presentation pres = new Presentation("YOUR_DOCUMENT_DIRECTORY/Convert_XPS.p
 - [Бесплатная пробная версия](https://releases.aspose.com/slides/java/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

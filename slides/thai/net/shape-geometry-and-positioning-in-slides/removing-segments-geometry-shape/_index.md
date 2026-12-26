@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การลบส่วนรูปร่าง - บทช่วยสอน Aspose.Slides .NET
 
 ## การแนะนำ
@@ -76,11 +70,3 @@ shape.SetGeometryPath(path);
 ไม่ การเปลี่ยนแปลงนั้นไม่สามารถย้อนกลับได้หลังจากบันทึก โปรดพิจารณาบันทึกข้อมูลสำรองก่อนทำการแก้ไข
 ### ฉันสามารถขอรับการสนับสนุนหรือความช่วยเหลือเพิ่มเติมได้ที่ไหน
 เยี่ยมชม [ฟอรั่ม Aspose.Slides](https://forum.aspose.com/c/slides/11) สำหรับการสนับสนุนและการหารือของชุมชน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

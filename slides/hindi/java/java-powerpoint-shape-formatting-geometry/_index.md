@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा पावरपॉइंट आकार स्वरूपण और ज्यामिति
 
 ## परिचय
@@ -82,11 +76,3 @@ Aspose.Slides for Java के साथ PowerPoint में कस्टम आ
 Aspose.Slides for Java का उपयोग करके PowerPoint में शेप बेवल प्रभावी डेटा प्राप्त करना सीखें। शानदार विज़ुअल इफ़ेक्ट के साथ अपनी प्रस्तुतियों को बेहतर बनाएँ।
 ### [पावरपॉइंट में आकृतियाँ छिपाएँ](./hide-shapes-powerpoint/)
 हमारे विस्तृत चरण-दर-चरण गाइड के साथ Aspose.Slides for Java का उपयोग करके PowerPoint में आकृतियों को छिपाने का तरीका जानें। सभी स्तरों के Java डेवलपर्स के लिए बिल्कुल सही।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

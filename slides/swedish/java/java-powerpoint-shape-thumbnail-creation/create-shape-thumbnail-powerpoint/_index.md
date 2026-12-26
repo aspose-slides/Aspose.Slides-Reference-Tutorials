@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa en miniatyrbild av en form i PowerPoint
 
 ## Introduktion
@@ -68,11 +62,3 @@ Ja, Aspose.Slides erbjuder kommersiella licenser för företag och organisatione
 Absolut! Du kan ladda ner en gratis testversion av Aspose.Slides från [här](https://releases.aspose.com/) för att utvärdera dess funktioner och kapacitet.
 ### Var kan jag hitta support för Aspose.Slides?
 Om du har några frågor eller behöver hjälp med Aspose.Slides kan du besöka [Aspose.Slides-forum](https://forum.aspose.com/c/slides/11) för stöd.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

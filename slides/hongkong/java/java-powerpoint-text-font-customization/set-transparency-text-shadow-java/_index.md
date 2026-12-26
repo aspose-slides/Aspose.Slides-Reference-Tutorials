@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用Java設定陰影中文字的透明度
 
 ## 介紹
@@ -78,11 +72,3 @@ Aspose.Slides for Java 是一個強大的 Java API，允許開發人員以程式
 Aspose.Slides for Java 的文檔可以在這裡找到 [這裡](https://reference。aspose.com/slides/java/).
 ### 如何獲得 Aspose.Slides for Java 的支援？
 如需支援和社群互動，請造訪 Aspose.Slides 論壇 [這裡](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

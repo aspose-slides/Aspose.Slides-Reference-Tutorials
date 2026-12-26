@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kamera effektív adatainak beszerzése PowerPointban
 
 ## Bevezetés
@@ -78,11 +72,3 @@ Támogatást kaphatsz a [Aspose.Slides fórum](https://forum.aspose.com/c/slides
 Igen, kereskedelmi licencek vásárolhatók [itt](https://purchase.aspose.com/buy).
 ### Hol találom az Aspose.Slides Java-hoz készült dokumentációját?
 A dokumentáció elérhető [itt](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

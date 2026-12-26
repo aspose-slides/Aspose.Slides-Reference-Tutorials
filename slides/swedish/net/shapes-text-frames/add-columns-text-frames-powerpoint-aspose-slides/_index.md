@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man lägger till kolumner i textramar i PowerPoint med hjälp av Aspose.Slides för .NET
 ## Introduktion
 Att organisera innehåll i kolumner inom en form i PowerPoint kan förbättra dina presentationer avsevärt. Den här handledningen guidar dig genom att lägga till kolumner i textramar med Aspose.Slides för .NET, vilket förbättrar både estetiken och arbetsflödets effektivitet.
@@ -130,11 +125,3 @@ Försök att implementera dessa steg och experimentera med olika konfigurationer
 - [Köp licenser](https://purchase.aspose.com/buy)
 - [Gratis provperiod och tillfällig licens](https://releases.aspose.com/slides/net/)
 - [Supportforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

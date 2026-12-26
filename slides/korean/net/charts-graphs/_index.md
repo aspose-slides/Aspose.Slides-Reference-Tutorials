@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET용 PowerPoint 차트 및 그래프 튜토리얼
 
 Aspose.Slides .NET 차트 튜토리얼을 통해 매력적인 데이터 시각화를 만드는 방법을 알아보세요. 이 상세한 가이드는 다양한 차트 유형을 만들고, 차트 요소를 사용자 지정하고, 시각적 구성 요소를 서식 지정하고, 동적 데이터 소스에 연결하는 방법을 보여줍니다. 각 튜토리얼에는 데이터를 효과적으로 시각화하는 전문적인 차트를 구현하는 방법을 보여주는 C# 코드 예제가 포함되어 있어 PowerPoint 기반 .NET 애플리케이션의 분석 기능을 향상시켜 줍니다.
@@ -266,11 +261,3 @@ Aspose.Slides for .NET을 사용하여 차트의 행과 열을 전환하는 방�
 - [Net용 Aspose.Slides 다운로드](https://releases.aspose.com/slides/net/)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

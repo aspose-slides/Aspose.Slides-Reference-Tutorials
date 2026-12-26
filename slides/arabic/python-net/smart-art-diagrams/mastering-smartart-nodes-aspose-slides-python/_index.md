@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان عقد SmartArt في PowerPoint باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -151,11 +146,3 @@ def save_presentation():
 - **شراء الترخيص**: [اشتري الآن](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية وترخيص مؤقت**: [البدء](https://releases.aspose.com/slides/python-net/)
 - **منتدى الدعم**: [اطرح الأسئلة](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

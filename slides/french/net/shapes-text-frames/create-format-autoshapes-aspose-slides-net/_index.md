@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Création et mise en forme de formes automatiques dans PowerPoint avec Aspose.Slides pour .NET : guide étape par étape
 
 ## Introduction
@@ -186,11 +181,3 @@ Dans ce tutoriel, nous avons découvert comment créer et mettre en forme des fo
 - **Permis temporaire**: [Demandez ici](https://purchase.aspose.com/temporary-license/)
 
 En suivant ce guide, vous serez prêt à créer et personnaliser des formes automatiques dans vos présentations PowerPoint avec Aspose.Slides pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

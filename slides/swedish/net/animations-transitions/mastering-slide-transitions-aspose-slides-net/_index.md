@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra bildövergångar i PowerPoint med Aspose.Slides .NET
 
 ## Introduktion
@@ -158,11 +153,3 @@ Experimentera med olika övergångstyper och utforska ytterligare funktioner i A
 - **Gratis provperiod**Testa Aspose.Slides-funktioner med en [gratis provperiod](https://releases.aspose.com/slides/net/).
 - **Tillfällig licens**Erhåll en tillfällig licens för utökad provning på [Aspose tillfällig licens](https://purchase.aspose.com/temporary-license/).
 - **Stöd**Få hjälp från samhället på [Aspose-forumet](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

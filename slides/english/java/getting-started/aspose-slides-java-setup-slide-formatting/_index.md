@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java Tutorial: Setup, Slide Formatting & Document Management
 ## Getting Started with Aspose.Slides for Java
 **Automate PowerPoint Presentation Creation in Java Using Aspose.Slides**
@@ -219,11 +214,3 @@ Integrating Aspose.Slides with other systems, like databases or cloud storage, c
 ## Performance Considerations
 When working with large presentations:
 - **Optimize Memory Usage:** Use memory-efficient data structures and techniques to handle large datasets.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

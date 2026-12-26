@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τη διαχείριση κεφαλίδων και υποσέλιδων στο PowerPoint με το Aspose.Slides για Python
 
 Στη σημερινή ψηφιακή εποχή, η δημιουργία επαγγελματικών παρουσιάσεων είναι ζωτικής σημασίας. Είτε προετοιμάζετε μια επιχειρηματική παρουσίαση είτε δίνετε μια εκπαιδευτική διάλεξη, οι κομψές διαφάνειες με τις κατάλληλες κεφαλίδες και υποσέλιδα είναι απαραίτητες. Αυτό το σεμινάριο σας καθοδηγεί στη χρήση του Aspose.Slides για Python για την αποτελεσματική διαχείριση κεφαλίδων και υποσέλιδων σε διαφάνειες σημειώσεων PowerPoint.
@@ -180,11 +175,3 @@ def manage_individual_notes_slide_header_footer():
 - **Απόδειξη με έγγραφα:** [Αναφορά API Python για το Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - **Λήψη βιβλιοθήκης:** [Λήψεις Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **Άδεια Αγοράς:** [Αγοράστε το Aspose.Slides](https://purchase.aspose.com/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

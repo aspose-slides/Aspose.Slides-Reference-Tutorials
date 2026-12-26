@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisera textersättning i PowerPoint-presentationer med Aspose.Slides för Java
 **Lås upp kraften i PowerPoint-automation: Lär dig hur du effektivt ersätter text i bilder med Aspose.Slides för Java**
 
@@ -149,11 +144,3 @@ Genom att följa den här guiden har du nu kunskaperna för att automatisera tex
 - [Supportforum](https://forum.aspose.com/c/slides/11)
 
 Börja automatisera dina PowerPoint-uppgifter idag med Aspose.Slides för Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

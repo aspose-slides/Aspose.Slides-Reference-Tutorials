@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So animieren Sie Diagrammreihen in PowerPoint mit Aspose.Slides für Python
 
 ## Einführung
@@ -171,11 +166,3 @@ Entdecken Sie weitere Funktionen von Aspose.Slides, um Ihre Präsentationen weit
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Beginnen Sie noch heute, Ihre Präsentationen mit Aspose.Slides für Python zu verbessern und erwecken Sie Ihre Daten zum Leben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

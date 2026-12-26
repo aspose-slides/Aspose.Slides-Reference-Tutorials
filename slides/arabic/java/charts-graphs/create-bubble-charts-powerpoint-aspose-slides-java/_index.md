@@ -71,10 +71,6 @@ url: /ar/java/charts-graphs/create-bubble-charts-powerpoint-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مخطط فقاعة في PowerPoint باستخدام Aspose.Slides للـ Java
 
 ## المقدمة
@@ -248,11 +244,3 @@ if (pres != null) pres.dispose();
 - [كيفية إضافة مخطط إلى PowerPoint باستخدام Aspose.Slides للـ Java: دليل خطوة بخطوة](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [إنشاء مخطط PowerPoint باستخدام Java و Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-chart-manipulation/)
 - [إنشاء مخطط PowerPoint Java – حفظ العروض التقديمية مع المخططات باستخدام Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

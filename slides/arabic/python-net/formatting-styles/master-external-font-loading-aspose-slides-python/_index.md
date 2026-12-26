@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحميل الخطوط الخارجية في عروض Python التقديمية باستخدام Aspose.Slides
 
 يُمكن لتخصيص الخطوط أن يُحسّن بشكل كبير من التأثير البصري لعروضك التقديمية. سيُعلّمك هذا الدليل الشامل كيفية تحميل الخطوط الخارجية باستخدام Aspose.Slides لـ Python، مما يضمن أن تكون شرائحك احترافية وفريدة من نوعها.
@@ -141,11 +136,3 @@ slides.FontsLoader.load_external_font(font_data)
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
 
 باتباع هذا الدليل، ستتمكن من تحسين عروضك التقديمية باستخدام خطوط مخصصة، مستفيدًا من كامل إمكانات Aspose.Slides لبايثون. جرّبه وشاهد كيف سيُحسّن مشاريعك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hiệu ứng hình dạng và thao tác trong Slide
-
 
 ## Giới thiệu
 
@@ -71,11 +64,3 @@ Tìm hiểu cách cải thiện slide thuyết trình của bạn bằng cách �
 Nâng cao khả năng thuyết trình của bạn bằng cách học cách kết nối các hình dạng bằng cách sử dụng các kết nối trong slide thuyết trình với Aspose.Slides. Nâng cao khả năng kể chuyện trực quan của bạn ngay hôm nay!
 ### [Kết nối hình dạng bằng cách sử dụng Connection Site trong Slide trình bày với Aspose.Slides](./connecting-shape-using-connection-site/)
 Nâng cao kỹ năng thuyết trình của bạn bằng cách học cách kết nối các hình dạng bằng cách sử dụng các trang kết nối trong slide thuyết trình với Aspose.Slides. Làm theo hướng dẫn chi tiết và ví dụ về mã của chúng tôi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

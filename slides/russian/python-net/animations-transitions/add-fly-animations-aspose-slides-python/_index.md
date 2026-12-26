@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как добавить анимацию полета в PowerPoint с помощью Aspose.Slides для Python
 
 ## Введение
@@ -186,11 +181,3 @@ def save_presentation(presentation):
    - Оптимизируйте, обрабатывая небольшие разделы по отдельности или корректируя содержимое слайда по мере необходимости.
 5. **Как автоматизировать повторяющиеся задачи с помощью Aspose.Slides?**
    - Используйте скрипты Python для автоматизации типичных задач и оптимизации рабочего процесса.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

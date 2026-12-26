@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tekstkolommen configureren in Aspose.Slides voor Java: een stapsgewijze handleiding
 
 ## Invoering
@@ -217,11 +212,3 @@ Nu je hebt geleerd hoe je tekstkolommen configureert met Aspose.Slides voor Java
 - **Gratis proefperiode:** Begin met [Aspose gratis proefperiode](https://releases.aspose.com/slides/java/) om functies uit te testen.
 - **Tijdelijke licentie:** Krijg uitgebreide testmogelijkheden via [tijdelijke licenties](https://purchase.aspose.com/temporary-license/).
 - **Steun:** Neem contact op met de community of Aspose-ondersteuning op [Aspose-forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

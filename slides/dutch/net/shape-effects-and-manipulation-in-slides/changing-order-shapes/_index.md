@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Presentatieslides opnieuw vormgeven met Aspose.Slides voor .NET
 
 ## Invoering
@@ -78,11 +72,3 @@ A: Ja, u kunt de functies verkennen met de [gratis proefperiode](https://release
 A: Bezoek de [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) om steun te krijgen en betrokken te raken bij de gemeenschap.
 ### V: Hoe kan ik een tijdelijke licentie voor Aspose.Slides voor .NET verkrijgen?
 A: Je kunt een [tijdelijke licentie](https://purchase.aspose.com/temporary-license/) voor evaluatiedoeleinden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

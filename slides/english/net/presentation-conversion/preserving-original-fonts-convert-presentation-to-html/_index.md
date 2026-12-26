@@ -7,14 +7,7 @@ weight: 14
 url: /net/presentation-conversion/preserving-original-fonts-convert-presentation-to-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Preserving Original Fonts - Convert Presentation to HTML
-
 
 In this comprehensive guide, we will walk you through the process of preserving original fonts when converting a presentation to HTML using Aspose.Slides for .NET. We'll provide you with the necessary C# source code and explain each step in detail. By the end of this tutorial, you'll be able to ensure that the fonts in your converted HTML document remain faithful to the original presentation.
 
@@ -106,12 +99,3 @@ Aspose.Slides for .NET primarily focuses on PowerPoint presentations. For conver
 ### Q5: Where can I access additional resources and support?
 
 You can find more documentation, tutorials, and support on the Aspose website. Visit [Aspose.Slides for .NET Documentation](https://reference.aspose.com/slides/net/) for detailed information.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

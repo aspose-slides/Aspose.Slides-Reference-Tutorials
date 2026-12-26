@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menambahkan Bentuk Elips ke Slide PowerPoint Menggunakan Aspose.Slides dengan Python
 
 ## Perkenalan
@@ -136,11 +131,3 @@ Untuk mempelajari lebih dalam Aspose.Slides untuk Python:
 - **Forum Dukungan**: [Bergabunglah dengan Komunitas](https://forum.aspose.com/c/slides/11)
 
 Mulailah menyempurnakan presentasi Anda hari ini dengan menggabungkan Aspose.Slides ke dalam alur kerja Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

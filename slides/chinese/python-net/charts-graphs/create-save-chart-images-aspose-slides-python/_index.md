@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 Python 中使用 Aspose.Slides 创建和保存图表图像：分步指南
 
 ## 介绍
@@ -174,11 +169,3 @@ A5: Aspose.Slides 支持导出各种格式的演示文稿，例如 PDF、XPS 或
 ## 资源
 - **文档**： [Aspose.Slides for Python](https://reference.aspose.com/slides/python-net/)
 - **下载**： [发布页面](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

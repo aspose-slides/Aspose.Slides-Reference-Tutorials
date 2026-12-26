@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Metadata för huvudpresentationer med Aspose.Slides Java
 
 ## Introduktion
@@ -166,11 +161,3 @@ A5: Ja, den stöder en mängd olika format, inklusive PDF-filer och bilder. Kont
 - **Köpa**: [Köp Aspose.Slides](https://purchase.aspose.com/buy)
 - **Gratis provperiod**: [Börja med en gratis provperiod](https://releases.aspose.com/slides/java/)
 - **Tillfällig licens**: [Skaffa en tillfällig licens](https://secure.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

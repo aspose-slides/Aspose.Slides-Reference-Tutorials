@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 마스터를 사용하여 슬라이드를 다른 프레젠테이션으로 복제
 
 ## 소개
@@ -91,11 +85,3 @@ Aspose.Slides for Java는 무료 체험판을 제공합니다. 모든 기능을 
 임시면허를 취득할 수 있습니다. [Aspose 구매 페이지](https://purchase.aspose.com/temporary-license/).
 ### 더 많은 예와 문서는 어디에서 찾을 수 있나요?  
 방문하세요 [Java용 Aspose.Slides 문서](https://reference.aspose.com/slides/java/) 더 많은 예와 자세한 정보는 여기에서 확인하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

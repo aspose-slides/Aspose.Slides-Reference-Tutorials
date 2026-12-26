@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställa in rotationsvinkel i Java-bilder
-
 
 ## Introduktion till att ställa in rotationsvinkel i Java Slides
 
@@ -108,11 +101,3 @@ Aspose.Slides för Java erbjuder olika formateringsalternativ för diagramtitlar
 ### Är det möjligt att animera rotationen av text i en diagramaxeltitel?
 
 Ja, du kan lägga till animeringseffekter till textelement, inklusive diagramaxeltitlar, med Aspose.Slides för Java. Se dokumentationen för information om hur du lägger till animeringar i dina presentationer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

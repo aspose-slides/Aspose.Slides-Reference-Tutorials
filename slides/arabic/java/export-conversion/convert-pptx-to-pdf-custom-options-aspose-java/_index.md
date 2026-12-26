@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحويل PPTX إلى ملفات PDF مخصصة باستخدام Aspose.Slides في Java
 
 ## مقدمة
@@ -181,11 +176,3 @@ pres.save(outputPath + "/Custom_Option_Pdf_Conversion_out.pdf", SaveFormat.Pdf, 
 - **نسخة تجريبية مجانية**: [جرب Aspose.Slides مجانًا](https://releases.aspose.com/slides/java/)
 - **رخصة مؤقتة**: [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم**: [دعم Aspose.Slides](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

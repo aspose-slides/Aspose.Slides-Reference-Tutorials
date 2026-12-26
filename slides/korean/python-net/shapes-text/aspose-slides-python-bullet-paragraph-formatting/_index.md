@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python 마스터하기: 글머리 기호 들여쓰기 및 문단 서식으로 슬라이드 향상
 
 ## 소개
@@ -203,11 +198,3 @@ Aspose.Slides는 매우 다재다능합니다. 이 라이브러리가 빛을 발
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/slides/11)
 
 지금 Aspose.Slides를 사용하여 멋진 프레젠테이션을 만드는 여정을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

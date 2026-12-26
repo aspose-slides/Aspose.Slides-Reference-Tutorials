@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 更改 SmartArt 形状颜色样式
 
 ## 介绍
@@ -71,11 +65,3 @@ presentation.save(dataDir + "ChangeSmartArtColorStyle_out.pptx", SaveFormat.Pptx
 是的，Aspose.Slides 支持多种 PowerPoint 版本，确保与大多数演示文件兼容。
 ### 我可以在哪里获得与 Aspose.Slides 相关的查询支持？
 您可以访问 [Aspose.Slides论坛](https://forum.aspose.com/c/slides/11) 寻求社区和 Aspose 支持人员的帮助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

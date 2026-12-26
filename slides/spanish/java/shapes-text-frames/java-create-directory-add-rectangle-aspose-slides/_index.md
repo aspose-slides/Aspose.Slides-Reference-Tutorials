@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo implementar Java: crear un directorio y agregar un rectángulo usando Aspose.Slides
 
 ## Introducción
@@ -195,11 +190,3 @@ En este tutorial, aprendiste a crear directorios y a añadir formas a presentaci
 - **Licencia de compra:** [Comprar Aspose.Slides](https://purchase.aspose.com/buy)
 - **Prueba gratuita:** [Comience con la prueba gratuita](https://releases.aspose.com/slides/java/)
 - **Licencia temporal:** [Solicitar licencia temporal](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

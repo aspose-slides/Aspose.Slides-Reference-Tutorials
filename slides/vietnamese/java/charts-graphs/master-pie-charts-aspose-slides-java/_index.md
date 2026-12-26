@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Biểu đồ hình tròn trong Java với Aspose.Slides
 
 ## Giới thiệu
@@ -181,11 +176,3 @@ Bây giờ bạn đã thành thạo việc tạo và tùy chỉnh biểu đồ h
 - **Mua**: Có được giấy phép thông qua [Trang mua hàng Aspose](https://purchase.aspose.com/buy).
 - **Dùng thử miễn phí & Giấy phép tạm thời**:Bắt đầu bằng bản dùng thử miễn phí hoặc yêu cầu cấp giấy phép tạm thời để sử dụng lâu dài.
 - **Ủng hộ**: Tìm kiếm sự trợ giúp trên Diễn đàn Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

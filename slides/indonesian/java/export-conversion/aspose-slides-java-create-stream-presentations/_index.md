@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pembuatan dan Streaming Presentasi dengan Aspose.Slides Java
 
 ## Perkenalan
@@ -167,11 +162,3 @@ A: Tentu saja. Anda dapat melakukan streaming presentasi langsung ke jaringan at
 ## Sumber daya
 Untuk eksplorasi dan dukungan lebih lanjut:
 - **Dokumentasi:** [Referensi Aspose.Slides untuk Java](https://reference.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

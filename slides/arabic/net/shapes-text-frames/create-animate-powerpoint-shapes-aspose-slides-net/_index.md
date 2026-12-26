@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء وتحريك أشكال PowerPoint باستخدام Aspose.Slides لـ .NET: دليل شامل
 
 ## مقدمة
@@ -34,7 +29,6 @@
 ### متطلبات إعداد البيئة
 - بيئة تطوير مع تثبيت .NET (على سبيل المثال، Visual Studio).
   
-
 ### متطلبات المعرفة
 - فهم أساسي للغة C# والتعرف على البرمجة الكائنية التوجه.
 - سيكون من المفيد الحصول على بعض المعرفة حول العمل مع العروض التقديمية في PowerPoint.
@@ -141,11 +135,3 @@ using (Presentation presentation = new Presentation())
     // حفظ العرض التقديمي في المسار المحدد بتنسيق PPTX
     presentation.Save(dataDir + "presentation-out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

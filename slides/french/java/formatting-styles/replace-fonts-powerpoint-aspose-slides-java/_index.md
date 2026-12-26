@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment remplacer les polices dans les présentations PowerPoint avec Aspose.Slides Java
 
 ## Introduction
@@ -169,11 +164,3 @@ Nous vous encourageons à essayer d’implémenter cette solution dans vos proje
 - **Soutien**: https://forum.aspose.com/c/slides/11
 
 N'hésitez pas à nous contacter sur le forum Aspose pour toute question ou assistance !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε και να προσαρμόσετε γραφήματα σε παρουσιάσεις .NET χρησιμοποιώντας το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -190,11 +185,3 @@ pres.Save(dataDir + "SetPresetNumberFormat_out.pptx", SaveFormat.Pptx);
 - **Υποστήριξη:** [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Με αυτόν τον οδηγό, είστε πλήρως εξοπλισμένοι για να ξεκινήσετε να χρησιμοποιείτε το Aspose.Slides για τη δημιουργία επαγγελματικών παρουσιάσεων με δυναμικά γραφήματα σε .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

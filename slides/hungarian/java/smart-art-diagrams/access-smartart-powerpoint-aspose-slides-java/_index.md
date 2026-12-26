@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SmartArt-ábrák elérése és kezelése PowerPointban az Aspose.Slides for Java használatával
 
 ## Bevezetés
@@ -180,11 +175,3 @@ megértés elmélyítéséhez fedezze fel az Aspose.Slides további funkcióit a
 - Dokumentáció: [Aspose.Slides Java API referencia](https://reference.aspose.com/slides/java/)
 - Letöltés: [Legújabb kiadások letöltése](https://releases.aspose.com/slides/java/)
 - Vásárlás: [Licenc beszerzése](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

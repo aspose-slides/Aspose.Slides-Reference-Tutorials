@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint をストリームに保存
 
 ## 導入
@@ -73,11 +67,3 @@ if (presentation != null) presentation.dispose();
 はい、無料試用版をこちらからダウンロードできます。 [Webサイト](https://releases。aspose.com/).
 ### Aspose.Slides for Java のサポートはどこで受けられますか?
 技術サポートとコミュニティサポートについては、 [Aspose.Slides フォーラム](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında HTML5'e Dönüştürme
-
 
 ## Aspose.Slides kullanarak Java'da PowerPoint Sunumunu HTML5'e Dönüştürmeye Giriş
 
@@ -113,11 +106,3 @@ Evet, Aspose.Slides'ı kullanarak diğer PowerPoint biçimlerini HTML5'e dönü�
 ### Aspose.Slides en son Java sürümleriyle uyumlu mu?
 
 Aspose.Slides, en son Java sürümlerini desteklemek için düzenli olarak güncellenmektedir, bu nedenle kütüphanenin uyumlu bir sürümünü kullandığınızdan emin olun.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

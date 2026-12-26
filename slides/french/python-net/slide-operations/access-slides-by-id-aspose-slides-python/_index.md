@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Accéder et modifier des diapositives PowerPoint par identifiant à l'aide d'Aspose.Slides en Python
 
 ## Introduction
@@ -93,11 +88,3 @@ def access_and_modify_slide_by_id():
         slide_id = first_slide.slide_id
         print("Slide ID:\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

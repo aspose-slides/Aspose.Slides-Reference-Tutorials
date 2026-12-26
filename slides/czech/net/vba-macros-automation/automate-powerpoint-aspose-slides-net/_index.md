@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizujte PowerPoint s Aspose.Slides .NET
 
 Zvládněte efektivní správu snímků v PowerPointu pomocí výkonné knihovny Aspose.Slides v .NET. Tento tutoriál vás provede automatizací úkolů, jako je otevírání existujících prezentací za účelem načtení počtu snímků a vytváření nových od nuly.
@@ -168,11 +163,3 @@ V tomto tutoriálu jste se naučili, jak automatizovat prezentace v PowerPointu 
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Vydejte se na cestu k zvládnutí automatizace PowerPointu s Aspose.Slides pro .NET a zvyšte svou produktivitu ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

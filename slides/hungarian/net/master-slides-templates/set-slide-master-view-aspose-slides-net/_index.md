@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diaminta nézet beállítása PPTX-ben az Aspose.Slides .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -155,11 +150,3 @@ Csomagold be a kódodat try-catch blokkokba a lehetséges hibák szabályos keze
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/slides/11)
 
 Az útmutató követésével most már készen állsz arra, hogy kihasználd az Aspose.Slides for .NET erejét a projektjeidben. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

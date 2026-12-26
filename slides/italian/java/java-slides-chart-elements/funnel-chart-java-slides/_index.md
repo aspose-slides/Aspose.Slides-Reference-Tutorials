@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafico a imbuto in Java Slides
-
 
 ## Introduzione al grafico a imbuto in Java Slides
 
@@ -152,11 +145,3 @@ Sì, Aspose.Slides supporta vari tipi di grafici. Puoi cambiare il tipo di grafi
 ### Dove posso trovare altri esempi e documentazione per Aspose.Slides per Java?
 
 Puoi trovare altri esempi e documentazione dettagliata sull'utilizzo di Aspose.Slides per Java in [documentazione](https://docs.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

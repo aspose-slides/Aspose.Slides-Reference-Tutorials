@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการแปลงงานนำเสนอ PowerPoint เป็น PDF ด้วยแบบอักษรที่ไม่รองรับโดยใช้ Aspose.Slides สำหรับ Python
 
 ## การแนะนำ
@@ -170,11 +165,3 @@ def create_and_save_presentation():
    - ใช่ Aspose.Slides รองรับรูปแบบการส่งออกต่างๆ เช่น PPTX, XLSX และอื่นๆ
 4. **จะเกิดอะไรขึ้นถ้าการนำเสนอของฉันมีรูปภาพหรือไฟล์มัลติมีเดีย?**
    - Aspose.Slides จัดการสื่อที่ฝังไว้ภายในงานนำเสนอระหว่างการแปลงอย่างมีประสิทธิภาพ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

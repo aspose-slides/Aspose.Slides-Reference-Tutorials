@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dostęp do wbudowanych właściwości w programie PowerPoint
 
 ## Wstęp
@@ -109,11 +103,3 @@ Tak, oprócz wbudowanych właściwości możesz również pobierać i modyfikowa
 Tak, na stronie znajdziesz kompleksową dokumentację i dostęp do forów pomocy technicznej. [Strona internetowa Aspose](https://reference.aspose.com/slides/java/).
 ### Czy jest dostępna wersja próbna Aspose.Slides dla Java?
 Tak, możesz pobrać bezpłatną wersję próbną ze strony [Tutaj](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

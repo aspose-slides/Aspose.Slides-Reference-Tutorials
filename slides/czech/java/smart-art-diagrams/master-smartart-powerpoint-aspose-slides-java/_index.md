@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí SmartArt v PowerPointu s Aspose.Slides v Javě
 
 ## Vytvářejte poutavé prezentace pomocí Aspose.Slides v Javě: Automatizace grafiky SmartArt v PowerPointu
@@ -265,11 +260,3 @@ Tento příkaz uloží upravenou prezentaci ve formátu PPTX na zadanou cestu.
 Díky tomuto tutoriálu jste se naučili, jak automatizovat a vylepšovat prezentace v PowerPointu pomocí Aspose.Slides pro Javu. Nyní můžete programově vytvářet grafiku SmartArt, upravovat ji pomocí textu a barev a efektivně ukládat svou práci. Prozkoumejte další funkce Aspose.Slides a rozšířte funkčnost svých aplikací.
 
 Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

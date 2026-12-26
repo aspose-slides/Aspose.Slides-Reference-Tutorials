@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python'da Aspose.Slides Kullanarak Matematik Paragraflarını MathML'ye Aktarma: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -40,7 +35,6 @@ Aşağıdakilerin bulunduğundan emin olun:
 - Uyumlu bir IDE veya metin düzenleyici (örneğin, VSCode, PyCharm).
 - Python programlamanın temel bilgisi.
   
-
 ## Python için Aspose.Slides Kurulumu
 
 Python için Aspose.Slides'ı kullanmaya başlamak için şu basit adımları izleyin.
@@ -138,11 +132,3 @@ Son olarak matematiksel paragrafı bir MathML dosyasına yazın:
 # Çıktıyı bir MathML dosyasına yaz
 with open("YOUR_OUTPUT_DIRECTORY/mathml.xml\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

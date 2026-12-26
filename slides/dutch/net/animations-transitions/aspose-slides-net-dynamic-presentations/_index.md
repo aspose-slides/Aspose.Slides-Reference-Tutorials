@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dynamische presentaties met Aspose.Slides: dia's en zoom toevoegen in .NET
 
 ## Invoering
@@ -166,11 +161,3 @@ Ontdek de verdere functionaliteiten van Aspose.Slides door erin te duiken [docum
 - **Gratis proefperiode**: Test functionaliteiten met een gratis proefversie beschikbaar op [Aspose-proeven](https://releases.aspose.com/slides/net/)
 - **Tijdelijke licentie**: Vraag uw tijdelijke licentie aan bij [Aspose-licenties](https://purchase.aspose.com/temporary-license/)
 - **Steun**Neem contact op met de community of zoek hulp op [Aspose Forums](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

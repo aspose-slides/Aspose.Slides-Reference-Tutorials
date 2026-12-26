@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando a manipulação de quadros de texto no PowerPoint com Aspose.Slides para .NET
 ## Introdução
 Você já enfrentou o desafio de ajustar programaticamente os quadros de texto em uma apresentação do PowerPoint? Seja automatizando a geração de relatórios ou personalizando modelos, manipular apresentações pode economizar tempo e aumentar a eficiência. Este tutorial o guiará pelo uso **Aspose.Slides para .NET** para carregar um arquivo do PowerPoint e ajustar as propriedades do quadro de texto perfeitamente.
@@ -120,11 +115,3 @@ Considere se aprofundar no Aspose.Slides para descobrir funcionalidades mais ava
 - **Teste grátis**: [Iniciar teste gratuito](https://releases.aspose.com/slides/net/)
 - **Licença Temporária**: [Obter licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: [Fórum da Comunidade Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

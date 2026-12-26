@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Effect Tekstvak Alinea in Java PowerPoint
 
 ## Invoering
@@ -68,11 +62,3 @@ Gedetailleerde documentatie is beschikbaar [hier](https://reference.aspose.com/s
 U kunt een tijdelijke vergunning krijgen van [hier](https://purchase.aspose.com/temporary-license/).
 ### Ondersteunt Aspose.Slides voor Java andere PowerPoint-bestandsindelingen dan .pptx?
 Ja, het ondersteunt verschillende PowerPoint-formaten, waaronder .ppt, .pptx, .pptm, etc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

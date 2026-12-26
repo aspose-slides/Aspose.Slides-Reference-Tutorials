@@ -5,11 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Výukové programy pro animace a přechody v PowerPointu pro Aspose.Slides .NET
 
 Naše animační tutoriály ukazují, jak vytvářet dynamické prezentace pomocí Aspose.Slides pro .NET. Tyto podrobné návody pokrývají implementaci přechodů mezi snímky, aplikaci vstupních a výstupních efektů, vytváření vlastních animačních sekvencí a programové ovládání načasování a spouštěčů. Každý tutoriál obsahuje funkční příklady kódu C# pro běžné animační scénáře, které vám pomohou vytvářet aplikace, jež produkují poutavé a interaktivní prezentace v PowerPointu s profesionálními pohyblivými efekty.
@@ -71,11 +66,3 @@ Naučte se, jak programově aplikovat dynamické přechody mezi snímky v prezen
 - [Stáhněte si Aspose.Slides pro internet](https://releases.aspose.com/slides/net/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

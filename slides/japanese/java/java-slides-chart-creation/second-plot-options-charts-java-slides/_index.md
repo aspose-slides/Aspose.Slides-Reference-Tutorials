@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドのチャートの2番目のプロットオプション
-
 
 ## Javaスライドのチャートの2番目のプロットオプションの紹介
 
@@ -101,11 +94,3 @@ presentation.save(dataDir + "SecondPlotOptionsforCharts_out.pptx", SaveFormat.Pp
 ### 円グラフの分割位置を設定するにはどうすればよいでしょうか?
 
 円グラフの分割位置を設定するには、 `setPieSplitPosition` 方法。値を調整して目的の位置を指定します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

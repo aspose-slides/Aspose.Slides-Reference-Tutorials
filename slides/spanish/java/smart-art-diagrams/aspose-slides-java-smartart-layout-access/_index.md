@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Acceda e identifique diseños SmartArt en PowerPoint usando Java con Aspose.Slides
 
 ## Introducción
@@ -166,11 +161,3 @@ A: Optimice administrando los recursos con cuidado y considere el procesamiento 
 - **Prueba gratuita**: [Comience una prueba gratuita](https://releases.aspose.com/slides/java/)
 - **Licencia temporal**: [Obtener licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

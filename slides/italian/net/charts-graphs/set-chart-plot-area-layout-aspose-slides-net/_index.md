@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Imposta il layout dell'area del grafico in PowerPoint utilizzando Aspose.Slides .NET
 
 ## Introduzione
@@ -150,11 +145,3 @@ Per esplorare ulteriormente le funzionalità di Aspose.Slides, valuta la possibi
 - **Forum di supporto**: Interagisci con la comunità e ottieni supporto su [Forum di Aspose](https://forum.aspose.com/c/slides/11)
 
 Con questo tutorial, ora sei pronto per migliorare le tue presentazioni utilizzando Aspose.Slides .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

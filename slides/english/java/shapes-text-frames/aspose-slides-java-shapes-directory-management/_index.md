@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Presentation Creation with Aspose.Slides Java: Add Shapes and Manage Directories
 
 Welcome to your comprehensive guide on utilizing Aspose.Slides for Java! If you're struggling with creating presentations programmatically or managing directories efficiently, this tutorial will show you how to add shapes like ellipses to slides while ensuring directories are handled seamlessly. By the end of this guide, you'll master using Aspose.Slides Java to enhance your presentation creation workflow.
@@ -219,11 +214,3 @@ Optimizing your use of Aspose.Slides Java is key:
 In this tutorial, you've mastered how to create directories if they don’t exist and add ellipse shapes to your presentation slides using Aspose.Slides for Java. These skills can significantly enhance the way you automate and manage presentations. 
 
 Next steps? Try integrating these features into a larger project or explore more advanced capabilities of Aspose.Slides for Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

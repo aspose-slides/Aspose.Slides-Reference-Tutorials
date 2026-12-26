@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skizzierte Formen in .NET mit Aspose.Slides erstellen: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -195,11 +190,3 @@ Bereit, einzigartige Formen zu skizzieren? Versuchen Sie diese Lösung in Ihrem 
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
 
 Durch die Nutzung dieser Ressourcen können Sie Ihre Fähigkeiten weiter verbessern und das volle Potenzial von Aspose.Slides für .NET ausschöpfen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

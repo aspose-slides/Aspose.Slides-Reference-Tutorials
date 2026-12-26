@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare l'automazione di PowerPoint in C#: aggiungere una forma ellittica con Aspose.Slides .NET
 
 ## Introduzione
@@ -163,11 +158,3 @@ Come passaggio successivo, esplora le funzionalità più avanzate di Aspose.Slid
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Esplora queste risorse per approfondire la tua conoscenza e le tue capacità con Aspose.Slides per .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

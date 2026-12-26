@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용하여 Java로 차트 텍스트 회전: 포괄적인 가이드
 
 ## 소개
@@ -172,11 +167,3 @@ A5: 폐기 `Presentation` 객체를 적절하게 처리하고 더 작은 청크�
 - **지원하다**: [슬라이드를 위한 Aspose 포럼](https://forum.aspose.com/c/slides/11)
 
 프레젠테이션을 새롭게 바꿀 준비가 되셨나요? Aspose.Slides를 통해 데이터 시각화의 새로운 가능성을 열어보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

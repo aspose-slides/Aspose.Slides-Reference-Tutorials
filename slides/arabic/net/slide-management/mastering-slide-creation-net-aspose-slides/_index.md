@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إنشاء الشرائح في .NET باستخدام Aspose.Slides
 
 ## مقدمة
@@ -250,11 +245,3 @@ pres.Save(dataDir + "/RectShpLn_out.pptx", SaveFormat.Pptx);
 
 3. **هل هناك دعم للغات برمجة أخرى غير C#؟**  
    على الرغم من أنه تم تصميمه في المقام الأول للاستخدام مع C#، إلا أنه يمكن دمج Aspose.Slides في المشاريع باستخدام لغات مدعومة أخرى مثل VB.NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

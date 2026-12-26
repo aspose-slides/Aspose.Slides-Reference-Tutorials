@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine a edição de formas geométricas no PowerPoint usando o Aspose.Slides para .NET | Tutorial em C#
 
 ## Introdução
@@ -213,11 +208,3 @@ R: Embora o Aspose.Slides suporte uma ampla variedade de formas, algumas formas 
 - **Teste grátis**: [Obtenha um teste gratuito](https://releases.aspose.com/slides/net/)
 - **Licença Temporária**: [Solicitar licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoio à Comunidade**: [Fórum Aspose Slides](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

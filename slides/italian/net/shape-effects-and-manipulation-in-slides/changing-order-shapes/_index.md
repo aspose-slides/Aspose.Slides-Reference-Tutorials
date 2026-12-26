@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rimodellare le diapositive della presentazione con Aspose.Slides per .NET
 
 ## Introduzione
@@ -78,11 +72,3 @@ A: Sì, puoi esplorare le funzionalità con [prova gratuita](https://releases.as
 A: Visita il [Forum di Aspose.Slides](https://forum.aspose.com/c/slides/11) per ottenere supporto e interagire con la comunità.
 ### D: Come posso ottenere una licenza temporanea per Aspose.Slides per .NET?
 A: Puoi acquisire un [licenza temporanea](https://purchase.aspose.com/temporary-license/) a fini di valutazione.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szakasznagyítás létrehozása PowerPointban
-
 
 ## Bevezetés
 Ebben az oktatóanyagban részletesen bemutatjuk, hogyan hozhat létre PowerPoint-bemutatókban szakasznagyításokat az Aspose.Slides for Java segítségével. A szakasznagyítások egy hatékony funkció, amely lehetővé teszi a prezentáció különböző szakaszai közötti zökkenőmentes navigálást, javítva mind a rendszerezést, mind az általános felhasználói élményt. Azáltal, hogy az összetett prezentációkat könnyen emészthető részekre bontja, hatékonyan közvetítheti üzenetét és bevonhatja közönségét.
@@ -80,11 +73,3 @@ Az Aspose.Slides Java-hoz támogatja a szakaszok nagyítását különféle Powe
 Igen, hozzáadhatsz szakasznagyításokat a meglévő prezentációkhoz az Aspose.Slides for Java használatával az ebben az oktatóanyagban ismertetett hasonló lépéseket követve.
 ### Hol találok további támogatást vagy segítséget az Aspose.Slides for Java-hoz?
 További támogatásért vagy segítségért látogassa meg az Aspose.Slides for Java fórumot. [itt](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

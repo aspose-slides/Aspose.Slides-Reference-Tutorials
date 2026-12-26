@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - Beágyazott videók hozzáadása .NET prezentációkhoz
 
 ## Bevezetés
@@ -83,11 +77,3 @@ Feltétlenül! Állítsd be a paramétereket a `AddVideoFrame(x, y, width, heigh
 A beágyazott videók számát jellemzően a prezentációs szoftver kapacitása korlátozza.
 ### Hogyan kérhetek további segítséget, vagy hogyan oszthatom meg a tapasztalataimat?
 Látogassa meg a [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11) a közösségi támogatásért és a beszélgetésekért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

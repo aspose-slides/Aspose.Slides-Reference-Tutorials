@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Koppla ihop former med hjälp av kopplingar i PowerPoint
 
 ## Introduktion
@@ -90,11 +84,3 @@ Ja, du kan koppla samman flera former med hjälp av komplexa kopplingar som till
 Absolut, du kan enkelt lägga till text i former och kopplingar programmatiskt med hjälp av Aspose.Slides för Java.
 ### Finns det ett communityforum eller en supportkanal tillgänglig för Aspose.Slides för Java-användare?
 Ja, du kan hitta användbara resurser, ställa frågor och interagera med andra användare på Aspose.Slides-forumet. [här](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

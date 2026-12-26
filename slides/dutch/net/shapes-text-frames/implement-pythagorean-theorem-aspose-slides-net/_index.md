@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # De stelling van Pythagoras implementeren in PowerPoint met Aspose.Slides .NET
 
 ## Invoering
@@ -180,11 +175,3 @@ A5: Bezoek [Aspose's Support Forum](https://forum.aspose.com/c/slides/11) voor h
 - **Koop een licentie**Bezoek [Aankooppagina](https://purchase.aspose.com/buy) voor meer informatie over licenties.
 - **Gratis proefperiode**: Begin met verkennen met [Gratis proefperiode van Aspose](https://releases.aspose.com/slides/net/).
 - **Tijdelijke licentie**: Vraag een tijdelijke licentie aan bij [Tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

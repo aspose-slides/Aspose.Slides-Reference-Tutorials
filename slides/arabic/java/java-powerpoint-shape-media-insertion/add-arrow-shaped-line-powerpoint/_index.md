@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة خط على شكل سهم في PowerPoint
 
 ## مقدمة
@@ -84,11 +78,3 @@ pres.save(dataDir + "LineShape2_out.pptx", SaveFormat.Pptx);
 التوثيق: [توثيق Aspose.Slides لـ Java](https://reference.aspose.com/slides/java/)
 تحميل: [تنزيل Aspose.Slides لـ Java](https://releases.aspose.com/slides/java/)
 يدعم: [منتدى دعم Aspose.Slides لـ Java](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-kommentarer och granskningsfunktioner Handledningar för Aspose.Slides Java
 
 Våra handledningar för kommentarer och granskning visar hur du implementerar samarbetsfunktioner i PowerPoint-dokument med Aspose.Slides för Java. Dessa steg-för-steg-guider täcker hur du skapar och hanterar kommentarer, implementerar granskningsarbetsflöden, kontrollerar kommentarers synlighet och arbetar med markupfunktioner programmatiskt. Varje handledning innehåller praktiska Java-kodexempel som visar hur du förbättrar dina presentationer med samarbetsanteckningsfunktioner för att stödja teamgranskningsprocesser.
@@ -32,11 +27,3 @@ Lär dig hur du effektivt lägger till och tar bort kommentarer och svar i Power
 - [Ladda ner Aspose.Slides för Java](https://releases.aspose.com/slides/java/)
 - [Gratis support](https://forum.aspose.com/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

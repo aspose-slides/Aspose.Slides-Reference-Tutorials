@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zvládněte animace snímků s Aspose.Slides pro .NET
 
 ## Zavedení
@@ -85,11 +79,3 @@ Navštivte [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) pro podp
 Dočasné povolení můžete získat od [zde](https://purchase.aspose.com/temporary-license/).
 ### Kde mohu zakoupit Aspose.Slides pro .NET?
 Zakupte si knihovnu [zde](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

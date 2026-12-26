@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Alinea's in dia's opmaken met Aspose.Slides voor Python
 
 ## Invoering
@@ -163,11 +158,3 @@ Overweeg als volgende stap om andere functies van Aspose.Slides te verkennen of 
 - **Ondersteuningsforum**: [Aspose-ondersteuning](https://forum.aspose.com/c/slides/11)
 
 Met Aspose.Slides voor Python kunt u uw presentaties verbeteren met dynamische en visueel aantrekkelijke tekstopmaak. Probeer deze functies vandaag nog uit en til uw diacreaties naar een hoger niveau!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إدارة العروض التقديمية الرئيسية: تحميل العروض التقديمية وتحويلها باستخدام Aspose.Slides لـ Java
 
 ## مقدمة
@@ -156,11 +151,3 @@ opts.setSaveMetafilesAsPng(true);
 - **منتدى الدعم**: [اطرح الأسئلة](https://forum.aspose.com/c/slides/11)
 
 استمتع بقوة Aspose.Slides لـ Java واكتشف إمكانيات جديدة في إدارة العروض التقديمية!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

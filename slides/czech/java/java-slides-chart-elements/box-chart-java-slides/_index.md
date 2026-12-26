@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Krabicový graf v Javě Slides
-
 
 ## Úvod do rámečkového grafu v Aspose.Slides pro Javu
 
@@ -156,11 +149,3 @@ Ano, do krabicového grafu můžete přidat více datových řad vytvořením da
 ### Co znamená QuartileMethodType.Exclusive?
 
 Ten/Ta/To `QuartileMethodType.Exclusive` Nastavení určuje, že výpočty kvartilů by měly být provedeny pomocí exkluzivní metody. V závislosti na vašich datech a požadavcích si můžete zvolit různé metody výpočtu kvartilů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

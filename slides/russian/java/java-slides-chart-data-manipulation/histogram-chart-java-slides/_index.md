@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Гистограмма в слайдах Java
-
 
 ## Введение в гистограмму в слайдах Java с использованием Aspose.Slides
 
@@ -120,11 +113,3 @@ finally
 ### Могу ли я настроить внешний вид гистограммы?
 
 Да, вы можете настроить внешний вид диаграммы, включая ее цвета, метки и оси, с помощью API Aspose.Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

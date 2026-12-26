@@ -65,11 +65,6 @@ url: /nl/java/charts-graphs/creating-doughnut-charts-java-aspose-slides/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe maak je donutgrafieken in Java met Aspose.Slides voor presentaties
 
 ## Introductie
@@ -234,12 +229,3 @@ A: Ja. Haal gegevens op uit een database of REST‑API, werk de `ChartData`‑co
 
 - [Hoe grafieken toevoegen aan PowerPoint met Aspose.Slides for Java: Een stapsgewijze gids](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Hoe een grafiek maken in Java met Aspose.Slides: Een uitgebreide gids](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

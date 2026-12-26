@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET ile Ana Sunum Slaytları
 
 ## Aspose.Slides for .NET ile Sunum Slaytları Oluşturma ve Yapılandırma
@@ -185,11 +180,3 @@ Sırada ne var? Daha karmaşık slayt düzenleri ekleyerek veya dinamik içerik 
 - **[Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)**
 
 Aspose.Slides for .NET'in gücünü kucaklayın ve sunumlarınızı oluşturma biçiminizi bugünden değiştirin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment récupérer des données de style de texte efficaces à partir de diapositives PowerPoint à l'aide d'Aspose.Slides Java
 
 ## Introduction
@@ -186,11 +181,3 @@ Nous vous encourageons à expérimenter ces techniques et à explorer les foncti
 - [Licence d'achat](https://purchase.aspose.com/buy)
 - [Essai gratuit et licences temporaires](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

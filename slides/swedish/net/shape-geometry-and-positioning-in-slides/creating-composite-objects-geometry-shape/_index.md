@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bemästra sammansatta geometriska former i presentationer
 
 ## Introduktion
@@ -92,11 +86,3 @@ Ja, du kan prova Aspose.Slides för .NET med [gratis provperiod](https://release
 Besök [Aspose.Slides-forum](https://forum.aspose.com/c/slides/11) för stöd och hjälp från samhället.
 ### F: Kan jag köpa en tillfällig licens?
 Ja, du kan få ett tillfälligt körkort [här](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

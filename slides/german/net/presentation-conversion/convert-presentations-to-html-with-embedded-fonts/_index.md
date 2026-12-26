@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertieren Sie Präsentationen mit eingebetteten Schriftarten in HTML
-
 
 Im digitalen Zeitalter ist das Teilen von Präsentationen und Dokumenten online gängige Praxis. Eine Herausforderung besteht jedoch häufig darin, sicherzustellen, dass Ihre Schriftarten bei der Konvertierung von Präsentationen in HTML korrekt angezeigt werden. Dieses Schritt-für-Schritt-Tutorial führt Sie durch die Verwendung von Aspose.Slides für .NET zur Konvertierung von Präsentationen in HTML mit eingebetteten Schriftarten und stellt sicher, dass Ihre Dokumente genau Ihren Vorstellungen entsprechen.
 
@@ -128,12 +121,3 @@ Ja, Aspose.Slides für .NET unterstützt eine Vielzahl von Ausgabeformaten, daru
 ### 5. Wo finde ich zusätzliche Ressourcen und Support für Aspose.Slides für .NET?
 
 Sie können auf eine Fülle von Ressourcen, einschließlich Dokumentation, zugreifen auf der [Aspose.Slides für .NET API-Referenz](https://reference.aspose.com/slides/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

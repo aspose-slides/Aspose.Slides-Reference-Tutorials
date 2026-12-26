@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatyzacja prezentacji PowerPoint za pomocą Aspose.Slides Python: Przewodnik po przetwarzaniu wsadowym
 
 ## Wstęp
@@ -158,11 +153,3 @@ A5: Aby odblokować pełną funkcjonalność, wymagana jest ważna licencja; jed
 - **Bezpłatna wersja próbna**:Wypróbuj funkcje za darmo, korzystając z wersji próbnej na [Strona wydania Aspose](https://releases.aspose.com/slides/python-net/).
 - **Licencja tymczasowa**:Uzyskaj tymczasową licencję [Tutaj](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie**:Uzyskaj pomoc od społeczności na forum wsparcia Aspose pod adresem [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertieren Sie HTML-Einbettungsbilder in Java-Folien
-
 
 ## Einführung in die Konvertierung von HTML-Einbettungsbildern in Java-Folien
 
@@ -133,12 +126,3 @@ Ja, Sie können die HTML-Vorlage anpassen, indem Sie die von Aspose.Slides gener
 ### Wie gehe ich mit Fehlern während der Konvertierung um?
 
 Sie können den Konvertierungscode in einen Try-Catch-Block einschließen, um Ausnahmen zu behandeln, die während des Konvertierungsvorgangs auftreten können.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

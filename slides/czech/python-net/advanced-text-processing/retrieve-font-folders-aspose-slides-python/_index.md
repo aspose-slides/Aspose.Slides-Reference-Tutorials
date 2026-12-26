@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak načíst složky s písmy v Pythonu pomocí Aspose.Slides: Komplexní průvodce
 
 ## Zavedení
@@ -144,11 +139,3 @@ tomto tutoriálu jsme se zabývali tím, jak načíst složky s fonty pomocí As
 - **Podpora**: [Připojte se k fóru Aspose](https://forum.aspose.com/c/slides/11)
 
 Dodržováním tohoto návodu budete dobře vybaveni k efektivní správě adresářů písem pomocí Aspose.Slides pro Python. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

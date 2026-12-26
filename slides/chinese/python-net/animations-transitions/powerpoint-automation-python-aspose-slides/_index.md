@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Python 自动化 PowerPoint 演示文稿：使用 Aspose.Slides for Python 添加形状和动画
 
 ## 介绍
@@ -229,11 +224,3 @@ def save_interactive_presentation():
 在本教程中，您学习了如何使用 Aspose.Slides for Python 自动化 PowerPoint 演示文稿。现在，您可以添加带有文本的形状、实现动画效果，并使用自定义路径动画创建交互式元素。为了进一步探索这些功能，您可以尝试不同的形状类型和动画效果。
 
 **后续步骤**：尝试将这些技术应用到您自己的项目中，并在下面的评论中分享您的经验！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

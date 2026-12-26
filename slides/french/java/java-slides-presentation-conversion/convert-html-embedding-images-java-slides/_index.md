@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir des images HTML intégrées dans des diapositives Java
-
 
 ## Introduction à la conversion d'images HTML intégrées dans des diapositives Java
 
@@ -133,12 +126,3 @@ Oui, vous pouvez personnaliser le modèle HTML en modifiant les fichiers HTML et
 ### Comment gérer les erreurs lors de la conversion ?
 
 Vous pouvez envelopper le code de conversion dans un bloc try-catch pour gérer les exceptions qui peuvent survenir pendant le processus de conversion.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

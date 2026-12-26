@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 在 PowerPoint 演示文稿中嵌入视频
 
 ## 介绍
@@ -184,11 +179,3 @@ A5：访问 [Aspose 文档](https://reference.aspose.com/slides/net/) 以获得�
 - **支持**：加入讨论或提问 [Aspose 论坛](https://forum。aspose.com/c/slides/11).
 
 立即踏上自动化和增强 PowerPoint 演示文稿的旅程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

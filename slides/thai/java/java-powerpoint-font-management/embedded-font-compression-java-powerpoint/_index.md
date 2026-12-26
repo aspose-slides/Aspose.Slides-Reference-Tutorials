@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การบีบอัดฟอนต์แบบฝังใน Java PowerPoint
 
 ## การแนะนำ
@@ -72,11 +66,3 @@ System.out.println(String.format("Result file size = %d bytes", outputFile.lengt
 แน่นอน! คุณสามารถขอความช่วยเหลือจากชุมชน Aspose.Slides ได้ผ่านทาง [ฟอรั่ม](https://forum.aspose.com/c/slides/11) หรือพิจารณาการได้รับใบอนุญาตชั่วคราวเพื่อรับความช่วยเหลือที่มีความสำคัญ
 ### ฉันสามารถซื้อเวอร์ชันลิขสิทธิ์ของ Aspose.Slides สำหรับ Java ได้อย่างไร
 คุณสามารถซื้อเวอร์ชันลิขสิทธิ์ของ Aspose.Slides สำหรับ Java ได้จากเว็บไซต์โดยใช้สิ่งที่ให้มา [ลิงค์ซื้อ](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

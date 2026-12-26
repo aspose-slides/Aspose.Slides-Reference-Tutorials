@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zaimplementować niestandardowy obraz punktora w SmartArt przy użyciu Aspose.Slides dla .NET
 
 ## Wstęp
@@ -167,11 +162,3 @@ Postępując zgodnie z tym przewodnikiem, udało Ci się dostosować węzeł Sma
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Skorzystaj z mocy Aspose.Slides dla .NET, aby tworzyć prezentacje, które się wyróżniają i skutecznie przekazują Twoją wiadomość. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

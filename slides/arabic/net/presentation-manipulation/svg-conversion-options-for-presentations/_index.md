@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # خيارات تحويل SVG للعروض التقديمية
-
 
 في العصر الرقمي، تلعب العناصر المرئية دورًا محوريًا في إيصال المعلومات بفعالية. عند العمل على العروض التقديمية باستخدام .NET، تُعد إمكانية تحويل عناصر العرض إلى رسومات متجهية قابلة للتطوير (SVG) ميزة قيّمة. يوفر Aspose.Slides for .NET حلاً فعالاً لتحويل SVG، مما يوفر مرونة وتحكمًا في عملية العرض. في هذا البرنامج التعليمي المفصل، سنستكشف كيفية استخدام Aspose.Slides for .NET لتحويل أشكال العروض التقديمية إلى SVG، بما في ذلك مقتطفات التعليمات البرمجية الأساسية.
 
@@ -89,12 +82,3 @@ using (FileStream stream = new FileStream(outPath + "YourFileName.svg", FileMode
 يمكنك العثور على موارد إضافية ووثائق ودعم على [مرجع واجهة برمجة التطبيقات Aspose.Slides](https://reference.aspose.com/slides/net/).
 
 الآن وقد أصبحتَ مُلِمًّا بتحويل SVG باستخدام Aspose.Slides لـ .NET، يُمكنك تحسين عروضك التقديمية برسومات عالية الجودة وقابلة للتطوير. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

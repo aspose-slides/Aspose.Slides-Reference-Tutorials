@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplicar efecto de rotación 3D a formas en PowerPoint
 
 ## Introducción
@@ -92,11 +86,3 @@ Puede agregar efectos 3D a varias formas como rectángulos, líneas, elipses y f
 Puedes visitar el [foro de soporte](https://forum.aspose.com/c/slides/11) para solicitar ayuda y discutir cualquier asunto.
 ### ¿Puedo utilizar Aspose.Slides para Java en proyectos comerciales?
 Sí, pero necesitas comprar una licencia. Puedes comprarla en [página de compra](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

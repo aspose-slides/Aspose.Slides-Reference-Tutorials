@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bemästra PowerPoint-animationer med Aspose.Slides .NET
 
 ## Introduktion
@@ -74,11 +68,3 @@ Utforska [dokumentation](https://reference.aspose.com/slides/net/) för utförli
 Besök [här](https://purchase.aspose.com/temporary-license/) för information om hur man får ett tillfälligt körkort.
 ### Behöver du hjälp eller har du fler frågor?
 Engagera dig med Aspose.Slides-communityn på [supportforum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

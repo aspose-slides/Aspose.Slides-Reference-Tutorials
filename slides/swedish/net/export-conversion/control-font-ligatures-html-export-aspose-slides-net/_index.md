@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man styr teckensnittsligaturer när man exporterar presentationer till HTML med Aspose.Slides för .NET
 
 ## Introduktion
@@ -177,11 +172,3 @@ A: Du kan använda Aspose.Slides i din backend-kod för att bearbeta och exporte
 - **Supportforum**: [Aspose.Slides supportgrupp](https://forum.aspose.com/c/slides/11)
 
 Genom att följa den här guiden kommer du att vara väl rustad för att hantera teckensnittsligaturer i dina presentationsexporter med Aspose.Slides för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

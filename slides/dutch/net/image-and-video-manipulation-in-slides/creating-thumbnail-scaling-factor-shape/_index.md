@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Miniatuur maken met schaalfactor voor vorm in Aspose.Slides
 
 ## Invoering
@@ -63,11 +57,3 @@ U kunt een tijdelijke licentie voor Aspose.Slides verkrijgen door naar [deze lin
 Voor vragen of hulp kunt u gerust het Aspose.Slides-ondersteuningsforum bezoeken [hier](https://forum.aspose.com/c/slides/11).
 ### V5: Kan ik Aspose.Slides voor .NET kopen?
 Zeker! Om Aspose.Slides voor .NET te kopen, ga naar de aankooppagina. [hier](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

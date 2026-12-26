@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytları Grafik Öğeleri
-
 
 Sunum becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Java için Aspose.Slides'ı kullanarak Java slaytlarındaki dinamik grafiklerin dünyasına dalın. Bu kapsamlı kılavuzda, grafik öğelerinde ustalaşmak ve sunumlarınızı gerçekten öne çıkarmak için bilmeniz gereken her şeyi size anlatacağız.
 
@@ -66,11 +59,3 @@ Adım adım eğitimlerle Aspose.Slides for Java'yı keşfedin. Çarpıcı huni g
 Aspose.Slides for Java ile PowerPoint Sunumlarınızda Çarpıcı Harita Grafikleri Oluşturun. Java geliştiricileri için adım adım kılavuz ve kaynak kodu.
 ### [Java Slaytlarında Sunburst Grafiği](./sunburst-chart-java-slides/)
 Aspose.Slides ile Java Slaytlarında Çarpıcı Sunburst Grafikleri Oluşturun. Adım Adım Grafik Oluşturma ve Veri İşlemeyi Öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

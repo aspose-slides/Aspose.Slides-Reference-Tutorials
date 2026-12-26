@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení prezentačního jazyka a tvarování textu v Javě
 
 ## Zavedení
@@ -77,11 +71,3 @@ Ano, můžete získat bezplatnou zkušební verzi od [zde](https://releases.aspo
 Podrobná dokumentace je k dispozici [zde](https://reference.aspose.com/slides/java/).
 ### Jaké možnosti podpory jsou k dispozici pro Aspose.Slides pro Javu?
 Můžete navštívit fórum Aspose.Slides [zde](https://forum.aspose.com/c/slides/11) pro podporu komunity.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

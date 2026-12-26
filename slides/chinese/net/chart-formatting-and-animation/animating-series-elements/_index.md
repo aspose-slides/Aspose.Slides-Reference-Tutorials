@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 图表中的动画系列元素
-
 
 您是否希望通过引人注目的图表和动画来增强您的 PowerPoint 演示文稿？Aspose.Slides for .NET 可以帮助您实现这一目标。在本分步教程中，我们将向您展示如何使用 Aspose.Slides for .NET 为图表中的系列元素添加动画效果。这个强大的库允许您以编程方式创建、操作和自定义 PowerPoint 演示文稿，让您完全控制幻灯片及其内容。
 
@@ -111,12 +104,3 @@ Aspose.Slides for .NET 是一个商业库，但您可以免费试用。要完全
 ### 5. 如何获得 Aspose.Slides for .NET 的社区支持或帮助？
 
 如果您有任何疑问或需要帮助，您可以访问 [Aspose.Slides for .NET 论坛](https://forum.aspose.com/) 寻求社区支持。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

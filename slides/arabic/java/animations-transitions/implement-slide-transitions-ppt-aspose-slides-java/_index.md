@@ -54,11 +54,6 @@ url: /ar/java/animations-transitions/implement-slide-transitions-ppt-aspose-slid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # حفظ PowerPoint مع الانتقالات باستخدام Aspose.Slides للـ Java
 
 إنشاء عرض تقديمي مصقول يعني غالبًا أكثر من مجرد محتوى رائع – فأنت أيضًا تريد تغييرات شرائح سلسة تحافظ على تفاعل الجمهور. **باستخدام تبعية Aspose Slides Maven**، يمكنك حفظ PowerPoint مع الانتقالات برمجيًا، أتمتة تغييرات الشرائح، وتوليد عروض PowerPoint ديناميكية على نطاق واسع. في هذا الدرس ستتعلم كيفية إعداد المكتبة، تطبيق مجموعة متنوعة من تأثيرات الانتقال، وأخيرًا حفظ العرض التقديمي.
@@ -231,12 +226,3 @@ if (pres != null) pres.dispose();
 - [إنشاء عرض تقديمي برمجيًا في Java - أتمتة انتقالات PowerPoint باستخدام Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
 - [إتقان أشكال PowerPoint في Java مع Aspose.Slides&#58; إنشاء وربط الأشكال لعروض تقديمية ديناميكية](/slides/java/shapes-text-frames/mastering-powerpoint-shapes-asposeslides-java/)
 - [aspose slides maven - إتقان الرسوم المتحركة المتقدمة للشرائح في Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

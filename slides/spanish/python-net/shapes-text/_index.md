@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriales de manipulación de texto y formas de PowerPoint para Aspose.Slides Python
 
 Nuestros tutoriales de formas y texto ofrecen una guía detallada para manipular elementos visuales en presentaciones de PowerPoint con Python. Siga estas guías prácticas para aprender a crear, formatear y posicionar diversas formas, añadir y aplicar estilo a texto dentro de ellas, trabajar con cuadros de texto e implementar formato de texto avanzado. Estos tutoriales incluyen ejemplos completos de código Python para operaciones comunes con formas y texto, lo que le ayudará a crear aplicaciones que controlen con precisión el contenido de la presentación, incluyendo hasta los elementos visuales individuales.
@@ -257,11 +252,3 @@ Aprenda a automatizar la configuración de idioma del texto en formas de PowerPo
 - [Descargar Aspose.Slides para Python-net](https://releases.aspose.com/slides/python-net/)
 - [Soporte gratuito](https://forum.aspose.com/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

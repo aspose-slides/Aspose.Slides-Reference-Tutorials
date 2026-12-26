@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحويل PowerPoint إلى HTML باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -201,11 +196,3 @@ class CustomFormattingController : IHtmlFormattingController
 - تحميل: [صفحة الإصدارات](https://releases.aspose.com/slides/net/)
 - شراء: [اشتري الآن](https://purchase.aspose.com/buy)
 - نسخة تجريبية مجانية: [جربه مجانًا](https://purchase.aspose.com/trial)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

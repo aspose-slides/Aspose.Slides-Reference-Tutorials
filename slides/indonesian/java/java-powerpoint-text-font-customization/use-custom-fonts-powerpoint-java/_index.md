@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menggunakan Font Kustom di PowerPoint dengan Java
 
 ## Perkenalan
@@ -78,11 +72,3 @@ Pastikan Anda memiliki lisensi yang sesuai untuk mendistribusikan font khusus ap
 Aspose.Slides untuk Java mendukung penggunaan berbagai macam font kustom, dan tidak ada batasan bawaan yang diberlakukan oleh pustaka tersebut.
 ### Dapatkah saya menanamkan font khusus langsung ke dalam file PowerPoint menggunakan Aspose.Slides untuk Java?
 Ya, Aspose.Slides untuk Java memungkinkan Anda untuk menanamkan font khusus ke dalam berkas presentasi itu sendiri untuk distribusi yang lancar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

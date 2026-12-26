@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie niestandardowych właściwości dokumentu w slajdach Java
-
 
 ## Wprowadzenie do dodawania niestandardowych właściwości dokumentu w slajdach Java
 
@@ -145,11 +138,3 @@ for (int i = 0; i < documentProperties.getCustomCount(); i++) {
 ```
 
 Ten kod wyświetli nazwy i wartości wszystkich niestandardowych właściwości w prezentacji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

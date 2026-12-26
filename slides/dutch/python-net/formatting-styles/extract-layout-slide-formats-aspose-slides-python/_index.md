@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python onder de knie krijgen: lay-outdia-indelingen uit PowerPoint extraheren
 
 ## Invoering
@@ -148,11 +143,3 @@ Ontdek nog meer door Aspose.Slides te integreren met andere systemen of uw toepa
 - **Tijdelijke licentie:** [Vraag een tijdelijke vergunning aan](https://purchase.aspose.com/temporary-license/)
 
 Als u deze handleiding volgt, bent u goed toegerust om uw PowerPoint-presentaties te verbeteren via programmatische toegang en het manipuleren van dia-indelingen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

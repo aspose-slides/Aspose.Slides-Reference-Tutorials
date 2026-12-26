@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Biçim Numaralandırmasını Yükle
-
 
 ## Java Slaytlarında Sunum Biçimini Yüklemeye Giriş
 
@@ -76,12 +69,3 @@ Aspose.Slides for Java için destek almak için Aspose destek forumlarını ziya
 ### Aspose.Slides for Java ticari projeler için uygun mudur?
 
 Evet, Aspose.Slides for Java ticari projeler için uygundur. Java uygulamalarında PowerPoint sunumlarıyla çalışmak için sağlam bir özellik seti sağlar ve hem ticari hem de kurumsal ortamlarda yaygın olarak kullanılır.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

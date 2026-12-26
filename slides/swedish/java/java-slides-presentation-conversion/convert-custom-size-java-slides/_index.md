@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera med anpassad storlek i Java-presentationer
-
 
 ## Introduktion till konvertering med anpassad storlek i Java-presentationer
 
@@ -145,11 +138,3 @@ Absolut! Du kan ange en anpassad bildstorlek genom att använda `setImageSize` m
 ### Var kan jag hitta mer information om Aspose.Slides för Java?
 
 För detaljerad dokumentation och ytterligare information om Aspose.Slides för Java, vänligen besök dokumentationen: [Aspose.Slides för Java API-referens](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

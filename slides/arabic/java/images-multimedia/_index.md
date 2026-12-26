@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس الصور والوسائط المتعددة لبرنامج PowerPoint لـ Aspose.Slides Java
 
 توضح لك دروسنا التعليمية للصور والوسائط المتعددة كيفية تحسين عروض PowerPoint التقديمية باستخدام الوسائط الغنية باستخدام Aspose.Slides في Java. تشرح هذه الأدلة العملية كيفية إدراج الصور وتنسيقها، وإضافة مقاطع الصوت والفيديو، وإنشاء ألبومات الصور، وإدارة إعدادات تشغيل الوسائط. يتضمن كل درس أمثلة مفصلة على أكواد Java لسيناريوهات الوسائط المتعددة الشائعة، مما يساعدك على بناء تطبيقات عروض تقديمية أكثر جاذبية تجمع بفعالية بين الشرائح والعناصر المرئية والصوتية.
@@ -113,11 +108,3 @@
 - [تنزيل Aspose.Slides لـ Java](https://releases.aspose.com/slides/java/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

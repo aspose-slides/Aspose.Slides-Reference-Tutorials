@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OLE objektumkeretek hozzáadása prezentációhoz az Aspose.Slides segítségével
 
 ## Bevezetés
@@ -92,11 +86,3 @@ V: Igen, az Aspose.Slides támogatja a legújabb PowerPoint fájlformátumokat, 
 V: Természetesen az OLE objektumkeret méretét, pozícióját és egyéb tulajdonságait a saját preferenciái szerint módosíthatja.
 ### K: Hol kérhetek segítséget, ha nehézségekbe ütközöm a megvalósítás során?
 V: Látogassa meg a [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11) közösségi támogatásért és útmutatásért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

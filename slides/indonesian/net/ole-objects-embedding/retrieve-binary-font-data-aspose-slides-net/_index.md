@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengekstrak Data Font Biner dari PowerPoint Menggunakan Aspose.Slides untuk .NET
 ## Perkenalan
 Pernahkah Anda perlu mengekstrak data font langsung dari presentasi PowerPoint Anda? Baik untuk membuat desain khusus atau memastikan konsistensi di seluruh dokumen, mengambil data font biner bisa sangat berharga. Tutorial ini memanfaatkan kekuatan **Aspose.Slides untuk .NET** untuk mencapai tugas ini dengan mudah.
@@ -115,11 +110,3 @@ Langkah selanjutnya dapat mencakup penjelajahan lebih banyak fitur Aspose.Slides
 - **Mendukung**: [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 Mulailah perjalanan Anda untuk memanfaatkan potensi penuh presentasi dengan Aspose.Slides untuk .NET. Cobalah menerapkan teknik ini hari ini dan dapatkan kemampuan baru dalam aplikasi Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

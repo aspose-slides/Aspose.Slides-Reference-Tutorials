@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dynamische Blasendiagramme in .NET mit Aspose.Slides: Eine vollständige Anleitung
 
 ## Einführung
@@ -150,11 +145,3 @@ Sind Sie bereit, Ihre Präsentationsfähigkeiten auf das nächste Level zu heben
 - **Support-Forum**: [Treten Sie der Community bei](https://forum.aspose.com/c/slides/11)
 
 Tauchen Sie noch heute in die dynamische Diagrammerstellung mit Aspose.Slides ein und erschließen Sie sich neue Möglichkeiten der Datenvisualisierung!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

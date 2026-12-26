@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη υπερσυνδέσμων σε διαφάνειες στο .NET χρησιμοποιώντας το Aspose.Slides
-
 
 Στον κόσμο των ψηφιακών παρουσιάσεων, η διαδραστικότητα είναι το κλειδί. Η προσθήκη υπερσυνδέσμων στις διαφάνειές σας μπορεί να κάνει την παρουσίασή σας πιο ελκυστική και ενημερωτική. Το Aspose.Slides για .NET είναι μια ισχυρή βιβλιοθήκη που σας επιτρέπει να δημιουργείτε, να τροποποιείτε και να χειρίζεστε παρουσιάσεις PowerPoint μέσω προγραμματισμού. Σε αυτό το σεμινάριο, θα σας δείξουμε πώς να προσθέτετε υπερσυνδέσμους στις διαφάνειές σας χρησιμοποιώντας το Aspose.Slides για .NET. 
 
@@ -114,11 +107,3 @@ presentation.Save("presentation-out.pptx", SaveFormat.Pptx);
 ### 5. Είναι διαθέσιμο το Aspose.Slides και για άλλες γλώσσες προγραμματισμού;
 
 Ναι, το Aspose.Slides είναι διαθέσιμο για διάφορες γλώσσες προγραμματισμού, συμπεριλαμβανομένων των Java και Python.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

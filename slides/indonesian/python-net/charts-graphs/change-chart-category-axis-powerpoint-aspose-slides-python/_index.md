@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengubah Sumbu Kategori Bagan di PowerPoint Menggunakan Aspose.Slides untuk Python: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -160,11 +155,3 @@ Cobalah menerapkan perubahan ini pada proyek PowerPoint Anda berikutnya dan liha
 - **Beli Lisensi:** [Beli Sekarang](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis dan Lisensi Sementara:** [Mulailah di Sini](https://releases.aspose.com/slides/python-net/) / [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Forum Dukungan:** [Dukungan Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

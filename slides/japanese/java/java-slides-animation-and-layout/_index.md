@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドのアニメーションとレイアウト
-
 
 Javaを使ってプレゼンテーションに活気を与え、魅力的なスライドを作成したいとお考えですか？Aspose.Slides for Javaは、まさにうってつけのソリューションです。この包括的なガイドでは、Javaスライドのアニメーションとレイアウトをマスターし、他とは一線を画すプレゼンテーションを作成する方法をご紹介します。
 
@@ -50,11 +43,3 @@ Aspose.Slides for Java で Java プレゼンテーションを最適化しまし
 Aspose.Slides for Javaの連続アニメーションでプレゼンテーションを最適化しましょう。ソースコードサンプル付きのステップバイステップガイドに従って、魅力的なPowerPointアニメーションを作成しましょう。
 ### [Javaスライドでシリーズ要素をアニメーション化する](./animating-series-elements-java-slides/)
 Aspose.Slides for Javaを使用して、PowerPointスライドの連続要素をアニメーション化する方法を学びましょう。ソースコード付きの包括的なステップバイステップガイドに従って、プレゼンテーションを強化しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη γραμμών σε σχήμα βέλους σε διαφάνειες παρουσίασης χρησιμοποιώντας το Aspose.Slides
 
 ## Εισαγωγή
@@ -87,11 +81,3 @@ pres.Save(dataDir + "LineShape2_out.pptx", SaveFormat.Pptx);
 Ναι, μπορείτε να δοκιμάσετε το Aspose.Slides με δωρεάν δοκιμαστική περίοδο. Κατεβάστε το. [εδώ](https://releases.aspose.com/).
 ### Πώς μπορώ να λάβω υποστήριξη για το Aspose.Slides;
 Επισκεφθείτε την κοινότητα [δικαστήριο](https://forum.aspose.com/c/slides/11) για οποιαδήποτε βοήθεια ή απορία.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

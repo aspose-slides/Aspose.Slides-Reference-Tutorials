@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat dan Menyesuaikan Bagan dalam Presentasi Java Menggunakan Aspose.Slides
 
 ## Perkenalan
@@ -211,11 +206,3 @@ public void savePresentation(Presentation presentation, String outputPath) {
 - **Manajemen Memori**: Buang `Presentation` objek dengan segera untuk membebaskan sumber daya.
 - **Optimalkan Pemuatan Grafik**Jika memungkinkan, hanya muat elemen bagan yang penting ke dalam memori.
 - **Pemrosesan Batch**: Saat memproses beberapa presentasi, pertimbangkan untuk menanganinya secara massal untuk mengelola konsumsi sumber daya secara efektif.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

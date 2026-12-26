@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python'da Şekilleri Dekoratif Olarak İşaretleme: Kapsamlı Bir Kılavuz
 
 Sunumların hızlı tempolu dünyasında, her ayrıntı üzerinde kontrol sahibi olmak hayati önem taşır. İster bir konferans için ister bir ekip toplantısı için slaytlar hazırlıyor olun, görsel olarak çekici içerik her şeyi değiştirebilir. Sunum tasarımında sıklıkla gözden kaçan ancak güçlü bir özellik, belirli şekilleri dekoratif olarak işaretlemektir. Bu eğitim, şekilleri sorunsuz bir şekilde dekoratif olarak oluşturmak ve işaretlemek için Python için Aspose.Slides'ı kullanmanıza rehberlik edecek ve slaytlarınızın temel işlevlerini değiştirmeden slaydınızın estetiğini artıracaktır.
@@ -138,11 +133,3 @@ Python için Aspose.Slides'ı kullanarak şekilleri dekoratif olarak eklemeyi ve
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu eğitim, Python için Aspose.Slides kullanarak şekilleri dekoratif olarak işaretleme konusunda kapsamlı bir anlayış sağlamayı amaçlıyor. Deneyin ve sunum tasarımlarınızı nasıl geliştirebileceğini görün!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

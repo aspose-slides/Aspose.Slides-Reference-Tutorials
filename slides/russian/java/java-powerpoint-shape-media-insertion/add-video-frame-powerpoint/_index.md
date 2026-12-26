@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить видеокадр в PowerPoint
 
 ## Введение
@@ -68,11 +62,3 @@ Aspose.Slides поддерживает различные видеоформат
 Да, вы можете настроить режим воспроизведения и громкость видеокадра в соответствии со своими предпочтениями.
 ### Где я могу найти дополнительную поддержку и ресурсы для Aspose.Slides?
 Посетите [Форум Aspose.Slides](https://forum.aspose.com/c/slides/11) за помощь, документацию и поддержку сообщества.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

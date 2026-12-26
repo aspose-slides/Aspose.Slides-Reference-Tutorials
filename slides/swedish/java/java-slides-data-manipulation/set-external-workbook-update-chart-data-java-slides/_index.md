@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in extern arbetsbok med uppdaterade diagramdata i Java Slides
-
 
 ## Introduktion till att ställa in extern arbetsbok med uppdatering av diagramdata i Java-presentationer
 
@@ -107,11 +100,3 @@ Ja, du kan anpassa diagrammets utseende, inklusive dess titel, etiketter, färge
 ### Var kan jag hitta mer dokumentation och resurser för Aspose.Slides för Java?
 
 För detaljerad dokumentation och ytterligare resurser, besök Aspose.Slides för Java-dokumentationen på [här](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

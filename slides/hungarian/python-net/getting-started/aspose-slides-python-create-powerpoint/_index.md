@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint prezentáció létrehozása és mentése az Aspose.Slides for Python használatával
 
 A mai gyors tempójú üzleti környezetben kulcsfontosságú a professzionális prezentációk gyors elkészítése. Akár egy prezentációt készítesz, akár egy jelentést állítasz össze, a folyamat automatizálása időt takarít meg és biztosítja a következetességet. Ez az oktatóanyag végigvezet az "Aspose.Slides for Python" használatán, hogy ellipszis alakú PowerPoint-prezentációt hozz létre és ments el könnyedén.
@@ -147,11 +142,3 @@ Próbáljon meg további diákat beépíteni, vagy integrálja ezt a kódot nagy
 - [Licenc vásárlása](https://purchase.aspose.com/buy)
 - [Ingyenes próbaverzió és ideiglenes licenc](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

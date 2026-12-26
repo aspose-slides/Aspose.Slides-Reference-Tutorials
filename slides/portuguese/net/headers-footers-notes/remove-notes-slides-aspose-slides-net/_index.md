@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como remover notas de todos os slides usando o Aspose.Slides .NET
 
 ## Introdução
@@ -173,11 +168,3 @@ Pronto para experimentar? Implemente a solução no seu próximo projeto para ma
 - **Comprar**: Para obter uma licença comercial, visite [Página de compra da Aspose](https://purchase.aspose.com/buy).
 - **Teste grátis**: Comece com um teste para avaliar os recursos em [Lançamentos de Slides Aspose](https://releases.aspose.com/slides/net/).
 - **Licença Temporária**: Obtenha uma licença temporária gratuita em [Página de licença temporária do Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

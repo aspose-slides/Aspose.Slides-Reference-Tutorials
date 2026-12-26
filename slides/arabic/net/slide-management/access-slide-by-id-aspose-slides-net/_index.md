@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # الوصول إلى الشريحة حسب المعرف في PowerPoint باستخدام Aspose.Slides لـ .NET: دليل التنفيذ الشامل
 
 ## مقدمة
@@ -152,11 +147,3 @@ IBaseSlide slide = presentation.GetSlideById(id);
 - **نسخة تجريبية مجانية**: [التحميل هنا](https://releases.aspose.com/slides/net/)
 - **رخصة مؤقتة**: [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم**: [دعم Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

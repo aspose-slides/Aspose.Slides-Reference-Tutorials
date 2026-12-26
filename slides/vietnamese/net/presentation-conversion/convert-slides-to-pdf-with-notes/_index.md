@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi Slide sang PDF bằng Notes
-
 
 # Viết Hướng dẫn từng bước về cách chuyển đổi Slide sang PDF với Ghi chú bằng Aspose.Slides cho .NET
 
@@ -106,11 +99,3 @@ Bạn có thể tìm thấy sự hỗ trợ và thảo luận cộng đồng t�
 Có, bạn có thể mua giấy phép tạm thời tại [https://purchase.aspose.com/giấy-phép-tạm-thời/](https://purchase.aspose.com/temporary-license/).
 
 Tóm lại, khi sử dụng Aspose.Slides for .NET, bạn có thể dễ dàng chuyển đổi các slide PowerPoint sang định dạng PDF với các ghi chú còn nguyên vẹn. Đây là một công cụ hữu ích cho các chuyên gia cần chia sẻ bài thuyết trình với đồng nghiệp và khách hàng trong khi vẫn đảm bảo không bỏ sót ngữ cảnh quan trọng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

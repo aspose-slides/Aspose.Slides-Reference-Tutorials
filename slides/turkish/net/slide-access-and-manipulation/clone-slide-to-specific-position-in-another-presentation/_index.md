@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Slaydı Farklı Sunumda Kesin Konuma Kopyala
-
 
 ## .NET için Aspose.Slides'a Giriş
 
@@ -102,11 +95,3 @@ Evet, Aspose.Slides metin, resim, şekil ve daha fazlası dahil olmak üzere sla
 ### Aspose.Slides için daha fazla doküman ve örneği nerede bulabilirim?
 
 Aspose.Slides for .NET için kapsamlı dokümanları ve örnekleri şu dokümanlarda bulabilirsiniz: [Aspose.Slides .NET Belgeleri için](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

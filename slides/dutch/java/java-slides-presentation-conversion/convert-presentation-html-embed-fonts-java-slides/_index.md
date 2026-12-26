@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Presentatie converteren naar HTML met alle lettertypen in Java-dia's insluiten
-
 
 ## Inleiding tot het converteren van presentaties naar HTML met het insluiten van alle lettertypen in Java-dia's
 
@@ -116,11 +109,3 @@ Ja, deze methode werkt voor presentaties met complexe inhoud, inclusief afbeeldi
 ### Waar kan ik meer bronnen en documentatie vinden voor Aspose.Slides voor Java?
 
 kunt uitgebreide documentatie en bronnen voor Aspose.Slides voor Java raadplegen op [Aspose.Slides voor Java API-referenties](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

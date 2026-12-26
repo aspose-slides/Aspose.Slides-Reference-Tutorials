@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将演示文稿转换为 PDF 格式
-
 
 ## Aspose.Slides for .NET简介
 
@@ -115,11 +108,3 @@ presentation.Save(outputPdf, SaveFormat.Pdf, pdfOptions);
 ### 有试用版吗？
 
 是的，您可以从 [这里](https://products。aspose.com/slides/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

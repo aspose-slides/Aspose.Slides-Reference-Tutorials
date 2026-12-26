@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 创建和设计演示文稿的分步指南
 
 ## 介绍
@@ -228,11 +223,3 @@ public class SavePresentation {
 1. **自动生成报告**：自动创建和分发包含动态数据的报告。
 2. **教育工具**：开发用于教育目的的生成自定义演示文稿的应用程序。
 3. **营销活动**：设计具有视觉吸引力的演示文稿来支持营销工作。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

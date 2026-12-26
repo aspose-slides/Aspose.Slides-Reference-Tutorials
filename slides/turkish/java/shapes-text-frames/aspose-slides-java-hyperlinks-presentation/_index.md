@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Slides'ı Ustalaştırma: Sunumlara Köprüler Ekleme
 
 PowerPoint sunumlarında köprü metinleri oluşturmak ve biçimlendirmek için Aspose.Slides for Java'nın gücünden yararlanmaya yönelik kapsamlı kılavuzunuza hoş geldiniz. İster deneyimli bir geliştirici olun ister yeni başlıyor olun, bu eğitim slaytlarınızı programatik olarak geliştirmek için ihtiyacınız olan her şeyi size sağlayacaktır.
@@ -210,11 +205,3 @@ A: Yaygın sorunlar arasında yanlış URL biçimlendirmesi ve tema geçersiz k�
 
 **S: Aspose.Slides for Java kullanımına ilişkin daha fazla örneği nerede bulabilirim?**
 A: Resmi ziyaret edin [Aspose belgeleri](https://reference.aspose.com/slides/java/) Kapsamlı kılavuzlar ve kod örnekleri için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

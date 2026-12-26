@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 投影片中取得段落的矩形座標
-
 
 ## Aspose.Slides for Java 中擷取段落矩形座標的簡介
 
@@ -120,11 +113,3 @@ finally
 ### 我需要許可證才能使用 Aspose.Slides for Java 嗎？
 
 是的，您通常需要有效的許可證才能在生產環境中使用 Aspose.Slides for Java。您可以從 Aspose 網站取得許可證。但是，他們可能會提供試用版以供測試和評估。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

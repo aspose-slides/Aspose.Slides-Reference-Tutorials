@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wykresy jednostek w slajdach Java
-
 
 ## Wprowadzenie do encji wykresu w slajdach Java
 
@@ -309,11 +302,3 @@ Tak, Aspose.Slides dla Java obsługuje tworzenie wykresów 3D. Możesz ustawić 
 ### Czy Aspose.Slides for Java jest kompatybilny z najnowszymi wersjami Java?
 
 Tak, Aspose.Slides for Java jest regularnie aktualizowany, aby obsługiwać najnowsze wersje Java i zapewnia kompatybilność z szeroką gamą środowisk Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

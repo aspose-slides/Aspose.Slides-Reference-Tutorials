@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo và xuất biểu thức toán học dưới dạng MathML với Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -210,11 +205,3 @@ Thiết lập cơ bản bao gồm JDK được cài đặt trên máy của bạ
 - [Phiên bản dùng thử miễn phí](https://releases.aspose.com/slides/java/)
 - [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

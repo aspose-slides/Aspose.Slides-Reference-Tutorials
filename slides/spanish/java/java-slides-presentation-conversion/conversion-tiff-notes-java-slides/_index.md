@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversión a TIFF con notas en diapositivas de Java
-
 
 ## Introducción a la conversión a TIFF con notas en diapositivas de Java
 
@@ -96,11 +89,3 @@ Sí, Aspose.Slides para Java requiere una licencia válida para uso comercial. P
 ### ¿Dónde puedo encontrar más documentación y ejemplos de Aspose.Slides para Java?
 
 Puede explorar documentación completa y ejemplos de código en la página de referencias de API de Aspose.Slides para Java [aquí](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Verticale en horizontale tekenhulplijnen toevoegen in PowerPoint met Aspose.Slides en Python
 ## Invoering
 Het creëren van visueel aantrekkelijke presentaties vereist vaak nauwkeurige uitlijning en lay-outaanpassingen. Met Aspose.Slides voor Python kunt u programmatisch verticale en horizontale tekenhulplijnen aan uw dia's toevoegen, wat het ontwerpproces vereenvoudigt. Deze tutorial begeleidt u bij het instellen en gebruiken van deze functie.
@@ -113,11 +108,3 @@ Je weet nu hoe je verticale en horizontale hulplijnen in PowerPoint kunt toevoeg
 - [Gratis proeftoegang](https://releases.aspose.com/slides/python-net/)
 - [Tijdelijke licentieverwerving](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

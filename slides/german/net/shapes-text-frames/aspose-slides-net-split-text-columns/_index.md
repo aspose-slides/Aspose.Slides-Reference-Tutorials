@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Text mit Aspose.Slides für .NET in Spalten aufteilen
 
 ## Einführung
@@ -138,11 +133,3 @@ In dieser Anleitung haben Sie gelernt, wie Sie Text in PowerPoint-Folien mit Asp
 - **Support-Forum**: [Aspose-Unterstützung](https://forum.aspose.com/c/slides/11)
 
 Entdecken Sie diese Ressourcen, um Ihr Verständnis und Ihre Kenntnisse von Aspose.Slides für .NET zu vertiefen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

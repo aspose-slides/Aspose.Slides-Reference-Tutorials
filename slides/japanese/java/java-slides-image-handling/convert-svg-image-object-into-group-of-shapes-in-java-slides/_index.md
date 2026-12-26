@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaスライドでSVG画像オブジェクトを図形のグループに変換する
-
 
 ## JavaスライドでSVG画像オブジェクトを図形のグループに変換する方法の紹介
 
@@ -137,11 +130,3 @@ finally
 ### 変換された図形の外観をカスタマイズできますか?
 
 もちろんです！変換された図形の外観、サイズ、位置は、必要に応じてカスタマイズできます。Aspose.Slides は、図形操作のための豊富な API を提供しています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

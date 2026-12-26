@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi Slide sang PDF bằng Notes trong Java Slides
-
 
 ## Giới thiệu về Chuyển đổi Slide sang PDF bằng Ghi chú trong Java
 
@@ -132,11 +125,3 @@ Chắc chắn rồi! Bạn có thể lặp qua các slide trong bài thuyết tr
 ### Tôi có thể tìm thêm tài liệu về Aspose.Slides cho Java ở đâu?
 
 Bạn có thể tìm thấy tài liệu chi tiết về Aspose.Slides for Java trên trang web: [Tài liệu tham khảo API Aspose.Slides cho Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

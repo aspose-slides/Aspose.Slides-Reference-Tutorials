@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint フォント管理とテキスト置換
 
 ## 導入
@@ -43,11 +37,3 @@ Aspose.Slidesを使えば、Java PowerPointプレゼンテーションに埋め�
 Aspose.Slidesを使えば、Javaを使ってPowerPointプレゼンテーションのフォントを簡単に変更できます。詳細なガイドに従って、シームレスなフォント切り替えプロセスを実現しましょう。
 ### [Javaを使用してPowerPointのテキストを置換する](./replace-text-powerpoint-java/)
 Aspose.Slides for Javaを使用して、PowerPointプレゼンテーション内のテキストを置換する方法を学びましょう。このステップバイステップガイドに従って、プレゼンテーションの更新を自動化しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

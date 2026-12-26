@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come estrarre testo non elaborato da PowerPoint utilizzando Aspose.Slides .NET - Una guida completa
 
 ### Introduzione
@@ -150,11 +145,3 @@ Prova a implementare questa soluzione nei tuoi progetti oggi stesso!
 - [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Questa guida completa ti aiuterà a integrare perfettamente l'estrazione di testo nelle tue applicazioni .NET utilizzando Aspose.Slides. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

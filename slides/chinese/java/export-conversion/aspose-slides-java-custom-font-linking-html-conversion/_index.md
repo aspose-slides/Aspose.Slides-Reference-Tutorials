@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides Java 掌握 HTML 转换中的自定义字体链接
 
 ## 介绍
@@ -181,11 +176,3 @@ A5：确保托管字体的服务器符合您组织的安全策略，特别是通
 - **支持**：加入 Aspose 的讨论 [支持论坛](https://forum.aspose.com/c/slides/11) 以进行查询或寻求故障排除帮助。
 
 通过实施这些步骤，您将能够使用 Aspose.Slides Java 无缝转换带有自定义字体链接的演示文稿，确保您的文件无论在何处查看都看起来很棒。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

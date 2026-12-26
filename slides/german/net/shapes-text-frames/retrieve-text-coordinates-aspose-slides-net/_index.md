@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So rufen Sie Textabschnittskoordinaten mit Aspose.Slides .NET ab: Ein umfassender Leitfaden
 
 ## Einführung
@@ -170,11 +165,3 @@ A5: Obwohl Aspose.Slides robust ist, erfordern sehr große Dateien möglicherwei
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Beginnen Sie mit der Implementierung dieser Lösungen in Ihren Projekten und entdecken Sie das volle Potenzial von Aspose.Slides für .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

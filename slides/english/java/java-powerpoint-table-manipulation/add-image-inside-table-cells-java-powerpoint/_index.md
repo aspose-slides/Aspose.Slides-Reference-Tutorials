@@ -7,12 +7,6 @@ weight: 10
 url: /java/java-powerpoint-table-manipulation/add-image-inside-table-cells-java-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Image Inside Table Cells in Java PowerPoint
 
 ## Introduction
@@ -112,11 +106,3 @@ Aspose.Slides supports various image formats including JPEG, PNG, BMP, and more.
 You can refer to the [documentation](https://reference.aspose.com/slides/java/) for more detailed information and examples.
 ### How can I purchase Aspose.Slides for Java?
 You can purchase it from the [Aspose website](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

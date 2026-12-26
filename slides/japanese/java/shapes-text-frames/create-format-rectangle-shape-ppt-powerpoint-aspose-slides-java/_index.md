@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用して PowerPoint で四角形を作成し、書式設定する
 
 ## 導入
@@ -202,11 +197,3 @@ A: ディレクトリパスが有効で書き込み可能であることを確�
 
 **Q: Aspose.Slides for Java を使用する場合、何か制限はありますか?**
 A: ライブラリは機能が豊富ですが、使用上の制約については必ず最新のドキュメントを確認してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

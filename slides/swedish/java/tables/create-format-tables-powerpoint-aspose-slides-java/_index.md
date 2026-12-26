@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa och formatera tabeller i PowerPoint med hjälp av Aspose.Slides Java: En omfattande guide
 
 ## Introduktion
@@ -187,11 +182,3 @@ Vi uppmuntrar dig att experimentera med dessa funktioner och integrera dem i din
 - **Stöd**: [Aspose Community Forum](https://forum.aspose.com/c/slides/11)
 
 Vi hoppas att den här handledningen var hjälpsam. Lycka till med kodningen och njut av att förbättra dina PowerPoint-presentationer med Aspose.Slides för Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

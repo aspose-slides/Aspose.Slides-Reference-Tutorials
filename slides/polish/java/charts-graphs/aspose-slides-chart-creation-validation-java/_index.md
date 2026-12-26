@@ -59,11 +59,6 @@ url: /pl/java/charts-graphs/aspose-slides-chart-creation-validation-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak tworzyć wykresy za pomocą Aspose.Slides for Java
 
 Tworzenie profesjonalnych prezentacji z dynamicznymi wykresami jest niezbędne dla każdego, kto potrzebuje szybkiej, efektywnej wizualizacji danych — niezależnie od tego, czy jesteś programistą automatyzującym generowanie raportów, czy analitykiem prezentującym złożone zestawy danych. W tym samouczku nauczysz się **jak tworzyć wykresy**, dodać wykres kolumnowy grupowany do slajdu PowerPoint oraz zweryfikować układ przy użyciu Aspose.Slides for Java.
@@ -275,12 +270,3 @@ A: Upewnij się, że indeks slajdu istnieje (`pres.getSlides().get_Item(0)`) ora
 - [Jak dodać wykresy do PowerPoint przy użyciu Aspose.Slides for Java: przewodnik krok po kroku](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Tworzenie animowanego PowerPoint w Javie – animowanie wykresów PowerPoint przy użyciu Aspose.Slides](/slides/java/animations-transitions/animate-powerpoint-charts-aspose-slides-java/)
 - [Jak stworzyć wykres kolumnowy grupowany w Javie z Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-clustered-column-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

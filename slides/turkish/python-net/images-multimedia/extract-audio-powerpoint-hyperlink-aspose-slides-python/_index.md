@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanarak PowerPoint Köprülerinden Ses Nasıl Çıkarılır: Adım Adım Kılavuz
 
 ## giriiş
@@ -147,11 +142,3 @@ Bu kılavuzu takip ederek, PowerPoint slaytlarındaki köprülerden ses çıkarm
 - [Ücretsiz Deneme Sürümü](https://releases.aspose.com/slides/python-net/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

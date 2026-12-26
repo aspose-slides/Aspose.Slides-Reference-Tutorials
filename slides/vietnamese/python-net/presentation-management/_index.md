@@ -5,11 +5,6 @@
 "weight": 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn quản lý bản trình bày PowerPoint với Aspose.Slides cho Python
 
 Hướng dẫn quản lý bản trình bày của chúng tôi cung cấp hướng dẫn toàn diện để xử lý các tệp PowerPoint theo chương trình trong Python. Thực hiện theo các hướng dẫn từng bước này để tìm hiểu cách tạo bản trình bày mới, mở các tệp hiện có từ nhiều nguồn khác nhau, lưu ở các định dạng khác nhau và chuyển đổi giữa các loại bản trình bày phổ biến. Các hướng dẫn thực tế này bao gồm các ví dụ mã hoàn chỉnh để chuyển đổi tệp, quản lý thuộc tính bản trình bày và các kỹ thuật tối ưu hóa để xây dựng các ứng dụng xử lý PowerPoint mạnh mẽ trong Python.
@@ -164,11 +159,3 @@ Tìm hiểu cách thay đổi kích thước slide PowerPoint thành khổ A4 b�
 - [Tải xuống Aspose.Slides cho Python-net](https://releases.aspose.com/slides/python-net/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

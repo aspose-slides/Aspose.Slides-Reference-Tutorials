@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Диаграмма в формате Java Slides
-
 
 ## Введение в блочную диаграмму в Aspose.Slides для Java
 
@@ -156,11 +149,3 @@ finally
 ### Что означает QuartileMethodType.Exclusive?
 
 The `QuartileMethodType.Exclusive` настройка указывает, что расчеты квартилей должны выполняться с использованием исключительного метода. Вы можете выбрать различные методы расчета квартилей в зависимости от ваших данных и требований.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

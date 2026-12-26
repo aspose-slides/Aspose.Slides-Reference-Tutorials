@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí animačních efektů v Pythonu pomocí Aspose.Slides
 
 ## Zavedení
@@ -153,11 +148,3 @@ Prozkoumejte pokročilejší funkce, jako jsou vlastní animace, nebo integrujte
 - [Informace o bezplatné zkušební verzi](https://releases.aspose.com/slides/python-net/)
 - [Podrobnosti o dočasné licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

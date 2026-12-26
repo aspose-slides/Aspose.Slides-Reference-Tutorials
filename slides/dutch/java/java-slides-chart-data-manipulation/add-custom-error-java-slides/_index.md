@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aangepaste fout toevoegen in Java-dia's
-
 
 ## Inleiding tot het toevoegen van aangepaste foutbalken in Java-dia's met Aspose.Slides
 
@@ -158,11 +151,3 @@ U kunt door de datapunten heen loopen en voor elk punt aangepaste foutbalkwaarde
 ### Is het mogelijk om foutbalken voor specifieke datapunten te verbergen?
 
 Ja, u kunt de zichtbaarheid van foutbalken voor individuele datapunten regelen door de `setVisible` eigendom van de `IErrorBarsFormat` voorwerp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

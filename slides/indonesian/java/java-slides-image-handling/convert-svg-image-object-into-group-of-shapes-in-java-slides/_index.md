@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengubah Objek Gambar SVG menjadi Kelompok Bentuk di Java Slides
-
 
 ## Pengantar Konversi Objek Gambar SVG ke dalam Kelompok Bentuk di Java Slides
 
@@ -137,11 +130,3 @@ Ya, Aspose.Slides memerlukan lisensi yang valid untuk penggunaan komersial. Anda
 ### Bisakah saya menyesuaikan tampilan bentuk yang dikonversi?
 
 Tentu saja! Anda dapat menyesuaikan tampilan, ukuran, dan posisi bentuk yang dikonversi sesuai kebutuhan Anda. Aspose.Slides menyediakan API yang luas untuk manipulasi bentuk.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorials zu PowerPoint-Diagrammen und -Grafiken für Aspose.Slides .NET
 
 Erfahren Sie mit unseren Aspose.Slides .NET-Diagramm-Tutorials, wie Sie überzeugende Datenvisualisierungen erstellen. Diese ausführlichen Anleitungen zeigen Ihnen, wie Sie verschiedene Diagrammtypen erstellen, Diagrammelemente anpassen, visuelle Komponenten formatieren und dynamische Datenquellen verbinden. Jedes Tutorial enthält funktionierende C#-Codebeispiele, die zeigen, wie Sie professionelle Diagramme implementieren, die Ihre Daten effektiv visualisieren und die Analysefunktionen Ihrer PowerPoint-basierten .NET-Anwendungen verbessern.
@@ -266,11 +261,3 @@ Erfahren Sie, wie Sie mit Aspose.Slides für .NET Zeilen und Spalten in Diagramm
 - [Laden Sie Aspose.Slides für Net herunter](https://releases.aspose.com/slides/net/)
 - [Kostenloser Support](https://forum.aspose.com/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

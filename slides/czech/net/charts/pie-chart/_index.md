@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte koláčový graf v PowerPointu pomocí Aspose.Slides
 
 Aspose.Slides pro .NET je výkonná knihovna, která umožňuje vývojářům bezproblémově vytvářet, upravovat a manipulovat s prezentacemi v PowerPointu. V tomto tutoriálu se naučíte, jak vytvořit vlastní koláčový graf v PowerPointu pomocí Aspose.Slides pro .NET. Průvodce zahrnuje vše od inicializace prezentace přes přidávání datových bodů, formátování popisků až po uložení finální prezentace. Dodržováním tohoto podrobného návodu budete schopni vytvářet vizuálně poutavé grafy v PowerPointu během chvilky. Podrobnou dokumentaci naleznete na...
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/charts/pie-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci
 Chcete-li začít s Aspose.Slides pro .NET, postupujte takto:
 
@@ -51,11 +40,3 @@ Chcete-li začít s Aspose.Slides pro .NET, postupujte takto:
 ## Zdroje
 [Dokumentace k Aspose.Slides](https://docs.aspose.com/slides/net/)
 [Referenční příručka k API Aspose.Slides](https://reference.aspose.com/slides/net/).
- 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

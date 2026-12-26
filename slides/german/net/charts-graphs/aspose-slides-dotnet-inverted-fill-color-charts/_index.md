@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Füllfarbe in .NET-Diagrammen mit Aspose.Slides umkehren: Ein Entwicklerhandbuch
 ## Einführung
 Für optisch ansprechende Präsentationen sind oft Diagramme erforderlich, die Datenerkenntnisse effektiv vermitteln. Wenn Sie Präsentationen mit Aspose.Slides für .NET entwickeln, zeigt Ihnen diese Anleitung, wie Sie ein einfaches Diagramm erstellen und eine invertierte Füllfarbenfunktion implementieren – ein leistungsstarkes Tool zum Hervorheben negativer Werte in Ihren Datensätzen. Dieses Tutorial richtet sich an Entwickler, die ihre Präsentationen mit den leistungsstarken Funktionen von Aspose.Slides optimieren möchten.
@@ -141,11 +136,3 @@ Erwägen Sie zur weiteren Erkundung die Integration von Diagrammen in dynamische
 - **Kaufen**: Lizenzen direkt kaufen über [Aspose-Kaufseite](https://purchase.aspose.com/buy).
 - **Kostenlose Testversion und temporäre Lizenz**: Testen Sie Funktionen über die [Testseite](https://releases.aspose.com/slides/net/) oder erhalten Sie eine vorübergehende Lizenz auf ihre [Lizenzseite](https://purchase.aspose.com/temporary-license/).
 - **Unterstützung**: Weitere Hilfe erhalten Sie auf der [Aspose Support Forum](https://forum.aspose.com/c/slides).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te Şekil Eğimi Etkili Verilerini Alın
 
 ## giriiş
@@ -66,11 +60,3 @@ Aspose.Slides, PowerPoint'in çeşitli sürümleriyle uyumluluğu garanti ederek
 Kesinlikle, eğim efekti özellikleri üzerinde tam kontrole sahipsiniz ve bunları ihtiyaçlarınıza göre özelleştirebilirsiniz.
 ### Aspose.Slides için daha fazla kaynak ve desteği nerede bulabilirim?
 Ziyaret edebilirsiniz [Aspose.Slides forumu](https://forum.aspose.com/c/slides/11) Herhangi bir soru, destek veya ek kaynak için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

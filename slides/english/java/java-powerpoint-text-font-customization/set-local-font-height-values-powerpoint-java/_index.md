@@ -7,12 +7,6 @@ weight: 17
 url: /java/java-powerpoint-text-font-customization/set-local-font-height-values-powerpoint-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Local Font Height Values in PowerPoint using Java
 
 ## Introduction
@@ -73,11 +67,3 @@ Yes, you can get a free trial [here](https://releases.aspose.com/).
 For support, visit the [Aspose.Slides forum](https://forum.aspose.com/c/slides/11).
 ### Where can I purchase a license for Aspose.Slides for Java?
 You can purchase a license [here](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

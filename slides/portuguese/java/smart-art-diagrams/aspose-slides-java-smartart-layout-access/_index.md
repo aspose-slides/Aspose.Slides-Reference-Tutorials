@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Acessar e identificar layouts SmartArt no PowerPoint usando Java com Aspose.Slides
 
 ## Introdução
@@ -166,11 +161,3 @@ R: Otimize gerenciando os recursos cuidadosamente e considere o processamento em
 - **Teste grátis**: [Iniciar teste gratuito](https://releases.aspose.com/slides/java/)
 - **Licença Temporária**: [Obter licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

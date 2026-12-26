@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 참조를 통해 슬라이드 삭제
-
 
 숙련된 SEO 전문가로서, Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션에서 슬라이드를 삭제하는 방법에 대한 포괄적인 가이드를 제공해 드립니다. 이 단계별 튜토리얼에서는 과정을 쉽게 따라할 수 있도록 단계별로 나누어 설명해 드리겠습니다. 자, 시작해 볼까요!
 
@@ -109,11 +102,3 @@ Aspose.Slides for .NET은 상용 라이브러리이지만 무료 평가판을 �
 
 ### Aspose.Slides for .NET을 사용하여 슬라이드 삭제를 취소할 수 있나요?
 슬라이드를 제거하면 쉽게 되돌릴 수 없습니다. 이러한 변경 사항을 적용하기 전에 프레젠테이션을 백업해 두는 것이 좋습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

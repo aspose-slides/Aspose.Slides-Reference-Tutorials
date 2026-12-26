@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides .NET 将 PowerPoint 形状导出为 SVG：完整指南
 
 ## 介绍
@@ -161,11 +156,3 @@ using (Presentation pres = new Presentation(dataDir + "/TestExportShapeToSvg.ppt
 - **购买和许可**： 访问 [Aspose 购买](https://purchase.aspose.com/buy) 了解许可证选项。
 - **免费试用**：从免费试用开始测试 Aspose.Slides [这里](https://releases。aspose.com/slides/net/).
 - **支持**：加入社区或提问 [Aspose 支持论坛](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

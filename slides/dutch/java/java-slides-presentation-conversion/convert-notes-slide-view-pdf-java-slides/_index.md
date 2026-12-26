@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converteer notities diaweergave naar PDF in Java Slides
-
 
 ## Inleiding tot het converteren van notitiediaweergave naar PDF in Java Slides
 
@@ -114,11 +107,3 @@ Ja, Aspose.Slides vereist een geldige licentie voor commercieel gebruik. U kunt 
 ### Waar kan ik meer documentatie en voorbeelden vinden?
 
 Uitgebreide documentatie en voorbeelden voor Aspose.Slides voor Java vindt u op [hier](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

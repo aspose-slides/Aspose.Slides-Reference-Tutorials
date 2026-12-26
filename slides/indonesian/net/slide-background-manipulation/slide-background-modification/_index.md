@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modifikasi Latar Belakang Slide di Aspose.Slides
-
 
 Dalam hal membuat presentasi yang menarik secara visual, latar belakang memegang peranan penting. Aspose.Slides for .NET memungkinkan Anda untuk menyesuaikan latar belakang slide dengan mudah. Dalam tutorial ini, kita akan membahas cara memodifikasi latar belakang slide menggunakan Aspose.Slides for .NET. 
 
@@ -131,12 +124,3 @@ Aspose.Slides untuk .NET menyediakan berbagai fitur, termasuk pembuatan slide, m
 ### 5. Dapatkah saya menyesuaikan latar belakang slide untuk beberapa slide dalam satu presentasi?
 
 Ya, Anda dapat mengubah latar belakang slide untuk slide mana pun dalam presentasi menggunakan Aspose.Slides for .NET. Cukup arahkan slide yang ingin Anda sesuaikan dan ikuti langkah-langkah yang sama yang diuraikan dalam tutorial ini.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET を使用して PowerPoint 画像を作成し、拡大縮小する方法
 
 **導入**
@@ -31,7 +26,6 @@
 ### 必要なライブラリとバージョン
 - **Aspose.Slides .NET 版**PowerPointファイルを操作するためのコアライブラリ。バージョン22.10以降がインストールされていることを確認してください。
   
-
 ### 環境設定要件
 - **開発環境**Visual Studio (2019 以降) などの .NET 開発環境を使用します。
 
@@ -167,11 +161,3 @@ Aspose.Slides .NET を使ってスライド画像を作成し、拡大縮小す�
 - [無料試用版](https://releases.aspose.com/slides/net/)
 - [臨時免許申請](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

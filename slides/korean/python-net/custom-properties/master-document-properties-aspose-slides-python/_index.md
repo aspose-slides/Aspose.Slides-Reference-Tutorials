@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 활용한 문서 속성 관리 마스터하기
 
 ## 소개
@@ -161,11 +156,3 @@ A5: 방문하세요 [Aspose 포럼](https://forum.aspose.com/c/slides/11) 지역
 - **임시 면허:** [임시 면허 취득](https://purchase.aspose.com/temporary-license/)
 
 지금 당장 Aspose.Slides for Python을 마스터하는 여정을 시작하고 PowerPoint 프레젠테이션을 처리하는 방식을 혁신해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان المخططات الدائرية في Java باستخدام Aspose.Slides
 
 ## مقدمة
@@ -181,11 +176,3 @@ presentation.save(dataDir + "DisplayChartLabels_out.pptx", SaveFormat.Pptx);
 - **شراء**:الحصول على الترخيص من خلال [صفحة شراء Aspose](https://purchase.aspose.com/buy).
 - **نسخة تجريبية مجانية وترخيص مؤقت**:ابدأ بإصدار تجريبي مجاني أو اطلب ترخيصًا مؤقتًا للاستخدام الموسع.
 - **يدعم**:اطلب المساعدة في منتديات Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

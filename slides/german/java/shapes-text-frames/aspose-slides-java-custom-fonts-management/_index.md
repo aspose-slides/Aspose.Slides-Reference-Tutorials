@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Benutzerdefinierte Schriftartverwaltung mit Aspose.Slides Java meistern
 
 ## Einführung
@@ -157,11 +152,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Slides für Java benutz
 - [Aspose Community-Unterstützung](https://forum.aspose.com/c/slides/11)
 
 Wenn Sie diese Techniken beherrschen, sind Sie bestens gerüstet, um mit Aspose.Slides für Java beeindruckende Präsentationen mit benutzerdefinierten Schriftarten zu erstellen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

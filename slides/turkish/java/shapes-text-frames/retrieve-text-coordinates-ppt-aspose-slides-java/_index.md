@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java Kullanarak PowerPoint Slaytlarındaki Metin Bölüm Koordinatlarını Alın
 
 ## giriiş
@@ -146,11 +141,3 @@ Java için Aspose.Slides ile metin bölümü koordinatlarını almak otomasyonu 
 - **İndirmek:** Kütüphaneyi şu adresten edinin: [Aspose.Slides Sürümleri](https://releases.aspose.com/slides/java/)
 - **Satın Alma ve Lisanslama:** Satın alma ve lisanslama hakkında daha fazla bilgi edinmek için şu adresi ziyaret edin: [Aspose Satın Alma](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme:** Ücretsiz denemeye başlayın [Aspose Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

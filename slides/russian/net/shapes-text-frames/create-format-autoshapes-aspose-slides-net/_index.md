@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание и форматирование автофигур в PowerPoint с помощью Aspose.Slides для .NET: пошаговое руководство
 
 ## Введение
@@ -186,11 +181,3 @@ Aspose.Slides для .NET можно использовать в различн�
 - **Временная лицензия**: [Запросить здесь](https://purchase.aspose.com/temporary-license/)
 
 Следуя этому руководству, вы будете хорошо подготовлены к созданию и настройке автофигур в презентациях PowerPoint с использованием Aspose.Slides для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

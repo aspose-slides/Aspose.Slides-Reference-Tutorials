@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides を使って Java で幾何学図形をマスターする
 ## 導入
 PowerPointプレゼンテーションをプログラムで作成・操作することは、特にプレゼンテーションの自動生成やスライドのカスタマイズにおいて大きな力となります。Aspose.Slides for Javaを使えば、複雑な図形をシームレスかつ効率的に追加できます。このチュートリアルでは、Javaアプリケーションで幾何学図形を追加・変更する手順を解説します。
@@ -130,11 +125,3 @@ Aspose.Slides の機能をさらに詳しく知るには、さまざまな図形
 **5. Aspose.Slides for Java の使用例をもっと知りたい場合は、どこに行けばよいですか?**
 訪問 [Aspose ドキュメント](https://reference.aspose.com/slides/java/) 包括的なガイドとサンプル コードについては、こちらをご覧ください。
 このチュートリアルがお役に立てば幸いです。楽しいコーディングを！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

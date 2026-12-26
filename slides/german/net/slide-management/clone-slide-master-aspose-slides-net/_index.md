@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So klonen Sie eine Folie und ihren Master in einer anderen Präsentation mit Aspose.Slides .NET
 
 ## Einführung
@@ -189,11 +184,3 @@ Wenden Sie diese Lösung gerne in Ihren Projekten an und sehen Sie, wie sie Ihre
 - [Kostenlose Testversion](https://releases.aspose.com/slides/net/)
 - [Informationen zur temporären Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

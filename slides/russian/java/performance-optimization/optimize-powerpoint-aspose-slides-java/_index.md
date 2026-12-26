@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Оптимизируйте презентации PowerPoint с помощью Aspose.Slides Java
 
 ## Как уменьшить размер файла и повысить производительность, удалив неиспользуемые мастер-слайды и слайды макета с помощью Aspose.Slides для Java
@@ -173,11 +168,3 @@ try {
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 С этим всеобъемлющим руководством вы теперь готовы оптимизировать свои презентации PowerPoint с помощью Aspose.Slides в Java. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

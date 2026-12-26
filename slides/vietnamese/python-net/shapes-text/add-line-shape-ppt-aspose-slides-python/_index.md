@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thêm hình dạng đường thẳng vào trang chiếu PowerPoint bằng Aspose.Slides cho Python
 
 ### Giới thiệu
@@ -149,11 +144,3 @@ Sẵn sàng tiến xa hơn nữa? Hãy thử áp dụng các kỹ thuật này v
 - **Diễn đàn hỗ trợ**: https://forum.aspose.com/c/slides/11
 
 Bằng cách tận dụng Aspose.Slides for Python, bạn có thể tự động hóa và cải thiện các bài thuyết trình PowerPoint của mình một cách hiệu quả. Hãy bắt đầu kết hợp các kỹ thuật này vào quy trình làm việc của bạn ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

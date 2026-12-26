@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как эффективно добавить большое изображение в виде объекта в PowerPoint с помощью Aspose.Slides для Python
 
 ## Введение
@@ -134,11 +129,3 @@ A5: Вы можете подключить его к базам данных и�
 - [Форум поддержки](https://forum.aspose.com/c/slides/11)
 
 Не стесняйтесь изучать эти ресурсы для получения более подробной информации и поддержки. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

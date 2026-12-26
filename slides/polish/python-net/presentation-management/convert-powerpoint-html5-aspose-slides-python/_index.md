@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kompleksowy przewodnik: Konwersja PowerPoint do HTML5 za pomocą Aspose.Slides w Pythonie
 ## Wstęp
 Przekształć swoje prezentacje PowerPoint w całkowicie interaktywne dokumenty HTML5, zachowując notatki i komentarze mówcy. Ta konwersja jest nieoceniona dla edukatorów, marketerów i każdego, kto potrzebuje prezentacji dostępnych na różnych urządzeniach.
@@ -137,11 +132,3 @@ Python 3.6+ ze standardowymi bibliotekami; upewnij się, że masz wystarczając�
 - **Bezpłatna wersja próbna**: [Wypróbuj bezpłatne funkcje](https://releases.aspose.com/slides/python-net/)
 - **Licencja tymczasowa**: [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

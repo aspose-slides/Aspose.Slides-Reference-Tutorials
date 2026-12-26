@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET を使用してテキスト部分の座標を取得する方法: 包括的なガイド
 
 ## 導入
@@ -170,11 +165,3 @@ A5: Aspose.Slides は堅牢ですが、非常に大きなファイルの場合�
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/slides/11)
 
 これらのソリューションをプロジェクトに実装し、Aspose.Slides for .NET の可能性を最大限に活用しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

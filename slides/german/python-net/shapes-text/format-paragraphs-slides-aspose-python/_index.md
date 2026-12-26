@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Formatieren Sie Absätze in Folien mit Aspose.Slides für Python
 
 ## Einführung
@@ -163,11 +158,3 @@ Erwägen Sie als nächsten Schritt, andere von Aspose.Slides angebotene Funktion
 - **Support-Forum**: [Aspose-Unterstützung](https://forum.aspose.com/c/slides/11)
 
 Mit Aspose.Slides für Python können Sie Ihre Präsentationen mit dynamischer und optisch ansprechender Textformatierung optimieren. Setzen Sie diese Funktionen noch heute ein und bringen Sie Ihre Folienkreationen auf das nächste Level!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

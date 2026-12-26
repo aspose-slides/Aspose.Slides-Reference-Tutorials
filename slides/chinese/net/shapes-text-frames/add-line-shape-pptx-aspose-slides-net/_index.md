@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides .NET 向 PowerPoint 幻灯片添加线条形状：分步指南
 
 ## 介绍
@@ -116,11 +111,3 @@ sld.Shapes.AddAutoShape(ShapeType.Line, 50, 150, 300, 0);
 ```csharp
 pres.Save(dataDir + "/LineShape1_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

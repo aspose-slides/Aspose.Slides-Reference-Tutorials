@@ -5,11 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس حول خصائص PowerPoint المخصصة والبيانات الوصفية لـ Aspose.Slides Java
 
 توضح دروسنا التعليمية حول الخصائص المخصصة كيفية إدارة بيانات تعريف المستندات باستخدام Aspose.Slides في جافا. توضح لك هذه الأدلة العملية كيفية قراءة وكتابة خصائص المستندات المضمنة، وإنشاء حقول بيانات تعريف مخصصة، وتطبيق أنظمة التصنيف، والاستفادة من بيانات التعريف لإدارة المستندات. يتضمن كل درس أمثلة عملية لأكواد جافا لحالات بيانات تعريف شائعة، مما يساعدك على بناء تطبيقات تحافظ على معلومات عرض تقديمي شاملة لتحسين التنظيم وسهولة البحث.
@@ -53,11 +48,3 @@
 - [تنزيل Aspose.Slides لـ Java](https://releases.aspose.com/slides/java/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

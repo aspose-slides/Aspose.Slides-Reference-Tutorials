@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dodawanie symboli zastępczych do slajdów Java za pomocą Aspose.Slides: kompleksowy przewodnik dla programistów
 
 ## Wstęp
@@ -187,11 +182,3 @@ A5: Optymalizuj, pozbywając się nieużywanych obiektów i skutecznie zarządza
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Slides Java](https://reference.aspose.com/slides/java/)
 - **Pobierać**: [Pobierz Aspose.Slides dla Java](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

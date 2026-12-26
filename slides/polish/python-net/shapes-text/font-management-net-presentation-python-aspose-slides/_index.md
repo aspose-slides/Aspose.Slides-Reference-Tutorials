@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zarządzanie czcionkami w prezentacjach .NET przy użyciu Pythona i Aspose.Slides
 ## Wstęp
 Czy chcesz opanować zarządzanie czcionkami w prezentacjach .NET PowerPoint przy użyciu Pythona? Niezależnie od tego, czy tworzysz prezentację od podstaw, czy ulepszasz istniejącą, skuteczne zarządzanie czcionkami może zmienić sposób postrzegania Twojej treści. Ten samouczek przeprowadzi Cię przez zarządzanie czcionkami w prezentacjach .NET za pomocą Aspose.Slides dla Pythona — potężnej biblioteki upraszczającej manipulację plikami PowerPoint.
@@ -142,11 +137,3 @@ Opanowałeś już zarządzanie czcionkami w prezentacjach .NET przy użyciu Aspo
 - **Dokumentacja**: [Aspose.Slides Odniesienie do języka Python](https://reference.aspose.com/slides/python-net/)
 - **Pobierać**: [Wydania Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **Zakup**: [Kup Aspose.Slides](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จัดรูปแบบข้อความภายในแถวตารางใน PowerPoint ด้วย Java
 
 ## การแนะนำ
@@ -93,11 +87,3 @@ Aspose.Slides พร้อมใช้งานสำหรับแพลตฟ
 ใช่ คุณสามารถซื้อใบอนุญาตจาก [หน้าการซื้อ](https://purchase-aspose.com/buy).
 ### Aspose.Slides สำหรับ Java รองรับรูปแบบไฟล์อะไรบ้าง
 Aspose.Slides สำหรับ Java รองรับรูปแบบต่างๆ รวมถึง PPT, PPTX, ODP และอื่นๆ อีกมากมาย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

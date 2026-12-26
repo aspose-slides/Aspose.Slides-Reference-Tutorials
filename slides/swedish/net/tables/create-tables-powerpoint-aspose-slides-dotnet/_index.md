@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar tabeller i PowerPoint med hjälp av Aspose.Slides för .NET
 
 ## Introduktion
@@ -171,11 +166,3 @@ Grattis! Nu vet du hur du skapar och anpassar tabeller i PowerPoint med Aspose.S
 - [Supportforum](https://forum.aspose.com/c/slides/11)
 
 Ge dig ut på din resa mot att bemästra Aspose.Slides för .NET och ta dina presentationer till nästa nivå!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

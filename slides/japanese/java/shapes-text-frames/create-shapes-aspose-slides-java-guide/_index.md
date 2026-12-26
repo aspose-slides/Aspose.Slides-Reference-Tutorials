@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java で図形を作成する: カスタム プレゼンテーション デザインの完全ガイド
 
 ## 導入
@@ -194,11 +189,3 @@ public class SavePresentationFeature {
 1. **教育コンテンツ**図やフローチャートを使用して学習教材を強化します。
 2. **ビジネスレポート**ユニークなグラフとデータの視覚化を使用して魅力的なスライドを作成します。
 3. **創造的なストーリーテリング**カスタム シェイプを使用して、ストーリーや概念を動的に表現します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

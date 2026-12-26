@@ -7,12 +7,6 @@ weight: 18
 url: /java/java-powerpoint-animation-shape-manipulation/connect-shapes-using-connectors-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Connect Shapes using Connectors in PowerPoint
 
 ## Introduction
@@ -90,11 +84,3 @@ Yes, you can connect multiple shapes using complex connectors provided by Aspose
 Absolutely, you can easily add text to shapes and connectors programmatically using Aspose.Slides for Java.
 ### Is there a community forum or support channel available for Aspose.Slides for Java users?
 Yes, you can find helpful resources, ask questions, and engage with other users on the Aspose.Slides forum [here](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

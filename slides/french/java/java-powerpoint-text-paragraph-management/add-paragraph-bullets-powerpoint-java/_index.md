@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter des puces de paragraphe dans PowerPoint à l'aide de Java
 
 ## Introduction
@@ -97,11 +91,3 @@ Oui, vous pouvez appliquer des styles de puces uniques à différentes diapositi
 Oui, Aspose.Slides prend en charge Java 11 et les versions supérieures.
 ### Où puis-je trouver plus d'exemples et de documentation ?
 Visite [Documentation Aspose.Slides pour Java](https://reference.aspose.com/slides/java/) pour des guides et des exemples complets.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

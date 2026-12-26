@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Aspose.Slides Python: Wyodrębnianie formatów slajdów układu z programu PowerPoint
 
 ## Wstęp
@@ -148,11 +143,3 @@ Poznaj więcej możliwości, integrując Aspose.Slides z innymi systemami lub ro
 - **Licencja tymczasowa:** [Złóż wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 
 Postępując zgodnie z tym przewodnikiem, będziesz dobrze przygotowany do ulepszania prezentacji PowerPoint dzięki programowemu dostępowi i możliwościom manipulowania formatami układu slajdów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

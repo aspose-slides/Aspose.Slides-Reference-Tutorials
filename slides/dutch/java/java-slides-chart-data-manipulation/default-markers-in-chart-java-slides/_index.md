@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Standaardmarkeringen in diagrammen in Java-dia's
-
 
 ## Inleiding tot standaardmarkeringen in grafieken in Java-dia's
 
@@ -150,11 +143,3 @@ Om de kleuren van het diagram te wijzigen, kunt u de `IChartSeriesFormat` En `IS
 ### Kan ik labels aan de datapunten toevoegen?
 
 Ja, u kunt labels toevoegen aan datapunten met behulp van de `IDataPoint.getLabel()` en pas ze indien nodig aan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

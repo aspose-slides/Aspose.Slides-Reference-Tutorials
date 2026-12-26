@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κλωνοποίηση πίνακα στο PowerPoint με Java
 
 ## Εισαγωγή
@@ -127,11 +121,3 @@ if (presentation != null) presentation.dispose();
 Ναι, χρειάζεστε άδεια για παραγωγική χρήση. Μπορείτε να λάβετε προσωρινή άδεια [εδώ](https://purchase.aspose.com/temporary-license/).
 ### Πού μπορώ να λάβω υποστήριξη για το Aspose.Slides;
 Μπορείτε να λάβετε υποστήριξη από το Aspose.Slides [φόρουμ υποστήριξης](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

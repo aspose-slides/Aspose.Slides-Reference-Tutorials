@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak PowerPoint'te Şekil Küçük Resimleri Oluşturma
 
 ## giriiş
@@ -147,11 +142,3 @@ A: Performansı korumak için görüntü boyutlarını optimize edin ve kaynakla
 - **Destek**: [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides ile ilgili anlayışınızı ve yeteneklerinizi derinleştirmek için bu kaynakları keşfedin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

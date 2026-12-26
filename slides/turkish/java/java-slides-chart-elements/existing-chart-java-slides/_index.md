@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Mevcut Grafik
-
 
 ## Java Slaytlarında Mevcut Grafiklere Giriş Aspose.Slides for Java kullanılarak
 
@@ -192,11 +185,3 @@ Seri adlarını değiştirmek için şunu kullanın: `fact.getCell(worksheetInde
 ### Bir seriyi grafikten kaldırmanın bir yolu var mı?
 
 Evet, bir seriyi grafikten kaldırmak için şunu kullanabilirsiniz: `chart.getChartData().getSeries().removeAt(index)` yöntem, nerede `index` kaldırmak istediğiniz dizinin dizinidir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc xử lý biểu đồ trong PowerPoint bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -163,11 +158,3 @@ Khám phá các tính năng khác như chuyển tiếp slide hoặc hoạt ảnh
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
 
 Hãy bắt đầu hành trình làm chủ kỹ năng thao tác biểu đồ trong PowerPoint với Aspose.Slides .NET ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

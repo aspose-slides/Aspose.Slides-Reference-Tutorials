@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # FadedZoom effektek implementálása PowerPointban az Aspose.Slides .NET segítségével
 ## Animációk és átmenetek
 
@@ -176,11 +171,3 @@ Az útmutató követésével megtanultad, hogyan teheted teljessé PowerPoint-be
 Az Aspose.Slides használatához további ismereteket a következő forrásokban talál:
 - **Dokumentáció:** [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/net/)
 - **Letöltés:** Szerezd meg a legújabb verziót a következő címen: [Kiadások oldala](https://releases.aspose.com/slides/net/")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

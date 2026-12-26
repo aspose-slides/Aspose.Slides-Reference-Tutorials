@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar assinaturas digitais ao PowerPoint com Aspose.Slides
 
 ## Introdução
@@ -70,11 +64,3 @@ Sim, você pode obter um teste gratuito [aqui](https://releases.aspose.com/).
 A documentação está disponível [aqui](https://reference.aspose.com/slides/net/).
 ### Precisa de suporte ou tem dúvidas adicionais?
 Visite o [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

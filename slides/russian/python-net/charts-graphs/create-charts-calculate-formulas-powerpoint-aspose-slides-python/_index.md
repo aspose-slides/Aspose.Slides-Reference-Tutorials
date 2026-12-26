@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение создания диаграмм и расчета формул в PowerPoint с помощью Aspose.Slides для Python
 
 Создание динамических диаграмм и выполнение расчетов формул в презентации PowerPoint может значительно улучшить визуальную привлекательность и основанную на данных информацию на ваших слайдах. **Aspose.Slides для Python**, вы можете эффективно автоматизировать эти задачи, что делает его бесценным инструментом для разработчиков, желающих создавать профессиональные презентации программным способом. Это руководство проведет вас через создание кластеризованных столбчатых диаграмм и вычисление формул в рабочих книгах данных диаграмм с помощью Aspose.Slides для Python.
@@ -209,11 +204,3 @@ def calculate_formulas():
 - **Основное ключевое слово**: Aspose.Slides для Python
 - **Вторичное ключевое слово 1**: Создание диаграмм PowerPoint
 - **Вторичное ключевое слово 2**: Формулы расчетов в PowerPoint
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

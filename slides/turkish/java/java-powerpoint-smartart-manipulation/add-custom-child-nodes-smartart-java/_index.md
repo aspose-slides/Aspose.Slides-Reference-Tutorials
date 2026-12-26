@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak SmartArt'a Özel Alt Düğümler Ekleyin
 
 ## giriiş
@@ -87,11 +81,3 @@ Kesinlikle! Aspose.Slides for Java ile SmartArt şekillerinin görünümünü, b
 Evet, Aspose web sitesinde kapsamlı dokümantasyona ulaşabilir ve topluluk destek forumlarına erişebilirsiniz.
 ### Aspose.Slides for Java için deneme sürümü mevcut mu?
 Evet, satın alma işlemi yapmadan önce özelliklerini ve yeteneklerini keşfetmek için Aspose.Slides for Java'nın ücretsiz deneme sürümünü web sitesinden indirebilirsiniz. [Burada](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

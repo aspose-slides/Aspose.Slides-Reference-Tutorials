@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إزالة الملاحظات من شريحة معينة باستخدام Aspose.Slides .NET
-
 
 في هذا الدليل التفصيلي، سنشرح لك عملية إزالة الملاحظات من شريحة محددة في عرض تقديمي على PowerPoint باستخدام Aspose.Slides لـ .NET. Aspose.Slides مكتبة فعّالة تتيح لك العمل مع ملفات PowerPoint برمجيًا. سواء كنت مطورًا أو شخصًا يبحث عن أتمتة المهام في عروض PowerPoint التقديمية، سيساعدك هذا البرنامج التعليمي على تحقيق ذلك بسهولة.
 
@@ -90,11 +83,3 @@ Aspose.Slides for .NET هي مكتبة تجارية، ويمكنك العثور 
 
 ### هل هناك نسخة تجريبية من Aspose.Slides لـ .NET متاحة؟
 نعم، يمكنك استكشاف Aspose.Slides عن طريق تنزيل نسخة تجريبية مجانية من [هنا](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

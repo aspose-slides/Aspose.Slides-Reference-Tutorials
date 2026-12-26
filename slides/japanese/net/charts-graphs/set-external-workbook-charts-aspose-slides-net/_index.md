@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET を使用して外部ブックをグラフ データ ソースとして設定する方法
 ## 導入
 プレゼンテーションで視覚的に魅力的なグラフを作成することは、データに基づく洞察を効果的に伝える上で不可欠です。グラフデータをプレゼンテーションファイルとは別に管理するのは面倒な場合があります。Aspose.Slides for .NET を使用すると、外部のワークブックをグラフのデータソースとしてリンクできるため、ワークフローが効率化され、データの整理が維持されます。このチュートリアルでは、Aspose.Slides .NET を使用して「外部ワークブックからグラフデータを設定」機能を実装する方法を説明します。
@@ -143,11 +138,3 @@ Aspose.Slides を使用する場合は、最適なパフォーマンスを得る
 - [評価のための無料トライアル](https://releases.aspose.com/slides/net/)
 - [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

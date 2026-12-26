@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So ändern Sie den SmartArt-Status in Präsentationen mit Aspose.Slides für Python
 
 ## Einführung
@@ -172,11 +167,3 @@ Sind Sie bereit, diese Fähigkeiten auszuprobieren? Beginnen Sie noch heute mit 
 - [Kostenlose Testversion](https://releases.aspose.com/slides/python-net/)
 - [Antrag auf eine vorübergehende Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

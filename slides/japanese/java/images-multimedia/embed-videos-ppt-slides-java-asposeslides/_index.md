@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # JavaとAspose.Slidesを使ってPowerPointスライドに動画を埋め込む方法：完全ガイド
 
 ## 導入
@@ -162,11 +157,3 @@ Aspose.Slidesのその他の機能については、 [Aspose ドキュメント]
 - **無料トライアル:** [無料トライアルを開始](https://releases.aspose.com/slides/java/)
 - **一時ライセンス:** [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポートフォーラム:** [Aspose サポート](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

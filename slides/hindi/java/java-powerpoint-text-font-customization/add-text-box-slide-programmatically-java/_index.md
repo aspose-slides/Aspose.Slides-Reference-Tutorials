@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा के साथ प्रोग्रामेटिक रूप से स्लाइड पर टेक्स्ट बॉक्स जोड़ें
 
 ## परिचय
@@ -75,11 +69,3 @@ pres.save(dataDir + "TextBox_out.pptx", SaveFormat.Pptx);
 आप प्राप्त कर सकते हैं [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/) Aspose से.
 ### क्या Aspose.Slides प्रस्तुतियों को अन्य प्रारूपों में परिवर्तित करने का समर्थन करता है?
 हां, यह पीडीएफ और छवियों सहित विभिन्न प्रारूपों का समर्थन करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

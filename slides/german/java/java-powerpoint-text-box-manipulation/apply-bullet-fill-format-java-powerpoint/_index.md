@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aufzählungszeichen-Füllformat effektiv in Java PowerPoint anwenden
 
 ## Einführung
@@ -98,11 +92,3 @@ Sie können ausführliche Dokumentationen und Beispiele erkunden [Hier](https://
 Ja, Aspose.Slides für Java bietet APIs für Cloud-basierte Integrationen.
 ### Kann ich Aspose.Slides für Java vor dem Kauf testen?
 Ja, Sie können mit einem [kostenlose Testversion](https://releases.aspose.com/) um seine Funktionen zu bewerten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

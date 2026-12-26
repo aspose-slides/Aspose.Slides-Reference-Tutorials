@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 掌握 PDF 匯出中的墨水控制
 
 ## 介紹
@@ -156,11 +151,3 @@ pres.save(output_directory / 'ROPInkDemo.pdf', slides.export.SaveFormat.PDF, pdf
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/slides/11)
 
 試驗這些功能並探索 Aspose.Slides for Python 提供的更多功能。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

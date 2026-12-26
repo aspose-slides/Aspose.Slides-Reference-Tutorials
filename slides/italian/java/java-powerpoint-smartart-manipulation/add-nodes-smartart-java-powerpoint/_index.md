@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere nodi a SmartArt in Java PowerPoint
 
 ## Introduzione
@@ -79,11 +73,3 @@ Certamente, puoi scorrere le diapositive e aggiungere nodi SmartArt a seconda de
 Sì, Aspose.Slides per Java offre una suite completa di funzionalità per la manipolazione di PowerPoint, tra cui creazione di diapositive, animazione e gestione delle forme.
 ### Dove posso cercare assistenza o supporto per Aspose.Slides per Java?
 Puoi visitare il [Forum di Aspose.Slides](https://forum.aspose.com/c/slides/11) per ottenere supporto dalla comunità oppure esplora la documentazione per una guida dettagliata.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

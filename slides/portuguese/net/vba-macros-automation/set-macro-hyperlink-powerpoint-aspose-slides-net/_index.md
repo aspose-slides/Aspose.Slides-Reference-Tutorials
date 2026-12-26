@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como definir um hiperlink de macro em uma forma usando Aspose.Slides para .NET
 
 ## Introdução
@@ -149,11 +144,3 @@ A5: Sim, você pode reatribuir `SetMacroHyperlinkClick` para uma macro diferente
 - **Teste gratuito:** [Comece seu teste gratuito](https://releases.aspose.com/slides/net/)
 - **Licença temporária:** [Solicitar uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar:** [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides を使用して画像をスライドの背景として設定する
-
 
 プレゼンテーションのデザインと自動化の分野において、Aspose.Slides for .NET は、開発者が PowerPoint プレゼンテーションを簡単に操作できる強力で多用途なツールです。カスタマイズされたレポートの作成、魅力的なプレゼンテーションの作成、スライド生成の自動化など、Aspose.Slides for .NET は貴重な資産となります。このステップバイステップガイドでは、この優れたライブラリを使用して画像をスライドの背景に設定する方法をご紹介します。
 
@@ -123,11 +116,3 @@ Aspose.Slides for .NET は主に Windows 環境向けに設計されています
 ### 5. Aspose.Slides for .NET には試用版がありますか?
 
 はい、Aspose.Slides for .NETの無料トライアルを以下のウェブサイトから入手できます。 [このリンク](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

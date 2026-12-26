@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-vormen in Java onder de knie krijgen met Aspose.Slides: vormen maken en verbinden voor dynamische presentaties
 
 **Ontdek de kracht van dynamische presentaties: beheers het maken van vormen en het maken van verbindingen met Aspose.Slides voor Java**
@@ -184,11 +179,3 @@ Je beheerst nu de basisprincipes van het maken en verbinden van vormen in PowerP
 - [Gratis proefperiode](https://releases.aspose.com/slides/java/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

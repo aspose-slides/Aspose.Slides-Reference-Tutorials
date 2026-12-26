@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استبدال النص في PowerPoint باستخدام Java
 
 ## مقدمة
@@ -88,11 +82,3 @@ Aspose.Slides for Java عبارة عن واجهة برمجة تطبيقات قو
 نعم، تم تصميم Aspose.Slides for Java للتعامل مع العروض التقديمية الكبيرة والمعقدة بكفاءة.
 ### أين يمكنني العثور على المزيد من الأمثلة والوثائق؟
 يمكنك العثور على وثائق وأمثلة مفصلة على [صفحة توثيق Aspose.Slides لـ Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

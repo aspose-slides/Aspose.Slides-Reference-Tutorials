@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้ Aspose.Slides สำหรับ Python: แยกข้อความจาก SmartArt
 
 ปลดล็อกพลังของ Aspose.Slides สำหรับ Python เพื่อแยกข้อความจากกราฟิก SmartArt ในงานนำเสนอ PowerPoint ได้อย่างราบรื่น คู่มือที่ครอบคลุมนี้จะแนะนำคุณตลอดกระบวนการนำฟังก์ชันนี้ไปใช้อย่างมีประสิทธิภาพ เพื่อให้แน่ใจว่าโครงการของคุณมีประสิทธิภาพและเป็นมืออาชีพ
@@ -146,11 +141,3 @@ Aspose.Slides สำหรับ Python นำเสนอแอปพลิเ�
    - เยี่ยมชม [เอกสารประกอบ Aspose](https://reference.aspose.com/slides/python-net/) สำหรับคำแนะนำและตัวอย่างโดยละเอียด
 
 เริ่มต้นการเดินทางของคุณด้วย Aspose.Slides สำหรับ Python วันนี้และเปลี่ยนแปลงวิธีการจัดการการนำเสนอ PowerPoint ด้วยโปรแกรม!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

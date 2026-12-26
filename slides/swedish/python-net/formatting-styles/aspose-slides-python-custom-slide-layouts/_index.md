@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar anpassade bildlayouter med Aspose.Slides för Python: En steg-för-steg-guide
 
 ## Introduktion
@@ -204,11 +199,3 @@ I den här guiden utforskade vi hur man skapar anpassade bildlayouter med Aspose
 - **Gratis provperiod:** [Få en gratis provperiod](https://releases.aspose.com/slides/python-net/)
 - **Tillfällig licens:** [Skaffa tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd:** [Aspose-forumet](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

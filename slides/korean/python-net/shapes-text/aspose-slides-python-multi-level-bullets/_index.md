@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 프레젠테이션에 다단계 요점을 만드는 방법
 
 ## 소개
@@ -194,11 +189,3 @@ Aspose.Slides for Python을 사용하여 프레젠테이션에 다단계 글머�
 ## 자원
 
 - **선적 서류 비치**자세한 가이드와 API 참조를 살펴보세요. [Aspose 문서](https://reference.aspose.com/slides/python-net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

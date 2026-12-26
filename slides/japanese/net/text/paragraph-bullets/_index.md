@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint プレゼンテーションでカスタム箇条書きを作成する
 
 Aspose.Slides for .NET は、PowerPoint プレゼンテーションをプログラムで作成および操作するための強力な機能を提供します。この例では、テキストフレームにカスタム箇条書きを実装することに特に焦点を当て、箇条書きの種類、色、インデント、サイズを制御する方法を示します。このコードは、記号付きの箇条書きと番号付きの箇条書きスタイルを使用した2つの段落を含む長方形のプレゼンテーションを作成します。
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/paragraph-bullets" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## インストール手順
 
 1. NuGet パッケージ マネージャーを使用して Aspose.Slides for .NET をインストールします。
@@ -44,11 +33,3 @@ Aspose.Slides for .NET は、PowerPoint プレゼンテーションをプログ�
 
 - [Aspose.Slides for .NET ドキュメント](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides for .NET API リファレンス](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

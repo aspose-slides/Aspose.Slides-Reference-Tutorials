@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestisci intestazione e piè di pagina nelle diapositive
-
 
 # Creazione di intestazioni e piè di pagina dinamici in Aspose.Slides per .NET
 
@@ -139,11 +132,3 @@ A4: È possibile ottenere licenze temporanee [Qui](https://purchase.aspose.com/t
 
 ### D5: Esiste una community o un forum di supporto per Aspose.Slides per .NET?
 A5: Sì, puoi visitare il forum di supporto di Aspose.Slides per .NET [Qui](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αυτοματοποίηση αντικατάστασης κειμένου στο PowerPoint με το Aspose.Slides Java
 
 ## Εισαγωγή
@@ -191,11 +186,3 @@ A5: Βεβαιωθείτε ότι απορρίπτετε το `Presentation` τ�
 - **Λήψη**: [Τελευταίες κυκλοφορίες](https://releases.aspose.com/slides/java/)
 - **Αγορά**: [Αγοράστε μια άδεια χρήσης](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή**: [Ξεκινήστε τη δωρεάν δοκιμή σας](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

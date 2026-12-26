@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eliminar diapositiva por referencia
-
 
 Como redactor SEO experto, estoy aquí para ofrecerte una guía completa sobre cómo usar Aspose.Slides para .NET para eliminar una diapositiva de una presentación de PowerPoint. En este tutorial paso a paso, desglosaremos el proceso en pasos fáciles de seguir para que puedas seguirlo fácilmente. ¡Comencemos!
 
@@ -109,11 +102,3 @@ Si tiene algún problema o preguntas, puede buscar ayuda en la comunidad de Aspo
 
 ### ¿Puedo deshacer la eliminación de una diapositiva usando Aspose.Slides para .NET?
 Una vez eliminada una diapositiva, no es fácil deshacerla. Se recomienda guardar copias de seguridad de las presentaciones antes de realizar estos cambios.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET を使用して PowerPoint での画像の処理とエクスポートをマスターする
 
 今日のデジタル時代において、魅力的なプレゼンテーションを作成することはこれまで以上に重要になっています。自動レポート生成ツールを開発する開発者であれ、プロフェッショナルなスライドショーを管理する個人であれ、PowerPointファイル内の画像を効率的に処理することで、ワークフローを大幅に向上させることができます。このチュートリアルでは、Aspose.Slides for .NETを活用して、プレゼンテーションの読み込みと画像のエクスポートを簡単かつ正確に管理する方法を紹介します。
@@ -208,11 +203,3 @@ Aspose.Slides と画像処理を使用する場合:
 
 4. **Aspose.Slides を使用して PowerPoint で画像を操作するときによく発生する問題は何ですか?**
    - 一般的な問題には、null イメージ コレクションの処理、リソース使用の最適化、異なる .NET バージョン間の互換性の確保などがあります。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

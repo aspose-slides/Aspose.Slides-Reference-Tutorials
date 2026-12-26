@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominio de las fuentes de PowerPoint: Guía completa para modificar párrafos con Aspose.Slides .NET
 
 ## Introducción
@@ -171,11 +166,3 @@ R: Asegúrese de que las fuentes especificadas estén instaladas en su sistema o
 - **Apoyo**: [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 Esperamos que este tutorial te haya sido útil. Si tienes alguna pregunta o necesitas más ayuda, no dudes en contactarnos a través del foro de soporte.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

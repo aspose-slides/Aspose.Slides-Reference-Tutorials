@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint'te Çok Düzeyli Madde İşaretleri Oluşturma
 
 ## giriiş
@@ -117,11 +111,3 @@ Aspose.Slides, Microsoft PowerPoint 2007 ve üzeri sürümlerle uyumlu sunular o
 Evet, Aspose.Slides, PowerPoint sunumlarının oluşturulmasını, değiştirilmesini ve düzenlenmesini otomatikleştirmek için API'ler sağlar.
 ### Aspose.Slides for Java için desteği nereden alabilirim?
 Aspose.Slides topluluğundan ve uzmanlarından destek alabilirsiniz [Aspose.Slides Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

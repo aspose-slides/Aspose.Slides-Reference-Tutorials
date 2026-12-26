@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-Bilder und Multimedia-Tutorials für Aspose.Slides Java
 
 Unsere Bild- und Multimedia-Tutorials zeigen Ihnen, wie Sie PowerPoint-Präsentationen mit Aspose.Slides in Java mit Rich Media erweitern. Diese praktischen Anleitungen führen Sie durch das Einfügen und Formatieren von Bildern, das Hinzufügen von Audio- und Videoclips, das Erstellen von Fotoalben und die Verwaltung der Medienwiedergabeeinstellungen. Jedes Tutorial enthält detaillierte Java-Codebeispiele für gängige Multimedia-Szenarien und hilft Ihnen, ansprechendere Präsentationsanwendungen zu erstellen, die Folien effektiv mit visuellen und akustischen Elementen kombinieren.
@@ -113,11 +108,3 @@ Erfahren Sie, wie Sie mit Aspose.Slides für Java Videos nahtlos in PowerPoint-P
 - [Laden Sie Aspose.Slides für Java herunter](https://releases.aspose.com/slides/java/)
 - [Kostenloser Support](https://forum.aspose.com/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

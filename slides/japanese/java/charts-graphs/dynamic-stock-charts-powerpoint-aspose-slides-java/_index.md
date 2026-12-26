@@ -47,10 +47,6 @@ url: /ja/java/charts-graphs/dynamic-stock-charts-powerpoint-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maven Aspose Slides: JavaでPowerPointの動的株価チャートを作成
 
 ## はじめに
@@ -410,11 +406,3 @@ A: 最新バージョンは常に Maven Central の `com.aspose:aspose-slides:25
 - [aspose slides maven 依存関係: Aspose.Slides for Java を使用したプレゼンテーションへのチャート追加と設定](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [PowerPoint チャート作成 Java – Aspose.Slides を使用したチャート付きプレゼンテーションの保存](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
 - [PowerPoint チャートの作成と書式設定 Aspose Slides Java](/slides/java/charts-graphs/create-format-powerpoint-charts-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Thêm điểm đánh dấu hình ảnh trong Aspose.Slides cho Java: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -221,11 +216,3 @@ Sử dụng thường xuyên `System.gc()` sau khi xử lý các bài thuyết t
 - **Tài liệu:** [Tài liệu tham khảo Aspose.Slides cho Java](https://reference.aspose.com/slides/java/)
 - **Tải xuống:** [Bản phát hành mới nhất](https://releases.aspose.com/slides/java/)
 - **Mua:** Mua giấy phép đầy đủ [đây](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

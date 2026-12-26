@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 텍스트 부분 좌표를 검색하는 방법: 포괄적인 가이드
 
 ## 소개
@@ -170,11 +165,3 @@ A5: Aspose.Slides는 강력하지만, 매우 큰 파일의 경우 원활한 성�
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/slides/11)
 
 여러분의 프로젝트에 이러한 솔루션을 구현하고 Aspose.Slides for .NET의 모든 잠재력을 살펴보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

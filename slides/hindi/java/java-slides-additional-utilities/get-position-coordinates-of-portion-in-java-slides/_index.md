@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में भाग के स्थिति निर्देशांक प्राप्त करें
-
 
 ## जावा स्लाइड्स में भाग के स्थिति निर्देशांक प्राप्त करने का परिचय
 
@@ -128,11 +121,3 @@ Java के लिए Aspose.Slides का दस्तावेज़ यहा
 ### मैं Aspose.Slides for Java के लिए आगे समर्थन या सहायता कैसे प्राप्त कर सकता हूं?
 
 आप Aspose वेबसाइट पर अतिरिक्त सहायता और संसाधन प्राप्त कर सकते हैं। वे उपयोगकर्ताओं के लिए फ़ोरम, दस्तावेज़ और प्रीमियम सहायता विकल्प प्रदान करते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides'ta Lisanslama
-
 
 .NET geliştirme dünyasında, Aspose.Slides, Microsoft PowerPoint dosyalarıyla programatik olarak çalışmanıza olanak tanıyan güçlü ve çok yönlü bir kütüphanedir. PowerPoint sunumları oluşturmanız, düzenlemeniz veya dönüştürmeniz gerekip gerekmediğine bakılmaksızın, Aspose.Slides sizin için her şeyi yapar. Yeteneklerinden tam olarak yararlanmak için, lisanslamanın önemini anlamanız gerekir. Bu adım adım kılavuzda, .NET için Aspose.Slides'ı nasıl lisanslayacağınızı ve uygulamanızın sorunsuz bir şekilde çalışmaya hazır olduğundan nasıl emin olacağınızı inceleyeceğiz.
 
@@ -100,11 +93,3 @@ Evet, Aspose.Slides for .NET'e ilişkin belgelere ve kaynaklara şu adresten eri
 
 ### Aspose.Slides for .NET kullanıcıları için ne tür destek mevcut?
 Aspose, destek arayabileceğiniz ve diğer Aspose kullanıcılarıyla etkileşim kurabileceğiniz bir topluluk forumu sağlar. Foruma şu adresten erişebilirsiniz: [https://forum.aspose.com/](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här hämtar du unika form-ID:n i .NET med hjälp av Aspose.Slides: En steg-för-steg-guide
 
 ## Introduktion
@@ -171,11 +166,3 @@ För mer information och verktyg, besök följande resurser:
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Genom att implementera den här guiden är du nu rustad att hantera formidentifiering i .NET-applikationer med Aspose.Slides. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

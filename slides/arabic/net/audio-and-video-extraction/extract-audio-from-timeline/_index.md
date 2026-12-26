@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج الصوت من الجدول الزمني لبرنامج PowerPoint
-
 
 في عالم العروض التقديمية متعددة الوسائط، يُعد الصوت أداة فعّالة لتوصيل رسالتك بفعالية. يُقدّم Aspose.Slides for .NET حلاًّ سلسًا لاستخراج الصوت من عروض PowerPoint التقديمية. في هذا الدليل المُفصّل، سنشرح لك كيفية استخراج الصوت من عرض تقديمي باستخدام Aspose.Slides for .NET.
 
@@ -118,11 +111,3 @@ File.WriteAllBytes(outMediaPath, audio);
 ### 5. أين يمكنني العثور على وثائق شاملة لـ Aspose.Slides لـ .NET؟
 
 يمكنك العثور على وثائق وأمثلة مفصلة لـ Aspose.Slides لـ .NET [هنا](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

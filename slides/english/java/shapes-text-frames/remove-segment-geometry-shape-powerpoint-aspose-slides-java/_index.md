@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Remove a Segment from Geometry Shapes in PowerPoint Using Aspose.Slides for Java
 ## Introduction
 Creating visually appealing presentations is essential, whether you're pitching an idea or delivering a lecture. But what happens when the shapes in your slides need precise adjustments? This tutorial guides you through removing specific segments from geometry shapes using Aspose.Slides for Java. Ideal for presentation designers and software developers alike, this feature offers fine-grained control over shape manipulation.
@@ -129,11 +124,3 @@ A: Absolutely. Purchase or obtain a temporary license to ensure full functionali
 - **Free Trial**: [Aspose.Slides Free Downloads](https://releases.aspose.com/slides/java/)
 - **Temporary License**: [Request Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support**: [Aspose Forums](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

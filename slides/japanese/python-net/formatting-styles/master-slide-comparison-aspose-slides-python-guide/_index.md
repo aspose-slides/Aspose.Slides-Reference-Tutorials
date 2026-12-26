@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides を使用して Python でスライドの比較をマスターする
 
 ## 導入
@@ -157,11 +152,3 @@ Aspose.Slides for Pythonを使って、PowerPointプレゼンテーション間�
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/slides/11)
 
 今すぐスライド比較をマスターし、これまでにないほど PowerPoint 管理タスクを効率化しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

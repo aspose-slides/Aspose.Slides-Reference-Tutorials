@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать сводку Увеличить в PowerPoint
 
 ## Введение
@@ -115,11 +109,3 @@ Aspose.Slides для Java — это мощная библиотека, кото
 Вы можете получить временную лицензию в [Страница покупки Aspose](https://purchase.aspose.com/temporary-license/).
 ### Где я могу найти больше примеров и поддержки Aspose.Slides для Java?
 Вы можете найти больше примеров и обратиться за поддержкой на [Форум поддержки Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

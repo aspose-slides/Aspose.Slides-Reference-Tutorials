@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用して PowerPoint でスケッチ スタイルを作成する方法
 
 ## 導入
@@ -200,11 +195,3 @@ Aspose.Slides を使用する際のパフォーマンスを最適化するには
 - **ドキュメント**詳細なガイドをご覧ください [Aspose.Slides ドキュメント](https://reference。aspose.com/slides/java/).
 - **ダウンロード**最新バージョンを入手する [Aspose リリース](https://releases。aspose.com/slides/java/).
 - **購入**商用利用の場合はライセンスを購入してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

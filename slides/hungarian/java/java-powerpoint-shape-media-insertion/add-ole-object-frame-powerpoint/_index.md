@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OLE objektumkeret hozzáadása PowerPointban
 
 ## Bevezetés
@@ -88,11 +82,3 @@ Abszolút! Az Aspose.Slides széleskörű lehetőségeket kínál az OLE objektu
 Igen, letölthet egy ingyenes próbaverziót innen [itt](https://releases.aspose.com/).
 ### Hol találok támogatást az Aspose.Slides Java-hoz?
 Támogatást és segítséget kérhetsz az Aspose.Slides fórumon. [itt](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

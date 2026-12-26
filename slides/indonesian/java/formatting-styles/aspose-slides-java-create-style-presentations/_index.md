@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Panduan Langkah demi Langkah untuk Membuat & Menata Presentasi dengan Aspose.Slides untuk Java
 
 ## Perkenalan
@@ -228,11 +223,3 @@ Berikut adalah beberapa skenario dunia nyata di mana Aspose.Slides untuk Java da
 1. **Pembuatan Laporan Otomatis**: Secara otomatis membuat dan mendistribusikan laporan dengan data dinamis.
 2. **Alat Pendidikan**: Mengembangkan aplikasi yang menghasilkan presentasi khusus untuk tujuan pendidikan.
 3. **Kampanye Pemasaran**: Merancang presentasi yang menarik secara visual untuk mendukung upaya pemasaran.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converteren zonder XPS-opties in Java-dia's
-
 
 ## Inleiding PowerPoint converteren naar XPS zonder XPS-opties in Aspose.Slides voor Java
 
@@ -101,11 +94,3 @@ Ja, Aspose.Slides voor Java biedt naast XPS ook verschillende uitvoerformaten, z
 ### Hoe kan ik uitzonderingen tijdens het conversieproces verwerken?
 
 U kunt uitzonderingsafhandeling implementeren om eventuele fouten die tijdens het conversieproces kunnen optreden, netjes af te handelen. Zoals weergegeven in de code, `try` En `finally` blokken worden gebruikt om ervoor te zorgen dat bronnen op de juiste manier worden afgevoerd, zelfs als er een uitzondering optreedt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

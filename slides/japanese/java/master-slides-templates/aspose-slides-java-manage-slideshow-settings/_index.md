@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Aspose.Slides for Java: スライドショーの設定とテンプレートを効率的に管理
 
 ## 導入
@@ -193,11 +188,3 @@ Aspose.Slides を使用する場合は、最適なパフォーマンスを得る
 
 ## 結論
 このチュートリアルでは、Aspose.Slides for Java を使用してスライドショーの設定を効果的に管理する方法を学びました。タイミングやペンの色の設定から、スライドの複製や特定の表示範囲の設定まで、これらのテクニックを活用することで、開発者はプレゼンテーションの品質と自動化を向上させることができます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

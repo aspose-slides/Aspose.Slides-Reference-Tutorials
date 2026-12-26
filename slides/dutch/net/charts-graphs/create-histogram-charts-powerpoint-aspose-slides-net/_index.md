@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Histogrammen maken in PowerPoint met Aspose.Slides voor .NET
 ## Invoering
 Het maken van visuele representaties van gegevens is essentieel in presentaties, en histogrammen zijn uitstekende hulpmiddelen voor het weergeven van frequentieverdelingen. Het handmatig maken van deze grafieken in PowerPoint kan tijdrovend zijn. Deze tutorial maakt gebruik van **Aspose.Slides voor .NET**, een krachtige bibliotheek die het maken van histogrammen in PowerPoint-presentaties automatiseert. Door Aspose.Slides in uw workflow te integreren, bespaart u tijd en verbetert u de kwaliteit van uw presentaties.
@@ -129,11 +124,3 @@ Doe mee met de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11
 - **Gratis proefperiode**Begin met een gratis proefperiode via de [releases pagina](https://releases.aspose.com/slides/net/)
 - **Tijdelijke licentie**: Verkrijg via deze weg een tijdelijke licentie voor uitgebreide evaluatie [link](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum**: Betrek andere ontwikkelaars bij de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

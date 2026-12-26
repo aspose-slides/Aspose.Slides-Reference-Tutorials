@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Stretch Offset cho phần tô hình ảnh trong PowerPoint
 
 ## Giới thiệu
@@ -72,11 +66,3 @@ Aspose.Slides for Java có thể xử lý hình ảnh có nhiều kích cỡ kh�
 Có, bạn có thể áp dụng nhiều hiệu ứng và chuyển đổi khác nhau cho hình ảnh bằng API mở rộng của Aspose.Slides for Java.
 ### Tôi có thể tìm thêm tài nguyên và hỗ trợ cho Aspose.Slides for Java ở đâu?
 Bạn có thể ghé thăm [Tài liệu Aspose.Slides cho Java](https://reference.aspose.com/slides/java/) để có hướng dẫn chi tiết và khám phá [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11) để hỗ trợ cộng đồng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

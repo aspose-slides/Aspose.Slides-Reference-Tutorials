@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat dan Memformat Tabel di PowerPoint Menggunakan Aspose.Slides Java: Panduan Lengkap
 
 ## Perkenalan
@@ -187,11 +182,3 @@ Kami mendorong Anda untuk bereksperimen dengan kemampuan ini dan mengintegrasika
 - **Mendukung**: [Forum Komunitas Aspose](https://forum.aspose.com/c/slides/11)
 
 Kami harap tutorial ini bermanfaat. Selamat membuat kode, dan nikmati penyempurnaan presentasi PowerPoint Anda dengan Aspose.Slides for Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

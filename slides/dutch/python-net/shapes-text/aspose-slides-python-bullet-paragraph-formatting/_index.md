@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python onder de knie krijgen: verbeter uw dia's met opsommingstekens en alinea-opmaak
 
 ## Invoering
@@ -203,11 +198,3 @@ Volgende stappen? Probeer deze vaardigheden te integreren in je projecten of ver
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Begin vandaag nog met het maken van verbluffende presentaties met Aspose.Slides!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

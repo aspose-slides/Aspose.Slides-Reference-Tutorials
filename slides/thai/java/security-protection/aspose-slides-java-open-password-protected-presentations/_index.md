@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเปิดงานนำเสนอที่ป้องกันด้วยรหัสผ่านใน Java ด้วย Aspose.Slides
 
 ## การแนะนำ
@@ -159,11 +154,3 @@ if (pres != null) pres.dispose();
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 เราหวังว่าบทช่วยสอนนี้จะเป็นประโยชน์ หากต้องการเคล็ดลับและเทคนิคเพิ่มเติมเกี่ยวกับการใช้ Aspose.Slides โปรดติดตามบล็อกของเรา!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

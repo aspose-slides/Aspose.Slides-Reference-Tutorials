@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python에서 Aspose.Slides를 사용하여 HTML을 PowerPoint 슬라이드로 가져오는 방법
 오늘날처럼 빠르게 변화하는 세상에서 데이터를 효과적으로 표현하는 것은 매우 중요합니다. 웹 기반 콘텐츠를 세련된 프레젠테이션으로 변환하는 데 어려움을 겪어 본 적이 있으신가요? 이 튜토리얼에서는 Aspose.Slides for Python을 사용하여 HTML 텍스트를 PowerPoint 슬라이드로 가져오는 방법을 안내합니다. 서식의 무결성을 유지하면서 시간과 노력을 절약할 수 있습니다.
 ## 배울 내용:
@@ -124,11 +119,3 @@ Aspose.Slides를 사용할 때 성능 최적화가 중요합니다.
 - **임시 면허**: [임시 면허를 받으세요](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 이 가이드를 활용하면 HTML 콘텐츠를 활용하여 프레젠테이션의 완성도를 높일 수 있습니다. 즐거운 프레젠테이션 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

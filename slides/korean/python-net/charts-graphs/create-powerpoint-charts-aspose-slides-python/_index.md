@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint에서 차트를 만들고 조작하는 방법
 
 PowerPoint 프레젠테이션에서 시각적으로 매력적인 차트를 만들면 데이터 표현을 크게 향상시켜 복잡한 정보를 효과적으로 전달하는 것이 더 쉬워집니다. 강력한 라이브러리를 통해 **Python용 Aspose.Slides**Python 스크립트 내에서 직접 차트 생성 및 조작을 자동화할 수 있습니다. 이 튜토리얼에서는 클러스터형 세로 막대형 차트를 만들고, 계열 데이터 포인트를 추가하고, 다음과 같은 속성을 사용자 지정하는 방법을 안내합니다. `invert_if_negative`.
@@ -168,11 +163,3 @@ A: 방문하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11) 
 - **임시 면허:** [임시 면허 취득](https://purchase.aspose.com/temporary-license/)
 
 이러한 리소스와 이 튜토리얼에서 얻은 지식을 활용하면 Python용 Aspose.Slides를 사용하여 역동적인 프레젠테이션을 제작할 준비가 된 것입니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

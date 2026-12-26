@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man öppnar och visar PowerPoint-dokumentegenskaper med hjälp av Aspose.Slides i Python
 
 ## Introduktion
@@ -163,11 +158,3 @@ Som nästa steg, överväg att utforska fler funktioner i Aspose.Slides eller in
 - **Gratis provperiod**Börja med en gratis provperiod på [Asposes lanseringssida](https://releases.aspose.com/slides/python-net/)
 - **Tillfällig licens**: Skaffa ett tillfälligt körkort [här](https://purchase.aspose.com/temporary-license/)
 - **Stöd**För hjälp, besök [Aspose supportforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

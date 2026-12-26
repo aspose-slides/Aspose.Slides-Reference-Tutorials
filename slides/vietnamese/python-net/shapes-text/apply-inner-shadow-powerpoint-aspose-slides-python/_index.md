@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Áp dụng Inner Shadow trong PowerPoint bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -186,11 +181,3 @@ A5: Sử dụng `pres.save()` phương pháp có đường dẫn tệp và đị
 - **Mua**: [Mua Aspose.Slides](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí**: [Bản dùng thử miễn phí của Aspose](https://releases.aspose.com/slides/python-net/)
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

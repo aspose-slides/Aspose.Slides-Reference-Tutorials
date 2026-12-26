@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Invertovat, pokud je záporné pro jednotlivé série v Javě Slides
-
 
 ## Úvod do inverze negativního kritéria pro jednotlivé řady v Javě Slides
 
@@ -139,11 +132,3 @@ Ano, vzhled invertovaných datových bodů si můžete přizpůsobit. Aspose.Sli
 ### Kde mohu získat přístup k dokumentaci k Aspose.Slides pro Javu?
 
 Dokumentaci k Aspose.Slides pro Javu naleznete na adrese [zde](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

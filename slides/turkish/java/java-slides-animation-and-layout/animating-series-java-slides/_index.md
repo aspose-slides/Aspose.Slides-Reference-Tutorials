@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Seri Animasyonu
-
 
 ## Java için Aspose.Slides'da Seri Animasyonuna Giriş
 
@@ -133,11 +126,3 @@ Adım 3'teki döngüyü genişleterek grafiğinizdeki tüm seriler için animasy
 ### Animasyon süresini ve gecikmesini nasıl özelleştirebilirim?
 
 Animasyon efektlerindeki özellikleri ayarlayarak animasyon süresini ve gecikmesini özelleştirebilirsiniz. Kullanılabilir özelleştirme seçenekleri hakkında ayrıntılar için Aspose.Slides for Java belgelerine bakın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

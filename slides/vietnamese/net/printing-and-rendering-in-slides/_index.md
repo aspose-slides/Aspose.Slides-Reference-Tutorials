@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # In và Kết xuất trong Slides
-
 
 ## Giới thiệu:
 
@@ -49,11 +42,3 @@ Tìm hiểu cách cải thiện slide thuyết trình của bạn bằng Aspose.
 Tìm hiểu cách in các slide cụ thể từ bản trình bày PowerPoint bằng Aspose.Slides cho .NET. Hướng dẫn từng bước của chúng tôi bao gồm cài đặt, tùy chỉnh và xử lý ngoại lệ, cung cấp một cách liền mạch để tự động hóa các tác vụ PowerPoint.
 ### [Hỗ trợ chữ ký số trong Aspose.Slides](./digital-signature-support/)
 Tăng cường bảo mật bài thuyết trình bằng chữ ký số sử dụng Aspose.Slides cho .NET. Tìm hiểu cách thêm và xác minh chữ ký trong PowerPoint từng bước.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

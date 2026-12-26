@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment implémenter Aspose.Slides en Python : créer des graphiques de classeur externes dans PowerPoint
 
 ## Introduction
@@ -186,11 +181,3 @@ Prêt à tester cette solution ? Plongez dans le code et commencez à créer de
 
 5. **Comment obtenir une licence temporaire pour un accès complet aux fonctionnalités ?**
    - Visite [Page de licence temporaire d'Aspose](https://purchase.aspose.com/temporary-license/) pour en demander un, en accordant un délai supplémentaire pour évaluer les capacités du produit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

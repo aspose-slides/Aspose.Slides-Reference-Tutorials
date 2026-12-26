@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PythonでAspose.Slidesを使用してPowerPointファイルにカスタムプロパティを追加する方法
 ## 導入
 作成者の詳細やバージョン追跡など、詳細なカスタマイズされたメタデータを必要とする PowerPoint プレゼンテーションの管理は困難な場合があります。 **Python 用 Aspose.Slides** PowerPointファイルにカスタムドキュメントプロパティをシームレスに追加することで、この作業を簡素化します。この強力なライブラリを活用することで、プレゼンテーション管理タスクを簡単に自動化およびカスタマイズできます。
@@ -122,11 +117,3 @@ Aspose.Slides を使用する場合は、次のヒントを考慮してくださ
 - [無料トライアル](https://releases.aspose.com/slides/python-net/)
 - [一時ライセンスの取得](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

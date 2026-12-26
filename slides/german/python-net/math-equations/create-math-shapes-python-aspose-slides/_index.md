@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen Sie mathematische Formen in Python mit Aspose.Slides: Ein Entwicklerhandbuch
 
 ## Einführung
@@ -178,11 +173,3 @@ Sie verfügen nun über eine solide Grundlage für die Erstellung und Bearbeitun
 - **Kostenlose Testversion**: [Testen Sie Aspose.Slides kostenlos](https://releases.aspose.com/slides/python-net/)
 - **Temporäre Lizenz**: [Fordern Sie eine temporäre Lizenz an](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Forum-Support](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

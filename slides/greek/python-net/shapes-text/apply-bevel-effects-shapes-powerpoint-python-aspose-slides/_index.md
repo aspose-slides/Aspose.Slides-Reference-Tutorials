@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εφαρμόσετε εφέ λοξοτομής σε σχήματα στο PowerPoint χρησιμοποιώντας Aspose.Slides και Python
 
 ## Εισαγωγή
@@ -175,11 +170,3 @@ pres.save(f"{directory}/shapes_apply_bevel_effects_out.pptx")
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
 
 Ξεκινήστε να εξερευνάτε τις τεράστιες δυνατότητες του Aspose.Slides για Python και αναβαθμίστε τις παρουσιάσεις σας σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

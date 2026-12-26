@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Animuj tekst według liter w programie PowerPoint za pomocą Aspose.Slides .NET
 
 ## Wstęp
@@ -156,11 +151,3 @@ Animowanie tekstu litera po literze za pomocą Aspose.Slides dla .NET może znac
 - **Bezpłatna wersja próbna**:Wypróbuj funkcje za pomocą bezpłatnej wersji próbnej na [Aspose Bezpłatna wersja próbna](https://releases.aspose.com/slides/net/).
 - **Licencja tymczasowa**: Złóż wniosek tutaj: [Licencja tymczasowa Aspose](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie**: Potrzebujesz pomocy? Skontaktuj się z nami [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

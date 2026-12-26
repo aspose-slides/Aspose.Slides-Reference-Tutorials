@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So richten Sie Kopf- und Fußzeilen für Notizenfolien in Java mit Aspose.Slides ein
 
 Willkommen zu dieser umfassenden Anleitung zum Einrichten von Kopf- und Fußzeilen für Notizenfolien mit Aspose.Slides für Java. Egal, ob Sie Präsentationen für Ihr Team oder Ihre Kunden vorbereiten – konsistente Kopf- und Fußzeileninformationen auf allen Folien können die Professionalität Ihrer Dokumente deutlich steigern.
@@ -177,11 +172,3 @@ A: Optimieren Sie die Leistung, indem Sie nur die erforderlichen Folien laden un
 - **Herunterladen**: [Aspose.Slides für Java-Releases](https://releases.aspose.com/slides/java/)
 - **Kaufen**: [Aspose.Slides kaufen](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion**: [Testen Sie Aspose.Slides kostenlos](https://releases.aspose.com/slides/java/download)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

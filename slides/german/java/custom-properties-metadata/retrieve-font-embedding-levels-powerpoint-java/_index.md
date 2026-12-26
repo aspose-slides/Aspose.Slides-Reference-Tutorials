@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschen Sie die Ebenen der Schriftarteinbettung in PowerPoint mit Java
 ## Einführung
 Die korrekte Darstellung Ihrer Schriftarten auf verschiedenen Geräten und Plattformen beim Teilen von PowerPoint-Präsentationen kann eine Herausforderung sein. Diese Anleitung zeigt, wie Sie die Schriftarteneinbettungsebenen einer PowerPoint-Datei mit Aspose.Slides für Java abrufen, einer leistungsstarken Bibliothek für die Dokumentverarbeitung.
@@ -133,11 +128,3 @@ Beachten Sie beim Arbeiten mit Aspose.Slides für Java diese Tipps zur Leistungs
 ## Abschluss
 In diesem Tutorial haben Sie gelernt, wie Sie die Schriftarteneinbettungsebene in PowerPoint mithilfe von Aspose.Slides für Java und anderen Funktionen zur Schriftartenverwaltung abrufen. Durch das Verständnis dieser Techniken können Sie sicherstellen, dass Ihre Präsentationen auf verschiedenen Plattformen einheitlich aussehen und die Lizenzanforderungen erfüllen.
 Um die Funktionen noch weiter zu erkunden, können Sie sich mit den erweiterten Funktionen von Aspose.Slides befassen oder mit der Integration dieser Funktionalität in größere Dokumentverarbeitungs-Workflows experimentieren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

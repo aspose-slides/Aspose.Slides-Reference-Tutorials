@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحويل عروض PowerPoint إلى ملفات PDF بخطوط غير مدعومة باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -170,11 +165,3 @@ def create_and_save_presentation():
    - نعم، يدعم Aspose.Slides تنسيقات التصدير المختلفة مثل PPTX وXLSX والمزيد.
 4. **ماذا لو كان العرض التقديمي الخاص بي يحتوي على صور أو ملفات الوسائط المتعددة؟**
    - يتعامل Aspose.Slides بكفاءة مع الوسائط المضمنة داخل العروض التقديمية أثناء التحويل.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

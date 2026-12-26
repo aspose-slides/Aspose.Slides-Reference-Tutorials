@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Klonovat snímek v rámci stejné prezentace
 
 ## Zavedení
@@ -75,11 +69,3 @@ Ano, bezplatnou zkušební verzi Aspose.Slides pro Javu si můžete vyžádat na
 Dokumentace k Aspose.Slides pro Javu je k dispozici na [Webové stránky Aspose](https://reference.aspose.com/slides/java/).
 ### Jak si mohu zakoupit Aspose.Slides pro Javu?
 Aspose.Slides pro Javu si můžete zakoupit na adrese [stránka nákupu](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

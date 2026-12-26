@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen Sie mehrstufige Aufzählungszeichen in Java PowerPoint
 
 ## Einführung
@@ -117,11 +111,3 @@ Aspose.Slides generiert Präsentationen, die mit Microsoft PowerPoint 2007 und h
 Ja, Aspose.Slides bietet APIs zur Automatisierung der Erstellung, Änderung und Bearbeitung von PowerPoint-Präsentationen.
 ### Wo erhalte ich Support für Aspose.Slides für Java?
 Sie erhalten Unterstützung von der Aspose.Slides-Community und Experten unter [Aspose.Slides Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

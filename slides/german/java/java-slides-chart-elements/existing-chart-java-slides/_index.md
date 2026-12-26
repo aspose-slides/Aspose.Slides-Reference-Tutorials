@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vorhandenes Diagramm in Java-Folien
-
 
 ## Einführung in vorhandene Diagramme in Java-Folien mit Aspose.Slides für Java
 
@@ -192,11 +185,3 @@ Um Seriennamen zu ändern, verwenden Sie `fact.getCell(worksheetIndex, columnInd
 ### Gibt es eine Möglichkeit, eine Reihe aus dem Diagramm zu entfernen?
 
 Ja, Sie können eine Serie aus dem Diagramm entfernen, indem Sie das `chart.getChartData().getSeries().removeAt(index)` Methode, wobei `index` ist der Index der Serie, die Sie entfernen möchten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

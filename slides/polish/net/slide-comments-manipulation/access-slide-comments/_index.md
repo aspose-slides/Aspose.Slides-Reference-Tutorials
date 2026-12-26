@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dostęp do komentarzy slajdów za pomocą Aspose.Slides
-
 
 świecie dynamicznych i interaktywnych prezentacji zarządzanie komentarzami w slajdach może być kluczową częścią procesu współpracy. Aspose.Slides for .NET zapewnia solidne i wszechstronne rozwiązanie do uzyskiwania dostępu i manipulowania komentarzami do slajdów, usprawniając przepływ pracy nad prezentacją. W tym przewodniku krok po kroku zagłębimy się w proces uzyskiwania dostępu do komentarzy do slajdów za pomocą Aspose.Slides for .NET.
 
@@ -120,11 +113,3 @@ Dostęp do dokumentacji można uzyskać pod adresem [odniesienie.aspose.com/slid
 
 ### Czy mogę kupić licencję na Aspose.Slides dla platformy .NET?
 Tak, możesz zakupić licencję na Aspose.Slides dla .NET od [ten link](https://purchase.aspose.com/buy) aby w pełni wykorzystać potencjał biblioteki w swoich projektach.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

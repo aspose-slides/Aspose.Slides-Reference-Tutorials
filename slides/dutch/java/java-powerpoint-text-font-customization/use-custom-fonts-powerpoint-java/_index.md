@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gebruik aangepaste lettertypen in PowerPoint met Java
 
 ## Invoering
@@ -78,11 +72,3 @@ Zorg ervoor dat u over de juiste licenties beschikt voor het distribueren van aa
 Aspose.Slides voor Java ondersteunt het gebruik van een groot aantal aangepaste lettertypen en er is geen inherente limiet opgelegd door de bibliotheek.
 ### Kan ik aangepaste lettertypen rechtstreeks in het PowerPoint-bestand insluiten met Aspose.Slides voor Java?
 Ja, met Aspose.Slides voor Java kunt u aangepaste lettertypen in het presentatiebestand zelf insluiten, zodat deze naadloos kunnen worden verspreid.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání nadřazených komentářů ke snímku pomocí Aspose.Slides
-
 
 Hledáte způsob, jak vylepšit své prezentace v PowerPointu interaktivními funkcemi? Aspose.Slides pro .NET vám umožňuje vkládat komentáře a odpovědi, čímž vytváříte dynamický a poutavý zážitek pro vaše publikum. V tomto podrobném tutoriálu vám ukážeme, jak přidat nadřazené komentáře k snímkům pomocí Aspose.Slides pro .NET. Pojďme se do toho pustit a prozkoumat tuto skvělou funkci.
 
@@ -168,11 +161,3 @@ Aspose.Slides pro .NET je navržen pro práci s širokou škálou verzí PowerPo
 
 ### Existují nějaké možnosti licencování pro Aspose.Slides pro .NET?
 Ano, možnosti licencování, včetně dočasných licencí, si můžete prohlédnout na webových stránkách Aspose. [zde](https://purchase.aspose.com/buy) nebo vyzkoušejte bezplatnou zkušební verzi [zde](https://releases.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

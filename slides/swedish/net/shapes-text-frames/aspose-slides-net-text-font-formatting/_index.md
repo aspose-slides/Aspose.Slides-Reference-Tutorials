@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Behärska text- och teckensnittsformatering i presentationer med Aspose.Slides för .NET
 
 dagens digitala tidsålder är det avgörande att skapa visuellt tilltalande presentationer – oavsett om det gäller affärsmöten, föreläsningar eller personliga projekt. Effektiv presentationsdesign hänger ofta på möjligheten att formatera text i former som rektanglar eller cirklar. Den här handledningen guidar dig genom hur du använder **Aspose.Slides för .NET** för att förbättra dina bilder med anpassad text och teckensnitt.
@@ -204,11 +199,3 @@ Utforska vidare genom att experimentera med ytterligare funktioner som animation
 - [Köp en licens](https://purchase.aspose.com/buy)
 - [Gratis provversion](https://releases.aspose.com/slides/net/)
 - [Ansökan om tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

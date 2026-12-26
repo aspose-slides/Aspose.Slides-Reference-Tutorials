@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte formátovanou elipsu v PowerPointu
 
 ## Zavedení
@@ -103,11 +97,3 @@ Ano, Aspose.Slides je komerční produkt a pro plnou funkčnost potřebujete lic
 Podrobnou dokumentaci k souboru Aspose.Slides pro Javu naleznete zde. [stránka s dokumentací](https://reference.aspose.com/slides/java/).
 ### Je k dispozici podpora pro Aspose.Slides?
 Ano, Aspose nabízí podporu prostřednictvím svých [forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

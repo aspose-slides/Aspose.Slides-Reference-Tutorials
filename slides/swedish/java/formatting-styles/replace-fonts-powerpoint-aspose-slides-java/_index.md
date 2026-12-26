@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man ersätter teckensnitt i PowerPoint-presentationer med hjälp av Aspose.Slides Java
 
 ## Introduktion
@@ -169,11 +164,3 @@ Vi uppmuntrar dig att prova att implementera den här lösningen i dina projekt!
 - **Stöd**: https://forum.aspose.com/c/slides/11
 
 Kontakta gärna Aspose-forumet om du har några frågor eller behöver hjälp!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

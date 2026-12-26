@@ -7,14 +7,7 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java Slides 中的 XPS 选项进行转换
-
 
 ## Java 幻灯片中使用 XPS 选项进行转换的简介
 
@@ -122,12 +115,3 @@ finally
 ### 使用 Aspose.Slides for Java 时如何处理异常？
 
 要处理异常，您可以在使用 Aspose.Slides 时在代码周围使用 try-catch 块。有关具体的异常处理指南，请参阅文档。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

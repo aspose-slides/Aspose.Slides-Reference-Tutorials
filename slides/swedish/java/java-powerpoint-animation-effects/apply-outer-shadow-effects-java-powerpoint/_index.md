@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använda yttre skuggeffekter i Java PowerPoint
 
 ## Introduktion
@@ -122,11 +116,3 @@ Ja, du kan använda Aspose.Slides för Java med vilken Java IDE som helst, som I
 Du kan få ett tillfälligt körkort från [Asposes webbplats](https://purchase.aspose.com/temporary-license/).
 ### Var kan jag hitta fler exempel och dokumentation för Aspose.Slides?
 Du hittar fler exempel och detaljerad dokumentation på [Dokumentationssida för Aspose.Slides](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

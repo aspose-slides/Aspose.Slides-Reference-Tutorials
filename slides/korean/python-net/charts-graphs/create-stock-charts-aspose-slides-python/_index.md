@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python에서 Aspose.Slides를 사용하여 주식 차트 만들기
 
 오늘날 데이터 중심 사회에서 재무 정보를 시각화하는 것은 정보에 기반한 의사 결정을 내리는 데 매우 중요합니다. 투자 기회를 제시하든 시장 동향을 분석하든, 주식 차트는 복잡한 데이터 세트를 명확하고 간결하게 표현하는 방법을 제공합니다. 이 단계별 가이드는 Python의 강력한 Aspose.Slides 라이브러리를 사용하여 주식 차트를 만드는 방법을 안내합니다.
@@ -162,11 +157,3 @@ Aspose.Slides for Python을 사용하여 주식 차트를 만드는 것은 재�
 - [라이센스 구매](https://purchase.aspose.com/buy)
 - [무료 체험판 및 임시 라이센스](https://releases.aspose.com/slides/python-net/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

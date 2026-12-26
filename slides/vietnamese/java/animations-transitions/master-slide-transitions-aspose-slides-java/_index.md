@@ -54,11 +54,6 @@ url: /vi/java/animations-transitions/master-slide-transitions-aspose-slides-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển Động Slide Chủ Đạo trong Java Sử Dụng Aspose.Slides
 
 **Thể loại**: Animations & Transitions  
@@ -184,12 +179,3 @@ Bạn bây giờ đã biết **how to set transitions** trong PowerPoint bằng 
 - [Tạo Powerpoint Động Java – Hướng Dẫn Các Loại Hoạt Ảnh Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [aspose slides maven - Thành Thạo Các Hoạt Ảnh Slide Nâng Cao trong Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [Tạo Bản Trình Chiếu Lập Trình Trong Java - Tự Động Hóa Các Chuyển Động PowerPoint với Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

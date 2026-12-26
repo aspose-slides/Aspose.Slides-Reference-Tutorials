@@ -7,12 +7,6 @@ weight: 11
 url: /java/java-powerpoint-table-manipulation/split-cells-powerpoint-table-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Split Cells in PowerPoint Table using Java
 
 ## Introduction
@@ -103,11 +97,3 @@ Yes, you can get a free trial from [here](https://releases.aspose.com/).
 You can get support from the Aspose.Slides forum [here](https://forum.aspose.com/c/slides/11).
 ### Can I obtain a temporary license for Aspose.Slides for Java?
 Yes, you can get a temporary license from [here](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

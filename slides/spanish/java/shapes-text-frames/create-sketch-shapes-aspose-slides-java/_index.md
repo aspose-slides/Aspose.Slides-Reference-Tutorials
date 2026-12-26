@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear estilos de boceto en PowerPoint con Aspose.Slides para Java
 
 ## Introducción
@@ -200,11 +195,3 @@ Para optimizar el rendimiento al utilizar Aspose.Slides:
 - **Documentación**:Explora guías detalladas en [Documentación de Aspose.Slides](https://reference.aspose.com/slides/java/).
 - **Descargar**: Obtenga la última versión de [Lanzamientos de Aspose](https://releases.aspose.com/slides/java/).
 - **Compra**:Comprar una licencia para uso comercial.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

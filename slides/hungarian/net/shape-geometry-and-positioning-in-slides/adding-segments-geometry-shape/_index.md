@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vizualizációk elsajátítása - Szegmensek hozzáadása Aspose.Slides segítségével .NET-ben
 
 ## Bevezetés
@@ -80,11 +74,3 @@ Látogassa meg a [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11) a 
 Fedezze fel a [dokumentáció](https://reference.aspose.com/slides/net/) átfogó útmutatókért és példákért.
 ### Kipróbálhatom ingyen az Aspose.Slides-t vásárlás előtt?
 Igen, letölthetsz egy ingyenes próbaverziót innen [itt](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

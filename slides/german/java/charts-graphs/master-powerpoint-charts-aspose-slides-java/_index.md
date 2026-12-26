@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-Diagramme in Java meistern: Aspose.Slides für dynamische Präsentationsverbesserungen
 
 ## Einführung
@@ -187,11 +182,3 @@ Für weiteres Lernen und Unterstützung:
 - **Kauf & Lizenzierung:** [Aspose.Slides kaufen](https://purchase.aspose.com/buy) oder [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Kostenlose Testversion:** [Jetzt testen](https://releases.aspose.com/slides/java/)
 - **Unterstützung:** [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

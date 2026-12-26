@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как получить фон слайдов в PowerPoint с помощью Aspose.Slides для Java
 
 Добро пожаловать в это всеобъемлющее руководство по извлечению значений фона слайда из презентаций PowerPoint с помощью Aspose.Slides для Java. Независимо от того, автоматизируете ли вы отчеты, создаете динамические презентации или просто интересуетесь программным управлением файлами PowerPoint, это руководство поможет вам освоить извлечение необходимой информации слайда.
@@ -162,11 +157,3 @@ if (effBackground.getFillFormat().getFillType() == FillType.Solid) {
 - [Форум поддержки](https://forum.aspose.com/c/slides/11)
 
 Начните свой путь по автоматизации и улучшению презентаций PowerPoint с помощью Aspose.Slides для Java уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

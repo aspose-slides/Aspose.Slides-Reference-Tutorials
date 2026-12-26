@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dodawanie animowanych kształtów w prezentacjach przy użyciu Aspose.Slides dla .NET
 
 ## Wstęp
@@ -223,11 +218,3 @@ Teraz powinieneś być wyposażony w wiedzę, aby tworzyć katalogi, dodawać ks
 
 5. **Gdzie mogę znaleźć więcej materiałów i pomocy dotyczących Aspose.Slides?**
    - Odwiedź [Forum społeczności Aspose](https://forum.aspose.com/c/slides/11) aby zadawać pytania i dzielić się doświadczeniami z innymi użytkownikami.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

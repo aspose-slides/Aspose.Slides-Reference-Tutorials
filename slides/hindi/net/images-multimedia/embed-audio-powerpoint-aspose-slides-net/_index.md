@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET का उपयोग करके PowerPoint स्लाइड्स में ऑडियो कैसे एम्बेड करें: एक संपूर्ण गाइड
 
 ## परिचय
@@ -176,11 +171,3 @@ Aspose.Slides को अन्य प्रणालियों, जैसे C
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
 
 इस व्यापक गाइड का पालन करके, अब आप अपनी परियोजनाओं में .NET के लिए Aspose.Slides का लाभ उठाने और इमर्सिव पावरपॉइंट प्रेजेंटेशन बनाने के लिए तैयार हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

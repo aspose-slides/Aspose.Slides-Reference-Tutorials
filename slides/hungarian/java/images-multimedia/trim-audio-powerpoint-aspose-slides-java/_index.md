@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hang vágása PowerPointban az Aspose.Slides for Java használatával
 
 Javítsa PowerPoint-bemutatóit hangklipek hatékony vágásával az Aspose.Slides for Java segítségével. Akár vállalati prezentációkat, akár oktatási anyagokat készít, a hanganyagok zökkenőmentes kezelése kulcsfontosságú a közönség elköteleződésének fenntartásához.
@@ -163,11 +158,3 @@ V: Látogatás [Aspose weboldala](https://purchase.aspose.com/temporary-license/
 - **Támogatás:** Látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/slides/11) a közösségi és hivatalos támogatásért.
 
 Most, hogy felkészültél, magabiztosan vághatsz hangklippeket a PowerPoint-bemutatókban az Aspose.Slides for Java segítségével. Jó prezentálást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

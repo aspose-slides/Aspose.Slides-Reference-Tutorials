@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como criar e configurar slides usando Aspose.Slides para .NET
 
 ## Introdução
@@ -209,11 +204,3 @@ Neste tutorial, exploramos como criar e configurar slides usando o Aspose.Slides
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
 
 Sinta-se à vontade para entrar em contato pelo fórum do Aspose se tiver mais dúvidas ou encontrar desafios específicos. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn từng bước: Tạo biểu đồ hình tròn với Aspose.Slides .NET
 
 ## Giới thiệu
@@ -192,11 +187,3 @@ Cuối cùng, lưu bài thuyết trình của bạn vào một thư mục đư�
 ```csharp
 pres.Save(dataDir + "chart.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

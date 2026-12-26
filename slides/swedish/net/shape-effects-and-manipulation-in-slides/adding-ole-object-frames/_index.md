@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägga till OLE-objektramar till presentationer med Aspose.Slides
 
 ## Introduktion
@@ -92,11 +86,3 @@ A: Ja, Aspose.Slides stöder de senaste PowerPoint-filformaten, inklusive PPTX.
 A: Absolut, du kan justera storleken, positionen och andra egenskaper för OLE-objektramen enligt dina önskemål.
 ### F: Var kan jag söka hjälp om jag stöter på problem under implementeringen?
 A: Besök [Aspose.Slides-forum](https://forum.aspose.com/c/slides/11) för stöd och vägledning från samhället.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

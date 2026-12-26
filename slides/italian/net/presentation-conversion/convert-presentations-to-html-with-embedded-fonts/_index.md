@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converti le presentazioni in HTML con i font incorporati
-
 
 Nell'era digitale odierna, condividere presentazioni e documenti online è diventata una pratica comune. Tuttavia, una sfida che si presenta spesso è garantire che i font vengano visualizzati correttamente durante la conversione delle presentazioni in HTML. Questo tutorial passo passo vi guiderà attraverso il processo di utilizzo di Aspose.Slides per .NET per convertire le presentazioni in HTML con font incorporati, garantendo che i vostri documenti abbiano l'aspetto desiderato.
 
@@ -128,12 +121,3 @@ Sì, Aspose.Slides per .NET supporta un'ampia gamma di formati di output, inclus
 ### 5. Dove posso trovare risorse aggiuntive e supporto per Aspose.Slides per .NET?
 
 È possibile accedere a una vasta gamma di risorse, tra cui la documentazione, su [Riferimento API Aspose.Slides per .NET](https://reference.aspose.com/slides/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

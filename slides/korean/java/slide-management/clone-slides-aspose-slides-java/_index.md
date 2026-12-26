@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java를 사용하여 Java 프레젠테이션에서 슬라이드를 복제하는 방법
 
 ## 소개
@@ -167,11 +162,3 @@ destPres.save(dataDir + "/CloneSlideToEnd_out.pptx", com.aspose.slides.SaveForma
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for Java를 사용하여 오늘부터 프레젠테이션 관리를 강화해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

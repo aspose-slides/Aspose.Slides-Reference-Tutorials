@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser le contrôle de l'encre dans les exportations PDF avec Aspose.Slides pour Python
 
 ## Introduction
@@ -156,11 +151,3 @@ En maîtrisant le contrôle de l'encre avec Aspose.Slides pour Python, vous pouv
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Expérimentez ces fonctionnalités et explorez les autres possibilités offertes par Aspose.Slides pour Python. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

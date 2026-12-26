@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här tar du bort anteckningar från alla bilder med Aspose.Slides .NET
 
 ## Introduktion
@@ -173,11 +168,3 @@ Redo att testa det? Implementera lösningen i ditt nästa projekt för förbätt
 - **Köpa**För en kommersiell licens, besök [Aspose köpsida](https://purchase.aspose.com/buy).
 - **Gratis provperiod**Börja med en testperiod för att utvärdera funktioner på [Aspose Slides-utgåvor](https://releases.aspose.com/slides/net/).
 - **Tillfällig licens**Få en kostnadsfri tillfällig licens från [Aspose tillfällig licenssida](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

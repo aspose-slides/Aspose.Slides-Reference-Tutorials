@@ -71,10 +71,6 @@ url: /pl/java/animations-transitions/master-aspose-slides-java-morph-transitions
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać przejście morph przy użyciu Aspose.Slides for Java
 
 ## Wprowadzenie
@@ -254,8 +250,6 @@ O: Zbadaj dodatkowe właściwości `IMorphTransition` takie jak `MorphType.ByCha
 **Testowano z:** Aspose.Slides 25.4 for Java  
 **Autor:** Aspose  
 
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -274,10 +268,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 - [Jak tworzyć przejścia PowerPoint przy użyciu Aspose.Slides for Java | Przewodnik krok po kroku](/slides/java/animations-transitions/master-slide-transitions-powerpoint-aspose-slides-java/)
 - [Tworzenie dynamicznego PowerPoint w Javie – Przewodnik po typach animacji Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [Programowe tworzenie prezentacji w Javie – Automatyzacja przejść PowerPoint przy użyciu Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

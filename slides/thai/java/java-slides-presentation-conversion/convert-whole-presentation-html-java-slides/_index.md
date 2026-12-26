@@ -7,14 +7,7 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงงานนำเสนอทั้งหมดเป็น HTML ใน Java Slides
-
 
 ## บทนำการแปลงงานนำเสนอทั้งหมดเป็น HTML ใน Java Slides
 
@@ -125,11 +118,3 @@ finally
 ### ฉันสามารถแปลงสไลด์เฉพาะแทนการนำเสนอทั้งหมดได้ไหม
 
 ใช่ คุณสามารถแปลงสไลด์ที่ต้องการได้โดยเลือกสไลด์เหล่านั้นในโค้ดก่อนบันทึกการนำเสนอ วิธีนี้ช่วยให้คุณควบคุมได้ว่าสไลด์ใดจะถูกแปลงเป็น HTML
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

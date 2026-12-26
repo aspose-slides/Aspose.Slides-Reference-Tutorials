@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้คุณสมบัติฟอนต์ย่อหน้าใน PowerPoint ด้วย Aspose.Slides สำหรับ Python
 
 เพิ่มประสิทธิภาพการนำเสนอ PowerPoint ของคุณด้วยการปรับแต่งแบบอักษรย่อหน้าแบบไดนามิกโดยใช้ Python บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการจัดการคุณสมบัติแบบอักษรย่อหน้าในสไลด์ PowerPoint โดยใช้ไลบรารี Aspose.Slides ที่ทรงพลัง ช่วยให้คุณสร้างการนำเสนอที่น่าสนใจและมีสไตล์มืออาชีพได้อย่างง่ายดาย
@@ -190,11 +185,3 @@ A: ในขณะที่ตัวอย่างนี้แก้ไขส�
 - **ฟอรั่มสนับสนุน**- [การสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 เมื่อคุณได้ทำบทช่วยสอนนี้เสร็จเรียบร้อยแล้ว เริ่มทดลองใช้ Aspose.Slides เพื่อสร้างสรรค์เนื้อหาในการนำเสนอของคุณให้มีชีวิตชีวาขึ้น!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

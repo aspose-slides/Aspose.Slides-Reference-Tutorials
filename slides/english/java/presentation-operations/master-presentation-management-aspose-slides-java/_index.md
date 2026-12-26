@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Presentation Management in Java with Aspose.Slides
 
 ## Introduction
@@ -174,11 +169,3 @@ By mastering these features, you can enhance your Java applications with powerfu
 ## Resources
 - **Documentation:** [Aspose.Slides Java Reference](https://reference.aspose.com/slides/java/)
 - **Download:** [Aspose.Slides Releases](https://releases.aspose.com/slides/java/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

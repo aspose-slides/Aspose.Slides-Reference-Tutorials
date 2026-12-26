@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके किसी प्रेजेंटेशन में पाई चार्ट कैसे बनाएं और जोड़ें
 ## परिचय
 आकर्षक प्रस्तुतियाँ बनाने में अक्सर सिर्फ़ टेक्स्ट से ज़्यादा कुछ शामिल होता है; चार्ट जैसे विज़ुअल तत्व आपके डेटा स्टोरीटेलिंग के प्रभाव को काफ़ी हद तक बढ़ा सकते हैं। अगर आप अपने पावरपॉइंट प्रस्तुतियों में प्रोग्रामेटिक रूप से डायनेमिक पाई चार्ट जोड़ना चाहते हैं, तो **.NET के लिए Aspose.Slides** एक शक्तिशाली उपकरण है जो इस कार्य को सहज और कुशल बनाता है। यह ट्यूटोरियल आपको प्रेजेंटेशन स्लाइड में पाई चार्ट जोड़ने और बाहरी डेटा स्रोतों के साथ इसे कॉन्फ़िगर करने के बारे में मार्गदर्शन करेगा।
@@ -130,11 +125,3 @@ Aspose.Slides को एकीकृत करके, आप विभिन्�
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
 अपने पावरपॉइंट प्रस्तुतियों को बढ़ाने और स्वचालित करने के लिए आज ही अपनी परियोजनाओं में Aspose.Slides को एकीकृत करना शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

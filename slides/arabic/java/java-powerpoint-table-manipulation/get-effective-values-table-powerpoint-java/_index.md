@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على القيم الفعالة للجدول في PowerPoint باستخدام Java
 
 ## مقدمة
@@ -69,11 +63,3 @@ try {
 قم بزيارة منتدى دعم المجتمع [هنا](https://forum.aspose.com/c/slides/11) للحصول على المساعدة.
 ### هل يمكنني شراء ترخيص مؤقت لـ Aspose.Slides لـ Java؟
 نعم يمكنك شراء ترخيص مؤقت [هنا](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

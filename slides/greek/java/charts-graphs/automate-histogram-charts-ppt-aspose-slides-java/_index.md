@@ -62,11 +62,6 @@ url: /el/java/charts-graphs/automate-histogram-charts-ppt-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να προσθέσετε διάγραμμα ιστογράμματος στο PowerPoint με Aspose.Slides
 
 ## Εισαγωγή
@@ -285,17 +280,8 @@ A: Το Aspose.Slides μπορεί να διαβάσει και να γράψε�
 **Δοκιμάστηκε Με:** Aspose.Slides for Java 25.4 (JDK 16)  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Πώς να Προσθέσετε Διαγράμματα στο PowerPoint Χρησιμοποιώντας Aspose.Slides for Java: Οδηγός Βήμα‑Βήμα](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Πώς να προσθέσετε διάγραμμα πίτας στο PowerPoint με Aspose.Slides for Java](/slides/java/charts-graphs/aspose-slides-java-create-pie-chart/)
 - [Κινούμενα Διαγράμματα PowerPoint Χρησιμοποιώντας Aspose.Slides for Java – Οδηγός Βήμα‑Βήμα](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

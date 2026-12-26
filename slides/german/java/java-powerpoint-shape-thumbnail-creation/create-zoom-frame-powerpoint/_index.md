@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zoomrahmen in PowerPoint erstellen
 
 ## Einführung
@@ -121,11 +115,3 @@ Ja, mit Aspose.Slides können Sie verschiedene Eigenschaften von Zoom-Rahmen anp
 Absolut! Sie können Zoom-Frames benutzerdefinierte Bilder hinzufügen, indem Sie Bilddateien lesen und sie der Präsentation hinzufügen.
 ### Wo finde ich weitere Beispiele und Dokumentation?
 Ausführliche Dokumentationen und Beispiele finden Sie auf der [Aspose.Slides für Java-Dokumentationsseite](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

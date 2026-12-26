@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint에서 OLE 개체에서 내장 파일 데이터 추출
-
 
 ## 소개
 Java 프로그래밍 분야에서 PowerPoint 프레젠테이션의 OLE(Object Linking and Embedding) 객체에서 내장 파일 데이터를 추출하는 작업은 특히 문서 관리 또는 데이터 추출 애플리케이션에서 자주 발생하는 작업입니다. Aspose.Slides for Java는 PowerPoint 프레젠테이션을 프로그래밍 방식으로 처리할 수 있는 강력한 솔루션을 제공합니다. 이 튜토리얼에서는 Aspose.Slides for Java를 사용하여 OLE 객체에서 내장 파일 데이터를 추출하는 방법을 살펴보겠습니다.
@@ -95,11 +88,3 @@ Aspose.Slides는 OLE 개체, 차트 등 다양한 내장 개체에서 데이터�
 물론입니다. Aspose.Slides는 내장된 파일 데이터를 추출하는 등의 작업을 자동화하는 포괄적인 API를 제공하여 효율적이고 간소화된 문서 처리가 가능합니다.
 ### Aspose.Slides에 대한 추가 도움이나 지원은 어디에서 받을 수 있나요?
 질문, 기술 지원 또는 커뮤니티 지원이 필요한 경우 Aspose.Slides 포럼을 방문하거나 설명서를 참조하세요. [Aspose.Slides](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

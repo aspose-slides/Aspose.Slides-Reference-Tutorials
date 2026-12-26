@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master-Formausrichtung in PowerPoint mit Aspose.Slides für Python
 
 ## Einführung
@@ -236,11 +231,3 @@ A: Ja, Sie können Formen vertikal oder horizontal ausrichten, entweder einzeln 
 
 **F3: Gibt es eine kostenlose Version?**
 A: Aspose.Slides bietet eine kostenlose Testlizenz zum Ausprobieren der Funktionen an. Für eine langfristige Nutzung wird der Kauf einer Lizenz empfohlen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

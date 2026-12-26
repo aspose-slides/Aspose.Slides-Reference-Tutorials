@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแปลงงานนำเสนอและการประมวลผล PowerPoint
-
 
 Aspose.Slides สำหรับ .NET นำเสนอบทช่วยสอนที่ครอบคลุมสำหรับการประมวลผล PowerPoint ในด้านต่างๆ บทช่วยสอนดังกล่าวเน้นที่การแปลงงานนำเสนอ โดยแนะนำผู้ใช้ตลอดกระบวนการแปลงงานนำเสนอเป็นรูปแบบต่างๆ ได้อย่างราบรื่น บทช่วยสอนนี้จะช่วยให้ผู้พัฒนามีความรู้ในการจัดการการแปลงงานนำเสนออย่างมีประสิทธิภาพและประสิทธิผล ช่วยเพิ่มความสามารถในการสร้างผลลัพธ์ที่หลากหลาย
 
@@ -27,7 +20,6 @@ Aspose.Slides สำหรับ .NET นำเสนอบทช่วยสอ
 
 ## การประมวลผล PowerPoint: 
 ยกระดับความสามารถในการประมวลผล PowerPoint ของคุณด้วยบทช่วยสอน Aspose.Slides สำหรับ .NET ที่ครอบคลุมเทคนิคขั้นสูงมากมาย ค้นพบวิธีจัดการไฟล์ PowerPoint ด้วยโปรแกรม ทำงานซ้ำๆ โดยอัตโนมัติ และเพิ่มประสิทธิภาพเวิร์กโฟลว์การนำเสนอของคุณ ตั้งแต่การดึงข้อมูลไปจนถึงการสร้างเนื้อหาแบบไดนามิก บทช่วยสอนเหล่านี้จะช่วยให้คุณเพิ่มศักยภาพในการประมวลผล PowerPoint ได้สูงสุด
-
 
 ## บทช่วยสอนการแปลงงานนำเสนอ
 ### [การแปลงงานนำเสนอเป็นรูปแบบ TIFF ด้วย Notes](./converting-presentations-to-tiff-format-with-notes/)
@@ -70,11 +62,3 @@ Aspose.Slides สำหรับ .NET นำเสนอบทช่วยสอ
 เรียนรู้วิธีการแปลงงานนำเสนอ PowerPoint เป็นรูปแบบ SWF โดยใช้ Aspose.Slides สำหรับ .NET สร้างเนื้อหาแบบไดนามิกได้อย่างง่ายดาย!
 ### [แปลงงานนำเสนอเป็น PDF ด้วย Progress Update](./convert-presentation-to-pdf-with-progress-update/)
 เรียนรู้วิธีแปลงงานนำเสนอเป็น PDF พร้อมอัปเดตความคืบหน้าโดยใช้ Aspose.Slides สำหรับ .NET คำแนะนำทีละขั้นตอนพร้อมโค้ดต้นฉบับ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

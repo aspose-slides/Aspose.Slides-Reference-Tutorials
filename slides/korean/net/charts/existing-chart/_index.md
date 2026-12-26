@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides를 사용하여 PowerPoint에서 차트 수정하기
 
 Aspose.Slides for .NET은 PowerPoint 프레젠테이션을 프로그래밍 방식으로 만들고 수정할 수 있는 강력한 API를 제공합니다. 이 예제는 Microsoft PowerPoint를 설치하지 않고도 차트 데이터를 업데이트하고, 새 시리즈를 추가하고, 차트 유형을 변경하여 기존 프레젠테이션의 차트를 사용하는 방법을 보여줍니다.
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/charts/existing-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## 설치 지침
 
@@ -45,11 +33,3 @@ Aspose.Slides for .NET은 PowerPoint 프레젠테이션을 프로그래밍 방�
 
 - [.NET용 Aspose.Slides 문서](https://docs.aspose.com/slides/net/)
 - [.NET API 참조용 Aspose.Slides](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

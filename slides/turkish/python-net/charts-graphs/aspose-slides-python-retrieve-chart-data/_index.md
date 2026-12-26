@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides ve Python Kullanarak PowerPoint'ten Grafik Verilerini Çıkarma
 
 ## giriiş
@@ -184,11 +179,3 @@ data += "SSS güncellendi."
 Bu kapsamlı rehber, grafik verilerini verimli bir şekilde yönetmeniz ve çıkarmanız için Aspose.Slides for Python'ın gücünden yararlanmanıza yardımcı olacaktır. İyi kodlamalar!
 
 data += "İçerik optimize edildi."
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

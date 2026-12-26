@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides 마스터하기: 프레젠테이션 슬라이드 만들기 및 사용자 지정
 
 ## 소개
@@ -183,11 +178,3 @@ A: 물론입니다. Aspose.Slides는 Pandas 및 Matplotlib과 같은 데이터 �
 - **다운로드**: [Aspose Slides 릴리스](https://releases.aspose.com/slides/python-net/)
 - **구입**: [Aspose 라이선스 구매](https://purchase.aspose.com/buy)
 - **무료 체험**: [무료 체험판을 시작하세요](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengambil Latar Belakang Slide di PowerPoint dengan Aspose.Slides untuk Java
 
 Selamat datang di panduan lengkap tentang cara mengambil nilai latar belakang slide dari presentasi PowerPoint menggunakan Aspose.Slides untuk Java. Baik Anda mengotomatiskan laporan, membuat presentasi dinamis, atau sekadar ingin tahu tentang pengelolaan file PowerPoint secara terprogram, tutorial ini akan membantu Anda menguasai cara mengekstrak informasi slide yang penting.
@@ -162,11 +157,3 @@ Jelajahi lebih jauh kemampuan Aspose.Slides dengan menyelami lebih dalam [dokume
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
 
 Mulailah perjalanan Anda untuk mengotomatiskan dan menyempurnakan presentasi PowerPoint dengan Aspose.Slides untuk Java hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Aspose.Slides untuk Python: Memodifikasi Kontrol ActiveX PowerPoint
 
 Dalam lanskap digital yang dinamis saat ini, penyesuaian presentasi Microsoft PowerPoint sangat penting untuk membuat konten yang menarik. Baik Anda sedang mengembangkan modul pelatihan interaktif atau menyempurnakan presentasi bisnis dengan kemampuan input pengguna, memodifikasi kontrol ActiveX PowerPoint dapat meningkatkan fungsionalitas presentasi Anda secara signifikan. Tutorial ini membahas penggunaan Aspose.Slides untuk Python guna mengubah teks TextBox dan keterangan tombol, mengganti gambar, mengubah posisi, atau menghapus kontrol ActiveX dari slide.
@@ -191,11 +186,3 @@ Dengan mengikuti panduan ini, Anda dapat memodifikasi kontrol PowerPoint ActiveX
 - "Aspose.Slides untuk Python"
 - "Ubah teks TextBox di PowerPoint"
 - "Ganti gambar dalam kontrol ActiveX"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

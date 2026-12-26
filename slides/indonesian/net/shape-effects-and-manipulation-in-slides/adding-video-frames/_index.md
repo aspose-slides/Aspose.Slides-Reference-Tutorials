@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial Menambahkan Bingkai Video dengan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -75,11 +69,3 @@ Tentu saja! Anda memiliki kendali penuh atas opsi pemutaran, seperti mode pemuta
 Ya, Anda dapat menjelajahi kemampuan Aspose.Slides untuk .NET dengan mengunduh versi uji coba [Di Sini](https://releases.aspose.com/).
 ### Q5: Di mana saya dapat menemukan dukungan untuk Aspose.Slides untuk .NET?
 Untuk pertanyaan atau bantuan, kunjungi [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

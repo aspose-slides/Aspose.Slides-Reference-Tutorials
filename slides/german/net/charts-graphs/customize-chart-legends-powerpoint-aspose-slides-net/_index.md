@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So legen Sie benutzerdefinierte Legendenoptionen in PowerPoint-Diagrammen mit Aspose.Slides für .NET fest
 
 ## Einführung
@@ -178,11 +173,3 @@ Das Anpassen von Diagrammlegenden mit Aspose.Slides für .NET kann die visuelle 
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
 
 Mit den Funktionen von Aspose.Slides für .NET verwandeln Sie Ihre PowerPoint-Präsentationen in dynamische und informative Darstellungen. Experimentieren Sie noch heute!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

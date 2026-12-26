@@ -68,10 +68,6 @@ url: /fr/java/charts-graphs/create-box-and-whisker-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un diagramme en boîte java avec Aspose.Slides pour PowerPoint
 
 Dans ce guide, vous **créerez un diagramme en boîte java** avec Aspose.Slides, puis intégrerez le graphique directement dans une diapositive PowerPoint. Générer des graphiques boîte‑et‑moustaches de façon programmatique vous permet de transformer des données statistiques brutes en visualisations claires sans quitter votre code Java. Si vous devez automatiser la génération de rapports PowerPoint, Aspose.Slides pour Java offre une API fiable et haute performance.
@@ -307,11 +303,3 @@ En suivant ce guide, vous êtes maintenant capable de générer programmatique d
 - [How to Add Chart to PowerPoint Using Aspose.Slides for Java: A Step‑By‑Step Guide](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Java create powerpoint chart using Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-chart-manipulation/)
 - [Add animation to PowerPoint chart using Aspose.Slides for Java – A Step‑by‑Step Guide](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

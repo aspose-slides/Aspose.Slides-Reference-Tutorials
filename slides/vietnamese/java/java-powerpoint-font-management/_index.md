@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý phông chữ Java PowerPoint
 
 ## Giới thiệu
@@ -80,11 +74,3 @@ Tìm hiểu cách thực hiện thay thế phông chữ trong các bài thuyết
 Học cách định dạng khung văn bản trong bản trình bày Java PowerPoint với Aspose.Slides for Java. Tăng cường sức hấp dẫn trực quan cho slide của bạn một cách dễ dàng.
 ### [Dữ liệu kiểu văn bản hiệu quả trong Java PowerPoint](./effective-text-style-data-java-powerpoint/)
 Làm chủ thao tác định dạng văn bản trong các bài thuyết trình Java PowerPoint với Aspose.Slides for Java. Tùy chỉnh định dạng động để tạo nội dung có tác động.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

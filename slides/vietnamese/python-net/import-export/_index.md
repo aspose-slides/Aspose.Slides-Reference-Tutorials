@@ -5,11 +5,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn nhập và xuất dữ liệu PowerPoint cho Aspose.Slides Python
 
 Hướng dẫn nhập và xuất của chúng tôi cung cấp hướng dẫn chi tiết về việc trao đổi dữ liệu giữa PowerPoint và các nguồn bên ngoài bằng Aspose.Slides trong Python. Các hướng dẫn từng bước này trình bày cách nhập từ cơ sở dữ liệu, tệp CSV và các nguồn dữ liệu khác, cũng như xuất nội dung trình bày sang nhiều định dạng khác nhau. Mỗi hướng dẫn bao gồm các ví dụ mã Python hoàn chỉnh cho các tình huống trao đổi dữ liệu phổ biến, giúp bạn xây dựng các tích hợp mạnh mẽ kết nối các bài thuyết trình của mình với hệ sinh thái dữ liệu của bạn.
@@ -26,11 +21,3 @@ Tìm hiểu cách xuất slide PowerPoint sang tệp SVG chất lượng cao b�
 - [Tải xuống Aspose.Slides cho Python-net](https://releases.aspose.com/slides/python-net/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

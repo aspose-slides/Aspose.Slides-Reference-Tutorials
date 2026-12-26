@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint 글꼴 관리 및 텍스트 바꾸기
 
 ## 소개
@@ -43,11 +37,3 @@ Aspose.Slides를 사용하여 Java PowerPoint 프레젠테이션에 포함된 �
 Aspose.Slides를 사용하여 Java로 PowerPoint 프레젠테이션의 글꼴을 손쉽게 교체하세요. 원활한 글꼴 전환 과정을 위한 자세한 가이드를 참조하세요.
 ### [Java를 사용하여 PowerPoint에서 텍스트 바꾸기](./replace-text-powerpoint-java/)
 Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션의 텍스트를 바꾸는 방법을 알아보세요. 이 단계별 가이드를 따라 프레젠테이션 업데이트를 자동화하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

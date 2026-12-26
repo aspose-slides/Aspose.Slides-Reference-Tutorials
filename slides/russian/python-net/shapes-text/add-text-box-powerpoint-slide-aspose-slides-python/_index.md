@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как добавить текстовое поле в слайды PowerPoint с помощью Aspose.Slides в Python
 
 ## Введение
@@ -178,11 +173,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/text_TextBox_out.pptx")
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Изучите эти ресурсы, чтобы углубить свои знания и улучшить навыки работы с Aspose.Slides для Python. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Java 存取 PowerPoint 屬性
 
 ## 介紹
@@ -174,11 +169,3 @@ System.out.println("Title : " + documentProperties.getTitle());
 - [支援論壇](https://forum.aspose.com/c/slides/11)
 
 立即利用 Aspose.Slides Java 的強大功能來滿足您的簡報管理需求！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

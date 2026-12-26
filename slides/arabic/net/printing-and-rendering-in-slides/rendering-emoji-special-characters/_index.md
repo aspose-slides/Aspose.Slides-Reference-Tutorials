@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عرض الرموز التعبيرية والأحرف الخاصة في Aspose.Slides
 
 ## مقدمة
@@ -59,11 +53,3 @@ pres.Save(dataDir + "emoji.pdf", Aspose.Slides.Export.SaveFormat.Pdf);
 انضم إلى مجتمع Aspose.Slides [المنتدى](https://forum.aspose.com/c/slides/11) للحصول على المساعدة والمناقشات.
 ### هل يمكنني استخدام Aspose.Slides بدون ترخيص دائم؟
 نعم احصل على رخصة مؤقتة [هنا](https://purchase.aspose.com/temporary-license/) للاستخدام قصير المدى.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

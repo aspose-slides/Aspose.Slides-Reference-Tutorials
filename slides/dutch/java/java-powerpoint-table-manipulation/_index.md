@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint-tabelmanipulatie
 
 ## Invoering
@@ -68,11 +62,3 @@ Leer hoe u de eerste rij als koptekst in PowerPoint-tabellen instelt met Aspose.
 Leer hoe je tekst in PowerPoint-tabellen opmaakt met Aspose.Slides voor Java. Stapsgewijze handleiding met codevoorbeelden voor ontwikkelaars.
 ### [Standaardtabellen maken in PowerPoint met Java](./create-standard-tables-powerpoint-java/)
 Leer hoe je standaardtabellen in PowerPoint maakt met Java met Aspose.Slides. Volg onze gedetailleerde, stapsgewijze handleiding voor een naadloze ervaring.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

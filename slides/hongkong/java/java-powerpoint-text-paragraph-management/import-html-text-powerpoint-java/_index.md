@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PowerPoint 中匯入 HTML 文本
 
 ## 介紹
@@ -76,11 +70,3 @@ Aspose.Slides 會自動處理大多數 HTML 格式，包括文字樣式和基本
 是的，Aspose.Slides 提供了使用 Java 高效批次 PowerPoint 檔案的 API。
 ### 在哪裡可以找到更多 Aspose.Slides 的範例和支援？
 訪問 [Aspose.Slides 文檔](https://reference.aspose.com/slides/java/) 和 [支援論壇](https://forum.aspose.com/c/slides/11) 以獲得詳細的例子和幫助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

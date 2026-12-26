@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحويل PPT إلى HTML/PDF باستخدام الخطوط المخصصة باستخدام Aspose.Slides لـ Java
 
 مرحبًا بكم في هذا الدليل الشامل حول استخدام Aspose.Slides لجافا لتحويل عروض PowerPoint التقديمية إلى صيغ HTML وPDF مع تحديد خط عادي افتراضي. سواء كنت تسعى إلى تنسيق طباعة متناسق عبر مختلف المنصات أو تتطلع إلى تبسيط سير عمل إدارة مستنداتك، سيساعدك هذا البرنامج التعليمي على الاستفادة من قوة Aspose.Slides بسهولة.
@@ -146,11 +141,3 @@ pres.save(outPath + "Presentation-out-ArialBlack.pdf", SaveFormat.Pdf, pdfOpts);
 - **تحميل:** احصل على المكتبة من [إصدارات Aspose.Slides](https://releases.aspose.com/slides/java/).
 - **شراء وتجربة التراخيص:** يزور [صفحة شراء Aspose](https://purchase.aspose.com/buy) لمزيد من التفاصيل.
 - **يدعم:** تواصل معنا من خلال [منتدى الدعم](https://forum.aspose.com/c/slides/11) إذا كنت بحاجة إلى مساعدة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

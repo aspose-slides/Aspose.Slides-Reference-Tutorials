@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides を使用してプレゼンテーション スライドに矢印形の線を追加する
 
 ## 導入
@@ -87,11 +81,3 @@ pres.Save(dataDir + "LineShape2_out.pptx", SaveFormat.Pptx);
 はい、Aspose.Slidesは無料トライアルでご利用いただけます。ダウンロードしてお試しください。 [ここ](https://releases。aspose.com/).
 ### Aspose.Slides のサポートを受けるにはどうすればよいですか?
 コミュニティを訪問する [フォーラム](https://forum.aspose.com/c/slides/11) サポートやご質問がございましたら、お気軽にお問い合わせください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,15 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # خيارات حفظ شرائح Java
-
-
 
 في عالم العروض التقديمية الديناميكية، برزت جافا كلغة متعددة الاستخدامات، مقدمةً مجموعةً واسعةً من الأدوات والمكتبات لتحسين عروض الشرائح. يبرز Aspose.Slides for Java كحلٍّ فعّال لإدارة الشرائح وتخصيصها. في هذه المقالة، سنتعمق في خيارات حفظ شرائح جافا الرائعة باستخدام Aspose.Slides for Java.
 
@@ -54,11 +46,3 @@ PDF هو تنسيق شائع الاستخدام لمشاركة المستندا�
 تعلّم كيفية حفظ عروض PowerPoint التقديمية للقراءة فقط في جافا باستخدام Aspose.Slides. احمِ محتواك بإرشادات خطوة بخطوة وأمثلة برمجية.
 ### [حفظ الخصائص في شرائح Java](./save-properties-in-java-slides/)
 حسّن عروض PowerPoint التقديمية باستخدام Aspose.Slides لجافا. تعلّم كيفية ضبط الخصائص، وتعطيل التشفير، وإضافة حماية كلمة المرور، وحفظ العروض بسهولة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

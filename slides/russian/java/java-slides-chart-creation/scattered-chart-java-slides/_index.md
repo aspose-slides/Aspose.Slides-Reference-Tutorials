@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Диаграмма разброса в слайдах Java
-
 
 ## Введение в точечную диаграмму в Aspose.Slides для Java
 
@@ -180,11 +173,3 @@ series.getMarker().setSymbol(MarkerStyleType.Circle);
 Дополнительные возможности настройки можно найти в документации Aspose.Slides для Java.
 
 Не забудьте заменить `"Your Document Directory"` на фактический путь, по которому вы хотите сохранить презентацию.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

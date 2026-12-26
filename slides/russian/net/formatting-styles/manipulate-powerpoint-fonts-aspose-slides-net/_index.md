@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как управлять свойствами шрифта PowerPoint с помощью Aspose.Slides .NET
 
 ## Введение
@@ -163,11 +158,3 @@ pres.Save(dataDir + "WelcomeFont_out.pptx", SaveFormat.Pptx);
 - [Форум поддержки](https://forum.aspose.com/c/slides/11)
 
 Воспользуйтесь возможностями Aspose.Slides для .NET, чтобы вывести свои навыки презентации на новый уровень!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

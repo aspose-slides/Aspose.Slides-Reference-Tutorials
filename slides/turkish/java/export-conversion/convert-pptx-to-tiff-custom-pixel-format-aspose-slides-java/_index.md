@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PPTX'i Java'da TIFF'e Dönüştürme: Aspose.Slides ile Özel Piksel Biçimi
 
 ## giriiş
@@ -169,11 +164,3 @@ Bu çözümleri uygulamaya hazır mısınız? Yukarıda özetlenen adımları ku
    - Piksel biçimini veya çözünürlük ayarlarını düzenleyin `TiffOptions` daha küçük dosya boyutları için.
 4. **Dönüştürme sırasında istisnaları nasıl ele alırım?**
    - İstisnaları etkili bir şekilde yönetmek için try-catch bloklarını uygulayın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

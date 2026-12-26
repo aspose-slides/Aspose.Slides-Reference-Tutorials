@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Slides cho Java: Tạo và hoạt hình hóa hình dạng trong bài thuyết trình .NET
 
 Chào mừng bạn đến với hướng dẫn toàn diện này, nơi chúng ta sẽ đi sâu vào các tính năng mạnh mẽ của Aspose.Slides for Java, tập trung vào việc tạo và hoạt hình hóa các hình dạng trong bài thuyết trình của bạn. Cho dù bạn đang chuẩn bị bài thuyết trình kinh doanh hay thiết kế trình chiếu giáo dục, việc thành thạo các chức năng này có thể cải thiện đáng kể kết quả đầu ra của bạn.
@@ -188,11 +183,3 @@ A5: Tham gia [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11) để �
 - **Dùng thử miễn phí:** [Bắt đầu ngay bây giờ](https://releases.aspose.com/slides/java/)
 - **Giấy phép tạm thời:** [Nộp đơn tại đây](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ:** [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

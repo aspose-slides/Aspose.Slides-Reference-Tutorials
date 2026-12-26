@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन में Aspose.Slides का उपयोग करके पावरपॉइंट प्रेजेंटेशन को TIFF इमेज में कैसे बदलें
 
 ## परिचय
@@ -162,11 +157,3 @@ def convert_to_tiff_images():
 - **सहयता मंच**: [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 अपनी प्रस्तुतियों को परिवर्तित करना शुरू करने के लिए तैयार हैं? इस ट्यूटोरियल को आज़माएँ और Aspose.Slides for Python की पूरी क्षमता को अनलॉक करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

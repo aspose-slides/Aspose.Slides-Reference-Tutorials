@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment activer les contrôles multimédias en mode diaporama avec Aspose.Slides pour Java : guide complet
 
 ## Introduction
@@ -161,11 +156,3 @@ Pour les prochaines étapes, explorez les fonctionnalités supplémentaires d'As
 - **Soutien:** [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Nous espérons que ce guide vous aura été utile. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

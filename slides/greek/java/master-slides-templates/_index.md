@@ -5,11 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εκπαιδευτικά βίντεο για τις κύριες διαφάνειες και τα πρότυπα του PowerPoint για το Aspose.Slides Java
 
 Τα εκπαιδευτικά μας σεμινάρια για τις κύριες διαφάνειες και τα πρότυπα παρέχουν εις βάθος καθοδήγηση για τη δημιουργία ομοιόμορφων σχεδίων παρουσίασης χρησιμοποιώντας το Aspose.Slides σε Java. Αυτοί οι αναλυτικοί οδηγοί δείχνουν πώς να δημιουργείτε και να τροποποιείτε τα κύρια διαφάνειες, να εφαρμόζετε προσαρμοσμένες διατάξεις, να σχεδιάζετε επαναχρησιμοποιήσιμα πρότυπα και να διατηρείτε τη συνέπεια στη μορφοποίηση σε όλες τις παρουσιάσεις. Κάθε σεμινάριο περιλαμβάνει λεπτομερή παραδείγματα κώδικα Java για τη δημιουργία παρουσιάσεων που βασίζονται σε πρότυπα, βοηθώντας σας να δημιουργήσετε εφαρμογές που παράγουν επαγγελματικά σχεδιασμένες διαφάνειες με ομοιόμορφη επωνυμία και διατάξεις.
@@ -44,11 +39,3 @@
 - [Λήψη Aspose.Slides για Java](https://releases.aspose.com/slides/java/)
 - [Δωρεάν Υποστήριξη](https://forum.aspose.com/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

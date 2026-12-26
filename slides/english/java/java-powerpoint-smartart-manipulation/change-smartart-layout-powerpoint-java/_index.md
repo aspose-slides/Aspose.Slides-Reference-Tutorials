@@ -7,12 +7,6 @@ weight: 19
 url: /java/java-powerpoint-smartart-manipulation/change-smartart-layout-powerpoint-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Change SmartArt Layout in PowerPoint with Java
 
 ## Introduction
@@ -68,11 +62,3 @@ Yes, Aspose.Slides is available for multiple programming languages, including .N
 Absolutely, you can create SmartArt graphics programmatically or modify existing ones to meet your requirements.
 ### Is there a community forum where I can seek help regarding Aspose.Slides?
 Yes, you can visit the Aspose.Slides forum [here](https://forum.aspose.com/c/slides/11) to ask questions and engage with the community.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

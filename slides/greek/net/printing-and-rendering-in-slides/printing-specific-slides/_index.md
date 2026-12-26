@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκτύπωση διαφανειών παρουσίασης με το Aspose.Slides σε .NET
 
 ## Εισαγωγή
@@ -67,11 +61,3 @@ presentation.Print(printerSettings, "Please set your printer name here");
 Α: Απολύτως! Μπορείτε να κατεβάσετε μια δωρεάν δοκιμαστική έκδοση [εδώ](https://releases.aspose.com/).
 ### Ε: Πώς μπορώ να αγοράσω το Aspose.Slides για .NET;
 Α: Μπορείτε να αγοράσετε τη βιβλιοθήκη [εδώ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

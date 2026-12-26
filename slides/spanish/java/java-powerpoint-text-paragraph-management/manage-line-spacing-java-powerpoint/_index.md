@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Administrar el interlineado en PowerPoint con Java
 
 ## Introducción
@@ -70,11 +64,3 @@ Puede explorar la documentación detallada [aquí](https://reference.aspose.com/
 Sí, puedes descargar una versión de prueba gratuita desde [aquí](https://releases.aspose.com/).
 ### ¿Cómo puedo obtener soporte técnico para Aspose.Slides?
 Para obtener asistencia técnica, visite Aspose.Slides [foro de soporte](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

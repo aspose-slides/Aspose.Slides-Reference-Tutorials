@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κατανόηση των σχημάτων PowerPoint σε Java με το Aspose.Slides: Δημιουργία και σύνδεση σχημάτων για δυναμικές παρουσιάσεις
 
 **Ξεκλειδώστε τη δύναμη των δυναμικών παρουσιάσεων: Κατακτήστε τη δημιουργία σχημάτων και τις συνδέσεις με το Aspose.Slides για Java**
@@ -184,11 +179,3 @@ presentation.save(outputPath, SaveFormat.Pptx);
 - [Δωρεάν δοκιμή](https://releases.aspose.com/slides/java/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET का उपयोग करके चार्ट लेजेंड और अक्ष मानों को कैसे समायोजित करें
 
 क्या आप चार्ट लेजेंड और अक्ष मानों को समायोजित करके अपने पावरपॉइंट प्रेजेंटेशन की दृश्य अपील को बढ़ाना चाहते हैं? चाहे आप गतिशील रिपोर्ट बनाने का लक्ष्य रखने वाले डेवलपर हों या प्रस्तुति सौंदर्यशास्त्र को बेहतर बनाने का काम करने वाले व्यक्ति हों, Aspose.Slides for .NET में इन सुविधाओं में महारत हासिल करना परिवर्तनकारी हो सकता है। यह ट्यूटोरियल आपको अपने चार्ट में लेजेंड फ़ॉन्ट आकार को समायोजित करने और ऊर्ध्वाधर अक्ष न्यूनतम और अधिकतम मानों को कॉन्फ़िगर करने के लिए Aspose.Slides .NET का उपयोग करने के बारे में मार्गदर्शन करेगा।
@@ -173,11 +168,3 @@ pres.Save(outputDir, Aspose.Slides.Export.SaveFormat.Pptx);
 - [मुफ्त परीक्षण](https://releases.aspose.com/slides/net/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

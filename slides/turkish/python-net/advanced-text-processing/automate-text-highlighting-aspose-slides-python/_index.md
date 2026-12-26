@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides ile PowerPoint'te Metin Vurgulamayı Otomatikleştirin: Bir Python Kılavuzu
 
 ## giriiş
@@ -157,11 +152,3 @@ A: Arama seçeneklerinin doğru ayarlandığından ve metnin slaytlarda belirtil
 - **Ücretsiz Deneme**: [Ücretsiz Deneme Alın](https://releases.aspose.com/slides/python-net/)
 - **Geçici Lisans**: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu**: [Aspose Slaytları Desteği](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

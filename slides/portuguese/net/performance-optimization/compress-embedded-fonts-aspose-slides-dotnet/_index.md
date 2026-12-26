@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Otimize apresentações do PowerPoint: compacte fontes incorporadas usando o Aspose.Slides para .NET
 ## Guia de Otimização de Desempenho
 **URL**: otimizar-powerpoint-aspose-slides-net
@@ -145,11 +140,3 @@ Pronto para otimizar ainda mais? Experimente diferentes apresentações e simpli
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
 
 Experimente o Aspose.Slides para .NET para otimizar seus fluxos de trabalho de apresentações. Compartilhe suas histórias de sucesso!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

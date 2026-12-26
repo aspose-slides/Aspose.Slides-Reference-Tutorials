@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Γράφημα Sunburst σε διαφάνειες Java
-
 
 ## Εισαγωγή στο Sunburst Chart σε Java Slides με Aspose.Slides
 
@@ -176,11 +169,3 @@ finally
 ### Είναι δυνατή η δημιουργία διαδραστικών γραφημάτων Sunburst με υπερσυνδέσμους;
 
 Ναι, μπορείτε να δημιουργήσετε διαδραστικά γραφήματα Sunburst με υπερσυνδέσμους προσθέτοντας υπερσυνδέσμους σε συγκεκριμένα στοιχεία ή τμήματα γραφήματος. Ανατρέξτε στην τεκμηρίωση του Aspose.Slides για λεπτομέρειες σχετικά με την προσθήκη υπερσυνδέσμων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

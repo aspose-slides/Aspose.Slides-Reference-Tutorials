@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatiseer het maken van PowerPoint SmartArt-miniaturen met Aspose.Slides voor .NET
 
 ## Invoering
@@ -162,11 +157,3 @@ Klaar om je PowerPoint-automatiseringsvaardigheden naar een hoger niveau te till
 - **Ondersteuningsforum**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Begin vandaag nog met het automatiseren van uw PowerPoint-presentaties en benut het volledige potentieel van Aspose.Slides voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

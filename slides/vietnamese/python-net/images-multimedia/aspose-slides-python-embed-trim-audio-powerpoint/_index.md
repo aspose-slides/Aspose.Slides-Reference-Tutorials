@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Nhúng & Cắt âm thanh trong PowerPoint bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -149,11 +144,3 @@ Các bước tiếp theo bao gồm khám phá các tính năng bổ sung của A
   - Giấy phép tạm thời: [Trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Hãy bắt đầu hành trình tạo ra các bài thuyết trình đa phương tiện, năng động với Aspose.Slides Python ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

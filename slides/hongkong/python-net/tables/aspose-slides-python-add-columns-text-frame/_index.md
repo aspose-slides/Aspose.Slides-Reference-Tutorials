@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 在文字方塊中新增列
 
 ## 介紹
@@ -157,11 +152,3 @@ if __name__ == "__main__":
 - **臨時執照**： [申請臨時許可證](https://purchase.aspose.com/temporary-license/)
 
 祝您簡報愉快，並隨意嘗試使用 Aspose.Slides 來提升您的 PowerPoint 簡報！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

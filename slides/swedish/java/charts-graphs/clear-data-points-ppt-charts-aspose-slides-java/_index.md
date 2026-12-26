@@ -95,10 +95,6 @@ url: /sv/java/charts-graphs/clear-data-points-ppt-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man rensar datapunkter i PowerPoint-diagram med Aspose.Slides för Java
 
 ## Introduktion
@@ -270,12 +266,3 @@ Med dessa resurser är du redo att börja rensa diagramdatapunkter i dina Java�
 - [Hur man redigerar PowerPoint‑diagramdata med Aspose.Slides for Java: En omfattande guide](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
 - [Hur man lägger till diagram i PowerPoint med Aspose.Slides for Java: En steg‑för‑steg‑guide](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Rensa specifika diagramserier datapunkter i Java Slides](/slides/java/java-slides-chart-data-manipulation/clear-specific-chart-series-data-points-java-slides/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

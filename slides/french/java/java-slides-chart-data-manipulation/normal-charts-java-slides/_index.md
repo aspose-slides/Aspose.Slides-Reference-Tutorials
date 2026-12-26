@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagrammes normaux dans les diapositives Java
-
 
 ## Introduction aux graphiques normaux en Java (diapositives)
 
@@ -248,11 +241,3 @@ Vous pouvez personnaliser davantage le titre du graphique en modifiant les propr
 ### Comment enregistrer le graphique dans un format de fichier différent ?
 
 Pour enregistrer le graphique dans un format de fichier différent, modifiez le `SaveFormat` paramètre dans le `pres.save()` méthode au format souhaité (par exemple, PDF, PNG, JPEG).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

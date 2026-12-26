@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D effektek elsajátítása - Aspose.Slides oktatóanyag
 
 ## Bevezetés
@@ -85,11 +79,3 @@ Fedezze fel az Aspose.Slides dokumentációját [itt](https://reference.aspose.c
 Igen, letöltheti az Aspose.Slides ingyenes próbaverzióját. [itt](https://releases.aspose.com/).
 ### Hogyan kaphatok támogatást, ha problémákba ütközöm?
 Látogassa meg az Aspose.Slides fórumot [itt](https://forum.aspose.com/c/slides/11) közösségi támogatásért és segítségért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

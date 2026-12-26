@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αυτοματοποιήστε την επεξεργασία σημειώσεων παρουσίασης PowerPoint με το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -156,11 +151,3 @@ using (Presentation pres = new Presentation(pptxFileName))
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη Aspose](https://forum.aspose.com/c/slides/11)
 
 Ακολουθώντας αυτόν τον οδηγό, μπορείτε να ενσωματώσετε απρόσκοπτα τον αυτοματισμό του PowerPoint στις εφαρμογές .NET σας χρησιμοποιώντας το Aspose.Slides. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar fotograma de vídeo en PowerPoint
 
 ## Introducción
@@ -68,11 +62,3 @@ Puede personalizar las dimensiones y coordenadas del fotograma del vídeo modifi
 Sí, puedes configurar el modo de reproducción y el volumen del fotograma de vídeo según tus preferencias.
 ### ¿Dónde puedo encontrar más ayuda y recursos para Aspose.Slides?
 Visita el [Foro de Aspose.Slides](https://forum.aspose.com/c/slides/11) para asistencia, documentación y apoyo comunitario.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

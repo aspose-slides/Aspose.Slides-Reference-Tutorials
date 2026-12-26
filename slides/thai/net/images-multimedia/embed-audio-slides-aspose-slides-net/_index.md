@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ฝังเสียงในสไลด์โดยใช้ Aspose.Slides สำหรับ .NET: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -166,11 +161,3 @@ using (FileStream fs = new FileStream(mediaFile, FileMode.Open))
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
 
 เริ่มต้นการเดินทางของคุณในการทำการฝังเสียงอัตโนมัติในงานนำเสนอด้วย Aspose.Slides สำหรับ .NET วันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

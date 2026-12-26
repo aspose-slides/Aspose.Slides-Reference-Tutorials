@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج الصوت من الشريحة
-
 
 في عالم العروض التقديمية، يُمكن لإضافة الصوت إلى شرائحك أن تُعزز التأثير العام والتفاعل. يُوفر Aspose.Slides for .NET مجموعة أدوات فعّالة للعمل مع العروض التقديمية، وفي هذا البرنامج التعليمي، سنستكشف كيفية استخراج الصوت من شريحة من خلال دليل خطوة بخطوة. سواءً كنتَ مُطوّرًا تسعى إلى أتمتة هذه العملية أو ببساطة مهتمًا بفهم كيفية إجرائها، سيُرشدك هذا البرنامج التعليمي خلال العملية.
 
@@ -95,11 +88,3 @@ System.Console.WriteLine("Length: " + audio.Length);
 
 ### 5. أين يمكنني العثور على دعم إضافي أو طرح أسئلة متعلقة بـ Aspose.Slides لـ .NET؟
 يمكنك زيارة [منتدى دعم Aspose.Slides لـ .NET](https://forum.aspose.com/) لطلب المساعدة، أو طرح الأسئلة، أو مشاركة تجاربك مع مجتمع Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

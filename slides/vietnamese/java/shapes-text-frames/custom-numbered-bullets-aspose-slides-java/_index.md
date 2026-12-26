@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ các điểm đánh số tùy chỉnh trong PowerPoint bằng Aspose.Slides cho Java
 
 Việc tạo các bài thuyết trình PowerPoint hấp dẫn và được tổ chức tốt là điều cần thiết, đặc biệt là khi xử lý dữ liệu phức tạp hoặc hướng dẫn chi tiết. Một tính năng mạnh mẽ có thể tăng cường tính rõ ràng và tính chuyên nghiệp của slide của bạn là các điểm đánh số tùy chỉnh. Hướng dẫn này sẽ hướng dẫn bạn triển khai chức năng này bằng Aspose.Slides for Java.
@@ -199,11 +194,3 @@ A: Các vấn đề thường gặp bao gồm định dạng đoạn văn không
 - **Dùng thử miễn phí**: [Dùng thử miễn phí Aspose](https://releases.aspose.com/slides/java/)
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/slides/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

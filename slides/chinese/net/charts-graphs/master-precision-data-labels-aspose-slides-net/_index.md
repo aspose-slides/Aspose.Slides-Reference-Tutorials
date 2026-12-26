@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides .NET 掌握 PowerPoint 图表中的数据标签精度
 
 ## 介绍
@@ -162,11 +157,3 @@ Aspose 提供云存储解决方案的集成，您可以在其文档中进行探�
 - **免费试用：** [开始免费试用](https://releases.aspose.com/slides/net/)
 - **临时执照：** [申请一个](https://purchase.aspose.com/temporary-license/)
 - **支持：** 如有疑问，请访问 [Aspose 论坛](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

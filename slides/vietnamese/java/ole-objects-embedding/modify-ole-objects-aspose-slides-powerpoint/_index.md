@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách sửa đổi đối tượng OLE trong PowerPoint bằng Aspose.Slides và Java
 
 ## Giới thiệu
@@ -176,11 +171,3 @@ Bước tiếp theo, hãy cân nhắc thử nghiệm với các loại đối t�
    - Xác minh rằng tất cả các luồng đều được đóng đúng cách và dữ liệu được ghi chính xác vào đối tượng OLE.
 4. **Có giới hạn nào về kích thước tệp mà tôi có thể sửa đổi bằng phương pháp này không?**
    - Mặc dù không có giới hạn nghiêm ngặt, hãy đảm bảo hệ thống của bạn có đủ bộ nhớ cho các hoạt động tệp lớn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@ weight: 21
 url: /java/data-manipulation/get-width-height-chart-plot-area-java-slides/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Width and Height from Chart Plot Area in Java Slides
-
 
 ## Introduction
 
@@ -117,12 +110,3 @@ Yes, Aspose.Slides for Java is a powerful library for automating PowerPoint task
 ### How can I learn more about Aspose.Slides for Java?
 
 You can find extensive documentation and examples on the Aspose.Slides for Java documentation page [here](https://reference.aspose.com/slides/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

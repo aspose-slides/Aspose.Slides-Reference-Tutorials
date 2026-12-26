@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zidentyfikować połączone komórki w tabelach programu PowerPoint za pomocą Aspose.Slides dla platformy .NET
 
 ## Wstęp
@@ -168,11 +163,3 @@ Gotowy, aby spróbować? Wdróż to rozwiązanie w swoim kolejnym projekcie i zo
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
 
 Dzięki temu przewodnikowi jesteś teraz przygotowany, aby poradzić sobie ze scalonymi komórkami w tabelach programu PowerPoint z pewnością siebie. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

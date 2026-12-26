@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatiseer PowerPoint met Aspose.Slides .NET
 
 Beheers efficiënt PowerPoint-dia's met de krachtige Aspose.Slides-bibliotheek in .NET. Deze tutorial begeleidt je bij het automatiseren van taken, zoals het openen van bestaande presentaties om het aantal dia's op te halen en het maken van nieuwe presentaties.
@@ -168,11 +163,3 @@ In deze tutorial heb je geleerd hoe je PowerPoint-presentaties kunt automatisere
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Begin vandaag nog met het beheersen van PowerPoint-automatisering met Aspose.Slides voor .NET en verbeter uw productiviteit!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

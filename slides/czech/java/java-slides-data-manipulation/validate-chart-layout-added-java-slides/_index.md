@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ověření rozvržení grafu přidaného do Java Slides
-
 
 ## Úvod do ověřování rozvržení grafu v Aspose.Slides pro Javu
 
@@ -105,12 +98,3 @@ Ano, data grafu si můžete přizpůsobit přidáním a úpravou datových řad,
 ### Co když chci upravit další vlastnosti grafu?
 
 Můžete přistupovat k různým vlastnostem grafu a přizpůsobovat je podle svých požadavků. Prostudujte si dokumentaci k Aspose.Slides, kde najdete komplexní informace o manipulaci s grafy.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

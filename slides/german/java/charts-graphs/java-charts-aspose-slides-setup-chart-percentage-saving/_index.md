@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen und Anpassen von Diagrammen in Java-Präsentationen mit Aspose.Slides
 
 ## Einführung
@@ -211,11 +206,3 @@ public void savePresentation(Presentation presentation, String outputPath) {
 - **Speicherverwaltung**: Entsorgen `Presentation` Objekte umgehend, um Ressourcen freizugeben.
 - **Optimieren des Diagrammladens**: Laden Sie nach Möglichkeit nur die unbedingt erforderlichen Diagrammelemente in den Speicher.
 - **Stapelverarbeitung**: Wenn Sie mehrere Präsentationen verarbeiten, sollten Sie diese in Stapeln verarbeiten, um den Ressourcenverbrauch effektiv zu verwalten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

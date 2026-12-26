@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides'da Varsayılan Yazıcıyla Sunumları Yazdırma
 
 ## giriiş
@@ -59,11 +53,3 @@ Belgeleri keşfedin [Burada](https://reference.aspose.com/slides/net/) Kapsamlı
 Evet, geçici bir lisans alabilirsiniz [Burada](https://purchase.aspose.com/temporary-license/) test ve değerlendirme için.
 ### Aspose.Slides topluluğuna nasıl yardım alabilirim veya nasıl bağlanabilirim?
 Ziyaret edin [Aspose.Slides forumu](https://forum.aspose.com/c/slides/11) Soru sormak, fikir paylaşmak ve diğer geliştiricilerle bağlantı kurmak için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

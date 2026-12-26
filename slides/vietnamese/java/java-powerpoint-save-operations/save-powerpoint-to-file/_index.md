@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu PowerPoint vào Tệp
 
 ## Giới thiệu
@@ -72,11 +66,3 @@ Chắc chắn rồi! Aspose.Slides for Java cung cấp hỗ trợ toàn diện c
 Có, bạn có thể thêm hoạt ảnh, chuyển tiếp và các hiệu ứng hình ảnh khác vào slide một cách linh hoạt bằng các tính năng phong phú do Aspose.Slides for Java cung cấp.
 ### Tôi có thể nhận trợ giúp hoặc hỗ trợ ở đâu nếu gặp bất kỳ sự cố nào với Aspose.Slides for Java?
 Nếu bạn có bất kỳ câu hỏi hoặc gặp sự cố nào khi sử dụng Aspose.Slides cho Java, bạn có thể tìm kiếm sự trợ giúp từ diễn đàn cộng đồng [đây](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

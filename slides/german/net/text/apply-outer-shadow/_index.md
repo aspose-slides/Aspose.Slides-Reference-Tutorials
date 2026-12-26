@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen Sie Text mit Innenschatteneffekten in PowerPoint
 
 Aspose.Slides für .NET bietet leistungsstarke Funktionen zum programmgesteuerten Erstellen und Bearbeiten von PowerPoint-Präsentationen. Dieses Beispiel zeigt, wie Sie Text mit Innenschatteneffekten erstellen, um Ihren Folien einen professionellen WordArt-ähnlichen Stil zu verleihen. Innenschatteneffekte verleihen Ihrem Text Tiefe und Dimension, lassen ihn hervorstechen und steigern die visuelle Attraktivität Ihrer Präsentationen.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/apply-outer-shadow" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanweisungen
 
 1. Installieren Sie Aspose.Slides über den NuGet-Paketmanager:
@@ -44,11 +33,3 @@ Aspose.Slides für .NET bietet leistungsstarke Funktionen zum programmgesteuerte
 3. Verweisen Sie auf die API-Dokumentation:
    - [Aspose.Slides für .NET-Dokumentation](https://docs.aspose.com/slides/net/)
    - [Aspose.Slides für .NET API-Referenz](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

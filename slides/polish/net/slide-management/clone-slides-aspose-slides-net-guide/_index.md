@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak klonować slajdy w programie PowerPoint za pomocą Aspose.Slides .NET: kompletny przewodnik
 
 ## Wstęp
@@ -164,11 +159,3 @@ Poznaj więcej funkcji Aspose.Slides, aby udoskonalić swoje umiejętności zarz
 - **Forum wsparcia:** [Społeczność wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Ten kompleksowy przewodnik wyposaży Cię w wiedzę i narzędzia pozwalające skutecznie klonować slajdy w prezentacjach przy użyciu Aspose.Slides for .NET, zwiększając Twoją produktywność i jakość prezentacji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

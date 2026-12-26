@@ -7,12 +7,6 @@ weight: 14
 url: /java/java-powerpoint-font-management/fonts-substitution-java-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fonts Substitution in Java PowerPoint
 
 ## Introduction
@@ -98,11 +92,3 @@ Aspose.Slides is optimized for performance, ensuring efficient font substitution
 
 ### Is technical support available for Aspose.Slides users?
 Yes, Aspose offers comprehensive technical support for Aspose.Slides users through its dedicated forums, providing assistance and guidance for implementation and troubleshooting.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

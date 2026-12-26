@@ -7,14 +7,7 @@
 "weight": 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında İlerleme Güncellemesiyle PDF'ye Dönüştürme
-
 
 ## Java'da Aspose.Slides for Java Kullanarak PowerPoint'i PDF'ye Dönüştürme ve İlerleme Güncellemelerine Giriş
 
@@ -126,12 +119,3 @@ Evet, Aspose.Slides for Java, PowerPoint sunumlarıyla çalışmak için kapsaml
 ### PDF dönüştürme seçeneklerini nasıl özelleştirebilirim?
 
 PDF dönüştürme seçeneklerini değiştirerek özelleştirebilirsiniz. `PdfOptions` nesneyi çağırmadan önce `presentation.save` yöntem. Bu, sayfa boyutu, kalite ve daha fazlası gibi özellikleri ayarlamayı içerir.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

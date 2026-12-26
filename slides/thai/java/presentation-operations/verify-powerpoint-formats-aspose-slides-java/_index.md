@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การตรวจสอบรูปแบบ PowerPoint ที่มีประสิทธิภาพด้วย Aspose.Slides สำหรับ Java
 
 ## การแนะนำ
@@ -168,11 +163,3 @@ int loadFormat = PresentationFactory.getInstance().getPresentationInfo(filePath)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
 
 ด้วยคู่มือที่ครอบคลุมนี้ คุณจะพร้อมแล้วที่จะจัดการรูปแบบการนำเสนออย่างมีประสิทธิภาพมากขึ้นในโครงการ Java ของคุณโดยใช้ Aspose.Slides!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

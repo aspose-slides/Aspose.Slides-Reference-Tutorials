@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استرداد قيم الجدول الفعالة باستخدام Aspose.Slides .NET: دليل شامل للمطورين
 
 اكتشف أساسيات استخدام Aspose.Slides .NET لاسترداد قيم الجدول ومعالجتها في عروض PowerPoint، مما يعزز مهاراتك في إدارة العروض التقديمية.
@@ -182,11 +177,3 @@ A3: تعمل العناصر النائبة على تعزيز إمكانية صي
 - **التوثيق:** [مرجع Aspose.Slides لـ .NET](https://reference.aspose.com/slides/net/)
 - **تحميل:** [إصدار Aspose.Slides لـ .NET](https://releases.aspose.com/slides/net/)
 - **شراء:** [شراء Aspose.Slides](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

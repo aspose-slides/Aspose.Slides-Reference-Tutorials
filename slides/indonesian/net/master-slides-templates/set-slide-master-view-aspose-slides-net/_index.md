@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengatur Tampilan Master Slide di PPTX menggunakan Aspose.Slides .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -155,11 +150,3 @@ Bungkus kode Anda dalam blok try-catch untuk mengelola potensi kesalahan dengan 
 - **Mendukung:** [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Dengan mengikuti panduan ini, Anda kini siap memanfaatkan kekuatan Aspose.Slides for .NET dalam proyek Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

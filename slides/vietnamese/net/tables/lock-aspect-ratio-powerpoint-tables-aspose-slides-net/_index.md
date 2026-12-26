@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Khóa tỷ lệ khung hình trong bảng PowerPoint bằng Aspose.Slides cho .NET: Hướng dẫn toàn diện
 ## Giới thiệu
 Trong thế giới thuyết trình năng động ngày nay, việc duy trì thiết kế nhất quán là rất quan trọng để cung cấp các slide trông chuyên nghiệp. Một thách thức phổ biến mà các nhà phát triển phải đối mặt khi làm việc với PowerPoint bằng C# là điều chỉnh hình dạng bảng trong khi vẫn giữ nguyên tỷ lệ khung hình. Hướng dẫn này trình bày cách khóa hoặc mở khóa tỷ lệ khung hình của hình dạng bảng trong bản trình bày PowerPoint bằng Aspose.Slides .NET, đảm bảo bảng của bạn luôn trông hoàn hảo.
@@ -108,11 +103,3 @@ A5: Tối ưu hóa bằng cách chỉ xử lý các thành phần cần thiết 
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 Bắt đầu hành trình tạo bài thuyết trình chuyên nghiệp với Aspose.Slides và khám phá tất cả các tính năng mạnh mẽ của nó!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

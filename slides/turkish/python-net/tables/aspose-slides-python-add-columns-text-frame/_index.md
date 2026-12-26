@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python için Aspose.Slides Kullanarak Bir Metin Çerçevesine Sütunlar Nasıl Eklenir
 
 ## giriiş
@@ -157,11 +152,3 @@ Artık, Python için Aspose.Slides kullanarak metin çerçevelerine sütun eklem
 - **Geçici Lisans**: [Geçici Lisans Talebinde Bulunun](https://purchase.aspose.com/temporary-license/)
 
 Keyifli sunumlar dileriz ve PowerPoint sunumlarınızı bir üst seviyeye taşımak için Aspose.Slides'ı denemekten çekinmeyin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

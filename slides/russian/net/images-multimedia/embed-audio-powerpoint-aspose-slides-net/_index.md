@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как встроить аудио в слайды PowerPoint с помощью Aspose.Slides .NET: полное руководство
 
 ## Введение
@@ -176,11 +171,3 @@ audioFrame.Volume = AudioVolumeMode.Low;
 - [Форум поддержки](https://forum.aspose.com/c/slides/11)
 
 Следуя этому всеобъемлющему руководству, вы теперь готовы использовать Aspose.Slides для .NET в своих проектах и создавать захватывающие презентации PowerPoint. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

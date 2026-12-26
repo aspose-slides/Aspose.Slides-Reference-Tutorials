@@ -7,14 +7,7 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter apresentação inteira em HTML em slides Java
-
 
 ## Introdução à conversão de apresentações inteiras para HTML em slides Java
 
@@ -125,11 +118,3 @@ Sim, o Aspose.Slides para Java suporta vários formatos de saída, incluindo PDF
 ### Posso converter slides específicos em vez da apresentação inteira?
 
 Sim, você pode converter slides específicos selecionando-os no código antes de salvar a apresentação. Isso lhe dá controle sobre quais slides serão convertidos para HTML.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

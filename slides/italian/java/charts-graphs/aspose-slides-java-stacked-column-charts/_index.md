@@ -51,11 +51,6 @@ url: /it/java/charts-graphs/aspose-slides-java-stacked-column-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dipendenza Maven di Aspose Slides: Grafico a colonne impilate in Java
 
 ## Introduzione
@@ -354,17 +349,8 @@ Seguendo questa guida hai imparato a **creare un grafico a colonne impilate** in
 **Tested With:** Aspose.Slides 25.4 (jdk16 classifier)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial correlati
 
 - [Come creare un grafico a colonne raggruppate in Java con Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-clustered-column-charts/)
 - [Come impostare i formati numerici nei punti dati del grafico usando Aspose.Slides per Java](/slides/java/charts-graphs/set-number-format-chart-data-points-aspose-slides-java/)
 - [Come aggiungere e configurare grafici nelle presentazioni usando Aspose.Slides per Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

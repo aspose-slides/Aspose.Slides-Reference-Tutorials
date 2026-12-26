@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Emoji's in PowerPoint naar PDF renderen met Aspose.Slides .NET
 
 ## Invoering
@@ -154,11 +149,3 @@ Klaar om het uit te proberen? Duik in de implementatie en ontdek hoe u uw presen
 - **Gratis proefperiode**: [Begin hier](https://releases.aspose.com/slides/net/)
 - **Tijdelijke licentie**: [Nu aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum**: [Aspose Community Support](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

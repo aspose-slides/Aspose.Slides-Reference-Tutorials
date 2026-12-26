@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides ile Python'da PowerPoint Başlıklarını ve Alt Bilgilerini Yönetin
 
 ## giriiş
@@ -181,11 +176,3 @@ C5: Python betiklerini kullanarak sunumları programlı bir şekilde değiştiri
 - **Destek Forumu**: [Aspose Topluluk Desteği](https://forum.aspose.com/c/slides/11)
 
 Bu kılavuzu takip ederek, Python için Aspose.Slides'ı kullanarak sunum öğelerini verimli bir şekilde yönetebilir ve kolaylıkla profesyonel slaytlar oluşturabilirsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

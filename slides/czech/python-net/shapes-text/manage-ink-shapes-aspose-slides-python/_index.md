@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Správa tvarů rukopisu v prezentacích PowerPointu pomocí Aspose.Slides pro Python
 
 ## Zavedení

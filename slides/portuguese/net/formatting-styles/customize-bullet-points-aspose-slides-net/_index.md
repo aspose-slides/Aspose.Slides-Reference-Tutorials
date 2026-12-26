@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Personalize marcadores em slides com Aspose.Slides .NET
 
 ## Introdução
@@ -208,11 +203,3 @@ Pronto para experimentar? Implemente esta solução no seu próximo projeto e ve
 - **Documentação:** [Referência Aspose.Slides .NET](https://reference.aspose.com/slides/net/)
 - **Download:** [Lançamentos do Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Comprar:** [Página de compra da Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

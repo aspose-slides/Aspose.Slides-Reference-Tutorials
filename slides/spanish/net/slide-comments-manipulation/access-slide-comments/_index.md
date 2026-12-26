@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Acceda a los comentarios de diapositivas mediante Aspose.Slides
-
 
 En el mundo de las presentaciones dinámicas e interactivas, gestionar los comentarios en las diapositivas puede ser crucial para el proceso de colaboración. Aspose.Slides para .NET ofrece una solución robusta y versátil para acceder y manipular los comentarios de las diapositivas, optimizando así el flujo de trabajo de la presentación. En esta guía paso a paso, profundizaremos en el proceso de acceso a los comentarios de las diapositivas con Aspose.Slides para .NET.
 
@@ -120,11 +113,3 @@ Puede acceder a la documentación en [referencia.aspose.com/slides/net/](https:/
 
 ### ¿Puedo comprar una licencia de Aspose.Slides para .NET?
 Sí, puedes comprar una licencia para Aspose.Slides para .NET desde [este enlace](https://purchase.aspose.com/buy) para liberar todo el potencial de la biblioteca en sus proyectos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

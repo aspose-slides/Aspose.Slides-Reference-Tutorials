@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء مخططات فقاعية مع تسميات البيانات في بايثون باستخدام Aspose.Slides
 ## مقدمة
 يُعدّ تصور البيانات أمرًا أساسيًا لعرض الرؤى والاتجاهات بفعالية. قد تكون إضافة تسميات البيانات يدويًا مُرهقة وعرضة للأخطاء. يوضح هذا البرنامج التعليمي كيفية أتمتة هذه العملية باستخدام Aspose.Slides لـ Python، مما يتيح لك إنشاء مخططات فقاعية مع تسميات بيانات تلقائية من قيم الخلايا في عروضك التقديمية.
@@ -133,11 +128,3 @@ create_bubble_chart_with_labels()
 ج: يدعم العديد من المخططات البيانية، بما في ذلك الفقاعات والأشرطة والخطوط والمزيد.
 **س5: كيف أقوم بتحديث تسميات البيانات الموجودة في الرسم البياني؟**
 أ: تعديل `value_from_cell` الخاصية للإشارة إلى قيم الخلايا الجديدة كما هو موضح أعلاه.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

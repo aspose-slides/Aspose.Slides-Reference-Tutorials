@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java PowerPoint 中管理行距
 
 ## 介绍
@@ -70,11 +64,3 @@ Aspose.Slides 支持 PowerPoint 演示文稿的旧格式（.ppt）和新格式�
 是的，您可以从下载免费试用版 [这里](https://releases。aspose.com/).
 ### 如何获得 Aspose.Slides 的技术支持？
 如需技术帮助，请访问 Aspose.Slides [支持论坛](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment récupérer les formats de fichiers de présentation avec Aspose.Slides pour .NET : guide étape par étape
 
 ## Introduction
@@ -183,11 +178,3 @@ Vous savez maintenant comment utiliser Aspose.Slides pour .NET pour récupérer 
 - **Soutien**: [Forum Aspose - Diapositives](https://forum.aspose.com/c/slides/11) 
 
 Lancez-vous dans votre voyage avec Aspose.Slides et libérez le potentiel de la gestion automatisée des présentations dans .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

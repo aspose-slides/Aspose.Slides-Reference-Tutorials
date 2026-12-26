@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta teckensnittsmappar i PowerPoint med Java
 
 ## Introduktion
@@ -54,11 +48,3 @@ Ja, du kan få tillfälliga licenser för utvärderingsändamål från [här](ht
 Du kan besöka Aspose.Slides-forumet [här](https://forum.aspose.com/c/slides/11) att söka stöd från samhället eller Asposes supportteam.
 ### Var kan jag köpa Aspose.Slides för Java?
 Du kan köpa Aspose.Slides för Java från webbplatsen [här](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

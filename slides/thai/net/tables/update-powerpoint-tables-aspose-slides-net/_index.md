@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # อัปเดตตาราง PowerPoint อย่างมีประสิทธิภาพโดยใช้ Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -171,11 +166,3 @@ void SaveFile(string fileName, byte[] content)
 - **ฟอรั่มสนับสนุน**- [การสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 บทช่วยสอนนี้ให้คำแนะนำที่ครอบคลุมเกี่ยวกับการอัปเดตตาราง PowerPoint โดยใช้ Aspose.Slides ใน .NET เพื่อให้คุณสามารถจัดการเนื้อหาการนำเสนอของคุณได้อย่างมีประสิทธิภาพ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके स्लाइड कैसे बनाएं और कॉन्फ़िगर करें
 
 ## परिचय
@@ -209,11 +204,3 @@ Aspose.Slides के साथ काम करते समय, इन सु�
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 यदि आपके पास और प्रश्न हों या आपको कोई विशेष चुनौती का सामना करना पड़े, तो कृपया Aspose फ़ोरम पर संपर्क करें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

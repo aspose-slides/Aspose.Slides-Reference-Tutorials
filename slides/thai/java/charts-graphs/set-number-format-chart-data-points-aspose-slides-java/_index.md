@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีตั้งค่ารูปแบบตัวเลขในจุดข้อมูลแผนภูมิโดยใช้ Aspose.Slides สำหรับ Java
 
 คุณกำลังประสบปัญหาในการจัดรูปแบบจุดข้อมูลในแผนภูมิโดยใช้ Java หรือไม่ ไม่ว่าคุณจะกำลังเตรียมการนำเสนอหรือต้องการรูปแบบตัวเลขที่แม่นยำ บทช่วยสอนนี้จะแนะนำคุณตลอดขั้นตอนการตั้งค่าและปรับแต่งจุดข้อมูลในแผนภูมิของคุณด้วย Aspose.Slides 
@@ -215,11 +210,3 @@ public class DirectoryManagement {
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
 
 เราหวังว่าคู่มือนี้จะเป็นประโยชน์ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

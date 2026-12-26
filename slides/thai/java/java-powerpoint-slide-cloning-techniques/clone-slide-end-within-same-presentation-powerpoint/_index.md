@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โคลนสไลด์เพื่อสิ้นสุดในงานนำเสนอเดียวกัน
 
 ## การแนะนำ
@@ -72,11 +66,3 @@ Aspose.Slides สำหรับ Java เป็นไลบรารีที่
 คุณสามารถรับการสนับสนุนได้จาก [ฟอรั่มสนับสนุน Aspose.Slides](https://forum-aspose.com/c/slides/11).
 ### ฉันสามารถใช้ Aspose.Slides สำหรับ Java เพื่อแปลงงานนำเสนอเป็น PDF ได้หรือไม่
 ใช่ Aspose.Slides สำหรับ Java รองรับการแปลงงานนำเสนอเป็นรูปแบบต่างๆ รวมถึง PDF
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

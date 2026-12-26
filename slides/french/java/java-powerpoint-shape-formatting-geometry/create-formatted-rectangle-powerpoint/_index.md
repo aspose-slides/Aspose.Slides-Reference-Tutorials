@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un rectangle formaté dans PowerPoint
 
 ## Introduction
@@ -99,11 +93,3 @@ Vous pouvez télécharger une version d'essai gratuite d'Aspose.Slides pour Java
 Oui, en se débarrassant du `Presentation` L'objet permet de libérer des ressources et d'éviter les fuites de mémoire.
 ### Où puis-je trouver la documentation d'Aspose.Slides pour Java ?
 La documentation est disponible [ici](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

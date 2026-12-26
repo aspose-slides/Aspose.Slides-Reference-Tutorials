@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u bubbeldiagrammen met gegevenslabels in Python kunt maken met Aspose.Slides
 ## Invoering
 Datavisualisatie is essentieel voor het effectief overbrengen van inzichten en trends. Het handmatig toevoegen van datalabels kan omslachtig en foutgevoelig zijn. Deze tutorial laat zien hoe je dit proces kunt automatiseren met Aspose.Slides voor Python, waarmee je bubble charts kunt maken met automatische datalabels op basis van celwaarden in je presentaties.
@@ -133,11 +128,3 @@ A: Solliciteer via de [aankooppagina](https://purchase.aspose.com/temporary-lice
 A: Het ondersteunt verschillende grafieken, waaronder bubbel-, staaf-, lijngrafieken en meer.
 **V5: Hoe kan ik bestaande gegevenslabels in een grafiek bijwerken?**
 A: Wijzig de `value_from_cell` eigenschap om naar nieuwe celwaarden te verwijzen, zoals hierboven gedemonstreerd.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

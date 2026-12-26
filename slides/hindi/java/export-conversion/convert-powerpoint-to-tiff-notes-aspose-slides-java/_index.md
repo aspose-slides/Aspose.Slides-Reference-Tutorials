@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा में Aspose.Slides का उपयोग करके नोट्स के साथ PowerPoint को TIFF में बदलें
 
 ## परिचय
@@ -112,11 +107,3 @@ try {
     // अनुकूलित विकल्पों के साथ प्रस्तुति को TIFF प्रारूप में सहेजें
     pres.save(dir + "TestNotes_out.tiff\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

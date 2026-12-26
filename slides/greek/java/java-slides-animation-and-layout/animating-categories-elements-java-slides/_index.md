@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κίνηση στοιχείων κατηγοριών σε διαφάνειες Java
-
 
 ## Εισαγωγή στην Προσθήκη Ζωής σε Στοιχεία Κατηγοριών σε Διαφάνειες Java
 
@@ -73,7 +66,6 @@ presentation.save(dataDir + "AnimatingCategoriesElements_out.pptx", SaveFormat.P
 
 Τέλος, αποθηκεύστε την τροποποιημένη παρουσίαση με το κινούμενο γράφημα σε ένα νέο αρχείο. Αντικαταστήστε `"AnimatingCategoriesElements_out.pptx"` με το όνομα αρχείου εξόδου που επιθυμείτε.
 
-
 ## Πλήρης πηγαίος κώδικας για την κίνηση στοιχείων κατηγοριών σε διαφάνειες Java
 ```java
 // Η διαδρομή προς τον κατάλογο εγγράφων.
@@ -125,12 +117,3 @@ finally
 ### Πώς μπορώ να μάθω περισσότερα για το Aspose.Slides για Java;
 
 Για πλήρη τεκμηρίωση και πρόσθετους πόρους, επισκεφθείτε τη διεύθυνση [Aspose.Slides για αναφορά API Java](https://reference.aspose.com/slides/java/)Μπορείτε επίσης να κατεβάσετε τη βιβλιοθήκη από [εδώ](https://releases.aspose.com/slides/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

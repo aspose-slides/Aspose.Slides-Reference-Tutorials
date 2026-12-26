@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides를 사용하여 PowerPoint에서 동적 텍스트 프레임을 만드는 방법
 
 ## 소개
@@ -150,11 +145,3 @@ shape.getTextFrame().getParagraphs().get_Item(0).getPortions().get_Item(0).getFi
 // 프레젠테이션을 저장하세요
 pres.save("output.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

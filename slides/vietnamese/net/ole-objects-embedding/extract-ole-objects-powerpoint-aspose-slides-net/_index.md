@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách trích xuất các đối tượng OLE từ PowerPoint bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -185,11 +180,3 @@ Bước tiếp theo, hãy cân nhắc khám phá thêm nhiều tính năng của
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Bằng cách làm theo hướng dẫn toàn diện này, giờ đây bạn đã có đủ khả năng quản lý và trích xuất hiệu quả các đối tượng OLE từ bản trình bày PowerPoint bằng Aspose.Slides for .NET. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

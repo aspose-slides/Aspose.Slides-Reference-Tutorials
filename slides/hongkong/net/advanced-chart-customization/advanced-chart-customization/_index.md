@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides 中的進階圖表自訂
-
 
 創建具有視覺吸引力且資訊豐富的圖表是許多應用程式中資料呈現的重要組成部分。 Aspose.Slides for .NET 提供了強大的圖表自訂工具，讓您可以微調圖表的各個方面。在本教程中，我們將探索使用 Aspose.Slides for .NET 的高級圖表自訂技術。
 
@@ -312,11 +305,3 @@ Aspose.Slides for .NET 支援各種 .NET 版本，包括 .NET Framework 和 .NET
 
 ### 在哪裡可以找到更多有關 Aspose.Slides for .NET 的教學和範例？
 您可以在 Aspose.Slides 上找到豐富的教學課程、程式碼範例和文檔 [網站](https://reference。aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

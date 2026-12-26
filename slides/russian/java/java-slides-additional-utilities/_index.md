@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Раскрытие новых возможностей с Aspose.Slides для учебных пособий Java
 
 Вы готовы вывести презентации Java Slides на новый уровень? Aspose.Slides для Java предлагает сокровищницу дополнительных утилит и функций, которые могут превратить ваши слайды в захватывающие шедевры. В этой статье мы рассмотрим разнообразный спектр инструментов и методов, предоставляемых Aspose.Slides для Java, что позволяет вам создавать презентации, которые оставляют неизгладимое впечатление.
@@ -56,11 +50,3 @@ Aspose.Slides for Java — это надежная библиотека, кот�
 Узнайте, как защитить ваши PDF-документы с помощью разрешений доступа в Java Slides с помощью Aspose.Slides. Это пошаговое руководство охватывает защиту паролем и многое другое.
 ### [Проверка презентации без загрузки в Java Slides](./verify-presentation-without-loading-in-java-slides/)
 Узнайте, как проверять презентации, не загружая их в Java Slides, используя Aspose.Slides для Java. Обеспечьте целостность файлов эффективно с помощью этого пошагового руководства.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

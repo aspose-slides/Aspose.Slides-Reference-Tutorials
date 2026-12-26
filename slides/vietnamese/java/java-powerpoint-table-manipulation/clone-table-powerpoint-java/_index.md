@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sao chép bảng trong PowerPoint bằng Java
 
 ## Giới thiệu
@@ -127,11 +121,3 @@ Có, bạn có thể tải xuống bản dùng thử miễn phí từ [trang t�
 Có, bạn cần giấy phép để sử dụng sản xuất. Bạn có thể xin giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/).
 ### Tôi có thể nhận hỗ trợ cho Aspose.Slides ở đâu?
 Bạn có thể nhận được sự hỗ trợ từ Aspose.Slides [diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

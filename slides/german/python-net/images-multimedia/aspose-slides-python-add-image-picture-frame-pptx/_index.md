@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So fügen Sie mit Aspose.Slides für Python ein Bild als Bilderrahmen in PowerPoint hinzu
 
 ## Einführung
@@ -197,12 +192,3 @@ Weitere Informationen und weitere Erkundung der Funktionen von Aspose.Slides:
 - **Kaufen**: [Erwerben Sie eine Lizenz](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion**: [Kostenlose Testversion](https://releases.aspose.com/slides/python-net/)
 - **Temporäre Lizenz**: [Beantragen Sie eine vorübergehende Lizenz](https://purchase.aspose.com/temporary-license/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

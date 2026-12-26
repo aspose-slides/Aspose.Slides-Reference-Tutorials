@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET ile PowerPoint Dosya Yönetiminde Ustalaşma: Biçimleri Algılayın ve Slaytları Kolayca Ekleyin
 
 ## giriiş
@@ -198,11 +193,3 @@ PowerPoint yönetiminizi bir üst seviyeye taşımaya hazır mısınız? Bu çö
 - **Destek:** [https://forum.aspose.com/c/slaytlar/11](https://forum.aspose.com/c/slides/11)
 
 Bu kapsamlı rehberle, projelerinizde Aspose.Slides for .NET'i kullanmak için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

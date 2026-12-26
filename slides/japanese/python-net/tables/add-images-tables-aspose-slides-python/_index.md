@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.SlidesとPythonを使用してPowerPointの表に画像を追加する
 ## 導入
 Aspose.Slides for Python を使用して表のセルに画像を統合することで、PowerPoint プレゼンテーションをより魅力的に演出できます。このチュートリアルでは、PowerPoint スライドの表のセルに画像を追加する方法を説明します。これにより、ダイナミックで視覚的に魅力的なスライドを作成できます。
@@ -132,11 +127,3 @@ Aspose.SlidesとPythonを使って、PowerPointの表のセル内に画像を追
 - **無料トライアル**： [無料トライアルを始める](https://releases.aspose.com/slides/python-net/)
 - **一時ライセンス**： [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポートフォーラム**： [Aspose コミュニティ サポート](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

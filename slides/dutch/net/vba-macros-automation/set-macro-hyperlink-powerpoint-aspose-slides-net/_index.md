@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een macrohyperlink op een vorm instellen met Aspose.Slides voor .NET
 
 ## Invoering
@@ -149,11 +144,3 @@ A5: Ja, u kunt opnieuw toewijzen `SetMacroHyperlinkClick` naar een andere macro 
 - **Gratis proefperiode:** [Start uw gratis proefperiode](https://releases.aspose.com/slides/net/)
 - **Tijdelijke licentie:** [Vraag een tijdelijke vergunning aan](https://purchase.aspose.com/temporary-license/)
 - **Steun:** [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

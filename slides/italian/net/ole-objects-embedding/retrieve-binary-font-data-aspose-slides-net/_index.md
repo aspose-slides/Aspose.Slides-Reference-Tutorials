@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come estrarre i dati dei font binari da PowerPoint utilizzando Aspose.Slides per .NET
 ## Introduzione
 Hai mai avuto bisogno di estrarre i dati dei font direttamente dalle tue presentazioni PowerPoint? Che si tratti di creare design personalizzati o di garantire la coerenza tra i documenti, recuperare i dati binari dei font può essere prezioso. Questo tutorial sfrutta la potenza di **Aspose.Slides per .NET** per raggiungere questo obiettivo con facilità.
@@ -115,11 +110,3 @@ I prossimi passi potrebbero includere l'esplorazione di altre funzionalità di A
 - **Supporto**: [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 Intraprendete il vostro percorso per sfruttare appieno il potenziale delle presentazioni con Aspose.Slides per .NET. Provate a implementare queste tecniche oggi stesso e sbloccate nuove funzionalità nelle vostre applicazioni!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

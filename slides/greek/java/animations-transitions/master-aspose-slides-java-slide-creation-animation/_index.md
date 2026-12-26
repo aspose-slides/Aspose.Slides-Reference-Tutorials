@@ -62,11 +62,6 @@ url: /el/java/animations-transitions/master-aspose-slides-java-slide-creation-an
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κατακτώντας τη Δημιουργία Διαφανειών και την Κίνηση με το Aspose.Slides for Java
 
 ## Εισαγωγή
@@ -213,12 +208,3 @@ A: Διατίθεται πλήρης δοκιμαστική έκδοση· μι�
 - [Δημιουργία Animated PowerPoint Java – Animation PowerPoint Charts με Aspose.Slides](/slides/java/animations-transitions/animate-powerpoint-charts-aspose-slides-java/)
 - [Δημιουργία Dynamic Powerpoint Java – Οδηγός Τύπων Animation του Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [Κατακτώντας τη Δημιουργία PowerPoint με Aspose.Slides for Java: Οδηγός Βήμα‑βήμα](/slides/java/getting-started/create-powerpoint-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,11 +47,6 @@ url: /fr/java/charts-graphs/aspose-slides-scatter-charts-java-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Personnaliser le diagramme de dispersion Aspose en Java
 
 Dans ce tutoriel, vous découvrirez **comment personnaliser un graphique** — plus précisément un diagramme de dispersion — en utilisant la puissante bibliothèque Aspose.Slides for Java. Nous parcourrons la configuration du projet, la création d’un diagramme de dispersion, l’ajustement des types de séries et des marqueurs, puis l’enregistrement de la présentation. À la fin, vous serez capable de générer des diagrammes de dispersion d’aspect professionnel de manière programmatique et d’ajuster chaque détail visuel pour correspondre à votre marque ou à vos besoins de reporting.
@@ -228,17 +223,8 @@ A: Aspose.Slides prend en charge les effets d’animation. Utilisez `chart.getTi
 **Testé avec :** Aspose.Slides for Java 25.4 (jdk16 classifier)  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Créer et personnaliser des graphiques PowerPoint en Java avec Aspose.Slides](/slides/java/charts-graphs/java-aspose-slides-powerpoint-charts-automation/)
 - [Comment créer un diagramme à bulles dans PowerPoint avec Aspose.Slides for Java (Tutoriel)](/slides/java/charts-graphs/create-bubble-charts-powerpoint-aspose-slides-java/)
 - [Créer et personnaliser des graphiques avec des lignes de tendance dans Aspose.Slides for Java](/slides/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

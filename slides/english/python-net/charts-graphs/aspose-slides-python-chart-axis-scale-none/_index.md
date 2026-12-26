@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Set Chart Axis Scale to NONE Using Aspose.Slides Python
 ## Introduction
 Creating visually appealing charts often requires fine-tuning their axis scales. This tutorial demonstrates setting the horizontal axis major unit scale to `NONE` for a chart using Aspose.Slides in Python, perfect for customizing data visualization in your presentations.
@@ -122,11 +117,3 @@ Implement this solution in a project to improve data presentation!
 - [Free Trial](https://releases.aspose.com/slides/python-net/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

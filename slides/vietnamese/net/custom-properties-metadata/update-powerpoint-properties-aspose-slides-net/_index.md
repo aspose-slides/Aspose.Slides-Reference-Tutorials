@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách cập nhật thuộc tính PowerPoint bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -199,11 +194,3 @@ Bạn đã học cách cập nhật hiệu quả các thuộc tính PowerPoint b
 - **Dùng thử miễn phí:** Hãy thử nó với [Dùng thử miễn phí Aspose](https://releases.aspose.com/slides/net/)
 - **Giấy phép tạm thời:** Yêu cầu một tại [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ:** Tham gia thảo luận trên [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

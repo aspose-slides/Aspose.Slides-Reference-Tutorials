@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägga till text med skuggeffekter i PowerPoint med Aspose.Slides
 
 Aspose.Slides för .NET erbjuder kraftfulla funktioner för att programmatiskt skapa och manipulera PowerPoint-presentationer. Det här exemplet visar hur man skapar en textruta med anpassade yttre skuggeffekter, vilket ger dina presentationselement mer visuellt djup och professionell stil. Genom att justera parametrar som oskärpa, riktning, avstånd och färg kan du uppnå sofistikerade skuggeffekter som förbättrar dina bilders visuella attraktionskraft.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/shadow-effects" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanvisningar
 
 1. Installera Aspose.Slides för .NET med någon av följande metoder:
@@ -46,11 +35,3 @@ Aspose.Slides för .NET erbjuder kraftfulla funktioner för att programmatiskt s
 
 - [Aspose.Slides för .NET-dokumentation](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides för .NET API-referens](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

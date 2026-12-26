@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เติมรูปร่างด้วยสีทึบใน PowerPoint
 
 ## การแนะนำ
@@ -93,11 +87,3 @@ Aspose.Slides สำหรับ Java เป็นไลบรารีที่
 ใช่ คุณสามารถดาวน์โหลดรุ่นทดลองใช้งานฟรีได้จาก [เว็บไซต์อาโพส](https://releases-aspose.com/).
 ### ฉันสามารถหาเอกสารและการสนับสนุนเพิ่มเติมได้ที่ไหน
 เอกสารรายละเอียดสามารถดูได้ที่ [เว็บไซต์อาโพส](https://reference.aspose.com/slides/java/)และคุณสามารถหาการสนับสนุนได้ที่ [ฟอรั่ม Aspose](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

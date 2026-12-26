@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí správy vlastních písem pomocí Aspose.Slides v Javě
 
 ## Zavedení
@@ -157,11 +152,3 @@ V tomto tutoriálu jste se naučili, jak načítat, vykreslovat a spravovat vlas
 - [Podpora komunity Aspose](https://forum.aspose.com/c/slides/11)
 
 Zvládnutím těchto technik budete dobře vybaveni k vytváření úžasných prezentací s vlastními fonty pomocí Aspose.Slides pro Javu. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

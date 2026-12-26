@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استخراج صورة مصغرة لشريحة PowerPoint باستخدام Java و Aspose.Slides
 
 ## مقدمة
@@ -168,11 +163,3 @@ A3: إذا كان العرض التقديمي محميًا بكلمة مرور،
 
 **س5: ماذا لو واجهت `MemoryLeakException` عند معالجة الملفات الكبيرة؟**
 A5: تأكد من التخلص من جميع الموارد بشكل صحيح وفكر في زيادة حجم الكومة المخصصة لـ JVM.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

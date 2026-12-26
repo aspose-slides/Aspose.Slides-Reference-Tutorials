@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides के साथ जावा में कस्टम आयाम थंबनेल उत्पन्न करें
 
 ## परिचय
@@ -171,11 +166,3 @@ Aspose.Slides के साथ थंबनेल उत्पन्न कर�
 - **मुफ्त परीक्षण**: सुविधाओं का परीक्षण करें [मुफ्त परीक्षण](https://releases.aspose.com/slides/java/).
 - **अस्थायी लाइसेंस**: के माध्यम से विस्तारित पहुँच के लिए आवेदन करें [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/).
 - **सहयता मंच**: चर्चा में शामिल हों और सहायता प्राप्त करें [Aspose फ़ोरम](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

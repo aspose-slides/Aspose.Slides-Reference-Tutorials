@@ -6,12 +6,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปลดปล่อยพลังของการจัดการและการแปลงงานนำเสนอ
 
 ยินดีต้อนรับสู่คอลเลกชันที่ครอบคลุมของบทช่วยสอน Aspose.Slides สำหรับ .NET ซึ่งคุณจะค้นพบศิลปะของการจัดการ การแปลง และการประมวลผลงานนำเสนอ PowerPoint บทช่วยสอนเหล่านี้ทำหน้าที่เป็นแนวทางในการเชี่ยวชาญความสามารถของ Aspose.Slides ช่วยให้คุณสามารถนำทางผ่านด้านต่างๆ ของการสร้าง การปรับแต่ง และการแปลงงานนำเสนอได้อย่างราบรื่น ไม่ว่าคุณต้องการทำให้ภารกิจ PowerPoint เป็นแบบอัตโนมัติ แปลงงานนำเสนอเป็นรูปแบบต่างๆ หรือปรับปรุงสไลด์ด้วยมัลติมีเดีย บทช่วยสอนเหล่านี้มีคำแนะนำทีละขั้นตอนเพื่อเสริมพลังให้กับเส้นทางการพัฒนาของคุณ
@@ -22,113 +16,18 @@
 ## การจัดการการนำเสนอ: เปิดเผยความมหัศจรรย์ของการนำเสนอแบบไดนามิก
 ปลดปล่อยความคิดสร้างสรรค์และประสิทธิภาพในการจัดการงานนำเสนอของคุณโดยใช้ Aspose.Slides สำหรับ .NET สำรวจบทช่วยสอนที่พาคุณผ่านกระบวนการสร้าง แก้ไข และปรับปรุงงานนำเสนอ PowerPoint แบบไดนามิกด้วยโปรแกรม ตั้งแต่การจัดการเค้าโครงและเนื้อหาของสไลด์ไปจนถึงการรวมแอนิเมชันและมัลติมีเดีย บทช่วยสอนเหล่านี้จะช่วยให้คุณมีทักษะในการสร้างงานนำเสนอที่น่าสนใจและโต้ตอบได้ซึ่งดึงดูดผู้ฟังของคุณ
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [เรียนรู้ตารางใน PowerPoint ด้วย Aspose.Slides สำหรับ .NET](./tables/)
 เรียนรู้วิธีการสร้าง จัดรูปแบบ และจัดการตารางใน PowerPoint ด้วยคู่มือโดยละเอียดของเรา ปรับปรุงการนำเสนอของคุณด้วยข้อมูลและภาพที่จัดระเบียบแล้ว
 
-{{< tutorial-card link="./tables/add-image-inside-table-cell/" title="การเพิ่มรูปภาพลงในเซลล์ตารางใน PowerPoint ด้วย Aspose.Slides" imgSrc="./tables/add-image-inside-table-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/merge-cell/" title="สร้างและจัดรูปแบบตารางใน PowerPoint ด้วย Aspose.Slides" imgSrc="./tables/merge-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/standard-tables/" title="สร้างตารางมาตรฐานใน PowerPoint ด้วย Aspose.Slides" imgSrc="./tables/standard-tables/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/table-transparency/" title="ตั้งค่าความโปร่งใสของตารางใน PowerPoint ด้วย Aspose.Slides" imgSrc="./tables/table-transparency/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/table-with-cell-borders/" title="การสร้างตารางแบบไม่มีขอบในงานนำเสนอ PowerPoint" imgSrc="./tables/table-with-cell-borders/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/vertically-align-text/" title="การสร้างตารางด้วยข้อความแนวตั้งในงานนำเสนอ PowerPoint" imgSrc="./tables/vertically-align-text/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [หมวดหมู่รูปทรง PowerPoint ที่จำเป็น](./shapes/)
 เรียนรู้วิธีการสร้างและจัดการแผนภูมิที่มีประสิทธิภาพในงานนำเสนอ PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET บทช่วยสอนแบบครบถ้วนสำหรับนักพัฒนาที่มีทักษะทุกระดับ
 
-{{< tutorial-card link="./shapes/add-arrow-shaped-line/" title="การสร้างรูปร่างเส้นแบบกำหนดเองใน PowerPoint ด้วย Aspose.Slides" imgSrc="./shapes/add-arrow-shaped-line/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/add-stretch-offset-for-image-fill/" title="การเพิ่มรูปภาพลงในสไลด์ PowerPoint ด้วย Aspose.Slides" imgSrc="./shapes/add-stretch-offset-for-image-fill/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/animations-on-shapes/" title="การสร้างเอฟเฟกต์ข้อความเคลื่อนไหวใน PowerPoint ด้วย Aspose.Slides" imgSrc="./shapes/animations-on-shapes/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/create-group-shape/" title="สร้างรูปร่างกลุ่มใน PowerPoint ด้วย Aspose.Slides สำหรับ .NET" imgSrc="./shapes/create-group-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/create-zoom-frame/" title="การสร้างเฟรมซูมใน PowerPoint ด้วย Aspose.Slides" imgSrc="./shapes/create-zoom-frame/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/fill-shapes-gradient/" title="การสร้างรูปทรงวงรีแบบเติมไล่ระดับสีใน PowerPoint ด้วย Aspose.Slides" imgSrc="./shapes/fill-shapes-gradient/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/fill-shapes-picture/" title="การสร้างรูปทรงด้วยการเติมภาพแบบเรียงต่อกันใน PowerPoint โดยใช้ Aspose.Slides" imgSrc="./shapes/fill-shapes-picture/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/format-lines/" title="การสร้างรูปทรงสี่เหลี่ยมผืนผ้าด้วยการจัดรูปแบบเส้นแบบกำหนดเองใน PowerPoint" imgSrc="./shapes/format-lines/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/formatted-ellipse/" title="การสร้างรูปทรงวงรีใน PowerPoint ด้วย Aspose.Slides" imgSrc="./shapes/formatted-ellipse/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/geometry-shape-add-segment/" title="การเพิ่มส่วนต่างๆ ลงใน GeometryShape ในงานนำเสนอ PowerPoint" imgSrc="./shapes/geometry-shape-add-segment/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/geometry-shape-remove-segment/" title="ปรับเปลี่ยนเส้นทางเรขาคณิตในรูปทรง PowerPoint ด้วย Aspose.Slides" imgSrc="./shapes/geometry-shape-remove-segment/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/rotating-shapes/" title="การสร้างและการหมุนรูปทรงสี่เหลี่ยมผืนผ้าใน PowerPoint" imgSrc="./shapes/rotating-shapes/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/shapes-alignment/" title="การจัดตำแหน่งและการจัดกลุ่มรูปร่างในงานนำเสนอ PowerPoint" imgSrc="./shapes/shapes-alignment/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/tile-picture-fill-format/" title="สร้างพื้นหลังภาพแบบกระเบื้องใน PowerPoint ด้วย Aspose.Slides" imgSrc="./shapes/tile-picture-fill-format/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [การสร้างแผนภูมิหลักด้วย Aspose.Slides สำหรับ .NET](./charts/)
 เรียนรู้วิธีการสร้างและจัดการแผนภูมิที่มีประสิทธิภาพในงานนำเสนอ PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET บทช่วยสอนแบบครบถ้วนสำหรับนักพัฒนาที่มีทักษะทุกระดับ
 
-{{< tutorial-card link="./charts/change-color-of-categories/" title="ปรับแต่งสีจุดข้อมูลแผนภูมิใน PowerPoint ด้วย Aspose.Slides" imgSrc="./charts/change-color-of-categories/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/chart-marker-options-on-data-point/" title="เครื่องหมายภาพที่กำหนดเองในแผนภูมิเส้น PowerPoint ด้วย Aspose.Slides" imgSrc="./charts/chart-marker-options-on-data-point/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/chart-trend-lines/" title="เพิ่มเส้นแนวโน้มลงในแผนภูมิ PowerPoint โดยใช้ Aspose.Slides" imgSrc="./charts/chart-trend-lines/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/existing-chart/" title="การปรับเปลี่ยนแผนภูมิใน PowerPoint ด้วย Aspose.Slides" imgSrc="./charts/existing-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/multi-category-chart/" title="การสร้างแผนภูมิคอลัมน์แบบคลัสเตอร์ด้วย Aspose.Slides" imgSrc="./charts/multi-category-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/normal-charts/" title="การสร้างแผนภูมิคอลัมน์แบบกำหนดเองด้วย Aspose.Slides สำหรับ .NET" imgSrc="./charts/normal-charts/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/pie-chart/" title="สร้างแผนภูมิวงกลมใน PowerPoint โดยใช้ Aspose.Slides" imgSrc="./charts/pie-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/tree-map-chart/" title="สร้างแผนภูมิ Treemap ใน PowerPoint โดยใช้ Aspose.Slides" imgSrc="./charts/tree-map-chart/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [คู่มือที่ครอบคลุมสำหรับการจัดรูปแบบและสไตล์](./text/)
 เรียนรู้วิธีการเพิ่ม จัดรูปแบบ และกำหนดสไตล์ข้อความในงานนำเสนอ PowerPoint ฝึกฝนการจัดแนวข้อความ แบบอักษร และเอฟเฟกต์เพื่อสร้างสไลด์ที่ทรงพลัง
 
-{{< tutorial-card link="./text/add-columns-in-text-frame/" title="การสร้างคอลัมน์ข้อความใน PowerPoint ด้วย Aspose.Slides สำหรับ .NET" imgSrc="./text/add-columns-in-text-frame/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/animate-text-type/" title="สร้างภาพเคลื่อนไหวข้อความตามตัวอักษรใน PowerPoint ด้วย Aspose.Slides" imgSrc="./text/animate-text-type/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/apply-inner-shadow/" title="สร้างการนำเสนอ PowerPoint ด้วย TextBox ใน Aspose.Slides" imgSrc="./text/apply-inner-shadow/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/apply-outer-shadow/" title="สร้างข้อความด้วยเอฟเฟกต์เงาภายในใน PowerPoint ใน Aspose.Slides" imgSrc="./text/apply-outer-shadow/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/custom-rotation-angle-text-frame/" title="การหมุนชื่อและป้ายกำกับของแผนภูมิใน PowerPoint ด้วย Aspose.Slides" imgSrc="./text/custom-rotation-angle-text-frame/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/end-para-graph-properties/" title="การสร้างงานนำเสนอ PowerPoint ด้วยข้อความที่จัดรูปแบบ" imgSrc="./text/end-para-graph-properties/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/font-family/" title="การสร้างกล่องข้อความที่มีรูปแบบใน PowerPoint ด้วย Aspose.Slides" imgSrc="./text/font-family/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/mutilevel-bullets/" title="การสร้างจุดหัวข้อหลายระดับใน PowerPoint ด้วย Aspose.Slides" imgSrc="./text/mutilevel-bullets/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/paragraph-bullets/" title="การสร้างจุดหัวข้อแบบกำหนดเองในงานนำเสนอ PowerPoint" imgSrc="./text/paragraph-bullets/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/paragraphs-alignment/" title="การจัดข้อความให้ตรงกลางสไลด์ PowerPoint ด้วย Aspose.Slides" imgSrc="./text/paragraphs-alignment/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/rotating-text/" title="การสร้างข้อความแนวตั้งใน PowerPoint โดยใช้ Aspose.Slides" imgSrc="./text/rotating-text/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/shadow-effects/" title="การเพิ่มข้อความพร้อมเอฟเฟกต์เงาใน PowerPoint ด้วย Aspose.Slides" imgSrc="./text/shadow-effects/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## บทช่วยสอน Aspose.Slides สำหรับ .NET
 ### [การเริ่มต้น](./getting-started/)
 เริ่มต้นการเดินทางของคุณด้วย Aspose.Slides สำหรับ .NET ด้วยบทช่วยสอนการเริ่มต้นใช้งานที่ครอบคลุม เรียนรู้วิธีการติดตั้ง ตั้งค่าใบอนุญาต และสร้างการนำเสนอครั้งแรกของคุณด้วยโปรแกรม เหมาะสำหรับนักพัฒนาที่เพิ่งเริ่มใช้ระบบอัตโนมัติของ PowerPoint!
@@ -216,11 +115,3 @@
 จัดการคุณสมบัติเอกสารและข้อมูลเมตาใน PowerPoint ด้วย Aspose.Slides สำหรับ .NET เรียนรู้การอ่าน เขียน และใช้ประโยชน์จากข้อมูลเมตาของการนำเสนอเพื่อการจัดการเอกสารที่ดีขึ้น
 ### [การประมวลผลแบบแบตช์](./batch-processing/)
 ประมวลผลไฟล์ PowerPoint หลายไฟล์อย่างมีประสิทธิภาพด้วย Aspose.Slides สำหรับ .NET บทช่วยสอนของเราสาธิตการแปลงจำนวนมาก เวิร์กโฟลว์อัตโนมัติ และเทคนิคการประมวลผลการนำเสนอปริมาณมาก
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

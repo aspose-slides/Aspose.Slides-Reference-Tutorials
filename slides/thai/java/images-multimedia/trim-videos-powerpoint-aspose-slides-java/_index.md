@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ตัดแต่งและเพิ่มวิดีโอใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Java
 
 ในยุคดิจิทัลทุกวันนี้ การสร้างงานนำเสนอที่น่าสนใจถือเป็นสิ่งสำคัญในการดึงดูดความสนใจของผู้ชม วิธีหนึ่งที่มีประสิทธิภาพในการทำเช่นนี้คือการเพิ่มองค์ประกอบมัลติมีเดีย เช่น วิดีโอ อย่างไรก็ตาม การผสานเนื้อหาวิดีโอเข้ากับงานนำเสนออาจเป็นเรื่องท้าทาย โดยเฉพาะอย่างยิ่งเมื่อต้องจัดการกับข้อกำหนดเฉพาะ เช่น การตัดเวลาเริ่มต้นและสิ้นสุด บทช่วยสอนนี้จะแนะนำคุณตลอดขั้นตอนการใช้ Aspose.Slides สำหรับ Java เพื่อเพิ่มและตัดวิดีโอในงานนำเสนอ PowerPoint ของคุณได้อย่างราบรื่น
@@ -191,11 +186,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/VideoTrimming-out.pptx", SaveFormat.Pptx);
 - [เข้าถึงการทดลองใช้ฟรี](https://releases.aspose.com/slides/java/)
 - [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

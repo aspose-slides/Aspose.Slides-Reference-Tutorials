@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo siêu liên kết có thể thay đổi trong Aspose.Slides cho .NET
-
 
 Trong thế giới phát triển phần mềm hiện đại, việc tạo các bài thuyết trình động với siêu liên kết tương tác là rất quan trọng để thu hút khán giả của bạn. Aspose.Slides for .NET là một công cụ mạnh mẽ cho phép bạn thao tác và tùy chỉnh các bài thuyết trình PowerPoint, bao gồm cả việc tạo siêu liên kết có thể thay đổi. Trong hướng dẫn từng bước này, chúng tôi sẽ hướng dẫn bạn quy trình tạo siêu liên kết có thể thay đổi bằng Aspose.Slides for .NET. 
 
@@ -104,11 +97,3 @@ Hoàn toàn đúng. Aspose.Slides cho .NET cung cấp nhiều tùy chọn để 
 
 ### 5. Aspose.Slides for .NET có phù hợp để tạo nội dung học tập điện tử tương tác không?
 Có, Aspose.Slides for .NET là một công cụ đa năng có thể được sử dụng để tạo nội dung học tập điện tử tương tác, bao gồm siêu liên kết, câu đố và các thành phần đa phương tiện.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

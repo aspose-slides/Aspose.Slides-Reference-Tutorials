@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint alakzatok és szövegszerkesztési oktatóanyagok Aspose.Slides Pythonhoz
 
 Alakzatokkal és szövegekkel foglalkozó oktatóanyagaink részletes útmutatást nyújtanak a PowerPoint-bemutatók vizuális elemeinek Python segítségével történő kezeléséhez. Kövesse ezeket a gyakorlati útmutatókat, hogy megtudja, hogyan hozhat létre, formázhat és helyezhet el különféle alakzatokat, hogyan adhat hozzá és formázhat szöveget az alakzatokon belül, hogyan dolgozhat szövegdobozokkal, és hogyan valósíthat meg speciális szövegformázást. Ezek az oktatóanyagok teljes Python-kódpéldákat tartalmaznak a gyakori alakzat- és szövegműveletekhez, segítve olyan alkalmazások létrehozását, amelyek pontosan képesek szabályozni a prezentációk tartalmát egészen az egyes vizuális elemekig.
@@ -257,11 +252,3 @@ Tanulja meg, hogyan automatizálhatja a PowerPoint-alakzatokon belüli szöveg n
 - [Aspose.Slides letöltése Python-nethez](https://releases.aspose.com/slides/python-net/)
 - [Ingyenes támogatás](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

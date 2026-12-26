@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportera HTML-text i PowerPoint med Java
 
 ## Introduktion
@@ -86,11 +80,3 @@ Ja, du kan ange bilder efter index eller intervall för exportåtgärder.
 Ja, du behöver en giltig licens för att använda Aspose.Slides i kommersiella applikationer.
 ### Var kan jag hitta fler exempel och dokumentation för Aspose.Slides?
 Besök [Aspose.Slides för Java-dokumentation](https://reference.aspose.com/slides/java/) för omfattande guider och API-referenser.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

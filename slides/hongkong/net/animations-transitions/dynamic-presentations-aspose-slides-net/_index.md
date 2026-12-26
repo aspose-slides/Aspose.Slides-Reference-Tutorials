@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides .NET 掌握動態簡報：自動建立投影片
 ## 介紹
 手動建立多張 PowerPoint 投影片有困難嗎？ **Aspose.Slides for .NET** 提供了強大的解決方案來有效地自動執行此任務。本教學將引導您在 .NET 環境中設定 Aspose.Slides 並使用 C# 動態新增投影片。無論您是經驗豐富的開發人員還是 .NET 新手，這些技能都可以顯著提高您的工作效率。
@@ -165,11 +160,3 @@ Aspose.Slides 可用於各種場景：
 - **購買**： [購買 Aspose.Slides](https://purchase.aspose.com/buy)
 - **免費試用**： [免費試用 Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **臨時執照**： [申請臨時許可證](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anleitung zum Einbetten von OLE-Objekten mit Aspose.Slides für .NET
 
 ## Einführung
@@ -91,11 +85,3 @@ Ab der neuesten Version konzentriert sich Aspose.Slides auf das Einbetten und An
 Natürlich. Sie haben die volle programmatische Kontrolle über OLE-Objekte und können deren Eigenschaften und Aussehen nach Bedarf ändern.
 ### Gibt es Einschränkungen hinsichtlich der Größe der eingebetteten OLE-Objekte?
 Es gibt zwar Größenbeschränkungen, diese sind jedoch im Allgemeinen großzügig. Es wird empfohlen, Tests mit Ihrem spezifischen Anwendungsfall durchzuführen, um optimale Leistung sicherzustellen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

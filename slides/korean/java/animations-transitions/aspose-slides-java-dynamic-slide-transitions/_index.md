@@ -79,10 +79,6 @@ url: /ko/java/animations-transitions/aspose-slides-java-dynamic-slide-transition
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java와 Aspose.Slides에서 전환 효과 설정 방법
 
 ## 소개
@@ -302,11 +298,3 @@ A: 공식 [Aspose.Slides for Java documentation](https://docs.aspose.com/slides/
 - [java 파워포인트 라이브러리: Aspose.Slides를 사용한 슬라이드 전환](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
 - [고급 슬라이드 애니메이션 Aspose Slides Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [Aspose.Slides for Java를 사용하여 PowerPoint 슬라이드에서 전환 설정 방법](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

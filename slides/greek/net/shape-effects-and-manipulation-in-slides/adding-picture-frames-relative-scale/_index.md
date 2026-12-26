@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη Κορνιζών με το Aspose.Slides .NET
 
 ## Εισαγωγή
@@ -72,11 +66,3 @@ presentation.Save(dataDir + "Adding Picture Frame with Relative Scale_out.pptx",
 Επισκεφθείτε το [Φόρουμ Aspose.Slides](https://forum.aspose.com/c/slides/11) να ζητήσετε βοήθεια από την κοινότητα και τους ειδικούς της Aspose.
 ### Πού μπορώ να αγοράσω το Aspose.Slides για .NET;
 Μπορείτε να αγοράσετε το Aspose.Slides για .NET από το [σελίδα αγοράς](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

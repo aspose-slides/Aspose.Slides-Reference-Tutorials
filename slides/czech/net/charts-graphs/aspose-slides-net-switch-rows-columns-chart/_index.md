@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Přepínání řádků a sloupců v grafech pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -183,11 +178,3 @@ A5: Pomoc můžete vyhledat prostřednictvím [Fórum podpory Aspose](https://fo
 - **Zakoupení a zkušební licence:** Informace dostupné na [Nákup Aspose](https://purchase.aspose.com/buy) a [Bezplatné zkušební verze](https://releases.aspose.com/slides/net/).
 
 Tato komplexní příručka by vám měla pomoci efektivně přepínat řádky a sloupce v grafech pomocí Aspose.Slides pro .NET a vylepšit tak vaše možnosti prezentace dat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

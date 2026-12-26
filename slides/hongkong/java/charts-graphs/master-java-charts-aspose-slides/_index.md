@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 掌握 Java 簡報中的圖表建立和管理
 
 **介紹**
@@ -200,11 +195,3 @@ A4：使用高效率的資料結構，盡量減少不必要的物件創建，並
 
 **問題5：在哪裡可以找到更多有關 Aspose.Slides for Java 使用的範例？**
 A5： [Aspose 文檔](https://reference.aspose.com/slides/java) 提供全面的指南和範例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

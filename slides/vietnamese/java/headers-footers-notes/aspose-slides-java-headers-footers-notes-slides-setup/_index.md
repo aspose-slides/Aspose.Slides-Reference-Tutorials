@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thiết lập tiêu đề và chân trang cho slide ghi chú trong Java với Aspose.Slides
 
 Chào mừng bạn đến với hướng dẫn toàn diện này về cách thiết lập tiêu đề và chân trang cho các slide ghi chú bằng Aspose.Slides for Java. Cho dù bạn đang chuẩn bị bài thuyết trình cho nhóm hay khách hàng của mình, việc có thông tin tiêu đề và chân trang nhất quán trên tất cả các slide có thể nâng cao đáng kể tính chuyên nghiệp của tài liệu của bạn.
@@ -177,11 +172,3 @@ A: Tối ưu hóa hiệu suất bằng cách chỉ tải các slide cần thiế
 - **Tải về**: [Bản phát hành Aspose.Slides cho Java](https://releases.aspose.com/slides/java/)
 - **Mua**: [Mua Aspose.Slides](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí**: [Dùng thử Aspose.Slides miễn phí](https://releases.aspose.com/slides/java/download)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

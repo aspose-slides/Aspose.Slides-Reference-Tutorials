@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides Java 將 PowerPoint 轉換為帶有講義佈局的 PDF
 
 ## 介紹
@@ -163,11 +158,3 @@ if (pres != null) pres.dispose();
 - **支援論壇：** [Aspose 社區支持](https://forum.aspose.com/c/slides/11)
 
 本教學課程將為您提供使用 Aspose.Slides for Java 實作複雜示範轉換功能的知識。立即開始試驗並將這些功能整合到您的專案中！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

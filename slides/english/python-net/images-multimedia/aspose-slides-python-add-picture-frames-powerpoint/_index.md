@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Add & Format Picture Frames in PowerPoint Using Aspose.Slides Python Library
 
 ## Introduction
@@ -201,11 +196,3 @@ Congratulations on mastering the art of adding and formatting picture frames in 
 - **Download**: Get the latest version from [Aspose Releases](https://releases.aspose.com/slides/python-net/).
 - **Purchase**: Consider buying a license for extended usage at [Aspose Purchase](https://purchase.aspose.com/buy).
 - **Free Trial & Temporary License**: Test out Aspose.Slides with their free trial or temporary license.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

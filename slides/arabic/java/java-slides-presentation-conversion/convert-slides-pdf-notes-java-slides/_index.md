@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل الشرائح إلى PDF مع الملاحظات في Java Slides
-
 
 ## مقدمة لتحويل الشرائح إلى PDF مع الملاحظات في Java
 
@@ -132,11 +125,3 @@ finally
 ### أين يمكنني العثور على مزيد من الوثائق الخاصة بـ Aspose.Slides لـ Java؟
 
 يمكنك العثور على وثائق مفصلة لـ Aspose.Slides for Java على الموقع: [مرجع واجهة برمجة تطبيقات Aspose.Slides لـ Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

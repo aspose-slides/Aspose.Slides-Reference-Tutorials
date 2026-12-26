@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pengisian Bentuk dengan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -157,11 +152,3 @@ Anda kini telah menguasai pengisian bentuk dengan warna solid menggunakan Aspose
 - **Mendukung**: [Forum Slide Aspose](https://forum.aspose.com/c/slides/11)
 
 Dengan panduan ini, Anda akan diperlengkapi dengan baik untuk menyempurnakan presentasi Anda menggunakan Aspose.Slides for .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Slayt Şekil Algılamada Ustalaşma: Aspose.Slides for .NET Kullanarak Alternatif Metinle Şekilleri Bulma
 
 ## giriiş
@@ -164,11 +159,3 @@ A: Sorunsuz entegrasyon için Aspose.Slides ile etkileşime girebilen API'leri v
 - [Ücretsiz Deneme ve Geçici Lisans](https://releases.aspose.com/slides/net/)
 
 Bu becerilere hakim olarak, Aspose.Slides for .NET'i kullanarak belge yönetimi yeteneklerinizi önemli ölçüde geliştirebilirsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

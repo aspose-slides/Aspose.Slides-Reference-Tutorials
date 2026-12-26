@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tùy chỉnh chú giải biểu đồ trong PowerPoint bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -140,11 +135,3 @@ Các bước tiếp theo bao gồm khám phá các tính năng khác của Aspos
 - **Diễn đàn hỗ trợ**: [Cộng đồng hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Bắt đầu hành trình tạo ra các bài thuyết trình sống động và hấp dẫn hơn với Aspose.Slides for Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 修改 PowerPoint 演示文稿属性
 
 ## 介绍
@@ -167,11 +162,3 @@ presentation.Save(outputDir + "/DocumentProperties_out.pptx", SaveFormat.Pptx);
 - **支持论坛：** [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 
 立即开始使用 Aspose.Slides for .NET 自动化和增强 PowerPoint 演示文稿的旅程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 노트 슬라이드 뷰를 PDF 형식으로 변환
-
 
 이 종합 가이드에서는 Aspose.Slides for .NET을 사용하여 Notes 슬라이드 뷰를 PDF 형식으로 변환하는 과정을 안내합니다. 이 작업을 손쉽게 완료할 수 있도록 자세한 지침과 코드 조각이 제공됩니다.
 
@@ -86,11 +79,3 @@ presentation.Save(dataDir + "Pdf_Notes_out.pdf", SaveFormat.Pdf, pdfOptions);
 추가 튜토리얼과 예제는 다음에서 살펴볼 수 있습니다. [.NET API 설명서용 Aspose.Slides](https://reference.aspose.com/slides/net/).
 
 Notes 슬라이드 뷰를 PDF 형식으로 성공적으로 변환했으니, 이제 Aspose.Slides for .NET의 다양한 기능을 활용하여 PowerPoint 자동화 작업을 더욱 향상시켜 보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

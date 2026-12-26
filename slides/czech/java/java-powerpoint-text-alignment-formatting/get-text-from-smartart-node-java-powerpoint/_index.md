@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získání textu z uzlu SmartArt v aplikaci Java PowerPoint
 
 ## Zavedení
@@ -74,11 +68,3 @@ Ano, Aspose.Slides pro Javu lze používat komerčně. Můžete si zakoupit lice
 Ano, můžete získat bezplatnou zkušební verzi Aspose.Slides pro Javu. [zde](https://releases.aspose.com/).
 ### Kde najdu podporu pro Aspose.Slides pro Javu?
 Pro technickou pomoc a podporu komunity navštivte [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Créer des formes esquissées dans .NET avec Aspose.Slides : un guide étape par étape
 
 ## Introduction
@@ -195,11 +190,3 @@ Prêt à créer des formes esquissées uniques ? Essayez d'intégrer cette solu
 - [Forum d'assistance](https://forum.aspose.com/c/slides/11)
 
 En exploitant ces ressources, vous pourrez améliorer vos compétences et explorer tout le potentiel d'Aspose.Slides pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cancella i punti dati specifici di una serie di grafici con Aspose.Slides .NET
-
 
 Aspose.Slides per .NET è una potente libreria che permette di lavorare con le presentazioni di PowerPoint a livello di codice. In questo tutorial, vi guideremo attraverso il processo di cancellazione di punti dati specifici di una serie di grafici in una presentazione di PowerPoint utilizzando Aspose.Slides per .NET. Al termine di questo tutorial, sarete in grado di manipolare i punti dati dei grafici con facilità.
 
@@ -103,11 +96,3 @@ Sì, puoi personalizzare l'aspetto dei grafici modificandone le proprietà, come
 
 ### Esiste una community o una community di sviluppatori per Aspose.Slides per .NET?
 Sì, puoi unirti alla community di Aspose sul forum per discutere, porre domande e condividere le tue esperienze.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

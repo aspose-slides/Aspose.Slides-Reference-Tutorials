@@ -67,10 +67,6 @@ url: /hi/java/animations-transitions/
 weight: 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में टाइपराइटर टेक्स्ट एनीमेशन बनाएं और ज़ूम लेवल सेट करें
 
 यदि आपको प्रोग्रामेटिक रूप से आकर्षक टाइपराइटर‑स्टाइल टेक्स्ट इफ़ेक्ट **and** PowerPoint फ़ाइल का व्यू ज़ूम नियंत्रित करना है, तो आप सही ट्यूटोरियल पर आए हैं। इस गाइड में हम देखेंगे कि Aspose.Slides for Java कैसे आपको टेक्स्ट को अक्षर‑दर‑अक्षर एनीमेट करने, स्लाइड‑लेवल ज़ूम समायोजित करने, और इन कार्यों को स्मूथ स्लाइड ट्रांज़िशन के साथ जोड़ने की सुविधा देता है—बिना PowerPoint को मैन्युअली खोले।
@@ -257,11 +253,3 @@ A: आप `Presentation.save("output", SaveFormat.Png)` का उपयोग �
 - [जावा में Aspose.Slides का उपयोग करके टेक्स्ट को अक्षर‑दर‑अक्षर एनीमेट कैसे करें – पूर्ण गाइड](/slides/java/animations-transitions/animate-text-by-letter-aspose-slides-java/)
 - [PowerPoint ज़ूम लेवल सेट करें Aspose Slides जावा](/slides/java/animations-transitions/set-zoom-levels-powerpoint-aspose-slides-java/)
 - [उन्नत स्लाइड एनीमेशन Aspose Slides जावा](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

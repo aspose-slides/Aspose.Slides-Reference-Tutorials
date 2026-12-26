@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man får åtkomst till och visar kameraegenskaper för 3D-former med hjälp av Aspose.Slides för Python
 
 ## Introduktion
@@ -143,11 +138,3 @@ Redo att prova det? Utforska resurserna nedan eller experimentera med olika pres
 - [Supportforum](https://forum.aspose.com/c/slides/11)
 
 Med dessa resurser är du väl rustad att utforska och implementera avancerade funktioner med Aspose.Slides i Python. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

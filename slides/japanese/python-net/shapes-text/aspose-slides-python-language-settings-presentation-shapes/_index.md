@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python を使用して PowerPoint 図形の言語を設定する
 ## 導入
 PowerPointの図形内のテキストの言語設定を手動で調整するのにうんざりしていませんか？国際的なプレゼンテーションを作成している場合や、複数の言語間で一貫したスペルチェックが必要な場合、このプロセスを自動化することで時間を節約し、精度を向上させることができます。この包括的なガイドでは、PowerPointファイルのプログラムによる管理を簡素化する強力なライブラリであるAspose.Slides Pythonを使用して、プレゼンテーションの言語と図形のテキストを設定する方法を説明します。
@@ -137,11 +132,3 @@ A5: 訪問 [Aspose ドキュメント](https://reference.aspose.com/slides/pytho
 - **購入と無料トライアル:** フルアクセスのサブスクリプションを検討するか、無料トライアルから始めてください。 [Aspose 購入](https://purchase。aspose.com/buy).
 - **一時ライセンス:** 一時ライセンスを取得するには [Aspose 一時ライセンス](https://purchase。aspose.com/temporary-license/).
 - **サポート：** ディスカッションに参加して助けを求める [Asposeフォーラム](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

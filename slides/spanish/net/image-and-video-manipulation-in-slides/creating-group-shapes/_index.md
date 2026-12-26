@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - Creación de formas de grupo en .NET
 
 ## Introducción
@@ -106,12 +100,3 @@ Visita Aspose.Slides [foro](https://forum.aspose.com/c/slides/11) Para apoyo y d
 Puedes obtener una licencia temporal [aquí](https://purchase.aspose.com/temporary-license/).
 ### ¿Dónde puedo comprar una licencia completa para Aspose.Slides?
 Puede comprar una licencia en [página de compra](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

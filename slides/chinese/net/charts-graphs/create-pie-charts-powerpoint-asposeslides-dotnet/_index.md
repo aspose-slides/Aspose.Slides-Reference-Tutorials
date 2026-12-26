@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 在 PowerPoint 中创建和自定义饼图
 
 ## 介绍
@@ -192,11 +187,3 @@ presentation.Save(outputDir + "/Pie.pptx", Aspose.Slides.Export.SaveFormat.Pptx)
    - 使用 `IsColorVaried` 在 `ParentSeriesGroup` 以实现不同的切片颜色。
 3. **如果处理许多图表时我的演示很慢怎么办？**
    - 通过降低数据复杂性和尽可能重复使用图表对象来进行优化。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

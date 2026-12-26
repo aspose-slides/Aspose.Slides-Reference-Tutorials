@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint 形状格式和几何
 
 ## 介绍
@@ -82,11 +76,3 @@
 学习如何使用 Aspose.Slides for Java 在 PowerPoint 中检索形状斜面效果数据。使用令人惊叹的视觉效果增强您的演示文稿。
 ### [在 PowerPoint 中隐藏形状](./hide-shapes-powerpoint/)
 通过我们详细的分步指南，学习如何使用 Aspose.Slides for Java 在 PowerPoint 中隐藏形状。适合所有级别的 Java 开发人员。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

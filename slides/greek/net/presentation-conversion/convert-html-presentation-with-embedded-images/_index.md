@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή παρουσίασης HTML με ενσωματωμένες εικόνες
-
 
 Στον σημερινό ψηφιακό κόσμο, η ανάγκη μετατροπής παρουσιάσεων PowerPoint σε HTML γίνεται ολοένα και πιο σημαντική. Είτε πρόκειται για κοινή χρήση περιεχομένου στο διαδίκτυο είτε για δημιουργία παρουσιάσεων μέσω διαδικτύου, η δυνατότητα μετατροπής των αρχείων PowerPoint σε HTML μπορεί να αποτελέσει ένα πολύτιμο πλεονέκτημα. Το Aspose.Slides για .NET είναι μια ισχυρή βιβλιοθήκη που σας επιτρέπει να εκτελείτε τέτοιες μετατροπές απρόσκοπτα. Σε αυτόν τον οδηγό βήμα προς βήμα, θα σας καθοδηγήσουμε στη διαδικασία μετατροπής μιας παρουσίασης HTML με ενσωματωμένες εικόνες χρησιμοποιώντας το Aspose.Slides για .NET.
 
@@ -123,11 +116,3 @@ pres.Save(Path.Combine(outFilePath, "pres.html"), SaveFormat.Html5, options);
 
 ### Σε ποιες άλλες μορφές μπορώ να μετατρέψω παρουσιάσεις PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET;
 Το Aspose.Slides για .NET υποστηρίζει μετατροπή σε διάφορες μορφές, όπως PDF, εικόνες και άλλα. Ανατρέξτε στην τεκμηρίωση για μια ολοκληρωμένη λίστα με τις υποστηριζόμενες μορφές.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

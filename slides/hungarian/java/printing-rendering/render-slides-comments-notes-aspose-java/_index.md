@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan jelenítsünk meg diákat megjegyzésekkel és jegyzetekkel Java-ban az Aspose.Slides használatával
 ## Bevezetés
 A diák megjegyzésekkel és jegyzetekkel való renderelése kulcsfontosságú a prezentációk minőségének javítása érdekében. Az Aspose.Slides Java-ban lehetővé teszi a prezentáció összes aspektusának vizualizálását, biztosítva, hogy egyetlen kritikus visszajelzés vagy információ se maradjon ki. Akár jelentést készít, akár csapat visszajelzéseit tekinti át, a megjegyzések és jegyzetek közvetlenül a diák renderelésekor történő integrálása leegyszerűsítheti a folyamatot.
@@ -132,11 +127,3 @@ Az Aspose.Slides képességeinek további felfedezéséhez érdemes lehet kísé
 - **Letöltés:** Szerezd meg a legújabb verziót innen: [Aspose.Slides letöltések](https://releases.aspose.com/slides/java/).
 - **Vásárlási és próbalicencek:** Látogatás [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy) vagy kezdje el egy ingyenes próbaverzióval a következő címen: [Aspose ingyenes próbaverzió](https://releases.aspose.com/slides/java/).
 - **Támogatási fórum:** Kérdések esetén tekintse meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

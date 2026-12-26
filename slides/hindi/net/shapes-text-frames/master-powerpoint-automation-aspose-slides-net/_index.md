@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET के साथ पावरपॉइंट निर्माण को स्वचालित करें
 
 ## परिचय
@@ -174,11 +169,3 @@ Aspose.Slides for .NET डेटाबेस और CRM सॉफ्टवेय
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 आज ही Aspose.Slides .NET के साथ पावरपॉइंट स्वचालन में महारत हासिल करने की अपनी यात्रा शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

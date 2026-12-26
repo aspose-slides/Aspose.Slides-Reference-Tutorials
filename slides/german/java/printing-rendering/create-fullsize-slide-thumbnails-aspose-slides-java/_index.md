@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen Sie Folien-Miniaturansichten in voller Größe mit Aspose.Slides für Java: Eine vollständige Anleitung
 
 ## Einführung
@@ -184,11 +179,3 @@ Bereit für die Implementierung dieser Lösungen? Beginnen Sie noch heute mit de
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Entdecken Sie noch heute die gesamten Möglichkeiten von Aspose.Slides für Java und bringen Sie Ihre Präsentationsverwaltung auf die nächste Stufe!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

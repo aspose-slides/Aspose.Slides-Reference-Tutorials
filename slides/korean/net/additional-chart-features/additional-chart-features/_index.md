@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET을 사용하여 고급 차트 기능 탐색
-
 
 데이터 시각화 및 프레젠테이션 디자인 분야에서 Aspose.Slides for .NET은 멋진 차트를 제작하고 PowerPoint 프레젠테이션을 더욱 돋보이게 하는 강력한 도구로 자리매김했습니다. 이 단계별 가이드는 Aspose.Slides for .NET이 제공하는 다양한 고급 차트 기능을 안내합니다. 개발자든 프레젠테이션 전문가든 이 튜토리얼을 통해 이 라이브러리의 잠재력을 최대한 활용할 수 있습니다.
 
@@ -156,11 +149,3 @@ Aspose.Slides for .NET에 대한 자세한 설명서와 리소스는 다음에�
 ### Aspose.Slides for .NET에 대한 지원이나 도움을 받으려면 어떻게 해야 하나요?
 
 기술적인 질문이나 지원이 필요하면 다음을 방문하세요. [Aspose.Slides 포럼](https://forum.aspose.com/)에서 일반적인 질문에 대한 답변을 찾고 커뮤니티로부터 도움을 받을 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -68,11 +68,6 @@ url: /ar/java/charts-graphs/create-pie-of-pie-chart-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إضافة مخطط إلى PowerPoint – إنشاء مخطط فطيرة داخل فطيرة في Java باستخدام Aspose.Slides
 
 ## المخططات والرسوم البيانية
@@ -251,12 +246,3 @@ eString outputDir = "YOUR_OUTPUT_DIRECTORY";
 - [إنشاء مخطط ديناميكي Java – دروس مخططات PowerPoint لـ Aspose.Slides](/slides/java/charts-graphs/)
 - [كيفية إضافة مخطط فطيرة إلى PowerPoint باستخدام Aspose.Slides for Java](/slides/java/charts-graphs/aspose-slides-java-create-pie-chart/)
 - [كيفية إضافة مخططات إلى PowerPoint باستخدام Aspose.Slides for Java: دليل خطوة بخطوة](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

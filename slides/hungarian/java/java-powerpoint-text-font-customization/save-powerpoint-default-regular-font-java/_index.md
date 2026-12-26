@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint mentése alapértelmezett normál betűtípussal Java használatával
 
 ## Bevezetés
@@ -77,11 +71,3 @@ Tekintse meg az átfogó dokumentációt [itt](https://reference.aspose.com/slid
 Igen, kaphatsz közösségi támogatást [itt](https://forum.aspose.com/c/slides/11).
 ### Kipróbálhatom ingyen az Aspose.Slides-t Java-ban?
 Igen, töltsön le egy ingyenes próbaverziót [itt](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

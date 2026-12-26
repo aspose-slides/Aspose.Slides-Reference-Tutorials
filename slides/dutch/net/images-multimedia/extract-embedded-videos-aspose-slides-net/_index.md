@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ingesloten video's uit PowerPoint extraheren met Aspose.Slides voor .NET
 ## Invoering
 Heb je ooit video's moeten extraheren die in een PowerPoint-presentatie waren ingesloten? Of het nu gaat om hergebruik van content of archivering, het extraheren van deze mediabestanden kan tijd besparen en waardevolle informatie behouden. In deze uitgebreide handleiding leggen we uit hoe je efficiënt ingesloten video's uit PowerPoint-presentaties kunt extraheren met Aspose.Slides voor .NET.
@@ -133,11 +128,3 @@ In deze tutorial heb je geleerd hoe je ingesloten video's uit PowerPoint-present
 - [Gratis proefperiode](https://releases.aspose.com/slides/net/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

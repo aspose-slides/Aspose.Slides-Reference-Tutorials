@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatiser le remplacement de texte dans les diapositives PowerPoint avec Aspose.Slides pour Java
 **Exploitez la puissance de l'automatisation PowerPoint : apprenez à remplacer efficacement du texte dans vos diapositives grâce à Aspose.Slides pour Java.**
 
@@ -149,11 +144,3 @@ En suivant ce guide, vous maîtrisez désormais les compétences nécessaires po
 - [Forum d'assistance](https://forum.aspose.com/c/slides/11)
 
 Commencez à automatiser vos tâches PowerPoint dès aujourd'hui avec Aspose.Slides pour Java !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanılarak PowerPoint Slayt Küçük Resimleri Nasıl Oluşturulur
 
 ## giriiş
@@ -145,11 +140,3 @@ Daha fazla araştırma ve destek için:
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Sunum projelerinizde yeni potansiyellerin kilidini açmak için Aspose.Slides for Python'ın gücünü kucaklayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sunburst-diagram i Java-presentationer
-
 
 ## Introduktion till Sunburst-diagram i Java Slides med Aspose.Slides
 
@@ -176,11 +169,3 @@ För att lägga till verktygstips i Sunburst-diagrammet kan du ställa in dataet
 ### Är det möjligt att skapa interaktiva Sunburst-diagram med hyperlänkar?
 
 Ja, du kan skapa interaktiva Sunburst-diagram med hyperlänkar genom att lägga till hyperlänkar till specifika diagramelement eller segment. Se dokumentationen för Aspose.Slides för mer information om hur du lägger till hyperlänkar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

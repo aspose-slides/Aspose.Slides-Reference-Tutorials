@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So erhalten Sie den Diagrammdatenbereich in Aspose.Slides für .NET
-
 
 Möchten Sie den Datenbereich aus einem Diagramm in Ihrer PowerPoint-Präsentation mit Aspose.Slides für .NET extrahieren? Dann sind Sie hier genau richtig. In dieser Schritt-für-Schritt-Anleitung führen wir Sie durch den Prozess zum Abrufen des Diagrammdatenbereichs aus Ihrer Präsentation. Aspose.Slides für .NET ist eine leistungsstarke Bibliothek, die Ihnen die programmgesteuerte Arbeit mit PowerPoint-Dokumenten ermöglicht. Das Abrufen des Diagrammdatenbereichs ist nur eine der vielen Aufgaben, die sie Ihnen ermöglicht.
 
@@ -101,11 +94,3 @@ Sie können eine temporäre Lizenz anfordern bei [Hier](https://purchase.aspose.
 
 ### Welche Supportoptionen stehen für Aspose.Slides für .NET-Benutzer zur Verfügung?
 Sie können Unterstützung und Hilfe von der Aspose-Community erhalten auf deren [Support-Forum](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

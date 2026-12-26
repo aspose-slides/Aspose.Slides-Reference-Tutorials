@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crie marcadores multiníveis no PowerPoint Java
 
 ## Introdução
@@ -117,11 +111,3 @@ O Aspose.Slides gera apresentações compatíveis com o Microsoft PowerPoint 200
 Sim, o Aspose.Slides fornece APIs para automatizar a criação, modificação e manipulação de apresentações do PowerPoint.
 ### Onde posso obter suporte para o Aspose.Slides para Java?
 Você pode obter suporte da comunidade e dos especialistas do Aspose.Slides em [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

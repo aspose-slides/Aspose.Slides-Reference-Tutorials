@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Доступ и управление дочерними узлами SmartArt в Aspose.Slides .NET | Руководство и учебник
 
 ## Как программно получить доступ к определенному дочернему узлу SmartArt с помощью Aspose.Slides .NET
@@ -167,11 +162,3 @@ A5: Убедитесь, что индекс находится в предела
 - **Форум поддержки:** [Поддержка слайдов Aspose](https://forum.aspose.com/c/slides/11)
 
 Следуя этому руководству, вы сможете эффективно получать доступ и управлять дочерними узлами SmartArt в своих презентациях с помощью Aspose.Slides .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

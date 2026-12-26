@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить границы ячеек в таблицу в Java PowerPoint
 
 ## Введение
@@ -104,11 +98,3 @@ if (pres != null) pres.dispose();
 Да, вы можете автоматизировать процесс, пройдясь по слайдам и применив логику создания таблицы к каждому слайду.
 ### Какие форматы файлов поддерживает Aspose.Slides?
 Aspose.Slides поддерживает различные форматы, включая PPT, PPTX, PDF и другие.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

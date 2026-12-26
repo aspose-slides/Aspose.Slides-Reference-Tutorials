@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment cloner des diapositives entre sections avec Aspose.Slides pour Python : guide complet
 
 ## Introduction
@@ -156,11 +151,3 @@ A5 : Il prend en charge plusieurs formats, notamment PPTX, PDF et les formats d
 - [Essai gratuit et licence temporaire](https://releases.aspose.com/slides/python-net/)
 
 Pour obtenir de l'aide, visitez le [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

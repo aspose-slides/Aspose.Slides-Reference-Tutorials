@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में एनीमेशन के बाद के प्रभावों में महारत हासिल करना
 
 ## परिचय
@@ -191,11 +186,3 @@ A1: pip का उपयोग करके इंस्टॉल करें `
 
 **प्रश्न 2: क्या मैं एक साथ सभी स्लाइडों पर एनीमेशन प्रभाव बदल सकता हूँ?**
 उत्तर2: हां, आप प्रस्तुति में प्रत्येक स्लाइड पर पुनरावृत्ति करके एकाधिक स्लाइडों में परिवर्तन लागू कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

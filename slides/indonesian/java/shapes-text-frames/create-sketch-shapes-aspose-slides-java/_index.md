@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat Gaya Sketsa di PowerPoint Menggunakan Aspose.Slides untuk Java
 
 ## Perkenalan
@@ -200,11 +195,3 @@ Selamat! Anda telah mempelajari cara membuat bentuk bergaya sketsa di PowerPoint
 - **Dokumentasi**:Jelajahi panduan terperinci di [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/).
 - **Unduh**:Dapatkan versi terbaru dari [Rilis Aspose](https://releases.aspose.com/slides/java/).
 - **Pembelian**: Beli lisensi untuk penggunaan komersial.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

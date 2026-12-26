@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java幻灯片图表创建
-
 
 您准备好在 Java 幻灯片中释放动态图表的强大功能了吗？使用 Aspose.Slides for Java，您可以轻松创建引人入胜的图表。本指南将指导您完成从安装到完美图表制作的关键步骤。
 
@@ -43,11 +36,3 @@
 学习如何使用 Aspose.Slides for Java 在 Java Slides 中自定义图表。探索第二个绘图选项并增强您的演示文稿。
 ### [Java 幻灯片中的树形图](./tree-map-chart-java-slides/)
 使用 Aspose.Slides for Java 在 Java Slides 中创建树形图。包含可视化分层数据源代码的分步指南。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

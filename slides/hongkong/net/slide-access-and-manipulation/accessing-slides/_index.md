@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Slides 中存取幻燈片
-
 
 ## Aspose.Slides for .NET簡介
 
@@ -142,11 +135,3 @@ Aspose.Slides for .NET 提供的功能範圍超出了本指南所介紹的範圍
 ### Aspose.Slides 適合從頭開始建立簡報嗎？
 
 絕對地！ Aspose.Slides 讓您能夠從頭開始建立新的簡報、新增投影片、設定佈局並填滿內容，從而完全控制簡報的建立過程。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

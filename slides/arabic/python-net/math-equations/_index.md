@@ -5,11 +5,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس PowerPoint لمعادلات الرياضيات لـ Aspose.Slides Python
 
 تعلم كيفية التعامل مع المحتوى الرياضي في PowerPoint من خلال دروسنا الشاملة لمعادلات Aspose.Slides بلغة بايثون. توضح هذه الأدلة خطوة بخطوة كيفية إنشاء وتحرير وتنسيق المعادلات الرياضية والرموز العلمية والصيغ المعقدة برمجيًا. يوفر كل درس أمثلة عملية على أكواد بايثون لحالات المعادلات الشائعة، مما يساعدك على إنشاء عروض تقديمية تشرح المفاهيم الرياضية والعلمية بفعالية باستخدام معادلات منسقة بشكل صحيح.
@@ -35,11 +30,3 @@
 - [تنزيل Aspose.Slides لـ Python-net](https://releases.aspose.com/slides/python-net/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

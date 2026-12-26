@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generar miniaturas en diapositivas con dimensiones personalizadas
-
 
 Crear miniaturas personalizadas para tus presentaciones de PowerPoint puede ser una herramienta muy valiosa, ya sea que estés desarrollando una aplicación interactiva, mejorando la experiencia del usuario u optimizando contenido para diversas plataformas. En este tutorial, te guiaremos en el proceso de generar miniaturas personalizadas para presentaciones de PowerPoint usando la biblioteca Aspose.Slides para .NET. Esta potente biblioteca te permite manipular, convertir y mejorar archivos de PowerPoint mediante programación en aplicaciones .NET.
 
@@ -123,11 +116,3 @@ Si bien es beneficioso tener algunos conocimientos de programación .NET, Aspose
 
 ### ¿Hay soporte técnico disponible para Aspose.Slides para .NET?
 Sí, puedes acceder al soporte técnico y a los foros de la comunidad. [aquí](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

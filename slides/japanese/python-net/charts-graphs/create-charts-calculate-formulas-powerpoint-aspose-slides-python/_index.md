@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python で PowerPoint のグラフ作成と数式計算をマスターする
 
 PowerPointプレゼンテーション内で動的なグラフを作成し、数式計算を実行することで、スライドの視覚的な魅力とデータに基づく洞察力を大幅に高めることができます。 **Python 用 Aspose.Slides**を使用すると、これらのタスクを効率的に自動化できるため、プログラムでプロフェッショナルなプレゼンテーションを作成したい開発者にとって非常に役立つツールとなります。このチュートリアルでは、Aspose.Slides for Python を使用して、集合縦棒グラフを作成し、グラフデータワークブックで数式を計算する方法について説明します。
@@ -209,11 +204,3 @@ def calculate_formulas():
 - **主要キーワード**Python 用 Aspose.Slides
 - **二次キーワード1**: PowerPoint グラフ作成
 - **二次キーワード2**: PowerPointでの数式計算
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

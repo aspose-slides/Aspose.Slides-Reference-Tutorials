@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 在 Aspose.Slides Java 中將 SVG 轉換為形狀：完整指南
 ## 介紹
 您是否希望透過將 SVG 影像集成為一組可編輯形狀來增強您的簡報？使用 Aspose.Slides for Java，您可以輕鬆地將複雜的 SVG 圖形轉換為靈活的形狀組。本指南將指導您在基於 Java 的演示應用程式中將 SVG 圖像轉換為形狀集合。
@@ -146,11 +141,3 @@ for (int i = 0; i < slide.getShapes().size(); i++) {
 - **免費試用：** [試用免費版本](https://releases.aspose.com/slides/java/)
 - **臨時執照：** [申請臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支持：** [Aspose 論壇](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

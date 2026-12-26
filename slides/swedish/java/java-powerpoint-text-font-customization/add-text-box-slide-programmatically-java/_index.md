@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till textruta på bilden programmatiskt med Java
 
 ## Introduktion
@@ -75,11 +69,3 @@ Besök [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/) 
 Du kan få en [tillfällig licens](https://purchase.aspose.com/temporary-license/) från Aspose.
 ### Har Aspose.Slides stöd för att konvertera presentationer till andra format?
 Ja, den stöder olika format inklusive PDF och bilder.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

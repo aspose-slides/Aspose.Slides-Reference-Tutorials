@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java ile PowerPoint Sunumlarında Slayt Klonlamada Ustalaşma
 
 PowerPoint sunumlarınızda slayt çoğaltmayı kolaylaştırmak mı istiyorsunuz? Bu kılavuz, Java için Aspose.Slides'ı kullanarak slaytları programlı olarak klonlamanızı ve zamandan tasarruf etmenizi sağlayan güçlü bir çözümü tanıtıyor. Bu süreci verimli bir şekilde nasıl otomatikleştireceğinizi keşfedin.
@@ -128,11 +123,3 @@ Bu eğitimde, Aspose.Slides for Java kullanarak bir PowerPoint sunumunda slaytla
 - Ücretsiz Deneme: [Ücretsiz Deneme ile Başlayın](https://releases.aspose.com/slides/java/)
 - Geçici Lisans: [Geçici Lisans Talebinde Bulunun](https://purchase.aspose.com/temporary-license/)
 - Destek: [Aspose Topluluk Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

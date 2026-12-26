@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Agregar y formatear marcos de imagen en PowerPoint con la biblioteca de Python Aspose.Slides
 
 ## Introducción
@@ -196,11 +191,3 @@ Para garantizar un rendimiento óptimo al utilizar Aspose.Slides:
 - **Descargar**: Obtenga la última versión de [Lanzamientos de Aspose](https://releases.aspose.com/slides/python-net/).
 - **Compra**:Considere comprar una licencia para uso extendido en [Compra de Aspose](https://purchase.aspose.com/buy).
 - **Prueba gratuita y licencia temporal**Pruebe Aspose.Slides con su prueba gratuita o licencia temporal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

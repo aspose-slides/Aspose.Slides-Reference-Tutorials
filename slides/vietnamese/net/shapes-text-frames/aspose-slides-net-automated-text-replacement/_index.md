@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động thay thế văn bản trong PowerPoint Slides bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -185,11 +180,3 @@ Sẵn sàng áp dụng điều này vào thực tế chưa? Hãy thử nghiệm 
 - [Diễn đàn hỗ trợ cộng đồng](https://forum.aspose.com/c/slides/11)
 
 Tận dụng sức mạnh của tự động hóa với Aspose.Slides cho .NET và thay đổi cách bạn quản lý bài thuyết trình ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

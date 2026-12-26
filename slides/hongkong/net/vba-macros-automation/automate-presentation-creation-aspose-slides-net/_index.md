@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 自動建立 PowerPoint 簡報
 
 ## 介紹
@@ -191,11 +186,3 @@ static void FillPlanFact(Presentation pres, DataRow row, DataTable planFactTable
    - 一個庫，使開發人員能夠以程式設計方式處理 PowerPoint 簡報，而無需安裝 Microsoft Office。
 2. **如何取得 Aspose.Slides 的授權？**
    - 訪問 [購買 aspose.com](https://purchase.aspose.com/buy) 取得更多有關購買或申請試用許可證的資訊。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

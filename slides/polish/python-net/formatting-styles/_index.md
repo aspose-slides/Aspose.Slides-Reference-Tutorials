@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samouczki dotyczące formatowania i stylizacji programu PowerPoint dla Aspose.Slides Python
 
 Dowiedz się, jak tworzyć profesjonalnie stylizowane prezentacje PowerPoint dzięki naszym samouczkom Aspose.Slides Python formatting. Te szczegółowe przewodniki pokazują, jak stosować i zarządzać motywami prezentacji, pracować ze wzorcami slajdów, wdrażać spójne formatowanie, dostosowywać schematy kolorów i kontrolować style tekstu i obiektów. Każdy samouczek zawiera działające przykłady kodu Python, które pokazują, jak tworzyć atrakcyjne wizualnie prezentacje ze spójnym stylem, który zwiększa czytelność treści i efekt wizualny.
@@ -107,11 +102,3 @@ Dowiedz się, jak ustawić jednolite niebieskie tło na slajdach programu PowerP
 - [Pobierz Aspose.Slides dla Python-net](https://releases.aspose.com/slides/python-net/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

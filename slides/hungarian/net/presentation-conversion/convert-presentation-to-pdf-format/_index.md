@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prezentáció konvertálása PDF formátumba
-
 
 ## Bevezetés az Aspose.Slides .NET-hez használatába
 
@@ -115,11 +108,3 @@ Igen, az Aspose.Slides számos PowerPoint animációt és átmenetet támogat a 
 ### Van elérhető próbaverzió?
 
 Igen, letöltheti az Aspose.Slides .NET-hez készült ingyenes próbaverzióját innen: [itt](https://products.aspose.com/slides/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

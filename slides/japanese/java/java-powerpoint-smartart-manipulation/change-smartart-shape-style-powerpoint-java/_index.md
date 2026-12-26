@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使用してPowerPointのSmartArt図形のスタイルを変更する
 
 ## 導入
@@ -77,11 +71,3 @@ Aspose.Slides for Javaのサポートを受けるには、 [フォーラム](htt
 はい、Aspose.Slides for Javaの一時ライセンスは以下からご購入いただけます。 [ここ](https://purchase。aspose.com/temporary-license/).
 ### Aspose.Slides for Java の詳細なドキュメントはどこで入手できますか?
 Aspose.Slides for Javaの詳細なドキュメントは以下を参照のこと。 [ここ](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

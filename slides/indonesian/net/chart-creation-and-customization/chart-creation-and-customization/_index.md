@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pembuatan dan Kustomisasi Bagan di Aspose.Slides
-
 
 ## Perkenalan
 
@@ -118,11 +111,3 @@ Kunjungi forum dukungan Aspose [Di Sini](https://forum.aspose.com/) untuk pertan
 
 ### Bisakah saya membeli lisensi sementara untuk Aspose.Slides for .NET?
 Ya, Anda bisa mendapatkan lisensi sementara dari situs web Aspose [Di Sini](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

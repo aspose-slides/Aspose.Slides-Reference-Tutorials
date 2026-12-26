@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การปรับปรุงการนำเสนอ: การเพิ่มรูปทรงทางคณิตศาสตร์ลงในสไลด์ด้วย Aspose.Slides สำหรับ Java
 
 ## การแนะนำ
@@ -199,11 +194,3 @@ private static void forEachMathElement(IMathElement root) {
 - **เอกสารประกอบ:** [เอกสาร Aspose.Slides สำหรับ Java](https://reference.aspose.com/slides/java/)
 - **ดาวน์โหลด:** [ข่าวล่าสุด](https://releases.aspose.com/slides/java/)
 - **ซื้อ:** [ซื้อ Aspose.Slides สำหรับ Java](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

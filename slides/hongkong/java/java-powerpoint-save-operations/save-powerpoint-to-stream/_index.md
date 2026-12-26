@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 PowerPoint 儲存到 Stream
 
 ## 介紹
@@ -73,11 +67,3 @@ if (presentation != null) presentation.dispose();
 是的，您可以從 [網站](https://releases。aspose.com/).
 ### 在哪裡可以找到對 Aspose.Slides for Java 的支援？
 如需技術援助和社區支持，請訪問 [Aspose.Slides論壇](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

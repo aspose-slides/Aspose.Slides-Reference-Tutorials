@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách sao chép Slide trong .NET bằng Aspose.Slides: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -172,11 +167,3 @@ A: Ngoài việc sao chép, hãy sử dụng Aspose.Slides để hợp nhất c�
 - **Diễn đàn hỗ trợ**: [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
 
 Khám phá các tài nguyên này để nâng cao hiểu biết và khả năng của bạn với Aspose.Slides cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

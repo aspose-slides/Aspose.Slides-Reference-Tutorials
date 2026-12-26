@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menghapus Slide Master dan Tata Letak yang Tidak Digunakan di PowerPoint Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -177,11 +172,3 @@ Pertimbangkan untuk menjelajahi fitur lebih lanjut dalam pustaka Aspose.Slides u
 - **Forum Dukungan:** [Bergabunglah dengan Komunitas](https://forum.aspose.com/c/slides/11)
 
 Siap mengoptimalkan presentasi PowerPoint Anda? Mulailah dengan menerapkan solusi ini dengan Aspose.Slides for .NET hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

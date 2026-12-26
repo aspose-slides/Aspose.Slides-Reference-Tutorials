@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u de kleur van een grafiekreeks in PowerPoint kunt wijzigen met Aspose.Slides .NET
 
 ## Invoering
@@ -165,11 +160,3 @@ De volgende stappen zijn het verkennen van andere grafiekaanpassingen, zoals het
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Door Aspose.Slides onder de knie te krijgen, bent u goed toegerust om dynamische en visueel aantrekkelijke presentaties te maken, afgestemd op uw specifieke behoeften. Veel plezier met programmeren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

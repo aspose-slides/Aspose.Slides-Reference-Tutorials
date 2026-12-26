@@ -94,10 +94,6 @@ url: /id/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat clustered column chart dan menambahkan trend lines menggunakan Aspose.Slides for Java
 
 Membuat presentasi yang menarik sering dimulai dengan visualisasi data yang jelas. Dalam panduan ini Anda akan **membuat objek clustered column chart**, lalu memperkaya mereka dengan berbagai jenis trend line—exponential, linear, logarithmic, moving average, polynomial, dan power—menggunakan API kuat Aspose.Slides for Java.
@@ -276,11 +272,3 @@ A: Ya, lisensi Aspose.Slides yang dibeli menghapus batas evaluasi dan membuka se
 - [aspose slides maven dependency: Tambahkan dan Konfigurasikan Diagram dalam Presentasi Menggunakan Aspose.Slides for Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Tambahkan animasi ke diagram PowerPoint menggunakan Aspose.Slides for Java – Panduan Langkah‑per‑Langkah](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
 - [Buat Diagram PowerPoint Java – Simpan Presentasi dengan Diagram Menggunakan Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

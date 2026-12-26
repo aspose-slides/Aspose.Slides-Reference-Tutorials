@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint SmartArt'ı Aspose.Slides ve Python ile Değiştirin: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -161,11 +156,3 @@ Sonraki Adımlar:
 - **Destek:** [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu kılavuz, Python için Aspose.Slides kullanarak sunumlarınızdaki SmartArt'ı değiştirmeye başlamak için gerekli araçları ve bilgileri sağlar. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

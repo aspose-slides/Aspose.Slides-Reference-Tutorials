@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint에서 PictureFrames의 잘린 영역을 제거하는 방법
 
 PowerPoint 이미지에서 원치 않는 부분이 잘려나가는 문제로 고민이신가요? 이 튜토리얼은 Python용 Aspose.Slides 라이브러리를 사용하여 이러한 부분을 제거하는 방법을 안내합니다. 이 단계별 과정을 따라 하면 PowerPoint 슬라이드에서 이미지를 효과적으로 조작하는 능력이 향상될 것입니다.
@@ -111,11 +106,3 @@ A5: Python 디버깅 도구를 사용하고 Aspose 설명서를 참조하여 오
 - [무료 체험판 라이센스](https://releases.aspose.com/slides/python-net/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

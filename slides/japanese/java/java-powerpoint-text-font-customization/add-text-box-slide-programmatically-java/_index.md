@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでプログラム的にスライドにテキストボックスを追加する
 
 ## 導入
@@ -75,11 +69,3 @@ pres.save(dataDir + "TextBox_out.pptx", SaveFormat.Pptx);
 あなたは [一時ライセンス](https://purchase.aspose.com/temporary-license/) Aspose から。
 ### Aspose.Slides はプレゼンテーションを他の形式に変換することをサポートしていますか?
 はい、PDF や画像などさまざまな形式をサポートしています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

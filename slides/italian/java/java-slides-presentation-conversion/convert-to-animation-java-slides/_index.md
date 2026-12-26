@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converti in animazione in Java Slides
-
 
 # Introduzione alla conversione in animazione in Java Slides con Aspose.Slides per Java
 
@@ -138,12 +131,3 @@ Sì, puoi personalizzare il formato file dei frame esportati. Nel nostro esempio
 ### Dove posso trovare ulteriori risorse e documentazione per Aspose.Slides per Java?
 
 È possibile trovare ampia documentazione e risorse per Aspose.Slides per Java su [Riferimento API Aspose.Slides per Java](https://reference.aspose.com/slides/java/) pagina.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie zarządzania czcionkami w programie PowerPoint za pomocą Aspose.Slides Java
 
 ## Wstęp
@@ -181,11 +176,3 @@ A5: Tak, poszukaj pomocy u [Fora Aspose](https://forum.aspose.com/c/slides/11).
 - **Wsparcie:** [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Rozpocznij przygodę z tworzeniem dynamicznych i atrakcyjnych wizualnie prezentacji PowerPoint przy użyciu Aspose.Slides Java już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

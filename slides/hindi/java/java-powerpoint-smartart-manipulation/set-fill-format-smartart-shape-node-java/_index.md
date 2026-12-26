@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में स्मार्टआर्ट शेप नोड के लिए भरण प्रारूप सेट करें
 
 ## परिचय
@@ -73,11 +67,3 @@ Aspose.Slides का उपयोग करके जावा में स्�
 बिल्कुल! Aspose.Slides for Java आपके वरीयताओं के अनुसार स्मार्टआर्ट आकृतियों की उपस्थिति को अनुकूलित करने के लिए अनुकूलन विकल्पों की एक विस्तृत श्रृंखला प्रदान करता है।
 ### क्या Aspose.Slides for Java शुरुआती और अनुभवी डेवलपर्स दोनों के लिए उपयुक्त है?
 हां, Aspose.Slides for Java सभी कौशल स्तरों के डेवलपर्स की जरूरतों को पूरा करता है, तथा आसान एकीकरण और उपयोग की सुविधा के लिए सहज API और व्यापक प्रलेखन प्रदान करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

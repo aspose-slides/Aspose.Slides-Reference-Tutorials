@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να αποθηκεύσετε μεγάλες παρουσιάσεις σε μορφή ZIP64 χρησιμοποιώντας το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -169,11 +164,3 @@ presentation.Save(outFilePath, SaveFormat.ZipArchive, zipOptions);
 - **Δωρεάν δοκιμή**: [Δωρεάν δοκιμή Aspose](https://releases.aspose.com/slides/net/)
 - **Προσωρινή Άδεια**: [Λήψη προσωρινής άδειας](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

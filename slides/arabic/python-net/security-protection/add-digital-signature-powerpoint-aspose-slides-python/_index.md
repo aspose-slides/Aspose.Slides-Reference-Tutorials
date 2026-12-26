@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة توقيع رقمي إلى عروض PowerPoint التقديمية باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -175,11 +170,3 @@ class SecurePPTWithSignature(SecurePPTWithSignature):
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 يُعدّ تطبيق التوقيعات الرقمية باستخدام Aspose.Slides لـ Python طريقةً سهلةً لتعزيز أمان وسلامة عروض PowerPoint التقديمية. استكشف مستنداتك، ودمجها، وأمنها اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

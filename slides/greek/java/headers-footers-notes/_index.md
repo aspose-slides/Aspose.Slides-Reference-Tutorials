@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εκπαιδευτικά βίντεο για κεφαλίδες, υποσέλιδα και σημειώσεις PowerPoint για το Aspose.Slides Java
 
 Κατακτήστε τα μεταδεδομένα παρουσίασης με τα λεπτομερή εκπαιδευτικά μας βοηθήματα Aspose.Slides για κεφαλίδες, υποσέλιδα και σημειώσεις σε Java. Αυτοί οι πρακτικοί οδηγοί δείχνουν πώς να δημιουργείτε επαγγελματικές παρουσιάσεις ρυθμίζοντας κεφαλίδες και υποσέλιδα, διαχειριζόμενοι αριθμούς διαφανειών και εφαρμόζοντας ολοκληρωμένες σημειώσεις ομιλητή μέσω προγραμματισμού. Κάθε εκπαιδευτικό βοήθημα περιλαμβάνει λειτουργικά παραδείγματα κώδικα Java που δείχνουν πώς να εφαρμόζετε συνεπές συμπληρωματικό περιεχόμενο σε πολλαπλές διαφάνειες, διασφαλίζοντας ότι οι παρουσιάσεις σας περιλαμβάνουν όλες τις απαραίτητες πληροφορίες περιβάλλοντος τόσο για το κοινό όσο και για τους παρουσιαστές.
@@ -47,11 +42,3 @@
 - [Λήψη Aspose.Slides για Java](https://releases.aspose.com/slides/java/)
 - [Δωρεάν Υποστήριξη](https://forum.aspose.com/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

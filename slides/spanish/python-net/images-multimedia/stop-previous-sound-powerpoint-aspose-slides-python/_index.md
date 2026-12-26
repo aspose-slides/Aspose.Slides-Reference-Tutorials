@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo detener el sonido anterior en animaciones de PowerPoint con Aspose.Slides para Python
 
 ## Introducción
@@ -146,11 +141,3 @@ Ahora puedes mejorar la experiencia de audio en tus presentaciones de PowerPoint
 - **Foro de soporte**: [Comunidad de soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 ¡Implemente esta solución hoy para tomar el control de sus transiciones de audio de PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 12
 url: /java/java-powerpoint-text-alignment-formatting/export-html-text-powerpoint-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export HTML Text in PowerPoint using Java
 
 ## Introduction
@@ -86,11 +80,3 @@ Yes, you can specify slides by index or range for export operations.
 Yes, you need a valid license to use Aspose.Slides in commercial applications.
 ### Where can I find more examples and documentation for Aspose.Slides?
 Visit the [Aspose.Slides for Java documentation](https://reference.aspose.com/slides/java/) for comprehensive guides and API references.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

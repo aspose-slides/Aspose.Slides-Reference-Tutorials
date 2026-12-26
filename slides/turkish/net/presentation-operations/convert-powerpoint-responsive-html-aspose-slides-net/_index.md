@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint'i Aspose.Slides .NET ile Duyarlı HTML'ye Dönüştürme: Adım Adım Kılavuz
 
 ## giriiş

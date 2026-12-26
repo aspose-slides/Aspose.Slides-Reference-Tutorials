@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обновление свойств презентации с использованием другой презентации в качестве шаблона в Java Slides
-
 
 ## Введение в обновление свойств презентации с использованием другой презентации в качестве шаблона в Java Slides
 
@@ -130,11 +123,3 @@ private static void updateByTemplate(String path, IDocumentProperties template)
 ### Существуют ли ограничения по типу презентаций, которые можно обновлять?
 
 Нет, вы можете обновлять свойства презентаций в различных форматах, включая PPTX, ODP и PPT.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

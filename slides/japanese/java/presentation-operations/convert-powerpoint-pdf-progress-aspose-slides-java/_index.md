@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # チュートリアル: Aspose.Slides for Java を使用して進捗状況を更新しながら PowerPoint を PDF に変換する
 
 ## 導入
@@ -174,11 +169,3 @@ PowerPointファイルをPDFに変換しながら進捗状況を追跡するこ�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 これらのリソースを活用することで、Aspose.Slides for Java をさらに深く理解し、その可能性を最大限に引き出すことができます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

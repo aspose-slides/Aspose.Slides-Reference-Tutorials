@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan mentsünk nagyméretű prezentációkat ZIP64 formátumban az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -169,11 +164,3 @@ Fedezzen fel fejlettebb funkciókat, vagy integrálja az Aspose.Slides-t nagyobb
 - **Ingyenes próbaverzió**: [Aspose ingyenes próbaverzió](https://releases.aspose.com/slides/net/)
 - **Ideiglenes engedély**: [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

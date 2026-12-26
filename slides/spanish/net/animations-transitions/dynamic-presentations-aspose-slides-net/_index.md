@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando presentaciones dinámicas con Aspose.Slides .NET: Automatización de la creación de diapositivas
 ## Introducción
 ¿Tiene dificultades para crear varias diapositivas de PowerPoint manualmente? **Aspose.Slides para .NET** Ofrece una solución eficaz para automatizar esta tarea de forma eficiente. Este tutorial le guiará en la configuración de Aspose.Slides en su entorno .NET y en la adición dinámica de diapositivas con C#. Tanto si es un desarrollador experimentado como si es nuevo en .NET, estas habilidades pueden mejorar significativamente su productividad.
@@ -165,11 +160,3 @@ Como próximos pasos, considere explorar funciones más avanzadas de Aspose.Slid
 - **Compra**: [Comprar Aspose.Slides](https://purchase.aspose.com/buy)
 - **Prueba gratuita**: [Pruebe Aspose.Slides gratis](https://releases.aspose.com/slides/net/)
 - **Licencia temporal**: [Solicitar una licencia temporal](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

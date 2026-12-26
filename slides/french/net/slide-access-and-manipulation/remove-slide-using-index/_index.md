@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Effacer la diapositive par index séquentiel
-
 
 ## Introduction à l'effacement des diapositives par index séquentiel
 
@@ -94,11 +87,3 @@ Absolument ! Vous pouvez effacer des diapositives en fonction de critères tels
 ### Comment puis-je en savoir plus sur Aspose.Slides pour .NET ?
 
 Vous pouvez explorer la documentation détaillée et la référence API pour Aspose.Slides pour .NET sur le [page de documentation](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

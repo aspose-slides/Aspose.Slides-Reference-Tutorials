@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides .NET 複製簡報中的投影片：綜合指南
 
 ## 介紹
@@ -164,11 +159,3 @@ presentation.Save(Path.Combine(dataDir, "CloneSlideIntoSpecifiedSection.pptx"), 
 - **支援論壇**：參與社區活動或尋求支持 [Aspose 的論壇](https://forum。aspose.com/c/slides/11).
 
 我們希望本教學對您有所幫助。祝您編碼愉快，享受利用 Aspose.Slides 進行演示的樂趣！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

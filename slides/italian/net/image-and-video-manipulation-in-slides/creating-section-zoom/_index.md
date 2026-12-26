@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sezione Zoom di Aspose.Slides: migliora le tue presentazioni
 
 ## Introduzione
@@ -78,11 +72,3 @@ Assolutamente! Hai il pieno controllo su dimensioni, posizionamento e stile del 
 Sì, puoi esplorare le funzionalità di Aspose.Slides utilizzando [prova gratuita](https://releases.aspose.com/).
 ### Dove posso ottenere supporto per le query relative ad Aspose.Slides?
 Per qualsiasi supporto o domanda, visita il [Forum di Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

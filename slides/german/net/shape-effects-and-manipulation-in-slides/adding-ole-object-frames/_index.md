@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hinzufügen von OLE-Objektrahmen zur Präsentation mit Aspose.Slides
 
 ## Einführung
@@ -92,11 +86,3 @@ A: Ja, Aspose.Slides unterstützt die neuesten PowerPoint-Dateiformate, einschli
 A: Auf jeden Fall. Sie können die Größe, Position und andere Eigenschaften des OLE-Objektrahmens nach Ihren Wünschen anpassen.
 ### F: Wo kann ich Hilfe suchen, wenn ich während der Implementierung auf Herausforderungen stoße?
 A: Besuchen Sie die [Aspose.Slides-Forum](https://forum.aspose.com/c/slides/11) für die Unterstützung und Anleitung durch die Community.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

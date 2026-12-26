@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή παρουσίασης σε PDF με κρυφές διαφάνειες
-
 
 ## Εισαγωγή στο Aspose.Slides για .NET
 
@@ -103,11 +96,3 @@ class Program
 ### Υπάρχει κάποια τεκμηρίωση για το Aspose.Slides για .NET;
 
 Ναι, μπορείτε να βρείτε την τεκμηρίωση και τα παραδείγματα χρήσης για το Aspose.Slides για .NET στη διεύθυνση [εδώ](https://reference.aspose.com/slides/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مخطط الهيستوغرام في شرائح جافا
-
 
 ## مقدمة إلى مخطط الهيستوغرام في شرائح Java باستخدام Aspose.Slides
 
@@ -120,11 +113,3 @@ finally
 ### هل يمكنني تخصيص مظهر مخطط الهيستوجرام؟
 
 نعم، يمكنك تخصيص مظهر الرسم البياني، بما في ذلك ألوانه وعلاماته ومحاوره، باستخدام واجهة برمجة التطبيقات Aspose.Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

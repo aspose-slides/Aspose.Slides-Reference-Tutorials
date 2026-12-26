@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn quản lý bảng PowerPoint với Aspose.Slides cho Python
 
 Khám phá cách thao tác hiệu quả các bảng trong PowerPoint với hướng dẫn toàn diện về Aspose.Slides Python của chúng tôi. Các hướng dẫn từng bước này hướng dẫn bạn cách tạo bảng, thêm và định dạng hàng và cột, tùy chỉnh giao diện ô, hợp nhất ô và điền dữ liệu vào bảng. Mỗi hướng dẫn cung cấp các ví dụ mã Python thực tế cho các tác vụ thao tác bảng phổ biến, giúp bạn xây dựng các ứng dụng hiệu quả hơn có thể xử lý và trình bày dữ liệu dạng bảng hiệu quả trong các bài thuyết trình PowerPoint.
@@ -80,11 +75,3 @@ Tìm hiểu cách tạo và quản lý bảng động trong bản trình bày Po
 - [Tải xuống Aspose.Slides cho Python-net](https://releases.aspose.com/slides/python-net/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

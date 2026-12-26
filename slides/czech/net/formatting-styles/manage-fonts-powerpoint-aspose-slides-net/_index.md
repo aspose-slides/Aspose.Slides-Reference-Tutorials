@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak spravovat písma v PowerPointu pomocí Aspose.Slides pro .NET
 ## Průvodce formátováním a styly
 
@@ -157,11 +152,3 @@ Jste připraveni udělat další krok? Implementujte tyto techniky ve svých pro
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Nyní, když máte všechny nástroje a znalosti, začněte implementovat Aspose.Slides ve svých .NET aplikacích a zefektivnit tak správu písem v prezentacích v PowerPointu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

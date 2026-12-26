@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak przekonwertować PPT na HTML z osadzonymi czcionkami za pomocą Aspose.Slides dla Java
 
 ## Wstęp
@@ -182,11 +177,3 @@ Gotowy, aby spróbować? Wdróż to rozwiązanie w swoich projektach już dziś!
 - **Pobierać**:Pobierz najnowszą wersję z [Wydania Aspose](https://releases.aspose.com/slides/java/).
 - **Zakup i wersja próbna**:Uzyskaj dostęp do opcji zakupu i rozpocznij bezpłatny okres próbny na stronie [Zakup Aspose](https://purchase.aspose.com/buy) I [Bezpłatna wersja próbna](https://releases.aspose.com/slides/java/).
 - **Forum wsparcia**: Dołącz do społeczności Aspose, aby zadać pytania i uzyskać pomoc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

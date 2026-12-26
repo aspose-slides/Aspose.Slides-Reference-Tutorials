@@ -7,12 +7,6 @@ weight: 24
 url: /java/java-powerpoint-shape-formatting-geometry/get-camera-effective-data-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Camera Effective Data in PowerPoint
 
 ## Introduction
@@ -78,11 +72,3 @@ You can get support from the [Aspose.Slides forum](https://forum.aspose.com/c/sl
 Yes, commercial licenses can be purchased [here](https://purchase.aspose.com/buy).
 ### Where can I find the documentation for Aspose.Slides for Java?
 The documentation is available [here](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

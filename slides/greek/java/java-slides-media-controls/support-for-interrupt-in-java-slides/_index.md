@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Υποστήριξη για διακοπές σε διαφάνειες Java
 
 # Εισαγωγή στην υποστήριξη για διακοπές σε διαφάνειες Java με το Aspose.Slides για Java
@@ -141,11 +135,3 @@ tokenSource.interrupt();
 ### Πού μπορώ να έχω πρόσβαση σε περισσότερους πόρους και τεκμηρίωση για το Aspose.Slides για Java;
 
 Μπορείτε να βρείτε ολοκληρωμένη τεκμηρίωση, εκπαιδευτικά βίντεο και παραδείγματα για το Aspose.Slides για Java στο [Ιστότοπος Aspose](https://reference.aspose.com/slides/java/)Επιπλέον, μπορείτε να επικοινωνήσετε με την ομάδα υποστήριξης της Aspose για βοήθεια σχετικά με τη συγκεκριμένη περίπτωση χρήσης σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

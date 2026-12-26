@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء جداول PowerPoint باستخدام Aspose.Slides وPython
 
 إنشاء الجداول في عروض PowerPoint التقديمية برمجيًا يوفر عليك الوقت ويضمن اتساق المستندات. سواء كنت تُنشئ تقارير، أو تُنشئ مواد تدريبية، أو تُطوّر أدوات عروض تقديمية آلية، فإن استخدام Aspose.Slides لـ Python يُبسط هذه العملية من خلال السماح بدمج إنشاء الجداول بسلاسة في قاعدة بياناتك البرمجية. سيرشدك هذا الدليل التفصيلي خطوة بخطوة إلى خطوات إنشاء جدول PowerPoint في الشريحة الأولى باستخدام Aspose.Slides وPython.
@@ -111,11 +106,3 @@ for row in table.rows:
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/tables_create_table_out.ppt\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Anpassen von PowerPoint-Diagrammbeschriftungen mit Aspose.Slides .NET: Ein umfassender Leitfaden
 
 ## Einführung
@@ -170,11 +165,3 @@ Bereit zum Handeln? Implementieren Sie diese Lösung in Ihrem nächsten Projekt!
 - **Unterstützung**Für zusätzliche Hilfe nehmen Sie an Diskussionen im [Aspose Forum](https://forum.aspose.com/c/slides/11).
 
 Beginnen Sie noch heute mit der Erstellung dynamischer und optisch ansprechender Präsentationen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

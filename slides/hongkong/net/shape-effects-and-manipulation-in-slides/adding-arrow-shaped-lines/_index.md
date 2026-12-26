@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 在簡報幻燈片中新增箭頭形線條
 
 ## 介紹
@@ -87,11 +81,3 @@ pres.Save(dataDir + "LineShape2_out.pptx", SaveFormat.Pptx);
 是的，您可以免費試用 Aspose.Slides。下載 [這裡](https://releases。aspose.com/).
 ### 如何獲得 Aspose.Slides 的支持？
 參觀社區 [論壇](https://forum.aspose.com/c/slides/11) 如需任何協助或疑問。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

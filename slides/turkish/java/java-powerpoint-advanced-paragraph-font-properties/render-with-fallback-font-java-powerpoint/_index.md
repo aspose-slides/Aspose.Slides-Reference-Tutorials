@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint'te Fallback Font ile Render
 
 ## giriiş
@@ -96,11 +90,3 @@ Yedek yazı tipleri, belirtilen yazı tipi mevcut olmadığında veya belirli ka
 Evet, farklı Unicode aralıklarını ve yazı tiplerini işlemek için birden fazla geri dönüş kuralı ekleyebilirsiniz.
 ### Aspose.Slides için desteği nereden alabilirim?
 Destek alabilirsiniz [Aspose.Slides destek forumu](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

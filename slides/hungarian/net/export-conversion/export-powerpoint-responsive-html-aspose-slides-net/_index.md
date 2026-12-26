@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint exportálása reszponzív HTML formátumba az Aspose.Slides for .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -141,11 +136,3 @@ A: Ellenőrizze a dokumentációt vagy a fórumokat, például a [Aspose Támoga
 - **Vásárlás**Licencelési lehetőségek itt találhatók: [Aspose vásárlás](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió**: Kezdje egy ingyenes próbaverzióval innen: [Aspose letöltések](https://releases.aspose.com/slides/net/)
 - **Ideiglenes engedély**: Igényeljen ideiglenes licencet a teljes funkcionalitású hozzáféréshez a következő címen: [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

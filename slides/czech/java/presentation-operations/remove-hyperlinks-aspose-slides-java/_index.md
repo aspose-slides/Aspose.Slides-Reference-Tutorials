@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak odstranit hypertextové odkazy z prezentace v PowerPointu pomocí Aspose.Slides v Javě
 
 ## Zavedení
@@ -169,11 +164,3 @@ A5: Ano, můžete procházet adresáře a programově aplikovat stejnou logiku n
 - **Fórum podpory:** Zapojte se do diskusí a získejte pomoc na [Fóra Aspose](https://forum.aspose.com/c/slides/11).
 
 Implementace Aspose.Slides pro správu souborů PowerPointu může výrazně vylepšit vaše možnosti práce s dokumenty. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak nastavit zobrazení předlohy snímků v PPTX pomocí Aspose.Slides .NET: Komplexní průvodce
 
 ## Zavedení
@@ -155,11 +150,3 @@ Zabalte svůj kód do bloků try-catch, abyste mohli elegantně zvládat potenci
 - **Podpora:** [Fórum Aspose](https://forum.aspose.com/c/slides/11)
 
 Dodržováním tohoto návodu jste nyní připraveni využít sílu Aspose.Slides pro .NET ve svých projektech. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

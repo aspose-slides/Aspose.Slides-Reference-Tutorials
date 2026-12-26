@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisieren Sie PowerPoint-Kopf- und Fußzeilen mit Aspose.Slides für .NET
 ## Verwalten von Kopf- und Fußzeilen, Foliennummern und Datums-/Uhrzeit-Platzhaltern in PowerPoint-Folien mit Aspose.Slides für .NET
 ### Einführung
@@ -129,11 +124,3 @@ Setzen Sie diese Techniken gerne in Ihrem nächsten Projekt ein!
 - [Erwerben Sie eine Lizenz](https://purchase.aspose.com/buy)
 - [Kostenlose Testversion und temporäre Lizenz](https://releases.aspose.com/slides/net/)
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

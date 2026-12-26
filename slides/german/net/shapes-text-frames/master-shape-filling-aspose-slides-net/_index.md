@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschen des Füllens von Formen mit Aspose.Slides für .NET
 
 ## Einführung
@@ -157,11 +152,3 @@ Sie beherrschen nun das Füllen von Formen mit Volltonfarben mithilfe von Aspose
 - **Unterstützung**: [Aspose Slides Forum](https://forum.aspose.com/c/slides/11)
 
 Mit diesem Leitfaden sind Sie bestens gerüstet, um Ihre Präsentationen mit Aspose.Slides für .NET zu verbessern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

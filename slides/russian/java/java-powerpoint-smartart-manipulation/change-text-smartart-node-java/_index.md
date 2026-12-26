@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изменение текста в узле SmartArt с помощью Java
 
 ## Введение
@@ -68,11 +62,3 @@ presentation.save(dataDir + "ChangeText_On_SmartArt_Node_out.pptx", SaveFormat.P
 Да, Aspose.Slides поддерживает широкий спектр макетов SmartArt, позволяя вам выбрать тот, который лучше всего соответствует потребностям вашей презентации.
 ### Где я могу найти дополнительные ресурсы и поддержку для Aspose.Slides?
 Вы можете посетить [Документация Aspose.Slides](https://reference.aspose.com/slides/java/) для получения подробных ссылок и руководств по API. Кроме того, вы можете обратиться за помощью к [Форум Aspose.Slides](https://forum.aspose.com/c/slides/11) или рассмотрите возможность покупки [временная лицензия](https://purchase.aspose.com/temporary-license/) за профессиональную поддержку.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

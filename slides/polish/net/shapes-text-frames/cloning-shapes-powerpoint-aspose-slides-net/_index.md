@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Klonowanie kształtu głównego w programie PowerPoint przy użyciu Aspose.Slides dla platformy .NET: przewodnik dla programistów
 
 ## Wstęp
@@ -193,11 +188,3 @@ Dalsze informacje i zasoby:
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Teraz, gdy posiadasz już tę wiedzę, możesz zacząć klonować kształty w prezentacjach PowerPoint jak profesjonalista!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

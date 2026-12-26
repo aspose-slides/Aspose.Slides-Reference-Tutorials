@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Masterdia-animaties met Aspose.Slides voor .NET
 
 ## Invoering
@@ -85,11 +79,3 @@ Bezoek de [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) voor onder
 U kunt een tijdelijke vergunning krijgen van [hier](https://purchase.aspose.com/temporary-license/).
 ### Waar kan ik Aspose.Slides voor .NET kopen?
 Koop de bibliotheek [hier](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

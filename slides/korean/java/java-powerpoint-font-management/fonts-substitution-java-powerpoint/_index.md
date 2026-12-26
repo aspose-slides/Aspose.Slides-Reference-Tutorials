@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint에서 글꼴 대체
 
 ## 소개
@@ -98,11 +92,3 @@ Aspose.Slides는 성능에 최적화되어 있어 큰 오버헤드 없이 효율
 
 ### Aspose.Slides 사용자에게 기술 지원을 제공할 수 있나요?
 네, Aspose는 전용 포럼을 통해 Aspose.Slides 사용자에게 포괄적인 기술 지원을 제공하고, 구현 및 문제 해결에 대한 지원과 지침을 제공합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

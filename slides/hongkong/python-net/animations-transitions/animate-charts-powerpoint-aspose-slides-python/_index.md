@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 在 PowerPoint 中製作動畫圖表
 
 歡迎閱讀有關在 PowerPoint 簡報中為圖表元素新增動態動畫的綜合指南 **Aspose.Slides for Python**。無論您是數據分析師、商業專業人士還是教育工作者，掌握這項技術都可以將您的靜態幻燈片轉變為引人入勝的說故事工具。
@@ -192,11 +187,3 @@ A5：可以免費試用，但長期使用可能需要購買許可證。
 - **支援論壇**：如需幫助，請訪問 [Aspose 支援論壇](https://forum。aspose.com/c/slides/11).
 
 透過遵循這份綜合指南，您現在可以使用 Aspose.Slides for Python 建立令人驚嘆的動畫 PowerPoint 簡報。祝動畫製作愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

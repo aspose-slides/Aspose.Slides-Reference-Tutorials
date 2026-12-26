@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドにカスタムエラーを追加する
-
 
 ## Aspose.Slides を使用して Java スライドにカスタム エラー バーを追加する方法の紹介
 
@@ -158,11 +151,3 @@ finally
 ### 特定のデータ ポイントのエラー バーを非表示にすることは可能ですか?
 
 はい、個々のデータポイントのエラーバーの表示を制御するには、 `setVisible` の財産 `IErrorBarsFormat` 物体。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

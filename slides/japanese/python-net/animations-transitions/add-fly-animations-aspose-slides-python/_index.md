@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用して PowerPoint にフライアニメーションを追加する方法
 
 ## 導入
@@ -186,11 +181,3 @@ Aspose.Slides が提供する様々なアニメーション効果を試して、
    - 小さなセクションを個別に処理して最適化するか、必要に応じてスライドのコンテンツを調整します。
 5. **Aspose.Slides を使用して反復タスクを自動化するにはどうすればよいですか?**
    - Python スクリプトを使用して、一般的なタスクを自動化し、ワークフローを効率化します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

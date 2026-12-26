@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo agregar hipervínculos y dar formato a texto en PowerPoint con Aspose.Slides para Python
 
 ## Introducción
@@ -216,11 +211,3 @@ Siguiendo este tutorial, aprendiste a agregar hipervínculos al texto en diaposi
    - Sí, puede aplicar hipervínculos a varios elementos de texto dentro de PowerPoint usando Aspose.Slides.
 3. **¿Cuáles son algunos problemas comunes al configurar Aspose.Slides para Python?**
    - Asegúrese de tener la versión correcta de Python y de que todas las dependencias estén instaladas correctamente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

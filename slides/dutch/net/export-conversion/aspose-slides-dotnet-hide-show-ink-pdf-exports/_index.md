@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET onder de knie krijgen: inktannotaties verbergen of weergeven in PDF-exporten
 
 ## Invoering
@@ -188,11 +183,3 @@ Klaar om deze oplossingen in uw projecten te implementeren? Probeer het eens uit
 - **Aankoop**: https://purchase.aspose.com/buy
 - **Gratis proefperiode**: https://releases.aspose.com/slides/net/
 - **Tijdelijke licentie**: https://purchase.aspose.com/tijdelijke-licentie/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 掌握 SVG 匯出：形狀和文字格式指南
 
 ## 介紹
@@ -177,11 +172,3 @@ class MySvgShapeFormattingController : ISvgShapeAndTextFormattingController
 - **支持：** [Aspose 論壇](https://forum.aspose.com/c/slides/11)
 
 立即使用 Aspose.Slides 踏上您的 SVG 之旅，提升您的簡報專案品質！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

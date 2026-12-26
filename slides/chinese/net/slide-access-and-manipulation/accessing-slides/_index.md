@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Slides 中访问幻灯片
-
 
 ## Aspose.Slides for .NET简介
 
@@ -142,11 +135,3 @@ Aspose.Slides for .NET 提供的功能远不止本指南所介绍的内容。如
 ### Aspose.Slides 适合从头开始创建演示文稿吗？
 
 当然！Aspose.Slides 使您可以从头开始创建新的演示文稿，添加幻灯片，设置布局并填充内容，从而完全控制演示文稿的创建过程。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

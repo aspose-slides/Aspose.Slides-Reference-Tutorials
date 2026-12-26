@@ -7,14 +7,7 @@ weight: 16
 url: /java/data-manipulation/chart-get-range-java-slides/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chart Get Range in Java Slides
-
 
 ## Introduction to Chart Get Range in Java Slides
 
@@ -106,12 +99,3 @@ Yes, you can customize the appearance of charts, such as changing colors, fonts,
 ### Where can I find more resources and documentation for Aspose.Slides for Java?
 
 You can find comprehensive documentation and resources for Aspose.Slides for Java on the site: [Aspose.Slides for Java Documentation](https://reference.aspose.com/slides/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

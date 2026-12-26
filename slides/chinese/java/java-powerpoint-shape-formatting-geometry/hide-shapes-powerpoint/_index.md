@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PowerPoint 中隐藏形状
 
 ## 介绍
@@ -89,11 +83,3 @@ Aspose.Slides 支持多种编程语言，包括 .NET、Python 和 C++。但本�
 是的，您可以从下载免费试用版 [这里](https://releases。aspose.com/).
 ### 我可以在哪里获得 Aspose.Slides 的支持？
 您可以从 [Aspose.Slides 支持论坛](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

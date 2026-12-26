@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar och konfigurerar bilder med Aspose.Slides för .NET
 
 ## Introduktion
@@ -209,11 +204,3 @@ den här handledningen har vi utforskat hur man skapar och konfigurerar bilder m
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Kontakta gärna Aspose-forumet om du har ytterligare frågor eller stöter på specifika utmaningar. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

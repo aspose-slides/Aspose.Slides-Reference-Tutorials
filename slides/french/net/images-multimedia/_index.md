@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriels PowerPoint et multimédias pour Aspose.Slides .NET
 
 Nos tutoriels image et multimédia vous expliquent comment enrichir vos présentations PowerPoint avec Aspose.Slides dans .NET. Ces guides pratiques vous expliquent comment insérer et mettre en forme des images, ajouter des clips audio et vidéo, créer des albums photos et gérer les paramètres de lecture multimédia. Chaque tutoriel inclut des exemples détaillés de code C# pour des scénarios multimédias courants, vous aidant à créer des applications de présentation plus attrayantes combinant efficacement diapositives, éléments visuels et audio.
@@ -131,11 +126,3 @@ Découvrez comment convertir efficacement des fichiers SVG au format EMF avec As
 - [Télécharger Aspose.Slides pour le Web](https://releases.aspose.com/slides/net/)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

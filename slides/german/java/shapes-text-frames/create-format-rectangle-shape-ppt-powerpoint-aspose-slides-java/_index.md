@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen und formatieren Sie eine rechteckige Form in PowerPoint mit Aspose.Slides für Java
 
 ## Einführung
@@ -202,11 +197,3 @@ A: Stellen Sie sicher, dass die Verzeichnispfade gültig und beschreibbar sind. 
 
 **F: Gibt es Einschränkungen bei der Verwendung von Aspose.Slides für Java?**
 A: Die Bibliothek verfügt über zahlreiche Funktionen. Informieren Sie sich jedoch immer in der neuesten Dokumentation über Nutzungseinschränkungen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

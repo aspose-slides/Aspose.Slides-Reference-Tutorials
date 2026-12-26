@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint 차트에 사용자 지정 범례 옵션을 설정하는 방법
 
 ## 소개
@@ -178,11 +173,3 @@ Aspose.Slides for .NET을 사용하여 차트 범례를 사용자 지정하면 �
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET 기능을 활용하면 PowerPoint 프레젠테이션을 역동적이고 유익한 정보로 가득 찬 화면으로 탈바꿈시킬 수 있습니다. 지금 바로 실험해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

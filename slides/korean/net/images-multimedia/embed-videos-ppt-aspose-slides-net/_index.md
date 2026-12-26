@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션에 비디오를 포함하는 방법
 
 ## 소개
@@ -184,11 +179,3 @@ A5: 방문하세요 [Aspose 문서](https://reference.aspose.com/slides/net/) �
 - **지원하다**: 토론에 참여하거나 질문을 하세요. [Aspose 포럼](https://forum.aspose.com/c/slides/11).
 
 오늘부터 PowerPoint 프레젠테이션을 자동화하고 향상시키는 여정을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

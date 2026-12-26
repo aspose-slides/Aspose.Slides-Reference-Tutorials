@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come regolare la sovrapposizione delle serie di grafici in Aspose.Slides per .NET
 
 ## Introduzione
@@ -175,11 +170,3 @@ Ti invitiamo a provare a implementare queste soluzioni nei tuoi progetti!
 - [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Questa guida completa ti aiuterà a gestire efficacemente la sovrapposizione di serie di grafici nelle tue presentazioni utilizzando Aspose.Slides per .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

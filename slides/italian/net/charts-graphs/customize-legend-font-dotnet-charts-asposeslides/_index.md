@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come personalizzare il carattere della legenda nei grafici .NET utilizzando Aspose.Slides
 
 ## Introduzione
@@ -177,11 +172,3 @@ Assolutamente! La libreria si integra perfettamente anche nelle applicazioni web
 - **Forum di supporto**: [Supporto alla comunità Aspose](https://forum.aspose.com/c/slides/11)
 
 Intraprendi il tuo viaggio per creare presentazioni più coinvolgenti personalizzando subito le legende dei grafici!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

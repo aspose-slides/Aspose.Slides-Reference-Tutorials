@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να διαχειριστείτε γραμματοσειρές στο PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET
 ## Οδηγός Μορφοποίησης & Στυλ
 
@@ -157,11 +152,3 @@ EmbeddingLevel embeddingLevel = pres.FontsManager.GetFontEmbeddingLevel(bytes, f
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Τώρα που έχετε όλα τα εργαλεία και τις γνώσεις, ξεκινήστε την εφαρμογή του Aspose.Slides στις εφαρμογές .NET για να βελτιστοποιήσετε τη διαχείριση γραμματοσειρών στις παρουσιάσεις PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

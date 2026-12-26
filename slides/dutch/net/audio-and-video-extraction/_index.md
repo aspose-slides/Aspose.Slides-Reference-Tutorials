@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Audio- en video-extractie
-
 
 ## Invoering:
 
@@ -39,11 +32,3 @@ Leer hoe je audio uit hyperlinks haalt met Aspose.Slides voor .NET. Stapsgewijze
 Leer hoe je audio uit PowerPoint-tijdlijnen haalt met Aspose.Slides voor .NET. Een stapsgewijze handleiding met codevoorbeelden.
 ### [Video uit dia extraheren](./extract-video/)
 Leer video's extraheren uit PowerPoint-dia's met Aspose.Slides voor .NET. Volg onze handleiding met codevoorbeelden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengatur Ukuran Slide Menggunakan Aspose.Slides untuk Python
 
 Apakah Anda ingin menyesuaikan ukuran slide presentasi PowerPoint Anda secara terprogram menggunakan Python? Panduan lengkap ini akan memandu Anda mengatur ukuran slide dalam file PowerPoint menggunakan Aspose.Slides untuk Python. Dengan mengikuti tutorial ini, Anda akan dapat menyesuaikan tata letak presentasi Anda secara tepat sesuai kebutuhan Anda.
@@ -141,11 +136,3 @@ Tutorial ini membahas pengaturan ukuran slide di PowerPoint menggunakan Aspose.S
 - [Uji Coba Gratis dan Lisensi Sementara](https://releases.aspose.com/slides/python-net/)
 
 Jelajahi sumber daya ini untuk lebih meningkatkan keterampilan otomatisasi presentasi Anda dengan Aspose.Slides untuk Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

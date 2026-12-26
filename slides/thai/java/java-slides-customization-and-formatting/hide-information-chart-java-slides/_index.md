@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ซ่อนข้อมูลจากแผนภูมิใน Java Slides
-
 
 ## บทนำการซ่อนข้อมูลจากแผนภูมิใน Java Slides
 
@@ -180,11 +173,3 @@ finally
 ### ฉันจะเปลี่ยนชื่อแผนภูมิและป้ายแกนโดยโปรแกรมได้อย่างไร
 
 คุณสามารถตั้งชื่อเรื่องและป้ายกำกับของแผนภูมิและแกนได้โดยการเข้าถึงคุณสมบัติที่เกี่ยวข้องและตั้งค่าข้อความและการจัดรูปแบบที่ต้องการ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

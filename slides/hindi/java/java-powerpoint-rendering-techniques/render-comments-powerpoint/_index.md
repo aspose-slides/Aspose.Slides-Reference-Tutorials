@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पावरपॉइंट में टिप्पणियाँ प्रस्तुत करें
 
 ## परिचय
@@ -80,11 +74,3 @@ try {
 हां, Aspose.Slides का उपयोग करके, आप PowerPoint एप्लिकेशन खोले बिना छवियों पर टिप्पणियां प्रस्तुत कर सकते हैं।
 ### क्या टिप्पणियों को सीधे पीडीएफ दस्तावेज़ में प्रस्तुत करने का कोई तरीका है?
 हां, Aspose.Slides सीधे पीडीएफ दस्तावेजों में टिप्पणियां प्रस्तुत करने की कार्यक्षमता प्रदान करता है, जिससे आपके दस्तावेज़ वर्कफ़्लो में सहज एकीकरण की अनुमति मिलती है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

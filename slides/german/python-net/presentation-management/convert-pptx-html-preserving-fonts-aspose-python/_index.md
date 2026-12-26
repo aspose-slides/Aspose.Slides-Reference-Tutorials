@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konvertieren Sie PPTX in HTML und behalten Sie dabei die Schriftarten bei, indem Sie Aspose.Slides für Python verwenden
 
 ## Einführung
@@ -182,11 +177,3 @@ Bereit zum Ausprobieren? Implementieren Sie diese Lösung in Ihren Projekten und
 - **Kostenlose Testversion**: [Kostenlose Testversionen von Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **Temporäre Lizenz**: [Beantragen Sie eine vorübergehende Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

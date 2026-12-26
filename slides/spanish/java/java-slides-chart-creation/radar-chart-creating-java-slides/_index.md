@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diapositivas sobre la creación de gráficos de radar en Java
-
 
 ## Introducción a la creación de un gráfico de radar en Java (diapositivas)
 
@@ -276,11 +269,3 @@ Consulte el "Paso 5" para personalizar las etiquetas y el formato de los ejes, i
 ### ¿Cómo guardo el gráfico en un formato de archivo diferente?
 
 Puede cambiar el formato de salida modificando la extensión del archivo en el `outPath` variable y utilizando el método apropiado `SaveFormat`Por ejemplo, para guardar como PDF, utilice `SaveFormat.Pdf`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

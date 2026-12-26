@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 创建形状缩略图
 
 ## 如何使用 Aspose.Slides for Python 创建形状缩略图
@@ -163,11 +158,3 @@ presentation = slides.Presentation("your-pptx-file.pptx")
 - [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 
 立即踏上 Aspose.Slides for Python 之旅，开启管理 PowerPoint 演示文稿的新效率！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak PowerPoint'te Pasta Grafikleri Nasıl Oluşturulur ve Özelleştirilir
 
 ## giriiş
@@ -192,11 +187,3 @@ Artık Aspose.Slides for .NET kullanarak PowerPoint'te pasta grafikleri oluştur
    - Kullanmak `IsColorVaried` üzerinde `ParentSeriesGroup` çeşitli dilim renklerini etkinleştirmek için.
 3. **Çok sayıda grafikle çalışırken sunumum yavaşlarsa ne olur?**
    - Veri karmaşıklığını azaltarak ve mümkün olduğunda grafik nesnelerini yeniden kullanarak optimize edin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

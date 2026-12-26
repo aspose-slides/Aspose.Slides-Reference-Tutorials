@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulacja prezentacją
 
 dziedzinie przetwarzania PowerPoint, Aspose.Slides dla .NET wyłania się jako potężne narzędzie do manipulacji prezentacjami. Ta kolekcja samouczków zapewnia kompleksowe wskazówki dotyczące wykorzystania możliwości Aspose.Slides do manipulowania prezentacjami i ich ulepszania programowo. Od tworzenia, modyfikowania i układania slajdów po zarządzanie tekstem, obrazami i elementami multimedialnymi, te samouczki oferują podróż krok po kroku do świata dynamicznego generowania i dostosowywania prezentacji. Niezależnie od tego, czy automatyzujesz zadania związane z prezentacją, generujesz raporty czy tworzysz interaktywne pokazy slajdów, te samouczki dają programistom wiedzę niezbędną do efektywnego korzystania z Aspose.Slides.
@@ -59,11 +53,3 @@ Dowiedz się, jak eksportować prezentacje PowerPoint do HTML z plikami CSS za p
 Dowiedz się, jak wykonać konwersję SVG dla prezentacji przy użyciu Aspose.Slides dla .NET. Ten kompleksowy przewodnik obejmuje instrukcje krok po kroku, przykłady kodu źródłowego i różne opcje konwersji SVG.
 ### [Formatowanie plików SVG w prezentacjach](./formatting-svgs-in-presentations/)
 Zoptymalizuj swoje prezentacje za pomocą oszałamiających plików SVG przy użyciu Aspose.Slides dla .NET. Dowiedz się krok po kroku, jak formatować pliki SVG, aby uzyskać efektowne wizualizacje. Podnieś poziom swojej prezentacji już dziś! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

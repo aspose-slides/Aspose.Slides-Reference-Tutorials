@@ -12,11 +12,6 @@ url: /pl/java/charts-graphs/create-map-charts-powerpoint-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak tworzyć wykresy map w PowerPoint przy użyciu Aspose.Slides for Java
 
 ## Wprowadzenie
@@ -226,11 +221,3 @@ A: Użyj `presentation.getProtectionManager().setPassword("yourPassword");` prze
 **Last Updated:** 2026-03-26  
 **Tested With:** Aspose.Slides for Java 25.4  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

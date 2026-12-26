@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 掌握 Java 簡報建立：綜合指南
 
 **使用 Aspose.Slides for Java 無縫建立、自訂和儲存簡報**
@@ -247,11 +242,3 @@ Aspose.Slides for Java 可以在多種場景中使用：
 - 優化大型簡報的形狀和文字渲染。
 
 確保所有程式碼在不同的環境中進行相容性測試。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

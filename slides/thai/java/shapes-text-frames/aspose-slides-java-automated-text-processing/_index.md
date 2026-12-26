@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การประมวลผลข้อความอัตโนมัติในสไลด์โดยใช้ Aspose.Slides Java
 ## การแนะนำ
 คุณเบื่อกับการแก้ไขหรือดึงข้อความจากสไลด์ด้วยตนเองหรือไม่ การใช้กระบวนการนี้เป็นระบบอัตโนมัติจะช่วยประหยัดเวลาและลดข้อผิดพลาดได้ **Aspose.Slides สำหรับ Java**คุณสามารถโหลดงานนำเสนอ ประมวลผลส่วนข้อความในสไลด์ และดำเนินการจัดการต่างๆ ด้วยโปรแกรมได้อย่างง่ายดาย บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Slides ใน Java เพื่อเพิ่มประสิทธิภาพการทำงานของคุณ
@@ -125,11 +120,3 @@ A: สไลด์ประเภทพิเศษที่ประกอบ�
 - **ใบอนุญาตชั่วคราว**- [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11)
 สำรวจทรัพยากรเหล่านี้เพื่อเพิ่มความเข้าใจและขยายทักษะของคุณด้วย Aspose.Slides สำหรับ Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

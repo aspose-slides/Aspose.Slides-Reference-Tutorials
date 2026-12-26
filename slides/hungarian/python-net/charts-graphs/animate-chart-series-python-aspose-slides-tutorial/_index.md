@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint diagramsorozat animálása Python használatával
 
 ## Bevezetés
@@ -158,11 +153,3 @@ V5: Ellenőrizze az elemindexeket és az effektustípusokat. Ellenőrizze a Pyth
 - **Ingyenes próbaverzió:** Kezdje ingyenes próbaverzióval a következő címen: [Aspose letöltések](https://releases.aspose.com/slides/python-net/).
 - **Ideiglenes engedély:** Ideiglenes engedélyt kell kérvényezniük [ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/).
 - **Támogatás:** Kérjen segítséget a közösségtől a következő címen: [Aspose Fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

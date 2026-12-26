@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Java 在 PowerPoint 演示文稿中创建 3D 文本
 
 ## 介绍
@@ -209,11 +204,3 @@ Presentation pres = new Presentation();
 - “Aspose.Slides for Java”
 - “PowerPoint 演示文稿中的 3D 文本”
 - “Java PowerPoint 库”
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

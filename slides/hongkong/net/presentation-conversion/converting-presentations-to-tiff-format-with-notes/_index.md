@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Notes 將簡報轉換為 TIFF 格式
-
 
 在數位演示的世界中，將其轉換為不同格式的能力非常有用。其中一種格式是 TIFF，即標記影像檔案格式。 TIFF 檔案以其高品質的圖像和與各種應用程式的兼容性而聞名。在本逐步教學中，我們將向您展示如何使用 Aspose.Slides for .NET API 將簡報轉換為 TIFF 格式並附帶註解。
 
@@ -86,11 +79,3 @@ pres.Save(destFileName, SaveFormat.TiffNotes);
  是的，Aspose.Slides for .NET 支援各種輸出格式，包括 PDF、影像等。請查看文件以了解詳細資訊。
 
 現在您已經掌握了使用 Aspose.Slides for .NET 將簡報轉換為帶有註釋的 TIFF 格式的知識，請繼續在您的專案中探索這個強大的 API 的可能性。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

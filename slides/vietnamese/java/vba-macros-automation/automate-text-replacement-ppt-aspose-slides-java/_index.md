@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động thay thế văn bản trong PowerPoint với Aspose.Slides Java
 
 ## Giới thiệu
@@ -191,11 +186,3 @@ A5: Đảm bảo bạn đang xử lý `Presentation` đối tượng đúng các
 - **Tải về**: [Bản phát hành mới nhất](https://releases.aspose.com/slides/java/)
 - **Mua**: [Mua giấy phép](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí**: [Bắt đầu dùng thử miễn phí](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

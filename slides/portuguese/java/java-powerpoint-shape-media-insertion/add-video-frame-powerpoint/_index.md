@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar quadro de vídeo no PowerPoint
 
 ## Introdução
@@ -68,11 +62,3 @@ Você pode personalizar as dimensões e coordenadas do quadro de vídeo modifica
 Sim, você pode definir o modo de reprodução e o volume do quadro de vídeo de acordo com suas preferências.
 ### Onde posso encontrar mais suporte e recursos para o Aspose.Slides?
 Visite o [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) para assistência, documentação e suporte da comunidade.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

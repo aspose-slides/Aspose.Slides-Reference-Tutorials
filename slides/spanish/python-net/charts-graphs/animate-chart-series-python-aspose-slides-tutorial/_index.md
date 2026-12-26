@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Animar series de gráficos de PowerPoint con Python
 
 ## Introducción
@@ -158,11 +153,3 @@ A5: Verifique los índices de los elementos y los tipos de efectos. Revise la co
 - **Prueba gratuita:** Comience con una prueba gratuita en [Descargas de Aspose](https://releases.aspose.com/slides/python-net/).
 - **Licencia temporal:** Solicitar una licencia temporal en su [página de licencia temporal](https://purchase.aspose.com/temporary-license/).
 - **Apoyo:** Obtenga ayuda de la comunidad en el [Foro de Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

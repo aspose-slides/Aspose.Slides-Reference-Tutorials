@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak włączyć sterowanie multimediami w trybie pokazu slajdów za pomocą Aspose.Slides dla Java: kompletny przewodnik
 
 ## Wstęp
@@ -161,11 +156,3 @@ W kolejnych krokach rozważ eksplorację dodatkowych funkcji Aspose.Slides, aby 
 - **Wsparcie:** [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Mamy nadzieję, że ten przewodnik był pomocny. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

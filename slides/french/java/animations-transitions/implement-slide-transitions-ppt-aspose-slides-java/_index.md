@@ -55,11 +55,6 @@ url: /fr/java/animations-transitions/implement-slide-transitions-ppt-aspose-slid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Enregistrer PowerPoint avec des transitions à l'aide d'Aspose.Slides pour Java
 
 Créer une présentation soignée implique souvent plus que du bon contenu – vous souhaitez également des changements de diapositives fluides qui maintiennent votre audience engagée. **En utilisant la dépendance Maven Aspose Slides**, vous pouvez enregistrer programmétiquement PowerPoint avec des transitions, automatiser les changements de diapositives et générer des présentations PowerPoint dynamiques à grande échelle. Dans ce tutoriel, vous apprendrez comment configurer la bibliothèque, appliquer une variété d'effets de transition et enfin persister la présentation.
@@ -232,12 +227,3 @@ A7 : Absolument – Aspose.Slides gère les fichiers `.ppt` anciens et les fic
 - [Créer une présentation programmétiquement en Java - Automatiser les transitions PowerPoint avec Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
 - [Maîtriser les formes PowerPoint en Java avec Aspose.Slides : créer et connecter des formes pour des présentations dynamiques](/slides/java/shapes-text-frames/mastering-powerpoint-shapes-asposeslides-java/)
 - [aspose slides maven - Maîtriser les animations de diapositives avancées en Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 프레젠테이션에서 반응형 HTML 만들기
-
 
 Aspose.Slides for .NET을 사용하여 프레젠테이션에서 반응형 HTML을 만드는 것은 PowerPoint 프레젠테이션을 웹 친화적인 형식으로 변환하려는 개발자에게 매우 유용한 기술입니다. 이 튜토리얼에서는 제공된 소스 코드를 사용하여 단계별로 과정을 안내해 드립니다.
 
@@ -88,11 +81,3 @@ presentation.Save(outPath + "ConvertPresentationToResponsiveHTML_out.html", Save
 지원 및 토론을 위해 Aspose 커뮤니티 포럼에 가입할 수 있습니다. [여기](https://forum.aspose.com/).
 
 이제 프레젠테이션을 반응형 HTML로 변환하는 방법을 알았으니, 더 많은 사람이 볼 수 있도록 콘텐츠를 제작해 보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

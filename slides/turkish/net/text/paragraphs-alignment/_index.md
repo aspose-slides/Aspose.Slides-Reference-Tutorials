@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET ile PowerPoint Slaytlarında Metni Ortaya Koyma
 
 Bu eğitim, Aspose.Slides for .NET kullanarak PowerPoint sunum slaytlarındaki metni programatik olarak nasıl ortalayacağınızı gösterir. Örnek, mevcut bir sunumun nasıl yükleneceğini, şekiller içindeki metin çerçevelerine nasıl erişileceğini, metin içeriğinin nasıl değiştirileceğini ve paragraflara nasıl orta hizalama uygulanacağını gösterir. Bu, tutarlı biçimde biçimlendirilmiş sunumlar oluşturmak veya birden fazla slaytta metin hizalama sürecini otomatikleştirmek için yararlıdır.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/paragraphs-alignment" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Kurulum Talimatları
 
 1. NuGet Paket Yöneticisi aracılığıyla kurulum:
@@ -48,11 +37,3 @@ Bu eğitim, Aspose.Slides for .NET kullanarak PowerPoint sunum slaytlarındaki m
 
 - [Aspose.Slides .NET Belgeleri için](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides for .NET API Referansı](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

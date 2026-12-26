@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D renderelés PowerPointban
 
 ## Bevezetés
@@ -80,11 +74,3 @@ Abszolút! Az Aspose.Slides széleskörű támogatást nyújt animációk és á
 Bár az Aspose.Slides fejlett 3D renderelési funkciókat kínál, elengedhetetlen a teljesítményre gyakorolt hatások figyelembevétele, különösen összetett jelenetek vagy nagyméretű prezentációk esetén.
 ### Hol találok további forrásokat és támogatást az Aspose.Slides-hez?
 Meglátogathatod a [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11) segítségért, dokumentációért és közösségi támogatásért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

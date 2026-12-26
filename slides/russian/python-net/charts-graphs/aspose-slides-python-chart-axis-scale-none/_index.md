@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как установить масштаб оси диаграммы на NONE с помощью Aspose.Slides Python
 ## Введение
 Создание визуально привлекательных диаграмм часто требует тонкой настройки масштабов их осей. В этом руководстве демонстрируется настройка масштаба основных единиц горизонтальной оси на `NONE` для диаграммы с использованием Aspose.Slides в Python, идеально подходящей для настройки визуализации данных в ваших презентациях.
@@ -117,11 +112,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/charts_time_unit_type_enum_out.pptx", slides.ex
 - [Бесплатная пробная версия](https://releases.aspose.com/slides/python-net/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides में स्लाइड पृष्ठभूमि संशोधन
-
 
 जब बात आकर्षक प्रस्तुतिकरण बनाने की आती है, तो पृष्ठभूमि एक महत्वपूर्ण भूमिका निभाती है। Aspose.Slides for .NET आपको आसानी से स्लाइड पृष्ठभूमि को अनुकूलित करने की शक्ति देता है। इस ट्यूटोरियल में, हम Aspose.Slides for .NET का उपयोग करके स्लाइड पृष्ठभूमि को संशोधित करने का तरीका जानेंगे। 
 
@@ -131,12 +124,3 @@ Aspose.Slides for .NET कई तरह की सुविधाएँ प्�
 ### 5. क्या मैं एक प्रस्तुति में एकाधिक स्लाइडों के लिए स्लाइड पृष्ठभूमि को अनुकूलित कर सकता हूँ?
 
 हां, आप Aspose.Slides for .NET का उपयोग करके किसी भी प्रस्तुति में स्लाइड की पृष्ठभूमि को संशोधित कर सकते हैं। बस उस स्लाइड को लक्षित करें जिसे आप अनुकूलित करना चाहते हैं और इस ट्यूटोरियल में बताए गए समान चरणों का पालन करें।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

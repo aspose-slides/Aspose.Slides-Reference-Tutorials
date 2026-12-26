@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint-form- och medieinsättning
-
 
 ## Introduktion
 
@@ -61,11 +54,3 @@ Lär dig hur du lägger till en stretchoffset för bildfyllning i PowerPoint-pre
 Lär dig hur du sömlöst integrerar videoinnehåll i PowerPoint-presentationer med Aspose.Slides för Java. Dina bilder med multimediaelement för att engagera din publik.
 ### [Lägg till videobild från webbkälla i PowerPoint](./add-video-frame-web-source-powerpoint/)
 Lär dig hur du förbättrar dina PowerPoint-presentationer genom att lägga till videobildrutor från webbkällor med Aspose.Slides för Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 创建全尺寸幻灯片缩略图：完整指南
 
 ## 介绍
@@ -184,11 +179,3 @@ finally {
 - [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 
 立即开始探索 Aspose.Slides for Java 的全部功能，将您的演示文稿处理提升到新的水平！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

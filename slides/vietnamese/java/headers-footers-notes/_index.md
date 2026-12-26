@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn về tiêu đề, chân trang và ghi chú PowerPoint cho Aspose.Slides Java
 
 Làm chủ siêu dữ liệu trình bày với hướng dẫn chi tiết về Aspose.Slides của chúng tôi dành cho tiêu đề, chân trang và ghi chú trong Java. Những hướng dẫn thực tế này trình bày cách tạo các bài thuyết trình chuyên nghiệp bằng cách định cấu hình tiêu đề và chân trang, quản lý số trang chiếu và triển khai ghi chú diễn giả toàn diện theo chương trình. Mỗi hướng dẫn bao gồm các ví dụ mã Java đang hoạt động cho thấy cách triển khai nội dung bổ sung nhất quán trên nhiều trang chiếu, đảm bảo bài thuyết trình của bạn bao gồm tất cả thông tin ngữ cảnh cần thiết cho cả khán giả và người thuyết trình.
@@ -47,11 +42,3 @@ Tìm hiểu cách quản lý hiệu quả tiêu đề, chân trang, số trang v
 - [Tải xuống Aspose.Slides cho Java](https://releases.aspose.com/slides/java/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

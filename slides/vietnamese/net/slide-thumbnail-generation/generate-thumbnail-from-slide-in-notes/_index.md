@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hình thu nhỏ từ Slide trong Notes
-
 
 Trong thế giới thuyết trình hiện đại, nội dung trực quan là vua. Tạo các slide hấp dẫn là điều cần thiết để giao tiếp hiệu quả. Một cách để nâng cao bài thuyết trình của bạn là tạo hình thu nhỏ từ các slide, đặc biệt là khi bạn muốn nhấn mạnh các chi tiết cụ thể hoặc chia sẻ tổng quan. Aspose.Slides for .NET là một công cụ mạnh mẽ có thể giúp bạn đạt được điều này một cách liền mạch. Trong hướng dẫn từng bước này, chúng tôi sẽ hướng dẫn bạn quy trình tạo hình thu nhỏ từ các slide trong phần ghi chú của bài thuyết trình bằng Aspose.Slides for .NET.
 
@@ -122,11 +115,3 @@ Chắc chắn rồi! Aspose.Slides cho .NET cung cấp các tùy chọn để t�
 
 ### Tôi có thể nhận hỗ trợ hoặc trợ giúp thêm về Aspose.Slides cho .NET ở đâu?
 Bạn có thể tìm thấy sự trợ giúp và tham gia vào cộng đồng Aspose tại [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

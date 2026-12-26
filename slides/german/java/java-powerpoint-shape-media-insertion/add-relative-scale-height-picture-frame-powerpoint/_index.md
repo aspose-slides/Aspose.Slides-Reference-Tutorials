@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fügen Sie in PowerPoint einen Bilderrahmen mit relativer Maßstabhöhe hinzu
 
 ## Einführung
@@ -76,11 +70,3 @@ Natürlich können Sie die Positions- und Größenparameter im `addPictureFrame`
 Ja, Aspose.Slides für Java unterstützt verschiedene Bildformate, darunter PNG, GIF, BMP und mehr.
 ### Gibt es ein Community-Forum oder einen Support-Kanal für Aspose.Slides-Benutzer?
 Ja, Sie können das Aspose.Slides-Forum für Fragen, Diskussionen oder Hilfe zur Bibliothek besuchen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

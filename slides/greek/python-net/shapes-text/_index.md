@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εκπαιδευτικά σεμινάρια για σχήματα και χειρισμό κειμένου στο PowerPoint για το Aspose.Slides Python
 
 Τα σεμινάριά μας για σχήματα και κείμενο παρέχουν λεπτομερείς οδηγίες για τον χειρισμό οπτικών στοιχείων σε παρουσιάσεις PowerPoint με Python. Ακολουθήστε αυτούς τους πρακτικούς οδηγούς για να μάθετε πώς να δημιουργείτε, να μορφοποιείτε και να τοποθετείτε διάφορα σχήματα, να προσθέτετε και να διαμορφώνετε κείμενο μέσα σε σχήματα, να εργάζεστε με πλαίσια κειμένου και να εφαρμόζετε προηγμένη μορφοποίηση κειμένου. Αυτά τα σεμινάρια περιλαμβάνουν πλήρη παραδείγματα κώδικα Python για συνήθεις λειτουργίες σχήματος και κειμένου, βοηθώντας σας να δημιουργήσετε εφαρμογές που μπορούν να ελέγχουν με ακρίβεια το περιεχόμενο της παρουσίασης μέχρι και μεμονωμένα οπτικά στοιχεία.
@@ -257,11 +252,3 @@
 - [Λήψη Aspose.Slides για Python-net](https://releases.aspose.com/slides/python-net/)
 - [Δωρεάν Υποστήριξη](https://forum.aspose.com/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

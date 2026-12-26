@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw zewnętrzny skoroszyt w slajdach Java
-
 
 ## Wprowadzenie do ustawiania zewnętrznego skoroszytu w slajdach Java
 
@@ -127,11 +120,3 @@ Aspose.Slides for Java jest regularnie aktualizowany, aby zapewnić zgodność z
 ### Czy mogę dodać wiele wykresów odwołujących się do tego samego skoroszytu zewnętrznego?
 
 Tak, możesz dodać wiele wykresów do swojej prezentacji, wszystkie odwołujące się do tego samego zewnętrznego skoroszytu. Po prostu powtórz kroki opisane w tym samouczku dla każdego wykresu, który chcesz utworzyć.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

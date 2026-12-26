@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc tạo và tùy chỉnh bài thuyết trình với Aspose.Slides Java
 
 ## Giới thiệu
@@ -203,11 +198,3 @@ Với Aspose.Slides for Java, khả năng là rất lớn. Sau đây là một s
 - Theo dõi việc sử dụng bộ nhớ trong quá trình thao tác trình bày.
 
 Bằng cách áp dụng những tối ưu hóa này, bạn có thể nâng cao cả tốc độ và hiệu quả trong các ứng dụng trình bày dựa trên Java của mình.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

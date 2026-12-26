@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Slide trình bày với Aspose.Slides cho .NET
 
 ## Tạo và cấu hình Slide trình bày với Aspose.Slides cho .NET
@@ -185,11 +180,3 @@ Tiếp theo là gì? Hãy thử mở rộng chức năng này bằng cách thêm
 - **[Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)**
 
 Tận dụng sức mạnh của Aspose.Slides dành cho .NET và thay đổi cách bạn tạo bài thuyết trình ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

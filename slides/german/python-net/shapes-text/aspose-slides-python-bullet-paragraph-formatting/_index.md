@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python meistern: Verbessern Sie Ihre Folien mit Aufzählungszeicheneinzügen und Absatzformatierung
 
 ## Einführung
@@ -203,11 +198,3 @@ Nächste Schritte? Integrieren Sie diese Fähigkeiten in Ihre Projekte oder entd
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Begeben Sie sich noch heute auf die Reise zur Erstellung atemberaubender Präsentationen mit Aspose.Slides!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

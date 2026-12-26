@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí geometrických tvarů v Javě s Aspose.Slides
 ## Zavedení
 Programové vytváření a manipulace s prezentacemi v PowerPointu může být cenným přínosem, zejména při automatizaci generování prezentací nebo úpravě snímků. S Aspose.Slides pro Javu je přidávání složitých tvarů bezproblémové a efektivní. Tento tutoriál vás provede procesem přidávání a úpravy geometrických tvarů ve vašich aplikacích v Javě.
@@ -130,11 +125,3 @@ Zvažte dávkové zpracování sklíček a využijte postupy efektivního využi
 **5. Kde najdu další příklady použití Aspose.Slides pro Javu?**
 Návštěva [Dokumentace Aspose](https://reference.aspose.com/slides/java/) pro komplexní návody a ukázkový kód.
 Doufáme, že vám tento tutoriál pomohl. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

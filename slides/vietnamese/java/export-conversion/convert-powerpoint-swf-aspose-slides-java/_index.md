@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn toàn diện: Chuyển đổi PowerPoint sang SWF bằng Aspose.Slides trong Java
 
 ## Giới thiệu
@@ -175,11 +170,3 @@ A5: Chắc chắn rồi! Aspose.Slides hỗ trợ nhiều tùy chọn chuyển �
 - **Dùng thử miễn phí**: Bắt đầu với phiên bản dùng thử miễn phí [đây](https://releases.aspose.com/slides/java/)
 - **Giấy phép tạm thời**: Nhận một để đánh giá mở rộng tại [Trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**:Tham gia thảo luận trên [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

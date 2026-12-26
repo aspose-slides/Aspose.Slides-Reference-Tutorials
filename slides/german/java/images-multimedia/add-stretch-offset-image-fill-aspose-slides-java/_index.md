@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So fügen Sie mit Aspose.Slides für Java eine Stretch-Offset-Bildfüllung in PowerPoint hinzu
 
 ## Einführung
@@ -173,11 +168,3 @@ Um die Möglichkeiten weiter zu erkunden, können Sie mit anderen Aspose.Slides-
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Mit dieser Anleitung können Sie mit Aspose.Slides für Java leistungsstarke Präsentationen mit dynamischen Bildfüllungen erstellen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

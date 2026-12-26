@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dia dupliceren aan het einde van een afzonderlijke presentatie
-
 
 ## Inleiding tot Aspose.Slides voor .NET
 
@@ -111,11 +104,3 @@ Absoluut! Je kunt de inhoud van de gerepliceerde dia net als elke andere dia bew
 ### Werkt Aspose.Slides voor .NET alleen met dia's?
 
 Nee, Aspose.Slides voor .NET biedt uitgebreide mogelijkheden die verder gaan dan alleen dia's. U kunt werken met vormen, grafieken, animaties en zelfs tekst en afbeeldingen uit presentaties halen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

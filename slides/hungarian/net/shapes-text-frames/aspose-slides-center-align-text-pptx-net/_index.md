@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Középre igazított szöveg PPTX-ben az Aspose.Slides for .NET használatával: Fejlesztői útmutató
 
 ## Bevezetés
@@ -186,11 +181,3 @@ Készen állsz a prezentációs készségeid fejlesztésére? Próbáld ki ezeke
 - **Támogatási fórum**: [Aspose közösségi támogatás](https://forum.aspose.com/c/slides/11)
 
 Kezdje el a diavetítések elsajátításának útját az Aspose.Slides for .NET segítségével, és nézze, ahogy a termelékenysége az egekbe szökik!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Заблокировать пропорции в PowerPoint с помощью Java
 
 ## Введение
@@ -69,11 +63,3 @@ pres.save(dataDir + "pres-out.pptx", SaveFormat.Pptx);
 Вы можете обратиться за поддержкой в сообщество Aspose.Slides. [здесь](https://forum.aspose.com/c/slides/11).
 ### Как я могу попробовать Aspose.Slides для Java перед покупкой?
 Вы можете получить бесплатную пробную версию [здесь](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

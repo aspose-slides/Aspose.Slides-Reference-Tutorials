@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan állítsunk be adattartományt egy diagramban az Aspose.Slides .NET használatával
 
 ## Bevezetés
@@ -141,11 +136,3 @@ Készen áll a megvalósításra? Próbálja ki a megoldást még ma, és egysze
 - **Támogatási fórum:** [Aspose.Slides támogatás](https://forum.aspose.com/c/slides/11)
 
 Indulj el az utazásodra az Aspose.Slides segítségével, és forradalmasítsd a PowerPoint prezentációk kezelését!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

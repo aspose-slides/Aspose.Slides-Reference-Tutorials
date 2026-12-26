@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Tampilan Slide dan Catatan: Mengatur dan Menyesuaikan Tingkat Zoom di PowerPoint dengan Aspose.Slides .NET
 
 ## Perkenalan
@@ -178,11 +173,3 @@ Anda kini telah mempelajari cara menyesuaikan tingkat zoom dalam presentasi Powe
 - **Uji Coba Gratis**: Uji fitur dengan [versi uji coba gratis](https://releases.aspose.com/slides/net/).
 - **Lisensi Sementara**: Dapatkan lisensi sementara untuk evaluasi dari [Halaman Lisensi Sementara Aspose](https://purchase.aspose.com/temporary-license/).
 - **Mendukung**:Untuk bantuan, kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

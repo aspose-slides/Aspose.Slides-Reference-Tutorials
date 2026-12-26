@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando a visualização de dados: criando um gráfico de bolhas com barras de erro usando Aspose.Slides .NET
 
 ## Introdução
@@ -216,11 +211,3 @@ Para um desempenho ideal ao trabalhar com Aspose.Slides:
 Seguindo este guia, você aprendeu a criar e personalizar um gráfico de bolhas com barras de erro no PowerPoint usando Aspose.Slides e C#. Essa habilidade aprimorará sua capacidade de apresentar dados de forma eficaz, tornando suas apresentações mais informativas e envolventes. Explore mais a fundo experimentando diferentes tipos de gráficos e opções de personalização oferecidos pela biblioteca Aspose.Slides.
 
 Boa codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

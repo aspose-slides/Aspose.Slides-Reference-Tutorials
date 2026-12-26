@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Optymalizacja slajdów programu PowerPoint za pomocą Aspose.Slides .NET
 
 ## Wstęp
@@ -171,11 +166,3 @@ Spróbuj zastosować te techniki w swoim kolejnym projekcie, a zobaczysz różni
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
 
 Teraz, gdy posiadasz wiedzę pozwalającą na optymalizację rozmiarów slajdów za pomocą Aspose.Slides .NET, możesz rozpocząć tworzenie prezentacji, które się wyróżnią!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

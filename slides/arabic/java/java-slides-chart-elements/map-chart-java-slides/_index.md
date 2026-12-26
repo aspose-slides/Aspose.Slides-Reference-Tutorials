@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مخطط الخريطة في شرائح Java
-
 
 ## مقدمة إلى مخطط الخريطة في شرائح Java باستخدام Aspose.Slides لـ Java
 
@@ -139,11 +132,3 @@ try {
 ### كيف يمكنني دمج Aspose.Slides for Java في مشروعي؟
 
 تنزيل المكتبة من [هنا](https://releases.aspose.com/slides/java/) وأضفه إلى مسار مشروعك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

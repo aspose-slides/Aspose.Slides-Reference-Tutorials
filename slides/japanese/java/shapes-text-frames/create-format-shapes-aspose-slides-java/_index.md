@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides を使用して Java で図形を作成し、書式設定する方法
 
 **Aspose.Slides for Java でプレゼンテーション自動化をマスター: ディレクトリを効率的に作成し、プレゼンテーションをインスタンス化し、プロフェッショナルなフォーマットの楕円図形を追加します**
@@ -213,11 +208,3 @@ Aspose.Slides を使用する場合は、パフォーマンスを最適化する
 - 「Aspose.Slides for Java」
 - 「Javaでディレクトリを作成する」
 - 「Aspose.Slides で図形をフォーマットする」
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

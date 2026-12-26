@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन में Aspose.Slides के साथ प्रस्तुति गुणों को स्वचालित करें
 
 ## परिचय
@@ -156,11 +151,3 @@ A: इसमें अतिरिक्त गुण जोड़ें `create
 - **सहयता मंच**: [Aspose समुदाय समर्थन](https://forum.aspose.com/c/slides/11)
 
 इस व्यापक गाइड का पालन करके, आप Aspose.Slides for Python का उपयोग करके प्रस्तुति गुणों के अद्यतन को प्रभावी ढंग से प्रबंधित और स्वचालित कर सकते हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

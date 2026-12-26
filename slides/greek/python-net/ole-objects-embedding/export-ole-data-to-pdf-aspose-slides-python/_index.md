@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξαγωγή δεδομένων OLE σε PDF χρησιμοποιώντας το Aspose.Slides σε Python: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -165,11 +160,3 @@ pres.save(output_directory + "PresOleExample.pdf", slides.export.SaveFormat.PDF,
 - **Υποστήριξη**: Συμμετέχετε σε συζητήσεις ή ζητήστε βοήθεια σχετικά με [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
 
 Βουτήξτε στην εξαγωγή δεδομένων OLE σε PDF με το Aspose.Slides σε Python σήμερα και βελτιώστε τις διαδικασίες διαχείρισης εγγράφων σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

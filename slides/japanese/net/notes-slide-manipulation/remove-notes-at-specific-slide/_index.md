@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides .NET で特定のスライドのメモを削除する方法
-
 
 このステップバイステップガイドでは、Aspose.Slides for .NET を使用して、PowerPoint プレゼンテーション内の特定のスライドのメモを削除する手順を詳しく説明します。Aspose.Slides は、PowerPoint ファイルをプログラムで操作できる強力なライブラリです。開発者の方でも、PowerPoint プレゼンテーションのタスクを自動化したい方でも、このチュートリアルを使えば簡単にメモを削除できます。
 
@@ -90,11 +83,3 @@ Aspose.Slides for .NETは商用ライブラリであり、価格情報とライ�
 
 ### Aspose.Slides for .NET の試用版はありますか?
 はい、Aspose.Slidesの無料トライアルをダウンロードして試用することができます。 [ここ](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

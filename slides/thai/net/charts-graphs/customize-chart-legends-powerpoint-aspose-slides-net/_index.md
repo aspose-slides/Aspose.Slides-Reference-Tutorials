@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีตั้งค่าตัวเลือกคำอธิบายแบบกำหนดเองในแผนภูมิ PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -178,11 +173,3 @@ presentation.Save(dataDir + "Shapes_out.pptx", SaveFormat.Pptx);
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
 
 คุณสามารถเปลี่ยนงานนำเสนอ PowerPoint ของคุณให้กลายเป็นการนำเสนอแบบไดนามิกและให้ข้อมูลได้ด้วยการใช้ประโยชน์จากคุณสมบัติของ Aspose.Slides สำหรับ .NET เริ่มทดลองใช้ได้แล้ววันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

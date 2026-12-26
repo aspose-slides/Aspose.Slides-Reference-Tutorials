@@ -7,12 +7,6 @@ weight: 11
 url: /java/java-powerpoint-animation-effects/apply-outer-shadow-effects-java-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Apply Outer Shadow Effects in Java PowerPoint
 
 ## Introduction
@@ -122,11 +116,3 @@ Yes, you can use Aspose.Slides for Java with any Java IDE like IntelliJ IDEA, Ec
 You can get a temporary license from the [Aspose website](https://purchase.aspose.com/temporary-license/).
 ### Where can I find more examples and documentation for Aspose.Slides?
 You can find more examples and detailed documentation on the [Aspose.Slides documentation page](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

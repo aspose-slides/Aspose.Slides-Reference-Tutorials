@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Nâng cao bài thuyết trình PowerPoint của bạn với Aspose.Slides .NET: Áp dụng hiệu ứng vát cho hình dạng
 
 ## Giới thiệu
@@ -185,12 +180,3 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách áp dụng hiệu �
 - **Dùng thử miễn phí:** Bắt đầu với bản dùng thử miễn phí tại [Thử nghiệm Aspose](https://releases.aspose.com/slides/net/).
 - **Giấy phép tạm thời:** Xin giấy phép tạm thời từ [Trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
 - **Diễn đàn hỗ trợ:** Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11) để được hỗ trợ.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

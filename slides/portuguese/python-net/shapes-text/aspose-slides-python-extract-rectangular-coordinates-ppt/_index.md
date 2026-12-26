@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como extrair coordenadas retangulares de texto no PowerPoint usando Aspose.Slides para Python
 
 ## Introdução
@@ -179,11 +174,3 @@ Tente implementar esta solução na sua próxima tarefa de processamento de apre
 - **Download**: Obtenha a versão mais recente em [Lançamentos Aspose](https://releases.aspose.com/slides/python-net/).
 - **Compra e teste gratuito**: Acesse mais recursos através de [Aspose Compra](https://purchase.aspose.com/buy) ou comece com um teste gratuito em [Downloads do Aspose](https://releases.aspose.com/slides/python-net/).
 - **Apoiar**: Junte-se à comunidade para obter suporte no [Fórum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

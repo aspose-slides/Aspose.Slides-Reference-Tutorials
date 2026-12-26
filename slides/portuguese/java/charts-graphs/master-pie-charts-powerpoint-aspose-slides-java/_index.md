@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crie e personalize gráficos de pizza no PowerPoint com Aspose.Slides para Java
 
 ## Introdução
@@ -189,11 +184,3 @@ A3: Otimize o manuseio de dados e considere técnicas de gerenciamento de memór
 
 **T4: É possível exportar gráficos de pizza para outros formatos?**
 R4: Sim, o Aspose.Slides suporta a exportação de gráficos para vários formatos de imagem e documento para maior compatibilidade.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

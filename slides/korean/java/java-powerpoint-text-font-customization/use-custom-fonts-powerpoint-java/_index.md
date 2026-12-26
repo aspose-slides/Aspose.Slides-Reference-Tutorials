@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PowerPoint에서 사용자 지정 글꼴 사용
 
 ## 소개
@@ -78,11 +72,3 @@ Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션에 사용�
 Java용 Aspose.Slides는 광범위한 사용자 정의 글꼴 사용을 지원하며 라이브러리에 의해 부과되는 본질적인 제한은 없습니다.
 ### Aspose.Slides for Java를 사용하여 사용자 정의 글꼴을 PowerPoint 파일에 직접 포함할 수 있나요?
 네, Aspose.Slides for Java를 사용하면 원활한 배포를 위해 프레젠테이션 파일 자체에 사용자 정의 글꼴을 내장할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

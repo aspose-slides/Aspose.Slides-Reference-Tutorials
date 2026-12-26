@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan távolíthatunk el jegyzeteket egy adott diáról az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -138,11 +133,3 @@ V: Az Aspose.Slides nem kínál közvetlen előnézeti funkciót. Érdemes lehet
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/slides/11)
 
 Indulj el az utazásra még ma az Aspose.Slides for .NET segítségével, és alakítsd át a PowerPoint-prezentációk kezelését!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

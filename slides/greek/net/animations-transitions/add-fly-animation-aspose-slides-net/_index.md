@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να προσθέσετε ένα εφέ κίνησης 'Fly' σε παραγράφους χρησιμοποιώντας το Aspose.Slides .NET
 ## Εισαγωγή
 Η δημιουργία ελκυστικών παρουσιάσεων είναι ζωτικής σημασίας, είτε παρουσιάζετε μια ιδέα είτε εκφωνείτε μια κεντρική ομιλία. Ένας τρόπος για να αιχμαλωτίσετε το κοινό σας είναι χρησιμοποιώντας δυναμικές κινούμενες εικόνες, όπως το εφέ "Fly" στο PowerPoint. Αυτό το σεμινάριο σας καθοδηγεί στην προσθήκη αυτής της κινούμενης εικόνας σε συγκεκριμένες παραγράφους μέσα στις διαφάνειές σας χρησιμοποιώντας το Aspose.Slides για .NET.
@@ -126,11 +121,3 @@ presentation.Save(outputPath, SaveFormat.Pptx);
 - **Φόρουμ Υποστήριξης**: [Κάντε ερωτήσεις](https://forum.aspose.com/c/slides/11)
 
 Εξερευνήστε αυτούς τους πόρους για να εμβαθύνετε την κατανόησή σας και να μεγιστοποιήσετε τις δυνατότητες του Aspose.Slides στα έργα σας. Καλή δημιουργία κινουμένων σχεδίων!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

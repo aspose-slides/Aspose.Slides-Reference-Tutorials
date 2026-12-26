@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استرداد إحداثيات أجزاء النص باستخدام Aspose.Slides .NET: دليل شامل
 
 ## مقدمة
@@ -170,11 +165,3 @@ A5: على الرغم من أن Aspose.Slides قوي، إلا أن الملفا�
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/slides/11)
 
 ابدأ بتنفيذ هذه الحلول في مشاريعك واستكشف الإمكانات الكاملة لـ Aspose.Slides لـ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

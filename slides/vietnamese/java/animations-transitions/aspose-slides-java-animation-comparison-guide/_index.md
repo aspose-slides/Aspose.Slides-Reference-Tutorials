@@ -67,10 +67,6 @@ url: /vi/java/animations-transitions/aspose-slides-java-animation-comparison-gui
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PowerPoint động bằng Java – Hướng dẫn các loại hiệu ứng hoạt ảnh Aspose.Slides
 
 ## Giới thiệu
@@ -280,11 +276,3 @@ A: Tái sử dụng các instance của `EffectType`, giải phóng các present
 - [Thêm hoạt ảnh Fly PowerPoint Aspose Slides Java](/slides/java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-java/)
 - [Thành thạo hoạt ảnh PowerPoint Aspose Slides Java](/slides/java/animations-transitions/master-powerpoint-animations-aspose-slides-java/)
 - [Lấy hoạt ảnh PowerPoint Aspose Slides Java](/slides/java/animations-transitions/retrieve-powerpoint-animations-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

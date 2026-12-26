@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides'da Sunumların Baskı Çıktısını Önizleme
 
 ## giriiş
@@ -79,11 +73,3 @@ Belgeler şu adreste mevcuttur: [Aspose.Slides .NET Belgeleri](https://reference
 Ziyaret etmek [Geçici Lisans](https://purchase.aspose.com/temporary-license/) test amaçlı geçici lisans almak.
 ### Desteğe mi ihtiyacınız var veya daha fazla sorunuz mu var?
 Ziyaret edin [Aspose.Slides Forum](https://forum.aspose.com/c/slides/11) yardım almak ve toplulukla bağlantı kurmak.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

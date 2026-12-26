@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 在 PowerPoint 中為文字套用內陰影效果
 
 ## 介紹
@@ -143,11 +138,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/text_apply_inner_shadow_out.pptx")
 - **免費試用**：從以下網址下載免費試用版 [Aspose 版本](https://releases.aspose.com/slides/python-net/)
 
 現在您已經掌握了這些知識，請繼續嘗試使用 Aspose.Slides for Python 建立令人驚嘆的 PowerPoint 簡報！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

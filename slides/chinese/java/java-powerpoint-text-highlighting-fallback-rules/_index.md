@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint 文本突出显示和后备规则
-
 
 ## 介绍
 
@@ -34,11 +27,3 @@
 学习如何使用 Aspose.Slides for Java 在 PowerPoint 中高亮显示文本。使用我们详细的指南，轻松实现演示文稿的自动化和增强。
 ### [Java PowerPoint 中的后备规则集合](./fallback-rules-collection-java-powerpoint/)
 了解如何使用 Aspose.Slides for Java 管理 PowerPoint 演示文稿中的字体回退规则。轻松增强跨设备兼容性。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

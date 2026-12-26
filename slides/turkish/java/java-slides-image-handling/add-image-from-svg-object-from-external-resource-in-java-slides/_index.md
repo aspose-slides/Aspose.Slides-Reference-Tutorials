@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Harici Kaynaktan SVG Nesnesinden Resim Ekleme
-
 
 ## Java Slaytlarında Harici Kaynaktan SVG Nesnesinden Resim Eklemeye Giriş
 
@@ -126,11 +119,3 @@ Evet, Aspose.Slides for Java en son Java sürümleriyle uyumludur. Java ortamın
 ### Slaytlara eklenen SVG resimlere animasyon uygulayabilir miyim?
 
 Evet, Aspose.Slides'ı kullanarak slaytlarınızdaki SVG görsellerine animasyonlar uygulayabilir ve dinamik sunumlar oluşturabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

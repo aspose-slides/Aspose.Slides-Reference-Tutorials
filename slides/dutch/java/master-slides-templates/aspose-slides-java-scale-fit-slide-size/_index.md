@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beheers de diagrootte en schaalaanpassing in Aspose.Slides voor Java
 ## Invoering
 Heb je moeite met het aanpassen van de presentatie-inhoud aan specifieke dia-afmetingen? Met Aspose.Slides voor Java kun je eenvoudig dia-afmetingen instellen en de functie 'Scale Fit' gebruiken om ervoor te zorgen dat je inhoud perfect past. Deze uitgebreide handleiding laat je zien hoe je deze instellingen effectief in je presentaties kunt implementeren.
@@ -128,11 +123,3 @@ A5: Ja, zolang u uw project correct hebt geconfigureerd met Aspose.Slides en de 
 - **Aankoopopties**: Overweeg de aanschaf van een licentie voor ononderbroken toegang op [Aspose Aankoop](https://purchase.aspose.com/buy).
 - **Gratis proefperiode en licentie**: Begin met een gratis proefperiode of vraag een tijdelijke licentie aan via [Aspose gratis proefperiode](https://releases.aspose.com/slides/java/) En [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/).
 - **Ondersteuningsgemeenschap**: Neem deel aan discussies en zoek hulp op de [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

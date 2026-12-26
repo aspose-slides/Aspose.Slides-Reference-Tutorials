@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Java 从 PowerPoint 幻灯片中检索灯光设备数据
 
 ## 介绍
@@ -154,11 +149,3 @@ public class GetLightRigEffectiveDataExample {
 - [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 
 探索这些资源，加深您对 Aspose.Slides for Java 的理解。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

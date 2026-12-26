@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تخصيص وتنسيق شرائح Java
-
 
 في هذه المقالة، سنتعمق في عالم تخصيص وتنسيق شرائح جافا باستخدام Aspose.Slides لجافا. سواء كنت مطورًا محترفًا أو مبتدئًا في عروض جافا التقديمية، ستكون قائمة دروسنا التعليمية دليلك للاستفادة القصوى من إمكانات Aspose.Slides.
 
@@ -57,11 +50,3 @@ Aspose.Slides لجافا هي مكتبة قوية ومتعددة الاستخد�
 حسّن مخططاتك البيانية مع Aspose.Slides لجافا. تعلّم كيفية ضبط محور الموضع في شرائح جافا، وإنشاء عروض تقديمية رائعة، وتخصيص تخطيطات المخططات البيانية بسهولة.
 ### [ضبط زاوية الدوران في شرائح جافا](./setting-rotation-angle-java-slides/)
 حسّن شرائح جافا لديك باستخدام Aspose.Slides لجافا. تعلّم كيفية ضبط زوايا دوران عناصر النص. دليل خطوة بخطوة مع الكود المصدر.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

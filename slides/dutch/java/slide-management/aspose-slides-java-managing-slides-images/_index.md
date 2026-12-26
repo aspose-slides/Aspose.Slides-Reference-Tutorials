@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java onder de knie krijgen: een uitgebreide handleiding voor het effectief beheren van dia's en afbeeldingen
 
 ## Invoering
@@ -187,11 +182,3 @@ U beschikt nu over een solide basis voor het beheren van dia's en afbeeldingen m
    - Ja, u kunt bestaande PPTX-bestanden openen, bewerken en opslaan met Aspose.Slides.
 3. **Hoe ga ik om met grote afbeeldingsbestanden?**
    - Optimaliseer uw afbeeldingen door de grootte ervan aan te passen om de prestaties te verbeteren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

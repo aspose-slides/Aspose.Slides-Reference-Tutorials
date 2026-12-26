@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alakzatbélyegkép létrehozása PowerPointban
 
 ## Bevezetés
@@ -68,11 +62,3 @@ Igen, az Aspose.Slides kereskedelmi licenceket kínál vállalkozások és szerv
 Természetesen! Letöltheted az Aspose.Slides ingyenes próbaverzióját innen: [itt](https://releases.aspose.com/) hogy felmérje annak tulajdonságait és képességeit.
 ### Hol találok támogatást az Aspose.Slides-hoz?
 Ha bármilyen kérdése van, vagy segítségre van szüksége az Aspose.Slides-szal kapcsolatban, látogasson el a következő oldalra: [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11) támogatásért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

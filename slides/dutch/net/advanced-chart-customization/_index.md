@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geavanceerde grafiekaanpassing
-
 
 ## Invoering
 
@@ -41,11 +34,3 @@ Leer hoe u uw datavisualisaties kunt verbeteren met Aspose.Slides voor .NET. Ont
 Leer hoe u trendlijnen in grafieken maakt met Aspose.Slides voor .NET. Verbeter uw datavisualisaties met stapsgewijze instructies en codevoorbeelden.
 ### [Grafiekentiteiten en opmaak](./chart-entities/)
 Leer hoe u dynamische grafieken in PowerPoint kunt maken en opmaken met Aspose.Slides voor .NET. Stapsgewijze handleiding met broncode.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

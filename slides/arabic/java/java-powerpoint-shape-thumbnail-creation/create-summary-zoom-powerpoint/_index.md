@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملخص التكبير في PowerPoint
 
 ## مقدمة
@@ -115,11 +109,3 @@ Aspose.Slides for Java هي مكتبة قوية تسمح للمطورين بإن
 يمكنك الحصول على ترخيص مؤقت من [صفحة شراء Aspose](https://purchase.aspose.com/temporary-license/).
 ### أين يمكنني العثور على المزيد من الأمثلة والدعم لـ Aspose.Slides لـ Java؟
 يمكنك العثور على المزيد من الأمثلة وطلب الدعم على [منتدى دعم Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

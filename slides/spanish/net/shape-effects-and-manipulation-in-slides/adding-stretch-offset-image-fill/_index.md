@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo agregar desplazamiento de estiramiento para rellenar imágenes en presentaciones de PowerPoint
 
 ## Introducción
@@ -79,11 +73,3 @@ Visita el [Foro de Aspose.Slides](https://forum.aspose.com/c/slides/11) para el 
 Consulte la [documentación](https://reference.aspose.com/slides/net/) para obtener información detallada.
 ### ¿Puedo comprar Aspose.Slides para .NET?
 Sí, puedes comprar el producto. [aquí](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

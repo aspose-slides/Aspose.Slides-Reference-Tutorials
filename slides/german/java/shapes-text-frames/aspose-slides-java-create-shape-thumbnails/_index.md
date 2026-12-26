@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen Sie Form-Miniaturansichten in Java mit Aspose.Slides: Eine Schritt-für-Schritt-Anleitung
 
 Visuelle Darstellungen Ihrer PowerPoint-Folien verbessern die Zugänglichkeit und Benutzerfreundlichkeit Ihrer Präsentation, insbesondere wenn Sie Miniaturansichten oder Vorschauen benötigen. Dieses Tutorial zeigt Ihnen, wie Sie mithilfe der leistungsstarken Bibliothek Aspose.Slides für Java eine Miniaturansicht einer Form in einer PowerPoint-Folie erstellen.
@@ -164,11 +159,3 @@ Sind Sie bereit, diese Lösung in Ihren Projekten zu implementieren? Probieren S
 - [Informationen zur kostenlosen Testversion](https://releases.aspose.com/slides/java/)
 - [Details zur temporären Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose.Slides Support-Forum](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

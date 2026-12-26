@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorials zu benutzerdefinierten PowerPoint-Eigenschaften für Aspose.Slides Python
 
 Unsere Tutorials zu benutzerdefinierten Eigenschaften bieten umfassende Anleitungen zur Verwaltung von Präsentationsmetadaten mit Aspose.Slides in Python. Diese praktischen Anleitungen zeigen, wie Sie standardmäßige und benutzerdefinierte Dokumenteigenschaften hinzufügen, bearbeiten und abrufen, Dokumentenverfolgungssysteme implementieren und Metadaten in externe Systeme integrieren. Jedes Tutorial enthält vollständige Python-Codebeispiele für gängige Szenarien der Metadatenverwaltung und unterstützt Sie beim Erstellen robuster Anwendungen, die wichtige Informationen über Ihre PowerPoint-Dateien während ihres gesamten Lebenszyklus speichern.
@@ -50,11 +45,3 @@ Erfahren Sie, wie Sie PowerPoint-Dokumenteigenschaften mit Aspose.Slides für Py
 - [Laden Sie Aspose.Slides für Python-net herunter](https://releases.aspose.com/slides/python-net/)
 - [Kostenloser Support](https://forum.aspose.com/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

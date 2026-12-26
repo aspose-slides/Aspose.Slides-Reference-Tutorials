@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء مخطط دائري في PowerPoint باستخدام Aspose.Slides لـ Python
 
 إنشاء مخططات جذابة بصريًا، مثل مخطط "فطيرة الفطيرة"، يُحسّن عروض PowerPoint التقديمية بشكل ملحوظ، إذ يُسهّل استيعاب المعلومات المعقدة. يُرشدك هذا البرنامج التعليمي إلى كيفية إنشاء مخطط "فطيرة الفطيرة" باستخدام Aspose.Slides لـ Python.
@@ -152,11 +147,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/charts_second_plot_options_out.pptx", s
 - **تحميل**:احصل على أحدث إصدار من [الإصدارات](https://releases.aspose.com/slides/python-net/).
 - **الشراء والتجربة المجانية**:خيارات ترخيص الوصول في [شراء Aspose](https://purchase.aspose.com/buy) أو حاول [نسخة تجريبية مجانية](https://releases.aspose.com/slides/python-net/).
 - **يدعم**:انضم إلى المناقشة على [منتدى أسبوزي](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides का उपयोग करके आधुनिक टिप्पणी प्रबंधन
-
 
 Aspose.Slides for .NET एक शक्तिशाली लाइब्रेरी है जो डेवलपर्स को PowerPoint प्रस्तुतियों के साथ प्रोग्रामेटिक रूप से काम करने की अनुमति देती है। इसकी एक विशेषता आधुनिक टिप्पणी प्रबंधन है, जो आपको अपनी प्रस्तुतियों में टिप्पणियों को जोड़ने, संशोधित करने और उनके साथ सहजता से बातचीत करने में सक्षम बनाती है। इस चरण-दर-चरण मार्गदर्शिका में, हम आपको Aspose.Slides for .NET का उपयोग करके आधुनिक टिप्पणियों को प्रबंधित करने की प्रक्रिया से परिचित कराएँगे।
 
@@ -117,11 +110,3 @@ Aspose.Slides for .NET, PowerPoint प्रस्तुतियों मे�
 ### 5. क्या मैं खरीदने से पहले Aspose.Slides for .NET को आज़मा सकता हूँ?
 
 ज़रूर! आप .NET के लिए Aspose.Slides के निःशुल्क परीक्षण संस्करण तक पहुँच सकते हैं [निःशुल्क परीक्षण लिंक](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

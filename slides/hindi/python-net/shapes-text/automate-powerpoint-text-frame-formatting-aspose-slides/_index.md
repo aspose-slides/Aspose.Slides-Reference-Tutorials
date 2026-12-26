@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides के साथ PowerPoint टेक्स्ट फ़्रेम फ़ॉर्मेटिंग को स्वचालित करना
 
 ## पायथन में स्लाइड अनुकूलन में महारत हासिल करना: प्रभावी टेक्स्ट फ़्रेम फ़ॉर्मेट डेटा निकालना
@@ -167,11 +162,3 @@ if effective_text_frame_format:
 - **निःशुल्क परीक्षण पहुँच**: [अपना नि: शुल्क परीक्षण शुरू करो](https://releases.aspose.com/slides/python-net/)
 - **अस्थायी लाइसेंस जानकारी**: [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच**: [Aspose समर्थन समुदाय](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة إطارات صوتية إلى شرائح العرض التقديمي باستخدام Aspose.Slides
 
 ## مقدمة
@@ -71,11 +65,3 @@ pres.Save(dataDir + "AudioFrameEmbed_out.pptx", SaveFormat.Pptx);
 قم بزيارة [منتدى Aspose.Slides](https://forum.aspose.com/c/slides/11) لطلب المساعدة والتفاعل مع المجتمع.
 ### كيف يمكنني شراء Aspose.Slides لـ .NET؟
 يمكنك شراء المكتبة من [متجر أسبووز](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

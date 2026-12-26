@@ -5,11 +5,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εκπαιδευτικά σεμινάρια για αντικείμενα OLE του PowerPoint και ενσωματωμένο περιεχόμενο για το Aspose.Slides Python
 
 Τα σεμινάρια μας για αντικείμενα OLE δείχνουν πώς να εργάζεστε με ενσωματωμένο περιεχόμενο σε παρουσιάσεις PowerPoint χρησιμοποιώντας το Aspose.Slides για Python. Αυτοί οι ολοκληρωμένοι οδηγοί καλύπτουν την εισαγωγή υπολογιστικών φύλλων Excel, εγγράφων Word και άλλων τύπων αρχείων ως ενσωματωμένων αντικειμένων, τη διαχείριση συνδεδεμένων αρχείων και τον προγραμματιστικό έλεγχο της συμπεριφοράς των αντικειμένων. Κάθε σεμινάριο περιλαμβάνει πρακτικά παραδείγματα κώδικα Python για συνηθισμένα σενάρια ενσωμάτωσης, βοηθώντας σας να δημιουργήσετε πλούσιες παρουσιάσεις που ενσωματώνουν απρόσκοπτα περιεχόμενο από πολλαπλές πηγές.
@@ -47,11 +42,3 @@
 - [Λήψη Aspose.Slides για Python-net](https://releases.aspose.com/slides/python-net/)
 - [Δωρεάν Υποστήριξη](https://forum.aspose.com/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

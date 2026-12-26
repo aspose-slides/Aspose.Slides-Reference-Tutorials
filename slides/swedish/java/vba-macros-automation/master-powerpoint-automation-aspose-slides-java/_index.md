@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Behärskning av PowerPoint-automation med Aspose.Slides Java
 
 ## Introduktion
@@ -232,11 +227,3 @@ Försök att tillämpa dessa tekniker i ett verkligt projekt eller utforska mer 
 
 **Fråga 5:** Är det möjligt att automatisera bildövergångar med Aspose.Slides Java?
 - **A:** Ja, du kan ställa in och automatisera bildövergångar programmatiskt med hjälp av Aspose.Slides-funktioner.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

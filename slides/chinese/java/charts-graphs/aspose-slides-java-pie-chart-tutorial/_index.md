@@ -69,11 +69,6 @@ url: /zh/java/charts-graphs/aspose-slides-java-pie-chart-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 将 Excel 添加到 PowerPoint：使用 Aspose.Slides for Java 的动态饼图演示
 
 在当今数据驱动的环境中，**将 Excel 添加到 PowerPoint** 能快速且可靠地让观众以可视化形式看到数字。本教程将指导您如何从 Excel 生成 PowerPoint、使用 Java 创建饼图以及配置图表数据范围——全部使用 Aspose.Slides for Java。完成后，您将拥有一个可直接从 Excel 工作簿获取实时数据的即用型演示文稿。
@@ -301,17 +296,8 @@ A: 支持——获取系列后，可调用 `series.getDataPoints().get_Item(i).g
 **测试环境：** Aspose.Slides 25.4 for Java (JDK 16) & Aspose.Cells 25.4  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [How to Update PowerPoint Chart Data Range Using Aspose.Slides for Java](/slides/java/charts-graphs/aspose-slides-java-modify-chart-data-range/)
 - [How to add pie chart PowerPoint with Aspose.Slides for Java](/slides/java/charts-graphs/aspose-slides-java-create-pie-chart/)
 - [How to Add Charts to PowerPoint Using Aspose.Slides for Java: A Step-by-Step Guide](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

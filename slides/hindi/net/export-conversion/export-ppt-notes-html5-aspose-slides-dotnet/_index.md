@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके नोट्स के साथ प्रस्तुतियों को HTML5 में कैसे निर्यात करें
 
 ## परिचय
@@ -174,11 +169,3 @@ pres.Save(resultPath, SaveFormat.Html5, options);
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
 
 कोडिंग और प्रस्तुति का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in automatisk seriefyllningsfärg i Java-bilder
-
 
 ## Introduktion till att ställa in automatisk seriefyllningsfärg i Java-bilder
 
@@ -134,11 +127,3 @@ Ja, Aspose.Slides för Java erbjuder ett brett utbud av funktioner, inklusive bi
 ### Var kan jag hitta fler resurser och dokumentation?
 
 Du kan få tillgång till omfattande dokumentation för Aspose.Slides för Java på [här](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

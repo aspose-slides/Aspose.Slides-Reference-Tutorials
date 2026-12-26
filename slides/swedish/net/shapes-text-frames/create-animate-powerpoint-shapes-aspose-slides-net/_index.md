@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa och animera PowerPoint-former med Aspose.Slides för .NET: En omfattande guide
 
 ## Introduktion
@@ -34,7 +29,6 @@ Innan du börjar, se till att du uppfyller följande krav:
 ### Krav för miljöinstallation
 - En utvecklingsmiljö med .NET installerat (t.ex. Visual Studio).
   
-
 ### Kunskapsförkunskaper
 - Grundläggande förståelse för C# och god kännedom om objektorienterad programmering.
 - Viss kunskap om att arbeta med presentationer i PowerPoint är meriterande.
@@ -141,11 +135,3 @@ using (Presentation presentation = new Presentation())
     // Spara presentationen till en angiven sökväg i PPTX-format
     presentation.Save(dataDir + "presentation-out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

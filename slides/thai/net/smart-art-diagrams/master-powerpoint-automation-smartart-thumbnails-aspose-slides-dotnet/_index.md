@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างภาพขนาดย่อของ PowerPoint SmartArt โดยอัตโนมัติด้วย Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -162,11 +157,3 @@ Aspose.Slides สำหรับ .NET นำเสนอความเป็น
 - **ฟอรั่มสนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 เริ่มต้นจัดการการนำเสนอ PowerPoint ของคุณให้เป็นระบบอัตโนมัติในวันนี้ และปลดปล่อยศักยภาพทั้งหมดของ Aspose.Slides สำหรับ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

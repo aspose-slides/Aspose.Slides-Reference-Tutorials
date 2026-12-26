@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memodifikasi Bagan di PowerPoint dengan Aspose.Slides
 
 Aspose.Slides untuk .NET menyediakan API yang canggih untuk membuat dan memodifikasi presentasi PowerPoint secara terprogram. Contoh ini menunjukkan cara bekerja dengan bagan dalam presentasi yang ada dengan memperbarui data bagan, menambahkan seri baru, dan mengubah jenis bagan - semuanya tanpa mengharuskan Microsoft PowerPoint diinstal.
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/charts/existing-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Petunjuk Instalasi
 
@@ -45,11 +33,3 @@ Aspose.Slides untuk .NET menyediakan API yang canggih untuk membuat dan memodifi
 
 - [Dokumentasi Aspose.Slides untuk .NET](https://docs.aspose.com/slides/net/)
 - [Referensi API Aspose.Slides untuk .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

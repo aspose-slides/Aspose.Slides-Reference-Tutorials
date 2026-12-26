@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides .NET 掌握 PowerPoint 中的文字框架
 
 ## 使用 Aspose.Slides .NET 在 PowerPoint 中建立和設定文字框架
@@ -150,11 +145,3 @@ presentation.Save(dataDir + "AnchorText_out.pptx");
 - **支援論壇**： [Aspose 支援](https://forum.aspose.com/c/slides/11)
 
 立即開始使用 Aspose.Slides for .NET 建立精美、自動化的 PowerPoint 簡報！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

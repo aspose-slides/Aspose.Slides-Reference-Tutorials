@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides के साथ PowerPoint टेबल्स में टेक्स्ट फ़ॉर्मेटिंग में महारत हासिल करें
 
 ## परिचय
@@ -167,11 +162,3 @@ Aspose.Slides के विस्तृत दस्तावेज़ीकर�
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 
 Aspose.Slides के साथ पेशेवर प्रस्तुति डिजाइन की ओर पहला कदम उठाएं और अपनी पावरपॉइंट स्लाइड्स को नई ऊंचाइयों तक ले जाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

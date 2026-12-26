@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастер Aspose.Slides для Java: эффективное управление настройками и шаблонами слайд-шоу
 
 ## Введение
@@ -193,11 +188,3 @@ Aspose.Slides для Java можно интегрировать в различ�
 
 ## Заключение
 В этом уроке вы узнали, как эффективно управлять настройками слайд-шоу с помощью Aspose.Slides для Java. От настройки времени и цветов пера до клонирования слайдов и настройки определенных диапазонов отображения, эти методы позволяют разработчикам улучшить качество презентации и автоматизацию.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

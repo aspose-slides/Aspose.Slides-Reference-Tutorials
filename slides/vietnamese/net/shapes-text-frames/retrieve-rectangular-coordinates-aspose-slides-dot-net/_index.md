@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách lấy tọa độ hình chữ nhật của đoạn văn bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -131,11 +126,3 @@ Các bước tiếp theo có thể bao gồm khám phá các tính năng khác c
 - [Phiên bản dùng thử miễn phí](https://releases.aspose.com/slides/net/)
 - [Yêu cầu cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

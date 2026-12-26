@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java için Aspose.Slides ile Paragraflara Animasyon Efekti Ekleyin
 
 ## giriiş
@@ -89,11 +83,3 @@ Aspose.Slides, giriş, çıkış, vurgu ve hareket yolu efektleri dahil olmak ü
 Evet, Aspose.Slides, PowerPoint'in çeşitli sürümlerinde oluşturulan sunumlarla çalışmak üzere tasarlanmıştır.
 ### Sorun yaşarsam nereden yardım alabilirim?
 Ziyaret edebilirsiniz [destek forumu](https://forum.aspose.com/c/slides/11) Aspose.Slides topluluğundan ve destek ekibinden yardım için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

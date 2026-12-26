@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Suddividere efficacemente il testo in colonne in PowerPoint utilizzando Aspose.Slides per Java
 
 ## Introduzione
@@ -194,11 +189,3 @@ Valuta l'opportunità di esplorare ulteriori funzionalità di Aspose.Slides o di
 - **Forum di supporto:** [Partecipa alla discussione](https://forum.aspose.com/c/slides/11)
 
 Sentiti libero di sperimentare ed esplorare ulteriormente con Aspose.Slides per Java, migliorando le tue presentazioni in modi che non avresti mai pensato possibili!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

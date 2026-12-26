@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Alakzatok létrehozása és formázása Java-ban az Aspose.Slides használatával
 
 **Aspose.Slides Java-alapú prezentációautomatizálási mesterképzése: Könyvtárak hatékony létrehozása, prezentációk példányosítása és professzionálisan formázott ellipszis alakzatok hozzáadása**
@@ -213,11 +208,3 @@ Ezzel az oktatóanyaggal megtanultad, hogyan állíthatod be az Aspose.Slides-t 
 - "Aspose.Slides Java-hoz"
 - "Könyvtárak létrehozása Java nyelven"
 - "Alakzatok formázása az Aspose.Slides segítségével"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

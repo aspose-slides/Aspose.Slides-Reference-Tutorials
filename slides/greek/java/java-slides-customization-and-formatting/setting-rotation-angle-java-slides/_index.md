@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ρύθμιση γωνίας περιστροφής σε διαφάνειες Java
-
 
 ## Εισαγωγή στον ορισμό γωνίας περιστροφής σε διαφάνειες Java
 
@@ -108,11 +101,3 @@ finally
 ### Είναι δυνατόν να προσθέσω κίνηση στην περιστροφή κειμένου σε έναν τίτλο άξονα γραφήματος;
 
 Ναι, μπορείτε να προσθέσετε εφέ κίνησης σε στοιχεία κειμένου, συμπεριλαμβανομένων των τίτλων αξόνων γραφήματος, χρησιμοποιώντας το Aspose.Slides για Java. Ανατρέξτε στην τεκμηρίωση για πληροφορίες σχετικά με την προσθήκη κινήσεων στις παρουσιάσεις σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

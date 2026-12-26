@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ändern Sie Geometriepfade in PowerPoint-Formen mit Aspose.Slides
 
 Aspose.Slides für .NET bietet leistungsstarke Funktionen zur programmgesteuerten Bearbeitung von PowerPoint-Präsentationen, einschließlich erweiterter Formbearbeitung. Dieses Beispiel zeigt, wie Sie benutzerdefinierte Formen erstellen, indem Sie den Geometriepfad einer vorhandenen Form ändern – insbesondere durch das Entfernen eines Segments aus einer Herzform, um eine einzigartige Variante zu erstellen.
@@ -19,11 +13,6 @@ Der Geometriepfad definiert den Umriss einer Form durch eine Reihe von Punkten u
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/geometry-shape-remove-segment" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanweisungen
 
 1. Installieren Sie über den NuGet-Paketmanager:
@@ -52,11 +41,3 @@ Der Geometriepfad definiert den Umriss einer Form durch eine Reihe von Punkten u
 ## Dokumentationsressourcen
 - [Aspose.Slides für .NET-Dokumentation](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides für .NET API-Referenz](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

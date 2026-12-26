@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So fügen Sie Videountertitel in PowerPoint mit Java und Aspose.Slides hinzu und entfernen sie
 
 ## Einführung
@@ -191,11 +186,3 @@ Bereit, Ihre Fähigkeiten zu erweitern? Setzen Sie diese Techniken noch heute in
 
 ## Ressourcen
 - [Aspose.Slides Dokumentation](https://docs.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

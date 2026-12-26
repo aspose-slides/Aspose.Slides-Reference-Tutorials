@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 프레젠테이션에서 메일 병합 수행
 
 ## 소개
@@ -158,11 +152,3 @@ static void FillPlanFact(Presentation pres, DataRow row, DataTable planFactTable
 물론입니다! Aspose.Slides for .NET 무료 체험판을 다음에서 이용하실 수 있습니다. [여기](https://releases.aspose.com/).
 ## 결론
 이 튜토리얼에서는 프레젠테이션에서 메일 병합을 수행하는 Aspose.Slides for .NET의 흥미로운 기능을 살펴보았습니다. 단계별 가이드를 따라 하면 역동적이고 개인화된 프레젠테이션을 손쉽게 만들 수 있습니다. Aspose.Slides를 사용하여 원활한 프레젠테이션 생성을 통해 .NET 개발 경험을 향상시키세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

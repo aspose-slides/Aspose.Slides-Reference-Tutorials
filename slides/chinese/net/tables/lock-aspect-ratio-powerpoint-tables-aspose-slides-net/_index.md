@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 锁定 PowerPoint 表格的纵横比：综合指南
 ## 介绍
 在当今瞬息万变的演示文稿世界中，保持一致的设计对于提供专业外观的幻灯片至关重要。开发人员在使用 C# 编写 PowerPoint 时面临的一个常见挑战是如何在保持表格形状的同时调整其纵横比。本指南演示了如何使用 Aspose.Slides .NET 锁定或解锁 PowerPoint 演示文稿中表格形状的纵横比，确保您的表格始终保持完美外观。
@@ -108,11 +103,3 @@ A5：通过仅处理必要的元素进行优化，并通过适当的处理模式
 - **临时执照**： [获得临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持论坛**： [Aspose 支持](https://forum.aspose.com/c/slides/11)
 踏上使用 Aspose.Slides 创建专业演示文稿的旅程并探索其所有强大的功能！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET için Aspose.Slides ile Animasyonlu Grafik Serisi
-
 
 Animasyonlu grafiklerle sunumlarınıza biraz canlılık katmak mı istiyorsunuz? Aspose.Slides for .NET grafiklerinizi canlandırmak için burada. Bu adım adım kılavuzda, Aspose.Slides for .NET kullanarak bir grafikteki serileri nasıl canlandıracağınızı göstereceğiz. Ancak aksiyona dalmadan önce ön koşulları ele alalım.
 
@@ -31,7 +24,6 @@ Aspose.Slides for .NET kütüphanesinin yüklü olduğundan emin olun. Henüz y�
 Canlandırmak istediğiniz mevcut bir grafikle bir PowerPoint sunumu (PPTX) hazırlayın.
 
 Artık ön koşulları tamamladığımıza göre, grafik serisini canlandırmak için süreci bir dizi adıma bölelim.
-
 
 ## Adım 1: Gerekli Ad Alanlarını İçe Aktarın
 
@@ -117,11 +109,3 @@ Evet, kütüphaneyi ücretsiz deneme sürümüyle deneyebilirsiniz. [Aspose.Slid
 
 ### Aspose.Slides for .NET lisansını nereden satın alabilirim?
 Aspose.Slides for .NET için bir lisansı satın alma sayfasından edinebilirsiniz [Burada](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

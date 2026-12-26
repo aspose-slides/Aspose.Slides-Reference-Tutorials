@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hiperhivatkozások hozzáadása diákhoz .NET-ben az Aspose.Slides használatával
-
 
 digitális prezentációk világában az interaktivitás kulcsfontosságú. A diákhoz hiperhivatkozások hozzáadása lebilincselőbbé és informatívabbá teheti a prezentációt. Az Aspose.Slides for .NET egy hatékony könyvtár, amely lehetővé teszi PowerPoint prezentációk programozott létrehozását, módosítását és kezelését. Ebben az oktatóanyagban megmutatjuk, hogyan adhatsz hozzá hiperhivatkozásokat a diákhoz az Aspose.Slides for .NET segítségével. 
 
@@ -114,11 +107,3 @@ Az Aspose.Slides interaktív funkciók széles skáláját kínálja, beleértve
 ### 5. Elérhető az Aspose.Slides más programozási nyelveken is?
 
 Igen, az Aspose.Slides számos programozási nyelven elérhető, beleértve a Java és a Python nyelveket is.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

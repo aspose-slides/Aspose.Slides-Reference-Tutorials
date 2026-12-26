@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 슬라이드에서 로드 형식 열거형
-
 
 ## Java Slides에서 프레젠테이션 형식 로딩 소개
 
@@ -76,12 +69,3 @@ Aspose.Slides for Java에 대한 지원은 Aspose 지원 포럼을 방문하거�
 ### Aspose.Slides for Java는 상업용 프로젝트에 적합합니까?
 
 네, Aspose.Slides for Java는 상업용 프로젝트에 적합합니다. Java 애플리케이션에서 PowerPoint 프레젠테이션 작업을 위한 강력한 기능들을 제공하며, 상업 및 기업 환경 모두에서 널리 사용됩니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

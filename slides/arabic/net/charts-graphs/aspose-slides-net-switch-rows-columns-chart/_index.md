@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تبديل الصفوف والأعمدة في المخططات باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -183,11 +178,3 @@ A4: لا توجد حدود جوهرية يحددها Aspose.Slides، ولكن ا
 - **شراء وتجربة التراخيص:** المعلومات المتوفرة على [شراء Aspose](https://purchase.aspose.com/buy) و [التجارب المجانية](https://releases.aspose.com/slides/net/).
 
 يجب أن يساعدك هذا الدليل الشامل على تبديل الصفوف والأعمدة في المخططات بشكل فعال باستخدام Aspose.Slides لـ .NET، مما يعزز قدرات عرض البيانات لديك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

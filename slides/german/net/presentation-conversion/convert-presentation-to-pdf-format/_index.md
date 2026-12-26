@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Präsentation in das PDF-Format konvertieren
-
 
 ## Einführung in Aspose.Slides für .NET
 
@@ -115,11 +108,3 @@ Ja, Aspose.Slides bietet Unterstützung für viele PowerPoint-Animationen und -�
 ### Gibt es eine Testversion?
 
 Ja, Sie können eine kostenlose Testversion von Aspose.Slides für .NET herunterladen von der [Hier](https://products.aspose.com/slides/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

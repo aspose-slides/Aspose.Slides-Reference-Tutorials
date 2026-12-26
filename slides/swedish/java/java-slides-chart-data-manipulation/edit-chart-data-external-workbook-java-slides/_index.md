@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Redigera diagramdata i extern arbetsbok i Java Slides
-
 
 ## Introduktion till redigering av diagramdata i extern arbetsbok i Java-presentationer
 
@@ -111,11 +104,3 @@ Du kan anpassa koden för att hantera olika externa arbetsboksformat genom att a
 ### Hur kan jag automatisera den här processen för flera presentationer?
 
 Du kan skapa en loop för att bearbeta flera presentationer, läsa in var och en, göra önskade ändringar och spara de ändrade presentationerna en i taget.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

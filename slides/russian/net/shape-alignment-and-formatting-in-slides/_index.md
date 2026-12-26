@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Выравнивание формы и форматирование в слайдах
-
 
 ## Введение
 
@@ -52,11 +45,3 @@
 Узнайте, как добавить смещение растяжения влево для рамки изображения в PowerPoint с помощью Aspose.Slides для .NET. Пошаговое руководство с полным примером исходного кода.
 ### [Замена заголовка изображения рамки объекта OLE в слайдах презентации](./substituting-picture-title-ole-object-frame/)
 Узнайте, как заменить заголовки изображений фреймов объектов OLE в слайдах презентации с помощью Aspose.Slides для .NET. Пошаговое руководство с полным исходным кодом.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

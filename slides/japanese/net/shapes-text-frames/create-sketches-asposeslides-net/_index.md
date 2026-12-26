@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides を使用して .NET でスケッチ図形を作成する: ステップバイステップ ガイド
 
 ## 導入
@@ -195,11 +190,3 @@ Aspose.Slides の機能をさらに詳しく知るには、豊富なドキュメ
 - [サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 これらのリソースを活用することで、スキルをさらに向上させ、Aspose.Slides for .NET の可能性を最大限に引き出すことができます。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

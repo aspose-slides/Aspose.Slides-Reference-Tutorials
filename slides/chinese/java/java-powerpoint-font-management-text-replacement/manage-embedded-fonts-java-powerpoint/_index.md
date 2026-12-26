@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 管理 Java PowerPoint 中的嵌入字体
 
 ## 介绍
@@ -112,11 +106,3 @@ Aspose.Slides for Java 与 JDK 8 及更高版本兼容。
 管理嵌入字体可确保您的演示文稿在不同的设备和平台上看起来一致，并通过删除不必要的字体来帮助减小文件大小。
 ### 在哪里可以获得 Aspose.Slides for Java 的支持？
 您可以从 [Aspose.Slides 支持论坛](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

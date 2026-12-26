@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides 和 Python 在 PowerPoint 中将斜面效果应用于形状
 
 ## 介绍
@@ -175,11 +170,3 @@ pres.save(f"{directory}/shapes_apply_bevel_effects_out.pptx")
 - [支持论坛](https://forum.aspose.com/c/slides/11)
 
 立即开始探索 Aspose.Slides for Python 的强大功能并提升您的演示文稿！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

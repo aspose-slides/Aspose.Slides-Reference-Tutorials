@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides와 Python을 사용하여 PowerPoint 텍스트를 HTML로 내보내는 방법: 단계별 가이드
 
 ## 소개
@@ -180,11 +175,3 @@ Aspose.Slides 작업 시 성능을 최적화하려면:
 - **지원 포럼:** [Aspose 지원](https://forum.aspose.com/c/slides/11)
 
 이 가이드는 Aspose.Slides for Python을 프로젝트에 활용하는 데 필요한 지식을 제공합니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

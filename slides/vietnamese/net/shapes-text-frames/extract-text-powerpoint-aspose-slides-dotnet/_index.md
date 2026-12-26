@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách trích xuất văn bản thô từ PowerPoint bằng Aspose.Slides .NET - Hướng dẫn toàn diện
 
 ### Giới thiệu
@@ -150,11 +145,3 @@ Hãy thử triển khai giải pháp này vào dự án của bạn ngay hôm na
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Hướng dẫn toàn diện này sẽ giúp bạn tích hợp liền mạch việc trích xuất văn bản vào các ứng dụng .NET của mình bằng Aspose.Slides. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

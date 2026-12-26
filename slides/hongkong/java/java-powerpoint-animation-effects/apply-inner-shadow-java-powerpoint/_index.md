@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java PowerPoint 簡報中套用內陰影
 
 ## 介紹
@@ -102,11 +96,3 @@ Aspose.Slides 提供免費試用版，您可以從 [Aspose 免費試用頁面](h
 是的，您可以自訂陰影效果的各種參數，例如模糊半徑、方向、距離和顏色，以滿足您的需求。
 ### 在哪裡可以找到更詳細的文件？
 您可以參考 [Aspose.Slides 文檔](https://reference.aspose.com/slides/java/) 了解詳細資訊和範例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

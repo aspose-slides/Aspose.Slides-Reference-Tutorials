@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides で図形の拡大縮小率を指定してサムネイルを作成する
 
 ## 導入
@@ -63,11 +57,3 @@ Aspose.Slidesの一時ライセンスを取得するには、次のサイトに�
 ご質問やサポートが必要な場合は、Aspose.Slides サポートフォーラムにお気軽にアクセスしてください。 [ここ](https://forum。aspose.com/c/slides/11).
 ### Q5: Aspose.Slides for .NET を購入できますか?
 もちろんです！Aspose.Slides for .NET を購入するには、購入ページをご覧ください。 [ここ](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

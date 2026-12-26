@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างภาพย่อของบันทึกย่อเด็ก SmartArt
 
 ## การแนะนำ
@@ -78,11 +72,3 @@ ImageIO.write(bmp, "jpeg", new File(dataDir + "SmartArt_ChildNote_Thumbnail_out.
 แน่นอน! Aspose.Slides ให้การสนับสนุนที่ครอบคลุมสำหรับการสร้างและจัดการไดอะแกรม SmartArt ที่มีความซับซ้อนหลากหลาย
 ### Aspose.Slides ให้การสนับสนุนทางเทคนิคแก่นักพัฒนาหรือไม่
 ใช่ Aspose.Slides ให้การสนับสนุนทางเทคนิคเฉพาะสำหรับนักพัฒนาผ่านทาง [ฟอรั่ม](https://forum.aspose.com/c/slides/11) และช่องทางอื่นๆ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

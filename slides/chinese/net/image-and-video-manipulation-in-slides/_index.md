@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 幻灯片中的图像和视频处理
-
 
 ## Aspose.Slides 中的图像和视频处理简介
 
@@ -34,7 +27,6 @@
 - 动画和过渡：深入了解动画和过渡的世界，了解如何使用图像和视频来创建迷人的视觉序列。
 
 完成本教程后，您将掌握使用 Aspose.Slides 处理演示文稿中图像和视频的扎实基础，从而提升内容的视觉吸引力和参与度。无论您是致力于增强商业演示效果的开发人员，还是寻求创新方式传达概念的教育工作者，本教程都将帮助您释放幻灯片中多媒体的潜力。
-
 
 ## 幻灯片教程中的图像和视频处理
 ### [在 Aspose.Slides 中创建带形状边界的缩略图](./creating-thumbnail-bounds-shape/)
@@ -61,11 +53,3 @@
 了解如何使用 Aspose.Slides for .NET 从 PowerPoint 演示文稿中的 OLE 对象提取嵌入的文件数据。按照本指南（包含源代码）进行操作，即可无缝检索和处理嵌入数据。
 ### [使用 Aspose.Slides 在演示幻灯片中填充渐变形状](./filling-shapes-gradient/)
 学习如何使用 Aspose.Slides for .NET 为您的演示文稿幻灯片添加迷人的渐变效果。按照本指南的步骤操作，并附带完整的源代码，使用从线性到径向的渐变填充形状，增加深度和维度。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -61,11 +61,6 @@ url: /th/java/batch-processing/aspose-slides-java-powerpoint-automation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # แปลง PPTX เป็น PDF และสร้าง PowerPoint อย่างอัตโนมัติด้วย Aspose Slides for Java
 
 ## บทนำ
@@ -274,11 +269,3 @@ A: เรียกเมธอด `dispose()` บนอินสแตนซ์ 
 - [วิธีแปลง PowerPoint เป็น PDF ด้วย Aspose.Slides for Java](/slides/java/export-conversion/aspose-slides-java-pptx-to-pdf-conversion/)
 - [อัตโนมัติการทำงาน PowerPoint ด้วย Aspose.Slides for Java: คู่มือครบถ้วนสำหรับการประมวลผลแบตช์ไฟล์ PPTX](/slides/java/batch-processing/aspose-slides-java-automation-guide/)
 - [แปลง PPTX เป็น PDF รวมสไลด์ที่ซ่อนด้วย Aspose.Slides for Java](/slides/java/export-conversion/convert-pptx-to-pdf-hidden-slides-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

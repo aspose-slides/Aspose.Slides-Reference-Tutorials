@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να φορτώσετε μια παρουσίαση χρησιμοποιώντας το Aspose.Slides για Java
 
 ## Εισαγωγή
@@ -150,11 +145,3 @@ try {
 - **Απόδειξη με έγγραφα:** Πλήρεις οδηγοί και αναφορές API στο [Τεκμηρίωση Aspose.Slides](https://reference.aspose.com/slides/java/).
 - **Λήψη:** Αποκτήστε πρόσβαση στην τελευταία έκδοση του Aspose.Slides από [Aspose Κυκλοφορίες](https://releases.aspose.com/slides/java/).
 - **Αγορά:** Εξερευνήστε επιλογές αγοράς για εμπορική χρήση [εδώ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

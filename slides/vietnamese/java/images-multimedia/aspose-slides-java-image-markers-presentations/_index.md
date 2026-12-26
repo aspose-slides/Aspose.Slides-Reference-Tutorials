@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo bài thuyết trình hấp dẫn với Image Marker trong Aspose.Slides Java
 
 ## Giới thiệu
@@ -221,11 +216,3 @@ Bằng cách làm theo các bước này, bạn có thể tạo các bài thuy�
 - "Tạo bài thuyết trình hấp dẫn"
 - "Đánh dấu hình ảnh trong biểu đồ"
 - "Aspose.Slides cho Java"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

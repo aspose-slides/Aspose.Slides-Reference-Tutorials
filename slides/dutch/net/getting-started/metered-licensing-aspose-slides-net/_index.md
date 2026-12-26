@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementatie van Metered Licensing in Aspose.Slides voor .NET: een handleiding voor ontwikkelaars
 
 ## Invoering
@@ -169,11 +164,3 @@ Probeer eens metered licensering in uw volgende project. Duik dieper in de besch
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Door deze uitgebreide handleiding te volgen, bent u nu klaar om metered licensering te implementeren in Aspose.Slides voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

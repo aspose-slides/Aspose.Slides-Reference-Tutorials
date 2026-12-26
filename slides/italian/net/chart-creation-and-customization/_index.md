@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creazione e personalizzazione dei grafici
-
 
 ## Introduzione:
 
@@ -35,11 +28,3 @@ Scopri come confrontare le diapositive nelle presentazioni utilizzando Aspose.Sl
 Scopri come utilizzare Aspose.Slides per .NET per creare presentazioni PowerPoint dinamiche con segnaposto di base.
 ### [Gestisci intestazione e piè di pagina nelle diapositive](./header-footer-manager/)
 Scopri come gestire intestazioni e piè di pagina nelle diapositive utilizzando Aspose.Slides per .NET. Personalizza le tue presentazioni con facilità e precisione.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

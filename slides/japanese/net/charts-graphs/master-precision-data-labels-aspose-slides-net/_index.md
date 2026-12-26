@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET で PowerPoint グラフのデータラベル精度をマスターする
 
 ## 導入
@@ -162,11 +157,3 @@ Aspose はクラウド ストレージ ソリューションの統合を提供�
 - **無料トライアル:** [無料トライアルを始める](https://releases.aspose.com/slides/net/)
 - **一時ライセンス:** [1つ申請する](https://purchase.aspose.com/temporary-license/)
 - **サポート：** ご質問は、 [Asposeフォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

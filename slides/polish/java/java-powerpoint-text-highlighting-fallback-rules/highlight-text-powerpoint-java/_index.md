@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Podświetlanie tekstu w programie PowerPoint za pomocą języka Java
 
 ## Wstęp
@@ -70,11 +64,3 @@ Możesz uzyskać tymczasową licencję [Tutaj](https://purchase.aspose.com/tempo
 Aspose.Slides for Java obsługuje zapisywanie prezentacji w różnych formatach, w tym PPTX, PPT, PDF i innych.
 ### Czy Aspose.Slides for Java jest kompatybilny z Java SE Development Kit?
 Tak, Aspose.Slides for Java jest kompatybilny z Java SE Development Kit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

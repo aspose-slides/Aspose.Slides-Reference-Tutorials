@@ -37,11 +37,6 @@ url: /es/java/charts-graphs/add-pie-chart-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo agregar un gráfico circular a una presentación usando Aspose.Slides Java
 
 ## Introducción
@@ -240,12 +235,3 @@ R: Sí, el artefacto Maven `aspose-slides` contiene el motor completo de gráfic
 - [Cómo personalizar los colores del gráfico circular en Java con Aspose.Slides – Guía completa](/slides/java/charts-graphs/aspose-slides-java-pie-charts-tutorial/)
 - [Crear un gráfico de pastel dentro de otro en Java con Aspose.Slides: Guía completa](/slides/java/charts-graphs/create-pie-of-pie-chart-aspose-slides-java/)
 - [Animar gráficos en PowerPoint usando Aspose.Slides para Java – Guía paso a paso](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

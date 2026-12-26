@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytváření radarových grafů v Javě Slides
-
 
 ## Úvod do vytváření radarového grafu v Javě – Slides
 
@@ -276,11 +269,3 @@ Pro úpravu popisků os a formátování, včetně velikosti a barvy písma, se 
 ### Jak uložím graf do jiného formátu souboru?
 
 Výstupní formát můžete změnit úpravou přípony souboru v `outPath` proměnné a s použitím vhodné `SaveFormat`Například pro uložení jako PDF použijte `SaveFormat.Pdf`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

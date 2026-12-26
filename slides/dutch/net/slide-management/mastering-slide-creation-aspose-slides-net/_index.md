@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Het maken van dia's onder de knie krijgen: tekst toevoegen en aanpassen in .NET-dia's met Aspose.Slides
 
 ## Invoering
@@ -159,11 +154,3 @@ Experimenteer verder met verschillende dia-elementen, zoals afbeeldingen of diag
 - **Documentatie:** Ontdek gedetailleerde gidsen op [Aspose-documentatie](https://reference.aspose.com/slides/net/).
 - **Downloaden:** Krijg toegang tot de nieuwste versie van [Releases-pagina](https://releases.aspose.com/slides/net/).
 - **Aankoop & proefperiode:** Meer informatie over licentieopties en gratis proefversies op de [aankooppagina](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

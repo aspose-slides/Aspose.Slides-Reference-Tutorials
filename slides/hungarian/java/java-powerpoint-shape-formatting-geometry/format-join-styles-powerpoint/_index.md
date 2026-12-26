@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formázási illesztési stílusok PowerPointban
 
 ## Bevezetés
@@ -120,11 +114,3 @@ Igen, ingyenes próbaverziót kaphatsz a következőtől: [itt](https://releases
 A vonalillesztési stílusok a sarkok alakjára utalnak, ahol két vonal találkozik. Gyakori stílusok közé tartozik a gérvágás, a ferdevágás és a lekerekítés.
 ### Hol találok további dokumentációt az Aspose.Slides for Java-ról?
 Részletes dokumentációt találhat [itt](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

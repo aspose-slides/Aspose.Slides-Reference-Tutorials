@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convert PowerPoint to Black and White TIFF Using Aspose.Slides for Python: A Complete Guide
 ## Introduction
 Struggling to convert colorful PowerPoint presentations into black and white TIFF images? This tutorial will guide you through using the powerful Aspose.Slides library for Python. Whether your goal is to save storage space or meet specific printing requirements, this feature can be a game-changer.
@@ -109,11 +104,3 @@ You've now mastered converting PowerPoint files into black and white TIFF images
 - **Temporary License:** [Get a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support:** [Aspose Forum](https://forum.aspose.com/c/slides/11)
 Ready to start your conversion journey? Implement this solution today and see the benefits firsthand!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

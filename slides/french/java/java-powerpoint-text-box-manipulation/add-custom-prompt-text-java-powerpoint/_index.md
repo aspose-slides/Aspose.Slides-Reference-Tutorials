@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter un texte d'invite personnalisé dans Java PowerPoint
 
 ## Introduction
@@ -79,11 +73,3 @@ Visitez le [Documentation Aspose.Slides pour Java](https://reference.aspose.com/
 Vous pouvez obtenir un [permis temporaire](https://purchase.aspose.com/temporary-license/) pour évaluer toutes les fonctionnalités d'Aspose.Slides.
 ### Aspose.Slides pour Java prend-il en charge l'ajout d'animations personnalisées aux diapositives ?
 Oui, Aspose.Slides fournit des API pour gérer les animations de diapositives par programmation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Legen Sie das Diagramm-Plotbereichslayout in PowerPoint mit Aspose.Slides .NET fest
 
 ## Einführung
@@ -150,11 +145,3 @@ Um die Möglichkeiten von Aspose.Slides weiter zu erkunden, experimentieren Sie 
 - **Support-Forum**: Engagieren Sie sich in der Community und erhalten Sie Unterstützung unter [Aspose-Foren](https://forum.aspose.com/c/slides/11)
 
 Mit diesem Tutorial sind Sie nun in der Lage, Ihre Präsentationen mit Aspose.Slides .NET zu verbessern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

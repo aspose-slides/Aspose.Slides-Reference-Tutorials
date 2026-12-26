@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء أشكال تخطيطية في .NET باستخدام Aspose.Slides: دليل خطوة بخطوة
 
 ## مقدمة
@@ -195,11 +190,3 @@ pres.Slides[0].GetThumbnail(4/3f, 4/3f).Save(outPngFile, System.Drawing.Imaging.
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
 
 بالاستفادة من هذه الموارد، يمكنك تعزيز مهاراتك واستكشاف كامل إمكانات Aspose.Slides لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

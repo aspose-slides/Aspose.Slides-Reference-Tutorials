@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat dan Menyesuaikan Bagan dalam Presentasi .NET Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -190,11 +185,3 @@ Anda kini telah mempelajari cara membuat dan menyesuaikan bagan dalam presentasi
 - **Mendukung:** [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Dengan panduan ini, Anda akan siap untuk mulai menggunakan Aspose.Slides untuk membuat presentasi profesional dengan diagram dinamis di .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ url: /zh-hant/java/animations-transitions/mastering-3d-camera-retrieval-powerpoi
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 PowerPoint 中使用 Aspose.Slides Java 設定視野範圍並操作 3D 相機
 
 解鎖在 PowerPoint 中透過 Java 應用程式 **設定視野範圍** 與 **操作 3D 相機** 設定的能力。本詳細指南說明如何使用 Aspose.Slides for Java 從 PowerPoint 投影片的圖形中提取、調整並重新使用 3D 相機屬性。
@@ -199,10 +195,3 @@ A: 使用授權版、保持函式庫為最新、及時釋放 `Presentation` 物�
 - [如何使用 Aspose.Slides for Java 設定 PowerPoint 投影片的過場動畫](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
 - [使用 Aspose.Slides for Java 設定 PowerPoint 投影片縮放 – 指南](/slides/java/animations-transitions/set-zoom-levels-powerpoint-aspose-slides-java/)
 - [如何使用 Aspose.Slides for Java 程式化變更 PowerPoint 投影片母片檢視](/slides/java/animations-transitions/set-presentation-view-type-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

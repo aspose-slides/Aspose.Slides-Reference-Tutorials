@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatiser les propriétés de présentation avec Aspose.Slides en Python
 
 ## Introduction
@@ -156,11 +151,3 @@ R : Bien que cela ne soit pas abordé ici, les modules de threading ou de multit
 - **Forum d'assistance**: [Soutien communautaire Aspose](https://forum.aspose.com/c/slides/11)
 
 En suivant ce guide complet, vous pourrez gérer et automatiser efficacement la mise à jour des propriétés de vos présentations avec Aspose.Slides pour Python. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

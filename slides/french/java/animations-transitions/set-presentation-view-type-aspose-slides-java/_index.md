@@ -15,11 +15,6 @@ url: /fr/java/animations-transitions/set-presentation-view-type-aspose-slides-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment modifier la vue du masque des diapositives dans PowerPoint de manière programmatique avec Aspose.Slides pour Java
 
 ## Introduction
@@ -208,11 +203,3 @@ R : Vérifiez que la constante du type de vue correspond bien au mode souhait�
 **Dernière mise à jour :** 2026-04-12  
 **Testé avec :** Aspose.Slides 25.4 for Java  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

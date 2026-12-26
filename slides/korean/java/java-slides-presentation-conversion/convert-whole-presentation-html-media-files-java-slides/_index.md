@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides에서 미디어 파일을 포함한 전체 프레젠테이션을 HTML로 변환
-
 
 ## Java Slides에서 미디어 파일을 포함한 전체 프레젠테이션을 HTML로 변환하는 방법 소개
 
@@ -133,11 +126,3 @@ Java용 Aspose.Slides를 설치하려면 다음 다운로드 페이지를 방문
 ### 변환된 HTML 프레젠테이션에 어떻게 접근할 수 있나요?
 
 변환을 완료하면 지정된 파일을 찾아 HTML 프레젠테이션에 액세스할 수 있습니다. `htmlDocumentFileName` 변하기 쉬운.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

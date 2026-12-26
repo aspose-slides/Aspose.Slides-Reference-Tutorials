@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용하여 Java에서 기하학 모양 마스터하기
 ## 소개
 PowerPoint 프레젠테이션을 프로그래밍 방식으로 만들고 조작하는 것은, 특히 프레젠테이션 생성을 자동화하거나 슬라이드를 사용자 지정할 때 매우 유용한 기능입니다. Aspose.Slides for Java를 사용하면 복잡한 도형을 매끄럽고 효율적으로 추가할 수 있습니다. 이 튜토리얼은 Java 애플리케이션에서 도형을 추가하고 수정하는 과정을 안내합니다.
@@ -130,11 +125,3 @@ Aspose.Slides의 기능을 더 자세히 알아보려면 다양한 도형 유형
 **5. Java에서 Aspose.Slides를 사용하는 더 많은 예제는 어디에서 찾을 수 있나요?**
 방문하다 [Aspose 문서](https://reference.aspose.com/slides/java/) 포괄적인 가이드와 샘플 코드를 확인하세요.
 이 튜토리얼이 도움이 되었기를 바랍니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

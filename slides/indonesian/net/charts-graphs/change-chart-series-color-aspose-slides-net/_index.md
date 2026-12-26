@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengubah Warna Seri Bagan di PowerPoint Menggunakan Aspose.Slides .NET
 
 ## Perkenalan
@@ -165,11 +160,3 @@ Langkah selanjutnya termasuk menjelajahi penyesuaian bagan lainnya seperti menam
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
 
 Dengan menguasai Aspose.Slides, Anda akan diperlengkapi dengan baik untuk membuat presentasi yang dinamis dan menarik secara visual yang disesuaikan dengan kebutuhan spesifik Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan készítsünk kördiagramot PowerPointban az Aspose.Slides for Python használatával
 
 Vizuálisan vonzó diagramok, mint például a kördiagram, jelentősen javíthatják PowerPoint-bemutatóidat azáltal, hogy az összetett információkat könnyebben emészthetővé teszik. Ez az oktatóanyag végigvezet a kördiagram létrehozásán az Aspose.Slides for Python segítségével.
@@ -152,11 +147,3 @@ V: Igen, ismételje meg az adatkészleteit, és használja a `add_chart` módsze
 - **Letöltés**: Szerezd meg a legújabb verziót innen: [Kiadások](https://releases.aspose.com/slides/python-net/).
 - **Vásárlás és ingyenes próbaverzió**Licencopciók elérése itt: [Aspose vásárlás](https://purchase.aspose.com/buy) vagy próbálj ki egy [Ingyenes próbaverzió](https://releases.aspose.com/slides/python-net/).
 - **Támogatás**Csatlakozz a beszélgetéshez a következőn: [Aspose Fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

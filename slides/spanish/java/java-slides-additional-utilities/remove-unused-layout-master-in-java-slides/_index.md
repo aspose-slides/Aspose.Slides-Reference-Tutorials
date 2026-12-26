@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eliminar el patrón de diseño no utilizado en Java Slides
-
 
 ## Introducción a la eliminación de patrones de diseño no utilizados en diapositivas de Java
 
@@ -131,11 +124,3 @@ No, eliminar las plantillas maestras no utilizadas no afectará el formato de la
 ### ¿Dónde puedo acceder al código fuente utilizado en este artículo?
 
 Puedes encontrar el código fuente utilizado en este artículo en los fragmentos de código proporcionados en cada paso. Simplemente copia y pega el código en tu proyecto Java para implementar la eliminación de los patrones de diseño no utilizados en tus presentaciones.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

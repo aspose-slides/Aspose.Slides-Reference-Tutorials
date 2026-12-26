@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Buat Thumbnail Slide PowerPoint dengan Mudah dengan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -173,11 +168,3 @@ A5: Ya, lisensi yang valid diperlukan untuk mengakses fitur lengkap setelah masa
 - **Pembelian**:Untuk kebutuhan lisensi, kunjungi [Aspose Pembelian](https://purchase.aspose.com/buy).
 - **Uji Coba Gratis & Lisensi Sementara**: Jelajahi opsi uji coba di [Rilis Aspose](https://releases.aspose.com/slides/net/) dan mendapatkan lisensi sementara melalui [Halaman Lisensi Sementara](https://purchase.aspose.com/temporary-license/).
 - **Mendukung**:Untuk pertanyaan, kunjungi [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

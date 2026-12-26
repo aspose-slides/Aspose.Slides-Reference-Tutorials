@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo và định dạng hình chữ nhật trong PowerPoint bằng Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -202,11 +197,3 @@ A: Đảm bảo đường dẫn thư mục hợp lệ và có thể ghi. Sử d�
 
 **H: Có hạn chế nào khi sử dụng Aspose.Slides cho Java không?**
 A: Thư viện có nhiều tính năng, nhưng hãy luôn xem tài liệu mới nhất để biết bất kỳ hạn chế nào khi sử dụng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

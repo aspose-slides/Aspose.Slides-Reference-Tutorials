@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python implementeren: externe werkmapgrafieken maken in PowerPoint
 
 ## Invoering
@@ -186,11 +181,3 @@ Klaar om deze oplossing zelf uit te proberen? Duik in de code en begin vandaag n
 
 5. **Hoe krijg ik een tijdelijke licentie voor volledige toegang?**
    - Bezoek [Aspose's tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/) om er een aan te vragen, zodat u meer tijd heeft om de mogelijkheden van het product te evalueren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Encabezado HTML personalizado e incrustación de fuentes en Java con Aspose.Slides
 
 ## Introducción
@@ -184,11 +179,3 @@ Para explorar más a fondo las características de Aspose.Slides, considere sume
    - Sí, Aspose proporciona bibliotecas para .NET, C++, PHP, Python, Android, Node.js y más.
 4. **¿Qué pasa si mis fuentes no se muestran correctamente después de la conversión?**
    - Asegúrese de que los archivos de fuentes sean accesibles y estén referenciados correctamente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

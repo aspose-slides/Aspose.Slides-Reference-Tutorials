@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u opsommingstekenstijlen voor symbolen in .NET Notes-dia's instelt met Aspose.Slides voor Java
 
 ### Invoering
@@ -164,11 +159,3 @@ In deze handleiding heb je geleerd hoe je opsommingstekenstijlen voor symbolen i
 - **Gratis proefperiode**: [Gratis proefperiode starten](https://releases.aspose.com/slides/java/)
 - **Tijdelijke licentie**: [Tijdelijke licentie verkrijgen](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum**: Betrek de gemeenschap bij [Aspose-ondersteuning](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

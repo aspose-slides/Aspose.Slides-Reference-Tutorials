@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل العرض التقديمي إلى TIFF باستخدام تنسيق الصورة المخصص
-
 
 ## تحويل العرض التقديمي إلى TIFF باستخدام تنسيق الصورة المخصص باستخدام Aspose.Slides لـ .NET
 
@@ -100,11 +93,3 @@ Aspose.Slides for .NET هي مكتبة قوية تُسهّل إنشاء عروض
 ### هل يدعم Aspose.Slides for .NET تنسيقات إخراج أخرى إلى جانب TIFF؟
 
 نعم، بالإضافة إلى TIFF، يدعم Aspose.Slides for .NET مجموعة متنوعة من تنسيقات الإخراج لتحويل العروض التقديمية، بما في ذلك PDF وJPEG وPNG وGIF وغيرها. هذا يمنحك مرونة في اختيار التنسيق الأنسب لحالة استخدامك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

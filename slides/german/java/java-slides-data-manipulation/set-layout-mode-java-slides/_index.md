@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Layoutmodus in Java-Folien festlegen
-
 
 ## Einführung in den Set-Layout-Modus in Java Slides
 
@@ -103,11 +96,3 @@ Ja, Sie können die Position und Größe des Diagramms innerhalb der Folie anpas
 ### Wo finde ich weitere Informationen zu Aspose.Slides für Java?
 
 Weitere Informationen zu Aspose.Slides für Java finden Sie in der [Dokumentation](https://reference.aspose.com/slides/java/). Es enthält detaillierte API-Referenzen und Beispiele, die Ihnen helfen, effektiv mit Folien und Diagrammen in Java zu arbeiten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

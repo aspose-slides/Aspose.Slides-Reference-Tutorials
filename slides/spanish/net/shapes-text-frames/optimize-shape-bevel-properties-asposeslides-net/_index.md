@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo recuperar y optimizar las propiedades del bisel de forma con Aspose.Slides para .NET
 
 ## Introducción
@@ -150,11 +145,3 @@ Explora las funciones adicionales de Aspose.Slides para personalizar aún más t
 - **Apoyo:** [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 Esperamos que este tutorial te ayude a usar Aspose.Slides para .NET eficazmente en tus proyectos. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

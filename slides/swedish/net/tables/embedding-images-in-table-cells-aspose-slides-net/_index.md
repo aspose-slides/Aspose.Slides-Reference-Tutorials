@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man bäddar in bilder i PowerPoint-tabellceller med hjälp av Aspose.Slides för .NET
 
 ## Introduktion
@@ -192,11 +187,3 @@ A: Även om Aspose.Slides är kraftfullt, var uppmärksam på presentationens fi
 - **Gratis provperiod**: [Få en gratis provperiod av Aspose Slides](https://releases.aspose.com/slides/net/)
 - **Tillfällig licens**: [Ansök om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**Vid frågor eller problem, besök [Aspose-forumet](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

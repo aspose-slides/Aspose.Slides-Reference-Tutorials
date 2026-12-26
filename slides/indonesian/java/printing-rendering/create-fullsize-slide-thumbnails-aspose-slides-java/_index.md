@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat Thumbnail Slide Berukuran Penuh Menggunakan Aspose.Slides untuk Java: Panduan Lengkap
 
 ## Perkenalan
@@ -184,11 +179,3 @@ Siap menerapkan solusi ini? Mulailah membuat gambar mini presentasi yang memukau
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Mulailah menjelajahi semua kemampuan Aspose.Slides untuk Java hari ini dan tingkatkan penanganan presentasi Anda ke tingkat selanjutnya!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

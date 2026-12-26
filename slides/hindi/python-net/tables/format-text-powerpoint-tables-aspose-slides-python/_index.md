@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python का उपयोग करके PowerPoint तालिका पंक्ति के अंदर टेक्स्ट फ़ॉर्मेटिंग कैसे लागू करें
 
 ## परिचय
@@ -180,11 +175,3 @@ table.save(output_presentation, slides.export.SaveFormat.PPTX)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 इन संसाधनों को अपने अगले स्तर पर ले जाएं और आसानी से शानदार प्रस्तुतियाँ बनाना शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

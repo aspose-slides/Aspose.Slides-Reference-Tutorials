@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tekstgedeeltecoördinaten ophalen in PowerPoint-dia's met Aspose.Slides voor Java
 
 ## Invoering
@@ -146,11 +141,3 @@ Het ophalen van tekstgedeeltecoördinaten met Aspose.Slides voor Java maakt auto
 - **Downloaden:** Haal de bibliotheek op van [Aspose.Slides-releases](https://releases.aspose.com/slides/java/)
 - **Aankoop en licentie:** Meer informatie over aankopen en licenties vindt u op [Aspose Aankoop](https://purchase.aspose.com/buy)
 - **Gratis proefperiode:** Start een gratis proefperiode met [Aspose Tijdelijke Licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

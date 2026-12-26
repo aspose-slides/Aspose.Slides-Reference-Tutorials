@@ -55,11 +55,6 @@ url: /nl/java/animations-transitions/implement-slide-transitions-ppt-aspose-slid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint opslaan met overgangen met Aspose.Slides voor Java
 
 Het maken van een gepolijste presentatie betekent vaak meer dan alleen goede inhoud – je wilt ook vloeiende dia‑overgangen die je publiek betrokken houden. **Met de Aspose Slides Maven‑dependency** kun je programmatically PowerPoint opslaan met overgangen, dia‑overgangen automatiseren en dynamische PowerPoint‑presentaties op schaal genereren. In deze tutorial leer je hoe je de bibliotheek instelt, verschillende overgangseffecten toepast en uiteindelijk de presentatie opslaat.
@@ -232,12 +227,3 @@ A7: Absoluut – Aspose.Slides verwerkt zowel legacy `.ppt`‑ als moderne `.ppt
 - [Presentatie programmatically maken in Java - PowerPoint‑overgangen automatiseren met Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
 - [PowerPoint‑vormen beheersen in Java met Aspose.Slides: vormen maken en verbinden voor dynamische presentaties](/slides/java/shapes-text-frames/mastering-powerpoint-shapes-asposeslides-java/)
 - [aspose slides maven - Geavanceerde dia‑animaties in Java beheersen](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

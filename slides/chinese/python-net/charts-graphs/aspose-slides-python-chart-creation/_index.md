@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 在 PowerPoint 幻灯片中创建图表
 ## 介绍
 无论您是向投资者推介创意，还是在会议上分享见解，创建视觉上引人入胜的演示文稿对于有效沟通都至关重要。通常，通过图表进行数据可视化可以显著增强演示文稿的影响力。然而，手动添加和管理这些元素可能非常耗时。使用 Aspose.Slides for Python，您可以高效地自动化此过程。
@@ -120,11 +115,3 @@ for worksheet in workbook.worksheets:
 - **免费试用**： [开始免费试用](https://releases.aspose.com/slides/python-net/)
 - **临时执照**： [获取临时访问权限](https://purchase.aspose.com/temporary-license/)
 - **支持论坛**： [加入社区支持](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn PowerPoint SmartArt và Sơ đồ cho Aspose.Slides Java
 
 Làm chủ SmartArt và tạo sơ đồ với hướng dẫn toàn diện Aspose.Slides dành cho các nhà phát triển Java. Các hướng dẫn từng bước này trình bày cách tạo nhiều loại SmartArt khác nhau, tùy chỉnh các nút và kết nối, triển khai biểu đồ tổ chức và lập trình các hệ thống phân cấp trực quan phức tạp. Mỗi hướng dẫn cung cấp các ví dụ mã Java thực tế để làm việc với các bố cục sơ đồ khác nhau, giúp bạn xây dựng các bài thuyết trình với các mối quan hệ trực quan rõ ràng, chuyên nghiệp và các quy trình giúp tăng cường tính rõ ràng của thông tin.
@@ -83,11 +78,3 @@ Tìm hiểu cách nâng cao bài thuyết trình của bạn bằng SmartArt b�
 - [Tải xuống Aspose.Slides cho Java](https://releases.aspose.com/slides/java/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

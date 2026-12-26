@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επισήμανση κειμένου χρησιμοποιώντας Regex σε Java PowerPoint
 
 ## Εισαγωγή
@@ -70,11 +64,3 @@ presentation.save(dataDir + "SomePresentation-out.pptx", SaveFormat.Pptx);
 Απολύτως, προσφέρει εκτεταμένες λειτουργίες χειρισμού κειμένου πέρα από την επισήμανση, όπως στυλ γραμματοσειράς, ευθυγράμμιση και πολλά άλλα.
 ### Μπορώ να δοκιμάσω το Aspose.Slides για Java πριν το αγοράσω;
 Ναι, μπορείτε να ξεκινήσετε με ένα [δωρεάν δοκιμή](https://releases.aspose.com/) να αξιολογήσει τις δυνατότητές του.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

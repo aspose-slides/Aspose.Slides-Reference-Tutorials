@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint'te Etkili Metin Kutusu Paragrafı
 
 ## giriiş
@@ -68,11 +62,3 @@ Ayrıntılı dokümantasyon mevcuttur [Burada](https://reference.aspose.com/slid
 Geçici lisansı şuradan alabilirsiniz: [Burada](https://purchase.aspose.com/temporary-license/).
 ### Aspose.Slides for Java, .pptx dışındaki PowerPoint dosya formatlarını destekliyor mu?
 Evet, .ppt, .pptx, .pptm vb. gibi çeşitli PowerPoint formatlarını destekler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

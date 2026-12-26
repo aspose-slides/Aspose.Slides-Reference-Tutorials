@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Разделение ячеек в таблице PowerPoint с помощью Java
 
 ## Введение
@@ -103,11 +97,3 @@ try {
 Вы можете получить поддержку на форуме Aspose.Slides. [здесь](https://forum.aspose.com/c/slides/11).
 ### Могу ли я получить временную лицензию на Aspose.Slides для Java?
 Да, вы можете получить временную лицензию [здесь](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

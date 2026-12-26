@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SmartArt létrehozása és bélyegképek kinyerése Aspose.Slides használatával Java-ban
 
 vizuálisan vonzó prezentációk készítése kulcsfontosságú, akár üzleti jelentést, akár oktatási célú diavetítést készít. A prezentációk fejlesztésének egyik módja a SmartArt grafikák használata az információk hatékony közvetítéséhez. Ez az oktatóanyag végigvezeti Önt egy SmartArt alakzat létrehozásán egy prezentációban, és egy miniatűr kinyerésén a gyermekjegyzetből az Aspose.Slides for Java használatával.
@@ -166,11 +161,3 @@ Javasoljuk, hogy próbálja ki ezeket a lehetőségeket, és fedezze fel, hogyan
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Kísérletezz az Aspose.Slides Java-verziójával, és hozd ki prezentációidban rejlő összes lehetőséget!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

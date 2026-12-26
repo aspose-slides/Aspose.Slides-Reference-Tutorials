@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การสร้างงานนำเสนออย่างมืออาชีพใน Java โดยใช้ Aspose.Slides: คู่มือฉบับสมบูรณ์
 
 **สร้าง ปรับแต่ง และบันทึกการนำเสนออย่างราบรื่นโดยใช้ Aspose.Slides สำหรับ Java**
@@ -247,11 +242,3 @@ Aspose.Slides สำหรับ Java สามารถใช้ได้ใน
 - เพิ่มประสิทธิภาพการแสดงรูปร่างและข้อความสำหรับการนำเสนอขนาดใหญ่
 
 ตรวจสอบให้แน่ใจว่าโค้ดทั้งหมดได้รับการทดสอบความเข้ากันได้ในสภาพแวดล้อมที่แตกต่างกัน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extrair fontes do PowerPoint usando Aspose.Slides para Java: um guia passo a passo
 
 Na era digital atual, gerenciar estilos de apresentação com eficácia é crucial para o sucesso profissional. Seja para automatizar a geração de relatórios ou garantir a consistência do design, extrair fontes de arquivos do PowerPoint é essencial. Este guia completo orienta você no uso do Aspose.Slides para Java — uma biblioteca robusta projetada para lidar com apresentações do PowerPoint.
@@ -184,11 +179,3 @@ A: Descarte de `Presentation` objetos imediatamente após o uso e considere o pr
 - **Fórum de suporte:** Obtenha ajuda da comunidade em [Fóruns Aspose](https://forum.aspose.com/c/slides/11)
 
 Seguindo este guia, você aprimorará suas habilidades de manipulação de arquivos do PowerPoint programaticamente com Java e Aspose.Slides. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

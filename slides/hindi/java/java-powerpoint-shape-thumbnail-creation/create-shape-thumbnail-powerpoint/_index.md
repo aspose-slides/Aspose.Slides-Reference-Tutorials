@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पावरपॉइंट में आकृति थंबनेल बनाएं
 
 ## परिचय
@@ -68,11 +62,3 @@ ImageIO.write(bitmap, ".png", new File(dataDir + "Shape_thumbnail_out.png"));
 बिल्कुल! आप Aspose.Slides का निःशुल्क परीक्षण संस्करण यहाँ से डाउनलोड कर सकते हैं [यहाँ](https://releases.aspose.com/) इसकी विशेषताओं और क्षमताओं का मूल्यांकन करने के लिए।
 ### मैं Aspose.Slides के लिए समर्थन कहां पा सकता हूं?
 यदि आपके पास कोई प्रश्न है या Aspose.Slides के साथ सहायता की आवश्यकता है, तो आप जा सकते हैं [Aspose.Slides फ़ोरम](https://forum.aspose.com/c/slides/11) समर्थन के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

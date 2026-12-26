@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 掌握 PowerPoint 轉換：綜合指南
 
 ## 介紹
@@ -205,11 +200,3 @@ def export_slides_to_images():
 - [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 
 我們希望本指南能幫助您掌握使用 Aspose.Slides for Python 進行簡報轉換和匯出。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تنفيذ ميزات CAD Metered في Aspose.Slides Java لإدارة البيانات بفعالية
 
 ## مقدمة
@@ -206,11 +201,3 @@ System.out.println("Is Metered License Active: " + isLicensed);
 - **يدعم**:لأي استفسارات، قم بزيارة [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 مع هذا الدليل، ستكون جاهزًا تمامًا للاستفادة من قوة Aspose.Slides Java وميزات القياس الخاصة به. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

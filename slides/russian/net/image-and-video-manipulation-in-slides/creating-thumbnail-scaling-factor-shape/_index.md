@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание миниатюры с коэффициентом масштабирования для формы в Aspose.Slides
 
 ## Введение
@@ -63,11 +57,3 @@ bitmap.Save(dataDir + "Scaling Factor Thumbnail_out.png", ImageFormat.Png);
 Если у вас есть вопросы или вам нужна помощь, посетите форум поддержки Aspose.Slides. [здесь](https://forum.aspose.com/c/slides/11).
 ### В5: Могу ли я приобрести Aspose.Slides для .NET?
 Конечно! Чтобы купить Aspose.Slides для .NET, посетите страницу покупки [здесь](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

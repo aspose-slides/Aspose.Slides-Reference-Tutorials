@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ölçekleme Faktörü Küçük Resmini Oluştur
 
 ## giriiş
@@ -74,11 +68,3 @@ Java için Aspose.Slides desteğini şu adreste bulabilirsiniz: [Aspose.Slides f
 Java için Aspose.Slides'ı şu adresten satın alabilirsiniz: [satın alma sayfası](https://purchase.aspose.com/buy).
 ### Aspose.Slides for Java'yı kullanmak için geçici bir lisansa ihtiyacım var mı?
 Evet, geçici bir lisans alabilirsiniz. [geçici lisans sayfası](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

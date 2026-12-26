@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ للقراءة فقط في شرائح Java
-
 
 ## مقدمة لحفظ البيانات للقراءة فقط في شرائح Java باستخدام Aspose.Slides لـ Java
 
@@ -135,11 +128,3 @@ presentation.getProtectionManager().removeWriteProtection();
 ### هل يمكنني تغيير كلمة المرور للقراءة فقط بعد تعيينها؟
 
 نعم، يمكنك تغيير كلمة المرور للقراءة فقط بعد ضبطها. استخدم `setReadProtection(String newPassword)` الطريقة مع كلمة المرور الجديدة لتحديث كلمة مرور الحماية للقراءة فقط.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

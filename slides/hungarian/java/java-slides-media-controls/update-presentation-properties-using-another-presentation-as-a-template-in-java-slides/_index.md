@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prezentáció tulajdonságainak frissítése egy másik prezentáció sablonként való használatával Java Slides-ben
-
 
 ## Bevezetés a prezentáció tulajdonságainak frissítésébe egy másik prezentáció sablonként való használatával Java Slides programban
 
@@ -130,11 +123,3 @@ Igen, testreszabhatja a kódot, hogy az igényei alapján frissítse az adott tu
 ### Van bármilyen korlátozás a frissíthető prezentációk típusaira vonatkozóan?
 
 Nem, a prezentációk tulajdonságait különféle formátumokban frissítheti, beleértve a PPTX, ODP és PPT formátumokat is.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

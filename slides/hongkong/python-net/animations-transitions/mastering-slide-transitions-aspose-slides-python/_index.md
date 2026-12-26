@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 掌握投影片過渡類型
 
 歡迎閱讀本指南，了解如何使用 Aspose.Slides for Python 增強您的 PowerPoint 簡報！本教學將引導您套用各種投影片切換，讓您的投影片更具活力和吸引力。
@@ -86,11 +81,3 @@ def apply_circle_transition():
         # 儲存簡報
         pres.save("YOUR_OUTPUT_DIRECTORY/transition_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

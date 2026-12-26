@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # أتمتة معالجة ملاحظات عرض PowerPoint باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -156,11 +151,3 @@ using (Presentation pres = new Presentation(pptxFileName))
 - **منتدى الدعم**: [دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 باتباع هذا الدليل، يمكنك دمج أتمتة PowerPoint بسلاسة في تطبيقات .NET باستخدام Aspose.Slides. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

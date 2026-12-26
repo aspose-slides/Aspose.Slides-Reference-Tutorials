@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # In bài thuyết trình bằng máy in mặc định trong Aspose.Slides
 
 ## Giới thiệu
@@ -59,11 +53,3 @@ Khám phá tài liệu [đây](https://reference.aspose.com/slides/net/) để c
 Có, bạn có thể xin giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/) để thử nghiệm và đánh giá.
 ### Tôi có thể tìm kiếm sự hỗ trợ hoặc kết nối với cộng đồng Aspose.Slides bằng cách nào?
 Ghé thăm [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11) để đặt câu hỏi, chia sẻ hiểu biết và kết nối với các nhà phát triển khác.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

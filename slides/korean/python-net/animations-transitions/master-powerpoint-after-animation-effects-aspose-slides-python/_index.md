@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint에서 애프터 애니메이션 효과 마스터하기
 
 ## 소개
@@ -191,11 +186,3 @@ A1: pip를 통해 설치 `pip install aspose.slides`.
 
 **질문 2: 모든 슬라이드의 애니메이션 효과를 한꺼번에 변경할 수 있나요?**
 A2: 네, 프레젠테이션의 각 슬라이드를 반복해서 여러 슬라이드에 변경 사항을 적용할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

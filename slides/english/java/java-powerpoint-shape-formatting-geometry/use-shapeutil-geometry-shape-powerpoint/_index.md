@@ -7,12 +7,6 @@ weight: 23
 url: /java/java-powerpoint-shape-formatting-geometry/use-shapeutil-geometry-shape-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Use ShapeUtil for Geometry Shape in PowerPoint
 
 ## Introduction
@@ -83,11 +77,3 @@ Aspose.Slides offers a free trial version, which you can download from [here](ht
 The `ShapeUtil` class in Aspose.Slides provides utility methods for working with shapes, such as converting graphical paths to geometry paths.
 ### Where can I get support for Aspose.Slides?
 You can get support from the [Aspose.Slides forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

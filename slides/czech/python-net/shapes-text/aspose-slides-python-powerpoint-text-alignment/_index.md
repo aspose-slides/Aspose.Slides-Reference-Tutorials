@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí zarovnání textu v PowerPointu pomocí Aspose.Slides v Pythonu
 
 ## Zavedení
@@ -229,11 +224,3 @@ Další kroky by mohly zahrnovat prozkoumání dalších funkcí Aspose.Slides n
 - **Podpora:** [Fórum Aspose](https://forum.aspose.com/c/slides/11)
 
 Dodržováním tohoto návodu jste na dobré cestě k zvládnutí zarovnání textu v PowerPointu s Aspose.Slides v Pythonu. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

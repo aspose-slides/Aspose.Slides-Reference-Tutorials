@@ -38,11 +38,6 @@ url: /hu/java/batch-processing/automate-pptx-manipulation-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizálja a PPTX manipulációt Java-ban kötegelt feldolgozáshoz az Aspose.Slides segítségével
 
 ## Gyors válaszok
@@ -257,20 +252,11 @@ You've now mastered the core steps to **automate pptx manipulation java** using 
 **Tested With:** Aspose.Slides for Java 24.10  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [PowerPoint feladatok automatizálása Aspose.Slides for Java-val: Teljes útmutató a PPTX fájlok kötegelt feldolgozásához](/slides/java/batch-processing/aspose-slides-java-automation-guide/)
 - [Szövegfeldolgozás automatizálása diákban az Aspose.Slides Java segítségével a hatékony prezentációkezeléshez](/slides/java/shapes-text-frames/aspose-slides-java-automated-text-processing/)
 - [PowerPoint manipuláció mestersége Aspose.Slides Java-val: Átfogó útmutató a prezentációs műveletekhez](/slides/java/presentation-operations/aspose-slides-java-presentation-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.slides.IAutoShape;

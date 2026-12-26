@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat Bentuk Sketsa di .NET dengan Aspose.Slides: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -195,11 +190,3 @@ Siap untuk mulai membuat bentuk sketsa yang unik? Coba terapkan solusi ini di pr
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
 
 Dengan memanfaatkan sumber daya ini, Anda dapat lebih meningkatkan keterampilan Anda dan mengeksplorasi potensi penuh Aspose.Slides untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

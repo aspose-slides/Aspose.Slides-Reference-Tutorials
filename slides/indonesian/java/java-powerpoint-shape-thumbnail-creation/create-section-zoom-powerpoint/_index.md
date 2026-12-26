@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Bagian Zoom di PowerPoint
-
 
 ## Perkenalan
 Dalam tutorial ini, kita akan mempelajari cara membuat tampilan bagian yang lebih kecil dalam presentasi PowerPoint menggunakan Aspose.Slides untuk Java. Tampilan bagian yang lebih kecil adalah fitur hebat yang memungkinkan Anda menavigasi berbagai bagian presentasi dengan mudah, sehingga meningkatkan organisasi dan pengalaman pengguna secara keseluruhan. Dengan membagi presentasi yang rumit menjadi beberapa bagian yang mudah dipahami, Anda dapat menyampaikan pesan secara efektif dan melibatkan audiens.
@@ -80,11 +73,3 @@ Aspose.Slides untuk Java mendukung zoom bagian dalam berbagai format PowerPoint,
 Ya, Anda dapat menambahkan zoom bagian ke presentasi yang ada menggunakan Aspose.Slides untuk Java dengan mengikuti langkah-langkah serupa yang diuraikan dalam tutorial ini.
 ### Di mana saya dapat menemukan dukungan atau bantuan tambahan dengan Aspose.Slides untuk Java?
 Untuk dukungan atau bantuan tambahan, Anda dapat mengunjungi forum Aspose.Slides untuk Java [Di Sini](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

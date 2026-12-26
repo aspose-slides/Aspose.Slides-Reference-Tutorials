@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides .NET でデータ ポイントにチャート マーカー オプションを使用する
-
 
 プレゼンテーションやデータビジュアライゼーションの作業において、Aspose.Slides for .NET は、グラフの作成、カスタマイズ、操作のための幅広い強力な機能を提供します。このチュートリアルでは、データポイントのグラフマーカーオプションを使用してグラフプレゼンテーションを強化する方法を学びます。このステップバイステップガイドでは、前提条件の確認や名前空間のインポートから、各例を複数のステップに分解して、プロセスを順を追って説明します。
 
@@ -156,11 +149,3 @@ Aspose.Slides for .NET は、さまざまな PowerPoint 形式で動作するよ
 
 ### Aspose.Slides for .NET の試用版はありますか?
 はい、Aspose.Slides for .NETの無料試用版をダウンロードしてお試しいただけます。 [ここ](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

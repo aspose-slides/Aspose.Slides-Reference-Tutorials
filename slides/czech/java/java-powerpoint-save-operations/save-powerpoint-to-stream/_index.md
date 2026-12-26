@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení PowerPointu do streamu
 
 ## Zavedení
@@ -73,11 +67,3 @@ Rozhodně! S Aspose.Slides pro Javu můžete manipulovat s rozvržením snímků
 Ano, můžete si stáhnout bezplatnou zkušební verzi z [webové stránky](https://releases.aspose.com/).
 ### Kde najdu podporu pro Aspose.Slides pro Javu?
 Pro technickou pomoc a podporu komunity navštivte [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

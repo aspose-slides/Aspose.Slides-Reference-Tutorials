@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحرير SmartArt في Java باستخدام Aspose.Slides: دليل شامل
 
 ## مقدمة
@@ -215,11 +210,3 @@ pres.save(dataDir, SaveFormat.Pptx);
 - **تحميل:** [احصل على Aspose.Slides لـ Java](https://releases.aspose.com/slides/java/)
 - **شراء:** [شراء Aspose.Slides](https://purchase.aspose.com/buy)
 - **الحصول على الترخيص:** [خيارات ترخيص Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

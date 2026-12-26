@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint automatizálás elsajátítása az Aspose.Slides for .NET segítségével: Szöveg és alakzatok
 
 ## Bevezetés
@@ -168,11 +163,3 @@ Próbáld meg még ma megvalósítani ezeket a funkciókat a projektedben!
 - **Támogatási fórum**: [Aspose.Slides támogatás](https://forum.aspose.com/c/slides/11)
 
 Fedezd fel ezeket az erőforrásokat, hogy elmélyítsd az Aspose.Slides for .NET megértését és fejlesszd alkalmazásaidat. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

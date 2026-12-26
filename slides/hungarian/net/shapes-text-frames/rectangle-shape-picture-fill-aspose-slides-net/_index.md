@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan adhatunk hozzá egy képpel kitöltött téglalapot PowerPointban az Aspose.Slides for .NET használatával
 vizuálisan vonzó PowerPoint-prezentációk készítése elengedhetetlen a mai digitális világban, ahol a közönség figyelmének felkeltése jelentősen befolyásolhatja az üzenet hatékonyságát. Akár üzleti megbeszélésekre, akár oktatási előadásokra készül, grafikák, például képekkel kitöltött alakzatok hozzáadása a diákhoz vonzóbbá és emlékezetesebbé teheti azokat. Ez az oktatóanyag végigvezeti Önt egy képpel kitöltött téglalap alakzat hozzáadásában az Aspose.Slides for .NET használatával.
 
@@ -136,11 +131,3 @@ Igen, a beállítással `TileOffsetX`, `TileOffsetY`és a többi csempézési tu
 - [Ingyenes próbaverzió és ideiglenes licencek](https://releases.aspose.com/slides/net/)
 
 További támogatásért látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Het beheersen van lettertype-fallback in Aspose.Slides Java: een stapsgewijze handleiding
 
 Vindt u het lastig om ervoor te zorgen dat uw presentaties de juiste lettertypen weergeven, vooral bij het werken met diverse tekensets? Met Aspose.Slides voor Java kunt u aangepaste regels voor lettertype-fallback implementeren die zijn afgestemd op specifieke Unicode-bereiken, wat zorgt voor een naadloze tekstweergave. In deze uitgebreide handleiding leggen we uit hoe u deze krachtige functies in Aspose.Slides voor Java kunt instellen en gebruiken.
@@ -170,11 +165,3 @@ A: Ja, u kunt met behulp van de API van Aspose.Slides regels scripts of programm
 - **Download**: Download de nieuwste versie van [Aspose.Slides voor Java-releases](https://releases.aspose.com/slides/java/).
 - **Aankoop en proefperiode**Leer hoe u een licentie of proefperiode kunt verkrijgen op [aankoop.aspose.com/kopen](https://purchase.aspose.com/buy) En [tijdelijke licentielink](https://purchase.aspose.com/temporary-license/).
 - **Steun**: Doe mee aan de communitydiscussies op [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

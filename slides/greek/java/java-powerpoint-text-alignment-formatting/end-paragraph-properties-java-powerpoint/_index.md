@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ιδιότητες τέλους παραγράφου σε Java PowerPoint
 
 ## Εισαγωγή
@@ -93,11 +87,3 @@ if (pres != null) {
 Ναι, μπορείτε να προσθέσετε κινούμενα σχέδια και μεταβάσεις σε διαφάνειες μέσω του Aspose.Slides API.
 ### Πού μπορώ να βρω υποστήριξη εάν αντιμετωπίσω προβλήματα ή έχω ερωτήσεις;
 Μπορείτε να επισκεφθείτε το [Φόρουμ Aspose.Slides](https://forum.aspose.com/c/slides/11) για υποστήριξη και συζητήσεις στην κοινότητα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

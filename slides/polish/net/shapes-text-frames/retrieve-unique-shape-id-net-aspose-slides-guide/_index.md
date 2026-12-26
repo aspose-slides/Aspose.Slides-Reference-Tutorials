@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak pobrać unikalne identyfikatory kształtów w .NET za pomocą Aspose.Slides: przewodnik krok po kroku
 
 ## Wstęp
@@ -171,11 +166,3 @@ Więcej informacji i narzędzi znajdziesz w następujących zasobach:
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Dzięki wdrożeniu tego przewodnika jesteś teraz wyposażony w obsługę identyfikacji kształtów w aplikacjach .NET z Aspose.Slides. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

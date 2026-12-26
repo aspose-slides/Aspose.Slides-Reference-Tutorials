@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo implementar texto de pie de página en presentaciones con Aspose.Slides para Java
 
 En el competitivo entorno empresarial actual, crear presentaciones profesionales es crucial. Un pie de página de marca puede realzar su presentación al proporcionar información de contacto o notas de la sesión. Si usa Java para automatizar este proceso con Aspose.Slides, configurar pies de página nunca ha sido tan fácil. Este tutorial le guiará en la implementación de la función "Establecer texto de pie de página" en Aspose.Slides para Java.
@@ -184,11 +179,3 @@ A5: Explora la información completa [Documentación de Aspose.Slides](https://r
 - **Foro de soporte**: [Soporte comunitario de Aspose](https://forum.aspose.com/c/slides/11)
 
 Ahora que ya tienes este conocimiento, ¿por qué no empiezas hoy mismo a configurar los pies de página de tus presentaciones? ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

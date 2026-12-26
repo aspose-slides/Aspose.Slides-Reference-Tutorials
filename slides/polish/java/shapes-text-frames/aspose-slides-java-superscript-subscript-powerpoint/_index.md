@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie tekstu w indeksie górnym i dolnym w programie PowerPoint przy użyciu Aspose.Slides dla języka Java
 
 ## Wstęp
@@ -219,12 +214,3 @@ Gotowy, aby przenieść swoje prezentacje na wyższy poziom? Zacznij wdrażać t
 ## Dodatkowe zasoby
 - [Dokumentacja Aspose.Slides](https://docs.aspose.com/slides/java/)
 - [Przewodnik po konfiguracji środowiska programistycznego Java](https://www.oracle.com/java/technologies/javase-jdk11-downloads.html)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

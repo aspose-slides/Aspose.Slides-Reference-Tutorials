@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convert Specific Slides to PDF Using Aspose.Slides for .NET: A Step-by-Step Guide
 
 ## Introduction
@@ -154,11 +149,3 @@ For further exploration and support:
 - **Support Forum**: [Aspose Support](https://forum.aspose.com/c/slides/11)
 
 Embark on your journey with Aspose.Slides .NET and transform how you handle presentations in your applications!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

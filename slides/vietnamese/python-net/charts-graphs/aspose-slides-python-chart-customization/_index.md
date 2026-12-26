@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ tùy chỉnh biểu đồ với Aspose.Slides cho Python: Ẩn thông tin và tạo kiểu
 
 ## Giới thiệu
@@ -207,11 +202,3 @@ Chọn chuỗi đầu tiên để sửa đổi kiểu đánh dấu và thuộc t
 - **Tối ưu hóa tài nguyên**: Đảm bảo mã của bạn có hiệu quả để xử lý các tập dữ liệu lớn mà không gặp sự cố về hiệu suất.
 - **Xử lý lỗi**: Triển khai xử lý lỗi để quản lý các vấn đề tiềm ẩn liên quan đến việc truy cập tệp hoặc thao tác dữ liệu.
 - **Khả năng mở rộng**: Thiết kế tập lệnh của bạn sao cho có thể mở rộng quy mô cho các nhu cầu trong tương lai, chẳng hạn như tùy chỉnh biểu đồ bổ sung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

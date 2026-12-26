@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPointプレゼンテーションで内側の影を適用する
 
 ## 導入
@@ -102,11 +96,3 @@ Aspose.Slidesは無料トライアルを提供しており、 [Aspose無料ト�
 はい、ぼかし半径、方向、距離、色など、影効果のさまざまなパラメータをニーズに合わせてカスタマイズできます。
 ### より詳細なドキュメントはどこで見つかりますか?
 参照するには [Aspose.Slides ドキュメント](https://reference.aspose.com/slides/java/) 詳細な情報と例については、こちらをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

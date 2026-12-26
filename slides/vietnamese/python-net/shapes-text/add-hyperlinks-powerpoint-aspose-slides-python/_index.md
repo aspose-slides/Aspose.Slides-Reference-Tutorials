@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thêm siêu liên kết trong PowerPoint bằng Aspose.Slides cho Python
 
 Tạo các bài thuyết trình hấp dẫn và tương tác là điều tối quan trọng trong bối cảnh kỹ thuật số ngày nay, cho dù bạn là chuyên gia kinh doanh hay nhà giáo dục. Thêm siêu liên kết giúp tăng cường đáng kể tính tương tác. Với Aspose.Slides for Python, việc tích hợp siêu liên kết vào các slide PowerPoint của bạn rất đơn giản. Hướng dẫn này sẽ hướng dẫn bạn cách thêm siêu liên kết vào văn bản trong PowerPoint bằng Aspose.Slides: Python.

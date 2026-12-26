@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan módosítsunk szöveget egy SmartArt-csomópontban az Aspose.Slides for Java használatával
 
 Fedezze fel, hogyan módosíthatja könnyedén a szöveget egy PowerPoint-bemutató SmartArt-ábráinak egy adott csomópontján belül a következő segítségével: **Aspose.Slides Java-hoz**.
@@ -173,11 +168,3 @@ Készen állsz arra, hogy automatizáld a prezentációid szerkesztését? Haszn
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Használd ki az Aspose.Slides for Java erejét, hogy új magasságokba emeld PowerPoint automatizálási készségeidet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

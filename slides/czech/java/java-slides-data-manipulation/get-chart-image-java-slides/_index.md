@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získejte obrázek grafu v Java Slides
-
 
 ## Úvod do získání obrázku grafu v Javě Slides
 
@@ -100,11 +93,3 @@ Ano, Aspose.Slides pro Javu lze použít pro komerční účely. Nabízí možno
 ### Mohu uložit obrázek grafu v jiném formátu?
 
 Jistě! Obrázek grafu můžete uložit v různých formátech, například JPEG nebo GIF, zadáním příslušné přípony souboru v `ImageIO.write` metoda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

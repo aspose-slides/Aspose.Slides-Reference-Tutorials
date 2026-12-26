@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Het klonen en aanpassen van dia's onder de knie krijgen met Aspose.Slides Python
 
 Welkom bij de ultieme handleiding voor het instellen van diagrootte en het klonen van dia's met Aspose.Slides voor Python! Als je ooit moeite hebt gehad om consistente dia-afmetingen te behouden bij het dupliceren van presentatiedia's, dan leert deze tutorial je hoe. Door Aspose.Slides te gebruiken, kun je ervoor zorgen dat je gekloonde dia's qua grootte perfect overeenkomen met de brondia, wat zorgt voor een naadloze ervaring bij elke PowerPoint-automatiseringstaak.
@@ -185,11 +180,3 @@ A5: Veel bibliotheken werken goed samen. Gebruik bijvoorbeeld Pandas om gegevens
 - **Gratis proefperiode:** [Start een gratis proefperiode](https://releases.aspose.com/slides/python-net/)
 - **Tijdelijke licentie:** [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum:** [Aspose-ondersteuning](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

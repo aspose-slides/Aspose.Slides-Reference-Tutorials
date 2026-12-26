@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين قيم ارتفاع الخط المحلي في PowerPoint باستخدام Java
 
 ## مقدمة
@@ -73,11 +67,3 @@ Aspose.Slides for Java عبارة عن واجهة برمجة تطبيقات قو
 للحصول على الدعم، قم بزيارة [منتدى Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### أين يمكنني شراء ترخيص لـ Aspose.Slides لـ Java؟
 يمكنك شراء ترخيص [هنا](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

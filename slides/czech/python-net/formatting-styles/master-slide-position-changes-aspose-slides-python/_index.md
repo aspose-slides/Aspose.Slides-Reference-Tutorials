@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Změna pozice snímků v PowerPointu pomocí Aspose.Slides pro Python: Podrobný návod
 
 ## Zavedení
@@ -140,11 +135,3 @@ Dalšími kroky by mohlo být prozkoumání dalších funkcí nabízených Aspos
 - **Bezplatná zkušební verze**: [Vyzkoušejte Aspose Slides zdarma](https://releases.aspose.com/slides/python-net/)
 - **Dočasná licence**: [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory**: [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

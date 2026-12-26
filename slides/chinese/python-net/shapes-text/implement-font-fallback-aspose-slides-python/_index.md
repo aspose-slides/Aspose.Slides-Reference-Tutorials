@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 在演示文稿中实现字体回退
 ## 介绍
 在创建演示文稿时，确保文本在不同语言和字符集之间正确显示至关重要。当某些字体不支持特定的 Unicode 范围时，这可能会很困难。使用 **Aspose.Slides for Python**，您可以有效地管理字体回退规则，以保持幻灯片的视觉完整性，无论使用什么字符。
@@ -106,11 +101,3 @@ with slides.Presentation() as presentation:
 - [免费试用](https://releases.aspose.com/slides/python-net/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

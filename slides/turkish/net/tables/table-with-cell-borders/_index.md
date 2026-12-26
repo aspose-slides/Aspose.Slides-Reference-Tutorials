@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint Sunumlarında Kenarlıksız Tablolar Oluşturma
 
 Aspose.Slides for .NET, geliştiricilerin PowerPoint sunumlarını programatik olarak oluşturmasına, düzenlemesine ve dönüştürmesine olanak tanıyan güçlü bir kütüphanedir. Bu örnek, bir sunumda tablonun nasıl oluşturulacağını ve hücrelerden tüm kenarlıkları kaldırarak görünümünün nasıl özelleştirileceğini gösterir.
@@ -19,11 +13,6 @@ Kod, ilk slaytta bir tablo ile yeni bir sunum oluşturuyor, ardından tüm kenar
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/tables/table-with-cell-borders" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Kurulum Talimatları
 
 1. NuGet Paket Yöneticisi aracılığıyla kurulum:
@@ -46,11 +35,3 @@ Kod, ilk slaytta bir tablo ile yeni bir sunum oluşturuyor, ardından tüm kenar
 
 - [Aspose.Slides .NET Belgeleri için](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides for .NET API Referansı](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

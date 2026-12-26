@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konvertera Java-presentationer till PDF med teckensnitt som inte stöds med Aspose.Slides
 
 ## Introduktion
@@ -165,11 +160,3 @@ Redo att testa det? Besök resurserna nedan och börja implementera det idag!
 - **Gratis provperiod:** [Kom igång med gratis provperiod](https://releases.aspose.com/slides/java/)
 - **Tillfällig licens:** [Begär tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd:** [Aspose-forumet](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

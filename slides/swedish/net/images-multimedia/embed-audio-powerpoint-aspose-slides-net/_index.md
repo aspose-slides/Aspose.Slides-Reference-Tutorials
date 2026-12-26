@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här bäddar du in ljud i PowerPoint-bilder med hjälp av Aspose.Slides .NET: En komplett guide
 
 ## Introduktion
@@ -176,11 +171,3 @@ För att utveckla dina färdigheter ytterligare, experimentera med andra multime
 - [Supportforum](https://forum.aspose.com/c/slides/11)
 
 Genom att följa den här omfattande guiden är du nu rustad att utnyttja Aspose.Slides för .NET i dina projekt och skapa uppslukande PowerPoint-presentationer. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -116,10 +116,6 @@ url: /el/java/charts-graphs/create-powerpoint-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε γράφημα ομαδοποιημένων στηλών στο PowerPoint με Aspose.Slides for Java
 
 Η δημιουργία ενός γραφήματος ομαδοποιημένων στηλών σε αρχείο PowerPoint απαιτούσε παλαιότερα επίπονη επεξεργασία XML ή πλήρη εγκατάσταση του Office. Με το **Aspose.Slides for Java** μπορείτε να δημιουργήσετε το γράφημα προγραμματιστικά, να προσαρμόσετε τα δεδομένα του και να εξάγετε την οπτική σε δευτερόλεπτα. Αυτό το σεμινάριο σας καθοδηγεί στη δημιουργία μιας παρουσίασης, την εισαγωγή ενός γραφήματος ομαδοποιημένων στηλών και την ανάγνωση της υποκείμενης περιοχής δεδομένων ώστε να μπορείτε να το επικυρώσετε ή να το καταγράψετε αργότερα. Για περισσότερες πληροφορίες, επισκεφθείτε την [Aspose website](https://releases.aspose.com/slides/java/).
@@ -294,10 +290,3 @@ A: Επισκεφθείτε το [Aspose's support forum](https://forum.aspose.c
 - [Κατακτήστε τη διαχείριση PowerPoint με Aspose.Slides Java: Πλήρης οδηγός για λειτουργίες παρουσίασης](/slides/java/presentation-operations/aspose-slides-java-manipulate-pptx-presentations/)
 - [Κατακτήστε τον αυτοματισμό διαφανειών PowerPoint με Aspose.Slides Java: Πλήρης οδηγός για επεξεργασία παρτίδας](/slides/java/batch-processing/automate-powerpoint-slides-aspose-slides-java/)
 - [Δημιουργία διαγραμμάτων Sunburst σε Java με χρήση Aspose.Slides: Πλήρης οδηγός](/slides/java/charts-graphs/create-sunburst-charts-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по верхним и нижним колонтитулам PowerPoint для Aspose.Slides Python
 
 Наши руководства по заголовкам и колонтитулам покажут вам, как реализовать последовательный брендинг и информацию на слайдах с помощью Aspose.Slides в Python. Эти всеобъемлющие руководства показывают, как программно добавлять логотипы компании, номера страниц, информацию о дате/времени и пользовательские метаданные в презентации. Каждое руководство предоставляет рабочие примеры кода Python для распространенных сценариев заголовков и нижних колонтитулов, помогая вам создавать приложения, которые создают презентации с профессиональным брендингом и последовательной информацией, отображаемой на всех слайдах.
@@ -38,11 +33,3 @@
 - [Загрузить Aspose.Slides для Python-net](https://releases.aspose.com/slides/python-net/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

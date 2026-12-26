@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přidat moderní komentáře do slidů PowerPointu pomocí Aspose.Slides pro Python
 
 ## Zavedení
@@ -172,11 +167,3 @@ Prozkoumejte další funkce Aspose.Slides, jako je přidávání multimediální
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 A teď se pusťte do toho a použijte tyto techniky k vylepšení svých prezentací moderními možnostmi komentování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

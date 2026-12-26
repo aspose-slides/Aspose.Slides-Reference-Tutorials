@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Java 來匹配和複製幻燈片大小
 
 ## 介紹
@@ -183,11 +178,3 @@ A5：是的，Aspose.Slides 支援多種格式，包括 PDF、ODP 等。具體�
 - **免費試用**： [試試 Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **臨時執照**： [取得臨時存取權限](https://purchase.aspose.com/temporary-license/)
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

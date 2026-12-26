@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvářet a konfigurovat snímky pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -209,11 +204,3 @@ tomto tutoriálu jsme prozkoumali, jak vytvářet a konfigurovat snímky pomocí
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Pokud máte další otázky nebo se setkáte se specifickými problémy, neváhejte se obrátit na fórum Aspose. Přeji vám šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

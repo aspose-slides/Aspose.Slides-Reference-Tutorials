@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So klonen Sie eine Folie mit einer Masterfolie mithilfe von Aspose.Slides für Python
 
 ## Einführung
@@ -162,11 +157,3 @@ Im nächsten Schritt erkunden Sie weitere Funktionen von Aspose.Slides, wie Foli
 - **Kostenlose Testversion**: Beginnen Sie mit einer kostenlosen Testversion, um Funktionen zu testen unter [Aspose Downloads](https://releases.aspose.com/slides/python-net/).
 - **Temporäre Lizenz**: Beantragen Sie eine vorläufige Lizenz [Hier](https://purchase.aspose.com/temporary-license/).
 - **Unterstützung**: Nehmen Sie an unserem Community-Forum für Fragen und Diskussionen teil unter [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dia másolása a prezentáció kijelölt szakaszába
-
 
 dinamikus prezentációk világában az Aspose.Slides for .NET megbízható eszköz a fejlesztők számára. Akár lebilincselő diavetítéseket készít, akár automatizálja a diák manipulációját, az Aspose.Slides for .NET robusztus platformot kínál prezentációs projektjei egyszerűsítéséhez. Ebben az oktatóanyagban elmerülünk a diák másolásának folyamatában a prezentáció egy kijelölt szakaszán belül. Ez a lépésről lépésre szóló útmutató segít megérteni az előfeltételeket, importálni a névtereket és elsajátítani a folyamatot.
 
@@ -117,11 +110,3 @@ Ha ideiglenes engedélyre van szüksége egy adott projekthez, látogasson el a 
 ### 5. Hol kérhetek segítséget és támogatást az Aspose.Slides for .NET-hez?
 
 Bármilyen kérdés vagy probléma esetén látogassa meg a [Aspose.Slides .NET-hez támogatási fórum](https://forum.aspose.com/)A közösség és a szakértők segíthetnek a kérdéseiddel kapcsolatban.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

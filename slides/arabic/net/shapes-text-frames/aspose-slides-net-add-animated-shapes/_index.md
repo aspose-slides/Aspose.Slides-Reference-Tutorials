@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إضافة أشكال متحركة في العروض التقديمية باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -223,11 +218,3 @@ using (Presentation pres = new Presentation())
 
 5. **أين يمكنني العثور على المزيد من الموارد أو الدعم لـ Aspose.Slides؟**
    - قم بزيارة [منتدى مجتمع Aspose](https://forum.aspose.com/c/slides/11) لطرح الأسئلة ومشاركة الخبرات مع المستخدمين الآخرين.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

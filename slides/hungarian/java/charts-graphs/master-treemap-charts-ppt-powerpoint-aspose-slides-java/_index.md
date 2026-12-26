@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # TreeMap diagramok elsajátítása PowerPointban az Aspose.Slides for Java segítségével
 
 ## Bevezetés
@@ -194,11 +189,3 @@ Ezzel az oktatóanyaggal megtanultad, hogyan hozhatsz létre és szabhatsz testr
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
 
 Ezekkel az anyagokkal felkészültebbé válhatsz arra, hogy folytasd az Aspose.Slides PowerPoint-bemutatóid fejlesztésére szolgáló funkcióinak felfedezését.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa fantastisk PowerPoint-grafik med Aspose.Slides för Python: En steg-för-steg-guide
 
 dagens digitala tidsålder är det avgörande att skapa visuellt tilltalande presentationer för att sticka ut. Oavsett om du är affärsman, lärare eller kreativ entusiast kan det att bemästra presentationsdesign förbättra ditt budskap. Den här guiden visar hur du skapar dynamisk och snygg PowerPoint-ordkonst med Aspose.Slides för Python, och utnyttjar detta kraftfulla bibliotek för att lägga till engagerande texteffekter.
@@ -202,11 +197,3 @@ A: Ja, du kan konfigurera 3D-effekter för textdelar individuellt.
 
 **F: Är det möjligt att ändra färgen på en skuggeffekt?**
 A: Absolut! Anpassa skuggans färg med hjälp av `shadow_color.color`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

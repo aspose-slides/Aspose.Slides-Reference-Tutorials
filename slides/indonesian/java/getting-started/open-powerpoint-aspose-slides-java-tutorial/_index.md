@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuka PowerPoint dalam Java Menggunakan Aspose.Slides: Panduan Lengkap
 
 ## Perkenalan
@@ -164,11 +159,3 @@ Untuk file besar, pertimbangkan untuk memproses slide satu per satu dan segera m
 - **Mendukung:** [Forum Aspose - Kategori Slide](https://forum.aspose.com/c/slides/11)
 
 Panduan ini menyediakan panduan lengkap untuk menggunakan Aspose.Slides Java untuk membuka dan bekerja dengan presentasi PowerPoint. Dengan pengetahuan ini, Anda diperlengkapi dengan baik untuk mengintegrasikan manajemen presentasi ke dalam aplikasi Java Anda secara efisien.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

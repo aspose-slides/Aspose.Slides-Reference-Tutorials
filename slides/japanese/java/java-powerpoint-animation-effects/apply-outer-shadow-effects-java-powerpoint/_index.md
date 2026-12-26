@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPointで外側の影の効果を適用する
 
 ## 導入
@@ -122,11 +116,3 @@ Aspose.Slides for Java は、Java アプリケーションで PowerPoint プレ�
 臨時免許証は、 [Aspose ウェブサイト](https://purchase。aspose.com/temporary-license/).
 ### Aspose.Slides のその他の例やドキュメントはどこで入手できますか?
 さらに多くの例と詳細なドキュメントについては、 [Aspose.Slides ドキュメントページ](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

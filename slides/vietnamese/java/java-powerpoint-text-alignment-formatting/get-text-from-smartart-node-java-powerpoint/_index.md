@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy văn bản từ SmartArt Node trong Java PowerPoint
 
 ## Giới thiệu
@@ -74,11 +68,3 @@ Có, Aspose.Slides for Java có thể được sử dụng thương mại. Bạn
 Có, bạn có thể dùng thử miễn phí Aspose.Slides cho Java [đây](https://releases.aspose.com/).
 ### Tôi có thể tìm thấy hỗ trợ cho Aspose.Slides cho Java ở đâu?
 Để được hỗ trợ kỹ thuật và hỗ trợ cộng đồng, hãy truy cập [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

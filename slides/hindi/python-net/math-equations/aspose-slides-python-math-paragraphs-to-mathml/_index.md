@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन में Aspose.Slides का उपयोग करके गणित पैराग्राफ को MathML में निर्यात करें: एक व्यापक गाइड
 
 ## परिचय
@@ -40,7 +35,6 @@
 - एक संगत IDE या पाठ संपादक (जैसे, VSCode, PyCharm).
 - पायथन प्रोग्रामिंग का बुनियादी ज्ञान.
   
-
 ## पायथन के लिए Aspose.Slides सेट अप करना
 
 पायथन के लिए Aspose.Slides के साथ आरंभ करने के लिए, इन सरल चरणों का पालन करें।
@@ -138,11 +132,3 @@ math_paragraph.add(
 # आउटपुट को MathML फ़ाइल में लिखें
 with open("YOUR_OUTPUT_DIRECTORY/mathml.xml\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

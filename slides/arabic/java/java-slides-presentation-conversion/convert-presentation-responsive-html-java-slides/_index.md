@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل العرض التقديمي إلى HTML مستجيب في Java Slides
-
 
 ## مقدمة لتحويل العرض التقديمي إلى HTML مستجيب في Java Slides
 
@@ -116,11 +109,3 @@ finally
 ### هل يمكنني تحويل العروض التقديمية إلى تنسيقات أخرى أيضًا؟
 
 نعم، يدعم Aspose.Slides مجموعة واسعة من تنسيقات الإخراج، بما في ذلك PDF والصور وغيرها. يمكنك تصفح الوثائق للاطلاع على خيارات تحويل إضافية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

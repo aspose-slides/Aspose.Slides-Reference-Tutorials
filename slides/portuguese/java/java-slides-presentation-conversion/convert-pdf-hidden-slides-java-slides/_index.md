@@ -7,14 +7,7 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter para PDF com slides ocultos no Java Slides
-
 
 ## Introdução à conversão de apresentação do PowerPoint para PDF com slides ocultos usando Aspose.Slides para Java
 
@@ -123,11 +116,3 @@ slide.setHidden(false);
 ### Como faço para baixar o Aspose.Slides para Java?
 
 Você pode baixar o Aspose.Slides para Java no site da Aspose. Visite o [Página de download do Aspose.Slides para Java](https://releases.aspose.com/slides/java/) para obter a versão mais recente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

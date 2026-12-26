@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cấp phép theo mét trong Java Slides
-
 
 ## Giới thiệu về cấp phép theo mét trong Aspose.Slides cho Java
 
@@ -115,12 +108,3 @@ Nếu vượt quá giới hạn được tính, bạn có thể cần nâng cấ
 ### Tôi có cần kết nối internet để cấp phép theo lưu lượng không?
 
 Có, cần phải có kết nối internet để thiết lập và xác thực giấy phép tính phí.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

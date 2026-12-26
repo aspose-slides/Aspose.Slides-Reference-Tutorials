@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bildaufzählungspunkte in Aspose.Slides für Java hinzufügen: Eine umfassende Anleitung
 
 ## Einführung
@@ -221,11 +216,3 @@ Regelmäßig verwenden `System.gc()` nach der Verarbeitung großer Präsentation
 - **Dokumentation:** [Aspose.Slides für Java-Referenz](https://reference.aspose.com/slides/java/)
 - **Herunterladen:** [Neuerscheinungen](https://releases.aspose.com/slides/java/)
 - **Kaufen:** Kaufen Sie eine Volllizenz [Hier](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

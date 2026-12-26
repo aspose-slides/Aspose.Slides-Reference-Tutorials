@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment extraire l'audio des hyperliens PowerPoint avec Aspose.Slides Java
 
 ## Introduction
@@ -164,11 +159,3 @@ N'hésitez pas à expérimenter cette solution et à l'adapter à vos besoins !
 - **Forum d'assistance :** [Communauté de soutien Aspose](https://forum.aspose.com/c/slides/11)
 
 Lancez-vous dans votre voyage avec Aspose.Slides pour Java et libérez tout le potentiel de la gestion programmatique des présentations PowerPoint !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

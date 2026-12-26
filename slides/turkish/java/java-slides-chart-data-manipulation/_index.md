@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlar Grafik Veri İşleme
 
 Java tabanlı slayt sunumlarınızı bir üst seviyeye taşımaya hazır mısınız? Java için Aspose.Slides ile grafik verilerini zahmetsizce düzenleyebilir, izleyicilerinizi büyüleyen görsel olarak çarpıcı ve içgörülü sunumlar oluşturabilirsiniz. Bu makalede, Aspose.Slides'ın Java geliştiricilerinin veri odaklı grafikleri hayata geçirmesini nasıl sağladığını inceleyeceğiz.
@@ -62,11 +56,3 @@ Aspose.Slides for Java ile Java Slaytlarında Normal Grafikler Oluşturun. Power
 Adım adım Aspose.Slides eğitimleriyle Java Slides'ta çarpıcı organizasyon şemaları oluşturmayı öğrenin. Organizasyon yapınızı zahmetsizce özelleştirin ve görselleştirin.
 ### [Java Slaytlarında Pasta Grafiği](./pie-chart-java-slides/)
 Aspose.Slides for Java kullanarak PowerPoint sunumlarında çarpıcı Pasta Grafikleri oluşturmayı öğrenin. Java geliştiricileri için kaynak kodlu adım adım kılavuz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

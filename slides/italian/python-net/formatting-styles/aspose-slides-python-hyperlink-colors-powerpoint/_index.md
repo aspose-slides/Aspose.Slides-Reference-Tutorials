@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come impostare i colori dei collegamenti ipertestuali in PowerPoint utilizzando Aspose.Slides per Python
 
 ## Introduzione

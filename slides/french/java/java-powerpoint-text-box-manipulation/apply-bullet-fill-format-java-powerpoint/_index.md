@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Appliquer efficacement le format de remplissage à puces dans Java PowerPoint
 
 ## Introduction
@@ -98,11 +92,3 @@ Vous pouvez explorer une documentation détaillée et des exemples [ici](https:/
 Oui, Aspose.Slides pour Java propose des API pour les intégrations basées sur le cloud.
 ### Puis-je essayer Aspose.Slides pour Java avant de l'acheter ?
 Oui, vous pouvez commencer avec un [essai gratuit](https://releases.aspose.com/) pour évaluer ses caractéristiques.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

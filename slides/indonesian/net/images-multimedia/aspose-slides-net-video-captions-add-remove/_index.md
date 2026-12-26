@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menambahkan dan Menghapus Teks Video di Aspose.Slides .NET: Panduan Lengkap
 
 Di era digital saat ini, menarik perhatian audiens selama presentasi menjadi lebih penting dari sebelumnya. Menambahkan teks pada video dalam slide dapat meningkatkan keterlibatan dan aksesibilitas secara signifikan. Baik Anda seorang pengembang atau desainer presentasi, menguasai manajemen teks video dengan Aspose.Slides for .NET sangatlah penting.
@@ -192,11 +187,3 @@ A5: Sementara Aspose.Slides menangani file besar secara efisien, pertimbangkan u
 - **Beli Lisensi**: [Beli Sekarang](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis**: [Mulai Uji Coba Gratis](https://releases.aspose.com/slides/net/)
 - **Lisensi Sementara**: [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

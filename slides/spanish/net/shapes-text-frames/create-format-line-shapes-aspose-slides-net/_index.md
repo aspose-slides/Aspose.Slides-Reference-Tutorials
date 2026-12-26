@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crear y dar formato a formas de línea en .NET con Aspose.Slides: una guía completa
 
 ## Introducción
@@ -171,11 +166,3 @@ Los próximos pasos podrían incluir explorar otros tipos de formas o integrar l
    Instálelo a través de NuGet, la consola del administrador de paquetes o la CLI de .NET como se describe en la sección de configuración.
 3. **¿Puedo usar Aspose.Slides con otros lenguajes de programación?**
    Sí, Aspose ofrece bibliotecas similares para Java, C++ y más.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

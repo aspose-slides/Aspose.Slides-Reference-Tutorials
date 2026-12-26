@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen Sie einen Abschnittszoom in PowerPoint
-
 
 ## Einführung
 In diesem Tutorial erfahren Sie mehr über die Erstellung von Abschnittszooms in PowerPoint-Präsentationen mit Aspose.Slides für Java. Abschnittszooms sind eine leistungsstarke Funktion, mit der Sie nahtlos durch verschiedene Abschnitte Ihrer Präsentation navigieren und so sowohl die Organisation als auch das allgemeine Benutzererlebnis verbessern können. Indem Sie komplexe Präsentationen in leicht verständliche Abschnitte unterteilen, können Sie Ihre Botschaft effektiv vermitteln und Ihr Publikum fesseln.
@@ -80,11 +73,3 @@ Aspose.Slides für Java unterstützt Abschnittszooms in verschiedenen PowerPoint
 Ja, Sie können mit Aspose.Slides für Java Abschnittszooms zu vorhandenen Präsentationen hinzufügen, indem Sie die in diesem Lernprogramm beschriebenen Schritte befolgen.
 ### Wo finde ich zusätzlichen Support oder Hilfe zu Aspose.Slides für Java?
 Für zusätzliche Unterstützung oder Hilfe können Sie das Aspose.Slides für Java-Forum besuchen [Hier](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

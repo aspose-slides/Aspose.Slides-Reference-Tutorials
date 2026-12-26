@@ -95,10 +95,6 @@ url: /el/java/charts-graphs/clear-data-points-ppt-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να διαγράψετε σημεία δεδομένων σε διαγράμματα PowerPoint χρησιμοποιώντας το Aspose.Slides for Java
 
 ## Εισαγωγή
@@ -268,12 +264,3 @@ public class ChartManipulation {
 - [Πώς να Επεξεργαστείτε Δεδομένα Διαγράμματος PowerPoint χρησιμοποιώντας Aspose.Slides for Java: Ένας Πλήρης Οδηγός](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
 - [Πώς να Προσθέσετε Διάγραμμα σε PowerPoint χρησιμοποιώντας Aspose.Slides for Java: Οδηγός Βήμα‑Βήμα](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Διαγραφή Συγκεκριμένων Σημείων Δεδομένων Σειράς Διαγράμματος σε Java Slides](/slides/java/java-slides-chart-data-manipulation/clear-specific-chart-series-data-points-java-slides/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

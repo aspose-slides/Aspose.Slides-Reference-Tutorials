@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создавать и форматировать таблицы с границами в PowerPoint с помощью Aspose.Slides для Python
 
 ## Введение
@@ -167,11 +162,3 @@ A5: Да, вы можете задать индивидуальную ширин
 - **Покупка**: Получите лицензию через [Покупка Aspose](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия**: Тестовые функции с [Бесплатная пробная лицензия](https://releases.aspose.com/slides/python-net/)
 - **Временная лицензия**: Получите временный
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

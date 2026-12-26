@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Accéder aux diapositives par index en Java : guide complet avec Aspose.Slides
 
 ## Comment accéder à une diapositive par index en Java avec Aspose.Slides
@@ -153,11 +148,3 @@ Explorez davantage en expérimentant d'autres fonctionnalités d'Aspose.Slides c
 - **Soutien:** [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Lancez-vous dès aujourd'hui dans votre voyage avec Aspose.Slides pour Java et exploitez la puissance de la gestion de présentation programmatique !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

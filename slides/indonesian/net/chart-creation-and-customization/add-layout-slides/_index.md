@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Slide Tata Letak ke Presentasi
-
 
 Di era digital saat ini, membuat presentasi yang berkesan merupakan keterampilan yang penting. Presentasi yang terstruktur dengan baik dan menarik secara visual dapat menyampaikan pesan Anda secara efektif. Aspose.Slides for .NET adalah alat yang hebat yang dapat membantu Anda membuat presentasi yang memukau dalam waktu singkat. Dalam panduan langkah demi langkah ini, kami akan membahas cara menggunakan Aspose.Slides for .NET untuk menambahkan slide tata letak ke presentasi Anda. Kami akan menguraikan proses ini menjadi beberapa langkah yang mudah diikuti, memastikan bahwa Anda memahami konsepnya secara menyeluruh. Mari kita mulai!
 
@@ -112,11 +105,3 @@ Anda dapat memperoleh lisensi sementara dengan mengunjungi [tautan ini](https://
 
 ### Di mana saya bisa mendapatkan dukungan atau mencari bantuan dengan Aspose.Slides untuk .NET?
 Jika Anda memiliki pertanyaan atau memerlukan bantuan, Anda dapat mengunjungi forum Aspose.Slides untuk .NET di [Forum Komunitas Aspose](https://forum.aspose.com/)Komunitas ini aktif dan membantu dalam menjawab pertanyaan pengguna.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

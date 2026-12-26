@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحسين شبكات PowerPoint باستخدام Aspose.Slides Python: دليل خطوة بخطوة
 ## مقدمة
 هل ترغب في التخلص من قيود المسافات الافتراضية في شرائح PowerPoint؟ إن تحقيق خصائص الشبكة المثالية يُحسّن عروضك التقديمية بشكل ملحوظ، ويجعلها أكثر تأثيرًا واحترافية. سيرشدك هذا البرنامج التعليمي خلال عملية تحسين خصائص شبكة الشرائح باستخدام Aspose.Slides لـ Python.
@@ -120,11 +115,3 @@ if __name__ == "__main__":
 - **رخصة مؤقتة**: [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 استفد من هذه الموارد لتعزيز إتقانك لعروض PowerPoint باستخدام Aspose.Slides Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

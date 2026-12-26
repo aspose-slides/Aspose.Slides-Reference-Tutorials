@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gerenciar fontes incorporadas no Java PowerPoint
 
 ## Introdução
@@ -112,11 +106,3 @@ O Aspose.Slides para Java é compatível com o JDK 8 e versões posteriores.
 Gerenciar fontes incorporadas garante que suas apresentações tenham uma aparência consistente em diferentes dispositivos e plataformas, além de ajudar a reduzir o tamanho do arquivo removendo fontes desnecessárias.
 ### Onde posso obter suporte para o Aspose.Slides para Java?
 Você pode obter suporte do [Fórum de suporte do Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

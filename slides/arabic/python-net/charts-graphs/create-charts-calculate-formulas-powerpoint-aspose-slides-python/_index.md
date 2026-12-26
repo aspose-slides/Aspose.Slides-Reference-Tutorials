@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إنشاء المخططات وحساب الصيغ في PowerPoint باستخدام Aspose.Slides لـ Python
 
 إن إنشاء مخططات ديناميكية وإجراء حسابات صيغية ضمن عرض تقديمي على PowerPoint يُحسّن بشكل كبير من المظهر المرئي والرؤى المستندة إلى البيانات لشرائحك. **Aspose.Slides لـ Python**يمكنك أتمتة هذه المهام بكفاءة، مما يجعلها أداة قيّمة للمطورين الذين يتطلعون إلى إنشاء عروض تقديمية احترافية برمجيًا. سيرشدك هذا البرنامج التعليمي خلال إنشاء مخططات أعمدة مجمعة وحساب الصيغ في مصنفات بيانات المخططات باستخدام Aspose.Slides لـ Python.
@@ -209,11 +204,3 @@ def calculate_formulas():
 - **الكلمة الأساسية**: Aspose.Slides لـ Python
 - **الكلمة الرئيسية الثانوية 1**:إنشاء مخطط PowerPoint
 - **الكلمة الرئيسية الثانوية 2**:حسابات الصيغة في PowerPoint
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

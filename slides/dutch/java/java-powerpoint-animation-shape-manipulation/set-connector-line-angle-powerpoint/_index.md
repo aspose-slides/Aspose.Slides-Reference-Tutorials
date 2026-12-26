@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verbindingslijnhoek instellen in PowerPoint
 
 ## Invoering
@@ -88,11 +82,3 @@ Aspose.Slides streeft ernaar de meeste PowerPoint-functies te ondersteunen. Voor
 Zeker! Aspose.Slides biedt uitgebreide opties voor het aanpassen van verbindingslijnen, inclusief stijlen, diktes en eindpunten, zodat u visueel aantrekkelijke presentaties kunt maken.
 ### Waar kan ik ondersteuning vinden voor Aspose.Slides-gerelateerde vragen?
 kunt de [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) voor hulp bij vragen of problemen die u tijdens uw ontwikkelingsproces tegenkomt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドでプロパティを保存する
-
 
 ## Javaスライドでのプロパティの保存の概要
 
@@ -178,11 +171,3 @@ finally {
 ### Aspose.Slides for Java とその機能について詳しく知るにはどうすればよいですか?
 
 Aspose.Slides for Javaのドキュメントは以下からご覧いただけます。 [ここ](https://docs.aspose.com/slides/java/) ライブラリの使用に関する詳細情報、チュートリアル、および例については、こちらをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

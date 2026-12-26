@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách triển khai Aspose.Slides Python: Tạo biểu đồ sổ làm việc bên ngoài trong PowerPoint
 
 ## Giới thiệu
@@ -186,11 +181,3 @@ Bạn đã sẵn sàng thử giải pháp này chưa? Hãy tìm hiểu mã và b
 
 5. **Làm thế nào để tôi có được giấy phép tạm thời để truy cập đầy đủ tính năng?**
    - Thăm nom [Trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/) để yêu cầu một, cung cấp thêm thời gian để đánh giá khả năng của sản phẩm.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 표가 있는 PowerPoint 프레젠테이션을 만드는 방법
 
 ## 소개
@@ -165,11 +160,3 @@ Aspose.Slides를 사용할 때 최적의 성능을 위해 다음 팁을 고려�
 - **지원 및 포럼**: [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 지금 당장 Aspose.Slides for .NET을 사용하여 프레젠테이션 제작을 간소화하는 여정을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

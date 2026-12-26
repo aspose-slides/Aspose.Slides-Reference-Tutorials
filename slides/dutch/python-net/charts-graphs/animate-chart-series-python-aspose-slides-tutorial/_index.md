@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-grafiekserie animeren met Python
 
 ## Invoering
@@ -158,11 +153,3 @@ A5: Controleer elementindices en effecttypen. Controleer de instellingen van je 
 - **Gratis proefperiode:** Begin met een gratis proefperiode bij [Aspose-downloads](https://releases.aspose.com/slides/python-net/).
 - **Tijdelijke licentie:** Vraag een tijdelijke vergunning aan op hun [tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/).
 - **Steun:** Krijg hulp van de community op de [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

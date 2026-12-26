@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szerezd meg a Portion Rectangle-t PowerPointban Java-val
 
 ## Bevezetés
@@ -146,11 +140,3 @@ Igen, letölthetsz egy ingyenes próbaverziót innen [itt](https://releases.aspo
 A dokumentáció elérhető [itt](https://reference.aspose.com/slides/java/).
 ### Hogyan kaphatok támogatást az Aspose.Slides for Java-hoz?
 Segítséget kaphatsz az Aspose fórumon [itt](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

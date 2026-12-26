@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - Мастеринг Резюме Zooms в .NET
 
 ## Введение
@@ -87,11 +81,3 @@ Aspose.Slides регулярно обновляется для обеспече�
 Начиная с последней версии, строгих ограничений на количество разделов, которые можно добавить в презентацию, нет.
 ### Существует ли пробная версия Aspose.Slides?
 Да, вы можете изучить возможности Aspose.Slides, загрузив [бесплатная пробная версия](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

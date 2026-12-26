@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra PowerPoint-former i Java med Aspose.Slides: Skapa och koppla ihop former för dynamiska presentationer
 
 **Lås upp kraften i dynamiska presentationer: Bemästra formskapande och kopplingar med Aspose.Slides för Java**
@@ -184,11 +179,3 @@ Du har nu bemästrat grunderna i att skapa och koppla ihop former i PowerPoint m
 - [Gratis provperiod](https://releases.aspose.com/slides/java/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Notlarda Slayttan Küçük Resim Oluştur
-
 
 Modern sunumların dünyasında görsel içerik kraldır. Etkili iletişim için ilgi çekici slaytlar oluşturmak esastır. Sunumlarınızı geliştirmenin bir yolu, özellikle belirli ayrıntıları vurgulamak veya bir genel bakış paylaşmak istediğinizde slaytlardan küçük resimler oluşturmaktır. Aspose.Slides for .NET bunu sorunsuz bir şekilde başarmanıza yardımcı olabilecek güçlü bir araçtır. Bu adım adım kılavuzda, Aspose.Slides for .NET kullanarak bir sunumun notlar bölümündeki slaytlardan küçük resimler oluşturma sürecinde size yol göstereceğiz.
 
@@ -122,11 +115,3 @@ Kesinlikle! Aspose.Slides for .NET, boyutlar, kalite ve daha fazlası gibi küç
 
 ### Aspose.Slides for .NET ile ilgili destek veya daha fazla yardımı nereden alabilirim?
 Aspose topluluğuyla yardım alabilir ve etkileşime girebilirsiniz [Aspose Destek Forumu](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

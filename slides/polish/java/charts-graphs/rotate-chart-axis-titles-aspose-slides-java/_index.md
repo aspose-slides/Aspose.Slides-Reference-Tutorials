@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak obracać tytuły osi wykresu w programie PowerPoint za pomocą Aspose.Slides dla Java: przewodnik krok po kroku
 ## Wstęp
 Masz problemy z orientacją tytułów osi wykresu w prezentacjach PowerPoint? Obracanie tytułów osi wykresu może znacznie poprawić czytelność i walory estetyczne prezentacji. W tym samouczku pokażemy, jak ustawić kąt obrotu dla tytułów osi wykresu za pomocą Aspose.Slides for Java, oferując precyzyjną kontrolę nad wykresami PowerPoint.
@@ -117,11 +112,3 @@ tym samouczku omówiliśmy, jak obracać tytuły osi wykresu za pomocą Aspose.S
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 Mamy nadzieję, że ten przewodnik pomoże Ci opanować sztukę obracania tytułów osi wykresu w programie PowerPoint przy użyciu Aspose.Slides dla języka Java. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

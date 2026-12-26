@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak odzyskać foldery czcionek w Pythonie za pomocą Aspose.Slides: kompleksowy przewodnik
 
 ## Wstęp
@@ -144,11 +139,3 @@ tym samouczku omówiliśmy, jak pobierać foldery czcionek za pomocą Aspose.Sli
 - **Wsparcie**: [Dołącz do forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Postępując zgodnie z tym przewodnikiem, będziesz dobrze wyposażony do efektywnego zarządzania katalogami czcionek przy użyciu Aspose.Slides dla Pythona. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí tvorby a úpravy grafů v PowerPointu s Aspose.Slides pro Python
 
 ## Zavedení
@@ -207,11 +202,3 @@ Díky tomuto tutoriálu nyní máte solidní základ pro vytváření a úpravu 
 - "Přizpůsobení grafů v PowerPointu"
 - "vytváření grafů v PowerPointu pomocí Pythonu"
 - "Vylepšení prezentace v Pythonu"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

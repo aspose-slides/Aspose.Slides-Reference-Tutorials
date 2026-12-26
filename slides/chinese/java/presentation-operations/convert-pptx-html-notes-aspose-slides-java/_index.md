@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 将 PPTX 转换为带有演讲者备注的 HTML：综合指南
 ## 介绍
 使用 Aspose.Slides for Java，将您的 PowerPoint 演示文稿转换为动态、交互式的 HTML 页面，同时保留演讲者备注。本教程将指导您将 .pptx 文件转换为 HTML 格式，并在每张幻灯片底部保留信息性注释。
@@ -110,11 +105,3 @@ A5：检查您的 `HtmlOptions` 设置并确保所有配置符合您想要的输
 - **支持：** [Aspose.Slides 社区论坛](https://forum.aspose.com/c/slides/11)
 
 有了本指南，您现在就能无缝转换演示文稿，同时保留所有重要笔记。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

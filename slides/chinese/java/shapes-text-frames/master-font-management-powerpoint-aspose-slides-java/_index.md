@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides Java 掌握 PowerPoint 中的字体管理
 
 在创建一致且专业的演示文稿时，有效地管理字体至关重要，尤其是当您希望文档在各种平台和设备上看起来一致时。本教程提供了有关如何使用 Aspose.Slides for Java 在 PowerPoint 演示文稿中加载、显示和嵌入字体的全面指南。
@@ -180,11 +175,3 @@ public class AddEmbeddedFonts {
    - 文件大小可能会增加，因此仅嵌入必要的字符和字体。
 5. **是否可以跨多个演示文稿自动进行字体管理？**
    - 是的，通过将此代码集成到批处理脚本或应用程序中。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

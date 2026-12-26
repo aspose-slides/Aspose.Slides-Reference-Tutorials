@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создавайте потрясающие наброски фигур с помощью Aspose.Slides
 
 ## Введение
@@ -82,11 +76,3 @@ pres.Save(outPptxFile, SaveFormat.Pptx);
 Чтобы приобрести Aspose.Slides для .NET, посетите [страница покупки](https://purchase.aspose.com/buy).
 ### 5. Выдаете ли вы временные лицензии?
 Да, временные лицензии доступны. [здесь](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تصدير PowerPoint إلى PDF باستخدام Aspose.Slides لـ .NET: دليل الامتثال الشامل
 
 ## مقدمة
@@ -168,11 +163,3 @@ Aspose.Slides for .NET هي مكتبة شاملة تسمح لك بالعمل م�
 - **منتدى الدعم:** [دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 هل أنت مستعد للارتقاء بمهاراتك في معالجة المستندات إلى مستوى أعلى؟ جرّب تطبيق هذا الحل اليوم وشاهد كيف يُحسّن من قدرات الامتثال في مشروعك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

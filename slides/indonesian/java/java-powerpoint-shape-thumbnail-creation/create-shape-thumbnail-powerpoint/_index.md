@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Thumbnail Bentuk di PowerPoint
 
 ## Perkenalan
@@ -68,11 +62,3 @@ Ya, Aspose.Slides menawarkan lisensi komersial untuk bisnis dan organisasi. Anda
 Tentu saja! Anda dapat mengunduh versi uji coba gratis Aspose.Slides dari [Di Sini](https://releases.aspose.com/) untuk mengevaluasi fitur dan kemampuannya.
 ### Di mana saya dapat menemukan dukungan untuk Aspose.Slides?
 Jika Anda memiliki pertanyaan atau memerlukan bantuan dengan Aspose.Slides, Anda dapat mengunjungi [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) untuk dukungan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

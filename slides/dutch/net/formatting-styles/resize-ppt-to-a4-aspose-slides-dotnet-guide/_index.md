@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-formaat wijzigen naar A4 met Aspose.Slides voor .NET: stapsgewijze handleiding
 
 ## Invoering
@@ -183,11 +178,3 @@ In deze handleiding heb je geleerd hoe je een PowerPoint-presentatie kunt aanpas
 
 5. **Hoe integreer ik dit met andere systemen?**
    - Gebruik de interoperabiliteitsfuncties van .NET of REST API's om verbinding te maken met externe services.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

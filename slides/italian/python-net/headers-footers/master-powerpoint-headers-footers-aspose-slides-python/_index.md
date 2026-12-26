@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la gestione di intestazioni e piè di pagina in PowerPoint con Aspose.Slides per Python
 
 Nell'era digitale odierna, creare presentazioni professionali è fondamentale. Che si tratti di preparare un pitch aziendale o di tenere una lezione formativa, slide ben curate, con intestazioni e piè di pagina appropriati, sono essenziali. Questo tutorial vi guiderà nell'utilizzo di Aspose.Slides per Python per gestire in modo efficiente intestazioni e piè di pagina nelle diapositive delle note di PowerPoint.
@@ -180,11 +175,3 @@ Prova a implementare queste tecniche di gestione di intestazioni e piè di pagin
 - **Documentazione:** [Riferimento API Python di Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - **Scarica la libreria:** [Download di Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **Acquista licenza:** [Acquista Aspose.Slides](https://purchase.aspose.com/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

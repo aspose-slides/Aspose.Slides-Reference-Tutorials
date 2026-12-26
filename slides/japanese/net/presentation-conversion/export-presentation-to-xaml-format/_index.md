@@ -7,14 +7,7 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # プレゼンテーションをXAML形式にエクスポート
-
 
 ソフトウェア開発の世界では、複雑なタスクを簡素化できるツールが不可欠です。Aspose.Slides for .NETは、PowerPointプレゼンテーションをプログラムで操作できるツールの一つです。このステップバイステップのチュートリアルでは、Aspose.Slides for .NETを使ってプレゼンテーションをXAML形式にエクスポートする方法を説明します。 
 
@@ -121,11 +114,3 @@ Aspose.Slides for .NETは以下からダウンロードできます。 [ここ](
 サポートやコミュニティのディスカッションを見つけることができます [ここ](https://forum。aspose.com/).
 
 その他のチュートリアルやリソースについては、 [Aspose.Slides API ドキュメント](https://reference。aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

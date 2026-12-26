@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides .NET 製作 PowerPoint 圖表動畫：綜合指南
 
 使用 Aspose.Slides for .NET 有效地為圖表系列製作動畫，讓您的 PowerPoint 簡報栩栩如生。本逐步教學將引導您完成載入簡報、存取投影片以及將動態動畫套用至圖表資料點的過程。
@@ -172,11 +167,3 @@ Aspose 提供 [支援論壇](https://forum.aspose.com/c/slides/11) 您可以在�
 - **購買許可證**： [購買許可證](https://purchase.aspose.com/buy)
 - **免費試用**： [試試 Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **臨時執照**： [申請臨時許可證](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

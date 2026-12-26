@@ -7,12 +7,6 @@ weight: 15
 url: /java/java-powerpoint-text-paragraph-management/add-paragraph-bullets-powerpoint-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Paragraph Bullets in PowerPoint using Java
 
 ## Introduction
@@ -97,11 +91,3 @@ Yes, you can apply unique bullet styles to different slides programmatically.
 Yes, Aspose.Slides supports Java 11 and higher versions.
 ### Where can I find more examples and documentation?
 Visit [Aspose.Slides for Java Documentation](https://reference.aspose.com/slides/java/) for comprehensive guides and examples.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

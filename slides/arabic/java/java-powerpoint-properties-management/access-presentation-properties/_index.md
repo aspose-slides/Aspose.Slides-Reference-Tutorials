@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # خصائص عرض الوصول
 
 ## مقدمة
@@ -72,11 +66,3 @@ System.out.println("Name of Application: " + docProps.getNameOfApplication());
 لأي استفسارات أو مساعدة، يمكنك زيارة [منتدى Aspose.Slides](https://forum.aspose.com/c/slides/11)حيث يتواجد الخبراء والمجتمع على استعداد لتقديم المساعدة.
 ### هل يمكنني الحصول على ترخيص مؤقت لـ Aspose.Slides؟
 نعم، تتوفر تراخيص مؤقتة لأغراض التقييم أو الاختبار. يمكنك الحصول على ترخيص مؤقت من [صفحة الشراء](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

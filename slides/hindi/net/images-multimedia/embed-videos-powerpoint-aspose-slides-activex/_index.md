@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides और ActiveX नियंत्रणों का उपयोग करके PowerPoint में वीडियो एम्बेड करें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -175,11 +170,3 @@ Aspose.Slides का उपयोग करते समय प्रदर्�
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET के साथ आज ही गतिशील प्रस्तुतियाँ बनाने की अपनी यात्रा शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

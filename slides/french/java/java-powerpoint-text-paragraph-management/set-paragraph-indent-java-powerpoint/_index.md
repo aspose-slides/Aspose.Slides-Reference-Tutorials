@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir le retrait des paragraphes dans Java PowerPoint
 
 ## Introduction
@@ -93,11 +87,3 @@ Vous pouvez le télécharger à partir de [ici](https://releases.aspose.com/slid
 Oui, vous pouvez obtenir un essai gratuit à partir de [ici](https://releases.aspose.com/).
 ### Où puis-je obtenir de l'aide pour Aspose.Slides pour Java ?
 Vous pouvez obtenir de l'aide via le forum communautaire [ici](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

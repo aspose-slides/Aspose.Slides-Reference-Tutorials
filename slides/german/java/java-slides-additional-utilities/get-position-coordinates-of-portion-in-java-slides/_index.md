@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Holen Sie sich die Positionskoordinaten von Abschnitten in Java-Folien
-
 
 ## Einführung in das Abrufen von Positionskoordinaten von Abschnitten in Java-Folien
 
@@ -128,11 +121,3 @@ Ja, Aspose.Slides für Java unterstützt verschiedene PowerPoint-Dateiformate, d
 ### Wie kann ich weiteren Support oder Hilfe zu Aspose.Slides für Java erhalten?
 
 Auf der Aspose-Website finden Sie zusätzlichen Support und Ressourcen. Dort finden Sie Foren, Dokumentationen und Premium-Supportoptionen für Benutzer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

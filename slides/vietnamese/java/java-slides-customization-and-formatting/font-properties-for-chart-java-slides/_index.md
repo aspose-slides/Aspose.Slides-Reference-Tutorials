@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thuộc tính phông chữ cho biểu đồ trong Java Slides
-
 
 ## Giới thiệu về Thuộc tính Phông chữ cho Biểu đồ trong Java Slides
 
@@ -110,11 +103,3 @@ Có, bạn có thể thay đổi kiểu phông chữ. Sử dụng `chart.getText
 ### Làm thế nào để tùy chỉnh thuộc tính phông chữ cho các thành phần biểu đồ cụ thể?
 
 Để tùy chỉnh thuộc tính phông chữ cho các thành phần biểu đồ cụ thể, chẳng hạn như nhãn trục hoặc văn bản chú giải, bạn có thể truy cập các thành phần đó và đặt thuộc tính phông chữ của chúng bằng các phương pháp tương tự như được hiển thị ở trên.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

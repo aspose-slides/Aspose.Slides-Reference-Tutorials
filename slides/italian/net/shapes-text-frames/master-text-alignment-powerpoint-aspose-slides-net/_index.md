@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggia l'allineamento del testo nelle tabelle di PowerPoint con Aspose.Slides per .NET
 
 ## Introduzione
@@ -178,11 +173,3 @@ Pronti a implementarlo nei vostri progetti? Esplorate le risorse qui sotto e ini
 - **Forum di supporto**: [Aiuto della comunità Aspose](https://forum.aspose.com/c/slides/11)
 
 Seguendo questa guida, sarai sulla buona strada per padroneggiare l'allineamento del testo nelle tabelle di PowerPoint utilizzando Aspose.Slides per .NET. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

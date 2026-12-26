@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αποτελεσματική διαχείριση υπερσυνδέσμων σε παρουσιάσεις Java με το Aspose.Slides
 
 ## Εισαγωγή
@@ -130,11 +125,3 @@ System.out.println("Real External Hyperlink : " + realExternalHyperlink);
 - **Δωρεάν δοκιμή:** https://releases.aspose.com/slides/java/
 - **Προσωρινή Άδεια:** https://purchase.aspose.com/temporary-license/
 - **Υποστήριξη:** https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-megfelelőségű konvertálás Java Slides-ben
-
 
 ## Bevezetés a PDF-be konvertálás megfelelőségébe Java Slides-ben
 
@@ -122,11 +115,3 @@ Igen, általában érvényes Aspose.Slides for Java licencre van szükség a spe
 ## Hol találok további információt az Aspose.Slides Java és PDF megfelelőségéről?
 
 Az Aspose.Slides Java-verziójával és funkcióival, beleértve a PDF-megfelelőségi beállításokat is, kapcsolatos részletesebb információkért tekintse meg a dokumentációt a következő címen: [Aspose.Slides Java API-referenciához](https://reference.aspose.com/slides/java/)Ezenkívül kódpéldákat és oktatóanyagokat is böngészhetsz, hogy tovább bővítsd a könyvtárral kapcsolatos ismereteidet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

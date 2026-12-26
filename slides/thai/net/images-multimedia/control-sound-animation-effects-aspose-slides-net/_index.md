@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการควบคุมเสียงในแอนิเมชั่น PowerPoint ด้วย Aspose.Slides .NET
 
 ยินดีต้อนรับสู่คู่มือที่ครอบคลุมเกี่ยวกับการควบคุมเสียงในเอฟเฟกต์แอนิเมชันโดยใช้ Aspose.Slides .NET หากคุณเคยประสบปัญหาเกี่ยวกับเสียงที่ทับซ้อนกันซึ่งทำให้แอนิเมชันของคุณมีประสิทธิภาพน้อยลง บทช่วยสอนนี้เหมาะสำหรับคุณ เราจะมาสำรวจว่าการควบคุมเสียงในเอฟเฟกต์แอนิเมชันนั้นทำได้อย่างไร `StopPreviousSound` คุณสมบัตินี้สามารถรับประกันการเปลี่ยนผ่านเสียงระหว่างสไลด์ได้อย่างราบรื่น
@@ -158,11 +153,3 @@ pres.Save(outPath, SaveFormat.Pptx);
 - **ทดลองใช้งานฟรี**- [ดาวน์โหลดเวอร์ชันทดลองใช้](https://releases.aspose.com/slides/net/)
 - **ใบอนุญาตชั่วคราว**- [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

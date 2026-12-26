@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Standaardteksttaal implementeren in Java-presentaties met Aspose.Slides
 
 ## Invoering
@@ -186,12 +181,3 @@ In deze tutorial heb je geleerd hoe je Aspose.Slides voor Java kunt gebruiken om
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Neem gerust contact met ons op als je vragen hebt of deel je ervaringen met Aspose.Slides in de reacties hieronder. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

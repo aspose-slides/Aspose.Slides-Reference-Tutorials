@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získání složek s písmy v PowerPointu pomocí Javy
 
 ## Zavedení
@@ -54,11 +48,3 @@ Ano, dočasné licence pro účely hodnocení můžete získat od [zde](https://
 Můžete navštívit fórum Aspose.Slides [zde](https://forum.aspose.com/c/slides/11) vyhledat podporu od komunity nebo týmu podpory Aspose.
 ### Kde mohu zakoupit Aspose.Slides pro Javu?
 Aspose.Slides pro Javu si můžete zakoupit na webových stránkách [zde](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

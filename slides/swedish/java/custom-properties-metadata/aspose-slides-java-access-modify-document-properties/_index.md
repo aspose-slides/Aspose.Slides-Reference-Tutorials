@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Åtkomst till och ändring av presentationsdokumentegenskaper med Aspose.Slides för Java
 
 Välkommen till den här detaljerade guiden om hur du använder Aspose.Slides för Java för att effektivt hantera dokumentegenskaper i presentationer. Den här handledningen är utformad för både erfarna utvecklare och nybörjare och ger dig de kunskaper som krävs för att utnyttja Aspose.Slides i dina projekt.
@@ -179,11 +174,3 @@ Du har nu bemästrat hur du kommer åt och ändrar dokumentegenskaper med hjälp
 - **Stöd:** [Aspose-forumet](https://forum.aspose.com/c/slides/11)
 
 Med den här guiden är du väl rustad för att hantera dokumentegenskaper i presentationer med Aspose.Slides för Java. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

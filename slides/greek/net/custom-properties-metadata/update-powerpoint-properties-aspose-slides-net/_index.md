@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ενημερώσετε τις ιδιότητες του PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -199,11 +194,3 @@ private static void UpdateByTemplate(string path, IDocumentProperties template) 
 - **Δωρεάν δοκιμή:** Δοκιμάστε το με το [Δωρεάν δοκιμή Aspose](https://releases.aspose.com/slides/net/)
 - **Προσωρινή Άδεια:** Ζητήστε ένα στο [Προσωρινή Άδεια Aspose](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ υποστήριξης:** Συμμετέχετε σε συζητήσεις στο [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

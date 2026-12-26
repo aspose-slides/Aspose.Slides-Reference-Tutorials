@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint diák elérése azonosító alapján az Aspose.Slides Java használatával: Átfogó útmutató
 
 ### Bevezetés
@@ -144,11 +139,3 @@ További információkért és forrásokért:
 - **Támogatási fórum**: [Aspose Slides támogatás](https://forum.aspose.com/c/slides/11)
 
 Ragadd magadhoz az Aspose.Slides for Java erejét, és egyszerűsítsd prezentációkezelési feladataidat még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

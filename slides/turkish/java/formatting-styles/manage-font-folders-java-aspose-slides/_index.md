@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Kullanarak Java'da Ana Font Yönetimi
 
 ## giriiş
@@ -183,11 +178,3 @@ C5: Fontların lisans anlaşmalarını yönetmez; kullanımınıza ve fontun lis
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides Java Referansı](https://reference.aspose.com/slides/java/)
 - **İndirmek**: [Son Sürümler](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

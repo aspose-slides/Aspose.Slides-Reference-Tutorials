@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen und fügen Sie einer Folie mit Aspose.Slides für Java eine Form hinzu
 
 ## Einführung
@@ -30,7 +25,6 @@ Um diesem Tutorial folgen zu können, benötigen Sie:
 ### Erforderliche Bibliotheken und Abhängigkeiten
 - **Aspose.Slides für Java** Bibliotheksversion 25.4 oder höher.
   
-
 ### Anforderungen für die Umgebungseinrichtung
 - JDK 16 ist auf Ihrem Computer installiert.
 
@@ -162,11 +156,3 @@ A5: Besuchen Sie die [Aspose.Slides Dokumentation](https://reference.aspose.com/
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Jetzt, da Sie über die Tools und das Wissen verfügen, ist es an der Zeit, Ihre dynamischen Präsentationen mit Aspose.Slides für Java zu erstellen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

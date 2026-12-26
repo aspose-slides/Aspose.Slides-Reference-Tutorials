@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Dosya Biçimi Bilgilerini Alın
-
 
 ## Java Slaytlarında Dosya Biçimi Bilgilerini Alma Girişi
 
@@ -121,11 +114,3 @@ Aspose.Slides for Java ticari bir kütüphanedir, ancak ücretsiz bir deneme sü
 ### Yardım için Aspose desteğine nasıl ulaşabilirim?
 
 Aspose desteğine web siteleri üzerinden ulaşabilirsiniz. Ürünlerini kullanırken karşılaşabileceğiniz herhangi bir soru veya sorunda size yardımcı olmak için özel destek kanalları sağlarlar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

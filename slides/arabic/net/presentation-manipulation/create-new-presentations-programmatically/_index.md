@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء عروض تقديمية جديدة برمجيًا
-
 
 إذا كنت ترغب في إنشاء عروض تقديمية برمجيًا باستخدام .NET، فإن Aspose.Slides for .NET أداة فعّالة تساعدك على إنجاز هذه المهمة بكفاءة. سيرشدك هذا الدليل خطوة بخطوة خلال عملية إنشاء عروض تقديمية جديدة باستخدام شفرة المصدر المُرفقة.
 
@@ -95,11 +88,3 @@ pres.Write("outAsposeSlides.ppt");
 
 4. ### هل يمكنني تجربة Aspose.Slides لـ .NET قبل الشراء؟
    نعم، يمكنك تنزيل نسخة تجريبية مجانية من Aspose.Slides لـ .NET [هنا](https://releases.aspose.com/). النسخة التجريبية لها حدود، لذا تأكد من أنها تلبي متطلباتك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 在 PowerPoint 中為文字方塊新增列
 ## 介紹
 在 PowerPoint 中將內容組織成形狀內的列可以顯著增強您的簡報。本教學將指導您使用 Aspose.Slides for .NET 為文字方塊新增列，從而提高美觀度和工作流程效率。
@@ -130,11 +125,3 @@ pres.Save(outPptxFileName, Aspose.Slides.Export.SaveFormat.Pptx);
 - [購買許可證](https://purchase.aspose.com/buy)
 - [免費試用和臨時許可證](https://releases.aspose.com/slides/net/)
 - [支援論壇](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

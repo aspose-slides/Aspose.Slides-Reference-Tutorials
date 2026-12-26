@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak ustawić niestandardowy format daty na osi kategorii w Aspose.Slides Java | Przewodnik po wizualizacji danych
 
 W dzisiejszym świecie opartym na danych, jasne przedstawianie informacji jest kluczowe dla podejmowania skutecznych decyzji. Podczas tworzenia wykresów przy użyciu Aspose.Slides dla Java, dostosowywanie formatu daty na osi kategorii może znacznie poprawić zarówno zrozumienie, jak i jakość prezentacji. Ten przewodnik przeprowadzi Cię przez ustawianie niestandardowego formatu daty w Aspose.Slides, aby poprawić atrakcyjność wizualną slajdów i przejrzystość danych.
@@ -187,11 +182,3 @@ Dostosowywanie formatów dat może być szczególnie przydatne w następujących
 - **Harmonogram projektu:** Podkreślenie konkretnych ram czasowych lub kamieni milowych.
 
 Dzięki temu przewodnikowi będziesz w stanie wzbogacić swoje prezentacje o precyzyjne i atrakcyjne wizualnie formaty dat, korzystając z Aspose.Slides for Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

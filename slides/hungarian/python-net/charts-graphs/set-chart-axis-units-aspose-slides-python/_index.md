@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diagram tengelyegységek beállítása PowerPointban az Aspose.Slides for Python használatával
 
 ## Bevezetés
@@ -142,11 +137,3 @@ Kísérletezzen különböző diagramtípusokkal és konfigurációkkal, hogy to
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Az Aspose.Slides Pythonhoz való felhasználásával PowerPoint-bemutatóidat egyéni diagramtengely-egységekkel gazdagíthatod, biztosítva, hogy adataid könnyen hozzáférhetőek és professzionálisak legyenek. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

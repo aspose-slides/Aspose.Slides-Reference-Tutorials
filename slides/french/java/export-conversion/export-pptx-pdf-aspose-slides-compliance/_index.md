@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment exporter un fichier PPTX au format PDF avec Aspose.Slides pour Java : conformité aux normes A1a, A1b et UA
 
 ## Introduction
@@ -226,11 +221,3 @@ A5 : Visitez le [Documentation Aspose.Slides](https://reference.aspose.com/slide
 - **Essai gratuit**: https://releases.aspose.com/slides/java/
 - **Permis temporaire**: https://purchase.aspose.com/temporary-license/
 - **Soutien**: https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

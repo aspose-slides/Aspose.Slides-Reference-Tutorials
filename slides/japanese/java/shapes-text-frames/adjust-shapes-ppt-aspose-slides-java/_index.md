@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用して PowerPoint の図形を調整する
 ## PowerPoint のカスタマイズ スキルをマスターしましょう!
 今日のデジタル環境において、インパクトのあるPowerPointプレゼンテーションを作成することは、プロフェッショナルにとっても研究者にとっても不可欠です。長方形や矢印などの図形をカスタマイズすることで、スライドの視覚的な魅力を大幅に高めることができます。しかし、これらの要素を手動で調整するのは面倒な場合があります。このガイドでは、Aspose.Slides for Javaを使用してPowerPointプレゼンテーション内の長方形や矢印の図形を簡単に調整する方法を説明します。これにより、カスタマイズプロセスを効率化し、プロフェッショナルな仕上がりを実現します。
@@ -160,11 +155,3 @@ demo pres.save(outFilePath, SaveFormat.Pptx);
 ### 次のステップ
 - 他の形状タイプや調整を試してみてください。
 - Aspose.Slides の機能を大規模なプロジェクトやシステムに統合します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

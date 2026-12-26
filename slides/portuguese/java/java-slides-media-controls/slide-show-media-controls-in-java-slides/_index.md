@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Controles de mídia de apresentação de slides em slides Java
-
 
 ## Introdução aos controles de mídia de apresentação de slides em slides Java
 
@@ -116,11 +109,3 @@ Para fazer com que um vídeo seja reproduzido automaticamente quando um slide ap
 ### Existe uma maneira de adicionar legendas ou legendas ocultas aos vídeos no Java Slides?
 
 Sim, você pode adicionar legendas ou legendas ocultas a vídeos no Java Slides adicionando molduras ou formas de texto ao slide que contém o vídeo. Você pode então sincronizar o texto com a reprodução do vídeo usando as configurações de tempo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

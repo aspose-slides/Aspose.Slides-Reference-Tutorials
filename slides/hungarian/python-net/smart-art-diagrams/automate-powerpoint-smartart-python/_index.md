@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint SmartArt létrehozásának és módosításának automatizálása Pythonnal az Aspose.Slides használatával
 ## Bevezetés
 Szeretnéd feljavítani PowerPoint prezentációidat a SmartArt grafikák automatizálásával? Ez az oktatóanyag végigvezet az Aspose.Slides for Python használatán, amely egy hatékony könyvtár, és leegyszerűsíti a Microsoft Office automatizálását. Az útmutató végére tudni fogod, hogyan adhatsz hozzá és módosíthatsz csomópontokat a SmartArt diagramokban könnyedén.
@@ -135,11 +130,3 @@ Az útmutató követésével megtanultad, hogyan automatizálhatod a SmartArt-gr
 - **Ingyenes próbaverzió:** [Aspose ingyenes próbaverziók](https://releases.aspose.com/slides/python-net/)
 - **Ideiglenes engedély:** [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás:** [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

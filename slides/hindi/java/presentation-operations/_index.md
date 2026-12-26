@@ -5,11 +5,6 @@
 "weight": 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Slides के साथ पावरपॉइंट फ़ाइल ऑपरेशन ट्यूटोरियल
 
 हमारे प्रेजेंटेशन ऑपरेशन ट्यूटोरियल जावा में प्रोग्रामेटिक रूप से पावरपॉइंट फ़ाइलों को संभालने के लिए व्यापक मार्गदर्शन प्रदान करते हैं। नई प्रेजेंटेशन बनाने, विभिन्न स्रोतों से मौजूदा फ़ाइलों को खोलने, विभिन्न प्रारूपों में सहेजने और लोकप्रिय प्रेजेंटेशन प्रकारों के बीच कनवर्ट करने का तरीका जानने के लिए इन चरण-दर-चरण मार्गदर्शिकाओं का पालन करें। इन व्यावहारिक ट्यूटोरियल में फ़ाइल रूपांतरण, प्रेजेंटेशन गुण प्रबंधन और जावा में मज़बूत पावरपॉइंट प्रोसेसिंग एप्लिकेशन बनाने के लिए अनुकूलन तकनीकों के लिए पूर्ण कोड उदाहरण शामिल हैं।
@@ -137,11 +132,3 @@ Aspose.Slides for Java का उपयोग करके प्रस्तु
 - [Java के लिए Aspose.Slides डाउनलोड करें](https://releases.aspose.com/slides/java/)
 - [निःशुल्क सहायता](https://forum.aspose.com/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

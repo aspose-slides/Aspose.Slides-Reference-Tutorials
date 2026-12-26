@@ -15,11 +15,6 @@ url: /el/java/animations-transitions/set-presentation-view-type-aspose-slides-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να Αλλάξετε την Προβολή Κύριου Διαφάνειας στο PowerPoint Προγραμματιστικά Χρησιμοποιώντας το Aspose.Slides για Java
 
 ## Εισαγωγή
@@ -208,11 +203,3 @@ presentation.save(outputPath, SaveFormat.Pptx);
 **Last Updated:** 2026-04-12  
 **Tested With:** Aspose.Slides 25.4 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

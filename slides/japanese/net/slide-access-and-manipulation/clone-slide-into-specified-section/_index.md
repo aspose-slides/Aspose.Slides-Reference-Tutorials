@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # プレゼンテーション内の指定されたセクションにスライドを複製する
-
 
 ダイナミックなプレゼンテーションの世界において、Aspose.Slides for .NET は開発者にとって信頼できるツールとして確固たる地位を築いています。魅力的なスライドショーの作成からスライド操作の自動化まで、Aspose.Slides for .NET はプレゼンテーションプロジェクトを効率化する強力なプラットフォームを提供します。このチュートリアルでは、プレゼンテーション内の特定のセクション内でスライドを複製するプロセスを詳しく解説します。このステップバイステップガイドは、前提条件の理解、名前空間のインポート、そしてプロセスをマスターするのに役立ちます。
 
@@ -117,11 +110,3 @@ Aspose.Slides for .NET を使えば、開発者はプレゼンテーションを
 ### 5. Aspose.Slides for .NET に関するヘルプとサポートはどこで受けられますか?
 
 ご質問や問題がある場合は、 [Aspose.Slides for .NET サポートフォーラム](https://forum.aspose.com/)コミュニティと専門家があなたの質問にお答えします。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

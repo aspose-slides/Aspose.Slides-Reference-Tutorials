@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u vormminiaturen in Java maakt met Aspose.Slides: een stapsgewijze handleiding
 
 Het maken van visuele weergaven van uw PowerPoint-dia's kan de toegankelijkheid en bruikbaarheid van uw presentatie verbeteren, vooral wanneer u miniaturen of voorvertoningen nodig hebt. Deze tutorial laat zien hoe u een miniatuurafbeelding van de weergave van een vorm in een PowerPoint-dia kunt genereren met behulp van de krachtige Aspose.Slides voor Java-bibliotheek.
@@ -164,11 +159,3 @@ Klaar om deze oplossing in uw projecten te implementeren? Probeer het vandaag no
 - [Informatie over gratis proefperiode](https://releases.aspose.com/slides/java/)
 - [Tijdelijke licentiegegevens](https://purchase.aspose.com/temporary-license/)
 - [Aspose.Slides Ondersteuningsforum](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

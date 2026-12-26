@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak načíst a aktualizovat tabulky PowerPointu pomocí Aspose.Slides v Javě
 
 ## Zavedení
@@ -181,11 +176,3 @@ Jste připraveni začít? Implementujte tato řešení ve svých projektech a uv
 - **Stáhnout Aspose.Slides**Získejte nejnovější verzi z [zde](https://releases.aspose.com/slides/java/).
 - **Nákup a licencování**Možnosti nákupu naleznete na [Nákup Aspose](https://purchase.aspose.com/buy)Pro začátek si pořiďte bezplatnou zkušební verzi nebo dočasnou licenci.
 - **Podpora**Potřebujete pomoc? Zapojte se do diskusí na [Fórum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra bildmanipulation och presentationssparande med Aspose.Slides Java
 
 ## Introduktion
@@ -213,11 +208,3 @@ För vidare utforskning:
 - **Gratis provperiod:** Testa funktioner med en gratis provperiod på [Aspose-utgåvor](https://releases.aspose.com/slides/java/).
 - **Tillfällig licens:** Hämta en utökad testversion från [Tillfällig licens](https://purchase.aspose.com/temporary-license/).
 - **Supportforum:** Delta i diskussionen på Asposes [supportforum](https://forum.aspose.com/) för eventuella frågor.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

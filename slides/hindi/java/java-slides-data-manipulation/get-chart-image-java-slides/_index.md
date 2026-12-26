@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में चार्ट छवि प्राप्त करें
-
 
 ## जावा स्लाइड्स में चार्ट इमेज प्राप्त करने का परिचय
 
@@ -100,11 +93,3 @@ Aspose.Slides for Java पावरपॉइंट प्रेजेंटे�
 ### क्या मैं चार्ट छवि को किसी भिन्न प्रारूप में सहेज सकता हूँ?
 
 निश्चित रूप से! आप चार्ट छवि को विभिन्न प्रारूपों में सहेज सकते हैं, जैसे कि JPEG या GIF, उपयुक्त फ़ाइल एक्सटेंशन निर्दिष्ट करके `ImageIO.write` तरीका।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

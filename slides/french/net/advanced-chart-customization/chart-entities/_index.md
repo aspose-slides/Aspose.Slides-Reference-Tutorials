@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer de superbes graphiques avec Aspose.Slides pour .NET
-
 
 Dans un monde où les données sont omniprésentes, une visualisation efficace est essentielle pour transmettre l'information à votre public. Aspose.Slides pour .NET est une bibliothèque puissante qui vous permet de créer des présentations et des diapositives époustouflantes, notamment des graphiques accrocheurs. Dans ce tutoriel, nous vous guiderons pas à pas dans la création de superbes graphiques avec Aspose.Slides pour .NET. Nous décomposerons chaque exemple en plusieurs étapes pour vous aider à comprendre et à implémenter les entités et le formatage des graphiques. Alors, c'est parti !
 
@@ -269,12 +262,3 @@ Si vous avez besoin d'un permis temporaire, vous pouvez en obtenir un auprès de
 ### 5. Existe-t-il une communauté ou un forum d'assistance pour Aspose.Slides pour .NET ?
 
 Oui, vous pouvez trouver la communauté et le forum d'assistance Aspose.Slides [ici](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

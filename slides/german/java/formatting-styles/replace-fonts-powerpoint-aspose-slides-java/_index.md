@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So ersetzen Sie Schriftarten in PowerPoint-Präsentationen mit Aspose.Slides Java
 
 ## Einführung
@@ -169,11 +164,3 @@ Wir empfehlen Ihnen, die Implementierung dieser Lösung in Ihren Projekten auszu
 - **Unterstützung**: https://forum.aspose.com/c/slides/11
 
 Bei Fragen oder für Hilfe können Sie sich jederzeit an das Aspose-Forum wenden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

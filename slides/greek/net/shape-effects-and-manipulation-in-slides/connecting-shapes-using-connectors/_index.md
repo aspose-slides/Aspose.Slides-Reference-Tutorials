@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - Συνδέστε σχήματα απρόσκοπτα στο .NET
 
 ## Εισαγωγή
@@ -85,11 +79,3 @@ input.Save(dataDir + "Connecting shapes using connectors_out.pptx", SaveFormat.P
 Εξερευνήστε την τεκμηρίωση του Aspose.Slides για μεθόδους προσαρμογής της εμφάνισης της γραμμής σύνδεσης, όπως το στυλ και το χρώμα της γραμμής.
 ### Υπάρχει κάποιο φόρουμ κοινότητας για την υποστήριξη του Aspose.Slides;
 Ναι, μπορείτε να βρείτε βοήθεια και να μοιραστείτε τις εμπειρίες σας στο [Φόρουμ Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

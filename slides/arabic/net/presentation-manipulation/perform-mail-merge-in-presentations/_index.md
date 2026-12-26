@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنفيذ دمج البريد في العروض التقديمية
 
 ## مقدمة
@@ -158,11 +152,3 @@ static void FillPlanFact(Presentation pres, DataRow row, DataTable planFactTable
 بالتأكيد! يمكنك الاستفادة من تجربة مجانية لبرنامج Aspose.Slides لـ .NET من [هنا](https://releases.aspose.com/).
 ## خاتمة
 في هذا البرنامج التعليمي، استكشفنا الإمكانات الرائعة لأداة Aspose.Slides لـ .NET في دمج البريد في العروض التقديمية. باتباع هذا الدليل المفصل، يمكنك إنشاء عروض تقديمية ديناميكية ومخصصة بسهولة. ارتقِ بتجربة تطوير .NET لديك مع Aspose.Slides لإنشاء عروض تقديمية سلسة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

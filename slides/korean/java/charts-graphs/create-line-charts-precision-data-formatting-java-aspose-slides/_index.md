@@ -59,11 +59,6 @@ url: /ko/java/charts-graphs/create-line-charts-precision-data-formatting-java-as
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java에서 정밀한 라인 차트를 위한 차트 데이터 레이블 서식 지정 방법
 
 ## 소개
@@ -235,11 +230,3 @@ A: 물론입니다 – 이 라이브러리는 일반적인 100행 데이터 세�
 - [Aspose.Slides for Java를 사용하여 기본 마커가 있는 라인 차트 만들기](/slides/java/charts-graphs/create-line-charts-aspose-slides-java/)
 - [Aspose.Slides를 사용하여 Java에서 차트 만들기 및 서식 지정: 종합 가이드](/slides/java/charts-graphs/create-format-charts-aspose-slides-java/)
 - [Aspose.Slides for Java를 사용하여 프레젠테이션에 차트 추가 및 구성 방법](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

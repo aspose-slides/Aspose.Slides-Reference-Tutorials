@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So konvertieren Sie PPT mit eingebetteten Schriftarten in HTML mit Aspose.Slides für Java
 
 ## Einführung
@@ -182,11 +177,3 @@ Bereit, es auszuprobieren? Implementieren Sie diese Lösung noch heute in Ihren 
 - **Herunterladen**: Holen Sie sich die neueste Version von [Aspose-Veröffentlichungen](https://releases.aspose.com/slides/java/).
 - **Kauf und Testversion**: Greifen Sie auf Kaufoptionen zu und starten Sie eine kostenlose Testversion unter [Aspose Kauf](https://purchase.aspose.com/buy) Und [Kostenlose Testversion](https://releases.aspose.com/slides/java/).
 - **Support-Forum**: Treten Sie der Aspose-Community bei, um Fragen zu stellen und Support zu erhalten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

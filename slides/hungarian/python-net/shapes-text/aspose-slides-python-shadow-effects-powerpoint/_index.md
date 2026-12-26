@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Árnyékeffektusok hozzáadása alakzatokhoz PowerPointban az Aspose.Slides Python használatával
 ## Bevezetés
 Dobd fel PowerPoint prezentációidat vizuálisan vonzó árnyékeffektusok alakzatokhoz való hozzáadásával a Python és a hatékony Aspose.Slides könyvtár segítségével. Ez az oktatóanyag végigvezet a dinamikus árnyékok programozott alkalmazásán, amivel javíthatod az esztétikát és a felhasználói élményt is.
@@ -109,11 +104,3 @@ Mentse el a prezentációt egy fájlba a megadott kimeneti könyvtárban:
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/text_ShadowEffects_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

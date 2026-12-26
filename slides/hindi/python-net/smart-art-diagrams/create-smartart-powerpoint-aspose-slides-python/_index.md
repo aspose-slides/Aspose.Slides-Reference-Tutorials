@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में स्मार्टआर्ट बनाएं
 ## परिचय
 पायथन के लिए Aspose.Slides का उपयोग करके आकर्षक स्मार्टआर्ट ग्राफ़िक्स जोड़कर अपने पावरपॉइंट प्रेजेंटेशन को बेहतर बनाएँ। यह व्यापक गाइड आपको स्मार्टआर्ट आकृतियों को बनाने और अनुकूलित करने के बारे में बताएगी, जो व्यवसाय या शैक्षिक प्रस्तुतियों के लिए एकदम सही है।
@@ -110,11 +105,3 @@ def create_smart_art_shape():
 - **मुफ्त परीक्षण**यहां उपलब्ध निःशुल्क परीक्षण के साथ क्षमताओं को आज़माएं [एस्पोज रिलीज](https://releases.aspose.com/slides/python-net/).
 - **अस्थायी लाइसेंस**: अस्थायी लाइसेंस के लिए आवेदन करें [खरीदें Aspose](https://purchase.aspose.com/temporary-license/).
 - **सहायता**: चर्चा में शामिल हों और मदद लें [एस्पोज फोरम](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

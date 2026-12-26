@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie przesunięcia rozciągania w celu wypełnienia obrazem w prezentacjach programu PowerPoint
 
 ## Wstęp
@@ -79,11 +73,3 @@ Odwiedź [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) o wsparcie 
 Odnieś się do [dokumentacja](https://reference.aspose.com/slides/net/) Aby uzyskać szczegółowe informacje.
 ### Czy mogę kupić Aspose.Slides dla platformy .NET?
 Tak, możesz kupić produkt [Tutaj](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

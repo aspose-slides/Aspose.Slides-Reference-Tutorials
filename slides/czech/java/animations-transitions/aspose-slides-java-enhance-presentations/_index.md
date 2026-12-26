@@ -70,10 +70,6 @@ url: /cs/java/animations-transitions/aspose-slides-java-enhance-presentations/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nakreslit rámeček kolem textu a vytvořit tabulky v PowerPointu s Aspose.Slides pro Java
 
 ## Úvod
@@ -315,10 +311,3 @@ A: API streamuje data a uvolňuje zdroje při volání `pres.dispose()`, což po
 - [Aspose.Slides pro Java: Ovládání tabulek PPTX a manipulace s textem v prezentacích PowerPoint](/slides/java/tables/aspose-slides-java-pptx-table-text-manipulation-guide/)
 - [Jak vytvořit dynamické textové rámečky v PowerPointu pomocí Aspose.Slides pro Java](/slides/java/shapes-text-frames/dynamic-text-frames-powerpoint-aspose-slides-java/)
 - [Přidání sloupců do textového rámce pomocí Aspose.Slides pro Java](/slides/java/java-powerpoint-text-box-manipulation/add-columns-in-text-frame/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

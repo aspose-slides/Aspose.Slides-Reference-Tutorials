@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bemästra After-Animation-effekter i PowerPoint med Aspose.Slides
 
 ## Introduktion
@@ -95,11 +89,3 @@ Se dokumentationen [här](https://reference.aspose.com/slides/net/) för detalje
 Aspose.Slides stöder olika format, inklusive PPTX, PPT, PDF med flera. Se dokumentationen för en fullständig lista.
 ### Var kan jag få support eller ställa frågor relaterade till Aspose.Slides?
 Besök [Aspose.Slides-forum](https://forum.aspose.com/c/slides/11) för stöd och samverkan i samhället.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bagan PowerPoint yang Disesuaikan dalam .NET Menggunakan Aspose.Slides
 
 ## Perkenalan
@@ -226,11 +221,3 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara menyempurnakan present
 
 5. **Apa saja pilihan lisensi untuk menggunakan Aspose.Slides dalam proyek komersial?**
    - Anda dapat memulai dengan uji coba gratis atau lisensi sementara dan membeli lisensi penuh untuk penggunaan komersial.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

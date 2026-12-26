@@ -60,11 +60,6 @@ url: /cs/java/charts-graphs/create-line-charts-precision-data-formatting-java-as
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak formátovat popisky dat v grafech pro přesné čárové grafy v Javě
 
 ## Úvod
@@ -240,12 +235,3 @@ Nyní máte kompletní **java line chart example**, který přesně formátuje p
 - [Vytvořit čárové grafy s výchozími značkami pomocí Aspose.Slides for Java](/slides/java/charts-graphs/create-line-charts-aspose-slides-java/)
 - [Vytvořit a formátovat grafy v Javě pomocí Aspose.Slides: komplexní průvodce](/slides/java/charts-graphs/create-format-charts-aspose-slides-java/)
 - [Jak přidat a konfigurovat grafy v prezentacích pomocí Aspose.Slides for Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

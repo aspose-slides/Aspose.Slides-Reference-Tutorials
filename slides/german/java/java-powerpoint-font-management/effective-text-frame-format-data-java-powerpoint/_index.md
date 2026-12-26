@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Effektive Textrahmenformatdaten in Java PowerPoint
 
 ## Einführung
@@ -80,11 +74,3 @@ Tatsächlich unterstützt Aspose.Slides für Java den Export von Präsentationen
 Ja, Sie können mit Aspose.Slides für Java Animationen auf Textrahmen und andere Elemente in Ihren PowerPoint-Präsentationen anwenden.
 ### Gibt es technischen Support für Aspose.Slides für Java?
 Ja, technischer Support für Aspose.Slides für Java ist verfügbar über die [Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

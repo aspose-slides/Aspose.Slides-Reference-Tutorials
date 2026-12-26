@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Клонирование мастер-фигур в PowerPoint с использованием Aspose.Slides для .NET: руководство разработчика
 
 ## Введение
@@ -193,11 +188,3 @@ srcPres.Save(dataDir + "CloneShape_out.pptx", SaveFormat.Pptx);
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/slides/11)
 
 Теперь, когда вы вооружены этими знаниями, приступайте к клонированию фигур в своих презентациях PowerPoint, как настоящий профессионал!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.Slides v Javě: Přidávání a skrytí tvarů v prezentacích
 
 Chcete vylepšit své prezentace v PowerPointu přidáním dynamických tvarů nebo programově ovládat jejich viditelnost? Tento tutoriál vás provede používáním Aspose.Slides pro Javu, robustní knihovny určené pro snadné vytváření a manipulaci se soubory PowerPointu. Ať už automatizujete vytváření snímků nebo upravujete viditelnost obsahu, zvládnutí těchto dovedností může výrazně zefektivnit váš pracovní postup.
@@ -189,11 +184,3 @@ Zkuste tyto techniky implementovat ve svých projektech ještě dnes!
 - **Podpora**: [Fóra Aspose](https://forum.aspose.com/c/slides/11)
 
 Vydejte se na cestu k zvládnutí Aspose.Slides pro Javu ještě dnes a transformujte způsob, jakým pracujete s obsahem prezentací!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

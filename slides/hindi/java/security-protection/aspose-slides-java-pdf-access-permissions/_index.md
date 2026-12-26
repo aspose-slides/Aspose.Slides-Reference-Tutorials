@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Slides के साथ PDF को कैसे सुरक्षित करें: एक एक्सेस अनुमति गाइड
 
 ## परिचय
@@ -164,11 +159,3 @@ try {
 - **निःशुल्क परीक्षण और अस्थायी लाइसेंस**: [Java के लिए Aspose.Slides आज़माएँ](https://releases.aspose.com/slides/java/)
 
 आज ही Aspose.Slides for Java का उपयोग करके आत्मविश्वास के साथ अपनी PDF सुरक्षित करना शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

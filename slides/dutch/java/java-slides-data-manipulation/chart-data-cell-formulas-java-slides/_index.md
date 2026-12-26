@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formules voor diagramgegevenscellen in Java-dia's
-
 
 ## Inleiding tot formules voor diagramgegevenscellen in Aspose.Slides voor Java
 
@@ -130,11 +123,3 @@ Ja, u kunt verschillende typen formules gebruiken in formules voor gegevenscelle
 ### Hoe verander ik het grafiektype?
 
 U kunt het grafiektype wijzigen met behulp van de `setChartType` methode op de `IChart` object en het gewenste specificeren `ChartType`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Slides لـ Java: إنشاء عروض تقديمية ديناميكية
 
 ## مقدمة
@@ -175,11 +170,3 @@ public class SavePresentation {
 - **التوثيق**:تعمق أكثر في الميزات في [توثيق Aspose.Slides](https://reference.aspose.com/slides/java/)
 - **تحميل**:احصل على أحدث إصدار من [إصدارات Aspose.Slides لـ Java](https://releases.aspose.com/slides/java/)
 - **شراء**:استكشف خيارات الشراء في [شراء Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

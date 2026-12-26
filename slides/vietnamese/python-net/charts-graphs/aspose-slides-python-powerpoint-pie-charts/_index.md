@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo biểu đồ hình tròn PowerPoint với Aspose.Slides cho Python
 
 **Loại:** Biểu đồ & Đồ thị
@@ -211,11 +206,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tạo biểu 
 - "Aspose.Slides cho Python"
 - "Biểu đồ hình tròn PowerPoint"
 - "Biểu đồ PowerPoint Python"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

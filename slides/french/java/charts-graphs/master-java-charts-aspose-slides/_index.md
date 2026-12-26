@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la création et la gestion de graphiques dans les présentations Java avec Aspose.Slides
 
 **Introduction**
@@ -200,11 +195,3 @@ A4 : Utilisez des structures de données efficaces, minimisez la création d’
 
 **Q5 : Où puis-je trouver d’autres exemples d’utilisation d’Aspose.Slides pour Java ?**
 A5 : Le [Documentation Aspose](https://reference.aspose.com/slides/java) propose des guides et des exemples complets.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

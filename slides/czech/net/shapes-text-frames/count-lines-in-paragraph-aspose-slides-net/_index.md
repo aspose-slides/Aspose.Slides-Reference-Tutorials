@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak počítat řádky v odstavcích pomocí Aspose.Slides .NET
 
 ## Zavedení
@@ -161,11 +156,3 @@ Jste připraveni ponořit se hlouběji? Zkuste toto řešení implementovat ve s
 - [Informace o bezplatné zkušební verzi](https://releases.aspose.com/slides/net/)
 - [Stránka s dočasnou licencí](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

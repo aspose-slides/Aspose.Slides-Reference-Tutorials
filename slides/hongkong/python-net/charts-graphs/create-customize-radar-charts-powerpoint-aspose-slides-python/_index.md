@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 在 PowerPoint 中建立和自訂雷達圖
 
 ## 介紹
@@ -248,11 +243,3 @@ with Presentation() as pres:
 ### 結論
 
 透過遵循本指南，您已經學習如何使用 Aspose.Slides for Python 在 PowerPoint 中建立、設定和自訂雷達圖。這些技能將幫助您更有效地呈現複雜數據，使您的簡報更具吸引力和資訊量。如需更多自訂選項，請探索 [Aspose.Slides 文檔](https://docs。aspose.com/slides/python/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

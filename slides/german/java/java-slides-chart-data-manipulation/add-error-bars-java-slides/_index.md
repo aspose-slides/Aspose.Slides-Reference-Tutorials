@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fehlerbalken in Java-Folien hinzufügen
-
 
 ## Einführung in das Hinzufügen von Fehlerbalken in Java-Folien mit Aspose.Slides
 
@@ -136,11 +129,3 @@ Sie können die Position und die Abmessungen des Diagramms steuern, indem Sie di
 ### Wo finde ich weitere Informationen zu Aspose.Slides für Java?
 
 Weitere Informationen finden Sie im [Aspose.Slides für Java-Dokumentation](https://reference.aspose.com/slides/java/) für detaillierte Informationen zur Bibliotheksnutzung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

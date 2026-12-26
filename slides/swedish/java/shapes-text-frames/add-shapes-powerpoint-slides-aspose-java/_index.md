@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar och lägger till en form till en bild med hjälp av Aspose.Slides för Java
 
 ## Introduktion
@@ -30,7 +25,6 @@ För att följa den här handledningen behöver du:
 ### Obligatoriska bibliotek och beroenden
 - **Aspose.Slides för Java** biblioteksversion 25.4 eller senare.
   
-
 ### Krav för miljöinstallation
 - JDK 16 installerat på din maskin.
 
@@ -162,11 +156,3 @@ A5: Besök [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/jav
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/slides/11)
 
 Nu när du har verktygen och kunskapen är det dags att skapa dina dynamiska presentationer med Aspose.Slides för Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

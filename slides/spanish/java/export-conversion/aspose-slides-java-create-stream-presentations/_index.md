@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando la creación y transmisión de presentaciones con Aspose.Slides Java
 
 ## Introducción
@@ -167,11 +162,3 @@ R: Por supuesto. Puedes transmitir la presentación directamente a una red o a u
 ## Recursos
 Para mayor exploración y soporte:
 - **Documentación:** [Referencia de Aspose.Slides para Java](https://reference.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

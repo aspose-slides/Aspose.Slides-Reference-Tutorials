@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint'te SmartArt Düğümünden Metin Alma
 
 ## giriiş
@@ -74,11 +68,3 @@ Evet, Aspose.Slides for Java ticari olarak kullanılabilir. Lisans satın alabil
 Evet, Aspose.Slides for Java'nın ücretsiz deneme sürümünü edinebilirsiniz [Burada](https://releases.aspose.com/).
 ### Aspose.Slides for Java desteğini nerede bulabilirim?
 Teknik yardım ve toplum desteği için şu adresi ziyaret edin: [Aspose.Slides forumu](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

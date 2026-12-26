@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แอนิเมชั่นแผนภูมิอันทรงพลังด้วย Aspose.Slides สำหรับ .NET
-
 
 ในโลกแห่งการนำเสนอ แอนิเมชั่นสามารถทำให้เนื้อหาของคุณมีชีวิตชีวาได้ โดยเฉพาะอย่างยิ่งเมื่อต้องจัดการกับแผนภูมิ Aspose.Slides สำหรับ .NET นำเสนอฟีเจอร์อันทรงพลังมากมายที่ช่วยให้คุณสร้างแอนิเมชั่นอันน่าทึ่งสำหรับแผนภูมิของคุณได้ ในคู่มือทีละขั้นตอนนี้ เราจะแนะนำคุณเกี่ยวกับกระบวนการสร้างแอนิเมชั่นองค์ประกอบหมวดหมู่ในแผนภูมิโดยใช้ Aspose.Slides สำหรับ .NET
 
@@ -131,12 +124,3 @@ Aspose.Slides สำหรับ .NET ได้รับการออกแบ
 
 ### 5. มีฟอรัมชุมชนสำหรับการรองรับ Aspose.Slides สำหรับการ .NET หรือไม่
 ใช่ คุณสามารถค้นหาฟอรัมชุมชนที่ให้การสนับสนุนสำหรับ Aspose.Slides สำหรับ .NET ได้ [ที่นี่](https://forum-aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

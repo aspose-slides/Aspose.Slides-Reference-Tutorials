@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # JavaでAspose.Slidesを使用してSmartArtを作成し、サムネイルを抽出する方法
 
 ビジネスレポートを作成する場合でも、教育用のスライドショーを作成する場合でも、視覚的に魅力的なプレゼンテーションを作成することは非常に重要です。プレゼンテーションをより魅力的にする方法の一つは、SmartArtグラフィックを使用して情報を効果的に伝えることです。このチュートリアルでは、Aspose.Slides for Javaを使用して、プレゼンテーションにSmartArt図形を作成し、その子ノートからサムネイルを抽出する方法について説明します。
@@ -166,11 +161,3 @@ Aspose.Slides for Java を使用してプレゼンテーションに SmartArt �
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for Java を試して、プレゼンテーションの可能性を最大限に引き出しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

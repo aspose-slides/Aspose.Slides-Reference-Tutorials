@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment faire pivoter les titres des axes d'un graphique dans PowerPoint avec Aspose.Slides pour Java : guide étape par étape
 ## Introduction
 Vous avez des difficultés avec l'orientation des titres des axes de vos graphiques dans vos présentations PowerPoint ? La rotation des titres des axes peut améliorer considérablement la lisibilité et l'esthétique de votre présentation. Dans ce tutoriel, nous allons découvrir comment définir l'angle de rotation des titres des axes de vos graphiques avec Aspose.Slides pour Java, vous offrant ainsi un contrôle précis sur vos graphiques PowerPoint.
@@ -117,11 +112,3 @@ Dans ce tutoriel, nous avons expliqué comment faire pivoter les titres des axes
 - [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
 Nous espérons que ce guide vous aidera à maîtriser l'art de faire pivoter les titres des axes de graphiques dans PowerPoint avec Aspose.Slides pour Java. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

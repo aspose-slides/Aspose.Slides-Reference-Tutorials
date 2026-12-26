@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rész pozíciókoordinátáinak lekérése Java diákban
-
 
 ## Bevezetés a Java diák pozíciókoordinátáinak lekéréséhez
 
@@ -128,11 +121,3 @@ Igen, az Aspose.Slides for Java számos PowerPoint fájlformátumot támogat, be
 ### Hogyan kaphatok további támogatást vagy segítséget az Aspose.Slides for Java-val kapcsolatban?
 
 További támogatást és forrásokat az Aspose weboldalán érhet el. Fórumokat, dokumentációt és prémium támogatási lehetőségeket kínálnak a felhasználók számára.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

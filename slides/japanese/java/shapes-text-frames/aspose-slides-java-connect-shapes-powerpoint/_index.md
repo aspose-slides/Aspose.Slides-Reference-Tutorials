@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java をマスターする: PowerPoint で図形を接続する
 
 **導入**
@@ -156,11 +151,3 @@ A5: ファイル パスが正しいことを確認し、保存操作中に権限
 - **無料トライアル**無料トライアルから始めましょう [Aspose ダウンロード](https://releases。aspose.com/slides/java/).
 - **一時ライセンス**申請はこちら [このリンク](https://purchase。aspose.com/temporary-license/).
 - **サポート**コミュニティから助けを得る [Asposeフォーラム](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

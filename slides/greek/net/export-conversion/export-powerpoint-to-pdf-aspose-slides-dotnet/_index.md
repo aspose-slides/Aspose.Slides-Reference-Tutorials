@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξαγωγή PowerPoint σε PDF με το Aspose.Slides για .NET: Ένας ολοκληρωμένος οδηγός συμμόρφωσης
 
 ## Εισαγωγή
@@ -168,11 +163,3 @@ presentation.Save(outPath, SaveFormat.Pdf, pdfOptions);
 - **Φόρουμ υποστήριξης:** [Υποστήριξη Aspose](https://forum.aspose.com/c/slides/11)
 
 Είστε έτοιμοι να αναβαθμίσετε τις δεξιότητές σας στην επεξεργασία εγγράφων; Δοκιμάστε να εφαρμόσετε αυτήν τη λύση σήμερα και δείτε πώς μπορεί να βελτιώσει τις δυνατότητες συμμόρφωσης του έργου σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

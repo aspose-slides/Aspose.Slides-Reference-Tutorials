@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να κλωνοποιήσετε διαφάνειες PowerPoint χρησιμοποιώντας το Aspose.Slides για Python: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -171,11 +166,3 @@ def insert_cloned_slide(προορισμός, πηγή, ευρετήριο):
 - **Υποστήριξη**: [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11) 
 
 Ακολουθώντας αυτόν τον οδηγό, είστε πλήρως εξοπλισμένοι για να αξιοποιήσετε τη δύναμη του Aspose.Slides για Python στις εργασίες διαχείρισης παρουσιάσεών σας. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

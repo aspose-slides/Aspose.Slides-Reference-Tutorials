@@ -70,10 +70,6 @@ url: /tr/java/animations-transitions/aspose-slides-java-enhance-presentations/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te Aspose.Slides for Java ile metin etrafına çerçeve çizme ve tablolar oluşturma
 
 ## Giriş
@@ -309,17 +305,8 @@ C: API veri akışı sağlar ve `pres.dispose()` çağrıldığında kaynakları
 **Test Edilen:** Aspose.Slides for Java 25.4 (jdk16)  
 **Yazar:** Aspose  
 
-
-
 ## İlgili öğreticiler
 
 - [Aspose.Slides for Java: PowerPoint Sunumlarında PPTX Tablo ve Metin Manipülasyonunda Uzmanlaşma](/slides/java/tables/aspose-slides-java-pptx-table-text-manipulation-guide/)
 - [Aspose.Slides for Java Kullanarak PowerPoint'te Dinamik Metin Çerçeveleri Oluşturma](/slides/java/shapes-text-frames/dynamic-text-frames-powerpoint-aspose-slides-java/)
 - [Aspose.Slides for Java ile Metin Çerçevesine Sütun Ekleme](/slides/java/java-powerpoint-text-box-manipulation/add-columns-in-text-frame/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

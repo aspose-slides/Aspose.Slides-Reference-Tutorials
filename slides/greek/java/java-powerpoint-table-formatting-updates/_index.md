@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μορφοποίηση και ενημερώσεις πινάκων Java PowerPoint
-
 
 ## Εισαγωγή
 
@@ -44,11 +37,3 @@
 Μάθετε πώς να μορφοποιείτε κείμενο μέσα σε γραμμές πίνακα στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Java. Βελτιώστε τις παρουσιάσεις σας με τον οδηγό μας βήμα προς βήμα.
 ### [Ενημέρωση υπάρχοντος πίνακα στο PowerPoint χρησιμοποιώντας Java](./update-existing-table-powerpoint-java/)
 Μάθετε πώς να ενημερώνετε υπάρχοντες πίνακες στο PowerPoint χρησιμοποιώντας Java με το Aspose.Slides. Περιλαμβάνονται αναλυτικός οδηγός, λεπτομερείς οδηγίες και συχνές ερωτήσεις.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

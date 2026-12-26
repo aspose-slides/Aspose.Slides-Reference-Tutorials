@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animeer grafiekreeksen met Aspose.Slides voor .NET
-
 
 Wil je je presentaties wat meer pit geven met geanimeerde grafieken? Aspose.Slides voor .NET brengt je grafieken tot leven. In deze stapsgewijze handleiding laten we je zien hoe je series in een grafiek animeert met Aspose.Slides voor .NET. Maar voordat we in actie komen, bespreken we eerst de vereisten.
 
@@ -31,7 +24,6 @@ Zorg ervoor dat je de Aspose.Slides voor .NET-bibliotheek hebt geïnstalleerd. A
 Maak een PowerPoint-presentatie (PPTX) met een bestaande grafiek die u wilt animeren.
 
 Nu we de vereisten hebben besproken, kunnen we het proces opsplitsen in een reeks stappen om de grafiekserie te animeren.
-
 
 ## Stap 1: Importeer de benodigde naamruimten
 
@@ -117,11 +109,3 @@ Ja, u kunt de bibliotheek uitproberen met een gratis proefperiode van de [Aspose
 
 ### Waar kan ik een licentie voor Aspose.Slides voor .NET kopen?
 U kunt een licentie voor Aspose.Slides voor .NET aanschaffen via de aankooppagina [hier](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

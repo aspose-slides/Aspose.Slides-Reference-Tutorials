@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Προσαρμογή γραφημάτων Master PowerPoint με το Aspose.Slides για Python: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -178,11 +173,3 @@ def save_presentation():
    - Χρήση `pip install aspose.slides` για να το προσθέσετε στο περιβάλλον σας.
 2. **Μπορώ να χρησιμοποιήσω αυτήν τη βιβλιοθήκη με άλλους τύπους γραφημάτων;**
    - Ναι, το Aspose.Slides υποστηρίζει διάφορους τύπους γραφημάτων. Ανατρέξτε στην τεκμηρίωση για περισσότερες λεπτομέρειες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

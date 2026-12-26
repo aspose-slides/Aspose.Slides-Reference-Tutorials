@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Egyedi HTML fejléc és betűtípus beágyazása Java-ban az Aspose.Slides segítségével
 
 ## Bevezetés
@@ -184,11 +179,3 @@ Az Aspose.Slides funkcióinak további felfedezéséhez érdemes áttanulmányoz
    - Igen, az Aspose biztosít könyvtárakat .NET, C++, PHP, Python, Android, Node.js és egyebekhez.
 4. **Mi van, ha a betűtípusok nem jelennek meg megfelelően a konvertálás után?**
    - Győződjön meg arról, hogy a betűtípusfájlok elérhetők és megfelelően hivatkoznak rájuk.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

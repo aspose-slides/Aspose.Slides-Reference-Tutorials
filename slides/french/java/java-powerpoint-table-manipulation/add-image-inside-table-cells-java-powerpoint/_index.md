@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter une image dans les cellules d'un tableau dans Java PowerPoint
 
 ## Introduction
@@ -112,11 +106,3 @@ Aspose.Slides prend en charge divers formats d'image, notamment JPEG, PNG, BMP, 
 Vous pouvez vous référer à la [documentation](https://reference.aspose.com/slides/java/) pour des informations plus détaillées et des exemples.
 ### Comment puis-je acheter Aspose.Slides pour Java ?
 Vous pouvez l'acheter auprès du [Site Web d'Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

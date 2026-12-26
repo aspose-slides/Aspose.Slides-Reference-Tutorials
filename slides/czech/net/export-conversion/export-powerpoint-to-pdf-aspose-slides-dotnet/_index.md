@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Export PowerPointu do PDF pomocí Aspose.Slides pro .NET: Komplexní průvodce dodržováním předpisů
 
 ## Zavedení
@@ -168,11 +163,3 @@ Během vývoje se ujistěte, že cesty jsou absolutní, a zkontrolujte, zda se n
 - **Fórum podpory:** [Podpora Aspose](https://forum.aspose.com/c/slides/11)
 
 Jste připraveni posunout své dovednosti v oblasti zpracování dokumentů na další úroveň? Zkuste implementovat toto řešení ještě dnes a uvidíte, jak může zlepšit možnosti vašeho projektu v oblasti dodržování předpisů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

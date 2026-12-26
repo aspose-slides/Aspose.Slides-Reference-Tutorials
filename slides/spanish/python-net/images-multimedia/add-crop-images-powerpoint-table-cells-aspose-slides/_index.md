@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Agregar y recortar imágenes en celdas de PowerPoint con Aspose.Slides para Python
 
 ## Introducción
@@ -152,11 +147,3 @@ Ya dominas la adición y el recorte de imágenes dentro de las celdas de una tab
 - [Obtenga una prueba gratuita](https://releases.aspose.com/slides/python-net/)
 - [Información sobre la licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

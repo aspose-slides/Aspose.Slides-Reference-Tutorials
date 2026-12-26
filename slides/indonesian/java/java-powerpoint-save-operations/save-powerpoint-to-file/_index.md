@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan PowerPoint ke File
 
 ## Perkenalan
@@ -72,11 +66,3 @@ Tentu saja! Aspose.Slides untuk Java menawarkan dukungan ekstensif untuk mengeks
 Ya, Anda dapat secara dinamis menambahkan animasi, transisi, dan efek visual lainnya ke slide menggunakan fitur-fitur kaya yang disediakan oleh Aspose.Slides untuk Java.
 ### Di mana saya bisa mendapatkan bantuan atau dukungan jika saya mengalami masalah dengan Aspose.Slides untuk Java?
 Jika Anda memiliki pertanyaan atau mengalami masalah saat menggunakan Aspose.Slides untuk Java, Anda dapat mencari bantuan dari forum komunitas [Di Sini](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

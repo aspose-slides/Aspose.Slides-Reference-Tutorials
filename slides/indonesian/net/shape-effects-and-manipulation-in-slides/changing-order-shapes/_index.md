@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membentuk Ulang Slide Presentasi dengan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -78,11 +72,3 @@ A: Ya, Anda dapat menjelajahi fitur-fiturnya dengan [uji coba gratis](https://re
 A: Kunjungi [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) untuk mendapatkan dukungan dan terlibat dengan komunitas.
 ### T: Bagaimana cara memperoleh lisensi sementara untuk Aspose.Slides for .NET?
 A: Anda bisa memperoleh [lisensi sementara](https://purchase.aspose.com/temporary-license/) untuk tujuan evaluasi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

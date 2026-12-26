@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET PowerPoint automatizálás elsajátítása: Betöltés és animálás az Aspose.Slides segítségével
 
 ## Bevezetés
@@ -161,11 +156,3 @@ A5: Fedezze fel a hivatalos oldalt [Aspose.Slides dokumentáció](https://refere
 - **Támogatás**: [Aspose fórum diákhoz](https://forum.aspose.com/c/slides/11)
 
 Kellemes automatizálást! Fedezd fel az Aspose.Slides lehetőségeit, és keltsd életre prezentációidat programozottan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

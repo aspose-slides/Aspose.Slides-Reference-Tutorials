@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak Slayt Notlarından Küçük Resim Görüntüleri Oluşturun
 ## giriiş
 Slayt notları gibi ayrıntılı bilgilere küçük resim biçiminde ihtiyaç duyduğunuzda sunumlardan görsel içerik oluşturmak esastır. Bu kapsamlı kılavuz, sunum yönetimi görevlerini basitleştiren güçlü bir kütüphane olan Aspose.Slides for .NET kullanarak slayt notlarının küçük resim görüntülerinin nasıl oluşturulacağını gösterecektir.
@@ -118,11 +113,3 @@ Becerilerinizi geliştirmeye devam etmek için, [Aspose belgeleri](https://refer
 - [Ücretsiz Deneme İndir](https://releases.aspose.com/slides/net/)
 - [Geçici Lisans Başvurusu](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

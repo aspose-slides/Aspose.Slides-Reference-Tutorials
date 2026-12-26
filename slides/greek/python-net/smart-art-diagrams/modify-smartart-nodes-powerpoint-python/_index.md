@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να τροποποιήσετε κόμβους SmartArt στο PowerPoint χρησιμοποιώντας το Aspose.Slides με Python
 
 ## Εισαγωγή
@@ -157,11 +152,3 @@ for shape in first_slide.shapes:
 - [Δωρεάν δοκιμαστική έκδοση](https://releases.aspose.com/slides/python-net/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

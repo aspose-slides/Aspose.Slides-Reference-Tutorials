@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPointでグループ図形を作成する
 
 ## 導入
@@ -83,11 +77,3 @@ Aspose.Slides for Java は、さまざまなバージョンと互換性のある
 Aspose.Slides for Java では、グループ シェイプに追加できるシェイプの数に厳密な制限はありません。
 ### Aspose.Slides for Java を使用してグループ図形にアニメーションを適用できますか?
 はい、Aspose.Slides for Java は、グループ図形にアニメーションを適用するための包括的なサポートを提供し、動的なプレゼンテーションを可能にします。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

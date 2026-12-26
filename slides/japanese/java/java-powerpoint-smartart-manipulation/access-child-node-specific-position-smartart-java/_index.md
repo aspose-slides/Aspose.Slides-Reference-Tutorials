@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SmartArt の特定の位置にある子ノードにアクセスする
 
 ## 導入
@@ -106,11 +100,3 @@ Aspose.Slidesは、リスト、プロセス、サイクル、階層など、さ�
 サポートを受けるには [Aspose コミュニティフォーラム](https://forum.aspose.com/c/slides/11) または、広範囲にわたる [ドキュメント](https://reference。aspose.com/slides/java/).
 ### Aspose.Slides for Java のフルライセンスを購入できますか?
 はい、フルライセンスを購入できます。 [購入ページ](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

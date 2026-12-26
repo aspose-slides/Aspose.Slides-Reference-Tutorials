@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa bỏ tính năng bảo vệ ghi trong Java Slides
-
 
 ## Giới thiệu về Xóa Bảo vệ Ghi trong Java Slides
 
@@ -116,11 +109,3 @@ Có, việc xóa bảo vệ ghi theo chương trình nên được thực hiện
 ### Tôi có thể tìm thêm thông tin về Aspose.Slides cho Java ở đâu?
 
 Bạn có thể tham khảo tài liệu về Aspose.Slides cho Java tại [đây](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

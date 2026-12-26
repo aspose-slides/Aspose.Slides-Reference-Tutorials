@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Alineación de texto maestro en tablas de PowerPoint con Aspose.Slides para .NET
 
 ## Introducción
@@ -178,11 +173,3 @@ En este tutorial, explicamos cómo alinear texto dentro de las celdas de una tab
 - **Foro de soporte**: [Ayuda de la comunidad de Aspose](https://forum.aspose.com/c/slides/11)
 
 Siguiendo esta guía, estarás en el camino correcto para dominar la alineación de texto en tablas de PowerPoint con Aspose.Slides para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

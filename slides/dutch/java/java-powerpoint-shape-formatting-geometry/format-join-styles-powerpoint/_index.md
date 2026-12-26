@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opmaakstijlen in PowerPoint
 
 ## Invoering
@@ -120,11 +114,3 @@ Ja, u kunt een gratis proefperiode krijgen van [hier](https://releases.aspose.co
 Lijnverbindingsstijlen verwijzen naar de vorm van de hoeken waar twee lijnen elkaar ontmoeten. Veelvoorkomende stijlen zijn verstek, afgeschuind en rond.
 ### Waar kan ik meer documentatie vinden over Aspose.Slides voor Java?
 Gedetailleerde documentatie vindt u hier [hier](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alakzateffektusok és manipuláció diákon
-
 
 ## Bevezetés
 
@@ -71,11 +64,3 @@ Tanuld meg, hogyan javíthatod a prezentációs diáidat az összekötővonalak 
 Fokozza prezentációs készségeit az Aspose.Slides segítségével, és tanulja meg, hogyan kapcsolhat össze alakzatokat összekötő elemekkel a prezentációs diákon. Emelje magasabb szintre vizuális történetmesélését még ma!
 ### [Alakzatok összekapcsolása a Connection Site használatával prezentációs diákon az Aspose.Slides segítségével](./connecting-shape-using-connection-site/)
 Fejleszd prezentációs készségeidet az Aspose.Slides prezentációs diákon található csatlakozópontok használatával, és tanuld meg, hogyan kapcsolhatsz össze alakzatokat. Kövesd részletes útmutatónkat és kódpéldáinkat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

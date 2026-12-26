@@ -12,11 +12,6 @@ url: /fr/java/charts-graphs/create-map-charts-powerpoint-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer des graphiques cartographiques dans PowerPoint avec Aspose.Slides pour Java
 
 ## Introduction
@@ -223,11 +218,3 @@ R : Utilisez `presentation.getProtectionManager().setPassword("yourPassword");
 **Dernière mise à jour :** 2026-03-26  
 **Testé avec :** Aspose.Slides for Java 25.4  
 **Auteur :** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحميل عروض PowerPoint التقديمية ومعالجتها وحفظها باستخدام Aspose.Slides Java
 
 في عالمنا الرقمي اليوم، يُعدّ إنشاء عروض تقديمية ديناميكية أمرًا بالغ الأهمية لرجال الأعمال والمعلمين ومنشئي المحتوى على حد سواء. قد يكون تحرير ملفات PowerPoint برمجيًا أمرًا شاقًا بدون الأدوات المناسبة. سيوضح لك هذا الدليل الشامل كيفية استخدام Aspose.Slides Java لتحميل عروض PowerPoint التقديمية ومعالجتها وحفظها بسلاسة.
@@ -171,11 +166,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/Reshape_out.pptx", SaveFormat.Pptx);
 - [نسخة تجريبية مجانية](https://releases.aspose.com/slides/java/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

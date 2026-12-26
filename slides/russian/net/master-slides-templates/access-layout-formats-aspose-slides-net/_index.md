@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Доступ к форматам макетов в .NET с помощью Aspose.Slides
 
 ## Введение
@@ -168,11 +163,3 @@ A5: Рассмотрите возможность загрузки слайдо�
 - **Бесплатная пробная версия**: [Начать](https://releases.aspose.com/slides/net/)
 - **Временная лицензия**: [Запросить здесь](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки**: [Задавайте вопросы](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

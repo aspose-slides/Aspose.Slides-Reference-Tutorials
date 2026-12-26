@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java Kullanarak PowerPoint'te Ses Azaltma Sürelerinin Ustalaşması
 
 ## giriiş
@@ -178,11 +173,3 @@ A: Aspose.Slides, ses özelliklerini ayarlamanıza olanak tanır `IAudioFrame` n
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Java için Aspose.Slides'ı kullanarak profesyonel düzeyde ses geçişleriyle dinamik ve ilgi çekici sunumlar oluşturabilirsiniz. Kütüphanenin tüm potansiyelini açığa çıkarmak için kütüphanenin yeteneklerini daha derinlemesine inceleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

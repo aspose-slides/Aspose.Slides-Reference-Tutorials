@@ -7,12 +7,6 @@ weight: 10
 url: /java/java-powerpoint-font-management/manage-font-family-java-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manage Font Family in Java PowerPoint
 
 ## Introduction
@@ -74,11 +68,3 @@ Yes, Aspose.Slides allows you to embed custom fonts in your presentations to ens
 Yes, Aspose.Slides provides APIs to create, modify, and manipulate PowerPoint presentations entirely through code.
 ### Is there a trial version available for Aspose.Slides for Java?
 Yes, you can download a free trial version of Aspose.Slides for Java from [here](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

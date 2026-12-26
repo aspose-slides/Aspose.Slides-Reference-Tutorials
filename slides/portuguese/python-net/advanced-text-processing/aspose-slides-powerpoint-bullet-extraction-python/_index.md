@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando a extração de formato de preenchimento com marcadores no PowerPoint com Aspose.Slides para desenvolvedores Python
 
 ## Introdução
@@ -171,11 +166,3 @@ R4: Com certeza. O Aspose.Slides permite definir e atualizar estilos de marcador
 
 **P5: Existe um limite para o número de slides que posso processar com este método?**
 R5: O limite prático depende da memória e do desempenho do sistema, especialmente para apresentações muito grandes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anpassade bildmarkörer i PowerPoint-linjediagram med Aspose.Slides
 
 Aspose.Slides för .NET erbjuder omfattande funktioner för att skapa funktionsrika PowerPoint-presentationer programmatiskt. Det här exemplet visar hur man skapar ett linjediagram med anpassade bildmarkörer, vilket gör att du kan förbättra datavisualiseringen med varumärkesbaserade eller meningsfulla bilder istället för standardmarkörer. Biblioteket erbjuder fullständig kontroll över diagramelement, vilket gör det möjligt för utvecklare att skapa professionella presentationer med minimal ansträngning.
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/charts/chart-marker-options-on-data-point" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Installationsanvisningar
 
@@ -44,11 +32,3 @@ PM> Install-Package Aspose.Slides.NET
 ## Ytterligare resurser
 - [Aspose.Slides för .NET-dokumentation](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides för .NET API-referens](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

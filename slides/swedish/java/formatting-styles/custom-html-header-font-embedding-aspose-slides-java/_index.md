@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Anpassad HTML-rubrik och teckensnittsinbäddning i Java med Aspose.Slides
 
 ## Introduktion
@@ -184,11 +179,3 @@ För att utforska Aspose.Slides funktioner ytterligare, överväg att dyka ner i
    - Ja, Aspose tillhandahåller bibliotek för .NET, C++, PHP, Python, Android, Node.js och mer.
 4. **Vad händer om mina teckensnitt inte visas korrekt efter konvertering?**
    - Se till att typsnittsfilerna är tillgängliga och korrekt refererade.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

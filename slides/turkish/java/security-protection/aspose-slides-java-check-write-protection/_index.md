@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kapsamlı Kılavuz: Aspose.Slides Java Kullanarak Sunum Yazma Koruması Kontrollerini Uygulama
 
 ## giriiş
@@ -171,12 +166,3 @@ Artık Aspose.Slides for Java kullanarak sunum yazma korumasının nasıl kontro
    Bunu Maven veya Gradle bağımlılığı olarak ekleyebilir veya JAR dosyalarını doğrudan sürüm sayfalarından indirebilirsiniz.
 3. **Açma ve kaydetme işlemlerinde şifre korumasını ayrı ayrı kontrol edebilir miyim?**  
    Evet, kullan `IPresentationInfo` açık şifreler için ve `IProtectionManager` kaydetmeyle ilgili yazma korumasını yönetmek için.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

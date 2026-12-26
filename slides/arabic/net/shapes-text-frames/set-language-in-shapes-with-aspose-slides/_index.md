@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية ضبط اللغة في أشكال PowerPoint باستخدام Aspose.Slides لـ .NET
 
 في عالم العروض التقديمية الرقمية، قد يكون ضمان سهولة الوصول إلى المحتوى وتنسيقه بشكل صحيح عبر مختلف اللغات أمرًا صعبًا. مع Aspose.Slides لـ .NET، يمكنك بسهولة ضبط سمات اللغة للنصوص داخل الأشكال في شرائح PowerPoint. تُعد هذه الميزة مفيدة بشكل خاص عند إعداد مستندات متعددة اللغات أو ضمان الاتساق في الاتصالات العالمية.
@@ -108,11 +103,3 @@ shape.TextFrame.Paragraphs[0].Portions[0].PortionFormat.LanguageId = "en-EN";
 ```csharp
 pres.Save("YOUR_OUTPUT_DIRECTORY\	est1.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

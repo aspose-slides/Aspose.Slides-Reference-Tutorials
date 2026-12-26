@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dodać ramki obrazów ze skalowaniem względnym w Aspose.Slides .NET: przewodnik krok po kroku
 
 ## Wstęp

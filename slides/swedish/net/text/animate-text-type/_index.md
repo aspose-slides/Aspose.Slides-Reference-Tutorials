@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animera text med bokstav i PowerPoint med Aspose.Slides för .NET
 
 Aspose.Slides för .NET erbjuder kraftfulla funktioner för att skapa avancerade animationer i PowerPoint-presentationer programmatiskt. Det här exemplet visar hur man skapar textanimationer som visar text bokstav för bokstav med anpassningsbar tid mellan varje bokstavs visning.
@@ -19,11 +13,6 @@ Med den här metoden kan du skapa engagerande presentationer där text visas dyn
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/animate-text-type" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanvisningar
 
 1. Installera Aspose.Slides för .NET via NuGet Package Manager:
@@ -42,11 +31,3 @@ Med den här metoden kan du skapa engagerande presentationer där text visas dyn
 
 - [Aspose.Slides för .NET-dokumentation](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides för .NET API-referens](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

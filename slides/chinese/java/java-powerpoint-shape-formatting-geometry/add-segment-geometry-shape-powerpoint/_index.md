@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PowerPoint 中向几何形状添加线段
 
 ## 介绍
@@ -86,11 +80,3 @@ Aspose.Slides for Java 是一个付费库，但您可以下载 [免费试用](ht
 您可以添加各种形状，包括矩形、椭圆形、线条和自定义几何形状。
 ### 如何获得 Aspose.Slides for Java 的支持？
 您可以从 [Aspose.Slides论坛](https://forum.aspose.com/c/slides/11) 您可以在这里提出问题并获得社区和开发人员的帮助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

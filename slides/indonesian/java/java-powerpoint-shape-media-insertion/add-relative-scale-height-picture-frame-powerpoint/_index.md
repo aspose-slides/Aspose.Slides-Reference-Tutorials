@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Bingkai Gambar Tinggi Skala Relatif di PowerPoint
 
 ## Perkenalan
@@ -76,11 +70,3 @@ Tentu saja, Anda dapat menyesuaikan parameter posisi dan ukuran di `addPictureFr
 Ya, Aspose.Slides untuk Java mendukung berbagai format gambar, termasuk PNG, GIF, BMP, dan banyak lagi.
 ### Apakah ada forum komunitas atau saluran dukungan yang tersedia untuk pengguna Aspose.Slides?
 Ya, Anda dapat mengunjungi forum Aspose.Slides untuk pertanyaan, diskusi, atau bantuan apa pun terkait perpustakaan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

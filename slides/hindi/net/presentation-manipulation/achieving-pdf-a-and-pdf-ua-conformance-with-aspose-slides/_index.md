@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides के साथ PDF/A और PDF/UA अनुरूपता प्राप्त करना
-
 
 ## परिचय
 
@@ -135,11 +128,3 @@ PDF/UA दस्तावेज़ों में पहुँच सुनि�
 ### क्या सभी दस्तावेजों के लिए PDF/UA अनुपालन आवश्यक है?
 
 PDF/UA अनुपालन उन दस्तावेज़ों के लिए विशेष रूप से महत्वपूर्ण है जिन्हें विकलांग उपयोगकर्ताओं के लिए सुलभ बनाया जाना है। हालाँकि, PDF/UA अनुपालन की आवश्यकता आपके लक्षित दर्शकों की विशिष्ट आवश्यकताओं पर निर्भर करती है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

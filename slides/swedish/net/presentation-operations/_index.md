@@ -5,11 +5,6 @@
 "weight": 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-handledning för filhantering med Aspose.Slides för .NET
 
 Våra handledningar för presentationshantering ger omfattande vägledning för att hantera PowerPoint-filer programmatiskt i .NET. Följ dessa steg-för-steg-guider för att lära dig hur du skapar nya presentationer, öppnar befintliga filer från olika källor, sparar i olika format och konverterar mellan populära presentationstyper. Dessa praktiska handledningar innehåller kompletta kodexempel för filkonvertering, hantering av presentationsegenskaper och optimeringstekniker för att bygga robusta PowerPoint-behandlingsprogram i .NET.
@@ -92,11 +87,3 @@ Lär dig hur du sparar PowerPoint-presentationer säkert utan JavaScript-hyperl�
 - [Ladda ner Aspose.Slides för nätet](https://releases.aspose.com/slides/net/)
 - [Gratis support](https://forum.aspose.com/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء شكل مستطيل وتنسيقه في PowerPoint باستخدام Aspose.Slides لـ Python
 ## مقدمة
 هل سبق لك أن وجدت نفسك بحاجة إلى إضافة أشكال مخصصة بسرعة إلى عروض PowerPoint التقديمية ولكنك تعاني من نقص الأتمتة؟ إذا مللت من تنسيق المستطيلات يدويًا شريحةً تلو الأخرى، فهذا البرنامج التعليمي هنا لإنقاذك. باستخدام "Aspose.Slides for Python"، سنُؤتمت إضافة شكل مستطيل وتصميمه في بضعة أسطر برمجية فقط. بنهاية هذا الدليل، ستتقن:
@@ -90,11 +85,3 @@ with slides.Presentation() as pres:
    ```python
    pres.save("YOUR_OUTPUT_DIRECTORY/shapes_formatted_rectangle_out.pptx\
    ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

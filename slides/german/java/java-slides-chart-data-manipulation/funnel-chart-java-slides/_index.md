@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trichterdiagramm in Java-Folien
-
 
 ## Einführung in das Erstellen eines Trichterdiagramms in Aspose.Slides für Java
 
@@ -145,11 +138,3 @@ Sie können die Position und Größe des Trichterdiagramms anpassen, indem Sie d
 ### Kann ich das Diagramm in andere Formate wie PDF oder Bild exportieren?
 
 Ja, Aspose.Slides für Java ermöglicht Ihnen den Export der Präsentation mit dem Trichterdiagramm in verschiedene Formate, darunter PDF, Bildformate und mehr. Sie können die `SaveFormat` Optionen zum Festlegen des gewünschten Ausgabeformats beim Speichern der Präsentation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

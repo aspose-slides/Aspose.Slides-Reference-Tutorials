@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint alakzatok klónozása Aspose.Slides használatával Pythonban: Fejlesztői útmutató
 
 ## Bevezetés
@@ -163,11 +158,3 @@ Megtanultad, hogyan klónozhatsz PowerPoint alakzatokat az Aspose.Slides segíts
 - **Vásárlás**: [Vásároljon licencet még ma](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió és ideiglenes licenc**Elérhető az Aspose hivatalos weboldalán
 - **Támogatási fórum**Látogatás [Aspose támogatás](https://forum.aspose.com/c/slides/11) segítségért
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

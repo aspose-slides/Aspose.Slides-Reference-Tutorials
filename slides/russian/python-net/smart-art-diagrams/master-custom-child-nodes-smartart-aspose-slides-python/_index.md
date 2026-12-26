@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение пользовательских дочерних узлов SmartArt в PowerPoint с использованием Aspose.Slides для Python
 
 В современных быстро меняющихся деловых и образовательных средах создание визуально убедительной и хорошо структурированной графики имеет важное значение для эффективной коммуникации. Независимо от того, являетесь ли вы корпоративным специалистом или преподавателем, освоение таких инструментов, как PowerPoint, может значительно повысить ваши навыки презентации. Манипулирование дочерними узлами в графиках SmartArt может быть сложным и отнимать много времени. Это руководство проведет вас через использование Aspose.Slides для Python для упрощения этого процесса, обеспечивая бесшовную настройку SmartArt.
@@ -173,11 +168,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/smart_art_custom_child_nodes_out.pptx", slides.
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/slides/11)
 
 С этим руководством вы на пути к освоению манипуляций SmartArt в PowerPoint с использованием Aspose.Slides для Python. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

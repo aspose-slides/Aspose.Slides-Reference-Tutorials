@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Добавьте эффекты тени к фигурам в PowerPoint с помощью Aspose.Slides Python
 ## Введение
 Улучшите свои презентации PowerPoint, добавив визуально привлекательные эффекты теней к фигурам с помощью Python и мощной библиотеки Aspose.Slides. Этот урок проведет вас через применение динамических теней программным способом, улучшая как эстетику, так и вовлеченность.
@@ -109,11 +104,3 @@ shadow.shadow_color.preset_color = slides.PresetColor.BLACK
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/text_ShadowEffects_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

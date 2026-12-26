@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint prezentációk programozott létrehozása az Aspose.Slides for Java segítségével
 
 ## Bevezetés
@@ -182,11 +177,3 @@ További felfedezéshez érdemes lehet további funkciókat is kipróbálni, pé
 - **Ingyenes próbaverzió:** Kísérletezzen a funkciókkal egy [ingyenes próba](https://releases.aspose.com/slides/java/).
 - **Ideiglenes engedély:** Ideiglenes engedélyt kell kérni a [Aspose ideiglenes engedély oldal](https://purchase.aspose.com/temporary-license/).
 - **Támogatás:** Csatlakozz a beszélgetéshez, vagy kérj segítséget a [Aspose Fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

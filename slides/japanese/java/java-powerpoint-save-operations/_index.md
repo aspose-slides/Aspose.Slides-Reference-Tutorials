@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint 保存操作
-
 
 ## 導入
 
@@ -40,11 +33,3 @@ Aspose.Slides for Java を使用して、PowerPoint プレゼンテーション�
 Aspose.Slides for Java を使用して、PowerPoint プレゼンテーションをストリームに保存する方法を学びましょう。ステップバイステップのガイドに従って、シームレスな統合を実現しましょう。
 ### [パスワード付きでPowerPointを保存する](./save-powerpoint-with-password/)
 Aspose.Slides for Java を使用して、PowerPoint プレゼンテーションにパスワード保護を追加する方法を学びましょう。スライドを簡単に保護できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

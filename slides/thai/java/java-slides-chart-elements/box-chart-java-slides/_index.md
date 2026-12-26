@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แผนภูมิกล่องใน Java Slides
-
 
 ## บทนำสู่ Box Chart ใน Aspose.Slides สำหรับ Java
 
@@ -156,11 +149,3 @@ finally
 ### QuartileMethodType.Exclusive หมายถึงอะไร
 
 การ `QuartileMethodType.Exclusive` การตั้งค่าระบุว่าการคำนวณควอร์ไทล์ควรทำโดยใช้เมธอดพิเศษ คุณสามารถเลือกวิธีคำนวณควอร์ไทล์ที่แตกต่างกันได้ขึ้นอยู่กับข้อมูลและความต้องการของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

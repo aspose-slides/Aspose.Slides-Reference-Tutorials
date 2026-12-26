@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java를 사용하여 PowerPoint 프레젠테이션에서 텍스트 상자 감지 자동화
 
 ## 소개
@@ -154,11 +149,3 @@ for (IShape shape : pres.getSlides().get_Item(0).getShapes()) {
 - [무료 체험판 라이센스](https://releases.aspose.com/slides/java/)
 - [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

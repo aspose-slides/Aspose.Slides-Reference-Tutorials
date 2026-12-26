@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعديل خلفية الشريحة في Aspose.Slides
-
 
 عندما يتعلق الأمر بإنشاء عروض تقديمية جذابة بصريًا، تلعب الخلفية دورًا أساسيًا. يُمكّنك Aspose.Slides for .NET من تخصيص خلفيات الشرائح بسهولة. في هذا البرنامج التعليمي، سنستكشف كيفية تعديل خلفيات الشرائح باستخدام Aspose.Slides for .NET. 
 
@@ -131,12 +124,3 @@ Aspose.Slides لـ .NET ليست مجانية؛ إنها مكتبة تجارية
 ### 5. هل يمكنني تخصيص خلفيات الشرائح لشرائح متعددة في عرض تقديمي واحد؟
 
 نعم، يمكنك تعديل خلفيات أي شريحة في عرض تقديمي باستخدام Aspose.Slides لـ .NET. ما عليك سوى تحديد الشريحة التي تريد تخصيصها واتباع نفس الخطوات الموضحة في هذا البرنامج التعليمي.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

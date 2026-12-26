@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Диаграмма древовидной карты в слайдах Java
-
 
 ## Введение в диаграмму древовидной карты в слайдах Java
 
@@ -160,11 +153,3 @@ finally
 ### Как сохранить презентацию с диаграммой «Дерево»?
 
 Используйте `pres.save()` метод сохранения презентации с диаграммой «Дерево» в нужном формате (например, PPTX).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

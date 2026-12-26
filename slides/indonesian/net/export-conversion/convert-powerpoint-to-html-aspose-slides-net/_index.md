@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kuasai Konversi PowerPoint ke HTML dengan Font Tertanam Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -168,11 +163,3 @@ Siap untuk menerapkan pengetahuan ini? Cobalah terapkan solusi ini hari ini!
 - **Mendukung:** [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Ubah pengalaman berbagi presentasi Anda dengan Aspose.Slides .NET dan berikan konten yang konsisten dan berkualitas tinggi di semua platform. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

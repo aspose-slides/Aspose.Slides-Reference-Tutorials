@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 PowerPoint Light Rig 속성을 검색하는 방법
 
 ## 소개
@@ -136,11 +131,3 @@ Aspose.Slides 및 대규모 프레젠테이션을 작업할 때:
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides를 더욱 깊이 있게 살펴보고 PowerPoint 프레젠테이션의 잠재력을 최대한 활용하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

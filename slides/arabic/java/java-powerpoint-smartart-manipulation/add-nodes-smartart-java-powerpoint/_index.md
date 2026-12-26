@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة العقد إلى SmartArt في Java PowerPoint
 
 ## مقدمة
@@ -79,11 +73,3 @@ pres.save(dataDir + "AddSmartArtNode_out.pptx", SaveFormat.Pptx);
 نعم، يوفر Aspose.Slides for Java مجموعة شاملة من الميزات للتعامل مع PowerPoint، بما في ذلك إنشاء الشرائح والرسوم المتحركة وإدارة الأشكال.
 ### أين يمكنني الحصول على المساعدة أو الدعم لـ Aspose.Slides لـ Java؟
 يمكنك زيارة [منتدى Aspose.Slides](https://forum.aspose.com/c/slides/11) للحصول على دعم المجتمع أو استكشف الوثائق للحصول على إرشادات مفصلة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

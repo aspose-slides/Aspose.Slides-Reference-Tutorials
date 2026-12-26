@@ -69,10 +69,6 @@ url: /java/animations-transitions/
 weight: 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create typewriter text animation and set zoom level in Java
 
 If you need to programmatically add eye‑catching typewriter‑style text effects **and** control the view zoom of a PowerPoint file, you’ve landed on the right tutorial. In this guide we’ll walk through how Aspose.Slides for Java lets you animate text letter‑by‑letter, adjust slide‑level zoom, and chain those actions together with smooth slide transitions—all without ever opening PowerPoint manually.
@@ -259,12 +255,3 @@ A: You can render the animated slide to a series of images using `Presentation.s
 - [How to Animate Text by Letter in Java Using Aspose.Slides – A Complete Guide](/slides/java/animations-transitions/animate-text-by-letter-aspose-slides-java/)
 - [Set Zoom Levels Powerpoint Aspose Slides Java](/slides/java/animations-transitions/set-zoom-levels-powerpoint-aspose-slides-java/)
 - [Advanced Slide Animations Aspose Slides Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

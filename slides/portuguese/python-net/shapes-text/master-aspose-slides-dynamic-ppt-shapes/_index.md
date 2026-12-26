@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine o Aspose.Slides para criar formas dinâmicas no PowerPoint
 ## Crie e estilize slides em Python: um guia completo
 ### Introdução
@@ -152,11 +147,3 @@ Dominar a criação e o estilo de formas usando o Aspose.Slides para Python perm
    - Sim, use `FillType.GRADIENT` no lugar de `FILL_TYPE.SOLID`.
 3. **E se minhas formas se sobrepuserem?**
    - Ajuste as posições das formas ou a ordem das camadas usando a propriedade ordem z.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

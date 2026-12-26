@@ -51,10 +51,6 @@ url: /ar/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل PPTX إلى PDF وإنشاء PowerPoint باستخدام Java
 
 في هذا الدليل ستتعلم **تحويل PPTX إلى PDF** وبناء وتحرير وتصدير ملفات PowerPoint بالكامل باستخدام Java. توفر Aspose.Slides for Java واجهة برمجة تطبيقات pure‑Java تزيل الحاجة إلى Microsoft Office، مما يتيح لك إنشاء ملفات PPTX، إضافة مخططات، إدراج جداول، وتصدير إلى PDF أو HTML—كل ذلك من قاعدة شفرة واحدة.
@@ -276,10 +272,3 @@ pres.save("output.pptx", SaveFormat.Pptx);
 - [كيفية إنشاء وتكوين العروض باستخدام Aspose.Slides Java: دليل خطوة بخطوة](/slides/java/getting-started/create-configure-presentation-aspose-slides-java/)
 - [اعتماد Maven لـ aspose slides: إضافة وتكوين المخططات في العروض باستخدام Aspose.Slides for Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [كيفية إنشاء وتخصيص جداول PowerPoint باستخدام Aspose.Slides for Java: دليل خطوة بخطوة](/slides/java/tables/aspose-slides-java-powerpoint-tables/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

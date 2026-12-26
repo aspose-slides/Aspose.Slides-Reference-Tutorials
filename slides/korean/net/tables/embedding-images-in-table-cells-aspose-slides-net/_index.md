@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint 표 셀에 이미지를 포함하는 방법
 
 ## 소개
@@ -192,11 +187,3 @@ A: 네, Aspose.Slides는 PNG, BMP, GIF 등 다양한 이미지 형식을 지원�
 - **무료 체험**: [Aspose Slides 무료 체험판을 받아보세요](https://releases.aspose.com/slides/net/)
 - **임시 면허**: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: 질문이나 문제가 있는 경우 다음을 방문하세요. [Aspose 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

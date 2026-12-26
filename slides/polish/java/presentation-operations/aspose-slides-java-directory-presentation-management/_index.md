@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie zarządzania katalogami i prezentacjami za pomocą Aspose.Slides Java
 
 Witamy w kompleksowym przewodniku na temat wykorzystania mocy Aspose.Slides dla Java do efektywnego zarządzania katalogami i tworzenia dynamicznych prezentacji. Ten samouczek jest idealny, jeśli chcesz zintegrować zaawansowane możliwości prezentacji ze swoimi aplikacjami Java.
@@ -175,11 +170,3 @@ Nauczyłeś się, jak skutecznie zarządzać katalogami i tworzyć dynamiczne pr
 - **Pobierz Aspose.Slides:** [Najnowsze wydania](https://releases.aspose.com/slides/java/)
 - **Kup licencję:** [Kup teraz](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna i licencja tymczasowa:** [Rozpocznij bezpłatny okres próbny](https://releases.aspose.com/slides/java/) | [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

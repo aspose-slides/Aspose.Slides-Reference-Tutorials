@@ -51,11 +51,6 @@ url: /hu/java/charts-graphs/aspose-slides-java-pie-charts-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tortadiagramok létrehozása az Aspose.Slides for Java-val: Teljes útmutató
 
 ## Bevezetés
@@ -284,17 +279,8 @@ Válasz: Természetesen – az Aspose.Slides for Java platform‑független, és
 **Tesztelve:** Aspose.Slides for Java 25.4 (JDK 16)  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [Hogyan hozzunk létre tortadiagramokat Java prezentációkban az Aspose.Slides használatával: Átfogó útmutató](/slides/java/charts-graphs/creating-pie-charts-java-presentations-aspose-slides/)
 - [Mesteri tortadiagramok Java-ban az Aspose.Slides használatával: Átfogó útmutató](/slides/java/charts-graphs/master-pie-charts-aspose-slides-java/)
 - [Diagram szövegek forgatása Java-ban az Aspose.Slides használatával: Átfogó útmutató](/slides/java/charts-graphs/rotate-chart-texts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

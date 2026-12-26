@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 在 PowerPoint 中将 OLE 对象框架标题替换为图像
 
 您是否希望通过集成动态内容来增强您的 PowerPoint 演示文稿？使用 Aspose.Slides for Python，您可以轻松用图片替换 OLE 对象框架的标题。本教程将指导您使用此功能，并展示它如何提升您的演示文稿能力。
@@ -157,11 +152,3 @@ def replace_picture_title_of_ole_object_frame():
 - **免费试用**： [开始免费试用](https://releases.aspose.com/slides/python-net/)
 - **临时执照**： [获取临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持**： [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

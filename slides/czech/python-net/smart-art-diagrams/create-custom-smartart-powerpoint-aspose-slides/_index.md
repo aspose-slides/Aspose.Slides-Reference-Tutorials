@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvořit a přizpůsobit SmartArt v PowerPointu pomocí Aspose.Slides pro Python
 
 ## Zavedení
@@ -110,11 +105,3 @@ Nakonec uložte prezentaci do určeného adresáře:
 ```python
 # Uložte prezentaci pomocí SmartArt\presentation.save("VÁŠ_VÝSTUPNÍ_ADRESÁŘ/rozvržení_grafu_organizace_smart_art.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

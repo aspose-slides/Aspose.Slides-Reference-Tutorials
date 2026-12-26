@@ -63,11 +63,6 @@ url: /el/java/charts-graphs/aspose-slides-java-create-validate-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να προσθέσετε ένα συγκεντρωμένο γράφημα στήλης σε Java με το Aspose.Slides
 
 Στον σημερινό κόσμο που βασίζεται στα δεδομένα, η οπτικοποίηση πληροφοριών μέσω γραφημάτων είναι απαραίτητη για τη μετατροπή ακατέργαστων αριθμών σε σαφείς πληροφορίες. Εάν χρειάζεται να **add clustered column chart** σε μια παρουσίαση PowerPoint προγραμματιστικά, το Aspose.Slides for Java παρέχει ένα καθαρό, πλήρως διαχειριζόμενο API που σας επιτρέπει να δημιουργείτε, να διαμορφώνετε και να επικυρώνετε γραφήματα χωρίς να ανοίγετε ποτέ το PowerPoint. Είτε χτίζετε μια μηχανή αναφορών, μια εκπαιδευτική εφαρμογή ή έναν πίνακα ελέγχου σε πραγματικό χρόνο, αυτό το tutorial σας καθοδηγεί βήμα‑βήμα—from library setup to saving the final presentation.
@@ -250,16 +245,8 @@ A: The Java version is cross‑platform and runs on Windows, Linux, and macOS.
 **Tested With:** Aspose.Slides for Java 25.4  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Πώς να Δημιουργήσετε Γράφημα σε Java με το Aspose.Slides: Ολοκληρωμένος Οδηγός](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
 - [Δημιουργία και Επικύρωση Διατάξεων Γραφημάτων σε PowerPoint Χρησιμοποιώντας Aspose.Slides for Java | SEO-Βελτιστοποιημένος Οδηγός](/slides/java/charts-graphs/create-validate-chart-layouts-aspose-slides-java/)
 - [Πώς να Προσθέσετε και να Διαμορφώσετε Γραφήματα σε Παρουσιάσεις Χρησιμοποιώντας Aspose.Slides for Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

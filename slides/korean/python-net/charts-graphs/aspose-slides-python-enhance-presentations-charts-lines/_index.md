@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용하여 차트와 사용자 지정 선 추가: PowerPoint 프레젠테이션 향상
 ## Python용 Aspose.Slides를 사용하여 PowerPoint 프레젠테이션에 차트와 사용자 지정 선을 추가하는 방법
 Aspose.Slides for Python을 사용하여 차트와 사용자 지정 선을 추가하여 PowerPoint 프레젠테이션을 혁신하는 방법을 살펴보는 종합 가이드에 오신 것을 환영합니다. 데이터 분석가, 비즈니스 전문가, 교육자 등 누구에게나 차트와 같은 시각적 요소를 활용하여 프레젠테이션을 개선하는 것은 효과적인 소통에 필수적입니다. 이 튜토리얼에서는 슬라이드에 클러스터형 세로 막대형 차트를 추가하고 추가 그래픽 기능을 사용하여 사용자 지정하는 단계별 과정을 배우게 됩니다.
@@ -182,11 +177,3 @@ Aspose.Slides 작업 시 성능을 최적화하려면:
 - **다운로드:** Aspose.Slides를 통해 시작하세요 [파이썬 릴리스](https://releases.aspose.com/slides/python-net/).
 - **구입:** 모든 기능에 대한 전체 액세스를 위해 라이센스를 구매하세요 [Aspose 구매](https://purchase.aspose.com/buy).
 - **무료 체험:** 구매 없이 제한된 버전에 액세스하세요 [무료 체험 페이지](https://releases.aspose.com/slides/python-net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Optimaliseer PowerPoint-dia's met Aspose.Slides .NET
 
 ## Invoering
@@ -171,11 +166,3 @@ Probeer deze technieken eens uit in uw volgende project en zie het verschil!
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Nu u beschikt over de kennis om diagroottes te optimaliseren met Aspose.Slides .NET, kunt u aan de slag gaan met het maken van presentaties die opvallen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

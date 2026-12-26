@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء رسوم متحركة للأشكال بسهولة باستخدام Aspose.Slides
 
 ## مقدمة
@@ -89,11 +83,3 @@ pres.Save(dataDir + "AnimExample_out.pptx", SaveFormat.Pptx);
 نعم يمكنك الحصول على ترخيص [هنا](https://purchase.aspose.com/buy) لإطلاق العنان للإمكانات الكاملة لـ Aspose.Slides.
 ### هل يمكنني تجربة Aspose.Slides قبل الشراء؟
 بالتأكيد! استخدم [نسخة تجريبية مجانية](https://releases.aspose.com/) لتجربة إمكانيات Aspose.Slides قبل اتخاذ أي التزام.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับค่าฟอนต์ที่มีประสิทธิภาพใน Java PowerPoint
 
 ## การแนะนำ
@@ -70,11 +64,3 @@ Aspose.Slides ให้การสนับสนุนที่ครอบค
 ใช่ Aspose.Slides อนุญาตให้คุณเข้าถึงค่าแบบอักษรจากการนำเสนอที่ได้รับการป้องกันด้วยรหัสผ่าน โดยที่คุณต้องระบุข้อมูลประจำตัวที่ถูกต้อง
 ### มีข้อจำกัดใด ๆ เกี่ยวกับคุณสมบัติแบบอักษรที่สามารถดึงข้อมูลมาได้หรือไม่
 Aspose.Slides นำเสนอความสามารถที่ครอบคลุมสำหรับการดึงข้อมูลคุณสมบัติแบบอักษร ซึ่งครอบคลุมถึงลักษณะการจัดรูปแบบทั่วไปส่วนใหญ่ อย่างไรก็ตาม คุณลักษณะแบบอักษรขั้นสูงหรือเฉพาะทางบางอย่างอาจไม่สามารถเข้าถึงได้ผ่านวิธีนี้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

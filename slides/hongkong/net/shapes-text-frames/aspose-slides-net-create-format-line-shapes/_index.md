@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 Aspose.Slides .NET 中建立和格式化線條形狀：逐步指南
 
 在當今的數位世界中，創建具有視覺吸引力的簡報至關重要。無論您是商務人士、教育工作者還是設計師，產生具有自訂格式的動態投影片都可以顯著增強您的訊息。使用 Aspose.Slides for .NET，在簡報中新增和設定線條形狀變得毫不費力。本指南將引導您完成每個步驟，以確保您獲得使用這個強大的庫的實務經驗。
@@ -189,11 +184,3 @@ pres.Save(outputDir + \"LineShape2_out.pptx\", SaveFormat.Pptx);
 
 3. **如何有效管理大型簡報？**
    - 使用高效的資料結構、批次並在使用後處理物件以優化效能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

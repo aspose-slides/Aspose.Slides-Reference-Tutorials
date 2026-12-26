@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az első sor beállítása fejlécként PowerPoint táblázatban Java-val
 
 ## Bevezetés
@@ -84,11 +78,3 @@ Igen, kérhetsz ingyenes próbaverziót [itt](https://releases.aspose.com/).
 Részletes dokumentáció elérhető [itt](https://reference.aspose.com/slides/java/).
 ### Hogyan kaphatok támogatást az Aspose.Slides for Java-hoz?
 Közösségi támogatást kaphatsz [itt](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

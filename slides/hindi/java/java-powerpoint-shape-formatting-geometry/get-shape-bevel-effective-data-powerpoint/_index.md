@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पावरपॉइंट में शेप बेवल प्रभावी डेटा प्राप्त करें
 
 ## परिचय
@@ -66,11 +60,3 @@ Aspose.Slides PowerPoint के विभिन्न संस्करणो�
 बिल्कुल, आपके पास बेवल प्रभाव गुणों पर पूर्ण नियंत्रण है और आप उन्हें अपनी आवश्यकताओं के अनुसार अनुकूलित कर सकते हैं।
 ### मैं Aspose.Slides के लिए अधिक संसाधन और समर्थन कहां पा सकता हूं?
 आप यहां जा सकते हैं [Aspose.Slides फ़ोरम](https://forum.aspose.com/c/slides/11) किसी भी प्रश्न, सहायता या अतिरिक्त संसाधनों के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

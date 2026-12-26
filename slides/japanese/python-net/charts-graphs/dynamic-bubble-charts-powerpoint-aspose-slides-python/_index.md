@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用して PowerPoint で魅力的な動的バブルチャートを作成する
 
 ## 導入
@@ -171,11 +166,3 @@ Aspose.Slides for Python を使用する場合は、パフォーマンスを最�
 - [サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 このガイドを活用すれば、データプレゼンテーションをより魅力的に、そして効果的に活用できるダイナミックなバブルチャートを作成できるようになります。チャート作成を楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تضمين الصوت في الشرائح باستخدام Aspose.Slides لـ .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -166,11 +161,3 @@ using (FileStream fs = new FileStream(mediaFile, FileMode.Open))
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
 
 ابدأ رحلتك نحو أتمتة تضمين الصوت في العروض التقديمية باستخدام Aspose.Slides لـ .NET اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

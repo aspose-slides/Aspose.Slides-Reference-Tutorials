@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تصدير MathML من العروض التقديمية باستخدام Aspose.Slides .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -173,11 +168,3 @@ using (Stream stream = new FileStream(outMathMlFileName, FileMode.Create))
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/slides/11)
 
 يهدف هذا الدليل إلى تزويدك بالمهارات اللازمة لتصدير التعبيرات الرياضية بسلاسة باستخدام Aspose.Slides لـ .NET، مما يعزز وظائف مشاريعك ونطاقها.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

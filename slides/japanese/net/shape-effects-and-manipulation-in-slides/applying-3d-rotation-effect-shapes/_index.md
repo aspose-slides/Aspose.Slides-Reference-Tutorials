@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET でプレゼンテーションの 3D 回転をマスターする
 
 ## 導入
@@ -68,11 +62,3 @@ pres.Save("Your Document Directory" + "Rotation_out.pptx", SaveFormat.Pptx);
 はい、臨時免許証を取得できます [ここ](https://purchase。aspose.com/temporary-license/).
 ### Aspose.Slides for .NET の詳細なドキュメントはどこで入手できますか?
 ドキュメントは入手可能です [ここ](https://reference。aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertieren Sie die Präsentation in TIFF mit Standardgröße
-
 
 ## Einführung
 
@@ -94,11 +87,3 @@ Absolut! Aspose.Slides für .NET bietet zahlreiche Optionen zur Anpassung des TI
 ### Wo finde ich weitere Informationen zu Aspose.Slides für .NET?
 
 Umfassende Dokumentation und Beispiele finden Sie im [Aspose.Slides für .NET-Dokumentation](https://reference.aspose.com/slides/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

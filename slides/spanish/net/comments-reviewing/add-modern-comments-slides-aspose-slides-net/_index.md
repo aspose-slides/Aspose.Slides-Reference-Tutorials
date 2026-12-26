@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo agregar comentarios modernos a las diapositivas con Aspose.Slides para .NET
 
 ## Introducción
@@ -164,11 +159,3 @@ Ya aprendiste a integrar funciones modernas de comentarios en las diapositivas d
 - [Soporte y foros](https://forum.aspose.com/c/slides/11)
 
 Al dominar estas técnicas, podrás mejorar significativamente tus presentaciones de PowerPoint con Aspose.Slides para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

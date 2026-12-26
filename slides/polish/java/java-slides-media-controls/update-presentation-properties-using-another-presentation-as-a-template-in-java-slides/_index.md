@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktualizowanie właściwości prezentacji przy użyciu innej prezentacji jako szablonu w slajdach Java
-
 
 ## Wprowadzenie do aktualizacji właściwości prezentacji przy użyciu innej prezentacji jako szablonu w slajdach Java
 
@@ -130,11 +123,3 @@ Tak, możesz dostosować kod, aby aktualizować określone właściwości na pod
 ### Czy istnieją jakieś ograniczenia co do typu prezentacji, które można aktualizować?
 
 Nie, możesz aktualizować właściwości prezentacji w różnych formatach, w tym PPTX, ODP i PPT.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

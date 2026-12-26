@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 슬라이드에서 모양 찾기
 
 ## 소개
@@ -92,11 +86,3 @@ Java용 Aspose.Slides는 개발자가 PowerPoint 프레젠테이션을 프로그
 네, 무료 체험판을 받으실 수 있습니다. [Aspose 무료 체험 페이지](https://releases.aspose.com/).
 ### Aspose.Slides에 대한 지원은 어디에서 받을 수 있나요?
 지원은 다음에서 찾을 수 있습니다. [Aspose Slides 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

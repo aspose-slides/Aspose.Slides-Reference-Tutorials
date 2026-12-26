@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải Font ngoài vào PowerPoint bằng Java
 
 ## Giới thiệu
@@ -71,11 +65,3 @@ Có, bạn có thể tải nhiều phông chữ bên ngoài bằng cách lặp l
 Chỉ cần tệp phông chữ ở định dạng TrueType (.ttf) và nằm trong giới hạn kích thước hợp lý thì bạn có thể tải phông chữ thành công.
 ### Việc tải phông chữ bên ngoài có ảnh hưởng đến khả năng tương thích của bản trình bày với các phiên bản PowerPoint khác nhau không?
 Không, bản trình bày vẫn tương thích trên các phiên bản PowerPoint khác nhau miễn là phông chữ được nhúng hoặc tải bên ngoài.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

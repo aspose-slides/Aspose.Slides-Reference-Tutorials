@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอน Java ของ Aspose.Slides: แปลง PPTX เป็น SVG สำหรับการบูรณาการเว็บ
 ## การแนะนำ
 คุณจำเป็นต้องทำให้การจัดการงานนำเสนอ PowerPoint เป็นแบบอัตโนมัติหรือไม่ ไม่ว่าจะเป็นการสร้างรายงานหรือการแปลงสไลด์เป็นรูปแบบที่ใช้งานได้บนเว็บ การทำงานกับไฟล์งานนำเสนออาจเป็นเรื่องท้าทาย ในบทช่วยสอนนี้ เราจะสำรวจวิธีการโหลดและแปลงไฟล์ PowerPoint (PPTX) อย่างมีประสิทธิภาพโดยใช้ Aspose.Slides สำหรับ Java เมื่ออ่านเสร็จแล้ว คุณจะรู้วิธีการอ่านงานนำเสนอที่มีอยู่และแปลงสไลด์เป็นรูปแบบ SVG ซึ่งเหมาะสำหรับการใช้งานบนเว็บ
@@ -163,11 +158,3 @@ import com.aspose.slides.Presentation;
    - ใช่ คุณสามารถเข้าถึงการสนับสนุนชุมชนและมืออาชีพผ่านทาง [ฟอรั่ม Aspose](https://forum-aspose.com/c/slides/11).
 ## ทรัพยากร
 - **เอกสารประกอบ:** [เอกสารประกอบ Aspose.Slides](https://reference.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

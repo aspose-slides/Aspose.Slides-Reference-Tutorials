@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Воронкообразная диаграмма в слайдах Java
-
 
 ## Введение в воронкообразную диаграмму в слайдах Java
 
@@ -152,11 +145,3 @@ finally
 ### Где я могу найти больше примеров и документации по Aspose.Slides для Java?
 
 Дополнительные примеры и подробную документацию по использованию Aspose.Slides для Java можно найти в [документация](https://docs.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

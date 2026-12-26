@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstawianie kształtów i multimediów w programie Java PowerPoint
-
 
 ## Wstęp
 
@@ -61,11 +54,3 @@ Dowiedz się, jak dodać offset rozciągania dla wypełnienia obrazem w prezenta
 Dowiedz się, jak płynnie integrować treści wideo z prezentacjami PowerPoint za pomocą Aspose.Slides for Java. Twoje slajdy z elementami multimedialnymi, które angażują odbiorców.
 ### [Dodaj klatkę wideo ze źródła internetowego w programie PowerPoint](./add-video-frame-web-source-powerpoint/)
 Dowiedz się, jak ulepszyć prezentacje programu PowerPoint, dodając klatki wideo ze źródeł internetowych za pomocą Aspose.Slides dla Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

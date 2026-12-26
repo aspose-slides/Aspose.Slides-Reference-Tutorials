@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mediensteuerung für Diashows in Java Slides
-
 
 ## Einführung in die Mediensteuerung von Diashows in Java Slides
 
@@ -116,11 +109,3 @@ Um ein Video automatisch abzuspielen, wenn eine Folie erscheint, können Sie die
 ### Gibt es eine Möglichkeit, in Java Slides Untertitel oder Beschriftungen zu Videos hinzuzufügen?
 
 Ja, Sie können Videos in Java Slides Untertitel hinzufügen, indem Sie der Folie mit dem Video Textrahmen oder Formen hinzufügen. Anschließend können Sie den Text mithilfe der Zeiteinstellungen mit der Videowiedergabe synchronisieren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

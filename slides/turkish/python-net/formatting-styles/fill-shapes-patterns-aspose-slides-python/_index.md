@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python için Aspose.Slides'ta Şekilleri Desenlerle Doldurma
 
 Şekilleri desenlerle doldurarak sunumları geliştirmeye yönelik eksiksiz rehberimize hoş geldiniz. **Python için Aspose.Slides**! İster deneyimli bir geliştirici olun, ister sunum otomasyonunda yeni olun, bu eğitim sizi sürecin her adımında yönlendirecektir. Görsel olarak çekici slaytları zahmetsizce nasıl oluşturacağınızı keşfedin.
@@ -151,11 +146,3 @@ Bu becerileri bir sonraki projenizde uygulamanızı ve sunumlarınızın ne kada
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for Python anlayışınızı derinleştirmek için bu kaynakları keşfedin ve daha fazla yardıma ihtiyacınız olursa topluluk forumlarına katılmaktan çekinmeyin. Çarpıcı sunumlar oluşturmanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

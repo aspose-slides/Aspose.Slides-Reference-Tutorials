@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل العرض التقديمي إلى تنسيق HTML5
 
 ## تحويل العرض التقديمي إلى تنسيق HTML5 باستخدام Aspose.Slides لـ .NET
@@ -89,11 +83,3 @@ namespace PresentationToHTML5Converter
 ### هل هناك نسخة تجريبية من Aspose.Slides متاحة؟
 
 نعم، يمكنك الحصول على نسخة تجريبية مجانية من Aspose.Slides لـ .NET من [صفحة التحميل](https://releases.aspose.com/slides/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides を使用して Python でデータラベル付きのバブルチャートを作成する方法
 ## 導入
 データの視覚化は、洞察やトレンドを効果的に伝えるために不可欠です。データラベルを手動で追加するのは面倒で、間違いが発生しやすい場合があります。このチュートリアルでは、Aspose.Slides for Pythonを使用してこのプロセスを自動化する方法を紹介します。これにより、プレゼンテーション内のセルの値から自動的にデータラベルが付与され、バブルチャートを作成できます。
@@ -133,11 +128,3 @@ A: 下記の方法でお申し込みください [購入ページ](https://purch
 A: バブルチャート、棒グラフ、折れ線グラフなど、さまざまなチャートをサポートしています。
 **Q5: グラフ内の既存のデータ ラベルを更新するにはどうすればよいですか?**
 A: 変更する `value_from_cell` 上記に示すように、新しいセル値を指すプロパティです。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memodifikasi Properti Bawaan di PowerPoint
 
 ## Perkenalan
@@ -73,11 +67,3 @@ Tentu saja! Anda dapat membuat skrip atau aplikasi untuk mengotomatiskan modifik
 Meskipun Aspose.Slides menyediakan fungsionalitas yang luas, beberapa fitur lanjutan mungkin memiliki keterbatasan tergantung pada format dan versi PowerPoint.
 ### Apakah dukungan teknis tersedia untuk Aspose.Slides?
 Ya, Anda dapat mencari bantuan dan berpartisipasi dalam diskusi di [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

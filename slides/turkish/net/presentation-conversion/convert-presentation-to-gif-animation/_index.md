@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sunumu GIF Animasyonuna Dönüştür
-
 
 Günümüzün dijital çağında, görsel içerik iletişimde hayati bir rol oynar. Bazen, daha ilgi çekici ve paylaşılabilir hale getirmek için bir sunumu GIF animasyonuna dönüştürmeniz gerekebilir. Neyse ki, .NET için Aspose.Slides'ın yardımıyla bu görev basit hale geliyor. Bu eğitimde, aşağıdaki kaynak kodunu kullanarak bir sunumu GIF animasyonuna dönüştürme sürecinde size yol göstereceğiz.
 
@@ -88,11 +81,3 @@ Evet, ihtiyaçlarınıza uygun bir GIF oluşturmak için koddaki geçiş efektle
 
 ### S5: Bu eğitimin kaynak koduna nereden ulaşabilirim?
 Kaynak kodu ve daha fazla öğreticiyi Aspose.Slides'ta belgelerde bulabilirsiniz [Burada](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

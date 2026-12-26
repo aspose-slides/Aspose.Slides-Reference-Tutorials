@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra teckensnittsersättning i presentationer med Aspose.Slides .NET
 
 ## Introduktion
@@ -155,11 +150,3 @@ Besök [Aspose-dokumentation](https://reference.aspose.com/slides/net/) för dju
 - **Stöd:** [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Ge dig ut på din resa mot att bemästra Aspose.Slides idag och revolutionera hur du hanterar presentationer på olika plattformar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

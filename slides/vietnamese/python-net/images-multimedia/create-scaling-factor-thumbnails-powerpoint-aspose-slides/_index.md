@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo hình thu nhỏ hệ số tỷ lệ tùy chỉnh trong PowerPoint bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -128,11 +123,3 @@ Các bước tiếp theo bao gồm thử nghiệm với các hình dạng và h�
 - **Dùng thử miễn phí**: [Dùng thử Aspose.Slides miễn phí](https://releases.aspose.com/slides/python-net/)
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

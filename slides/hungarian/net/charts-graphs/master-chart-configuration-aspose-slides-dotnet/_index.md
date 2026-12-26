@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diagramok konfigurálásának elsajátítása .NET-ben az Aspose.Slides segítségével
 
 ## Bevezetés
@@ -207,11 +202,3 @@ Ezekkel a lépésekkel megtanultad, hogyan konfigurálhatsz hatékonyan diagramo
 - "Aspose.Slides .NET-hez"
 - "diagram konfiguráció .NET-ben"
 - "Aspose.Slides diagram testreszabása"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

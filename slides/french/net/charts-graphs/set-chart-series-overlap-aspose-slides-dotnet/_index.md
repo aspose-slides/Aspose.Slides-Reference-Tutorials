@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment ajuster le chevauchement des séries de graphiques dans Aspose.Slides pour .NET
 
 ## Introduction
@@ -175,11 +170,3 @@ Nous vous encourageons à essayer de mettre en œuvre ces solutions dans vos pro
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
 
 Ce guide complet devrait vous aider à gérer efficacement le chevauchement des séries de graphiques dans vos présentations avec Aspose.Slides pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

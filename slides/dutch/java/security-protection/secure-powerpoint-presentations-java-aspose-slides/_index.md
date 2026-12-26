@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Veilige PowerPoint-presentaties in Java: directorybeheer en wachtwoordversleuteling met Aspose.Slides
 
 ## Invoering
@@ -223,11 +218,3 @@ Klaar om het uit te proberen? Reserveer vandaag nog uw presentaties!
 - [Gratis proefversie](https://releases.aspose.com/slides/java/)
 - [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

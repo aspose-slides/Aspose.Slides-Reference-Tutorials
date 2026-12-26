@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipolazione dei dati con grafici Java Slides
 
 Siete pronti a portare le vostre presentazioni basate su Java a un livello superiore? Con Aspose.Slides per Java, potete manipolare i dati dei grafici senza sforzo, creando presentazioni visivamente accattivanti e coinvolgenti che cattureranno l'attenzione del vostro pubblico. In questo articolo, esploreremo come Aspose.Slides consente agli sviluppatori Java di dare vita a grafici basati sui dati.
@@ -62,11 +56,3 @@ Crea grafici normali in Java Slides con Aspose.Slides per Java. Guida passo pass
 Scopri come creare splendidi organigrammi in Java Slides con i tutorial passo passo di Aspose.Slides. Personalizza e visualizza la tua struttura organizzativa senza sforzo.
 ### [Grafico a torta in Java Slides](./pie-chart-java-slides/)
 Scopri come creare grafici a torta spettacolari nelle presentazioni PowerPoint utilizzando Aspose.Slides per Java. Guida passo passo con codice sorgente per sviluppatori Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

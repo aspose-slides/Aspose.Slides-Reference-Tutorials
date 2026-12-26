@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení záložního písma v PowerPointu v Javě
 
 ## Zavedení
@@ -61,11 +55,3 @@ Ano, Aspose.Slides pro Javu je kompatibilní s populárními Java IDE, jako jsou
 Ano, dočasné licence pro produkty Aspose lze získat od [zde](https://purchase.aspose.com/temporary-license/).
 ### Kde najdu podporu pro Aspose.Slides pro Javu?
 Podporu týkající se Aspose.Slides pro Javu naleznete na [Fórum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

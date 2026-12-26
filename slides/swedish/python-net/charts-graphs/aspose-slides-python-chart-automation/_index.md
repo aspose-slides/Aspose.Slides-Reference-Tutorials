@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisera diagramskapande med Aspose.Slides i Python: En komplett guide
 
 ## Hur man skapar och validerar en diagramlayout med Aspose.Slides för Python
@@ -157,11 +152,3 @@ I den här handledningen har du lärt dig hur du skapar och validerar en diagram
 - **Stöd**: [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Börja utforska Aspose.Slides för Python idag och ta dina presentationsfärdigheter till nästa nivå!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

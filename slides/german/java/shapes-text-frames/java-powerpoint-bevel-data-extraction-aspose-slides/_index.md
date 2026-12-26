@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschen der Java PowerPoint-Manipulation: Extrahieren Sie Formabschrägungsdaten mit Aspose.Slides
 
 ## Einführung
@@ -31,7 +26,6 @@ Kommen wir nun zu den erforderlichen Voraussetzungen, bevor wir uns in die Imple
 Um diese Funktion zu implementieren, benötigen Sie:
 - **Aspose.Slides für Java**: Eine leistungsstarke Bibliothek, die speziell für die Verwaltung von PowerPoint-Dateien entwickelt wurde. Die in diesem Tutorial verwendete Version ist `25.4` mit einem `jdk16` Klassifikator.
   
-
 ### Anforderungen für die Umgebungseinrichtung
 
 Stellen Sie sicher, dass Ihr Computer über die folgende Konfiguration verfügt:
@@ -190,11 +184,3 @@ A: Obwohl die Funktionen leistungsstark sind, werden bestimmte komplexe Effekte 
 - **Kostenlose Testversion**: [Kostenlose Testversion starten](https://releases.aspose.com/slides/java/)
 - **Temporäre Lizenz**: [Hier anfordern](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

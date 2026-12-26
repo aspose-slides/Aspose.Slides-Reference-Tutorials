@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение возврата шрифтов в Aspose.Slides Java: пошаговое руководство
 
 Вы боретесь за то, чтобы ваши презентации отображали правильные шрифты, особенно при работе с различными наборами символов? С Aspose.Slides для Java вы можете реализовать пользовательские правила резервного копирования шрифтов, адаптированные для определенных диапазонов Unicode, обеспечивая бесперебойную визуализацию текста. В этом подробном руководстве мы рассмотрим, как настроить и использовать эти мощные функции в Aspose.Slides для Java.
@@ -170,11 +165,3 @@ A: Да, вы можете создавать скрипты или програ
 - **Скачать**: Получите последнюю версию с сайта [Aspose.Slides для релизов Java](https://releases.aspose.com/slides/java/).
 - **Покупка и пробная версия**Узнайте, как получить лицензию или пробную версию на сайте [покупка.aspose.com/buy](https://purchase.aspose.com/buy) и [ссылка на временную лицензию](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать**: Присоединяйтесь к обсуждениям сообщества [Форум Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

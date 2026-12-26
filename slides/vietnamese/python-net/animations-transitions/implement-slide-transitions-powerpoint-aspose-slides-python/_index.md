@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ hiệu ứng chuyển tiếp slide trong PowerPoint với Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -140,11 +135,3 @@ Bạn đã học cách áp dụng chuyển tiếp slide động bằng Aspose.Sl
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Nâng cao bài thuyết trình của bạn với Aspose.Slides for Python và cải thiện khả năng thuyết trình của bạn ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

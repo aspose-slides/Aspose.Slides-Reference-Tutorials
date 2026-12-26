@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κλωνοποίηση Master Shape στο PowerPoint χρησιμοποιώντας Aspose.Slides για .NET: Οδηγός για προγραμματιστές
 
 ## Εισαγωγή
@@ -193,11 +188,3 @@ srcPres.Save(dataDir + "CloneShape_out.pptx", SaveFormat.Pptx);
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
 
 Τώρα που είστε εξοπλισμένοι με αυτές τις γνώσεις, προχωρήστε και ξεκινήστε να κλωνοποιείτε σχήματα στις παρουσιάσεις του PowerPoint σας σαν επαγγελματίας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

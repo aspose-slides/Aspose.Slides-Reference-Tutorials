@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドのスライドショーメディアコントロール
-
 
 ## Java スライドのスライドショー メディア コントロールの概要
 
@@ -116,11 +109,3 @@ try {
 ### Java スライドでビデオに字幕やキャプションを追加する方法はありますか?
 
 はい、Java Slidesでは、動画を含むスライドにテキストフレームや図形を追加することで、動画に字幕やキャプションを追加できます。タイミング設定を使用して、テキストと動画の再生を同期させることができます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -60,11 +60,6 @@ url: /nl/java/charts-graphs/aspose-slides-chart-creation-validation-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe maak je een grafiek met Aspose.Slides voor Java
 
 Het maken van professionele presentaties met dynamische grafieken is essentieel voor iedereen die snelle, effectieve datavisualisatie nodig heeft — of je nu een ontwikkelaar bent die rapportgeneratie automatiseert of een analist die complexe datasets presenteert. In deze tutorial leer je **hoe je een grafiek maakt** objecten, een gegroepeerde kolomgrafiek toevoegt aan een PowerPoint‑dia, en de lay‑out valideert met Aspose.Slides voor Java.
@@ -276,12 +271,3 @@ A: Zorg ervoor dat de dia‑index bestaat (`pres.getSlides().get_Item(0)`) en da
 - [Hoe grafieken toevoegen aan PowerPoint met Aspose.Slides voor Java: Een stapsgewijze gids](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Geanimeerde PowerPoint Java maken – PowerPoint‑grafieken animeren met Aspose.Slides](/slides/java/animations-transitions/animate-powerpoint-charts-aspose-slides-java/)
 - [Hoe een gegroepeerde kolomgrafiek maken in Java met Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-clustered-column-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

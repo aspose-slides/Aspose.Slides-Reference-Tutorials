@@ -69,11 +69,6 @@ url: /cs/java/charts-graphs/create-sunburst-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvořit sluneční diagramy v Javě pomocí Aspose.Slides
 
 ## Úvod
@@ -161,12 +156,3 @@ Nyní máte kompletní, krok‑za‑krokem průvodce **jak vytvořit sluneční 
 - [Jak přidat grafy do PowerPointu pomocí Aspose.Slides pro Java: Průvodce krok za krokem](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Mistrovství v přizpůsobení grafů PowerPointu pomocí Aspose.Slides Java pro dynamické prezentace](/slides/java/charts-graphs/master-powerpoint-chart-customization-aspose-slides-java/)
 - [Animujte kategorie grafů PowerPointu pomocí Aspose.Slides pro Java | Průvodce krok za krokem](/slides/java/charts-graphs/animate-ppt-chart-categories-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

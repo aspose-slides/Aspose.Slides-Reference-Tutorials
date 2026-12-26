@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 掌握 PowerPoint 中的图表精度
 ## 介绍
 无论您是数据分析师还是商务专业人士，在 PowerPoint 中创建视觉上引人入胜且准确的数据演示文稿都能显著提升您的专业输出。实现精确到小数点后一位的精度至关重要。本教程利用 Aspose.Slides for Python 来简化此过程。
@@ -114,11 +109,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/charts_precision_of_data_out.pptx", slides.expo
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/slides/11)
 利用这些资源加深您的理解，并充分利用 Aspose.Slides for Python。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

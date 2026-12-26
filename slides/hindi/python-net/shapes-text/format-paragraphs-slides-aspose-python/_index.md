@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके स्लाइड में पैराग्राफ़ को फ़ॉर्मेट करें
 
 ## परिचय
@@ -163,11 +158,3 @@ Aspose.Slides को Microsoft PowerPoint जैसे अन्य सिस्
 - **सहयता मंच**: [Aspose समर्थन](https://forum.aspose.com/c/slides/11)
 
 पायथन के लिए Aspose.Slides का लाभ उठाकर, आप अपनी प्रस्तुतियों को गतिशील और आकर्षक टेक्स्ट फ़ॉर्मेटिंग के साथ बेहतर बना सकते हैं। अपनी स्लाइड रचनाओं को अगले स्तर तक ले जाने के लिए आज ही इन सुविधाओं को लागू करने का प्रयास करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

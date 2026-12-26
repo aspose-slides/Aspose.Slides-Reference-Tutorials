@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint 슬라이드의 텍스트 바꾸기 자동화
 
 ## 소개
@@ -185,11 +180,3 @@ Aspose.Slides의 API를 사용하면 다른 시스템과의 통합도 용이해�
 - [커뮤니티 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET을 사용하여 자동화의 힘을 활용하고 오늘부터 프레젠테이션 관리 방식을 혁신해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

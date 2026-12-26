@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Apagar slide por índice sequencial
-
 
 ## Introdução ao Apagar Slide por Índice Sequencial
 
@@ -94,11 +87,3 @@ Com certeza, você pode apagar slides com base em condições como conteúdo do 
 ### Como posso aprender mais sobre o Aspose.Slides para .NET?
 
 Você pode explorar a documentação detalhada e a referência de API para Aspose.Slides para .NET no [página de documentação](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

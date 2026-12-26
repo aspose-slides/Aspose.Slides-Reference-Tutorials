@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة أعمدة في إطار النص باستخدام Aspose.Slides لـ Java
 
 ## مقدمة
@@ -89,11 +83,3 @@ pres.save(outPptxFileName, SaveFormat.Pptx);
 الوثائق التفصيلية متاحة [هنا](https://reference.aspose.com/slides/java/).
 ### كيف يمكنني الحصول على الدعم الفني لـ Aspose.Slides لـ Java؟
 يمكنك طلب الدعم من المجتمع [هنا](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

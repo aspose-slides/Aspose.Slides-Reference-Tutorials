@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animuj serie wykresów za pomocą Aspose.Slides dla .NET
-
 
 Chcesz dodać trochę blasku swoim prezentacjom za pomocą animowanych wykresów? Aspose.Slides dla .NET jest tutaj, aby ożywić Twoje wykresy. W tym przewodniku krok po kroku pokażemy Ci, jak animować serie na wykresie za pomocą Aspose.Slides dla .NET. Ale zanim przejdziemy do działania, omówmy wymagania wstępne.
 
@@ -31,7 +24,6 @@ Upewnij się, że masz zainstalowaną bibliotekę Aspose.Slides for .NET. Jeśli
 Przygotuj prezentację PowerPoint (PPTX) zawierającą istniejący wykres, który chcesz animować.
 
 Teraz, gdy omówiliśmy już wszystkie wymagania wstępne, możemy podzielić proces na kilka kroków, aby utworzyć animację serii wykresów.
-
 
 ## Krok 1: Importuj niezbędne przestrzenie nazw
 
@@ -117,11 +109,3 @@ Tak, możesz wypróbować bibliotekę za darmo, korzystając z wersji próbnej d
 
 ### Gdzie mogę nabyć licencję na Aspose.Slides dla .NET?
 Licencję na Aspose.Slides dla .NET można nabyć na stronie zakupu [Tutaj](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

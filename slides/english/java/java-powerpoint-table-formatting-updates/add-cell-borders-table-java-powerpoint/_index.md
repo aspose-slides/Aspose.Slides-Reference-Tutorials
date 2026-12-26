@@ -7,12 +7,6 @@ weight: 10
 url: /java/java-powerpoint-table-formatting-updates/add-cell-borders-table-java-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Cell Borders to Table in Java PowerPoint
 
 ## Introduction
@@ -104,11 +98,3 @@ Absolutely! You can insert images into table cells using Aspose.Slides.
 Yes, you can automate the process by looping through slides and applying the table creation logic to each slide.
 ### What file formats does Aspose.Slides support?
 Aspose.Slides supports various formats including PPT, PPTX, PDF, and more.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

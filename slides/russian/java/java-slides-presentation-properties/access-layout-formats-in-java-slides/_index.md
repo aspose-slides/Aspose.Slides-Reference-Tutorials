@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Доступ к форматам макетов в Java Slides
-
 
 ## Введение в форматы макетов Access в Java Slides
 
@@ -146,11 +139,3 @@ IShape shape = layoutSlide.getShapes().get_Item(0); // Доступ к перв�
 ```
 
 Затем вы можете использовать `IFillFormat` и `ILineFormat` методы, показанные в предыдущих ответах, для изменения форматов заливки и линий фигуры.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

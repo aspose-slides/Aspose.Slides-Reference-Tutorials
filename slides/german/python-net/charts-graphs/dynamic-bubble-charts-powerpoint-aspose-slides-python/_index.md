@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen Sie beeindruckende dynamische Blasendiagramme in PowerPoint mit Aspose.Slides für Python
 
 ## Einführung
@@ -171,11 +166,3 @@ Bereit für den nächsten Schritt? Entdecken Sie zusätzliche Diagrammtypen oder
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
 
 Mit diesem Leitfaden sind Sie nun in der Lage, überzeugende dynamische Blasendiagramme zu erstellen, die Ihre Datenpräsentationen aufwerten. Viel Spaß beim Erstellen der Diagramme!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

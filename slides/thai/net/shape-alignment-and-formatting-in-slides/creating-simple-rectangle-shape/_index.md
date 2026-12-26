@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสร้างรูปทรงสี่เหลี่ยมผืนผ้าด้วย Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -69,11 +63,3 @@ pres.Save(dataDir + "RectShp1_out.pptx", SaveFormat.Pptx);
 ใช่ คุณสามารถซื้อใบอนุญาตชั่วคราวได้ [ที่นี่](https://purchase-aspose.com/temporary-license/).
 ### ฉันสามารถหาเอกสารสำหรับ Aspose.Slides สำหรับ .NET ได้ที่ไหน
 อ้างอิงเอกสารประกอบ [ที่นี่](https://reference-aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

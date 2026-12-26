@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Video's bijsnijden en insluiten in PowerPoint met Aspose.Slides Python: een complete handleiding
 
 ## Invoering
@@ -158,11 +153,3 @@ Je weet nu hoe je video's kunt bijsnijden en insluiten in PowerPoint-dia's met A
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Duik erin, ontdek de mogelijkheden en verbeter uw presentaties met Aspose.Slides voor Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

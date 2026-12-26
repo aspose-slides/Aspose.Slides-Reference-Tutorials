@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gráfico de categorías múltiples en diapositivas de Java
-
 
 ## Introducción a los gráficos multicategoría en Java (diapositivas con Aspose.Slides)
 
@@ -165,11 +158,3 @@ Para cambiar el tipo de gráfico, reemplace `ChartType.ClusteredColumn` con el t
 ### ¿Cómo puedo agregar un título al gráfico?
 
 Puede agregar un título al gráfico utilizando el `ch.getChartTitle().getTextFrame().setText("Chart Title");` método.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

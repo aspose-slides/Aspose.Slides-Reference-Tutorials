@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Entfernen Sie Hyperlinks aus PowerPoint mit Aspose.Slides für Python
 ## Einführung
 Das Navigieren durch eine unübersichtliche PowerPoint-Präsentation kann frustrierend sein, insbesondere wenn unnötige Hyperlinks entfernt werden müssen. Dieses Tutorial zeigt Ihnen, wie Sie mit „Aspose.Slides für Python“ effizient alle Hyperlinks aus Ihren Präsentationen entfernen.
@@ -105,11 +100,3 @@ A5: Die [Aspose Community Forum](https://forum.aspose.com/c/slides/11) ist ein g
 - **Kostenlose Testversion**: Zugriff auf die Testversion über [Link zur kostenlosen Testversion von Aspose](https://releases.aspose.com/slides/python-net/)
 - **Temporäre Lizenz**: Bewerben Sie sich bei [Aspose Temporäre Lizenzseite](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: Kontaktieren Sie uns über die [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

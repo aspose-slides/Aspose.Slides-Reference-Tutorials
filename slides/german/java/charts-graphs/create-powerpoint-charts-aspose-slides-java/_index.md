@@ -113,10 +113,6 @@ url: /de/java/charts-graphs/create-powerpoint-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein gruppiertes Säulendiagramm in PowerPoint mit Aspose.Slides für Java erstellt
 
 Das Erstellen eines gruppierten Säulendiagramms in einer PowerPoint-Datei erforderte früher mühsames XML‑Herumfummeln oder eine vollständige Office-Installation. Mit **Aspose.Slides for Java** können Sie das Diagramm programmgesteuert erzeugen, seine Daten anpassen und die Visualisierung in Sekunden exportieren. Dieses Tutorial führt Sie durch das Erstellen einer Präsentation, das Einfügen eines gruppierten Säulendiagramms und das Auslesen des zugrunde liegenden Datenbereichs, sodass Sie ihn später validieren oder protokollieren können. Weitere Informationen finden Sie auf der [Aspose-Website](https://releases.aspose.com/slides/java/).
@@ -291,10 +287,3 @@ Viel Spaß beim Erstellen von Diagrammen mit Aspose.Slides für Java!
 - [Meistern Sie die PowerPoint-Manipulation mit Aspose.Slides Java: Umfassender Leitfaden für Präsentationsoperationen](/slides/java/presentation-operations/aspose-slides-java-manipulate-pptx-presentations/)
 - [Meistern Sie die PowerPoint-Folienautomatisierung mit Aspose.Slides Java: Ein umfassender Leitfaden für Batch‑Verarbeitung](/slides/java/batch-processing/automate-powerpoint-slides-aspose-slides-java/)
 - [Erstellen Sie Sunburst‑Diagramme in Java mit Aspose.Slides: Ein umfassender Leitfaden](/slides/java/charts-graphs/create-sunburst-charts-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

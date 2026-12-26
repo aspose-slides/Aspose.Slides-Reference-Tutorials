@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een lijnvorm toevoegen aan een PowerPoint-dia met Aspose.Slides voor Java
 
 Welkom bij onze stapsgewijze handleiding voor het verbeteren van je PowerPoint-presentaties door lijnvormen toe te voegen met de krachtige Aspose.Slides voor Java-bibliotheek. Of je nu automatisch presentaties maakt of dia's programmatisch aanpast, het beheersen van de manipulatie van dia-elementen is cruciaal. In deze tutorial laten we je zien hoe je eenvoudig een eenvoudige lijnvorm aan je PowerPoint-dia's kunt toevoegen.
@@ -179,11 +174,3 @@ Je hebt nu geleerd hoe je PowerPoint-presentaties kunt verbeteren door lijnvorme
 - **Gratis proefperiode**: [Begin met een gratis proefperiode](https://releases.aspose.com/slides/java/)
 - **Tijdelijke licentie**: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum**: [Aspose Forums](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

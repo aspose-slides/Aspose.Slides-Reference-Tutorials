@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Export a Presentation to PDF in Handout Layout Using Aspose.Slides .NET
 
 ## Introduction
@@ -171,12 +166,3 @@ A5: Yes, you can customize your PDF output with watermarks using additional opti
 - **Support Forum**: [Aspose Support Community](https://forum.aspose.com/c/slides/11)
 
 This comprehensive guide should help you implement Aspose.Slides: Export PPT to PDF Handout in C# effectively. Try it out and see the difference it can make!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

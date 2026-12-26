@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan módosíthatjuk a PowerPoint SmartArt stílusait az Aspose.Slides for .NET használatával?
 
 ## Bevezetés
@@ -180,11 +175,3 @@ V: Igen, számos formátumot támogat konvertáláshoz és exportáláshoz.
 - **Támogatási fórum:** [Aspose Fórumok](https://forum.aspose.com/c/slides/11)
 
 Kezdje el prezentációi fejlesztését még ma az Aspose.Slides for .NET segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

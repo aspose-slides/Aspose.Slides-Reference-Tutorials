@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة صورة داخل خلايا الجدول في Java PowerPoint
 
 ## مقدمة
@@ -112,11 +106,3 @@ Aspose.Slides for Java عبارة عن واجهة برمجة تطبيقات قو
 يمكنك الرجوع إلى [التوثيق](https://reference.aspose.com/slides/java/) لمزيد من المعلومات والأمثلة التفصيلية.
 ### كيف يمكنني شراء Aspose.Slides لـ Java؟
 يمكنك شرائه من [موقع Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando el interlineado en diapositivas de PowerPoint con Aspose.Slides para .NET
 ## Introducción
 Mejore la legibilidad de sus presentaciones de PowerPoint dominando los ajustes de interlineado. Ya sea que esté creando una presentación profesional o educativa, un formato de texto adecuado es clave para mejorar la claridad y la participación del público. Este tutorial le guía en el uso de Aspose.Slides para .NET para ajustar el interlineado sin problemas.
@@ -137,11 +132,3 @@ Visita la página oficial [Documentación de Aspose](https://reference.aspose.co
 ## Recursos
 - **Documentación**:Explore la documentación detallada de la API en [Referencia de Aspose.Slides .NET](https://reference.aspose.com/slides/net/).
 - **Descargar**:Acceda a la última versión de Aspose.Slides para .NET desde NuGet o [Lanzamientos de Aspose](https://releases.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

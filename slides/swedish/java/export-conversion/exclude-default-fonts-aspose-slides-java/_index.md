@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man utesluter standardteckensnitt från HTML-konvertering med Aspose.Slides för Java
 ## Introduktion
 När du konverterar presentationer till HTML är det avgörande att behålla dina anpassade teckensnitt på grund av standardinställningarna för teckensnitt. Den här guiden visar hur Aspose.Slides för Java kan hjälpa dig att utesluta dessa standardinställningar och säkerställa en konsekvent typografi över olika plattformar.
@@ -123,11 +118,3 @@ Experimentera med olika teckensnittsundantag och se hur de påverkar den slutlig
 - [Gratis provperiod](https://releases.aspose.com/slides/java/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidávání obrázků do slidů PowerPointu pomocí Aspose.Slides
 
 Aspose.Slides pro .NET poskytuje výkonné funkce pro programově vytvářet a upravovat prezentace v PowerPointu. Tento příklad ukazuje, jak načíst externí obrázek a přidat ho do snímku prezentace jako rámeček obrázku – což je běžný požadavek při generování sestav, vytváření šablon nebo dynamickém vytváření prezentací ze zdrojů dat.
@@ -19,11 +13,6 @@ Níže uvedený kód zvládne vše od vytvoření nové prezentace přes přidá
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/add-stretch-offset-for-image-fill" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci
 
 1. Nainstalujte Aspose.Slides pro .NET pomocí jedné z těchto metod:
@@ -41,11 +30,3 @@ Níže uvedený kód zvládne vše od vytvoření nové prezentace přes přidá
 
 - [Dokumentace k Aspose.Slides pro .NET](https://docs.aspose.com/slides/net/)
 - [Referenční příručka k Aspose.Slides pro .NET API](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

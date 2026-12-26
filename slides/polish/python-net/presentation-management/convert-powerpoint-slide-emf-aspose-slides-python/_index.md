@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konwertuj slajdy programu PowerPoint do formatu EMF za pomocą Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -138,11 +133,3 @@ W celu dalszych eksploracji:
 - **Bezpłatna wersja próbna i licencja**: [Uzyskanie licencji tymczasowej](https://purchase.aspose.com/temporary-license/)
 
 Rozpocznij przygodę z Aspose.Slides for Python i odkryj nowe możliwości konwersji dokumentów już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

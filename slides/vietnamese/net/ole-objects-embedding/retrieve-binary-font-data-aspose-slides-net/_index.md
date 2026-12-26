@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách trích xuất dữ liệu phông chữ nhị phân từ PowerPoint bằng Aspose.Slides cho .NET
 ## Giới thiệu
 Bạn đã bao giờ cần trích xuất dữ liệu phông chữ trực tiếp từ bản trình bày PowerPoint của mình chưa? Cho dù là để tạo thiết kế tùy chỉnh hay đảm bảo tính nhất quán trên các tài liệu, việc truy xuất dữ liệu phông chữ nhị phân có thể vô cùng hữu ích. Hướng dẫn này tận dụng sức mạnh của **Aspose.Slides cho .NET** để hoàn thành nhiệm vụ này một cách dễ dàng.
@@ -115,11 +110,3 @@ Các bước tiếp theo có thể bao gồm khám phá thêm nhiều tính năn
 - **Ủng hộ**: [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 Hãy bắt đầu hành trình khai thác toàn bộ tiềm năng của các bài thuyết trình với Aspose.Slides for .NET. Hãy thử triển khai các kỹ thuật này ngay hôm nay và mở khóa các khả năng mới trong ứng dụng của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

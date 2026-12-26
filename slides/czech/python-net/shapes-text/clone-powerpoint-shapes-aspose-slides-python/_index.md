@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Klonování tvarů v PowerPointu pomocí Aspose.Slides v Pythonu: Průvodce pro vývojáře
 
 ## Zavedení
@@ -163,11 +158,3 @@ Zvažte prozkoumání dalších funkcí Aspose.Slides, jako jsou přechody mezi 
 - **Nákup**: [Kupte si licenci ještě dnes](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze a dočasná licence**K dispozici na oficiálních stránkách Aspose
 - **Fórum podpory**Navštivte [Podpora Aspose](https://forum.aspose.com/c/slides/11) pro pomoc
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

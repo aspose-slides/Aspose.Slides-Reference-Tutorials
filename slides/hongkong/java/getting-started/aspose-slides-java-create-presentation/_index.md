@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Java 簡報建立：Aspose.Slides 新增和自訂投影片教學
 
 創建專業的簡報可能很有挑戰性，但使用像 Aspose.Slides for Java 這樣的正確工具，一切就會變得無縫銜接。本指南涵蓋新增投影片、自訂背景、插入文字方塊、套用縮放方塊以及有效儲存您的工作。
@@ -235,11 +230,3 @@ Aspose.Slides for Java 功能多樣，可用於各種場景：
 
 ## 結論
 透過遵循本指南，您可以有效地使用 Aspose.Slides for Java 來簡化簡報的建立。無論是添加幻燈片、自訂佈局還是整合到更大的系統，這些技術都能提高生產力並確保專業的結果。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

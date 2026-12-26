@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides .NET 掌握 3D 示範效果
 ## 介紹
 您是否希望透過迷人的立體效果來提升您的簡報效果？使用 Aspose.Slides for .NET，開發人員可以輕鬆地將複雜的 3D 旋轉套用到 PowerPoint 檔案中的形狀。本綜合指南將協助您使用 Aspose.Slides 的 3D 功能建立動態且視覺上吸引人的簡報。
@@ -153,11 +148,3 @@ pres.Save(outputDir + "/Rotation_out.pptx", SaveFormat.Pptx);
 - **免費試用**：從試用開始 [Aspose 的發佈網站](https://releases。aspose.com/slides/net/).
 - **臨時執照**：從 [這裡](https://purchase。aspose.com/temporary-license).
 - **支援論壇**：加入討論或詢問有關 Aspose 的 [支援論壇](https://forum。aspose.com/c/slides/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

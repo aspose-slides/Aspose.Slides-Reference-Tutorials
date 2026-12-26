@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint 텍스트 및 글꼴 사용자 지정
 
 ## 소개
@@ -110,11 +104,3 @@ Aspose.Slides for Java를 사용하여 PowerPoint 슬라이드에 텍스트 상�
 Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션에 사용자 지정 글꼴을 통합하는 방법을 알아보세요. 시각적인 매력을 손쉽게 향상시켜 보세요.
 ### [Java를 사용하여 PowerPoint에서 WordArt 만들기](./create-wordart-powerpoint-java/)
 Aspose.Slides를 사용하여 Java를 사용하여 PowerPoint 프레젠테이션에서 매력적인 WordArt를 만드는 방법을 알아보세요. 개발자를 위한 단계별 튜토리얼입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

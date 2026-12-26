@@ -45,11 +45,6 @@ url: /ru/java/charts-graphs/aspose-slides-scatter-charts-java-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Настройка диаграммы рассеяния Aspose в Java
 
 В этом руководстве вы узнаете **как настраивать диаграмму** — конкретно диаграмму рассеяния — с помощью мощной библиотеки Aspose.Slides for Java. Мы пройдем настройку проекта, создание диаграммы рассеяния, настройку типов рядов и маркеров, а затем сохранение презентации. В конце вы сможете программно генерировать профессионально выглядящие диаграммы рассеяния и подгонять каждый визуальный элемент под ваш бренд или требования к отчетности.
@@ -229,17 +224,8 @@ A: Aspose.Slides поддерживает анимационные эффект�
 **Тестировано с:** Aspose.Slides for Java 25.4 (jdk16 classifier)  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Создание и настройка диаграмм PowerPoint в Java с использованием Aspose.Slides](/slides/java/charts-graphs/java-aspose-slides-powerpoint-charts-automation/)
 - [Как создать пузырьковую диаграмму в PowerPoint с помощью Aspose.Slides for Java (руководство)](/slides/java/charts-graphs/create-bubble-charts-powerpoint-aspose-slides-java/)
 - [Создание и настройка диаграмм с трендовыми линиями в Aspose.Slides for Java](/slides/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

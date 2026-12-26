@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wiskundige alinea's exporteren naar MathML in presentaties
-
 
 In de wereld van moderne presentaties speelt wiskundige content vaak een cruciale rol bij het overbrengen van complexe ideeën en gegevens. Als je met Aspose.Slides voor .NET werkt, heb je geluk! Deze tutorial begeleidt je bij het exporteren van wiskundige alinea's naar MathML, zodat je wiskundige content naadloos in je presentaties kunt integreren. Laten we duiken in de wereld van MathML en Aspose.Slides.
 
@@ -81,12 +74,3 @@ Nee, je hoeft geen expert te zijn. Aspose.Slides voor .NET vereenvoudigt het pro
 Ja, u kunt MathML-inhoud eenvoudig integreren in uw bestaande presentaties met Aspose.Slides voor .NET.
 
 Nu je hebt geleerd hoe je wiskundige alinea's exporteert naar MathML met Aspose.Slides voor .NET, ben je klaar om dynamische en boeiende presentaties met wiskundige inhoud te maken. Veel plezier met presenteren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

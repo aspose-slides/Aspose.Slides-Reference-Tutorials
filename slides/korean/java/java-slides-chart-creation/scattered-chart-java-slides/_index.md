@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 슬라이드의 분산형 차트
-
 
 ## Java용 Aspose.Slides의 산점 차트 소개
 
@@ -180,11 +173,3 @@ series.getMarker().setSymbol(MarkerStyleType.Circle);
 Aspose.Slides for Java 설명서에서 더 많은 사용자 정의 옵션을 살펴보세요.
 
 교체하는 것을 잊지 마세요 `"Your Document Directory"` 프레젠테이션을 저장하려는 실제 경로를 입력합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

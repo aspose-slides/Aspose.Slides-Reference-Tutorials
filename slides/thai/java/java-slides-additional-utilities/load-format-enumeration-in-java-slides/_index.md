@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โหลดการระบุรูปแบบใน Java Slides
-
 
 ## การแนะนำการโหลดรูปแบบการนำเสนอใน Java Slides
 
@@ -76,12 +69,3 @@ boolean isOldFormat = PresentationFactory.getInstance().getPresentationInfo(data
 ### Aspose.Slides สำหรับ Java เหมาะกับโปรเจ็กต์เชิงพาณิชย์หรือไม่
 
 ใช่ Aspose.Slides สำหรับ Java เหมาะสำหรับโครงการเชิงพาณิชย์ โดยมีคุณสมบัติมากมายสำหรับการทำงานกับการนำเสนอ PowerPoint ในแอปพลิเคชัน Java และใช้กันอย่างแพร่หลายในสภาพแวดล้อมทั้งเชิงพาณิชย์และองค์กร
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

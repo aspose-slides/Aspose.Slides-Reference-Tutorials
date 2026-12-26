@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak načíst jedinečná ID tvarů v .NET pomocí Aspose.Slides: Podrobný návod
 
 ## Zavedení
@@ -171,11 +166,3 @@ Další informace a nástroje naleznete v následujících zdrojích:
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Implementací tohoto průvodce jste nyní vybaveni pro zvládání identifikace tvarů v .NET aplikacích s Aspose.Slides. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

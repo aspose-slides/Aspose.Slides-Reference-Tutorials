@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo và lưu hình ảnh biểu đồ bằng Aspose.Slides trong Python: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -174,11 +169,3 @@ A5: Aspose.Slides hỗ trợ xuất bản trình bày ở nhiều định dạng
 ## Tài nguyên
 - **Tài liệu**: [Aspose.Slides cho Python](https://reference.aspose.com/slides/python-net/)
 - **Tải về**: [Trang phát hành](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sesuaikan Tingkat Zoom dengan Mudah dengan Aspose.Slides .NET
 
 ## Perkenalan
@@ -68,11 +62,3 @@ Kunjungi dokumentasi [Di Sini](https://reference.aspose.com/slides/net/) untuk i
 Untuk pertanyaan atau masalah apa pun, kunjungi forum Aspose.Slides [Di Sini](https://forum.aspose.com/c/slides/11) untuk mencari komunitas dan dukungan.
 ### 5. Bagaimana cara membeli Aspose.Slides untuk .NET?
 Untuk membeli Aspose.Slides untuk .NET, klik [Di Sini](https://purchase.aspose.com/buy) untuk menjelajahi pilihan perizinan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

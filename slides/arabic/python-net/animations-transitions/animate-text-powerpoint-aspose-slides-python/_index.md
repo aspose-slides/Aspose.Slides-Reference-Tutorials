@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحريك النص في PowerPoint باستخدام Aspose.Slides لـ Python: دليل خطوة بخطوة
 
 ## مقدمة
@@ -137,11 +132,3 @@ effect.delay_between_text_parts = -1.5  # التأخير بالثواني (سل�
     # حفظ العرض التقديمي مع الرسوم المتحركة
 presentation.save("YOUR_OUTPUT_DIRECTORY/AnimateTextEffect_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสร้างและปรับแต่งแผนภูมิ
-
 
 ## การแนะนำ:
 
@@ -35,11 +28,3 @@
 เรียนรู้วิธีการใช้ Aspose.Slides สำหรับ .NET เพื่อสร้างงานนำเสนอ PowerPoint แบบไดนามิกพร้อมตัวแทนฐาน
 ### [จัดการส่วนหัวและส่วนท้ายในสไลด์](./header-footer-manager/)
 เรียนรู้วิธีจัดการส่วนหัวและส่วนท้ายของสไลด์โดยใช้ Aspose.Slides สำหรับ .NET ปรับแต่งการนำเสนอของคุณได้อย่างง่ายดายและแม่นยำ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

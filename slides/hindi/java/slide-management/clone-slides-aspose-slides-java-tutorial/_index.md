@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Slides का उपयोग करके एक ही प्रस्तुति में स्लाइड को क्लोन कैसे करें
 
 एक ही प्रेजेंटेशन में स्लाइड क्लोन करने से आपका समय और मेहनत बच सकती है, खास तौर पर जब आप बड़ी या जटिल प्रेजेंटेशन पर काम कर रहे हों। इस ट्यूटोरियल में, हम आपको Aspose.Slides for Java का उपयोग करके स्लाइड क्लोन करने के बारे में बताएँगे, जो कि आपकी PowerPoint फ़ाइलों को प्रोग्रामेटिक रूप से प्रबंधित करने का एक कुशल तरीका है।
@@ -182,11 +177,3 @@ Aspose.Slides के साथ काम करते समय, निम्न
 - [मुफ्त परीक्षण](https://releases.aspose.com/slides/java/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

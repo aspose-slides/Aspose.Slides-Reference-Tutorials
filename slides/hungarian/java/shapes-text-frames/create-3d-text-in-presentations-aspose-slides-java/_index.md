@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan készítsünk 3D szöveget PowerPoint prezentációkban az Aspose.Slides for Java használatával?
 
 ## Bevezetés
@@ -209,11 +204,3 @@ Fedezze fel a további funkciókat a [Aspose.Slides dokumentáció](https://refe
 - "Aspose.Slides Java-hoz"
 - "3D szöveg PowerPoint-bemutatókban"
 - "Java PowerPoint könyvtár"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

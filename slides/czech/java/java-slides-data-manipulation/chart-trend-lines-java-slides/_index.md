@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trendové linie grafů v Javě Slides
-
 
 ## Úvod do trendových linií grafů v Javě Slides: Podrobný průvodce
 
@@ -198,11 +191,3 @@ Ano, zobrazení rovnice trendové čáry si můžete přizpůsobit pomocí `setD
 ### Jak mohu získat přístup k dalším zdrojům a příkladům pro Aspose.Slides pro Javu?
 
 Další zdroje, dokumentaci a příklady pro Aspose.Slides pro Javu naleznete na [Webové stránky Aspose](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

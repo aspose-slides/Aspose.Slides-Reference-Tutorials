@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 在 Java 中透過索引存取投影片：使用 Aspose.Slides 的完整指南
 
 ## 如何使用 Aspose.Slides 在 Java 中透過索引存取投影片
@@ -153,11 +148,3 @@ try {
 - **支持：** [Aspose 論壇](https://forum.aspose.com/c/slides/11)
 
 立即踏上 Aspose.Slides for Java 之旅，體驗程式化簡報管理的強大功能！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เข้าถึงรูปแบบเค้าโครงใน Java Slides
-
 
 ## บทนำเกี่ยวกับรูปแบบเค้าโครง Access ใน Java Slides
 
@@ -146,11 +139,3 @@ IShape shape = layoutSlide.getShapes().get_Item(0); // เข้าถึงร�
 ```
 
 แล้วคุณก็สามารถใช้ `IFillFormat` และ `ILineFormat` วิธีการตามที่แสดงในคำตอบก่อนหน้าเพื่อปรับเปลี่ยนรูปแบบการเติมและเส้นของรูปร่าง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

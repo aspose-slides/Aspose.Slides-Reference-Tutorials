@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して PowerPoint でテキストを強調表示する方法: ステップバイステップガイド
 
 ## 導入
@@ -139,11 +134,3 @@ A: 各スライドの図形を反復処理して適用します `HighlightText` 
 - **無料トライアル**ダウンロードして機能をお試しください [リリースサイト](https://releases。aspose.com/slides/net/).
 - **一時ライセンス**一時ライセンスを取得する [ここ](https://purchase。aspose.com/temporary-license/).
 - **サポート**ディスカッションに参加する [Aspose フォーラム](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

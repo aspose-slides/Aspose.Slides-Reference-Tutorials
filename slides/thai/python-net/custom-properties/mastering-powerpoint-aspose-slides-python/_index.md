@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเพิ่มคุณสมบัติแบบกำหนดเองให้กับไฟล์ PowerPoint โดยใช้ Aspose.Slides ใน Python
 ## การแนะนำ
 การจัดการงานนำเสนอ PowerPoint ที่ต้องการข้อมูลเมตาที่กำหนดเองโดยละเอียด เช่น รายละเอียดผู้แต่งหรือการติดตามเวอร์ชัน อาจเป็นเรื่องท้าทาย **Aspose.Slides สำหรับ Python** ทำให้ขั้นตอนนี้ง่ายขึ้นโดยอนุญาตให้เพิ่มคุณสมบัติเอกสารที่กำหนดเองลงในไฟล์ PowerPoint ของคุณได้อย่างราบรื่น ด้วยการใช้ประโยชน์จากไลบรารีอันทรงพลังนี้ คุณสามารถจัดการงานการนำเสนอโดยอัตโนมัติและกำหนดเองได้อย่างง่ายดาย
@@ -122,11 +117,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/props_add_custom_document_properties_ou
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/slides/python-net/)
 - [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

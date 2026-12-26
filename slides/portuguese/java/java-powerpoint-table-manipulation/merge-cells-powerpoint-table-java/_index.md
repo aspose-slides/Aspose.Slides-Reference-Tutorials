@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mesclar células em tabela do PowerPoint com Java
 
 ## Introdução
@@ -100,11 +94,3 @@ Sim, você pode obter uma avaliação gratuita do Aspose.Slides para Java em [aq
 Você pode encontrar a documentação [aqui](https://reference.aspose.com/slides/java/).
 ### Como posso obter suporte para o Aspose.Slides para Java?
 Você pode obter suporte no fórum da comunidade Aspose.Slides [aqui](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere nodi in una posizione specifica in SmartArt utilizzando Java
 
 ## Introduzione
@@ -78,11 +72,3 @@ Sì, puoi personalizzare l'aspetto dei nodi, comprese le dimensioni, il colore e
 Sì, Aspose.Slides fornisce librerie per diversi linguaggi di programmazione, tra cui .NET e Python.
 ### Esiste una versione di prova disponibile per Aspose.Slides?
 Sì, puoi scaricare una versione di prova gratuita da [Qui](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

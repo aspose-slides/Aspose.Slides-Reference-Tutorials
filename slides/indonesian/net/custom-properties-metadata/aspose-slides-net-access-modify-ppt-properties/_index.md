@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengakses & Memodifikasi Properti PowerPoint dengan Aspose.Slides .NET
 
 Di era digital saat ini, mengelola dokumen presentasi secara efektif sangat penting bagi para profesional di berbagai industri. Baik Anda seorang pengembang yang mengotomatiskan alur kerja dokumen atau profesional bisnis yang mencari efisiensi, memahami cara mengakses dan memodifikasi properti dokumen dapat meningkatkan produktivitas secara signifikan. Panduan lengkap ini akan menunjukkan kepada Anda cara menggunakan Aspose.Slides for .NET untuk mengelola metadata presentasi dengan lancar.
@@ -230,11 +225,3 @@ Langkah selanjutnya? Jelajahi dokumentasi lengkap yang tersedia di [Dokumentasi 
 
 **Q4: Bagaimana cara menangani presentasi besar secara efisien?**
 - Proses secara berkelompok dan pastikan pengelolaan sumber daya tepat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

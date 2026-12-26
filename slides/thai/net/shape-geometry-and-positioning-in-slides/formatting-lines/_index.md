@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดรูปแบบบรรทัดการนำเสนอด้วย Aspose.Slides บทช่วยสอน .NET
 
 ## การแนะนำ
@@ -83,11 +77,3 @@ Aspose.Slides สำหรับ .NET ทำให้กระบวนการ
 คุณสามารถรับใบอนุญาตชั่วคราวได้จาก [ใบอนุญาตชั่วคราว Aspose.Slides](https://purchase-aspose.com/temporary-license/).
 ### คำถามที่ 5: ฉันสามารถซื้อ Aspose.Slides สำหรับ .NET ได้จากที่ใด
 คุณสามารถซื้อสินค้าได้จาก [การซื้อ Aspose.Slides](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

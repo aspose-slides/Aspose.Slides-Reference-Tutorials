@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir a primeira linha como cabeçalho na tabela do PowerPoint com Java
 
 ## Introdução
@@ -84,11 +78,3 @@ Sim, você pode obter um teste gratuito [aqui](https://releases.aspose.com/).
 Documentação detalhada está disponível [aqui](https://reference.aspose.com/slides/java/).
 ### Como posso obter suporte para o Aspose.Slides para Java?
 Você pode obter suporte da comunidade [aqui](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

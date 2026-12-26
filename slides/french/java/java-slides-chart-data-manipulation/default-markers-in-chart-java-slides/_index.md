@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Marqueurs par défaut dans les graphiques des diapositives Java
-
 
 ## Introduction aux marqueurs par défaut dans les graphiques en Java (diapositives)
 
@@ -150,11 +143,3 @@ Pour modifier les couleurs du graphique, vous pouvez utiliser le `IChartSeriesFo
 ### Puis-je ajouter des étiquettes aux points de données ?
 
 Oui, vous pouvez ajouter des étiquettes aux points de données à l'aide de l' `IDataPoint.getLabel()` méthode et les personnaliser selon vos besoins.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

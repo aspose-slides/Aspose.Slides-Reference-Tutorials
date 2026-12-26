@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizujte tvorbu prezentací v PowerPointu pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -191,11 +186,3 @@ Další kroky zahrnují experimentování s různými šablonami a datovými sad
    - Knihovna, která umožňuje vývojářům programově pracovat s prezentacemi v PowerPointu bez nutnosti instalace Microsoft Office.
 2. **Jak získám licenci pro Aspose.Slides?**
    - Návštěva [koupit na aspose.com](https://purchase.aspose.com/buy) a získejte více informací o zakoupení nebo vyžádání zkušební licence.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

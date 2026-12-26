@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aandelengrafieken onder de knie krijgen in Aspose.Slides .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -187,11 +182,3 @@ Door aandelengrafieken onder de knie te krijgen met Aspose.Slides .NET, kunt u d
 - "Aspose.Slides .NET"
 - "creatie van aandelengrafieken"
 - "financiële rapportage visualisatie"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

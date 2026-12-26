@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sorköz kezelése Java PowerPointban
 
 ## Bevezetés
@@ -70,11 +64,3 @@ Részletes dokumentációt böngészhet [itt](https://reference.aspose.com/slide
 Igen, letölthet egy ingyenes próbaverziót innen [itt](https://releases.aspose.com/).
 ### Hogyan kaphatok technikai támogatást az Aspose.Slides-hez?
 Technikai segítségért látogassa meg az Aspose.Slides weboldalt. [támogató fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lettertype-eigenschappen voor individuele legenda's in Java-dia's
-
 
 ## Inleiding tot lettertype-eigenschappen voor individuele legenda's in Java-dia's
 
@@ -121,11 +114,3 @@ Vergeet niet om het presentatieobject te verwijderen wanneer u klaar bent met he
 ```java
 if (pres != null) pres.dispose();
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

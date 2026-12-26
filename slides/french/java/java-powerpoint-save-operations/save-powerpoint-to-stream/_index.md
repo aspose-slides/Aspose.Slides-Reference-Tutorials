@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer PowerPoint dans le flux
 
 ## Introduction
@@ -73,11 +67,3 @@ Absolument ! Avec Aspose.Slides pour Java, vous pouvez manipuler les mises en p
 Oui, vous pouvez télécharger une version d'essai gratuite à partir du [site web](https://releases.aspose.com/).
 ### Où puis-je trouver du support pour Aspose.Slides pour Java ?
 Pour une assistance technique et un soutien communautaire, visitez le [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

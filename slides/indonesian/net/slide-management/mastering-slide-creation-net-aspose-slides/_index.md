@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pembuatan Slide di .NET Menggunakan Aspose.Slides
 
 ## Perkenalan
@@ -250,11 +245,3 @@ Siap menerapkan teknik ini dalam proyek Anda? Pelajari dokumentasi lebih lanjut 
 
 3. **Apakah ada dukungan untuk bahasa pemrograman lain selain C#?**  
    Meskipun terutama dirancang untuk digunakan dengan C#, Aspose.Slides dapat diintegrasikan ke dalam proyek menggunakan bahasa lain yang didukung seperti VB.NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

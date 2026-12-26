@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint'te Yazı Tiplerinin Değiştirilmesi
 
 ## giriiş
@@ -98,11 +92,3 @@ Aspose.Slides, performans açısından optimize edilmiştir ve önemli bir ek y�
 
 ### Aspose.Slides kullanıcıları için teknik destek mevcut mu?
 Evet, Aspose, özel forumları aracılığıyla Aspose.Slides kullanıcılarına kapsamlı teknik destek sunuyor, uygulama ve sorun giderme konusunda yardım ve rehberlik sağlıyor.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

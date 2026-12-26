@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thiết lập vị trí neo của khung văn bản trong PowerPoint bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -148,11 +143,3 @@ Cuối cùng, lưu bài thuyết trình của bạn vào vị trí mong muốn:
 ```python
 # Xác định thư mục đầu ra và lưu bản trình bày\presentation.save("YOUR_OUTPUT_DIRECTORY/text_set_anchor_text_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

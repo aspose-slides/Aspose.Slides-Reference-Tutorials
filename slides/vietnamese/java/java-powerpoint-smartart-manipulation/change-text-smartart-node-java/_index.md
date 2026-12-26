@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay đổi văn bản trên SmartArt Node bằng Java
 
 ## Giới thiệu
@@ -68,11 +62,3 @@ Chắc chắn, bạn có thể sửa đổi nhiều thuộc tính khác nhau nh�
 Có, Aspose.Slides hỗ trợ nhiều bố cục SmartArt, cho phép bạn chọn bố cục phù hợp nhất với nhu cầu thuyết trình của mình.
 ### Tôi có thể tìm thêm tài nguyên và hỗ trợ cho Aspose.Slides ở đâu?
 Bạn có thể ghé thăm [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/) để biết thêm thông tin chi tiết về API và hướng dẫn. Ngoài ra, bạn có thể tìm kiếm sự trợ giúp từ [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11) hoặc xem xét việc mua một [giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) để được hỗ trợ chuyên nghiệp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

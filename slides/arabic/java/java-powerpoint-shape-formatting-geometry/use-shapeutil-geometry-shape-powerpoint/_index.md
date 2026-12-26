@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدم ShapeUtil للشكل الهندسي في PowerPoint
 
 ## مقدمة
@@ -83,11 +77,3 @@ Aspose.Slides for Java هي واجهة برمجة تطبيقات فعّالة ل
 ال `ShapeUtil` توفر الفئة في Aspose.Slides طرقًا مساعدة للعمل مع الأشكال، مثل تحويل المسارات الرسومية إلى مسارات هندسية.
 ### أين يمكنني الحصول على الدعم لـ Aspose.Slides؟
 يمكنك الحصول على الدعم من [منتدى Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 检索并显示双色调
 
 ## 介绍
@@ -150,11 +145,3 @@ print("Duotone effective color2: " + str(duotone_effective.color2))
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/slides/11)
 
 希望本教程对您有所帮助！尝试实施该解决方案，看看它如何提升您的演示文稿。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

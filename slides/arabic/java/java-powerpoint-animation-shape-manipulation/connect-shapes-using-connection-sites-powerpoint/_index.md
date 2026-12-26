@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ربط الأشكال باستخدام مواقع الاتصال في PowerPoint
 
 ## مقدمة
@@ -78,11 +72,3 @@ Aspose.Slides لجافا هي مكتبة تجارية، ولكن يمكنك اس
 نعم، تتوفر تراخيص مؤقتة لأغراض الاختبار والتقييم. يمكنك الحصول على واحدة. [هنا](https://purchase.aspose.com/temporary-license/).
 ### أين يمكنني شراء ترخيص لـ Aspose.Slides لـ Java؟
 يمكنك شراء الترخيص من موقع Aspose [هنا](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

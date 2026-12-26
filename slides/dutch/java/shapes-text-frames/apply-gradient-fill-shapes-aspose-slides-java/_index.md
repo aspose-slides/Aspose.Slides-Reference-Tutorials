@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een verloopvulling toepassen op vormen met Aspose.Slides Java
 Het maken van visueel aantrekkelijke presentaties is essentieel, of je nu een idee presenteert of je werk presenteert. Een manier om je PowerPoint-dia's te verbeteren, is door verloopvullingen toe te passen op vormen. In deze tutorial duiken we in hoe je de Aspose.Slides voor Java-bibliotheek kunt gebruiken om een verbluffende verloopvulling toe te passen op een ellipsvorm in een PowerPoint-presentatie.
 
@@ -168,11 +163,3 @@ A5: Neem contact op via de [Aspose Ondersteuningsforum](https://forum.aspose.com
 - **Documentatie:** Meer informatie over de functies van Aspose.Slides vindt u op [Aspose-documentatie](https://reference.aspose.com/slides/java/).
 - **Downloaden:** Download de nieuwste versie van [Uitgaven](https://releases.aspose.com/slides/java/).
 - **Koop een licentie:** Koop een licentie voor commercieel gebruik op [De aankooppagina van Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

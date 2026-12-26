@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la creazione e lo streaming di presentazioni con Aspose.Slides Java
 
 ## Introduzione
@@ -167,11 +162,3 @@ R: Assolutamente sì. È possibile trasmettere la presentazione direttamente in 
 ## Risorse
 Per ulteriori approfondimenti e supporto:
 - **Documentazione:** [Riferimento ad Aspose.Slides per Java](https://reference.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

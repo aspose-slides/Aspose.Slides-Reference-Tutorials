@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extrahera inbäddade videor från PowerPoint-presentationer med hjälp av Aspose.Slides för Java
 
 ## Introduktion
@@ -173,11 +168,3 @@ Utforska andra funktioner i Aspose.Slides för att ytterligare automatisera pres
 - [Supportforum](https://forum.aspose.com/c/slides/11)
 
 Den här omfattande guiden ger dig kunskapen för att effektivt hantera inbäddat videoinnehåll i PowerPoint-presentationer med hjälp av Aspose.Slides för Java. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

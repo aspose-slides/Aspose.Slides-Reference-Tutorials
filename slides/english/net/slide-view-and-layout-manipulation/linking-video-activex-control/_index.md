@@ -7,12 +7,6 @@ weight: 12
 url: /net/slide-view-and-layout-manipulation/linking-video-activex-control/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Linking Video via ActiveX Control in PowerPoint
 
 Linking a Video via ActiveX Control in a Presentation using Aspose.Slides for .NET
@@ -88,11 +82,3 @@ The size of the linked video might affect the overall size and performance of yo
 By following the steps outlined in this guide, you can easily link a video via ActiveX control in a presentation using Aspose.Slides for .NET. This feature enables you to create engaging and interactive presentations that incorporate multimedia content seamlessly.
 
 For more details and advanced options, you can refer to the [Aspose.Slides for .NET documentation](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

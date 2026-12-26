@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Create Dynamic Presentations with Clustered Column Charts in .NET using Aspose.Slides
 
 ## Introduction
@@ -197,11 +192,3 @@ To continue enhancing your skills:
    - Use NuGet Package Manager or the .NET CLI to add the package to your project, as detailed in the installation section.
 3. **Can I use Aspose.Slides for commercial applications?**
    - Yes, you can purchase a license for commercial use from [Aspose's Purchase Page](https://purchase.aspose.com/slide).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में हाइपरलिंक कैसे जोड़ें
 
 आज के डिजिटल परिदृश्य में आकर्षक और इंटरैक्टिव प्रेजेंटेशन बनाना बहुत ज़रूरी है, चाहे आप बिज़नेस प्रोफेशनल हों या शिक्षक। हाइपरलिंक जोड़ने से इंटरेक्टिविटी में काफ़ी इज़ाफ़ा होता है। Aspose.Slides for Python के साथ, अपने PowerPoint स्लाइड में हाइपरलिंक को एकीकृत करना बहुत आसान है। यह ट्यूटोरियल आपको Aspose.Slides: Python का उपयोग करके PowerPoint में टेक्स्ट में हाइपरलिंक जोड़ने के बारे में बताएगा।

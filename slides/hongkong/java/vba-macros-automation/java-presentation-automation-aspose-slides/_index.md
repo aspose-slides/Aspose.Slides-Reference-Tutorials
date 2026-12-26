@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 實現 Java 演示自動化：新增和格式化形狀
 
 在當今快節奏的商業環境中，創建引人入勝的簡報對於有效傳達想法至關重要。在 PowerPoint 中手動新增形狀和格式細節可能很繁瑣且容易出錯。本教學利用 Aspose.Slides for Java 的強大功能來有效地自動執行這些任務。請按照本指南學習如何輕鬆建立目錄、初始化簡報、新增自動形狀、設定填滿色彩、格式化線條以及儲存簡報。
@@ -215,11 +210,3 @@ pres.save(outputDir + "/RectShpLn_out.pptx", SaveFormat.Pptx); // 儲存簡報
 
 4. **我可以用這個庫創建多少張幻燈片有限制嗎？**
    - 雖然實際限制取決於您的系統資源，但 Aspose.Slides 旨在有效處理大型簡報。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

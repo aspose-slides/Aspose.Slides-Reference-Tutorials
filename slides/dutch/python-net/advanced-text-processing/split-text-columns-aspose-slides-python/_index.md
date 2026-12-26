@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tekst in kolommen splitsen met Aspose.Slides voor Python: een stapsgewijze handleiding
 
 Welkom bij deze uitgebreide handleiding over het automatiseren van het splitsen van tekst in meerdere kolommen in PowerPoint-presentaties met Aspose.Slides voor Python. Deze tutorial is bedoeld voor zowel ervaren ontwikkelaars als beginners en begeleidt je bij het efficiënt transformeren van tekstkaders met Aspose.Slides.
@@ -140,11 +135,3 @@ Klaar om deze oplossing te implementeren? Probeer het eens uit en zie het versch
 - **Gratis proefperiode:** Begin met een evaluatie op [Aspose gratis proefperiode](https://releases.aspose.com/slides/python-net/)
 - **Tijdelijke licentie:** Vraag uw licentie aan [hier](https://purchase.aspose.com/temporary-license/)
 - **Steun:** Neem deel aan de communitydiscussies op de [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

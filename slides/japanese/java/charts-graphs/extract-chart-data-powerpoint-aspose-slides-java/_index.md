@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java を使用して PowerPoint プレゼンテーションからグラフデータを抽出する方法
 
 **Aspose.Slides Java を使用して PowerPoint プレゼンテーションから直接グラフ データを抽出し、データ分析とレポート機能を強化します。**
@@ -203,11 +198,3 @@ Aspose.Slides を使用する際のパフォーマンスを最適化するには
 - [臨時免許申請](https://purchase.aspose.com/temporary-license/)
 
 Aspose.Slides Java でデータ抽出の世界に飛び込み、PowerPoint プレゼンテーションの操作方法を変革しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

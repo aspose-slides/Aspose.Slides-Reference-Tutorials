@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 將影片 Blob 新增至 PowerPoint：綜合指南
 
 歡迎閱讀本詳細指南，以了解如何使用 Aspose.Slides for Python 將影片檔案無縫整合到您的 PowerPoint 簡報中。無論您是經驗豐富的開發人員還是剛起步，本教學都將為您提供有效添加多媒體元素所需的技能。
@@ -164,11 +159,3 @@ with slides.Presentation() as pres:
 - **支援論壇**： [Aspose 社區支持](https://forum.aspose.com/c/slides/11)
 
 立即踏上創建更具活力和吸引力的簡報的旅程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

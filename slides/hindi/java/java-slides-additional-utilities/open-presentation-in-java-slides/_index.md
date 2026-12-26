@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में प्रेजेंटेशन खोलें
-
 
 ## जावा के लिए Aspose.Slides में प्रेजेंटेशन खोलने का परिचय
 
@@ -120,11 +113,3 @@ Aspose.Slides for Java को Java के कई संस्करणों क
 ### क्या मैं Aspose.Slides for Java का उपयोग करके PowerPoint प्रस्तुतियों को अन्य प्रारूपों में परिवर्तित कर सकता हूँ?
 
 हां, Aspose.Slides for Java आपको PowerPoint प्रस्तुतियों को विभिन्न प्रारूपों में परिवर्तित करने की अनुमति देता है, जैसे कि PDF, छवियाँ, HTML, और बहुत कुछ। आप इन रूपांतरणों को प्रोग्रामेटिक रूप से निष्पादित करने के तरीके को जानने के लिए लाइब्रेरी के दस्तावेज़ और उदाहरणों का पता लगा सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

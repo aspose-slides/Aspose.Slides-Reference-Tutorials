@@ -5,11 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εκπαιδευτικά βίντεο PowerPoint SmartArt και διαγραμμάτων για το Aspose.Slides Python
 
 Κατακτήστε τη δημιουργία οπτικών διαγραμμάτων με τα λεπτομερή εκπαιδευτικά μας βίντεο Aspose.Slides SmartArt για Python. Αυτοί οι αναλυτικοί οδηγοί δείχνουν πώς να δημιουργείτε διάφορους τύπους SmartArt, να προσαρμόζετε στοιχεία διαγραμμάτων, να εφαρμόζετε οργανογράμματα και να δημιουργείτε οπτικοποιήσεις διεργασιών μέσω προγραμματισμού. Κάθε εκπαιδευτικό βίντεο περιλαμβάνει πλήρη παραδείγματα κώδικα Python για εργασία με αυτές τις ισχυρές λειτουργίες του PowerPoint, βοηθώντας σας να δημιουργείτε παρουσιάσεις που επικοινωνούν αποτελεσματικά πολύπλοκες σχέσεις και ιεραρχικές πληροφορίες μέσω οπτικών διαγραμμάτων.
@@ -86,11 +81,3 @@
 - [Λήψη Aspose.Slides για Python-net](https://releases.aspose.com/slides/python-net/)
 - [Δωρεάν Υποστήριξη](https://forum.aspose.com/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

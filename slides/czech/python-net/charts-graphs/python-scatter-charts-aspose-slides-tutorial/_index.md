@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvořit a přizpůsobit bodové grafy v PowerPointu pomocí Pythonu a Aspose.Slides
 
 Vytváření vizuálně poutavých prezentací je klíčové pro efektivní sdělování poznatků založených na datech. S nástupem vizualizace dat nebyla integrace dynamických grafů, jako jsou bodové grafy, do vašich prezentací nikdy snazší, a to pomocí nástrojů, jako je Aspose.Slides pro Python. Tento tutoriál vás provede vytvářením a úpravou bodových grafů v prezentacích PowerPointu pomocí Pythonu.
@@ -203,11 +198,3 @@ V tomto tutoriálu jste se naučili, jak vytvářet a upravovat bodové grafy v 
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Dodržováním tohoto tutoriálu jste na dobré cestě k vytváření dynamických a vizuálně poutavých prezentací v Pythonu s využitím Aspose.Slides. Přejeme vám hodně štěstí při programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

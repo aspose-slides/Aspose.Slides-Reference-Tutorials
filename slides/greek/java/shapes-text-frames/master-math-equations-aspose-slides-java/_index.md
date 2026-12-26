@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κατακτώντας τις μαθηματικές εξισώσεις σε παρουσιάσεις: Ο πλήρης οδηγός σας για τη χρήση του Aspose.Slides Java
 
 ## Εισαγωγή
@@ -204,11 +199,3 @@ try {
 5. **Πώς μπορώ να βελτιστοποιήσω την απόδοση όταν εργάζομαι με μεγάλες παρουσιάσεις;**
    
    Διαχειριστείτε αποτελεσματικά τους πόρους και απορρίψτε τα αχρησιμοποίητα αντικείμενα άμεσα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

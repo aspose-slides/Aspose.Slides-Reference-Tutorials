@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - .NET プレゼンテーションに埋め込みビデオを追加する
 
 ## 導入
@@ -83,11 +77,3 @@ Aspose.Slides は、MP4、AVI、WMV など、さまざまなビデオ形式を�
 埋め込まれるビデオの数は、通常、プレゼンテーション ソフトウェアの容量によって制限されます。
 ### さらにサポートを求めたり、経験を共有したりするにはどうすればよいでしょうか?
 訪問 [Aspose.Slides フォーラム](https://forum.aspose.com/c/slides/11) コミュニティのサポートとディスカッションのため。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vormen animeren in presentaties met Aspose.Slides en Python: een stapsgewijze handleiding
 
 ## Invoering
@@ -184,11 +179,3 @@ Als u de mogelijkheden van Aspose.Slides voor Python verder wilt verkennen, kunt
    Het biedt uitgebreide functies voor het programmatisch maken en animeren van dia's.
 5. **Waar kan ik meer informatie vinden over Aspose.Slides voor Python?**  
    Bezoek de [Aspose-documentatie](https://reference.aspose.com/slides/python-net/) voor uitgebreide handleidingen en voorbeelden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

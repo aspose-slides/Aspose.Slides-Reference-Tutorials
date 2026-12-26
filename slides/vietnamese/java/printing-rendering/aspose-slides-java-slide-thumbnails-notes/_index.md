@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo hình thu nhỏ của Slide có ghi chú bằng Aspose.Slides Java
 ## In ấn & Kết xuất
 ### Hướng dẫn từng bước
@@ -159,11 +154,3 @@ Các khả năng tích hợp bao gồm kết hợp Aspose.Slides với các gi�
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Hãy thoải mái khám phá các tài nguyên này để biết thêm thông tin chi tiết và được hỗ trợ khi bạn bắt đầu triển khai Aspose.Slides trong các dự án Java của mình. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

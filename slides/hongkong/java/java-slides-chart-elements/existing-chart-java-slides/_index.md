@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides 中的現有圖表
-
 
 ## 使用 Aspose.Slides for Java 介紹 Java Slides 中的現有圖表
 
@@ -192,11 +185,3 @@ pres.save(dataDir + "AsposeChartModified_out.pptx", SaveFormat.Pptx);
 ### 有沒有辦法從圖表中刪除某個系列？
 
 是的，你可以使用 `chart.getChartData().getSeries().removeAt(index)` 方法，其中 `index` 是您要刪除的系列的索引。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

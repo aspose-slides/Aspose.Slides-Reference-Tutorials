@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aprimorando gráficos do PowerPoint: personalização de fontes e eixos com Aspose.Slides para Java
 
 Criar gráficos visualmente atraentes é crucial ao apresentar dados, mas é igualmente importante que sejam legíveis e transmitam com precisão a mensagem pretendida. **Aspose.Slides para Java**, você pode personalizar facilmente seus gráficos em apresentações do PowerPoint ajustando o tamanho da fonte das legendas e configurando os valores dos eixos. Este tutorial o guiará pelo aprimoramento da estética dos gráficos usando esses recursos.
@@ -184,11 +179,3 @@ Ao personalizar as legendas dos gráficos e os valores dos eixos, você pode aum
 - Fórum de suporte: [Suporte Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 Incentivamos você a experimentar esses recursos e explorar outras melhorias que o Aspose.Slides para Java oferece. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

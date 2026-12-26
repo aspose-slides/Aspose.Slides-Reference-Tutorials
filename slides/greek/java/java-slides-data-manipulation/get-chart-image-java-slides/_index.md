@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη εικόνας γραφήματος σε διαφάνειες Java
-
 
 ## Εισαγωγή στη λήψη εικόνας γραφήματος σε διαφάνειες Java
 
@@ -100,11 +93,3 @@ finally
 ### Μπορώ να αποθηκεύσω την εικόνα του γραφήματος σε διαφορετική μορφή;
 
 Βεβαίως! Μπορείτε να αποθηκεύσετε την εικόνα του γραφήματος σε διάφορες μορφές, όπως JPEG ή GIF, καθορίζοντας την κατάλληλη επέκταση αρχείου στο `ImageIO.write` μέθοδος.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

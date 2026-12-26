@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint 文字與字型自訂
 
 ## 介紹
@@ -110,11 +104,3 @@
 了解如何使用 Aspose.Slides for Java 將自訂字體整合到 PowerPoint 簡報中。毫不費力地增強視覺吸引力。
 ### [使用 Java 在 PowerPoint 中建立藝術字](./create-wordart-powerpoint-java/)
 了解如何使用 Java 和 Aspose.Slides 在 PowerPoint 簡報中創建迷人的藝術字。為開發人員提供逐步教程。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

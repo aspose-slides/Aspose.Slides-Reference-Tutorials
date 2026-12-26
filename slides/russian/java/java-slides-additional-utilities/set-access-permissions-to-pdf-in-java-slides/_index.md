@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установите разрешения на доступ к PDF в Java Slides
-
 
 ## Введение в настройку прав доступа к PDF в Java Slides
 
@@ -112,11 +105,3 @@ Aspose.Slides для Java предоставляет различные функ
 ### Где я могу найти дополнительные ресурсы и документацию по Aspose.Slides для Java?
 
 Вы можете получить доступ к полной документации по Aspose.Slides для Java по адресу [здесь](https://reference.aspose.com/slides/java/). Кроме того, вы можете загрузить библиотеку с сайта [здесь](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-bemutatóid fejlesztése az Aspose.Slides .NET segítségével: Fazettaeffektusok alkalmazása alakzatokra
 
 ## Bevezetés
@@ -185,12 +180,3 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan alkalmazhatunk fazettaeffek
 - **Ingyenes próbaverzió:** Kezdje ingyenes próbaverzióval a következő címen: [Aspose próbák](https://releases.aspose.com/slides/net/).
 - **Ideiglenes engedély:** Szerezzen be ideiglenes engedélyt [Ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/).
 - **Támogatási fórum:** Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11) segítségért.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

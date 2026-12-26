@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แบบอักษรเริ่มต้นใน PowerPoint พร้อม Aspose.Slides สำหรับ Java
 
 ## การแนะนำ
@@ -79,11 +73,3 @@ Aspose.Slides สำหรับ Java รองรับ PowerPoint เวอร
 ใช่ คุณสามารถสำรวจ Aspose.Slides สำหรับ Java ผ่านการทดลองใช้ฟรีได้ที่ [releases.aspose.com](https://releases-aspose.com/).
 ### ฉันสามารถรับใบอนุญาตชั่วคราวสำหรับ Aspose.Slides สำหรับ Java ได้จากที่ใด
 คุณสามารถรับใบอนุญาตชั่วคราวสำหรับ Aspose.Slides สำหรับ Java ได้จาก [หน้าการซื้อ](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak odstranit snímek pomocí Aspose.Slides pro Javu: Komplexní průvodce
 
 ## Zavedení
@@ -170,11 +165,3 @@ Dalšími kroky je prozkoumání pokročilejších funkcí Aspose.Slides nebo in
 - [Bezplatná zkušební licence](https://releases.aspose.com/slides/java/)
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hang beágyazása diákba az Aspose.Slides for .NET használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -166,11 +161,3 @@ További olvasmányokért és forrásokért:
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
 
 Kezdje el az Aspose.Slides for .NET segítségével a prezentációkba történő hangbeágyazás automatizálásának útját még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

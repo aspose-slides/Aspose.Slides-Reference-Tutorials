@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gestire le legature nelle presentazioni Java con Aspose.Slides
 
 Benvenuti alla nostra guida completa sulla gestione delle legature nelle presentazioni Java utilizzando **Aspose.Slides**Che tu sia uno sviluppatore esperto o alle prime armi, questo tutorial ti guiderà nell'inizializzazione e nella personalizzazione delle presentazioni con le impostazioni di legatura. Scopri come sfruttare queste funzionalità per ottenere risultati di presentazione migliori.
@@ -178,12 +173,3 @@ Seguendo questa guida, hai imparato a gestire le legature nelle presentazioni Ja
 - **Forum di supporto:** [Supporto alla comunità Aspose](https://forum.aspose.com/c/slides/11)
 
 Ora che hai imparato a gestire le legature nelle tue presentazioni, perché non mettere alla prova queste competenze? Scopri di più su Aspose.Slides e migliora le tue presentazioni!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

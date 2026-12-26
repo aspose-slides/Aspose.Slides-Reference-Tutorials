@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint'te Varsayılan Metin Dilini Belirleme
 
 ## giriiş
@@ -74,11 +68,3 @@ Kapsamlı belgeleri ve ek örnekleri şu adreste inceleyebilirsiniz: [Java için
 Evet, Aspose.Slides for Java, popüler bulut platformlarıyla entegrasyonu destekleyen API'ler sağlar.
 ### Aspose.Slides for Java'yı satın almadan önce deneyebilir miyim?
 Evet, Aspose.Slides for Java'nın ücretsiz deneme sürümünü şu adresten edinebilirsiniz: [Burada](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menjelajahi Garis Tren Grafik di Aspose.Slides untuk .NET
-
 
 Dalam dunia visualisasi dan presentasi data, menggabungkan diagram dapat menjadi cara yang ampuh untuk menyampaikan informasi secara efektif. Aspose.Slides for .NET menyediakan serangkaian alat yang kaya fitur untuk bekerja dengan diagram, termasuk kemampuan untuk menambahkan garis tren ke diagram Anda. Dalam tutorial ini, kita akan mempelajari proses menambahkan garis tren ke diagram secara bertahap menggunakan Aspose.Slides for .NET. 
 
@@ -153,11 +146,3 @@ Untuk membeli Aspose.Slides untuk .NET, kunjungi halaman pembelian [Di Sini](htt
 
 ### Apakah saya memerlukan lisensi sementara untuk Aspose.Slides for .NET?
 Anda dapat memperoleh lisensi sementara untuk Aspose.Slides untuk .NET dari [tautan ini](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

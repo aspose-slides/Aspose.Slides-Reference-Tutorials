@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python을 사용하여 PowerPoint 도형에 언어 설정
 ## 소개
 PowerPoint 도형 내 텍스트의 언어 설정을 수동으로 조정하는 데 지치셨나요? 국제 프레젠테이션을 진행하거나 여러 언어에 걸쳐 일관된 맞춤법 검사가 필요한 경우, 이 과정을 자동화하면 시간을 절약하고 정확도를 높일 수 있습니다. 이 종합 가이드에서는 PowerPoint 파일을 프로그래밍 방식으로 간편하게 관리할 수 있는 강력한 라이브러리인 Aspose.Slides Python을 사용하여 프레젠테이션 언어와 도형 텍스트를 설정하는 방법을 보여줍니다.
@@ -137,11 +132,3 @@ A5: 방문하세요 [Aspose 문서](https://reference.aspose.com/slides/python-n
 - **구매 및 무료 체험:** 전체 액세스를 위해 구독을 고려하거나 무료 평가판으로 시작하세요. [Aspose 구매](https://purchase.aspose.com/buy).
 - **임시 면허:** 임시 면허를 취득하세요 [Aspose 임시 면허](https://purchase.aspose.com/temporary-license/).
 - **지원하다:** 토론에 참여하고 도움을 요청하세요. [Aspose 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

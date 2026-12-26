@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Căn chỉnh văn bản chính trong bảng PowerPoint với Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -178,11 +173,3 @@ Bạn đã sẵn sàng áp dụng điều này vào dự án của mình chưa? 
 - **Diễn đàn hỗ trợ**: [Trợ giúp cộng đồng Aspose](https://forum.aspose.com/c/slides/11)
 
 Bằng cách làm theo hướng dẫn này, bạn đang trên đường thành thạo việc căn chỉnh văn bản trong bảng PowerPoint bằng Aspose.Slides cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

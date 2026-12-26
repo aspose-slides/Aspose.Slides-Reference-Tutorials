@@ -5,11 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس إدارة الماكرو في PowerPoint VBA لـ Aspose.Slides Python
 
 أتقن التعامل مع وحدات الماكرو في VBA مع دروسنا التعليمية المفصلة Aspose.Slides لمطوري بايثون. توضح هذه الأدلة الشاملة كيفية استخراج مشاريع ووحدات الماكرو في VBA وحفظها وتعديلها وإدارتها برمجيًا في عروض PowerPoint التقديمية. يتضمن كل درس أمثلة عملية لأكواد بايثون لسيناريوهات إدارة وحدات الماكرو الشائعة، مما يساعدك على بناء تطبيقات قادرة على التعامل بفعالية مع العروض التقديمية التي تحتوي على أكواد أتمتة مع الحفاظ على ضوابط الأمان المناسبة.
@@ -35,11 +30,3 @@
 - [تنزيل Aspose.Slides لـ Python-net](https://releases.aspose.com/slides/python-net/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come implementare il linguaggio di testo predefinito nelle presentazioni Java utilizzando Aspose.Slides
 
 ## Introduzione
@@ -186,12 +181,3 @@ In questo tutorial, hai imparato come utilizzare Aspose.Slides per Java per impo
 - [Forum di supporto](https://forum.aspose.com/c/slides/11)
 
 Non esitate a contattarci per qualsiasi domanda o a condividere le vostre esperienze con Aspose.Slides nei commenti qui sotto. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

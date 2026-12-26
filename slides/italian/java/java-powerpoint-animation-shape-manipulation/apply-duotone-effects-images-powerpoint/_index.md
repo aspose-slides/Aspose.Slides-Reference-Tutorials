@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Applicare effetti bicromia alle immagini in PowerPoint
 
 ## Introduzione
@@ -94,11 +88,3 @@ Sì, Aspose.Slides per Java è compatibile con tutti i principali IDE, inclusi I
 Sì, puoi ottenere una prova gratuita da [Pagina di prova gratuita di Aspose.Slides](https://releases.aspose.com/).
 ### Dove posso trovare altri esempi e documentazione per Aspose.Slides per Java?
 Puoi trovare documentazione completa ed esempi su [Pagina di documentazione di Aspose.Slides](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

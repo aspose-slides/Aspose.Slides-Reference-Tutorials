@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python için PowerPoint Başlıkları ve Altbilgileri Eğitimleri
 
 Başlık ve altbilgi eğitimlerimiz, Python'da Aspose.Slides kullanarak slaytlar arasında tutarlı markalama ve bilgilerin nasıl uygulanacağını gösterir. Bu kapsamlı kılavuzlar, sunumlara programatik olarak şirket logoları, sayfa numaraları, tarih/saat bilgileri ve özel meta verilerin nasıl ekleneceğini gösterir. Her eğitim, tüm slaytlarda tutarlı bilgilerin görüntülendiği profesyonel markalı sunumlar üreten uygulamalar oluşturmanıza yardımcı olarak, yaygın başlık ve altbilgi senaryoları için çalışan Python kod örnekleri sağlar.
@@ -38,11 +33,3 @@ Aspose.Slides for Python kullanarak PowerPoint sunumlarındaki başlıkları ve 
 - [Python-net için Aspose.Slides'ı indirin](https://releases.aspose.com/slides/python-net/)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

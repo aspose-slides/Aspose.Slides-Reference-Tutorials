@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopiera bild i slutet av separat presentation
-
 
 ## Introduktion till Aspose.Slides för .NET
 
@@ -111,11 +104,3 @@ Absolut! Du kan manipulera innehållet i den replikerade bilden precis som vilke
 ### Fungerar Aspose.Slides för .NET bara med bilder?
 
 Nej, Aspose.Slides för .NET erbjuder omfattande funktioner utöver bilder. Du kan arbeta med former, diagram, animationer och till och med extrahera text och bilder från presentationer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

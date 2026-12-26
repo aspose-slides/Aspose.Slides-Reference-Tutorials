@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία και Προσαρμογή Γραφημάτων στο Aspose.Slides
-
 
 ## Εισαγωγή
 
@@ -118,11 +111,3 @@ using (Presentation presentation = new Presentation(dataDir + "presentation.ppt"
 
 ### Μπορώ να αγοράσω μια προσωρινή άδεια χρήσης για το Aspose.Slides για .NET;
 Ναι, μπορείτε να λάβετε μια προσωρινή άδεια από τον ιστότοπο της Aspose [εδώ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

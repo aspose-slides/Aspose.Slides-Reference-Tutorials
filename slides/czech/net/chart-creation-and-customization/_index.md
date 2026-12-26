@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytváření a přizpůsobení grafů
-
 
 ## Zavedení:
 
@@ -35,11 +28,3 @@ Naučte se, jak porovnávat snímky v prezentacích pomocí Aspose.Slides pro .N
 Naučte se, jak používat Aspose.Slides pro .NET k vytváření dynamických prezentací v PowerPointu se základními zástupnými symboly.
 ### [Správa záhlaví a zápatí v prezentaci](./header-footer-manager/)
 Naučte se, jak spravovat záhlaví a zápatí v slidech pomocí Aspose.Slides pro .NET. Přizpůsobte si své prezentace snadno a přesně.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

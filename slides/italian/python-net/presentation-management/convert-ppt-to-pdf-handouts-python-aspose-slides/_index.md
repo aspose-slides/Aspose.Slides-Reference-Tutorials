@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convertire PowerPoint in PDF con Python e Aspose.Slides
 
 ## Introduzione
@@ -180,11 +175,3 @@ Come passaggi successivi, valuta la possibilit√† di esplorare altre funzionalit√
 - [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Sfrutta la potenza di Aspose.Slides per rendere la condivisione delle tue presentazioni semplice e professionale!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

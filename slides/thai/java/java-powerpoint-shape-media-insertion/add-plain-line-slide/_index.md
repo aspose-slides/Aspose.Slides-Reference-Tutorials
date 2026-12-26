@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มเส้นธรรมดาลงในสไลด์
 
 ## การแนะนำ
@@ -70,11 +64,3 @@ pres.save("Your Document Directory/LineShape1_out.pptx", SaveFormat.Pptx);
 ใช่ คุณสามารถเพิ่มข้อความ รูปภาพ และเนื้อหาอื่นๆ ลงในสไลด์โดยใช้ Aspose.Slides API ได้
 ### มีรุ่นทดลองใช้งานฟรีสำหรับ Aspose.Slides หรือไม่
 ใช่ คุณสามารถดาวน์โหลดรุ่นทดลองใช้งานฟรีของ Aspose.Slides ได้จาก [ที่นี่](https://releases-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

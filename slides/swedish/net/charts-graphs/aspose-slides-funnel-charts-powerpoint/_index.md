@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar trattdiagram i PowerPoint med hjälp av Aspose.Slides för .NET
 
 ## Introduktion
@@ -161,11 +156,3 @@ A5: Även om de är robusta kan vissa funktioner kräva en fullständig licens f
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/slides/11)
 
 Den här handledningen ger dig de verktyg och den kunskap som behövs för att börja skapa effektfulla trattdiagram i PowerPoint med hjälp av Aspose.Slides för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konversi Presentasi PowerPoint dengan Emoji ke PDF Menggunakan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -147,11 +142,3 @@ Siap untuk mencobanya? Terapkan solusi ini dalam proyek Anda hari ini!
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Jangan ragu untuk menjelajahi sumber daya ini untuk mendapatkan informasi dan dukungan yang lebih mendalam. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

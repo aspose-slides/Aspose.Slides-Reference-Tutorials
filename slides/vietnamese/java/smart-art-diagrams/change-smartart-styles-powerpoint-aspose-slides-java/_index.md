@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thay đổi kiểu SmartArt trong PowerPoint bằng Aspose.Slides cho Java
 Biến đổi bài thuyết trình PowerPoint của bạn bằng cách thay đổi liền mạch các kiểu SmartArt bằng Aspose.Slides for Java. Hướng dẫn toàn diện này sẽ hướng dẫn bạn thực hiện quy trình, giúp bạn nâng cao sức hấp dẫn trực quan và tính chuyên nghiệp một cách dễ dàng.
 
@@ -164,11 +159,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tận dụng 
 - **Ủng hộ:** [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11) 
 
 Bằng cách thành thạo các tính năng này, bạn đang trên đường tạo ra các bài thuyết trình PowerPoint năng động và hấp dẫn với Aspose.Slides for Java. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Toegang tot en doorkruisen van SmartArt in PowerPoint met Aspose.Slides voor Python
 
 ## Invoering
@@ -164,11 +159,3 @@ Als volgende stap kunt u meer functies van Aspose.Slides verkennen door dieper i
 - **Ondersteuningsforum**: [Aspose.Slides Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 We hopen dat deze gids je helpt om het volledige potentieel van Aspose.Slides te benutten in je Python-projecten. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

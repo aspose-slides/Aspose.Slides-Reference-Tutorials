@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengelola Properti Grafik di Java Slides
-
 
 ## Pengantar Pengelolaan Properti dan Bagan di Java Slides menggunakan Aspose.Slides
 
@@ -206,11 +199,3 @@ Untuk mengatur sudut rotasi yang berbeda untuk sumbu X dan Y, gunakan `chart.get
 ### Properti 3D apa lagi yang dapat saya sesuaikan?
 
 Anda dapat menjelajahi properti 3D lainnya pada bagan, seperti kedalaman, perspektif, dan pencahayaan, dengan merujuk pada dokumentasi Aspose.Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

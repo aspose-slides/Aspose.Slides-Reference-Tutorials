@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # จัดการส่วนหัวและส่วนท้ายของ PowerPoint อย่างมีประสิทธิภาพโดยใช้ Aspose.Slides .NET
 
 ## การแนะนำ
@@ -185,11 +180,3 @@ public static void UpdateHeaderFooterText(IBaseSlide master) {
 - [ดาวน์โหลดทดลองใช้งานฟรี](https://releases.aspose.com/slides/net/)
 - [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

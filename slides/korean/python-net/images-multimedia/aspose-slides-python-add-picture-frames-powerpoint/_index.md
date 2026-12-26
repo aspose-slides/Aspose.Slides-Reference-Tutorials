@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python 라이브러리를 사용하여 PowerPoint에 그림 프레임 추가 및 서식 지정
 
 ## 소개
@@ -196,11 +191,3 @@ Aspose.Slides for Python을 사용하여 PowerPoint에서 그림 프레임을 �
 - **다운로드**: 최신 버전을 받으세요 [Aspose 릴리스](https://releases.aspose.com/slides/python-net/).
 - **구입**: 장기 사용을 위해 라이센스 구매를 고려하세요. [Aspose 구매](https://purchase.aspose.com/buy).
 - **무료 체험판 및 임시 라이센스**: 무료 평가판이나 임시 라이선스로 Aspose.Slides를 테스트해 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

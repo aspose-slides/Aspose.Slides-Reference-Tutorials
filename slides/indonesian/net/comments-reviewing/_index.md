@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Fitur Komentar dan Tinjauan PowerPoint untuk Aspose.Slides .NET
 
 Tutorial komentar dan peninjauan kami menunjukkan kepada Anda cara mengimplementasikan fitur kolaboratif dalam dokumen PowerPoint menggunakan Aspose.Slides for .NET. Panduan langkah demi langkah ini mencakup pembuatan dan pengelolaan komentar, penerapan alur kerja peninjauan, pengendalian visibilitas komentar, dan penggunaan fitur markup secara terprogram. Setiap tutorial mencakup contoh kode C# praktis yang menunjukkan cara menyempurnakan presentasi Anda dengan kemampuan anotasi kolaboratif untuk mendukung proses peninjauan tim.
@@ -41,11 +36,3 @@ Pelajari cara menampilkan komentar presentasi sebagai gambar dengan lancar mengg
 - [Unduh Aspose.Slides untuk Net](https://releases.aspose.com/slides/net/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

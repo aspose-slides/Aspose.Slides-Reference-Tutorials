@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Umfassender Leitfaden: Implementieren von Schreibschutzprüfungen für Präsentationen mit Aspose.Slides Java
 
 ## Einführung
@@ -171,12 +166,3 @@ Sie haben nun gelernt, wie Sie den Schreibschutz einer Präsentation mit Aspose.
    Sie können es als Maven- oder Gradle-Abhängigkeit hinzufügen oder die JAR-Dateien direkt von der Release-Seite herunterladen.
 3. **Kann ich den Kennwortschutz beim Öffnen und Speichern separat überprüfen?**  
    Ja, verwenden `IPresentationInfo` für offene Passwörter und `IProtectionManager` um den speicherbezogenen Schreibschutz zu verwalten.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen Sie skizzenhafte Formen in PowerPoint mit Python und Aspose.Slides
 
 ## Einführung
@@ -156,11 +151,3 @@ Erwägen Sie als Nächstes, andere Funktionen wie Animationen oder interaktive E
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
 
 Erkunden Sie diese Ressourcen, um Ihr Verständnis und Ihre Fähigkeiten mit Aspose.Slides für Python zu vertiefen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

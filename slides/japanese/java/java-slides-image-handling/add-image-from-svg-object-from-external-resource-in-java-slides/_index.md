@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドで外部リソースのSVGオブジェクトから画像を追加する
-
 
 ## Javaスライドで外部リソースのSVGオブジェクトから画像を追加する方法の紹介
 
@@ -126,11 +119,3 @@ Aspose.Slides for Java はさまざまな SVG 形式をサポートしていま�
 ### スライドに追加された SVG 画像にアニメーションを適用できますか?
 
 はい、Aspose.Slides を使用してスライド内の SVG 画像にアニメーションを適用し、動的なプレゼンテーションを作成できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

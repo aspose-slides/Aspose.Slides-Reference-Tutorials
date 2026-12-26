@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Betűtípusok kinyerése és mentése PowerPoint prezentációkból az Aspose.Slides használatával Pythonban
 
 ## Bevezetés
@@ -163,11 +158,3 @@ További információkért és az Aspose.Slides legújabb Python verziójának l
 - [Ügyfélszolgálat](https://forum.aspose.com/c/slides/11)
 
 Ezekkel az anyagokkal felkészült leszel arra, hogy mélyebben elmerülj a PowerPoint-manipuláció világában az Aspose.Slides Pythonhoz használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

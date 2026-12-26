@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างแผนภูมิแบบกำหนดเองใน .NET โดยใช้ Aspose.Slides
 ## วิธีการสร้างและปรับแต่งแผนภูมิใน .NET โดยใช้ Aspose.Slides
 ### การแนะนำ
@@ -160,11 +155,3 @@ pres.Dispose();
 ### ทรัพยากร
 - [เอกสารประกอบสไลด์ Aspose](https://reference.aspose.com/slides/net/)
 - [ดาวน์โหลด Aspose.Slides](https://releases.aspose.com/slides/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

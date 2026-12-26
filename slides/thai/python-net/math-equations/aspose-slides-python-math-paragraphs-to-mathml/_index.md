@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ส่งออกย่อหน้าคณิตศาสตร์ไปยัง MathML โดยใช้ Aspose.Slides ใน Python: คู่มือที่ครอบคลุม
 
 ## การแนะนำ
@@ -40,7 +35,6 @@
 - IDE หรือตัวแก้ไขข้อความที่เข้ากันได้ (เช่น VSCode, PyCharm)
 - ความรู้พื้นฐานเกี่ยวกับการเขียนโปรแกรม Python
   
-
 ## การตั้งค่า Aspose.Slides สำหรับ Python
 
 หากต้องการเริ่มต้นใช้งาน Aspose.Slides สำหรับ Python ให้ทำตามขั้นตอนง่ายๆ เหล่านี้
@@ -138,11 +132,3 @@ math_paragraph.add(
 # เขียนเอาท์พุตไปยังไฟล์ MathML
 with open("YOUR_OUTPUT_DIRECTORY/mathml.xml\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

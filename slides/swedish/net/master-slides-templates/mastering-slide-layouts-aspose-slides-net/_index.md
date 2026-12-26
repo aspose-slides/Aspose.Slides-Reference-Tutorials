@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra bildlayouter med Aspose.Slides .NET: En komplett guide för utvecklare
 
 ## Introduktion
@@ -232,11 +227,3 @@ A2: Vanliga problem inkluderar saknade layouttyper i dina mallbilder och felakti
 
 **F3: Hur hanterar jag olika bildlayouter för olika delar av en presentation?**
 A3: Använd Aspose.Slides för att programmatiskt välja och tillämpa lämpliga layouttyper baserat på avsnittskrav, vilket säkerställer konsekvent formatering i hela presentationen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

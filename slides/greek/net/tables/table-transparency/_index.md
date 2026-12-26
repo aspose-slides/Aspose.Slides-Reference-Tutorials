@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός διαφάνειας πίνακα στο PowerPoint με το Aspose.Slides
 
 Το Aspose.Slides για .NET επιτρέπει στους προγραμματιστές να χειρίζονται παρουσιάσεις PowerPoint μέσω προγραμματισμού. Αυτό το παράδειγμα δείχνει πώς να προσαρμόσετε το επίπεδο διαφάνειας ενός πίνακα σε μια παρουσίαση, κάτι που μπορεί να είναι χρήσιμο για τη δημιουργία οπτικά ελκυστικών διαφανειών όπου κείμενο ή άλλα στοιχεία πρέπει να εμφανίζονται μέσα από τον πίνακα.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/tables/table-transparency" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Οδηγίες εγκατάστασης
 
 1. Εγκατάσταση του Aspose.Slides για .NET:
@@ -47,11 +36,3 @@
 - [Aspose.Slides για τεκμηρίωση .NET](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides για αναφορά API .NET](https://reference.aspose.com/slides/net/)
 - [Λήψη Aspose.Slides για .NET](https://releases.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtrise de l'automatisation PowerPoint avec Aspose.Slides Java
 
 ## Introduction
@@ -232,11 +227,3 @@ Essayez d'appliquer ces techniques dans un projet réel ou explorez des fonction
 
 **Q5 :** Est-il possible d'automatiser les transitions de diapositives avec Aspose.Slides Java ?
 - **UN:** Oui, vous pouvez définir et automatiser les transitions de diapositives par programmation à l'aide des fonctionnalités d'Aspose.Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

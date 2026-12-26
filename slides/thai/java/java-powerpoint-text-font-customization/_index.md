@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การปรับแต่งข้อความและแบบอักษรของ Java PowerPoint
 
 ## การแนะนำ
@@ -110,11 +104,3 @@
 เรียนรู้วิธีการผสานแบบอักษรที่กำหนดเองเข้ากับงานนำเสนอ PowerPoint โดยใช้ Aspose.Slides สำหรับ Java เพิ่มความน่าสนใจให้กับภาพได้อย่างง่ายดาย
 ### [สร้าง WordArt ใน PowerPoint โดยใช้ Java](./create-wordart-powerpoint-java/)
 เรียนรู้วิธีสร้าง WordArt ที่น่าสนใจในงานนำเสนอ PowerPoint โดยใช้ Java กับ Aspose.Slides บทช่วยสอนแบบทีละขั้นตอนสำหรับนักพัฒนา
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

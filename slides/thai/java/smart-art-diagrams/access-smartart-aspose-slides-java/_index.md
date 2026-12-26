@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเข้าถึงและจัดการรูปทรง SmartArt ในงานนำเสนอโดยใช้ Aspose.Slides สำหรับ Java
 ## การแนะนำ
 คุณกำลังมองหาการจัดการและเข้าถึงรูปทรง SmartArt ในงานนำเสนอ PowerPoint ของคุณโดยใช้โปรแกรม Java หรือไม่ ด้วยเครื่องมือที่เหมาะสม คุณสามารถระบุและโต้ตอบกับองค์ประกอบกราฟิกเหล่านี้ได้อย่างง่ายดาย ช่วยเพิ่มทั้งฟังก์ชันการทำงานและความสวยงามของสไลด์ของคุณ คู่มือนี้จะสาธิตวิธีใช้ประโยชน์จาก Aspose.Slides สำหรับ Java เพื่อให้บรรลุภารกิจนี้ได้อย่างมีประสิทธิภาพ
@@ -140,11 +135,3 @@ pres.save(dataDir + "/ModifiedPresentation.pptx", com.aspose.slides.SaveFormat.P
 - **ทดลองใช้งานฟรี:** https://releases.aspose.com/slides/จาวา/
 - **ใบอนุญาตชั่วคราว:** https://purchase.aspose.com/ใบอนุญาตชั่วคราว/
 - **สนับสนุน:** ภาษาไทย: https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

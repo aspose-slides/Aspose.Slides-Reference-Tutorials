@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เข้าถึงข้อมูลเมตาของ PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET: คู่มือสำหรับนักพัฒนา
 
 ## การแนะนำ
@@ -159,11 +154,3 @@ Console.WriteLine("Title : " + documentProperties.Title);
 - **สนับสนุน:** [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 อย่าลังเลที่จะสำรวจทรัพยากรเหล่านี้และปรับปรุงความสามารถในการจัดการการนำเสนอของคุณด้วย Aspose.Slides สำหรับ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

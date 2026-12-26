@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κατανόηση της δημιουργίας διαφανειών: Προσθήκη και προσαρμογή κειμένου σε διαφάνειες .NET με το Aspose.Slides
 
 ## Εισαγωγή
@@ -159,11 +154,3 @@ pres.Save("YOUR_OUTPUT_DIRECTORY\\pres.pptx", SaveFormat.Pptx);
 - **Απόδειξη με έγγραφα:** Εξερευνήστε λεπτομερείς οδηγούς στο [Τεκμηρίωση Aspose](https://reference.aspose.com/slides/net/).
 - **Λήψη:** Αποκτήστε πρόσβαση στην τελευταία έκδοση από [Σελίδα κυκλοφοριών](https://releases.aspose.com/slides/net/).
 - **Αγορά & Δοκιμή:** Μάθετε περισσότερα σχετικά με τις επιλογές αδειοδότησης και τις δωρεάν δοκιμές στο [σελίδα αγοράς](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

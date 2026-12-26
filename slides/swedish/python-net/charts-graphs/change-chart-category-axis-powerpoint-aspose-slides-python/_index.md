@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här ändrar du diagrammets kategoriaxel i PowerPoint med hjälp av Aspose.Slides för Python: En steg-för-steg-guide
 
 ## Introduktion
@@ -160,11 +155,3 @@ Försök att implementera dessa ändringar i ditt nästa PowerPoint-projekt och 
 - **Köp en licens:** [Köp nu](https://purchase.aspose.com/buy)
 - **Gratis provperiod och tillfällig licens:** [Kom igång här](https://releases.aspose.com/slides/python-net/) / [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum:** [Aspose-stöd](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

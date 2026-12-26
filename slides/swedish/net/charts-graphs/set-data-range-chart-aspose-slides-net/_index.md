@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här ställer du in ett dataområde i ett diagram med hjälp av Aspose.Slides .NET
 
 ## Introduktion
@@ -141,11 +136,3 @@ Redo att börja implementera? Testa lösningen idag och effektivisera dina prese
 - **Supportforum:** [Stöd för Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 Ge dig ut på din resa med Aspose.Slides och revolutionera hur du hanterar PowerPoint-presentationer!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

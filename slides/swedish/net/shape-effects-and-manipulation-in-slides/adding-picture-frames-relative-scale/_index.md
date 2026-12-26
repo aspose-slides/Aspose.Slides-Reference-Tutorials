@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Handledning för att lägga till tavelramar med Aspose.Slides .NET
 
 ## Introduktion
@@ -72,11 +66,3 @@ Ja, du kan få en [gratis provperiod](https://releases.aspose.com/) att utvärde
 Besök [Aspose.Slides-forum](https://forum.aspose.com/c/slides/11) att söka hjälp från samhället och Aspose-experter.
 ### Var kan jag köpa Aspose.Slides för .NET?
 Du kan köpa Aspose.Slides för .NET från [köpsida](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

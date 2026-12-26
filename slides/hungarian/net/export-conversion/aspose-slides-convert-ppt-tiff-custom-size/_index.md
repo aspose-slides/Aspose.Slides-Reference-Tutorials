@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint fájlok konvertálása TIFF fájlokká egyéni méretben az Aspose.Slides .NET használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -177,11 +172,3 @@ Készen állsz mélyebbre merülni? Alkalmazd ezeket a technikákat a következ�
 - [Ingyenes próbaverzió letöltése](https://releases.aspose.com/slides/net/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comprehensive Guide: Implementing Presentation Write Protection Checks Using Aspose.Slides Java
 
 ## Introduction
@@ -176,12 +171,3 @@ You've now learned how to check presentation write protection using Aspose.Slide
    You can add it as a Maven or Gradle dependency, or download the JAR files directly from their releases page.
 3. **Can I check password protection on open and save actions separately?**  
    Yes, use `IPresentationInfo` for open passwords and `IProtectionManager` to manage save-related write protection.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

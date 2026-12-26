@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la creazione e la personalizzazione di grafici in PowerPoint con Aspose.Slides Java
 ## Introduzione
 Creare grafici visivamente accattivanti è essenziale per presentazioni di dati di grande impatto. Tuttavia, la creazione manuale può richiedere molto tempo ed essere soggetta a errori. Con Aspose.Slides per Java, automatizza la personalizzazione dei grafici in modo efficiente all'interno delle diapositive di PowerPoint. Questa guida ti guiderà nella creazione, personalizzazione e miglioramento di grafici a colonne raggruppate utilizzando Aspose.Slides.
@@ -175,11 +170,3 @@ Pronti a provarlo? Iniziate a implementare queste soluzioni nei vostri progetti 
 - [Acquista una licenza](https://purchase.aspose.com/buy)
 - [Versione di prova gratuita](https://releases.aspose.com/slides/java/)
 - [Richiesta di licenza temporanea](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

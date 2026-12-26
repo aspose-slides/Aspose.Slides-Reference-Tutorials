@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Migliora le presentazioni di PowerPoint: aggiungi dissolvenze audio in entrata/uscita utilizzando Aspose.Slides per Python
 
 ## Introduzione
@@ -208,11 +203,3 @@ A5: Utilizza Aspose.Slides insieme a librerie come PyDub o moviepy per una manip
 - **Scaricamento:** [Ottieni Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **Acquistare:** [Acquista una licenza](https://purchase.aspose.com/buy)
 - **Prova gratuita:** [Inizia qui](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

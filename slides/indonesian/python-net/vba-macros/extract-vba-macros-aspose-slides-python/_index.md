@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengekstrak Makro VBA dari PowerPoint dengan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -165,11 +160,3 @@ Kini Anda tahu cara mengekstrak makro VBA dari presentasi PowerPoint menggunakan
 - **Beli Lisensi**: [Beli Aspose.Slides](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis**: [Unduh Versi Uji Coba](https://releases.aspose.com/slides/python-net/)
 - **Lisensi Sementara**: [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

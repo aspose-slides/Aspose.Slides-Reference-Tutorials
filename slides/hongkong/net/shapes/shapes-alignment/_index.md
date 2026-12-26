@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PowerPoint 簡報中對齊和分組形狀
 
 Aspose.Slides for .NET 提供了以程式設計方式建立和操作 PowerPoint 簡報的強大功能。此範例示範如何在投影片中對齊形狀以及如何在 PowerPoint 簡報中使用分組形狀。您將學習如何將矩形定位在特定座標處，如何將它們相對於投影片或彼此對齊，以及如何選擇性地對齊群組內的形狀。
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/shapes-alignment" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安裝說明
 
 1. 使用下列方法之一安裝 Aspose.Slides for .NET：
@@ -54,11 +43,3 @@ Aspose.Slides for .NET 提供了以程式設計方式建立和操作 PowerPoint 
 
 - [Aspose.Slides for .NET 文檔](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides for .NET API 參考](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

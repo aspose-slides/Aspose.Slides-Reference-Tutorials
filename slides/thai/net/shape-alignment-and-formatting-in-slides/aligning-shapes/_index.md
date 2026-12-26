@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เรียนรู้การจัดตำแหน่งรูปร่างด้วย Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -90,11 +84,3 @@ Aspose.Slides เสนอตัวเลือกการจัดตำแห
 Aspose.Slides สำหรับ .NET ได้รับการออกแบบมาโดยเฉพาะสำหรับแอพพลิเคชั่น Windows แต่ Aspose ยังมีไลบรารีสำหรับ Java และแพลตฟอร์มอื่นๆ อีกด้วย
 ### ฉันจะได้รับความช่วยเหลือหรือการสนับสนุนเพิ่มเติมได้อย่างไร
 เยี่ยมชม [ฟอรั่ม Aspose.Slides](https://forum.aspose.com/c/slides/11) สำหรับการสนับสนุนและการหารือของชุมชน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

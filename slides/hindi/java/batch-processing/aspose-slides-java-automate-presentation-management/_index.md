@@ -64,12 +64,6 @@ url: /hi/java/batch-processing/aspose-slides-java-automate-presentation-manageme
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Slides Maven: PPTX Java फ़ाइलें बनाना – गाइड
 
 ## परिचय
@@ -276,17 +270,8 @@ tpptxPresentation.save(
 **परीक्षण किया गया:** Aspose.Slides for Java 25.4 (jdk16 classifier)  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल्स
 
 - [Aspose.Slides for Java: Java एप्लिकेशन्स में प्रस्तुति निर्माण और स्लाइड प्रबंधन में महारत](/slides/java/getting-started/master-aspose-slides-java-complete-guide/)
 - [Aspose.Slides के साथ Java में प्रस्तुति सहेजने का स्वचालन: चरण‑दर‑चरण गाइड](/slides/java/presentation-operations/automate-presentation-saving-aspose-slides-java/)
 - [Aspose.Slides for Java के साथ PowerPoint कार्यों का स्वचालन: PPTX फ़ाइलों के बैच प्रोसेसिंग के लिए पूर्ण गाइड](/slides/java/batch-processing/aspose-slides-java-automation-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

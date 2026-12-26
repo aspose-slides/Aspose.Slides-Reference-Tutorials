@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET ile Ses ve Video Çıkarımında Ustalaşma
-
 
 ## giriiş
 
@@ -143,12 +136,3 @@ Teknik destek ve topluluk tartışmaları için Aspose.Slides'ı ziyaret edebili
 
 ### Aspose.Slides for .NET ile başka hangi görevleri gerçekleştirebilirim?
 Aspose.Slides for .NET, PowerPoint sunumları oluşturma, değiştirme ve dönüştürme dahil olmak üzere çok çeşitli özellikler sunar. Daha fazla ayrıntı için belgeleri inceleyebilirsiniz: [Aspose.Slides .NET Belgeleri için](https://reference.aspose.com/slides/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

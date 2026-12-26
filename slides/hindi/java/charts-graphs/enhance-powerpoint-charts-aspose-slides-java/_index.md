@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पावरपॉइंट चार्ट को बेहतर बनाना: Java के लिए Aspose.Slides के साथ फ़ॉन्ट और अक्ष अनुकूलन
 
 डेटा प्रस्तुत करते समय आकर्षक चार्ट बनाना महत्वपूर्ण है, लेकिन यह भी उतना ही महत्वपूर्ण है कि वे पठनीय हों और इच्छित संदेश को सटीक रूप से व्यक्त करें। **जावा के लिए Aspose.Slides**, आप आसानी से पावरपॉइंट प्रेजेंटेशन में अपने चार्ट को लीजेंड के फ़ॉन्ट आकार को समायोजित करके और अक्ष मानों को कॉन्फ़िगर करके कस्टमाइज़ कर सकते हैं। यह ट्यूटोरियल आपको इन सुविधाओं का उपयोग करके चार्ट सौंदर्यशास्त्र को बढ़ाने के बारे में मार्गदर्शन करेगा।
@@ -184,11 +179,3 @@ try {
 - सहयता मंच: [Aspose.Slides समर्थन](https://forum.aspose.com/c/slides/11)
 
 हम आपको इन सुविधाओं के साथ प्रयोग करने और Aspose.Slides for Java द्वारा प्रदान की जाने वाली आगे की संवर्द्धन का पता लगाने के लिए प्रोत्साहित करते हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

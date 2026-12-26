@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управление текстом и абзацами в Java PowerPoint
 
 ## Введение
@@ -63,11 +57,3 @@
 Узнайте, как программно устанавливать отступы абзацев в слайдах PowerPoint с помощью Aspose.Slides для Java. Улучшайте форматирование презентаций без усилий.
 ### [Выравнивание абзацев в PowerPoint с помощью Java](./align-paragraphs-powerpoint-java/)
 Узнайте, как выравнивать абзацы в презентациях PowerPoint с помощью Aspose.Slides для Java. Следуйте нашему пошаговому руководству для точного форматирования.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

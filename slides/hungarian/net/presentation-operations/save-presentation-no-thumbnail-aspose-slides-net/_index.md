@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan mentsünk el egy prezentációt új bélyegkép létrehozása nélkül az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -155,11 +150,3 @@ További olvasmányért és támogatásért:
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/slides/11)
 
 Ezen források felfedezésével elmélyítheted a tudásodat, és kihasználhatod az Aspose.Slides összes lehetőségét. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

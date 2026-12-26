@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة تخطيط مخطط والتحقق من صحته في العروض التقديمية باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -175,11 +170,3 @@ class ChartSaver(ChartDimensions):
 - [نسخة تجريبية مجانية](https://releases.aspose.com/slides/python-net/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [يدعم](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

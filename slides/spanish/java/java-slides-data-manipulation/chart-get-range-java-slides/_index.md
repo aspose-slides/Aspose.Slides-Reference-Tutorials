@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtener rango de gráficos en diapositivas de Java
-
 
 ## Diapositivas de introducción a la obtención de rangos de gráficos en Java
 
@@ -106,12 +99,3 @@ Sí, puede personalizar la apariencia de los gráficos, como cambiar colores, fu
 ### ¿Dónde puedo encontrar más recursos y documentación para Aspose.Slides para Java?
 
 Puede encontrar documentación y recursos completos para Aspose.Slides para Java en el sitio: [Documentación de Aspose.Slides para Java](https://reference.aspose.com/slides/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

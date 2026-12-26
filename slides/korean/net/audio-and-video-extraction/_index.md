@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 오디오 및 비디오 추출
-
 
 ## 소개:
 
@@ -39,11 +32,3 @@ Aspose.Slides for .NET을 사용하여 하이퍼링크에서 오디오를 추출
 Aspose.Slides for .NET을 사용하여 PowerPoint 타임라인에서 오디오를 추출하는 방법을 알아보세요. 코드 예제를 포함한 단계별 가이드입니다.
 ### [슬라이드에서 비디오 추출](./extract-video/)
 Aspose.Slides for .NET을 사용하여 PowerPoint 슬라이드에서 비디오를 추출하는 방법을 마스터해 보세요. 코드 예제와 함께 가이드를 따라 해 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

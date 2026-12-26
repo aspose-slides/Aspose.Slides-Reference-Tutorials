@@ -37,11 +37,6 @@ url: /pl/java/charts-graphs/add-pie-chart-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dodać wykres kołowy do prezentacji przy użyciu Aspose.Slides Java
 
 ## Wstęp
@@ -240,12 +235,3 @@ O: Tak, artefakt `aspose-slides` Maven zawiera pełny silnik wykresów.
 - [Jak dostosować kolory wykresu kołowego w Javie z Aspose.Slides – Kompletny przewodnik](/slides/java/charts-graphs/aspose-slides-java-pie-charts-tutorial/)
 - [Tworzenie wykresu kołowego w wykresie kołowym w Javie z Aspose.Slides: Kompletny przewodnik](/slides/java/charts-graphs/create-pie-of-pie-chart-aspose-slides-java/)
 - [Animowanie wykresów w PowerPoint przy użyciu Aspose.Slides for Java – Przewodnik krok po kroku](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

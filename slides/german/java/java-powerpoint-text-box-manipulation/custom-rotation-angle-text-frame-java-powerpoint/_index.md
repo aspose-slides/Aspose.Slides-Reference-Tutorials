@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Benutzerdefinierter Drehwinkel für Textrahmen in Java PowerPoint
 
 ## Einführung
@@ -72,11 +66,3 @@ Eine ausführliche Dokumentation zu Aspose.Slides für Java ist verfügbar [Hier
 Ja, Aspose.Slides ist darauf ausgelegt, die Anforderungen auf Unternehmensebene zum Erstellen und Verwalten von PowerPoint-Präsentationen zu erfüllen.
 ### Wie erhalte ich Support für Aspose.Slides für Java?
 Für technischen Support und Community-Interaktion besuchen Sie die [Aspose.Slides-Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

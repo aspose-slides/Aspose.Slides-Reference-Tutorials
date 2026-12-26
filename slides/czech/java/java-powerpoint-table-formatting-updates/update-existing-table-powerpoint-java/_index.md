@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktualizace existující tabulky v PowerPointu pomocí Javy
 
 ## Zavedení
@@ -100,11 +94,3 @@ Ano, Aspose.Slides umožňuje přidávat nebo odebírat řádky a sloupce pomoc�
 Ano, Aspose.Slides podporuje několik programovacích jazyků, včetně .NET, Pythonu a C++.
 ### Jak získám dočasnou licenci pro Aspose.Slides?
 Dočasné povolení můžete získat od [Nákupní stránka Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

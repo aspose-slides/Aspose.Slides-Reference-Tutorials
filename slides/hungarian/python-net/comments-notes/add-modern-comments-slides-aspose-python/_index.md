@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Modern megjegyzések hozzáadása PowerPoint diákhoz az Aspose.Slides for Python használatával
 
 ## Bevezetés
@@ -172,11 +167,3 @@ Fedezze fel az Aspose.Slides további funkcióit, például a multimédiás elem
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Most pedig alkalmazza ezeket a technikákat, hogy modern kommentelési lehetőségekkel gazdagítsa prezentációit!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

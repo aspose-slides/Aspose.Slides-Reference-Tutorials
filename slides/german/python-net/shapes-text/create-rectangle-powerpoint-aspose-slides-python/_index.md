@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen und speichern Sie ein einfaches Rechteck in PowerPoint mit Aspose.Slides Python
 ## Einführung
 Mussten Sie schon einmal die Erstellung von Formen in PowerPoint-Präsentationen automatisieren? Ob Sie Präsentationen für Geschäftstreffen oder Schulungszwecke erstellen – einheitliche Designelemente wie Rechtecke können die visuelle Attraktivität Ihrer Präsentation deutlich steigern. Dieses Tutorial führt Sie durch das Erstellen und Speichern einer einfachen Rechteckform auf der ersten Folie einer neuen PowerPoint-Präsentation mit Aspose.Slides für Python.
@@ -117,11 +112,3 @@ Tauchen Sie tiefer in die Aspose.Slides-Dokumentation ein. Dort finden Sie erwei
 - [Kostenloser Testdownload](https://releases.aspose.com/slides/python-net/)
 - [Beantragen Sie eine vorübergehende Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Community Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

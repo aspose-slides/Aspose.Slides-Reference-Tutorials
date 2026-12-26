@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να αποθηκεύσετε μια παρουσίαση PowerPoint χωρίς υπερσυνδέσμους JavaScript χρησιμοποιώντας το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -146,11 +141,3 @@ pres.Save(resultPath, SaveFormat.Pptx, new PptxOptions()
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
 
 Εφαρμόζοντας αυτήν τη λύση, ενισχύετε την ασφάλεια των παρουσιάσεών σας στο PowerPoint, αξιοποιώντας παράλληλα τις ισχυρές δυνατότητες του Aspose.Slides για .NET. Δοκιμάστε το σήμερα και εξερευνήστε περισσότερα για το τι μπορεί να προσφέρει το Aspose.Slides!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

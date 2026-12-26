@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Histogram Grafiği
-
 
 ## Aspose.Slides kullanarak Java Slaytlarında Histogram Grafiğine Giriş
 
@@ -120,11 +113,3 @@ Histogram Grafiği, verilerin sürekli bir aralıktaki dağılımını görselle
 ### Histogram Grafiğinin görünümünü özelleştirebilir miyim?
 
 Evet, Aspose.Slides API'sini kullanarak grafiğin renkleri, etiketleri ve eksenleri dahil görünümünü özelleştirebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

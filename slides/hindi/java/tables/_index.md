@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Slides के साथ पावरपॉइंट टेबल प्रबंधन ट्यूटोरियल
 
 हमारे व्यापक Aspose.Slides Java ट्यूटोरियल के साथ PowerPoint प्रस्तुतियों में तालिकाओं के साथ प्रभावी ढंग से काम करने का तरीका जानें। ये चरण-दर-चरण मार्गदर्शिकाएँ आपको सिखाती हैं कि तालिकाएँ कैसे बनाएँ, सेल और बॉर्डर को फ़ॉर्मेट करें, सेल मर्ज करें, स्टाइल लागू करें और प्रोग्रामेटिक रूप से डेटा के साथ तालिकाएँ भरें। प्रत्येक ट्यूटोरियल सामान्य टेबल हेरफेर कार्यों के लिए व्यावहारिक जावा कोड उदाहरण प्रदान करता है, जिससे आपको अधिक कुशल एप्लिकेशन बनाने में मदद मिलती है जो आपके प्रस्तुतियों में सारणीबद्ध डेटा को स्पष्ट और पेशेवर रूप से प्रस्तुत कर सकते हैं।
@@ -74,11 +69,3 @@ Aspose.Slides for Java का उपयोग करके PowerPoint ताल�
 - [Java के लिए Aspose.Slides डाउनलोड करें](https://releases.aspose.com/slides/java/)
 - [निःशुल्क सहायता](https://forum.aspose.com/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

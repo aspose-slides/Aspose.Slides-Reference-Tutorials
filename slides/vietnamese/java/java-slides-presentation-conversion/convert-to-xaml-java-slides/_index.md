@@ -7,14 +7,7 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi sang XAML trong Java Slides
-
 
 ## Giới thiệu Chuyển đổi sang XAML trong Java Slides
 
@@ -169,11 +162,3 @@ XAML (Ngôn ngữ đánh dấu ứng dụng mở rộng) là ngôn ngữ đánh 
 ### Aspose.Slides có hỗ trợ bất kỳ định dạng đầu ra nào khác không?
 
 Có, Aspose.Slides hỗ trợ nhiều định dạng đầu ra, bao gồm PDF, HTML, hình ảnh, v.v. Bạn có thể khám phá các tùy chọn này trong tài liệu API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser l'extraction d'hyperliens dans PowerPoint avec Aspose.Slides pour .NET
 
 Découvrez les techniques permettant d'extraire facilement les URL (fausses) et les liens hypertextes réels intégrés aux diapositives PowerPoint grâce à Aspose.Slides pour .NET. Ce tutoriel est le guide idéal pour maîtriser l'extraction d'hyperliens, optimiser l'automatisation des documents et améliorer la précision des données.
@@ -169,11 +164,3 @@ Vous avez appris à configurer Aspose.Slides, à extraire des hyperliens factice
 - [Forum d'assistance](https://forum.aspose.com/c/slides/11)
 
 Ce didacticiel fournit une approche structurée pour maîtriser l'extraction d'hyperliens dans les fichiers PowerPoint à l'aide d'Aspose.Slides pour .NET, vous permettant de gérer efficacement des tâches d'automatisation de documents complexes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как работать с неподдерживаемыми шрифтами при сохранении презентаций в формате PDF с помощью Aspose.Slides .NET
 ## Введение
 В современном цифровом ландшафте презентации имеют решающее значение для эффективной передачи идей. Однако при экспорте презентаций в формат PDF возникает распространенная проблема из-за неподдерживаемых стилей шрифтов. Эти проблемы могут привести к несоответствиям форматирования, которые влияют на читаемость контента. В этом руководстве показано, как решить эту проблему с помощью Aspose.Slides .NET, используя `PdfOptions.RasterizeUnsupportedFontStyles` свойство, гарантирующее, что все неподдерживаемые шрифты будут растеризованы в виде растровых изображений в конечном PDF-файле.
@@ -120,11 +115,3 @@ Aspose.Slides для .NET универсален и может быть инте
 - **Бесплатная пробная версия**: [Попробуйте бесплатную ознакомительную версию](https://releases.aspose.com/slides/net/)
 - **Временная лицензия**: [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

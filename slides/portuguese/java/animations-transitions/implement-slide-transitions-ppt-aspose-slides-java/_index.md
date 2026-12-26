@@ -55,11 +55,6 @@ url: /pt/java/animations-transitions/implement-slide-transitions-ppt-aspose-slid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Salvar PowerPoint com Transições Usando Aspose.Slides para Java
 
 Criar um deck bem elaborado geralmente significa mais do que apenas um ótimo conteúdo – você também quer transições suaves entre os slides que mantenham seu público engajado. **Usando a dependência Aspose Slides Maven**, você pode salvar programaticamente PowerPoint com transições, automatizar mudanças de slide e gerar apresentações PowerPoint dinâmicas em escala. Neste tutorial você aprenderá como configurar a biblioteca, aplicar uma variedade de efeitos de transição e, finalmente, persistir a apresentação.
@@ -232,12 +227,3 @@ A7: Absolutamente – Aspose.Slides manipula arquivos legados `.ppt` e modernos 
 - [Create Presentation Programmatically in Java - Automate PowerPoint Transitions with Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
 - [Mastering PowerPoint Shapes in Java with Aspose.Slides&#58; Create and Connect Shapes for Dynamic Presentations](/slides/java/shapes-text-frames/mastering-powerpoint-shapes-asposeslides-java/)
 - [aspose slides maven - Master Advanced Slide Animations in Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

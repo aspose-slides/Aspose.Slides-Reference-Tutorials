@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tùy chỉnh biểu đồ chính trong Aspose.Slides .NET: Ẩn và nâng cao các thành phần biểu đồ
 
 ## Giới thiệu
@@ -177,11 +172,3 @@ Bạn đã sẵn sàng nâng cao kỹ năng thuyết trình của mình chưa? H
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 
 Hướng dẫn này cung cấp cho bạn phương pháp toàn diện để tùy chỉnh biểu đồ trong bài thuyết trình của bạn bằng Aspose.Slides cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

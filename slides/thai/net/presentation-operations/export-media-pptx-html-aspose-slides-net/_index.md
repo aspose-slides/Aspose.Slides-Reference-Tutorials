@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การส่งออกสื่อจาก PowerPoint ไปยัง HTML โดยใช้ Aspose.Slides สำหรับ .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -180,11 +175,3 @@ pres.Save(Path.Combine(outputDir, fileName), SaveFormat.Html, htmlOptions);
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
 
 ตอนนี้คุณได้รับความรู้ดังกล่าวแล้ว เริ่มส่งออกสื่อจากการนำเสนอ PowerPoint เป็น HTML ด้วยความมั่นใจได้เลย!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Slides cho Python: Trích xuất văn bản từ SmartArt
 
 Mở khóa sức mạnh của Aspose.Slides for Python để trích xuất văn bản từ đồ họa SmartArt trong bản trình bày PowerPoint một cách liền mạch. Hướng dẫn toàn diện này sẽ hướng dẫn bạn triển khai chức năng này một cách hiệu quả, đảm bảo các dự án của bạn hiệu quả và chuyên nghiệp.
@@ -146,11 +141,3 @@ Bây giờ bạn đã thành thạo việc trích xuất văn bản từ các n�
    - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/) để biết hướng dẫn chi tiết và ví dụ.
 
 Hãy bắt đầu hành trình với Aspose.Slides for Python ngay hôm nay và thay đổi cách bạn quản lý các bài thuyết trình PowerPoint theo chương trình!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

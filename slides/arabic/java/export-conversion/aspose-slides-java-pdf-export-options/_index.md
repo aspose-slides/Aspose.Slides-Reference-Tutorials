@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دليل شامل لخيارات تصدير PDF في Aspose.Slides لـ Java
 
 ## مقدمة
@@ -188,11 +183,3 @@ A4: تتيح عمليات النقطية (ROP) عرضًا متقدمًا للف�
 - **منتدى الدعم**: [دعم مجتمع Aspose](https://forum.aspose.com/c/slides/11)
 
 ابدأ رحلتك لإتقان تصدير ملفات PDF باستخدام Aspose.Slides Java، وقم بتغيير طريقة عرض المعلومات في التنسيقات الرقمية!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

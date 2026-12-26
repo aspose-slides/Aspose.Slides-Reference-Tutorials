@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Efekt textového pole odstavce v Javě PowerPoint
 
 ## Zavedení
@@ -68,11 +62,3 @@ Podrobná dokumentace je k dispozici [zde](https://reference.aspose.com/slides/j
 Dočasné povolení můžete získat od [zde](https://purchase.aspose.com/temporary-license/).
 ### Podporuje Aspose.Slides pro Javu jiné formáty souborů PowerPoint než .pptx?
 Ano, podporuje různé formáty PowerPointu, včetně .ppt, .pptx, .pptm atd.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

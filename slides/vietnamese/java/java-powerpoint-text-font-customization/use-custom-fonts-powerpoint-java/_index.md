@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng Phông chữ Tùy chỉnh trong PowerPoint với Java
 
 ## Giới thiệu
@@ -78,11 +72,3 @@ Không, miễn là bạn đã cài đặt các tệp phông chữ cần thiết 
 Aspose.Slides for Java hỗ trợ sử dụng nhiều phông chữ tùy chỉnh và không có giới hạn cố hữu nào được thư viện áp đặt.
 ### Tôi có thể nhúng phông chữ tùy chỉnh trực tiếp vào tệp PowerPoint bằng Aspose.Slides for Java không?
 Có, Aspose.Slides for Java cho phép bạn nhúng phông chữ tùy chỉnh vào chính tệp trình bày để phân phối liền mạch.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

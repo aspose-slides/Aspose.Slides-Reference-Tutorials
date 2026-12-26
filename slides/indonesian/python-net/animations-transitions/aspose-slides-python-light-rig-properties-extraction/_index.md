@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengekstrak dan Memanipulasi Properti Light Rig di PowerPoint Menggunakan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -175,11 +170,3 @@ Siap untuk bertindak? Cobalah menerapkan solusi ini pada proyek Anda berikutnya!
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Dengan mengikuti tutorial ini, Anda akan siap memanfaatkan kekuatan Aspose.Slides untuk Python dalam proyek Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

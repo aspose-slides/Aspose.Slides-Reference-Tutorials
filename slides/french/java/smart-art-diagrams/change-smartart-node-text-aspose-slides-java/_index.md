@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment modifier le texte d'un nœud SmartArt avec Aspose.Slides pour Java
 
 Découvrez comment modifier sans effort le texte dans un nœud spécifique d'un graphique SmartArt dans une présentation PowerPoint à l'aide de **Aspose.Slides pour Java**.
@@ -173,11 +168,3 @@ Prêt à automatiser vos modifications de présentation ? Implémentez cette so
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
 
 Exploitez la puissance d'Aspose.Slides pour Java pour amener vos compétences en automatisation PowerPoint vers de nouveaux sommets !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

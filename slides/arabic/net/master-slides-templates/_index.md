@@ -5,11 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس تعليمية حول الشرائح الرئيسية وقوالب PowerPoint لـ Aspose.Slides .NET
 
 تقدم دروسنا التعليمية حول الشرائح الرئيسية والقوالب إرشاداتٍ مُفصّلة لإنشاء تصاميم عروض تقديمية متسقة باستخدام Aspose.Slides في .NET. توضح هذه الأدلة خطوة بخطوة كيفية إنشاء وتعديل الشرائح الرئيسية، وتنفيذ تخطيطات مُخصصة، وتصميم قوالب قابلة لإعادة الاستخدام، والحفاظ على اتساق التنسيق في العروض التقديمية. يتضمن كل درس أمثلةً مُفصّلة لأكواد C# لإنشاء عروض تقديمية قائمة على القوالب، مما يُساعدك على بناء تطبيقات تُنتج شرائح مصممة باحترافية مع هوية وتخطيطات مُتسقة.
@@ -68,11 +63,3 @@
 - [تنزيل Aspose.Slides للشبكة](https://releases.aspose.com/slides/net/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

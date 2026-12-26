@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการคุณสมบัติของ Java PowerPoint
-
 
 ## การแนะนำ
 
@@ -46,11 +39,3 @@
 เรียนรู้วิธีการปรับเปลี่ยนคุณสมบัติในตัวของงานนำเสนอ PowerPoint โดยใช้ Aspose.Slides สำหรับ Java ปรับปรุงการนำเสนอของคุณด้วยโปรแกรม
 ### [อัปเดตคุณสมบัติการนำเสนอด้วยเทมเพลตใหม่](./update-presentation-properties-new-template/)
 เรียนรู้วิธีอัปเดตคุณสมบัติการนำเสนอโดยใช้ Aspose.Slides สำหรับ Java ปรับปรุงโปรเจ็กต์ Java ของคุณด้วยการปรับเปลี่ยนข้อมูลเมตาที่ราบรื่น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

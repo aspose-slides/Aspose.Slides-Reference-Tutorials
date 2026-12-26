@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como adicionar colunas em um quadro de texto usando Aspose.Slides para Python
 
 ## Introdução
@@ -157,11 +152,3 @@ Agora, você já deve ter uma sólida compreensão de como adicionar colunas em 
 - **Licença Temporária**: [Solicitar uma Licença Temporária](https://purchase.aspose.com/temporary-license/)
 
 Boas apresentações e sinta-se à vontade para experimentar o Aspose.Slides para aprimorar suas apresentações do PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

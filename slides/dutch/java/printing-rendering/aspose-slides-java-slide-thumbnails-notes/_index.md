@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maak diaminiaturen met notities met Aspose.Slides Java
 ## Afdrukken en renderen
 ### Een stapsgewijze handleiding
@@ -159,11 +154,3 @@ Je zou nu een goed begrip moeten hebben van hoe je Aspose.Slides voor Java kunt 
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Bekijk deze bronnen gerust voor meer gedetailleerde informatie en ondersteuning bij de implementatie van Aspose.Slides in uw Java-projecten. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

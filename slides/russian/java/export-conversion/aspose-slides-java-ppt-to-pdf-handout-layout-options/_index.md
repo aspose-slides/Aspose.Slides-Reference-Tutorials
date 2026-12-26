@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Конвертируйте PowerPoint в PDF с макетом раздаточного материала с помощью Aspose.Slides Java
 
 ## Введение
@@ -163,11 +158,3 @@ A: Параметры макета позволяют такие конфигу�
 - **Форум поддержки:** [Поддержка сообщества Aspose](https://forum.aspose.com/c/slides/11)
 
 Этот урок снабжает вас знаниями для внедрения сложных функций преобразования презентаций с использованием Aspose.Slides для Java. Начните экспериментировать и интегрировать эти возможности в свои проекты уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

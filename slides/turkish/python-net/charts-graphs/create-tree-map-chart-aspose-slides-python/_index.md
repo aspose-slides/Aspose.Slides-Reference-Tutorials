@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python için Aspose.Slides ile TreeMap Grafikleri Oluşturun ve Özelleştirin
 
 ## giriiş
@@ -179,11 +174,3 @@ C5: Kesinlikle! Dinamik veri kümelerine dayalı olarak birden fazla grafiği pr
 ## Kaynaklar
 - **Belgeler:** Ziyaret edin [Aspose.Slides Belgeleri](https://docs.aspose.com/slides/python/) Tüm özellikler hakkında detaylı bilgi için.
 - **Topluluk Forumu:** Tartışmalara katılın veya sorular sorun [Aspose Topluluk Forumu](https://forum.aspose.com/c/slides/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

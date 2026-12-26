@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menerapkan Transisi Slide Sederhana di PowerPoint Menggunakan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -140,11 +135,3 @@ Gunakan blok try-except di sekitar kode Anda untuk menangkap dan menangani poten
 - **Forum Dukungan**: [Dukungan Komunitas Aspose](https://forum.aspose.com/c/slides/11)
 
 Panduan lengkap ini menyediakan semua yang Anda butuhkan untuk memulai dengan Aspose.Slides untuk Python dan membuat presentasi yang menonjol. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

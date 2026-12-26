@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用してプレゼンテーションのローカルフォントの高さを設定する
 
 プレゼンテーション重視の現代社会では、スライドのカスタマイズは不可欠です。投資家へのプレゼンテーションでも、カンファレンスでのプレゼンテーションでも、プレゼンテーションの内容と同じくらい、どのようにプレゼンテーションするかが重要になります。 **Python 用 Aspose.Slides** 視覚的に魅力的なプレゼンテーションを簡単に作成できるツールがAspose.Slidesに登場しました。このチュートリアルでは、Aspose.Slidesを使ってテキストフレーム内のローカルフォントの高さを設定する方法を説明します。この機能は、重要なメッセージを際立たせるのに役立ちます。
@@ -139,11 +134,3 @@ A5: ループを使用してスライド コレクションを反復処理し、
 - **購入**ライセンスを購入するには、 [Aspose 購入ページ](https://purchase。aspose.com/buy).
 - **無料トライアル**無料トライアルから始めましょう [Aspose 無料トライアル](https://releases。aspose.com/slides/python-net/).
 - **サポート**ご質問やサポートについては、 [Asposeフォーラム](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

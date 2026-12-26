@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengubah Gaya Warna Bentuk SmartArt menggunakan Java
 
 ## Perkenalan
@@ -71,11 +65,3 @@ Tentu saja, Anda dapat memasukkan kode ini ke dalam skrip pemrosesan batch untuk
 Ya, Aspose.Slides mendukung berbagai versi PowerPoint, memastikan kompatibilitas dengan sebagian besar file presentasi.
 ### Di mana saya bisa mendapatkan dukungan untuk kueri terkait Aspose.Slides?
 Anda dapat mengunjungi [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) untuk bantuan dari komunitas dan staf dukungan Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

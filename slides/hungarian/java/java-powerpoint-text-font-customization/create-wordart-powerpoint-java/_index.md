@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # WordArt létrehozása PowerPointban Java használatával
 
 ## Bevezetés
@@ -93,11 +87,3 @@ Az Aspose.Slides-t abszolút a skálázhatóság és a teljesítmény jegyében 
 Igen, letölthet egy ingyenes próbaverziót [itt](https://releases.aspose.com/).
 ### Hogyan kaphatok technikai támogatást az Aspose.Slides for Java-hoz?
 Segítséget kaphatsz a közösségtől és a szakértőktől az Aspose fórumokon. [itt](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

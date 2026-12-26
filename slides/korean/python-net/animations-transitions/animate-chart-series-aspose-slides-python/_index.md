@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint에서 차트 시리즈 애니메이션을 만드는 방법
 
 ## 소개
@@ -171,11 +166,3 @@ Aspose.Slides의 다른 기능을 살펴보고 프레젠테이션을 더욱 맞�
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 오늘부터 Python용 Aspose.Slides를 사용하여 프레젠테이션을 더욱 풍부하게 만들고 데이터에 생기를 불어넣어 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

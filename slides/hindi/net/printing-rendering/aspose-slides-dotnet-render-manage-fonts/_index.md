@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint स्लाइड्स को रेंडर और प्रबंधित करने के लिए .NET के लिए Aspose.Slides का उपयोग कैसे करें
 
 ## परिचय
@@ -175,11 +170,3 @@ Aspose.Slides के बारे में अधिक जानें:
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
 
 बेझिझक प्रयोग करें और इन समाधानों को अपनी परियोजनाओं में एकीकृत करें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

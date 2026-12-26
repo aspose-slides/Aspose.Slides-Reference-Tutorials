@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس تنسيق وتصميم PowerPoint لـ Aspose.Slides Python
 
 تعلّم كيفية إنشاء عروض تقديمية احترافية على PowerPoint من خلال دروسنا التعليمية لتنسيق بايثون على Aspose.Slides. تشرح هذه الأدلة التفصيلية كيفية تطبيق سمات العروض التقديمية وإدارتها، والعمل مع الشرائح الرئيسية، وتطبيق تنسيق متناسق، وتخصيص أنظمة الألوان، والتحكم في أنماط النصوص والكائنات. يتضمن كل درس أمثلة عملية على أكواد بايثون توضح كيفية إنشاء عروض تقديمية جذابة بصريًا بتنسيق متناسق يُحسّن سهولة قراءة المحتوى وتأثيره البصري.
@@ -107,11 +102,3 @@
 - [تنزيل Aspose.Slides لـ Python-net](https://releases.aspose.com/slides/python-net/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

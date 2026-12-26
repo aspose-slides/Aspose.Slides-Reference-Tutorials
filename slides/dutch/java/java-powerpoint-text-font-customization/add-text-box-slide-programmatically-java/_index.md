@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekstvak toevoegen aan dia's via programma met Java
 
 ## Invoering
@@ -75,11 +69,3 @@ Bezoek de [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/
 U kunt een [tijdelijke licentie](https://purchase.aspose.com/temporary-license/) van Aspose.
 ### Ondersteunt Aspose.Slides het converteren van presentaties naar andere formaten?
 Ja, verschillende formaten worden ondersteund, waaronder PDF en afbeeldingen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

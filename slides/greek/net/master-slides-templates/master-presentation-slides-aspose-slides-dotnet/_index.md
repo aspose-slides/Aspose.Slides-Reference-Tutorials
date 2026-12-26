@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργία κύριων διαφανειών παρουσίασης με το Aspose.Slides για .NET
 
 ## Δημιουργία και διαμόρφωση διαφανειών παρουσίασης με το Aspose.Slides για .NET
@@ -185,11 +180,3 @@ pres.Save(dataDir + "/multiParaPort_out.pptx", SaveFormat.Pptx);
 - **[Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)**
 
 Αγκαλιάστε τη δύναμη του Aspose.Slides για .NET και μεταμορφώστε τον τρόπο που δημιουργείτε παρουσιάσεις σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

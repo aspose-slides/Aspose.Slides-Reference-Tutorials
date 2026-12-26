@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان أتمتة PowerPoint باستخدام Aspose.Slides لـ .NET: النصوص والأشكال
 
 ## مقدمة
@@ -168,11 +163,3 @@ presentation.Save(dataDir + "/SetTextFontProperties_out.pptx", SaveFormat.Pptx);
 - **منتدى الدعم**: [دعم Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 استكشف هذه الموارد لتعميق فهمك وتحسين تطبيقاتك باستخدام Aspose.Slides لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gráfico de histograma en diapositivas de Java
-
 
 ## Introducción al gráfico de histograma en diapositivas de Java con Aspose.Slides
 
@@ -120,11 +113,3 @@ Un gráfico de histograma se utiliza para visualizar la distribución de datos e
 ### ¿Puedo personalizar la apariencia del gráfico de histograma?
 
 Sí, puede personalizar la apariencia del gráfico, incluidos sus colores, etiquetas y ejes, utilizando la API Aspose.Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

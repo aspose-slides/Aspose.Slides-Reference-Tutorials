@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Verbeter uw PowerPoint-presentaties met Aspose.Slides .NET: Afschuiningseffecten toepassen op vormen
 
 ## Invoering
@@ -185,12 +180,3 @@ In deze tutorial hebben we laten zien hoe je afschuiningseffecten kunt toepassen
 - **Gratis proefperiode:** Begin met een gratis proefperiode bij [Aspose-proeven](https://releases.aspose.com/slides/net/).
 - **Tijdelijke licentie:** Vraag een tijdelijke vergunning aan bij [Tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/).
 - **Ondersteuningsforum:** Bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11) voor hulp.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

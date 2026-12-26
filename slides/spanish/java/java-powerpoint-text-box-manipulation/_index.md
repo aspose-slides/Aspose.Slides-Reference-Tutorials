@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulación de cuadros de texto de PowerPoint en Java
 
 ## Introducción
@@ -60,11 +54,3 @@ Aprenda a personalizar los ángulos de rotación de los marcos de texto en Power
 Aprenda a aplicar formatos de relleno con viñetas en PowerPoint con Java usando Aspose.Slides para Java. Domine los estilos de viñetas y mejore sus presentaciones.
 ### [Efecto de cuadro de texto de párrafo en PowerPoint con Java](./effect-text-box-paragraph-java-powerpoint/)
 Aprenda a mejorar las presentaciones de PowerPoint en Java con efectos de texto dinámicos utilizando Aspose.Slides para una integración y personalización perfectas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

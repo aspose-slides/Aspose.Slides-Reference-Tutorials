@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szegmensek hozzáadása a GeometryShape elemhez PowerPoint-bemutatókban
 
 Ez a példa bemutatja, hogyan férhet hozzá és módosíthatja az alakzatok geometriai útvonalát PowerPoint-bemutatókban az Aspose.Slides for .NET használatával. Egyéni vonalszakaszok hozzáadásával egy téglalap alakzathoz összetettebb geometriai alakzatokat hozhat létre, amelyek nem érhetők el a szabványos alakzattípusokon keresztül. Ez a technika hasznos egyéni diagramok, folyamatábrák és egyéb vizuális elemek létrehozásához a bemutatókban.
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/shapes/geometry-shape-add-segment" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Telepítési utasítások
 
@@ -53,11 +41,3 @@ Ez a példa bemutatja, hogyan férhet hozzá és módosíthatja az alakzatok geo
 - [Aspose.Slides .NET dokumentációhoz](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides .NET API-referencia](https://reference.aspose.com/slides/net/)
 - [Ingyenes próbaverzió letöltése](https://releases.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

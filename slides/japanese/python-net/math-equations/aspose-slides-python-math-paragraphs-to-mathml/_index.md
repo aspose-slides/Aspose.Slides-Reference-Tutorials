@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python で Aspose.Slides を使用して数式段落を MathML にエクスポートする: 包括的なガイド
 
 ## 導入
@@ -40,7 +35,6 @@
 - 互換性のある IDE またはテキスト エディター (例: VSCode、PyCharm)。
 - Python プログラミングの基礎知識。
   
-
 ## Python 用 Aspose.Slides の設定
 
 Aspose.Slides for Python を使い始めるには、次の簡単な手順に従ってください。
@@ -138,11 +132,3 @@ math_paragraph.add(
 # 出力をMathMLファイルに書き込む
 with open("YOUR_OUTPUT_DIRECTORY/mathml.xml\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konvertera färgbilder till svartvit TIFF med Aspose.Slides för .NET: En omfattande guide
 
 ## Introduktion
@@ -148,11 +143,3 @@ Redo att omsätta det du lärt dig i praktiken? Börja experimentera med olika p
 - **Supportforum:** [Aspose-stöd](https://forum.aspose.com/c/slides/11)
 
 Ge dig ut på din resa med Aspose.Slides för .NET och lås upp kraftfulla bildbehandlingsfunktioner för dina applikationer idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

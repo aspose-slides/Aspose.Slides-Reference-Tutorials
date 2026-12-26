@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anpassning och formatering av Java-presentationer
-
 
 I den här artikeln ska vi fördjupa oss i anpassning och formatering av Java-bilder med Aspose.Slides för Java. Oavsett om du är en erfaren utvecklare eller precis har börjat med Java-presentationer, kommer vår lista med handledningar att vara din guide till att utnyttja Aspose.Slides fulla potential.
 
@@ -57,11 +50,3 @@ Lär dig hur du ställer in teckensnittsegenskaper i Java-bilder med hjälp av A
 Förbättra dina diagram med Aspose.Slides för Java. Lär dig hur du ställer in positionsaxeln i Java-bilder, skapar fantastiska presentationer och anpassar diagramlayouter med lätthet.
 ### [Ställa in rotationsvinkel i Java-bilder](./setting-rotation-angle-java-slides/)
 Optimera dina Java-bilder med Aspose.Slides för Java. Lär dig att ställa in rotationsvinklar för textelement. Steg-för-steg-guide med källkod.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

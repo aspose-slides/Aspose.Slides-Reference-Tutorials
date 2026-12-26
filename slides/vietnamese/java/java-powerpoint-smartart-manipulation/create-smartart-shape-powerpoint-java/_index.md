@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hình SmartArt trong PowerPoint bằng Java
 
 ## Giới thiệu
@@ -71,11 +65,3 @@ Có, bạn có thể truy cập diễn đàn cộng đồng Aspose.Slides [đây
 ### Tôi có thể dùng thử Aspose.Slides for Java trước khi mua không?
 Chắc chắn rồi! Bạn có thể khám phá khả năng của Aspose.Slides cho Java bằng cách tải xuống bản dùng thử miễn phí từ [đây](https://releases.aspose.com/).
 Tạo bài thuyết trình PowerPoint động bằng Java với Aspose.Slides. Tìm hiểu cách thêm hình dạng SmartArt theo chương trình để tăng cường hình ảnh.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

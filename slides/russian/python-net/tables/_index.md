@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по управлению таблицами PowerPoint с помощью Aspose.Slides для Python
 
 Узнайте, как эффективно манипулировать таблицами в PowerPoint с помощью наших всеобъемлющих учебных пособий по Python от Aspose.Slides. Эти пошаговые руководства научат вас создавать таблицы, добавлять и форматировать строки и столбцы, настраивать внешний вид ячеек, объединять ячейки и заполнять таблицы данными. Каждое учебное пособие содержит практические примеры кода Python для распространенных задач манипулирования таблицами, помогая вам создавать более эффективные приложения, которые могут эффективно обрабатывать и представлять табличные данные в презентациях PowerPoint.
@@ -80,11 +75,3 @@
 - [Загрузить Aspose.Slides для Python-net](https://releases.aspose.com/slides/python-net/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

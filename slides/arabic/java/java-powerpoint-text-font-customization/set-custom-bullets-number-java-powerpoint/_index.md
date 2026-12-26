@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين أرقام النقاط المخصصة في Java PowerPoint
 
 ## مقدمة
@@ -90,11 +84,3 @@ presentation.save(dataDir + "SetCustomBulletsNumber-slides.pptx", SaveFormat.Ppt
 نعم، يمكنك تنزيل نسخة تجريبية مجانية من [هنا](https://releases.aspose.com/).
 ### أين يمكنني شراء Aspose.Slides؟
 يمكنك شراء Aspose.Slides من [هنا](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

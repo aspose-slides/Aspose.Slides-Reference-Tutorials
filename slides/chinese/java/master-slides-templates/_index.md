@@ -5,11 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint Master 幻灯片和模板教程（适用于 Aspose.Slides Java）
 
 我们的幻灯片母版和模板教程提供了深入的指导，帮助您使用 Java 中的 Aspose.Slides 创建一致的演示文稿设计。这些分步指南演示了如何创建和修改幻灯片母版、实现自定义布局、设计可重用模板以及维护演示文稿的格式一致性。每个教程都包含基于模板的演示文稿生成的详细 Java 代码示例，帮助您构建能够生成具有一致品牌和布局的专业设计幻灯片的应用程序。
@@ -44,11 +39,3 @@
 - [下载 Aspose.Slides for Java](https://releases.aspose.com/slides/java/)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

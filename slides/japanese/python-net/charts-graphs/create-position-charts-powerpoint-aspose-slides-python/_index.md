@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用して PowerPoint でグラフを作成し、配置する
 
 ## 導入
@@ -163,11 +158,3 @@ Aspose.Slides for Python を使用して、集合縦棒グラフを作成およ�
 - **無料トライアルと一時ライセンス**無料トライアルまたは一時ライセンスを取得して、制限なしで機能をテストしてください。 [Aspose 無料トライアル](https://releases.aspose.com/slides/python-net/) または [一時ライセンス](https://purchase。aspose.com/temporary-license/).
 
 チャート作成を楽しみましょう！ご質問がある場合は、 [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11) 援助をお願いします。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

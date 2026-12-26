@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在演示文稿中将数学段落导出为 MathML
-
 
 在现代演示文稿领域，数学内容通常在传达复杂的想法和数据方面发挥着至关重要的作用。如果您正在使用 Aspose.Slides for .NET，那么您很幸运！本教程将指导您完成将数学段落导出为 MathML 的过程，从而使您可以将数学内容无缝集成到演示文稿中。那么，让我们深入了解 MathML 和 Aspose.Slides 的世界吧。
 
@@ -81,12 +74,3 @@ using (Presentation pres = new Presentation())
 是的，您可以使用 Aspose.Slides for .NET 轻松地将 MathML 内容集成到您现有的演示文稿中。
 
 现在您已经学习了如何使用 Aspose.Slides for .NET 将数学段落导出为 MathML，接下来就可以创建包含数学内容的动态且引人入胜的演示文稿了。祝您演示愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

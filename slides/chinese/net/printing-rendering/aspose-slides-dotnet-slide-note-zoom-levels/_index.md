@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握幻灯片和笔记视图：使用 Aspose.Slides .NET 在 PowerPoint 中设置和自定义缩放级别
 
 ## 介绍
@@ -178,11 +173,3 @@ presentation.Save(outputDir + "/Zoom_out.pptx", SaveFormat.Pptx);
 - **免费试用**：使用 [免费试用版](https://releases。aspose.com/slides/net/).
 - **临时执照**：从以下位置获取临时许可证以进行评估 [Aspose 临时许可证页面](https://purchase。aspose.com/temporary-license/).
 - **支持**：如需帮助，请访问 [Aspose 支持论坛](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

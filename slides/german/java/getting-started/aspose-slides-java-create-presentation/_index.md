@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Meisterhafte Präsentationserstellung in Java: Aspose.Slides-Tutorial zum Hinzufügen und Anpassen von Folien
 
 Professionelle Präsentationen zu erstellen, kann eine Herausforderung sein, doch mit den richtigen Tools wie Aspose.Slides für Java gelingt es mühelos. Diese Anleitung behandelt das Hinzufügen von Folien, Anpassen von Hintergründen, Einfügen von Textfeldern, Anwenden von Zoomrahmen und effizientes Speichern Ihrer Arbeit.
@@ -235,11 +230,3 @@ Aspose.Slides für Java ist vielseitig und kann in verschiedenen Szenarien verwe
 
 ## Abschluss
 Mit dieser Anleitung können Sie Aspose.Slides für Java effektiv nutzen, um die Erstellung von Präsentationen zu optimieren. Ob Folien hinzufügen, Layouts anpassen oder in größere Systeme integrieren – diese Techniken steigern die Produktivität und sorgen für professionelle Ergebnisse.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

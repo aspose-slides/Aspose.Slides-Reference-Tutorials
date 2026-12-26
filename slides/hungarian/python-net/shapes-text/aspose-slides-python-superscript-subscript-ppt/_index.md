@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Felső és alsó index hozzáadása PowerPointban az Aspose.Slides for Python használatával
 
 ## Bevezetés
@@ -189,11 +184,3 @@ Következő lépésként érdemes lehet az Aspose.Slides egyéb funkcióit is me
 - **Támogatás**Csatlakozz a közösségi fórumhoz további támogatásért és beszélgetésekért a következő címen: [Aspose Fórum](https://forum.aspose.com/c/slides/11).
 
 Ezzel az útmutatóval most már felkészült arra, hogy dinamikus prezentációkat készítsen, amelyek hatékonyan használják a felső és alsó indexű szövegformázást. Jó prezentálást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

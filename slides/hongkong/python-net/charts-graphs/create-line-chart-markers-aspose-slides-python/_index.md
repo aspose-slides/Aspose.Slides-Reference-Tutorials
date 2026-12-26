@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 在 PowerPoint 中建立標記的折線圖
 
 ## 介紹
@@ -211,11 +206,3 @@ def create_line_chart_with_markers():
 - [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 
 透過利用 Aspose.Slides for Python，您可以輕鬆建立引人注目且內容豐富的簡報。繪製圖表愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

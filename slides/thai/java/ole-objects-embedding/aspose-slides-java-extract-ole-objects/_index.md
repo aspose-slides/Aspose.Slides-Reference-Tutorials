@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การใช้ Aspose.Slides ใน Java: การแยกข้อมูลวัตถุ OLE จากงานนำเสนอ
 
 ในภูมิทัศน์ดิจิทัลของปัจจุบัน การจัดการการนำเสนออย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญ โดยเฉพาะอย่างยิ่งเมื่อต้องจัดการกับวัตถุที่ฝังอยู่ เช่น สเปรดชีตหรือเอกสารในสไลด์ PowerPoint บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Slides สำหรับ Java เพื่อโหลดไฟล์งานนำเสนอ เข้าถึงเนื้อหา และดึงข้อมูลจากวัตถุ OLE (Object Linking and Embedding) ที่ฝังอยู่ได้อย่างราบรื่น
@@ -173,11 +168,3 @@ try (FileOutputStream fstr = new FileOutputStream(extractedPath)) {
 - [ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว](https://releases.aspose.com/slides/java/)
 
 บทช่วยสอนนี้ช่วยให้คุณมีความรู้ในการจัดการวัตถุ OLE ภายในการนำเสนอโดยใช้ Aspose.Slides สำหรับ Java เพื่อปรับปรุงเวิร์กโฟลว์ของคุณในการจัดการประเภทไฟล์ที่ซับซ้อน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

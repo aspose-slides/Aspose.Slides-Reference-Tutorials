@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här tar du bort bilder med Aspose.Slides för Python: En omfattande guide
 
 Välkommen till vår detaljerade guide om **använder Aspose.Slides för Python** för att ta bort bilder från en presentation programmatiskt genom referens. Oavsett om du automatiserar PowerPoint-bildhantering eller integrerar med andra system är den här funktionen oumbärlig.
@@ -152,11 +147,3 @@ den här handledningen har du lärt dig hur du tar bort en bild från en PowerPo
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Vi hoppas att den här guiden har varit till hjälp för dig att bemästra borttagning av bilder med Aspose.Slides för Python. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

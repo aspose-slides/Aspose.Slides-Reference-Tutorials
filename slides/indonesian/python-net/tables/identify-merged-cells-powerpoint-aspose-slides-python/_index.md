@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengidentifikasi dan Mengelola Sel yang Digabungkan dalam Tabel PowerPoint Menggunakan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -143,11 +138,3 @@ Siap untuk menerapkan pengetahuan ini? Cobalah menerapkan solusinya di salah sat
 - **Pembelian:** https://purchase.aspose.com/beli
 - **Uji Coba Gratis:** https://releases.aspose.com/slides/python-net/
 - **Lisensi Sementara:** https://purchase.aspose.com/lisensi-sementara/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

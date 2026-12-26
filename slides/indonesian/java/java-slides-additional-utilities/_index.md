@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuka Kemungkinan Baru dengan Aspose.Slides untuk Tutorial Java
 
 Apakah Anda siap untuk membawa presentasi Java Slides Anda ke tingkat berikutnya? Aspose.Slides untuk Java menawarkan banyak sekali utilitas dan fitur tambahan yang dapat mengubah slide Anda menjadi mahakarya yang memikat. Dalam artikel ini, kita akan menjelajahi berbagai macam alat dan teknik yang disediakan oleh Aspose.Slides untuk Java, yang memberdayakan Anda untuk membuat presentasi yang meninggalkan kesan abadi.
@@ -56,11 +50,3 @@ Pelajari cara membuka presentasi PowerPoint dalam Java menggunakan Aspose.Slides
 Pelajari cara mengamankan dokumen PDF Anda dengan izin akses di Java Slides menggunakan Aspose.Slides. Panduan langkah demi langkah ini mencakup perlindungan kata sandi dan banyak lagi.
 ### [Verifikasi Presentasi Tanpa Memuat Slide di Java](./verify-presentation-without-loading-in-java-slides/)
 Pelajari cara memverifikasi presentasi tanpa memuatnya di Java Slides menggunakan Aspose.Slides untuk Java. Pastikan integritas file secara efisien dengan panduan langkah demi langkah ini.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

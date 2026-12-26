@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 更新 PowerPoint 中的现有表格
 
 ## 介绍
@@ -100,11 +94,3 @@ if (pres != null) pres.dispose();
 是的，Aspose.Slides 支持多种编程语言，包括 .NET、Python 和 C++。
 ### 如何获得 Aspose.Slides 的临时许可证？
 您可以从 [Aspose购买页面](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

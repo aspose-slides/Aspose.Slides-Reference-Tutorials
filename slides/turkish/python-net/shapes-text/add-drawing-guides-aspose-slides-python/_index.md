@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides ve Python Kullanarak PowerPoint'e Dikey ve Yatay Çizim Kılavuzları Ekleyin
 ## giriiş
 Görsel olarak çekici sunumlar oluşturmak genellikle hassas hizalama ve düzen ayarlamaları gerektirir. Python için Aspose.Slides ile slaytlarınıza programatik olarak dikey ve yatay çizim kılavuzları ekleyebilir, tasarım sürecini basitleştirebilirsiniz. Bu eğitim, bu özelliği kurma ve kullanma konusunda size rehberlik edecektir.
@@ -113,11 +108,3 @@ Artık Aspose.Slides for Python kullanarak PowerPoint'e dikey ve yatay çizim k�
 - [Ücretsiz Deneme Erişimi](https://releases.aspose.com/slides/python-net/)
 - [Geçici Lisans Edinimi](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

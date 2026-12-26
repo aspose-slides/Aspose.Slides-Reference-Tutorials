@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET'te SmartArt Alt Düğümlerine Erişim ve Düzenleme | Kılavuz ve Eğitim
 
 ## Aspose.Slides .NET Kullanarak Belirli Bir SmartArt Alt Düğümüne Programatik Olarak Nasıl Erişilir
@@ -167,11 +162,3 @@ A5: Dizinin boyutunu kontrol ederek dizinin sınırlar içinde olduğundan emin 
 - **Destek Forumu:** [Aspose Slaytları Desteği](https://forum.aspose.com/c/slides/11)
 
 Bu kılavuzu takip ederek, Aspose.Slides .NET kullanarak sunularınızdaki SmartArt alt düğümlerine etkili bir şekilde erişebilir ve bunları yönetebilirsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

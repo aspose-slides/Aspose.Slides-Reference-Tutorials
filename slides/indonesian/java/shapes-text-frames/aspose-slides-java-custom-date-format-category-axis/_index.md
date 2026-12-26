@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengatur Format Tanggal Kustom pada Sumbu Kategori di Aspose.Slides Java | Panduan Visualisasi Data
 
 Dalam dunia yang digerakkan oleh data saat ini, menyajikan informasi dengan jelas sangat penting untuk pengambilan keputusan yang berdampak. Saat membuat bagan menggunakan Aspose.Slides untuk Java, menyesuaikan format tanggal pada sumbu kategori dapat sangat meningkatkan pemahaman dan kualitas presentasi. Panduan ini akan memandu Anda dalam menetapkan format tanggal khusus di Aspose.Slides untuk meningkatkan daya tarik visual dan kejelasan data slide Anda.
@@ -187,11 +182,3 @@ Menyesuaikan format tanggal dapat sangat berguna dalam skenario seperti:
 - **Jadwal Proyek:** Menyoroti kerangka waktu atau tonggak sejarah tertentu.
 
 Dengan mengikuti panduan ini, Anda akan dapat menyempurnakan presentasi Anda dengan format tanggal yang tepat dan menarik secara visual menggunakan Aspose.Slides untuk Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

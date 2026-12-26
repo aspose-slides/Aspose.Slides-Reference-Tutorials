@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nahrazení písem v Javě PowerPoint
 
 ## Zavedení
@@ -98,11 +92,3 @@ Aspose.Slides je optimalizován pro výkon, což zajišťuje efektivní procesy 
 
 ### Je technická podpora k dispozici pro uživatele Aspose.Slides?
 Ano, Aspose nabízí komplexní technickou podporu pro Aspose.Slides provádí uživatele prostřednictvím svých specializovaných fór, kde poskytuje pomoc a pokyny pro implementaci a řešení problémů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

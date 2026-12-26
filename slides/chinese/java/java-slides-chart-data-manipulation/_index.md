@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java幻灯片图表数据操作
 
 您准备好将基于 Java 的幻灯片演示提升到新的水平了吗？使用 Aspose.Slides for Java，您可以轻松操作图表数据，创建视觉震撼、见解深刻的演示文稿，吸引观众的目光。在本文中，我们将探讨 Aspose.Slides 如何帮助 Java 开发人员制作栩栩如生的数据驱动图表。
@@ -62,11 +56,3 @@ Aspose.Slides for Java 允许您创建交互式可视化图表，以用户友好
 通过 Aspose.Slides 分步教程，学习如何在 Java Slides 中创建精美的组织结构图。轻松自定义和可视化您的组织结构。
 ### [Java 幻灯片中的饼图](./pie-chart-java-slides/)
 学习如何使用 Aspose.Slides for Java 在 PowerPoint 演示文稿中创建精美的饼图。本教程为 Java 开发人员提供包含源代码的分步指南。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

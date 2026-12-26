@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 將 PowerPoint 簡報轉換為包含不支援字體的 PDF
 
 ## 介紹
@@ -170,11 +165,3 @@ def create_and_save_presentation():
    - 是的，Aspose.Slides 支援各種匯出格式，如 PPTX、XLSX 等。
 4. **如果我的簡報包含圖像或多媒體檔案怎麼辦？**
    - Aspose.Slides 在轉換過程中有效地處理簡報中嵌入的媒體。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Slides for Java: Create Stunning Gradient Backgrounds in PowerPoint Slides
 
 ## Introduction
@@ -181,11 +176,3 @@ Visit [Aspose.Slides Documentation](https://reference.aspose.com/slides/java/) a
 - **Temporary License:** https://purchase.aspose.com/temporary-license/
 
 We hope this tutorial empowers you to create more engaging and professional presentations. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

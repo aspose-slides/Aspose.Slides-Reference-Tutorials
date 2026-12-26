@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memutar Teks di PowerPoint Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -199,11 +194,3 @@ A5: Jelajahi dokumentasi komprehensif dan forum komunitas untuk panduan dan duku
 - **Mendukung**: [Forum Dukungan Komunitas](https://forum.aspose.com/c/slides/11)
 
 Jelajahi sumber daya ini untuk memperdalam pemahaman dan menyempurnakan presentasi Anda menggunakan Aspose.Slides. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

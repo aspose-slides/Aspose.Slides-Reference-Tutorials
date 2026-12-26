@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание и форматирование линейных фигур в .NET с помощью Aspose.Slides: полное руководство
 
 ## Введение
@@ -171,11 +166,3 @@ using (Presentation pres = new Presentation())
    Установите его через NuGet, консоль диспетчера пакетов или .NET CLI, как описано в разделе «Настройка».
 3. **Могу ли я использовать Aspose.Slides с другими языками программирования?**
    Да, Aspose предлагает аналогичные библиотеки для Java, C++ и других языков.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

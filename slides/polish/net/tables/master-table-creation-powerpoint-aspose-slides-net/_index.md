@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie tworzenia i dostosowywania tabel w programie PowerPoint za pomocą Aspose.Slides dla platformy .NET
 
 ## Wstęp
@@ -204,11 +199,3 @@ Gotowy, aby pójść dalej? Wypróbuj te funkcje w swoim kolejnym projekcie lub 
 ## Zasoby
 - [Oficjalna dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)
 - [Strona produktu Aspose.Slides](https://products.aspose.com/slides/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

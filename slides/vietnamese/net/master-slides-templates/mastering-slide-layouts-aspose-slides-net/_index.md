@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ bố cục slide với Aspose.Slides .NET: Hướng dẫn đầy đủ cho nhà phát triển
 
 ## Giới thiệu
@@ -232,11 +227,3 @@ A2: Các vấn đề thường gặp bao gồm thiếu kiểu bố cục trong s
 
 **Câu hỏi 3: Làm thế nào để xử lý các bố cục trang chiếu khác nhau cho các phần khác nhau của bài thuyết trình?**
 A3: Sử dụng Aspose.Slides để lập trình lựa chọn và áp dụng các kiểu bố cục phù hợp dựa trên yêu cầu của phần, đảm bảo định dạng nhất quán trong toàn bộ bài thuyết trình của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

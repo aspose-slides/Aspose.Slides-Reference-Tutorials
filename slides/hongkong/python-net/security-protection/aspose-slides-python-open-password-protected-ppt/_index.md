@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Python 中的 Aspose.Slides 解鎖受密碼保護的 PPT：逐步指南
 
 ## 介紹
@@ -145,11 +140,3 @@ license.set_license("Aspose.Total.lic")
 - [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 
 本綜合指南提供了有效利用 Aspose.Slides for Python 所需的一切，使處理受密碼保護的簡報變得比以往更輕鬆。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

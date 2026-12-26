@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Python 将 PowerPoint 幻灯片导出为 SVG
 ## 介绍
 您是否正在寻求以编程方式将 PowerPoint 幻灯片转换为高质量的 SVG 文件？无论您是构建自动化报告工具的开发人员，还是需要用于演示文稿的可缩放矢量图形，Aspose.Slides for Python 都是您的理想解决方案。本指南将向您展示如何使用 Aspose.Slides（一个功能强大的 Python PowerPoint 文件处理库）将演示文稿幻灯片导出为 SVG。
@@ -130,11 +125,3 @@ with slides.Presentation(os.path.join(document_directory, 'welcome-to-powerpoint
 - [免费试用](https://releases.aspose.com/slides/python-net/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

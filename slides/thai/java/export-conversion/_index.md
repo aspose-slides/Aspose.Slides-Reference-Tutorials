@@ -5,11 +5,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอนการส่งออกและการแปลง PowerPoint สำหรับ Aspose.Slides Java
 
 บทช่วยสอนการส่งออกและการแปลงของเราให้คำแนะนำที่ครอบคลุมสำหรับการแปลงงานนำเสนอ PowerPoint เป็นรูปแบบเอาต์พุตต่างๆ โดยใช้ Aspose.Slides ใน Java คำแนะนำทีละขั้นตอนเหล่านี้ครอบคลุมถึงการแปลงเป็น PDF, HTML, SVG, รูปแบบรูปภาพ วิดีโอ และประเภทเอกสารอื่นๆ พร้อมการควบคุมการตั้งค่าเอาต์พุตอย่างแม่นยำ บทช่วยสอนแต่ละบทประกอบด้วยตัวอย่างโค้ด Java ที่ใช้งานได้จริงสำหรับสถานการณ์การแปลงทั่วไป ช่วยให้คุณสร้างฟังก์ชันการส่งออกที่ยืดหยุ่นได้ซึ่งรักษาความเที่ยงตรงของงานนำเสนอในรูปแบบการแจกจ่ายที่แตกต่างกัน
@@ -134,11 +129,3 @@
 - [ดาวน์โหลด Aspose.Slides สำหรับ Java](https://releases.aspose.com/slides/java/)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

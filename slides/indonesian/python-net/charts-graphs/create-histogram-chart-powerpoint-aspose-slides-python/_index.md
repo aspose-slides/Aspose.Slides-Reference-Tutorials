@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat Bagan Histogram di PowerPoint Menggunakan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -177,11 +172,3 @@ Siap untuk meningkatkan keterampilan presentasi Anda? Cobalah menerapkan solusi 
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
 
 Tutorial ini menyediakan pendekatan terstruktur untuk membuat bagan histogram di PowerPoint menggunakan Aspose.Slides untuk Python, memberdayakan Anda dengan alat yang dibutuhkan untuk menyusun presentasi berbasis data yang menarik.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

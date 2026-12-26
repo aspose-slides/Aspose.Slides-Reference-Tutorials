@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer en lecture seule dans les diapositives Java
-
 
 ## Introduction à l'enregistrement en lecture seule dans les diapositives Java avec Aspose.Slides pour Java
 
@@ -135,11 +128,3 @@ Si vous oubliez votre mot de passe de protection en écriture, il n'existe aucun
 ### Puis-je modifier le mot de passe en lecture seule après l'avoir défini ?
 
 Oui, vous pouvez modifier le mot de passe en lecture seule après l'avoir défini. Utilisez le `setReadProtection(String newPassword)` méthode avec le nouveau mot de passe pour mettre à jour le mot de passe de protection en lecture seule.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

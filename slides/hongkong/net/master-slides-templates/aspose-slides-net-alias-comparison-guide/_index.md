@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides .NET 中的別名比較：綜合指南
 
 ## 介紹
@@ -140,11 +135,3 @@ Console.WriteLine(type == EffectType.FloatUp);   // 預期：正確
 - **臨時執照：** [在此請求](https://purchase.aspose.com/temporary-license/)
 
 立即踏上 Aspose.Slides for .NET 之旅，將您的動畫技能提升到新的水平！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

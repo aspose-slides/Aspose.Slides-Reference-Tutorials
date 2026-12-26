@@ -78,10 +78,6 @@ url: /el/java/animations-transitions/master-powerpoint-animations-aspose-slides-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποκτώντας τον έλεγχο των κινούμενων γραφικών PowerPoint σε Java με το Aspose.Slides
 
 ## Εισαγωγή
@@ -322,11 +318,3 @@ System.out.println("Rewind Enabled: " + rewindEnabled);
 - [Πώς να ορίσετε μεταβάσεις σε διαφάνειες PowerPoint χρησιμοποιώντας Aspose.Slides for Java](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
 - [Προσθήκη κίνησης Fly σε PowerPoint με Aspose Slides Java](/slides/java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-java/)
 - [Δημιουργία δυναμικού Powerpoint Java – Οδηγός τύπων κίνησης Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Java 設定簡報的 PDF 頁面大小
 ## 介紹
 您是否希望使用 Java 自訂從簡報匯出的 PDF 的頁面大小？無論您準備列印投影片還是以數位方式分享投影片，設定合適的頁面大小至關重要。本教學將指導您使用 Aspose.Slides for Java 在將簡報匯出為 PDF 時設定頁面大小。透過掌握這項技能，您將確保您的簡報無縫滿足特定的格式要求。
@@ -107,11 +102,3 @@ A3：定期更新至最新版本，妥善管理許可證，並監控效能指標
 - [購買許可證](https://purchase.aspose.com/buy)
 - [免費試用和臨時許可證](https://releases.aspose.com/slides/java/)
 探索這些資源來擴展您使用 Aspose.Slides for Java 的知識和能力。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

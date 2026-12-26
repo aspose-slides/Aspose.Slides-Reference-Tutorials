@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με το διάστιχο σε παρουσιάσεις PowerPoint χρησιμοποιώντας το Aspose.Slides Java
 
 ## Εισαγωγή
@@ -142,11 +137,3 @@ A5: Παρακολουθήστε τη χρήση μνήμης, βελτιστο�
 - **Λήψη**: Αποκτήστε τις πιο πρόσφατες εκδόσεις της βιβλιοθήκης από [Εκδόσεις Aspose.Slides](https://releases.aspose.com/slides/java/).
 - **Αγορά**Μάθετε περισσότερα σχετικά με τις επιλογές αγοράς στη διεύθυνση [Αγοράστε το Aspose.Slides](https://purchase.aspose.com/buy).
 - **Δωρεάν δοκιμή και προσωρινή άδεια χρήσης**: Δοκιμάστε λειτουργίες με μια προσωρινή άδεια χρήσης μεταβαίνοντας [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

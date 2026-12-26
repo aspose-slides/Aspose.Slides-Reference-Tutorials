@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat SmartArt dan Mengekstrak Thumbnail Menggunakan Aspose.Slides di Java
 
 Membuat presentasi yang menarik secara visual sangatlah penting, baik saat Anda sedang mempersiapkan laporan bisnis atau tayangan slide edukasi. Salah satu cara untuk menyempurnakan presentasi Anda adalah dengan menggunakan grafik SmartArt untuk menyampaikan informasi secara efektif. Tutorial ini akan memandu Anda membuat bentuk SmartArt dalam presentasi dan mengekstrak gambar mini dari catatan turunannya menggunakan Aspose.Slides untuk Java.
@@ -166,11 +161,3 @@ Kami mendorong Anda untuk bereksperimen dengan kemampuan ini dan menemukan bagai
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Bereksperimenlah dengan Aspose.Slides untuk Java dan buka potensi penuh presentasi Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

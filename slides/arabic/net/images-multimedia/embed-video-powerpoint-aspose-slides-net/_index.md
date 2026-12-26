@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تضمين مقطع فيديو في شريحة PowerPoint باستخدام Aspose.Slides .NET
 
 ## مقدمة
@@ -183,11 +178,3 @@ using (Presentation pres = new Presentation())
 - **منتدى الدعم:** [مجتمع دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 بإتقان هذه الخطوات، ستكون جاهزًا تمامًا لإنشاء عروض تقديمية ديناميكية وغنية بالوسائط المتعددة باستخدام Aspose.Slides لـ .NET. ابدأ التجربة اليوم وشاهد الفرق الذي يُحدثه في عرضك التقديمي!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

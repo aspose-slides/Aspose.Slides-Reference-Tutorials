@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alterar texto no nó SmartArt usando Java
 
 ## Introdução
@@ -68,11 +62,3 @@ Certamente, você pode modificar várias propriedades como cor, tamanho e forma 
 Sim, o Aspose.Slides suporta uma ampla variedade de layouts SmartArt, permitindo que você escolha aquele que melhor se adapta às suas necessidades de apresentação.
 ### Onde posso encontrar mais recursos e suporte para o Aspose.Slides?
 Você pode visitar o [Documentação do Aspose.Slides](https://reference.aspose.com/slides/java/) para obter referências detalhadas de API e tutoriais. Além disso, você pode buscar ajuda no [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) ou considere comprar um [licença temporária](https://purchase.aspose.com/temporary-license/) para suporte profissional.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

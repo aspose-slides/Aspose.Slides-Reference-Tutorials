@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides .NET：高效能載入和匯出簡報
 ## 介紹
 管理簡報文件可能具有挑戰性，尤其是在處理不同系統之間不一致的字體樣式時。本教學示範如何使用 **Aspose.Slides for .NET** 載入具有指定預設字體的簡報並以各種格式無縫匯出。無論您是為國際觀眾準備投影片還是確保跨平台的一致性，這些功能都將增強您的工作流程。
@@ -154,11 +149,3 @@ pptx.Save(xpsOutputDir + "/output_out.xps", SaveFormat.Xps);
 - **支援論壇**： [Aspose.Slides社區支持](https://forum.aspose.com/c/slides/11)
 
 立即開始使用 Aspose.Slides for .NET 掌握簡報管理的旅程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

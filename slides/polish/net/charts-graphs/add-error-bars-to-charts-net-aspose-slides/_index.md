@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dodać paski błędów do wykresów .NET za pomocą Aspose.Slides
 
 ## Wstęp
@@ -155,11 +150,3 @@ W tym samouczku przyjrzeliśmy się sposobowi dodawania pasków błędów do wyk
 - **Pobierać:** Pobierz najnowszą wersję z [Wydania Aspose](https://releases.aspose.com/slides/net/)
 - **Zakup lub bezpłatna wersja próbna:** Zacznij od bezpłatnego okresu próbnego na [Zakup Aspose](https://purchase.aspose.com/buy)
 - **Wsparcie:** Potrzebujesz pomocy? Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как извлечь аудио из временной шкалы слайдов PowerPoint с помощью Aspose.Slides Java: пошаговое руководство
 
 ## Введение
@@ -167,11 +162,3 @@ A5: Подумайте о том, чтобы разбить свои задач�
 - **Покупка**: Получите лицензию прямо здесь [Магазин Aspose](https://purchase.aspose.com/buy).
 - **Бесплатная пробная версия и временная лицензия**: Начните экспериментировать с временной лицензией, доступной на их веб-сайте.
 - **Форум поддержки**: Присоединяйтесь к сообществу и получите поддержку на [Форум Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

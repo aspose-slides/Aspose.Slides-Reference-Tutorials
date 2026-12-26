@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides Java 掌握 PowerPoint 中的 SmartArt
 
 ## 使用 Aspose.Slides Java 建立引人入勝的簡報：在 PowerPoint 中自動化 SmartArt 圖形
@@ -265,11 +260,3 @@ presentation.save("path_to_save\YourPresentation.pptx", SaveFormat.Pptx);
 透過學習本教學課程，您將學習如何使用 Aspose.Slides for Java 自動化和增強 PowerPoint 簡報。現在您可以以程式設計方式建立 SmartArt 圖形，使用文字和顏色自訂它們，並有效率地保存您的工作。探索 Aspose.Slides 的更多功能以擴展應用程式的功能。
 
 編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

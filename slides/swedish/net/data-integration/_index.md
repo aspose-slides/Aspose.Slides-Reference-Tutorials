@@ -5,11 +5,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-handledning för dataintegration för Aspose.Slides .NET
 
 Våra handledningar för dataintegration visar hur du skapar datadrivna presentationer med Aspose.Slides i .NET. Dessa detaljerade guider visar hur du ansluter till olika datakällor, implementerar dynamisk diagramgenerering, skapar databundna tabeller och automatiskt fyller i presentationsinnehåll. Varje handledning innehåller praktiska C#-kodexempel för vanliga dataintegrationsscenarier, vilket hjälper dig att bygga applikationer som kan omvandla affärsdata till övertygande visuella presentationer med minimal manuell ansträngning.
@@ -35,11 +30,3 @@ Lär dig förbättra presentationer med Aspose.Slides .NET. Lägg till hyperlän
 - [Ladda ner Aspose.Slides för nätet](https://releases.aspose.com/slides/net/)
 - [Gratis support](https://forum.aspose.com/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java diák adatkezelés
-
 
 Készen állsz arra, hogy elsajátítsd a Java Slides adatmanipuláció művészetét? Ne keress tovább. Ebben az átfogó útmutatóban végigvezetünk az Aspose.Slides Java-alapú használatának bonyolultságain, amellyel diavetítéseidet hozhatod létre, módosíthatod és javíthatod. Akár tapasztalt fejlesztő vagy, akár csak most ismerkedsz a Java Slides világával, oktatóanyagaink felvértezik a szükséges ismeretekkel és készségekkel.
 
@@ -104,11 +97,3 @@ Tanuld meg, hogyan hozhatsz létre dinamikus kördiagramokat automatikus szelets
 Tanuld meg, hogyan állíthatsz be feliratokat adatcímkékhez az Aspose.Slides Java-ban. Lépésről lépésre útmutató forráskóddal.
 ### [Dátumformátum beállítása a kategóriatengelyhez Java diákban](./setting-date-format-category-axis-java-slides/)
 Tanuld meg, hogyan állíthatsz be dátumformátumot a kategóriatengelyhez egy PowerPoint-diagramban az Aspose.Slides for Java használatával. Lépésről lépésre útmutató forráskóddal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

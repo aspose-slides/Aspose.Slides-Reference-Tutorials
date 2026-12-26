@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ độ chính xác của biểu đồ trong PowerPoint bằng cách sử dụng Aspose.Slides cho Python
 ## Giới thiệu
 Tạo các bài thuyết trình dữ liệu hấp dẫn và chính xác trong PowerPoint có thể cải thiện đáng kể kết quả chuyên môn của bạn, cho dù bạn là nhà phân tích dữ liệu hay chuyên gia kinh doanh. Đạt được độ chính xác đến từng chữ số thập phân cuối cùng là điều cần thiết. Hướng dẫn này tận dụng Aspose.Slides for Python để đơn giản hóa quy trình này.
@@ -114,11 +109,3 @@ Sẵn sàng thử chưa? Áp dụng các kỹ thuật này vào bài thuyết tr
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 Tận dụng các tài nguyên này để hiểu sâu hơn và tận dụng tối đa Aspose.Slides cho Python. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

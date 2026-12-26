@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen Sie benutzerdefinierte Geometrie in PowerPoint
 
 ## Einführung
@@ -114,11 +108,3 @@ Aspose.Slides für Java bietet eine kostenlose Testversion. Für die erweiterte 
 Es ist keine spezielle Einrichtung erforderlich, außer dass JDK installiert ist und die Aspose.Slides-Bibliothek in Ihr Projekt eingebunden wird.
 ### Wo erhalte ich Support für Aspose.Slides?
 Unterstützung erhalten Sie von der [Aspose.Slides-Supportforum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

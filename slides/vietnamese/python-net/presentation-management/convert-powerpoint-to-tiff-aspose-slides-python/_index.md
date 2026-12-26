@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách chuyển đổi bài thuyết trình PowerPoint sang hình ảnh TIFF bằng Aspose.Slides trong Python
 
 ## Giới thiệu
@@ -162,11 +157,3 @@ Các bước tiếp theo bao gồm khám phá các chức năng khác của Aspo
 - **Diễn đàn hỗ trợ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Bạn đã sẵn sàng bắt đầu chuyển đổi bài thuyết trình của mình chưa? Hãy thử hướng dẫn này và khai thác toàn bộ tiềm năng của Aspose.Slides for Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

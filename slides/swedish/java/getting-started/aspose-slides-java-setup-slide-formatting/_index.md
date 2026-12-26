@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java-handledning: Installation, bildformatering och dokumenthantering
 ## Komma igång med Aspose.Slides för Java
 **Automatisera skapandet av PowerPoint-presentationer i Java med hjälp av Aspose.Slides**
@@ -214,11 +209,3 @@ Att integrera Aspose.Slides med andra system, som databaser eller molnlagring, k
 ## Prestandaöverväganden
 När du arbetar med stora presentationer:
 - **Optimera minnesanvändningen:** Använd minneseffektiva datastrukturer och tekniker för att hantera stora datamängder.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

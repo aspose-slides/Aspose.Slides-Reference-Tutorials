@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytváření animovaných textových efektů v PowerPointu pomocí Aspose.Slides
 
 Aspose.Slides pro .NET poskytuje výkonné funkce pro programově vytvářet animované textové efekty v prezentacích PowerPointu. Tento příklad ukazuje, jak vytvořit textové pole s animačními efekty, včetně vlastní cesty pohybu spouštěné kliknutím na tlačítko. Kód vytvoří prezentaci s obdélníkovým tvarem obsahujícím text, použije animaci PathFootball a přidá vlastní uživatelem definovanou cestu pohybu, kterou lze interaktivně spustit.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/animations-on-shapes" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci
 
 1. Nainstalujte Aspose.Slides pro .NET pomocí jedné z následujících metod:
@@ -53,11 +42,3 @@ Aspose.Slides pro .NET poskytuje výkonné funkce pro programově vytvářet ani
 
 - [Dokumentace k Aspose.Slides pro .NET](https://docs.aspose.com/slides/net/)
 - [Referenční příručka k Aspose.Slides pro .NET API](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

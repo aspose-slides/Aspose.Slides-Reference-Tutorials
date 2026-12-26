@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách xóa siêu liên kết khỏi bản trình bày PowerPoint bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -175,11 +170,3 @@ A: Hoàn toàn đúng! Aspose.Slides cung cấp các API mạnh mẽ cho phép t
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Hãy thoải mái khám phá các tài nguyên này để biết thêm thông tin và hỗ trợ khi bạn tiếp tục hành trình với Aspose.Slides cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

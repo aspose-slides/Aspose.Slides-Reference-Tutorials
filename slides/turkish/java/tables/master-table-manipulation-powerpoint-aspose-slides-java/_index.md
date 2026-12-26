@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java ile PowerPoint'te Tablo Düzenlemede Ustalaşma
 
 ## giriiş
@@ -249,11 +244,3 @@ PowerPoint'te tablo düzenleme konusunda ustalaşmak şunlar için faydalı olab
 - **Veri Analizi Sunumları**: Karmaşık veri kümelerini etkili bir şekilde görüntüleyin.
 
 Bu görevleri otomatikleştirerek zamandan tasarruf edebilir ve sunumlarınız arasında tutarlılık sağlayabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

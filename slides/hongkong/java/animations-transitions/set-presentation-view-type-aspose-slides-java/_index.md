@@ -12,11 +12,6 @@ url: /zh-hant/java/animations-transitions/set-presentation-view-type-aspose-slid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Java 以程式方式變更 PowerPoint 投影片母片檢視
 
 ## 介紹
@@ -201,11 +196,3 @@ A: 請確認檢視類型常數與目標模式相符，且在儲存前沒有其�
 **最後更新：** 2026-04-12  
 **測試環境：** Aspose.Slides 25.4 for Java  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

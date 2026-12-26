@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dodawać hiperłącza do tekstu w slajdach .NET przy użyciu Aspose.Slides w celu zwiększenia interaktywności
 
 ## Wstęp
@@ -153,11 +148,3 @@ A: Sprawdź adres URL i upewnij się, że jest poprawnie sformatowany. Sprawdź 
 - **Wsparcie:** [Dołącz do forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Ten kompleksowy przewodnik zapewni Ci dobre wyposażenie, aby skutecznie dodawać hiperłącza, dzięki czemu Twoje prezentacje będą bardziej dynamiczne i pomysłowe. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

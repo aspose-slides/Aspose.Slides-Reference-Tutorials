@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Správa písem a nahrazování textu v PowerPointu v Javě
 
 ## Zavedení
@@ -43,11 +37,3 @@ Snadno spravujte vložená písma v prezentacích v PowerPointu v Javě pomocí 
 Snadno nahrazujte písma v prezentacích PowerPointu pomocí Javy s Aspose.Slides. Postupujte podle našeho podrobného návodu pro bezproblémový proces přechodu písem.
 ### [Nahrazení textu v PowerPointu pomocí Javy](./replace-text-powerpoint-java/)
 Naučte se, jak nahradit text v prezentacích PowerPointu pomocí Aspose.Slides pro Javu. Postupujte podle tohoto podrobného návodu k automatizaci aktualizací prezentací.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

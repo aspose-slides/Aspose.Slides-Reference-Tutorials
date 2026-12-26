@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # felsorolásjelek kitöltésének formátumának hatékony alkalmazása Java PowerPointban
 
 ## Bevezetés
@@ -98,11 +92,3 @@ Részletes dokumentációt és példákat tekinthet meg [itt](https://reference.
 Igen, az Aspose.Slides for Java API-kat kínál felhőalapú integrációkhoz.
 ### Kipróbálhatom az Aspose.Slides-t Java-ban vásárlás előtt?
 Igen, elkezdheted egy [ingyenes próba](https://releases.aspose.com/) hogy értékelje a tulajdonságait.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

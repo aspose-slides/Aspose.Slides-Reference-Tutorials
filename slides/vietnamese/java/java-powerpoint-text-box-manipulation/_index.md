@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thao tác hộp văn bản Java PowerPoint
 
 ## Giới thiệu
@@ -60,11 +54,3 @@ Tìm hiểu cách tùy chỉnh góc xoay cho khung văn bản trong Java PowerPo
 Tìm hiểu cách áp dụng định dạng bullet fill trong Java PowerPoint bằng Aspose.Slides for Java. Nắm vững các kiểu bullet và cải thiện bài thuyết trình của bạn.
 ### [Hiệu ứng đoạn văn bản hộp văn bản trong Java PowerPoint](./effect-text-box-paragraph-java-powerpoint/)
 Tìm hiểu cách cải thiện bài thuyết trình PowerPoint bằng Java với hiệu ứng văn bản động bằng Aspose.Slides để tích hợp và tùy chỉnh liền mạch.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

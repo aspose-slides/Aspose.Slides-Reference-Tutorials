@@ -70,10 +70,6 @@ url: /zh-hant/java/charts-graphs/create-bubble-charts-powerpoint-aspose-slides-j
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides for Java 建立氣泡圖 PowerPoint
 
 ## 簡介
@@ -250,11 +246,3 @@ A: 當然可以。您可透過圖表的 `ChartSeries` 與 `ChartTitle` 物件自
 - [如何使用 Aspose.Slides for Java 在 PowerPoint 中加入圖表：逐步指南](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Java 使用 Aspose.Slides 建立 PowerPoint 圖表](/slides/java/charts-graphs/aspose-slides-java-chart-manipulation/)
 - [建立 PowerPoint 圖表 Java – 使用 Aspose.Slides 儲存含圖表的簡報](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

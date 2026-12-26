@@ -60,11 +60,6 @@ url: /zh/java/batch-processing/aspose-slides-java-automation-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 自动化 PowerPoint 任务：批量处理 PPTX 文件的完整指南
 
 ## 介绍
@@ -259,17 +254,8 @@ format.getFillFormat().getSolidFillColor().setColor(Color.RED); // Set text colo
 **测试环境：** Aspose.Slides for Java 25.4  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [使用 Aspose.Slides for Java 自动化 PowerPoint 文本替换 | 教程](/slides/java/shapes-text-frames/aspose-slides-java-text-replacement-powerpoint/)
 - [使用 Aspose.Slides 在 Java 中自动化演示文稿保存：分步指南](/slides/java/presentation-operations/automate-presentation-saving-aspose-slides-java/)
 - [使用 Aspose.Slides for Java 优化 PPTX 文件：性能优化完整指南](/slides/java/performance-optimization/aspose-slides-java-pptx-optimization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

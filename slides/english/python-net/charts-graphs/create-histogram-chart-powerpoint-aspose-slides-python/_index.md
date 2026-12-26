@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Create a Histogram Chart in PowerPoint Using Aspose.Slides for Python
 
 ## Introduction
@@ -182,11 +177,3 @@ Ready to enhance your presentation skills? Try implementing this solution today!
 - [Support Forum](https://forum.aspose.com/c/slides/11)
 
 This tutorial provides a structured approach to creating histogram charts in PowerPoint using Aspose.Slides for Python, empowering you with the tools needed to craft compelling data-driven presentations.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

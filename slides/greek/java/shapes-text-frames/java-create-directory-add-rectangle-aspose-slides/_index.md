@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να Υλοποιήσετε την Java: Δημιουργήστε έναν Κατάλογο & Προσθέστε ένα Ορθογώνιο Σχήμα Χρησιμοποιώντας το Aspose.Slides
 
 ## Εισαγωγή
@@ -195,11 +190,3 @@ try {
 - **Άδεια Αγοράς:** [Αγοράστε το Aspose.Slides](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή:** [Ξεκινήστε με τη Δωρεάν Δοκιμή](https://releases.aspose.com/slides/java/)
 - **Προσωρινή Άδεια:** [Αίτηση για Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

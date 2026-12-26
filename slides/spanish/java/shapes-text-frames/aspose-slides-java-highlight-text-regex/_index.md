@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando Aspose.Slides Java: Resaltar texto en PowerPoint usando expresiones regulares
 
 Bienvenido a esta guía completa sobre cómo manipular presentaciones de PowerPoint con Aspose.Slides Java resaltando texto con expresiones regulares (regex). Este tutorial le guiará en el proceso de cargar una presentación, compilar patrones de expresiones regulares, aplicarlos para resaltar texto en sus diapositivas y guardar el archivo actualizado. Siguiendo esta guía paso a paso, obtendrá información valiosa para automatizar las modificaciones de las presentaciones.
@@ -182,11 +177,3 @@ Para una mayor exploración, considere profundizar en otras características que
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/slides/11)
 
 Esperamos que este tutorial te haya resultado útil. ¡Empieza a experimentar con Aspose.Slides Java y descubre cómo puede transformar tu flujo de trabajo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

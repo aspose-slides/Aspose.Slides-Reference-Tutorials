@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tekst roteren in PowerPoint met Aspose.Slides voor Java: een uitgebreide handleiding
 ## Invoering
 Wilt u een creatieve draai geven aan uw PowerPoint-presentaties? Tekst roteren kan uw dia's aantrekkelijker en visueel aantrekkelijker maken, vooral wanneer u meer informatie in een beperkte ruimte wilt plaatsen of specifieke secties wilt markeren. In deze tutorial laten we u zien hoe u tekst in PowerPoint kunt roteren met Aspose.Slides voor Java.
@@ -171,11 +166,3 @@ A5: Applicaties kunnen worden uitgevoerd op elk platform dat Java ondersteunt, i
 - **Gratis proefperiode:** [Probeer nu](https://releases.aspose.com/slides/java/)
 - **Tijdelijke licentie:** [Hier aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum:** [Aspose Community Support](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

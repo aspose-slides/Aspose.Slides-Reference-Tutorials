@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تعيين لون خلفية الشريحة باستخدام Aspose.Slides Java: دليل شامل
 
 ## مقدمة
@@ -156,11 +151,3 @@ A5: نعم، قم بالتكرار عبر الشرائح باستخدام `pres.
 - **منتدى الدعم**: [دعم مجتمع Aspose](https://forum.aspose.com/c/slides/11)
 
 بإتقان هذه التقنيات، ستكون على الطريق الصحيح للاستفادة من Aspose.Slides Java لأتمتة وتخصيص العروض التقديمية بفعالية. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

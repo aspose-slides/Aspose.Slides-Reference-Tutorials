@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # أتمتة ألوان سلسلة المخططات في PowerPoint باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -191,11 +186,3 @@ presentation.Save(outputDir + "AutomaticColor_out.pptx", SaveFormat.Pptx);
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
 
 باتباع هذا الدليل، أصبحتَ الآن جاهزًا لإنشاء مخططات بيانية ملونة واحترافية في عروض PowerPoint التقديمية باستخدام Aspose.Slides لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

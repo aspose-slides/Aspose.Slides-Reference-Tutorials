@@ -5,22 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 在 PowerPoint 中建立格式化文字方塊
 
 Aspose.Slides for .NET 是一個強大的 API，可讓開發人員建立、修改和轉換 Microsoft PowerPoint 簡報，而無需安裝 Microsoft Office。此範例示範如何建立具有格式化文字方塊的簡報，套用自訂字體樣式、大小和顏色以增強視覺吸引力。
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/font-family" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安裝說明
 
 1. 透過 NuGet 套件管理器安裝：
@@ -49,11 +39,3 @@ Aspose.Slides for .NET 是一個強大的 API，可讓開發人員建立、修�
 - [Aspose.Slides for .NET 文檔](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides for .NET API 參考](https://reference.aspose.com/slides/net/)
 - [Aspose.Slides 免費支援論壇](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

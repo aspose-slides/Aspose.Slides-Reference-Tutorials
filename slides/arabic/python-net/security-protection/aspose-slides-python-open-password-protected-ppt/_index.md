@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # فتح ملفات PPT المحمية بكلمة مرور باستخدام Aspose.Slides في Python: دليل خطوة بخطوة
 
 ## مقدمة
@@ -145,11 +140,3 @@ license.set_license("Aspose.Total.lic")
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 يوفر هذا الدليل الشامل كل ما تحتاجه للاستفادة من Aspose.Slides for Python بشكل فعال، مما يجعل التعامل مع العروض التقديمية المحمية بكلمة مرور أسهل من أي وقت مضى.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

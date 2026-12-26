@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python Kullanarak PowerPoint Tablo Satırının İçinde Metin Biçimlendirme Nasıl Uygulanır
 
 ## giriiş
@@ -180,11 +175,3 @@ Bu eğitim, Python için Aspose.Slides kullanarak PowerPoint tablo satırlarınd
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu kaynakları bir üst seviyeye taşıyın ve kolayca çarpıcı sunumlar oluşturmaya başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

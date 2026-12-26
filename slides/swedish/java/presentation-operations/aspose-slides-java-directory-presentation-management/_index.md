@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra katalog- och presentationshantering med Aspose.Slides Java
 
 Välkommen till en omfattande guide om hur du utnyttjar kraften i Aspose.Slides för Java för att effektivt hantera kataloger och skapa dynamiska presentationer. Den här handledningen är idealisk om du vill integrera avancerade presentationsfunktioner i dina Java-applikationer.
@@ -175,11 +170,3 @@ Du har nu lärt dig hur du effektivt hanterar kataloger och skapar dynamiska pre
 - **Ladda ner Aspose.Slides:** [Senaste utgåvorna](https://releases.aspose.com/slides/java/)
 - **Köplicens:** [Köp nu](https://purchase.aspose.com/buy)
 - **Gratis provperiod och tillfällig licens:** [Starta en gratis provperiod](https://releases.aspose.com/slides/java/) | [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

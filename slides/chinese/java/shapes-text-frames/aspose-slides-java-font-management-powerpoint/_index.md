@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides Java 掌握 PowerPoint 中的字体管理
 
 ## 介绍
@@ -181,11 +176,3 @@ A5：是的，向 [Aspose 论坛](https://forum。aspose.com/c/slides/11).
 - **支持：** [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 
 立即开始使用 Aspose.Slides Java 创建动态且具有视觉吸引力的 PowerPoint 演示文稿！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

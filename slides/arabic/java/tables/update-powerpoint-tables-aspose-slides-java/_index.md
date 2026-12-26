@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحميل وتحديث جداول PowerPoint باستخدام Aspose.Slides في Java
 
 ## مقدمة
@@ -181,11 +176,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 - **تنزيل Aspose.Slides**:احصل على أحدث إصدار من [هنا](https://releases.aspose.com/slides/java/).
 - **الشراء والترخيص**:للحصول على خيارات الشراء، قم بزيارة [شراء Aspose](https://purchase.aspose.com/buy)احصل على نسخة تجريبية مجانية أو ترخيص مؤقت للبدء.
 - **يدعم**:هل تحتاج إلى مساعدة؟ انضم إلى المناقشات على [منتدى أسبوزي](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αλλαγή δεδομένων αντικειμένου OLE στο PowerPoint
 
 ## Εισαγωγή
@@ -108,11 +102,3 @@ if (ole != null) {
 Ναι, μπορείτε να αποκτήσετε ένα [δωρεάν δοκιμή](https://releases.aspose.com/) για να δοκιμάσετε τις δυνατότητες του Aspose.Slides.
 ### Πού μπορώ να βρω την τεκμηρίωση για το Aspose.Slides;
 Μπορείτε να βρείτε λεπτομερή τεκμηρίωση στο [Σελίδα τεκμηρίωσης Aspose.Slides](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إدارة الخطوط في PowerPoint باستخدام Aspose.Slides Java
 
 ## مقدمة
@@ -181,11 +176,3 @@ A3: يستخدم Aspose.Slides خطوطًا مضمنة، لذا تأكد من ت
 - **يدعم:** [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 ابدأ رحلتك لإنشاء عروض تقديمية ديناميكية وجذابة بصريًا على PowerPoint باستخدام Aspose.Slides Java اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

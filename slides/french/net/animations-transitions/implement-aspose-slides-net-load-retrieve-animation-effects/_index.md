@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment utiliser Aspose.Slides pour .NET : charger et récupérer des effets d'animation dans des présentations PowerPoint
 
 Dans le monde numérique actuel, en constante évolution, les présentations sont un outil essentiel pour transmettre efficacement l'information. Cependant, gérer et manipuler ces présentations par programmation peut s'avérer complexe. Ce tutoriel vous guidera dans l'utilisation d'Aspose.Slides pour .NET pour charger des présentations PowerPoint et extraire des effets d'animation à partir de formes, simplifiant ainsi votre flux de travail et ouvrant de nouvelles possibilités en matière de gestion des présentations.
@@ -169,11 +164,3 @@ Prêt à vous lancer ? Essayez d'appliquer les solutions ci-dessus à votre pro
 - **Soutien**: [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
 
 Ce tutoriel vous a fourni les outils et les connaissances nécessaires pour utiliser efficacement Aspose.Slides pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

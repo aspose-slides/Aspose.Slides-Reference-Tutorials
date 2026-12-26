@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Legenda Ukuran Font di Java Slides
-
 
 ## Pengenalan Legenda Ukuran Font di Java Slides
 
@@ -143,11 +136,3 @@ Di sini, kami menonaktifkan penskalaan sumbu otomatis dan menentukan nilai minim
 ### Di mana saya dapat menemukan informasi dan dokumentasi lebih lanjut untuk Aspose.Slides?
 
 Anda dapat menemukan dokumentasi lengkap dan referensi API untuk Aspose.Slides for Java di situs web dokumentasi Aspose. Kunjungi [Di Sini](https://reference.aspose.com/slides/java/) untuk informasi terperinci tentang penggunaan perpustakaan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

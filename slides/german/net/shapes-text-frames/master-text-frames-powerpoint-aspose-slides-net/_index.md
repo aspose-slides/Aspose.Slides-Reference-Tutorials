@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Textrahmen in PowerPoint mit Aspose.Slides .NET meistern
 
 ## Erstellen und Konfigurieren von Textrahmen in PowerPoint mit Aspose.Slides .NET
@@ -150,11 +145,3 @@ A: Befolgen Sie bewährte Methoden, z. B. das Entsorgen nicht verwendeter Objekt
 - **Support-Forum**: [Aspose-Unterstützung](https://forum.aspose.com/c/slides/11)
 
 Begeben Sie sich noch heute auf die Reise zur Erstellung ausgefeilter, automatisierter PowerPoint-Präsentationen mit Aspose.Slides für .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

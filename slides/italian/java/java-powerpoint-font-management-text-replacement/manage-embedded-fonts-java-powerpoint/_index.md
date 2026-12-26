@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestire i font incorporati in Java PowerPoint
 
 ## Introduzione
@@ -112,11 +106,3 @@ Aspose.Slides per Java è compatibile con JDK 8 e versioni successive.
 La gestione dei font incorporati garantisce che le presentazioni abbiano un aspetto coerente su diversi dispositivi e piattaforme e aiuta a ridurre le dimensioni dei file rimuovendo i font non necessari.
 ### Dove posso ottenere supporto per Aspose.Slides per Java?
 Puoi ottenere supporto da [Forum di supporto di Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo convertir PPT a HTML con fuentes integradas usando Aspose.Slides para Java
 
 ## Introducción
@@ -182,11 +177,3 @@ Aprendió a convertir presentaciones de PowerPoint a formato HTML conservando la
 - **Descargar**: Obtenga la última versión de [Lanzamientos de Aspose](https://releases.aspose.com/slides/java/).
 - **Compra y prueba**:Acceda a las opciones de compra y comience una prueba gratuita en [Compra de Aspose](https://purchase.aspose.com/buy) y [Prueba gratuita](https://releases.aspose.com/slides/java/).
 - **Foro de soporte**Únase a la comunidad Aspose para realizar preguntas y recibir asistencia.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

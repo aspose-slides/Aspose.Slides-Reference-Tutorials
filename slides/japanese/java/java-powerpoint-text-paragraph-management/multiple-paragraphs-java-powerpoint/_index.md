@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint での複数段落
 
 ## 導入
@@ -121,11 +115,3 @@ Aspose.Slides はさまざまな PowerPoint 形式をサポートし、異なる
 はい、無料試用版をダウンロードできます [ここ](https://releases。aspose.com/).
 ### 必要な場合、どうすればテクニカル サポートを受けることができますか?
 Aspose.Slidesコミュニティからサポートを受けることができます [ここ](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 在 PowerPoint 中制作动画图表
 
 欢迎阅读有关在 PowerPoint 演示文稿中为图表元素添加动态动画的综合指南 **Aspose.Slides for Python**。无论您是数据分析师、商业专业人士还是教育工作者，掌握这项技术都可以将您的静态幻灯片转变为引人入胜的讲故事工具。
@@ -192,11 +187,3 @@ A5：可以免费试用，但长期使用可能需要购买许可证。
 - **支持论坛**：如需帮助，请访问 [Aspose 支持论坛](https://forum。aspose.com/c/slides/11).
 
 按照这份全面的指南，您现在就可以使用 Aspose.Slides for Python 创建令人惊叹的动画 PowerPoint 演示文稿了。祝您动画制作愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

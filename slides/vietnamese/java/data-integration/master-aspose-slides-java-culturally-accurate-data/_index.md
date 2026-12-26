@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Slides Java: Thiết lập các nền văn hóa ưa thích và tính toán các công thức bảng tính để có độ chính xác về văn hóa
 
 ## Giới thiệu
@@ -184,11 +179,3 @@ A: Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/java/) đ
 - **Tải về**: Nhận phiên bản mới nhất từ [Bản phát hành Aspose.Slides](https://releases.aspose.com/slides/java/).
 - **Mua**: Mua giấy phép thông qua [Mua Aspose](https://purchase.aspose.com/buy).
 - **Dùng thử miễn phí**: Hãy thử Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

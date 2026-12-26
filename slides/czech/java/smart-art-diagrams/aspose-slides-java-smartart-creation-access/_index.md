@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvářet a přistupovat k SmartArt v Javě pomocí Aspose.Slides
 
 ## Zavedení
@@ -205,11 +200,3 @@ Jako další krok zkuste tyto techniky integrovat do svých projektů a experime
    - Je to výkonná knihovna pro správu prezentačních souborů v Javě.
 2. **Jak nainstaluji Aspose.Slides?**
    - Postupujte podle kroků nastavení pomocí Mavenu, Gradle nebo přímého stažení, jak je popsáno výše.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

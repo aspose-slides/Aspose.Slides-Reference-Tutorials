@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderizar com fonte fallback no Java PowerPoint
 
 ## Introdução
@@ -96,11 +90,3 @@ Fontes de fallback são fontes alternativas usadas quando a fonte especificada n
 Sim, você pode adicionar várias regras de fallback para lidar com diferentes intervalos e fontes Unicode.
 ### Onde posso obter suporte para o Aspose.Slides?
 Você pode obter suporte do [Fórum de suporte do Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

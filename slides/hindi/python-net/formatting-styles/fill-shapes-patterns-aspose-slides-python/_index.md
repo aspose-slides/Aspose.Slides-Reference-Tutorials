@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides में पैटर्न के साथ आकृतियाँ भरें
 
 आकृतियों को पैटर्न से भरकर प्रस्तुतियों को बेहतर बनाने के बारे में हमारी पूरी गाइड में आपका स्वागत है **पायथन के लिए Aspose.Slides**! चाहे आप एक अनुभवी डेवलपर हों या प्रेजेंटेशन ऑटोमेशन में नए हों, यह ट्यूटोरियल आपको प्रक्रिया के प्रत्येक चरण से परिचित कराएगा। जानें कि बिना किसी परेशानी के आकर्षक स्लाइड कैसे बनाएं।
@@ -151,11 +146,3 @@ Aspose.Slides का उपयोग करते समय इष्टतम �
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for Python की अपनी समझ को और गहरा करने के लिए इन संसाधनों का अन्वेषण करें, और यदि आपको और सहायता की आवश्यकता हो तो समुदाय फ़ोरम में शामिल होने में संकोच न करें। शानदार प्रस्तुतियाँ बनाने का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

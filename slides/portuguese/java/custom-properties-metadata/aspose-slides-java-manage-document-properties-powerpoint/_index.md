@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gerenciar propriedades personalizadas de documentos no PowerPoint com Aspose.Slides para Java
 ## Introdução
 Aprimore suas apresentações do PowerPoint adicionando, acessando e removendo propriedades personalizadas do documento usando o Aspose.Slides para Java. Este tutorial guiará você pelo processo integrado de gerenciamento de metadados de apresentações para adaptar o conteúdo às necessidades específicas da sua empresa.
@@ -144,11 +139,3 @@ Próximos passos? Experimente integrar essas técnicas aos seus projetos ou expl
 - **Teste gratuito:** [Teste grátis do Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Licença temporária:** [Solicitar Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar:** [Fórum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

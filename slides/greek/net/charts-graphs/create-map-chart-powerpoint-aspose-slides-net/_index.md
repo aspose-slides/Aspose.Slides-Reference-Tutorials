@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε ένα διαδραστικό διάγραμμα χάρτη στο PowerPoint χρησιμοποιώντας το Aspose.Slides .NET
 
 ## Εισαγωγή
@@ -158,11 +153,3 @@ using (Presentation presentation = new Presentation())
 - **Υποστήριξη**: https://forum.aspose.com/c/slides/11
 
 Ξεκινήστε το ταξίδι σας στη δημιουργία δυναμικών και ενημερωτικών χαρτών με το Aspose.Slides για .NET σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

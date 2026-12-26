@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการลบสไลด์ต้นแบบและเค้าโครงที่ไม่ได้ใช้งานใน PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -177,11 +172,3 @@ Aspose.Slides.LowCode.Compress.RemoveUnusedLayoutSlides(pres);
 - **ฟอรั่มการสนับสนุน:** [เข้าร่วมชุมชน](https://forum.aspose.com/c/slides/11)
 
 พร้อมที่จะเพิ่มประสิทธิภาพการนำเสนอ PowerPoint ของคุณหรือยัง เริ่มต้นด้วยการใช้โซลูชันเหล่านี้กับ Aspose.Slides สำหรับ .NET วันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

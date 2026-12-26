@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvářejte prezentace v PowerPointu s textovým polem v Aspose.Slides pro .NET
 
 Aspose.Slides pro .NET je výkonné API, které umožňuje vývojářům vytvářet, upravovat a převádět prezentace v PowerPointu bez nutnosti používat Microsoft PowerPoint. Tento příklad ukazuje, jak vytvořit prezentaci s přizpůsobeným textovým polem, použít formátování a uložit ji jako soubor PPTX.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/apply-inner-shadow" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci
 
 1. Instalace přes Správce balíčků NuGet:
@@ -42,11 +31,3 @@ Aspose.Slides pro .NET je výkonné API, které umožňuje vývojářům vytvá�
 
 - [Dokumentace k Aspose.Slides pro .NET](https://docs.aspose.com/slides/net/)
 - [Referenční příručka k Aspose.Slides pro .NET API](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

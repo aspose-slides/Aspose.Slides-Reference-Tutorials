@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Slayt Küçük Resim Oluşturma
-
 
 ## Giriiş:
 
@@ -45,11 +38,3 @@ Aspose.Slides for .NET kullanarak PowerPoint slaytlarından küçük resim resim
 Aspose.Slides for .NET kullanarak notlar içeren slaytlardan küçük resimler oluşturun. Notları nasıl çıkaracağınızı, küçük resimler nasıl oluşturacağınızı ve PowerPoint düzenlemenizi nasıl geliştireceğinizi adım adım öğrenin. 
 ### [Özel Boyutlarla Küçük Resim Oluştur](./generate-thumbnail-with-custom-dimensions/)
 Aspose.Slides for .NET kullanarak slaytlarda özel boyutlu küçük resimlerin nasıl oluşturulacağını öğrenin. Kaynak kodlu adım adım kılavuz. Sunumlarınızı ilgi çekici görsellerle geliştirin. 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

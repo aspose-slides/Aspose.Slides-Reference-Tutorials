@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengatur Latar Belakang Slide Utama dengan Aspose.Slides untuk Java
 
 ## Perkenalan
@@ -170,11 +165,3 @@ Siap untuk meningkatkan presentasi Anda? Mulailah menerapkan langkah-langkah ini
 - **Uji Coba Gratis:** Mulailah dengan uji coba gratis untuk menguji Aspose.Slides [Di Sini](https://releases.aspose.com/slides/java/).
 - **Lisensi Sementara:** Minta lisensi sementara dari [Lisensi Aspose](https://purchase.aspose.com/temporary-license/).
 - **Forum Dukungan:** Bergabunglah dengan komunitas untuk mendapatkan dukungan di [Dukungan Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

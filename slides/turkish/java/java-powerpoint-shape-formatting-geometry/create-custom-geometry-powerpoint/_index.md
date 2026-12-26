@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te Özel Geometri Oluşturun
 
 ## giriiş
@@ -114,11 +108,3 @@ Aspose.Slides for Java ücretsiz deneme sunar. Uzun süreli kullanım için bir 
 JDK'nın kurulu olması ve Aspose.Slides kütüphanesinin projenize dahil edilmesi dışında özel bir kuruluma gerek yoktur.
 ### Aspose.Slides için desteği nereden alabilirim?
 Destek alabilirsiniz [Aspose.Slides destek forumu](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

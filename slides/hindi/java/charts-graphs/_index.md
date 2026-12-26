@@ -8,11 +8,6 @@ url: /hi/java/charts-graphs/
 weight: 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint चार्ट और ग्राफ़ ट्यूटोरियल्स for Aspose.Slides Java
 
 इस गाइड में आप Aspose.Slides के साथ **डायनेमिक चार्ट जावा** प्रेजेंटेशन बनाएँगे। चाहे आपको एक साधा पाई चार्ट जोड़ना हो या जटिल, डेटा‑ड्रिवेन विज़ुअलाइज़ेशन बनाना हो, ये ट्यूटोरियल्स आपको हर कदम पर मार्गदर्शन करेंगे। श्रृंखला के अंत तक आप **पाई चार्ट जावा** उदाहरण जोड़ने, स्टाइल कस्टमाइज़ करने, और चार्ट को लाइव डेटा स्रोतों से जोड़ने में सहज होंगे—सभी जावा कोड से।
@@ -153,11 +148,3 @@ A: Aspose.Slides PPTX, PDF, XPS, HTML, और PNG तथा JPEG जैसे �
 **अंतिम अपडेट:** 2026-02-09  
 **टेस्ट किया गया:** Aspose.Slides for Java 24.12  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Manajemen Slide PowerPoint untuk Aspose.Slides Python
 
 Kuasai manipulasi slide dengan tutorial Python Aspose.Slides kami yang terperinci. Panduan langkah demi langkah ini menunjukkan cara membuat slide baru, menduplikasi slide yang ada, mengatur ulang slide, mengelola tata letak slide, dan mengatur presentasi PowerPoint Anda secara terprogram. Setiap tutorial mencakup contoh kode Python yang berfungsi, catatan implementasi, dan praktik terbaik untuk membantu Anda membangun aplikasi yang mengelola konten presentasi secara efisien dengan kode yang bersih dan mudah dipelihara.
@@ -65,11 +60,3 @@ Otomatiskan kloning slide dalam presentasi PowerPoint Anda dengan Aspose.Slides 
 - [Unduh Aspose.Slides untuk Python-net](https://releases.aspose.com/slides/python-net/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

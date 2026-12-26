@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Einbetten benutzerdefinierter HTML-Header und Schriftarten in Aspose.Slides für .NET
 
 ## Einführung
@@ -162,11 +157,3 @@ Bereit zum Ausprobieren? Implementieren Sie die Lösung in Ihrem nächsten Proje
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Begeben Sie sich auf die Reise, um Dokumentpräsentationen mit Aspose.Slides zu verbessern und übernehmen Sie die volle Kontrolle darüber, wie Ihre Inhalte online angezeigt werden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

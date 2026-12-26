@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatiser les cadres de texte des diapositives en Python : maîtriser Aspose.Slides pour l'ajustement automatique et la personnalisation
 
 ## Introduction
@@ -172,11 +167,3 @@ Nous avons exploré comment Aspose.Slides pour Python permet d'automatiser les a
 - [Acheter une licence](https://purchase.aspose.com/buy)
 - [Obtenez un essai gratuit](https://releases.aspose.com/slides/python-net/)
 - [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

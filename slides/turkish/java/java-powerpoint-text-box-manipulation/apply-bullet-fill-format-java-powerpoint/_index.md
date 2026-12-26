@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint'te Madde İşareti Doldurma Biçimini Etkili Şekilde Uygulayın
 
 ## giriiş
@@ -98,11 +92,3 @@ Ayrıntılı dokümantasyonu ve örnekleri inceleyebilirsiniz [Burada](https://r
 Evet, Aspose.Slides for Java bulut tabanlı entegrasyonlar için API'ler sunuyor.
 ### Satın almadan önce Aspose.Slides for Java'yı deneyebilir miyim?
 Evet, bir ile başlayabilirsiniz [ücretsiz deneme](https://releases.aspose.com/) Özelliklerini değerlendirmek için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

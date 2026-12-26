@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создавать и настраивать фигуры и текстовые фреймы в .NET с помощью Aspose.Slides
 
 ## Введение
@@ -140,11 +135,3 @@ ellipse.TextFrame.Text = "Your Text Here";
    
 2. **Как сохранить презентацию после внесения изменений?**
    - Используйте `presentation.Save("имя_файла.pptx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

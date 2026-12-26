@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Манипулирование текстовыми полями Java PowerPoint
 
 ## Введение
@@ -60,11 +54,3 @@
 Узнайте, как применять форматы заполнения маркеров в Java PowerPoint с помощью Aspose.Slides для Java. Освойте стили маркеров и улучшите свои презентации.
 ### [Эффект текстового поля абзаца в Java PowerPoint](./effect-text-box-paragraph-java-powerpoint/)
 Узнайте, как улучшить презентации PowerPoint на Java с помощью динамических текстовых эффектов, используя Aspose.Slides для бесшовной интеграции и настройки.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET でマクロハイパーリンクのクリックを設定する方法
-
 
 現代のソフトウェア開発の世界では、ダイナミックでインタラクティブなプレゼンテーションの作成が重要な要素となっています。Aspose.Slides for .NETは、プレゼンテーションをシームレスに操作できる強力なライブラリです。ビジネスプレゼンテーションを作成する場合でも、教育用スライドショーを作成する場合でも、マクロのハイパーリンククリックを設定する機能は、ユーザーエクスペリエンスを大幅に向上させます。このステップバイステップガイドでは、Aspose.Slides for .NETを使用してマクロのハイパーリンククリックを設定する手順を詳しく説明します。 
 
@@ -114,11 +107,3 @@ Aspose.Slides for .NET ではマクロを使用できますが、プレゼンテ
 
 ### Aspose.Slides for .NET に関するヘルプやサポートはどこで受けられますか?
 問題が発生した場合や質問がある場合は、Aspose サポートフォーラムでサポートを求めることができます。 [ここ](https://forum。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

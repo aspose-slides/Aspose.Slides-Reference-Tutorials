@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόδοση Emoji και Ειδικών Χαρακτήρων στο Aspose.Slides
 
 ## Εισαγωγή
@@ -59,11 +53,3 @@ pres.Save(dataDir + "emoji.pdf", Aspose.Slides.Export.SaveFormat.Pdf);
 Γίνετε μέλος της κοινότητας Aspose.Slides [δικαστήριο](https://forum.aspose.com/c/slides/11) για βοήθεια και συζητήσεις.
 ### Μπορώ να χρησιμοποιήσω το Aspose.Slides χωρίς μόνιμη άδεια χρήσης;
 Ναι, αποκτήστε προσωρινή άδεια [εδώ](https://purchase.aspose.com/temporary-license/) για βραχυπρόθεσμη χρήση.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

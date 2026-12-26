@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extraia e gerencie hiperlinks no PowerPoint com Aspose.Slides para Python: um guia completo
 
 ## Introdução
@@ -168,11 +163,3 @@ Nós encorajamos você a experimentar essas técnicas em seus projetos!
 - **Teste gratuito:** [Experimente o Aspose.Slides gratuitamente](https://releases.aspose.com/slides/python-net/)
 - **Licença temporária:** [Obtenha uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Fórum de suporte:** [Comunidade de Suporte Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

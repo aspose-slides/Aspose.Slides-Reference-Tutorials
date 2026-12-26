@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides For Java 进行文档保护
 
 在不断发展的数字文档世界中，确保内容的安全性和完整性至关重要。Java Slides 文档也不例外，而 Aspose.Slides for Java 正是为此而生。在本指南中，我们将带您了解使用 Aspose.Slides for Java 进行文档保护的基本教程。
@@ -42,11 +36,3 @@ Aspose.Slides for Java 为增强 Java 幻灯片文档的安全性开辟了无限
 ## Java Slides 文档保护教程
 ### [删除 Java 幻灯片中的写保护](./remove-write-protection-in-java-slides/)
 学习如何使用 Aspose.Slides for Java 移除 Java Slides 演示文稿中的写保护。包含源代码的分步指南。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

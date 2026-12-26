@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में YouTube वीडियो एम्बेड करना
 
 ## परिचय
@@ -174,11 +169,3 @@ def add_video_frame_from_web_source():
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
 
 इस व्यापक गाइड का पालन करके, अब आप अपने पावरपॉइंट प्रेजेंटेशन में गतिशील वीडियो सामग्री जोड़ने के लिए पायथन के लिए Aspose.Slides का लाभ उठाने के लिए तैयार हैं। प्रस्तुतिकरण का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

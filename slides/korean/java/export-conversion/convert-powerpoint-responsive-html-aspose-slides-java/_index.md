@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션을 반응형 HTML로 변환
 
 ## 소개
@@ -162,11 +157,3 @@ A: 물론입니다! 필요에 따라 CSS를 사용하여 반응형 HTML 콘텐�
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/slides/11)
 
 오늘 Aspose.Slides for Java를 사용하여 동적이고 반응형 웹 프레젠테이션을 만드는 여정을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

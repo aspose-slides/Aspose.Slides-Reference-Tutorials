@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gestire intestazioni e piè di pagina di PowerPoint con Aspose.Slides in Python
 
 ## Introduzione
@@ -181,11 +176,3 @@ A5: Utilizzare script Python per modificare le presentazioni a livello di progra
 - **Forum di supporto**: [Supporto alla comunità Aspose](https://forum.aspose.com/c/slides/11)
 
 Seguendo questa guida, potrai gestire in modo efficiente gli elementi delle presentazioni utilizzando Aspose.Slides per Python e creare slide professionali con facilità. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

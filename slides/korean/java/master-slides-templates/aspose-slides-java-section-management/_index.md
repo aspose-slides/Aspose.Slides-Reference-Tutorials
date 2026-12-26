@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides 마스터하기: 효율적인 프레젠테이션 섹션 관리
 ## 소개
 PowerPoint 프레젠테이션 섹션 관리는 시간이 많이 소요될 수 있습니다. Aspose.Slides for Java를 사용하여 이 과정을 자동화하면 시간을 절약하고 오류를 줄일 수 있습니다. 이 튜토리얼에서는 프레젠테이션 섹션을 원활하게 관리하여 워크플로의 효율성을 높이는 방법을 안내합니다.
@@ -173,11 +168,3 @@ pres.save(dataDir + "/result_rename_section.pptx", SaveFormat.Pptx);
 2. **교육 자료:** 교육 자료의 내용을 명확하고 논리적인 흐름으로 재구성합니다.
 3. **마케팅 캠페인:** 슬라이드를 재구성하여 효과적인 홍보 프레젠테이션을 완성하세요.
 4. **이벤트 기획:** 대규모 프레젠테이션을 명확하게 정의된 섹션으로 나누어 관리하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

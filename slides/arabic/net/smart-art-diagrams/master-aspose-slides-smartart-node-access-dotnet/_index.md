@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Slides: الوصول إلى عقدة SmartArt في .NET
 
 ## مقدمة
@@ -177,11 +172,3 @@ Install-Package Aspose.Slides
 - **يدعم**: [منتدى Aspose للشرائح](https://forum.aspose.com/c/slides/11)
 
 استمتع بقوة Aspose.Slides لـ .NET لتعزيز قدرات أتمتة العرض التقديمي لديك اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

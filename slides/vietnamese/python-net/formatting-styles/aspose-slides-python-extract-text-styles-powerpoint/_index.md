@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Trích xuất kiểu văn bản từ PowerPoint bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -159,11 +154,3 @@ Sẵn sàng thử chưa? Triển khai giải pháp này vào dự án tiếp the
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 
 Khám phá các tài nguyên này để hiểu sâu hơn và tối đa hóa tiềm năng của Aspose.Slides cho Python trong các dự án của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

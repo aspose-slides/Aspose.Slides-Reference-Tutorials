@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till segment till geometrisk form i PowerPoint
 
 ## Introduktion
@@ -86,11 +80,3 @@ Aspose.Slides för Java är ett betalt bibliotek, men du kan ladda ner ett [grat
 Du kan lägga till olika former, inklusive rektanglar, ellipser, linjer och anpassade geometriska former.
 ### Hur kan jag få support för Aspose.Slides för Java?
 Du kan få stöd från [Aspose.Slides-forum](https://forum.aspose.com/c/slides/11) där du kan ställa frågor och få hjälp från communityn och utvecklare.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

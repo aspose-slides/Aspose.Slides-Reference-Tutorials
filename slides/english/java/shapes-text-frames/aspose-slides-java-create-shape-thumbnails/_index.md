@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Create Shape Thumbnails in Java with Aspose.Slides: A Step-by-Step Guide
 
 Creating visual representations of your PowerPoint slides can enhance your presentation's accessibility and usability, especially when you need thumbnails or previews. This tutorial explores how to generate a thumbnail image of a shape's appearance within a PowerPoint slide using the powerful Aspose.Slides for Java library.
@@ -169,11 +164,3 @@ Ready to implement this solution in your projects? Give it a try today!
 - [Free Trial Information](https://releases.aspose.com/slides/java/)
 - [Temporary License Details](https://purchase.aspose.com/temporary-license/)
 - [Aspose.Slides Support Forum](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

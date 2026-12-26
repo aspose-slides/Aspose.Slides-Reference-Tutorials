@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment utiliser Aspose.Slides .NET pour récupérer un classeur à partir d'un graphique
-
 
 Si vous souhaitez travailler avec des présentations PowerPoint dans .NET, Aspose.Slides pour .NET est une bibliothèque puissante qui peut vous aider à atteindre vos objectifs. Dans ce tutoriel, nous vous guiderons dans la récupération d'un classeur à partir d'un graphique dans une présentation PowerPoint avec Aspose.Slides pour .NET. Cette fonctionnalité puissante peut s'avérer utile pour extraire des données de graphiques dans vos présentations. Nous décomposerons le processus en étapes faciles à suivre, vous permettant de comprendre clairement comment accomplir cette tâche.
 
@@ -109,11 +102,3 @@ Pour acheter une licence pour Aspose.Slides pour .NET, visitez le site Web d'Asp
 ### 5. Quelle est la longueur maximale du titre pour l'optimisation SEO ?
 
 Pour l'optimisation du référencement, il est recommandé de conserver votre titre en dessous de 60 caractères pour garantir qu'il s'affiche correctement dans les résultats des moteurs de recherche.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

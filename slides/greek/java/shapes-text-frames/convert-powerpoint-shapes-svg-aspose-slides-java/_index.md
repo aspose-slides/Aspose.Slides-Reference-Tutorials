@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Μετατροπή σχημάτων PowerPoint σε SVG χρησιμοποιώντας το Aspose.Slides Java: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -212,11 +207,3 @@ A5: Χρησιμοποιήστε τα φόρουμ Aspose για βοήθεια 
 - **Απόδειξη με έγγραφα**Εξερευνήστε λεπτομερείς οδηγούς και αναφορές API στη διεύθυνση [Τεκμηρίωση Aspose.Slides](https://reference.aspose.com/slides/java/).
 - **Λήψη**: Αποκτήστε την τελευταία έκδοση από [Aspose.Slides για εκδόσεις Java](https://releases.aspose.com/slides/java/).
 - **Αγορά**: Σκεφτείτε το ενδεχόμενο να αγοράσετε μια άδεια χρήσης για πλήρη πρόσβαση στις λειτουργίες της διεύθυνσης [Σελίδα Αγοράς Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

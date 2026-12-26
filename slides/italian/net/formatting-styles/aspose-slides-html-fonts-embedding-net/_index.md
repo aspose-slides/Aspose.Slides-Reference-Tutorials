@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Incorporamento di intestazioni e caratteri HTML personalizzati in Aspose.Slides per .NET
 
 ## Introduzione
@@ -162,11 +157,3 @@ Pronti a provarlo? Implementate la soluzione nel vostro prossimo progetto!
 - [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Intraprendi il tuo viaggio per migliorare le presentazioni dei documenti con Aspose.Slides e prendi il pieno controllo su come i tuoi contenuti vengono visualizzati online!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

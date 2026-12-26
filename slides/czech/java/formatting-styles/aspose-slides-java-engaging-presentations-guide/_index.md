@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytvářejte poutavé prezentace pomocí Aspose.Slides pro Javu: Komplexní průvodce
 
 ## Zavedení
@@ -208,11 +203,3 @@ Další kroky zahrnují experimentování s různými typy grafů a prozkoumán�
 ## Sekce Často kladených otázek
 **Q1: Co je Aspose.Slides pro Javu?**
 A1: Je to robustní knihovna, která umožňuje aplikacím Java vytvářet, manipulovat s prezentačními dokumenty a převádět je bez nutnosti použití aplikace Microsoft PowerPoint.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

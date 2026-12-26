@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إزالة الارتباطات التشعبية من عروض PowerPoint باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -165,11 +160,3 @@ presentation.Save(dataDir + "/RemovedHyperlink_out.pptx");
 - **نسخة تجريبية مجانية:** ابدأ بالتجربة المجانية المتاحة على [صفحة التنزيلات](https://releases.aspose.com/slides/net/)
 - **رخصة مؤقتة:** الحصول على ترخيص مؤقت من [ترخيص Aspose](https://purchase.aspose.com/temporary-license/)
 - **يدعم:** اطرح الأسئلة واحصل على الدعم على [منتدى أسبوزي](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

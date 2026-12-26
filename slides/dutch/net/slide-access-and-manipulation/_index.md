@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diatoegang en -manipulatie
 
 ## Invoering:
@@ -52,11 +46,3 @@ Leer hoe u de positie van dia's in presentaties kunt aanpassen met Aspose.Slides
 Leer stap voor stap hoe je PowerPoint-dia's wist met Aspose.Slides voor .NET. Onze gids biedt duidelijke instructies en volledige broncode om je te helpen dia's programmatisch te verwijderen op basis van hun sequentiële index.
 ### [Dia verwijderen via referentie](./remove-slide-using-reference/)
 Leer hoe u dia's programmatisch verwijdert uit PowerPoint-presentaties met Aspose.Slides voor .NET. Vereenvoudig het bewerken van presentaties met deze stapsgewijze handleiding.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

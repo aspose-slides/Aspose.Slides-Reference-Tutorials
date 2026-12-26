@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides를 사용하여 PowerPoint 프레젠테이션 자동화: 포괄적인 가이드
 
 ## 소개
@@ -187,11 +182,3 @@ Aspose.Slides를 사용할 때 최적의 성능을 위해 다음 팁을 고려�
 
 **질문 4: 문제가 발생하면 어떻게 도움을 받을 수 있나요?**
 A: 방문하세요 [Aspose 지원 포럼](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

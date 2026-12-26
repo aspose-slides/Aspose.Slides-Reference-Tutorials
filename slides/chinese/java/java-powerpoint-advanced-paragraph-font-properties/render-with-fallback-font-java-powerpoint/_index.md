@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java PowerPoint 中使用后备字体进行渲染
 
 ## 介绍
@@ -96,11 +90,3 @@ Aspose.Slides for Java 是一个库，允许开发人员在 Java 应用程序中
 是的，您可以添加多个后备规则来处理不同的 Unicode 范围和字体。
 ### 我可以在哪里获得 Aspose.Slides 的支持？
 您可以从 [Aspose.Slides 支持论坛](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा पावरपॉइंट में टेक्स्ट फ़्रेम का ऑटोफ़िट सेट करें
 
 ## परिचय
@@ -94,11 +88,3 @@ Aspose.Slides for Java एक मजबूत Java API है जो डेव�
 आप Java के लिए Aspose.Slides के लिए विस्तृत दस्तावेज़ पा सकते हैं [यहाँ](https://reference.aspose.com/slides/java/).
 ### मैं Java के लिए Aspose.Slides के लिए समर्थन कैसे प्राप्त कर सकता हूं?
 आप Aspose.Slides for Java के लिए सामुदायिक और पेशेवर समर्थन यहाँ से प्राप्त कर सकते हैं [यहाँ](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

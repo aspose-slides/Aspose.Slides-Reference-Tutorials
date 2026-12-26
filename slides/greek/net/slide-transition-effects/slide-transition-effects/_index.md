@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφέ μετάβασης διαφανειών στο Aspose.Slides
 
 # Εφέ μετάβασης διαφανειών στο Aspose.Slides
@@ -126,11 +120,3 @@ presentation.Save("SampleTransition_out.pptx", SaveFormat.Pptx);
 
 ### Υπάρχει διαθέσιμη δωρεάν δοκιμαστική έκδοση για το Aspose.Slides για .NET;
    Ναι, μπορείτε να δοκιμάσετε το Aspose.Slides για .NET κατεβάζοντας μια δωρεάν δοκιμαστική έκδοση από αυτόν τον σύνδεσμο: [Δωρεάν δοκιμή](https://releases.aspose.com/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

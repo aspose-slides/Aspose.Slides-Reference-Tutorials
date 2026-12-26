@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастерство создания и настройки презентаций с помощью Aspose.Slides Java
 
 ## Введение
@@ -203,11 +198,3 @@ pres.save(YOUR_OUTPUT_DIRECTORY + "/Bavel_out.pptx", SaveFormat.Pptx);
 - Контролируйте использование памяти во время работы с презентацией.
 
 Применяя эти оптимизации, вы можете повысить скорость и эффективность своих презентационных приложений на основе Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

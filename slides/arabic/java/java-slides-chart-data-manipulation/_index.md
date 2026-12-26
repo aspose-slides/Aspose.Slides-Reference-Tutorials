@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة بيانات مخططات شرائح Java
 
 هل أنت مستعد للارتقاء بعروضك التقديمية القائمة على جافا إلى مستوى جديد؟ مع Aspose.Slides لجافا، يمكنك بسهولة معالجة بيانات المخططات، وإنشاء عروض تقديمية مبهرة بصريًا وعميقة تأسر جمهورك. في هذه المقالة، سنستكشف كيف يُمكّن Aspose.Slides مطوري جافا من إنشاء مخططات بيانية قائمة على البيانات.
@@ -62,11 +56,3 @@ Aspose.Slides لجافا هي واجهة برمجة تطبيقات فعّالة 
 تعلّم كيفية إنشاء مخططات تنظيمية رائعة باستخدام Java Slides من خلال دروس Aspose.Slides التعليمية خطوة بخطوة. خصّص هيكلك التنظيمي وصوّره بسهولة.
 ### [مخطط دائري في شرائح Java](./pie-chart-java-slides/)
 تعلّم كيفية إنشاء مخططات دائرية رائعة في عروض PowerPoint التقديمية باستخدام Aspose.Slides لجافا. دليل خطوة بخطوة مع الكود المصدري لمطوري جافا.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

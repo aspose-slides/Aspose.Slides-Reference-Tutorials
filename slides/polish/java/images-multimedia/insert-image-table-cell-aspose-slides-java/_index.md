@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wstawić obraz do komórki tabeli za pomocą Aspose.Slides dla Java
 
 ## Wstęp
@@ -175,11 +170,3 @@ A4: Nie ma konkretnego limitu, ale należy pamiętać o wpływie na wydajność 
 
 **P5: Jak mogę uzyskać pomoc, jeśli napotkam problemy?**
 A5: Wizyta [Forum wsparcia Aspose](https://forum.aspose.com/) po pomoc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

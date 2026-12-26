@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET के साथ अपने पावरपॉइंट प्रेजेंटेशन को बेहतर बनाएँ: आकृतियों पर बेवल प्रभाव लागू करना
 
 ## परिचय
@@ -185,12 +180,3 @@ pres.Save(dataDir + "Bevel_out.pptx", SaveFormat.Pptx);
 - **मुफ्त परीक्षण:** निःशुल्क परीक्षण के साथ आरंभ करें [एस्पोज ट्रायल्स](https://releases.aspose.com/slides/net/).
 - **अस्थायी लाइसेंस:** से अस्थायी लाइसेंस प्राप्त करें [अस्थायी लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/).
 - **सहयता मंच:** दौरा करना [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11) सहायता के लिए.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

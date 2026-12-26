@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie zarządzania niestandardowymi czcionkami za pomocą Aspose.Slides Java
 
 ## Wstęp
@@ -157,11 +152,3 @@ W tym samouczku nauczyłeś się, jak ładować, renderować i zarządzać niest
 - [Wsparcie społeczności Aspose](https://forum.aspose.com/c/slides/11)
 
 Opanowując te techniki, będziesz dobrze wyposażony do tworzenia oszałamiających prezentacji z niestandardowymi czcionkami przy użyciu Aspose.Slides dla Java. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

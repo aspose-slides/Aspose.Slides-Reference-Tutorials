@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Slides Kullanarak Bir Tablo Hücresinin İçine Resim Nasıl Eklenir
 
 ## giriiş
@@ -175,11 +170,3 @@ C4: Belirli bir sınır yok ancak büyük sunumlarda veya çok sayıda yüksek �
 
 **S5: Sorunla karşılaşırsam nasıl destek alabilirim?**
 A5: Ziyaret [Aspose'un Destek Forumu](https://forum.aspose.com/) yardım için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как изменить текст в узле SmartArt с помощью Aspose.Slides для Java
 
 Узнайте, как легко изменить текст в определенном узле графического элемента SmartArt в презентации PowerPoint с помощью **Aspose.Slides для Java**.
@@ -173,11 +168,3 @@ presentation.save(dataDir + "/ChangeText_On_SmartArt_Node_out.pptx", SaveFormat.
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Используйте возможности Aspose.Slides для Java, чтобы вывести свои навыки автоматизации PowerPoint на новый уровень!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

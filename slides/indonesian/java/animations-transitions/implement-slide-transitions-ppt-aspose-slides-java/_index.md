@@ -55,11 +55,6 @@ url: /id/java/animations-transitions/implement-slide-transitions-ppt-aspose-slid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Simpan PowerPoint dengan Transisi Menggunakan Aspose.Slides untuk Java
 
 Membuat deck yang halus sering berarti lebih dari sekadar konten yang bagus – Anda juga menginginkan perubahan slide yang mulus agar audiens tetap terlibat. **Menggunakan dependensi Aspose Slides Maven**, Anda dapat secara programatis menyimpan PowerPoint dengan transisi, mengotomatiskan perubahan slide, dan menghasilkan presentasi PowerPoint dinamis dalam skala besar. Dalam tutorial ini Anda akan belajar cara menyiapkan pustaka, menerapkan berbagai efek transisi, dan akhirnya menyimpan presentasi.
@@ -232,12 +227,3 @@ J7: Tentu – Aspose.Slides menangani file legacy `.ppt` serta file modern `.ppt
 - [Buat Presentasi secara Programatis di Java - Otomatisasi Transisi PowerPoint dengan Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
 - [Menguasai Bentuk PowerPoint di Java dengan Aspose.Slides: Buat dan Hubungkan Bentuk untuk Presentasi Dinamis](/slides/java/shapes-text-frames/mastering-powerpoint-shapes-asposeslides-java/)
 - [aspose slides maven - Kuasai Animasi Slide Lanjutan di Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

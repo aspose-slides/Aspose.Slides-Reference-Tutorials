@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Slides Java: Tô sáng văn bản trong PowerPoint bằng Regex
 
 Chào mừng bạn đến với hướng dẫn toàn diện này về cách thao tác các bài thuyết trình PowerPoint bằng Aspose.Slides Java bằng cách tô sáng văn bản bằng các biểu thức chính quy (regex). Hướng dẫn này sẽ hướng dẫn bạn cách tải bài thuyết trình, biên dịch các mẫu regex, áp dụng chúng để tô sáng văn bản trong các slide của bạn và lưu tệp đã cập nhật. Bằng cách làm theo hướng dẫn từng bước này, bạn sẽ có được những hiểu biết có giá trị về cách tự động sửa đổi bài thuyết trình.
@@ -182,11 +177,3 @@ Trong hướng dẫn này, bạn đã học cách tải bài thuyết trình, bi
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
 
 Chúng tôi hy vọng bạn thấy hướng dẫn này hữu ích. Hãy bắt đầu thử nghiệm với Aspose.Slides Java và khám phá cách nó có thể biến đổi quy trình làm việc của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

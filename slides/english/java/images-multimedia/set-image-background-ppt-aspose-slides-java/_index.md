@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Set an Image as a Background in PowerPoint Using Aspose.Slides for Java
 
 ## Introduction
@@ -166,11 +161,3 @@ A: Visit [Aspose's temporary license page](https://purchase.aspose.com/temporary
 - **Support:** [Join the community forum for help](https://forum.aspose.com/c/slides/11)
 
 With this guide, you're now equipped to enhance your PowerPoint presentations using Aspose.Slides for Java. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

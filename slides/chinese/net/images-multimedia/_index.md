@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET 的 PowerPoint 图像和多媒体教程
 
 我们的图像和多媒体教程将向您展示如何使用 .NET 中的 Aspose.Slides 增强 PowerPoint 演示文稿的富媒体效果。这些实用指南将指导您如何插入和格式化图片、添加音频和视频剪辑、创建相册以及管理媒体播放设置。每个教程都包含常见多媒体场景的详细 C# 代码示例，帮助您构建更具吸引力的演示文稿应用程序，有效地将幻灯片与视觉和音频元素相结合。
@@ -131,11 +126,3 @@
 - [下载 Aspose.Slides for Net](https://releases.aspose.com/slides/net/)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

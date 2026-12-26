@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přidat hypertextové odkazy do textu v .NET Slides pomocí Aspose.Slides pro vylepšenou interaktivitu
 
 ## Zavedení
@@ -153,11 +148,3 @@ A: Ověřte URL adresu a ujistěte se, že je správně naformátovaná. V pří
 - **Podpora:** [Připojte se k fóru Aspose](https://forum.aspose.com/c/slides/11)
 
 Tato komplexní příručka vám zajistí, že budete dobře vybaveni k efektivnímu přidávání hypertextových odkazů, díky čemuž budou vaše prezentace dynamičtější a kreativnější. Přejeme vám hodně štěstí při programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

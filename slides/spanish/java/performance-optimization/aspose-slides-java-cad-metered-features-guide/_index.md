@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementación de funciones CAD medidas en Aspose.Slides Java para una gestión de datos eficaz
 
 ## Introducción
@@ -206,11 +201,3 @@ Los próximos pasos incluyen explorar funcionalidades más avanzadas de la bibli
 - **Apoyo**:Para cualquier consulta, visite el [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 Con esta guía, estarás bien preparado para aprovechar al máximo el potencial de Aspose.Slides Java y sus funciones de medición. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

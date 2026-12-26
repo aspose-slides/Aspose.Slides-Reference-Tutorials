@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Efekty przejścia slajdów w Aspose.Slides
 
 # Efekty przejścia slajdów w Aspose.Slides
@@ -126,11 +120,3 @@ Masz pytania lub potrzebujesz wsparcia? Odwiedź forum Aspose.Slides: [Wsparcie]
 
 ### Czy jest dostępna bezpłatna wersja próbna Aspose.Slides dla .NET?
    Tak, możesz wypróbować Aspose.Slides dla .NET, pobierając bezpłatną wersję próbną z tego łącza: [Bezpłatna wersja próbna](https://releases.aspose.com/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

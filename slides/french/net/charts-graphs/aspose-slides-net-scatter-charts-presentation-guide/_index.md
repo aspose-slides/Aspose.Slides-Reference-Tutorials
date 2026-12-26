@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ajouter des graphiques en nuage de points aux présentations avec Aspose.Slides .NET : guide étape par étape
 
 ## Introduction
@@ -190,11 +185,3 @@ Ce code enregistre votre fichier de présentation à un emplacement spécifié.
 
 ## Conclusion
 Vous avez maintenant ajouté des graphiques en nuage de points à vos présentations avec Aspose.Slides pour .NET. Explorez les fonctionnalités et personnalisations supplémentaires disponibles dans la bibliothèque pour améliorer vos compétences en visualisation de données.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

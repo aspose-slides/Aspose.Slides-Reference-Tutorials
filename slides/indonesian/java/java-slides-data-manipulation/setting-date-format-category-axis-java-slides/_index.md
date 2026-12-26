@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Format Tanggal Untuk Sumbu Kategori di Java Slides
-
 
 ## Pengantar Pengaturan Format Tanggal Untuk Sumbu Kategori di Java Slides
 
@@ -147,11 +140,3 @@ Ya, Anda dapat mengatur format tanggal yang berbeda untuk sumbu kategori dalam b
 ### Bagaimana cara menambahkan lebih banyak titik data ke bagan?
 
 Untuk menambahkan lebih banyak titik data ke grafik, gunakan `getDataPoints().addDataPointForLineSeries` metode pada rangkaian data dan memberikan nilai data.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

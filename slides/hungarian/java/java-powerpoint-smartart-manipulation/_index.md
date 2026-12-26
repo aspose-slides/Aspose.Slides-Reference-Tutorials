@@ -7,14 +7,7 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint SmartArt-manipuláció
-
 
 ## Bevezetés
 
@@ -79,11 +72,3 @@ Sajátítsa el a diagramelrendezések rendszerezését SmartArtban Java használ
 Tanulja meg, hogyan távolíthat el csomópontokat a SmartArt-ból PowerPoint-bemutatókban az Aspose.Slides for Java használatával hatékonyan és programozottan.
 ### [Csomópont eltávolítása adott pozícióban SmartArt-ban](./remove-node-specific-position-smartart-java/)
 Tanuld meg, hogyan távolíthatsz el egy csomópontot egy adott pozícióban a SmartArt-ban az Aspose.Slides for Java használatával. Könnyedén testreszabhatod a prezentációidat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

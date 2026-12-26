@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen und füllen Sie Formen mit Bildern in Aspose.Slides für .NET
 
 ## Einführung
@@ -174,11 +169,3 @@ A5: Überprüfen Sie, ob alle Dateipfade gültig sind, Verzeichnisse vorhanden s
 - **Kostenlose Testversion:** [Erste Schritte](https://releases.aspose.com/slides/net/)
 - **Temporäre Lizenz:** [Hier erhalten](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung:** [Aspose-Foren](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

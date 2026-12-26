@@ -49,11 +49,6 @@ url: /ar/java/charts-graphs/create-bubble-chart-error-bars-java-aspose-slides/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تهيئة عرض تقديمي Aspose Slides وإنشاء مخطط فقاعة مع أشرطة خطأ مخصصة في Java
 
 ## مقدمة
@@ -317,12 +312,3 @@ presentation.save(YOUR_DOCUMENT_DIRECTORY + "/ErrorBarsCustomValues_out.pptx", S
 - [كيفية إنشاء مخططات الفقاعة في PowerPoint باستخدام Aspose.Slides لـ Java (دروس)](/slides/java/charts-graphs/create-bubble-charts-powerpoint-aspose-slides-java/)
 - [إنشاء مخطط في Java باستخدام Aspose.Slides – إضافة وتحقق من المخططات](/slides/java/charts-graphs/aspose-slides-java-create-validate-charts/)
 - [كيفية إنشاء مخطط في Java باستخدام Aspose.Slides: دليل شامل](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Titels van diagramassen roteren in PowerPoint met Aspose.Slides voor .NET: een stapsgewijze handleiding
 ## Invoering
 Het maken van visueel aantrekkelijke presentaties vereist vaak het aanpassen van grafieken om het verhaal achter uw gegevens beter over te brengen. Een veelvoorkomende uitdaging is het aanpassen van de richting van de astitels van grafieken, vooral wanneer u te maken hebt met beperkte ruimte of een specifieke ontwerpstijl nastreeft. Deze tutorial richt zich op hoe u moeiteloos de rotatiehoek van de astitel van een grafiek kunt instellen met Aspose.Slides voor .NET.
@@ -117,11 +112,3 @@ Door de rotatiehoek van een grafiekastitel in te stellen met Aspose.Slides voor 
 - **Gratis proefperiode**: [Aspose gratis proefversies](https://releases.aspose.com/slides/net/)
 - **Tijdelijke licentie**: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

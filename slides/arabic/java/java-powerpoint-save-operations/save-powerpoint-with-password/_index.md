@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ PowerPoint بكلمة مرور
 
 ## مقدمة
@@ -75,11 +69,3 @@ pres.save(dataDir + "SaveWithPassword_out.pptx", SaveFormat.Pptx);
 نعم، يمكنك تنزيل نسخة تجريبية مجانية من Aspose [موقع إلكتروني](https://releases.aspose.com/).
 ### كيف يمكنني الحصول على الدعم الفني لـ Aspose.Slides؟
 يمكنك زيارة منتدى Aspose.Slides للحصول على المساعدة الفنية من المجتمع وموظفي دعم Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

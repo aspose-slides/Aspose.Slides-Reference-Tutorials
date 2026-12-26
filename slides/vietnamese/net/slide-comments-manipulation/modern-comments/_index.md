@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý bình luận hiện đại bằng Aspose.Slides
-
 
 Aspose.Slides for .NET là một thư viện mạnh mẽ cho phép các nhà phát triển làm việc với các bài thuyết trình PowerPoint theo chương trình. Một trong những tính năng mà nó cung cấp là quản lý bình luận hiện đại, cho phép bạn thêm, sửa đổi và tương tác với các bình luận trong bài thuyết trình của mình một cách liền mạch. Trong hướng dẫn từng bước này, chúng tôi sẽ hướng dẫn bạn quy trình quản lý các bình luận hiện đại bằng Aspose.Slides for .NET.
 
@@ -117,11 +110,3 @@ Bạn có thể cập nhật hoặc xóa các bình luận hiện đại theo ch
 ### 5. Tôi có thể dùng thử Aspose.Slides cho .NET trước khi mua không?
 
 Chắc chắn rồi! Bạn có thể truy cập phiên bản dùng thử miễn phí của Aspose.Slides cho .NET từ [liên kết dùng thử miễn phí](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

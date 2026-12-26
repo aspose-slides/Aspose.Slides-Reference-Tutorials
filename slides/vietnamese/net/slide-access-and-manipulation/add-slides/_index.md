@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn thêm các slide vào bài thuyết trình
-
 
 ## Giới thiệu về Chèn thêm các Slide vào Bài thuyết trình
 
@@ -115,11 +108,3 @@ Hoàn toàn có thể. Bạn có thể thay đổi bố cục, thiết kế và 
 ### Tôi có thể tìm thêm thông tin về Aspose.Slides cho .NET ở đâu?
 
 Để biết tài liệu chi tiết và ví dụ, hãy tham khảo [Aspose.Slides cho tài liệu .NET](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

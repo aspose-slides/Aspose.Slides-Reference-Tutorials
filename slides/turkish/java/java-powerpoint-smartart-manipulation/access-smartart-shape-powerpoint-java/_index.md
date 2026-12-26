@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak PowerPoint'te SmartArt Şekline Erişim
 
 ## giriiş
@@ -92,11 +86,3 @@ Evet, lisans satın alabilirsiniz [Burada](https://purchase.aspose.com/buy).
 Evet, Aspose topluluğundan destek alabilirsiniz [Burada](https://forum.aspose.com/c/slides/11).
 ### Aspose.Slides for Java için geçici lisansı nasıl alabilirim?  
 Geçici bir lisans alabilirsiniz [Burada](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

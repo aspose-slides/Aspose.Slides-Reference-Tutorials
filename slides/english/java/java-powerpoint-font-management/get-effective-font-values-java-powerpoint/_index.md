@@ -7,12 +7,6 @@ weight: 12
 url: /java/java-powerpoint-font-management/get-effective-font-values-java-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Effective Font Values in Java PowerPoint
 
 ## Introduction
@@ -70,11 +64,3 @@ You can implement error handling mechanisms, such as try-catch blocks, to gracef
 Yes, Aspose.Slides allows you to access font values from password-protected presentations, provided you provide the correct credentials.
 ### Are there any limitations to the font properties that can be retrieved?
 Aspose.Slides offers extensive capabilities for font property retrieval, covering most common formatting aspects. However, certain advanced or specialized font features may not be accessible through this method.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

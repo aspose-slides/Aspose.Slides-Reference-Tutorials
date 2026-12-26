@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So betten Sie benutzerdefinierte Schriftarten mit Aspose.Slides für .NET in HTML ein
 
 ## Einführung
@@ -119,11 +114,3 @@ A5: Aspose.Slides bettet derzeit Schriftarten für die gesamte Präsentation ein
 - **Kostenlose Testversion**: Beginnen Sie mit einer kostenlosen Testversion, die auf der [Aspose-Releases-Seite](https://releases.aspose.com/slides/net/).
 - **Temporäre Lizenz**Erhalten Sie eine temporäre Lizenz zur erweiterten Evaluierung unter [Aspose-Lizenzierung](https://purchase.aspose.com/temporary-license/).
 - **Unterstützung**: Nehmen Sie an Diskussionen teil und suchen Sie Hilfe in der [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

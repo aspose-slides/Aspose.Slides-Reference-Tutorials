@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Panduan Lengkap Manajemen Presentasi dengan Aspose.Slides .NET: Memuat dan Menyimpan Slide
 
 ## Perkenalan
@@ -149,11 +144,3 @@ Ya, Anda dapat dengan mudah memanipulasi teks, gambar, bentuk, dan elemen lain d
 - **Uji Coba Gratis**: https://releases.aspose.com/slides/net/
 - **Lisensi Sementara**: https://purchase.aspose.com/lisensi-sementara/
 - **Forum Dukungan**: https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

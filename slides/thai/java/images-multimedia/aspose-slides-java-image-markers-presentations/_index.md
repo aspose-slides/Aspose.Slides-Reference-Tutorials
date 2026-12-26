@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การสร้างการนำเสนอที่น่าสนใจด้วย Image Markers ใน Aspose.Slides Java
 
 ## การแนะนำ
@@ -221,11 +216,3 @@ series.getMarker().setSymbol(MarkerStyleType.Circle);
 - “การสร้างการนำเสนอที่น่าสนใจ”
 - “เครื่องหมายภาพในแผนภูมิ”
 - "Aspose.Slides สำหรับ Java"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

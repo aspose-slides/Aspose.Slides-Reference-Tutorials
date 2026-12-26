@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Βιβλίο εργασίας ανάκτησης γραφημάτων σε διαφάνειες Java
-
 
 ## Εισαγωγή στο βιβλίο εργασίας Chart Recover σε διαφάνειες Java
 
@@ -117,11 +110,3 @@ finally
 ### Πώς μπορώ να έχω πρόσβαση σε περαιτέρω τεκμηρίωση για το Aspose.Slides για Java;
 
 Για λεπτομερή τεκμηρίωση και αναφορές στο Aspose.Slides για Java, επισκεφθείτε τη σελίδα τεκμηρίωσης στη διεύθυνση [εδώ](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

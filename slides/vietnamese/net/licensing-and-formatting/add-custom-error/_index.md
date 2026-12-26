@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Thanh Lỗi Tùy Chỉnh vào Biểu Đồ
-
 
 Trong thế giới thuyết trình động, biểu đồ đóng vai trò then chốt trong việc truyền tải dữ liệu phức tạp theo cách dễ hiểu. Aspose.Slides for .NET giúp bạn đưa trò chơi thuyết trình của mình lên một tầm cao mới. Trong hướng dẫn từng bước này, chúng ta sẽ đi sâu vào quy trình thêm thanh lỗi tùy chỉnh vào biểu đồ của bạn bằng Aspose.Slides for .NET. Cho dù bạn là nhà phát triển dày dạn kinh nghiệm hay người mới, hướng dẫn này sẽ hướng dẫn bạn thực hiện quy trình một cách suôn sẻ.
 
@@ -136,11 +129,3 @@ Nếu bạn muốn gây ấn tượng với khán giả bằng những bài thuy
 Bây giờ là lúc áp dụng kiến thức mới học được và tạo ra những bài thuyết trình hấp dẫn để lại ấn tượng lâu dài.
 
 Hãy nhớ rằng, với Aspose.Slides cho .NET, bầu trời là giới hạn khi nói đến việc tùy chỉnh và đổi mới bài thuyết trình. Chúc bạn thuyết trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

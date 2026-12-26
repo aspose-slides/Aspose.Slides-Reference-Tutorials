@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chuyển đổi từng slide trình bày riêng lẻ
-
 
 ## Giới thiệu Aspose.Slides cho .NET
 
@@ -149,11 +142,3 @@ Có, bạn có thể tìm thấy tài liệu chi tiết và ví dụ mã trên t
 ### Tôi có thể tùy chỉnh bố cục slide bằng Aspose.Slides không?
 
 Có, bạn có thể tùy chỉnh bố cục trang chiếu, thêm hình dạng, hình ảnh và áp dụng hoạt ảnh bằng Aspose.Slides cho .NET, giúp bạn kiểm soát hoàn toàn các bài thuyết trình của mình.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

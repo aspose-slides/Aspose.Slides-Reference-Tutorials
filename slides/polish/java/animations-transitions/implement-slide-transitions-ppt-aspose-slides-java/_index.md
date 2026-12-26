@@ -54,11 +54,6 @@ url: /pl/java/animations-transitions/implement-slide-transitions-ppt-aspose-slid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zapisz PowerPoint z przejściami przy użyciu Aspose.Slides dla Java
 
 Tworzenie dopracowanej prezentacji często oznacza coś więcej niż tylko świetną treść – chcesz także płynne zmiany slajdów, które utrzymają zaangażowanie publiczności. **Korzystając z zależności Aspose Slides Maven**, możesz programowo zapisać PowerPoint z przejściami, automatyzować zmiany slajdów i generować dynamiczne prezentacje PowerPoint w dużej skali. W tym samouczku nauczysz się, jak skonfigurować bibliotekę, zastosować różnorodne efekty przejść i ostatecznie zapisać prezentację.
@@ -231,12 +226,3 @@ A7: Oczywiście – Aspose.Slides obsługuje starsze pliki `.ppt` oraz nowoczesn
 - [Tworzenie prezentacji programowo w Javie – Automatyzacja przejść PowerPoint przy użyciu Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
 - [Mistrzostwo kształtów PowerPoint w Javie z Aspose.Slides: Tworzenie i łączenie kształtów dla dynamicznych prezentacji](/slides/java/shapes-text-frames/mastering-powerpoint-shapes-asposeslides-java/)
 - [aspose slides maven – Zaawansowane animacje slajdów w Javie](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

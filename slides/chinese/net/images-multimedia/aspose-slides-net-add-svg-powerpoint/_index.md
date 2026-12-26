@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides .NET：将 SVG 图像添加到 PowerPoint 演示文稿
 
 ## 介绍
@@ -171,11 +166,3 @@ class ExternalResourceResolver : IExternalResourceResolver
 - **免费试用和临时许可证：** 开始使用免费试用版或临时许可证 [Aspose 下载](https://releases.aspose.com/slides/net/) 
 
 凭借这些知识和资源，您就能利用 Aspose.Slides for .NET 中的 SVG 图像增强您的 PowerPoint 演示文稿。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

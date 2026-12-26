@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 揭开幻灯片中有效斜角数据检索的魔力
 
 ## 介绍
@@ -77,11 +71,3 @@ Console.WriteLine("Height: " + threeDEffectiveData.BevelTop.Height);
 是的，您可以购买 Aspose.Slides for .NET [这里](https://purchase.aspose.com/buy) 为商业项目解锁其高级功能。
 ### 如果我在实施过程中遇到问题怎么办？
 向 Aspose.Slides for .NET 社区寻求帮助 [支持论坛](https://forum.aspose.com/c/slides/11) 以获得迅速且有用的解决方案。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

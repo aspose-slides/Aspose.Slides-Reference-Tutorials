@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides .NET ile Notes'ta Üstbilgi ve Altbilgiyi Yönetme
-
 
 Günümüzün dijital çağında, ilgi çekici ve bilgilendirici sunumlar oluşturmak hayati bir beceridir. Bu sürecin bir parçası olarak, ek bağlam ve bilgi sağlamak için not slaytlarınıza genellikle başlıklar ve altbilgiler eklemeniz gerekebilir. Aspose.Slides for .NET, not slaytlarındaki başlık ve altbilgi ayarlarını kolayca yönetmenizi sağlayan güçlü bir araçtır. Bu adım adım kılavuzda, Aspose.Slides for .NET kullanarak bunu nasıl başaracağınızı inceleyeceğiz.
 
@@ -128,11 +121,3 @@ Kesinlikle, Aspose.Slides for .NET, PowerPoint sunumlarını otomatikleştirmeni
 
 ### Aspose.Slides for .NET kullanıcıları için teknik destek mevcut mu?
 Evet, Aspose topluluğundan ve uzmanlardan destek ve yardım alabilirsiniz. [Aspose destek forumu](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

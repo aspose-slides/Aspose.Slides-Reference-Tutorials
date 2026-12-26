@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm hình ảnh từ đối tượng SVG trong Java Slides
-
 
 ## Giới thiệu về Thêm hình ảnh từ đối tượng SVG trong Java Slides
 
@@ -128,11 +121,3 @@ Aspose.Slides for Java có thể xử lý nhiều loại hình ảnh SVG. Tuy nh
 ### Tôi có thể tùy chỉnh giao diện của hình ảnh SVG, chẳng hạn như màu sắc hoặc kiểu dáng, sau khi thêm vào slide không?
 
 Có, bạn có thể tùy chỉnh giao diện của hình ảnh SVG bằng API mở rộng của Aspose.Slides for Java. Bạn có thể thay đổi màu sắc, áp dụng kiểu dáng và thực hiện các điều chỉnh khác khi cần.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

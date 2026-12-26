@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать миниатюру формы границ
 
 ## Введение
@@ -65,11 +59,3 @@ Aspose.Slides для Java поддерживает различные форма
 Да, Aspose.Slides для Java предоставляет обширные функциональные возможности для работы с презентациями PowerPoint, включая манипулирование слайдами, извлечение текста и создание диаграмм.
 ### Существует ли пробная версия Aspose.Slides для Java?
 Да, вы можете загрузить бесплатную пробную версию с сайта [здесь](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

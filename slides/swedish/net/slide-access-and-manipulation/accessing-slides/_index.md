@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Åtkomst till bilder i Aspose.Slides
-
 
 ## Introduktion till Aspose.Slides för .NET
 
@@ -142,11 +135,3 @@ Du kan komma åt talaranteckningar med hjälp av `NotesSlideManager` Klassen til
 ### Är Aspose.Slides lämpligt för att skapa presentationer från grunden?
 
 Absolut! Med Aspose.Slides kan du skapa nya presentationer från grunden, lägga till bilder, ange layouter och fylla dem med innehåll, vilket ger dig full kontroll över presentationsprocessen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

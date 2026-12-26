@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wdrożyć twierdzenie Pitagorasa w programie PowerPoint za pomocą Aspose.Slides .NET
 
 ## Wstęp
@@ -180,11 +175,3 @@ A5: Wizyta [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11) aby uzy
 - **Kup licencję**Odwiedzać [Strona zakupu](https://purchase.aspose.com/buy) Aby uzyskać więcej informacji na temat licencjonowania.
 - **Bezpłatna wersja próbna**:Zacznij odkrywać z [Bezpłatna wersja próbna Aspose](https://releases.aspose.com/slides/net/).
 - **Licencja tymczasowa**:Uzyskaj tymczasową licencję od [Strona licencji tymczasowej](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

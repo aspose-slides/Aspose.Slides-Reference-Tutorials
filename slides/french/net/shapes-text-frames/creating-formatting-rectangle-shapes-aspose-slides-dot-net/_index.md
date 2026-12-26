@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer et formater un rectangle dans PowerPoint avec Aspose.Slides pour .NET
 ## Introduction
 Créer des présentations visuellement attrayantes peut considérablement renforcer l'impact de votre message, qu'il s'agisse d'un pitch commercial ou de données complexes. Pour que vos diapositives se démarquent, intégrez des formes personnalisées au formatage précis, comme des rectangles qui attirent le regard par leur couleur et leurs bordures.
@@ -131,11 +126,3 @@ Essayez d’expérimenter différentes couleurs et styles de bordures pour voir 
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
 
 Lancez-vous dès aujourd'hui dans votre voyage pour automatiser la création et la mise en forme de PowerPoint avec Aspose.Slides pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

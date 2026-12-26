@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λειτουργίες Αποθήκευσης PowerPoint σε Java
-
 
 ## Εισαγωγή
 
@@ -40,11 +33,3 @@
 Μάθετε πώς να αποθηκεύετε παρουσιάσεις PowerPoint σε ροή χρησιμοποιώντας το Aspose.Slides για Java. Ακολουθήστε τον αναλυτικό οδηγό μας για απρόσκοπτη ενσωμάτωση.
 ### [Αποθήκευση PowerPoint με κωδικό πρόσβασης](./save-powerpoint-with-password/)
 Μάθετε πώς να προσθέσετε προστασία με κωδικό πρόσβασης σε παρουσιάσεις PowerPoint χρησιμοποιώντας το Aspose.Slides για Java. Ασφαλίστε τις διαφάνειές σας με ευκολία.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

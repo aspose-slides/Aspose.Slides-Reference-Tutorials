@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menerapkan Penggantian Font Berbasis Aturan dalam Presentasi Menggunakan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -171,11 +166,3 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara menerapkan penggantian
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
 
 Siap untuk menerapkan keterampilan baru Anda? Mulailah mengeksplorasi potensi penuh Aspose.Slides untuk Python hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

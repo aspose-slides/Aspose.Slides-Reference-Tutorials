@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python で PowerPoint アニメーションを自動化: 読み込みと抽出が簡単
 
 ## 導入
@@ -154,11 +149,3 @@ Aspose.Slides for Python を使って PowerPoint プレゼンテーションを�
 - **ドキュメント**詳細なAPIリファレンスについては、 [Aspose ドキュメント](https://reference。aspose.com/slides/python-net/).
 - **ダウンロード**無料トライアルはこちらから [Aspose Slides Python Net をリリース](https://releases。aspose.com/slides/python-net/).
 - **購入とライセンス**一時ライセンスを購入または取得するには、 [Aspose ストア](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

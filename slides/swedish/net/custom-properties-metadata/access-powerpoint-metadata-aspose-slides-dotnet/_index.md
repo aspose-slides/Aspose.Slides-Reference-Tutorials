@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Åtkomst till PowerPoint-metadata med Aspose.Slides för .NET: En utvecklarguide
 
 ## Introduktion
@@ -159,11 +154,3 @@ I den här handledningen utforskade vi hur man får åtkomst till inbyggda prese
 - **Stöd:** [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Utforska gärna dessa resurser och förbättra dina presentationshanteringsförmågor med Aspose.Slides för .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

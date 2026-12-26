@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 幻灯片中图表的字体属性
-
 
 ## Java 幻灯片中图表字体属性介绍
 
@@ -110,11 +103,3 @@ finally
 ### 如何自定义特定图表元素的字体属性？
 
 要自定义特定图表元素（例如轴标签或图例文本）的字体属性，您可以访问这些元素并使用与上面类似的方法设置其字体属性。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

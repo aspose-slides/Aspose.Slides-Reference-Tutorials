@@ -55,10 +55,6 @@ url: /ru/java/animations-transitions/mastering-3d-camera-retrieval-powerpoint-as
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как установить угол обзора и управлять 3D‑камерой в PowerPoint с помощью Aspose.Slides Java
 
 Откройте возможность **установить угол обзора** и **управлять 3D‑камерой** в PowerPoint через Java‑приложения. Это подробное руководство объясняет, как извлекать, настраивать и повторно использовать свойства 3D‑камеры из фигур в слайдах PowerPoint с помощью Aspose.Slides for Java.
@@ -205,10 +201,3 @@ finally {
 - [Как установить переходы в слайдах PowerPoint с помощью Aspose.Slides for Java](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
 - [Установить масштаб слайда PowerPoint с Aspose.Slides for Java – Руководство](/slides/java/animations-transitions/set-zoom-levels-powerpoint-aspose-slides-java/)
 - [Как изменить вид шаблона слайда в PowerPoint программно с помощью Aspose.Slides for Java](/slides/java/animations-transitions/set-presentation-view-type-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,18 +7,10 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 通常のビューステートでプレゼンテーションを管理する
-
 
 ダイナミックなセールストーク、教育的な講義、魅力的なウェビナーなど、プレゼンテーションは効果的なコミュニケーションの基盤となります。Microsoft PowerPointは長年、魅力的なスライドショーを作成するための頼りになるソフトウェアでした。しかし、プログラムでプレゼンテーションを管理するとなると、Aspose.Slides for .NETライブラリが非常に役立つことが証明されています。このガイドでは、Aspose.Slides for .NETを使用して通常のビューステートでプレゼンテーションを管理し、シームレスにプレゼンテーションを作成、変更、強化する方法を説明します。
 
-   
 ## 開発環境のセットアップ
 
 Aspose.Slides for .NET を使ったプレゼンテーション管理の複雑な部分に入る前に、開発環境をセットアップする必要があります。必要な手順は以下のとおりです。
@@ -129,11 +121,3 @@ Aspose.Slides for .NETの包括的なドキュメントは、以下からアク�
 
 ## 結論
 このガイドでは、Aspose.Slides for .NET を使用して、通常のビューステートでプレゼンテーションを管理する方法について説明しました。Aspose.Slides for .NET の強力な機能により、プログラムからプレゼンテーションを作成、変更、強化することができ、視聴者を効果的に魅了するコンテンツを作成できます。プロのプレゼンターの方でも、プレゼンテーション関連アプリケーションを開発している開発者の方でも、Aspose.Slides for .NET はシームレスなプレゼンテーション管理への入り口となります。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

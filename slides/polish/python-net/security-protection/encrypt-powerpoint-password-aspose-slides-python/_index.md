@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Szyfruj prezentacje PowerPoint hasłem za pomocą Aspose.Slides w Pythonie
 
 ## Wstęp
@@ -148,11 +143,3 @@ Poznaj więcej funkcji oferowanych przez Aspose.Slides, takich jak narzędzia do
 - **Bezpłatna licencja próbna**: [Uzyskaj bezpłatną wersję próbną](https://releases.aspose.com/slides/python-net/)
 - **Licencja tymczasowa**: [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia**: [Wsparcie Aspose Slides](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animace a efekty v PowerPointu v Javě
 
 ## Zavedení
@@ -43,11 +37,3 @@ Naučte se, jak snadno aplikovat efekty vnějších stínů v prezentacích v Po
 Naučte se, jak aplikovat efekty vnitřního stínu na tvary v prezentacích v PowerPointu v Javě pomocí Aspose.Slides. Vylepšete své snímky pomocí tohoto podrobného návodu.
 ### [Použití vnějšího stínu v PowerPointu s Javou](./apply-outer-shadow-powerpoint-java/)
 Naučte se, jak aplikovat efekt vnějšího stínu v PowerPointu pomocí Javy s Aspose.Slides. Vylepšete své prezentace hloubkou a vizuální přitažlivostí.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra text- och portionsformat i PowerPoint med Aspose.Slides för .NET
 ## Former och textramar
 **Nuvarande URL:** mastering-text-portion-formats-aspose-slides-net
@@ -146,11 +141,3 @@ Aspose.Slides stöder olika format som PPT, PPTX och andra, vilket säkerställe
 - **Supportforum:** [Aspose-stöd](https://forum.aspose.com/c/slides/11)
 
 Ge dig ut på din resa med Aspose.Slides för .NET och ta full kontroll över PowerPoint-presentationer programmatiskt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

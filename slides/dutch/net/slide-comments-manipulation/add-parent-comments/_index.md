@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Voeg oudercommentaar toe aan dia met Aspose.Slides
-
 
 Wilt u uw PowerPoint-presentaties verrijken met interactieve functies? Met Aspose.Slides voor .NET kunt u opmerkingen en reacties toevoegen en zo een dynamische en boeiende ervaring voor uw publiek creëren. In deze stapsgewijze tutorial laten we u zien hoe u bovenliggende opmerkingen aan dia's kunt toevoegen met Aspose.Slides voor .NET. Laten we deze interessante functie eens nader bekijken.
 
@@ -168,11 +161,3 @@ Aspose.Slides voor .NET is ontworpen om te werken met een breed scala aan PowerP
 
 ### Zijn er licentieopties beschikbaar voor Aspose.Slides voor .NET?
 Ja, u kunt licentieopties, inclusief tijdelijke licenties, verkennen op de Aspose-website [hier](https://purchase.aspose.com/buy) of probeer de gratis proefperiode [hier](https://releases.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

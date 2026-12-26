@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Aspose.Slides Java: Menyorot Teks di PowerPoint Menggunakan Regex
 
 Selamat datang di panduan lengkap tentang cara memanipulasi presentasi PowerPoint menggunakan Java Aspose.Slides dengan menyorot teks menggunakan ekspresi reguler (regex). Tutorial ini akan memandu Anda memuat presentasi, menyusun pola regex, menerapkannya untuk menyorot teks dalam slide, dan menyimpan berkas yang diperbarui. Dengan mengikuti panduan langkah demi langkah ini, Anda akan memperoleh wawasan berharga tentang mengotomatiskan modifikasi presentasi.
@@ -182,11 +177,3 @@ Untuk penjelajahan lebih lanjut, pertimbangkan untuk mempelajari fitur lain yang
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Kami harap tutorial ini bermanfaat bagi Anda. Mulailah bereksperimen dengan Aspose.Slides Java dan temukan bagaimana hal itu dapat mengubah alur kerja Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

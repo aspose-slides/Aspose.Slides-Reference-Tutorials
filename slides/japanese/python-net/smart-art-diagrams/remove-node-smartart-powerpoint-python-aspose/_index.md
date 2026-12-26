@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PythonとAspose.Slidesを使用してPowerPointのSmartArtからノードを削除する方法
 
 今日の急速に変化するデジタル世界では、効果的なプレゼンテーションを作成することが明確なコミュニケーションに不可欠です。しかし、これらのプレゼンテーションを維持することは、特にSmartArtグラフィックから特定のノードを削除するなど、精密な調整が必要な場合は困難です。このチュートリアルでは、Aspose.Slides for Pythonを使用して、PowerPointスライド内のSmartArtオブジェクトから特定の子ノードを削除する方法について説明します。
@@ -138,11 +133,3 @@ Aspose.Slides for Python を使用して SmartArt グラフィックから特定
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 この包括的なガイドを読めば、Aspose.Slides for Python を使って PowerPoint プレゼンテーションを効率化できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

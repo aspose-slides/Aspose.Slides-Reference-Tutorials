@@ -5,11 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samouczki dotyczące animacji i przejść w programie PowerPoint dla Aspose.Slides .NET
 
 Nasze samouczki animacji pokazują, jak tworzyć dynamiczne prezentacje przy użyciu Aspose.Slides dla .NET. Te szczegółowe przewodniki obejmują implementację przejść slajdów, stosowanie efektów wejścia i wyjścia, tworzenie niestandardowych sekwencji animacji oraz programowe sterowanie czasem i wyzwalaczami. Każdy samouczek zawiera działające przykłady kodu C# dla typowych scenariuszy animacji, pomagając w tworzeniu aplikacji, które tworzą angażujące, interaktywne prezentacje PowerPoint z profesjonalnymi efektami ruchu.
@@ -71,11 +66,3 @@ Dowiedz się, jak programowo stosować dynamiczne przejścia slajdów w prezenta
 - [Pobierz Aspose.Slides dla sieci](https://releases.aspose.com/slides/net/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

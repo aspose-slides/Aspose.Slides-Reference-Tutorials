@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Duplicera bild till angivet avsnitt i presentationen
-
 
 den dynamiska presentationens värld står Aspose.Slides för .NET som ett pålitligt verktyg för utvecklare. Oavsett om du skapar fängslande bildspel eller automatiserar bildmanipulation, erbjuder Aspose.Slides för .NET en robust plattform för att effektivisera dina presentationsprojekt. I den här handledningen kommer vi att fördjupa oss i processen att duplicera bilder inom ett angivet avsnitt i en presentation. Den här steg-för-steg-guiden hjälper dig att förstå förutsättningarna, importera namnrymder och bemästra processen.
 
@@ -117,11 +110,3 @@ Om du behöver en tillfällig licens för ett specifikt projekt, besök [den hä
 ### 5. Var kan jag söka hjälp och support för Aspose.Slides för .NET?
 
 Vid frågor eller problem kan du besöka [Aspose.Slides för .NET supportforum](https://forum.aspose.com/). Gemenskapen och experterna där kan hjälpa dig med dina frågor.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

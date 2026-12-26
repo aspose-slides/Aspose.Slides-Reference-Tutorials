@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จัดการส่วนหัวและส่วนท้ายในสไลด์
-
 
 # การสร้างส่วนหัวและส่วนท้ายแบบไดนามิกใน Aspose.Slides สำหรับ .NET
 
@@ -139,11 +132,3 @@ A4: สามารถขอรับใบอนุญาตชั่วคร�
 
 ### คำถามที่ 5: มีชุมชนหรือฟอรัมสนับสนุนสำหรับ Aspose.Slides สำหรับ .NET หรือไม่
 A5: ใช่ คุณสามารถเยี่ยมชมฟอรัมสนับสนุน Aspose.Slides สำหรับ .NET ได้ [ที่นี่](https://forum-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

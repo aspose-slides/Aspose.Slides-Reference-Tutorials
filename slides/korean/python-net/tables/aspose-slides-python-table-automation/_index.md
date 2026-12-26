@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint에서 테이블 생성 자동화: 단계별 가이드
 
 ## 소개
@@ -150,11 +145,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/table_border_no_fill_out.pptx", slides.export.S
 - **지원하다:** [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이 가이드를 따라 하면 Python을 사용하여 PowerPoint에서 표를 다루는 법을 마스터하는 데 큰 도움이 될 것입니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

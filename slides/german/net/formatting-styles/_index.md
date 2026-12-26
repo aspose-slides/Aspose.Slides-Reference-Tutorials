@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-Formatierungs- und Styling-Tutorials für Aspose.Slides .NET
 
 Erfahren Sie mit unseren Aspose.Slides .NET-Formatierungs-Tutorials, wie Sie professionell gestaltete PowerPoint-Präsentationen erstellen. Diese umfassenden Anleitungen zeigen Ihnen, wie Sie Präsentationsthemen anwenden und verwalten, mit Farbschemata arbeiten, einheitliches Styling implementieren und Layoutelemente programmatisch steuern. Jedes Tutorial enthält praktische C#-Codebeispiele, die zeigen, wie Sie optisch ansprechende Folien mit einheitlicher Formatierung erstellen, die die Informationspräsentation verbessern und die Markenidentität wahren.
@@ -77,11 +72,3 @@ Erfahren Sie, wie Sie mit Aspose.Slides für .NET programmgesteuert auf Folienhi
 - [Laden Sie Aspose.Slides für Net herunter](https://releases.aspose.com/slides/net/)
 - [Kostenloser Support](https://forum.aspose.com/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

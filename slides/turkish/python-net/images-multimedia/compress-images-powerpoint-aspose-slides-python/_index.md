@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python ile PowerPoint'teki Görüntüler Nasıl Sıkıştırılır
 ## Görüntüleri Verimli Şekilde Sıkıştırarak PowerPoint Sunumlarını Optimize Edin
 ### giriiş
@@ -123,11 +118,3 @@ Sunum dosyalarınızı daha da geliştirmek için Aspose.Slides'ın daha fazla �
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu kaynaklardan yararlanarak anlayışınızı derinleştirebilir ve PowerPoint sunumlarını yönetmek için Aspose.Slides for Python'ı etkili bir şekilde kullanabilirsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

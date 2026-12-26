@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Alakzatbélyegképek létrehozása Java-ban az Aspose.Slides segítségével: lépésről lépésre útmutató
 
 PowerPoint-diák vizuális ábrázolásának létrehozása javíthatja a prezentáció akadálymentességét és használhatóságát, különösen akkor, ha miniatűrökre vagy előnézetekre van szüksége. Ez az oktatóanyag bemutatja, hogyan hozhat létre miniatűrképet egy alakzat megjelenéséről egy PowerPoint-dián belül a hatékony Aspose.Slides for Java könyvtár segítségével.
@@ -164,11 +159,3 @@ Készen állsz arra, hogy ezt a megoldást megvalósítsd a projektjeidben? Pró
 - [Ingyenes próbaverzió információi](https://releases.aspose.com/slides/java/)
 - [Ideiglenes engedély adatai](https://purchase.aspose.com/temporary-license/)
 - [Aspose.Slides támogatói fórum](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να προσθέσετε εκθέτη και υπογράφο στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Python
 
 ## Εισαγωγή
@@ -189,11 +184,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/text_add_superscript_and_subscript_out.
 - **Υποστήριξη**Γίνετε μέλος του φόρουμ της κοινότητας για επιπλέον υποστήριξη και συζητήσεις στη διεύθυνση [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11).
 
 Με αυτόν τον οδηγό, είστε πλέον εξοπλισμένοι για να δημιουργείτε δυναμικές παρουσιάσεις που αξιοποιούν αποτελεσματικά τη μορφοποίηση κειμένου εκθέτη και υπογεγραμμένου δείκτη. Καλή παρουσίαση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

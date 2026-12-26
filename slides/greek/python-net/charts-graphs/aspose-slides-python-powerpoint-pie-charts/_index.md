@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργήστε γραφήματα πίτας PowerPoint με το Aspose.Slides για Python
 
 **Κατηγορία:** Γραφήματα & Διαγράμματα
@@ -211,11 +206,3 @@ import aspose.pydrawing as drawing
 - "Aspose.Slides για Python"
 - "Διάγραμμα πίτας PowerPoint"
 - "Γραφήματα PowerPoint Python"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

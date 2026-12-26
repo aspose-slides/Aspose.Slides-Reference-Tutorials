@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python で Aspose.Slides を使用して PowerPoint プレゼンテーションを読み取り専用にする方法
 
 ## 導入
@@ -147,11 +142,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/props_read_only_recommended_out.pptx", slides.e
 - **サポート：** [Asposeフォーラム](https://forum.aspose.com/c/slides/11)
 
 これらのリソースを自由に活用して理解を深め、Aspose.Slides の可能性をプロジェクトで最大限に活用してください。楽しいコーディングを！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

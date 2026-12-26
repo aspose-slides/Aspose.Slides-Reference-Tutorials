@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa och anpassa radardiagram i PowerPoint med hjälp av Aspose.Slides för Python
 
 ## Introduktion
@@ -248,11 +243,3 @@ with Presentation() as pres:
 ### Slutsats
 
 Genom att följa den här guiden har du lärt dig hur du skapar, konfigurerar och anpassar radardiagram i PowerPoint med hjälp av Aspose.Slides för Python. Dessa färdigheter hjälper dig att presentera komplex data mer effektivt, vilket gör dina presentationer mer engagerande och informativa. För ytterligare anpassningsalternativ, utforska [Aspose.Slides-dokumentation](https://docs.aspose.com/slides/python/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

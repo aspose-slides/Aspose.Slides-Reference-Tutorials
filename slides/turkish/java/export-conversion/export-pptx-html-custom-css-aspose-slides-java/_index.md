@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java'da Aspose.Slides Kullanarak Özel CSS ile PowerPoint Sunumlarını HTML'ye Nasıl Aktarabilirsiniz
 
 Günümüzün dijital dünyasında, sunumları paylaşırken platformlar arası uyumluluğu sağlamak çok önemlidir. PowerPoint dosyalarını HTML'ye dönüştürmek çevrimiçi erişilebilirliği artırır. Bu eğitim, özel CSS stiliyle Aspose.Slides for Java kullanarak PPTX dosyalarını HTML olarak dışa aktarma konusunda size rehberlik edecektir.
@@ -160,11 +155,3 @@ Ziyaret edin [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/
 - **Satın almak**: Aspose.Slides özelliklerine tam erişim için bir lisans satın alın [Aspose Satın Alma Sayfası](https://purchase.aspose.com/buy).
 - **Ücretsiz Deneme ve Geçici Lisans**: Aspose.Slides'ı ücretsiz deneme sürümüyle deneyin veya geçici bir lisans talep edin [Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/).
 - **Destek Forumu**: Sorularınız ve topluluk desteği için şu adresi ziyaret edin: [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

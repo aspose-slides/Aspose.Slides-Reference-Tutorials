@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 轻松实现 PDF 到 PPTX 的转换，并支持表格检测
 
 ## 介绍
@@ -185,11 +180,3 @@ Aspose.Slides 尽力检测并维护复杂的结构。然而，为了达到完美
 - **支持论坛**： [Aspose 支持](https://forum.aspose.com/c/slides/11)
 
 使用 Aspose.Slides for Java 开始掌握 PDF 转换的旅程，并在 PowerPoint 演示文稿中充分发挥文档的潜力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

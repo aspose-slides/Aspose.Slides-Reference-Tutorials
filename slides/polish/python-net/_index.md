@@ -6,12 +6,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samouczek programu PowerPoint dla języka Python za pośrednictwem platformy .NET: Opanuj Aspose.Slides dla języka Python (przewodnik na rok 2025)
 
 ## Dlaczego wybrać Aspose.Slides dla Pythona przez .NET? Twój kompletny zasób samouczków
@@ -125,11 +119,3 @@ Kiedy używasz Aspose.Slides dla Pythona przez .NET, nigdy nie jesteś sam w swo
 - **Bądź na bieżąco** z naszym [blog](https://blog.aspose.com/category/slides/) prezentujące najnowsze funkcje i wskazówki dotyczące rozwoju
 
 Rozpocznij przygodę z Aspose.Slides for Python przez .NET już dziś i zmień sposób, w jaki programowo tworzysz i zarządzasz prezentacjami PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

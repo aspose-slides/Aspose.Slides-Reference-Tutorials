@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kuasai Aspose.Slides untuk Java: Otomatisasi Manipulasi PowerPoint dan Pengeditan SmartArt
 
 ## Perkenalan
@@ -256,11 +251,3 @@ Kode ini mengekstrak teks dari setiap bentuk dalam SmartArt.
 ## Kesimpulan
 
 Dengan mengikuti panduan ini, Anda dapat mengotomatiskan manipulasi PowerPoint secara efektif menggunakan Aspose.Slides untuk Java. Ini termasuk memuat presentasi, mengakses slide dan bentuk tertentu, memanipulasi elemen SmartArt, dan mengekstrak data teks. Kemampuan ini penting bagi pengembang yang ingin menyederhanakan alur kerja mereka dengan manajemen presentasi otomatis.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

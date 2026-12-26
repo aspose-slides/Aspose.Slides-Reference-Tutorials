@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mendapatkan Teks dari Node SmartArt di Java PowerPoint
 
 ## Perkenalan
@@ -74,11 +68,3 @@ Ya, Aspose.Slides untuk Java dapat digunakan secara komersial. Anda dapat membel
 Ya, Anda bisa mendapatkan uji coba gratis Aspose.Slides untuk Java [Di Sini](https://releases.aspose.com/).
 ### Di mana saya dapat menemukan dukungan untuk Aspose.Slides untuk Java?
 Untuk bantuan teknis dan dukungan komunitas, kunjungi [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

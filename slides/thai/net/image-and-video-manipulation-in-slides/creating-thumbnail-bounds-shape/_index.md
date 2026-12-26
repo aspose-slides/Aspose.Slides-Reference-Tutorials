@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสร้างภาพขนาดย่อพร้อมขอบเขตสำหรับรูปร่างใน Aspose.Slides
 
 ## การแนะนำ
@@ -68,11 +62,3 @@ Aspose.Slides สำหรับ .NET ช่วยให้กระบวนก
 เยี่ยมชม [ฟอรั่ม Aspose.Slides](https://forum.aspose.com/c/slides/11) เพื่อเชื่อมต่อกับชุมชนและขอความช่วยเหลือจากนักพัฒนาที่มีประสบการณ์
 ### ฉันสามารถรับใบอนุญาตชั่วคราวสำหรับ Aspose.Slides ได้หรือไม่
 ใช่ คุณสามารถขอใบอนุญาตชั่วคราวได้ [ที่นี่](https://purchase.aspose.com/temporary-license/) สำหรับความต้องการของโครงการระยะสั้น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

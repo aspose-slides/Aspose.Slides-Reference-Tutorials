@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides で PowerPoint のグラフを角丸の境界線で強調する
 
 ## 導入
@@ -166,11 +161,3 @@ Aspose.Slides for Python を使って、角丸の境界線を持つグラフを�
 - [サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 今すぐ Aspose.Slides for Python を使用して PowerPoint プレゼンテーションを強化し始めましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

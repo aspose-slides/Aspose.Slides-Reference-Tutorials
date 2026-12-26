@@ -79,11 +79,6 @@ url: /ja/java/charts-graphs/aspose-slides-java-create-pie-chart/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用した円グラフ PowerPoint の追加
 
 ## はじめに
@@ -238,17 +233,8 @@ A: 詳細な API リファレンスとサンプルプロジェクトは公式の
 **テスト環境:** Aspose.Slides for Java 25.4 (JDK 16 classifier)  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.Slides for Java を使用して PowerPoint にチャートを追加する方法：ステップバイステップガイド](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Aspose.Slides for Java を使用して PowerPoint のチャートにアニメーションを付ける – ステップバイステップガイド](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
 - [Aspose.Slides for Java を使用して PowerPoint のチャートレイアウトを作成・検証する | SEO 最適化ガイド](/slides/java/charts-graphs/create-validate-chart-layouts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

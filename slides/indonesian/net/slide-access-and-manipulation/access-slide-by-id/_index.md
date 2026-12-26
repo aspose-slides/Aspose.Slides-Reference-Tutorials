@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Akses Slide dengan Pengidentifikasi Unik
-
 
 ## Pengantar Aspose.Slides untuk .NET
 
@@ -120,11 +113,3 @@ Tentu saja. Baik Anda mengerjakan presentasi sederhana dengan beberapa slide ata
 ### Di mana saya dapat menemukan dokumentasi dan sumber daya yang lebih rinci?
 
 Anda dapat menemukan dokumentasi lengkap, contoh kode, tutorial, dan lainnya di Aspose.Slides untuk .NET di [dokumentasi](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

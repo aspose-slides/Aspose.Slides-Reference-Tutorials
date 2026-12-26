@@ -68,11 +68,6 @@ url: /ru/java/charts-graphs/create-pie-of-pie-chart-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Добавить диаграмму в PowerPoint – Создать диаграмму Круг в круге в Java с Aspose.Slides
 
 ## Диаграммы и графики
@@ -253,12 +248,3 @@ A: После сохранения файла передайте его напр
 - [Создать динамическую диаграмму Java – Руководства по диаграммам PowerPoint для Aspose.Slides](/slides/java/charts-graphs/)
 - [Как добавить круговую диаграмму в PowerPoint с Aspose.Slides для Java](/slides/java/charts-graphs/aspose-slides-java-create-pie-chart/)
 - [Как добавить диаграммы в PowerPoint с помощью Aspose.Slides для Java: пошаговое руководство](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

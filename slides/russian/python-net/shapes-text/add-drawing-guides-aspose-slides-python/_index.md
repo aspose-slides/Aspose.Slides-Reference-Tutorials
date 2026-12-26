@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Добавьте вертикальные и горизонтальные направляющие в PowerPoint с помощью Aspose.Slides и Python
 ## Введение
 Создание визуально привлекательных презентаций часто требует точного выравнивания и корректировки макета. С Aspose.Slides для Python вы можете программно добавлять вертикальные и горизонтальные направляющие для рисования на слайды, упрощая процесс проектирования. Это руководство проведет вас через настройку и использование этой функции.
@@ -113,11 +108,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/GuidesProperties-out.pptx", slides.export.SaveF
 - [Бесплатный пробный доступ](https://releases.aspose.com/slides/python-net/)
 - [Приобретение временной лицензии](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

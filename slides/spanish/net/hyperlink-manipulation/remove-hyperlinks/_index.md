@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo eliminar hipervínculos de diapositivas con Aspose.Slides .NET
-
 
 En el mundo de las presentaciones profesionales, es fundamental asegurar que las diapositivas se vean ordenadas y limpias. Un elemento común que suele saturarlas son los hipervínculos. Ya sea que se trate de hipervínculos a sitios web, documentos u otras diapositivas dentro de su presentación, es posible que desee eliminarlos para lograr una apariencia más limpia y definida. Con Aspose.Slides para .NET, puede lograrlo fácilmente. En esta guía paso a paso, le guiaremos en el proceso de eliminar hipervínculos de las diapositivas con Aspose.Slides para .NET.
 
@@ -92,11 +85,3 @@ Sí, Aspose.Slides para .NET ofrece una amplia gama de funciones, incluida la cr
 
 ### ¿Hay soporte técnico disponible para Aspose.Slides para .NET?
 Sí, puede buscar soporte técnico e interactuar con la comunidad de Aspose en [Foro de Aspose](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

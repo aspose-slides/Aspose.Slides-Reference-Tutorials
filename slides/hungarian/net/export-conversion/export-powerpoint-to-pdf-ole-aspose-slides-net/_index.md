@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint prezentációk exportálása PDF-be beágyazott OLE adatokkal az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -93,11 +88,3 @@ pdfOptions.EmbedFullFonts = true; // Biztosítja a betűtípusok beágyazását 
 // Mentse el a prezentációt PDF formátumban OLE-adatokkal.
 presentation.Save(outFilePath + "ExportedPresentation.pdf\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

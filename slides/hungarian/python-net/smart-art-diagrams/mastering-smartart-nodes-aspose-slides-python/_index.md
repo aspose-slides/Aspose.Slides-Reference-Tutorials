@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SmartArt-csomópontok elsajátítása PowerPointban az Aspose.Slides Pythonhoz segítségével
 
 ## Bevezetés
@@ -151,11 +146,3 @@ Most már rendelkezel a SmartArt-elemek PowerPointban történő kezelésének k
 - **Licenc vásárlása**: [Vásároljon most](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió és ideiglenes licenc**: [Kezdés](https://releases.aspose.com/slides/python-net/)
 - **Támogatási fórum**: [Kérdések feltevése](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

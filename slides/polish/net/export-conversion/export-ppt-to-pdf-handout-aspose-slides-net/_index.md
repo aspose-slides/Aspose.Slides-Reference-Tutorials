@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak eksportować prezentację do pliku PDF w układzie materiałów informacyjnych za pomocą Aspose.Slides .NET
 
 ## Wstęp
@@ -166,12 +161,3 @@ A5: Tak, możesz dostosować wydruk PDF za pomocą znaków wodnych, korzystając
 - **Forum wsparcia**: [Społeczność wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Ten kompleksowy przewodnik pomoże Ci skutecznie wdrożyć Aspose.Slides: Export PPT to PDF Handout in C#. Wypróbuj go i zobacz, jaką różnicę może zrobić!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

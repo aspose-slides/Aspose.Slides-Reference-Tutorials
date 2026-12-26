@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt giá trị chiều cao phông chữ cục bộ trong PowerPoint bằng Java
 
 ## Giới thiệu
@@ -73,11 +67,3 @@ Có, bạn có thể dùng thử miễn phí [đây](https://releases.aspose.com
 Để được hỗ trợ, hãy truy cập [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### Tôi có thể mua giấy phép Aspose.Slides cho Java ở đâu?
 Bạn có thể mua giấy phép [đây](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

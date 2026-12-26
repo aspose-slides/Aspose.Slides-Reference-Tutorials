@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geometria e posizionamento delle forme nelle diapositive utilizzando Aspose.Slides
-
 
 ## Introduzione
 
@@ -59,11 +52,3 @@ Scopri come integrare in modo efficiente i dati del light rig nelle slide delle 
 Scopri come migliorare le diapositive delle tue presentazioni con dati smussati efficaci utilizzando Aspose.Slides. Una guida completa con istruzioni dettagliate e codice di esempio.
 ### [Nascondere le forme nelle diapositive della presentazione con Aspose.Slides](./hiding-shapes/)
 Scopri come nascondere le forme nelle diapositive di una presentazione utilizzando Aspose.Slides per .NET. Guida dettagliata con codice sorgente, FAQ e best practice per presentazioni dinamiche.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

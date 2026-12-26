@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides .NET 從所有投影片中刪除註釋
 
 ## 介紹
@@ -173,11 +168,3 @@ presentation.Save(outputDirectory + "RemoveNotesFromAllSlides_out.pptx", SaveFor
 - **購買**：如需商業許可證，請訪問 [Aspose 購買頁面](https://purchase。aspose.com/buy).
 - **免費試用**：先試用一下，評估一下 [Aspose Slides 發布](https://releases。aspose.com/slides/net/).
 - **臨時執照**：從 [Aspose 臨時許可證頁面](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

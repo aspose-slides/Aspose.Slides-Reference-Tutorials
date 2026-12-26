@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προτεινόμενες ιδιότητες μόνο για ανάγνωση σε διαφάνειες Java
-
 
 ## Εισαγωγή στην ενεργοποίηση των προτεινόμενων ιδιοτήτων μόνο για ανάγνωση σε διαφάνειες Java
 
@@ -96,11 +89,3 @@ pres.getProtectionManager().setPassword("YourPassword");
 ```
 
 Θυμηθείτε να αντικαταστήσετε `"YourPassword"` με τον επιθυμητό κωδικό πρόσβασης.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

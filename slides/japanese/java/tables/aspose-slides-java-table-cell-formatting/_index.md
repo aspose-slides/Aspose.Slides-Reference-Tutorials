@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java: PowerPoint のテーブルセルの書式設定をマスターする
 
 ## Aspose.Slides for Java を使用して表のセルのフォントの高さ、テキストの配置、縦書きを設定する方法
@@ -213,11 +208,3 @@ Aspose.Slides を使用する場合:
 
 1. **表のセル内のすべてのテキストのフォント サイズを変更するにはどうすればよいですか?**
    - 使用 `PortionFormat.setFontHeight()` すべてのセルにわたって希望のフォントの高さを設定します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

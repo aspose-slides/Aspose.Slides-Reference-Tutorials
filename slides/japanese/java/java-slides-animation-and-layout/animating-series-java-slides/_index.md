@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドでシリーズをアニメーション化する
-
 
 ## Aspose.Slides for Java でのアニメーションシリーズの概要
 
@@ -133,11 +126,3 @@ Aspose.Slides for Java を使用して、PowerPoint チャート内の一連の�
 ### アニメーションの継続時間と遅延をカスタマイズするにはどうすればよいですか?
 
 アニメーション効果のプロパティを設定することで、アニメーションの継続時間と遅延をカスタマイズできます。利用可能なカスタマイズオプションの詳細については、Aspose.Slides for Java のドキュメントをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

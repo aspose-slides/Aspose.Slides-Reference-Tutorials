@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen Sie PowerPoint-Tabellen mit Aspose.Slides und Python
 
 Das programmgesteuerte Erstellen von Tabellen in PowerPoint-Präsentationen spart Zeit und gewährleistet die Konsistenz zwischen Dokumenten. Ob Sie Berichte erstellen, Schulungsmaterialien erstellen oder automatisierte Präsentationstools entwickeln – Aspose.Slides für Python vereinfacht diesen Prozess durch die nahtlose Integration der Tabellenerstellung in Ihren Code. Diese Schritt-für-Schritt-Anleitung führt Sie durch die Schritte zum Erstellen einer PowerPoint-Tabelle auf der ersten Folie mit Aspose.Slides und Python.
@@ -111,11 +106,3 @@ Speichern Sie Ihre Präsentation abschließend an einem angegebenen Ort:
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/tables_create_table_out.ppt\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

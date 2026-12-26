@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να προσθέσετε υπερσυνδέσμους και να μορφοποιήσετε κείμενο στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Python
 
 ## Εισαγωγή
@@ -216,11 +211,3 @@ def create_and_format_text():
    - Ναι, μπορείτε να εφαρμόσετε υπερσυνδέσμους σε διάφορα στοιχεία κειμένου μέσα στο PowerPoint χρησιμοποιώντας το Aspose.Slides.
 3. **Ποια είναι μερικά συνηθισμένα προβλήματα κατά τη ρύθμιση του Aspose.Slides για Python;**
    - Βεβαιωθείτε ότι έχετε τη σωστή έκδοση της Python και ότι όλες οι εξαρτήσεις έχουν εγκατασταθεί σωστά.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

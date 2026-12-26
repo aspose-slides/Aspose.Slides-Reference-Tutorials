@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Behärska upphöjd och nedsänkt text i PowerPoint med hjälp av Aspose.Slides för Java
 
 ## Introduktion
@@ -219,12 +214,3 @@ Redo att ta dina presentationer till nästa nivå? Börja implementera dessa tek
 ## Ytterligare resurser
 - [Aspose.Slides-dokumentation](https://docs.aspose.com/slides/java/)
 - [Installationsguide för Java-utvecklingsmiljön](https://www.oracle.com/java/technologies/javase-jdk11-downloads.html)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

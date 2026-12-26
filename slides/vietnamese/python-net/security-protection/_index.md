@@ -5,11 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn bảo mật và bảo vệ PowerPoint cho Aspose.Slides Python
 
 Học cách bảo mật tài liệu PowerPoint với hướng dẫn bảo mật Aspose.Slides toàn diện của chúng tôi dành cho các nhà phát triển Python. Các hướng dẫn chi tiết này trình bày cách triển khai bảo vệ bằng mật khẩu, áp dụng chữ ký số, quản lý mã hóa tài liệu và kiểm soát quyền chỉnh sửa theo chương trình. Mỗi hướng dẫn cung cấp các ví dụ mã Python hoạt động cho các tình huống bảo mật phổ biến, giúp bạn xây dựng các ứng dụng duy trì tính bảo mật và toàn vẹn của dữ liệu trong khi hỗ trợ cộng tác phù hợp trên nội dung trình bày.
@@ -53,11 +48,3 @@ Nắm vững cách mở các bài thuyết trình PowerPoint được bảo vệ
 - [Tải xuống Aspose.Slides cho Python-net](https://releases.aspose.com/slides/python-net/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

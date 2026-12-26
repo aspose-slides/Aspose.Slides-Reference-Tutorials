@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Java 在 PowerPoint 簡報中建立 3D 文字
 
 ## 介紹
@@ -209,11 +204,3 @@ Presentation pres = new Presentation();
 - “Aspose.Slides for Java”
 - “PowerPoint 簡報中的 3D 文字”
 - “Java PowerPoint 函式庫”
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

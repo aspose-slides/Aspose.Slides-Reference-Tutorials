@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PowerPoint 中添加相对比例高度相框
 
 ## 介绍
@@ -76,11 +70,3 @@ Aspose.Slides for Java 与各种版本的 PowerPoint 兼容，确保创建演示
 是的，Aspose.Slides for Java 支持各种图像格式，包括 PNG、GIF、BMP 等。
 ### 是否有可供 Aspose.Slides 用户使用的社区论坛或支持渠道？
 是的，您可以访问 Aspose.Slides 论坛，了解有关该库的任何问题、讨论或帮助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

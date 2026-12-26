@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Egyéni betűtípusok beágyazása HTML-be az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -119,11 +114,3 @@ V5: Az Aspose.Slides jelenleg a teljes prezentációba ágyazza be a betűtípus
 - **Ingyenes próbaverzió**Kezdje egy ingyenes próbaverzióval, amely elérhető a következő címen: [Aspose kiadások oldala](https://releases.aspose.com/slides/net/).
 - **Ideiglenes engedély**Szerezzen be egy ideiglenes engedélyt hosszabbított értékeléshez a következő címen: [Aspose licencelés](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**: Csatlakozz a beszélgetésekhez és kérj segítséget a [Aspose Fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

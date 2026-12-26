@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatieren Sie Text in Tabellenzeilen in PowerPoint mit Java
 
 ## Einführung
@@ -93,11 +87,3 @@ Sie können Unterstützung von der Aspose-Community erhalten, indem Sie deren [S
 Ja, Sie können eine Lizenz erwerben von der [Kaufseite](https://purchase.aspose.com/buy).
 ### Welche Dateiformate unterstützt Aspose.Slides für Java?
 Aspose.Slides für Java unterstützt eine Vielzahl von Formaten, darunter PPT, PPTX, ODP und mehr.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

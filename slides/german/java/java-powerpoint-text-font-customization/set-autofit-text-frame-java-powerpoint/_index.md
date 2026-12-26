@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatische Anpassung des Textrahmens in Java PowerPoint festlegen
 
 ## Einführung
@@ -94,11 +88,3 @@ Ja, Sie können eine kostenlose Testversion von Aspose.Slides für Java erhalten
 Eine ausführliche Dokumentation zu Aspose.Slides für Java finden Sie [Hier](https://reference.aspose.com/slides/java/).
 ### Wie erhalte ich Support für Aspose.Slides für Java?
 Sie erhalten Community- und professionellen Support für Aspose.Slides für Java von [Hier](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Slides Java: إدارة عروض PowerPoint التقديمية وتحسينها
 
 ## مقدمة
@@ -213,11 +208,3 @@ try {
 
 1. **س: كيف أتعامل مع الاستثناءات عند العمل مع Aspose.Slides؟**
    - أ: استخدم كتل try-catch-finally لإدارة الاستثناءات والتأكد من التخلص من الموارد بشكل صحيح.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

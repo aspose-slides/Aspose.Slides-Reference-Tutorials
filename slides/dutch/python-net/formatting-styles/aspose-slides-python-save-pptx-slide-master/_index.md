@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe PPTX als diamaster opslaan met Aspose.Slides voor Python
 
 In de wereld van presentaties zijn efficiëntie en controle van het grootste belang. Of u nu een zakelijk voorstel of een educatieve lezing voorbereidt, programmatisch dia's bewerken kan tijd besparen en consistentie garanderen. Deze tutorial begeleidt u bij het gebruik van Aspose.Slides voor Python om een PowerPoint-presentatie op te slaan in de diamasterweergave. Perfect voor ontwikkelaars die hun diabeheerprocessen willen automatiseren.
@@ -130,11 +125,3 @@ A: Betrek de gemeenschap via de [Aspose Forum](https://forum.aspose.com/c/slides
 - **Tijdelijke licentie**: [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 
 Duik in de wereld van geautomatiseerd presentatiebeheer met Aspose.Slides voor Python en transformeer de manier waarop je met je slides omgaat. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

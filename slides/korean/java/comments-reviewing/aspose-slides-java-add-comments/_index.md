@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java를 사용하여 프레젠테이션에 주석을 추가하는 방법
 
 ## 소개
@@ -255,11 +250,3 @@ try {
 ## 결론
 
 Aspose.Slides Java를 사용하여 프레젠테이션에 댓글을 추가하는 것은 협업 및 피드백 메커니즘을 강화하는 강력한 방법입니다. 이 가이드를 따라 하면 프레젠테이션 댓글을 효율적으로 관리하는 데 필요한 도구를 갖추게 됩니다. Aspose.Slides의 기능을 계속 탐색하여 프레젠테이션 워크플로를 더욱 개선해 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

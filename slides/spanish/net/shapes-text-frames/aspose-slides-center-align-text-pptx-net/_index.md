@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Centrar texto en PPTX con Aspose.Slides para .NET: Guía para desarrolladores
 
 ## Introducción
@@ -186,11 +181,3 @@ Has aprendido a centrar eficazmente el texto de un párrafo en PowerPoint con As
 - **Foro de soporte**: [Soporte comunitario de Aspose](https://forum.aspose.com/c/slides/11)
 
 Embárcate en tu viaje para dominar las presentaciones de diapositivas con Aspose.Slides para .NET y observa cómo aumenta tu productividad.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

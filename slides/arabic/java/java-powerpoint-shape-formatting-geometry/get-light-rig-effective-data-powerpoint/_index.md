@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # احصل على بيانات Light Rig الفعالة في PowerPoint
 
 ## مقدمة
@@ -74,11 +68,3 @@ Aspose.Slides for Java هي مكتبة قوية لإنشاء ملفات PowerPoi
 الوثائق متاحة على [هذا الرابط](https://reference.aspose.com/slides/java/).
 ### كيف أحصل على الدعم لـ Aspose.Slides؟
 يمكنك الحصول على الدعم من منتدى دعم Aspose.Slides [هنا](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

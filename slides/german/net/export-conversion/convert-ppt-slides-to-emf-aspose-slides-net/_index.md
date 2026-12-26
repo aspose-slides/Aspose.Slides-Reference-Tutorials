@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konvertieren Sie PowerPoint-Folien in EMF mit Aspose.Slides für .NET
 ## Einführung
 Möchten Sie PowerPoint-Folien nahtlos in ein vielseitiges Format wie Enhanced Metafile (EMF) konvertieren, um sie in hoher Qualität auszudrucken oder in Anwendungen einzubetten? Dieses Tutorial führt Sie durch die Verwendung von **Aspose.Slides für .NET** um die erste Folie Ihrer Präsentation in eine EMF-Datei umzuwandeln.
@@ -132,11 +127,3 @@ Erwägen Sie die Nutzung erweiterter Funktionen von Aspose.Slides, wie z. B. Fol
 - **Kaufen**: Kaufen Sie eine kommerzielle Lizenz bei [Aspose Kauf](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion**: Starten Sie mit einer 30-tägigen Testversion unter [Kostenlose Testversion](https://releases.aspose.com/slides/net/)
 - **Temporäre Lizenz**: Fordern Sie eine temporäre Lizenz an von [Aspose-Lizenzierung](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

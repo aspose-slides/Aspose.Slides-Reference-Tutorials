@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में कस्टम आकार के साथ कनवर्ट करें
-
 
 ## जावा स्लाइड्स में कस्टम आकार के साथ कनवर्ट करने का परिचय
 
@@ -145,11 +138,3 @@ TIFF छवि में नोट्स की स्थिति को कॉ
 ### मैं Aspose.Slides for Java के बारे में अधिक जानकारी कहां पा सकता हूं?
 
 Aspose.Slides for Java के बारे में विस्तृत दस्तावेज़ीकरण और अतिरिक्त जानकारी के लिए, कृपया दस्तावेज़ीकरण देखें: [Aspose.Slides for Java API संदर्भ](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

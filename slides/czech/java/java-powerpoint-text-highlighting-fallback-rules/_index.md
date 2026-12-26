@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zvýrazňování textu v PowerPointu v Javě a záložní pravidla
-
 
 ## Zavedení
 
@@ -34,11 +27,3 @@ Dodržováním těchto tutoriálů budete dobře vybaveni k vylepšení svých p
 Naučte se, jak zvýrazňovat text v PowerPointu pomocí Aspose.Slides pro Javu. Automatizujte a vylepšujte prezentace bez námahy s naším podrobným průvodcem.
 ### [Kolekce záložních pravidel v PowerPointu v Javě](./fallback-rules-collection-java-powerpoint/)
 Naučte se, jak spravovat pravidla pro záložní písma v prezentacích PowerPointu pomocí Aspose.Slides pro Javu. Bez námahy vylepšete kompatibilitu napříč zařízeními.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

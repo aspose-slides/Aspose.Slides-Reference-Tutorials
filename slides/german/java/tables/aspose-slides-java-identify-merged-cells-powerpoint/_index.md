@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So identifizieren Sie verbundene Zellen in PowerPoint-Tabellen mit Aspose.Slides Java
 
 ## Einführung
@@ -196,11 +191,3 @@ Konzentrieren Sie sich auf eine effiziente Speicherverwaltung und optimieren Sie
 - **Kostenlose Testversion**: Beginnen Sie mit einer kostenlosen Testversion, um die Funktionen zu testen unter [Kostenlose Aspose-Testversion](https://releases.aspose.com/slides/java/).
 - **Temporäre Lizenz**: Fordern Sie eine temporäre Lizenz zur erweiterten Evaluierung an von [Aspose Temporäre Lizenz](https://purchase.aspose.com/temporary-license/).
 - **Unterstützung**: Nehmen Sie an den Community-Diskussionen teil oder suchen Sie Hilfe auf der [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

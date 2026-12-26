@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنسيق ملفات SVG في العروض التقديمية
-
 
 هل ترغب في تحسين عروضك التقديمية بأشكال SVG جذابة؟ يُعد Aspose.Slides for .NET أداتك الأمثل لتحقيق ذلك. في هذا البرنامج التعليمي الشامل، سنشرح لك عملية تنسيق أشكال SVG في العروض التقديمية باستخدام Aspose.Slides for .NET. اتبع التعليمات البرمجية المصدرية المُقدمة، وحوّل عروضك التقديمية إلى روائع بصرية جذابة.
 
@@ -123,12 +116,3 @@ class MySvgShapeFormattingController : ISvgShapeAndTextFormattingController
 لإنشاء عروض تقديمية جذابة بصريًا، ركّز على تناسق التصميم، واستخدم رسومات عالية الجودة، وحافظ على إيجاز محتواك وجاذبيته. جرّب خيارات تنسيق مختلفة، كما هو موضح في هذا البرنامج التعليمي.
 
 الآن، اذهب للأمام وقم بتطبيق هذه التقنيات لإنشاء عروض تقديمية مذهلة تجذب جمهورك!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

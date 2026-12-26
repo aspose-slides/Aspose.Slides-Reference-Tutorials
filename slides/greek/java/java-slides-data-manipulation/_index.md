@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χειρισμός Δεδομένων σε Διαφάνειες Java
-
 
 Είστε έτοιμοι να κατακτήσετε την τέχνη του χειρισμού δεδομένων σε Java Slides; Μην ψάχνετε άλλο. Σε αυτόν τον ολοκληρωμένο οδηγό, θα σας καθοδηγήσουμε στις περιπλοκές της χρήσης του Aspose.Slides για Java για να δημιουργήσετε, να τροποποιήσετε και να βελτιώσετε τις παρουσιάσεις διαφανειών σας. Είτε είστε έμπειρος προγραμματιστής είτε μόλις ξεκινάτε το ταξίδι σας στον κόσμο των Java Slides, τα σεμινάριά μας θα σας εξοπλίσουν με τις γνώσεις και τις δεξιότητες που χρειάζεστε.
 
@@ -104,11 +97,3 @@
 Μάθετε πώς να ρυθμίζετε επεξηγήσεις για ετικέτες δεδομένων στο Aspose.Slides για Java. Οδηγός βήμα προς βήμα με πηγαίο κώδικα.
 ### [Ορισμός μορφής ημερομηνίας για τον άξονα κατηγορίας σε διαφάνειες Java](./setting-date-format-category-axis-java-slides/)
 Μάθετε πώς να ορίσετε μια μορφή ημερομηνίας για τον άξονα κατηγορίας σε ένα γράφημα PowerPoint χρησιμοποιώντας το Aspose.Slides για Java. Οδηγός βήμα προς βήμα με πηγαίο κώδικα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

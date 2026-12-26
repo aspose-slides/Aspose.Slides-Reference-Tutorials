@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เรียนรู้เป้าหมายแอนิเมชันด้วย Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -70,11 +64,3 @@ foreach (ISlide slide in pres.Slides)
 ใช่ Aspose.Slides มีตัวเลือกสำหรับปรับแต่งระยะเวลาและกำหนดเวลาของแอนิเมชันแต่ละรายการ
 ### ฉันสามารถหาตัวอย่างและเอกสารประกอบเพิ่มเติมสำหรับ Aspose.Slides ได้จากที่ใด
 สำรวจ [เอกสาร Aspose.Slides สำหรับ .NET](https://reference.aspose.com/slides/net/) สำหรับข้อมูลโดยละเอียดและตัวอย่าง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

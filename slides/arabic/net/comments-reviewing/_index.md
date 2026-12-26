@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس تعليمية حول ميزات التعليقات والمراجعة في PowerPoint لـ Aspose.Slides .NET
 
 توضح لك دروسنا التعليمية حول التعليقات والمراجعة كيفية تطبيق ميزات التعاون في مستندات PowerPoint باستخدام Aspose.Slides لـ .NET. تغطي هذه الأدلة خطوة بخطوة إنشاء التعليقات وإدارتها، وتنفيذ سير عمل المراجعة، والتحكم في ظهور التعليقات، والعمل مع ميزات الترميز برمجيًا. يتضمن كل درس أمثلة عملية على أكواد C# توضح كيفية تحسين عروضك التقديمية باستخدام إمكانيات التعليقات التعاونية لدعم عمليات المراجعة الجماعية.
@@ -41,11 +36,3 @@
 - [تنزيل Aspose.Slides للشبكة](https://releases.aspose.com/slides/net/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

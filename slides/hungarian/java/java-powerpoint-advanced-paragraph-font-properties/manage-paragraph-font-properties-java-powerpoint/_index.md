@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bekezdésbetűtípus-tulajdonságok kezelése Java PowerPointban
 
 ## Bevezetés
@@ -121,11 +115,3 @@ Igen, egy bekezdés minden egyes részének lehetnek saját betűtípus-tulajdon
 Igen, az Aspose.Slides Java-ban támogatja a színátmenetes kitöltést szöveg esetén.
 ### Mi van, ha vissza szeretném vonni a módosításokat?
 Töltse be újra az eredeti prezentációt, vagy készítsen biztonsági másolatot a módosítások elvégzése előtt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

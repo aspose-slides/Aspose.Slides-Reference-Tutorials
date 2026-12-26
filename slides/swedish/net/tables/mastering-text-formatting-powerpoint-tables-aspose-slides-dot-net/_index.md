@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra textformatering i PowerPoint-tabeller med Aspose.Slides för .NET
 
 ## Introduktion
@@ -167,11 +162,3 @@ Utforska fler funktioner i Aspose.Slides genom att dyka ner i dess omfattande do
 - **Tillfällig licens**: [Begär en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 
 Ta det första steget mot professionell presentationsdesign med Aspose.Slides och lyft dina PowerPoint-bilder till nya höjder!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

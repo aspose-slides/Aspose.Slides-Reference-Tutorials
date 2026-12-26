@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Βελτιστοποίηση παρουσιάσεων PowerPoint: Συμπίεση ενσωματωμένων γραμματοσειρών χρησιμοποιώντας το Aspose.Slides για .NET
 ## Οδηγός Βελτιστοποίησης Απόδοσης
 **URL**: optimize-powerpoint-aspose-slides-net
@@ -145,11 +140,3 @@ Console.WriteLine("Result file size = {0:N0} bytes", fi.Length);
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Δοκιμάστε το Aspose.Slides για .NET για να βελτιστοποιήσετε τις ροές εργασίας των παρουσιάσεών σας. Μοιραστείτε τις ιστορίες επιτυχίας σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

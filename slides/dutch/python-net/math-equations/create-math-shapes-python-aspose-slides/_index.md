@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wiskundige vormen maken in Python met Aspose.Slides: een handleiding voor ontwikkelaars
 
 ## Invoering
@@ -178,11 +173,3 @@ Je hebt nu een solide basis voor het maken en bewerken van wiskundige vormen met
 - **Gratis proefperiode**: [Probeer Aspose.Slides gratis](https://releases.aspose.com/slides/python-net/)
 - **Tijdelijke licentie**: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Forum Ondersteuning](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

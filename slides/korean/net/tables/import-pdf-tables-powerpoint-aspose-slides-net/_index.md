@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 PDF 표를 PowerPoint로 효율적으로 가져오기
 
 ## 소개
@@ -159,11 +154,3 @@ pres.Save(resultPath, SaveFormat.Pptx);
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
 
 오늘부터 PDF를 PowerPoint로 변환하는 자동화를 시작하고 생산성 향상을 직접 경험해보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

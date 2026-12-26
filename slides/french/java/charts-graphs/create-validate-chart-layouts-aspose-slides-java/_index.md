@@ -68,11 +68,6 @@ url: /fr/java/charts-graphs/create-validate-chart-layouts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Créer des mises en page de graphiques PowerPoint avec Aspose.Slides pour Java
 
 Créer un **graphique PowerPoint** qui a l'air professionnel et qui correspond à votre histoire de données peut prendre du temps lorsqu'il est réalisé manuellement. Avec **Aspose.Slides for Java**, vous pouvez générer et valider des mises en page de graphiques de manière programmatique, garantissant la cohérence sur de grands jeux de diapositives. Ce tutoriel vous guide à travers l'ensemble du processus — de la configuration de la bibliothèque à l'ajout d'un graphique à colonnes groupées, la validation de sa mise en page et l'extraction des dimensions de la zone de tracé pour un positionnement précis.
@@ -258,12 +253,3 @@ A : La documentation officielle d'Aspose.Slides fournit de nombreux exemples e
 - [Comment ajouter des graphiques à PowerPoint avec Aspose.Slides pour Java : guide étape par étape](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Comment ajouter un graphique à colonnes groupées dans PowerPoint avec Aspose.Slides pour Java](/slides/java/charts-graphs/create-grouped-column-chart-aspose-slides-java/)
 - [Animer les graphiques PowerPoint avec Aspose.Slides pour Java – guide étape par étape](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

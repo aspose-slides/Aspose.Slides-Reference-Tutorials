@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menerapkan Bahasa Teks Default dalam Presentasi Java Menggunakan Aspose.Slides
 
 ## Perkenalan
@@ -186,12 +181,3 @@ Dalam tutorial ini, Anda telah mempelajari cara menggunakan Aspose.Slides untuk 
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
 
 Jangan ragu untuk mengajukan pertanyaan atau berbagi pengalaman Anda menggunakan Aspose.Slides di kolom komentar di bawah ini. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

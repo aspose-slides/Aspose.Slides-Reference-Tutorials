@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java के साथ PowerPoint स्लाइड्स में टेक्स्ट प्रतिस्थापन को स्वचालित करना
 **पावरपॉइंट ऑटोमेशन की शक्ति को अनलॉक करें: जावा के लिए Aspose.Slides का उपयोग करके स्लाइड्स में टेक्स्ट को कुशलतापूर्वक बदलना सीखें**
 
@@ -149,11 +144,3 @@ demo pres.save("YOUR_DOCUMENT_DIRECTORY/UpdatedReplacingText.pptx", com.aspose.s
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for Java के साथ आज ही अपने PowerPoint कार्यों को स्वचालित करना शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

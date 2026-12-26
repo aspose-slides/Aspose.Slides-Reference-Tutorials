@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java Kullanarak PowerPoint'i PDF'ye Nasıl Dönüştürebilirsiniz
 
 ## giriiş
@@ -152,11 +147,3 @@ Slayt düzenleme veya dönüştürmeden önce slaytlara animasyon ekleme gibi As
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu kılavuzla, Aspose.Slides Java'yı kullanarak sunum dönüşümlerinde ustalaşma yolunda iyi bir mesafe kat edeceksiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

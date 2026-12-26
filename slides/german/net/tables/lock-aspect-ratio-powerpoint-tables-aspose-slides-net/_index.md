@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Seitenverhältnis in PowerPoint-Tabellen mit Aspose.Slides für .NET sperren: Ein umfassender Leitfaden
 ## Einführung
 In der heutigen dynamischen Präsentationswelt ist ein einheitliches Design entscheidend für professionell wirkende Folien. Eine häufige Herausforderung für Entwickler bei der Arbeit mit PowerPoint und C# ist die Anpassung von Tabellenformen unter Beibehaltung des Seitenverhältnisses. Diese Anleitung zeigt, wie Sie das Seitenverhältnis einer Tabellenform in einer PowerPoint-Präsentation mit Aspose.Slides .NET sperren oder entsperren, damit Ihre Tabellen stets perfekt aussehen.
@@ -108,11 +103,3 @@ A5: Optimieren Sie, indem Sie nur die notwendigen Elemente verarbeiten und durch
 - **Temporäre Lizenz**: [Holen Sie sich eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum**: [Aspose-Unterstützung](https://forum.aspose.com/c/slides/11)
 Begeben Sie sich mit Aspose.Slides auf die Reise zur Erstellung professioneller Präsentationen und entdecken Sie alle seine leistungsstarken Funktionen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

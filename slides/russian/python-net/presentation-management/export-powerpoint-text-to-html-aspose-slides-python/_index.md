@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как экспортировать текст PowerPoint в HTML с помощью Aspose.Slides и Python: пошаговое руководство
 
 ## Введение
@@ -180,11 +175,3 @@ def exporting_html_text():
 - **Форум поддержки:** [Поддержка Aspose](https://forum.aspose.com/c/slides/11)
 
 Это руководство снабдит вас знаниями по использованию Aspose.Slides для Python в ваших проектах. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

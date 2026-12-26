@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come utilizzare i punti elenco immagine in PowerPoint con Aspose.Slides per .NET
 
 ## Introduzione
@@ -176,11 +171,3 @@ Hai imparato come migliorare le presentazioni di PowerPoint utilizzando Aspose.S
 - [Forum di supporto](https://forum.aspose.com/c/slides/11)
 
 Inizia a implementare queste tecniche e porta le tue capacità di presentazione a un livello superiore con Aspose.Slides per .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

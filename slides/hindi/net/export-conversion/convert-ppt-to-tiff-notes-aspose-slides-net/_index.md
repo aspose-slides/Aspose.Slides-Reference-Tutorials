@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके नोट्स के साथ PowerPoint PPT को TIFF में बदलें
 
 ## परिचय
@@ -141,11 +136,3 @@ pres.Save(outputDir + "/TestNotes_out.tiff", SaveFormat.Tiff, opts);
 - **सहयता मंच:** [Aspose समुदाय समर्थन](https://forum.aspose.com/c/slides/11)
 
 इस गाइड का पालन करके, आप Aspose.Slides for .NET के साथ प्रस्तुतियों को कुशलतापूर्वक प्रबंधित और वितरित करने के अपने रास्ते पर अच्छी तरह से आगे बढ़ रहे हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

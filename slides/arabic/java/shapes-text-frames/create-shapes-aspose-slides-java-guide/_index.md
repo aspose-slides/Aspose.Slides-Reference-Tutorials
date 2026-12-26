@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء الأشكال باستخدام Aspose.Slides لـ Java: دليل كامل لتصميم العروض التقديمية المخصصة
 
 ## مقدمة
@@ -194,11 +189,3 @@ public class SavePresentationFeature {
 1. **المحتوى التعليمي**:تعزيز المواد التعليمية باستخدام المخططات والمخططات الانسيابية.
 2. **تقارير الأعمال**:إنشاء شرائح جذابة مع رسوم بيانية فريدة وتصورات بيانات.
 3. **رواية القصص الإبداعية**:استخدم الأشكال المخصصة لتوضيح القصص أو المفاهيم بشكل ديناميكي.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

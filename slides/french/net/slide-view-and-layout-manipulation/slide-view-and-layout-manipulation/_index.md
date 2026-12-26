@@ -7,17 +7,9 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulation de la vue et de la mise en page des diapositives dans Aspose.Slides
 
-
 Dans le monde du développement logiciel, la création et la manipulation de présentations PowerPoint par programmation sont courantes. Aspose.Slides pour .NET offre une boîte à outils puissante permettant aux développeurs de travailler facilement avec des fichiers PowerPoint. La gestion de l'affichage et de la mise en page des diapositives est un aspect crucial des présentations. Dans ce guide, nous explorerons l'utilisation d'Aspose.Slides pour .NET pour gérer l'affichage et la mise en page des diapositives, en proposant des instructions pas à pas et des exemples de code.
-
 
 ## Introduction à Aspose.Slides pour .NET
 
@@ -140,12 +132,3 @@ Vous pouvez enregistrer la présentation modifiée dans différents formats, not
 ## Conclusion
 
 Aspose.Slides pour .NET simplifie l'utilisation des présentations PowerPoint par programmation. Dans ce guide, nous avons exploré les étapes fondamentales de la gestion de l'affichage et de la mise en page des diapositives. Du chargement des présentations à la personnalisation du contenu, Aspose.Slides offre aux développeurs une boîte à outils robuste pour créer facilement des présentations dynamiques et attrayantes.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

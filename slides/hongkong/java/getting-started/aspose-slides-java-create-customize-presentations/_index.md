@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握使用 Aspose.Slides Java 創建和自訂簡報
 
 ## 介紹
@@ -203,11 +198,3 @@ pres.save(YOUR_OUTPUT_DIRECTORY + "/Bavel_out.pptx", SaveFormat.Pptx);
 - 監視演示操作期間的記憶體使用情況。
 
 透過應用這些優化，您可以提高基於 Java 的演示應用程式的速度和效率。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

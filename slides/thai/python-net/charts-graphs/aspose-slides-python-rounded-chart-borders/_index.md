@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การปรับปรุงแผนภูมิ PowerPoint ด้วยเส้นขอบโค้งมนใน Aspose.Slides
 
 ## การแนะนำ
@@ -166,11 +161,3 @@ presentation.save(
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
 
 เริ่มปรับปรุงการนำเสนอ PowerPoint ของคุณด้วย Aspose.Slides สำหรับ Python วันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

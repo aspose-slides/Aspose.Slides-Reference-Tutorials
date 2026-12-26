@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie wykresów radarowych w Javie przy użyciu Aspose.Slides
 
 ## Wstęp
@@ -199,11 +194,3 @@ for (int j = 0; j < radarChart.getChartData().getSeries().size(); j++) {
 ## Wniosek
 
 Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak tworzyć i dostosowywać wykresy Radar w Javie przy użyciu Aspose.Slides. Ta potężna biblioteka umożliwia rozległą personalizację i integrację w ramach aplikacji, co czyni ją doskonałym wyborem dla programistów, którzy chcą udoskonalić swoje możliwości prezentacji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

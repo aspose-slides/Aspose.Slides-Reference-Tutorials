@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak extrahovat obdélníkové souřadnice z textu v PowerPointu pomocí Aspose.Slides pro Python
 
 ## Zavedení
@@ -179,11 +174,3 @@ Zkuste toto řešení implementovat do svého dalšího úkolu zpracování prez
 - **Stáhnout**Získejte nejnovější verzi z [Aspose Releases](https://releases.aspose.com/slides/python-net/).
 - **Nákup a bezplatná zkušební verze**Získejte přístup k dalším zdrojům prostřednictvím [Nákup Aspose](https://purchase.aspose.com/buy) nebo začněte s bezplatnou zkušební verzí na [Soubory ke stažení Aspose](https://releases.aspose.com/slides/python-net/).
 - **Podpora**Připojte se ke komunitě a získejte podporu na [Fórum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

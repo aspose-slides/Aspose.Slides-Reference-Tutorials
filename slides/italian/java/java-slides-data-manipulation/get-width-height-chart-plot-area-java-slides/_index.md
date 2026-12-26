@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni larghezza e altezza dall'area del grafico in Java Slides
-
 
 ## Introduzione
 
@@ -117,12 +110,3 @@ Sì, Aspose.Slides per Java è una potente libreria per automatizzare le attivit
 ### Come posso saperne di più su Aspose.Slides per Java?
 
 Puoi trovare ampia documentazione ed esempi nella pagina di documentazione di Aspose.Slides per Java [Qui](https://reference.aspose.com/slides/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

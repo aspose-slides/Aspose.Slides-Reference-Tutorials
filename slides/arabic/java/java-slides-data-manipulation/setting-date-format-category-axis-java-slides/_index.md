@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ضبط تنسيق التاريخ لمحور الفئة في شرائح Java
-
 
 ## مقدمة لضبط تنسيق التاريخ لمحور الفئة في شرائح Java
 
@@ -147,11 +140,3 @@ public static String convertToOADate(GregorianCalendar date) throws ParseExcepti
 ### كيف أضيف المزيد من نقاط البيانات إلى الرسم البياني؟
 
 لإضافة المزيد من نقاط البيانات إلى الرسم البياني، استخدم `getDataPoints().addDataPointForLineSeries` الطريقة على سلسلة البيانات وتوفير قيم البيانات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

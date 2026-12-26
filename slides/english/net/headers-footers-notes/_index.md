@@ -5,11 +5,6 @@ weight: 14
 url: "/net/headers-footers-notes/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint Headers, Footers, and Notes Tutorials for Aspose.Slides .NET
 
 Master presentation metadata with our detailed Aspose.Slides tutorials for headers, footers, and notes in .NET. These practical guides demonstrate how to create professional presentations by configuring headers and footers, managing slide numbers, and implementing comprehensive speaker notes programmatically. Each tutorial includes working C# code examples that show how to implement consistent supplementary content across multiple slides, ensuring your presentations include all necessary contextual information for both audiences and presenters.
@@ -47,11 +42,3 @@ Learn how to manage footer visibility across all slides in PowerPoint with Aspos
 - [Download Aspose.Slides for Net](https://releases.aspose.com/slides/net/)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

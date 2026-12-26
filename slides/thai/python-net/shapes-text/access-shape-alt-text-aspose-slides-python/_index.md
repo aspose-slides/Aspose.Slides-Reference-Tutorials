@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเข้าถึงข้อความทางเลือกรูปร่างใน PowerPoint ด้วย Aspose.Slides สำหรับ Python
 
 ## การแนะนำ
@@ -164,11 +159,3 @@ def retrieve_alt_text(shapes):
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 เริ่มต้นการเดินทางของคุณในการสร้างระบบอัตโนมัติและเพิ่มประสิทธิภาพการนำเสนอของคุณด้วย Aspose.Slides และอย่าลังเลที่จะติดต่อชุมชนเพื่อขอรับการสนับสนุนหรือแบ่งปันเรื่องราวความสำเร็จของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa Slide qua Tham chiếu
-
 
 Là một người viết SEO thành thạo, tôi ở đây để cung cấp cho bạn hướng dẫn toàn diện về cách sử dụng Aspose.Slides cho .NET để xóa một slide khỏi bản trình bày PowerPoint. Trong hướng dẫn từng bước này, chúng tôi sẽ chia nhỏ quy trình thành các bước dễ quản lý, đảm bảo rằng bạn có thể dễ dàng theo dõi. Vậy, hãy bắt đầu thôi!
 
@@ -109,11 +102,3 @@ Nếu bạn gặp bất kỳ vấn đề hoặc có thắc mắc nào, bạn có
 
 ### Tôi có thể hoàn tác việc xóa một slide bằng Aspose.Slides cho .NET không?
 Sau khi xóa một slide, bạn không thể dễ dàng hoàn tác lại. Bạn nên sao lưu các bài thuyết trình trước khi thực hiện những thay đổi như vậy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

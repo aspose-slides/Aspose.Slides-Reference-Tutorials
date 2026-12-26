@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να παραλείψετε συνδέσμους JavaScript σε εξαγωγές PowerPoint χρησιμοποιώντας το Aspose.Slides για Python
 
 ## Εισαγωγή
@@ -140,11 +135,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/JavaScriptLink-out.pptx", slides.export.Απο�
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
 
 Ξεκινήστε το ταξίδι σας με το Aspose.Slides και ξεκλειδώστε όλες τις δυνατότητες των παρουσιάσεων PowerPoint σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Печать слайдов презентации с помощью Aspose.Slides в .NET
 
 ## Введение
@@ -67,11 +61,3 @@ A: Посетите Aspose.Slides [форум поддержки](https://forum.
 A: Конечно! Вы можете скачать бесплатную пробную версию [здесь](https://releases.aspose.com/).
 ### В: Как приобрести Aspose.Slides для .NET?
 A: Вы можете купить библиотеку [здесь](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

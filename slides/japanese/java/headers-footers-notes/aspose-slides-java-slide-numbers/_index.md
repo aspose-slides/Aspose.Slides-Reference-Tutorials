@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java のマスター: スライド番号の設定と取得
 
 ## 導入
@@ -163,11 +158,3 @@ Java でプレゼンテーションを操作する場合は、次のヒントを
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 このガイドに従うことで、Aspose.Slides を使用した Java アプリケーションでスライドの番号付けをうまく処理できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides'ta Slayt Yorumlarını Oluşturma
 
 ## giriiş
@@ -94,11 +88,3 @@ A: Belgeleri inceleyin [Burada](https://reference.aspose.com/slides/net/).
 A: Geçici bir lisans alabilirsiniz [Burada](https://purchase.aspose.com/temporary-license/).
 ### S: Aspose.Slides için yardım ve desteği nereden alabilirim?
 A: Ziyaret edin [Aspose.Slides forumu](https://forum.aspose.com/c/slides/11) Toplum desteği için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

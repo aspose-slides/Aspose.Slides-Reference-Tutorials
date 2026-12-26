@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak Gölgedeki Metnin Şeffaflığını Ayarlama
 
 ## giriiş
@@ -78,11 +72,3 @@ Evet, ücretsiz deneme sürümünü şu adresten edinebilirsiniz: [Burada](https
 Java için Aspose.Slides'ın belgeleri şurada bulunabilir: [Burada](https://reference.aspose.com/slides/java/).
 ### Java için Aspose.Slides desteğini nasıl alabilirim?
 Destek ve topluluk etkileşimi için Aspose.Slides forumunu ziyaret edin [Burada](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

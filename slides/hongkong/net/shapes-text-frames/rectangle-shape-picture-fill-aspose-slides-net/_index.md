@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 在 PowerPoint 中新增填滿圖片的矩形
 在當今的數位環境中，創建具有視覺吸引力的 PowerPoint 簡報至關重要，因為吸引觀眾的注意力可以顯著影響訊息的有效性。無論您是在準備商務會議還是教育講座，在幻燈片中添加圖形（例如充滿圖像的形狀）都可以使幻燈片更具吸引力和令人難忘。本教學將引導您使用 Aspose.Slides for .NET 新增填充有圖像的矩形。
 
@@ -136,11 +131,3 @@ using (Presentation pres = new Presentation())
 - [免費試用和臨時許可證](https://releases.aspose.com/slides/net/)
 
 如需進一步支持，請訪問 [Aspose 論壇](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

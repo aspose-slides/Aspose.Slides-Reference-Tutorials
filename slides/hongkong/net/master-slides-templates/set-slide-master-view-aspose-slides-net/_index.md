@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides .NET 在 PPTX 中設定投影片母版檢視：綜合指南
 
 ## 介紹
@@ -155,11 +150,3 @@ presentation.Save(outputDirectory + "/SetViewType_out.pptx", SaveFormat.Pptx);
 - **支持：** [Aspose 論壇](https://forum.aspose.com/c/slides/11)
 
 透過遵循本指南，您現在就可以在您的專案中利用 Aspose.Slides for .NET 的強大功能。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

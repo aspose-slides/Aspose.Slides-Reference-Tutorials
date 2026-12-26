@@ -5,22 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat Kotak Teks Berformat di PowerPoint dengan Aspose.Slides
 
 Aspose.Slides untuk .NET adalah API canggih yang memungkinkan pengembang membuat, memodifikasi, dan mengonversi presentasi Microsoft PowerPoint tanpa memerlukan instalasi Microsoft Office. Contoh ini menunjukkan cara membuat presentasi dengan kotak teks berformat, menerapkan gaya, ukuran, dan warna font khusus untuk meningkatkan daya tarik visual.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/font-family" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Petunjuk Instalasi
 
 1. Instal melalui Manajer Paket NuGet:
@@ -49,11 +39,3 @@ Aspose.Slides untuk .NET adalah API canggih yang memungkinkan pengembang membuat
 - [Dokumentasi Aspose.Slides untuk .NET](https://docs.aspose.com/slides/net/)
 - [Referensi API Aspose.Slides untuk .NET](https://reference.aspose.com/slides/net/)
 - [Forum Dukungan Gratis Aspose.Slides](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

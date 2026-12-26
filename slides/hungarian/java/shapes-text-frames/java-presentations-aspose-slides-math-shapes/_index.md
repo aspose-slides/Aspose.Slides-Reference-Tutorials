@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Matematikai alakzatok hozzáadása Java prezentációkban az Aspose.Slides for Java használatával
 
 **Javítsa Java prezentációit matematikai kifejezések hozzáadásával az Aspose.Slides for Java segítségével**
@@ -197,11 +192,3 @@ Készen állsz lenyűgöző, matematikai alapú diák készítésére? Kezdd el 
 - [Licencek vásárlása](https://purchase.aspose.com/buy)
 - [Ingyenes próbaverzió és ideiglenes licenc](https://releases.aspose.com/slides/java/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

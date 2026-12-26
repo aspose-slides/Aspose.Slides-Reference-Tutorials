@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ trực quan hóa dữ liệu: Tạo biểu đồ bong bóng có thanh lỗi bằng Aspose.Slides .NET
 
 ## Giới thiệu
@@ -216,11 +211,3 @@ Sau đây là một số trường hợp mà việc thêm biểu đồ bong bón
 Bằng cách làm theo hướng dẫn này, bạn đã học cách tạo và tùy chỉnh biểu đồ bong bóng có thanh lỗi trong PowerPoint bằng Aspose.Slides và C#. Kỹ năng này sẽ nâng cao khả năng trình bày dữ liệu hiệu quả của bạn, giúp bài thuyết trình của bạn nhiều thông tin và hấp dẫn hơn. Khám phá thêm bằng cách thử nghiệm các loại biểu đồ và tùy chọn tùy chỉnh khác nhau do thư viện Aspose.Slides cung cấp.
 
 Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

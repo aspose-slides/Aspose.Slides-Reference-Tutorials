@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Slides'ta Resim Madde İşaretleri Ekleme: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -221,11 +216,3 @@ Düzenli olarak kullanın `System.gc()` Büyük sunumların işlenmesinden sonra
 - **Belgeler:** [Java Referansı için Aspose.Slides](https://reference.aspose.com/slides/java/)
 - **İndirmek:** [Son Sürümler](https://releases.aspose.com/slides/java/)
 - **Satın almak:** Tam lisans satın al [Burada](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

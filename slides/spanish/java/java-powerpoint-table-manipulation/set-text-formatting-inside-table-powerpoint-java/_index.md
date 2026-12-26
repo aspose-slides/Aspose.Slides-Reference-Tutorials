@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer el formato del texto dentro de una tabla en PowerPoint usando Java
 
 ## Introducción
@@ -88,11 +82,3 @@ Sí, puede crear y formatear tablas dinámicamente según fuentes de datos o pla
 Implemente técnicas de manejo de errores como bloques try-catch para administrar excepciones de manera efectiva durante la manipulación de presentaciones.
 ### ¿Dónde puedo encontrar más recursos y soporte para Aspose.Slides para Java?
 Visita el [Documentación de Aspose.Slides para Java](https://reference.aspose.com/slides/java/) y [foro de soporte](https://forum.aspose.com/c/slides/11) para guías completas, ejemplos y asistencia comunitaria.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint'te Tablo Hücrelerinin İçine Resim Ekleme
 
 ## giriiş
@@ -112,11 +106,3 @@ Aspose.Slides JPEG, PNG, BMP ve daha fazlası dahil olmak üzere çeşitli resim
 Şuraya başvurabilirsiniz: [belgeleme](https://reference.aspose.com/slides/java/) Daha detaylı bilgi ve örnekler için.
 ### Aspose.Slides for Java'yı nasıl satın alabilirim?
 Bunu şu adresten satın alabilirsiniz: [Aspose web sitesi](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

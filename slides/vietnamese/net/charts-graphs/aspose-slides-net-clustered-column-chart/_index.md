@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo và xác thực biểu đồ cột nhóm với Aspose.Slides .NET
 
 Trong thế giới năng động của việc trình bày dữ liệu, biểu đồ là công cụ không thể thiếu để truyền tải thông tin phức tạp một cách hiệu quả. Hướng dẫn này hướng dẫn bạn cách tạo và xác thực biểu đồ cột cụm bằng cách sử dụng **Aspose.Slides cho .NET**.
@@ -143,11 +138,3 @@ A5: Khám phá tài liệu Aspose.Slides để tìm hiểu về các cấu hình
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose Slides](https://forum.aspose.com/c/slides/11)
 
 Bằng cách thành thạo các kỹ thuật này, bạn có thể tạo ra các biểu đồ đẹp mắt và hữu ích giúp nâng cao bài thuyết trình của mình. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

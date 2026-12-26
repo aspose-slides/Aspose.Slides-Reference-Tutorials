@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عناصر التحكم في الوسائط باستخدام Aspose.Slides لـ Java
-
 
 في عصرنا الرقمي، لم تعد العروض التقديمية مجرد شرائح ثابتة تحتوي على نصوص وصور، بل تطورت إلى تجارب تفاعلية ديناميكية تجذب الجمهور وتأسره. إذا كنت مطور جافا وترغب في إضافة بُعد جديد إلى عروضك التقديمية، فأنت في المكان المناسب. في هذه المقالة، سنستكشف كيفية إضافة عناصر تحكم الوسائط في شرائح جافا باستخدام دروس Aspose.Slides لجافا.
 
@@ -59,11 +52,3 @@
 تعرّف على كيفية تحديث خصائص العرض التقديمي في شرائح جافا باستخدام Aspose.Slides لجافا. خصّص المؤلف والعنوان والمزيد لعروض تقديمية مؤثرة.
 ### [تحديث خصائص العرض التقديمي باستخدام عرض تقديمي آخر كقالب في شرائح Java](./update-presentation-properties-using-another-presentation-as-a-template-in-java-slides/)
 حسّن عروض PowerPoint التقديمية ببيانات تعريفية مُحدّثة باستخدام Aspose.Slides لجافا. تعلّم كيفية تحديث خصائص مثل المؤلف والعنوان والكلمات المفتاحية باستخدام القوالب في شرائح جافا.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

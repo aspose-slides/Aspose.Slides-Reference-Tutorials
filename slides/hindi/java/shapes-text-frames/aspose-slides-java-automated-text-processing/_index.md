@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java का उपयोग करके स्लाइड्स में टेक्स्ट प्रोसेसिंग को स्वचालित करें
 ## परिचय
 क्या आप मैन्युअल रूप से संपादन करने या स्लाइड से टेक्स्ट निकालने से थक गए हैं? इस प्रक्रिया को स्वचालित करने से समय की बचत हो सकती है और त्रुटियाँ कम हो सकती हैं। **जावा के लिए Aspose.Slides**, आप आसानी से प्रस्तुतियाँ लोड कर सकते हैं, स्लाइड के भीतर पाठ भागों को संसाधित कर सकते हैं, और प्रोग्रामेटिक रूप से कई प्रकार के हेरफेर कर सकते हैं। यह ट्यूटोरियल आपको अपनी उत्पादकता बढ़ाने के लिए जावा में Aspose.Slides का उपयोग करने के माध्यम से मार्गदर्शन करता है।
@@ -125,11 +120,3 @@ ForEach.portion(pres, true, new ForEach.ForEachPortionCallback() {
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
 Aspose.Slides for Java के साथ अपनी समझ को गहरा करने और अपने कौशल का विस्तार करने के लिए इन संसाधनों का अन्वेषण करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java 的 PowerPoint 数据集成教程
 
 我们的数据集成教程将向您展示如何使用 Java 中的 Aspose.Slides 创建数据驱动的演示文稿。这些详细的指南演示了如何连接各种数据源、实现动态图表生成、创建数据绑定表以及自动填充演示文稿内容。每个教程都包含常见数据集成场景的实用 Java 代码示例，帮助您构建能够以最少的手动工作将业务数据转换为引人注目的可视化演示文稿的应用程序。
@@ -32,11 +27,3 @@
 - [下载 Aspose.Slides for Java](https://releases.aspose.com/slides/java/)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

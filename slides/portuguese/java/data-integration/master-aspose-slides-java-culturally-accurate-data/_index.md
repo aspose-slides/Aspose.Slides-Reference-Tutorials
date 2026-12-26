@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o Aspose.Slides Java: Definindo Culturas Preferenciais e Calculando Fórmulas de Planilha para Precisão Cultural
 
 ## Introdução
@@ -184,11 +179,3 @@ A: Visita [Documentação Aspose](https://reference.aspose.com/slides/java/) par
 - **Download**: Obtenha a versão mais recente em [Lançamentos do Aspose.Slides](https://releases.aspose.com/slides/java/).
 - **Comprar**: Compre uma licença através de [Aspose Compra](https://purchase.aspose.com/buy).
 - **Teste grátis**: Experimente o Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

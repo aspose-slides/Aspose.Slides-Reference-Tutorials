@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PowerPoint 中使用 ShapeUtil 实现几何形状
 
 ## 介绍
@@ -83,11 +77,3 @@ Aspose.Slides 提供免费试用版，您可以从 [这里](https://releases.asp
 这 `ShapeUtil` Aspose.Slides 中的类提供了处理形状的实用方法，例如将图形路径转换为几何路径。
 ### 我可以在哪里获得 Aspose.Slides 的支持？
 您可以从 [Aspose.Slides论坛](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

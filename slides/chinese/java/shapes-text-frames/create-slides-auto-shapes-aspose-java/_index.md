@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 创建带有自选图形的 PowerPoint 幻灯片
 ## 介绍
 以编程方式创建动态演示文稿可以节省时间并增强项目间的一致性。无论是自动化报告还是生成即时幻灯片，掌握 Java 幻灯片创建技能都至关重要。本指南将指导您如何使用 Aspose.Slides for Java 创建目录、生成 PowerPoint 演示文稿、添加自选图形、使用项目符号设置文本格式以及保存工作。
@@ -147,11 +142,3 @@ Aspose.Slides for Java 不仅仅用于创建演示文稿；它是一个可以集
 - **免费试用和临时许可证：** [Aspose 下载](https://releases.aspose.com/slides/java/) & [临时执照](https://purchase.aspose.com/temporary-license/)
 - **支持论坛：** [在 Aspose 论坛上提问](https://forum.aspose.com/c/slides/11)
 尝试一下这些技巧，探索如何将它们应用到你的项目中。祝你编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

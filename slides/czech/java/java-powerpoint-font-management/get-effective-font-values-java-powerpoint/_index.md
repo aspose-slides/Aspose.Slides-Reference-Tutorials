@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získejte efektivní hodnoty písma v Javě PowerPoint
 
 ## Zavedení
@@ -70,11 +64,3 @@ Můžete implementovat mechanismy pro zpracování chyb, jako jsou bloky try-cat
 Ano, Aspose.Slides vám umožňuje přístup k hodnotám písem z prezentací chráněných heslem, pokud poskytnete správné přihlašovací údaje.
 ### Existují nějaká omezení vlastností písma, které lze načíst?
 Aspose.Slides nabízí rozsáhlé možnosti pro načítání vlastností písma, které pokrývají většinu běžných aspektů formátování. Některé pokročilé nebo specializované funkce písma však nemusí být touto metodou dostupné.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

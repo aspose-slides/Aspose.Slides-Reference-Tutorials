@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides を使用してプレゼンテーション内の OLE オブジェクト データを変更する
 
 ## 導入
@@ -96,11 +90,3 @@ Aspose.Slides for .NETのドキュメントは以下にあります。 [ここ](
 はい、無料トライアルにアクセスできます [ここ](https://releases。aspose.com/).
 ### Aspose.Slides for .NET のサポートはどこで受けられますか?
 サポートやディスカッションについては、 [Aspose.Slides フォーラム](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

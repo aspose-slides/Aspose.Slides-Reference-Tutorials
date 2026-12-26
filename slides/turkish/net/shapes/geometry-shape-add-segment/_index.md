@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint Sunumlarında GeometryShape'e Segmentler Ekleme
 
 Bu örnek, Aspose.Slides for .NET kullanarak PowerPoint sunumlarındaki şekillerin geometri yoluna nasıl erişileceğini ve bu yolun nasıl değiştirileceğini gösterir. Dikdörtgen bir şekle özel çizgi parçaları ekleyerek, standart şekil türleri aracılığıyla kullanılamayan daha karmaşık geometrik şekiller oluşturabilirsiniz. Bu teknik, sunumlarınızda özel diyagramlar, akış şemaları ve diğer görsel öğeler oluşturmak için kullanışlıdır.
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/shapes/geometry-shape-add-segment" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Kurulum Talimatları
 
@@ -53,11 +41,3 @@ Bu örnek, Aspose.Slides for .NET kullanarak PowerPoint sunumlarındaki şekille
 - [Aspose.Slides .NET Belgeleri için](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides for .NET API Referansı](https://reference.aspose.com/slides/net/)
 - [Ücretsiz Denemeyi İndirin](https://releases.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

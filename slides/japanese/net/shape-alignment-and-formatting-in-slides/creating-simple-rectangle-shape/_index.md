@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET で四角形を作成する
 
 ## 導入
@@ -69,11 +63,3 @@ pres.Save(dataDir + "RectShp1_out.pptx", SaveFormat.Pptx);
 はい、一時ライセンスを購入できます [ここ](https://purchase。aspose.com/temporary-license/).
 ### Aspose.Slides for .NET のドキュメントはどこにありますか?
 ドキュメントを参照してください [ここ](https://reference。aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

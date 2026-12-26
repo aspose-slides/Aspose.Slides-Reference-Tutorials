@@ -7,14 +7,7 @@ weight: 18
 url: /java/data-manipulation/set-data-range-java-slides/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Data Range in Java Slides
-
 
 ## Introduction to Set Data Range in Java Slides
 
@@ -105,11 +98,3 @@ You can access specific slides and shapes within a presentation using the Aspose
 ### Where can I find more documentation and examples for Aspose.Slides for Java?
 
 You can find extensive documentation and examples for Aspose.Slides for Java on the Aspose documentation website: [Aspose.Slides for Java API References](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

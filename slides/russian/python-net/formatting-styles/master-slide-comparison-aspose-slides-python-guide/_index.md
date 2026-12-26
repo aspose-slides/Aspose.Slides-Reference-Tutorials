@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Сравнение мастер-слайдов в Python с использованием Aspose.Slides
 
 ## Введение
@@ -157,11 +152,3 @@ def compare_master_slides(presentation1, presentation2):
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/slides/11)
 
 Начните свой путь к мастерству сравнения слайдов уже сегодня и оптимизируйте свои задачи по управлению PowerPoint, как никогда раньше!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

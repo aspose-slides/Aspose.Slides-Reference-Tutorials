@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้เอฟเฟกต์การนำเสนอแบบ 3 มิติด้วย Aspose.Slides .NET
 ## การแนะนำ
 คุณกำลังมองหาวิธีเพิ่มเอฟเฟกต์สามมิติที่น่าสนใจให้กับงานนำเสนอของคุณหรือไม่ ด้วย Aspose.Slides สำหรับ .NET นักพัฒนาสามารถใช้การหมุนสามมิติที่ซับซ้อนกับรูปร่างต่างๆ ในไฟล์ PowerPoint ได้อย่างง่ายดาย คู่มือที่ครอบคลุมนี้จะช่วยให้คุณสร้างงานนำเสนอที่มีชีวิตชีวาและดึงดูดสายตาโดยใช้ความสามารถสามมิติของ Aspose.Slides
@@ -153,11 +148,3 @@ pres.Save(outputDir + "/Rotation_out.pptx", SaveFormat.Pptx);
 - **ทดลองใช้งานฟรี**:เริ่มต้นด้วยการทดลองได้ที่ [เว็บไซต์เปิดตัว Aspose](https://releases-aspose.com/slides/net/).
 - **ใบอนุญาตชั่วคราว**:ขอใบอนุญาตชั่วคราวจาก [ที่นี่](https://purchase-aspose.com/temporary-license).
 - **ฟอรั่มสนับสนุน**:เข้าร่วมการสนทนาหรือถามคำถามเกี่ยวกับ Aspose [ฟอรั่มสนับสนุน](https://forum-aspose.com/c/slides/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

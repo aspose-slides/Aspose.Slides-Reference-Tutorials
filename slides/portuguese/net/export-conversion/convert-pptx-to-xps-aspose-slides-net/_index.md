@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Converter PPTX para XPS usando Aspose.Slides .NET: um guia completo para profissionais
 
 ## Introdução
@@ -144,11 +139,3 @@ Considere otimizar seu código processando slides em lotes menores ou aproveitan
 - **Teste grátis**: [Experimente o Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Licença Temporária**: [Adquira aqui](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

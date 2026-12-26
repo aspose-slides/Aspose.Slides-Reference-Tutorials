@@ -7,14 +7,7 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint SmartArt-Manipulation
-
 
 ## Einführung
 
@@ -79,11 +72,3 @@ Meistern Sie die Organisation von Diagrammlayouttypen in SmartArt mit Java und A
 Erfahren Sie, wie Sie mit Aspose.Slides für Java effizient und programmgesteuert Knoten aus SmartArt in PowerPoint-Präsentationen entfernen.
 ### [Knoten an bestimmter Position in SmartArt entfernen](./remove-node-specific-position-smartart-java/)
 Erfahren Sie, wie Sie mit Aspose.Slides für Java einen Knoten an einer bestimmten Position in SmartArt entfernen. Optimieren Sie die Präsentationsanpassung mühelos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

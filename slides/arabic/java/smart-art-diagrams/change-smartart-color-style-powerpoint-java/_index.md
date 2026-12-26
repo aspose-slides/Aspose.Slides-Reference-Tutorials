@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تغيير نمط لون شكل SmartArt باستخدام Aspose.Slides Java
 
 ## مقدمة
@@ -160,11 +155,3 @@ presentation.save("YOUR_DOCUMENT_DIRECTORY/ModifiedSmartArtShape.pptx", SaveForm
 - [نسخة تجريبية مجانية](https://releases.aspose.com/slides/java/)
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Автоматизируйте извлечение данных из диаграмм PowerPoint с помощью Aspose.Slides на Python
 
 ## Введение
@@ -176,11 +171,3 @@ A5: Проверьте структуру презентации, убедите
 - **Бесплатная пробная версия**: Начните с бесплатной пробной версии, чтобы изучить возможности.
 - **Временная лицензия**: Приобретите временную лицензию, чтобы разблокировать все функции.
 - **Поддерживать**: Посетите форумы сообщества Aspose для получения поддержки и обсуждений.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Aspose.Slides voor dynamische PowerPoint-vormen
 ## Dia's maken en stylen in Python: een uitgebreide handleiding
 ### Invoering
@@ -152,11 +147,3 @@ Door het creëren en stylen van vormen onder de knie te krijgen met Aspose.Slide
    - Ja, gebruik `FillType.GRADIENT` in plaats van `FILL_TYPE.SOLID`.
 3. **Wat als mijn vormen elkaar overlappen?**
    - Pas de positie van vormen of de volgorde van lagen aan met de eigenschap z-order.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

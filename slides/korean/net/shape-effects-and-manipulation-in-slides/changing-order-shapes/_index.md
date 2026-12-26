@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET을 사용하여 프레젠테이션 슬라이드 재구성
 
 ## 소개
@@ -78,11 +72,3 @@ A: 네, 기능을 탐색할 수 있습니다. [무료 체험](https://releases.a
 A: 방문하세요 [Aspose.Slides 포럼](https://forum.aspose.com/c/slides/11) 지원을 받고 지역 사회에 참여합니다.
 ### 질문: Aspose.Slides for .NET에 대한 임시 라이선스를 어떻게 얻을 수 있나요?
 A: 당신은 얻을 수 있습니다 [임시 면허](https://purchase.aspose.com/temporary-license/) 평가 목적으로.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

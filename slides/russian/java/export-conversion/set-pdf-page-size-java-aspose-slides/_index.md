@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как установить размер страницы PDF для презентаций с помощью Aspose.Slides для Java
 ## Введение
 Хотите настроить размер страницы PDF-файла, экспортированного из презентации с помощью Java? Независимо от того, готовите ли вы слайды к печати или делитесь ими в цифровом формате, настройка соответствующего размера страницы имеет решающее значение. Это руководство проведет вас через использование Aspose.Slides для Java для настройки размера страницы при экспорте презентации в PDF. Освоив этот навык, вы обеспечите безупречное соответствие своих презентаций определенным требованиям к форматированию.
@@ -107,11 +102,3 @@ A3: Регулярно обновляйтесь до последней верс
 - [Купить лицензию](https://purchase.aspose.com/buy)
 - [Бесплатная пробная версия и временная лицензия](https://releases.aspose.com/slides/java/)
 Изучите эти ресурсы, чтобы расширить свои знания и возможности с Aspose.Slides для Java. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

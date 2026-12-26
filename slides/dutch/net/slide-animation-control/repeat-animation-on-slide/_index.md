@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint-animaties onder de knie krijgen met Aspose.Slides .NET
 
 ## Invoering
@@ -74,11 +68,3 @@ Ontdek de [documentatie](https://reference.aspose.com/slides/net/) voor uitgebre
 Bezoek [hier](https://purchase.aspose.com/temporary-license/) voor informatie over het verkrijgen van een tijdelijk rijbewijs.
 ### Heeft u hulp nodig of nog vragen?
 Neem deel aan de Aspose.Slides-community op de [ondersteuningsforum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak konwertować obrazy SVG na kształty w programie PowerPoint za pomocą Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -188,11 +183,3 @@ A5: Ogranicz użycie pamięci poprzez selektywne przetwarzanie slajdów i efekty
 - **Bezpłatna wersja próbna**:Rozpocznij bezpłatny okres próbny za pośrednictwem [Strona bezpłatnej wersji próbnej](https://releases.aspose.com/slides/python-net/).
 - **Licencja tymczasowa**:Złóż wniosek o więcej czasu za pośrednictwem [Strona licencji tymczasowej](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie**:Dołącz do dyskusji i uzyskaj pomoc na [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 16
 url: /java/java-powerpoint-shape-media-insertion/add-stretch-offset-image-fill-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Stretch Offset for Image Fill in PowerPoint
 
 ## Introduction
@@ -72,11 +66,3 @@ Aspose.Slides for Java can handle images of various sizes, but it's recommended 
 Yes, you can apply a wide range of effects and transformations to images using Aspose.Slides for Java's extensive API.
 ### Where can I find more resources and support for Aspose.Slides for Java?
 You can visit the [Aspose.Slides for Java documentation](https://reference.aspose.com/slides/java/) for detailed guides and explore the [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) for community support.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

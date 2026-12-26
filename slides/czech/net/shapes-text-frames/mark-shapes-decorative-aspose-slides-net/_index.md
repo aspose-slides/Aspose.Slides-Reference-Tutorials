@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak označit tvary jako dekorativní v PowerPointu pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -154,11 +149,3 @@ Proč nezkusit implementovat toto řešení ve svém dalším prezentačním pro
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Prozkoumejte tyto zdroje, abyste prohloubili své znalosti a zdokonalili své dovednosti s Aspose.Slides pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

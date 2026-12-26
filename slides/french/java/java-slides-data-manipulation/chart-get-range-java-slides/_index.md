@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Graphique Obtenir une plage dans les diapositives Java
-
 
 ## Introduction à la fonction « Obtenir une plage de graphiques » en Java (diapositives)
 
@@ -106,12 +99,3 @@ Oui, vous pouvez personnaliser l'apparence des graphiques, notamment en modifian
 ### Où puis-je trouver plus de ressources et de documentation pour Aspose.Slides pour Java ?
 
 Vous pouvez trouver une documentation complète et des ressources pour Aspose.Slides pour Java sur le site : [Documentation Aspose.Slides pour Java](https://reference.aspose.com/slides/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

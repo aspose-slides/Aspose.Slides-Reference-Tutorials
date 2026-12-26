@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ladda och visa diagramdata med Aspose.Slides .NET: En omfattande guide
 
 ## Introduktion
@@ -149,11 +144,3 @@ Under den här handledningen har du lärt dig hur du laddar och visar diagramdat
 - **Supportforum**: [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Genom att implementera dessa steg och resurser är du på god väg att bemästra hanteringen av diagram i PowerPoint-presentationer med Aspose.Slides för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định dạng dòng trong PowerPoint
 
 ## Giới thiệu
@@ -95,11 +89,3 @@ Có, Aspose.Slides for Java hỗ trợ nhiều hình dạng khác nhau và bạn
 Có, bạn có thể nhận được bản dùng thử miễn phí từ [đây](https://releases.aspose.com/).
 ### Tôi có thể tìm tài liệu chi tiết hơn ở đâu?
 Tài liệu chi tiết có sẵn trên [trang tài liệu](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

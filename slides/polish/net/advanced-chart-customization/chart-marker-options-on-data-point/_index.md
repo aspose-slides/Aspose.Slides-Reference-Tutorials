@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Korzystanie z opcji znacznika wykresu w punkcie danych w Aspose.Slides .NET
-
 
 Podczas pracy z prezentacjami i wizualizacją danych Aspose.Slides for .NET oferuje szeroki zakres zaawansowanych funkcji do tworzenia, dostosowywania i manipulowania wykresami. W tym samouczku przyjrzymy się, jak używać opcji znaczników wykresu w punktach danych, aby ulepszyć prezentacje wykresów. Ten przewodnik krok po kroku przeprowadzi Cię przez proces, zaczynając od wymagań wstępnych i importowania przestrzeni nazw, aż po rozbicie każdego przykładu na wiele kroków.
 
@@ -156,11 +149,3 @@ Możesz zapoznać się z dodatkowymi samouczkami i zasobami w [Dokumentacja Aspo
 
 ### Czy jest dostępna wersja próbna Aspose.Slides dla platformy .NET?
 Tak, możesz wypróbować Aspose.Slides dla .NET, pobierając bezpłatną wersję próbną ze strony [Tutaj](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

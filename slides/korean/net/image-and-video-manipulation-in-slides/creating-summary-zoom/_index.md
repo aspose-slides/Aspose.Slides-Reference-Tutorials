@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - .NET에서 요약 확대/축소 마스터하기
 
 ## 소개
@@ -87,11 +81,3 @@ Aspose.Slides는 최신 .NET 버전과의 호환성을 보장하기 위해 정�
 최신 버전부터는 프레젠테이션에 추가할 수 있는 섹션 수에 엄격한 제한이 없습니다.
 ### Aspose.Slides의 평가판이 있나요?
 예, Aspose.Slides의 기능을 다운로드하면 탐색할 수 있습니다. [무료 체험판](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

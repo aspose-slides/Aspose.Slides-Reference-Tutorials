@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách loại trừ phông chữ mặc định khỏi chuyển đổi HTML bằng Aspose.Slides cho Java
 ## Giới thiệu
 Khi chuyển đổi bản trình bày sang HTML, việc duy trì phông chữ tùy chỉnh của bạn là rất quan trọng do cài đặt phông chữ mặc định. Hướng dẫn này trình bày cách Aspose.Slides for Java có thể giúp bạn loại trừ các mặc định này và đảm bảo kiểu chữ nhất quán trên nhiều nền tảng khác nhau.
@@ -123,11 +118,3 @@ Thử nghiệm với các loại trừ phông chữ khác nhau và xem chúng t�
 - [Dùng thử miễn phí](https://releases.aspose.com/slides/java/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

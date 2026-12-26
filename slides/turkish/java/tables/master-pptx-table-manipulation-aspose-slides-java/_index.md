@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java Kullanarak PowerPoint PPTX Dosyalarında Ana Tablo Düzenlemesi
 Aspose.Slides for Java kullanarak PowerPoint (PPTX) dosyalarında tablo düzenleme konusunda ustalaşarak sunumlarınızın potansiyelini açığa çıkarın. Bu ayrıntılı kılavuz, bir PPTX belgesindeki tabloları oluşturma, erişme ve değiştirme konusunda size yol gösterecektir.
 
@@ -175,11 +170,3 @@ Artık PPTX dosyalarındaki tabloları etkili bir şekilde yönetmek için Aspos
 - **Destek:** https://forum.aspose.com/c/slaytlar/11
 
 Aspose.Slides for Java ile yolculuğunuza bugün başlayın ve projelerinizde sunum dosyalarını işleme şeklinizi değiştirin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

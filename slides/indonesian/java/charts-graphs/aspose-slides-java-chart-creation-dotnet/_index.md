@@ -68,11 +68,6 @@ url: /id/java/charts-graphs/aspose-slides-java-chart-creation-dotnet/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Buat diagram dalam .NET menggunakan Aspose.Slides untuk Java
 
 ## Pendahuluan
@@ -361,17 +356,8 @@ A: Tidak, wrapper .NET Aspose.Slides untuk Java menangani konversi tipe secara o
 **Diuji Dengan:** Aspose.Slides for Java 25.4  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Cara Menyematkan Diagram dalam Presentasi .NET Menggunakan Aspose.Slides untuk Visualisasi Data yang Efektif](/slides/net/charts-graphs/embed-charts-net-presentations-aspose-slides/)
 - [Cara Mengambil Tipe Sumber Data Diagram Menggunakan Aspose.Slides untuk .NET - Diagram & Grafik](/slides/net/charts-graphs/retrieve-chart-data-source-aspose-slides-dotnet/)
 - [Menguasai Pembuatan dan Manipulasi Seri Diagram dengan Aspose.Slides .NET untuk Visualisasi Data yang Efektif](/slides/net/charts-graphs/create-manipulate-chart-series-aspose-slides-net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

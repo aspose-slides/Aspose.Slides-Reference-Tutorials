@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So drehen Sie Text in PowerPoint mit Aspose.Slides für .NET
 
 ## Einführung
@@ -199,11 +194,3 @@ A5: Erkunden Sie die umfassende Dokumentation und die Community-Foren für ausf�
 - **Unterstützung**: [Community-Support-Forum](https://forum.aspose.com/c/slides/11)
 
 Entdecken Sie diese Ressourcen, um Ihr Verständnis zu vertiefen und Ihre Präsentationen mit Aspose.Slides zu verbessern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

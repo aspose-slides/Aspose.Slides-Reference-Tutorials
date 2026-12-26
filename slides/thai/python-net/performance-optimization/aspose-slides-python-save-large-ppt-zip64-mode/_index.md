@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีบันทึกการนำเสนอ PowerPoint ขนาดใหญ่ใน Python โดยใช้โหมด ZIP64 ของ Aspose.Slides
 
 ## การแนะนำ
@@ -160,11 +155,3 @@ class LargePresentationHandler:
 - **สนับสนุน:** เข้าร่วมการสนทนาและขอความช่วยเหลือเกี่ยวกับ [ฟอรั่ม Aspose](https://forum-aspose.com/c/slides/11).
 
 ใช้พลังของ Aspose.Slides ในโครงการ Python ของคุณวันนี้ และเปลี่ยนแปลงวิธีการจัดการการนำเสนอ PowerPoint ของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

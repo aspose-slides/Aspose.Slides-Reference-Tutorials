@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengakses Slide Berdasarkan Indeks di Java: Panduan Lengkap Menggunakan Aspose.Slides
 
 ## Cara Mengakses Slide Berdasarkan Indeks di Java Menggunakan Aspose.Slides
@@ -153,11 +148,3 @@ Jelajahi lebih jauh dengan bereksperimen dengan fitur Aspose.Slides lainnya sepe
 - **Mendukung:** [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Mulailah perjalanan Anda dengan Aspose.Slides untuk Java hari ini dan manfaatkan kekuatan manajemen presentasi terprogram!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

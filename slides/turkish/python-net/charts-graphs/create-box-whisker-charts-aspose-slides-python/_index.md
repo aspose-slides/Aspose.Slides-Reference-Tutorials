@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Kullanarak Python'da Kutu ve Bıyık Grafikleri Oluşturma
 
 ## Python için Aspose.Slides Kullanarak Kutu ve Bıyık Grafiği Nasıl Oluşturulur
@@ -221,11 +216,3 @@ Aspose.Slides'ı Python ile entegre etmek, zengin ve etkileşimli PowerPoint sun
 - **Veri Girişini Kolaylaştırın:** Görselleştirme sırasında hatalardan kaçınmak için grafikleri oluşturmadan önce veri kümelerinizin temiz ve iyi yapılandırılmış olduğundan emin olun.
 - **Grafik Özelleştirmesini Optimize Edin:** Sunumu aşırı öğelerle aşırı yüklemeden grafiklerin okunabilirliğini artırmak için Aspose.Slides'ın özelleştirme seçeneklerini akıllıca kullanın.
 - **Tekrarlayan Görevleri Otomatikleştirin:** Veri biçimlendirme ve grafik oluşturma gibi tekrarlayan görevleri otomatikleştirmek için Python betiklerinden yararlanın, böylece zamandan tasarruf edin ve hataları azaltın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

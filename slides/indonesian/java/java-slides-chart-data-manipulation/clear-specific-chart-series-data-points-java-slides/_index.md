@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hapus Titik Data Seri Bagan Tertentu Data dalam Slide Java
-
 
 ## Pengantar untuk Menghapus Titik Data Seri Bagan Tertentu Data dalam Slide Java
 
@@ -129,11 +122,3 @@ Untuk menambahkan titik data baru ke rangkaian grafik, Anda dapat menggunakan `a
 ### Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Slides untuk Java?
 
 Anda dapat menemukan dokumentasi dan contoh yang lengkap di [Dokumentasi Aspose.Slides untuk Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение создания и настройки диаграмм в Java Slides с помощью Aspose.Slides
 
 Откройте для себя мощь визуализации данных, освоив создание и настройку диаграмм с помощью Aspose.Slides для Java. Это комплексное руководство проведет вас через создание, настройку и сохранение диаграмм в слайдах PowerPoint, чтобы сделать ваши данные интересными и познавательными.
@@ -219,11 +214,3 @@ Aspose.Slides для Java можно использовать в различн�
 
 ## Ресурсы
 - [Документация Aspose.Slides](https://docs.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Het klonen van dia's in PowerPoint PPTX onder de knie krijgen met Aspose.Slides en Python
 
 ## Invoering
@@ -153,11 +148,3 @@ Klaar om de volgende stap te zetten? Probeer deze technieken vandaag nog in uw p
 - **Steun**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Ga op reis met Aspose.Slides voor Python en transformeer de manier waarop u PowerPoint-presentaties maakt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

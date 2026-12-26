@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Makró hiperhivatkozás kattintás beállítása az Aspose.Slides for .NET fájlban
-
 
 A modern szoftverfejlesztés világában a dinamikus és interaktív prezentációk készítése kulcsfontosságú szempont. Az Aspose.Slides for .NET egy hatékony könyvtár, amely lehetővé teszi a prezentációk zökkenőmentes kezelését. Akár üzleti prezentációt, akár oktatási diavetítést készít, a makró hiperhivatkozás-kattintások beállításának lehetősége nagymértékben javíthatja a felhasználói élményt. Ebben a lépésről lépésre bemutatjuk, hogyan állíthat be makró hiperhivatkozás-kattintást az Aspose.Slides for .NET segítségével. 
 
@@ -114,11 +107,3 @@ Igen, testreszabhatja az alakzat megjelenését a tulajdonságainak, például a
 
 ### Hol kaphatok segítséget vagy támogatást az Aspose.Slides for .NET-hez?
 Ha problémákba ütközik, vagy kérdése van, segítséget kérhet az Aspose támogatási fórumán. [itt](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

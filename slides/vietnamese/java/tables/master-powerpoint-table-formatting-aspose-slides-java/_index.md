@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ định dạng bảng PowerPoint với Aspose.Slides Java: Hướng dẫn toàn diện
 
 Tận dụng sức mạnh của Aspose.Slides for Java để trích xuất và áp dụng dễ dàng các định dạng bảng hiệu quả trong bài thuyết trình PowerPoint của bạn. Hướng dẫn này cung cấp hướng dẫn toàn diện về cách truy xuất các thuộc tính định dạng, chẳng hạn như định dạng điền, giúp bài thuyết trình của bạn trở nên bắt mắt và chuyên nghiệp.
@@ -174,11 +169,3 @@ Tối ưu hóa việc phân bổ tài nguyên, sử dụng phương pháp xử l
 - **Tải về**: [Bản phát hành Aspose.Slides cho Java](https://releases.aspose.com/slides/java/)
 - **Mua**: [Mua Aspose.Slides](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí**: [Bắt đầu với bản dùng thử miễn phí](https://downloads.aspose.com/slides/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

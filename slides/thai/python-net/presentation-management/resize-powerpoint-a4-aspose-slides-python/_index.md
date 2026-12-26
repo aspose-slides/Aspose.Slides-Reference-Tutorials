@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ปรับขนาดสไลด์ PowerPoint เป็น A4 โดยใช้ Aspose.Slides ใน Python: คู่มือที่ครอบคลุม
 
 ## การแนะนำ
@@ -192,11 +187,3 @@ with slides.Presentation(input_path) as presentation:
 ## ทรัพยากร
 - **เอกสารประกอบ**:สำรวจคำแนะนำโดยละเอียดได้ที่ [เอกสารประกอบ Aspose](https://reference.aspose.com/slides/python-net/)
 - **ดาวน์โหลด Aspose.Slides**: รับเวอร์ชันล่าสุดได้จาก [เว็บไซต์ของ Aspose](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

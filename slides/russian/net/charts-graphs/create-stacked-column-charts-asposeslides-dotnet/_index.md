@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создать процентную столбчатую диаграмму с накоплением с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -186,11 +181,3 @@ A2: Он поддерживает различные диаграммы, так�
 
 **В3: Как начать работу с Aspose.Slides для .NET?**
 A3: Установите библиотеку с помощью NuGet или .NET CLI, как описано выше. Следуйте нашей документации, чтобы создать свою первую диаграмму.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

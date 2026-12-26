@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Efficiënte dianummering in PowerPoint met Aspose.Slides voor Python
 
 In de huidige, snelle professionele omgeving zijn presentaties essentiële communicatiemiddelen. Effectief beheer van dianummers kan de helderheid en volgorde van de presentatie aanzienlijk verbeteren. Deze tutorial leert je hoe je dianummers instelt en weergeeft met Aspose.Slides voor Python, zodat je PowerPoint-presentaties de gewenste volgorde behouden.
@@ -160,11 +155,3 @@ Klaar om het uit te proberen? Duik in de code, pas hem aan je behoeften aan en o
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Ga op reis met Aspose.Slides voor Python en transformeer de manier waarop u presentaties geeft!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

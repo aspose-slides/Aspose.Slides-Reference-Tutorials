@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java kullanarak bir PowerPoint Sunumuna SVG Görüntüsü Nasıl Eklenir
 
 ## giriiş
@@ -191,11 +186,3 @@ Aspose.Slides ile neler başarabileceğinizi keşfetmeye devam etmek için anima
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for Java ile dinamik ve ilgi çekici sunumlar oluşturma yolculuğunuza bugün başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

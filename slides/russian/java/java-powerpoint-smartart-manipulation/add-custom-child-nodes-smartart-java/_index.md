@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление пользовательских дочерних узлов в SmartArt с помощью Java
 
 ## Введение
@@ -87,11 +81,3 @@ Aspose.Slides для Java разработан для бесперебойной
 Да, вы можете найти подробную документацию и доступ к форумам поддержки сообщества на веб-сайте Aspose.
 ### Существует ли пробная версия Aspose.Slides для Java?
 Да, вы можете загрузить бесплатную пробную версию Aspose.Slides для Java с веб-сайта, чтобы изучить ее функции и возможности перед покупкой. [здесь](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

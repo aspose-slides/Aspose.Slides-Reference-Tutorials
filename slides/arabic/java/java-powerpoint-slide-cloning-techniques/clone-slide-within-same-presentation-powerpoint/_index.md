@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استنساخ الشريحة داخل نفس العرض التقديمي
 
 ## مقدمة
@@ -75,11 +69,3 @@ Aspose.Slides for Java هي واجهة برمجة تطبيقات فعّالة ل
 تتوفر الوثائق الخاصة بـ Aspose.Slides لـ Java على [موقع Aspose](https://reference.aspose.com/slides/java/).
 ### كيف يمكنني شراء Aspose.Slides لـ Java؟
 يمكنك شراء Aspose.Slides لـ Java من خلال زيارة [صفحة الشراء](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

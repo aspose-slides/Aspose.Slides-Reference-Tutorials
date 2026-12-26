@@ -69,11 +69,6 @@ url: /ja/java/charts-graphs/customize-chart-legends-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java で凡例フォントカラーを変更する方法
 
 ## はじめに
@@ -257,11 +252,3 @@ A: チャートは最大 256 個の凡例エントリを持つことができ、
 - [PowerPoint チャートの強化: フォントと軸のカスタマイズ (Aspose.Slides for Java)](/slides/java/charts-graphs/enhance-powerpoint-charts-aspose-slides-java/)
 - [Aspose.Slides for Java: 動的テキストフレームとフォントカスタマイズガイド](/slides/java/shapes-text-frames/aspose-slides-java-dynamic-text-frames-fonts/)
 - [Aspose.Slides for Java を使用した PowerPoint チャートのアニメーション – ステップバイステップガイド](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

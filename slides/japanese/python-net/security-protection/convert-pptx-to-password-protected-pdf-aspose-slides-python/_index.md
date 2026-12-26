@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用して PowerPoint プレゼンテーションをパスワード保護された PDF に変換する方法
 
 今日のデジタル時代において、プレゼンテーションを安全に共有することは極めて重要です。ビジネス提案書や教育資料を配布する際に、許可された人だけがアクセスできるようにする必要があると想像してみてください。そんな時、PowerPointプレゼンテーションをパスワード保護されたPDFに変換することが非常に役立ちます。このチュートリアルでは、Aspose.Slides for Pythonを使用して、この機能をシームレスに実現する方法を説明します。
@@ -99,11 +94,3 @@ def save(presentation, path, format, options):
 # 説明のために、モック メソッドを使用して実際の Aspose.Slides 関数をシミュレートします。
 save(presentation, output_dir + "secure_pptx.pdf\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

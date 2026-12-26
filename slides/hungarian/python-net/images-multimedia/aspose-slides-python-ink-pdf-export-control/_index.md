@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # A PDF exportálások tintakezelésének elsajátítása az Aspose.Slides Pythonhoz segítségével
 
 ## Bevezetés
@@ -156,11 +151,3 @@ Az Aspose.Slides Pythonhoz készült változatának tintakezelésének elsaját�
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/slides/11)
 
 Kísérletezz ezekkel a funkciókkal, és fedezd fel az Aspose.Slides for Python által kínált további lehetőségeket. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

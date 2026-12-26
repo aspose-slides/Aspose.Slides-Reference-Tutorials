@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides के साथ .NET में डायनामिक बबल चार्ट: एक संपूर्ण गाइड
 
 ## परिचय
@@ -150,11 +145,3 @@ using (Presentation pres = new Presentation())
 - **सहयता मंच**: [समुदाय में शामिल हों](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides के साथ गतिशील चार्ट निर्माण में गोता लगाएँ और आज डेटा विज़ुअलाइज़ेशन में नई संभावनाओं को अनलॉक करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление простых линий к слайдам презентации с помощью Aspose.Slides
 
 ## Введение
@@ -75,11 +69,3 @@ A: Изучите документацию [здесь](https://reference.aspose
 А: Посетите [здесь](https://purchase.aspose.com/temporary-license/) для временных лицензий.
 ### В: Возникли проблемы? Где я могу получить поддержку?
 A: Обратитесь за помощью по [Форум Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

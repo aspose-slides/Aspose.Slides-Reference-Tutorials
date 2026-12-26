@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके PowerPoint प्रस्तुतियों में वीडियो एम्बेड कैसे करें
 
 ## परिचय
@@ -184,11 +179,3 @@ A5: पर जाएँ [Aspose दस्तावेज़ीकरण](https:/
 - **सहायता**: चर्चा में शामिल हों या प्रश्न पूछें [एस्पोज फोरम](https://forum.aspose.com/c/slides/11).
 
 आज ही पावरपॉइंट प्रस्तुतियों को स्वचालित और उन्नत बनाने की अपनी यात्रा शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

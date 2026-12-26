@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách nhúng video vào bài thuyết trình PowerPoint bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -184,11 +179,3 @@ A5: Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/slides/net/) đ
 - **Ủng hộ**: Tham gia thảo luận hoặc đặt câu hỏi trên [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11).
 
 Hãy bắt đầu hành trình tự động hóa và nâng cao bài thuyết trình PowerPoint ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

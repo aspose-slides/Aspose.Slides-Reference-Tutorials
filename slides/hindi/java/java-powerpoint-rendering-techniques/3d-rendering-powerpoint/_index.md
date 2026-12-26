@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पावरपॉइंट में 3D रेंडरिंग
 
 ## परिचय
@@ -80,11 +74,3 @@ try {
 जबकि Aspose.Slides उन्नत 3D रेंडरिंग सुविधाएं प्रदान करता है, प्रदर्शन संबंधी निहितार्थों पर विचार करना आवश्यक है, विशेष रूप से जटिल दृश्यों या बड़ी प्रस्तुतियों के साथ काम करते समय।
 ### मैं Aspose.Slides के लिए अतिरिक्त संसाधन और समर्थन कहां पा सकता हूं?
 आप यहां जा सकते हैं [Aspose.Slides फ़ोरम](https://forum.aspose.com/c/slides/11) सहायता, दस्तावेज़ीकरण और सामुदायिक समर्थन के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

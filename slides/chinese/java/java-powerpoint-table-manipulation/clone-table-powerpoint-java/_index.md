@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PowerPoint 中克隆表格
 
 ## 介绍
@@ -127,11 +121,3 @@ Aspose.Slides for Java 是一个功能强大的 API，用于在 Java 应用程�
 是的，您需要许可证才能用于生产用途。您可以申请临时许可证 [这里](https://purchase。aspose.com/temporary-license/).
 ### 我可以在哪里获得 Aspose.Slides 的支持？
 您可以从 Aspose.Slides 获得支持 [支持论坛](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

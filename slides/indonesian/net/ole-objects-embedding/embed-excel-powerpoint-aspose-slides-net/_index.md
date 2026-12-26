@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Sematkan Excel di PowerPoint menggunakan Aspose.Slides untuk .NET: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -177,11 +172,3 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara menyematkan bingkai o
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
 
 Dengan menyelesaikan tutorial ini, Anda sudah berada di jalur yang benar untuk menguasai otomatisasi presentasi menggunakan Aspose.Slides for .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

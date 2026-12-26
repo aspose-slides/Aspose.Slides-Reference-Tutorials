@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Выделение текста в PowerPoint с помощью Java
 
 ## Введение
@@ -70,11 +64,3 @@ Aspose.Slides для Java — это API Java, который позволяет
 Aspose.Slides для Java поддерживает сохранение презентаций в различных форматах, включая PPTX, PPT, PDF и другие.
 ### Совместим ли Aspose.Slides для Java с Java SE Development Kit?
 Да, Aspose.Slides для Java совместим с Java SE Development Kit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

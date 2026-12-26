@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET によるオーディオおよびビデオ抽出の習得
-
 
 ## 導入
 
@@ -143,12 +136,3 @@ Asposeは、無料トライアルや一時ライセンスなど、さまざま�
 
 ### Aspose.Slides for .NET で他にどのようなタスクを実行できますか?
 Aspose.Slides for .NET は、PowerPoint プレゼンテーションの作成、変更、変換など、幅広い機能を提供します。詳細については、以下のドキュメントをご覧ください。 [Aspose.Slides for .NET ドキュメント](https://reference。aspose.com/slides/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

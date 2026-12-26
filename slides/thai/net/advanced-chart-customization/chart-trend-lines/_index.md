@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสำรวจเส้นแนวโน้มของแผนภูมิใน Aspose.Slides สำหรับ .NET
-
 
 ในโลกแห่งการแสดงข้อมูลและการนำเสนอ การรวมแผนภูมิเข้าด้วยกันถือเป็นวิธีที่มีประสิทธิภาพในการถ่ายทอดข้อมูล Aspose.Slides สำหรับ .NET มอบชุดเครื่องมือที่อัดแน่นไปด้วยคุณสมบัติต่างๆ สำหรับการทำงานกับแผนภูมิ รวมถึงความสามารถในการเพิ่มเส้นแนวโน้มลงในแผนภูมิของคุณ ในบทช่วยสอนนี้ เราจะเจาะลึกกระบวนการเพิ่มเส้นแนวโน้มลงในแผนภูมิทีละขั้นตอนโดยใช้ Aspose.Slides สำหรับ .NET 
 
@@ -153,11 +146,3 @@ Aspose.Slides สำหรับ .NET เป็นไลบรารีที่
 
 ### ฉันต้องมีใบอนุญาตชั่วคราวสำหรับ Aspose.Slides สำหรับ .NET หรือไม่?
 คุณสามารถรับใบอนุญาตชั่วคราวสำหรับ Aspose.Slides สำหรับ .NET ได้จาก [ลิงค์นี้](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

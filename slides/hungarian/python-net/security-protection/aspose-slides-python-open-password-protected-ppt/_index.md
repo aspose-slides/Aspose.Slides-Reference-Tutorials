@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jelszóval védett PPT-k feloldása az Aspose.Slides segítségével Pythonban: Lépésről lépésre útmutató
 
 ## Bevezetés
@@ -145,11 +140,3 @@ Fedezd fel az Aspose.Slides további funkcióit a kiterjedt dokumentációjának
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Ez az átfogó útmutató mindent tartalmaz, amire szükséged van az Aspose.Slides Python-alapú hatékony használatához, így a jelszóval védett prezentációk kezelése minden eddiginél könnyebb.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

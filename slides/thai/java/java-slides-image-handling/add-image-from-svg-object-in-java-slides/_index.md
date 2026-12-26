@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มรูปภาพจากวัตถุ SVG ใน Java Slides
-
 
 ## บทนำสู่การเพิ่มรูปภาพจากวัตถุ SVG ใน Java Slides
 
@@ -128,11 +121,3 @@ Aspose.Slides สำหรับ Java สามารถรองรับรู
 ### ฉันสามารถปรับแต่งลักษณะที่ปรากฏของภาพ SVG เช่น สีหรือรูปแบบ หลังจากเพิ่มลงในสไลด์แล้วได้หรือไม่
 
 ใช่ คุณสามารถปรับแต่งรูปลักษณ์ของภาพ SVG ได้โดยใช้ Aspose.Slides สำหรับ API ของ Java ที่ครอบคลุม คุณสามารถเปลี่ยนสี ใช้สไตล์ และปรับแต่งอื่นๆ ตามต้องการ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

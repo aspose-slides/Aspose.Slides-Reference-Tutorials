@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides के साथ पायथन में स्मार्टआर्ट में महारत हासिल करें: गतिशील प्रस्तुतियाँ बनाएँ
 
 ## परिचय
@@ -158,11 +153,3 @@ def save_presentation(presentation):
 - **अस्थायी लाइसेंस**उत्पाद का पूर्ण मूल्यांकन करने के लिए अस्थायी लाइसेंस प्राप्त करें।
 
 **सहयता मंच**यदि आपको कोई समस्या आती है, तो कृपया यहां जाएं: [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11) सहायता के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

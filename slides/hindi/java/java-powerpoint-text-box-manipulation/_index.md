@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा पावरपॉइंट टेक्स्ट बॉक्स मैनिपुलेशन
 
 ## परिचय
@@ -60,11 +54,3 @@ Aspose.Slides का उपयोग करके Java PowerPoint में ट�
 Aspose.Slides for Java का उपयोग करके Java PowerPoint में बुलेट फ़िल फ़ॉर्मेट लागू करना सीखें। बुलेट शैलियों में महारत हासिल करें और अपनी प्रस्तुतियों को बेहतर बनाएँ।
 ### [जावा पावरपॉइंट में टेक्स्ट बॉक्स पैराग्राफ को प्रभावी बनाना](./effect-text-box-paragraph-java-powerpoint/)
 सहज एकीकरण और अनुकूलन के लिए Aspose.Slides का उपयोग करके गतिशील पाठ प्रभावों के साथ जावा में पावरपॉइंट प्रस्तुतियों को बढ़ाने का तरीका जानें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

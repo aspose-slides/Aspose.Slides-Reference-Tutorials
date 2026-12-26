@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aggiungere note personalizzate alle diapositive di PowerPoint utilizzando Aspose.Slides per .NET: una guida completa
 ## Introduzione
 Migliora le tue presentazioni PowerPoint aggiungendo note personalizzate in modo semplice. Che tu sia uno sviluppatore esperto o alle prime armi, questa guida ti aiuterà a incorporare note personalizzate utilizzando Aspose.Slides per .NET.
@@ -124,11 +119,3 @@ Hai imparato come aggiungere note personalizzate alle diapositive di PowerPoint 
 - [Download di prova gratuito](https://releases.aspose.com/slides/net/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

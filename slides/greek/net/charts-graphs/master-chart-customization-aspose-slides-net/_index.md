@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Προσαρμογή κύριου γραφήματος στο Aspose.Slides .NET: Απόκρυψη και βελτίωση στοιχείων γραφήματος
 
 ## Εισαγωγή
@@ -177,11 +172,3 @@ series.Format.Line.DashStyle = LineDashStyle.Solid;
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
 
 Αυτός ο οδηγός σάς παρέχει μια ολοκληρωμένη προσέγγιση για την προσαρμογή γραφημάτων στις παρουσιάσεις σας χρησιμοποιώντας το Aspose.Slides για .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie formatowania linii w programie PowerPoint z Aspose.Slides dla języka Python: kompletny przewodnik
 
 ## Wstęp
@@ -209,11 +204,3 @@ Zastosuj te spostrzeżenia w swoim kolejnym projekcie prezentacji i zwiększ jej
 - **Kup licencję**:Aby uzyskać dostęp do pełnej funkcjonalności, rozważ zakup licencji za pośrednictwem [Zakup Aspose](https://purchase.aspose.com/buy).
 - **Bezpłatna wersja próbna**:Oceń z dostępną licencją tymczasową na [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie**:Uzyskaj dostęp do pomocy i wsparcia społeczności poprzez [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

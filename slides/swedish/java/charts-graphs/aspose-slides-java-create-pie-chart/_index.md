@@ -81,11 +81,6 @@ url: /sv/java/charts-graphs/aspose-slides-java-create-pie-chart/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Lägg till pajdiagram PowerPoint med Aspose.Slides för Java
 
 ## Introduktion
@@ -240,17 +235,8 @@ A: Se den officiella [Aspose.Slides Documentation](https://reference.aspose.com/
 **Testat med:** Aspose.Slides for Java 25.4 (JDK 16 classifier)  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Hur man lägger till diagram i PowerPoint med Aspose.Slides för Java: En steg‑för‑steg‑guide](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Animera diagram i PowerPoint med Aspose.Slides för Java – En steg‑för‑steg‑guide](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
 - [Skapa och validera diagramlayouter i PowerPoint med Aspose.Slides för Java | SEO‑optimerad guide](/slides/java/charts-graphs/create-validate-chart-layouts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

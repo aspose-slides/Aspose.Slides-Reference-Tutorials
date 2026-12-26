@@ -7,14 +7,7 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportera presentation till HTML med CSS-filer
-
 
 I dagens digitala tidsålder är det viktigt att skapa dynamiska och interaktiva presentationer för effektiv kommunikation. Aspose.Slides för .NET ger utvecklare möjlighet att exportera presentationer till HTML med CSS-filer, vilket gör att du kan dela ditt innehåll sömlöst över olika plattformar. I den här steg-för-steg-handledningen guidar vi dig genom processen att använda Aspose.Slides för .NET för att uppnå detta.
 
@@ -81,12 +74,3 @@ Aspose.Slides för .NET är främst för C#, men Aspose erbjuder även versioner
 Med Aspose.Slides för .NET kan du enkelt konvertera dina PowerPoint-presentationer till HTML med CSS-filer, vilket garanterar en sömlös visningsupplevelse för din publik.
 
 Nu kan du skapa fantastiska HTML-presentationer med Aspose.Slides för .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatize o processamento de notas de apresentações do PowerPoint com Aspose.Slides para .NET
 
 ## Introdução
@@ -156,11 +151,3 @@ Tente implementar essas soluções em seus projetos e explore a extensa document
 - **Fórum de Suporte**: [Suporte Aspose](https://forum.aspose.com/c/slides/11)
 
 Seguindo este guia, você poderá integrar perfeitamente a automação do PowerPoint aos seus aplicativos .NET usando o Aspose.Slides. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen und Anpassen von Diagrammen in PowerPoint-Präsentationen mit Aspose.Slides .NET
 
 ## Einführung
@@ -165,11 +160,3 @@ A5: Obwohl es sich um eine umfassende Bibliothek handelt, sollten Sie bei der Ev
 - **Kostenlose Testversion**: [Kostenlose Testversion von Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Temporäre Lizenz**: [Erhalten Sie eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định dạng biểu đồ và hoạt hình
-
 
 ## Giới thiệu
 
@@ -43,11 +36,3 @@ Tìm hiểu cách thêm hoạt ảnh hấp dẫn vào các thành phần danh m�
 Tìm hiểu cách tạo hiệu ứng động cho chuỗi biểu đồ bằng Aspose.Slides cho .NET. Tạo các bài thuyết trình năng động với hình ảnh dữ liệu hấp dẫn.
 ### [Hoạt hình các yếu tố chuỗi trong biểu đồ](./animating-series-elements/)
 Học cách tạo hiệu ứng động cho chuỗi biểu đồ bằng Aspose.Slides cho .NET. Tạo các bài thuyết trình hấp dẫn với hình ảnh động. Hướng dẫn chuyên gia kèm ví dụ về mã.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

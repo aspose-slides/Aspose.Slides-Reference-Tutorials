@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí manipulace s tokeny přerušení pomocí Aspose.Slides v Javě
 
 ## Zavedení
@@ -168,11 +163,3 @@ Prozkoumejte dále experimentováním s různými scénáři přerušení nebo i
 - **Nákup:** [Koupit Aspose.Slides](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze:** [Začínáme s Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Dočasná licence:** [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

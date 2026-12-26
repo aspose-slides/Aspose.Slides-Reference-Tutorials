@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управление анимацией слайдов
-
 
 ## Введение:
 
@@ -44,11 +37,3 @@
 Узнайте, как повторять анимацию на слайде с помощью Aspose.Slides для .NET. Это пошаговое руководство содержит исходный код и четкие инструкции по программному добавлению захватывающих анимаций в презентации PowerPoint.
 ### [Перемотка анимации на слайде](./rewind-animation-on-slide/)
 Узнайте, как перематывать анимации на слайдах PowerPoint с помощью Aspose.Slides для .NET. Следуйте этому пошаговому руководству с полными примерами исходного кода, чтобы динамически улучшать свои презентации.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

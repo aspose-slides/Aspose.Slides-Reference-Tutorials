@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment ajouter une forme de ligne à une diapositive PowerPoint avec Aspose.Slides pour Python
 
 ### Introduction
@@ -149,11 +144,3 @@ Prêt à aller plus loin ? Essayez d'appliquer ces techniques à vos projets !
 - **Forum d'assistance**: https://forum.aspose.com/c/slides/11
 
 En utilisant Aspose.Slides pour Python, vous pouvez automatiser et améliorer efficacement vos présentations PowerPoint. Intégrez ces techniques à votre flux de travail dès aujourd'hui !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

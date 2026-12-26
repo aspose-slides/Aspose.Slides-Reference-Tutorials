@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementace Aspose.Slides pro Javu: Vylepšení prezentací pomocí grafiky SmartArt
 
 ## Zavedení
@@ -223,11 +218,3 @@ A3: Ano, dobře se integruje s desktopovými i webovými aplikacemi. Prozkoumejt
 
 **Q4: Existují alternativy k Aspose.Slides pro vytváření SmartArt v Javě?**
 A4: Ačkoli je Aspose.Slides vysoce doporučován kvůli svým rozsáhlým funkcím a snadnému použití, zvažte prozkoumání dalších knihoven, pokud se objeví specifické potřeby.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

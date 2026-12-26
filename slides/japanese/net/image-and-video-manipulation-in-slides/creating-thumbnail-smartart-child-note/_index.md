@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides で SmartArt 子ノートのサムネイルを作成する
 
 ## 導入
@@ -70,11 +64,3 @@ A: はい、一時ライセンスは以下から取得できます。 [ここ](h
 A: をご覧ください [Aspose.Slides フォーラム](https://forum.aspose.com/c/slides/11) コミュニティと関わり、質問し、解決策を見つけます。
 ### Q: Aspose.Slides for .NET を購入できますか?
 A: もちろんです！購入オプションをご覧ください [ここ](https://purchase.aspose.com/buy) プロジェクトで Aspose.Slides の可能性を最大限に引き出します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

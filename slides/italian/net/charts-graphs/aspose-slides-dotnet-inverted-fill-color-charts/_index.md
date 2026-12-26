@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Inverti il colore di riempimento nei grafici .NET con Aspose.Slides: guida per sviluppatori
 ## Introduzione
 Creare presentazioni visivamente accattivanti richiede spesso l'aggiunta di grafici che comunichino efficacemente le informazioni sui dati. Se state sviluppando presentazioni con Aspose.Slides per .NET, questa guida vi mostrerà come creare un grafico di base e implementare una funzione di riempimento a colori invertiti, un potente strumento per evidenziare i valori negativi nei vostri set di dati. Questo tutorial è pensato per gli sviluppatori che desiderano migliorare le proprie presentazioni sfruttando le solide funzionalità di Aspose.Slides.
@@ -141,11 +136,3 @@ Per ulteriori approfondimenti, si consiglia di integrare i grafici in presentazi
 - **Acquistare**: Acquista le licenze direttamente tramite [Pagina di acquisto Aspose](https://purchase.aspose.com/buy).
 - **Prova gratuita e licenza temporanea**: Testare le funzionalità tramite il [pagina di prova](https://releases.aspose.com/slides/net/) o ottenere una licenza temporanea sul loro [pagina della licenza](https://purchase.aspose.com/temporary-license/).
 - **Supporto**: Per assistenza, visita il [Forum di supporto Aspose](https://forum.aspose.com/c/slides).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

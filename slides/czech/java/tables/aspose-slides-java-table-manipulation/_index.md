@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Manipulace s hlavní tabulkou v prezentacích v Javě pomocí Aspose.Slides pro Javu
 ## Jak vytvářet a manipulovat s tabulkami v prezentacích pomocí Aspose.Slides pro Javu
 V dnešním rychle se měnícím digitálním světě je vytváření dynamických prezentací důležitější než kdy dříve. S Aspose.Slides pro Javu můžete bez problémů vytvářet a manipulovat s tabulkami ve vašich PowerPointových slidech pomocí několika řádků kódu. Tento tutoriál vás provede procesem nastavení Aspose.Slides pro Javu a implementací různých funkcí pro vylepšení vašich prezentací.
@@ -214,11 +209,3 @@ try {
 
 ### Závěr
 Nyní jste se naučili, jak nastavit Aspose.Slides pro Javu, vytvářet a manipulovat s tabulkami v rámci snímku v PowerPointu, upravovat text v buňkách, svisle zarovnávat text a ukládat prezentaci. Zvládnutím těchto dovedností můžete bez námahy vylepšit své prezentace dynamickými tabulkami bohatými na data.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

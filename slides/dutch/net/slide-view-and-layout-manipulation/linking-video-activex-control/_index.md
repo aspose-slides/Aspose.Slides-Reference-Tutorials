@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Video koppelen via een ActiveX-besturingselement in PowerPoint
 
 Een video koppelen via een ActiveX-besturingselement in een presentatie met Aspose.Slides voor .NET
@@ -88,11 +82,3 @@ De grootte van de gekoppelde video kan van invloed zijn op de algehele grootte e
 Door de stappen in deze handleiding te volgen, kunt u eenvoudig een video koppelen via een ActiveX-besturingselement in een presentatie met Aspose.Slides voor .NET. Met deze functie kunt u boeiende en interactieve presentaties maken die multimediacontent naadloos integreren.
 
 Voor meer details en geavanceerde opties kunt u terecht op de [Aspose.Slides voor .NET-documentatie](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

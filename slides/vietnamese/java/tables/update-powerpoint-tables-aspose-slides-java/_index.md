@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tải và cập nhật bảng PowerPoint bằng Aspose.Slides trong Java
 
 ## Giới thiệu
@@ -181,11 +176,3 @@ Sẵn sàng bắt đầu chưa? Hãy triển khai các giải pháp này vào d�
 - **Tải xuống Aspose.Slides**: Nhận phiên bản mới nhất từ [đây](https://releases.aspose.com/slides/java/).
 - **Mua & Cấp phép**: Để biết các tùy chọn mua hàng, hãy truy cập [Mua Aspose](https://purchase.aspose.com/buy)Nhận bản dùng thử miễn phí hoặc giấy phép tạm thời để bắt đầu.
 - **Ủng hộ**: Cần giúp đỡ? Tham gia thảo luận trên [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

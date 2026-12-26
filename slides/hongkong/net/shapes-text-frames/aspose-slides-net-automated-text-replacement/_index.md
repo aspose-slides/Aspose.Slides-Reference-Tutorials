@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 自動取代 PowerPoint 投影片中的文本
 
 ## 介紹
@@ -185,11 +180,3 @@ foreach (ISlide slide in pres.Slides)
 - [社群支援論壇](https://forum.aspose.com/c/slides/11)
 
 利用 Aspose.Slides for .NET 實現自動化的強大功能，改變您今天管理簡報的方式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

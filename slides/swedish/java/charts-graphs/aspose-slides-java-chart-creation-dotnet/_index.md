@@ -67,11 +67,6 @@ url: /sv/java/charts-graphs/aspose-slides-java-chart-creation-dotnet/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa diagram i .NET med Aspose.Slides för Java
 
 ## Introduktion
@@ -362,17 +357,8 @@ A: Nej, Aspose.Slides for Java .NET‑wrappern hanterar typkonvertering automati
 **Testad med:** Aspose.Slides for Java 25.4  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Hur man bäddar in diagram i .NET-presentationer med Aspose.Slides för effektiv datavisualisering](/slides/net/charts-graphs/embed-charts-net-presentations-aspose-slides/)
 - [Hur man hämtar diagrammets datakälltyp med Aspose.Slides för .NET – Diagram & grafer](/slides/net/charts-graphs/retrieve-chart-data-source-aspose-slides-dotnet/)
 - [Behärska skapande och manipulering av diagramserier med Aspose.Slides .NET för effektiv datavisualisering](/slides/net/charts-graphs/create-manipulate-chart-series-aspose-slides-net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

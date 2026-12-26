@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用したプレゼンテーションの作成とスタイル設定のステップバイステップガイド
 
 ## 導入
@@ -228,11 +223,3 @@ Aspose.Slides for Java が特に役立つ実際のシナリオをいくつか紹
 1. **自動レポート生成**動的なデータを含むレポートを自動的に作成して配布します。
 2. **教育ツール**教育目的でカスタム プレゼンテーションを生成するアプリケーションを開発します。
 3. **マーケティングキャンペーン**マーケティング活動をサポートするために視覚的に魅力的なプレゼンテーションをデザインします。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

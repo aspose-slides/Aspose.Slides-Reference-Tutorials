@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint에서 마스터 푸터 표시
 
 ## 소개
@@ -186,11 +181,3 @@ headerFooterManager.SetFooterAndChildFootersVisibility(true); // 가시성 활�
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이러한 리소스를 활용하면 Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션을 더욱 멋지게 만들 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

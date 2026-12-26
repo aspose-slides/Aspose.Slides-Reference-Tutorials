@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 高度なチャートカスタマイズ
-
 
 ## 導入
 
@@ -41,11 +34,3 @@ Aspose.Slides for .NET を使用してデータの視覚化を強化する方法
 Aspose.Slides for .NET を使用してチャートのトレンドラインを作成する方法を学びます。ステップバイステップのガイダンスとコード例で、データの視覚化を強化します。
 ### [グラフのエンティティと書式設定](./chart-entities/)
 Aspose.Slides for .NET を使用して、PowerPoint で動的なグラフを作成し、書式設定する方法を学びます。ソースコード付きのステップバイステップガイドです。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

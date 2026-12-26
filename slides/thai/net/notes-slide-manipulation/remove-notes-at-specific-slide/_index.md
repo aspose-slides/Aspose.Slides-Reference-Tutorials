@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการลบหมายเหตุในสไลด์เฉพาะด้วย Aspose.Slides .NET
-
 
 ในคู่มือทีละขั้นตอนนี้ เราจะแนะนำคุณเกี่ยวกับกระบวนการลบหมายเหตุในสไลด์เฉพาะในงานนำเสนอ PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET Aspose.Slides เป็นไลบรารีที่มีประสิทธิภาพที่ช่วยให้คุณสามารถทำงานกับไฟล์ PowerPoint ได้ด้วยโปรแกรม ไม่ว่าคุณจะเป็นนักพัฒนาหรือผู้ที่ต้องการสร้างงานอัตโนมัติในงานนำเสนอ PowerPoint บทช่วยสอนนี้จะช่วยให้คุณทำได้อย่างง่ายดาย
 
@@ -90,11 +83,3 @@ Aspose.Slides สำหรับ .NET เป็นไลบรารีเชิ
 
 ### มี Aspose.Slides เวอร์ชันทดลองใช้งานสำหรับ .NET หรือไม่
 ใช่ คุณสามารถสำรวจ Aspose.Slides ได้โดยดาวน์โหลดรุ่นทดลองใช้งานฟรีจาก [ที่นี่](https://releases-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

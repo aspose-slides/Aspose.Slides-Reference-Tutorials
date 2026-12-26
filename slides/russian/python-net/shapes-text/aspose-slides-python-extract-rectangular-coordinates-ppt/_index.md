@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как извлечь прямоугольные координаты из текста в PowerPoint с помощью Aspose.Slides для Python
 
 ## Введение
@@ -179,11 +174,3 @@ def get_paragraph_coordinates(shape):
 - **Скачать**: Получите последнюю версию с сайта [Релизы Aspose](https://releases.aspose.com/slides/python-net/).
 - **Покупка и бесплатная пробная версия**: Получите доступ к большему количеству ресурсов через [Покупка Aspose](https://purchase.aspose.com/buy) или начните с бесплатной пробной версии на [Загрузки Aspose](https://releases.aspose.com/slides/python-net/).
 - **Поддерживать**: Присоединяйтесь к сообществу для поддержки [Форум Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

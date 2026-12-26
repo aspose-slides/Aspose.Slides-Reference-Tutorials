@@ -12,11 +12,6 @@ url: /tr/java/charts-graphs/create-map-charts-powerpoint-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint'te Aspose.Slides for Java ile Harita Grafiklerini Nasıl Oluşturulur
 
 ## Giriş
@@ -225,11 +220,3 @@ Aspose.Slides for Java kullanarak PowerPoint'te bir harita grafiği oluşturmak,
 **Author:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

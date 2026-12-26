@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αυτοματοποιήστε την καταμέτρηση διαφανειών PowerPoint σε Python με το Aspose.Slides
 
 ## Πώς να ανοίξετε και να μετρήσετε διαφάνειες σε μια παρουσίαση PowerPoint χρησιμοποιώντας το Aspose.Slides για Python
@@ -146,11 +141,3 @@ print("Count of slides in presentation:", slide_count)
 - **Δωρεάν δοκιμή:** [Δωρεάν δοκιμή Aspose](https://releases.aspose.com/slides/python-net/)
 - **Προσωρινή Άδεια:** [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ υποστήριξης:** [Υποστήριξη Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

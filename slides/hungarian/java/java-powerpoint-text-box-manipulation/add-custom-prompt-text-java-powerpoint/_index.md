@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyéni prompt szöveg hozzáadása Java PowerPointban
 
 ## Bevezetés
@@ -79,11 +73,3 @@ Látogassa meg a [Aspose.Slides Java dokumentációhoz](https://reference.aspose
 Kaphatsz egy [ideiglenes engedély](https://purchase.aspose.com/temporary-license/) az Aspose.Slides összes funkciójának kiértékeléséhez.
 ### Az Aspose.Slides Java-ban támogatja az egyéni animációk hozzáadását a diákhoz?
 Igen, az Aspose.Slides API-kat biztosít a diaanimációk programozott kezeléséhez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

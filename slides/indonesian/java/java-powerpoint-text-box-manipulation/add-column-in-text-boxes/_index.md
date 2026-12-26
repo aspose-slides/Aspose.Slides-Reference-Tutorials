@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Kolom di Kotak Teks dengan Aspose.Slides untuk Java
 
 ## Perkenalan
@@ -90,11 +84,3 @@ Anda bisa mendapatkan lisensi sementara [Di Sini](https://purchase.aspose.com/te
 Tidak, Aspose.Slides tidak memerlukan Microsoft Office untuk diinstal pada mesin.
 ### Di mana saya dapat menemukan dokumentasi lebih lanjut tentang Aspose.Slides untuk Java?
 Dokumentasi terperinci tersedia [Di Sini](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

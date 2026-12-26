@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ bảng động trong PowerPoint bằng Aspose.Slides cho Java: Hướng dẫn từng bước
 
 Trong thế giới dữ liệu ngày nay, khả năng tạo các bài thuyết trình hấp dẫn về mặt hình ảnh có thể cải thiện đáng kể khả năng truyền tải thông điệp của bạn. Cho dù bạn đang trình bày báo cáo bán hàng hay cập nhật dự án, việc sắp xếp thông tin vào các bảng động đảm bảo tính rõ ràng và truyền đạt hiệu quả. Hướng dẫn từng bước này sẽ hướng dẫn bạn sử dụng Aspose.Slides for Java để tạo và định dạng bảng trong các slide PowerPoint một cách dễ dàng.
@@ -222,11 +217,3 @@ Trong hướng dẫn này, bạn đã học cách tạo và định dạng bản
 ## Tài nguyên
 - [Tài liệu Aspose.Slides cho Java](https://reference.aspose.com/slides/java/)
 - [Tải xuống Aspose.Slides cho Java Bản phát hành](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

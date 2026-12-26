@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra formjustering i PowerPoint-presentationer med Aspose.Slides för Java
 Att skapa visuellt tilltalande presentationer är avgörande för effektiv kommunikation. En vanlig utmaning är att justera former exakt för att säkerställa att bilderna ser professionella och organiserade ut. Den här handledningen guidar dig genom att använda Aspose.Slides för Java för att effektivt skapa och justera former i PowerPoint-presentationer.
 
@@ -195,11 +190,3 @@ Genom att bemästra formjustering med Aspose.Slides för Java kan du skapa profe
 - "PowerPoint med formjustering"
 - "Aspose.Slides Java-handledning"
 - "Java-presentationsbibliotek"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

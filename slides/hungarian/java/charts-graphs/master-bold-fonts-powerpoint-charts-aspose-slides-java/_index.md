@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Félkövér betűtípusok elsajátítása PowerPoint-diagramokban az Aspose.Slides Java segítségével: Átfogó útmutató
 
 ## Bevezetés
@@ -129,11 +124,3 @@ Végül mentse el a prezentációt az alkalmazott módosításokkal.
 ```java
 pres.save("YOUR_OUTPUT_DIRECTORY/output.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

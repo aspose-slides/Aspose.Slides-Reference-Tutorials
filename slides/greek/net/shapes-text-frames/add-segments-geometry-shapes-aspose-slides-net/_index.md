@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να προσθέσετε τμήματα σε γεωμετρικά σχήματα στο Aspose.Slides για .NET: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -153,11 +148,3 @@ A5: Επίσκεψη [Σελίδα κυκλοφοριών του Aspose](https:/
 - **Δωρεάν δοκιμή**Ξεκινήστε την εξερεύνηση με μια δωρεάν δοκιμή στο [Σελίδα κυκλοφοριών του Aspose](https://releases.aspose.com/slides/net/).
 - **Προσωρινή Άδεια**: Ζητήστε το [εδώ](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη**Γίνετε μέλος της κοινότητας και ζητήστε βοήθεια στο [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

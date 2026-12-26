@@ -61,11 +61,6 @@ url: /ko/java/animations-transitions/master-aspose-slides-java-slide-creation-an
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java를 사용한 슬라이드 생성 및 애니메이션 마스터하기
 
 ## 소개
@@ -212,12 +207,3 @@ A: 기능이 완전한 트라이얼 버전을 제공하며, 구매한 라이선�
 - [Java용 애니메이션 PowerPoint 만들기 – Aspose.Slides로 PowerPoint 차트 애니메이션](/slides/java/animations-transitions/animate-powerpoint-charts-aspose-slides-java/)
 - [Java용 동적 PowerPoint 만들기 – Aspose.Slides 애니메이션 유형 가이드](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [Aspose.Slides for Java로 PowerPoint 제작 마스터하기: 단계별 가이드](/slides/java/getting-started/create-powerpoint-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

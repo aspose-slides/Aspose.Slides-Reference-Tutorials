@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Výukový program pro přidávání videorámců pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -75,11 +69,3 @@ Rozhodně! Máte plnou kontrolu nad možnostmi přehrávání, jako je režim p�
 Ano, možnosti Aspose.Slides pro .NET si můžete prozkoumat stažením zkušební verze. [zde](https://releases.aspose.com/).
 ### Q5: Kde najdu podporu pro Aspose.Slides pro .NET?
 V případě jakýchkoli dotazů nebo potřeby pomoci navštivte [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

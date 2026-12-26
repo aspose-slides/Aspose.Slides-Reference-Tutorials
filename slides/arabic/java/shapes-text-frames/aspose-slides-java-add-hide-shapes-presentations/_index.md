@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Slides Java: إضافة الأشكال وإخفاؤها في العروض التقديمية
 
 هل ترغب في تحسين عروض PowerPoint التقديمية بإضافة أشكال ديناميكية أو التحكم في ظهورها برمجيًا؟ يرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Slides لـ Java، وهي مكتبة قوية مصممة لإنشاء ملفات PowerPoint ومعالجتها بسهولة. سواء كنت تُؤتمت إنشاء الشرائح أو تُخصص ظهور المحتوى، فإن إتقان هذه المهارات يُبسط سير عملك بشكل كبير.
@@ -189,11 +184,3 @@ for (int i = 0; i < iCount; i++) {
 - **يدعم**: [منتديات أسبوزي](https://forum.aspose.com/c/slides/11)
 
 ابدأ رحلتك لإتقان Aspose.Slides لـ Java اليوم، وقم بتغيير طريقة تعاملك مع محتوى العرض التقديمي!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

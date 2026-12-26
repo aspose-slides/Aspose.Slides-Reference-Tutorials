@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Főfájl-kezelés és alakzatmanipuláció Java-ban az Aspose.Slides segítségével
 
 ## Bevezetés
@@ -212,11 +207,3 @@ Használat `File.exists()` annak ellenőrzéséhez, hogy létezik-e könyvtár, 
 
 **3. kérdés: Mi történik, ha elfelejtem eltávolítani egy Presentation objektumot az Aspose.Slides-ból?**
 A megsemmisítés elfelejtése memóriaszivárgást és nem hatékony erőforrás-felhasználást okozhat, ami befolyásolhatja az alkalmazás teljesítményét.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

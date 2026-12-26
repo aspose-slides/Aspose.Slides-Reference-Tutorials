@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java를 사용하여 PowerPoint에서 차트 축 제목을 회전하는 방법: 단계별 가이드
 ## 소개
 PowerPoint 프레젠테이션에서 차트 축 제목의 방향 때문에 어려움을 겪고 계신가요? 차트 축 제목을 회전하면 프레젠테이션의 가독성과 미적 감각을 크게 향상시킬 수 있습니다. 이 튜토리얼에서는 Aspose.Slides for Java를 사용하여 차트 축 제목의 회전 각도를 설정하는 방법을 살펴보겠습니다. 이를 통해 PowerPoint 차트를 정밀하게 제어할 수 있습니다.
@@ -117,11 +112,3 @@ Java에서 Aspose.Slides를 사용할 때 모범 사례를 따르면 최적의 �
 - [임시 면허 요청](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 이 가이드가 Aspose.Slides for Java를 사용하여 PowerPoint에서 차트 축 제목을 회전하는 기술을 익히는 데 도움이 되기를 바랍니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

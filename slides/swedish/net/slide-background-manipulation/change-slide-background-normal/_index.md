@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man ändrar bakgrunden på en bild i Aspose.Slides .NET
-
 
 presentationsdesignens värld är det viktigt att skapa iögonfallande och engagerande bilder. Aspose.Slides för .NET är ett kraftfullt verktyg som låter dig manipulera PowerPoint-presentationer programmatiskt. I den här steg-för-steg-guiden visar vi dig hur du ändrar bakgrunden på en bild med Aspose.Slides för .NET. Detta kan hjälpa dig att förbättra dina presentationers visuella attraktionskraft och göra dem mer effektfulla. 
 
@@ -107,11 +100,3 @@ Ja, du kan prova Aspose.Slides för .NET med en gratis provperiod. Du kan ladda 
 ### 5. Hur får jag en tillfällig licens för Aspose.Slides för .NET?
 
 Om du behöver en tillfällig licens för ditt projekt kan du få en från [här](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

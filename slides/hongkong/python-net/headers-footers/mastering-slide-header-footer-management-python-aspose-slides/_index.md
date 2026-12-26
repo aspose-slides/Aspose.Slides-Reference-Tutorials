@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 掌握 Python 簡報中的頁首和頁尾管理
 
 ## 介紹
@@ -180,11 +175,3 @@ def set_child_date_time_text():
 ## 常見問題部分（H2）
 1. **如何設定自訂頁尾文字？**
    - 使用 `set_footer_and_child_footers_text` 方法，以您想要的文字作為參數。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

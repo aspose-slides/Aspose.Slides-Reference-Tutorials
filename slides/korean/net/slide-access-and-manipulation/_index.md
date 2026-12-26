@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 슬라이드 접근 및 조작
 
 ## 소개:
@@ -52,11 +46,3 @@ Aspose.Slides for .NET을 사용하여 프레젠테이션 내 슬라이드 위�
 Aspose.Slides for .NET을 사용하여 PowerPoint 슬라이드를 단계별로 지우는 방법을 알아보세요. 이 가이드는 순차적 인덱스를 기준으로 슬라이드를 프로그래밍 방식으로 제거하는 데 도움이 되는 명확한 지침과 완전한 소스 코드를 제공합니다.
 ### [참조를 통해 슬라이드 삭제](./remove-slide-using-reference/)
 Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션에서 슬라이드를 프로그래밍 방식으로 삭제하는 방법을 알아보세요. 이 단계별 가이드를 통해 프레젠테이션 조작을 간소화하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

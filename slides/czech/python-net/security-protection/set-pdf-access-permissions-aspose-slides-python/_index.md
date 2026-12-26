@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak nastavit oprávnění přístupu k PDF pomocí Aspose.Slides v Pythonu
 
 V dnešní digitální době je zabezpečení vašich dokumentů důležitější než kdy dříve. Ať už jste profesionál v podnikání nebo freelancer, zajištění důvěrnosti citlivých informací a zároveň umožnění nezbytného přístupu k nim může být náročné. Tato komplexní příručka vás provede nastavením přístupových oprávnění k dokumentu PDF vytvořenému z prezentace v PowerPointu pomocí Aspose.Slides v Pythonu.
@@ -167,11 +162,3 @@ Jste připraveni implementovat tyto techniky ve svých projektech? Vyzkoušejte 
 - **Stáhnout**: Přístup k nejnovější verzi na adrese [Aspose Releases](https://releases.aspose.com/slides/python-net/).
 - **Nákup a licencování**Prozkoumejte možnosti nákupu nebo si vyžádejte dočasnou licenci na adrese [Nákup Aspose](https://purchase.aspose.com/buy) a [Dočasná licence](https://purchase.aspose.com/temporary-license/), v uvedeném pořadí.
 - **Podpora**Další pomoc získáte na fóru podpory Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

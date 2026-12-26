@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menambahkan Kotak Teks dengan Bayangan Dalam Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -174,11 +169,3 @@ Anda telah mempelajari cara menambahkan kotak teks dengan efek bayangan bagian d
 - **Forum Dukungan**: [Dukungan Aspose Slides](https://forum.aspose.com/c/slides/11)
 
 Dengan mengikuti panduan ini, Anda sudah berada di jalur yang tepat untuk membuat presentasi yang memukau dengan efek visual yang disempurnakan menggunakan Aspose.Slides for .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

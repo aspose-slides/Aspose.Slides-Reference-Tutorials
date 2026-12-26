@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 刪除 PowerPoint 中未使用的母版和版面投影片
 
 ## 介紹
@@ -177,11 +172,3 @@ Aspose.Slides.LowCode.Compress.RemoveUnusedLayoutSlides(pres);
 - **支援論壇：** [加入社區](https://forum.aspose.com/c/slides/11)
 
 準備好優化您的 PowerPoint 簡報了嗎？今天就開始使用 Aspose.Slides for .NET 實作這些解決方案吧！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

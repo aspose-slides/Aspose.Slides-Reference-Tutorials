@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Propojení tvarů pomocí spojnic v PowerPointu
 
 ## Zavedení
@@ -90,11 +84,3 @@ Ano, můžete propojit více tvarů pomocí komplexních konektorů, které posk
 Rozhodně můžete snadno programově přidávat text k tvarům a spojnicím pomocí Aspose.Slides pro Javu.
 ### Existuje nějaké komunitní fórum nebo kanál podpory pro uživatele Aspose.Slides pro Javu?
 Ano, na fóru Aspose.Slides můžete najít užitečné zdroje, klást otázky a komunikovat s ostatními uživateli. [zde](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

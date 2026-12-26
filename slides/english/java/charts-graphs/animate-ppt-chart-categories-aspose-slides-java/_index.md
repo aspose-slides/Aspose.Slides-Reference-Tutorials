@@ -60,11 +60,6 @@ schemas:
       PowerPoint, PowerPoint Online, and most mobile PowerPoint apps.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to animate chart in PowerPoint using Aspose.Slides for Java
 
 ## Introduction
@@ -250,12 +245,3 @@ A: Animations are stored in the PPTX format and are supported by modern desktop 
 - [How to Add Charts to PowerPoint Using Aspose.Slides for Java: A Step‑By‑Step Guide](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [How to Create and Format PowerPoint Charts Using Aspose.Slides for Java: A Comprehensive Guide](/slides/java/charts-graphs/create-format-powerpoint-charts-aspose-slides-java/)
 - [Create Dynamic Powerpoint Java – Aspose.Slides Animation Types Guide](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

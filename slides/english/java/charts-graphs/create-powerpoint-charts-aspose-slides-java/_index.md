@@ -114,10 +114,6 @@ url: /java/charts-graphs/create-powerpoint-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create clustered column chart in PowerPoint with Aspose.Slides for Java
 
 Creating a clustered column chart in a PowerPoint file used to require tedious XML fiddling or a full Office installation. With **Aspose.Slides for Java** you can generate the chart programmatically, adjust its data, and export the visual in seconds. This tutorial walks you through building a presentation, inserting a clustered column chart, and reading the underlying data range so you can validate or log it later. For more background, visit the [Aspose website](https://releases.aspose.com/slides/java/).
@@ -287,17 +283,8 @@ Happy charting with Aspose.Slides for Java!
 **Tested With:** Aspose.Slides for Java 24.12 (latest at time of writing)  
 **Author:** Aspose  
 
-
-
 ## Related tutorials
 
 - [Master PowerPoint Manipulation with Aspose.Slides Java: Comprehensive Guide for Presentation Operations](/slides/java/presentation-operations/aspose-slides-java-manipulate-pptx-presentations/)
 - [Master PowerPoint Slide Automation with Aspose.Slides Java: A Comprehensive Guide for Batch Processing](/slides/java/batch-processing/automate-powerpoint-slides-aspose-slides-java/)
 - [Create Sunburst Charts in Java Using Aspose.Slides: A Comprehensive Guide](/slides/java/charts-graphs/create-sunburst-charts-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

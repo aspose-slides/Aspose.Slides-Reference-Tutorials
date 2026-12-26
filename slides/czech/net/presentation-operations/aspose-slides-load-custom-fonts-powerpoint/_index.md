@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak načíst prezentaci v PowerPointu s vlastním nastavením písma pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -172,11 +167,3 @@ Dodržováním tohoto návodu jste se naučili, jak načítat prezentace v Power
 - **Bezplatná zkušební verze**: [30denní bezplatná zkušební verze](https://releases.aspose.com/slides/net/)
 - **Dočasná licence**: [Žádost zde](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

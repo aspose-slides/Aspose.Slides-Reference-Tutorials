@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين خط بديل في Java PowerPoint
 
 ## مقدمة
@@ -61,11 +55,3 @@ slide.getFontsManager().setFontFallBackRules(new IFontFallBackRule[]{firstRule, 
 نعم، يمكن الحصول على تراخيص مؤقتة لمنتجات Aspose من [هنا](https://purchase.aspose.com/temporary-license/).
 ### أين يمكنني العثور على الدعم لـ Aspose.Slides لـ Java؟
 للحصول على الدعم المتعلق بـ Aspose.Slides لـ Java، تفضل بزيارة [منتدى Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách xóa một slide trong .NET bằng Aspose.Slides: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -155,11 +150,3 @@ Bạn đã sẵn sàng tự động chỉnh sửa slide chưa? Hãy thử và xe
 - [Phiên bản dùng thử miễn phí](https://releases.aspose.com/slides/net/)
 - [Thông tin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

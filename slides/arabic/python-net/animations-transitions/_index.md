@@ -5,11 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس الرسوم المتحركة والانتقالات في PowerPoint لـ Aspose.Slides Python
 
 تعلم إنشاء عروض تقديمية ديناميكية مع دروسنا التعليمية للرسوم المتحركة Aspose.Slides لمطوري بايثون. ترشدك هذه الأدلة المفصلة خلال إضافة انتقالات الشرائح، وتنفيذ رسوم متحركة للعناصر، وضبط التوقيت والتأثيرات، وإنشاء تسلسلات تفاعلية برمجيًا. يتضمن كل درس أمثلة عملية على أكواد بايثون توضح كيفية إنشاء عروض تقديمية جذابة بتأثيرات رسوم متحركة احترافية تُحسّن عرض المحتوى وتفاعل الجمهور.
@@ -92,11 +87,3 @@
 - [تنزيل Aspose.Slides لـ Python-net](https://releases.aspose.com/slides/python-net/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

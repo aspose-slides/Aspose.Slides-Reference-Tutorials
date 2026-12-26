@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Prezentációk készítésének elsajátítása Aspose.Slides Java segítségével: alakzatok hozzáadása és könyvtárak kezelése
 
 Üdvözlünk az Aspose.Slides Java-ban való használatáról szóló átfogó útmutatónkban! Ha gondot okoz a prezentációk programozott létrehozása vagy a könyvtárak hatékony kezelése, ez az oktatóanyag megmutatja, hogyan adhatsz hozzá alakzatokat, például kihagyásokat, a diákhoz, miközben biztosítod a könyvtárak zökkenőmentes kezelését. Az útmutató végére elsajátítod az Aspose.Slides Java használatát a prezentációkészítési munkafolyamat fejlesztése érdekében.
@@ -214,11 +209,3 @@ Az Aspose.Slides Java használatának optimalizálása kulcsfontosságú:
 Ebben az oktatóanyagban elsajátítottad, hogyan hozhatsz létre könyvtárakat, ha azok nem léteznek, és hogyan adhatsz hozzá ellipszis alakzatokat a prezentációd diáihoz az Aspose.Slides for Java segítségével. Ezek a készségek jelentősen javíthatják a prezentációk automatizálásának és kezelésének módját. 
 
 Következő lépések? Próbálja meg integrálni ezeket a funkciókat egy nagyobb projektbe, vagy fedezze fel az Aspose.Slides for Java fejlettebb képességeit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

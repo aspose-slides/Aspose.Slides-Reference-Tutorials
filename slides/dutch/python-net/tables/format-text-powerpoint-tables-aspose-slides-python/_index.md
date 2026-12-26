@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tekstopmaak implementeren in een PowerPoint-tabelrij met Aspose.Slides Python
 
 ## Invoering
@@ -180,11 +175,3 @@ Deze tutorial biedt een stapsgewijze handleiding voor het opmaken van tekst in P
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Haal het maximale uit deze hulpmiddelen en begin met het eenvoudig maken van verbluffende presentaties!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

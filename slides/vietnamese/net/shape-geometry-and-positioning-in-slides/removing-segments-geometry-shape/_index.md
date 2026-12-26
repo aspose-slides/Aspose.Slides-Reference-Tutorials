@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa các phân đoạn hình dạng - Hướng dẫn Aspose.Slides .NET
 
 ## Giới thiệu
@@ -76,11 +70,3 @@ Triển khai xử lý lỗi phù hợp bằng cách sử dụng khối try-catch
 Không, các thay đổi không thể đảo ngược sau khi lưu. Hãy cân nhắc lưu bản sao lưu trước khi sửa đổi.
 ### Tôi có thể tìm kiếm sự hỗ trợ hoặc trợ giúp thêm ở đâu?
 Ghé thăm [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11) để cộng đồng hỗ trợ và thảo luận.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

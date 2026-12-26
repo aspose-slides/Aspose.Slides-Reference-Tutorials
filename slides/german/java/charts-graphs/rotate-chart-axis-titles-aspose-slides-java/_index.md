@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So drehen Sie Diagrammachsentitel in PowerPoint mit Aspose.Slides für Java: Eine Schritt-für-Schritt-Anleitung
 ## Einführung
 Haben Sie Probleme mit der Ausrichtung der Achsentitel in Ihren PowerPoint-Präsentationen? Das Drehen von Achsentiteln kann die Lesbarkeit und Ästhetik Ihrer Präsentation deutlich verbessern. In diesem Tutorial erfahren Sie, wie Sie den Drehwinkel für Achsentitel mit Aspose.Slides für Java festlegen und so präzise Kontrolle über Ihre PowerPoint-Diagramme erlangen.
@@ -117,11 +112,3 @@ In diesem Tutorial haben wir das Drehen von Diagrammachsentiteln mit Aspose.Slid
 - [Antrag auf eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 Wir hoffen, dass diese Anleitung Ihnen hilft, die Kunst des Drehens von Diagrammachsentiteln in PowerPoint mit Aspose.Slides für Java zu meistern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

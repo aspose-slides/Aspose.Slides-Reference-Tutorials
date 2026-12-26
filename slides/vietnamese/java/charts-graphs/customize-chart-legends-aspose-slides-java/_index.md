@@ -71,11 +71,6 @@ url: /vi/java/charts-graphs/customize-chart-legends-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thay đổi màu phông chữ chú giải trong Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -260,12 +255,3 @@ A: Một biểu đồ có thể có tối đa 256 mục chú giải, giới hạ
 - [Nâng cao biểu đồ PowerPoint: Tùy chỉnh phông chữ & trục với Aspose.Slides cho Java](/slides/java/charts-graphs/enhance-powerpoint-charts-aspose-slides-java/)
 - [Aspose.Slides cho Java: Hướng dẫn khung văn bản động & tùy chỉnh phông chữ](/slides/java/shapes-text-frames/aspose-slides-java-dynamic-text-frames-fonts/)
 - [Hoạt hình biểu đồ PowerPoint bằng Aspose.Slides cho Java – Hướng dẫn từng bước](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

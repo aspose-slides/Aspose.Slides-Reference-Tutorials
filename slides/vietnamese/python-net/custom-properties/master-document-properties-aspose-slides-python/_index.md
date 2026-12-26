@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Quản lý Thuộc tính Tài liệu với Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -161,11 +156,3 @@ A5: Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11) để
 - **Giấy phép tạm thời:** [Nhận giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Hãy bắt đầu hành trình làm chủ Aspose.Slides cho Python ngay hôm nay và cách mạng hóa cách bạn xử lý các bài thuyết trình trên PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

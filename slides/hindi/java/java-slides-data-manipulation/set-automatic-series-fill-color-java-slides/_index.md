@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में स्वचालित श्रृंखला भरण रंग सेट करें
-
 
 ## जावा स्लाइड्स में स्वचालित श्रृंखला भरण रंग सेट करने का परिचय
 
@@ -134,11 +127,3 @@ finally
 ### मैं अधिक संसाधन और दस्तावेज कहां पा सकता हूं?
 
 आप Aspose.Slides for Java के लिए विस्तृत दस्तावेज़ यहां से प्राप्त कर सकते हैं [यहाँ](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

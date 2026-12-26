@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man lägger till hyperlänkar till former i PowerPoint med hjälp av Aspose.Slides för Java
 
 ## Introduktion
@@ -205,11 +200,3 @@ Du har lärt dig hur du lägger till hyperlänkar till former i PowerPoint med h
 - [Supportforum](https://forum.aspose.com/c/slides/11)
 
 Vi hoppas att den här handledningen har varit till hjälp. Lycka till med kodningen och presentationen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

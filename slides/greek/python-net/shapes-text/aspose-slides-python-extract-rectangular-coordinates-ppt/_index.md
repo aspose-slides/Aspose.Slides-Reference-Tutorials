@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εξαγάγετε ορθογώνιες συντεταγμένες από κείμενο στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Python
 
 ## Εισαγωγή
@@ -179,11 +174,3 @@ def get_paragraph_coordinates(shape):
 - **Λήψη**: Αποκτήστε την τελευταία έκδοση από [Aspose Κυκλοφορίες](https://releases.aspose.com/slides/python-net/).
 - **Αγορά & Δωρεάν Δοκιμή**: Πρόσβαση σε περισσότερους πόρους μέσω [Αγορά Aspose](https://purchase.aspose.com/buy) ή ξεκινήστε με μια δωρεάν δοκιμή στο [Λήψεις Aspose](https://releases.aspose.com/slides/python-net/).
 - **Υποστήριξη**Γίνετε μέλος της κοινότητας για υποστήριξη στο [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

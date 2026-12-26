@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides를 사용하여 PowerPoint PPTX 파일의 마스터 테이블 조작
 Aspose.Slides for Java를 사용하여 PowerPoint(PPTX) 파일의 표를 완벽하게 조작하여 프레젠테이션의 잠재력을 최대한 발휘해 보세요. 이 상세 가이드는 PPTX 문서 내에서 표를 만들고, 접근하고, 수정하는 방법을 안내합니다.
 
@@ -175,11 +170,3 @@ if (shp instanceof ITable) {
 - **지원하다:** https://forum.aspose.com/c/slides/11
 
 지금 당장 Aspose.Slides for Java로 여정을 시작하고 프로젝트에서 프레젠테이션 파일을 처리하는 방식을 혁신해보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

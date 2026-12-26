@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργήστε εκπληκτικά δυναμικά γραφήματα φυσαλίδων στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Python
 
 ## Εισαγωγή
@@ -171,11 +166,3 @@ pres.save('dynamic_bubble_chart_scaling_out.pptx', slides.export.SaveFormat.PPTX
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
 
 Με αυτόν τον οδηγό, είστε πλέον εξοπλισμένοι για να δημιουργήσετε ελκυστικά δυναμικά γραφήματα φυσαλίδων που βελτιώνουν τις παρουσιάσεις δεδομένων σας. Καλή δημιουργία γραφημάτων!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

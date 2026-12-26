@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobierz wszystkie slajdy z prezentacji
-
 
 ## Wprowadzenie do Aspose.Slides dla .NET
 
@@ -147,11 +140,3 @@ Oczywiście. Możesz dodawać tekst, obrazy, kształty, wykresy i więcej do swo
 ### Gdzie mogę znaleźć więcej informacji na temat Aspose.Slides dla .NET?
 
 Aby uzyskać bardziej szczegółowe informacje, odniesienia do interfejsu API i przykłady kodu, odwiedź stronę [Dokumentacja Aspose.Slides dla .NET](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

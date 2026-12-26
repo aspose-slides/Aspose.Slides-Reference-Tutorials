@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργία και αποθήκευση PowerPoint με το Aspose.Slides σε Python
 
 ## Mastering Aspose.Slides για Python: Δημιουργία και αποθήκευση παρουσιάσεων PowerPoint απευθείας σε μια ροή
@@ -162,11 +157,3 @@ demo_ppt_stream = save_to_stream(demo_presentation)
 - **Λήψη**: [Λήψη του Aspose.Slides για Python](https://releases.aspose.com/slides/python-net/)
 - **Αγορά & Δωρεάν Δοκιμή**: [Αποκτήστε την Άδειά σας](https://purchase.aspose.com/buy) και ξεκινήστε με ένα [δωρεάν δοκιμή](https://releases.aspose.com/slides/python-net/).
 - **Υποστήριξη**Για περαιτέρω βοήθεια, εγγραφείτε στο [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

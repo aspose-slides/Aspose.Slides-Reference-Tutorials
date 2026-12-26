@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sorozatok animálása Java diákban
-
 
 ## Bevezetés a sorozatok animálásába Aspose.Slides Java-ban
 
@@ -133,11 +126,3 @@ A 3. lépésben található ciklust kiterjesztheted, hogy animációkat adj hozz
 ### Hogyan tudom testreszabni az animáció időtartamát és késleltetését?
 
 Az animáció időtartamát és késleltetését az animációs effektusok tulajdonságainak beállításával testreszabhatja. Az elérhető testreszabási beállításokkal kapcsolatos részletekért tekintse meg az Aspose.Slides for Java dokumentációját.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

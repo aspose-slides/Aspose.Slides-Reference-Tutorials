@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java を使用した PowerPoint でのコメント管理の習得
 
 **Aspose.Slides Java を使用して PowerPoint プレゼンテーションに親コメントを効率的に追加および削除する**
@@ -191,11 +186,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/remove_comment.pptx", SaveFormat.Pptx);
    - 訪問 [Asposeフォーラム](https://forum.aspose.com/c/slides/11) コミュニティ サポートについては、またはカスタマー サービスに連絡してさらにサポートを受けてください。
 
 ## リソース
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

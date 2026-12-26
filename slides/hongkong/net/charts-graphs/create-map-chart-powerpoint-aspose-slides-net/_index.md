@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides .NET 在 PowerPoint 中建立互動式地圖圖表
 
 ## 介紹
@@ -158,11 +153,3 @@ using (Presentation presentation = new Presentation())
 - **支援**：https://forum.aspose.com/c/slides/11
 
 立即開始使用 Aspose.Slides for .NET 建立動態且資訊豐富的地圖圖表！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

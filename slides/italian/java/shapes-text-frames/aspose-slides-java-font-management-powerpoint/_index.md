@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la gestione dei font in PowerPoint con Aspose.Slides Java
 
 ## Introduzione
@@ -181,11 +176,3 @@ A5: Sì, chiedi aiuto al [Forum di Aspose](https://forum.aspose.com/c/slides/11)
 - **Supporto:** [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Intraprendi oggi stesso il tuo viaggio per creare presentazioni PowerPoint dinamiche e visivamente accattivanti utilizzando Aspose.Slides Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Het maken en aanpassen van grafieken in PowerPoint onder de knie krijgen met Aspose.Slides voor Python
 
 ## Invoering
@@ -207,11 +202,3 @@ Door deze tutorial te volgen, heb je nu een solide basis voor het maken en aanpa
 - "PowerPoint-diagram aanpassen"
 - "Maak diagrammen in PowerPoint met Python"
 - Verbetering van de Python-presentatie
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

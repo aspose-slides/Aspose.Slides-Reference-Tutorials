@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint에 Excel 포함: OLE 개체 프레임에 대한 완벽한 가이드
 
 ## 소개
@@ -22,7 +17,6 @@ Excel 스프레드시트와 같은 복잡한 문서를 PowerPoint 프레젠테�
 - 기본 아이콘 이미지를 사용자 정의 아이콘 이미지로 대체하는 기술입니다.
 - 명확성과 표현 품질을 개선하기 위해 OLE 개체 아이콘에 캡션을 설정하는 방법입니다.
   
-
 코드를 살펴보기 전에, 시작하는 데 필요한 사항을 간략히 살펴보겠습니다.
 
 ## 필수 조건
@@ -211,11 +205,3 @@ OLE 개체 프레임을 통합하면 다양한 시나리오에 도움이 될 수
    - 내장된 문서와 상호 작용할 수는 있지만, 편집하려면 원본 파일 형식을 열어야 합니다.
 5. **라이선스 없이 Aspose.Slides for .NET을 사용할 수 있나요?**
    - 제한적으로 시도해 볼 수 있습니다. 라이선스를 구매하면 워터마크가 제거되고 모든 기능을 사용할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

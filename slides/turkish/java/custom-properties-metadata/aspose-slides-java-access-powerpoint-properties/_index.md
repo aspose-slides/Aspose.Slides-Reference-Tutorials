@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java Kullanarak PowerPoint Özelliklerine Nasıl Erişilir
 
 ## giriiş
@@ -174,11 +169,3 @@ Daha ileri götürmeye hazır mısınız? Çözümü bir sonraki projenizde uygu
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Sunum yönetimi ihtiyaçlarınız için Aspose.Slides Java'nın gücünü bugünden kucaklayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

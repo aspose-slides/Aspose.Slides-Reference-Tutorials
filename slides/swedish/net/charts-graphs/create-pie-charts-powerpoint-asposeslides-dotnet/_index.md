@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar och anpassar cirkeldiagram i PowerPoint med hjälp av Aspose.Slides för .NET
 
 ## Introduktion
@@ -192,11 +187,3 @@ Du har nu bemästrat grunderna i att skapa och konfigurera cirkeldiagram i Power
    - Använda `IsColorVaried` på `ParentSeriesGroup` för att möjliggöra varierade segmentfärger.
 3. **Vad händer om min presentation är långsam när jag hanterar många diagram?**
    - Optimera genom att minska datakomplexiteten och återanvända diagramobjekt där det är möjligt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

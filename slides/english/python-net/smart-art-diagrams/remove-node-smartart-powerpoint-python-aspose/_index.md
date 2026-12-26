@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Remove a Node from SmartArt in PowerPoint Using Python and Aspose.Slides
 
 In today's fast-paced digital world, creating effective presentations is essential for clear communication. Maintaining these presentations can be challenging, especially when precise adjustments like removing specific nodes from SmartArt graphics are required. This tutorial guides you through using Aspose.Slides for Python to remove a particular child node from a SmartArt object within your PowerPoint slides.
@@ -143,11 +138,3 @@ For further information:
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 With this comprehensive guide, you're well-equipped to streamline your PowerPoint presentations using Aspose.Slides for Python. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

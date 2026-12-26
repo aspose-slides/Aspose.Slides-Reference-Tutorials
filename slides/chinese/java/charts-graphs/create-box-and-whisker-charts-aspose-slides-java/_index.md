@@ -66,10 +66,6 @@ url: /zh/java/charts-graphs/create-box-and-whisker-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Slides for PowerPoint 在 Java 中创建箱线图
 
 在本指南中，您将 **使用 Aspose.Slides 创建 Java 箱线图**，并将图表直接嵌入 PowerPoint 幻灯片。以编程方式生成箱线图可让您在不离开 Java 代码的情况下，将原始统计数据转化为清晰的可视化洞察。如果您需要自动化 PowerPoint 报告，Aspose.Slides for Java 提供了可靠的高性能 API。
@@ -305,11 +301,3 @@ Aspose.Slides 能处理 **500+ 幻灯片** 和 **100 000+ 数据点** 的图�
 - [如何使用 Aspose.Slides for Java 将图表添加到 PowerPoint：分步指南](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Java 使用 Aspose.Slides 创建 PowerPoint 图表](/slides/java/charts-graphs/aspose-slides-java-chart-manipulation/)
 - [使用 Aspose.Slides for Java 为 PowerPoint 图表添加动画 – 分步指南](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

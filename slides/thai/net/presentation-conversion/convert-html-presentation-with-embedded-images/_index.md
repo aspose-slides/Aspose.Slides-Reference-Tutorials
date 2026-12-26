@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงการนำเสนอ HTML ด้วยรูปภาพที่ฝังไว้
-
 
 ในโลกดิจิทัลทุกวันนี้ ความจำเป็นในการแปลงไฟล์นำเสนอ PowerPoint เป็น HTML กลายเป็นเรื่องสำคัญมากขึ้นเรื่อยๆ ไม่ว่าจะเป็นการแบ่งปันเนื้อหาออนไลน์หรือการสร้างงานนำเสนอบนเว็บ ความสามารถในการแปลงไฟล์ PowerPoint เป็น HTML ถือเป็นทรัพยากรที่มีค่า Aspose.Slides สำหรับ .NET เป็นไลบรารีที่มีประสิทธิภาพที่ช่วยให้คุณสามารถแปลงไฟล์เหล่านี้ได้อย่างราบรื่น ในคู่มือทีละขั้นตอนนี้ เราจะแนะนำคุณเกี่ยวกับกระบวนการแปลงไฟล์นำเสนอ HTML ที่มีรูปภาพฝังอยู่โดยใช้ Aspose.Slides สำหรับ .NET
 
@@ -123,11 +116,3 @@ Aspose.Slides สำหรับ .NET รองรับการแปลงง
 
 ### ฉันสามารถแปลงงานนำเสนอ PowerPoint เป็นรูปแบบอื่นใดอีกบ้างโดยใช้ Aspose.Slides สำหรับ .NET
 Aspose.Slides สำหรับ .NET รองรับการแปลงเป็นรูปแบบต่างๆ รวมถึง PDF รูปภาพ และอื่นๆ อีกมากมาย ตรวจสอบเอกสารเพื่อดูรายการรูปแบบที่รองรับอย่างครบถ้วน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # プレゼンテーションをMarkdown形式に変換する
-
 
 今日のデジタル時代において、プレゼンテーションを様々な形式に変換する必要性はますます高まっています。学生、ビジネスプロフェッショナル、コンテンツクリエイターなど、誰にとっても、PowerPointプレゼンテーションをMarkdown形式に変換するスキルは貴重なものとなるでしょう。Markdownは軽量マークアップ言語で、テキスト文書やWebコンテンツの書式設定に広く使用されています。このステップバイステップのチュートリアルでは、Aspose.Slides for .NETを使用してプレゼンテーションをMarkdown形式に変換する手順を解説します。
 
@@ -106,12 +99,3 @@ Aspose.Slides for .NETは無料試用版を提供していますが、完全な�
 ### Q5: Aspose.Slides for .NET の一時ライセンスにはどこでアクセスできますか?
 
 Aspose.Slides for .NETの一時ライセンスは以下から取得できます。 [https://purchase.aspose.com/temporary-license/](https://purchase。aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Truy cập SmartArt trong PowerPoint bằng Java
 
 ## Giới thiệu
@@ -92,11 +86,3 @@ Bạn có thể yêu cầu một [giấy phép tạm thời](https://purchase.as
 Aspose.Slides hỗ trợ mọi loại bố cục SmartArt có trong PowerPoint, bao gồm biểu đồ tổ chức, danh sách, chu kỳ, v.v.
 ### Tôi có thể nhận hỗ trợ cho Aspose.Slides for Java ở đâu?
 Để được hỗ trợ, hãy truy cập [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11), nơi bạn có thể đặt câu hỏi và nhận trợ giúp từ cộng đồng và các nhà phát triển Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

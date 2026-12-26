@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creare una cornice di zoom in PowerPoint
 
 ## Introduzione
@@ -121,11 +115,3 @@ Sì, Aspose.Slides consente di personalizzare varie proprietà di Zoom Frames, c
 Assolutamente! Puoi aggiungere immagini personalizzate a Zoom Frames leggendo i file immagine e aggiungendoli alla presentazione.
 ### Dove posso trovare altri esempi e documentazione?
 Puoi trovare documentazione completa ed esempi su [Pagina di documentazione di Aspose.Slides per Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

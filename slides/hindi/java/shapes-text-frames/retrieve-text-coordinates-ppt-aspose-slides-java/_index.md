@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.Slides का उपयोग करके PowerPoint स्लाइड में टेक्स्ट भाग निर्देशांक प्राप्त करें
 
 ## परिचय
@@ -146,11 +141,3 @@ Aspose.Slides for Java के साथ टेक्स्ट भाग नि�
 - **डाउनलोड करना:** लाइब्रेरी यहाँ से प्राप्त करें [Aspose.Slides रिलीज़](https://releases.aspose.com/slides/java/)
 - **खरीद और लाइसेंसिंग:** खरीद और लाइसेंसिंग के बारे में अधिक जानकारी के लिए यहां जाएं [Aspose खरीद](https://purchase.aspose.com/buy)
 - **मुफ्त परीक्षण:** निःशुल्क परीक्षण शुरू करें [Aspose अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

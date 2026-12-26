@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 프레젠테이션 슬라이드를 GIF 형식으로 변환
-
 
 ## .NET용 Aspose.Slides 소개
 
@@ -141,11 +134,3 @@ NuGet 패키지 관리자를 사용하여 .NET용 Aspose.Slides를 설치할 수
 ### 더 많은 코드 예제와 문서는 어디에서 볼 수 있나요?
 
 .NET용 Aspose.Slides 사용에 대한 더 많은 코드 예제와 자세한 설명서는 다음에서 찾을 수 있습니다. [선적 서류 비치](https://reference.aspose.com).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

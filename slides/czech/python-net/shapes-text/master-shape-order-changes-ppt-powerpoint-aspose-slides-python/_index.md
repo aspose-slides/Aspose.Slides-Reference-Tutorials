@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí změn pořadí tvarů v PowerPointu s Aspose.Slides pro Python
 
 ## Zavedení
@@ -175,11 +170,3 @@ A5: Použijte API k propojení funkcí Aspose.Slides s vaší stávající softw
 - [Bezplatná zkušební verze](https://releases.aspose.com/slides/python-net/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

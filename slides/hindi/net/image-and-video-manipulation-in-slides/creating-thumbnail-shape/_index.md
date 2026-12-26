@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint आकार थंबनेल बनाएँ - Aspose.Slides .NET
 
 ## परिचय
@@ -65,11 +59,3 @@ A: Aspose.Slides विभिन्न फ़ाइल स्वरूपों 
 उत्तर: Aspose.Slides विभिन्न आकृतियों के लिए थंबनेल बनाने की सुविधा प्रदान करता है, जिसमें टेक्स्ट बॉक्स, चित्र आदि शामिल हैं।
 ### प्रश्न: क्या मैं उत्पन्न थंबनेल का आकार और रिज़ॉल्यूशन अनुकूलित कर सकता हूँ?
 उत्तर: हां, आप कॉल करते समय पैरामीटर समायोजित कर सकते हैं `GetThumbnail` आकार और रिज़ोल्यूशन को नियंत्रित करने की विधि।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

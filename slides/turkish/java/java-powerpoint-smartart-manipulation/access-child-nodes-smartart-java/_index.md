@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak SmartArt'taki Alt Düğümlere Erişim
 
 ## giriiş
@@ -89,11 +83,3 @@ Geçici lisansı şuradan alabilirsiniz: [Burada](https://purchase.aspose.com/te
 Belgeler mevcuttur [Burada](https://reference.aspose.com/slides/java/).
 ### Aspose.Slides for Java ile geliştirme yapmak için en iyi IDE hangisidir?
 IntelliJ IDEA ve Eclipse, Java için Aspose.Slides ile iyi çalışan popüler IDE'lerdir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

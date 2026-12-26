@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 프레젠테이션 내 지정된 섹션에 슬라이드 복제
-
 
 동적 프레젠테이션 분야에서 Aspose.Slides for .NET은 개발자에게 신뢰할 수 있는 도구입니다. 매력적인 슬라이드쇼를 제작하든 슬라이드 조작을 자동화하든, Aspose.Slides for .NET은 프레젠테이션 프로젝트를 간소화하는 강력한 플랫폼을 제공합니다. 이 튜토리얼에서는 프레젠테이션의 지정된 섹션 내에서 슬라이드를 복제하는 과정을 자세히 살펴보겠습니다. 이 단계별 가이드는 필수 구성 요소를 이해하고, 네임스페이스를 가져오고, 프로세스를 완벽하게 익히는 데 도움이 될 것입니다.
 
@@ -117,11 +110,3 @@ Aspose.Slides for .NET을 사용하면 개발자가 프레젠테이션을 손쉽
 ### 5. Aspose.Slides for .NET에 대한 도움과 지원은 어디에서 받을 수 있나요?
 
 질문이나 문제가 있으면 다음을 방문하세요. [.NET 지원 포럼용 Aspose.Slides](https://forum.aspose.com/)해당 커뮤니티와 전문가가 귀하의 질문에 답변해 드릴 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

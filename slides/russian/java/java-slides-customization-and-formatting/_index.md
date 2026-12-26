@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка и форматирование слайдов Java
-
 
 В этой статье мы погрузимся в мир настройки и форматирования слайдов Java с помощью Aspose.Slides для Java. Независимо от того, являетесь ли вы опытным разработчиком или только начинаете работать с презентациями Java, наш список руководств станет вашим руководством по использованию всего потенциала Aspose.Slides. |
 
@@ -57,11 +50,3 @@ Aspose.Slides для Java — это надежная и универсальн�
 Улучшите свои диаграммы с помощью Aspose.Slides для Java. Узнайте, как устанавливать ось положения в слайдах Java, создавать потрясающие презентации и легко настраивать макеты диаграмм.
 ### [Установка угла поворота в слайдах Java](./setting-rotation-angle-java-slides/)
 Оптимизируйте слайды Java с помощью Aspose.Slides для Java. Узнайте, как устанавливать углы поворота для текстовых элементов. Пошаговое руководство с исходным кодом.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

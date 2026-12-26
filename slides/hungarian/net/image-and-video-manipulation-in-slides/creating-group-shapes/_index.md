@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - Csoportos alakzatok létrehozása .NET-ben
 
 ## Bevezetés
@@ -106,12 +100,3 @@ Látogassa meg az Aspose.Slides oldalt [fórum](https://forum.aspose.com/c/slide
 Ideiglenes jogosítványt szerezhetsz [itt](https://purchase.aspose.com/temporary-license/).
 ### Hol vásárolhatok teljes licencet az Aspose.Slides-hoz?
 Licenc vásárlása a következő címen lehetséges: [vásárlási oldal](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

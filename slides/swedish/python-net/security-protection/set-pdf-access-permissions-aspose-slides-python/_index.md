@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här ställer du in PDF-åtkomstbehörigheter med Aspose.Slides i Python
 
 I dagens digitala tidsålder är det viktigare än någonsin att säkra dina dokument. Oavsett om du är affärsman eller frilansare kan det vara utmanande att se till att känslig information förblir konfidentiell samtidigt som nödvändig åtkomst tillåts. Den här omfattande guiden guidar dig genom att ställa in åtkomstbehörigheter för ett PDF-dokument som skapats från en PowerPoint-presentation med Aspose.Slides i Python.
@@ -167,11 +162,3 @@ Redo att implementera dessa tekniker i dina projekt? Testa det idag och säkra d
 - **Ladda ner**Få tillgång till den senaste versionen på [Aspose-utgåvor](https://releases.aspose.com/slides/python-net/).
 - **Köp och licensiering**Utforska köpalternativ eller begär en tillfällig licens på [Aspose-köp](https://purchase.aspose.com/buy) och [Tillfällig licens](https://purchase.aspose.com/temporary-license/)respektive.
 - **Stöd**För ytterligare hjälp, se Asposes supportforum.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

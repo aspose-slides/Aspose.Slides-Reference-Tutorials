@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa huvuddiagram i PowerPoint med Aspose.Slides för .NET
 
 ## Introduktion
@@ -219,11 +214,3 @@ A: Ja, diagram som skapats med Aspose.Slides är kompatibla med olika versioner 
 
 **F: Hur kan jag anpassa utseendet på mitt diagram ytterligare?**
 A: Utforska Aspose.Slides-dokumentationen för avancerade anpassningsalternativ som färgscheman och formatering av dataetiketter.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

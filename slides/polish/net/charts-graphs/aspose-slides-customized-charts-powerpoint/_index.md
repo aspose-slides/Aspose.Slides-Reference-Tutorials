@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dostosowane wykresy PowerPoint w .NET przy użyciu Aspose.Slides
 
 ## Wstęp
@@ -226,11 +221,3 @@ Dzięki temu przewodnikowi nauczyłeś się, jak ulepszyć prezentacje PowerPoin
 
 5. **Jakie są opcje licencjonowania dotyczące korzystania z Aspose.Slides w projekcie komercyjnym?**
    - Możesz zacząć od bezpłatnego okresu próbnego lub licencji tymczasowej, a następnie zakupić pełną licencję do użytku komercyjnego.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generowanie miniatur slajdów
-
 
 ## Wstęp:
 
@@ -45,11 +38,3 @@ Dowiedz się, jak generować miniatury ze slajdów programu PowerPoint za pomoc�
 Generuj miniatury ze slajdów zawierających notatki za pomocą Aspose.Slides dla .NET. Dowiedz się krok po kroku, jak wyodrębniać notatki, tworzyć miniatury i ulepszać manipulację w programie PowerPoint. 
 ### [Generuj miniaturę z niestandardowymi wymiarami](./generate-thumbnail-with-custom-dimensions/)
 Dowiedz się, jak generować miniatury o niestandardowych rozmiarach w slajdach za pomocą Aspose.Slides dla .NET. Przewodnik krok po kroku z kodem źródłowym. Ulepsz swoje prezentacje za pomocą angażujących elementów wizualnych. 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

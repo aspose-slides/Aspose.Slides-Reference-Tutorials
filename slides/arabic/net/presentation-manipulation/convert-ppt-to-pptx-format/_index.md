@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل تنسيق PPT إلى تنسيق PPTX
-
 
 إذا كنتَ بحاجةٍ لتحويل ملفات PowerPoint من تنسيق PPT القديم إلى تنسيق PPTX الأحدث باستخدام .NET، فأنتَ في المكان المناسب. في هذا البرنامج التعليمي المُفصّل، سنشرح لك العملية خطوة بخطوة باستخدام واجهة برمجة تطبيقات Aspose.Slides لـ .NET. مع هذه المكتبة القوية، يُمكنك إجراء هذه التحويلات بسهولة ويسر. هيا بنا نبدأ!
 
@@ -86,13 +79,3 @@ Aspose.Slides for .NET هي مكتبة .NET تسمح للمطورين بإنشا
 
 ### 5. أين يمكنني الحصول على الدعم أو طرح الأسئلة حول Aspose.Slides لـ .NET؟
 يمكنك العثور على إجابات لأسئلتك وطلب الدعم في [منتديات Aspose.Slides](https://forum.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

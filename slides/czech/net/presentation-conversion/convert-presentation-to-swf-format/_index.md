@@ -7,14 +7,7 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod prezentace do formátu SWF
-
 
 dnešní digitální době jsou multimediální prezentace mocným komunikačním prostředkem. Někdy můžete chtít sdílet své prezentace dynamičtějším způsobem, například jejich převodem do formátu SWF (Shockwave Flash). Tato příručka vás provede procesem převodu prezentace do formátu SWF pomocí Aspose.Slides pro .NET.
 
@@ -119,12 +112,3 @@ Ano, abyste mohli efektivně používat Aspose.Slides, měli byste mít určité
 
 ### Kde mohu získat podporu pro Aspose.Slides pro .NET?
 Pokud máte jakékoli dotazy nebo potřebujete pomoc, můžete navštívit [Fórum Aspose.Slides pro .NET](https://forum.aspose.com/) za podporu a pomoc komunitě.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen Sie Form-Miniaturansichten mit Aspose.Slides für Python
 
 ## So erstellen Sie eine Form-Miniaturansicht mit Aspose.Slides für Python
@@ -163,11 +158,3 @@ Bereit, Ihre eigenen Formvorschaubilder zu erstellen? Probieren Sie diese Lösun
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Begeben Sie sich noch heute auf Ihre Reise mit Aspose.Slides für Python und erschließen Sie sich neue Effizienzen bei der Verwaltung von PowerPoint-Präsentationen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

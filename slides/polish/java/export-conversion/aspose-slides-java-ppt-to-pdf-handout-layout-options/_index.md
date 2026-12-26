@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konwertuj PowerPoint do PDF z układem materiałów informacyjnych za pomocą Aspose.Slides Java
 
 ## Wstęp
@@ -163,11 +158,3 @@ A: Opcje układu pozwalają na konfiguracje takie jak cztery lub dziewięć slaj
 - **Forum wsparcia:** [Wsparcie społeczności Aspose](https://forum.aspose.com/c/slides/11)
 
 Ten samouczek wyposaży Cię w wiedzę, aby wdrożyć zaawansowane funkcje konwersji prezentacji przy użyciu Aspose.Slides dla Java. Zacznij eksperymentować i integrować te możliwości ze swoimi projektami już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握簡報中的數學方程式：Aspose.Slides Java 使用完整指南
 
 ## 介紹
@@ -204,11 +199,3 @@ try {
 5. **處理大型簡報時如何優化效能？**
    
    有效管理資源並及時處理未使用的物品。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

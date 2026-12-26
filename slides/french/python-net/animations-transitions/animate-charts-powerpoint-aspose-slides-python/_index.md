@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment animer des graphiques dans PowerPoint avec Aspose.Slides pour Python
 
 Bienvenue dans le guide complet sur l'ajout d'animations dynamiques aux éléments de graphique dans les présentations PowerPoint avec **Aspose.Slides pour Python**Que vous soyez analyste de données, professionnel des affaires ou éducateur, la maîtrise de cette technique peut transformer vos diapositives statiques en outils de narration attrayants.
@@ -192,11 +187,3 @@ A5 : Un essai gratuit est disponible, mais une utilisation à long terme peut n
 - **Forum d'assistance**: Pour obtenir de l'aide, visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11).
 
 En suivant ce guide complet, vous êtes désormais équipé pour créer de superbes présentations PowerPoint animées avec Aspose.Slides pour Python. Bonnes animations !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

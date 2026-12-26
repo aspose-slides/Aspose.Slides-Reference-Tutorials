@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gérer les polices intégrées dans Java PowerPoint
 
 ## Introduction
@@ -112,11 +106,3 @@ Aspose.Slides pour Java est compatible avec JDK 8 et les versions ultérieures.
 La gestion des polices intégrées garantit que vos présentations sont cohérentes sur différents appareils et plates-formes, et contribue à réduire la taille des fichiers en supprimant les polices inutiles.
 ### Où puis-je obtenir de l'aide pour Aspose.Slides pour Java ?
 Vous pouvez obtenir du soutien auprès du [Forum d'assistance Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان استخراج تنسيق تعبئة النقاط في PowerPoint باستخدام Aspose.Slides لمطوري Python
 
 ## مقدمة
@@ -171,11 +166,3 @@ A3: لا تدعم هذه الطريقة الصور المخصصة بشكل مب�
 
 **س5: هل هناك حد لعدد الشرائح التي يمكنني معالجتها بهذه الطريقة؟**
 ج5: يعتمد الحد العملي على ذاكرة النظام والأداء، وخاصة بالنسبة للعروض التقديمية الكبيرة جدًا.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

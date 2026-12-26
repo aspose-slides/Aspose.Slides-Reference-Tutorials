@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hasilkan Thumbnail di Slide dengan Dimensi Kustom
-
 
 Membuat gambar mini khusus untuk presentasi PowerPoint Anda dapat menjadi aset yang berharga, baik saat Anda membuat aplikasi interaktif, meningkatkan pengalaman pengguna, atau mengoptimalkan konten untuk berbagai platform. Dalam tutorial ini, kami akan memandu Anda melalui proses pembuatan gambar mini khusus dari presentasi PowerPoint menggunakan pustaka Aspose.Slides for .NET. Pustaka canggih ini memungkinkan Anda untuk memanipulasi, mengonversi, dan menyempurnakan file PowerPoint secara terprogram dalam aplikasi .NET.
 
@@ -123,11 +116,3 @@ Meskipun sedikit pengetahuan tentang pemrograman .NET bermanfaat, Aspose.Slides 
 
 ### Apakah dukungan teknis tersedia untuk Aspose.Slides for .NET?
 Ya, Anda dapat mengakses dukungan teknis dan forum komunitas [Di Sini](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

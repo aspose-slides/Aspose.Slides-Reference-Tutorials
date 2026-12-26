@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment récupérer les propriétés d'un module d'éclairage PowerPoint avec Aspose.Slides .NET
 
 ## Introduction
@@ -136,11 +131,3 @@ Prêt à améliorer vos présentations ? Essayez ces fonctionnalités dès aujo
 - [Forum d'assistance](https://forum.aspose.com/c/slides/11)
 
 Plongez plus profondément dans Aspose.Slides et libérez tout le potentiel de vos présentations PowerPoint !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

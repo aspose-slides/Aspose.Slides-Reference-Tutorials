@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So ändern Sie die Diagrammkategorieachse in PowerPoint mit Aspose.Slides für Python: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -160,11 +155,3 @@ Versuchen Sie, diese Änderungen bei Ihrem nächsten PowerPoint-Projekt umzusetz
 - **Kaufen Sie eine Lizenz:** [Jetzt kaufen](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion und temporäre Lizenz:** [Hier geht's los](https://releases.aspose.com/slides/python-net/) / [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum:** [Aspose-Unterstützung](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So implementieren Sie Folienübergänge in PowerPoint mit Aspose.Slides für .NET
 
 ## Einführung
@@ -146,11 +141,3 @@ Sie verfügen nun über die erforderlichen Kenntnisse, um Folienübergänge mit 
 - **Dokumentation:** Zugriffshandbücher und API-Referenzen unter [Aspose-Dokumentation](https://reference.aspose.com/slides/net/).
 - **Downloads:** Die neuesten Veröffentlichungen finden Sie über [Aspose Downloads](https://releases.aspose.com/slides/net/).
 - **Kauf und Testversion:** Entdecken Sie Lizenzierungsoptionen unter [Aspose Kauf](https://purchase.aspose.com/buy) oder starten Sie eine kostenlose Testversion unter [Kostenlose Aspose-Testversion](https://releases.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

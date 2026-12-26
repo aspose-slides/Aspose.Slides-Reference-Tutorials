@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างระบบอัตโนมัติในการดึงข้อมูลแผนภูมิ PowerPoint ด้วย Aspose.Slides ใน Python
 
 ## การแนะนำ
@@ -176,11 +171,3 @@ A5: ตรวจสอบโครงสร้างการนำเสนอ�
 - **ทดลองใช้งานฟรี**:เริ่มต้นด้วยการทดลองใช้ฟรีเพื่อสำรวจความสามารถ
 - **ใบอนุญาตชั่วคราว**:รับใบอนุญาตชั่วคราวเพื่อปลดล็อคคุณสมบัติทั้งหมด
 - **สนับสนุน**:เยี่ยมชมฟอรัมชุมชน Aspose เพื่อรับการสนับสนุนและการสนทนา
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

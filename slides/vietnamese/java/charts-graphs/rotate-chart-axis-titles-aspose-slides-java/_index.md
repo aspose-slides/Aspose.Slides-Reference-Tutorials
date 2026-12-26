@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách xoay tiêu đề trục biểu đồ trong PowerPoint bằng Aspose.Slides cho Java: Hướng dẫn từng bước
 ## Giới thiệu
 Bạn đang gặp khó khăn với hướng của tiêu đề trục biểu đồ trong bài thuyết trình PowerPoint của mình? Xoay tiêu đề trục biểu đồ có thể cải thiện đáng kể khả năng đọc và tính thẩm mỹ của bài thuyết trình. Trong hướng dẫn này, chúng ta sẽ khám phá cách đặt góc xoay cho tiêu đề trục biểu đồ bằng Aspose.Slides for Java, cung cấp cho bạn khả năng kiểm soát chính xác đối với biểu đồ PowerPoint của mình.
@@ -117,11 +112,3 @@ Trong hướng dẫn này, chúng tôi đã đề cập đến cách xoay tiêu 
 - [Yêu cầu cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 Chúng tôi hy vọng hướng dẫn này giúp bạn thành thạo nghệ thuật xoay tiêu đề trục biểu đồ trong PowerPoint bằng Aspose.Slides for Java. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

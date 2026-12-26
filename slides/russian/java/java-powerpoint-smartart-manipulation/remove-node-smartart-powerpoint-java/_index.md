@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удалить узел из SmartArt в PowerPoint с помощью Java
 
 ## Введение
@@ -72,11 +66,3 @@ Aspose.Slides for Java упрощает процесс программного 
 Конечно! Вы можете загрузить бесплатную пробную версию Aspose.Slides для Java с сайта [здесь](https://releases.aspose.com/).
 ### Где я могу получить поддержку по Aspose.Slides для Java?
 Для любой технической помощи или вопросов вы можете посетить [Форум Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn hình dạng và phương tiện Java PowerPoint
-
 
 ## Giới thiệu
 
@@ -61,11 +54,3 @@ Tìm hiểu cách thêm độ lệch kéo dài để điền hình ảnh vào b�
 Tìm hiểu cách tích hợp liền mạch nội dung video vào bài thuyết trình PowerPoint bằng Aspose.Slides for Java. Các slide của bạn với các thành phần đa phương tiện để thu hút khán giả.
 ### [Thêm khung video từ nguồn web vào PowerPoint](./add-video-frame-web-source-powerpoint/)
 Tìm hiểu cách cải thiện bài thuyết trình PowerPoint của bạn bằng cách thêm khung hình video từ nguồn web bằng Aspose.Slides for Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

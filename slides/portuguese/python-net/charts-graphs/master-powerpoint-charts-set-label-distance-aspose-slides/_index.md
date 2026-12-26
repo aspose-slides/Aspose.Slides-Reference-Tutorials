@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando gráficos do PowerPoint: definindo a distância do rótulo do eixo da categoria com Aspose.Slides para Python
 
 ## Introdução
@@ -185,11 +180,3 @@ Os próximos passos podem incluir explorar outras opções de personalização d
 - [Fórum de Suporte](https://forum.aspose.com/c/slides/11)
 
 Aproveite o poder do Aspose.Slides para aprimorar suas apresentações e não hesite em explorar outras possibilidades com esta ferramenta versátil. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

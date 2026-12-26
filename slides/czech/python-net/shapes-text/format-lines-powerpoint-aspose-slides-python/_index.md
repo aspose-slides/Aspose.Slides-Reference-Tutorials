@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí formátování řádků v PowerPointu s Aspose.Slides pro Python: Kompletní průvodce
 
 ## Zavedení
@@ -209,11 +204,3 @@ Využijte tyto poznatky do svého dalšího prezentačního projektu a zvyšte j
 - **Zakoupit licenci**Pro plné funkce zvažte zakoupení licence prostřednictvím [Nákup Aspose](https://purchase.aspose.com/buy).
 - **Bezplatná zkušební verze**Vyhodnoťte s dočasnou licencí dostupnou na [Dočasná licence](https://purchase.aspose.com/temporary-license/).
 - **Podpora**Získejte přístup k pomoci a podpoře komunity prostřednictvím [Fórum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PowerPoint 中載入外部字體
 
 ## 介紹
@@ -71,11 +65,3 @@ Aspose.Slides for Java 目前僅支援載入 TrueType (.ttf) 字型。
 只要字型檔案是 TrueType (.ttf) 格式且大小在合理的範圍內，您就應該能夠成功載入它。
 ### 載入外部字體是否會影響簡報與不同 PowerPoint 版本的相容性？
 不會，只要字體是嵌入的或從外部加載的，簡報就可以與不同的 PowerPoint 版本相容。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

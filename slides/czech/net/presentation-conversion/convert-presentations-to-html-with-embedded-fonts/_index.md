@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod prezentací do HTML s vloženými fonty
-
 
 dnešní digitální době se sdílení prezentací a dokumentů online stalo běžnou praxí. Často však vzniká problém s zajištěním správného zobrazení písem při převodu prezentací do formátu HTML. Tento podrobný návod vás provede procesem použití Aspose.Slides pro .NET k převodu prezentací do formátu HTML s vloženými písmy a zajistí, že vaše dokumenty budou vypadat přesně tak, jak jste zamýšleli.
 
@@ -128,12 +121,3 @@ Ano, Aspose.Slides pro .NET podporuje širokou škálu výstupních formátů, v
 ### 5. Kde najdu další zdroje a podporu pro Aspose.Slides pro .NET?
 
 K dispozici je široká škála zdrojů, včetně dokumentace, na [Referenční příručka k Aspose.Slides pro .NET API](https://reference.aspose.com/slides/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

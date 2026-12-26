@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將投影片複製到 PowerPoint 中的指定部分
 
 ## 介紹
@@ -84,11 +78,3 @@ if (presentation != null) presentation.dispose();
 試用版有一些限制。如需完整功能，請考慮購買 [臨時執照](https://purchase。aspose.com/temporary-license/).
 ### 在哪裡可以找到更詳細的文件？
 詳細文件可在 [Aspose.Slides 文件頁面](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

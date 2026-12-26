@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So wenden Sie zweifarbige Farbverläufe in PowerPoint mit Aspose.Slides für .NET an
 
 ## Einführung
@@ -156,11 +151,3 @@ Versuchen Sie, diese Schritte in Ihrem nächsten Projekt umzusetzen, um zu sehen
 - **Unterstützung:** [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Begeben Sie sich noch heute auf Ihre Reise zur Meisterung der Präsentationsautomatisierung mit Aspose.Slides für .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

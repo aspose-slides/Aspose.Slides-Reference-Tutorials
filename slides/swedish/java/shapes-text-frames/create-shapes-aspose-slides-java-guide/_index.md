@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa former med Aspose.Slides för Java: En komplett guide till anpassad presentationsdesign
 
 ## Introduktion
@@ -194,11 +189,3 @@ Anpassade former i presentationer kan tjäna olika syften:
 1. **Utbildningsinnehåll**Förbättra läromedel med diagram och flödesscheman.
 2. **Affärsrapporter**Skapa engagerande bilder med unika grafer och datavisualiseringar.
 3. **Kreativt berättande**Använd anpassade former för att illustrera berättelser eller koncept dynamiskt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

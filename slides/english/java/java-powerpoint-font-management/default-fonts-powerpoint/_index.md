@@ -7,12 +7,6 @@ weight: 11
 url: /java/java-powerpoint-font-management/default-fonts-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Default Fonts in PowerPoint with Aspose.Slides for Java
 
 ## Introduction
@@ -79,11 +73,3 @@ You can get support for Aspose.Slides for Java through the [Aspose forums](https
 Yes, you can explore Aspose.Slides for Java through a free trial available at [releases.aspose.com](https://releases.aspose.com/).
 ### Where can I obtain a temporary license for Aspose.Slides for Java?
 You can obtain a temporary license for Aspose.Slides for Java from the [purchase page](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

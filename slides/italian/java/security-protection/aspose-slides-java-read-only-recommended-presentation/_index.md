@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Imposta PowerPoint come "Sola lettura consigliata" con Aspose.Slides Java: proteggi facilmente le tue presentazioni
 
 ## Introduzione
@@ -153,11 +148,3 @@ Pronti a provarlo? Implementate questa soluzione nella vostra prossima presentaz
 - **Prova gratuita:** [Prova Aspose.Slides gratuitamente](https://releases.aspose.com/slides/java/)
 - **Licenza temporanea:** [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto:** [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET का उपयोग करके PowerPoint में स्लाइड्स को क्लोन कैसे करें: एक संपूर्ण गाइड
 
 ## परिचय
@@ -164,11 +159,3 @@ Aspose.Slides for .NET की शक्ति का लाभ उठाकर, 
 - **सहयता मंच:** [Aspose समर्थन समुदाय](https://forum.aspose.com/c/slides/11)
 
 यह व्यापक मार्गदर्शिका आपको .NET के लिए Aspose.Slides का उपयोग करके प्रस्तुतियों के भीतर स्लाइडों को प्रभावी ढंग से क्लोन करने के ज्ञान और उपकरणों से लैस करती है, जिससे आपकी उत्पादकता और प्रस्तुति की गुणवत्ता में वृद्धि होती है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

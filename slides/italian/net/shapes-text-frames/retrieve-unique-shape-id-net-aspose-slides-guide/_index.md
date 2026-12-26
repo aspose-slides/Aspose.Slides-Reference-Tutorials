@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come recuperare ID di forma univoci in .NET utilizzando Aspose.Slides: una guida passo passo
 
 ## Introduzione
@@ -171,11 +166,3 @@ Per ulteriori informazioni e strumenti, visita le seguenti risorse:
 - [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Con questa guida, ora sei pronto a gestire l'identificazione delle forme nelle applicazioni .NET con Aspose.Slides. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

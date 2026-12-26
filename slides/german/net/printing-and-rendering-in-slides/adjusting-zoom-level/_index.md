@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Passen Sie die Zoomstufen mühelos mit Aspose.Slides .NET an
 
 ## Einführung
@@ -68,11 +62,3 @@ Zur Dokumentation [Hier](https://reference.aspose.com/slides/net/) für detailli
 Bei Fragen oder Problemen besuchen Sie das Aspose.Slides-Forum [Hier](https://forum.aspose.com/c/slides/11) um Gemeinschaft und Unterstützung zu suchen.
 ### 5. Wie kaufe ich Aspose.Slides für .NET?
 Um Aspose.Slides für .NET zu kaufen, klicken Sie auf [Hier](https://purchase.aspose.com/buy) um Lizenzierungsoptionen zu erkunden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

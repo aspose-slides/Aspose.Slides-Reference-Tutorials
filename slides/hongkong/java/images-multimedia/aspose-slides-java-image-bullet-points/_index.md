@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 在 Aspose.Slides for Java 中新增圖像項目符號：綜合指南
 
 ## 介紹
@@ -221,11 +216,3 @@ Aspose.Slides 支援各種格式，包括 PPTX、PPT、PDF 等。
 - **文件:** [Aspose.Slides for Java 參考](https://reference.aspose.com/slides/java/)
 - **下載：** [最新發布](https://releases.aspose.com/slides/java/)
 - **購買：** 購買完整許可證 [這裡](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

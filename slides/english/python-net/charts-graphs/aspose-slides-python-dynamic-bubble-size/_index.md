@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Dynamic Bubble Sizes in PowerPoint Charts with Aspose.Slides for Python
 
 ## Introduction
@@ -173,12 +168,3 @@ To explore more, dive into the [Aspose.Slides documentation](https://reference.a
 - [Support Forum](https://forum.aspose.com/c/slides/11)
 
 Embark on your journey with Aspose.Slides for Python and start creating dynamic presentations today!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

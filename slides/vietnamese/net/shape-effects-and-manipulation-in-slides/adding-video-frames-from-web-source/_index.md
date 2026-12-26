@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn nhúng khung video với Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -83,11 +77,3 @@ Aspose.Slides được cập nhật thường xuyên để duy trì khả năng 
 Có, bạn có thể nhúng nhiều video bằng cách thêm khung video bổ sung vào một slide.
 ### Tôi có thể tìm thấy hỗ trợ cho các truy vấn liên quan đến Aspose.Slides ở đâu?
 Ghé thăm [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11) để cộng đồng hỗ trợ và thảo luận.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

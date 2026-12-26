@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как загрузить внешние шрифты в Java с помощью Aspose.Slides: пошаговое руководство
 
 ## Введение
@@ -177,11 +172,3 @@ public class FileHandling {
 
 ## Заключение
 Теперь вы узнали, как загружать внешние шрифты в Aspose.Slides для Java, улучшая визуальную привлекательность ваших презентаций. Выполнив эти шаги, вы сможете легко интегрировать пользовательские шрифты, добавив профессиональный штрих вашим документам.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

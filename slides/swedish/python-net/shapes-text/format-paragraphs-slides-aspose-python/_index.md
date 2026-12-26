@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Formatera stycken i bilder med hjälp av Aspose.Slides för Python
 
 ## Introduktion
@@ -163,11 +158,3 @@ Som nästa steg, överväg att utforska andra funktioner som erbjuds av Aspose.S
 - **Supportforum**: [Aspose-stöd](https://forum.aspose.com/c/slides/11)
 
 Genom att använda Aspose.Slides för Python kan du förbättra dina presentationer med dynamisk och visuellt tilltalande textformatering. Testa att implementera dessa funktioner idag för att ta dina bildskapanden till nästa nivå!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

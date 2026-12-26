@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как преобразовать заметки PowerPoint в PDF с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -160,11 +155,3 @@ presentation.Save(outputDir, SaveFormat.Pdf, pdfOptions);
 - **Бесплатная пробная версия**: [Бесплатная пробная версия Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Временная лицензия**: [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

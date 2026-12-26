@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PowerPoint 中的指定位置複製幻燈片
 
 ## 介紹
@@ -88,11 +82,3 @@ destPres.save(dataDir + "CloneAnotherPresentationAtSpecifiedPosition_out.pptx", 
 Aspose.Slides 提供強大的功能、豐富的文件和出色的支持，使其成為 PowerPoint 操作的首選。
 ### 在哪裡可以找到有關 Aspose.Slides 的更多教學？
 查看 [文件](https://reference.aspose.com/slides/java/) 提供全面的教學和範例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

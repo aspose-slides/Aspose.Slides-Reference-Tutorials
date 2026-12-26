@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak ustawić jednostki osi wykresu w programie PowerPoint za pomocą Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -142,11 +137,3 @@ Eksperymentuj z różnymi typami wykresów i konfiguracjami, aby jeszcze bardzie
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Wykorzystując Aspose.Slides dla Pythona, możesz ulepszyć swoje prezentacje PowerPoint za pomocą niestandardowych jednostek osi wykresu, zapewniając, że Twoje dane są zarówno dostępne, jak i profesjonalne. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

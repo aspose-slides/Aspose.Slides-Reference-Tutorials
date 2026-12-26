@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คำอธิบายขนาดตัวอักษรใน Java Slides
-
 
 ## บทนำเกี่ยวกับคำอธิบายขนาดตัวอักษรในสไลด์ Java
 
@@ -143,11 +136,3 @@ chart.getAxes().getVerticalAxis().setMaxValue(10);
 ### ฉันสามารถหาข้อมูลและเอกสารเพิ่มเติมสำหรับ Aspose.Slides ได้จากที่ใด
 
 คุณสามารถค้นหาเอกสารประกอบฉบับสมบูรณ์และเอกสารอ้างอิง API สำหรับ Aspose.Slides สำหรับ Java ได้ที่เว็บไซต์เอกสารประกอบของ Aspose เข้าไปที่ [ที่นี่](https://reference.aspose.com/slides/java/) เพื่อทราบข้อมูลรายละเอียดการใช้งานห้องสมุด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

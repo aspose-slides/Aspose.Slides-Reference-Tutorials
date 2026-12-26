@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint-Speichervorgänge
-
 
 ## Einführung
 
@@ -40,11 +33,3 @@ Erfahren Sie, wie Sie PowerPoint-Präsentationen mit Aspose.Slides für Java pro
 Erfahren Sie, wie Sie PowerPoint-Präsentationen mit Aspose.Slides für Java in einem Stream speichern. Folgen Sie unserer Schritt-für-Schritt-Anleitung für eine nahtlose Integration.
 ### [PowerPoint mit Passwort speichern](./save-powerpoint-with-password/)
 Erfahren Sie, wie Sie PowerPoint-Präsentationen mit Aspose.Slides für Java mit einem Passwort schützen. Sichern Sie Ihre Folien ganz einfach.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

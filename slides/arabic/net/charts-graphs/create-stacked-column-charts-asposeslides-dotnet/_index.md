@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء مخطط عمودي مكدس قائم على النسبة المئوية باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -186,11 +181,3 @@ document.Save("YOUR_OUTPUT_DIRECTORY/SetDataLabelsPercentageSign_out.pptx");
 
 **س3: كيف يمكنني البدء باستخدام Aspose.Slides لـ .NET؟**
 ج٣: ثبّت المكتبة باستخدام NuGet أو .NET CLI كما هو موضح أعلاه. اتبع وثائقنا لإنشاء مخططك الأول.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

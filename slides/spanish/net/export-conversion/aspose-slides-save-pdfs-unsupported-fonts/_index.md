@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo gestionar fuentes no compatibles al guardar presentaciones como PDF con Aspose.Slides .NET
 ## Introducción
 En el panorama digital actual, las presentaciones son cruciales para comunicar ideas eficazmente. Sin embargo, un problema frecuente al exportar presentaciones a formato PDF es el uso de estilos de fuente no compatibles. Estos problemas pueden generar inconsistencias de formato que afectan la legibilidad del contenido. Este tutorial muestra cómo solucionar este problema con Aspose.Slides .NET. `PdfOptions.RasterizeUnsupportedFontStyles` propiedad, lo que garantiza que cualquier fuente no compatible se rasterice como mapas de bits en el PDF resultante.
@@ -120,11 +115,3 @@ Este tutorial explica cómo guardar presentaciones como PDF y gestionar estilos 
 - **Prueba gratuita**: [Pruebe la versión de evaluación gratuita](https://releases.aspose.com/slides/net/)
 - **Licencia temporal**: [Solicitar Licencia Temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**: [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

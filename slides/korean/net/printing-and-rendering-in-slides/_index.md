@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 슬라이드 인쇄 및 렌더링
-
 
 ## 소개:
 
@@ -49,11 +42,3 @@ Aspose.Slides for .NET을 사용하여 프레젠테이션 슬라이드를 더욱
 Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션의 특정 슬라이드를 인쇄하는 방법을 알아보세요. 단계별 가이드에서는 설치, 사용자 지정 및 예외 처리 방법을 다루며, PowerPoint 작업을 원활하게 자동화하는 방법을 제공합니다.
 ### [Aspose.Slides에서 디지털 서명 지원](./digital-signature-support/)
 Aspose.Slides for .NET을 사용하여 디지털 서명으로 프레젠테이션 보안을 강화하세요. PowerPoint에서 서명을 추가하고 확인하는 방법을 단계별로 알아보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

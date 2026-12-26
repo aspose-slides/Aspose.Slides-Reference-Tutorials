@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPointで図形を画像で塗りつぶす
 
 ## 導入
@@ -88,11 +82,3 @@ Aspose.Slides for Java は、PowerPoint 97 以降と互換性のあるプレゼ�
 Aspose.Slides for Java は、JPEG、PNG、GIF、BMP、TIFF など、幅広い画像形式をサポートしています。
 ### 塗りつぶされた図形に効果を適用できますか?
 はい、Aspose.Slides for Java は、塗りつぶされた図形に影、反射、3D 回転などのさまざまな効果を適用するための包括的な API を提供します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

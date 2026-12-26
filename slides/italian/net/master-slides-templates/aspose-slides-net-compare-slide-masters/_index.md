@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Confronto tra Slide Master tramite Aspose.Slides .NET: una guida completa
 
 ## Introduzione
@@ -165,11 +160,3 @@ Sperimenta le funzionalità aggiuntive offerte da Aspose.Slides, come l'unione d
 - [Versione di prova gratuita](https://releases.aspose.com/slides/net/)
 - [Richiesta di licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

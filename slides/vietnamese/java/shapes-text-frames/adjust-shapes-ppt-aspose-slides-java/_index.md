@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Điều chỉnh hình dạng trong PowerPoint bằng Aspose.Slides cho Java
 ## Làm chủ kỹ năng tùy chỉnh PowerPoint của bạn!
 Trong bối cảnh kỹ thuật số ngày nay, việc tạo ra các bài thuyết trình PowerPoint có sức ảnh hưởng là điều vô cùng quan trọng đối với cả các chuyên gia và học giả. Việc tùy chỉnh các hình dạng như hình chữ nhật và mũi tên có thể cải thiện đáng kể sức hấp dẫn trực quan của các slide của bạn. Tuy nhiên, việc điều chỉnh thủ công các yếu tố này có thể rất nhàm chán. Hướng dẫn này sẽ hướng dẫn bạn cách điều chỉnh dễ dàng các hình dạng hình chữ nhật và mũi tên trong các bài thuyết trình PowerPoint bằng Aspose.Slides for Java, hợp lý hóa quy trình tùy chỉnh để có kết quả trông chuyên nghiệp.
@@ -160,11 +155,3 @@ Trong hướng dẫn này, bạn đã học cách điều chỉnh hình chữ nh
 ### Các bước tiếp theo
 - Thử nghiệm với các loại hình dạng và cách điều chỉnh khác.
 - Tích hợp các tính năng của Aspose.Slides vào các dự án hoặc hệ thống lớn hơn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo biểu đồ Java Slides
-
 
 Bạn đã sẵn sàng để mở khóa sức mạnh của biểu đồ động trong các slide Java của mình chưa? Với Aspose.Slides for Java, bạn có thể dễ dàng tạo các biểu đồ hấp dẫn. Hướng dẫn toàn diện này sẽ hướng dẫn bạn qua các bước thiết yếu, từ cài đặt đến hoàn thiện biểu đồ.
 
@@ -43,11 +36,3 @@ Tìm hiểu cách tạo Biểu đồ phân tán trong Java bằng Aspose.Slides.
 Tìm hiểu cách tùy chỉnh biểu đồ trong Java Slides bằng Aspose.Slides for Java. Khám phá các tùy chọn biểu đồ thứ hai và cải thiện bài thuyết trình của bạn.
 ### [Biểu đồ bản đồ cây trong Java Slides](./tree-map-chart-java-slides/)
 Tạo biểu đồ bản đồ cây trong Java Slides bằng Aspose.Slides cho Java. Hướng dẫn từng bước với mã nguồn để trực quan hóa dữ liệu phân cấp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

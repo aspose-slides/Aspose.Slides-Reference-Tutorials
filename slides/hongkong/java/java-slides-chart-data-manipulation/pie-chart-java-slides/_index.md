@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 投影片中的圓餅圖
-
 
 ## 使用 Aspose.Slides 在 Java Slides 中建立圓餅圖的簡介
 
@@ -291,11 +284,3 @@ presentation.save(dataDir + "PieChart_out.pptx", SaveFormat.Pptx);
 ### 如何找到有關使用 Aspose.Slides for Java 的更多資訊和範例？
 
 欲了解更多資訊、詳細文件和其他範例，您可以訪問 [Aspose.Slides for Java 文檔](https://reference.aspose.com/slides/java/)。它提供全面的資源來幫助您有效地使用圖書館。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

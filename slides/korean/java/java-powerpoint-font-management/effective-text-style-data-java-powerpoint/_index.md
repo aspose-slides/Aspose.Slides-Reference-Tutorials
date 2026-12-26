@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint에서 효과적인 텍스트 스타일 데이터
 
 ## 소개
@@ -84,11 +78,3 @@ Java PowerPoint 프레젠테이션에서 텍스트 스타일 데이터 조작을
 네, Aspose.Slides for Java는 텍스트 스타일을 프로그래밍 방식으로 조작하고 동적 콘텐츠를 생성할 수 있는 포괄적인 API를 제공합니다.
 ### Aspose.Slides for Java를 사용하는 동안 문제가 발생하면 어디에서 도움을 받을 수 있나요?
 방문할 수 있습니다 [Aspose.Slides 포럼](https://forum.aspose.com/c/slides/11) 커뮤니티 지원을 요청하거나 Aspose 기술팀에 직접 문의하여 도움을 받으세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

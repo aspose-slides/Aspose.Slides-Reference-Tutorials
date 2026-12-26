@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 슬라이드에서 오디오 추출
-
 
 프레젠테이션에서 슬라이드에 오디오를 추가하면 전반적인 효과와 참여도를 높일 수 있습니다. Aspose.Slides for .NET은 프레젠테이션 작업을 위한 강력한 도구 세트를 제공하며, 이 튜토리얼에서는 슬라이드에서 오디오를 추출하는 방법을 단계별 가이드로 살펴보겠습니다. 이 프로세스를 자동화하려는 개발자이든, 단순히 그 방법을 이해하고 싶은 개발자이든, 이 튜토리얼을 통해 프로세스를 안내해 드립니다.
 
@@ -95,11 +88,3 @@ Aspose.Slides for .NET은 MP3, WAV 등 다양한 오디오 형식을 지원합�
 
 ### 5. Aspose.Slides for .NET과 관련된 추가 지원이나 질문은 어디에서 받을 수 있나요?
 방문할 수 있습니다 [Aspose.Slides for .NET 지원 포럼](https://forum.aspose.com/) 도움을 요청하거나, 질문을 하거나, Aspose 커뮤니티에 경험을 공유하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

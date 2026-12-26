@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizza la rimozione delle diapositive di PowerPoint con Aspose.Slides in Python
 
 ## Introduzione
@@ -136,11 +131,3 @@ questo punto, dovresti avere una solida conoscenza di come rimuovere le diaposit
 - Prova gratuita: [Inizia qui](https://releases.aspose.com/slides/python-net/)
 - Licenza temporanea: [Ottieni la tua licenza](https://purchase.aspose.com/temporary-license/)
 - Forum di supporto: [Comunità Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Csomópont eltávolítása adott pozícióban SmartArt-ban
 
 ## Bevezetés
@@ -70,11 +64,3 @@ Igen, ideiglenes jogosítványt szerezhet be. [itt](https://purchase.aspose.com/
 Az Aspose.Slides Java-verziójának megvásárlásához látogassa meg a vásárlási oldalt. [itt](https://purchase.aspose.com/buy).
 ### Hol találok részletes dokumentációt az Aspose.Slides Java-hoz?
 Hozzáférhet a részletes dokumentációhoz [itt](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

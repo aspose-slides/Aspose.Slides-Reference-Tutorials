@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Výukové programy pro práci s tvary a textem v PowerPointu pro Aspose.Slides v Pythonu
 
 Naše tutoriály o tvarech a textu poskytují podrobný návod pro manipulaci s vizuálními prvky v prezentacích PowerPointu pomocí Pythonu. Postupujte podle těchto praktických návodů a naučte se, jak vytvářet, formátovat a umisťovat různé tvary, přidávat a upravovat styl textu v tvarech, pracovat s textovými poli a implementovat pokročilé formátování textu. Tyto tutoriály obsahují kompletní příklady kódu v Pythonu pro běžné operace s tvary a textem, což vám pomůže vytvářet aplikace, které dokáží přesně ovládat obsah prezentace až po jednotlivé vizuální prvky.
@@ -257,11 +252,3 @@ Naučte se, jak automatizovat nastavení jazyka pro text v obrazcích PowerPoint
 - [Stáhnout Aspose.Slides pro Python-net](https://releases.aspose.com/slides/python-net/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

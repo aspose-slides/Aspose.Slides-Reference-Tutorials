@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Эффективное управление разделами PowerPoint с помощью Aspose.Slides на Python
 
 Узнайте, как легко управлять разделами в презентациях PowerPoint с помощью Aspose.Slides для Python. Это подробное руководство охватывает загрузку, изменение порядка, удаление, добавление, переименование разделов и эффективное сохранение презентации.
@@ -156,11 +151,3 @@ A5: Убедитесь, что индексы разделов указаны п
 - **Поддерживать**: [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 С этим руководством вы хорошо подготовлены к работе с разделами PowerPoint с помощью Aspose.Slides в Python. Попробуйте внедрить эти решения в свои проекты уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

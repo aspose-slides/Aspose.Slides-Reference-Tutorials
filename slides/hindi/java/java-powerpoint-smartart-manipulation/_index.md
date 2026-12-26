@@ -7,14 +7,7 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा पावरपॉइंट स्मार्टआर्ट मैनिपुलेशन
-
 
 ## परिचय
 
@@ -79,11 +72,3 @@ Aspose.Slides के साथ जावा का उपयोग करके 
 Aspose.Slides for Java का उपयोग करके PowerPoint प्रस्तुतियों में SmartArt से नोड्स को कुशलतापूर्वक और प्रोग्रामेटिक रूप से हटाने का तरीका जानें।
 ### [स्मार्टआर्ट में विशिष्ट स्थान पर नोड हटाएँ](./remove-node-specific-position-smartart-java/)
 Java के लिए Aspose.Slides का उपयोग करके SmartArt के भीतर किसी विशिष्ट स्थान पर नोड को हटाने का तरीका जानें। प्रस्तुति अनुकूलन को सहजता से बढ़ाएँ।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

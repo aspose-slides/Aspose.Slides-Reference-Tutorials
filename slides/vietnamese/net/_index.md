@@ -6,12 +6,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Giải phóng sức mạnh của việc điều khiển và chuyển đổi bài thuyết trình
 
 Chào mừng bạn đến với bộ sưu tập toàn diện các hướng dẫn Aspose.Slides dành cho .NET, nơi bạn sẽ khám phá nghệ thuật thao tác trình bày, chuyển đổi và xử lý PowerPoint. Các hướng dẫn này đóng vai trò là hướng dẫn để bạn nắm vững các khả năng của Aspose.Slides, cho phép bạn điều hướng liền mạch qua nhiều khía cạnh khác nhau của việc tạo, tùy chỉnh và chuyển đổi bản trình bày. Cho dù bạn đang tìm cách tự động hóa các tác vụ PowerPoint, chuyển đổi bản trình bày sang các định dạng khác nhau hay cải thiện các slide bằng đa phương tiện, các hướng dẫn này cung cấp hướng dẫn từng bước để hỗ trợ hành trình phát triển của bạn.
@@ -22,113 +16,18 @@ Khám phá thế giới chuyển đổi bản trình bày với Aspose.Slides fo
 ## Thao tác trình bày: Khám phá sự kỳ diệu của các bài thuyết trình năng động
 Giải phóng sự sáng tạo và hiệu quả của bạn trong việc thao tác trình bày bằng Aspose.Slides for .NET. Khám phá các hướng dẫn hướng dẫn bạn qua quy trình tạo, sửa đổi và nâng cao các bài thuyết trình PowerPoint theo chương trình. Từ việc quản lý bố cục và nội dung slide đến kết hợp hoạt ảnh và đa phương tiện, các hướng dẫn này trang bị cho bạn các kỹ năng để tạo ra các bài thuyết trình hấp dẫn và tương tác thu hút khán giả của bạn.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Làm chủ bảng trong PowerPoint với Aspose.Slides cho .NET](./tables/)
 Tìm hiểu cách tạo, định dạng và quản lý bảng trong PowerPoint với hướng dẫn chi tiết của chúng tôi. Cải thiện bài thuyết trình của bạn bằng dữ liệu và hình ảnh có tổ chức.
 
-{{< tutorial-card link="./tables/add-image-inside-table-cell/" title="Thêm hình ảnh vào ô bảng trong PowerPoint bằng Aspose.Slides" imgSrc="./tables/add-image-inside-table-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/merge-cell/" title="Tạo và định dạng bảng trong PowerPoint với Aspose.Slides" imgSrc="./tables/merge-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/standard-tables/" title="Tạo bảng chuẩn trong PowerPoint với Aspose.Slides" imgSrc="./tables/standard-tables/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/table-transparency/" title="Thiết lập độ trong suốt của bảng trong PowerPoint với Aspose.Slides" imgSrc="./tables/table-transparency/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/table-with-cell-borders/" title="Tạo bảng không có đường viền trong bài thuyết trình PowerPoint" imgSrc="./tables/table-with-cell-borders/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/vertically-align-text/" title="Tạo bảng có văn bản dọc trong bài thuyết trình PowerPoint" imgSrc="./tables/vertically-align-text/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Các danh mục hình dạng PowerPoint cần thiết](./shapes/)
 Tìm hiểu cách tạo và thao tác các biểu đồ mạnh mẽ trong bài thuyết trình PowerPoint bằng Aspose.Slides cho .NET. Hướng dẫn đầy đủ cho các nhà phát triển ở mọi cấp độ kỹ năng.
 
-{{< tutorial-card link="./shapes/add-arrow-shaped-line/" title="Tạo hình dạng đường tùy chỉnh trong PowerPoint với Aspose.Slides" imgSrc="./shapes/add-arrow-shaped-line/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/add-stretch-offset-for-image-fill/" title="Thêm hình ảnh vào slide PowerPoint bằng Aspose.Slides" imgSrc="./shapes/add-stretch-offset-for-image-fill/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/animations-on-shapes/" title="Tạo hiệu ứng văn bản động trong PowerPoint với Aspose.Slides" imgSrc="./shapes/animations-on-shapes/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/create-group-shape/" title="Tạo hình nhóm trong PowerPoint với Aspose.Slides cho .NET" imgSrc="./shapes/create-group-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/create-zoom-frame/" title="Tạo khung thu phóng trong PowerPoint bằng Aspose.Slides" imgSrc="./shapes/create-zoom-frame/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/fill-shapes-gradient/" title="Tạo hình elip tô màu gradient trong PowerPoint với Aspose.Slides" imgSrc="./shapes/fill-shapes-gradient/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/fill-shapes-picture/" title="Tạo hình dạng với hình ảnh được tô theo ô trong PowerPoint bằng Aspose.Slides" imgSrc="./shapes/fill-shapes-picture/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/format-lines/" title="Tạo hình chữ nhật với định dạng đường tùy chỉnh trong PowerPoint" imgSrc="./shapes/format-lines/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/formatted-ellipse/" title="Tạo hình elip trong PowerPoint với Aspose.Slides" imgSrc="./shapes/formatted-ellipse/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/geometry-shape-add-segment/" title="Thêm các phân đoạn vào GeometryShape trong bài thuyết trình PowerPoint" imgSrc="./shapes/geometry-shape-add-segment/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/geometry-shape-remove-segment/" title="Sửa đổi Đường dẫn Hình học trong Hình dạng PowerPoint bằng Aspose.Slides" imgSrc="./shapes/geometry-shape-remove-segment/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/rotating-shapes/" title="Tạo và xoay hình chữ nhật trong PowerPoint" imgSrc="./shapes/rotating-shapes/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/shapes-alignment/" title="Căn chỉnh và nhóm các hình dạng trong bài thuyết trình PowerPoint" imgSrc="./shapes/shapes-alignment/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/tile-picture-fill-format/" title="Tạo hình nền ảnh dạng ô vuông trong PowerPoint với Aspose.Slides" imgSrc="./shapes/tile-picture-fill-format/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Tạo biểu đồ chính với Aspose.Slides cho .NET](./charts/)
 Tìm hiểu cách tạo và thao tác các biểu đồ mạnh mẽ trong bài thuyết trình PowerPoint bằng Aspose.Slides cho .NET. Hướng dẫn đầy đủ cho các nhà phát triển ở mọi cấp độ kỹ năng.
 
-{{< tutorial-card link="./charts/change-color-of-categories/" title="Tùy chỉnh màu điểm dữ liệu biểu đồ trong PowerPoint với Aspose.Slides" imgSrc="./charts/change-color-of-categories/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/chart-marker-options-on-data-point/" title="Đánh dấu hình ảnh tùy chỉnh trong biểu đồ đường PowerPoint với Aspose.Slides" imgSrc="./charts/chart-marker-options-on-data-point/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/chart-trend-lines/" title="Thêm Đường Xu hướng vào Biểu đồ PowerPoint Sử dụng Aspose.Slides" imgSrc="./charts/chart-trend-lines/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/existing-chart/" title="Sửa đổi biểu đồ trong PowerPoint bằng Aspose.Slides" imgSrc="./charts/existing-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/multi-category-chart/" title="Tạo biểu đồ cột nhóm với Aspose.Slides" imgSrc="./charts/multi-category-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/normal-charts/" title="Tạo biểu đồ cột tùy chỉnh với Aspose.Slides cho .NET" imgSrc="./charts/normal-charts/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/pie-chart/" title="Tạo biểu đồ hình tròn trong PowerPoint bằng Aspose.Slides" imgSrc="./charts/pie-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/tree-map-chart/" title="Tạo biểu đồ Treemap trong PowerPoint bằng Aspose.Slides" imgSrc="./charts/tree-map-chart/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Hướng dẫn toàn diện về định dạng và kiểu dáng](./text/)
 Tìm hiểu cách thêm, định dạng và tạo kiểu văn bản trong bản trình bày PowerPoint. Làm chủ căn chỉnh văn bản, phông chữ và hiệu ứng để tạo các slide có sức ảnh hưởng.
 
-{{< tutorial-card link="./text/add-columns-in-text-frame/" title="Tạo Cột Văn Bản trong PowerPoint với Aspose.Slides cho .NET" imgSrc="./text/add-columns-in-text-frame/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/animate-text-type/" title="Làm động văn bản theo chữ cái trong PowerPoint với Aspose.Slides" imgSrc="./text/animate-text-type/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/apply-inner-shadow/" title="Tạo bài thuyết trình PowerPoint với TextBox trong Aspose.Slides" imgSrc="./text/apply-inner-shadow/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/apply-outer-shadow/" title="Tạo văn bản có hiệu ứng đổ bóng bên trong trong PowerPoint trong Aspose.Slides" imgSrc="./text/apply-outer-shadow/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/custom-rotation-angle-text-frame/" title="Xoay tiêu đề và nhãn biểu đồ trong PowerPoint với Aspose.Slides" imgSrc="./text/custom-rotation-angle-text-frame/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/end-para-graph-properties/" title="Tạo bài thuyết trình PowerPoint với văn bản được định dạng" imgSrc="./text/end-para-graph-properties/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/font-family/" title="Tạo hộp văn bản định dạng trong PowerPoint với Aspose.Slides" imgSrc="./text/font-family/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/mutilevel-bullets/" title="Tạo các điểm đầu dòng nhiều cấp trong PowerPoint với Aspose.Slides" imgSrc="./text/mutilevel-bullets/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/paragraph-bullets/" title="Tạo các điểm đầu dòng tùy chỉnh trong bài thuyết trình PowerPoint" imgSrc="./text/paragraph-bullets/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/paragraphs-alignment/" title="Căn giữa văn bản trong slide PowerPoint với Aspose.Slides" imgSrc="./text/paragraphs-alignment/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/rotating-text/" title="Tạo văn bản dọc trong PowerPoint bằng Aspose.Slides" imgSrc="./text/rotating-text/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/shadow-effects/" title="Thêm văn bản có hiệu ứng đổ bóng trong PowerPoint bằng Aspose.Slides" imgSrc="./text/shadow-effects/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Hướng dẫn Aspose.Slides cho .NET
 ### [Bắt đầu](./getting-started/)
 Bắt đầu hành trình của bạn với Aspose.Slides for .NET với hướng dẫn bắt đầu toàn diện của chúng tôi. Tìm hiểu cách cài đặt, thiết lập cấp phép và tạo bài thuyết trình đầu tiên của bạn theo chương trình. Hoàn hảo cho các nhà phát triển mới làm quen với tự động hóa PowerPoint!
@@ -216,11 +115,3 @@ Làm việc với macro VBA của PowerPoint và tự động hóa các tác v�
 Quản lý thuộc tính tài liệu và siêu dữ liệu trong PowerPoint với Aspose.Slides cho .NET. Học cách đọc, viết và tận dụng siêu dữ liệu trình bày để cải thiện quản lý tài liệu.
 ### [Xử lý hàng loạt](./batch-processing/)
 Xử lý nhiều tệp PowerPoint hiệu quả với Aspose.Slides for .NET. Hướng dẫn của chúng tôi trình bày chuyển đổi hàng loạt, quy trình làm việc tự động và các kỹ thuật xử lý trình bày khối lượng lớn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

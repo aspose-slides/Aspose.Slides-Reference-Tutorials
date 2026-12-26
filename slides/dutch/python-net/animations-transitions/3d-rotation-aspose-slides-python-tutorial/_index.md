@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 3D-rotatie implementeren in PowerPoint met Aspose.Slides voor Python
 
 ## Invoering
@@ -191,11 +186,3 @@ Klaar om te beginnen met creëren? Pas deze technieken toe in je volgende presen
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Begin vandaag nog met het maken van visueel verbluffende presentaties met Aspose.Slides Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

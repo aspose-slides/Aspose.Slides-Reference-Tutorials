@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint에서 마스터 차트 만들기
 
 ## 소개
@@ -219,11 +214,3 @@ presentation.Save(dataDir + "/ConfigureRotationAndDataPoints_out.pptx", SaveForm
 
 **질문: 차트의 모양을 더욱 세부적으로 사용자 지정하려면 어떻게 해야 하나요?**
 답변: 색상 구성표 및 데이터 레이블 서식과 같은 고급 사용자 지정 옵션은 Aspose.Slides 설명서에서 살펴보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

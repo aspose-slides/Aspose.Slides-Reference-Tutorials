@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine Aspose.Slides Java para la manipulación de presentaciones de PowerPoint
 
 Descubra el poder de Aspose.Slides para Java para automatizar y manipular presentaciones de PowerPoint. Este completo tutorial le guiará a través de operaciones esenciales como cargar presentaciones, acceder a las formas de las diapositivas y calcular sus direcciones.
@@ -199,11 +194,3 @@ A5: Procese una diapositiva a la vez y asegúrese de que los recursos, como los 
 - **Apoyo:** [Foro de Aspose](https://forum.aspose.com/c/slides/)
 
 Embárcate en tu viaje para dominar Aspose.Slides Java para una manipulación eficiente de PowerPoint.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

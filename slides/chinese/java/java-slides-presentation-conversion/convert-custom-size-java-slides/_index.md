@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java Slides 中使用自定义大小进行转换
-
 
 ## Java Slides 中自定义大小转换简介
 
@@ -145,11 +138,3 @@ TIFF 图像中的注释位置可以使用 `setNotesPosition` 方法，其中包�
 ### 在哪里可以找到有关 Aspose.Slides for Java 的更多信息？
 
 有关 Aspose.Slides for Java 的详细文档和其他信息，请访问文档： [Aspose.Slides for Java API参考](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách lấy lại hình nền slide trong PowerPoint bằng Aspose.Slides cho Java
 
 Chào mừng bạn đến với hướng dẫn toàn diện này về cách lấy giá trị nền slide từ bản trình bày PowerPoint bằng Aspose.Slides for Java. Cho dù bạn đang tự động hóa báo cáo, tạo bản trình bày động hay chỉ tò mò về cách quản lý tệp PowerPoint theo chương trình, hướng dẫn này sẽ giúp bạn thành thạo việc trích xuất thông tin slide cần thiết.
@@ -162,11 +157,3 @@ Khám phá thêm các khả năng của Aspose.Slides bằng cách tìm hiểu s
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 
 Hãy bắt đầu hành trình tự động hóa và nâng cao các bài thuyết trình PowerPoint với Aspose.Slides for Java ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

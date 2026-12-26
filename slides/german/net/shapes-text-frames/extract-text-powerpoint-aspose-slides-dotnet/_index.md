@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So extrahieren Sie Rohtext aus PowerPoint mit Aspose.Slides .NET – Eine umfassende Anleitung
 
 ### Einführung
@@ -150,11 +145,3 @@ Versuchen Sie, diese Lösung noch heute in Ihren Projekten zu implementieren!
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Diese umfassende Anleitung soll Ihnen helfen, Textextraktion mithilfe von Aspose.Slides nahtlos in Ihre .NET-Anwendungen zu integrieren. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

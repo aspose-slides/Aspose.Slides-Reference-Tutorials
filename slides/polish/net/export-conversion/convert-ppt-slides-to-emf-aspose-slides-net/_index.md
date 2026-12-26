@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konwertuj slajdy programu PowerPoint do formatu EMF za pomocą Aspose.Slides dla platformy .NET
 ## Wstęp
 Chcesz płynnie konwertować slajdy programu PowerPoint do wszechstronnego formatu, takiego jak Enhanced Metafile (EMF), aby drukować w wysokiej jakości lub osadzać w aplikacjach? Ten samouczek przeprowadzi Cię przez korzystanie z **Aspose.Slides dla .NET** aby przekształcić pierwszy slajd prezentacji w plik EMF.
@@ -132,11 +127,3 @@ Rozważ zapoznanie się z bardziej zaawansowanymi funkcjami Aspose.Slides, takim
 - **Zakup**:Kup licencję komercyjną na [Zakup Aspose](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna**:Rozpocznij 30-dniowy okres próbny na [Bezpłatna wersja próbna](https://releases.aspose.com/slides/net/)
 - **Licencja tymczasowa**:Poproś o tymczasową licencję od [Licencjonowanie Aspose](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

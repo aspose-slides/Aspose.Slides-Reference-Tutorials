@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Propriétés de police pour une légende individuelle dans les diapositives Java
-
 
 ## Introduction aux propriétés de police pour les légendes individuelles dans les diapositives Java
 
@@ -121,11 +114,3 @@ N'oubliez pas de supprimer l'objet de présentation lorsque vous avez terminé p
 ```java
 if (pres != null) pres.dispose();
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

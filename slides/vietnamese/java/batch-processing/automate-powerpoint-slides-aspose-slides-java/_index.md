@@ -70,11 +70,6 @@ url: /vi/java/batch-processing/automate-powerpoint-slides-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động hoá Slide PowerPoint với Aspose.Slides Java
 
 ## Giới thiệu
@@ -306,12 +301,3 @@ A: Có, sử dụng phương thức `Slide.getThumbnail()` để render mỗi sl
 - [Xử lý Hàng loạt PowerPoint Java - Hướng dẫn cho Aspose.Slides](/slides/java/batch-processing/)
 - [Tạo Bản trình bày bằng Java - Tự động hoá Chuyển động PowerPoint với Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
 - [Cách Thêm Biểu Đồ vào PowerPoint bằng Aspose.Slides for Java: Hướng dẫn Từng Bước](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

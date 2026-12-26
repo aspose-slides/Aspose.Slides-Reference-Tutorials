@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में इंटरप्ट के लिए समर्थन
 
 # Aspose.Slides for Java के साथ Java स्लाइड्स में इंटरप्ट के लिए समर्थन का परिचय
@@ -141,11 +135,3 @@ tokenSource.interrupt();
 ### मैं Aspose.Slides for Java के लिए अधिक संसाधन और दस्तावेज़ कहां से प्राप्त कर सकता हूं?
 
 आप Aspose.Slides for Java के लिए व्यापक दस्तावेज़, ट्यूटोरियल और उदाहरण पा सकते हैं [Aspose वेबसाइट](https://reference.aspose.com/slides/java/)इसके अतिरिक्त, आप अपने विशिष्ट उपयोग मामले में सहायता के लिए Aspose सहायता टीम से संपर्क कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

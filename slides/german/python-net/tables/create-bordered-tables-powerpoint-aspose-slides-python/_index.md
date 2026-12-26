@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen und formatieren Sie Tabellen mit Rahmen in PowerPoint mit Aspose.Slides für Python
 
 ## Einführung
@@ -167,11 +162,3 @@ A5: Ja, Sie können individuelle Breiten einstellen mit `border_top.width`, `bor
 - **Kaufen**: Sichern Sie sich eine Lizenz über [Aspose Kauf](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion**: Testen Sie Funktionen mit einem [Kostenlose Testlizenz](https://releases.aspose.com/slides/python-net/)
 - **Temporäre Lizenz**: Erhalten Sie eine temporäre
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

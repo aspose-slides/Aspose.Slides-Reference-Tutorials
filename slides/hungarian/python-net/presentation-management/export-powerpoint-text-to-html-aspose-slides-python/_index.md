@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint szöveg HTML-be exportálása Aspose.Slides és Python használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -180,11 +175,3 @@ Készen állsz a mélyebb elmélyülésre? Vezesd be ezt a megoldást még ma, �
 - **Támogatási fórum:** [Aspose támogatás](https://forum.aspose.com/c/slides/11)
 
 Ez az útmutató felvértezi Önt azzal a tudással, amellyel az Aspose.Slides for Python-t használhatja projektjeiben. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

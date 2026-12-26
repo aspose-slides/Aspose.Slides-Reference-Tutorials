@@ -71,11 +71,6 @@ url: /hi/java/charts-graphs/create-pie-of-pie-chart-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint में चार्ट जोड़ें – Aspose.Slides के साथ जावा में पाई ऑफ पाई चार्ट बनाएं
 
 ## चार्ट और ग्राफ़
@@ -253,12 +248,3 @@ A: फ़ाइल सहेजने के बाद, इसे सीधे �
 - [डायनामिक चार्ट जावा बनाएं – Aspose.Slides के लिए PowerPoint चार्ट ट्यूटोरियल्स](/slides/java/charts-graphs/)
 - [Aspose.Slides for Java के साथ PowerPoint में पाई चार्ट कैसे जोड़ें](/slides/java/charts-graphs/aspose-slides-java-create-pie-chart/)
 - [Aspose.Slides for Java का उपयोग करके PowerPoint में चार्ट कैसे जोड़ें: चरण‑दर‑चरण गाइड](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -68,10 +68,6 @@ url: /hi/java/charts-graphs/create-box-and-whisker-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for PowerPoint के साथ बॉक्स प्लॉट जावा कैसे बनाएं
 
 इस गाइड में आप Aspose.Slides के साथ **बॉक्स प्लॉट जावा** बनाएंगे, फिर चार्ट को सीधे एक PowerPoint स्लाइड में एम्बेड करेंगे। प्रोग्रामेटिक रूप से बॉक्स‑एंड‑व्हिस्कर चार्ट बनाना आपको कच्चे सांख्यिकीय डेटा को स्पष्ट दृश्य अंतर्दृष्टि में बदलने देता है बिना अपने जावा कोड से बाहर निकले। यदि आपको PowerPoint रिपोर्टिंग को स्वचालित करने की आवश्यकता है, तो Aspose.Slides for Java एक विश्वसनीय, उच्च‑प्रदर्शन API प्रदान करता है।
@@ -308,11 +304,3 @@ Aspose.Slides **500+ स्लाइड्स** वाले प्रेजे�
 - [Aspose.Slides for Java का उपयोग करके PowerPoint में चार्ट कैसे जोड़ें: चरण‑दर‑चरण गाइड](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Aspose.Slides का उपयोग करके जावा में PowerPoint चार्ट बनाएं](/slides/java/charts-graphs/aspose-slides-java-chart-manipulation/)
 - [Aspose.Slides for Java का उपयोग करके PowerPoint चार्ट में एनीमेशन जोड़ें – चरण‑दर‑चरण गाइड](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

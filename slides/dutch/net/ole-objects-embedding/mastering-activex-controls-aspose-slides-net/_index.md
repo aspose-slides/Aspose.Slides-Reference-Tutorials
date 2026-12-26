@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ActiveX-besturingselementen in PowerPoint onder de knie krijgen met Aspose.Slides voor .NET
 
 ## Invoering
@@ -199,11 +194,3 @@ Klaar om je vaardigheden naar een hoger niveau te tillen? Probeer eens een maatw
 
 1. **Wat is Aspose.Slides voor .NET?**
    Aspose.Slides voor .NET is een bibliotheek waarmee ontwikkelaars programmatisch PowerPoint-presentaties kunnen maken, bewerken en manipuleren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

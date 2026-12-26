@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo extraer valores de ejes de gráficos con Aspose.Slides para Python: guía paso a paso
 
 ## Introducción
@@ -162,11 +157,3 @@ Siguiendo esta guía, aprendió a extraer y mostrar valores de ejes de gráficos
 - **Prueba gratuita:** [Pruebe Aspose gratis](https://releases.aspose.com/slides/python-net/)
 - **Licencia temporal:** [Solicitar Licencia Temporal](https://purchase.aspose.com/temporary-license/)
 - **Foro de soporte:** [Soporte de Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

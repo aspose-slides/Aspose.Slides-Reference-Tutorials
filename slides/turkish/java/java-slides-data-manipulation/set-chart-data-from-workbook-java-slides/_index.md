@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Çalışma Kitabından Grafik Verilerini Ayarlama
-
 
 ## Java Slaytlarında Çalışma Kitabından Grafik Verilerini Ayarlamaya Giriş
 
@@ -150,11 +143,3 @@ Evet, temel çalışma kitabını değiştirip ardından grafik verilerini yenil
 ### Aspose.Slides for Java ile çalışmaya ilişkin daha fazla örnek ve kaynağı nerede bulabilirim?
 
 Ek örnekleri ve kaynakları şu adreste inceleyebilirsiniz: [Aspose web sitesi](https://www.aspose.com/)Ayrıca, Aspose.Slides for Java belgeleri, kütüphaneyle çalışma konusunda kapsamlı rehberlik sağlar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

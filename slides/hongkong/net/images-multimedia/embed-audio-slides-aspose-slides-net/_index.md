@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 在投影片中嵌入音訊：逐步指南
 
 ## 介紹
@@ -166,11 +161,3 @@ using (FileStream fs = new FileStream(mediaFile, FileMode.Open))
 - [支援論壇](https://forum.aspose.com/c/slides/11)
 
 立即開始使用 Aspose.Slides for .NET 自動在簡報中嵌入音訊的旅程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

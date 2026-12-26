@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีตั้งค่ามาตราส่วนแกนของแผนภูมิโดยใช้ TimeUnitType ใน Aspose.Slides .NET สำหรับการแสดงภาพข้อมูลตามเวลา
 
 ## การแนะนำ
@@ -154,11 +149,3 @@ xAxis.MajorUnitScale = TimeUnitType.Days;
 - **ทดลองใช้งานฟรี:** [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/) 
 
 ตอนนี้คุณมีความเข้าใจที่ดีเกี่ยวกับการตั้งค่ามาตราส่วนแกนแผนภูมิโดยใช้ TimeUnitType ใน Aspose.Slides สำหรับ .NET แล้ว โปรดดำเนินการนำความรู้เหล่านี้ไปใช้ในโครงการของคุณได้เลย!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

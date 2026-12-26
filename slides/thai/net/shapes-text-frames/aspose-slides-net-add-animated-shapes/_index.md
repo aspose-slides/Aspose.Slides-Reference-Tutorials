@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เพิ่มรูปทรงเคลื่อนไหวในงานนำเสนอโดยใช้ Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -223,11 +218,3 @@ using (Presentation pres = new Presentation())
 
 5. **ฉันสามารถหาทรัพยากรเพิ่มเติมหรือการสนับสนุนสำหรับ Aspose.Slides ได้จากที่ใด**
    - เยี่ยมชม [ฟอรั่มชุมชน Aspose](https://forum.aspose.com/c/slides/11) เพื่อถามคำถามและแบ่งปันประสบการณ์กับผู้ใช้รายอื่น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

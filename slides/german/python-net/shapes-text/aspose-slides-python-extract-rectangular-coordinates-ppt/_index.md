@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So extrahieren Sie rechteckige Koordinaten aus Text in PowerPoint mit Aspose.Slides für Python
 
 ## Einführung
@@ -179,11 +174,3 @@ Versuchen Sie, diese Lösung bei Ihrer nächsten Präsentationsverarbeitungsaufg
 - **Herunterladen**: Holen Sie sich die neueste Version von [Aspose-Veröffentlichungen](https://releases.aspose.com/slides/python-net/).
 - **Kauf & kostenlose Testversion**: Zugriff auf mehr Ressourcen durch [Aspose Kauf](https://purchase.aspose.com/buy) oder starten Sie mit einer kostenlosen Testversion unter [Aspose Downloads](https://releases.aspose.com/slides/python-net/).
 - **Unterstützung**: Treten Sie der Community bei, um Unterstützung zu erhalten auf der [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

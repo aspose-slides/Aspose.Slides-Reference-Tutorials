@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java PowerPoint 中设置自定义项目符号数量
 
 ## 介绍
@@ -90,11 +84,3 @@ Aspose.Slides 支持从 97-2003 到最新版本的 PowerPoint 格式。
 是的，您可以从下载免费试用版 [这里](https://releases。aspose.com/).
 ### 我可以在哪里购买 Aspose.Slides？
 您可以从以下位置购买 Aspose.Slides [这里](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

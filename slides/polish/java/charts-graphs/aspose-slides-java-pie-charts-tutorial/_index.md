@@ -48,11 +48,6 @@ url: /pl/java/charts-graphs/aspose-slides-java-pie-charts-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie wykresów kołowych przy użyciu Aspose.Slides dla Javy: Kompletny samouczek
 
 ## Wprowadzenie
@@ -281,17 +276,8 @@ A: Absolutnie — Aspose.Slides dla Javy jest niezależny od platformy i działa
 **Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Jak tworzyć wykresy kołowe w prezentacjach Java przy użyciu Aspose.Slides: Kompletny przewodnik](/slides/java/charts-graphs/creating-pie-charts-java-presentations-aspose-slides/)
 - [Mistrzostwo wykresów kołowych w Javie z Aspose.Slides: Kompletny przewodnik](/slides/java/charts-graphs/master-pie-charts-aspose-slides-java/)
 - [Obracanie tekstów wykresu w Javie z Aspose.Slides: Kompletny przewodnik](/slides/java/charts-graphs/rotate-chart-texts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanarak PowerPoint'te Dönen Metin Oluşturma
 
 ## giriiş
@@ -163,11 +158,3 @@ A: Büyük şekiller performansı etkileyebilir, bu nedenle boyutu gerektiği gi
 - **Destek Forumları:** [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for Python'a ilişkin anlayışınızı ve ustalığınızı derinleştirmek için bu kaynaklardan yararlanın. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

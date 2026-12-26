@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να σταματήσετε τον προηγούμενο ήχο σε κινούμενες εικόνες PowerPoint χρησιμοποιώντας το Aspose.Slides για Python
 
 ## Εισαγωγή
@@ -146,11 +141,3 @@ current_presentation.save("YOUR_OUTPUT_DIRECTORY/AnimationStopSound-out.pptx", s
 - **Φόρουμ Υποστήριξης**: [Κοινότητα Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Εφαρμόστε αυτήν τη λύση σήμερα για να αναλάβετε τον έλεγχο των μεταβάσεων ήχου του PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

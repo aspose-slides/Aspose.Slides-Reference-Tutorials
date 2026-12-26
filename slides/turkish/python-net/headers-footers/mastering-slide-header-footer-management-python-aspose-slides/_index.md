@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides ile Python Sunumlarında Başlık ve Altbilgi Yönetiminde Ustalaşma
 
 ## giriiş
@@ -180,11 +175,3 @@ Sunumlarınızı daha da özelleştirmek için Aspose.Slides'ın diğer özellik
 ## SSS Bölümü (H2)
 1. **Özel bir altbilgi metni nasıl ayarlarım?**
    - Kullanın `set_footer_and_child_footers_text` İstediğiniz metni parametre olarak kullanarak metodunuzu oluşturun.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

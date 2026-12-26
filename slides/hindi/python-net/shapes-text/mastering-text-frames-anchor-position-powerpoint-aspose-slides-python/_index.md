@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में टेक्स्ट फ़्रेम की एंकर स्थिति कैसे सेट करें
 
 ## परिचय
@@ -148,11 +143,3 @@ portion.text = "A quick brown fox jumps over the lazy dog. A quick brown fox jum
 ```python
 # आउटपुट निर्देशिका निर्धारित करें और प्रस्तुति सहेजें\presentation.save("YOUR_OUTPUT_DIRECTORY/text_set_anchor_text_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

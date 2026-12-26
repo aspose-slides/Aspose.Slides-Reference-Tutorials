@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पॉवरपॉइंट में कैमरा प्रभावी डेटा प्राप्त करें
 
 ## परिचय
@@ -78,11 +72,3 @@ Aspose.Slides .NET सहित कई प्रोग्रामिंग भ�
 हां, वाणिज्यिक लाइसेंस खरीदे जा सकते हैं [यहाँ](https://purchase.aspose.com/buy).
 ### मैं Aspose.Slides for Java के लिए दस्तावेज़ कहां पा सकता हूं?
 दस्तावेज़ उपलब्ध है [यहाँ](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

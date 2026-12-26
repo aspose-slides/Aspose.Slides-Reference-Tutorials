@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีโคลนสไลด์ภายในงานนำเสนอเดียวกันโดยใช้ Aspose.Slides สำหรับ Java
 
 การโคลนสไลด์ภายในงานนำเสนอเดียวกันจะช่วยประหยัดเวลาและความพยายามของคุณ โดยเฉพาะอย่างยิ่งเมื่อต้องทำงานกับงานนำเสนอขนาดใหญ่หรือซับซ้อน ในบทช่วยสอนนี้ เราจะแนะนำคุณเกี่ยวกับการโคลนสไลด์โดยใช้ Aspose.Slides สำหรับ Java ซึ่งเป็นวิธีที่มีประสิทธิภาพในการจัดการไฟล์ PowerPoint ของคุณด้วยโปรแกรม
@@ -182,11 +177,3 @@ A: ใช่ ทำซ้ำผ่านคอลเลกชันสไลด�
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/slides/java/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

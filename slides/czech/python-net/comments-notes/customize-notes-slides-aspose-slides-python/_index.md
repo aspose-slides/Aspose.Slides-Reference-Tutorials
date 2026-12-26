@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Přizpůsobte si slidy v PowerPointu s poznámkami pomocí Aspose.Slides pro Python
 
 ## Zavedení
@@ -193,11 +188,3 @@ Jste připraveni posunout své prezentace na další úroveň? Zkuste tato řeš
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Vydejte se na cestu k tvorbě profesionálnějších a personalizovanějších prezentací s Aspose.Slides pro Python. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

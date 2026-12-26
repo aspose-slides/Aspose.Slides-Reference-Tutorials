@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yeni Şablonla Sunum Özelliklerini Güncelle
 
 ## giriiş
@@ -83,11 +77,3 @@ Aspose.Slides, kurumsal düzeyde özellikler ve güvenilirlik sunarak, dünya ç
 Elbette Aspose.Slides, sunum özellikleri için kapsamlı özelleştirme seçenekleri sunarak bunları özel gereksinimlerinize göre uyarlamanıza olanak tanır.
 ### Aspose.Slides için ek destek ve kaynakları nerede bulabilirim?
 Aspose.Slides belgelerini inceleyebilir, topluluk forumlarına katılabilir veya herhangi bir yardım veya soru için Aspose destek ekibine ulaşabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Intégrer des fichiers ZIP dans PowerPoint avec Aspose.Slides Java
 
 Dans un monde où les données sont omniprésentes, l'intégration fluide de fichiers dans des présentations peut optimiser les flux de travail et améliorer la collaboration. Ce guide complet vous guidera pas à pas dans l'intégration d'un fichier ZIP sous forme d'objet OLE dans une diapositive PowerPoint à l'aide d'Aspose.Slides pour Java, une bibliothèque puissante offrant de nombreuses fonctionnalités pour la gestion des fichiers PowerPoint dans les applications Java.
@@ -205,12 +200,3 @@ Assurez-vous que le chemin de fichier et le type MIME corrects sont utilisés et
 - [Essai gratuit](https://releases.aspose.com/slides/java/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license)
 - [Explorer les fonctionnalités](https://products.aspose.com/slides)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用して PowerPoint で四角形を作成し、書式設定する方法
 ## 導入
 PowerPointプレゼンテーションにカスタム図形を素早く追加したいのに、自動化機能がなくて困ったことはありませんか？スライドごとに四角形の書式設定を手動で行うのにうんざりしているなら、このチュートリアルが役に立ちます。「Aspose.Slides for Python」を活用して、わずか数行のコードで四角形の追加とスタイル設定を自動化します。このガイドを最後まで読むと、以下のことがマスターできます。
@@ -90,11 +85,3 @@ with slides.Presentation() as pres:
    ```python
    pres.save("YOUR_OUTPUT_DIRECTORY/shapes_formatted_rectangle_out.pptx\
    ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

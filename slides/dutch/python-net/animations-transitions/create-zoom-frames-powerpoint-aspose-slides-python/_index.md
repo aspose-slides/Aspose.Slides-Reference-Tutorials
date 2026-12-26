@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Interactieve zoomframes maken in PowerPoint met Aspose.Slides voor Python
 
 ## Invoering
@@ -191,11 +186,3 @@ Je zou nu een goed begrip moeten hebben van hoe je zoomframes maakt met Aspose.S
 - **Gratis proefperiode**: [Ontvang een gratis proefperiode](https://releases.aspose.com/slides/python-net/)
 - **Tijdelijke licentie**: [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/slides) - Vraag hulp en deel uw ervaringen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

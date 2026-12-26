@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Duplikovat snímek do určené sekce v rámci prezentace
-
 
 Ve světě dynamických prezentací je Aspose.Slides pro .NET spolehlivým nástrojem pro vývojáře. Ať už vytváříte poutavé prezentace nebo automatizujete manipulaci se snímky, Aspose.Slides pro .NET nabízí robustní platformu pro zefektivnění vašich prezentačních projektů. V tomto tutoriálu se ponoříme do procesu duplikování snímků v určené části prezentace. Tento podrobný návod vám pomůže pochopit předpoklady, importovat jmenné prostory a zvládnout celý proces.
 
@@ -117,11 +110,3 @@ Pokud potřebujete dočasnou licenci pro konkrétní projekt, navštivte [tento 
 ### 5. Kde mohu hledat pomoc a podporu pro Aspose.Slides pro .NET?
 
 V případě jakýchkoli dotazů nebo problémů můžete navštívit [Fórum podpory Aspose.Slides pro .NET](https://forum.aspose.com/)Komunita a odborníci vám mohou s vašimi dotazy pomoci.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

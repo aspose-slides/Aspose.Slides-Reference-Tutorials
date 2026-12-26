@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alapértelmezett betűtípusok PowerPointban az Aspose.Slides for Java segítségével
 
 ## Bevezetés
@@ -79,11 +73,3 @@ Az Aspose.Slides Java-alapú verziójához támogatást a következő címen kap
 Igen, az Aspose.Slides Java-verzióját ingyenesen kipróbálhatja a következő címen: [releases.aspose.com](https://releases.aspose.com/).
 ### Hol szerezhetek ideiglenes licencet az Aspose.Slides for Java-hoz?
 Az Aspose.Slides for Java ideiglenes licencét a következő címen szerezheti be: [vásárlási oldal](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Tata Letak Slide dengan Aspose.Slides .NET: Panduan Lengkap untuk Pengembang
 
 ## Perkenalan
@@ -232,11 +227,3 @@ A2: Masalah umum meliputi jenis tata letak yang hilang di slide master dan inisi
 
 **Q3: Bagaimana cara menangani tata letak slide yang berbeda untuk berbagai bagian presentasi?**
 A3: Gunakan Aspose.Slides untuk secara terprogram memilih dan menerapkan jenis tata letak yang sesuai berdasarkan persyaratan bagian, memastikan pemformatan yang konsisten di seluruh presentasi Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

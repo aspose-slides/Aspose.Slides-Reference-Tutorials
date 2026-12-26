@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvářet a upravovat tvary a textové rámečky v .NET pomocí Aspose.Slides
 
 ## Zavedení
@@ -140,11 +135,3 @@ Chcete-li dále prozkoumat možnosti Aspose.Slides, zvažte prostudování jeho 
    
 2. **Jak uložím prezentaci po provedení změn?**
    - Použijte `presentation.Save("název_souboru.pptx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

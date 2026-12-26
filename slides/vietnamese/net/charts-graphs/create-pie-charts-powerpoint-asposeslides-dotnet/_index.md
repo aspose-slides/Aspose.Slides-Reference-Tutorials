@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo và tùy chỉnh biểu đồ hình tròn trong PowerPoint bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -192,11 +187,3 @@ Bây giờ bạn đã nắm vững những điều cơ bản về việc tạo v
    - Sử dụng `IsColorVaried` trên `ParentSeriesGroup` để tạo ra nhiều màu lát cắt khác nhau.
 3. **Nếu bài thuyết trình của tôi chậm khi xử lý nhiều biểu đồ thì sao?**
    - Tối ưu hóa bằng cách giảm độ phức tạp của dữ liệu và sử dụng lại các đối tượng biểu đồ khi có thể.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

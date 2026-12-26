@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 掌握 PPTX 中的注释层次结构
 
 ## 介绍
@@ -233,11 +228,3 @@ pres.save("output/comments_remove_comment_out.pptx", slides.export.SaveFormat.PP
 - **临时执照：** [获取临时驾照](https://purchase.aspose.com/temporary-license/)
 
 通过本指南，您将能够顺利掌握使用 Aspose.Slides for Python 在 PowerPoint 中管理注释的技巧。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

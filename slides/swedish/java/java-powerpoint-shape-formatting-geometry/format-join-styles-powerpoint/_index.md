@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatera kopplingsstilar i PowerPoint
 
 ## Introduktion
@@ -120,11 +114,3 @@ Ja, du kan få en gratis provperiod från [här](https://releases.aspose.com/).
 Linjekopplingsstilar hänvisar till formen på hörnen där två linjer möts. Vanliga stilar inkluderar gering, avfasning och rundning.
 ### Var kan jag hitta mer dokumentation om Aspose.Slides för Java?
 Du kan hitta detaljerad dokumentation [här](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

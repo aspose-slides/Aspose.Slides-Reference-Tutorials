@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dianummers instellen voor presentaties met Aspose.Slides
 
 ## Invoering
@@ -71,11 +65,3 @@ Raadpleeg de [Aspose.Slides-licentiepagina](https://purchase.aspose.com/buy) voo
 Bezoek de [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) voor community-gebaseerde ondersteuning of verken premium ondersteuningsopties.
 ### Kan ik Aspose.Slides uitproberen voordat ik het koop?
 Ja, u kunt een gratis proefversie downloaden van [hier](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

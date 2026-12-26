@@ -46,11 +46,6 @@ url: /hi/java/charts-graphs/aspose-slides-scatter-charts-java-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java में Aspose के Scatter Chart को अनुकूलित करें
 
 इस ट्यूटोरियल में आप **चार्ट को कैसे अनुकूलित करें** — विशेष रूप से एक scatter chart — को Aspose.Slides for Java लाइब्रेरी की शक्ति का उपयोग करके जानेंगे। हम प्रोजेक्ट सेटअप, scatter chart बनाने, series प्रकार और markers को समायोजित करने, और अंत में प्रस्तुति को सहेजने की प्रक्रिया से गुजरेंगे। अंत तक, आप प्रोग्रामेटिक रूप से पेशेवर‑दिखावट वाले scatter charts जेनरेट कर सकेंगे और हर दृश्य विवरण को अपने ब्रांड या रिपोर्टिंग आवश्यकताओं के अनुसार अनुकूलित कर सकेंगे।
@@ -226,17 +221,8 @@ pres.save("YOUR_OUTPUT_DIRECTORY/AsposeChart_out.pptx", SaveFormat.Pptx);
 **Tested With:** Aspose.Slides for Java 25.4 (jdk16 classifier)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Java में Aspose.Slides का उपयोग करके PowerPoint Charts बनाएं और अनुकूलित करें](/slides/java/charts-graphs/java-aspose-slides-powerpoint-charts-automation/)
 - [Java के लिए Aspose.Slides का उपयोग करके PowerPoint में बबल चार्ट कैसे बनाएं (ट्यूटोरियल)](/slides/java/charts-graphs/create-bubble-charts-powerpoint-aspose-slides-java/)
 - [Aspose.Slides for Java में ट्रेंड लाइनों के साथ चार्ट बनाएं और अनुकूलित करें](/slides/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

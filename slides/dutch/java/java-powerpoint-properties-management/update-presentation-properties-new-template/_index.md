@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Presentatie-eigenschappen bijwerken met nieuwe sjabloon
 
 ## Invoering
@@ -83,11 +77,3 @@ Aspose.Slides biedt inderdaad functies en betrouwbaarheid op ondernemingsniveau,
 Aspose.Slides biedt uiteraard uitgebreide aanpassingsmogelijkheden voor presentatie-eigenschappen, zodat u ze kunt afstemmen op uw specifieke vereisten.
 ### Waar kan ik aanvullende ondersteuning en bronnen voor Aspose.Slides vinden?
 kunt de documentatie van Aspose.Slides bekijken, deelnemen aan de communityforums of contact opnemen met de ondersteuning van Aspose voor hulp of vragen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

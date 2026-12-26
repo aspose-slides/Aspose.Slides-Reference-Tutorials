@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PowerPoint 中使用自定义字体
 
 ## 介绍
@@ -78,11 +72,3 @@ FontsLoader.clearCache();
 Aspose.Slides for Java 支持使用多种自定义字体，并且库没有任何固有的限制。
 ### 我可以使用 Aspose.Slides for Java 将自定义字体直接嵌入到 PowerPoint 文件中吗？
 是的，Aspose.Slides for Java 允许您将自定义字体嵌入到演示文稿文件本身中，以实现无缝分发。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriels de traitement par lots PowerPoint pour Aspose.Slides .NET
 
 Nos tutoriels de traitement par lots vous expliquent comment travailler efficacement avec plusieurs fichiers PowerPoint à l'aide d'Aspose.Slides dans .NET. Ces guides pratiques illustrent les techniques de conversion de fichiers en masse, la mise en œuvre de workflows d'automatisation et la création d'opérations planifiées pour la manipulation de présentations. Chaque tutoriel inclut des exemples de code C# fonctionnels pour des scénarios courants de traitement par lots, vous aidant à créer des systèmes robustes capables de gérer des volumes importants de présentations avec une intervention manuelle minimale.
@@ -29,11 +24,3 @@ Apprenez à automatiser vos présentations PowerPoint avec .NET et Aspose.Slides
 - [Télécharger Aspose.Slides pour le Web](https://releases.aspose.com/slides/net/)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

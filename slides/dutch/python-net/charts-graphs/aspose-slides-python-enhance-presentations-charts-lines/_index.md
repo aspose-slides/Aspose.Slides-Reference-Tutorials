@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Verbeter uw PowerPoint-presentaties: voeg grafieken en aangepaste lijnen toe met Aspose.Slides
 ## Grafieken en aangepaste lijnen toevoegen aan PowerPoint-presentaties met Aspose.Slides voor Python
 Welkom bij deze uitgebreide handleiding waarin we onderzoeken hoe je je PowerPoint-presentaties kunt transformeren door grafieken en aangepaste lijnen toe te voegen met Aspose.Slides voor Python. Of je nu data-analist, zakelijk professional of docent bent, het verbeteren van presentaties met visuele elementen zoals grafieken is cruciaal voor effectieve communicatie. In deze tutorial leer je stapsgewijs hoe je geclusterde kolomdiagrammen toevoegt en deze aanpast met extra grafische functies in je dia's.
@@ -182,11 +177,3 @@ In deze tutorial hebben we behandeld hoe je grafieken en aangepaste lijnen toevo
 - **Downloaden:** Aan de slag met Aspose.Slides via [Python-releases](https://releases.aspose.com/slides/python-net/).
 - **Aankoop:** Koop een licentie voor volledige toegang tot alle functies op [Aspose Aankoop](https://purchase.aspose.com/buy).
 - **Gratis proefperiode:** Krijg toegang tot een beperkte versie zonder aankoop via de [Gratis proefpagina](https://releases.aspose.com/slides/python-net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

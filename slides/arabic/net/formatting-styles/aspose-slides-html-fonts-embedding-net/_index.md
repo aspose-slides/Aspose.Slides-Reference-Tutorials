@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تضمين عناوين HTML والخطوط المخصصة في Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -162,11 +157,3 @@ public class CustomHeaderAndFontsController : EmbedAllFontsHtmlController
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 ابدأ رحلتك لتحسين عروض المستندات باستخدام Aspose.Slides وتمتع بالتحكم الكامل في كيفية عرض المحتوى الخاص بك عبر الإنترنت!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

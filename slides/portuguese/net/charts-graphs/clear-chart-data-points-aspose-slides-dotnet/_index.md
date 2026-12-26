@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Limpar pontos de dados de séries de gráficos no PowerPoint com Aspose.Slides para .NET
 
 ## Introdução
@@ -153,11 +148,3 @@ Pronto para colocar esse conhecimento em prática? Experimente implementar a sol
 - **Teste grátis**: Comece com um teste gratuito para explorar os recursos básicos.
 - **Licença Temporária**: Desbloqueie todos os recursos temporariamente por meio deste [link](https://purchase.aspose.com/temporary-license/).
 - **Apoiar**: Junte-se à comunidade e obtenha ajuda em seus [fórum de suporte](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

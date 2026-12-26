@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides ile PowerPoint'te Çarpıcı Degradeler Oluşturun
 
 ## giriiş
@@ -81,11 +75,3 @@ A: Evet, ücretsiz denemeye erişebilirsiniz [Burada](https://releases.aspose.co
 A: Yardım arayın ve toplulukla etkileşim kurun [Aspose.Slides forumu](https://forum.aspose.com/c/slides/11).
 ### S: Aspose.Slides for .NET için geçici bir lisans satın alabilir miyim?
 A: Elbette geçici bir lisans alabilirsiniz. [Burada](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

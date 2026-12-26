@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python के साथ थंबनेल रिफ्रेश नियंत्रण में महारत हासिल करें
 
 ## परिचय
@@ -156,11 +151,3 @@ Aspose.Slides की और अधिक विशेषताओं का अ�
 - **सहायता**अधिक सहायता के लिए, उनके फोरम पर सहायता टीम से संपर्क करें।
 
 Aspose.Slides में गोता लगाएँ और अपने प्रस्तुति प्रबंधन वर्कफ़्लो को बढ़ाने के लिए इसकी शक्तिशाली क्षमताओं की खोज करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

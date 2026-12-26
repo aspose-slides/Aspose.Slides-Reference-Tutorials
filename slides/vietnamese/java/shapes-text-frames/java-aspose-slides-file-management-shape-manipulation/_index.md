@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Quản lý tệp chính và thao tác hình dạng trong Java với Aspose.Slides
 
 ## Giới thiệu
@@ -212,11 +207,3 @@ Sử dụng `File.exists()` để kiểm tra xem thư mục có tồn tại khô
 
 **Câu hỏi 3: Điều gì xảy ra nếu tôi quên xóa đối tượng Presentation trong Aspose.Slides?**
 Quên loại bỏ có thể dẫn đến rò rỉ bộ nhớ và sử dụng tài nguyên không hiệu quả, ảnh hưởng đến hiệu suất của ứng dụng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

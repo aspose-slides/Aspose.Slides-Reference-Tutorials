@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Impostare le altezze dei caratteri locali nelle presentazioni utilizzando Aspose.Slides per Python
 
 Nel mondo odierno, dominato dalle presentazioni, personalizzare le slide è essenziale. Che si tratti di presentare agli investitori o di partecipare a conferenze, il modo in cui si presenta può essere cruciale tanto quanto ciò che si presenta. È qui che entra in gioco **Aspose.Slides per Python** Arriva Aspose, che fornisce strumenti per creare presentazioni visivamente accattivanti con facilità. Questo tutorial ti guida nell'impostazione delle altezze dei caratteri locali all'interno delle cornici di testo utilizzando Aspose.Slides, una funzionalità che garantisce che i tuoi messaggi chiave risaltino.
@@ -139,11 +134,3 @@ A5: Utilizzare i cicli per scorrere le raccolte di diapositive e applicare il co
 - **Acquistare**: Per acquistare una licenza, vai su [Pagina di acquisto Aspose](https://purchase.aspose.com/buy).
 - **Prova gratuita**: Inizia con una prova gratuita su [Prove gratuite di Aspose](https://releases.aspose.com/slides/python-net/).
 - **Supporto**: Per domande o supporto, visita il [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So legen Sie mit Aspose.Slides für Python alternativen Text für Formen fest
 
 ## Einführung
@@ -167,11 +162,3 @@ A5: Erwägen Sie, den Videos Untertitel hinzuzufügen und für eine bessere Lesb
 - **Kostenlose Testversion**: [Kostenlose Testversion starten](https://releases.aspose.com/slides/python-net/)
 - **Temporäre Lizenz**: [Temporäre Lizenz anfordern](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

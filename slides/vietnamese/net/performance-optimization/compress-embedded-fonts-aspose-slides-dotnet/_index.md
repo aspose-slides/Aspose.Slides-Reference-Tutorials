@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tối ưu hóa bài thuyết trình PowerPoint: Nén phông chữ nhúng bằng Aspose.Slides cho .NET
 ## Hướng dẫn tối ưu hóa hiệu suất
 **Địa chỉ URL**: tối ưu hóa-powerpoint-aspose-slides-net
@@ -145,11 +140,3 @@ Sẵn sàng để tối ưu hóa hơn nữa? Hãy thử nghiệm với các bài
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Hãy thử Aspose.Slides cho .NET để hợp lý hóa quy trình trình bày của bạn. Chia sẻ những câu chuyện thành công của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

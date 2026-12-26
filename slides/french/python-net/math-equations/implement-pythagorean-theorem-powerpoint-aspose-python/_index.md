@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer des équations du théorème de Pythagore dans PowerPoint avec Aspose.Slides pour Python
 
 ## Introduction
@@ -174,11 +169,3 @@ R : L'essai gratuit peut comporter des filigranes ou des restrictions de taille 
 - **Essai gratuit :** [Télécharger la version d'essai gratuite](https://releases.aspose.com/slides/python-net/)
 - **Licence temporaire :** [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien:** [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

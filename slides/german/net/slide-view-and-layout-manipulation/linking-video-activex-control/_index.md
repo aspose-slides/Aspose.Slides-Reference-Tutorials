@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verknüpfen von Videos über ActiveX-Steuerelemente in PowerPoint
 
 Verknüpfen eines Videos über ActiveX-Steuerelement in einer Präsentation mit Aspose.Slides für .NET
@@ -88,11 +82,3 @@ Die Größe des verknüpften Videos kann sich auf die Gesamtgröße und Leistung
 Mit den in dieser Anleitung beschriebenen Schritten können Sie mithilfe von Aspose.Slides für .NET ganz einfach ein Video per ActiveX-Steuerelement in eine Präsentation einbinden. Mit dieser Funktion erstellen Sie ansprechende und interaktive Präsentationen, die nahtlos Multimedia-Inhalte integrieren.
 
 Weitere Einzelheiten und erweiterte Optionen finden Sie im [Aspose.Slides für .NET-Dokumentation](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание диаграммы-радиолокатора в слайдах Java
-
 
 ## Введение в создание радиальной диаграммы в Java Slides
 
@@ -276,11 +269,3 @@ series.getFormat().getLine().getFillFormat().getSolidFillColor().setColor(Color.
 ### Как сохранить диаграмму в другом формате файла?
 
 Вы можете изменить выходной формат, изменив расширение файла в `outPath` переменная и использование соответствующего `SaveFormat`. Например, чтобы сохранить в формате PDF, используйте `SaveFormat.Pdf`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

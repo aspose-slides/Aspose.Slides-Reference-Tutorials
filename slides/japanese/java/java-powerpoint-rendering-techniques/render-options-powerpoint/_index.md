@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPointのレンダリングオプション
 
 ## 導入
@@ -83,11 +77,3 @@ if (pres != null) pres.dispose();
 もちろんです! Aspose.Slides を使用すると、スライドをレンダリングする前にカスタム背景を設定できます。
 ### スライドを直接 PDF ドキュメントにレンダリングする方法はありますか?
 はい、Aspose.Slides は、PowerPoint プレゼンテーションを忠実に PDF ファイルに直接変換する機能を提供します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

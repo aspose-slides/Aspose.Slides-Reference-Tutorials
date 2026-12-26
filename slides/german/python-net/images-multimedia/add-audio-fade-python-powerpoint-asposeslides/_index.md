@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Verbessern Sie PowerPoint-Präsentationen: Fügen Sie Audio-Ein-/Ausblendungen mit Aspose.Slides für Python hinzu
 
 ## Einführung
@@ -208,11 +203,3 @@ A5: Verwenden Sie Aspose.Slides zusammen mit Bibliotheken wie PyDub oder moviepy
 - **Herunterladen:** [Holen Sie sich Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **Kaufen:** [Kaufen Sie eine Lizenz](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion:** [Hier beginnen](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

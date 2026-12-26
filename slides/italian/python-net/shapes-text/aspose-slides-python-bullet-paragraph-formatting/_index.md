@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare Aspose.Slides Python: migliora le tue diapositive con l'indentazione dei punti elenco e la formattazione dei paragrafi
 
 ## Introduzione
@@ -203,11 +198,3 @@ Prossimi passi? Prova a integrare queste competenze nei tuoi progetti o esplora 
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Inizia oggi stesso il tuo viaggio per creare presentazioni straordinarie con Aspose.Slides!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

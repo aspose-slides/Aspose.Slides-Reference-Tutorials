@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Özet Oluştur PowerPoint'te Yakınlaştır
 
 ## giriiş
@@ -115,11 +109,3 @@ Evet, Aspose.Slides for Java'nın ücretsiz deneme sürümünü şu adresten ind
 Geçici bir lisansı şuradan alabilirsiniz: [Aspose satın alma sayfası](https://purchase.aspose.com/temporary-license/).
 ### Aspose.Slides for Java için daha fazla örnek ve desteği nerede bulabilirim?
 Daha fazla örnek bulabilir ve destek alabilirsiniz. [Aspose.Slides destek forumu](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

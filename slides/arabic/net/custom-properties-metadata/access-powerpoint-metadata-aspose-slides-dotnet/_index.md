@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # الوصول إلى بيانات تعريف PowerPoint باستخدام Aspose.Slides لـ .NET: دليل المطور
 
 ## مقدمة
@@ -159,11 +154,3 @@ Console.WriteLine("Title : " + documentProperties.Title);
 - **يدعم:** [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 لا تتردد في استكشاف هذه الموارد وتعزيز قدراتك في التعامل مع العرض التقديمي باستخدام Aspose.Slides لـ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

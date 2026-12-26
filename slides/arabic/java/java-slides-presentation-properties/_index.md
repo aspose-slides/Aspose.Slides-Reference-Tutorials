@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استكشاف خصائص العرض التقديمي باستخدام Aspose.Slides
-
 
 في عالم الاتصالات الرقمية المتطور باستمرار، تُعدّ العروض التقديمية الجذابة ضرورة. سواء كنت محترفًا متمرسًا أو بدأت للتو رحلتك في عروض شرائح جافا التقديمية، فإن إتقان فن خصائص العرض التقديمي أمر بالغ الأهمية. لحسن الحظ، يوفر Aspose.Slides for Java مجموعة قوية من الأدوات والميزات لجعل عروضك التقديمية متألقة.
 
@@ -65,11 +58,3 @@
 حسّن عرض شرائح جافا الخاص بك باستخدام Aspose.Slides. أنشئ عروضًا تقديمية جذابة بإعدادات مخصصة. استكشف الأدلة الإرشادية والأسئلة الشائعة خطوة بخطوة.
 ### [خصائص موصى بها للقراءة فقط في شرائح Java](./read-only-recommended-properties-in-java-slides/)
 تعرّف على كيفية تفعيل خصائص "موصى بها للقراءة فقط" في عروض PowerPoint التقديمية بلغة Java باستخدام Aspose.Slides لـ Java. اتبع دليلنا المفصل مع أمثلة على الكود المصدري لتعزيز أمان العرض التقديمي.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

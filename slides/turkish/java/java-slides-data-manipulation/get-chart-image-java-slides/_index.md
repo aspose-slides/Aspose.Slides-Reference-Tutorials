@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Grafik Görüntüsünü Alın
-
 
 ## Java Slaytlarında Grafik Görüntüsünü Almaya Giriş
 
@@ -100,11 +93,3 @@ Evet, Aspose.Slides for Java ticari amaçlar için kullanılabilir. Hem bireysel
 ### Grafik görüntüsünü farklı bir formatta kaydedebilir miyim?
 
 Elbette! Grafik görüntüsünü JPEG veya GIF gibi çeşitli biçimlerde, uygun dosya uzantısını belirterek kaydedebilirsiniz. `ImageIO.write` yöntem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

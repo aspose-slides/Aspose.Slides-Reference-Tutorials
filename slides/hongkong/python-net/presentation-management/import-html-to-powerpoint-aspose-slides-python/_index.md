@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Python 中的 Aspose.Slides 將 HTML 匯入 PowerPoint 投影片
 在當今快節奏的世界中，有效地呈現數據至關重要。是否曾面臨過將基於網路的內容轉換為精美簡報的挑戰？本教學將指導您使用 Aspose.Slides for Python 將 HTML 文字匯入 PowerPoint 投影片，節省時間和精力，同時保持格式的完整性。
 ## 您將學到什麼：
@@ -124,11 +119,3 @@ presentation = slides.Presentation()
 - **臨時執照**： [獲得臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援**： [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 有了本指南，您就可以使用 HTML 內容來提升您的簡報。祝您演講愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

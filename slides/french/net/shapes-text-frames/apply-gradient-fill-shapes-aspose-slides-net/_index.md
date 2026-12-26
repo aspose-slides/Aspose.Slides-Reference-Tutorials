@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment appliquer un dégradé de couleurs aux formes avec Aspose.Slides pour .NET
 
 Créer des présentations visuellement attrayantes est crucial dans le paysage numérique actuel. Que vous prépariez des diapositives pour des réunions professionnelles ou pédagogiques, l'ajout de dégradés peut sublimer vos formes PowerPoint. Ce guide complet vous explique comment utiliser Aspose.Slides pour .NET pour appliquer un dégradé à une ellipse dans une présentation PowerPoint.
@@ -156,11 +151,3 @@ Vous savez maintenant comment appliquer des dégradés de couleurs aux formes de
 - [Forum d'assistance](https://forum.aspose.com/c/slides/11)
 
 Lancez-vous dès aujourd'hui dans votre aventure pour créer des présentations époustouflantes en exploitant la puissance d'Aspose.Slides pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

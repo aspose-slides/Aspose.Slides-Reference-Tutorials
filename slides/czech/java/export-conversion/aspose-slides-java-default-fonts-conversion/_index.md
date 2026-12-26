@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.Slides v Javě: Nastavení výchozích písem a převod prezentací
 
 ## Zavedení
@@ -206,11 +201,3 @@ V tomto tutoriálu jste se naučili, jak nastavit výchozí písma v prezentací
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
 
 Vydejte se na cestu s Aspose.Slides pro Javu a vylepšete si své prezentační schopnosti ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

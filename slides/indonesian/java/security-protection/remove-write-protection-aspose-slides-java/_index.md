@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menghapus Proteksi Penulisan dari Presentasi PowerPoint Menggunakan Aspose.Slides Java
 
 ## Perkenalan
@@ -191,11 +186,3 @@ Jelajahi lebih banyak fitur Aspose.Slides untuk meningkatkan keterampilan manaje
 - **Pembelian**: [Beli Aspose.Slides](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis**: [Coba Aspose.Slides](https://downloads.aspose.com/slides/java)
 - **Lisensi Sementara**: [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

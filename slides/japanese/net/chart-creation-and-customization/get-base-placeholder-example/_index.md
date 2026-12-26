@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ベースプレースホルダーの取得例
-
 
 .NET開発の世界では、ダイナミックで魅力的なPowerPointプレゼンテーションの作成が必須です。Aspose.Slides for .NETは、開発者がPowerPointファイルをシームレスに操作できる強力なライブラリです。このステップバイステップガイドでは、Aspose.Slides for .NETを使い始めるプロセスを、各例を複数のステップに分けて解説します。このチュートリアルを終える頃には、Aspose.Slides for .NETの機能を最大限に活用し、魅力的なプレゼンテーションを作成できるようになります。さあ、始めましょう！
 
@@ -136,11 +129,3 @@ Aspose.Slides for .NETは、.NETアプリケーションでPowerPointプレゼ�
 
 ### 5. Aspose.Slides for .NET に関するサポートや質問はどこで受けられますか?
 サポートとディスカッションについては、Aspose.Slides for .NET フォーラムをご覧ください。 [ここ](https://forum.aspose.com/)ヘルプを得たり、Aspose コミュニティとつながったりするのに最適な場所です。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение узлов SmartArt в PowerPoint с помощью Aspose.Slides для Python
 
 ## Введение
@@ -151,11 +146,3 @@ def save_presentation():
 - **Лицензия на покупку**: [Купить сейчас](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия и временная лицензия**: [Начать](https://releases.aspose.com/slides/python-net/)
 - **Форум поддержки**: [Задавайте вопросы](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menerapkan Bagan TreeMap dalam Presentasi Anda Menggunakan Aspose.Slides .NET
 ## Perkenalan
 Membuat presentasi yang menarik secara visual sangat penting untuk menarik perhatian audiens dan menyampaikan data yang kompleks secara efektif. Salah satu alat yang ampuh untuk tujuan ini adalah bagan TreeMap, yang dapat membantu Anda menyajikan data hierarkis dalam format yang mudah dipahami. Dalam tutorial ini, kami akan memandu Anda menambahkan bagan TreeMap ke presentasi PowerPoint Anda menggunakan Aspose.Slides .NET, pustaka serbaguna yang dirancang untuk menyederhanakan pekerjaan dengan presentasi secara terprogram.
@@ -166,11 +161,3 @@ Untuk bacaan dan sumber daya lebih lanjut, jelajahi:
 - **Mendukung:** [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Dengan mengikuti panduan ini, Anda akan dapat menguasai diagram TreeMap dalam presentasi menggunakan Aspose.Slides .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

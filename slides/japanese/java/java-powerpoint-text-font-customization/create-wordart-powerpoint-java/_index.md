@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使用してPowerPointでワードアートを作成する
 
 ## 導入
@@ -93,11 +87,3 @@ pres.save(resultPath, SaveFormat.Pptx);
 はい、無料試用版をダウンロードできます [ここ](https://releases。aspose.com/).
 ### Aspose.Slides for Java のテクニカル サポートを受けるにはどうすればよいですか?
 Asposeフォーラムではコミュニティや専門家からのサポートを受けることができます。 [ここ](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dynamische Blasengrößen in PowerPoint-Diagrammen mit Aspose.Slides für Python meistern
 
 ## Einführung
@@ -168,12 +163,3 @@ Um mehr zu entdecken, tauchen Sie ein in die [Aspose.Slides-Dokumentation](https
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
 
 Begeben Sie sich noch heute auf Ihre Reise mit Aspose.Slides für Python und beginnen Sie mit der Erstellung dynamischer Präsentationen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

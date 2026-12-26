@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides Java 自动处理幻灯片中的文本
 ## 介绍
 您是否厌倦了手动编辑或从幻灯片中提取文本？自动化此过程可以节省时间并减少错误。有了 **Aspose.Slides for Java**，您可以轻松加载演示文稿、处理幻灯片中的文本部分，并以编程方式执行一系列操作。本教程将指导您使用 Java 中的 Aspose.Slides 来提高您的工作效率。
@@ -125,11 +120,3 @@ ForEach.portion(pres, true, new ForEach.ForEachPortionCallback() {
 - **临时执照**： [获得临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/slides/11)
 探索这些资源以加深您的理解并扩展您对 Aspose.Slides for Java 的技能！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการส่วนหัวและส่วนท้ายใน Notes ด้วย Aspose.Slides .NET
-
 
 ในยุคดิจิทัลทุกวันนี้ การสร้างงานนำเสนอที่น่าสนใจและให้ข้อมูลถือเป็นทักษะที่สำคัญ ในกระบวนการนี้ คุณอาจต้องใส่ส่วนหัวและส่วนท้ายในสไลด์บันทึกย่อของคุณบ่อยครั้งเพื่อให้มีบริบทและข้อมูลเพิ่มเติม Aspose.Slides สำหรับ .NET เป็นเครื่องมืออันทรงพลังที่ช่วยให้คุณจัดการการตั้งค่าส่วนหัวและส่วนท้ายในสไลด์บันทึกย่อได้อย่างง่ายดาย ในคู่มือทีละขั้นตอนนี้ เราจะมาดูวิธีการทำสิ่งนี้โดยใช้ Aspose.Slides สำหรับ .NET
 
@@ -128,11 +121,3 @@ using (Presentation presentation = new Presentation("presentation.pptx"))
 
 ### มีการสนับสนุนด้านเทคนิคสำหรับ Aspose.Slides สำหรับผู้ใช้ .NET หรือไม่
 ใช่ คุณสามารถค้นหาการสนับสนุนและความช่วยเหลือจากชุมชน Aspose และผู้เชี่ยวชาญได้ที่ [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

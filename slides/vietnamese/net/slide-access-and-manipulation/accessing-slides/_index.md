@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Truy cập Slides trong Aspose.Slides
-
 
 ## Giới thiệu về Aspose.Slides cho .NET
 
@@ -142,11 +135,3 @@ Bạn có thể truy cập ghi chú của diễn giả bằng cách sử dụng 
 ### Aspose.Slides có phù hợp để tạo bài thuyết trình từ đầu không?
 
 Chắc chắn rồi! Aspose.Slides cho phép bạn tạo bài thuyết trình mới từ đầu, thêm slide, thiết lập bố cục và điền nội dung vào đó, cung cấp toàn quyền kiểm soát quá trình tạo bài thuyết trình.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

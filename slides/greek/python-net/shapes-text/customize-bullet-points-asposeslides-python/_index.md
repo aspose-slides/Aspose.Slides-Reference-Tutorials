@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να προσαρμόσετε τα σημεία κουκκίδων σε παρουσιάσεις χρησιμοποιώντας το Aspose.Slides για Python
 
 ## Εισαγωγή
@@ -208,11 +203,3 @@ A4: Επαληθεύστε τη ρύθμιση του περιβάλλοντος
 
 **Ε5: Υπάρχουν περιορισμοί στη χρήση του Aspose.Slides σε μια δωρεάν δοκιμαστική περίοδο;**
 A5: Η δωρεάν δοκιμαστική περίοδος ενδέχεται να περιορίσει ορισμένες λειτουργίες. Εξετάστε το ενδεχόμενο απόκτησης προσωρινής άδειας χρήσης για πλήρη λειτουργικότητα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

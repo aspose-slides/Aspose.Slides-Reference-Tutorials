@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدارة التعليقات الحديثة باستخدام Aspose.Slides
-
 
 Aspose.Slides for .NET هي مكتبة فعّالة تُمكّن المطورين من العمل مع عروض PowerPoint التقديمية برمجيًا. ومن ميزاتها إدارة التعليقات الحديثة، ما يُمكّنك من إضافة التعليقات وتعديلها والتفاعل معها في عروضك التقديمية بسلاسة. في هذا الدليل المُفصّل، سنشرح لك عملية إدارة التعليقات الحديثة باستخدام Aspose.Slides for .NET.
 
@@ -117,11 +110,3 @@ pres.Save(outPptxFile, SaveFormat.Pptx);
 ### 5. هل يمكنني تجربة Aspose.Slides لـ .NET قبل شرائه؟
 
 بالتأكيد! يمكنك الوصول إلى نسخة تجريبية مجانية من Aspose.Slides لـ .NET من [رابط التجربة المجانية](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

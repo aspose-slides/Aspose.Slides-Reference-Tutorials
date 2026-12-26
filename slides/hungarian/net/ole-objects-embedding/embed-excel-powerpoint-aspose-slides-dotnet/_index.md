@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Excel beágyazása PowerPointba az Aspose.Slides for .NET használatával: Teljes körű útmutató az OLE objektumkeretekhez
 
 ## Bevezetés
@@ -22,7 +17,6 @@ Az összetett dokumentumok, például Excel-táblázatok PowerPoint-bemutatókba
 - Technikák az alapértelmezett ikonkép egyéni ikonra cserélésére.
 - Módszerek feliratok beállítására OLE objektum ikonokra az áttekinthetőség és a megjelenítés minőségének javítása érdekében.
   
-
 Mielőtt belemerülnénk a kódba, vázoljuk fel, mire van szükséged a kezdéshez.
 
 ## Előfeltételek
@@ -211,11 +205,3 @@ Ezzel az oktatóanyaggal megtanultad, hogyan adhatsz hozzá és szabhatsz testre
    - Bár a beágyazott dokumentummal interakcióba léphet, a szerkesztéshez meg kell nyitnia az eredeti fájlformátumot.
 5. **Használhatom az Aspose.Slides for .NET programot licenc nélkül?**
    - Korlátozásokkal kipróbálható; a licenc megszerzése eltávolítja a vízjeleket és feloldja a teljes funkcionalitást.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

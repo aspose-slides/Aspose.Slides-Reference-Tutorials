@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa responsiv HTML från presentation
-
 
 Att skapa responsiv HTML från en presentation med Aspose.Slides för .NET är en värdefull färdighet för utvecklare som vill konvertera PowerPoint-presentationer till webbvänliga format. I den här handledningen guidar vi dig genom processen steg för steg med hjälp av den medföljande källkoden.
 
@@ -88,11 +81,3 @@ För tillfälliga licensalternativ, besök [den här länken](https://purchase.a
 Du kan gå med i Aspose community forum för stöd och diskussioner [här](https://forum.aspose.com/).
 
 Nu när du har kunskapen för att konvertera presentationer till responsiv HTML kan du göra ditt innehåll tillgängligt för en bredare publik. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

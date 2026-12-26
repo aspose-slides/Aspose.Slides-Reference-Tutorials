@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengelola Header dan Footer di Notes dengan Aspose.Slides .NET
-
 
 Di era digital saat ini, membuat presentasi yang menarik dan informatif merupakan keterampilan yang penting. Sebagai bagian dari proses ini, Anda mungkin sering perlu menyertakan header dan footer di slide catatan Anda untuk memberikan konteks dan informasi tambahan. Aspose.Slides for .NET adalah alat canggih yang memungkinkan Anda mengelola pengaturan header dan footer di slide catatan dengan mudah. Dalam panduan langkah demi langkah ini, kita akan membahas cara mencapainya menggunakan Aspose.Slides for .NET.
 
@@ -128,11 +121,3 @@ Tentu saja, Aspose.Slides untuk .NET memungkinkan Anda mengotomatiskan presentas
 
 ### Apakah dukungan teknis tersedia untuk Aspose.Slides bagi pengguna .NET?
 Ya, Anda dapat menemukan dukungan dan bantuan dari komunitas dan pakar Aspose di [Forum dukungan Aspose](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

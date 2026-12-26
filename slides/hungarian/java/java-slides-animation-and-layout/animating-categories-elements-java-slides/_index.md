@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kategóriaelemek animálása Java diákban
-
 
 ## Bevezetés a kategóriaelemek animálásába Java diákban
 
@@ -73,7 +66,6 @@ presentation.save(dataDir + "AnimatingCategoriesElements_out.pptx", SaveFormat.P
 
 Végül mentse el az animált diagrammal módosított prezentációt egy új fájlba. `"AnimatingCategoriesElements_out.pptx"` a kívánt kimeneti fájlnévvel.
 
-
 ## Teljes forráskód a kategóriaelemek animálásához Java diákban
 ```java
 // A dokumentumok könyvtárának elérési útja.
@@ -125,12 +117,3 @@ Igen, hasonló animációkat alkalmazhatsz más típusú diagramokra is a kód m
 ### Hogyan tudhatok meg többet az Aspose.Slides Java-hoz készült verziójáról?
 
 Átfogó dokumentációért és további forrásokért látogassa meg a következőt: [Aspose.Slides Java API-referenciához](https://reference.aspose.com/slides/java/)A könyvtárat innen is letöltheted [itt](https://releases.aspose.com/slides/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

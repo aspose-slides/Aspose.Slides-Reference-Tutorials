@@ -60,10 +60,6 @@ url: /th/java/charts-graphs/customize-powerpoint-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มเส้นกำหนดเองลงในแผนภูมิ Aspose Slides ด้วย Java
 
 ## บทนำ
@@ -246,11 +242,3 @@ A5: รุ่นทดลองอาจเพิ่มลายน้ำแล�
 - [สร้างแผนภูมิที่กำหนดเองและเส้นแนวโน้ม Aspose Slides Java](/slides/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-java/)
 - [วิธีแก้ไขข้อมูลแผนภูมิ PowerPoint ด้วย Aspose.Slides for Java: คู่มือฉบับสมบูรณ์](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
 - [วิธีหมุนชื่อแกนแผนภูมิใน PowerPoint ด้วย Aspose.Slides for Java: คู่มือขั้นตอนโดยละเอียด](/slides/java/charts-graphs/rotate-chart-axis-titles-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

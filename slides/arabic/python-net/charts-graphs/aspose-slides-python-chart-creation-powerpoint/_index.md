@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إنشاء المخططات البيانية في PowerPoint باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -32,7 +27,6 @@
 ### المكتبات المطلوبة
 - **Aspose.Slides لـ Python**:ستحتاج إلى الإصدار 22.10 أو إصدار أحدث لمتابعة هذا البرنامج التعليمي.
   
-
 ### متطلبات إعداد البيئة
 - بيئة تطوير Python (يوصى بالإصدار 3.7+).
 - فهم أساسي لبرمجة بايثون.
@@ -112,11 +106,3 @@ cchart.chart_data.switch_row_column()
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/charts_switching_rows_and_columns_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

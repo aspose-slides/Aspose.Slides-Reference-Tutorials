@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 为 Python 开发人员掌握 PowerPoint 中的项目符号填充格式提取
 
 ## 介绍
@@ -171,11 +166,3 @@ A4：当然可以。Aspose.Slides 允许根据需要设置和更新项目符号�
 
 **问题 5：使用此方法可以处理的幻灯片数量有限制吗？**
 A5：实际限制取决于系统内存和性能，尤其是对于非常大的演示文稿。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

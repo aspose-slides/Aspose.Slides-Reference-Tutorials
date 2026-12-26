@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Valideer de grafieklay-out die is toegevoegd in Java-dia's
-
 
 ## Inleiding tot het valideren van grafieklay-outs in Aspose.Slides voor Java
 
@@ -105,12 +98,3 @@ Ja, u kunt de grafiekgegevens aanpassen door gegevensreeksen, categorieën en wa
 ### Wat als ik andere grafiekeigenschappen wil wijzigen?
 
 U hebt toegang tot verschillende grafiekeigenschappen en kunt deze naar wens aanpassen. Raadpleeg de Aspose.Slides-documentatie voor uitgebreide informatie over het bewerken van grafieken.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

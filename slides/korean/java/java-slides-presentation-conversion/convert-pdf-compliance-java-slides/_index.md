@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides에서 PDF 규격에 맞게 변환
-
 
 ## Java Slides에서 PDF 규격 준수로 변환 소개
 
@@ -122,11 +115,3 @@ PDF/A-2a는 향상된 기능을 제공하지만, 특히 복잡한 문서를 변�
 ## Java 및 PDF 호환성을 위한 Aspose.Slides에 대한 자세한 정보는 어디에서 찾을 수 있나요?
 
 PDF 준수 설정을 포함한 Aspose.Slides for Java 및 해당 기능에 대한 자세한 내용은 다음 문서를 참조하세요. [Java용 Aspose.Slides API 참조](https://reference.aspose.com/slides/java/)또한, 라이브러리에 대한 지식을 더욱 넓히기 위해 코드 예제와 튜토리얼을 살펴볼 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

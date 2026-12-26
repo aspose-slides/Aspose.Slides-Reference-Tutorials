@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dia-overgangseffecten
-
 
 ## Invoering:
 
@@ -45,11 +38,3 @@ Leer hoe je verbluffende overgangseffecten toevoegt aan je presentatieslides met
 Leer hoe je het type overgangsmorf op dia's instelt met Aspose.Slides voor .NET. Stapsgewijze handleiding met codevoorbeelden. Verbeter je presentaties nu! 
 ### [Eenvoudige dia-overgangen](./simple-slide-transitions/)
 Leer hoe u uw PowerPoint-presentaties kunt verbeteren met eenvoudige dia-overgangen met Aspose.Slides voor .NET. Stapsgewijze handleiding met broncode. Boei uw publiek met boeiende beelden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

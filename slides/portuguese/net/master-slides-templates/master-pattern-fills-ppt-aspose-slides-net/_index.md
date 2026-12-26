@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando preenchimentos de padrões no PowerPoint usando Aspose.Slides .NET
 
 ## Introdução
@@ -177,11 +172,3 @@ Para explorar mais os recursos do Aspose.Slides, considere experimentar outros r
 - **Fórum de Suporte**: [Fóruns Aspose - Slides](https://forum.aspose.com/c/slides/11)
 
 Embarque hoje mesmo em sua jornada para criar apresentações impressionantes com o Aspose.Slides para .NET e deixe sua criatividade fluir de maneiras que você nunca imaginou ser possível!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

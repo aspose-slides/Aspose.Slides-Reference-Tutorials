@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Προσθήκη κίνησης κειμένου στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Python: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -137,11 +132,3 @@ effect.delay_between_text_parts = -1.5  # Καθυστέρηση σε δευτε
     # Αποθήκευση της παρουσίασης με κινούμενα σχέδια
 presentation.save("YOUR_OUTPUT_DIRECTORY/AnimateTextEffect_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

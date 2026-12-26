@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí SmartArt v Pythonu s Aspose.Slides: Vytváření dynamických prezentací
 
 ## Zavedení
@@ -158,11 +153,3 @@ A: Ujistěte se, že v Pythonu používáte ošetřování výjimek (bloky try-e
 - **Dočasná licence**Získejte dočasnou licenci pro plné otestování produktu.
 
 **Fórum podpory**Pokud narazíte na problémy, navštivte [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11) o pomoc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

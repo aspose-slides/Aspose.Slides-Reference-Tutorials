@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # استنساخ شرائح PowerPoint باستخدام Aspose.Slides لـ Python
 
 ## كيفية استنساخ شريحة من عرض تقديمي إلى آخر باستخدام Aspose.Slides في Python
@@ -157,11 +152,3 @@ with slides.Presentation("YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx") a
 - **يدعم**: [دعم منتدى Aspose](https://forum.aspose.com/c/slides/11)
 
 بإتقان هذه التقنيات، ستُحسّن قدرتك على إدارة العروض التقديمية بكفاءة ودقة. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

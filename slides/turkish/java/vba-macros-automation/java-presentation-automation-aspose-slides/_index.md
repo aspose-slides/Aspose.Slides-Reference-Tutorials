@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides ile Java Sunum Otomasyonu: Şekil Ekleme ve Biçimlendirme
 
 Günümüzün hızlı tempolu iş ortamında, fikirleri etkili bir şekilde iletmek için ilgi çekici sunumlar oluşturmak hayati önem taşır. PowerPoint'te şekilleri ve biçimlendirme ayrıntılarını manuel olarak eklemek sıkıcı ve hataya açık olabilir. Bu eğitim, bu görevleri verimli bir şekilde otomatikleştirmek için Aspose.Slides for Java'nın gücünden yararlanır. Dizinler oluşturmayı, sunumları başlatmayı, otomatik şekiller eklemeyi, dolgu renklerini ayarlamayı, satırları biçimlendirmeyi ve sunumunuzu kaydetmeyi öğrenmek için bu kılavuzu izleyin; hepsi de kolayca.
@@ -215,11 +210,3 @@ Denemeye hazır mısınız? Bu çözümü bir sonraki projenizde uygulayın ve n
 
 4. **Bu kütüphaneyle oluşturabileceğim slayt sayısında bir sınırlama var mı?**
    - Pratik sınırlar sistem kaynaklarınıza bağlı olsa da Aspose.Slides büyük sunumları verimli bir şekilde yönetmek için tasarlanmıştır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

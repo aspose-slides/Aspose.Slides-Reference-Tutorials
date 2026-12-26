@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides kullanarak Slaytlarda Şekil Geometrisi ve Konumlandırma
-
 
 ## giriiş
 
@@ -59,11 +52,3 @@ Aspose.Slides kullanarak ışık teçhizatı verilerini sunum slaytlarına nası
 Aspose.Slides kullanarak sunum slaytlarınızı etkili eğim verileriyle nasıl geliştireceğinizi öğrenin. Adım adım talimatlar ve örnek kod içeren kapsamlı bir kılavuz.
 ### [Aspose.Slides ile Sunum Slaytlarındaki Şekilleri Gizleme](./hiding-shapes/)
 Aspose.Slides for .NET kullanarak sunum slaytlarındaki şekilleri nasıl gizleyeceğinizi öğrenin. Kaynak kodu, SSS ve dinamik sunumlar için en iyi uygulamalar içeren adım adım kılavuz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

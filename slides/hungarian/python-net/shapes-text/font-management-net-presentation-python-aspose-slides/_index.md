@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Betűtípus-kezelés .NET prezentációkban Python és Aspose.Slides használatával
 ## Bevezetés
 Szeretnéd elsajátítani a betűtípus-kezelést .NET PowerPoint prezentációidban Python használatával? Akár egy bemutatót készítesz a nulláról, akár egy meglévőt fejlesztesz tovább, a hatékony betűtípus-kezelés átalakíthatja a tartalom érzékelését. Ez az oktatóanyag végigvezet a .NET prezentációkban található betűtípusok kezelésén az Aspose.Slides for Python segítségével – ez egy hatékony könyvtár, amely leegyszerűsíti a PowerPoint fájlok kezelését.
@@ -142,11 +137,3 @@ Most már elsajátítottad a betűtípus-kezelést .NET prezentációkban az Asp
 - **Dokumentáció**: [Aspose.Slides Python referencia](https://reference.aspose.com/slides/python-net/)
 - **Letöltés**: [Aspose.Slides kiadások](https://releases.aspose.com/slides/python-net/)
 - **Vásárlás**: [Vásárolja meg az Aspose.Slides-t](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

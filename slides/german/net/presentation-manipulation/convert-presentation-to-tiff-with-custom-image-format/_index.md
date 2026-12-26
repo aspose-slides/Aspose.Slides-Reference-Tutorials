@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertieren Sie die Präsentation mit einem benutzerdefinierten Bildformat in TIFF
-
 
 ## Konvertieren Sie die Präsentation mit Aspose.Slides für .NET in TIFF mit benutzerdefiniertem Bildformat
 
@@ -100,11 +93,3 @@ Während des Konvertierungsprozesses ist es wichtig, potenzielle Fehler ordnungs
 ### Unterstützt Aspose.Slides für .NET andere Ausgabeformate außer TIFF?
 
 Ja, neben TIFF unterstützt Aspose.Slides für .NET eine Vielzahl von Ausgabeformaten für die Konvertierung von Präsentationen, darunter PDF, JPEG, PNG, GIF und mehr. Dies gibt Ihnen die Flexibilität, das am besten geeignete Format für Ihren spezifischen Anwendungsfall zu wählen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

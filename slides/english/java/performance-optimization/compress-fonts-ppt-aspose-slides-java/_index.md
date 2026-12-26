@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Compress PowerPoint Fonts Using Aspose.Slides Java for Smaller File Sizes
 
 ## Introduction
@@ -172,11 +167,3 @@ By following this guide, you've learned how to compress embedded fonts in PowerP
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Ready to implement this solution in your own presentations? Dive into Aspose.Slides for Java and explore the full potential of automated font compression!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

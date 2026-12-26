@@ -7,14 +7,7 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides에서 숨겨진 슬라이드를 PDF로 변환
-
 
 ## Java용 Aspose.Slides를 사용하여 숨겨진 슬라이드가 있는 PowerPoint 프레젠테이션을 PDF로 변환하는 방법 소개
 
@@ -123,11 +116,3 @@ slide.setHidden(false);
 ### Java용 Aspose.Slides를 어떻게 다운로드하나요?
 
 Aspose.Slides for Java는 Aspose 웹사이트에서 다운로드할 수 있습니다. [Java용 Aspose.Slides 다운로드 페이지](https://releases.aspose.com/slides/java/) 최신 버전을 받으려면.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

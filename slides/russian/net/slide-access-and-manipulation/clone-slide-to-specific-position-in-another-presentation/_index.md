@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Копировать слайд в точное место в другой презентации
-
 
 ## Введение в Aspose.Slides для .NET
 
@@ -102,11 +95,3 @@ destinationPresentation.Save("modified.pptx", SaveFormat.Pptx);
 ### Где я могу найти дополнительную документацию и примеры для Aspose.Slides?
 
 Подробную документацию и примеры для Aspose.Slides для .NET можно найти в документации: [Документация Aspose.Slides для .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

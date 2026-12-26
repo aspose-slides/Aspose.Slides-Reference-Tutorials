@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la sovrapposizione delle serie di grafici in PowerPoint con Aspose.Slides per Python
 
 **Introduzione**
@@ -145,11 +140,3 @@ Pronti a migliorare le vostre presentazioni? Provatelo oggi stesso!
 - Prova gratuita: [Download della versione di Aspose Slides](https://releases.aspose.com/slides/python-net/)
 - Licenza temporanea: [Richiedi una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - Supporto: [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

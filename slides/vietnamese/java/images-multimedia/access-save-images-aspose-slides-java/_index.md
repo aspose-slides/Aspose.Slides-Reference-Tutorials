@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Truy cập và lưu hình ảnh trong bài thuyết trình bằng Aspose.Slides Java
 
 Trong thế giới kỹ thuật số ngày nay, việc quản lý hiệu quả nội dung trình bày là rất quan trọng để truyền tải thông tin một cách rõ ràng và hiệu quả. Hướng dẫn này cung cấp hướng dẫn toàn diện về cách sử dụng Aspose.Slides for Java để truy cập, lưu và tối ưu hóa hình ảnh từ các bài thuyết trình.
@@ -177,11 +172,3 @@ Các bước tiếp theo có thể bao gồm khám phá các tính năng nâng c
 - [Dùng thử miễn phí](https://releases.aspose.com/slides/java/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

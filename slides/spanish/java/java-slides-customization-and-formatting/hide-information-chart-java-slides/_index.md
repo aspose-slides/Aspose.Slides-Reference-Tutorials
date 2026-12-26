@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ocultar información de un gráfico en diapositivas de Java
-
 
 ## Introducción a la función Ocultar información de un gráfico en diapositivas de Java
 
@@ -180,11 +173,3 @@ Sí, puede cambiar el tipo de gráfico dinámicamente creando un nuevo gráfico 
 ### ¿Cómo puedo cambiar el título del gráfico y las etiquetas de los ejes mediante programación?
 
 Puede configurar el título y las etiquetas del gráfico y los ejes accediendo a sus respectivas propiedades y configurando el texto y el formato deseados.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

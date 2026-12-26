@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Impostare le proprietà del carattere del testo in PowerPoint con Java
 
 ## Introduzione
@@ -93,11 +87,3 @@ Sì, puoi usare Aspose.Slides per lavorare con i modelli di PowerPoint.
 Sì, Aspose.Slides consente di esportare le presentazioni in vari formati, incluso il PDF.
 ### Dove posso trovare ulteriore assistenza e supporto per Aspose.Slides?
 Visita [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) per il supporto e la guida della comunità.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

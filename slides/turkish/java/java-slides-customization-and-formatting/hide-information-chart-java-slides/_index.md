@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Grafikten Bilgileri Gizle
-
 
 ## Java Slaytlarında Grafikten Bilgi Gizlemeye Giriş
 
@@ -180,11 +173,3 @@ Evet, istediğiniz tipte yeni bir grafik oluşturarak ve eski grafikten yenisine
 ### Grafiğin başlığını ve eksen etiketlerini programlı olarak nasıl değiştirebilirim?
 
 Grafik ve eksenlerin başlıklarını ve etiketlerini, ilgili özelliklerine erişip istediğiniz metni ve biçimlendirmeyi ayarlayarak ayarlayabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

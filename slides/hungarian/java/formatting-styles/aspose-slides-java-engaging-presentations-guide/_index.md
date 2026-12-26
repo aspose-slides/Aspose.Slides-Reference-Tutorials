@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Lenyűgöző prezentációk készítése az Aspose.Slides használatával Java-ban: Átfogó útmutató
 
 ## Bevezetés
@@ -208,11 +203,3 @@ A következő lépések közé tartozik a különböző diagramtípusokkal való
 ## GYIK szekció
 **1. kérdés: Mi az Aspose.Slides Java-hoz?**
 A1: Ez egy robusztus függvénytár, amely lehetővé teszi a Java alkalmazások számára prezentációs dokumentumok létrehozását, kezelését és konvertálását Microsoft PowerPoint használata nélkül.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

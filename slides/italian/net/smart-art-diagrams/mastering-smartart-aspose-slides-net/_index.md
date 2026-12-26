@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la creazione di SmartArt e le modifiche al layout con Aspose.Slides .NET
 
 Creare presentazioni visivamente accattivanti è fondamentale per una comunicazione efficace, che si tratti di presentare un'idea imprenditoriale o di tenere un seminario tecnico. Un modo efficace per migliorare le diapositive è integrare la grafica SmartArt, una funzionalità di PowerPoint che consente di aggiungere diagrammi dall'aspetto professionale senza sforzo. Tuttavia, cosa succede se si desidera personalizzare ulteriormente questa grafica? Questo tutorial illustra come creare e modificare layout SmartArt utilizzando Aspose.Slides .NET, una libreria avanzata per la manipolazione programmatica dei file di presentazione.
@@ -149,11 +144,3 @@ Perché non provi a implementare queste tecniche nella tua prossima presentazion
 - "Acquista": https://purchase.aspose.com/buy
 - **Prova gratuita**: https://releases.aspose.com/slides/net/
 - **Licenza temporanea**: https://purchase.aspose.com/temporary-license/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

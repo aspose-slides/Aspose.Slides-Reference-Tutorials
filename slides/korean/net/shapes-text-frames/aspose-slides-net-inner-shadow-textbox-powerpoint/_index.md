@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 내부 그림자가 있는 텍스트 상자를 추가하는 방법
 
 ## 소개
@@ -174,11 +169,3 @@ Aspose.Slides for .NET을 사용하여 내부 그림자 효과가 있는 텍스�
 - **지원 포럼**: [Aspose 슬라이드 지원](https://forum.aspose.com/c/slides/11)
 
 이 가이드를 따라 하면 Aspose.Slides for .NET을 사용하여 향상된 시각 효과로 멋진 프레젠테이션을 만드는 데 한 걸음 더 다가갈 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

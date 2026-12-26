@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء شكل المجموعة في PowerPoint
 
 ## مقدمة
@@ -83,11 +77,3 @@ pres.save(dataDir + "GroupShape_out.pptx", SaveFormat.Pptx);
 لا يفرض Aspose.Slides for Java أي قيود صارمة على عدد الأشكال التي يمكن إضافتها إلى شكل المجموعة.
 ### هل يمكنني تطبيق الرسوم المتحركة على أشكال المجموعة باستخدام Aspose.Slides لـ Java؟
 نعم، يوفر Aspose.Slides for Java دعمًا شاملاً لتطبيق الرسوم المتحركة على أشكال المجموعة، مما يتيح تقديم عروض تقديمية ديناميكية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come personalizzare i formati delle date sugli assi delle categorie nei grafici utilizzando Aspose.Slides per .NET
 
 ## Introduzione
@@ -254,11 +249,3 @@ R3: Sì, puoi integrarlo con sistemi come Excel o database SQL per automatizzare
 - "Personalizza i formati delle date nei grafici"
 - "Aspose.Slides per .NET"
 - "Tutorial sulla personalizzazione dei grafici"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

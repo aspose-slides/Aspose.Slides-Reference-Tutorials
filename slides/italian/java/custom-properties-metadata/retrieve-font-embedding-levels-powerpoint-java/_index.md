@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Livelli di incorporamento dei font master in PowerPoint tramite Java
 ## Introduzione
 Garantire che i font vengano visualizzati correttamente su diversi dispositivi e piattaforme quando si condividono presentazioni PowerPoint può essere complicato. Questa guida illustra come recuperare i livelli di incorporamento dei font di un file PowerPoint utilizzando Aspose.Slides per Java, una potente libreria progettata per l'elaborazione di documenti.
@@ -133,11 +128,3 @@ Quando si lavora con Aspose.Slides per Java, tenere a mente questi suggerimenti 
 ## Conclusione
 In questo tutorial, hai imparato come recuperare il livello di incorporamento dei font in PowerPoint utilizzando Aspose.Slides per Java, tra le altre funzionalità di gestione dei font. Comprendendo queste tecniche, puoi garantire che le tue presentazioni abbiano un aspetto coerente su diverse piattaforme e siano conformi ai requisiti di licenza.
 Per approfondire ulteriormente, valuta la possibilità di approfondire le funzionalità più avanzate di Aspose.Slides o di sperimentare l'integrazione di questa funzionalità in flussi di lavoro di elaborazione di documenti più ampi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

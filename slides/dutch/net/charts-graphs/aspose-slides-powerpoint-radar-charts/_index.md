@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dynamische PowerPoint-radardiagrammen maken met Aspose.Slides voor .NET
 
 ## Invoering
@@ -222,11 +217,3 @@ A5: De [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11) staat 
 - **Steun**: [Krijg hulp op het forum](https://forum.aspose.com/c/slides/11)
 
 Ontdek Aspose.Slides voor .NET en verbeter uw presentaties met prachtige radardiagrammen en meer!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 验证 Java 幻灯片中添加的图表布局
-
 
 ## Aspose.Slides for Java 中图表布局验证简介
 
@@ -105,12 +98,3 @@ finally
 ### 如果我想修改其他图表属性怎么办？
 
 您可以访问各种图表属性并根据需求进行自定义。浏览 Aspose.Slides 文档，获取有关图表操作的全面信息。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

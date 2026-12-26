@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Пользовательские маркеры изображений в линейных диаграммах PowerPoint с помощью Aspose.Slides
 
 Aspose.Slides for .NET предоставляет комплексные возможности для создания многофункциональных презентаций PowerPoint программным способом. В этом примере показано, как создать линейную диаграмму с пользовательскими маркерами изображений, что позволяет улучшить визуализацию данных с помощью фирменных или значимых изображений вместо стандартных маркеров. Библиотека предлагает полный контроль над элементами диаграммы, позволяя разработчикам создавать профессиональные презентации с минимальными усилиями.
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/charts/chart-marker-options-on-data-point" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Инструкция по установке
 
@@ -44,11 +32,3 @@ PM> Install-Package Aspose.Slides.NET
 ## Дополнительные ресурсы
 - [Документация Aspose.Slides для .NET](https://docs.aspose.com/slides/net/)
 - [Справочник API Aspose.Slides для .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint-renderingtechnieken
-
 
 ## Invoering
 
@@ -46,11 +39,3 @@ Leer hoe je verbluffende 3D-renderingen in PowerPoint maakt met Aspose.Slides vo
 Leer hoe je moeiteloos emoji's in PowerPoint-presentaties kunt weergeven met Aspose.Slides voor Java. Vergroot de betrokkenheid met expressieve beelden.
 ### [Renderopties in PowerPoint](./render-options-powerpoint/)
 Leer hoe u de weergaveopties in PowerPoint-presentaties kunt aanpassen met Aspose.Slides voor Java. Pas uw dia's aan voor een optimale visuele impact.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

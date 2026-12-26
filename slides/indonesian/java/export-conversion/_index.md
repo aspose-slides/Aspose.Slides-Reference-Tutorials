@@ -5,11 +5,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Ekspor dan Konversi PowerPoint untuk Aspose.Slides Java
 
 Tutorial ekspor dan konversi kami menyediakan panduan lengkap untuk mengubah presentasi PowerPoint ke berbagai format output menggunakan Aspose.Slides di Java. Panduan langkah demi langkah ini mencakup konversi ke PDF, HTML, SVG, format gambar, video, dan jenis dokumen lainnya dengan kontrol yang tepat atas pengaturan output. Setiap tutorial menyertakan contoh kode Java yang berfungsi untuk skenario konversi umum, membantu Anda membangun fungsionalitas ekspor fleksibel yang mempertahankan fidelitas presentasi di berbagai format distribusi.
@@ -134,11 +129,3 @@ Pelajari cara mengatur ukuran halaman PDF khusus untuk presentasi menggunakan As
 - [Unduh Aspose.Slides untuk Java](https://releases.aspose.com/slides/java/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

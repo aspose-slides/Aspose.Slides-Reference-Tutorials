@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bảo tồn phông chữ gốc - Chuyển đổi bản trình bày sang HTML
-
 
 Trong hướng dẫn toàn diện này, chúng tôi sẽ hướng dẫn bạn quy trình bảo toàn phông chữ gốc khi chuyển đổi bản trình bày sang HTML bằng Aspose.Slides for .NET. Chúng tôi sẽ cung cấp cho bạn mã nguồn C# cần thiết và giải thích chi tiết từng bước. Đến cuối hướng dẫn này, bạn sẽ có thể đảm bảo rằng phông chữ trong tài liệu HTML đã chuyển đổi của mình vẫn giữ nguyên bản trình bày gốc.
 
@@ -106,12 +99,3 @@ Aspose.Slides for .NET chủ yếu tập trung vào các bài thuyết trình Po
 ### Câu hỏi 5: Tôi có thể truy cập các nguồn lực và hỗ trợ bổ sung ở đâu?
 
 Bạn có thể tìm thêm tài liệu, hướng dẫn và hỗ trợ trên trang web Aspose. Truy cập [Aspose.Slides cho Tài liệu .NET](https://reference.aspose.com/slides/net/) để biết thông tin chi tiết.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

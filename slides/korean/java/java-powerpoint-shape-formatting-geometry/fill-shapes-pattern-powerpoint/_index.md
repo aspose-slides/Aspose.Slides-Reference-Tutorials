@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint에서 패턴으로 도형 채우기
 
 ## 소개
@@ -102,11 +96,3 @@ Java용 Aspose.Slides를 다운로드할 수 있습니다. [여기](https://rele
 네, Aspose.Slides for Java를 사용하면 기존 PowerPoint 프레젠테이션을 열고, 편집하고, 저장할 수 있습니다.
 ### Java용 Aspose.Slides에 대한 지원은 어디에서 받을 수 있나요?
 당신은에서 지원을 받을 수 있습니다 [Aspose.Slides 지원 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

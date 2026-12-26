@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εξαγάγετε ήχο από χρονοδιαγράμματα διαφανειών PowerPoint χρησιμοποιώντας το Aspose.Slides Java: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -167,11 +162,3 @@ A5: Εξετάστε το ενδεχόμενο να αναλύσετε τις ε
 - **Αγορά**Αποκτήστε την άδειά σας απευθείας στο [Κατάστημα Aspose](https://purchase.aspose.com/buy).
 - **Δωρεάν δοκιμή και προσωρινή άδεια χρήσης**Ξεκινήστε να πειραματίζεστε με μια προσωρινή άδεια χρήσης που είναι διαθέσιμη στον ιστότοπό τους.
 - **Φόρουμ Υποστήριξης**Γίνετε μέλος της κοινότητας και λάβετε υποστήριξη στο [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

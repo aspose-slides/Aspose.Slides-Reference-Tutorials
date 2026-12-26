@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschung der Unterbrechungstokenbehandlung mit Aspose.Slides Java
 
 ## Einführung
@@ -168,11 +163,3 @@ Experimentieren Sie mit verschiedenen Unterbrechungsszenarien oder integrieren S
 - **Kaufen:** [Aspose.Slides kaufen](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion:** [Erste Schritte mit Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Temporäre Lizenz:** [Fordern Sie eine temporäre Lizenz an](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

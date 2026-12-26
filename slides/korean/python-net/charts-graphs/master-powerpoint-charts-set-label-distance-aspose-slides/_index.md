@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint 차트 마스터하기: Python용 Aspose.Slides를 사용하여 범주 축 레이블 간격 설정
 
 ## 소개
@@ -185,11 +180,3 @@ save_presentation(presentation, "YOUR_OUTPUT_DIRECTORY/charts_set_category_axis_
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides의 강력한 기능으로 프레젠테이션을 더욱 풍성하게 만들고, 이 다재다능한 도구로 더 많은 가능성을 탐색해 보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

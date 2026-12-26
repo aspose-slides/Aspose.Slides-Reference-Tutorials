@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando el control de actualización de miniaturas con Aspose.Slides Python
 
 ## Introducción
@@ -156,11 +151,3 @@ A: Visita el [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11) p
 - **Apoyo**:Para obtener más ayuda, comuníquese con el equipo de soporte en su foro.
 
 ¡Sumérjase en Aspose.Slides y descubra sus poderosas capacidades para mejorar su flujo de trabajo de gestión de presentaciones!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

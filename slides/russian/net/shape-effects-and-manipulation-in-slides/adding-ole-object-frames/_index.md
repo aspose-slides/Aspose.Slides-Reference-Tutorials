@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление фреймов объектов OLE в презентацию с помощью Aspose.Slides
 
 ## Введение
@@ -92,11 +86,3 @@ A: Да, Aspose.Slides поддерживает новейшие форматы 
 A: Конечно, вы можете настроить размер, положение и другие свойства рамки объекта OLE в соответствии со своими предпочтениями.
 ### В: Куда я могу обратиться за помощью, если у меня возникнут трудности в ходе внедрения?
 А: Посетите [Форум Aspose.Slides](https://forum.aspose.com/c/slides/11) за поддержку и руководство сообщества.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

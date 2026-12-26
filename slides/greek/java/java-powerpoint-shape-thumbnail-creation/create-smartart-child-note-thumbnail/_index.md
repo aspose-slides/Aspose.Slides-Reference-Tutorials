@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία μικρογραφίας θυγατρικής σημείωσης SmartArt
 
 ## Εισαγωγή
@@ -78,11 +72,3 @@ ImageIO.write(bmp, "jpeg", new File(dataDir + "SmartArt_ChildNote_Thumbnail_out.
 Σίγουρα! Το Aspose.Slides παρέχει ολοκληρωμένη υποστήριξη για τη δημιουργία και τον χειρισμό διαγραμμάτων SmartArt ποικίλης πολυπλοκότητας.
 ### Προσφέρει το Aspose.Slides τεχνική υποστήριξη για προγραμματιστές;
 Ναι, το Aspose.Slides παρέχει εξειδικευμένη τεχνική υποστήριξη στους προγραμματιστές μέσω των [δικαστήριο](https://forum.aspose.com/c/slides/11) και άλλα κανάλια.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

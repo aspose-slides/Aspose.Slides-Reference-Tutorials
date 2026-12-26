@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين تنسيق تعبئة النقاط في SmartArt باستخدام Java
 
 ## مقدمة
@@ -79,11 +73,3 @@ presentation.save(dataDir + "out.pptx", SaveFormat.Pptx);
 نعم، يمكنك استكشاف ميزات Aspose.Slides من خلال نسخة تجريبية مجانية. ما عليك سوى تنزيله من [موقع إلكتروني](https://releases.aspose.com/slides/java/) وابدأ بالاستكشاف.
 ### أين يمكنني العثور على الدعم لـ Aspose.Slides لـ Java؟
 لأي استفسارات أو مساعدة، يمكنك زيارة منتدى Aspose.Slides على [هذا الرابط](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

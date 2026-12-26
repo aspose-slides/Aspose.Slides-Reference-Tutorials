@@ -94,10 +94,6 @@ url: /ru/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать сгруппированную столбчатую диаграмму и добавить линии тренда с помощью Aspose.Slides для Java
 
 Создание убедительных презентаций часто начинается с четкой визуализации ваших данных. В этом руководстве вы **создадите объекты сгруппированной столбчатой диаграммы**, а затем обогатите их различными линиями тренда — экспоненциальной, линейной, логарифмической, скользящего среднего, полиномиальной и степенной — используя мощный API Aspose.Slides для Java.
@@ -278,11 +274,3 @@ A: Да, приобретённая лицензия Aspose.Slides снимае�
 - [aspose slides maven dependency: Добавление и настройка диаграмм в презентациях с использованием Aspose.Slides для Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Добавить анимацию к диаграмме PowerPoint с помощью Aspose.Slides для Java – Пошаговое руководство](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
 - [Создать диаграмму PowerPoint Java – Сохранить презентации с диаграммами с использованием Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

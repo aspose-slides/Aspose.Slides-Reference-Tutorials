@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crea cornici di zoom interattive in PowerPoint utilizzando Aspose.Slides per Python
 
 ## Introduzione
@@ -191,11 +186,3 @@ questo punto, dovresti avere una solida conoscenza di come creare frame di zoom 
 - **Prova gratuita**: [Ottieni una prova gratuita](https://releases.aspose.com/slides/python-net/)
 - **Licenza temporanea**: [Richiedi licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/slides) - Ricevi aiuto e condividi le tue esperienze.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

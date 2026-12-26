@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 掌握 Java 中的 PowerPoint 自动化
 
 通过编程方式自动化 PowerPoint 演示文稿可以简化生成报告或动态创建演示文稿等任务。在本指南中，我们将探索如何使用 Aspose.Slides for Java（一个专为轻松处理 PowerPoint 文件而设计的强大库）加载、遍历、操作 SmartArt 节点以及保存演示文稿。
@@ -214,11 +209,3 @@ pres.save(outputDir + "RemoveSmartArtNode_out.pptx", SaveFormat.Pptx);
 
 5. **Aspose.Slides 可以集成到现有应用程序中吗？**  
    是的，它可以轻松地与各种 Java 应用程序集成，增强 PowerPoint 自动化功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

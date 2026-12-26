@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan adjunk hozzá egy belső árnyékkal ellátott szövegdobozt az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -174,11 +169,3 @@ Megtanultad, hogyan adhatsz hozzá belső árnyék effektussal rendelkező szöv
 - **Támogatási fórum**: [Aspose Slides támogatás](https://forum.aspose.com/c/slides/11)
 
 Ezt az útmutatót követve jó úton haladsz afelé, hogy lenyűgöző, továbbfejlesztett vizuális effektekkel rendelkező prezentációkat készíts az Aspose.Slides for .NET segítségével. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

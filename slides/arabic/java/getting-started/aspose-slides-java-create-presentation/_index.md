@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء عرض تقديمي رئيسي في Java: برنامج Aspose.Slides التعليمي لإضافة الشرائح وتخصيصها
 
 قد يكون إنشاء عروض تقديمية احترافية أمرًا صعبًا، ولكن باستخدام الأدوات المناسبة مثل Aspose.Slides لجافا، يصبح الأمر سهلًا للغاية. يغطي هذا الدليل إضافة الشرائح، وتخصيص الخلفيات، وإدراج مربعات النص، وتطبيق إطارات التكبير/التصغير، وحفظ عملك بكفاءة.
@@ -235,11 +230,3 @@ public class PresentationSetup {
 
 ## خاتمة
 باتباع هذا الدليل، يمكنك استخدام Aspose.Slides لجافا بفعالية لتبسيط إنشاء العروض التقديمية. سواءً بإضافة شرائح، أو تخصيص تخطيطات، أو دمجها في أنظمة أكبر، فإن هذه التقنيات تُحسّن الإنتاجية وتضمن نتائج احترافية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

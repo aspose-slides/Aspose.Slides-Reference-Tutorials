@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Příklad kontroly hesla v Javě Slides
-
 
 ## Úvod do příkladu kontroly hesla v Javě – Slides
 
@@ -107,11 +100,3 @@ presentationInfo.removePassword("current_password");
 ### Kde najdu další dokumentaci k Aspose.Slides pro Javu?
 
 Komplexní dokumentaci k Aspose.Slides pro Javu naleznete na webových stránkách Aspose. [zde](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

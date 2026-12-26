@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo và tùy chỉnh biểu đồ hình tròn trong bài thuyết trình .NET bằng Aspose.Slides
 
 ## Giới thiệu
@@ -241,11 +236,3 @@ Bây giờ bạn đã học cách tạo và tùy chỉnh biểu đồ hình trò
 Để khám phá sâu hơn các khả năng của Aspose.Slides cho .NET, hãy cân nhắc tìm hiểu thêm các tính năng bổ sung như tạo các loại biểu đồ khác hoặc tích hợp các yếu tố thiết kế phức tạp hơn vào slide của bạn.
 
 Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

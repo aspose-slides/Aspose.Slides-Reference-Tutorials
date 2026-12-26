@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - Ingesloten video's toevoegen in .NET-presentaties
 
 ## Invoering
@@ -83,11 +77,3 @@ Absoluut! Pas de parameters aan in `AddVideoFrame(x, y, width, height, video)` i
 Het aantal ingesloten video's wordt doorgaans beperkt door de capaciteit van uw presentatiesoftware.
 ### Hoe kan ik verdere hulp krijgen of mijn ervaringen delen?
 Bezoek de [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) voor ondersteuning en discussies vanuit de gemeenschap.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

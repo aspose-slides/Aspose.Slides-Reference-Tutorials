@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # スライドアニメーションコントロール
-
 
 ## 導入：
 
@@ -44,11 +37,3 @@ Aspose.Slides for .NET を使用して、PowerPoint スライドのアニメー�
 Aspose.Slides for .NET を使用して、スライド上でアニメーションを繰り返す方法を学びましょう。このステップバイステップガイドでは、PowerPoint プレゼンテーションに魅力的なアニメーションをプログラムで追加するためのソースコードとわかりやすい手順を紹介します。
 ### [スライドの巻き戻しアニメーション](./rewind-animation-on-slide/)
 Aspose.Slides for .NET を使用して、PowerPoint スライドのアニメーションを巻き戻す方法を学びましょう。このステップバイステップのガイドと完全なソースコード例に従って、プレゼンテーションを動的に強化しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

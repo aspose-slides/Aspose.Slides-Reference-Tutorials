@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo các điểm đầu dòng nhiều cấp trong PowerPoint với Aspose.Slides
 
 Aspose.Slides for .NET cung cấp một API mạnh mẽ để tạo và thao tác các bài thuyết trình PowerPoint theo chương trình. Ví dụ này minh họa cách tạo bài thuyết trình với các điểm bullet nhiều cấp, cho thấy cách thêm hình dạng tự động với khung văn bản và định dạng đoạn văn với các kiểu bullet và mức thụt lề khác nhau. Bạn có thể dễ dàng tạo nội dung phân cấp với các ký hiệu bullet tùy chỉnh cho từng mức thụt lề, hoàn hảo để tạo các bài thuyết trình có cấu trúc và chuyên nghiệp mà không cần cài đặt Microsoft PowerPoint.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/mutilevel-bullets" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Hướng dẫn cài đặt
 
 1. Cài đặt thông qua Trình quản lý gói NuGet:
@@ -47,11 +36,3 @@ Aspose.Slides for .NET cung cấp một API mạnh mẽ để tạo và thao tá
 
 - [Aspose.Slides cho Tài liệu .NET](https://docs.aspose.com/slides/net/)
 - [Tài liệu tham khảo API Aspose.Slides cho .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

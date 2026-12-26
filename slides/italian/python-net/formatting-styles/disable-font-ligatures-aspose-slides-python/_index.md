@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come disabilitare le legature dei caratteri nelle esportazioni PPTX utilizzando Aspose.Slides per Python
 
 ## Introduzione
@@ -164,11 +159,3 @@ Pronti a portare le vostre presentazioni a un livello superiore? Implementate qu
 - [Ottieni una prova gratuita](https://releases.aspose.com/slides/python-net/)
 - [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto per l'accesso](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

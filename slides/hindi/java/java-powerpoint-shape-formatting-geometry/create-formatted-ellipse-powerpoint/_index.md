@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint में स्वरूपित दीर्घवृत्त बनाएँ
 
 ## परिचय
@@ -103,11 +97,3 @@ Aspose.Slides for Java एक शक्तिशाली लाइब्रे�
 आप Aspose.Slides for Java पर विस्तृत दस्तावेज़ पा सकते हैं [दस्तावेज़ पृष्ठ](https://reference.aspose.com/slides/java/).
 ### क्या Aspose.Slides के लिए समर्थन उपलब्ध है?
 हाँ, Aspose उनके माध्यम से समर्थन प्रदान करता है [मंच](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

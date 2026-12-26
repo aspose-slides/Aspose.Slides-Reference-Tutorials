@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Substituir texto no PowerPoint usando Java
 
 ## Introdução
@@ -88,11 +82,3 @@ Baixe o arquivo JAR do [página de download](https://releases.aspose.com/slides/
 Sim, o Aspose.Slides para Java foi projetado para lidar com apresentações grandes e complexas de forma eficiente.
 ### Onde posso encontrar mais exemplos e documentação?
 Você pode encontrar documentação detalhada e exemplos em [Página de documentação do Aspose.Slides para Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

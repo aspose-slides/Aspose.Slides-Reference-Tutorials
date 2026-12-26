@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Генерация миниатюр слайдов
-
 
 ## Введение:
 
@@ -45,11 +38,3 @@
 Создавайте миниатюры из слайдов, которые включают заметки, используя Aspose.Slides для .NET. Изучите шаг за шагом, как извлекать заметки, создавать миниатюры и улучшать манипуляции PowerPoint. 
 ### [Создать миниатюру с пользовательскими размерами](./generate-thumbnail-with-custom-dimensions/)
 Узнайте, как создавать миниатюры настраиваемого размера в слайдах с помощью Aspose.Slides для .NET. Пошаговое руководство с исходным кодом. Улучшите свои презентации с помощью привлекательных визуальных эффектов. 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

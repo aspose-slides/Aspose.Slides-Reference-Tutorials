@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET Kullanarak PowerPoint'te OLE Nesnelerini Düzenleme: Adım Adım Kılavuz
 
 ## giriiş
@@ -200,11 +195,3 @@ Sonraki adımlar arasında Aspose.Slides'ın daha gelişmiş özelliklerini keş
 - [Aspose Belgeleri](https://reference.aspose.com/slides/net/)
 - [Aspose.Slides .NET'i indirin](https://downloads.aspose.com/slides/net)
 - [Topluluk Forumu](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

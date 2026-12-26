@@ -68,10 +68,6 @@ url: /ja/java/animations-transitions/master-aspose-slides-java-morph-transitions
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for Java を使用してモーフ遷移を追加する方法
 
 ## はじめに
@@ -248,8 +244,6 @@ A: `MorphType.ByCharacter`、`Duration`、`Smoothness` などの追加の `IMorp
 **テスト環境:** Aspose.Slides 25.4 for Java  
 **作者:** Aspose  
 
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -268,10 +262,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 - [Aspose.Slides for Java を使用した PowerPoint 遷移の作成方法 | ステップバイステップガイド](/slides/java/animations-transitions/master-slide-transitions-powerpoint-aspose-slides-java/)
 - [動的 PowerPoint Java の作成 – Aspose.Slides アニメーションタイプガイド](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [Java でプログラム的にプレゼンテーションを作成 - Aspose.Slides で PowerPoint 遷移を自動化](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

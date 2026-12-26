@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Slayda Ok Şeklinde Çizgi Ekle
 
 ## giriiş
@@ -82,11 +76,3 @@ Aspose.Slides çeşitli PowerPoint formatlarını destekleyerek farklı sürüml
 Evet, bir TextFrame oluşturup özelliklerini buna göre ayarlayarak satıra metin ekleyebilirsiniz.
 ### Aspose.Slides için daha fazla kaynak ve desteği nerede bulabilirim?
 Ziyaret edin [Aspose.Slides forumu](https://forum.aspose.com/c/slides/11) destek için ve keşfetmek için [belgeleme](https://reference.aspose.com/slides/java/) Detaylı bilgi için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

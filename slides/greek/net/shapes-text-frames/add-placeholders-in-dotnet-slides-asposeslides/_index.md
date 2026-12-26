@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να προσθέσετε placeholders σε .NET Slides με το Aspose.Slides
 
 ## Εισαγωγή
@@ -240,11 +235,3 @@ placeholderManager.AddTablePlaceholder(350, 350, 300, 200);
 // Αποθήκευση της παρουσίασης με προσθήκη κράτησης θέσης πίνακα.
 pres.Save(outFilePath, SaveFormat.Pptx);
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

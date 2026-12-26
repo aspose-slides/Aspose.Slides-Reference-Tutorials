@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hình thu nhỏ PowerPoint - Aspose.Slides .NET
 
 ## Giới thiệu
@@ -65,11 +59,3 @@ A: Bạn có thể triển khai cơ chế xử lý lỗi bằng cách sử dụn
 A: Aspose.Slides cung cấp tính linh hoạt trong việc tạo hình thu nhỏ cho nhiều hình dạng khác nhau, bao gồm hộp văn bản, hình ảnh, v.v.
 ### H: Tôi có thể tùy chỉnh kích thước và độ phân giải của hình thu nhỏ được tạo ra không?
 A: Có, bạn có thể điều chỉnh các thông số khi gọi `GetThumbnail` phương pháp kiểm soát kích thước và độ phân giải.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

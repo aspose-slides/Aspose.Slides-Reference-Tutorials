@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta cartella di lavoro esterna in Java Slides
-
 
 ## Introduzione all'impostazione di una cartella di lavoro esterna in Java Slides
 
@@ -127,11 +120,3 @@ Aspose.Slides per Java viene aggiornato regolarmente per garantire la compatibil
 ### Posso aggiungere più grafici che fanno riferimento alla stessa cartella di lavoro esterna?
 
 Sì, puoi aggiungere più grafici alla tua presentazione, tutti facenti riferimento alla stessa cartella di lavoro esterna. Ripeti semplicemente i passaggi descritti in questo tutorial per ogni grafico che desideri creare.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

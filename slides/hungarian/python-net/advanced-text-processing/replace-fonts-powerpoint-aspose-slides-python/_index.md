@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Betűtípus-csere automatizálása PowerPointban az Aspose.Slides for Python segítségével
 ## Betűtípusok cseréje PowerPoint fájlokban az Aspose.Slides for Python használatával
 ### Bevezetés
@@ -122,11 +117,3 @@ Próbálj ki más Aspose.Slides funkciókat is, hogy tovább fejleszd prezentác
 - [Licenc vásárlása](https://purchase.aspose.com/buy)
 - [Ingyenes próbaverzió és ideiglenes licenc](https://releases.aspose.com/slides/python-net/)
 Fedezd fel ezeket az erőforrásokat, hogy elmélyítsd az Aspose.Slides for Pythonnal kapcsolatos ismereteidet és képességeidet. Ha problémákba ütközöl, a [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11) nagyszerű hely segítségért. Jó programozást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

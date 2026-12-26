@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u de transparantie van tekstschaduw in PowerPoint kunt aanpassen met Aspose.Slides voor .NET
 
 ## Invoering
@@ -36,7 +31,6 @@ Voordat u begint met coderen, moet u het volgende controleren:
 - Een ontwikkelomgeving die C# ondersteunt, zoals Visual Studio.
 - .NET Core of .NET Framework, afhankelijk van de behoeften van uw project.
   
-
 ### Kennisvereisten
 - Basiskennis van C#-programmering en objectgeoriënteerde principes.
 - Ervaring met het programmatisch werken met PowerPoint-bestanden is een pré, maar niet verplicht.
@@ -83,11 +77,3 @@ Laad uw PowerPoint-bestand met Aspose.Slides voor .NET.
 ```csharp
 string dataDir = Path.Combine("YOUR_DOCUMENT_DIRECTORY\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

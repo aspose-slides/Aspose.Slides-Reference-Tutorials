@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Manipulasi Bingkai Teks di PowerPoint dengan Aspose.Slides untuk .NET
 ## Perkenalan
 Pernahkah Anda menghadapi tantangan dalam menyesuaikan bingkai teks dalam presentasi PowerPoint secara terprogram? Baik mengotomatiskan pembuatan laporan atau menyesuaikan templat, memanipulasi presentasi dapat menghemat waktu dan meningkatkan efisiensi. Tutorial ini akan memandu Anda dalam menggunakan **Aspose.Slides untuk .NET** untuk memuat berkas PowerPoint dan menyesuaikan properti bingkai teks dengan mudah.
@@ -120,11 +115,3 @@ Pertimbangkan untuk mempelajari Aspose.Slides lebih dalam untuk menemukan fungsi
 - **Uji Coba Gratis**: [Mulai Uji Coba Gratis](https://releases.aspose.com/slides/net/)
 - **Lisensi Sementara**: [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: [Forum Komunitas Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Alternar linhas e colunas em gráficos usando Aspose.Slides para .NET
 
 ## Introdução
@@ -183,11 +178,3 @@ A5: Você pode procurar ajuda através do [Fórum de Suporte Aspose](https://for
 - **Licenças de compra e teste:** Informações disponíveis em [Aspose Compra](https://purchase.aspose.com/buy) e [Testes gratuitos](https://releases.aspose.com/slides/net/).
 
 Este guia abrangente deve ajudar você a alternar efetivamente linhas e colunas em gráficos usando o Aspose.Slides para .NET, aprimorando seus recursos de apresentação de dados.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

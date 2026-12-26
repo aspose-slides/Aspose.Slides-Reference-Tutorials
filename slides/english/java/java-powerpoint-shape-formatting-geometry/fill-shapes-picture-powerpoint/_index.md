@@ -7,12 +7,6 @@ weight: 12
 url: /java/java-powerpoint-shape-formatting-geometry/fill-shapes-picture-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fill Shapes with Picture in PowerPoint
 
 ## Introduction
@@ -88,11 +82,3 @@ You can resize the image within the shape by adjusting the dimensions of the sha
 Aspose.Slides for Java supports a wide range of image formats, including JPEG, PNG, GIF, BMP, and TIFF, among others.
 ### Can I apply effects to the filled shapes?
 Yes, Aspose.Slides for Java provides comprehensive APIs to apply various effects, such as shadows, reflections, and 3D rotations, to filled shapes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

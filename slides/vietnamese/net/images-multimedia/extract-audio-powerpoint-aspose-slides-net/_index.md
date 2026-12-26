@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách trích xuất âm thanh từ dòng thời gian của trang trình bày PowerPoint bằng Aspose.Slides cho .NET
 ## Giới thiệu
 Bạn đang tìm cách để hiệu quả **trích xuất âm thanh** từ dòng thời gian của các slide PowerPoint của bạn? Cho dù là để tái sử dụng nội dung đa phương tiện hay tích hợp các bài thuyết trình slide vào các ứng dụng khác, việc trích xuất âm thanh có thể cực kỳ hữu ích. Hướng dẫn này hướng dẫn bạn cách sử dụng **Aspose.Slides cho .NET** để hoàn thành nhiệm vụ này.
@@ -128,11 +123,3 @@ A: Cái [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11) là nguồn 
 - **Dùng thử miễn phí**: Bắt đầu với bản dùng thử miễn phí có sẵn tại [Dùng thử miễn phí Aspose](https://releases.aspose.com/slides/net/).
 - **Giấy phép tạm thời**: Yêu cầu nó từ [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**: Để được hỗ trợ thêm, hãy truy cập [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

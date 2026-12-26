@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μορφοποίηση και κίνηση γραφημάτων
-
 
 ## Εισαγωγή
 
@@ -43,11 +36,3 @@
 Μάθετε πώς να δημιουργείτε κίνηση σε σειρές γραφημάτων χρησιμοποιώντας το Aspose.Slides για .NET. Δημιουργήστε δυναμικές παρουσιάσεις με ελκυστικές οπτικοποιήσεις δεδομένων.
 ### [Κίνηση στοιχείων σειράς σε γράφημα](./animating-series-elements/)
 Μάθετε να δημιουργείτε κίνηση σε σειρές γραφημάτων χρησιμοποιώντας το Aspose.Slides για .NET. Δημιουργήστε ελκυστικές παρουσιάσεις με δυναμικά γραφικά. Οδηγός ειδικών με παραδείγματα κώδικα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

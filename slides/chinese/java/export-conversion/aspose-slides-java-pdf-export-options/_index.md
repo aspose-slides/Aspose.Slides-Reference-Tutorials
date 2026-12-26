@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java 中 PDF 导出选项综合指南
 
 ## 介绍
@@ -188,11 +183,3 @@ A5：访问详细文档 [Aspose.Slides文档](https://reference。aspose.com/sli
 - **支持论坛**： [Aspose 社区支持](https://forum.aspose.com/c/slides/11)
 
 踏上使用 Aspose.Slides Java 掌握 PDF 导出的旅程，并改变您以数字格式呈现信息的方式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

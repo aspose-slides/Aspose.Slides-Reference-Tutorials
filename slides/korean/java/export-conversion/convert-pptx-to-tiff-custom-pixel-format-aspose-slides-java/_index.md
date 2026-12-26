@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java에서 PPTX를 TIFF로 변환: Aspose.Slides를 사용한 사용자 정의 픽셀 형식
 
 ## 소개
@@ -169,11 +164,3 @@ Aspose.Slides for Java를 사용하여 사용자 지정 픽셀 형식을 사용�
    - 픽셀 형식 또는 해상도 설정을 조정하세요. `TiffOptions` 파일 크기가 더 작은 경우.
 4. **변환 중에 예외를 어떻게 처리합니까?**
    - 예외를 효과적으로 관리하려면 try-catch 블록을 구현합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

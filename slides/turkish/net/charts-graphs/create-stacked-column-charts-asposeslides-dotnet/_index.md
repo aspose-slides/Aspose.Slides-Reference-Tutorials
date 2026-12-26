@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET kullanarak Yüzde Tabanlı Yığılmış Sütun Grafiği Nasıl Oluşturulur
 
 ## giriiş
@@ -186,11 +181,3 @@ A2: Pasta, çubuk, sütun, çizgi gibi çeşitli grafikleri destekler.
 
 **S3: Aspose.Slides for .NET'i kullanmaya nasıl başlarım?**
 A3: Yukarıda açıklandığı gibi NuGet veya .NET CLI kullanarak kütüphaneyi yükleyin. İlk grafiğinizi oluşturmak için dokümantasyonumuzu izleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

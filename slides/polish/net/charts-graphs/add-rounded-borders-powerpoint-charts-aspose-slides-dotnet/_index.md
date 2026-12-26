@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dodać zaokrąglone obramowania do wykresów programu PowerPoint za pomocą Aspose.Slides .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -174,11 +169,3 @@ Gotowy, aby spróbować? Wdróż te techniki w swoim kolejnym projekcie i zobacz
 - **Bezpłatna wersja próbna**: [Rozpocznij](https://releases.aspose.com/slides/net/)
 - **Licencja tymczasowa**: [Zapytaj tutaj](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Caricare un font esterno in PowerPoint con Java
 
 ## Introduzione
@@ -71,11 +65,3 @@ Sì, puoi caricare più font esterni ripetendo il processo per ogni file di font
 Dovresti riuscire a caricarlo correttamente, a patto che il file del font sia in formato TrueType (.ttf) e che le sue dimensioni siano ragionevoli.
 ### Il caricamento di font esterni influisce sulla compatibilità della presentazione con diverse versioni di PowerPoint?
 No, la presentazione rimane compatibile con le diverse versioni di PowerPoint, a patto che i font siano incorporati o caricati esternamente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

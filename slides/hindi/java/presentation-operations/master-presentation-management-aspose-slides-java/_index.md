@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides के साथ जावा में प्रेजेंटेशन प्रबंधन में निपुणता प्राप्त करें
 
 ## परिचय
@@ -169,11 +164,3 @@ Aspose.Slides का उपयोग करते समय इष्टतम �
 ## संसाधन
 - **दस्तावेज़ीकरण:** [Aspose.Slides जावा संदर्भ](https://reference.aspose.com/slides/java/)
 - **डाउनलोड करना:** [Aspose.Slides रिलीज़](https://releases.aspose.com/slides/java/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for Java を使用した PowerPoint のデフォルトフォント
 
 ## 導入
@@ -79,11 +73,3 @@ Aspose.Slides for Javaのサポートは、 [Asposeフォーラム](https://foru
 はい、Aspose.Slides for Javaは、以下の無料トライアルでご利用いただけます。 [releases.aspose.com](https://releases。aspose.com/).
 ### Aspose.Slides for Java の一時ライセンスはどこで入手できますか?
 Aspose.Slides for Javaの一時ライセンスは、 [購入ページ](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

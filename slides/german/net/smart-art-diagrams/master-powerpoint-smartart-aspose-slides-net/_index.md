@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisieren der PowerPoint SmartArt-Änderung mit Aspose.Slides .NET: Ein umfassendes Tutorial
 
 ## Einführung
@@ -194,11 +189,3 @@ Sind Sie bereit, Ihre PowerPoint-Automatisierungsfähigkeiten auf die nächste S
 - **Temporäre Lizenz**: [Fordern Sie eine temporäre Lizenz an](https://purchase.aspose.com/temporary-license/)
 
 Mit dieser Anleitung sind Sie bestens gerüstet, um Ihre Präsentationsverwaltung mit Aspose.Slides .NET zu verbessern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dominando los efectos de post-animación en PowerPoint con Aspose.Slides
 
 ## Introducción
@@ -95,11 +89,3 @@ Consulte la documentación [aquí](https://reference.aspose.com/slides/net/) par
 Aspose.Slides admite varios formatos, como PPTX, PPT, PDF y más. Consulta la documentación para ver la lista completa.
 ### ¿Dónde puedo obtener ayuda o hacer preguntas relacionadas con Aspose.Slides?
 Visita el [Foro de Aspose.Slides](https://forum.aspose.com/c/slides/11) para apoyo e interacción con la comunidad.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

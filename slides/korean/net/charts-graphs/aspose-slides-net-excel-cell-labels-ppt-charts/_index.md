@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET 사용법: Excel 셀 값을 PPT 차트 레이블로 변환
 
 ## 소개
@@ -150,11 +145,3 @@ Aspose.Slides for .NET을 통합하면 Excel 통합 문서의 데이터를 직�
 - [무료 체험판 및 임시 라이센스](https://releases.aspose.com/slides/net/)
 
 프레젠테이션을 한 단계 업그레이드할 준비가 되셨나요? 지금 바로 Aspose.Slides for .NET을 사용해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

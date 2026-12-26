@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python'da Aspose.Slides Kullanarak PowerPoint Sunumlarından Yazı Tipleri Nasıl Çıkarılır ve Kaydedilir
 
 ## giriiş
@@ -163,11 +158,3 @@ Daha fazla bilgi almak ve Python için Aspose.Slides'ın en son sürümünü ind
 - [Destek Alın](https://forum.aspose.com/c/slides/11)
 
 Bu kaynaklarla, Aspose.Slides for Python kullanarak PowerPoint düzenleme dünyasına daha derinlemesine dalmak için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

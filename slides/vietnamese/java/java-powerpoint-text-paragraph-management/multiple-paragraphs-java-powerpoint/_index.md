@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhiều đoạn văn trong Java PowerPoint
 
 ## Giới thiệu
@@ -121,11 +115,3 @@ Aspose.Slides hỗ trợ nhiều định dạng PowerPoint khác nhau, đảm b�
 Có, bạn có thể tải xuống phiên bản dùng thử miễn phí [đây](https://releases.aspose.com/).
 ### Tôi có thể nhận được hỗ trợ kỹ thuật như thế nào nếu cần?
 Bạn có thể nhận được sự hỗ trợ từ cộng đồng Aspose.Slides [đây](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

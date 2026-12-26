@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir pasta de trabalho externa com dados de atualização do gráfico em slides Java
-
 
 ## Introdução ao conjunto de pastas de trabalho externas com atualização de dados do gráfico em slides Java
 
@@ -107,11 +100,3 @@ Sim, você pode personalizar a aparência do gráfico, incluindo título, rótul
 ### Onde posso encontrar mais documentação e recursos para o Aspose.Slides para Java?
 
 Para documentação detalhada e recursos adicionais, visite a documentação do Aspose.Slides para Java em [aqui](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

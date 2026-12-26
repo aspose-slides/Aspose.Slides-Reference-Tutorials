@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí PowerPointu v Javě: Aplikování vnitřního stínu na text pomocí Aspose.Slides
 
 ## Zavedení
@@ -192,11 +187,3 @@ A: Navštivte [Dokumentace k Aspose.Slides](https://reference.aspose.com/slides/
 - **Dokumentace**Prozkoumejte podrobné pokyny na [Dokumentace k Aspose.Slides](https://reference.aspose.com/slides/java/).
 - **Stáhnout**Získejte nejnovější verzi z [Vydání](https://releases.aspose.com/slides/java/).
 - **Nákup**Získejte licenci přímo prostřednictvím [Nákupní stránka Aspose](https://www.aspose.com/purchase/default.aspx).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

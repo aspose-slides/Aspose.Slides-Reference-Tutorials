@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kloning av huvudform i PowerPoint med Aspose.Slides för .NET: En utvecklarguide
 
 ## Introduktion
@@ -193,11 +188,3 @@ För vidare läsning och resurser:
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/slides/11)
 
 Nu när du är utrustad med denna kunskap kan du börja klona former i dina PowerPoint-presentationer som ett proffs!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

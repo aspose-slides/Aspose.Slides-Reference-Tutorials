@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python'ı kullanarak YouTube Videolarını PowerPoint'e Yerleştirme
 
 ## giriiş
@@ -174,11 +169,3 @@ Sunum iş akışlarınızı daha da özelleştirmek ve otomatikleştirmek için 
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu kapsamlı kılavuzu takip ederek, artık PowerPoint sunumlarınıza dinamik video içeriği eklemek için Aspose.Slides for Python'ı kullanmaya hazırsınız. İyi sunumlar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

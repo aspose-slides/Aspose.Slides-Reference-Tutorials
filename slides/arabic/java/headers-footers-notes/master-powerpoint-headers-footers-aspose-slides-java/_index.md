@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إدارة الرأس والتذييل في عروض PowerPoint باستخدام Aspose.Slides لـ Java
 
 ## مقدمة
@@ -192,11 +187,3 @@ presentation.save(dataDir + "/ModifiedPresentation.ppt", SaveFormat.Ppt);
 - [نسخة تجريبية مجانية](https://releases.aspose.com/slides/java/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

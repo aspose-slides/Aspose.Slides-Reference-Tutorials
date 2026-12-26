@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Xoay văn bản biểu đồ trong Java với Aspose.Slides: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -172,11 +167,3 @@ A5: Xử lý `Presentation` các đối tượng một cách hợp lý và xử 
 - **Ủng hộ**: [Diễn đàn Aspose cho Slides](https://forum.aspose.com/c/slides/11)
 
 Bạn đã sẵn sàng bắt đầu chuyển đổi bài thuyết trình của mình chưa? Hãy khám phá Aspose.Slides và mở khóa những khả năng mới trong trực quan hóa dữ liệu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

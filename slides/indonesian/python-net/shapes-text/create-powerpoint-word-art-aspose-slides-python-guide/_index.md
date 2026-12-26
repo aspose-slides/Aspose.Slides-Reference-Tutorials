@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Buat Seni Kata PowerPoint yang Menakjubkan dengan Aspose.Slides untuk Python: Panduan Langkah demi Langkah
 
 Di era digital saat ini, membuat presentasi yang menarik secara visual sangat penting untuk menonjol. Apakah Anda seorang profesional bisnis, pendidik, atau penggemar kreatif, menguasai desain presentasi dapat meningkatkan pesan Anda. Panduan ini menunjukkan cara membuat seni kata PowerPoint yang dinamis dan bergaya menggunakan Aspose.Slides untuk Python, memanfaatkan pustaka yang hebat ini untuk menambahkan efek teks yang menarik.
@@ -202,11 +197,3 @@ A: Ya, Anda dapat mengonfigurasi efek 3D untuk bagian teks satu per satu.
 
 **T: Apakah mungkin untuk mengubah warna efek bayangan?**
 A: Tentu saja! Sesuaikan warna bayangan menggunakan `shadow_color.color`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

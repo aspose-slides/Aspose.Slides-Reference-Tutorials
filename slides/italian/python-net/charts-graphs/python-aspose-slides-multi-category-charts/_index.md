@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crea grafici a colonne cluster multicategoria in Python con Aspose.Slides
 
 ## Introduzione
@@ -199,11 +194,3 @@ A5: Le prestazioni possono variare in base alle risorse del sistema; per risulta
 - **Supporto**: [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Inizia oggi stesso il tuo viaggio per creare presentazioni accattivanti con Aspose.Slides e Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

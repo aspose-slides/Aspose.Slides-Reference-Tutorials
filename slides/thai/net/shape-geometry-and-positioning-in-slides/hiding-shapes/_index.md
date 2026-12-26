@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ซ่อนรูปร่างใน PowerPoint ด้วย Aspose.Slides บทช่วยสอน .NET
 
 ## การแนะนำ
@@ -81,11 +75,3 @@ pres.Save(dataDir + "Hiding_Shapes_out.pptx", SaveFormat.Pptx);
 ใช่ คุณสามารถขอใบอนุญาตชั่วคราวได้ [ที่นี่](https://purchase.aspose.com/temporary-license/) เพื่อวัตถุประสงค์ในการทดสอบ
 ### ฉันจะได้รับการสนับสนุนชุมชนสำหรับ Aspose.Slides ได้อย่างไร
 เข้าร่วมชุมชน Aspose.Slides บน [ฟอรั่ม](https://forum.aspose.com/c/slides/11) เพื่อการหารือและช่วยเหลือ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

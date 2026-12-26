@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Generování miniatur s vlastními dimenzemi v Javě pomocí Aspose.Slides
 
 ## Zavedení
@@ -171,11 +166,3 @@ A: Ano, zachováním poměru stran a výběrem vhodných rozměrů můžete gene
 - **Bezplatná zkušební verze**Otestujte funkce s [bezplatná zkušební verze](https://releases.aspose.com/slides/java/).
 - **Dočasná licence**Požádejte o prodloužený přístup prostřednictvím [dočasné licence](https://purchase.aspose.com/temporary-license/).
 - **Fórum podpory**Zapojte se do diskusí a získejte pomoc s [Fórum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

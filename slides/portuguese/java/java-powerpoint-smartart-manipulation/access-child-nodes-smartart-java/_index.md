@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Acessar nós filhos no SmartArt usando Java
 
 ## Introdução
@@ -89,11 +83,3 @@ Você pode obter uma licença temporária em [aqui](https://purchase.aspose.com/
 A documentação está disponível [aqui](https://reference.aspose.com/slides/java/).
 ### Qual é o melhor IDE para desenvolver com Aspose.Slides para Java?
 IntelliJ IDEA e Eclipse são IDEs populares que funcionam bem com Aspose.Slides para Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

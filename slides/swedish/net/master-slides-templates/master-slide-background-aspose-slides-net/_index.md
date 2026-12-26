@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här ställer du in bakgrunden för en huvudbild i PowerPoint med Aspose.Slides för .NET: En omfattande guide
 
 ## Introduktion
@@ -136,11 +131,3 @@ Du har nu bemästrat hur du ställer in bakgrunden för huvudbilden med Aspose.S
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Nu när du är utrustad med denna kunskap kan du börja tillämpa dessa tekniker på ditt nästa presentationsprojekt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

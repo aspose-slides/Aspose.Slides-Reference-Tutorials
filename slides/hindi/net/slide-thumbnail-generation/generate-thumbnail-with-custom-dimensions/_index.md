@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कस्टम आयामों के साथ स्लाइड में थंबनेल उत्पन्न करें
-
 
 अपने PowerPoint प्रस्तुतियों की कस्टम थंबनेल छवियाँ बनाना एक मूल्यवान संपत्ति हो सकती है, चाहे आप एक इंटरैक्टिव एप्लिकेशन बना रहे हों, उपयोगकर्ता अनुभव को बढ़ा रहे हों, या विभिन्न प्लेटफ़ॉर्म के लिए सामग्री को अनुकूलित कर रहे हों। इस ट्यूटोरियल में, हम आपको Aspose.Slides for .NET लाइब्रेरी का उपयोग करके PowerPoint प्रस्तुतियों से कस्टम थंबनेल छवियाँ बनाने की प्रक्रिया के माध्यम से मार्गदर्शन करेंगे। यह शक्तिशाली लाइब्रेरी आपको .NET अनुप्रयोगों में प्रोग्रामेटिक रूप से PowerPoint फ़ाइलों में हेरफेर, रूपांतरण और वृद्धि करने की अनुमति देती है।
 
@@ -123,11 +116,3 @@ Aspose.Slides for .NET एक वाणिज्यिक लाइब्रे�
 
 ### क्या Aspose.Slides for .NET के लिए तकनीकी सहायता उपलब्ध है?
 हां, आप तकनीकी सहायता और सामुदायिक मंचों तक पहुंच सकते हैं [यहाँ](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

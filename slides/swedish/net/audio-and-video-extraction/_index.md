@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ljud- och videoextraktion
-
 
 ## Introduktion:
 
@@ -39,11 +32,3 @@ Lär dig hur du extraherar ljud från hyperlänkar med Aspose.Slides för .NET. 
 Lär dig hur du extraherar ljud från PowerPoint-tidslinjer med Aspose.Slides för .NET. En steg-för-steg-guide med kodexempel.
 ### [Extrahera video från bild](./extract-video/)
 Bemästra videoextraktion från PowerPoint-bilder med Aspose.Slides för .NET. Följ vår guide med kodexempel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animasi Elemen Seri di Java Slides
-
 
 ## Pengantar Animasi Elemen Seri di Slide Java
 
@@ -134,11 +127,3 @@ Ya, setelah menyimpan presentasi, Anda dapat membukanya di aplikasi PowerPoint u
 ### Apakah ada opsi animasi yang lebih canggih yang tersedia di Aspose.Slides untuk Java?
 
 Ya, Aspose.Slides untuk Java menawarkan berbagai pilihan animasi tingkat lanjut, termasuk jalur gerakan, pengaturan waktu, dan animasi interaktif. Anda dapat menjelajahi dokumentasi dan contoh yang disediakan oleh Aspose.Slides untuk menerapkan animasi tingkat lanjut dalam presentasi Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

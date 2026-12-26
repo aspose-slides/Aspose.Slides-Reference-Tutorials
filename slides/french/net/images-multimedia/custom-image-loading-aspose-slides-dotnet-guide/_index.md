@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chargement d'images personnalisées avec Aspose.Slides pour .NET : guide complet
 
 ## Introduction
@@ -187,11 +182,3 @@ Pourquoi ne pas essayer d'implémenter cette solution dans votre prochain projet
 - [Licence d'achat](https://purchase.aspose.com/buy)
 - [Version d'essai gratuite](https://releases.aspose.com/slides/net/)
 - [Demande de permis temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

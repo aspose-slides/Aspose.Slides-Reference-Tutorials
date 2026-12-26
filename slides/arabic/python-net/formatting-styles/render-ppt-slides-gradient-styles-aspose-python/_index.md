@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية عرض شرائح PowerPoint بأنماط التدرج اللوني باستخدام Aspose.Slides في Python
 
 إنشاء عروض تقديمية جذابة بصريًا أمر بالغ الأهمية، سواءً كنتَ خبيرًا في مجال الأعمال أو مُعلّمًا. ومن الطرق الفعّالة لتحسين عروضك دمج أنماط التدرج اللوني، وهي ميزة تُضفي عمقًا وبُعدًا على عروضك المرئية. سيُوضّح لك هذا الدليل المُفصّل كيفية عرض شرائح PowerPoint بأنماط تدرج لوني باستخدام Aspose.Slides للغة بايثون.
@@ -153,11 +148,3 @@ img.save(OUTPUT_DIRECTORY + 'GradientStyleExample-out.png', slides.ImageFormat.P
 - **يدعم**: قم بزيارة [منتدى أسبوزي](https://forum.aspose.com/c/slides/11) للحصول على الدعم والمناقشات المجتمعية.
 
 ابدأ بتطبيق هذه التقنيات في مشاريعك اليوم، وأضف إلى عروضك التقديمية تلك الميزة الإضافية!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

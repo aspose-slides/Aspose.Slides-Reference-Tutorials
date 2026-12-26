@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytları Özelleştirme ve Biçimlendirme
-
 
 Bu makalede, Java için Aspose.Slides kullanarak Java slayt özelleştirme ve biçimlendirme dünyasına dalacağız. İster deneyimli bir geliştirici olun, ister Java sunumlarına yeni başlıyor olun, öğretici listemiz Aspose.Slides'ın tüm potansiyelinden yararlanmanız için rehberiniz olacak. |
 
@@ -57,11 +50,3 @@ Java slaytlarında Aspose.Slides for Java kullanarak yazı tipi özelliklerinin 
 Grafiklerinizi Java için Aspose.Slides ile Geliştirin. Java slaytlarında konum eksenini nasıl ayarlayacağınızı, çarpıcı sunumlar nasıl oluşturacağınızı ve grafik düzenlerini nasıl kolayca özelleştireceğinizi öğrenin.
 ### [Java Slaytlarında Dönme Açısını Ayarlama](./setting-rotation-angle-java-slides/)
 Java slaytlarınızı Aspose.Slides for Java ile optimize edin. Metin öğeleri için dönüş açılarını ayarlamayı öğrenin. Kaynak kodlu adım adım kılavuz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

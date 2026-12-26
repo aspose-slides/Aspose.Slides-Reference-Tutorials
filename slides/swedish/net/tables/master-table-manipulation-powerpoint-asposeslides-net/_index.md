@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra tabellmanipulation i PowerPoint med hjälp av Aspose.Slides för .NET
 
 ## Introduktion
@@ -208,11 +203,3 @@ A5: Även om det generellt sett är flexibelt, se till att du håller dig inom i
 - **Gratis provperiod:** [Prova gratis](https://releases.aspose.com/slides/net/)
 - **Tillfällig licens:** [Få tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum:** [Aspose-forum](https://forum.aspose.com/c/slides/11) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 將 OLE 物件框架新增至簡報中
 
 ## 介紹
@@ -92,11 +86,3 @@ pres.Save(dataDir + "OleEmbed_out.pptx", SaveFormat.Pptx);
 答：當然可以，您可以依照自己的喜好調整OLE物件框架的大小、位置和其他屬性。
 ### Q：如果我在實施過程中遇到挑戰，可以向哪裡尋求協助？
 答：訪問 [Aspose.Slides論壇](https://forum.aspose.com/c/slides/11) 尋求社區支持和指導。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

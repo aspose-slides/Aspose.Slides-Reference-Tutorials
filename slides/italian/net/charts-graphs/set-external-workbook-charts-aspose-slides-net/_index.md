@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come utilizzare Aspose.Slides .NET per impostare una cartella di lavoro esterna come origine dati del grafico
 ## Introduzione
 Creare grafici visivamente accattivanti nelle presentazioni è fondamentale per comunicare efficacemente informazioni basate sui dati. Gestire i dati dei grafici separatamente dai file della presentazione può essere complicato. Con Aspose.Slides per .NET, è possibile collegare una cartella di lavoro esterna come origine dati per i grafici, semplificando il flusso di lavoro e mantenendo i dati organizzati. Questo tutorial vi guiderà nell'implementazione della funzionalità "Imposta i dati dei grafici da una cartella di lavoro esterna" utilizzando Aspose.Slides .NET.
@@ -143,11 +138,3 @@ Ti invitiamo a provare a implementare queste tecniche nei tuoi progetti. Per ult
 - [Prova gratuita per la valutazione](https://releases.aspose.com/slides/net/)
 - [Richiedi licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto Aspose](https://forum.aspose.com/c/slides/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

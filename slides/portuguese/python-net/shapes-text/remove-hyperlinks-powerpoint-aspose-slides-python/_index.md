@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Remover hiperlinks do PowerPoint usando Aspose.Slides para Python
 ## Introdução
 Navegar por uma apresentação de PowerPoint desorganizada pode ser frustrante, especialmente quando hiperlinks desnecessários precisam ser removidos. Este tutorial irá guiá-lo sobre como usar o "Aspose.Slides para Python" para remover todos os hiperlinks das suas apresentações com eficiência.
@@ -105,11 +100,3 @@ A5: O [Fórum da Comunidade Aspose](https://forum.aspose.com/c/slides/11) é um 
 - **Teste grátis**: Acesse a versão de teste através [Link de teste gratuito do Aspose](https://releases.aspose.com/slides/python-net/)
 - **Licença Temporária**: Inscreva-se em [Página de licença temporária do Aspose](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: Entre em contato através do [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

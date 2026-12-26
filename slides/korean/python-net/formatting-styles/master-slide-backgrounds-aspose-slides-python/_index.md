@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 활용한 슬라이드 배경 마스터하기
 Aspose.Slides for Python을 사용하여 슬라이드 배경 값에 접근하고 조작하는 방법을 배우고 PowerPoint 프레젠테이션의 잠재력을 최대한 활용해 보세요. 이 포괄적인 튜토리얼은 이 기능을 효과적으로 구현하는 데 필요한 각 단계를 안내하여 프레젠테이션을 돋보이게 합니다.
 
@@ -150,11 +145,3 @@ Aspose.Slides를 사용하는 동안 성능을 최적화하려면 다음이 필�
 - [무료 체험](https://releases.aspose.com/slides/python-net/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

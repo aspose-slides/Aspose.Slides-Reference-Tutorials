@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Invertir el color de relleno en gráficos .NET con Aspose.Slides: Guía para desarrolladores
 ## Introducción
 Crear presentaciones visualmente atractivas suele requerir la adición de gráficos que comuniquen eficazmente la información de los datos. Si desarrolla presentaciones con Aspose.Slides para .NET, esta guía le mostrará cómo crear un gráfico básico e implementar la función de color de relleno invertido, una herramienta eficaz para resaltar valores negativos en sus conjuntos de datos. Este tutorial está diseñado para desarrolladores que desean mejorar sus presentaciones aprovechando las potentes funciones de Aspose.Slides.
@@ -141,11 +136,3 @@ Para explorar más, considere integrar gráficos en presentaciones dinámicas o 
 - **Compra**:Comprar licencias directamente a través de [Página de compra de Aspose](https://purchase.aspose.com/buy).
 - **Prueba gratuita y licencia temporal**:Pruebe las funciones a través de [página de prueba](https://releases.aspose.com/slides/net/) o conseguir una licencia temporal en su [página de licencia](https://purchase.aspose.com/temporary-license/).
 - **Apoyo**:Para obtener ayuda, visite el [Foro de soporte de Aspose](https://forum.aspose.com/c/slides).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

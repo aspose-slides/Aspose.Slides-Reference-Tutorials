@@ -57,11 +57,6 @@ url: /hi/java/charts-graphs/aspose-slides-java-save-presentations-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint Chart Java बनाएँ: Aspose.Slides का उपयोग करके चार्ट वाले प्रस्तुतियों को सहेजें
 
 ## परिचय
@@ -182,12 +177,3 @@ A: Aspose **per‑core** या **per‑server** लाइसेंस प्र
 - [Aspose.Slides for Java के साथ PowerPoint चार्ट कैसे बनाएं](/slides/java/charts-graphs/aspose-slides-java-add-charts-formulas/)
 - [Java में चार्ट बनाएं – जोड़ें और वैध करें](/slides/java/charts-graphs/aspose-slides-java-create-validate-charts/)
 - [Java प्रस्तुतियों में डायनामिक चार्ट बनाएं: Aspose.Slides के साथ बाहरी वर्कबुक लिंक करना](/slides/java/charts-graphs/dynamic-charts-aspose-slides-java-external-workbook/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

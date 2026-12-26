@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir la vista de diapositivas de notas a formato PDF
-
 
 En esta guía completa, le guiaremos a través del proceso de conversión de la vista de diapositivas de Notes a formato PDF con Aspose.Slides para .NET. Encontrará instrucciones detalladas y fragmentos de código para realizar esta tarea sin esfuerzo.
 
@@ -86,11 +79,3 @@ Puede encontrar ayuda en el [Aspose.Slides para sitios web .NET](https://forum.a
 Puede explorar tutoriales y ejemplos adicionales en el [Documentación de la API de Aspose.Slides para .NET](https://reference.aspose.com/slides/net/).
 
 Ahora que has convertido correctamente la vista de diapositivas de notas a formato PDF, puedes explorar más funciones y capacidades de Aspose.Slides para .NET para optimizar tus tareas de automatización de PowerPoint. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

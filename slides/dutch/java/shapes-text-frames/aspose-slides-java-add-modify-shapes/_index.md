@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diamanipulatie onder de knie krijgen met Aspose.Slides voor Java: vormen toevoegen en wijzigen
 
 ## Invoering
@@ -193,11 +188,3 @@ Met Aspose.Slides voor Java kunt u het maken van dia's, het toevoegen van vormen
    - Gebruik try-catch-blokken in uw code om uitzonderingen op een elegante manier te beheren en terugvalmechanismen te bieden.
 2. **Kan ik aangepaste vormen toevoegen met Aspose.Slides voor Java?**
    - Ja, u kunt aangepaste vormen maken door hun coördinaten en eigenschappen te definiëren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

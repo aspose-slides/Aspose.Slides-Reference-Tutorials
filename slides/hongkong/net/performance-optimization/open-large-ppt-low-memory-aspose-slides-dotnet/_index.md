@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 高效開啟大型 PowerPoint 簡報：低記憶體解決方案
 ## 介紹
 打開極大的 PowerPoint 簡報可能會很困難，因為記憶體消耗量大，會導致系統運作緩慢或崩潰。本教學課程示範如何使用 Aspose.Slides for .NET 透過利用最小化記憶體使用量的特定配置來高效處理大型簡報。
@@ -128,11 +123,3 @@ A5。是的，您可以透過 Aspose 的社群論壇尋求支援或聯絡他們�
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/slides/11)
 
 對大型簡報實施高效的記憶體管理可以顯著提高應用程式的效能，尤其是在資源密集型環境中。使用 Aspose.Slides for .NET，您可以使用強大的工具來實現這一目標！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Makra VBA i samouczki automatyzacji programu PowerPoint dla Aspose.Slides .NET
 
 Opanuj automatyzację prezentacji dzięki naszym samouczkom Aspose.Slides dotyczącym obsługi języka VBA i makr w .NET. Te kompleksowe przewodniki pokazują, jak pracować z istniejącymi makrami, wdrażać automatyzację prezentacji, tworzyć sekwencje skryptowe i programowo kontrolować zachowanie programu PowerPoint. Każdy samouczek zawiera szczegółowe przykłady kodu C# dla typowych scenariuszy automatyzacji, pomagając w tworzeniu aplikacji, które mogą wykorzystywać istniejącą automatyzację programu PowerPoint, jednocześnie rozszerzając możliwości poza natywne ograniczenia programu PowerPoint.
@@ -50,11 +45,3 @@ Dowiedz się, jak programowo ustawiać hiperłącza makro w kształtach w progra
 - [Pobierz Aspose.Slides dla sieci](https://releases.aspose.com/slides/net/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

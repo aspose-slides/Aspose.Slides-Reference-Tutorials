@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание таблиц без границ в презентациях PowerPoint
 
 Aspose.Slides для .NET — это мощная библиотека, которая позволяет разработчикам создавать, изменять и преобразовывать презентации PowerPoint программным способом. В этом примере показано, как создать таблицу в презентации и настроить ее внешний вид, удалив все границы ячеек.
@@ -19,11 +13,6 @@ Aspose.Slides для .NET — это мощная библиотека, кото
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/tables/table-with-cell-borders" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Инструкция по установке
 
 1. Установка через менеджер пакетов NuGet:
@@ -46,11 +35,3 @@ Aspose.Slides для .NET — это мощная библиотека, кото
 
 - [Документация Aspose.Slides для .NET](https://docs.aspose.com/slides/net/)
 - [Справочник API Aspose.Slides для .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

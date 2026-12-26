@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la gestion des présentations avec Aspose.Slides .NET : chargement, accès et calcul
 
 Dans le monde numérique actuel, en constante évolution, gérer efficacement ses présentations PowerPoint est crucial pour les professionnels de tous secteurs. Que vous soyez développeur automatisant des outils de reporting ou professionnel optimisant ses flux de travail de présentation, maîtriser la gestion programmatique des fichiers PPTX peut considérablement améliorer votre productivité. Ce tutoriel vous guide dans l'utilisation d'Aspose.Slides .NET pour charger, consulter et traiter facilement vos présentations PowerPoint.
@@ -211,11 +206,3 @@ Dans ce tutoriel, vous avez appris à utiliser Aspose.Slides .NET pour charger, 
 - **Licence d'achat :** Visite [Acheter Aspose.Slides](https://purchase.aspose.com/buy) pour les options d'achat.
 - **Essai gratuit et licence temporaire :** Commencez par un essai gratuit ou obtenez une licence temporaire sur [Permis temporaire](https://purchase.aspose.com/temporary-license/).
 - **Soutien:** Rejoignez les discussions de la communauté sur le [Forum Aspose](https://forum.aspose.com/c/slides/11) pour du soutien et des conseils
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

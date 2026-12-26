@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen und fügen Sie mit Aspose.Slides für .NET ein Kreisdiagramm zu einer Präsentation hinzu
 ## Einführung
 Für überzeugende Präsentationen reicht oft nicht nur Text; visuelle Elemente wie Diagramme können die Wirkung Ihrer Datendarstellung deutlich steigern. Wenn Sie Ihren PowerPoint-Präsentationen programmgesteuert dynamische Kreisdiagramme hinzufügen möchten, **Aspose.Slides für .NET** ist ein leistungsstarkes Tool, das diese Aufgabe nahtlos und effizient macht. Dieses Tutorial führt Sie durch das Hinzufügen eines Kreisdiagramms zu einer Präsentationsfolie und dessen Konfiguration mit externen Datenquellen.
@@ -130,11 +125,3 @@ Erkunden Sie die Möglichkeiten noch weiter, indem Sie Diagrammstile anpassen, w
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
 Beginnen Sie noch heute mit der Integration von Aspose.Slides in Ihre Projekte, um Ihre PowerPoint-Präsentationen zu verbessern und zu automatisieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

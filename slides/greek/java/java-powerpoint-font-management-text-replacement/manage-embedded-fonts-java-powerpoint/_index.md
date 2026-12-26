@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχείριση ενσωματωμένων γραμματοσειρών σε Java PowerPoint
 
 ## Εισαγωγή
@@ -112,11 +106,3 @@ finally {
 Η διαχείριση ενσωματωμένων γραμματοσειρών διασφαλίζει ότι οι παρουσιάσεις σας φαίνονται ομοιόμορφες σε διαφορετικές συσκευές και πλατφόρμες και βοηθά στη μείωση του μεγέθους του αρχείου αφαιρώντας τις περιττές γραμματοσειρές.
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.Slides για Java;
 Μπορείτε να λάβετε υποστήριξη από το [Φόρουμ υποστήριξης Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint에서 차트 글꼴 사용자 지정
 ## 마스터 프레젠테이션 디자인
 
@@ -140,11 +135,3 @@ Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션의 차트 �
 - **지원 포럼**: [Aspose 지원](https://forum.aspose.com/c/slides/11)
 
 이제 Aspose.Slides for .NET을 사용하여 PowerPoint에서 차트 글꼴을 사용자 지정하는 방법을 알았으니, 이 기술을 적용하여 매력적인 프레젠테이션을 만들 차례입니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

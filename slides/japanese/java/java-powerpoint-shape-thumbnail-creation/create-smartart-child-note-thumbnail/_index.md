@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SmartArt 子ノートのサムネイルを作成する
 
 ## 導入
@@ -78,11 +72,3 @@ ImageIO.write(bmp, "jpeg", new File(dataDir + "SmartArt_ChildNote_Thumbnail_out.
 もちろんです! Aspose.Slides は、さまざまな複雑さの SmartArt 図の作成と操作を包括的にサポートします。
 ### Aspose.Slides は開発者向けの技術サポートを提供していますか?
 はい、Aspose.Slidesは、開発者向けに専用の技術サポートを提供しています。 [フォーラム](https://forum.aspose.com/c/slides/11) およびその他のチャンネル。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

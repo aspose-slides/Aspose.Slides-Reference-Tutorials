@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Charger une police externe dans PowerPoint avec Java
 
 ## Introduction
@@ -71,11 +65,3 @@ Oui, vous pouvez charger plusieurs polices externes en répétant le processus p
 Tant que le fichier de police est au format TrueType (.ttf) et dans des limites de taille raisonnables, vous devriez pouvoir le charger avec succès.
 ### Le chargement de polices externes affecte-t-il la compatibilité de la présentation avec différentes versions de PowerPoint ?
 Non, la présentation reste compatible avec différentes versions de PowerPoint tant que les polices sont intégrées ou chargées en externe.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

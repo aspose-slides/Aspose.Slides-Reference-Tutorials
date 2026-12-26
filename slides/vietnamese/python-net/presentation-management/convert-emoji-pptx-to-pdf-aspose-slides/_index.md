@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển đổi bài thuyết trình PowerPoint được tăng cường Emoji sang PDF bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -147,11 +142,3 @@ Sẵn sàng thử chưa? Hãy triển khai giải pháp này vào dự án của
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Hãy thoải mái khám phá các tài nguyên này để biết thêm thông tin chuyên sâu và hỗ trợ. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

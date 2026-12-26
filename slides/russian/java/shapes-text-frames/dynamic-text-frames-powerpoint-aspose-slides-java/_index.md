@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создать динамические текстовые рамки в PowerPoint с помощью Aspose.Slides для Java
 
 ## Введение
@@ -150,11 +145,3 @@ shape.getTextFrame().getParagraphs().get_Item(0).getPortions().get_Item(0).getFi
 // Сохранить презентацию
 pres.save("output.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

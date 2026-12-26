@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java Kullanarak PowerPoint'e Stretch Offset Görüntü Dolgusu Nasıl Eklenir
 
 ## giriiş
@@ -173,11 +168,3 @@ Daha fazla keşfetmek için animasyonlar veya slayt geçişleri gibi diğer Aspo
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Bu kılavuzu takip ederek, Aspose.Slides for Java kullanarak dinamik resim dolgularıyla güçlü sunumlar oluşturmak için donanımlı hale geleceksiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

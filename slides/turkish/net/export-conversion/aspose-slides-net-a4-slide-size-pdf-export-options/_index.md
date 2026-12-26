@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET'te Slayt Boyutu ve PDF Dışa Aktarma Seçeneklerinde Ustalaşma
 
 ## giriiş
@@ -163,11 +158,3 @@ Artık Aspose.Slides .NET ile sunum slayt boyutlarını ayarlama ve PDF dışa a
 - **Ücretsiz Deneme:** [Başlayın](https://releases.aspose.com/slides/net/)
 - **Geçici Lisans:** [Burada Talep Edin](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu:** [Aspose Topluluğu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

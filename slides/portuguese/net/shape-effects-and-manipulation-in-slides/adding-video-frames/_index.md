@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial de adição de quadros de vídeo com Aspose.Slides para .NET
 
 ## Introdução
@@ -75,11 +69,3 @@ Com certeza! Você tem controle total sobre as opções de reprodução, como mo
 Sim, você pode explorar os recursos do Aspose.Slides para .NET baixando a versão de teste [aqui](https://releases.aspose.com/).
 ### P5: Onde posso encontrar suporte para o Aspose.Slides para .NET?
 Para qualquer dúvida ou assistência, visite o [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

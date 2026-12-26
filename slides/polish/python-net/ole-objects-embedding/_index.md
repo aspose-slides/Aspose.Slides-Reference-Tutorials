@@ -5,11 +5,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samouczki dotyczące obiektów OLE i osadzonej zawartości programu PowerPoint dla języka Aspose.Slides Python
 
 Nasze samouczki dotyczące obiektów OLE pokazują, jak pracować z osadzoną zawartością w prezentacjach PowerPoint przy użyciu Aspose.Slides dla Pythona. Te kompleksowe przewodniki obejmują wstawianie arkuszy kalkulacyjnych Excela, dokumentów Worda i innych typów plików jako osadzonych obiektów, zarządzanie połączonymi plikami i programowe sterowanie zachowaniem obiektów. Każdy samouczek zawiera praktyczne przykłady kodu Pythona dla typowych scenariuszy osadzania, pomagając Ci tworzyć bogate prezentacje, które płynnie integrują zawartość z wielu źródeł.
@@ -47,11 +42,3 @@ Dowiedz się, jak modyfikować tekst TextBox, podpisy przycisków i obrazy w pro
 - [Pobierz Aspose.Slides dla Python-net](https://releases.aspose.com/slides/python-net/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

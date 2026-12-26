@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή κειμένου HTML στο PowerPoint χρησιμοποιώντας Java
 
 ## Εισαγωγή
@@ -76,11 +70,3 @@ pres.save(dataDir + "output_out.pptx", SaveFormat.Pptx);
 Ναι, το Aspose.Slides παρέχει API για αποτελεσματική επεξεργασία παρτίδων αρχείων PowerPoint σε Java.
 ### Πού μπορώ να βρω περισσότερα παραδείγματα και υποστήριξη για το Aspose.Slides;
 Επισκεφθείτε το [Τεκμηρίωση Aspose.Slides](https://reference.aspose.com/slides/java/) και [φόρουμ υποστήριξης](https://forum.aspose.com/c/slides/11) για λεπτομερή παραδείγματα και βοήθεια.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

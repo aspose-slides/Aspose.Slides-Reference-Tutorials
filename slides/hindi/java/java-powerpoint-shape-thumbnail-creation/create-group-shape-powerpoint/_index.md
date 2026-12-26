@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पावरपॉइंट में समूह आकार बनाएं
 
 ## परिचय
@@ -83,11 +77,3 @@ Java के लिए Aspose.Slides विभिन्न संस्करण�
 Java के लिए Aspose.Slides किसी समूह आकृति में जोड़ी जा सकने वाली आकृतियों की संख्या पर कोई सख्त सीमाएँ नहीं लगाता है।
 ### क्या मैं Aspose.Slides for Java का उपयोग करके समूह आकृतियों पर एनिमेशन लागू कर सकता हूँ?
 हां, Java के लिए Aspose.Slides समूह आकृतियों पर एनिमेशन लागू करने, गतिशील प्रस्तुतियों को सक्षम करने के लिए व्यापक समर्थन प्रदान करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

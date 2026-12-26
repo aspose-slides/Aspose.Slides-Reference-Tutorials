@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie zarządzania slajdami w prezentacjach PowerPoint przy użyciu Aspose.Slides dla .NET
 
 ## Wstęp
@@ -129,11 +124,3 @@ Ta funkcja przeprowadzi Cię przez proces tworzenia pustego slajdu i dołączeni
    ```csharp
    pres.Save(dataDir + "/ModifiedPresentation.pptx\
    ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

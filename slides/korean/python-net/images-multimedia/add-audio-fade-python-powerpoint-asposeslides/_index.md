@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint 프레젠테이션 향상: Python용 Aspose.Slides를 사용하여 오디오 페이드 인/아웃 추가
 
 ## 소개
@@ -208,11 +203,3 @@ A5: 임베드하기 전에 PyDub이나 moviepy와 같은 라이브러리와 함�
 - **다운로드:** [Aspose.Slides를 받으세요](https://releases.aspose.com/slides/python-net/)
 - **구입:** [라이센스 구매](https://purchase.aspose.com/buy)
 - **무료 체험:** [여기서 시작하세요](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

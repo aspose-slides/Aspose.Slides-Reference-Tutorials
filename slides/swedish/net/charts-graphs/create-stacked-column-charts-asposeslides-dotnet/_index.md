@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar ett procentbaserat staplat kolumndiagram med Aspose.Slides för .NET
 
 ## Introduktion
@@ -186,11 +181,3 @@ A2: Den stöder olika diagram som cirkeldiagram, stapeldiagram, kolumndiagram, l
 
 **F3: Hur kommer jag igång med Aspose.Slides för .NET?**
 A3: Installera biblioteket med NuGet eller .NET CLI enligt beskrivningen ovan. Följ vår dokumentation för att skapa ditt första diagram.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

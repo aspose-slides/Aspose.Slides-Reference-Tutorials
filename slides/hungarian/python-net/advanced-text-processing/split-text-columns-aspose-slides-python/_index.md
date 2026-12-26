@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Szöveg oszlopokra osztása az Aspose.Slides Pythonhoz használatával: lépésről lépésre útmutató
 
 Üdvözlünk ebben az átfogó útmutatóban, amely bemutatja a szöveg több oszlopra való felosztásának automatizálását PowerPoint-bemutatókban az Aspose.Slides for Python használatával. Ez az oktatóanyag tapasztalt fejlesztők és kezdők számára egyaránt készült, és végigvezeti Önt az Aspose.Slides hatékony használatán a szövegkeretek átalakításához.
@@ -140,11 +135,3 @@ Készen áll a megoldás bevezetésére? Próbálja ki, és nézze meg, milyen k
 - **Ingyenes próbaverzió:** Kezdje egy értékeléssel a következő címen: [Aspose ingyenes próbaverzió](https://releases.aspose.com/slides/python-net/)
 - **Ideiglenes engedély:** Igényelje a licencét [itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás:** Csatlakozz a közösségi beszélgetésekhez a [Aspose Fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

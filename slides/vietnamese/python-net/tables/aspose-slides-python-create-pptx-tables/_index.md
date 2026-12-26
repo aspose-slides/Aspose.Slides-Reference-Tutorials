@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo bảng PPTX trong Python bằng Aspose.Slides: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -198,11 +193,3 @@ Khi làm việc với Aspose.Slides, hãy cân nhắc các mẹo sau để tối
 ## Phần kết luận
 
 Bây giờ bạn đã học cách tạo và tùy chỉnh bảng PPTX bằng Aspose.Slides for Python. Thư viện mạnh mẽ này cung cấp khả năng kiểm soát toàn diện đối với thiết kế bản trình bày của bạn, cho phép bạn tự động hóa các tác vụ phức tạp một cách hiệu quả.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

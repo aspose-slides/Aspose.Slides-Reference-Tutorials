@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-grafieken in Java onder de knie krijgen: Aspose.Slides voor dynamische presentatieverbeteringen
 
 ## Invoering
@@ -187,11 +182,3 @@ Voor verdere informatie en ondersteuning:
 - **Aankoop en licenties:** [Koop Aspose.Slides](https://purchase.aspose.com/buy) of [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - **Gratis proefperiode:** [Probeer het nu](https://releases.aspose.com/slides/java/)
 - **Steun:** [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

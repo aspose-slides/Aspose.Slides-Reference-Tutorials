@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Migliora le diapositive di PowerPoint con Aspose.Slides .NET: aggiungi e formatta cornici per immagini
 
 ## Come aggiungere e formattare una cornice per immagini in PowerPoint utilizzando Aspose.Slides per .NET
@@ -173,11 +168,3 @@ Per ulteriori informazioni e supporto:
 - **Prova gratuita:** [Per iniziare](https://releases.aspose.com/slides/net/)
 - **Licenza temporanea:** [Richiedi una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto:** [Supporto alla comunità Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

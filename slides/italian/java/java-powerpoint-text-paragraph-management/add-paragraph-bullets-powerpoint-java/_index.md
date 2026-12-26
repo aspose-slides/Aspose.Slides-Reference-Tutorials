@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere elenchi puntati di paragrafo in PowerPoint utilizzando Java
 
 ## Introduzione
@@ -97,11 +91,3 @@ Sì, è possibile applicare stili di elenco puntato unici a diverse diapositive 
 Sì, Aspose.Slides supporta Java 11 e versioni successive.
 ### Dove posso trovare altri esempi e documentazione?
 Visita [Documentazione di Aspose.Slides per Java](https://reference.aspose.com/slides/java/) per guide ed esempi completi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

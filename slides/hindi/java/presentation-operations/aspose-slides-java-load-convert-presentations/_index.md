@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # मास्टर प्रेजेंटेशन प्रबंधन: Aspose.Slides for Java के साथ प्रेजेंटेशन लोड और कन्वर्ट करें
 
 ## परिचय
@@ -156,11 +151,3 @@ Aspose.Slides के साथ काम करते समय, इन सु�
 - **सहयता मंच**: [प्रश्न पूछें](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for Java की शक्ति को अपनाएं और प्रस्तुति प्रबंधन में नई संभावनाओं को अनलॉक करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

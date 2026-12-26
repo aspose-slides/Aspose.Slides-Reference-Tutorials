@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra skapande av bildmaterial i .NET med hjälp av Aspose.Slides
 
 ## Introduktion
@@ -250,11 +245,3 @@ Redo att tillämpa dessa tekniker i dina projekt? Fördjupa dig i ytterligare do
 
 3. **Finns det stöd för andra programmeringsspråk förutom C#?**  
    Även om Aspose.Slides främst är utformat för användning med C#, kan det integreras i projekt som använder andra språk som stöds, som VB.NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

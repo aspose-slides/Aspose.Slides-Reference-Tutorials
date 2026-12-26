@@ -5,11 +5,6 @@
 "weight": 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zelfstudies voor PowerPoint-presentatiebeheer met Aspose.Slides voor Python
 
 Onze tutorials over presentatiebeheer bieden uitgebreide begeleiding bij het programmatisch verwerken van PowerPoint-bestanden in Python. Volg deze stapsgewijze handleidingen om te leren hoe u nieuwe presentaties maakt, bestaande bestanden uit verschillende bronnen opent, bestanden in verschillende formaten opslaat en converteert tussen populaire presentatietypen. Deze praktische tutorials bevatten complete codevoorbeelden voor bestandsconversie, beheer van presentatie-eigenschappen en optimalisatietechnieken om robuuste PowerPoint-verwerkingsapplicaties in Python te bouwen.
@@ -164,11 +159,3 @@ Leer hoe u PowerPoint-dia's kunt aanpassen naar A4-formaat met Aspose.Slides voo
 - [Download Aspose.Slides voor Python-net](https://releases.aspose.com/slides/python-net/)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

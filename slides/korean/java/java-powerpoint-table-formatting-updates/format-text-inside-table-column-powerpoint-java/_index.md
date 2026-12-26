@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PowerPoint에서 표 열 내부의 텍스트 서식 지정
 
 ## 소개
@@ -96,11 +90,3 @@ Aspose.Slides는 다양한 PowerPoint 형식을 지원하여 대부분 버전과
 무료 평가판을 다운로드할 수 있습니다. [Aspose 무료 체험 페이지](https://releases.aspose.com/).
 ### 더 많은 예와 문서는 어디에서 찾을 수 있나요?
 확인해 보세요 [Aspose.Slides 문서](https://reference.aspose.com/slides/java/) 자세한 예와 가이드를 확인하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

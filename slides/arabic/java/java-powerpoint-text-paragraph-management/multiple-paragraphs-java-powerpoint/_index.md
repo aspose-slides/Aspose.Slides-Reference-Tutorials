@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # فقرات متعددة في جافا باوربوينت
 
 ## مقدمة
@@ -121,11 +115,3 @@ pres.save(dataDir + "multiParaPort_out.pptx", SaveFormat.Pptx);
 نعم، يمكنك تنزيل نسخة تجريبية مجانية [هنا](https://releases.aspose.com/).
 ### كيف يمكنني الحصول على الدعم الفني إذا لزم الأمر؟
 يمكنك الحصول على الدعم من مجتمع Aspose.Slides [هنا](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

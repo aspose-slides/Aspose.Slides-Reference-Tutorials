@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить текст из узла SmartArt в Java PowerPoint
 
 ## Введение
@@ -74,11 +68,3 @@ Aspose.Slides для Java — это надежный API, который поз
 Да, вы можете получить бесплатную пробную версию Aspose.Slides для Java. [здесь](https://releases.aspose.com/).
 ### Где я могу найти поддержку Aspose.Slides для Java?
 Для получения технической помощи и поддержки сообщества посетите [Форум Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

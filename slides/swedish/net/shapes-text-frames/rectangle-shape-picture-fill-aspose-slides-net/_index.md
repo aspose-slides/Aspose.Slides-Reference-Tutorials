@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man lägger till en rektangelform fylld med en bild i PowerPoint med hjälp av Aspose.Slides för .NET
 Att skapa visuellt tilltalande PowerPoint-presentationer är viktigt i dagens digitala landskap, där det kan påverka budskapets effektivitet avsevärt att fånga publikens uppmärksamhet. Oavsett om du förbereder dig för affärsmöten eller föreläsningar kan det vara mer engagerande och minnesvärt att lägga till grafik som bildfyllda former till bilder. Den här handledningen guidar dig genom att lägga till en rektangel fylld med en bild med hjälp av Aspose.Slides för .NET.
 
@@ -136,11 +131,3 @@ Ja, genom att ställa in `TileOffsetX`, `TileOffsetY`och andra kakelegenskaper h
 - [Gratis provperiod och tillfälliga licenser](https://releases.aspose.com/slides/net/)
 
 För ytterligare stöd, besök [Aspose-forumet](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

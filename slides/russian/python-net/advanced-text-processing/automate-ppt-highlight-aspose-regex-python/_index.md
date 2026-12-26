@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Автоматизируйте выделение текста в PowerPoint с помощью Aspose.Slides и Regex с Python
 
 ## Введение
@@ -156,11 +151,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/text_highlight_regex_out.pptx", slides.
 - **Поддерживать**: [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Начните свой путь к автоматизации презентаций PowerPoint и максимально эффективно используйте свое время с Aspose.Slides Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

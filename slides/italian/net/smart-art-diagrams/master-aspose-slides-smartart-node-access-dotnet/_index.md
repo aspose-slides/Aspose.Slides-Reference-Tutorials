@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare Aspose.Slides: accesso ai nodi SmartArt in .NET
 
 ## Introduzione
@@ -177,11 +172,3 @@ Hai imparato a caricare e scorrere le presentazioni, ad accedere ai nodi SmartAr
 - **Supporto**: [Forum Aspose per le diapositive](https://forum.aspose.com/c/slides/11)
 
 Sfrutta la potenza di Aspose.Slides per .NET per potenziare subito le tue capacità di automazione delle presentazioni!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

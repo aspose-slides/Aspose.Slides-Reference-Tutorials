@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में प्रेजेंटेशन को रिस्पॉन्सिव HTML में बदलें
-
 
 ## जावा स्लाइड्स में प्रेजेंटेशन को रिस्पॉन्सिव HTML में बदलने का परिचय
 
@@ -116,11 +109,3 @@ Java के लिए Aspose.Slides स्थापित करने के �
 ### क्या मैं प्रस्तुतियों को अन्य प्रारूपों में भी परिवर्तित कर सकता हूँ?
 
 हां, Aspose.Slides पीडीएफ, छवियों और अन्य सहित आउटपुट प्रारूपों की एक विस्तृत श्रृंखला का समर्थन करता है। आप अतिरिक्त रूपांतरण विकल्पों के लिए दस्तावेज़ देख सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

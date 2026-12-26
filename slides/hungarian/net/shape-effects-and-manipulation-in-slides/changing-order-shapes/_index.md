@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prezentációs diák átalakítása az Aspose.Slides for .NET segítségével
 
 ## Bevezetés
@@ -78,11 +72,3 @@ V: Igen, a funkciókat a következővel fedezheti fel: [ingyenes próba](https:/
 V: Látogassa meg a [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11) hogy támogatást kapjon és kapcsolatba lépjen a közösséggel.
 ### K: Hogyan szerezhetek ideiglenes licencet az Aspose.Slides for .NET-hez?
 V: Szerezhet egy [ideiglenes engedély](https://purchase.aspose.com/temporary-license/) értékelési célokra.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra diagrammanipulation i PowerPoint med hjälp av Aspose.Slides för .NET
 
 ## Introduktion
@@ -163,11 +158,3 @@ Utforska andra funktioner som bildövergångar eller animationer för att ytterl
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/slides/11)
 
 Ge dig ut på din resa för att bemästra diagrammanipulation i PowerPoint med Aspose.Slides .NET idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

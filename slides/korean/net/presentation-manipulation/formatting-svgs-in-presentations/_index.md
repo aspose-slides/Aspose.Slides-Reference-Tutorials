@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 프레젠테이션에서 SVG 포맷팅
-
 
 눈길을 사로잡는 SVG 모양으로 프레젠테이션을 더욱 돋보이게 하고 싶으신가요? Aspose.Slides for .NET은 이러한 목표를 달성하는 데 최고의 도구가 될 수 있습니다. 이 포괄적인 튜토리얼에서는 Aspose.Slides for .NET을 사용하여 프레젠테이션에서 SVG 모양을 서식 지정하는 과정을 안내합니다. 제공된 소스 코드를 따라 프레젠테이션을 시각적으로 매력적인 걸작으로 만들어 보세요.
 
@@ -123,12 +116,3 @@ Aspose 커뮤니티 포럼(위에 제공된 링크)을 방문하여 기술 지�
 시각적으로 매력적인 프레젠테이션을 만들려면 디자인의 일관성에 집중하고, 고품질 그래픽을 사용하고, 콘텐츠는 간결하고 매력적으로 유지하세요. 이 튜토리얼에서 보여주는 것처럼 다양한 서식 옵션을 실험해 보세요.
 
 이제 이러한 기술을 적용하여 청중을 사로잡는 놀라운 프레젠테이션을 만들어 보세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

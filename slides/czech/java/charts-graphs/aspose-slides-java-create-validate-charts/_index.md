@@ -63,11 +63,6 @@ url: /cs/java/charts-graphs/aspose-slides-java-create-validate-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přidat seskupený sloupcový graf v Javě s Aspose.Slides
 
 V dnešním datově řízeném světě je vizualizace informací pomocí grafů nezbytná pro převod surových čísel na jasné poznatky. Pokud potřebujete **přidat seskupený sloupcový graf** do PowerPoint prezentace programově, Aspose.Slides for Java poskytuje čisté, plně spravované API, které vám umožní vytvářet, konfigurovat a validovat grafy, aniž byste kdy otevřeli PowerPoint. Ať už budujete reportingový engine, vzdělávací aplikaci nebo real‑time dashboard, tento tutoriál vás provede každým krokem – od nastavení knihovny až po uložení finální prezentace.
@@ -252,17 +247,8 @@ A: Verze pro Java je multiplatformní a běží na Windows, Linuxu i macOS.
 **Testováno s:** Aspose.Slides for Java 25.4  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [How to Create Chart in Java with Aspose.Slides: A Comprehensive Guide](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
 - [Create and Validate Chart Layouts in PowerPoint Using Aspose.Slides for Java | SEO-Optimized Guide](/slides/java/charts-graphs/create-validate-chart-layouts-aspose-slides-java/)
 - [How to Add and Configure Charts in Presentations Using Aspose.Slides for Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

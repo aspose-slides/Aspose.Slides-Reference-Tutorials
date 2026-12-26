@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här ändrar du anpassad prompttext i PowerPoint-bilder med hjälp av Aspose.Slides för .NET
 
 ## Introduktion
@@ -160,11 +155,3 @@ Vi uppmuntrar dig att prova att redigera dina egna PowerPoint-bilder nu! Om du h
 - **Gratis provperiod**: [Testa Aspose.Slides gratis](https://releases.aspose.com/slides/net/)
 - **Tillfällig licens**: [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose-forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment enregistrer une présentation PowerPoint sans liens hypertexte JavaScript avec Aspose.Slides pour .NET
 
 ## Introduction
@@ -146,11 +141,3 @@ En suivant ce guide, vous avez appris à utiliser Aspose.Slides pour .NET pour e
 - [Forum d'assistance](https://forum.aspose.com/c/slides/11)
 
 En implémentant cette solution, vous renforcez la sécurité de vos présentations PowerPoint tout en exploitant les puissantes fonctionnalités d'Aspose.Slides pour .NET. Essayez-la dès aujourd'hui et découvrez tout ce qu'Aspose.Slides peut vous offrir !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser les modes de présentation des graphiques dans PowerPoint avec Aspose.Slides pour Python
 
 ## Introduction
@@ -179,11 +174,3 @@ Pourquoi ne pas essayer d'appliquer cette solution lors de votre prochaine prés
 - **Essai gratuit**: [Obtenez un essai gratuit](https://releases.aspose.com/slides/python-net/)
 - **Permis temporaire**: [Demander une licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum communautaire Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@ weight: 16
 url: /java/presentation-conversion/convert-notes-slide-view-pdf-java-slides/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert Notes Slide View to PDF in Java Slides
-
 
 ## Introduction to Convert Notes Slide View to PDF in Java Slides
 
@@ -114,11 +107,3 @@ Yes, Aspose.Slides requires a valid license for commercial use. You can obtain a
 ### Where can I find more documentation and examples?
 
 You can find comprehensive documentation and examples for Aspose.Slides for Java at [here](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

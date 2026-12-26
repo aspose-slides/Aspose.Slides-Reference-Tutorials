@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển đổi PDF sang PPTX dễ dàng với tính năng phát hiện bảng bằng Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -185,11 +180,3 @@ Hoàn toàn đúng! Aspose.Slides for Java có thể được sử dụng ở ph
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Bắt đầu hành trình làm chủ việc chuyển đổi PDF với Aspose.Slides for Java và khai thác toàn bộ tiềm năng của tài liệu trong bản trình bày PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

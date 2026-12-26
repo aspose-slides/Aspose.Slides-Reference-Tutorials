@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Quản lý Thuộc tính Tài liệu Tùy chỉnh trong PowerPoint bằng Aspose.Slides cho Java
 ## Giới thiệu
 Cải thiện bài thuyết trình PowerPoint của bạn bằng cách thêm, truy cập và xóa các thuộc tính tài liệu tùy chỉnh bằng Aspose.Slides for Java. Hướng dẫn này sẽ hướng dẫn bạn qua quy trình liền mạch để quản lý siêu dữ liệu bài thuyết trình nhằm điều chỉnh nội dung theo nhu cầu kinh doanh cụ thể.
@@ -144,11 +139,3 @@ Các bước tiếp theo? Hãy thử tích hợp các kỹ thuật này vào d�
 - **Dùng thử miễn phí:** [Dùng thử miễn phí Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Giấy phép tạm thời:** [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ:** [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

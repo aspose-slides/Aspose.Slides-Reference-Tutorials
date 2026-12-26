@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Khám phá các tính năng biểu đồ nâng cao với Aspose.Slides cho .NET
-
 
 Trong thế giới trực quan hóa dữ liệu và thiết kế trình bày, Aspose.Slides for .NET nổi bật như một công cụ mạnh mẽ để tạo biểu đồ tuyệt đẹp và nâng cao bài thuyết trình PowerPoint của bạn. Hướng dẫn từng bước này sẽ hướng dẫn bạn qua nhiều tính năng biểu đồ nâng cao mà Aspose.Slides for .NET cung cấp. Cho dù bạn là nhà phát triển hay người đam mê thuyết trình, hướng dẫn này sẽ giúp bạn tận dụng hết tiềm năng của thư viện này.
 
@@ -156,11 +149,3 @@ Có, bạn có thể khám phá thư viện với phiên bản dùng thử miễ
 ### Tôi có thể nhận được hỗ trợ hoặc trợ giúp về Aspose.Slides cho .NET như thế nào?
 
 Đối với bất kỳ câu hỏi kỹ thuật hoặc hỗ trợ nào, bạn có thể truy cập [Diễn đàn Aspose.Slides](https://forum.aspose.com/), nơi bạn có thể tìm thấy câu trả lời cho những câu hỏi thường gặp và nhận được sự trợ giúp từ cộng đồng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

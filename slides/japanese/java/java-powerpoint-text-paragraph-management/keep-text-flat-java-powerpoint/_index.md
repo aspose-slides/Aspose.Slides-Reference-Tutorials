@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPointでテキストをフラットに保つ
 
 ## 導入
@@ -72,11 +66,3 @@ Aspose.Slides for Java は、開発者がプログラムによって PowerPoint 
 はい、ライセンスを購入できます [ここ](https://purchase。aspose.com/buy).
 ### Aspose.Slides for Java のコミュニティ サポートはどこで受けられますか?
 Aspose.Slidesコミュニティフォーラムに参加する [ここ](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

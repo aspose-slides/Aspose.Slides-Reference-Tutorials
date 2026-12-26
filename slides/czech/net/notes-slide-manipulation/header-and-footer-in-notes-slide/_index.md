@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Správa záhlaví a zápatí v poznámkách pomocí Aspose.Slides .NET
-
 
 V dnešní digitální době je vytváření poutavých a informativních prezentací zásadní dovedností. Součástí tohoto procesu může být často potřeba do snímků s poznámkami zahrnout záhlaví a zápatí, které poskytnou další kontext a informace. Aspose.Slides for .NET je výkonný nástroj, který vám umožňuje snadno spravovat nastavení záhlaví a zápatí v snímcích s poznámkami. V tomto podrobném návodu prozkoumáme, jak toho pomocí Aspose.Slides for .NET dosáhnout.
 
@@ -128,11 +121,3 @@ Aspose.Slides pro .NET vám rozhodně umožňuje automatizovat prezentace v Powe
 
 ### Je technická podpora k dispozici pro uživatele Aspose.Slides pro .NET?
 Ano, podporu a pomoc můžete najít od komunity Aspose a odborníků na [Fórum podpory Aspose](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

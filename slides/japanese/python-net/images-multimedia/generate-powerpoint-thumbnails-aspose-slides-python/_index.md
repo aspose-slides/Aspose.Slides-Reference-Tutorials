@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用して PowerPoint スライドのサムネイルを生成する方法
 
 ## 導入
@@ -145,11 +140,3 @@ img.save(output_directory + "thumbnail_from_slide_out.jpg", slides.ImageFormat.J
 - [サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for Python のパワーを活用して、プレゼンテーション プロジェクトの新たな可能性を解き放ちましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

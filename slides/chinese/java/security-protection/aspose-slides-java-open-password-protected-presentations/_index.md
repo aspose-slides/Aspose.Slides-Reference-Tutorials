@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides 在 Java 中打开受密码保护的演示文稿
 
 ## 介绍
@@ -159,11 +154,3 @@ if (pres != null) pres.dispose();
 - [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 
 希望本教程对您有所帮助。想了解更多 Aspose.Slides 的使用技巧和窍门，请持续关注我们的博客！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

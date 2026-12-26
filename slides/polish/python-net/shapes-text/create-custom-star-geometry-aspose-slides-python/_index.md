@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie niestandardowej geometrii gwiazdy w Pythonie przy użyciu Aspose.Slides do prezentacji
 
 ## Wstęp
@@ -203,11 +198,3 @@ Aby lepiej poznać możliwości Aspose.Slides, rozważ zagłębienie się w bard
 - **Forum wsparcia:** [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Gotowy spróbować stworzyć niestandardowe geometrie w swoich prezentacjach? Zacznij już dziś z Aspose.Slides dla Pythona!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

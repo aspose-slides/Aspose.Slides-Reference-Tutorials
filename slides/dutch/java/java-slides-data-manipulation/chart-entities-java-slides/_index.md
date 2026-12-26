@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafiekentiteiten in Java-dia's
-
 
 ## Inleiding tot diagramentiteiten in Java-dia's
 
@@ -309,11 +302,3 @@ Ja, Aspose.Slides voor Java ondersteunt het maken van 3D-grafieken. U kunt de `C
 ### Is Aspose.Slides voor Java compatibel met de nieuwste Java-versies?
 
 Ja, Aspose.Slides voor Java wordt regelmatig bijgewerkt ter ondersteuning van de nieuwste Java-versies en is compatibel met een breed scala aan Java-omgevingen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

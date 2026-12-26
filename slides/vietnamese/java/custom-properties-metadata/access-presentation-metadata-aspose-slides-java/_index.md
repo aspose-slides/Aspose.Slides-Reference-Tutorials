@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Truy cập siêu dữ liệu trình bày mà không cần mật khẩu bằng Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -104,11 +99,3 @@ Tính năng này cho phép bạn lấy siêu dữ liệu từ các bài thuyết
    // Mở tệp trình bày với các tùy chọn tải được chỉ định
    Presentation pres = new Presentation("YOUR_DOCUMENT_DIRECTORY/AccessProperties.pptx\
    ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

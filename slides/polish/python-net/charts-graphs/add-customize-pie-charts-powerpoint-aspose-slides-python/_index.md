@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dodawać i dostosowywać wykresy kołowe w programie PowerPoint za pomocą Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -207,11 +202,3 @@ Aby rozwinąć tę ideę, rozważ integrację dynamicznych źródeł danych lub 
 - „Aspose.Slides dla Pythona”
 - „Wykres kołowy programu PowerPoint”
 - „automatyzacja wykresów PowerPoint za pomocą Pythona”
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

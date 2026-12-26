@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용하여 Java에서 암호로 보호된 프레젠테이션을 여는 방법
 
 ## 소개
@@ -159,11 +154,3 @@ if (pres != null) pres.dispose();
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이 튜토리얼이 도움이 되었기를 바랍니다. Aspose.Slides 사용에 대한 더 많은 팁과 요령을 보려면 블로그를 계속 팔로우해 주세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

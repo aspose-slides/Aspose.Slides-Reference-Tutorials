@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dia klónozásának és testreszabásának elsajátítása Aspose.Slides Python segítségével
 
 Üdvözlünk a diaméret beállításának és a diák klónozásának Aspose.Slides Pythonhoz való használatával szóló átfogó útmutatóban! Ha valaha is küzdöttél a diaméretek konzisztens szinten tartásával a prezentációs diák másolásakor, ez az oktatóanyag megmutatja, hogyan. Az Aspose.Slides használatával biztosíthatod, hogy a klónozott diák mérete tökéletesen megegyezzen a forrással, így zökkenőmentes élményt nyújtva bármilyen PowerPoint automatizálási feladatban.
@@ -185,11 +180,3 @@ V5: Sok könyvtár jól működik együtt. Például pandák segítségével kez
 - **Ingyenes próbaverzió:** [Ingyenes próbaverzió indítása](https://releases.aspose.com/slides/python-net/)
 - **Ideiglenes engedély:** [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum:** [Aspose támogatás](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

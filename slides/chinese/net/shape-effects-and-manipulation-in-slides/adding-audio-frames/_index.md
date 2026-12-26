@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 将音频帧添加到演示幻灯片
 
 ## 介绍
@@ -71,11 +65,3 @@ Aspose.Slides for .NET 支持多种音频格式，包括 WAV、MP3 等。查看�
 访问 [Aspose.Slides论坛](https://forum.aspose.com/c/slides/11) 寻求帮助并与社区互动。
 ### 如何购买 Aspose.Slides for .NET？
 您可以从 [Aspose 商店](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

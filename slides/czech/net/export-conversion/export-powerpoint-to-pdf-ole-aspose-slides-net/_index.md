@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak exportovat prezentace PowerPointu do PDF s vloženými daty OLE pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -93,11 +88,3 @@ pdfOptions.EmbedFullFonts = true; // Zajišťuje vložení fontů do PDF
 // Uložte prezentaci jako PDF s daty OLE.
 presentation.Save(outFilePath + "ExportedPresentation.pdf\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

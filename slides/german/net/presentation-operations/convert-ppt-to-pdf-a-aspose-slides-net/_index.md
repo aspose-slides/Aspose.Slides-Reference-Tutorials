@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konvertieren Sie PPT in PDF/A-1a, PDF/A-1b und PDF/UA mit Aspose.Slides für .NET
 
 ## Einführung
@@ -166,11 +161,3 @@ In diesem Tutorial haben wir gezeigt, wie Sie PowerPoint-Präsentationen mit Asp
 - **Dokumentation:** [Aspose.Slides .NET-Dokumentation](https://reference.aspose.com/slides/net/)
 - **Aspose.Slides herunterladen:** [Holen Sie sich die Bibliothek](https://downloads.aspose.com/slides/net)
 - **Support-Forum:** [Fragen stellen](https://forum.aspose.com/c/slides/15) und erhalten Sie Unterstützung von der Community.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

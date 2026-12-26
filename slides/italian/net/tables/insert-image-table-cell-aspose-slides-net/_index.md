@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come inserire un'immagine in una cella di tabella utilizzando Aspose.Slides per .NET (tutorial C#)
 
 ## Introduzione
@@ -187,11 +182,3 @@ Pronti a implementare queste tecniche? Iniziate scaricando l'ultima versione di 
 - [Versione di prova gratuita](https://releases.aspose.com/slides/net/)
 - [Richiesta di licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

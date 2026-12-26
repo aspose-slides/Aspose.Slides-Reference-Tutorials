@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # محاذاة الفقرات في PowerPoint باستخدام Java
 
 ## مقدمة
@@ -80,11 +74,3 @@ pres.save(dataDir + "Centeralign_out.pptx", SaveFormat.Pptx);
 يدعم Aspose.Slides مجموعة واسعة من تنسيقات PowerPoint، مما يضمن التوافق بين الإصدارات المختلفة.
 ### هل يمكنني تجربة Aspose.Slides قبل الشراء؟
 نعم، يمكنك تنزيل نسخة تجريبية مجانية من [هنا](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

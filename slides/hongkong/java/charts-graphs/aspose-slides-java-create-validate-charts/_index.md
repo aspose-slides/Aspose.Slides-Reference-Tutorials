@@ -60,11 +60,6 @@ url: /zh-hant/java/charts-graphs/aspose-slides-java-create-validate-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 Java 中使用 Aspose.Slides 添加叢集柱狀圖
 
 在當今以資料為驅動的世界中，透過圖表視覺化資訊是將原始數字轉化為清晰洞見的關鍵。若您需要以程式方式 **add clustered column chart** 到 PowerPoint 簡報，Aspose.Slides for Java 提供乾淨、全受管理的 API，讓您在不開啟 PowerPoint 的情況下建立、設定與驗證圖表。無論您是在建構報表引擎、教育應用程式，或即時儀表板，本教學將逐步說明每個步驟——從函式庫設定到儲存最終簡報。
@@ -249,17 +244,8 @@ A: Java 版是跨平台的，可在 Windows、Linux 與 macOS 上執行。
 **測試環境：** Aspose.Slides for Java 25.4  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [如何在 Java 中使用 Aspose.Slides 建立圖表：完整指南](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
 - [使用 Aspose.Slides for Java 在 PowerPoint 中建立與驗證圖表版面配置 | SEO 優化指南](/slides/java/charts-graphs/create-validate-chart-layouts-aspose-slides-java/)
 - [如何在簡報中加入與設定圖表，使用 Aspose.Slides for Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

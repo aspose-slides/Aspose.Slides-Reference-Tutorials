@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 投影片中儲存屬性
-
 
 ## Java 投影片中儲存屬性的介紹
 
@@ -178,11 +171,3 @@ finally {
 ### 如何了解有關 Aspose.Slides for Java 及其功能的更多資訊？
 
 您可以在以下位置瀏覽 Aspose.Slides for Java 文檔 [這裡](https://docs.aspose.com/slides/java/) 有關使用該庫的詳細資訊、教程和範例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

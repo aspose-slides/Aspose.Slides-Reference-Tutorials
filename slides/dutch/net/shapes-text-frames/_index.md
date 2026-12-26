@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-vormen en tekstmanipulatiehandleidingen voor Aspose.Slides .NET
 
 Onze tutorials over vormen en tekstmanipulatie bieden gedetailleerde begeleiding bij het maken en aanpassen van presentatie-elementen met .NET. Volg deze praktische handleidingen om te leren hoe u verschillende vormen toevoegt, tekstkaders maakt en opmaakt, teksteffecten toepast en dynamische tekstinhoud implementeert. Deze tutorials bevatten complete C#-codevoorbeelden voor veelvoorkomende vorm- en tekstbewerkingen, waarmee u applicaties kunt bouwen die PowerPoint-inhoud nauwkeurig kunnen beheren met professionele typografie en ontwerpelementen.
@@ -290,11 +285,3 @@ Leer hoe u tekst in PowerPoint-presentaties efficiënt in kolommen kunt splitsen
 - [Download Aspose.Slides voor Net](https://releases.aspose.com/slides/net/)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

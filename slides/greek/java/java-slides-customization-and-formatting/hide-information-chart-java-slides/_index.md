@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόκρυψη πληροφοριών από το γράφημα σε διαφάνειες Java
-
 
 ## Εισαγωγή στην Απόκρυψη Πληροφοριών από Γράφημα σε Διαφάνειες Java
 
@@ -180,11 +173,3 @@ finally
 ### Πώς μπορώ να αλλάξω τον τίτλο και τις ετικέτες αξόνων του γραφήματος μέσω προγραμματισμού;
 
 Μπορείτε να ορίσετε τον τίτλο και τις ετικέτες του γραφήματος και των αξόνων αποκτώντας πρόσβαση στις αντίστοιχες ιδιότητές τους και ορίζοντας το επιθυμητό κείμενο και μορφοποίηση.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

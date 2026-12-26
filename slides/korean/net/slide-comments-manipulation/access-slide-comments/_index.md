@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides를 사용하여 슬라이드 주석에 액세스
-
 
 역동적이고 인터랙티브한 프레젠테이션 환경에서 슬라이드 내 댓글 관리는 협업 프로세스의 중요한 부분이 될 수 있습니다. Aspose.Slides for .NET은 슬라이드 댓글에 접근하고 조작할 수 있는 강력하고 다재다능한 솔루션을 제공하여 프레젠테이션 워크플로우를 향상시킵니다. 이 단계별 가이드에서는 Aspose.Slides for .NET을 사용하여 슬라이드 댓글에 접근하는 과정을 자세히 살펴보겠습니다.
 
@@ -120,11 +113,3 @@ Aspose.Slides for .NET은 개발자가 PowerPoint 프레젠테이션을 프로�
 
 ### Aspose.Slides for .NET에 대한 라이선스를 구매할 수 있나요?
 예, Aspose.Slides for .NET 라이선스를 구매할 수 있습니다. [이 링크](https://purchase.aspose.com/buy) 프로젝트에서 라이브러리의 잠재력을 최대한 활용하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

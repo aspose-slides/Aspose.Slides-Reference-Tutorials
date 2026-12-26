@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geração de miniaturas de slides
-
 
 ## Introdução:
 
@@ -45,11 +38,3 @@ Aprenda a gerar miniaturas de slides do PowerPoint usando o Aspose.Slides para .
 Gere miniaturas de slides que incluem notas usando o Aspose.Slides para .NET. Aprenda passo a passo como extrair notas, criar miniaturas e aprimorar suas manipulações no PowerPoint. 
 ### [Gerar miniatura com dimensões personalizadas](./generate-thumbnail-with-custom-dimensions/)
 Aprenda a gerar miniaturas de tamanho personalizado em slides usando o Aspose.Slides para .NET. Guia passo a passo com código-fonte. Aprimore suas apresentações com recursos visuais envolventes. 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

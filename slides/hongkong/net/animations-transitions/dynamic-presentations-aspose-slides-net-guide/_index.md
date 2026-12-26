@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides.NET 創建引人入勝的簡報：完整指南
 
 ## 介紹
@@ -211,11 +206,3 @@ pres.Save(outPptxPath, SaveFormat.Pptx);
 - **支持：** 加入討論並獲得協助 [Aspose 論壇](https://forum。aspose.com/c/slides/11).
 
 踏上使用 Aspose.Slides for .NET 建立動態簡報的旅程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

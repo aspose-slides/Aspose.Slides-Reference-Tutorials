@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mentés írásvédettként Java Slides-ben
-
 
 ## Bevezetés a csak olvashatóként mentésbe Java diákban az Aspose.Slides for Java használatával
 
@@ -135,11 +128,3 @@ Ha elfelejti az írásvédelmi jelszót, nincs beépített mód a visszaállít�
 ### Meg tudom változtatni az írásvédett jelszót a beállítás után?
 
 Igen, a csak olvasható jelszót a beállítás után módosíthatja. Használja a `setReadProtection(String newPassword)` metódust az új jelszóval az írásvédett védelmi jelszó frissítéséhez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

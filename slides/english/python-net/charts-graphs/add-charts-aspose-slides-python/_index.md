@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Add Charts to Slides Using Aspose.Slides for Python: A Step-by-Step Guide
 
 ## Introduction
@@ -219,11 +214,3 @@ For further exploration and support:
 - **Documentation**: [Aspose Documentation](https://reference.aspose.com/slides/python-net/)
 - **Download**: [Aspose Releases](https://releases.aspose.com/slides/python-net/)
 - **Purchase**: [Aspose Purchase](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

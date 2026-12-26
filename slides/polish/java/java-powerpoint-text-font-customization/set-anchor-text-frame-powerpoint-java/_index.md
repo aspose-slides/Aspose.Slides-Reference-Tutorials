@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw kotwicę ramki tekstowej w programie PowerPoint za pomocą języka Java
 
 ## Wstęp
@@ -79,11 +73,3 @@ Możesz uzyskać tymczasową licencję [Tutaj](https://purchase.aspose.com/tempo
 Tak, możesz pobrać bezpłatną wersję próbną [Tutaj](https://releases.aspose.com/).
 ### Gdzie mogę uzyskać pomoc dotyczącą Aspose.Slides dla Java?
 Możesz odwiedzić forum wsparcia [Tutaj](https://forum.aspose.com/c/slides/11) w razie pytań lub chęci uzyskania pomocy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diák klónozása szakaszokon át az Aspose.Slides for Python használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -156,11 +151,3 @@ A5: Több formátumot is támogat, beleértve a PPTX-et, PDF-et és a képformá
 - [Ingyenes próbaverzió és ideiglenes licenc](https://releases.aspose.com/slides/python-net/)
 
 További segítségért látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

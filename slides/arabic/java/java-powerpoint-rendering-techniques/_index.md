@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تقنيات عرض PowerPoint باستخدام Java
-
 
 ## مقدمة
 
@@ -46,11 +39,3 @@
 تعلّم كيفية عرض الرموز التعبيرية في عروض PowerPoint التقديمية بسهولة باستخدام Aspose.Slides لجافا. عزّز التفاعل مع المحتوى المرئي المعبّر.
 ### [خيارات العرض في PowerPoint](./render-options-powerpoint/)
 تعلّم كيفية إدارة خيارات العرض في عروض PowerPoint التقديمية باستخدام Aspose.Slides لجافا. خصّص شرائحك لتحقيق تأثير بصري مثالي.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

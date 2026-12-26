@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 Aspose.Slides for .NET 中擷取字型資料夾：完整指南
 
 ## 介紹
@@ -155,11 +150,3 @@ string[] fontFolders = FontsLoader.GetFontFolders();
 - [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 
 透過遵循本指南，您現在可以使用 Aspose.Slides for .NET 有效地管理字體目錄。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

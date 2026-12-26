@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides 마스터하기: .NET 프레젠테이션에서 모양 만들기 및 애니메이션 적용
 
 Aspose.Slides for Java의 강력한 기능을 자세히 살펴보는 종합 가이드에 오신 것을 환영합니다. 특히 프레젠테이션에서 도형을 만들고 애니메이션을 적용하는 데 중점을 두고 있습니다. 비즈니스 프레젠테이션을 준비하든 교육용 슬라이드쇼를 디자인하든, 이러한 기능을 숙달하면 결과물을 크게 향상시킬 수 있습니다.
@@ -188,11 +183,3 @@ A5: 참여하세요 [Aspose 포럼](https://forum.aspose.com/c/slides/11) 커뮤
 - **무료 체험:** [지금 시작하세요](https://releases.aspose.com/slides/java/)
 - **임시 면허:** [여기에서 신청하세요](https://purchase.aspose.com/temporary-license/)
 - **지원하다:** [Aspose 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

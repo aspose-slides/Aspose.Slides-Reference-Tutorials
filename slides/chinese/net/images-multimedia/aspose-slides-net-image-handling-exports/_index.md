@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides .NET 掌握 PowerPoint 中的图像处理和导出
 
 在当今的数字时代，制作引人入胜的演示文稿比以往任何时候都更加重要。无论您是开发自动报告生成工具的开发人员，还是管理专业幻灯片的个人，高效处理 PowerPoint 文件中的图像都可以显著提升您的工作流程。在本教程中，我们将探索如何利用 Aspose.Slides for .NET 轻松、精确地加载演示文稿并管理图像导出。
@@ -208,11 +203,3 @@ using (Presentation presentation = new Presentation(pptxFile))
 
 4. **使用 Aspose.Slides 在 PowerPoint 中处理图像时有哪些常见问题？**
    - 常见问题包括处理空图像集合、优化资源使用以及确保跨不同 .NET 版本的兼容性。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

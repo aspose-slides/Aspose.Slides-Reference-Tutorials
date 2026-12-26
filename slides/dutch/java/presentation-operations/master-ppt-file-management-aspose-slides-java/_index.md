@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PPT-bestandsbeheer onder de knie krijgen met Aspose.Slides voor Java
 
 In het huidige digitale tijdperk zijn presentaties cruciaal voor zowel professionele als academische communicatie. Efficiënt beheer van deze bestanden is essentieel, vooral om de beveiliging en optimale prestaties te garanderen. Maak kennis met "Aspose.Slides for Java", een krachtige tool waarmee u moeiteloos presentatiebestanden kunt maken, bewerken en beveiligen.
@@ -187,11 +182,3 @@ Voor verdere verkenning en ondersteuning:
 - [Aspose.Slides-documentatie](https://docs.aspose.com/slides/java/)
 - [Communityforums](https://forum.aspose.com/c/slides/)
 - [API-referentie](https://apireference.aspose.com/slides/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

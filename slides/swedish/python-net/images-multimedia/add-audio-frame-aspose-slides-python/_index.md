@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man lägger till en ljudram i PowerPoint med hjälp av Aspose.Slides för Python
 
 ## Introduktion
@@ -144,11 +139,3 @@ A5: Ja, åtkomst till formens egenskaper efter att den har lagts till för att �
 - **Gratis provperiod:** [Aspose.Slides Gratis provperiod](https://releases.aspose.com/slides/python-net/)
 - **Tillfällig licens:** [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd:** [Aspose-forum för bilder](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

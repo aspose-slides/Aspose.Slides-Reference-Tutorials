@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi sang hoạt hình trong Java Slides
-
 
 # Giới thiệu về Chuyển đổi sang Hoạt ảnh trong Java Slides với Aspose.Slides cho Java
 
@@ -138,12 +131,3 @@ Có, bạn có thể tùy chỉnh định dạng tệp của khung hình đã xu
 ### Tôi có thể tìm thêm tài nguyên và tài liệu về Aspose.Slides for Java ở đâu?
 
 Bạn có thể tìm thấy tài liệu và tài nguyên mở rộng cho Aspose.Slides cho Java trên [Tài liệu tham khảo API Aspose.Slides cho Java](https://reference.aspose.com/slides/java/) trang.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

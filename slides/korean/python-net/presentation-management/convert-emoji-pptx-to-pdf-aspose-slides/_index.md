@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 이모티콘이 강화된 PowerPoint 프레젠테이션을 PDF로 변환
 
 ## 소개
@@ -147,11 +142,3 @@ def render_emoji_to_pdf():
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 더 자세한 정보와 지원을 원하시면 다음 리소스를 자유롭게 살펴보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

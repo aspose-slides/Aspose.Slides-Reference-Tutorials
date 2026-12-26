@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slayt Animasyonu ve Düzeni
-
 
 Sunumlarınıza hayat katmak ve Java ile ilgi çekici slaytlar oluşturmak mı istiyorsunuz? Aspose.Slides for Java sizin için ideal çözümdür. Bu kapsamlı kılavuzda, Java slayt animasyonu ve düzeninde nasıl ustalaşacağınızı keşfedecek ve sunumlarınızın diğerlerinden sıyrılmasını sağlayacağız.
 
@@ -50,11 +43,3 @@ Java sunumlarınızı Aspose.Slides for Java ile optimize edin. PowerPoint slayt
 Aspose.Slides for Java'da seri animasyonlarla sunumlarınızı optimize edin. Etkileyici PowerPoint animasyonları oluşturmak için kaynak kod örnekleriyle adım adım kılavuzumuzu izleyin.
 ### [Java Slaytlarında Seri Öğelerini Canlandırma](./animating-series-elements-java-slides/)
 Aspose.Slides for Java kullanarak PowerPoint slaytlarındaki dizi öğelerini nasıl canlandıracağınızı öğrenin. Sunumlarınızı geliştirmek için kaynak kodlu bu kapsamlı adım adım kılavuzu izleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

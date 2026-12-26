@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κατανόηση των διατάξεων διαφανειών με το Aspose.Slides .NET: Ένας πλήρης οδηγός για προγραμματιστές
 
 ## Εισαγωγή
@@ -232,11 +227,3 @@ A2: Συνηθισμένα προβλήματα περιλαμβάνουν τη�
 
 **Ε3: Πώς μπορώ να χειριστώ διαφορετικές διατάξεις διαφανειών για διάφορες ενότητες μιας παρουσίασης;**
 A3: Χρησιμοποιήστε το Aspose.Slides για να επιλέξετε και να εφαρμόσετε μέσω προγραμματισμού τους κατάλληλους τύπους διάταξης με βάση τις απαιτήσεις της ενότητας, διασφαλίζοντας συνεπή μορφοποίηση σε όλη την παρουσίασή σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

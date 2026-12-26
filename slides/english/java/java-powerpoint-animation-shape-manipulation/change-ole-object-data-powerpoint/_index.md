@@ -7,12 +7,6 @@ weight: 14
 url: /java/java-powerpoint-animation-shape-manipulation/change-ole-object-data-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Change OLE Object Data in PowerPoint
 
 ## Introduction
@@ -108,11 +102,3 @@ Yes, if the OLE object is an Excel spreadsheet, you'll need Aspose.Cells to modi
 Yes, you can get a [free trial](https://releases.aspose.com/) to test the features of Aspose.Slides.
 ### Where can I find the documentation for Aspose.Slides?
 You can find detailed documentation on the [Aspose.Slides documentation page](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

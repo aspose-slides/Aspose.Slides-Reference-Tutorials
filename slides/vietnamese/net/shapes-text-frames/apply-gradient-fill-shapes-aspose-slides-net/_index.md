@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách áp dụng Gradient Fill vào hình dạng bằng Aspose.Slides cho .NET
 
 Tạo các bài thuyết trình hấp dẫn về mặt hình ảnh là điều vô cùng quan trọng trong bối cảnh kỹ thuật số ngày nay. Cho dù bạn đang chuẩn bị slide cho các cuộc họp kinh doanh hay mục đích giáo dục, việc thêm hiệu ứng tô màu chuyển sắc có thể nâng hình dạng PowerPoint của bạn từ bình thường lên phi thường. Hướng dẫn toàn diện này sẽ hướng dẫn bạn cách sử dụng Aspose.Slides cho .NET để áp dụng hiệu ứng tô màu chuyển sắc cho hình elip trong bài thuyết trình PowerPoint.
@@ -156,11 +151,3 @@ Bây giờ bạn đã học cách áp dụng tô màu gradient cho hình dạng 
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 
 Hãy bắt đầu hành trình tạo ra những bài thuyết trình ấn tượng ngay hôm nay bằng cách tận dụng sức mạnh của Aspose.Slides dành cho .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

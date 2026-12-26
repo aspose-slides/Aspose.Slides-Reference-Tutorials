@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man öppnar och sparar lösenordsskyddade PowerPoint-presentationer med Aspose.Slides .NET
 
 ## Introduktion
@@ -167,11 +162,3 @@ Nästa steg inkluderar att utforska ytterligare funktioner i Aspose.Slides, sås
 - **Ladda ner**Få åtkomst till utgåvor via [Aspose-utgåvor](https://releases.aspose.com/slides/net/).
 - **Köpa**Överväg att köpa en fullständig licens om du behöver utökade funktioner och support.
 - **Gratis provperiod**Börja med en gratis provperiod för att utforska funktionerna i Aspose.Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

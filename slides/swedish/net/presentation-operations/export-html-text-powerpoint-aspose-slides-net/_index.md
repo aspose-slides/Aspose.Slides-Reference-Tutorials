@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man exporterar HTML-text från PowerPoint-bilder med Aspose.Slides .NET
 
 ## Introduktion
@@ -168,11 +163,3 @@ A: Kontrollera textformateringen och stilen i din ursprungliga presentation. Vis
 - **Supportforum**: [Ställ frågor](https://forum.aspose.com/c/slides/11)
 
 Utforska dessa resurser för att förbättra din förståelse och dina färdigheter med Aspose.Slides. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Farklı Sunumdan Belirtilen Pozisyona Klon Slayt
-
 
 ## Farklı Sunumlardan Belirtilen Pozisyona Slaytların Klonlanmasına Giriş
 
@@ -145,11 +138,3 @@ Elbette, Aspose.Slides kütüphanesinin sağladığı yöntemleri kullanarak klo
 ### Aspose.Slides for .NET hakkında daha fazla bilgiyi nerede bulabilirim?
 
 Şuraya başvurabilirsiniz: [belgeleme](https://reference.aspose.com/slides/net/) Aspose.Slides for .NET ile ilgili detaylı bilgi, örnekler ve API referansları için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

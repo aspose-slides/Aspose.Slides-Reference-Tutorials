@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides를 사용하여 특정 슬라이드에 화살표 모양 선 추가
 
 ## 소개
@@ -84,11 +78,3 @@ A: 방문하세요 [Aspose.Slides 포럼](https://forum.aspose.com/c/slides/11) 
 A: 임시면허를 받을 수 있습니다 [여기](https://purchase.aspose.com/temporary-license/).
 ### 질문: Aspose.Slides for .NET은 어디에서 구매할 수 있나요?
 A: Aspose.Slides를 구매하실 수 있습니다. [여기](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET で PowerPoint の書式設定を自動化する: 包括的なガイド
 
 ## 導入
@@ -132,11 +127,3 @@ port.PortionFormat.FillFormat.SolidFillColor.Color = Color.Blue;
 ```csharp
 pres.Save(dataDir + "/pptxFont_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konversi Slide PPT ke PDF dengan Catatan Menggunakan Aspose.Slides untuk .NET
 
 ## Menguasai Operasi Presentasi: Mengonversi Slide dengan Mudah dengan Aspose.Slides
@@ -175,11 +170,3 @@ Siap untuk melangkah ke tahap berikutnya? Jelajahi lebih banyak fungsi Aspose.Sl
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
 
 Dengan mengikuti panduan ini, Anda telah membekali diri untuk menangani presentasi dengan mudah menggunakan Aspose.Slides for .NET. Pelajari lebih dalam kemampuan pustaka dan ubah cara Anda mengelola dan berbagi konten presentasi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint'i Otomatikleştirin: Python için Aspose.Slides'ı Kullanarak Slaytlardaki Şekilleri Bulun ve Değiştirin
 
 ## giriiş
@@ -174,12 +169,3 @@ Aspose.Slides'ın sunduklarını daha fazla keşfetmek için daha gelişmiş öz
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu eğitim, Python kullanarak PowerPoint sunumlarını otomatikleştirmeye başlamanız için tasarlanmıştır. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

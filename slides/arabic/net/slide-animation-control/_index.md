@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحكم في تحريك الشريحة
-
 
 ## مقدمة:
 
@@ -44,11 +37,3 @@
 تعلّم كيفية تكرار الرسوم المتحركة على شريحة باستخدام Aspose.Slides لـ .NET. يوفر هذا الدليل خطوة بخطوة شفرة المصدر وتعليمات واضحة لإضافة رسوم متحركة جذابة إلى عروض PowerPoint التقديمية برمجيًا.
 ### [إرجاع الرسوم المتحركة على الشريحة](./rewind-animation-on-slide/)
 تعلّم كيفية إرجاع الرسوم المتحركة إلى الوراء على شرائح PowerPoint باستخدام Aspose.Slides لـ .NET. اتبع هذا الدليل المفصل مع أمثلة كاملة على الكود المصدري لتحسين عروضك التقديمية ديناميكيًا.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

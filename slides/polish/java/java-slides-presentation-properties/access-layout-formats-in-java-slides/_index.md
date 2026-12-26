@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dostęp do formatów układu w slajdach Java
-
 
 ## Wprowadzenie do formatów układu Access w slajdach Java
 
@@ -146,11 +139,3 @@ IShape shape = layoutSlide.getShapes().get_Item(0); // Uzyskaj dostęp do pierws
 ```
 
 Następnie możesz użyć `IFillFormat` I `ILineFormat` metody pokazane w poprzednich odpowiedziach, służące do modyfikacji formatu wypełnienia i linii kształtu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

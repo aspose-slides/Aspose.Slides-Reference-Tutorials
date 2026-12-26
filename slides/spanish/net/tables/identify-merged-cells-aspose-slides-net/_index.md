@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo identificar celdas fusionadas en tablas de PowerPoint con Aspose.Slides para .NET
 
 ## Introducción
@@ -168,11 +163,3 @@ En este tutorial, exploramos cómo identificar celdas combinadas en tablas de Po
 - [Foro de soporte](https://forum.aspose.com/c/slides/11)
 
 Siguiendo esta guía, ya estás preparado para trabajar con celdas combinadas en tablas de PowerPoint con confianza. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

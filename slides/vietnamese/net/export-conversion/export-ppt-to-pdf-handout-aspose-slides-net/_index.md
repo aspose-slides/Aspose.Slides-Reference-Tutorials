@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách xuất bản trình bày sang PDF trong Handout Layout bằng Aspose.Slides .NET
 
 ## Giới thiệu
@@ -166,12 +161,3 @@ A5: Có, bạn có thể tùy chỉnh đầu ra PDF của mình bằng hình m�
 - **Diễn đàn hỗ trợ**: [Cộng đồng hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Hướng dẫn toàn diện này sẽ giúp bạn triển khai Aspose.Slides: Xuất PPT sang PDF Handout bằng C# một cách hiệu quả. Hãy dùng thử và xem sự khác biệt mà nó có thể tạo ra!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

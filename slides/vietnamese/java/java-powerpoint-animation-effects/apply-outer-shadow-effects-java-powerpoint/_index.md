@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áp dụng hiệu ứng bóng đổ bên ngoài trong Java PowerPoint
 
 ## Giới thiệu
@@ -122,11 +116,3 @@ Có, bạn có thể sử dụng Aspose.Slides cho Java với bất kỳ IDE Jav
 Bạn có thể nhận được giấy phép tạm thời từ [Trang web Aspose](https://purchase.aspose.com/temporary-license/).
 ### Tôi có thể tìm thêm ví dụ và tài liệu về Aspose.Slides ở đâu?
 Bạn có thể tìm thấy nhiều ví dụ và tài liệu chi tiết hơn trên [Trang tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

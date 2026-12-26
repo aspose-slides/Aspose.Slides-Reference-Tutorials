@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides でカスタム縦棒グラフを作成する
 
 Aspose.Slides for .NET は、PowerPoint プレゼンテーションをプログラムで作成および操作するための強力な機能を提供します。この例では、カスタマイズされたデータポイント、系列の色、データラベルを使用して、プロフェッショナルな書式の縦棒グラフを作成する方法を紹介します。Aspose.Slides を使用すると、Microsoft PowerPoint をシステムにインストールすることなく、データビジュアライゼーションを含むビジネスプレゼンテーションを自動化できます。
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/charts/normal-charts" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## インストール手順
 
 1. NuGet パッケージ マネージャー経由でインストールします。
@@ -49,11 +38,3 @@ Aspose.Slides for .NET は、PowerPoint プレゼンテーションをプログ�
 ## リソース
 - [Aspose.Slides for .NET ドキュメント](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides for .NET API リファレンス](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

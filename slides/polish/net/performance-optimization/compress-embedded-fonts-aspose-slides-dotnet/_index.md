@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Optymalizacja prezentacji PowerPoint: kompresja osadzonych czcionek za pomocą Aspose.Slides dla .NET
 ## Przewodnik po optymalizacji wydajności
 **Adres URL**: optymalizuj-prezentacje-w-programie-powerpoint-aspose-slides-net
@@ -145,11 +140,3 @@ Gotowy na dalszą optymalizację? Eksperymentuj z różnymi prezentacjami i uspr
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Wypróbuj Aspose.Slides dla .NET, aby usprawnić przepływy pracy prezentacji. Podziel się swoimi historiami sukcesu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

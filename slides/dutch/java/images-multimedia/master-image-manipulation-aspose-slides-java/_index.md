@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Het beheersen van beeldmanipulatie en het opslaan van presentaties met Aspose.Slides Java
 
 ## Invoering
@@ -213,11 +208,3 @@ Voor verdere verkenning:
 - **Gratis proefperiode:** Probeer functies uit met een gratis proefperiode op [Aspose-releases](https://releases.aspose.com/slides/java/).
 - **Tijdelijke licentie:** Ontvang een uitgebreide testversie van [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/).
 - **Ondersteuningsforum:** Doe mee aan de discussie over Aspose's [ondersteuningsforum](https://forum.aspose.com/) voor eventuele vragen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

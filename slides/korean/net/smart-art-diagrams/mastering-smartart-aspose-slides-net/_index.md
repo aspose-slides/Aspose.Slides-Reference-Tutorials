@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 활용한 SmartArt 제작 및 레이아웃 변경 마스터하기
 
 시각적으로 매력적인 프레젠테이션을 만드는 것은 사업 아이디어를 발표하든 기술 세미나를 진행하든 효과적인 커뮤니케이션에 필수적입니다. 슬라이드를 더욱 돋보이게 하는 강력한 방법 중 하나는 SmartArt 그래픽을 활용하는 것입니다. SmartArt는 PowerPoint의 기능으로, 전문가 수준의 다이어그램을 손쉽게 추가할 수 있습니다. 하지만 이러한 그래픽을 더욱 세부적으로 사용자 지정하고 싶다면 어떻게 해야 할까요? 이 튜토리얼에서는 프레젠테이션 파일을 프로그래밍 방식으로 조작할 수 있는 고급 라이브러리인 Aspose.Slides .NET을 사용하여 SmartArt 레이아웃을 만들고 수정하는 방법을 살펴봅니다.
@@ -149,11 +144,3 @@ Aspose.Slides를 사용할 때 다음과 같은 성능 팁을 고려하세요.
 - 구매: https://purchase.aspose.com/buy
 - **무료 체험**: https://releases.aspose.com/slides/net/
 - **임시 면허**: https://purchase.aspose.com/temporary-license/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

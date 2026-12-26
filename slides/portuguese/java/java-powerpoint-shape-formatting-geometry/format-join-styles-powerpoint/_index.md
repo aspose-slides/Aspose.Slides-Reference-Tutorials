@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatar estilos de junção no PowerPoint
 
 ## Introdução
@@ -120,11 +114,3 @@ Sim, você pode obter um teste gratuito em [aqui](https://releases.aspose.com/).
 Os estilos de junção de linha referem-se ao formato dos cantos onde duas linhas se encontram. Os estilos comuns incluem esquadria, chanfro e arredondamento.
 ### Onde posso encontrar mais documentação sobre o Aspose.Slides para Java?
 Você pode encontrar documentação detalhada [aqui](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

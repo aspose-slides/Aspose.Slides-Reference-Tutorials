@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение манипуляций с Java PowerPoint: извлечение данных о скосах фигур с помощью Aspose.Slides
 
 ## Введение
@@ -31,7 +26,6 @@
 Для реализации этой функции вам понадобится:
 - **Aspose.Slides для Java**: Мощная библиотека, разработанная специально для управления файлами PowerPoint. Версия, используемая в этом руководстве, `25.4` с `jdk16` классификатор.
   
-
 ### Требования к настройке среды
 
 Убедитесь, что на вашем компьютере выполнены следующие настройки:
@@ -190,11 +184,3 @@ A: Хотя это и мощно, некоторые сложные эффект
 - **Бесплатная пробная версия**: [Начать бесплатную пробную версию](https://releases.aspose.com/slides/java/)
 - **Временная лицензия**: [Запросить здесь](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

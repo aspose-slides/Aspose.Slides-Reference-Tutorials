@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando efeitos de animação em Python usando Aspose.Slides
 
 ## Introdução
@@ -153,11 +148,3 @@ Explore recursos mais avançados, como animações personalizadas, ou integre o 
 - [Informações sobre o teste gratuito](https://releases.aspose.com/slides/python-net/)
 - [Detalhes da licença temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

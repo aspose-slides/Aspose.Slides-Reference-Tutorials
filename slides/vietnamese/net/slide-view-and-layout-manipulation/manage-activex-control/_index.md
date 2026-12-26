@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý ActiveX Control trong PowerPoint
 
 Các điều khiển ActiveX là các thành phần mạnh mẽ có thể tăng cường chức năng và tính tương tác của các bài thuyết trình PowerPoint của bạn. Các điều khiển này cho phép bạn nhúng và thao tác các đối tượng như trình phát đa phương tiện, biểu mẫu nhập dữ liệu, v.v. trực tiếp trong các slide của bạn. Trong bài viết này, chúng ta sẽ khám phá cách quản lý các điều khiển ActiveX trong PowerPoint bằng Aspose.Slides for .NET, một thư viện đa năng cho phép tích hợp và thao tác liền mạch các tệp PowerPoint trong các ứng dụng .NET của bạn.
@@ -157,11 +151,3 @@ Hoàn toàn có thể tùy chỉnh giao diện của các điều khiển Active
 ### Tôi có thể xóa điều khiển ActiveX khỏi trang chiếu không?
 
 Có, bạn có thể xóa điều khiển ActiveX khỏi trang chiếu bằng cách sử dụng `Remove` phương pháp của `Shapes` bộ sưu tập. Chuyển tham chiếu đến `IOleObjectFrame` đại diện cho sự kiểm soát như một đối số cho `Remove` phương pháp này và điều khiển sẽ bị xóa khỏi slide.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

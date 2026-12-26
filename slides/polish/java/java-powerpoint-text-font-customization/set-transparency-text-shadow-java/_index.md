@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw przezroczystość tekstu w cieniu za pomocą Java
 
 ## Wstęp
@@ -78,11 +72,3 @@ Tak, możesz uzyskać bezpłatną wersję próbną [Tutaj](https://releases.aspo
 Dokumentację Aspose.Slides dla języka Java można znaleźć [Tutaj](https://reference.aspose.com/slides/java/).
 ### Gdzie mogę uzyskać pomoc techniczną dotyczącą Aspose.Slides dla Java?
 Aby uzyskać pomoc i nawiązać interakcję ze społecznością, odwiedź forum Aspose.Slides [Tutaj](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

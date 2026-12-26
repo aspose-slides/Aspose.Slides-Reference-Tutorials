@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment extraire des données de polices binaires de PowerPoint avec Aspose.Slides pour .NET
 ## Introduction
 Avez-vous déjà eu besoin d'extraire des données de polices directement de vos présentations PowerPoint ? Que ce soit pour créer des designs personnalisés ou garantir la cohérence entre vos documents, récupérer des données de polices binaires peut s'avérer précieux. Ce tutoriel exploite la puissance de **Aspose.Slides pour .NET** pour réaliser cette tâche en toute simplicité.
@@ -115,11 +110,3 @@ Les prochaines étapes pourraient inclure l'exploration de nouvelles fonctionnal
 - **Soutien**: [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 Lancez-vous dans l'aventure et exploitez tout le potentiel des présentations avec Aspose.Slides pour .NET. Essayez ces techniques dès aujourd'hui et découvrez de nouvelles fonctionnalités pour vos applications !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides를 사용한 슬라이드 배경 조작
-
 
 ## 소개
 
@@ -45,11 +38,3 @@ Aspose.Slides for .NET을 사용하여 이미지를 슬라이드 배경으로 �
 Aspose.Slides를 사용하여 슬라이드 배경을 설정하는 방법을 단계별 가이드로 알아보세요. 매력적인 시각 자료로 프레젠테이션의 수준을 한 단계 높여보세요.
 ### [일반 슬라이드 배경 변경](./change-slide-background-normal/)
 청중의 시선을 사로잡기 위해 일반 슬라이드 배경을 변경하는 방법을 알아보세요. Aspose.Slides for .NET을 사용하는 이 포괄적인 가이드를 따라 하세요. 단계별 지침과 코드 예제가 포함되어 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

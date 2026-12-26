@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Slides for .NET 中探索图表趋势线
-
 
 在数据可视化和演示领域，图表是有效传达信息的有效方式。Aspose.Slides for .NET 提供了一套功能丰富的图表处理工具，包括向图表添加趋势线的功能。在本教程中，我们将逐步讲解如何使用 Aspose.Slides for .NET 向图表添加趋势线。 
 
@@ -153,11 +146,3 @@ Aspose.Slides for .NET 是一个功能丰富的库，可让您轻松创建和操
 
 ### 我需要 Aspose.Slides for .NET 的临时许可证吗？
 您可以从以下位置获取 Aspose.Slides for .NET 的临时许可证 [此链接](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

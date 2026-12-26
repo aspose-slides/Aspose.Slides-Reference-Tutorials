@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPointの図形にアニメーションを追加する
 
 ## 導入
@@ -116,11 +110,3 @@ Aspose.Slides は Java SE 6 以降をサポートしています。
 各図形に対して手順を繰り返し、必要に応じて異なる効果を指定することにより、複数の図形に異なるアニメーションを追加できます。
 ### さらに詳しい例やドキュメントはどこで見つかりますか?
 チェックしてください [ドキュメント](https://reference.aspose.com/slides/java/) そして [サポートフォーラム](https://forum.aspose.com/c/slides/11) さらなる例とヘルプについては、こちらをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

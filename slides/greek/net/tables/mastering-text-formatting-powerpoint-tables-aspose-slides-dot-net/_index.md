@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τη μορφοποίηση κειμένου σε πίνακες PowerPoint με το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -167,11 +162,3 @@ presentation.Save("YOUR_OUTPUT_DIRECTORY\result.pptx", SaveFormat.Pptx);
 - **Προσωρινή Άδεια**: [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 
 Κάντε το πρώτο βήμα προς τον επαγγελματικό σχεδιασμό παρουσιάσεων με το Aspose.Slides και ανεβάστε τις διαφάνειες του PowerPoint σας σε νέα ύψη!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

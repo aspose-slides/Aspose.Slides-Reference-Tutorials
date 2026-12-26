@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 프레젠테이션에서 로컬 글꼴 높이 설정
 
 오늘날 프레젠테이션 중심의 세상에서 슬라이드 맞춤 제작은 필수적입니다. 투자자를 대상으로 프레젠테이션을 하든, 컨퍼런스에서 프레젠테이션을 하든, 프레젠테이션 방식은 무엇을 발표하느냐만큼이나 중요할 수 있습니다. 바로 여기서 **Python용 Aspose.Slides** 시각적으로 멋진 프레젠테이션을 쉽게 만들 수 있는 도구를 제공합니다. 이 튜토리얼에서는 Aspose.Slides를 사용하여 텍스트 프레임 내에서 로컬 글꼴 높이를 설정하는 방법을 안내합니다. 이 기능은 핵심 메시지를 돋보이게 해줍니다.
@@ -139,11 +134,3 @@ A5: 루프를 사용하여 슬라이드 컬렉션을 반복하고 텍스트 프�
 - **구입**: 라이센스를 구매하려면 다음으로 이동하세요. [Aspose 구매 페이지](https://purchase.aspose.com/buy).
 - **무료 체험**: 무료 체험판으로 시작하세요 [Aspose 무료 체험판](https://releases.aspose.com/slides/python-net/).
 - **지원하다**: 질문이나 지원이 필요하면 다음을 방문하세요. [Aspose 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint 프레젠테이션 조작을 위한 Aspose.Slides Java 마스터하기
 
 Aspose.Slides for Java를 활용하여 PowerPoint 프레젠테이션을 자동화하고 조작하는 강력한 기능을 경험해 보세요. 이 포괄적인 튜토리얼은 프레젠테이션 불러오기, 슬라이드 도형 접근, 도형 방향 계산 등 필수 작업을 안내합니다.
@@ -199,11 +194,3 @@ A5: 한 번에 한 개의 슬라이드를 처리하고 파일 핸들과 같은 �
 - **지원하다:** [Aspose 포럼](https://forum.aspose.com/c/slides/)
 
 효율적인 PowerPoint 조작을 위해 Aspose.Slides Java를 마스터하는 여정을 시작하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

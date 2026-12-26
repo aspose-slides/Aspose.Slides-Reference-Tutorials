@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء أشكال المجموعات في PowerPoint باستخدام Aspose.Slides
 
 يوفر Aspose.Slides for .NET واجهات برمجة تطبيقات شاملة لإنشاء عروض PowerPoint التقديمية وتعديلها برمجيًا. يوضح هذا المثال كيفية إنشاء شكل مجموعة، وإضافة عدة أشكال مستطيلة داخلها، وتحديد موضع الأشكال بشكل صحيح، وإضافة إطارات، وحفظ العرض التقديمي. تُعد أشكال المجموعة أساسية لتنظيم الأشكال المترابطة التي تحتاج إلى تعديل كوحدة واحدة، مما يوفر هيكلًا وتحكمًا أكبر في عناصر العرض التقديمي.
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/shapes/create-group-shape" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## تعليمات التثبيت
 
@@ -59,11 +47,3 @@
 
 - [توثيق Aspose.Slides لـ .NET](https://docs.aspose.com/slides/net/)
 - [مرجع Aspose.Slides لـ .NET API](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

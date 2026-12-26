@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý văn bản và đoạn văn Java PowerPoint
 
 ## Giới thiệu
@@ -63,11 +57,3 @@ Tìm hiểu cách thêm dấu đầu dòng đoạn văn vào slide PowerPoint b�
 Tìm hiểu cách thiết lập thụt lề đoạn văn trong slide PowerPoint theo chương trình bằng Aspose.Slides for Java. Cải thiện định dạng bài thuyết trình của bạn một cách dễ dàng.
 ### [Căn chỉnh đoạn văn trong PowerPoint bằng Java](./align-paragraphs-powerpoint-java/)
 Tìm hiểu cách căn chỉnh đoạn văn trong bản trình bày PowerPoint bằng Aspose.Slides for Java. Làm theo hướng dẫn từng bước của chúng tôi để định dạng chính xác.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

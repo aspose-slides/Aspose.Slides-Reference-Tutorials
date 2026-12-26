@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να προσθέσετε εικόνες με πλακάκια σε διαφάνειες χρησιμοποιώντας το Aspose.Slides για Java
 
 ## Εισαγωγή
@@ -186,11 +181,3 @@ pres.save(outFilePath, SaveFormat.Pptx);
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11) 
 
 Δοκιμάστε το Aspose.Slides για Java σήμερα και βελτιώστε το επίπεδο των παρουσιάσεών σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

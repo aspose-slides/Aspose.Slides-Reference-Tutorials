@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zeilenabstand in PowerPoint-Folien mit Aspose.Slides für .NET meistern
 ## Einführung
 Verbessern Sie die Lesbarkeit Ihrer PowerPoint-Präsentationen durch die Anpassung des Zeilenabstands. Ob professionelle Diashow oder pädagogische Präsentation – die richtige Textformatierung ist entscheidend für mehr Übersichtlichkeit und mehr Publikumsinteresse. Dieses Tutorial führt Sie durch die Verwendung von Aspose.Slides für .NET zur nahtlosen Anpassung des Zeilenabstands.
@@ -137,11 +132,3 @@ Besuchen Sie die offizielle [Aspose-Dokumentation](https://reference.aspose.com/
 ## Ressourcen
 - **Dokumentation**: Entdecken Sie die ausführliche API-Dokumentation unter [Aspose.Slides .NET-Referenz](https://reference.aspose.com/slides/net/).
 - **Herunterladen**: Greifen Sie über NuGet auf die neueste Version von Aspose.Slides für .NET zu oder [Aspose-Veröffentlichungen](https://releases.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

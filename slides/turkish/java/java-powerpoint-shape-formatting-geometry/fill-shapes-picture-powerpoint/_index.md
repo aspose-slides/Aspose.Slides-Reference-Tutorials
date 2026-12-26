@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te Şekilleri Resimle Doldurun
 
 ## giriiş
@@ -88,11 +82,3 @@ Aspose.Slides for Java, PowerPoint 97 ve üzeri sürümlerle uyumlu sunular olu�
 Java için Aspose.Slides, JPEG, PNG, GIF, BMP ve TIFF dahil olmak üzere çok çeşitli resim formatlarını destekler.
 ### Doldurulmuş şekillere efekt uygulayabilir miyim?
 Evet, Aspose.Slides for Java, doldurulmuş şekillere gölgeler, yansımalar ve 3B döndürmeler gibi çeşitli efektler uygulamak için kapsamlı API'ler sağlar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo bloquear la relación de aspecto de una tabla en PowerPoint con Aspose.Slides para Python
 
 ## Introducción
@@ -162,11 +157,3 @@ En este tutorial, aprendiste a bloquear las relaciones de aspecto de las tablas 
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 ¡Comience hoy mismo a mejorar sus presentaciones con Aspose.Slides para Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用したプレゼンテーションのフォントフォールバックの習得
 
 ## 導入
@@ -204,11 +199,3 @@ Aspose.Slides for .NET を使用してプレゼンテーションのフォント
 - [サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 今すぐこれらのテクニックを実装し、Aspose.Slides for .NET でプレゼンテーションのレベルを上げましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

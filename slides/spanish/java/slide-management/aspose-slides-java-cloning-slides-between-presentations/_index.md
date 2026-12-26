@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Clonación eficiente de diapositivas entre presentaciones con la API de Java Aspose.Slides
 
 ## Introducción
@@ -193,11 +188,3 @@ Para mejorar aún más sus habilidades:
 - [Comprar suscripciones a Aspose.Slides](https://purchase.aspose.com/buy)
 - [Información sobre prueba gratuita y licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

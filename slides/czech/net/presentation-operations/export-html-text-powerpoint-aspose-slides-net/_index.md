@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak exportovat HTML text z PowerPointových snímků pomocí Aspose.Slides .NET
 
 ## Zavedení
@@ -168,11 +163,3 @@ A: Zkontrolujte formátování a styl textu v původní prezentaci. Některé st
 - **Fórum podpory**: [Ptejte se](https://forum.aspose.com/c/slides/11)
 
 Prozkoumejte tyto zdroje a prohloubete své znalosti a schopnosti s Aspose.Slides. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

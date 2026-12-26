@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание пользовательских форм линий в PowerPoint с помощью Aspose.Slides
 
 Aspose.Slides для .NET предоставляет мощные возможности для создания и управления презентациями PowerPoint программным способом. Этот пример демонстрирует, как создать настраиваемую форму линии с различными параметрами форматирования, включая стиль линии, ширину, шаблон штриха, наконечники стрелок и цвет.
@@ -19,11 +13,6 @@ Aspose.Slides для .NET предоставляет мощные возможн
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/add-arrow-shaped-line" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Инструкция по установке
 
 1. Установка через менеджер пакетов NuGet:
@@ -44,11 +33,3 @@ Aspose.Slides для .NET предоставляет мощные возможн
 
 - [Документация Aspose.Slides для .NET](https://docs.aspose.com/slides/net/)
 - [Справочник API Aspose.Slides для .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

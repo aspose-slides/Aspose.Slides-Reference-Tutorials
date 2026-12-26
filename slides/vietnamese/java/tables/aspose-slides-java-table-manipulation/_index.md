@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Thao tác bảng chính trong các bài thuyết trình Java với Aspose.Slides cho Java
 ## Cách tạo và thao tác bảng trong bài thuyết trình bằng Aspose.Slides cho Java
 Trong thế giới kỹ thuật số phát triển nhanh như hiện nay, việc tạo các bài thuyết trình năng động trở nên quan trọng hơn bao giờ hết. Với Aspose.Slides for Java, bạn có thể dễ dàng tạo và thao tác các bảng trong slide PowerPoint của mình chỉ bằng một vài dòng mã. Hướng dẫn này sẽ hướng dẫn bạn qua quy trình thiết lập Aspose.Slides for Java và triển khai nhiều tính năng khác nhau để nâng cao bài thuyết trình của bạn.
@@ -214,11 +209,3 @@ try {
 
 ### Phần kết luận
 Bây giờ bạn đã học cách thiết lập Aspose.Slides for Java, tạo và thao tác các bảng trong slide PowerPoint, tùy chỉnh văn bản ô, căn chỉnh văn bản theo chiều dọc và lưu bản trình bày của bạn. Bằng cách thành thạo các kỹ năng này, bạn có thể nâng cao bản trình bày của mình bằng các bảng dữ liệu phong phú, năng động một cách dễ dàng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

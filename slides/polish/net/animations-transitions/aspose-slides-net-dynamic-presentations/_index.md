@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dynamiczne prezentacje z Aspose.Slides: dodawanie slajdów i powiększanie w .NET
 
 ## Wstęp
@@ -166,11 +161,3 @@ Odkryj więcej funkcji Aspose.Slides, zagłębiając się w jego [dokumentacja](
 - **Bezpłatna wersja próbna**:Przetestuj funkcjonalności za pomocą bezpłatnej wersji próbnej dostępnej pod adresem [Próby Aspose](https://releases.aspose.com/slides/net/)
 - **Licencja tymczasowa**:Poproś o tymczasową licencję [Licencjonowanie Aspose](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**:Współpracuj ze społecznością lub poszukaj pomocy na [Fora Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

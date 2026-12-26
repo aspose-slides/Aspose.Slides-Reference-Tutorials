@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как использовать Aspose.Slides .NET для установки внешней книги в качестве источника данных диаграммы
 ## Введение
 Создание визуально привлекательных диаграмм в презентациях имеет решающее значение для эффективной передачи информации, основанной на данных. Управление данными диаграмм отдельно от файлов презентаций может быть обременительным. С Aspose.Slides для .NET вы можете связать внешнюю книгу в качестве источника данных для ваших диаграмм, оптимизируя рабочий процесс и сохраняя организованность данных. Это руководство проведет вас через реализацию функции «Установить данные диаграммы из внешней книги» с помощью Aspose.Slides .NET.
@@ -143,11 +138,3 @@ public class Feature_SetExternalWorkbook {
 - [Бесплатная пробная версия для оценки](https://releases.aspose.com/slides/net/)
 - [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET을 사용하여 PowerPoint 슬라이드의 텍스트를 가운데 정렬
 
 이 튜토리얼에서는 Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션 슬라이드의 텍스트를 프로그래밍 방식으로 가운데 정렬하는 방법을 보여줍니다. 기존 프레젠테이션을 로드하고, 도형 내의 텍스트 프레임에 접근하고, 텍스트 내용을 수정하고, 단락에 가운데 정렬을 적용하는 방법을 보여줍니다. 이 기능은 일관된 형식의 프레젠테이션을 만들거나 여러 슬라이드의 텍스트 정렬 프로세스를 자동화하는 데 유용합니다.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/paragraphs-alignment" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 설치 지침
 
 1. NuGet 패키지 관리자를 통해 설치:
@@ -48,11 +37,3 @@
 
 - [.NET용 Aspose.Slides 문서](https://docs.aspose.com/slides/net/)
 - [.NET API 참조용 Aspose.Slides](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

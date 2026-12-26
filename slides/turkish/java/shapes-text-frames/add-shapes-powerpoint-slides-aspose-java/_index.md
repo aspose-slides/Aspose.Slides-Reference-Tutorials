@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Slides Kullanarak Bir Slayda Şekil Nasıl Oluşturulur ve Eklenir
 
 ## giriiş
@@ -30,7 +25,6 @@ Bu eğitimi takip etmek için şunlara ihtiyacınız olacak:
 ### Gerekli Kütüphaneler ve Bağımlılıklar
 - **Java için Aspose.Slides** kütüphane sürümü 25.4 veya üzeri.
   
-
 ### Çevre Kurulum Gereksinimleri
 - Bilgisayarınızda JDK 16 kurulu.
 
@@ -162,11 +156,3 @@ A5: Ziyaret edin [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/j
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Artık araçlara ve bilgiye sahip olduğunuza göre, Aspose.Slides for Java ile dinamik sunumlarınızı oluşturmanın zamanı geldi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

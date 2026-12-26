@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تعيين ألوان تعبئة السلسلة تلقائيًا في المخططات باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -162,11 +157,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/charts_set_automatic_series_fill_color_
 - **نسخة تجريبية مجانية**: [جرب Aspose.Slides مجانًا](https://releases.aspose.com/slides/python-net/)
 - **رخصة مؤقتة**: [التقدم بطلب للحصول على الوصول المؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: قم بزيارة [منتدى أسبوزي](https://forum.aspose.com/c/slides/11) للحصول على المساعدة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

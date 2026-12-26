@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak implementovat makro pro nastavení hypertextového odkazu v Aspose.Slides pomocí Pythonu: Podrobný návod
 
 ## Zavedení
@@ -162,11 +157,3 @@ A5: Aspose.Slides podporuje širokou škálu formátů PowerPointu, ale vždy ov
 - **Podpora:** V případě dotazů se připojte k komunitnímu fóru na adrese [Fórum Aspose](https://forum.aspose.com/c/slides/11).
 
 Doufáme, že vám tento průvodce pomůže vytvořit interaktivnější a efektivnější prezentace. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

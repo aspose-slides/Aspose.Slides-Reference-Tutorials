@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างแผนภูมิคอลัมน์แบบคลัสเตอร์หลายหมวดหมู่ใน Python ด้วย Aspose.Slides
 
 ## การแนะนำ
@@ -199,11 +194,3 @@ A5: ประสิทธิภาพอาจแตกต่างกันข�
 - **สนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 เริ่มต้นการเดินทางสู่การสร้างงานนำเสนอที่น่าดึงดูดใจด้วย Aspose.Slides และ Python วันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

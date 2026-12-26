@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan állítsunk be automatikusan sorozatkitöltő színeket a diagramokban az Aspose.Slides for Python segítségével
 
 ## Bevezetés
@@ -162,11 +157,3 @@ Próbáld ki ezeket a technikákat, hogy lásd, mennyi időt és energiát takar
 - **Ingyenes próbaverzió**: [Próbálja ki az Aspose.Slides-t ingyen](https://releases.aspose.com/slides/python-net/)
 - **Ideiglenes engedély**: [Ideiglenes hozzáférés igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**Látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/slides/11) segítségért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

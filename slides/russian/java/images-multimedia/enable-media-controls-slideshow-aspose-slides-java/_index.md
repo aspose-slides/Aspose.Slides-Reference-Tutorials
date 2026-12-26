@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как включить элементы управления мультимедиа в режиме слайд-шоу с помощью Aspose.Slides для Java: полное руководство
 
 ## Введение
@@ -161,11 +156,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 - **Поддерживать:** [Форум Aspose](https://forum.aspose.com/c/slides/11)
 
 Надеемся, это руководство было полезным. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

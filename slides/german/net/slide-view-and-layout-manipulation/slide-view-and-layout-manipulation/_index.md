@@ -7,17 +7,9 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Folienansicht und Layoutbearbeitung in Aspose.Slides
 
-
 In der Softwareentwicklung ist die programmgesteuerte Erstellung und Bearbeitung von PowerPoint-Präsentationen eine gängige Anforderung. Aspose.Slides für .NET bietet ein leistungsstarkes Toolkit, mit dem Entwickler nahtlos mit PowerPoint-Dateien arbeiten können. Ein wichtiger Aspekt bei der Arbeit mit Präsentationen ist die Bearbeitung von Folienansichten und -layouts. In diesem Leitfaden erläutern wir die Verwendung von Aspose.Slides für .NET zur Verwaltung von Folienansichten und -layouts und bieten Schritt-für-Schritt-Anleitungen sowie Codebeispiele.
-
 
 ## Einführung in Aspose.Slides für .NET
 
@@ -140,12 +132,3 @@ Sie können die geänderte Präsentation in verschiedenen Formaten speichern, da
 ## Abschluss
 
 Aspose.Slides für .NET vereinfacht die programmgesteuerte Arbeit mit PowerPoint-Präsentationen. In diesem Leitfaden haben wir die grundlegenden Schritte zur Folienansicht und Layoutbearbeitung erläutert. Vom Laden von Präsentationen bis zur Anpassung von Folieninhalten bietet Aspose.Slides Entwicklern ein robustes Toolkit für die mühelose Erstellung dynamischer und ansprechender Präsentationen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

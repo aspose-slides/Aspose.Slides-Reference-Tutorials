@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint에 여러 단락을 추가하고 서식을 지정하는 방법
 
 프로그래밍 방식으로 텍스트를 추가하고 서식을 지정하면 역동적이고 시각적으로 매력적인 파워포인트 프레젠테이션을 훨씬 더 효과적으로 만들 수 있습니다. 이 튜토리얼에서는 Python용 Aspose.Slides를 사용하여 슬라이드에 사용자 지정 서식이 적용된 여러 단락을 추가하는 방법을 안내합니다. 이를 통해 프레젠테이션 제작이나 애플리케이션 통합이 간소화됩니다.
@@ -177,11 +172,3 @@ A5: 더 이상 필요하지 않은 객체를 삭제하는 등의 리소스 관�
 ## 자원
 - **선적 서류 비치**: [Aspose.Slides 문서](https://docs.aspose.com/slides/python/)
 - **GitHub 예제**: Aspose의 GitHub 저장소에서 코드 예제를 살펴보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

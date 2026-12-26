@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การควบคุมสถานะมุมมองปกติในงานนำเสนอโดยใช้ Aspose.Slides สำหรับ Python
 ## การแนะนำ
 การจัดการมุมมองการนำเสนออย่างมีประสิทธิผลถือเป็นสิ่งสำคัญสำหรับการเพิ่มการมีส่วนร่วมของผู้ใช้และการปรับปรุงเวิร์กโฟลว์ บทช่วยสอนนี้จะสาธิตวิธีปรับแต่งการตั้งค่ามุมมองปกติโดยใช้ Aspose.Slides สำหรับ Python ซึ่งทำให้การปรับสถานะแถบแนวนอนและแนวตั้ง การกำหนดค่าคุณสมบัติการคืนค่าด้านบน และการจัดการการมองเห็นไอคอนเค้าร่างง่ายขึ้น
@@ -119,11 +114,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/presentation_normal_view_state.pptx", slides.ex
 - **ทดลองใช้งานฟรี**- [เริ่มทดลองใช้งานฟรี](https://releases.aspose.com/slides/python-net/)
 - **ใบอนุญาตชั่วคราว**- [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

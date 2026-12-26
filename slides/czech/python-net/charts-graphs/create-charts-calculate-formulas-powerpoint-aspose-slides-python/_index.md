@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí tvorby grafů a výpočtů vzorců v PowerPointu s Aspose.Slides pro Python
 
 Vytváření dynamických grafů a provádění výpočtů vzorců v rámci prezentace v PowerPointu může výrazně zvýšit vizuální atraktivitu a datově podložené poznatky vašich snímků. **Aspose.Slides pro Python**, můžete tyto úkoly efektivně automatizovat, což z něj činí neocenitelný nástroj pro vývojáře, kteří chtějí programově generovat profesionální prezentace. Tento tutoriál vás provede vytvářením seskupených sloupcových grafů a výpočtem vzorců v sešitech s grafy a daty pomocí Aspose.Slides pro Python.
@@ -209,11 +204,3 @@ Dodržováním tohoto návodu můžete efektivně používat Aspose.Slides pro P
 - **Primární klíčové slovo**Aspose.Slides pro Python
 - **Sekundární klíčové slovo 1**Vytvoření grafu v PowerPointu
 - **Sekundární klíčové slovo 2**Výpočty vzorců v PowerPointu
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

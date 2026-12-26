@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 掌握示範自動化：綜合指南
 
 ## 介紹
@@ -189,11 +184,3 @@ A3：當然！您可以透過庫的 API 在投影片中的形狀上建立和設�
 
 **問題4：我可以將 Aspose.Slides 整合到 Web 應用程式中嗎？**
 A4：是的，Aspose.Slides 與 ASP.NET 應用程式相容，可實現強大的整合。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

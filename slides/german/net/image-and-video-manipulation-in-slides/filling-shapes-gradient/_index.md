@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen Sie mit Aspose.Slides atemberaubende Farbverläufe in PowerPoint
 
 ## Einführung
@@ -81,11 +75,3 @@ A: Ja, Sie können auf eine kostenlose Testversion zugreifen [Hier](https://rele
 A: Suchen Sie Unterstützung und engagieren Sie sich in der Community auf der [Aspose.Slides-Forum](https://forum.aspose.com/c/slides/11).
 ### F: Kann ich eine temporäre Lizenz für Aspose.Slides für .NET erwerben?
 A: Natürlich können Sie eine temporäre Lizenz erhalten [Hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

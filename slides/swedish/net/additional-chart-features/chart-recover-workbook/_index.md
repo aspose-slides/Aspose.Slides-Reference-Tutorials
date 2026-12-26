@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man använder Aspose.Slides .NET för att återställa arbetsboken från diagrammet
-
 
 Om du vill arbeta med PowerPoint-presentationer i .NET är Aspose.Slides för .NET ett kraftfullt bibliotek som kan hjälpa dig att uppnå dina mål. I den här handledningen guidar vi dig genom processen att återställa en arbetsbok från ett diagram i en PowerPoint-presentation med hjälp av Aspose.Slides för .NET. Den här kraftfulla funktionen kan vara användbar när du behöver extrahera data från diagram i dina presentationer. Vi delar upp processen i lättförståeliga steg, så att du har en tydlig förståelse för hur du utför denna uppgift.
 
@@ -109,11 +102,3 @@ För att köpa en licens för Aspose.Slides för .NET, besök Asposes webbplats 
 ### 5. Vad är den maximala titellängden för SEO-optimering?
 
 För SEO-optimering rekommenderas det att hålla din titel under 60 tecken för att säkerställa att den visas korrekt i sökmotorresultaten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

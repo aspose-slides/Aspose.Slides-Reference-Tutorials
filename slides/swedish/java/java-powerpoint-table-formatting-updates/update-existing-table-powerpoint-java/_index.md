@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uppdatera befintlig tabell i PowerPoint med Java
 
 ## Introduktion
@@ -100,11 +94,3 @@ Ja, Aspose.Slides låter dig lägga till eller ta bort rader och kolumner med hj
 Ja, Aspose.Slides stöder flera programmeringsspråk, inklusive .NET, Python och C++.
 ### Hur får jag en tillfällig licens för Aspose.Slides?
 Du kan få en tillfällig licens från [Aspose köpsida](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

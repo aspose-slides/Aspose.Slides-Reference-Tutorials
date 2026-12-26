@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 存取和遍歷 PowerPoint 中的 SmartArt
 
 ## 介紹
@@ -164,11 +159,3 @@ for node in smart.all_nodes:
 - **支援論壇**： [Aspose.Slides 支援論壇](https://forum.aspose.com/c/slides/11)
 
 我們希望本指南能夠幫助您在 Python 專案中充分發揮 Aspose.Slides 的潛力。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

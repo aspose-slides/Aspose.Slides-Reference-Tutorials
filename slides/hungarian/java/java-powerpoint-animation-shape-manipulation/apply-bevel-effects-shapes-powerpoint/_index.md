@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fazettaeffektusok alkalmazása alakzatokra PowerPointban
 
 ## Bevezetés
@@ -100,11 +94,3 @@ Az Aspose.Slides for Java segítségével különféle alakzatokat, például t�
 Igen, az Aspose.Slides Java-ban lehetővé teszi különféle 3D effektek alkalmazását, beleértve a mélység-, világítás- és kameraeffektusokat.
 ### Hol kaphatok támogatást az Aspose.Slides for Java-hoz?
 Az Aspose közösségétől és támogató csapatától támogatást kaphatsz a következő címen: [támogató fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

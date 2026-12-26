@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إعادة تشكيل شرائح العرض التقديمي باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -78,11 +72,3 @@ presentation.Save(dataDir + "Reshape_out.pptx", SaveFormat.Pptx);
 أ: قم بزيارة [منتدى Aspose.Slides](https://forum.aspose.com/c/slides/11) للحصول على الدعم والتفاعل مع المجتمع.
 ### س: كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.Slides لـ .NET؟
 أ: يمكنك الحصول على [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/) لأغراض التقييم.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドでプレゼンテーション全体をHTMLに変換する
-
 
 ## Javaスライドでプレゼンテーション全体をHTMLに変換する方法の紹介
 
@@ -125,11 +118,3 @@ finally
 ### プレゼンテーション全体ではなく、特定のスライドを変換できますか?
 
 はい、プレゼンテーションを保存する前にコード内で特定のスライドを選択することで、HTMLに変換できます。これにより、どのスライドをHTMLに変換するかを制御できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

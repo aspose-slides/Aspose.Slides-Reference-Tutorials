@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm chủ mục tiêu hoạt hình với Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -70,11 +64,3 @@ Không, Aspose.Slides cho phép bạn tạo hiệu ứng động với số lư�
 Có, Aspose.Slides cung cấp các tùy chọn để tùy chỉnh thời lượng và thời gian của mỗi hình ảnh động.
 ### Tôi có thể tìm thêm ví dụ và tài liệu về Aspose.Slides ở đâu?
 Khám phá [Aspose.Slides cho tài liệu .NET](https://reference.aspose.com/slides/net/) để biết thông tin chi tiết và ví dụ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

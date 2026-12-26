@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint 表格格式與更新
-
 
 ## 介紹
 
@@ -44,11 +37,3 @@
 了解如何使用 Aspose.Slides for Java 在 PowerPoint 中格式化表格行內的文字。透過我們的逐步指南增強您的簡報效果。
 ### [使用 Java 更新 PowerPoint 中的現有表格](./update-existing-table-powerpoint-java/)
 了解如何使用 Java 和 Aspose.Slides 更新 PowerPoint 中的現有表格。包括逐步指南、詳細說明和常見問題。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

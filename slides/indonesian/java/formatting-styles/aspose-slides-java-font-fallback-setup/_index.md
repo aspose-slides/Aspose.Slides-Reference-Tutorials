@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Font Fallback di Aspose.Slides Java: Panduan Langkah demi Langkah
 
 Apakah Anda kesulitan memastikan bahwa presentasi Anda menampilkan fon yang benar, terutama saat berhadapan dengan beragam set karakter? Dengan Aspose.Slides untuk Java, Anda dapat menerapkan aturan fallback fon khusus yang disesuaikan untuk rentang Unicode tertentu, yang memastikan teks dapat ditampilkan dengan lancar. Dalam panduan lengkap ini, kami akan membahas cara menyiapkan dan menggunakan fitur-fitur hebat ini dalam Aspose.Slides untuk Java.
@@ -170,11 +165,3 @@ A: Ya, Anda dapat membuat skrip atau menerapkan aturan secara terprogram menggun
 - **Unduh**:Dapatkan versi terbaru dari [Aspose.Slides untuk rilis Java](https://releases.aspose.com/slides/java/).
 - **Pembelian dan Uji Coba**:Pelajari cara memperoleh lisensi atau uji coba di [beli.aspose.com/beli](https://purchase.aspose.com/buy) Dan [tautan lisensi sementara](https://purchase.aspose.com/temporary-license/).
 - **Mendukung**: Bergabunglah dalam diskusi komunitas di [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

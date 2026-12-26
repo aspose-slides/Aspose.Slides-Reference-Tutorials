@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dados de formato de quadro de texto eficaz no PowerPoint Java
 
 ## Introdução
@@ -80,11 +74,3 @@ De fato, o Aspose.Slides para Java suporta a exportação de apresentações par
 Sim, você pode aplicar animações a quadros de texto e outros elementos em suas apresentações do PowerPoint usando o Aspose.Slides para Java.
 ### Há suporte técnico disponível para o Aspose.Slides para Java?
 Sim, o suporte técnico para Aspose.Slides para Java está disponível através do [fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

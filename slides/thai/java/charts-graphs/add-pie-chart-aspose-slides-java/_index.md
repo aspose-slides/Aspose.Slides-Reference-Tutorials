@@ -37,11 +37,6 @@ url: /th/java/charts-graphs/add-pie-chart-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีเพิ่มแผนภูมิวงกลมลงในงานนำเสนอโดยใช้ Aspose.Slides Java
 
 ## บทนำ
@@ -240,11 +235,3 @@ A: มี, artifact `aspose-slides` ของ Maven มีเครื่อง�
 - [วิธีปรับแต่งสีแผนภูมิวงกลมใน Java ด้วย Aspose.Slides – คู่มือครบถ้วน](/slides/java/charts-graphs/aspose-slides-java-pie-charts-tutorial/)
 - [สร้างแผนภูมิ Pie of Pie ใน Java ด้วย Aspose.Slides: คู่มือเชิงลึก](/slides/java/charts-graphs/create-pie-of-pie-chart-aspose-slides-java/)
 - [ทำแอนิเมชันแผนภูมิ PowerPoint ด้วย Aspose.Slides for Java – คู่มือขั้นตอนต่อขั้นตอน](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

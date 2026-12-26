@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη μετατόπισης τεντώματος για γέμισμα εικόνας στο PowerPoint
 
 ## Εισαγωγή
@@ -72,11 +66,3 @@ pres.save(dataDir + "AddStretchOffsetForImageFill_out.pptx", SaveFormat.Pptx);
 Ναι, μπορείτε να εφαρμόσετε ένα ευρύ φάσμα εφέ και μετασχηματισμών σε εικόνες χρησιμοποιώντας το Aspose.Slides για το εκτεταμένο API της Java.
 ### Πού μπορώ να βρω περισσότερους πόρους και υποστήριξη για το Aspose.Slides για Java;
 Μπορείτε να επισκεφθείτε το [Aspose.Slides για τεκμηρίωση Java](https://reference.aspose.com/slides/java/) για λεπτομερείς οδηγούς και εξερευνήστε το [Φόρουμ Aspose.Slides](https://forum.aspose.com/c/slides/11) για την υποστήριξη της κοινότητας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

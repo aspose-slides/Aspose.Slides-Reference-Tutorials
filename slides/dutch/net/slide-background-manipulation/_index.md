@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dia-achtergrondmanipulatie met Aspose.Slides
-
 
 ## Invoering
 
@@ -45,11 +38,3 @@ Leer hoe je een afbeelding als dia-achtergrond instelt met Aspose.Slides voor .N
 Leer hoe je dia-achtergronden instelt met Aspose.Slides in deze stapsgewijze handleiding. Til je presentaties naar een hoger niveau met boeiende beelden.
 ### [Verander normale dia-achtergrond](./change-slide-background-normal/)
 Leer hoe je de normale dia-achtergrond kunt aanpassen om je publiek te boeien. Volg deze uitgebreide handleiding met Aspose.Slides voor .NET, compleet met stapsgewijze instructies en codevoorbeelden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

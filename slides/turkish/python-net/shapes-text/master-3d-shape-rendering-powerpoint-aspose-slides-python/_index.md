@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanarak PowerPoint'te 3B Şekil Oluşturmada Ustalaşma
 
 ## giriiş
@@ -171,11 +166,3 @@ Sonraki adımlar arasında Aspose.Slides'ın daha gelişmiş özelliklerini keş
 - [Ücretsiz Deneme ve Lisanslama Bilgileri](https://releases.aspose.com/slides/python-net/)
 
 Bu kılavuzun sunumlarınızda 3D şekillerin gücünden yararlanmanıza yardımcı olmasını umuyoruz. İyi sunumlar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

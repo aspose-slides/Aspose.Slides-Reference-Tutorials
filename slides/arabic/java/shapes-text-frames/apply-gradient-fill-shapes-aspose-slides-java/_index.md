@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تطبيق التعبئة المتدرجة على الأشكال باستخدام Aspose.Slides Java
 إنشاء عروض تقديمية جذابة بصريًا أمرٌ أساسي، سواءً كنتَ تطرح فكرةً أو تستعرض عملك. إحدى طرق تحسين شرائح PowerPoint هي تطبيق تعبئات متدرجة على الأشكال. في هذا البرنامج التعليمي، سنتعمق في كيفية استخدام مكتبة Aspose.Slides لجافا لتطبيق تعبئة متدرجة رائعة على شكل بيضاوي في عرض PowerPoint التقديمي.
 
@@ -168,11 +163,3 @@ A3: تتضمن المشكلات الشائعة مسارات ملفات غير ص
 - **التوثيق:** تعرف على المزيد حول ميزات Aspose.Slides على [وثائق Aspose](https://reference.aspose.com/slides/java/).
 - **تحميل:** احصل على أحدث إصدار من [الإصدارات](https://releases.aspose.com/slides/java/).
 - **شراء ترخيص:** شراء ترخيص للاستخدام التجاري على [صفحة الشراء الخاصة بـ Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

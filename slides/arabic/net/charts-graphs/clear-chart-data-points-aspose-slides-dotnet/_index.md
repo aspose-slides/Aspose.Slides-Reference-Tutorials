@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # مسح نقاط بيانات سلسلة المخططات في PowerPoint باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -153,11 +148,3 @@ pres.Save(dataDir + "/ModifiedPresentation.pptx", SaveFormat.Pptx);
 - **نسخة تجريبية مجانية**:ابدأ بإصدار تجريبي مجاني لاستكشاف الميزات الأساسية.
 - **رخصة مؤقتة**:قم بإلغاء قفل القدرات الكاملة مؤقتًا عبر هذا [وصلة](https://purchase.aspose.com/temporary-license/).
 - **يدعم**:انضم إلى المجتمع واحصل على المساعدة بشأن مشاكلهم [منتدى الدعم](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

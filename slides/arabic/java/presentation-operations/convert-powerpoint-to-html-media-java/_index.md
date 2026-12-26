@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحويل عروض PowerPoint إلى HTML باستخدام الوسائط المضمنة باستخدام Aspose.Slides لـ Java
 
 ## مقدمة
@@ -182,11 +177,3 @@ A4: يدعم Aspose.Slides تنسيقات الوسائط المختلفة، بم
 - **نسخة تجريبية مجانية**: [جرب Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **رخصة مؤقتة**: [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

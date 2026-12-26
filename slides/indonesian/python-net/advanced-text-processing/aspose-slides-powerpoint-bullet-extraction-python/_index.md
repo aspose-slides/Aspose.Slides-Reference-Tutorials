@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Ekstraksi Format Isi Poin di PowerPoint dengan Aspose.Slides untuk Pengembang Python
 
 ## Perkenalan
@@ -171,11 +166,3 @@ A4: Tentu saja. Aspose.Slides memungkinkan pengaturan dan pembaruan gaya poin se
 
 **Q5: Apakah ada batasan jumlah slide yang dapat saya proses dengan metode ini?**
 A5: Batasan praktis bergantung pada memori dan kinerja sistem, terutama untuk presentasi yang sangat besar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So ändern Sie die Farbe von Diagrammreihen in PowerPoint mit Aspose.Slides .NET
 
 ## Einführung
@@ -165,11 +160,3 @@ Zu den nächsten Schritten gehört das Erkunden weiterer Diagrammanpassungen, et
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
 
 Mit Aspose.Slides sind Sie bestens gerüstet, um dynamische und optisch ansprechende Präsentationen zu erstellen, die auf Ihre spezifischen Bedürfnisse zugeschnitten sind. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

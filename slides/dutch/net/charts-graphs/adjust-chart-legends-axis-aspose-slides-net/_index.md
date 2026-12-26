@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Grafieklegenda's en aswaarden aanpassen met Aspose.Slides .NET
 
 Wilt u de visuele aantrekkingskracht van uw PowerPoint-presentaties verbeteren door de legenda's en aswaarden van grafieken aan te passen? Of u nu een ontwikkelaar bent die dynamische rapporten maakt of iemand die de esthetiek van presentaties verbetert, het beheersen van deze functies in Aspose.Slides voor .NET kan een ware transformatie zijn. Deze tutorial begeleidt u bij het gebruik van Aspose.Slides .NET om de lettergrootte van de legenda aan te passen en de minimale en maximale waarden van de verticale assen in uw grafieken te configureren.
@@ -173,11 +168,3 @@ Klaar om je presentatievaardigheden naar een hoger niveau te tillen? Probeer dez
 - [Gratis proefperiode](https://releases.aspose.com/slides/net/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

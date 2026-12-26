@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Externe Arbeitsmappe in Java-Folien festlegen
-
 
 ## Einführung in das Festlegen externer Arbeitsmappen in Java-Folien
 
@@ -127,11 +120,3 @@ Aspose.Slides für Java wird regelmäßig aktualisiert, um die Kompatibilität m
 ### Kann ich mehrere Diagramme hinzufügen, die auf dieselbe externe Arbeitsmappe verweisen?
 
 Ja, Sie können Ihrer Präsentation mehrere Diagramme hinzufügen, die alle auf dieselbe externe Arbeitsmappe verweisen. Wiederholen Sie einfach die in diesem Tutorial beschriebenen Schritte für jedes Diagramm, das Sie erstellen möchten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

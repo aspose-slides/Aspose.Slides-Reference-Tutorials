@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides와 Python을 사용하여 PowerPoint SmartArt 수정하기: 포괄적인 가이드
 
 ## 소개
@@ -161,11 +156,3 @@ print("j = {0}, Text = {1}, Level = {2}, Position = {3}".format(position, child_
 - **지원하다:** [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이 가이드는 Python용 Aspose.Slides를 사용하여 프레젠테이션의 SmartArt를 수정하는 데 필요한 도구와 지식을 제공합니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

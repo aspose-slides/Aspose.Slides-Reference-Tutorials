@@ -5,11 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس صور PowerPoint والوسائط المتعددة لـ Aspose.Slides Python
 
 توضح دروسنا التعليمية للصور والوسائط المتعددة كيفية تحسين عروض PowerPoint التقديمية باستخدام Aspose.Slides في Python. تغطي هذه الأدلة خطوة بخطوة إدراج الصور وتنسيقها، وإضافة محتوى الصوت والفيديو، وإدارة ضغط الوسائط، والتحكم في إعدادات التشغيل برمجيًا. يتضمن كل درس أمثلة برمجية كاملة بلغة Python لسيناريوهات دمج الوسائط الشائعة، مما يساعدك على إنشاء عروض تقديمية جذابة تجمع بفعالية بين العناصر المرئية ومحتوى الوسائط المتعددة الغني.
@@ -122,11 +117,3 @@
 - [تنزيل Aspose.Slides لـ Python-net](https://releases.aspose.com/slides/python-net/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

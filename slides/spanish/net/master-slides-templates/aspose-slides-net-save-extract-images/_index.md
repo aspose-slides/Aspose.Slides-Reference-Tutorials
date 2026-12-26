@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando la gestión de presentaciones con Aspose.Slides para .NET: Cómo guardar y extraer imágenes de archivos de PowerPoint
 
 ## Introducción
@@ -168,11 +163,3 @@ Como próximos pasos, considere explorar otras características de Aspose.Slides
 - **Apoyo**:Para obtener ayuda adicional, comuníquese a través del [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 ¡Embárcate en tu viaje con Aspose.Slides hoy y revoluciona tu forma de gestionar presentaciones!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

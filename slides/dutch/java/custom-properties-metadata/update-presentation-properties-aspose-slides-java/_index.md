@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Presentatie-eigenschappen bijwerken met Aspose.Slides Java
 
 ## Invoering
@@ -209,11 +204,3 @@ Houd bij het werken met Aspose.Slides rekening met de volgende tips om optimale 
 ## Conclusie
 
 Door deze handleiding te volgen, kunt u presentatie-eigenschappen efficiënt bijwerken met Aspose.Slides Java. Of u nu een paar presentaties beheert of grote hoeveelheden tegelijk verwerkt, deze tool stroomlijnt het proces, bespaart tijd en zorgt voor consistentie in uw documenten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

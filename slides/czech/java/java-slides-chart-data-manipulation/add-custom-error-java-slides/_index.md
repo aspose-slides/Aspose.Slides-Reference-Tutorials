@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidat vlastní chybu do Java Slides
-
 
 ## Úvod do přidávání vlastních chybových úseček do prezentací v Javě pomocí Aspose.Slides
 
@@ -158,11 +151,3 @@ Můžete procházet datové body a nastavit vlastní hodnoty chybového úsečky
 ### Je možné skrýt chybové úsečky pro konkrétní datové body?
 
 Ano, viditelnost chybových úseček pro jednotlivé datové body můžete ovládat nastavením `setVisible` majetek `IErrorBarsFormat` objekt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

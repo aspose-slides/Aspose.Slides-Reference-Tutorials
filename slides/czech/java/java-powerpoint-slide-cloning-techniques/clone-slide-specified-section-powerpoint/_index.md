@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Klonování snímku do určené sekce v PowerPointu
 
 ## Zavedení
@@ -84,11 +78,3 @@ Zkušební verzi zdarma si můžete stáhnout z [Bezplatná zkušební verze Asp
 Zkušební verze má určitá omezení. Pro plné funkce zvažte pořízení [dočasná licence](https://purchase.aspose.com/temporary-license/).
 ### Kde najdu podrobnější dokumentaci?
 Podrobná dokumentace je k dispozici na [Stránka s dokumentací k Aspose.Slides](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

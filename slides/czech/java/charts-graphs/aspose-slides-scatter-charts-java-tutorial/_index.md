@@ -44,11 +44,6 @@ url: /cs/java/charts-graphs/aspose-slides-scatter-charts-java-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Přizpůsobení rozptylového grafu Aspose v Javě
 
 V tomto tutoriálu objevíte **jak přizpůsobit graf** — konkrétně rozptylový graf — pomocí výkonné knihovny Aspose.Slides pro Javu. Provedeme vás nastavením projektu, vytvořením rozptylového grafu, úpravou typů sérií a značek a nakonec uložením prezentace. Na konci budete schopni programově generovat profesionálně vypadající rozptylové grafy a přizpůsobit každý vizuální detail tak, aby odpovídal vaší značce nebo požadavkům na reportování.
@@ -228,17 +223,8 @@ A: Aspose.Slides podporuje animační efekty. Použijte `chart.getTimeline().get
 **Testováno s:** Aspose.Slides for Java 25.4 (jdk16 classifier)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Vytvořit a přizpůsobit PowerPoint grafy v Javě pomocí Aspose.Slides](/slides/java/charts-graphs/java-aspose-slides-powerpoint-charts-automation/)
 - [Jak vytvořit bublinový graf v PowerPointu pomocí Aspose.Slides pro Javu (Tutoriál)](/slides/java/charts-graphs/create-bubble-charts-powerpoint-aspose-slides-java/)
 - [Vytvořit a přizpůsobit grafy s trendovými čarami v Aspose.Slides pro Javu](/slides/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

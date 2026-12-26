@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มโหนดในตำแหน่งเฉพาะใน SmartArt โดยใช้ Java
 
 ## การแนะนำ
@@ -78,11 +72,3 @@ Aspose.Slides รองรับรูปแบบ PowerPoint หลากหล
 ใช่ Aspose.Slides มีไลบรารีสำหรับภาษาการเขียนโปรแกรมหลายภาษา รวมถึง .NET และ Python
 ### มีเวอร์ชันทดลองใช้สำหรับ Aspose.Slides หรือไม่
 ใช่ คุณสามารถดาวน์โหลดเวอร์ชันทดลองใช้งานฟรีได้จาก [ที่นี่](https://releases-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

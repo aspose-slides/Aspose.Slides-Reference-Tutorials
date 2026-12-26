@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man lägger till kommentarer och författare till PowerPoint-bilder med hjälp av Aspose.Slides för .NET
 
 ## Introduktion
@@ -87,11 +82,3 @@ Skapa ett författarobjekt med hjälp av `CommentAuthors.AddAuthor` metod. Detta
 // Lägg till en författare för kommentarerna
 ICommentAuthor author1 = pres.CommentAuthors.AddAuthor("Author_1\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

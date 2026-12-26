@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java を使用して PowerPoint OLE オブジェクトから埋め込みファイルを抽出する方法
 
 ## 導入
@@ -177,11 +172,3 @@ A: 無料トライアルはご利用いただけますが、長期ご利用に�
 - **サポートとコミュニティ**ディスカッションに参加したり、ヘルプを求めたり [Asposeフォーラム](https://forum。aspose.com/c/slides/11). 
 
 Aspose.Slides for Java を使用して、プレゼンテーションの可能性を最大限に引き出す旅に今すぐ出発しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

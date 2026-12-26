@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání zvukového rámečku v PowerPointu
 
 ## Zavedení
@@ -83,11 +77,3 @@ Ano, můžete vytvářet prezentace v PowerPointu s vloženými zvukovými sním
 Aspose.Slides pro Javu nabízí rozsáhlé možnosti přizpůsobení, které vám umožňují přizpůsobit vzhled audio přehrávače vašim preferencím.
 ### Je k dispozici zkušební verze Aspose.Slides pro Javu?
 Ano, můžete si zdarma vyzkoušet Aspose.Slides pro Javu od jejich [webové stránky](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

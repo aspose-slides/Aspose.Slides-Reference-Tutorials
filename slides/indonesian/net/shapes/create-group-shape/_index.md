@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Bentuk Grup di PowerPoint dengan Aspose.Slides
 
 Aspose.Slides untuk .NET menyediakan API yang komprehensif untuk membuat dan memanipulasi presentasi PowerPoint secara terprogram. Contoh ini menunjukkan cara membuat bentuk grup, menambahkan beberapa bentuk persegi panjang di dalamnya, memposisikan bentuk dengan benar, menambahkan bingkai, dan menyimpan presentasi. Bentuk grup sangat penting untuk mengatur bentuk terkait yang perlu dimanipulasi sebagai satu unit, menyediakan lebih banyak struktur dan kontrol atas elemen presentasi Anda.
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/shapes/create-group-shape" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Petunjuk Instalasi
 
@@ -59,11 +47,3 @@ Aspose.Slides untuk .NET menyediakan API yang komprehensif untuk membuat dan mem
 
 - [Dokumentasi Aspose.Slides untuk .NET](https://docs.aspose.com/slides/net/)
 - [Referensi API Aspose.Slides untuk .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

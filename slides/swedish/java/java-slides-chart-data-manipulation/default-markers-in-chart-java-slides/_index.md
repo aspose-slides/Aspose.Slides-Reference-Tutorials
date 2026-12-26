@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Standardmarkörer i diagram i Java-bilder
-
 
 ## Introduktion till standardmarkörer i diagram i Java-presentationer
 
@@ -150,11 +143,3 @@ För att ändra diagrammets färger kan du använda `IChartSeriesFormat` och `IS
 ### Kan jag lägga till etiketter till datapunkterna?
 
 Ja, du kan lägga till etiketter till datapunkter med hjälp av `IDataPoint.getLabel()` metod och anpassa dem efter behov.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

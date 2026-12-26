@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come impostare gli effetti di transizione delle diapositive utilizzando Aspose.Slides con Python
 
 ## Introduzione
@@ -148,11 +143,3 @@ R: Assicurati che il tuo ambiente sia configurato correttamente e fai riferiment
 - **Prova gratuita**: [Ottieni una prova gratuita](https://releases.aspose.com/slides/python-net/)
 - **Licenza temporanea**: [Richiedi qui](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thay đổi bố cục SmartArt trong PowerPoint bằng Python và Aspose.Slides
 
 ## Giới thiệu
@@ -155,11 +150,3 @@ A: Khám phá chính thức [Tài liệu Aspose](https://reference.aspose.com/sl
 - **Dùng thử miễn phí**: [Dùng thử Aspose.Slides miễn phí](https://releases.aspose.com/slides/python-net/)
 - **Giấy phép tạm thời**: [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn cộng đồng Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

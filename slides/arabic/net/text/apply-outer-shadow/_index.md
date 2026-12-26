@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء نص باستخدام تأثيرات الظل الداخلي في PowerPoint
 
 يوفر Aspose.Slides for .NET إمكانيات فعّالة لإنشاء وتعديل عروض PowerPoint التقديمية برمجيًا. يوضح هذا المثال كيفية إنشاء نص بتأثيرات الظل الداخلي لتحقيق تصميم احترافي يشبه WordArt في شرائحك. تُضفي تأثيرات الظل الداخلي عمقًا وبُعدًا على النص، مما يجعله بارزًا ويُحسّن المظهر المرئي لعروضك التقديمية.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/apply-outer-shadow" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## تعليمات التثبيت
 
 1. تثبيت Aspose.Slides عبر مدير الحزم NuGet:
@@ -44,11 +33,3 @@
 3. راجع وثائق واجهة برمجة التطبيقات:
    - [توثيق Aspose.Slides لـ .NET](https://docs.aspose.com/slides/net/)
    - [مرجع Aspose.Slides لـ .NET API](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

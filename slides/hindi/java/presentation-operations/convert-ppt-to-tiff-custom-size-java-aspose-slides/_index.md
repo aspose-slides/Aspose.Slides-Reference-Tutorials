@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides का उपयोग करके जावा में कस्टम आकार के साथ PowerPoint को TIFF में बदलें
 ## प्रस्तुति संचालन
 ### परिचय
@@ -136,11 +131,3 @@ Aspose.Slides के साथ काम करते समय, प्रदर
 ## संसाधन
 - [Aspose.Slides दस्तावेज़ीकरण](https://reference.aspose.com/slides/java/)
 - [Java के लिए Aspose.Slides डाउनलोड करें](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

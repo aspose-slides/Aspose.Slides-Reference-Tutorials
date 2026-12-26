@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytvořte PowerPoint s externími grafy v Excelu pomocí Aspose.Slides pro Python
 
 ## Jak integrovat grafy z Excelu do prezentací v PowerPointu pomocí Aspose.Slides pro Python
@@ -160,11 +155,3 @@ Jste připraveni jít o krok dál? Zkuste tyto techniky implementovat ve svém d
 - [Dokumentace k Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - [Stáhnout Aspose.Slides pro Python](https://releases.aspose.com/slides/python-net/)
 - [Zakoupit licenci](https://purchase.aspose.com/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Merender Komentar Slide di Aspose.Slides
 
 ## Perkenalan
@@ -94,11 +88,3 @@ A: Jelajahi dokumentasi [Di Sini](https://reference.aspose.com/slides/net/).
 A: Anda bisa mendapatkan lisensi sementara [Di Sini](https://purchase.aspose.com/temporary-license/).
 ### T: Di mana saya dapat mencari bantuan dan dukungan untuk Aspose.Slides?
 A: Kunjungi [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) untuk dukungan komunitas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generera miniatyrbilder med Aspose.Slides för .NET
-
 
 den digitala presentationens värld är det viktigt att skapa tilltalande och informativa miniatyrbilder för att fånga publikens uppmärksamhet. Aspose.Slides för .NET är ett kraftfullt bibliotek som låter dig generera miniatyrbilder från bilder i dina .NET-applikationer. I den här steg-för-steg-guiden visar vi dig hur du uppnår detta med Aspose.Slides för .NET.
 
@@ -114,12 +107,3 @@ Ja, du kan få en gratis provperiod av Aspose.Slides för .NET från [Aspose-utg
 
 ### Hur kan jag få support för Aspose.Slides för .NET om jag stöter på problem eller har frågor?
 Du kan söka hjälp och delta i diskussioner på Aspose community supportforum [här](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

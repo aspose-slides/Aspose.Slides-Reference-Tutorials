@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sorozatelemek animálása Java diákban
-
 
 ## Bevezetés a sorozatelemek animálásába Java diákban
 
@@ -134,11 +127,3 @@ Igen, a prezentáció mentése után megnyithatja azt a PowerPoint alkalmazásba
 ### Vannak fejlettebb animációs beállítások az Aspose.Slides for Java-ban?
 
 Igen, az Aspose.Slides Java-ban számos fejlett animációs lehetőséget kínál, beleértve a mozgáspályákat, az időzítést és az interaktív animációkat. Az Aspose.Slides által biztosított dokumentációt és példákat megtekintheti, hogy fejlett animációkat valósítson meg prezentációiban.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

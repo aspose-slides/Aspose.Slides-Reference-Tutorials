@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animeren van serie-elementen in Java-dia's
-
 
 ## Inleiding tot het animeren van serie-elementen in Java-dia's
 
@@ -134,11 +127,3 @@ Ja, nadat u de presentatie hebt opgeslagen, kunt u deze openen in PowerPoint om 
 ### Zijn er geavanceerdere animatieopties beschikbaar in Aspose.Slides voor Java?
 
 Ja, Aspose.Slides voor Java biedt een breed scala aan geavanceerde animatieopties, waaronder bewegingspaden, timing en interactieve animaties. U kunt de documentatie en voorbeelden van Aspose.Slides bekijken om geavanceerde animaties in uw presentaties te implementeren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

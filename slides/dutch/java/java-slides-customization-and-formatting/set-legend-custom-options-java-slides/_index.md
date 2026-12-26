@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Legenda-aangepaste opties instellen in Java-dia's
-
 
 ## Inleiding tot het instellen van aangepaste opties voor legenda's in Java-dia's
 
@@ -139,11 +132,3 @@ U kunt de grootte van de legenda aanpassen met behulp van de `setWidth` En `setH
 ## Kan ik andere legenda-attributen aanpassen?
 
 Ja, u kunt verschillende kenmerken van de legenda aanpassen, zoals lettertype, rand, achtergrondkleur en meer. Raadpleeg de documentatie van Aspose.Slides voor gedetailleerde informatie over het verder aanpassen van legenda's.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

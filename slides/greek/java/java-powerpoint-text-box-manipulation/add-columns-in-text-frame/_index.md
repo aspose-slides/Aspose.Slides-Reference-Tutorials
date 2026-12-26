@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη στηλών σε πλαίσιο κειμένου χρησιμοποιώντας το Aspose.Slides για Java
 
 ## Εισαγωγή
@@ -89,11 +83,3 @@ pres.save(outPptxFileName, SaveFormat.Pptx);
 Διατίθεται λεπτομερής τεκμηρίωση [εδώ](https://reference.aspose.com/slides/java/).
 ### Πώς μπορώ να λάβω τεχνική υποστήριξη για το Aspose.Slides για Java;
 Μπορείτε να ζητήσετε υποστήριξη από την κοινότητα [εδώ](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET Kullanarak PowerPoint'te Etkileşimli Harita Grafiği Nasıl Oluşturulur
 
 ## giriiş
@@ -158,11 +153,3 @@ Sunumlarınızı bir üst seviyeye taşımaya hazır mısınız? Bugün harita g
 - **Destek**: https://forum.aspose.com/c/slaytlar/11
 
 Aspose.Slides for .NET ile dinamik ve bilgilendirici harita grafikleri oluşturma yolculuğunuza bugün başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

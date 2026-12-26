@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come impostare lo sfondo della diapositiva master in PowerPoint utilizzando Aspose.Slides per .NET: una guida completa
 
 ## Introduzione
@@ -136,11 +131,3 @@ Ora hai imparato a impostare lo sfondo della diapositiva master utilizzando Aspo
 - [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Ora che hai acquisito queste conoscenze, vai avanti e applica queste tecniche al tuo prossimo progetto di presentazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

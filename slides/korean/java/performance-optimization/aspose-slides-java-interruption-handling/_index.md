@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java를 사용한 인터럽트 토큰 처리 마스터하기
 
 ## 소개
@@ -168,11 +163,3 @@ Aspose.Slides for Java를 사용하여 인터럽트 토큰 처리를 구현하�
 - **구입:** [Aspose.Slides 구매](https://purchase.aspose.com/buy)
 - **무료 체험:** [Aspose.Slides 시작하기](https://releases.aspose.com/slides/java/)
 - **임시 면허:** [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

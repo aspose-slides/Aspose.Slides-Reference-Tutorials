@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में पासवर्ड जाँचने का उदाहरण
-
 
 ## जावा स्लाइड्स में पासवर्ड जाँचने के उदाहरण का परिचय
 
@@ -107,11 +100,3 @@ presentationInfo.removePassword("current_password");
 ### मैं Aspose.Slides for Java के लिए और अधिक दस्तावेज़ कहां पा सकता हूं?
 
 आप Aspose.Slides for Java के लिए व्यापक दस्तावेज़ Aspose वेबसाइट पर पा सकते हैं [यहाँ](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

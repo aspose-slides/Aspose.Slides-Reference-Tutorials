@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Szervezeti diagramok létrehozása az Aspose.Slides for .NET használatával: Átfogó útmutató
 A szervezeti ábra létrehozása nehézkes lehet, ha manuálisan végezzük, különösen nagy csapatok vagy összetett struktúrák esetén. **Aspose.Slides .NET-hez**, ezt a folyamatot hatékonyan és pontosan automatizálhatja. Ez az útmutató végigvezeti Önt egy alapvető szervezeti diagram létrehozásán az Aspose.Slides for .NET használatával.
 
@@ -135,11 +130,3 @@ Részletesebb információkért tekintse meg ezeket a forrásokat:
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/slides/11)
 
 Készen állsz kipróbálni? Kezdd a környezeted beállításával és az Aspose.Slides integrálásával a következő projektedbe a zökkenőmentes szervezeti diagramkészítéshez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara egenskaper i Java-presentationer
-
 
 ## Introduktion till att spara egenskaper i Java-presentationer
 
@@ -178,11 +171,3 @@ Detta hjälper till att förhindra minnesläckor i din applikation.
 ### Hur kan jag lära mig mer om Aspose.Slides för Java och dess funktioner?
 
 Du kan utforska dokumentationen för Aspose.Slides för Java på [här](https://docs.aspose.com/slides/java/) för detaljerad information, handledningar och exempel på hur man använder biblioteket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

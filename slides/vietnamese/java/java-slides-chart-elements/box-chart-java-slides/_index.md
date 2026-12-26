@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Biểu đồ hộp trong Java Slides
-
 
 ## Giới thiệu về Biểu đồ hộp trong Aspose.Slides cho Java
 
@@ -156,11 +149,3 @@ Có, bạn có thể thêm nhiều chuỗi dữ liệu vào Biểu đồ hộp b
 ### QuartileMethodType.Exclusive có nghĩa là gì?
 
 Các `QuartileMethodType.Exclusive` thiết lập chỉ định rằng các phép tính tứ phân vị phải được thực hiện bằng phương pháp loại trừ. Bạn có thể chọn các phương pháp tính tứ phân vị khác nhau tùy thuộc vào dữ liệu và yêu cầu của mình.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

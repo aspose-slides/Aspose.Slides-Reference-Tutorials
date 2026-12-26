@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat dan Menyimpan Persegi Panjang Sederhana di PowerPoint Menggunakan Aspose.Slides Python
 ## Perkenalan
 Pernahkah Anda perlu mengotomatiskan pembuatan bentuk dalam presentasi PowerPoint? Baik saat mempersiapkan tayangan slide untuk rapat bisnis atau tujuan pendidikan, menambahkan elemen desain yang konsisten seperti persegi panjang dapat meningkatkan daya tarik visual presentasi Anda secara signifikan. Tutorial ini akan memandu Anda membuat dan menyimpan bentuk persegi panjang sederhana pada slide pertama presentasi PowerPoint baru menggunakan Aspose.Slides for Python.
@@ -117,11 +112,3 @@ Pertimbangkan untuk mempelajari lebih dalam dokumentasi Aspose.Slides, di mana A
 - [Unduh Uji Coba Gratis](https://releases.aspose.com/slides/python-net/)
 - [Ajukan Permohonan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan Komunitas Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

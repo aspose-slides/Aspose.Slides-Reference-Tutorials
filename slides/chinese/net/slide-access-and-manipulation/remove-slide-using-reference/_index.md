@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 通过引用删除幻灯片
-
 
 作为一名经验丰富的 SEO 写手，我将为您提供一份全面的指南，教您如何使用 Aspose.Slides for .NET 从 PowerPoint 演示文稿中删除幻灯片。在本分步教程中，我们将把整个过程分解成易于操作的步骤，确保您轻松掌握。那就开始吧！
 
@@ -109,11 +102,3 @@ Aspose.Slides for .NET 是一个商业库，但提供免费试用。您可以从
 
 ### 我可以使用 Aspose.Slides for .NET 撤消幻灯片的删除吗？
 幻灯片一旦删除，将无法轻易恢复。建议在进行此类更改之前保留演示文稿的备份。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

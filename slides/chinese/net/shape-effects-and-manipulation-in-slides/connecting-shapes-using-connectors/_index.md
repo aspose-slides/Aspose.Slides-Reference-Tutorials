@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - 在.NET中无缝连接形状
 
 ## 介绍
@@ -85,11 +79,3 @@ Aspose.Slides for .NET 支持连接各种形状，包括基本形状、智能艺
 浏览 Aspose.Slides 文档，了解自定义连接器外观（例如线条样式和颜色）的方法。
 ### 是否有 Aspose.Slides 支持的社区论坛？
 是的，您可以在 [Aspose.Slides论坛](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

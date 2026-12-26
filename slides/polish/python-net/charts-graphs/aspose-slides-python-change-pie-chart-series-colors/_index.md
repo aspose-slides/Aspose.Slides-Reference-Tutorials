@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zmienić kolory serii wykresów kołowych w Pythonie za pomocą Aspose.Slides: przewodnik krok po kroku
 
 ## Wstęp
@@ -185,11 +180,3 @@ Zachęcamy Państwa do wypróbowania tych rozwiązań w swoich projektach!
 - **Bezpłatna wersja próbna:** [Aspose Slides Bezpłatna wersja próbna](https://releases.aspose.com/slides/python-net/)
 - **Licencja tymczasowa:** [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie:** [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

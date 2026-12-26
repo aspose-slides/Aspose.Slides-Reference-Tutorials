@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách sửa đổi thuộc tính bản trình bày PowerPoint bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -167,11 +162,3 @@ A: Đảm bảo đường dẫn tệp hợp lệ và tham khảo tài liệu ho�
 - **Diễn đàn hỗ trợ:** [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Hãy bắt đầu hành trình tự động hóa và nâng cao các bài thuyết trình PowerPoint với Aspose.Slides cho .NET ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

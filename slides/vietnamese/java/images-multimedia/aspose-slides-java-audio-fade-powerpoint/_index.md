@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ thời lượng âm thanh mờ dần trong PowerPoint bằng Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -178,11 +173,3 @@ A: Aspose.Slides cho phép bạn thiết lập các thuộc tính âm lượng t
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Bằng cách tận dụng Aspose.Slides for Java, bạn có thể tạo các bài thuyết trình năng động và hấp dẫn với các hiệu ứng chuyển tiếp âm thanh chuyên nghiệp. Khám phá sâu hơn các khả năng của thư viện để khai thác hết tiềm năng của nó.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

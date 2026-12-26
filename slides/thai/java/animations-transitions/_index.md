@@ -67,10 +67,6 @@ url: /th/java/animations-transitions/
 weight: 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างการเคลื่อนไหวข้อความแบบพิมพ์ดีดและตั้งค่าระดับการซูมใน Java
 
 หากคุณต้องการเพิ่มเอฟเฟกต์ข้อความสไตล์พิมพ์ดีดที่ดึงดูดสายตา **และ** ควบคุมการซูมของไฟล์ PowerPoint คุณมาถูกที่แล้วในบทแนะนำนี้ ในคู่มือนี้เราจะอธิบายว่า Aspose.Slides for Java ทำให้คุณสามารถทำให้ข้อความเคลื่อนไหวทีละตัวอักษร ปรับการซูมระดับสไลด์ และเชื่อมต่อการกระทำเหล่านั้นด้วยการเปลี่ยนสไลด์ที่ราบรื่น—ทั้งหมดโดยไม่ต้องเปิด PowerPoint ด้วยตนเอง
@@ -215,11 +211,3 @@ A: คุณสามารถเรนเดอร์สไลด์ที่�
 - [วิธีทำให้ข้อความเคลื่อนไหวทีละตัวอักษรใน Java ด้วย Aspose.Slides – คู่มือฉบับสมบูรณ์](/slides/java/animations-transitions/animate-text-by-letter-aspose-slides-java/)
 - [ตั้งค่าระดับการซูม Powerpoint Aspose Slides Java](/slides/java/animations-transitions/set-zoom-levels-powerpoint-aspose-slides-java/)
 - [การเคลื่อนไหวสไลด์ขั้นสูง Aspose Slides Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

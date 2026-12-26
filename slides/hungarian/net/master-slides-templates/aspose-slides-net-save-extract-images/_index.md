@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Prezentációkezelés elsajátítása az Aspose.Slides for .NET segítségével: Képek mentése és kinyerése PowerPoint fájlokból
 
 ## Bevezetés
@@ -168,11 +163,3 @@ Készen állsz, hogy újonnan megszerzett tudásodat a gyakorlatban is alkalmazd
 - **Támogatás**További segítségért forduljon hozzánk a következő címen: [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Indulj el az Aspose.Slides utazásodra még ma, és forradalmasítsd a prezentációk kezelését!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

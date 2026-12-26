@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la précision des étiquettes de données dans les graphiques PowerPoint avec Aspose.Slides .NET
 
 ## Introduction
@@ -162,11 +157,3 @@ Aspose propose des intégrations pour les solutions de stockage cloud que vous p
 - **Essai gratuit :** [Commencez avec un essai gratuit](https://releases.aspose.com/slides/net/)
 - **Licence temporaire :** [Postulez pour un](https://purchase.aspose.com/temporary-license/)
 - **Soutien:** Pour toute question, visitez le [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

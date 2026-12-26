@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides elsajátítása Java-ban: Diamanipuláció megvalósítása
 
 ## Bevezetés
@@ -33,7 +28,6 @@ Mielőtt belemerülnénk a kódba, nézzük meg, mire van szükséged az Aspose.
 ### Szükséges könyvtárak és verziók
 - **Aspose.Slides Java-hoz**Győződjön meg róla, hogy a JDK16-tal kompatibilis 25.4-es vagy újabb verzióval rendelkezik.
   
-
 ### Környezeti beállítási követelmények
 - Telepíteni kell egy Java fejlesztői készletet (JDK) a gépedre (lehetőleg JDK16-ot, hogy megfeleljen a könyvtár követelményeinek).
 - Egy integrált fejlesztői környezet (IDE), mint például az IntelliJ IDEA vagy az Eclipse, előnyös lehet.
@@ -193,12 +187,3 @@ Ebben az oktatóanyagban az Aspose.Slides Java-alapú beállításának alapjait
 - [Letöltés](https://releases.aspose.com/slides/java/)
 - [Licenc vásárlása](https://purchase.aspose.com/buy)
 - [Ingyenes próbaverzió](https://start.aspose.com/slides/java)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

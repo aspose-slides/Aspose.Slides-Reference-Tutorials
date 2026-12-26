@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtrisez l'alignement du texte dans les tableaux PowerPoint avec Aspose.Slides pour .NET
 
 ## Introduction
@@ -178,11 +173,3 @@ Prêt à mettre en œuvre cette fonctionnalité dans vos projets ? Explorez les
 - **Forum d'assistance**: [Aide communautaire Aspose](https://forum.aspose.com/c/slides/11)
 
 En suivant ce guide, vous maîtriserez parfaitement l'alignement du texte dans les tableaux PowerPoint avec Aspose.Slides pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

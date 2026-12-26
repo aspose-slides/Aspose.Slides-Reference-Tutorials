@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hình thu nhỏ hình dạng giới hạn
 
 ## Giới thiệu
@@ -65,11 +59,3 @@ Có, bạn có thể điều chỉnh các thuộc tính của hình ảnh thu nh
 Có, Aspose.Slides for Java cung cấp chức năng mở rộng để làm việc với các bài thuyết trình PowerPoint, bao gồm thao tác trên slide, trích xuất văn bản và tạo biểu đồ.
 ### Có phiên bản dùng thử nào cho Aspose.Slides dành cho Java không?
 Có, bạn có thể tải xuống phiên bản dùng thử miễn phí từ [đây](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

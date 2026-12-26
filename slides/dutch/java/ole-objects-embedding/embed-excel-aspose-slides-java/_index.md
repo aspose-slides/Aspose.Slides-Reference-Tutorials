@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Excel-bestanden in PowerPoint-dia's insluiten met Aspose.Slides voor Java
 
 In de huidige datagedreven wereld is het essentieel om spreadsheets effectief in presentaties te integreren. Deze handleiding laat zien hoe u Microsoft Excel-bestanden kunt insluiten als OLE-objecten (Object Linking and Embedding) met behulp van de krachtige Aspose.Slides voor Java-bibliotheek.
@@ -191,11 +186,3 @@ Door deze handleiding te volgen, hebt u geleerd hoe u Excel-bestanden effectief 
 - **Gratis proefperiode**: Begin met een gratis proefperiode om Aspose.Slides te testen
 - **Tijdelijke licentie**: Hier kunt u een tijdelijke licentie verkrijgen: [Tijdelijke licentie verkrijgen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: Sluit je aan bij de community voor hulp op [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

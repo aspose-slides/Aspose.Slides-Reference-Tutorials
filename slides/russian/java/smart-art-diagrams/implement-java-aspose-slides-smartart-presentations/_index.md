@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Внедрите Aspose.Slides для Java: улучшите презентации с помощью графики SmartArt
 
 ## Введение
@@ -223,11 +218,3 @@ A3: Да, он хорошо интегрируется с настольными
 
 **В4: Существуют ли альтернативы Aspose.Slides для создания SmartArt на Java?**
 A4: Хотя Aspose.Slides настоятельно рекомендуется из-за его обширных функций и простоты использования, рассмотрите возможность изучения других библиотек, если возникнут особые потребности.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

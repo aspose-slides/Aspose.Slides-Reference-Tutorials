@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como remover slides usando Aspose.Slides para Python: um guia completo
 
 Bem-vindo ao nosso guia detalhado sobre **usando Aspose.Slides para Python** para remover slides de uma apresentação programaticamente por referência. Seja para automatizar o gerenciamento de slides do PowerPoint ou integrar com outros sistemas, esse recurso é indispensável.
@@ -152,11 +147,3 @@ Neste tutorial, você aprendeu a remover um slide de uma apresentação do Power
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
 
 Esperamos que este guia tenha sido útil para você dominar a remoção de slides com o Aspose.Slides para Python. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

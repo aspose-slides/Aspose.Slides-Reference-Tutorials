@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktuelle Position der Diagrammdatenbeschriftung in Java-Folien abrufen
-
 
 ## Einführung zum Abrufen der tatsächlichen Position der Diagrammdatenbeschriftung in Java-Folien
 
@@ -165,11 +158,3 @@ Sie können die erstellte Präsentation speichern, indem Sie `save` Methode. Geb
 ```java
 pres.save(dataDir + "GetActualPositionOFChartDatalabel.pptx", SaveFormat.Pptx);
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

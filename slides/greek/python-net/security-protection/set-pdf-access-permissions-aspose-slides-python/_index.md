@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ορίσετε δικαιώματα πρόσβασης σε PDF χρησιμοποιώντας το Aspose.Slides σε Python
 
 Στη σημερινή ψηφιακή εποχή, η ασφάλεια των εγγράφων σας είναι πιο σημαντική από ποτέ. Είτε είστε επαγγελματίας είτε ελεύθερος επαγγελματίας, η διασφάλιση ότι οι ευαίσθητες πληροφορίες παραμένουν εμπιστευτικές, επιτρέποντας παράλληλα την απαραίτητη πρόσβαση, μπορεί να είναι δύσκολη. Αυτός ο ολοκληρωμένος οδηγός θα σας καθοδηγήσει στον ορισμό δικαιωμάτων πρόσβασης για ένα έγγραφο PDF που δημιουργήθηκε από μια παρουσίαση PowerPoint χρησιμοποιώντας το Aspose.Slides σε Python.
@@ -167,11 +162,3 @@ with slides.Presentation() as presentation:
 - **Λήψη**: Αποκτήστε πρόσβαση στην τελευταία έκδοση στη διεύθυνση [Aspose Κυκλοφορίες](https://releases.aspose.com/slides/python-net/).
 - **Αγορά και Άδεια Χρήσης**Εξερευνήστε τις επιλογές αγοράς ή ζητήστε μια προσωρινή άδεια χρήσης στη διεύθυνση [Αγορά Aspose](https://purchase.aspose.com/buy) και [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/), αντίστοιχα.
 - **Υποστήριξη**Για επιπλέον βοήθεια, συμβουλευτείτε το φόρουμ υποστήριξης του Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

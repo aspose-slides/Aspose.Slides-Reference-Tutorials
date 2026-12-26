@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aangepaste lettertypen in HTML insluiten met Aspose.Slides voor .NET
 
 ## Invoering
@@ -119,11 +114,3 @@ A5: Aspose.Slides integreert momenteel lettertypen voor de gehele presentatie. A
 - **Gratis proefperiode**: Begin met een gratis proefperiode die beschikbaar is op de [Aspose Releases Pagina](https://releases.aspose.com/slides/net/).
 - **Tijdelijke licentie**Verkrijg een tijdelijke licentie voor uitgebreide evaluatie op [Aspose-licenties](https://purchase.aspose.com/temporary-license/).
 - **Steun**: Neem deel aan discussies en zoek hulp in de [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

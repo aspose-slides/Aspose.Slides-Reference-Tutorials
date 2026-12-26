@@ -36,11 +36,6 @@ url: /pl/java/charts-graphs/aspose-slides-java-chart-manipulation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java tworzenie wykresu PowerPoint przy użyciu Aspose.Slides
 
 ## Wprowadzenie
@@ -229,11 +224,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 - [Jak stworzyć wykres słupkowy grupowany w Javie z Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-clustered-column-charts/)
 - [Jak dodać i skonfigurować wykresy w prezentacjach przy użyciu Aspose.Slides dla Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Tworzenie animowanego PowerPoint w Javie – Animowanie wykresów PowerPoint przy użyciu Aspose.Slides](/slides/java/animations-transitions/animate-powerpoint-charts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

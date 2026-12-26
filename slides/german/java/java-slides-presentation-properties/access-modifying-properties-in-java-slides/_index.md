@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zugriff auf Eigenschaften zum Ändern in Java-Folien
-
 
 ## Einführung in den Zugriff auf Eigenschaften zum Ändern in Java-Folien
 
@@ -125,11 +118,3 @@ Sie können Fehler mithilfe der Ausnahmebehandlungsmechanismen von Java behandel
 ### Wo finde ich weitere Dokumentation und Beispiele?
 
 Eine umfassende Dokumentation und Codebeispiele für Aspose.Slides für Java finden Sie unter [Hier](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

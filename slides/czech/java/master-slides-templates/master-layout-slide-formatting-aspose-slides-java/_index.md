@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí formátování rozvržení snímků v Aspose.Slides v Javě
 
 ## Zavedení
@@ -144,11 +139,3 @@ A5: Návštěva [Dokumentace k Aspose.Slides](https://reference.aspose.com/slide
 - **Podpora**: [Fórum komunity](https://forum.aspose.com/c/slides/11)
 
 Prozkoumejte tyto zdroje, abyste si dále vylepšili své dovednosti v Aspose.Slides a vytěžili maximum z jeho výkonných funkcí!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment gérer les polices dans PowerPoint avec Aspose.Slides pour .NET
 ## Guide de formatage et de styles
 
@@ -157,11 +152,3 @@ Prêt à passer à l'étape suivante ? Implémentez ces techniques dans vos pro
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
 
 Maintenant que vous disposez de tous les outils et connaissances, commencez à implémenter Aspose.Slides dans vos applications .NET pour rationaliser la gestion des polices dans les présentations PowerPoint !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

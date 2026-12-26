@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Повторите слайд в конце отдельной презентации
-
 
 ## Введение в Aspose.Slides для .NET
 
@@ -111,11 +104,3 @@ Aspose.Slides для .NET — это библиотека, которая поз
 ### Aspose.Slides for .NET работает только со слайдами?
 
 Нет, Aspose.Slides for .NET предоставляет обширные возможности за пределами слайдов. Вы можете работать с фигурами, диаграммами, анимациями и даже извлекать текст и изображения из презентаций.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

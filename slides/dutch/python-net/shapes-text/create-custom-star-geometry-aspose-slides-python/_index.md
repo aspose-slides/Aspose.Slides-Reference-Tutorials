@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maak aangepaste stergeometrie in Python met Aspose.Slides voor presentaties
 
 ## Invoering
@@ -203,11 +198,3 @@ Om de mogelijkheden van Aspose.Slides verder te verkennen, kunt u zich verdiepen
 - **Ondersteuningsforum:** [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Klaar om aangepaste geometrieën in je presentaties te creëren? Begin vandaag nog met Aspose.Slides voor Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

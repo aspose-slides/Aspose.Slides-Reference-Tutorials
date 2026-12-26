@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java'da Ana Sunum Oluşturma: Slayt Ekleme ve Özelleştirme için Aspose.Slides Eğitimi
 
 Profesyonel sunumlar oluşturmak zor olabilir, ancak Aspose.Slides for Java gibi doğru araçlarla sorunsuz hale gelir. Bu kılavuz slayt eklemeyi, arka planları özelleştirmeyi, metin kutuları eklemeyi, yakınlaştırma çerçeveleri uygulamayı ve çalışmanızı verimli bir şekilde kaydetmeyi kapsar.
@@ -235,11 +230,3 @@ Java için Aspose.Slides çok yönlüdür ve çeşitli senaryolarda kullanılabi
 
 ## Çözüm
 Bu kılavuzu izleyerek, sunum oluşturmayı kolaylaştırmak için Aspose.Slides for Java'yı etkili bir şekilde kullanabilirsiniz. Slayt eklemek, düzenleri özelleştirmek veya daha büyük sistemlere entegre etmek olsun, bu teknikler üretkenliği artırır ve profesyonel sonuçlar sağlar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

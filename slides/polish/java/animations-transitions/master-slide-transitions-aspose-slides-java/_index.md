@@ -53,11 +53,6 @@ url: /pl/java/animations-transitions/master-slide-transitions-aspose-slides-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mistrzowskie przejścia slajdów w Javie przy użyciu Aspose.Slides
 
 **Kategoria**: Animacje i przejścia  
@@ -184,12 +179,3 @@ Teraz wiesz **jak ustawić przejścia** w PowerPoint przy użyciu Aspose.Slides 
 - [Utwórz dynamiczny PowerPoint w Javie – Przewodnik po typach animacji Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [aspose slides maven - Mistrzowskie zaawansowane animacje slajdów w Javie](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [Utwórz prezentację programowo w Javie – Automatyzuj przejścia PowerPoint przy użyciu Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

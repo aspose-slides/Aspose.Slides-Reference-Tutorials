@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 以编程方式在幻灯片上添加文本框
 
 ## 介绍
@@ -75,11 +69,3 @@ pres.save(dataDir + "TextBox_out.pptx", SaveFormat.Pptx);
 您可以获得 [临时执照](https://purchase.aspose.com/temporary-license/) 来自 Aspose。
 ### Aspose.Slides 是否支持将演示文稿转换为其他格式？
 是的，它支持各种格式，包括 PDF 和图像。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

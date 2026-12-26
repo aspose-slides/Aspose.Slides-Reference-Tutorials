@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hình dạng mục tiêu cho hoạt hình trong PowerPoint
 
 ## Giới thiệu
@@ -70,11 +64,3 @@ Bạn có thể tìm kiếm sự hỗ trợ và trợ giúp từ diễn đàn c�
 Bạn có thể có được giấy phép tạm thời từ [đây](https://purchase.aspose.com/temporary-license/).
 ### Tôi có thể mua Aspose.Slides cho Java ở đâu?
 Bạn có thể mua Aspose.Slides cho Java từ trang web [đây](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

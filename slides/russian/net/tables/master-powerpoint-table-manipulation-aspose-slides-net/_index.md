@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Автоматизируйте работу с таблицами PowerPoint с помощью Aspose.Slides для .NET
 ## Введение
 Обновление таблиц в презентациях PowerPoint вручную может оказаться сложной задачей, особенно при работе с большими наборами данных. **Aspose.Slides для .NET** предлагает мощное решение для автоматизации этих задач, экономя время и сокращая количество ошибок.
@@ -139,11 +134,3 @@ presentation.Save("YOUR_OUTPUT_DIRECTORY" + "/UpdateTable_out.pptx", SaveFormat.
 - [Бесплатная пробная версия](https://releases.aspose.com/slides/net/)
 - [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

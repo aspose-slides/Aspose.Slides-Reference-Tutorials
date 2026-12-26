@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usuń nieużywany układ główny w slajdach Java
-
 
 ## Wprowadzenie do usuwania nieużywanego wzorca układu w slajdach Java
 
@@ -131,11 +124,3 @@ Nie, usunięcie nieużywanych wzorców układu nie wpłynie na formatowanie slaj
 ### Gdzie mogę uzyskać dostęp do kodu źródłowego wykorzystanego w tym artykule?
 
 Kod źródłowy użyty w tym artykule można znaleźć w fragmentach kodu podanych w każdym kroku. Po prostu skopiuj i wklej kod do swojego projektu Java, aby wdrożyć usuwanie nieużywanych wzorców układu w swoich prezentacjach.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

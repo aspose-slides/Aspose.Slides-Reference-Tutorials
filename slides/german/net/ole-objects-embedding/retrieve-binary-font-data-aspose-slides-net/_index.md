@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So extrahieren Sie binäre Schriftdaten aus PowerPoint mit Aspose.Slides für .NET
 ## Einführung
 Mussten Sie schon einmal Schriftdaten direkt aus Ihren PowerPoint-Präsentationen extrahieren? Ob für die Erstellung individueller Designs oder die Sicherstellung der Konsistenz zwischen Dokumenten – das Abrufen binärer Schriftdaten kann von unschätzbarem Wert sein. Dieses Tutorial nutzt die Leistungsfähigkeit von **Aspose.Slides für .NET** um diese Aufgabe mit Leichtigkeit zu bewältigen.
@@ -115,11 +110,3 @@ Im nächsten Schritt könnten Sie weitere Funktionen von Aspose.Slides erkunden,
 - **Unterstützung**: [Aspose.Slides Forum](https://forum.aspose.com/c/slides/11)
 
 Nutzen Sie das volle Potenzial Ihrer Präsentationen mit Aspose.Slides für .NET. Implementieren Sie diese Techniken noch heute und erschließen Sie neue Möglichkeiten für Ihre Anwendungen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint에서 효율적인 슬라이드 번호 매기기
 
 오늘날처럼 빠르게 변화하는 업무 환경에서 프레젠테이션은 필수적인 커뮤니케이션 도구입니다. 슬라이드 번호를 효과적으로 관리하면 프레젠테이션의 명확성과 순서를 크게 향상시킬 수 있습니다. 이 튜토리얼에서는 Aspose.Slides for Python을 사용하여 슬라이드 번호를 설정하고 렌더링하는 방법을 배우며, 이를 통해 PowerPoint 프레젠테이션이 의도한 순서대로 유지되도록 합니다.
@@ -160,11 +155,3 @@ print(f"Presentation saved with new slide numbering at {output_path}")
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 Python용 Aspose.Slides를 사용하여 여행을 시작하고 프레젠테이션 처리 방식을 혁신해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

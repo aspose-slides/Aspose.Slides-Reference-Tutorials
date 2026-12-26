@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Einrichten einer Präsentations-Diashow in Java Slides
-
 
 ## Einführung in die Einrichtung einer Präsentations-Diashow in Java Slides
 
@@ -154,11 +147,3 @@ Um die konfigurierte Präsentation in einer Datei zu speichern, verwenden Sie da
 ### Wie kann ich die Diashow-Einstellungen weiter anpassen?
 
 Sie können zusätzliche Diashow-Einstellungen von Aspose.Slides für Java nutzen, um die Diashow an Ihre Bedürfnisse anzupassen. Weitere Informationen finden Sie in der Dokumentation unter [Hier](https://reference.aspose.com/slides/java/) für detaillierte Informationen zu verfügbaren Optionen und Konfigurationen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

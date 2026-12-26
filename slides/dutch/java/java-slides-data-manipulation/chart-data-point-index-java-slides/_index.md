@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafiekgegevenspuntindex in Java-dia's
-
 
 ## Inleiding tot grafiekgegevenspuntindex in Java-dia's
 
@@ -106,11 +99,3 @@ Met Aspose.Slides voor Java kunt u een PowerPoint-presentatie met grafieken expo
 ### Waar kan ik meer voorbeelden en documentatie vinden voor Aspose.Slides voor Java?
 
 Uitgebreide voorbeelden en documentatie voor Aspose.Slides voor Java vindt u op de Aspose-documentatiewebsite [hier](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

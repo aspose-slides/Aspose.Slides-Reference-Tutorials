@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Existující graf v Javě Slides
-
 
 ## Úvod do existujících grafů v Javě pomocí Aspose.Slides pro Javu
 
@@ -192,11 +185,3 @@ Chcete-li upravit názvy sérií, použijte `fact.getCell(worksheetIndex, column
 ### Existuje způsob, jak odstranit sérii z grafu?
 
 Ano, sérii můžete z grafu odstranit pomocí `chart.getChartData().getSeries().removeAt(index)` metoda, kde `index` je index série, kterou chcete odstranit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

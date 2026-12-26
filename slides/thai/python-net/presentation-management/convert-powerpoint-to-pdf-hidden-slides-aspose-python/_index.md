@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # แปลงงานนำเสนอ PowerPoint เป็น PDF รวมถึงสไลด์ที่ซ่อนอยู่โดยใช้ Aspose.Slides สำหรับ Python
 
 ## การแนะนำ
@@ -128,11 +123,3 @@ presentation.save(f"{target_directory}/convert_to_pdf_hidden_slides_out.pdf", \
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
 
 การใช้ประโยชน์จาก Aspose.Slides สำหรับ Python ช่วยให้คุณสามารถจัดการงานการประมวลผลการนำเสนอที่ซับซ้อนได้อย่างง่ายดาย ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafiekkleuring met Aspose.Slides voor .NET
-
 
 In deze stapsgewijze handleiding leiden we je door het proces van het toevoegen van kleur aan datapunten in een grafiek met Aspose.Slides voor .NET. Aspose.Slides is een krachtige bibliotheek voor het werken met PowerPoint-presentaties in .NET-toepassingen. Door kleur toe te voegen aan datapunten in een grafiek, worden je presentaties visueel aantrekkelijker en begrijpelijker.
 
@@ -39,7 +32,6 @@ Voordat u met Aspose.Slides voor .NET kunt werken, moet u de benodigde naamruimt
 using Aspose.Slides.Export;
 using Aspose.Slides;
 ```
-
 
 In dit voorbeeld voegen we kleur toe aan gegevenspunten in een grafiek met behulp van het grafiektype Sunburst.
 
@@ -123,11 +115,3 @@ Het toevoegen van kleur aan datapunten in een grafiek is een krachtige manier om
 
 ### Hoe krijg ik ondersteuning voor Aspose.Slides voor .NET?
    Voor ondersteuning en discussies kunt u terecht op de [Aspose.Slides forum](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

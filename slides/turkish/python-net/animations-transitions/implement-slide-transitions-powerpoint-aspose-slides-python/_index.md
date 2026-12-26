@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python ile PowerPoint'te Slayt Geçişlerinde Ustalaşma
 
 ## giriiş
@@ -140,11 +135,3 @@ Python için Aspose.Slides'ı kullanarak dinamik slayt geçişlerini nasıl uygu
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Sunumlarınızı Aspose.Slides for Python ile geliştirin ve sunum becerilerinizi bugün bir üst seviyeye taşıyın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides를 사용하여 프레젠테이션 내 슬라이드 위치 조정
-
 
 프레젠테이션 슬라이드를 재구성하고 싶고 Aspose.Slides for .NET을 사용하여 슬라이드 위치를 조정하는 방법을 찾고 계신가요? 이 단계별 가이드는 각 단계를 명확하게 이해할 수 있도록 과정을 안내합니다. 튜토리얼을 시작하기 전에, 시작하기 위해 필요한 사전 요구 사항과 가져오기 네임스페이스를 살펴보겠습니다.
 
@@ -119,11 +112,3 @@ Aspose.Slides for .NET은 개발자가 .NET 애플리케이션에서 PowerPoint 
 ### 5. Aspose.Slides for .NET을 구매하기 전에 먼저 사용해 볼 수 있나요?
 
 예, Aspose.Slides for .NET의 무료 평가판 버전을 탐색할 수 있습니다. [.NET용 Aspose.Slides 무료 평가판](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

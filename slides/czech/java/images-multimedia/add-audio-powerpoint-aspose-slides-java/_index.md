@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Přidání zvuku do PowerPointu pomocí Aspose.Slides pro Javu
 
 ## Zavedení
@@ -158,11 +153,3 @@ Optimalizujte své prostředí Java z hlediska výkonu, zejména pokud jde o alo
 - **Dočasná licence:** [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 
 Nyní jste připraveni dodat svým prezentacím sluchový rozměr. Přejeme vám šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

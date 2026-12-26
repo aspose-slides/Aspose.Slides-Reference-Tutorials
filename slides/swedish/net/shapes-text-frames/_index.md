@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-handledningar om former och textmanipulation för Aspose.Slides .NET
 
 Våra handledningar för form- och textmanipulation ger detaljerad vägledning för att skapa och modifiera presentationselement med .NET. Följ dessa praktiska guider för att lära dig hur du lägger till olika former, skapar och formaterar textramar, tillämpar texteffekter och implementerar dynamiskt textinnehåll. Dessa handledningar innehåller kompletta C#-kodexempel för vanliga form- och textoperationer, vilket hjälper dig att bygga applikationer som exakt kan styra PowerPoint-innehåll med professionell typografi och designelement.
@@ -290,11 +285,3 @@ Lär dig hur du effektivt delar upp text i kolumner i PowerPoint-presentationer 
 - [Ladda ner Aspose.Slides för nätet](https://releases.aspose.com/slides/net/)
 - [Gratis support](https://forum.aspose.com/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

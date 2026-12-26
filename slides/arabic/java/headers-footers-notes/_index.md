@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس تعليمية حول الرؤوس والتذييلات والملاحظات في PowerPoint لـ Aspose.Slides Java
 
 أتقن بيانات العرض التقديمي باستخدام دروسنا التعليمية المفصلة على Aspose.Slides للرؤوس والتذييلات والملاحظات بلغة جافا. توضح هذه الأدلة العملية كيفية إنشاء عروض تقديمية احترافية من خلال تهيئة الرؤوس والتذييلات، وإدارة أرقام الشرائح، وتنفيذ ملاحظات شاملة للمتحدث برمجيًا. يتضمن كل درس أمثلة عملية لأكواد جافا توضح كيفية تنفيذ محتوى إضافي متسق عبر شرائح متعددة، مما يضمن تضمين عروضك التقديمية جميع المعلومات السياقية اللازمة لكل من الجمهور والمقدمين.
@@ -47,11 +42,3 @@
 - [تنزيل Aspose.Slides لـ Java](https://releases.aspose.com/slides/java/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

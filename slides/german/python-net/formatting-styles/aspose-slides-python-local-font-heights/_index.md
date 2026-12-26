@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Festlegen lokaler Schrifthöhen in Präsentationen mit Aspose.Slides für Python
 
 In der heutigen präsentationsorientierten Welt ist die Anpassung von Folien unerlässlich. Ob Sie Investoren pitchen oder auf Konferenzen präsentieren – wie Sie präsentieren, kann genauso entscheidend sein wie das, was Sie präsentieren. Hier **Aspose.Slides für Python** Mit Aspose.Slides erstellen Sie mühelos visuell beeindruckende Präsentationen. Dieses Tutorial führt Sie durch die Einstellung lokaler Schrifthöhen in Textrahmen – eine Funktion, die dafür sorgt, dass Ihre Kernbotschaften hervorstechen.
@@ -139,11 +134,3 @@ A5: Verwenden Sie Schleifen, um Foliensammlungen zu durchlaufen und den Code zur
 - **Kaufen**: Um eine Lizenz zu kaufen, gehen Sie zu [Aspose-Kaufseite](https://purchase.aspose.com/buy).
 - **Kostenlose Testversion**: Starten Sie mit einer kostenlosen Testversion unter [Kostenlose Aspose-Testversionen](https://releases.aspose.com/slides/python-net/).
 - **Unterstützung**: Bei Fragen oder für Support besuchen Sie die [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod do PDF se skrytými snímky v aplikaci Java Slides
-
 
 ## Úvod do převodu prezentací v PowerPointu do PDF se skrytými snímky pomocí Aspose.Slides pro Javu
 
@@ -123,11 +116,3 @@ slide.setHidden(false);
 ### Jak si stáhnu Aspose.Slides pro Javu?
 
 Aspose.Slides pro Javu si můžete stáhnout z webových stránek Aspose. Navštivte [Stránka ke stažení Aspose.Slides pro Javu](https://releases.aspose.com/slides/java/) abyste získali nejnovější verzi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

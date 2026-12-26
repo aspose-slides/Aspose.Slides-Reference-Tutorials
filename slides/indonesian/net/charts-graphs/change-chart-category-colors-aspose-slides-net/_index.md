@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengubah Warna Kategori Bagan di PowerPoint Menggunakan Aspose.Slides .NET
 
 ## Perkenalan
@@ -166,11 +161,3 @@ Sekarang, Anda seharusnya sudah merasa nyaman mengubah warna kategori bagan dala
 - [Akses Uji Coba Gratis](https://releases.aspose.com/slides/net/)
 - [Informasi Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

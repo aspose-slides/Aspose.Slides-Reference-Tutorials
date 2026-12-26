@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen und formatieren Sie eine rechteckige Form in PowerPoint mit Aspose.Slides für .NET
 ## Einführung
 Visuell ansprechende Präsentationen können die Wirkung Ihrer Botschaft deutlich steigern, egal ob Sie einen Geschäftsvorschlag machen oder komplexe Daten präsentieren. Eine Möglichkeit, Ihre Folien hervorzuheben, ist die Verwendung individueller Formen mit präziser Formatierung – beispielsweise Rechtecke, die durch ihre Farbe und Rahmengestaltung ins Auge fallen.
@@ -131,11 +126,3 @@ Experimentieren Sie mit verschiedenen Farben und Rahmenstilen, um zu sehen, wie 
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Begeben Sie sich noch heute auf die Reise zur Automatisierung der PowerPoint-Erstellung und -Formatierung mit Aspose.Slides für .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان تنسيقات النصوص والأجزاء في PowerPoint باستخدام Aspose.Slides لـ .NET
 ## الأشكال وإطارات النصوص
 **الرابط الحالي:** إتقان تنسيقات أجزاء النص على Aspose Slides Net
@@ -146,11 +141,3 @@ Aspose.Slides for .NET عبارة عن مكتبة قوية تمكن المطور
 - **منتدى الدعم:** [دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 ابدأ رحلتك مع Aspose.Slides لـ .NET وتمتع بالتحكم الكامل في عروض PowerPoint برمجيًا!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

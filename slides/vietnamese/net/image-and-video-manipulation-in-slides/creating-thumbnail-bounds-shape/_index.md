@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hình thu nhỏ có giới hạn cho hình dạng trong Aspose.Slides
 
 ## Giới thiệu
@@ -68,11 +62,3 @@ Có, bạn có thể truy cập dùng thử miễn phí [đây](https://releases
 Ghé thăm [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11) để kết nối với cộng đồng và tìm kiếm sự hỗ trợ từ các nhà phát triển giàu kinh nghiệm.
 ### Tôi có thể xin giấy phép tạm thời cho Aspose.Slides không?
 Có, bạn có thể xin giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/) cho nhu cầu dự án ngắn hạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

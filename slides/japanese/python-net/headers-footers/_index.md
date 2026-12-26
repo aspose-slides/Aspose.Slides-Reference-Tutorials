@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python 向け PowerPoint ヘッダーとフッターのチュートリアル
 
 ヘッダーとフッターのチュートリアルでは、PythonでAspose.Slidesを使用して、スライド全体で一貫したブランドと情報を実装する方法を説明します。これらの包括的なガイドでは、会社ロゴ、ページ番号、日付/時刻情報、カスタムメタデータをプログラムでプレゼンテーションに追加する方法を説明します。各チュートリアルでは、一般的なヘッダーとフッターのシナリオに対応したPythonコード例が提供されており、すべてのスライドで一貫した情報を表示し、プロフェッショナルなブランド化されたプレゼンテーションを作成するアプリケーションの構築に役立ちます。
@@ -38,11 +33,3 @@ Aspose.Slides for Python を使用して、PowerPoint プレゼンテーショ�
 - [Python-net 用 Aspose.Slides をダウンロード](https://releases.aspose.com/slides/python-net/)
 - [無料サポート](https://forum.aspose.com/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

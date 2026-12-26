@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här aktiverar du mediekontroller i PowerPoint-presentationer med hjälp av Python och Aspose.Slides
 
 ## Introduktion
@@ -153,11 +148,3 @@ Nästa steg? Försök att integrera den här funktionen med andra system eller u
 - **Gratis provperiod**: [Kom igång med gratis provperiod](https://releases.aspose.com/slides/python-net/)
 - **Tillfällig licens**: [Begär tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

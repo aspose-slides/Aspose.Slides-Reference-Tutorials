@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak tworzyć i formatować kształty w Javie za pomocą Aspose.Slides
 
 **Opanuj automatyzację prezentacji dzięki Aspose.Slides dla Java: wydajne tworzenie katalogów, tworzenie prezentacji i dodawanie profesjonalnie sformatowanych kształtów elipsy**
@@ -213,11 +208,3 @@ Dzięki temu samouczkowi nauczyłeś się, jak skonfigurować Aspose.Slides dla 
 - „Aspose.Slides dla Java”
 - „Tworzenie katalogów w Javie”
 - „Formatowanie kształtów za pomocą Aspose.Slides”
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

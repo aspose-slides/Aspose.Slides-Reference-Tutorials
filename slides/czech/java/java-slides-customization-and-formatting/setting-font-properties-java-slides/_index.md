@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení vlastností písma v Java Slides
-
 
 ## Úvod do nastavení vlastností písma v Javě Slides
 
@@ -145,11 +138,3 @@ for (ISlide slide : pres.getSlides()) {
     // Zde můžete zobrazit a upravit vlastnosti písma textových prvků
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

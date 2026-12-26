@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ các hình dạng hình học trong Java với Aspose.Slides
 ## Giới thiệu
 Việc tạo và thao tác các bài thuyết trình PowerPoint theo chương trình có thể là một tài sản mạnh mẽ, đặc biệt là khi tự động tạo bài thuyết trình hoặc tùy chỉnh các slide. Với Aspose.Slides for Java, việc thêm các hình dạng phức tạp trở nên liền mạch và hiệu quả. Hướng dẫn này hướng dẫn bạn qua quy trình thêm và sửa đổi các hình dạng hình học trong các ứng dụng Java của bạn.
@@ -130,11 +125,3 @@ Hãy cân nhắc xử lý các slide theo từng đợt và sử dụng các bi�
 **5. Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Slides cho Java ở đâu?**
 Thăm nom [Tài liệu Aspose](https://reference.aspose.com/slides/java/) để có hướng dẫn toàn diện và mã mẫu.
 Chúng tôi hy vọng bạn thấy hướng dẫn này hữu ích. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

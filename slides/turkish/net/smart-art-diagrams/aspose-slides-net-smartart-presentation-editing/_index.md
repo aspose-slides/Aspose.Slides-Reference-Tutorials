@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET'te Ustalaşma: PowerPoint Sunumlarında SmartArt'ı Düzenleme
 
 ## giriiş
@@ -173,11 +168,3 @@ Aspose.Slides for .NET kullanarak PowerPoint sunumlarında SmartArt'ı nasıl d�
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 PowerPoint sunumlarınızı yönetme şeklinizi değiştirmek için bu güçlü özellikleri bugün uygulamaya başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

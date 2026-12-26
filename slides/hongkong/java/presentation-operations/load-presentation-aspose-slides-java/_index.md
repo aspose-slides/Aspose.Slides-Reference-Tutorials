@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Java 載入簡報
 
 ## 介紹
@@ -150,11 +145,3 @@ Aspose.Slides 可以與資料庫和 Web 服務等其他系統集成，從而實�
 - **文件:** 綜合指南和 API 參考 [Aspose.Slides文檔](https://reference。aspose.com/slides/java/).
 - **下載：** 從以下位置存取 Aspose.Slides 的最新版本 [Aspose 版本](https://releases。aspose.com/slides/java/).
 - **購買：** 探索商業用途的購買選擇 [這裡](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 存取和顯示 3D 形狀的相機屬性
 
 ## 介紹
@@ -143,11 +138,3 @@ print("Zoom: " + str(three_d_effective_data.camera.zoom))
 - [支援論壇](https://forum.aspose.com/c/slides/11)
 
 有了這些資源，您就可以使用 Python 中的 Aspose.Slides 來探索和實現進階功能。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulacja komentarzami slajdów
-
 
 ## Wstęp
 
@@ -35,11 +28,3 @@ Dowiedz się, jak ulepszyć swoje prezentacje za pomocą elementów interaktywny
 Dodaj głębię i interakcję do swoich prezentacji dzięki Aspose.Slides API. Dowiedz się, jak łatwo integrować komentarze ze slajdami za pomocą .NET. Zwiększ zaangażowanie i oczaruj odbiorców.
 ### [Nowoczesne zarządzanie komentarzami](./modern-comments/)
 Ulepsz procesy współpracy i informacji zwrotnej dzięki nowoczesnemu zarządzaniu komentarzami za pomocą Aspose.Slides. Dowiedz się, jak usprawnić komunikację w prezentacjach i zmaksymalizować produktywność.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-opsommingstekens onder de knie krijgen: Aspose.Slides .NET gebruiken
 
 Welkom bij de uitgebreide handleiding voor het maken en aanpassen van opsommingstekens in PowerPoint met Aspose.Slides voor .NET. Of je nu een ontwikkelaar bent die presentaties automatiseert of de geavanceerde functies van PowerPoint onder de knie hebt, deze tutorial is perfect voor jou. Ontdek hoe Aspose.Slides je aanpak van opsommingstekens in dia's kan transformeren.
@@ -193,12 +188,3 @@ Klaar om je vaardigheden te verbeteren? Experimenteer met verschillende bullet-s
    - Gebruik `para.ParagraphFormat.Bullet.Char = Convert.ToChar(yourCharacterCode);` waar `yourCharacterCode` is de Unicode-code van het gewenste symbool.
 3. **Wat moet ik doen als het pad naar mijn directory spaties of speciale tekens bevat?**
    - Zet uw pad tussen aanhalingstekens, bijvoorbeeld: `outputDir + "\Your Path Here\"`
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

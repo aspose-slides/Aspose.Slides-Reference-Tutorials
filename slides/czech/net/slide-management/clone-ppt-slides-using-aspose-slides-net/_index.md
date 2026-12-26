@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Klonování snímků PowerPointu pomocí Aspose.Slides .NET: Komplexní průvodce správou snímků
 
 ## Zavedení
@@ -159,11 +154,3 @@ Klonování snímků pomocí Aspose.Slides pro .NET je účinná technika pro zv
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
 
 Využijte tyto zdroje k dalšímu prozkoumání Aspose.Slides a vylepšete své prezentace ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

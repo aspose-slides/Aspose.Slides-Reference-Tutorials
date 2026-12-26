@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengotomatiskan Manipulasi Bagan PowerPoint dengan Aspose.Slides di Python
 
 Manfaatkan kekuatan manajemen bagan otomatis dalam presentasi PowerPoint Anda dengan memanfaatkan Aspose.Slides untuk Python. Baik Anda seorang analis data atau pengembang, panduan ini akan menunjukkan kepada Anda cara mengakses, memodifikasi, dan menyempurnakan bagan secara efisien dan lancar dalam file PPTX.
@@ -188,11 +183,3 @@ A: Periksa kesalahan umum seperti indeks bentuk yang salah atau tipe data yang t
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Manfaatkan kekuatan Aspose.Slides untuk Python dan revolusikan kemampuan manipulasi bagan Anda hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

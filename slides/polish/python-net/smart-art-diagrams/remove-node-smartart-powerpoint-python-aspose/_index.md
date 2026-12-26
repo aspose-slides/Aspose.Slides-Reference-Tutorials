@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak usunąć węzeł ze SmartArt w programie PowerPoint za pomocą Pythona i Aspose.Slides
 
 W dzisiejszym szybko zmieniającym się cyfrowym świecie tworzenie skutecznych prezentacji jest niezbędne do jasnej komunikacji. Utrzymanie tych prezentacji może być trudne, szczególnie gdy wymagane są precyzyjne dostosowania, takie jak usuwanie określonych węzłów z grafiki SmartArt. Ten samouczek przeprowadzi Cię przez używanie Aspose.Slides dla Pythona w celu usunięcia określonego węzła podrzędnego z obiektu SmartArt w slajdach programu PowerPoint.
@@ -138,11 +133,3 @@ Więcej informacji:
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Dzięki temu kompleksowemu przewodnikowi jesteś dobrze wyposażony, aby usprawnić swoje prezentacje PowerPoint za pomocą Aspose.Slides dla Pythona. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

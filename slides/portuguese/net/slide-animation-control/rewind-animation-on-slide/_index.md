@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dominando animações de retrocesso em apresentações com Aspose.Slides
 
 ## Introdução
@@ -88,11 +82,3 @@ Sim, você pode explorar os recursos obtendo uma avaliação gratuita em [aqui](
 Visite o [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) para buscar assistência e se envolver com a comunidade.
 ### Posso comprar uma licença temporária para o Aspose.Slides para .NET?
 Sim, você pode adquirir uma licença temporária de [aqui](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

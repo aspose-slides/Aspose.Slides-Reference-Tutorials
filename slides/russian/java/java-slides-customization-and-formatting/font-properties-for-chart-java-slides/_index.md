@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Свойства шрифта для диаграмм в слайдах Java
-
 
 ## Введение в свойства шрифта для диаграмм в слайдах Java
 
@@ -110,11 +103,3 @@ finally
 ### Как настроить свойства шрифта для определенных элементов диаграммы?
 
 Чтобы настроить свойства шрифта для определенных элементов диаграммы, таких как подписи осей или текст легенды, вы можете получить доступ к этим элементам и задать их свойства шрифта, используя аналогичные методы, показанные выше.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

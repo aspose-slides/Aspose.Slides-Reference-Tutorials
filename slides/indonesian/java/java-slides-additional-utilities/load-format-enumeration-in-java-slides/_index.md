@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memuat Format Enumerasi di Slide Java
-
 
 ## Pengenalan Format Presentasi Pemuatan di Slide Java
 
@@ -76,12 +69,3 @@ Anda bisa mendapatkan dukungan untuk Aspose.Slides for Java dengan mengunjungi f
 ### Apakah Aspose.Slides untuk Java cocok untuk proyek komersial?
 
 Ya, Aspose.Slides untuk Java cocok untuk proyek komersial. Aplikasi ini menyediakan serangkaian fitur yang tangguh untuk bekerja dengan presentasi PowerPoint dalam aplikasi Java dan digunakan secara luas di lingkungan komersial dan perusahaan.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie niestandardowych węzłów podrzędnych SmartArt w programie PowerPoint przy użyciu Aspose.Slides dla języka Python
 
 W dzisiejszych dynamicznych środowiskach biznesowych i edukacyjnych tworzenie wizualnie atrakcyjnych i dobrze ustrukturyzowanych grafik jest niezbędne do skutecznej komunikacji. Niezależnie od tego, czy jesteś profesjonalistą korporacyjnym, czy nauczycielem, opanowanie narzędzi, takich jak PowerPoint, może znacznie podnieść Twoje umiejętności prezentacyjne. Manipulowanie węzłami podrzędnymi w grafikach SmartArt może być trudne i czasochłonne. Ten samouczek przeprowadzi Cię przez korzystanie z Aspose.Slides dla Pythona, aby uprościć ten proces, umożliwiając bezproblemową personalizację SmartArt.
@@ -173,11 +168,3 @@ Gotowy pójść o krok dalej? Spróbuj wdrożyć te techniki w swoim kolejnym pr
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Dzięki temu przewodnikowi jesteś na dobrej drodze do opanowania manipulacji SmartArt w programie PowerPoint przy użyciu Aspose.Slides dla Pythona. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 20
 url: /java/java-powerpoint-shape-formatting-geometry/create-composite-objects-geometry-shapes-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Composite Objects in Geometry Shapes
 
 ## Introduction
@@ -103,11 +97,3 @@ Yes, but you'll need to purchase a license. You can find more details on the [pu
 Yes, you can download a free trial from [here](https://releases.aspose.com/).
 ### Where can I find more documentation and support?
 Check out the [documentation](https://reference.aspose.com/slides/java/) and [support forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

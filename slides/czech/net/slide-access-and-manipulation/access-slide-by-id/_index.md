@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přístup ke snímku pomocí jedinečného identifikátoru
-
 
 ## Úvod do Aspose.Slides pro .NET
 
@@ -120,11 +113,3 @@ Rozhodně. Ať už pracujete na jednoduché prezentaci s několika snímky nebo 
 ### Kde najdu podrobnější dokumentaci a zdroje?
 
 Komplexní dokumentaci, ukázky kódu, návody a další informace o Aspose.Slides pro .NET naleznete v [dokumentace](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

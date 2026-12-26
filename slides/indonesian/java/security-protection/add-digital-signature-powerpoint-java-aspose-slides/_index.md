@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menambahkan Tanda Tangan Digital ke Presentasi PowerPoint Menggunakan Java dan Aspose.Slides
 
 Di era digital saat ini, memastikan keaslian dan integritas dokumen Anda sangatlah penting. Baik Anda menyajikan informasi sensitif atau berkolaborasi antar tim, menambahkan tanda tangan digital ke presentasi PowerPoint Anda dapat memberikan lapisan keamanan ekstra. Tutorial ini akan memandu Anda menggunakan Aspose.Slides untuk Java guna menerapkan tanda tangan digital di berkas PowerPoint Anda.
@@ -169,11 +164,3 @@ Anda kini telah mempelajari cara menambahkan tanda tangan digital ke presentasi 
 - **Mendukung**:Untuk pertanyaan apa pun, kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11).
 
 Terapkan penanganan dokumen yang aman dengan Aspose.Slides dan tingkatkan presentasi Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

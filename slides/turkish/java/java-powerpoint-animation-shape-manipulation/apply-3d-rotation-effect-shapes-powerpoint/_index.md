@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te Şekillere 3B Döndürme Efekti Uygula
 
 ## giriiş
@@ -92,11 +86,3 @@ Dikdörtgenler, çizgiler, elipsler ve özel şekiller gibi çeşitli şekillere
 Ziyaret edebilirsiniz [destek forumu](https://forum.aspose.com/c/slides/11) yardım ve herhangi bir konuyu görüşmek için.
 ### Aspose.Slides for Java'yı ticari projelerde kullanabilir miyim?
 Evet, ancak bir lisans satın almanız gerekir. Bir tane satın alabilirsiniz [satın alma sayfası](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

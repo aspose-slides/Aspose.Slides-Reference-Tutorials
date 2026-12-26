@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python ile PowerPoint'te Başlık ve Altbilgi Yönetiminde Ustalaşma
 
 Günümüzün dijital çağında, profesyonel sunumlar hazırlamak hayati önem taşır. İster bir iş sunumu hazırlıyor olun, ister bir eğitim dersi veriyor olun, uygun başlık ve altbilgilere sahip cilalı slaytlar olmazsa olmazdır. Bu eğitim, PowerPoint not slaytlarındaki başlıkları ve altbilgileri etkili bir şekilde yönetmek için Python için Aspose.Slides'ı kullanmanızda size rehberlik eder.
@@ -180,11 +175,3 @@ Bir sonraki projenizde bu başlık ve altbilgi yönetim tekniklerini uygulamaya 
 - **Belgeler:** [Aspose.Slides Python API Referansı](https://reference.aspose.com/slides/python-net/)
 - **Kütüphaneyi İndirin:** [Aspose.Slides İndirmeleri](https://releases.aspose.com/slides/python-net/)
 - **Lisans Satın Al:** [Aspose.Slides'ı satın al](https://purchase.aspose.com/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ändra diagram i PowerPoint med Aspose.Slides
 
 Aspose.Slides för .NET tillhandahåller kraftfulla API:er för att skapa och modifiera PowerPoint-presentationer programmatiskt. Det här exemplet visar hur man arbetar med diagram i befintliga presentationer genom att uppdatera diagramdata, lägga till nya serier och ändra diagramtyper – allt utan att Microsoft PowerPoint behöver installeras.
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/charts/existing-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Installationsanvisningar
 
@@ -45,11 +33,3 @@ Aspose.Slides för .NET tillhandahåller kraftfulla API:er för att skapa och mo
 
 - [Aspose.Slides för .NET-dokumentation](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides för .NET API-referens](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

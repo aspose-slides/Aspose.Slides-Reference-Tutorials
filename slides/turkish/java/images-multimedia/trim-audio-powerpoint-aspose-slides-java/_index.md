@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java Kullanarak PowerPoint'te Sesi Kesme
 
 Aspose.Slides for Java ile ses kliplerini etkili bir şekilde kırparak PowerPoint sunumlarınızı geliştirin. İster kurumsal sunumlar ister eğitim materyalleri hazırlayın, sesi sorunsuz bir şekilde yönetmek izleyici katılımını sürdürmenin anahtarıdır.
@@ -163,11 +158,3 @@ A: Ziyaret [Aspose'un web sitesi](https://purchase.aspose.com/temporary-license/
 - **Destek:** Ziyaret edin [Aspose Forum](https://forum.aspose.com/c/slides/11) Topluluk ve resmi destek için.
 
 Artık donanımlısınız, Aspose.Slides for Java kullanarak PowerPoint sunumlarındaki ses kliplerini güvenle kırpın. İyi sunumlar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

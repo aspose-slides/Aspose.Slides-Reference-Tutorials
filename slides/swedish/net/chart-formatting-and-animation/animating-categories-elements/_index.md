@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kraftfulla diagramanimationer med Aspose.Slides för .NET
-
 
 I presentationers värld kan animationer ge ditt innehåll liv, särskilt när du arbetar med diagram. Aspose.Slides för .NET erbjuder en rad kraftfulla funktioner som låter dig skapa fantastiska animationer för dina diagram. I den här steg-för-steg-guiden guidar vi dig genom processen att animera kategorielement i ett diagram med hjälp av Aspose.Slides för .NET.
 
@@ -131,12 +124,3 @@ Du kan få en tillfällig licens för Aspose.Slides för .NET [här](https://pur
 
 ### 5. Finns det ett communityforum för Aspose.Slides för .NET-support?
 Ja, du kan hitta ett stödjande communityforum för Aspose.Slides för .NET [här](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

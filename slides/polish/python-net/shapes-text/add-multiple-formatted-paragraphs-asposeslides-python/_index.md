@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dodawać i formatować wiele akapitów w programie PowerPoint za pomocą Aspose.Slides dla języka Python
 
 Tworzenie dynamicznych i wizualnie atrakcyjnych prezentacji PowerPoint można znacznie ulepszyć, dodając i formatując tekst programowo. Ten samouczek przeprowadzi Cię przez używanie Aspose.Slides dla Pythona, aby dodać wiele akapitów z niestandardowym formatowaniem do slajdów, usprawniając tworzenie prezentacji lub integrację aplikacji.
@@ -177,11 +172,3 @@ A5: W celu optymalizacji wydajności stosuj techniki zarządzania zasobami, taki
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Slides](https://docs.aspose.com/slides/python/)
 - **Przykłady GitHub**:Przeglądaj przykłady kodu w repozytorium GitHub firmy Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

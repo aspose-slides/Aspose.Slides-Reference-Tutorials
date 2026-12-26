@@ -7,12 +7,6 @@ weight: 14
 url: /java/java-powerpoint-text-alignment-formatting/get-text-from-smartart-node-java-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Text from SmartArt Node in Java PowerPoint
 
 ## Introduction
@@ -74,11 +68,3 @@ Yes, Aspose.Slides for Java can be used commercially. You can purchase licenses 
 Yes, you can get a free trial of Aspose.Slides for Java [here](https://releases.aspose.com/).
 ### Where can I find support for Aspose.Slides for Java?
 For technical assistance and community support, visit the [Aspose.Slides forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Efek Teks Animasi di PowerPoint dengan Aspose.Slides
 
 Aspose.Slides untuk .NET menyediakan kemampuan hebat untuk membuat efek teks animasi dalam presentasi PowerPoint secara terprogram. Contoh ini menunjukkan cara membuat kotak teks dengan efek animasi, termasuk jalur gerakan kustom yang dipicu oleh klik tombol. Kode tersebut membuat presentasi dengan bentuk persegi panjang yang berisi teks, menerapkan animasi PathFootball, dan menambahkan jalur gerakan kustom yang ditentukan pengguna yang dapat dipicu secara interaktif.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/animations-on-shapes" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Petunjuk Instalasi
 
 1. Instal Aspose.Slides untuk .NET menggunakan salah satu metode berikut:
@@ -53,11 +42,3 @@ Aspose.Slides untuk .NET menyediakan kemampuan hebat untuk membuat efek teks ani
 
 - [Dokumentasi Aspose.Slides untuk .NET](https://docs.aspose.com/slides/net/)
 - [Referensi API Aspose.Slides untuk .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

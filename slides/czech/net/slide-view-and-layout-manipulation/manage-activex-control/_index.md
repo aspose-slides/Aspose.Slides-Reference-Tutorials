@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Správa ovládacího prvku ActiveX v PowerPointu
 
 Ovládací prvky ActiveX jsou výkonné prvky, které mohou vylepšit funkčnost a interaktivitu vašich prezentací v PowerPointu. Tyto ovládací prvky umožňují vkládat a manipulovat s objekty, jako jsou multimediální přehrávače, formuláře pro zadávání dat a další, přímo v rámci vašich snímků. V tomto článku se podíváme na to, jak spravovat ovládací prvky ActiveX v PowerPointu pomocí Aspose.Slides pro .NET, všestranné knihovny, která umožňuje bezproblémovou integraci a manipulaci se soubory PowerPointu ve vašich aplikacích .NET.
@@ -157,11 +151,3 @@ Vzhled ovládacích prvků ActiveX si samozřejmě můžete přizpůsobit pomoc�
 ### Mohu ze snímku odebrat ovládací prvek ActiveX?
 
 Ano, ovládací prvek ActiveX můžete ze snímku odebrat pomocí `Remove` metoda `Shapes` kolekce. Předejte odkaz na `IOleObjectFrame` reprezentující ovládací prvek jako argument pro `Remove` metodu a ovládací prvek bude ze snímku odebrán.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

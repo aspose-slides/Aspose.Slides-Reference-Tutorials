@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak utworzyć wykres liniowy ze znacznikami w programie PowerPoint za pomocą Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -211,11 +206,3 @@ Gotowy do wdrożenia tych rozwiązań? Spróbuj stworzyć prezentację już dzi�
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Wykorzystując Aspose.Slides dla Pythona, możesz z łatwością tworzyć przekonujące i pouczające prezentacje. Miłego tworzenia wykresów!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

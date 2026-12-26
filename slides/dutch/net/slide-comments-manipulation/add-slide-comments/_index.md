@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opmerkingen toevoegen aan dia
-
 
 In de wereld van presentatiebeheer kan de mogelijkheid om opmerkingen aan dia's toe te voegen een game-changer zijn. Opmerkingen verbeteren niet alleen de samenwerking, maar helpen ook bij het begrijpen en herzien van de inhoud van dia's. Met Aspose.Slides voor .NET, een krachtige en veelzijdige bibliotheek, kunt u moeiteloos opmerkingen in uw presentatieslides opnemen. In deze stapsgewijze handleiding leiden we u door het proces van het toevoegen van opmerkingen aan een dia met Aspose.Slides voor .NET. Of u nu een ervaren ontwikkelaar bent of een nieuwkomer in de wereld van .NET-ontwikkeling, deze tutorial biedt u alle inzichten die u nodig hebt.
 
@@ -112,11 +105,3 @@ Als u Aspose.Slides voor .NET in uw .NET-toepassing wilt integreren, raadpleegt 
 ### 5. Kan ik Aspose.Slides voor .NET uitproberen voordat ik het koop?
 
 Ja, u kunt Aspose.Slides voor .NET gratis uitproberen met een proefversie. Bezoek de [Aspose.Slides gratis proefpagina](https://releases.aspose.com/) om te beginnen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

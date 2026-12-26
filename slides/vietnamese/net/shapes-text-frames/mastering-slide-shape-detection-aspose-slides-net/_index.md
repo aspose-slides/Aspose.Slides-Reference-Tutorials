@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc phát hiện hình dạng slide: Tìm hình dạng bằng văn bản thay thế bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -164,11 +159,3 @@ A: Hãy cân nhắc sử dụng API hoặc phần mềm trung gian có thể tư
 - [Dùng thử miễn phí và Giấy phép tạm thời](https://releases.aspose.com/slides/net/)
 
 Bằng cách thành thạo những kỹ năng này, bạn có thể cải thiện đáng kể khả năng quản lý tài liệu của mình bằng Aspose.Slides cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diakezelés elsajátítása Aspose.Slides segítségével Java-ban: Alakzatok hozzáadása és módosítása
 
 ## Bevezetés
@@ -193,11 +188,3 @@ Az Aspose.Slides Java-beli elsajátítása lehetővé teszi a diák létrehozás
    - Használj try-catch blokkokat a kódod körül a kivételek szabályos kezeléséhez és tartalék mechanizmusok biztosításához.
 2. **Hozzáadhatok egyéni alakzatokat az Aspose.Slides for Java használatával?**
    - Igen, létrehozhat egyéni alakzatokat a koordinátáik és tulajdonságaik meghatározásával.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

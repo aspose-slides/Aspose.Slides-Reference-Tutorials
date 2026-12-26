@@ -5,11 +5,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по оптимизации производительности PowerPoint для Aspose.Slides Java
 
 Узнайте, как создавать высокопроизводительные приложения обработки PowerPoint с помощью наших учебных пособий по оптимизации Aspose.Slides для Java. Эти практические руководства демонстрируют методы эффективного управления памятью, улучшения времени выполнения и стратегии эффективной обработки больших презентаций. Каждое учебное пособие включает подробные примеры кода Java и передовые методы оптимизации критических аспектов производительности, гарантируя, что ваши приложения останутся отзывчивыми и надежными даже при работе со значительными объемами данных презентации.
@@ -41,11 +36,3 @@
 - [Загрузить Aspose.Slides для Java](https://releases.aspose.com/slides/java/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

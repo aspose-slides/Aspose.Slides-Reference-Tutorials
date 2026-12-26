@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u diagramlegenda's in PowerPoint kunt aanpassen met Aspose.Slides voor Python
 
 ## Invoering
@@ -140,11 +135,3 @@ De volgende stappen omvatten het verkennen van andere Aspose.Slides-functies of 
 - **Ondersteuningsforum**: [Aspose Ondersteuningscommunity](https://forum.aspose.com/c/slides/11)
 
 Ga aan de slag om dynamischere en visueel aantrekkelijkere presentaties te maken met Aspose.Slides voor Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

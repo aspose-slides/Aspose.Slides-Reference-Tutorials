@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Folie an angegebener Position in PowerPoint klonen
 
 ## Einführung
@@ -88,11 +82,3 @@ Eine vorläufige Lizenz erhalten Sie bei der [Aspose-Website](https://purchase.a
 Aspose.Slides bietet robuste Funktionen, umfangreiche Dokumentation und hervorragenden Support und ist damit eine bevorzugte Wahl für PowerPoint-Manipulationen.
 ### Wo finde ich weitere Tutorials zu Aspose.Slides?
 Schauen Sie sich die [Dokumentation](https://reference.aspose.com/slides/java/) für umfassende Tutorials und Beispiele.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

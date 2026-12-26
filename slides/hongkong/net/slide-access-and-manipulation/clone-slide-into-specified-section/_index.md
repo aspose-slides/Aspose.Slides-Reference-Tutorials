@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將投影片複製到簡報中的指定部分
-
 
 在動態簡報領域，Aspose.Slides for .NET 是開發人員可靠的工具。無論您是創建引人入勝的幻燈片還是自動執行幻燈片操作，Aspose.Slides for .NET 都能提供一個強大的平台來簡化您的簡報項目。在本教程中，我們將深入研究在簡報的指定部分內複製投影片的過程。本逐步指南將幫助您了解先決條件、匯入命名空間並掌握流程。
 
@@ -117,11 +110,3 @@ Aspose.Slides for .NET 讓開發人員能夠輕鬆建立、操作和增強簡報
 ### 5. 我可以在哪裡尋求有關 Aspose.Slides for .NET 的協助和支援？
 
 如有任何疑問或問題，您可以訪問 [Aspose.Slides for .NET 支援論壇](https://forum.aspose.com/)。那裡的社區和專家可以幫助您解答疑問。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

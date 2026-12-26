@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan állítsuk be a diagram tengelyméretét NONE-ra az Aspose.Slides Python használatával
 ## Bevezetés
 A vizuálisan vonzó diagramok létrehozása gyakran megköveteli a tengelyskálák finomhangolását. Ez az oktatóanyag bemutatja a vízszintes tengely fő mértékegység-skálájának beállítását a következőre: `NONE` egy diagramhoz az Aspose.Slides használatával Pythonban, ami tökéletes az adatvizualizáció testreszabásához a prezentációidban.
@@ -117,11 +112,3 @@ Implementálja ezt a megoldást egy projektben az adatmegjelenítés javítása 
 - [Ingyenes próbaverzió](https://releases.aspose.com/slides/python-net/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

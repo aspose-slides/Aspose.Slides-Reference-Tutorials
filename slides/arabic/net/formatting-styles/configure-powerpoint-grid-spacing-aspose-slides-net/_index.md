@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # أتمتة تكوين تباعد الشبكة في PowerPoint باستخدام Aspose.Slides .NET
 
 ## مقدمة
@@ -166,11 +161,3 @@ pres.Save(outFilePath, SaveFormat.Pptx);
 - **منتدى الدعم:** الوصول إلى المساعدة والحلول المجتمعية.
 
 يهدف هذا البرنامج التعليمي إلى جعل تجربتك في إعداد عروض PowerPoint التقديمية سلسة قدر الإمكان. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

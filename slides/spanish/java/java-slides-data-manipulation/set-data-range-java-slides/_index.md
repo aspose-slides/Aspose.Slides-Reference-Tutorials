@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer rango de datos en diapositivas de Java
-
 
 ## Diapositivas de introducción a los rangos de datos establecidos en Java
 
@@ -105,11 +98,3 @@ Puede acceder a diapositivas y formas específicas dentro de una presentación m
 ### ¿Dónde puedo encontrar más documentación y ejemplos de Aspose.Slides para Java?
 
 Puede encontrar documentación extensa y ejemplos de Aspose.Slides para Java en el sitio web de documentación de Aspose: [Referencias de la API de Aspose.Slides para Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

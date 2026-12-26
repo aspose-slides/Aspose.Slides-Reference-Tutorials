@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python에서 Aspose.Slides를 사용하여 암호로 보호된 PPT 잠금 해제: 단계별 가이드
 
 ## 소개
@@ -145,11 +140,3 @@ Aspose.Slides의 다양한 기능을 알아보려면 광범위한 문서를 살�
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이 포괄적인 가이드는 Aspose.Slides for Python을 효과적으로 활용하는 데 필요한 모든 것을 제공하여 암호로 보호된 프레젠테이션을 그 어느 때보다 쉽게 처리할 수 있도록 해줍니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

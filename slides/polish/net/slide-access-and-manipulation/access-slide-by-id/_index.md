@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dostęp do slajdu za pomocą unikalnego identyfikatora
-
 
 ## Wprowadzenie do Aspose.Slides dla .NET
 
@@ -120,11 +113,3 @@ Zdecydowanie. Niezależnie od tego, czy pracujesz nad prostą prezentacją z kil
 ### Gdzie mogę znaleźć bardziej szczegółową dokumentację i zasoby?
 
 W Aspose.Slides for .NET znajdziesz pełną dokumentację, przykłady kodu, samouczki i inne materiały. [dokumentacja](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

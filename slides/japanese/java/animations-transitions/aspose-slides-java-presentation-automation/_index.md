@@ -65,10 +65,6 @@ url: /ja/java/animations-transitions/aspose-slides-java-presentation-automation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでプログラム的にプレゼンテーションを作成: Aspose.SlidesでPowerPointのトランジションを自動化
 
 ## はじめに
@@ -267,11 +263,3 @@ A: 高ボリュームの自動化には、評価用の **temporary license** ま
 - [スライドトランジションの追加 – Aspose.Slides for Java チュートリアル](/slides/java/animations-transitions/)
 - [Javaでプレゼンテーショントランジションを作成する方法 – Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-dynamic-slide-transitions/)
 - [Javaでアニメーション付きPowerPointを作成 – Aspose.Slidesで簡単にロードとアニメーション](/slides/java/animations-transitions/master-aspose-slides-java-powerpoint-animations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

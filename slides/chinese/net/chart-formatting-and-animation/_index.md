@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 图表格式和动画
-
 
 ## 介绍
 
@@ -43,11 +36,3 @@
 学习如何使用 Aspose.Slides for .NET 制作动画图表系列。通过引人入胜的数据可视化创建动态演示文稿。
 ### [图表中的动画系列元素](./animating-series-elements/)
 学习使用 Aspose.Slides for .NET 制作动画图表系列。创建引人入胜的动态视觉效果演示文稿。专家指南，包含代码示例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

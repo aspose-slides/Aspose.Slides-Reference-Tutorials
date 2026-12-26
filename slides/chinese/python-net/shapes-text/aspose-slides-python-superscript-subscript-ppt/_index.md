@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 在 PowerPoint 中添加上标和下标
 
 ## 介绍
@@ -189,11 +184,3 @@ Aspose.Slides 可用于各种实际场景：
 - **支持**：加入社区论坛，获取更多支持和讨论 [Aspose 论坛](https://forum。aspose.com/c/slides/11).
 
 有了本指南，您现在就可以创建动态演示文稿，并有效地利用上标和下标文本格式。祝您演示愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

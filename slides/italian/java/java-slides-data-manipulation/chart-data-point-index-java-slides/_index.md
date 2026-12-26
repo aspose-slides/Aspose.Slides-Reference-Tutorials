@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Indice dei punti dati del grafico in Java Slides
-
 
 ## Introduzione all'indice dei punti dati del grafico in Java Slides
 
@@ -106,11 +99,3 @@ Sì, Aspose.Slides per Java supporta vari tipi di grafici, inclusi grafici a bar
 ### Dove posso trovare altri esempi e documentazione per Aspose.Slides per Java?
 
 Puoi trovare esempi e documentazione completi per Aspose.Slides per Java sul sito web della documentazione di Aspose [Qui](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

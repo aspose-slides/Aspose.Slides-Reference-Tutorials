@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ładowanie zewnętrznych czcionek w prezentacjach Python za pomocą Aspose.Slides
 
 Dostosowywanie czcionek może znacznie poprawić wizualny wpływ Twoich prezentacji. Ten kompleksowy przewodnik nauczy Cię, jak ładować zewnętrzne czcionki za pomocą Aspose.Slides dla Pythona, zapewniając, że Twoje slajdy będą zarówno profesjonalne, jak i wyjątkowe.
@@ -141,11 +136,3 @@ W kolejnym kroku rozważ zapoznanie się z innymi zaawansowanymi funkcjami Aspos
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
 
 Dzięki temu przewodnikowi będziesz w stanie ulepszyć swoje prezentacje za pomocą niestandardowych czcionek, wykorzystując w pełni potencjał Aspose.Slides dla Pythona. Wypróbuj go i zobacz, jak przekształca Twoje projekty!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

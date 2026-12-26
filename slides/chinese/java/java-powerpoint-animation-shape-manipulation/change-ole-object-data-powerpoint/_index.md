@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PowerPoint 中更改 OLE 对象数据
 
 ## 介绍
@@ -108,11 +102,3 @@ OLE（对象链接和嵌入）对象允许将其他应用程序（如 Excel 电�
 是的，你可以得到 [免费试用](https://releases.aspose.com/) 测试 Aspose.Slides 的功能。
 ### 在哪里可以找到 Aspose.Slides 的文档？
 您可以找到有关 [Aspose.Slides 文档页面](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

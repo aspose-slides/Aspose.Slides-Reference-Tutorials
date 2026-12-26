@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytvářejte a upravujte grafy v prezentacích v Javě pomocí Aspose.Slides
 
 ## Zavedení
@@ -211,11 +206,3 @@ public void savePresentation(Presentation presentation, String outputPath) {
 - **Správa paměti**: Zlikvidujte `Presentation` objekty okamžitě uvolnit zdroje.
 - **Optimalizace načítání grafů**Pokud je to možné, načtěte do paměti pouze nezbytné prvky grafu.
 - **Dávkové zpracování**Při zpracování více prezentací zvažte jejich dávkové zpracování, abyste efektivně řídili spotřebu zdrojů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

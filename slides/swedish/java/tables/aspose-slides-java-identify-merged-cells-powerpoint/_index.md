@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man identifierar sammanslagna celler i PowerPoint-tabeller med hjälp av Aspose.Slides Java
 
 ## Introduktion
@@ -196,11 +191,3 @@ Fokusera på effektiv minneshantering och effektivisera din kodlogik för att mi
 - **Gratis provperiod**Börja med en gratis provperiod för att utvärdera funktioner på [Aspose Gratis Provperiod](https://releases.aspose.com/slides/java/).
 - **Tillfällig licens**Begär en tillfällig licens för utökad utvärdering från [Aspose tillfällig licens](https://purchase.aspose.com/temporary-license/).
 - **Stöd**Delta i diskussionerna i gemenskapen eller sök hjälp med [Aspose-forumet](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

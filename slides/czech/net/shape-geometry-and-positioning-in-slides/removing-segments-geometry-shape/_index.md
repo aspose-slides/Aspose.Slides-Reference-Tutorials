@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odstranění segmentů tvaru - Aspose.Slides .NET tutoriál
 
 ## Zavedení
@@ -76,11 +70,3 @@ Implementujte správné ošetření chyb pomocí bloků try-catch.
 Ne, změny jsou po uložení nevratné. Před úpravou zvažte uložení záloh.
 ### Kde mohu hledat další podporu nebo pomoc?
 Navštivte [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) pro podporu a diskuze v komunitě.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mesterszintű prezentációkészítés Java nyelven az Aspose.Slides használatával: Átfogó útmutató
 
 **Készítsen, szabjon testre és mentsen prezentációkat zökkenőmentesen az Aspose.Slides for Java használatával**
@@ -247,11 +242,3 @@ Az optimális teljesítmény érdekében vegye figyelembe a következőket:
 - Optimalizálja az alakzatok és a szövegek megjelenítését nagyméretű prezentációkhoz.
 
 Győződjön meg arról, hogy az összes kódot különböző környezetekben tesztelték a kompatibilitás érdekében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके PowerPoint स्लाइड से आकृतियाँ कैसे हटाएँ
 
 ## परिचय
@@ -190,11 +185,3 @@ Aspose.Slides द्वारा दी जाने वाली अधिक �
 - **मुफ्त परीक्षण**: निःशुल्क परीक्षण के साथ आरंभ करें [Aspose डाउनलोड](https://releases.aspose.com/slides/net/)
 - **अस्थायी लाइसेंस**: के माध्यम से एक अस्थायी लाइसेंस प्राप्त करें [Aspose अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: इस पर चर्चा में शामिल हों [Aspose फ़ोरम](https://forum.aspose.com/c/slides/11) अतिरिक्त सहायता के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

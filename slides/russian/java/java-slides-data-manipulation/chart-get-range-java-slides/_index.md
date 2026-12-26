@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Диаграмма Получить Диапазон в Java Слайды
-
 
 ## Введение в Chart Get Range в Java Slides
 
@@ -106,12 +99,3 @@ Aspose.Slides for Java — это коммерческая библиотека,
 ### Где я могу найти дополнительные ресурсы и документацию по Aspose.Slides для Java?
 
 Подробную документацию и ресурсы по Aspose.Slides для Java можно найти на сайте: [Aspose.Slides для документации Java](https://reference.aspose.com/slides/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

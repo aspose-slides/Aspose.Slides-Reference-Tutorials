@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een externe werkmap instellen voor een grafiek in Aspose.Slides .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -183,11 +178,3 @@ Ja, door de externe werkmap regelmatig opnieuw op te halen en in te stellen, wor
 - **Steun**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Met deze hulpmiddelen bent u goed toegerust om het volledige potentieel van Aspose.Slides in uw .NET-projecten te benutten. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

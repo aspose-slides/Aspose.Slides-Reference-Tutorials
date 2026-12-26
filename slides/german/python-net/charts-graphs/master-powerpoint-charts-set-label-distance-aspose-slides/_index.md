@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-Diagramme meistern: Festlegen des Abstands der Kategorieachsenbeschriftung mit Aspose.Slides für Python
 
 ## Einführung
@@ -185,11 +180,3 @@ Zu den nächsten Schritten könnte die Erkundung anderer Optionen zur Diagramman
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
 
 Nutzen Sie die Leistungsfähigkeit von Aspose.Slides, um Ihre Präsentationen zu verbessern, und erkunden Sie weitere Möglichkeiten mit diesem vielseitigen Tool. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

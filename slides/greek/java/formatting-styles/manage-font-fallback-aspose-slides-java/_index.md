@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Διαχείριση εφεδρικής γραμματοσειράς σε Java χρησιμοποιώντας το Aspose.Slides: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -186,11 +181,3 @@ finally {
 
 **Ε: Πού μπορώ να βρω περισσότερα παραδείγματα χρήσης του Aspose.Slides;**
 Α: Εξερευνήστε το [Τεκμηρίωση Aspose.Slides](https://reference.aspose.com/slides/java/) για ολοκληρωμένους οδηγούς, δείγματα κώδικα και εκπαιδευτικά βοηθήματα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

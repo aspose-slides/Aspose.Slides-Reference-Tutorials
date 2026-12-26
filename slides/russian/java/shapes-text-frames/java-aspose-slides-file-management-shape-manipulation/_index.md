@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастер управления файлами и манипуляции с формами в Java с помощью Aspose.Slides
 
 ## Введение
@@ -212,11 +207,3 @@ Aspose.Slides позволяет с легкостью создавать, ре�
 
 **В3: Что произойдет, если я забуду удалить объект Presentation в Aspose.Slides?**
 Если не выполнить операцию очистки, это может привести к утечкам памяти и неэффективному использованию ресурсов, что скажется на производительности приложения.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

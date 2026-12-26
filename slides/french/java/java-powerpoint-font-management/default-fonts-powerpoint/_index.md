@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Polices par défaut dans PowerPoint avec Aspose.Slides pour Java
 
 ## Introduction
@@ -79,11 +73,3 @@ Vous pouvez obtenir de l'aide pour Aspose.Slides pour Java via le [Forums Aspose
 Oui, vous pouvez explorer Aspose.Slides pour Java via un essai gratuit disponible sur [releases.aspose.com](https://releases.aspose.com/).
 ### Où puis-je obtenir une licence temporaire pour Aspose.Slides pour Java ?
 Vous pouvez obtenir une licence temporaire pour Aspose.Slides pour Java auprès du [page d'achat](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

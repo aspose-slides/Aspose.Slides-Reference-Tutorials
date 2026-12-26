@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เพิ่มแนวทางการวาดแนวตั้งและแนวนอนใน PowerPoint โดยใช้ Aspose.Slides และ Python
 ## การแนะนำ
 การสร้างงานนำเสนอที่ดึงดูดสายตามักต้องมีการปรับตำแหน่งและเค้าโครงอย่างแม่นยำ ด้วย Aspose.Slides สำหรับ Python คุณสามารถเพิ่มเส้นบอกแนวในแนวตั้งและแนวนอนให้กับสไลด์ของคุณโดยอัตโนมัติ ทำให้กระบวนการออกแบบง่ายขึ้น บทช่วยสอนนี้จะแนะนำคุณตลอดขั้นตอนการตั้งค่าและการใช้งานฟีเจอร์นี้
@@ -113,11 +108,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/GuidesProperties-out.pptx", slides.export.SaveF
 - [เข้าถึงการทดลองใช้ฟรี](https://releases.aspose.com/slides/python-net/)
 - [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

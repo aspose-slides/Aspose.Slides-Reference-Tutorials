@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides .NET：高效加载和导出演示文稿
 ## 介绍
 管理演示文稿文件可能颇具挑战性，尤其是在处理跨系统不一致的字体样式时。本教程演示了如何使用 **Aspose.Slides for .NET** 加载指定默认字体的演示文稿，并无缝导出为各种格式。无论您是为国际观众准备幻灯片，还是确保跨平台的一致性，这些功能都能提升您的工作流程。
@@ -154,11 +149,3 @@ pptx.Save(xpsOutputDir + "/output_out.xps", SaveFormat.Xps);
 - **支持论坛**： [Aspose.Slides社区支持](https://forum.aspose.com/c/slides/11)
 
 立即开始使用 Aspose.Slides for .NET 掌握演示文稿管理的旅程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

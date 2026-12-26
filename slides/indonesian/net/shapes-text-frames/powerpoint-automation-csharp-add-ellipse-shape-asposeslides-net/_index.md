@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Otomatisasi PowerPoint dalam C#: Menambahkan Bentuk Elips dengan Aspose.Slides .NET
 
 ## Perkenalan
@@ -163,11 +158,3 @@ Sebagai langkah berikutnya, jelajahi fitur Aspose.Slides yang lebih canggih deng
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Jelajahi sumber daya ini untuk memperdalam pemahaman dan kemampuan Anda dengan Aspose.Slides untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

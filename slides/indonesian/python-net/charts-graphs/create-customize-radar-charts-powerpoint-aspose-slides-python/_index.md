@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat dan Menyesuaikan Grafik Radar di PowerPoint Menggunakan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -248,11 +243,3 @@ with Presentation() as pres:
 ### Kesimpulan
 
 Dengan mengikuti panduan ini, Anda telah mempelajari cara membuat, mengonfigurasi, dan menyesuaikan diagram radar di PowerPoint menggunakan Aspose.Slides untuk Python. Keterampilan ini akan membantu Anda menyajikan data yang kompleks dengan lebih efektif, membuat presentasi Anda lebih menarik dan informatif. Untuk opsi penyesuaian lebih lanjut, jelajahi [Dokumentasi Aspose.Slides](https://docs.aspose.com/slides/python/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

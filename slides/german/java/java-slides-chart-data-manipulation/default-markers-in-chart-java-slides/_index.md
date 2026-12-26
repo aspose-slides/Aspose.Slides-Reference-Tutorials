@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Standardmarkierungen im Diagramm in Java-Folien
-
 
 ## Einführung in Standardmarkierungen im Diagramm in Java-Folien
 
@@ -150,11 +143,3 @@ Um die Farben des Diagramms zu ändern, können Sie die `IChartSeriesFormat` Und
 ### Kann ich den Datenpunkten Beschriftungen hinzufügen?
 
 Ja, Sie können Datenpunkten Beschriftungen hinzufügen, indem Sie `IDataPoint.getLabel()` Methode und passen Sie sie nach Bedarf an.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

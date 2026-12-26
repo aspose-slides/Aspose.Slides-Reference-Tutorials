@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvářet a ukládat obrázky grafů pomocí Aspose.Slides v Pythonu: Podrobný návod
 
 ## Zavedení
@@ -174,11 +169,3 @@ A5: Aspose.Slides podporuje export prezentací v různých formátech, jako jsou
 ## Zdroje
 - **Dokumentace**: [Aspose.Slides pro Python](https://reference.aspose.com/slides/python-net/)
 - **Stáhnout**: [Stránka s vydáními](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Format Isian Bullet di SmartArt menggunakan Java
 
 ## Perkenalan
@@ -79,11 +73,3 @@ Memang, Aspose.Slides memberdayakan Anda untuk menyesuaikan setiap aspek bentuk 
 Ya, Anda dapat menjelajahi fitur-fitur Aspose.Slides dengan uji coba gratis. Cukup unduh dari [situs web](https://releases.aspose.com/slides/java/) dan mulai menjelajah.
 ### Di mana saya dapat menemukan dukungan untuk Aspose.Slides untuk Java?
 Untuk pertanyaan atau bantuan apa pun, Anda dapat mengunjungi forum Aspose.Slides di [tautan ini](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Bireysel Efsane için Yazı Tipi Özellikleri
-
 
 ## Java Slaytlarında Bireysel Efsaneler için Font Özelliklerine Giriş
 
@@ -121,11 +114,3 @@ Kaynakları serbest bırakmayı bitirdiğinizde sunum nesnesini elden çıkarmay
 ```java
 if (pres != null) pres.dispose();
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

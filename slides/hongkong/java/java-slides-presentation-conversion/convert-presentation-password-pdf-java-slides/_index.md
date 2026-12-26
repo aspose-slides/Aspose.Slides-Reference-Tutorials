@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java Slides 中將簡報轉換為受密碼保護的 PDF
-
 
 ## Java Slides 中將簡報轉換為受密碼保護的 PDF 的簡介
 
@@ -81,7 +74,6 @@ if (presentation != null) presentation.dispose();
 ```
 
 恭喜！您已成功使用 Aspose.Slides for Java 將簡報轉換為受密碼保護的 PDF。
-
 
 ## Java 幻燈片中將簡報轉換為受密碼保護的 PDF 的完整原始程式碼
 
@@ -154,11 +146,3 @@ Aspose.Slides 提供強大的 PDF 密碼保護功能。但是，需要注意的�
 ### Aspose.Slides for Java 適合商業用途嗎？
 
 是的，Aspose.Slides for Java 適合商業用途。它提供了一系列用於在 Java 應用程式中處理 PowerPoint 簡報的功能，並在業界廣泛應用。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

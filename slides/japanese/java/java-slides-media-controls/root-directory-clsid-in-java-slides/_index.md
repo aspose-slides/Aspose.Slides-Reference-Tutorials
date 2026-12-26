@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaスライドのルートディレクトリClsId
-
 
 ## Aspose.Slides for Java におけるルートディレクトリ ClsId の設定方法の紹介
 
@@ -115,11 +108,3 @@ Aspose.Slides for Java でルートディレクトリの ClsId を設定でき�
 ### 使用できる CLSID に制限はありますか?
 
 使用できるCLSIDは通常、システムにインストールされているアプリケーションによって決まります。ハイパーリンクを処理できる有効なアプリケーションに対応するCLSIDを使用してください。無効なCLSIDを使用すると、予期しない動作が発生する可能性があることに注意してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

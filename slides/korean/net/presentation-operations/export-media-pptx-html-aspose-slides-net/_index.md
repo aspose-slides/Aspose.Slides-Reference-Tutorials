@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint에서 HTML로 미디어 내보내기: 완전한 가이드
 
 ## 소개
@@ -180,11 +175,3 @@ Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션의 미디�
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이제 이러한 지식을 갖추었으니, 자신감을 가지고 PowerPoint 프레젠테이션의 미디어를 HTML로 내보내보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

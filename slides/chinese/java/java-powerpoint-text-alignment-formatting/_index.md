@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint 文本对齐和格式化
 
 ## 介绍
@@ -53,11 +47,3 @@
 学习如何使用 Aspose.Slides 从 Java PowerPoint 演示文稿中的 SmartArt 节点提取文本。为开发人员提供简单易懂的分步指南。
 ### [在 Java PowerPoint 中使用正则表达式突出显示文本](./highlight-text-using-regex-java-powerpoint/)
 学习如何使用 Aspose.Slides for Java 的正则表达式在 PowerPoint 中高亮显示文本。动态增强您的演示文稿。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

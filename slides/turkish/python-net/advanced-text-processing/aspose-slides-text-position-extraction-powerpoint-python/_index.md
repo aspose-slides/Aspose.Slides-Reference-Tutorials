@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python'da Aspose.Slides Kullanarak PowerPoint'ten Metin Pozisyonlarını Çıkarma
 
 ## giriiş
@@ -162,11 +157,3 @@ Daha derine dalmaya hazır mısınız? Bu çözümü bir örnek PowerPoint dosya
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu eğitimle, PowerPoint slaytlarındaki metin konumlarını etkili bir şekilde idare edebileceksiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

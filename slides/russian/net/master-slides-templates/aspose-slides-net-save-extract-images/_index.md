@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение управления презентациями с помощью Aspose.Slides для .NET: сохранение и извлечение изображений из файлов PowerPoint
 
 ## Введение
@@ -168,11 +163,3 @@ foreach (IPPImage img in slide.Images)
 - **Поддерживать**: Для получения дополнительной помощи обратитесь через [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Начните свое путешествие с Aspose.Slides сегодня и измените свой подход к управлению презентациями!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

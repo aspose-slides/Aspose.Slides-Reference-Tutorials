@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να προσαρμόσετε τους θρύλους γραφημάτων και τις τιμές αξόνων χρησιμοποιώντας το Aspose.Slides .NET
 
 Θέλετε να βελτιώσετε την οπτική εμφάνιση των παρουσιάσεών σας στο PowerPoint προσαρμόζοντας τους υπότιτλους των γραφημάτων και τις τιμές των αξόνων; Είτε είστε προγραμματιστής που στοχεύει στη δημιουργία δυναμικών αναφορών είτε κάποιος που έχει αναλάβει τη βελτίωση της αισθητικής των παρουσιάσεων, η εξοικείωση με αυτές τις λειτουργίες στο Aspose.Slides για .NET μπορεί να είναι μετασχηματιστική. Αυτό το σεμινάριο θα σας καθοδηγήσει στη χρήση του Aspose.Slides .NET για να προσαρμόσετε το μέγεθος της γραμματοσειράς των υποτίτλων και να διαμορφώσετε τις ελάχιστες και μέγιστες τιμές του κάθετου άξονα στα γραφήματά σας.
@@ -173,11 +168,3 @@ pres.Save(outputDir, Aspose.Slides.Export.SaveFormat.Pptx);
 - [Δωρεάν δοκιμή](https://releases.aspose.com/slides/net/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

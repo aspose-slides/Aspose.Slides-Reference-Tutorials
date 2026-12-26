@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 在 PowerPoint 投影片中新增線條形狀
 
 ### 介紹
@@ -149,11 +144,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/shapes_add_plain_line_out.pptx", slides.export.
 - **支援論壇**：https://forum.aspose.com/c/slides/11
 
 透過利用 Aspose.Slides for Python，您可以有效地自動化和增強您的 PowerPoint 簡報。立即開始將這些技術融入您的工作流程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

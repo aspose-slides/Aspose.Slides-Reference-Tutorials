@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menambahkan Teks Superskrip di PowerPoint Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -170,11 +165,3 @@ Ya, Anda juga dapat menerapkan teks subskrip, gaya tebal atau miring, dan banyak
 - **Uji Coba Gratis**: Uji fitur secara gratis menggunakan versi uji coba yang tersedia di [Rilis](https://releases.aspose.com/slides/net/).
 - **Lisensi Sementara**: Minta akses sementara jika diperlukan di [Aspose Lisensi Sementara](https://purchase.aspose.com/temporary-license/).
 - **Mendukung**: Bergabunglah dalam diskusi dan cari bantuan di [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

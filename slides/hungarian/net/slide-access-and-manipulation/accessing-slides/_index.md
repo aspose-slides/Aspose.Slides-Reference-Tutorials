@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diák elérése az Aspose.Slides-ben
-
 
 ## Bevezetés az Aspose.Slides .NET-hez használatába
 
@@ -142,11 +135,3 @@ Az előadói jegyzetekhez a következő segítségével férhet hozzá: `NotesSl
 ### Alkalmas az Aspose.Slides prezentációk készítésére a nulláról?
 
 Abszolút! Az Aspose.Slides lehetővé teszi új prezentációk létrehozását a semmiből, diák hozzáadását, elrendezések beállítását és tartalommal való feltöltését, teljes kontrollt biztosítva a prezentációkészítési folyamat felett.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

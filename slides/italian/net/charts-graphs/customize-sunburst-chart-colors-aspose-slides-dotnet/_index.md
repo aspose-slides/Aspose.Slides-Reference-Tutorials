@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Personalizzazione dei colori del grafico Sunburst in .NET tramite Aspose.Slides
 
 ## Introduzione
@@ -183,11 +178,3 @@ R: Sì, Aspose.Slides è multipiattaforma e può essere utilizzato con .NET Core
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Sfruttando Aspose.Slides per .NET, puoi sbloccare nuove potenzialità nella presentazione e visualizzazione dei dati. Buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

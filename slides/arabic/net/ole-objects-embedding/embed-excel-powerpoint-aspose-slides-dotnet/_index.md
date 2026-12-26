@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تضمين Excel في PowerPoint باستخدام Aspose.Slides لـ .NET: دليل كامل لإطارات كائنات OLE
 
 ## مقدمة
@@ -22,7 +17,6 @@
 - تقنيات لاستبدال صورة الرمز الافتراضية بأخرى مخصصة.
 - طرق لتعيين التسميات التوضيحية على أيقونات كائنات OLE لتحسين الوضوح وجودة العرض.
   
-
 قبل الغوص في الكود، دعنا نحدد ما تحتاجه للبدء.
 
 ## المتطلبات الأساسية
@@ -211,11 +205,3 @@ using (Presentation pres = new Presentation()) {
    - على الرغم من أنه يمكنك التفاعل مع المستند المضمن، إلا أن التحرير يتطلب فتح تنسيق الملف الأصلي.
 5. **هل يمكنني استخدام Aspose.Slides لـ .NET بدون ترخيص؟**
    - يمكنك تجربته مع بعض القيود؛ حيث يؤدي الحصول على ترخيص إلى إزالة العلامات المائية وفتح الوظائف الكاملة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

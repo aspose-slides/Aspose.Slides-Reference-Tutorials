@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Excel'i Python ile PowerPoint'e OLE Nesnesi Olarak Gömün
 
 ## giriiş
@@ -162,11 +157,3 @@ C5: Kaynak Excel dosyanızı güncelleyin ve PowerPoint'teki içeriği yenilemek
 - **İndirmek**: [Aspose.Slides İndirmeleri](https://releases.aspose.com/slides/python-net/)
 - **Lisans Satın Al**: [Aspose.Slides'ı satın al](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme**: [Ücretsiz Deneme Alın](https://releases.aspose.com/slides/python-net/#downloads)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

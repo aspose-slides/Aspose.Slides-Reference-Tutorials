@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisez le comptage des diapositives PowerPoint en Python avec Aspose.Slides
 
 ## Comment ouvrir et compter les diapositives d'une présentation PowerPoint avec Aspose.Slides pour Python
@@ -146,11 +141,3 @@ Prêt à développer vos compétences ? Mettez en œuvre cette solution et déc
 - **Essai gratuit :** [Essai gratuit d'Aspose](https://releases.aspose.com/slides/python-net/)
 - **Licence temporaire :** [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance :** [Assistance Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

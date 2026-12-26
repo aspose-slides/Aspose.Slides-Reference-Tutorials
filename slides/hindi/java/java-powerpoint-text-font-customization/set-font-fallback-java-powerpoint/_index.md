@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा पावरपॉइंट में फ़ॉन्ट फ़ॉलबैक सेट करें
 
 ## परिचय
@@ -61,11 +55,3 @@ Aspose.Slides for Java का उपयोग करके Java PowerPoint प�
 हां, Aspose उत्पादों के लिए अस्थायी लाइसेंस यहां से प्राप्त किए जा सकते हैं [यहाँ](https://purchase.aspose.com/temporary-license/).
 ### मैं Java के लिए Aspose.Slides का समर्थन कहां पा सकता हूं?
 Aspose.Slides for Java से संबंधित सहायता के लिए, यहां जाएं [Aspose फ़ोरम](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

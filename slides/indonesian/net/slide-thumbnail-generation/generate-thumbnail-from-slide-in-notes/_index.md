@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hasilkan Thumbnail dari Slide di Notes
-
 
 Dalam dunia presentasi modern, konten visual adalah rajanya. Membuat slide yang menarik sangat penting untuk komunikasi yang efektif. Salah satu cara untuk menyempurnakan presentasi Anda adalah dengan membuat thumbnail dari slide, terutama saat Anda ingin menekankan detail tertentu atau membagikan ikhtisar. Aspose.Slides for .NET adalah alat yang hebat yang dapat membantu Anda mencapainya dengan mudah. Dalam panduan langkah demi langkah ini, kami akan memandu Anda melalui proses pembuatan thumbnail dari slide di bagian catatan presentasi menggunakan Aspose.Slides for .NET.
 
@@ -122,11 +115,3 @@ Tentu saja! Aspose.Slides untuk .NET menyediakan opsi untuk menyesuaikan tampila
 
 ### Di mana saya bisa mendapatkan dukungan atau bantuan lebih lanjut dengan Aspose.Slides untuk .NET?
 Anda dapat menemukan bantuan dan terlibat dengan komunitas Aspose di [Forum Dukungan Aspose](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

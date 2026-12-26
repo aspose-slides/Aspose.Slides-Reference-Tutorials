@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 在 .NET 中建立帶有簇狀長條圖的動態簡報
 
 ## 介紹
@@ -192,11 +187,3 @@ pres.Save(outputPath + "/AsposeChart_out.pptx", Aspose.Slides.Export.SaveFormat.
    - 使用 NuGet 套件管理器或 .NET CLI 將套件新增至您的項目，如安裝部分所述。
 3. **我可以將 Aspose.Slides 用於商業應用嗎？**
    - 是的，你可以從購買商業使用許可證 [Aspose 的購買頁面](https://purchase。aspose.com/slide).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

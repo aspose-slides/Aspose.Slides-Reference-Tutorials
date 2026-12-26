@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo hoạt ảnh cho chuỗi biểu đồ trong PowerPoint bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -187,11 +182,3 @@ Câu hỏi 5: Xác minh các tham chiếu đối tượng biểu đồ và đả
 - **Dùng thử miễn phí**: [Hãy thử Aspose Slides](https://releases.aspose.com/slides/net/)
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn Aspose - Slides](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Accesso ai frame degli oggetti OLE nelle diapositive della presentazione con Aspose.Slides
-
 
 ## Introduzione
 
@@ -107,11 +100,3 @@ Sì, puoi gestire le interazioni e i comportamenti degli oggetti OLE all'interno
 Nel mondo delle presentazioni, la possibilità di sfruttare la potenza dei frame degli oggetti OLE può portare i contenuti a nuovi livelli di interattività e coinvolgimento. Aspose.Slides per .NET semplifica il processo di accesso e manipolazione dei frame degli oggetti OLE, consentendo di integrare perfettamente i contenuti di altre applicazioni e arricchire le presentazioni. Seguendo la guida passo passo e utilizzando gli esempi di codice forniti, scoprirai un mondo di possibilità per diapositive dinamiche e accattivanti.
 
 Sfrutta il potenziale delle cornici degli oggetti OLE con Aspose.Slides e trasforma le tue presentazioni in esperienze interattive che catturano l'attenzione del tuo pubblico.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

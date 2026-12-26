@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Masterpresentationshantering: Ladda och konvertera presentationer med Aspose.Slides för Java
 
 ## Introduktion
@@ -156,11 +151,3 @@ För att ytterligare utöka dina kunskaper, utforska den officiella [Aspose.Slid
 - **Supportforum**: [Ställ frågor](https://forum.aspose.com/c/slides/11)
 
 Omfamna kraften i Aspose.Slides för Java och lås upp nya möjligheter inom presentationshantering!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

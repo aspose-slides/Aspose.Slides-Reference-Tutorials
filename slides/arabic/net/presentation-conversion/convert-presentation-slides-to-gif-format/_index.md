@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل شرائح العرض التقديمي إلى صيغة GIF
-
 
 ## مقدمة إلى Aspose.Slides لـ .NET
 
@@ -141,11 +134,3 @@ class Program
 ### أين يمكنني العثور على المزيد من أمثلة التعليمات البرمجية والوثائق؟
 
 يمكنك العثور على المزيد من أمثلة التعليمات البرمجية والوثائق التفصيلية حول استخدام Aspose.Slides لـ .NET في [التوثيق](https://reference.aspose.com).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

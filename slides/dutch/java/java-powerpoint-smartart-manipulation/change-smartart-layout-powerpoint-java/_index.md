@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SmartArt-indeling in PowerPoint wijzigen met Java
 
 ## Invoering
@@ -68,11 +62,3 @@ Ja, Aspose.Slides is beschikbaar voor meerdere programmeertalen, waaronder .NET,
 Jazeker, u kunt SmartArt-afbeeldingen programmatisch maken of bestaande afbeeldingen aanpassen aan uw wensen.
 ### Bestaat er een communityforum waar ik hulp kan krijgen met betrekking tot Aspose.Slides?
 Ja, u kunt het Aspose.Slides forum bezoeken [hier](https://forum.aspose.com/c/slides/11) om vragen te stellen en contact te leggen met de community.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

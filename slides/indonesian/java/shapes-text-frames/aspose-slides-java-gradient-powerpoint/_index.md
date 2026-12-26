@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Aspose.Slides untuk Java: Membuat Latar Belakang Gradien yang Menakjubkan di Slide PowerPoint
 
 ## Perkenalan
@@ -176,11 +171,3 @@ Mengunjungi [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java
 - **Lisensi Sementara:** https://purchase.aspose.com/lisensi-sementara/
 
 Kami harap tutorial ini memberdayakan Anda untuk membuat presentasi yang lebih menarik dan profesional. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

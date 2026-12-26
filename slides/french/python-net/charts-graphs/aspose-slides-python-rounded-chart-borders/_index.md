@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Amélioration des graphiques PowerPoint avec des bordures arrondies dans Aspose.Slides
 
 ## Introduction
@@ -166,11 +161,3 @@ Essayez de mettre en œuvre ces techniques dans votre prochain projet de présen
 - [Forum d'assistance](https://forum.aspose.com/c/slides/11)
 
 Commencez à améliorer vos présentations PowerPoint avec Aspose.Slides pour Python dès aujourd'hui !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

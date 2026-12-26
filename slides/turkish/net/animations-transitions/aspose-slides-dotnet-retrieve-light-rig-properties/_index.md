@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET Kullanarak PowerPoint Light Rig Özellikleri Nasıl Alınır
 
 ## giriiş
@@ -136,11 +131,3 @@ Sunumlarınızı geliştirmeye hazır mısınız? Bu özellikleri bugün uygulam
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides'ı daha derinlemesine inceleyin ve PowerPoint sunumlarınızın tüm potansiyelini ortaya çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

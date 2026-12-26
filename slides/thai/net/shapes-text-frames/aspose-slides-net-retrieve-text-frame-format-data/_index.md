@@ -6,17 +6,4 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 "# Mastering Aspose.Slides .NET: ดึงข้อมูลและจัดการข้อมูลรูปแบบกรอบข้อความที่มีประสิทธิภาพใน PowerPoint\n\n## บทนำ\nคุณกำลังมองหาวิธีทำให้การแยกและการจัดการคุณสมบัติของกรอบข้อความในสไลด์ PowerPoint ของคุณเป็นแบบอัตโนมัติหรือไม่ **Aspose.Slides สำหรับ .NET** ทำให้ภารกิจนี้ตรงไปตรงมา ในบทช่วยสอนนี้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

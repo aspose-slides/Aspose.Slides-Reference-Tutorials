@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beherrschen der Formausrichtung mit Aspose.Slides für .NET
 
 ## Einführung
@@ -90,11 +84,3 @@ Absolut! Aspose.Slides bietet Methoden zur gleichmäßigen Verteilung von Formen
 Aspose.Slides für .NET ist in erster Linie für Windows-Anwendungen konzipiert, Aspose bietet jedoch auch Bibliotheken für Java und andere Plattformen.
 ### Wie kann ich weitere Hilfe oder Unterstützung erhalten?
 Besuchen Sie die [Aspose.Slides Forum](https://forum.aspose.com/c/slides/11) für Community-Support und Diskussionen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

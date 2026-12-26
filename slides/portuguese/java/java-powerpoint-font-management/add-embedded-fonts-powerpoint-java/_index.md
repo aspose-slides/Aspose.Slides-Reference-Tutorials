@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar fontes incorporadas no PowerPoint usando Java
 
 ## Introdução
@@ -77,11 +71,3 @@ Sim, a incorporação de fontes pode aumentar um pouco o tamanho do arquivo da a
 Aspose.Slides para Java suporta a incorporação de fontes TrueType, o que abrange uma ampla variedade de fontes comumente usadas em apresentações.
 ### Posso incorporar fontes programaticamente usando o Aspose.Slides para Java?
 Sim, como demonstrado neste tutorial, você pode incorporar fontes programaticamente usando a API Aspose.Slides para Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Segmenten toevoegen aan GeometryShape in PowerPoint-presentaties
 
 Dit voorbeeld laat zien hoe u het geometrische pad van vormen in PowerPoint-presentaties kunt openen en wijzigen met Aspose.Slides voor .NET. Door aangepaste lijnsegmenten toe te voegen aan een rechthoekige vorm, kunt u complexere geometrische figuren maken die niet beschikbaar zijn via standaardvormtypen. Deze techniek is handig voor het maken van aangepaste diagrammen, stroomdiagrammen en andere visuele elementen in uw presentaties.
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/shapes/geometry-shape-add-segment" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Installatie-instructies
 
@@ -53,11 +41,3 @@ Dit voorbeeld laat zien hoe u het geometrische pad van vormen in PowerPoint-pres
 - [Aspose.Slides voor .NET-documentatie](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides voor .NET API-referentie](https://reference.aspose.com/slides/net/)
 - [Gratis proefversie downloaden](https://releases.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

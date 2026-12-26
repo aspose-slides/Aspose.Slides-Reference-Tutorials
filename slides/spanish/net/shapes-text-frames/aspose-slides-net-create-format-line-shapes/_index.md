@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear y formatear formas de línea en Aspose.Slides .NET: guía paso a paso
 
 En el mundo digital actual, crear presentaciones visualmente atractivas es crucial. Ya seas profesional, educador o diseñador, generar diapositivas dinámicas con formato personalizado puede mejorar significativamente tu mensaje. Con Aspose.Slides para .NET, añadir y aplicar estilo a las formas de línea en tus presentaciones es muy sencillo. Esta guía te guiará paso a paso para que adquieras experiencia práctica con esta potente biblioteca.
@@ -189,11 +184,3 @@ Los próximos pasos podrían incluir explorar funciones más avanzadas de Aspose
 
 3. **¿Cómo gestionar presentaciones grandes de forma eficiente?**
    - Utilice estructuras de datos eficientes, procesamiento por lotes y deseche objetos después de su uso para optimizar el rendimiento.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

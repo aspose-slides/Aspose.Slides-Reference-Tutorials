@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Festlegen des Datumsformats für die Kategorieachse in Java-Folien
-
 
 ## Einführung in das Festlegen des Datumsformats für die Kategorieachse in Java-Folien
 
@@ -147,11 +140,3 @@ Ja, Sie können in verschiedenen Diagrammen derselben Präsentation unterschiedl
 ### Wie füge ich dem Diagramm weitere Datenpunkte hinzu?
 
 Um dem Diagramm weitere Datenpunkte hinzuzufügen, verwenden Sie die `getDataPoints().addDataPointForLineSeries` Methode auf die Datenreihe anwenden und die Datenwerte bereitstellen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

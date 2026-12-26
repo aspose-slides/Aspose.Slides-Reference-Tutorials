@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java के साथ प्रस्तुति दस्तावेज़ गुणों तक पहुँचें और उन्हें संशोधित करें
 
 प्रस्तुतियों में दस्तावेज़ गुणों को प्रभावी ढंग से प्रबंधित करने के लिए Aspose.Slides for Java का उपयोग करने पर इस विस्तृत गाइड में आपका स्वागत है। यह ट्यूटोरियल अनुभवी डेवलपर्स और शुरुआती दोनों के लिए डिज़ाइन किया गया है, जो आपकी परियोजनाओं में Aspose.Slides का लाभ उठाने के लिए आवश्यक कौशल प्रदान करता है।
@@ -179,11 +174,3 @@ documentProperties.setLinksUpToDate(सत्य);
 - **सहायता:** [एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
 
 इस गाइड के साथ, आप Aspose.Slides for Java का उपयोग करके प्रस्तुतियों में दस्तावेज़ गुणों को संभालने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドで塗りつぶしカラーチャートの反転を設定する
-
 
 ## Javaスライドで反転塗りつぶしカラーチャートを設定する方法の紹介
 
@@ -161,11 +154,3 @@ Aspose.Slides for Javaをインストールするには、Aspose.SlidesのJARフ
 ### チャートを異なる形式で保存できますか?
 
 はい、Aspose.Slides for Javaを使用して、チャートを様々な形式で保存できます。提供されているコード例では、プレゼンテーションをPPTXファイルとして保存しました。 `SaveFormat` 要件に応じて、PDF、PNG、SVG などの他の形式で保存するオプションがあります。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

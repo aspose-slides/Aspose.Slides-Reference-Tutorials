@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser Aspose.Slides Python : comment ajouter des puces d'image dans les présentations PowerPoint
 
 ## Introduction
@@ -184,11 +179,3 @@ Prêt à essayer ? Mettez ces techniques en pratique dans votre prochain projet
 - **Licence temporaire :** [Demander une licence temporaire](https://purchase.aspose.com/temporary-license/)
 
 Avec ces ressources et ce guide, vous êtes sur la bonne voie pour créer des présentations plus dynamiques et visuellement attrayantes !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

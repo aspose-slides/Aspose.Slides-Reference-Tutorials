@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Μετατροπή διαφάνειας PPT σε PDF με σημειώσεις χρησιμοποιώντας το Aspose.Slides για .NET
 
 ## Κύρια λειτουργικά βήματα παρουσίασης: Μετατροπή διαφανειών απρόσκοπτα με το Aspose.Slides
@@ -175,11 +170,3 @@ using (Presentation presentation = new Presentation(dataDir + "/Sample.pptx"))
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
 
 Ακολουθώντας αυτόν τον οδηγό, έχετε εξοπλίσει τον εαυτό σας για να χειρίζεστε παρουσιάσεις με ευκολία χρησιμοποιώντας το Aspose.Slides για .NET. Βυθιστείτε βαθύτερα στις δυνατότητες της βιβλιοθήκης και μεταμορφώστε τον τρόπο που διαχειρίζεστε και μοιράζεστε το περιεχόμενο των παρουσιάσεών σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

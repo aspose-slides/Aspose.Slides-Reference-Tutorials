@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Írásvédelem eltávolítása PowerPointból az Aspose.Slides használatával Pythonban
 
 ## Bevezetés
@@ -147,11 +142,3 @@ Most már rendelkezel a PowerPoint fájlok írásvédelmének kezeléséhez szü
 - **Ingyenes próbaverzió**Kezdje egy ingyenes próbaverzióval a következő címen: [Aspose ingyenes próbaverzió](https://releases.aspose.com/slides/python-net/).
 - **Ideiglenes engedély**Szerezzen be egy ideiglenes engedélyt [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**Segítség kérése a következőhöz: [Aspose Fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

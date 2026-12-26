@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 프레젠테이션을 암호로 보호된 PDF로 변환
-
 
 오늘날의 디지털 시대에는 민감한 프레젠테이션을 보호하는 것이 무엇보다 중요합니다. PowerPoint 프레젠테이션의 기밀성을 보장하는 효과적인 방법 중 하나는 프레젠테이션을 암호로 보호된 PDF로 변환하는 것입니다. Aspose.Slides for .NET을 사용하면 이를 원활하게 구현할 수 있습니다. 이 포괄적인 가이드에서는 Aspose.Slides for .NET API를 사용하여 프레젠테이션을 암호로 보호된 PDF로 변환하는 과정을 안내합니다. 이 튜토리얼을 마치면 프레젠테이션을 손쉽게 보호하는 데 필요한 지식과 도구를 갖추게 될 것입니다.
 
@@ -85,11 +78,3 @@ presentation.Save(outPath + "PasswordProtectedPDF_out.pdf", SaveFormat.Pdf, pdfO
 ### .NET API 문서용 Aspose.Slides는 어디에서 볼 수 있나요?
 
 .NET용 Aspose.Slides 설명서는 다음에서 볼 수 있습니다. [여기](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

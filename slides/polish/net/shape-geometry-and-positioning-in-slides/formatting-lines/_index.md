@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatowanie wierszy prezentacji za pomocą samouczka Aspose.Slides .NET
 
 ## Wstęp
@@ -83,11 +77,3 @@ Odwiedź [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) celu uzyska
 Możesz uzyskać tymczasową licencję od [Aspose.Slides Tymczasowa licencja](https://purchase.aspose.com/temporary-license/).
 ### P5: Gdzie mogę kupić Aspose.Slides dla platformy .NET?
 Produkt możesz kupić tutaj [Zakup Aspose.Slides](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

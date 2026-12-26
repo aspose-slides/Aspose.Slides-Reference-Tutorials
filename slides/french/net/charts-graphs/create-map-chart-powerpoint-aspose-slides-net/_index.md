@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer un graphique cartographique interactif dans PowerPoint avec Aspose.Slides .NET
 
 ## Introduction
@@ -158,11 +153,3 @@ Prêt à donner une nouvelle dimension à vos présentations ? Commencez à uti
 - **Soutien**: https://forum.aspose.com/c/slides/11
 
 Commencez dès aujourd'hui votre voyage dans la création de cartes dynamiques et informatives avec Aspose.Slides pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

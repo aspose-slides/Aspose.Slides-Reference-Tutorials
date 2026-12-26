@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как применить эффекты скоса к фигурам в PowerPoint с помощью Aspose.Slides и Python
 
 ## Введение
@@ -175,11 +170,3 @@ pres.save(f"{directory}/shapes_apply_bevel_effects_out.pptx")
 - [Форум поддержки](https://forum.aspose.com/c/slides/11)
 
 Начните изучать обширные возможности Aspose.Slides для Python и выведите свои презентации на новый уровень уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

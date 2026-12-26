@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So extrahieren und speichern Sie Schriftarten aus PowerPoint-Präsentationen mit Aspose.Slides in Python
 
 ## Einführung
@@ -163,11 +158,3 @@ Weitere Informationen und Download der neuesten Version von Aspose.Slides für P
 - [Unterstützung erhalten](https://forum.aspose.com/c/slides/11)
 
 Mit diesen Ressourcen sind Sie bestens gerüstet, um tiefer in die Welt der PowerPoint-Manipulation mit Aspose.Slides für Python einzutauchen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

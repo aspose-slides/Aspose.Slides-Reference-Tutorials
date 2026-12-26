@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So betten Sie Bilder in PowerPoint-Tabellenzellen mit Aspose.Slides für .NET ein
 
 ## Einführung
@@ -192,11 +187,3 @@ A: Obwohl Aspose.Slides leistungsstark ist, sollten Sie bei der Arbeit mit hocha
 - **Kostenlose Testversion**: [Holen Sie sich eine kostenlose Testversion von Aspose Slides](https://releases.aspose.com/slides/net/)
 - **Temporäre Lizenz**: [Beantragen Sie eine vorübergehende Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: Bei Fragen oder Problemen besuchen Sie die [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

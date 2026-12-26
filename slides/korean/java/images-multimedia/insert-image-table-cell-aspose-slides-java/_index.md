@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides를 사용하여 테이블 셀 내부에 이미지를 삽입하는 방법
 
 ## 소개
@@ -175,11 +170,3 @@ A4: 특별한 제한은 없지만, 대규모 프레젠테이션이나 고해상�
 
 **질문 5: 문제가 발생하면 어떻게 지원을 받을 수 있나요?**
 A5: 방문 [Aspose 지원 포럼](https://forum.aspose.com/) 도움이 필요하면.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

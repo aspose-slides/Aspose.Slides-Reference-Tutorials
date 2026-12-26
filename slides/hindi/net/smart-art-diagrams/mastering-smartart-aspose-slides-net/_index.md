@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET के साथ स्मार्टआर्ट निर्माण और लेआउट परिवर्तन में महारत हासिल करें
 
 प्रभावी संचार के लिए आकर्षक प्रस्तुतिकरण बनाना महत्वपूर्ण है, चाहे आप कोई व्यावसायिक विचार प्रस्तुत कर रहे हों या कोई तकनीकी सेमिनार दे रहे हों। अपनी स्लाइड्स को बेहतर बनाने का एक शक्तिशाली तरीका स्मार्टआर्ट ग्राफ़िक्स को शामिल करना है - पावरपॉइंट में एक ऐसी सुविधा जो आपको आसानी से पेशेवर दिखने वाले आरेख जोड़ने देती है। हालाँकि, अगर आप इन ग्राफ़िक्स को और भी कस्टमाइज़ करना चाहते हैं तो क्या होगा? यह ट्यूटोरियल बताता है कि Aspose.Slides .NET का उपयोग करके स्मार्टआर्ट लेआउट कैसे बनाएँ और संशोधित करें, जो कि प्रेजेंटेशन फ़ाइलों को प्रोग्रामेटिक रूप से मैनिपुलेट करने के लिए एक उन्नत लाइब्रेरी है।
@@ -149,11 +144,3 @@ Aspose.Slides के साथ काम करते समय, इन प्�
 - "खरीदें": https://purchase.aspose.com/buy
 - **मुफ्त परीक्षण**: https://releases.aspose.com/slides/net/
 - **अस्थायी लाइसेंस**: https://purchase.aspose.com/temporary-license/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

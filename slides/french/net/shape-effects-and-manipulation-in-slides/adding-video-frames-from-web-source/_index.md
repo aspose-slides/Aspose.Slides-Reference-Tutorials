@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriel sur l'intégration d'images vidéo avec Aspose.Slides pour .NET
 
 ## Introduction
@@ -83,11 +77,3 @@ Aspose.Slides est régulièrement mis à jour pour maintenir la compatibilité a
 Oui, vous pouvez intégrer plusieurs vidéos en ajoutant des images vidéo supplémentaires à une diapositive.
 ### Où puis-je trouver de l'aide pour les requêtes liées à Aspose.Slides ?
 Visitez le [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) pour le soutien et les discussions de la communauté.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET का उपयोग करके PowerPoint से कच्चा टेक्स्ट कैसे निकालें - एक व्यापक गाइड
 
 ### परिचय
@@ -150,11 +145,3 @@ Aspose.Slides का उपयोग करते समय इष्टतम �
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 यह व्यापक गाइड आपको Aspose.Slides का उपयोग करके अपने .NET अनुप्रयोगों में टेक्स्ट निष्कर्षण को सहजता से एकीकृत करने में मदद करेगी। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

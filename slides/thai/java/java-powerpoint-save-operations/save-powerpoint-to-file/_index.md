@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก PowerPoint ลงในไฟล์
 
 ## การแนะนำ
@@ -72,11 +66,3 @@ Aspose.Slides สำหรับ Java รองรับรูปแบบ Power
 ใช่ คุณสามารถเพิ่มแอนิเมชัน การเปลี่ยนฉาก และเอฟเฟ็กต์ภาพอื่น ๆ ลงในสไลด์ได้อย่างไดนามิกโดยใช้ฟีเจอร์อันหลากหลายที่ Aspose.Slides สำหรับ Java จัดทำไว้
 ### ฉันจะได้รับความช่วยเหลือหรือการสนับสนุนได้ที่ไหนหากพบปัญหาใดๆ เกี่ยวกับ Aspose.Slides สำหรับ Java
 หากคุณมีคำถามหรือพบปัญหาขณะใช้ Aspose.Slides สำหรับ Java คุณสามารถขอความช่วยเหลือจากฟอรัมชุมชนได้ [ที่นี่](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

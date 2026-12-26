@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용한 Java 프레젠테이션의 글꼴 대체 마스터링
 
 ## 소개
@@ -180,11 +175,3 @@ A5: 무료 체험판은 워터마킹이나 파일 크기 제한 등 특정 기�
 - **무료 체험**: [여기서 시작하세요](https://releases.aspose.com/slides/java/)
 - **임시 면허**: [요청 하나](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides ile PowerPoint Metin Çerçevesi Biçimlendirmesini Otomatikleştirme
 
 ## Python'da Slayt Özelleştirmede Ustalaşma: Etkili Metin Çerçeve Biçimi Verilerini Çıkarma
@@ -167,11 +162,3 @@ Kütüphane büyük sunumları verimli bir şekilde yönetir, ancak her zaman ke
 - **Ücretsiz Deneme Erişimi**: [Ücretsiz Denemeye Başlayın](https://releases.aspose.com/slides/python-net/)
 - **Geçici Lisans Bilgileri**: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu**: [Aspose Destek Topluluğu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

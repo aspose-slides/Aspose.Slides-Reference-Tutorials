@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用してプレゼンテーションの箇条書きをカスタマイズする方法
 
 ## 導入
@@ -208,11 +203,3 @@ A4: Python 環境のセットアップを確認し、すべての依存関係が
 
 **Q5: Aspose.Slides の無料トライアルでの使用には制限がありますか?**
 A5: 無料トライアルでは特定の機能が制限される場合があります。完全な機能を利用するには、一時ライセンスの取得を検討してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

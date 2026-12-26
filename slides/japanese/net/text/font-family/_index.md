@@ -5,22 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides を使用して PowerPoint で書式設定されたテキスト ボックスを作成する
 
 Aspose.Slides for .NETは、Microsoft Officeをインストールすることなく、Microsoft PowerPointプレゼンテーションを作成、変更、変換できる強力なAPIです。この例では、書式設定されたテキストボックスを含むプレゼンテーションを作成し、カスタムフォントスタイル、サイズ、色を適用して視覚的な訴求力を高める方法を紹介します。
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/font-family" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## インストール手順
 
 1. NuGet パッケージ マネージャー経由でインストールします。
@@ -49,11 +39,3 @@ Aspose.Slides for .NETは、Microsoft Officeをインストールすることな
 - [Aspose.Slides for .NET ドキュメント](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides for .NET API リファレンス](https://reference.aspose.com/slides/net/)
 - [Aspose.Slides 無料サポートフォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

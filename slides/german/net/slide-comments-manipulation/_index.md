@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulation von Folienkommentaren
-
 
 ## Einführung
 
@@ -35,11 +28,3 @@ Erfahren Sie, wie Sie Ihre Präsentationen mit interaktiven Elementen erweitern,
 Verleihen Sie Ihren Präsentationen Tiefe und Interaktion mit der Aspose.Slides API. Erfahren Sie, wie Sie mit .NET ganz einfach Kommentare in Ihre Folien integrieren. Steigern Sie das Engagement und fesseln Sie Ihr Publikum.
 ### [Modernes Kommentarmanagement](./modern-comments/)
 Verbessern Sie Zusammenarbeit und Feedbackprozesse mit modernem Kommentarmanagement mit Aspose.Slides. Erfahren Sie, wie Sie die Kommunikation in Ihren Präsentationen optimieren und die Produktivität maximieren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

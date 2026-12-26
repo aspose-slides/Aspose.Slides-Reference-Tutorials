@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides를 사용하여 매력적인 프레젠테이션 만들기
 
 오늘날의 디지털 세상에서 시각적으로 매력적이고 인터랙티브한 프레젠테이션을 제작하는 것은 청중의 참여를 효과적으로 유도하는 데 매우 중요합니다. 이 종합 가이드는 다음과 같은 방법을 안내합니다. **Java용 Aspose.Slides** 프레젠테이션 프로젝트에 애니메이션과 모양을 추가하여 더욱 역동적이고 매력적으로 만들어보세요.
@@ -229,11 +224,3 @@ try {
 - "자바용 Aspose.Slides"
 - "자바 프레젠테이션"
 - "동적 슬라이드"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

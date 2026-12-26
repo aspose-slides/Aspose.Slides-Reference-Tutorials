@@ -7,12 +7,6 @@ weight: 12
 url: /java/java-powerpoint-font-management-text-replacement/replace-fonts-explicitly-java-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Replace Fonts Explicitly in Java PowerPoint
 
 ## Introduction
@@ -94,11 +88,3 @@ Aspose.Slides for Java is a commercial library, but you can download a free tria
 No, once you have downloaded and included the Aspose.Slides library in your project, you can use it offline.
 ### Where can I get support if I encounter issues with Aspose.Slides?
 You can get support from the [Aspose.Slides Support Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

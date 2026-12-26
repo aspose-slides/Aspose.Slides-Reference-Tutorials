@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modificar propriedades internas no PowerPoint
 
 ## Introdução
@@ -73,11 +67,3 @@ Com certeza! Você pode criar scripts ou aplicativos para automatizar modificaç
 Embora o Aspose.Slides ofereça ampla funcionalidade, alguns recursos avançados podem ter limitações dependendo do formato e da versão do PowerPoint.
 ### Há suporte técnico disponível para o Aspose.Slides?
 Sim, você pode buscar assistência e participar de discussões sobre o assunto. [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

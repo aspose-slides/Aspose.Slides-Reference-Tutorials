@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用して PowerPoint のカスタム ドキュメント プロパティを管理する
 ## 導入
 Aspose.Slides for Java を使用して、カスタムドキュメントプロパティを追加、アクセス、削除することで、PowerPoint プレゼンテーションを強化します。このチュートリアルでは、プレゼンテーションのメタデータをシームレスに管理し、特定のビジネスニーズに合わせてコンテンツをカスタマイズするプロセスを解説します。
@@ -144,11 +139,3 @@ Aspose.Slides for Java を使用して、PowerPoint でカスタム ドキュメ
 - **無料トライアル:** [Aspose.Slides 無料トライアル](https://releases.aspose.com/slides/java/)
 - **一時ライセンス:** [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 - **サポート：** [Asposeフォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

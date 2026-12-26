@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man extraherar ljud från PowerPoint-bilder med hjälp av Aspose.Slides för .NET
 
 ## Introduktion
@@ -192,11 +187,3 @@ A5: Aspose.Slides för .NET är plattformsoberoende, men kontrollera alltid komp
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/slides/11)
 
 Ge dig ut på din ljudextraktionsresa idag med Aspose.Slides för .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -70,10 +70,6 @@ url: /th/java/charts-graphs/aspose-slides-java-add-charts-formulas/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เชี่ยวชาญ Aspose.Slides Java: เพิ่มแผนภูมิและสูตรในงานนำเสนอ PowerPoint
 
 ## บทนำ
@@ -302,17 +298,8 @@ presentation.save(outpptxFile, SaveFormat.Pptx);
 **ทดสอบด้วย:** Aspose.Slides 25.4 (JDK 16)  
 **ผู้เขียน:** Aspose  
 
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [การพึ่งพา Maven ของ Aspose Slides: เพิ่มและกำหนดค่าแผนภูมิในงานนำเสนอโดยใช้ Aspose.Slides for Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [คู่มือการสร้างแผนภูมิใน Java ด้วย Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
 - [Java สร้างแผนภูมิ PowerPoint ด้วย Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-chart-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

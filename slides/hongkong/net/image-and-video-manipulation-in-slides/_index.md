@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 幻燈片中的影像和視訊處理
-
 
 ## Aspose.Slides 中的圖像和視訊處理簡介
 
@@ -34,7 +27,6 @@
 - 動畫和過渡：深入了解動畫和過渡的世界，了解如何使用圖像和影片來創建迷人的視覺序列。
 
 在本教學結束時，您將擁有使用 Aspose.Slides 處理簡報中的圖像和影片的堅實基礎，從而提升內容的視覺吸引力和參與度。無論您是旨在增強商業簡報的開發人員，還是尋求創新方式傳達概念的教育工作者，本教學都是您釋放幻燈片多媒體潛力的入口。
-
 
 ## 幻燈片教學中的圖像和視訊處理
 ### [在 Aspose.Slides 中建立帶有形狀邊界的縮圖](./creating-thumbnail-bounds-shape/)
@@ -61,11 +53,3 @@
 了解如何使用 Aspose.Slides for .NET 從 PowerPoint 簡報中的 OLE 物件中提取嵌入的檔案資料。按照具有原始程式碼的分步指南無縫檢索和處理嵌入資料。
 ### [使用 Aspose.Slides 在簡報投影片中填滿漸層形狀](./filling-shapes-gradient/)
 了解如何使用 Aspose.Slides for .NET 透過迷人的漸層效果增強您的簡報投影片。按照本逐步指南和完整的原始程式碼，使用漸層（從線性到徑向）填滿形狀，增加深度和尺寸。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

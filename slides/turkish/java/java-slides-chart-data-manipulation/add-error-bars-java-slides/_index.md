@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarına Hata Çubukları Ekleme
-
 
 ## Aspose.Slides Kullanarak Java Slaytlarına Hata Çubukları Eklemeye Giriş
 
@@ -136,11 +129,3 @@ Parametreleri ayarlayarak grafiğin konumunu ve boyutlarını kontrol edebilirsi
 ### Aspose.Slides for Java hakkında daha fazla bilgiyi nerede bulabilirim?
 
 Şuraya başvurabilirsiniz: [Java belgeleri için Aspose.Slides](https://reference.aspose.com/slides/java/) Kütüphanenin kullanımı hakkında detaylı bilgi için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

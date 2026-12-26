@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagram létrehozása és testreszabása
-
 
 ## Bevezetés:
 
@@ -35,11 +28,3 @@ Tanuld meg, hogyan hasonlíthatod össze a diákat a prezentációkban az Aspose
 Tanuld meg, hogyan használhatod az Aspose.Slides for .NET-et dinamikus, helykitöltőkkel ellátott PowerPoint-bemutatók létrehozásához.
 ### [Fejléc és lábléc kezelése a diákban](./header-footer-manager/)
 Tanuld meg, hogyan kezelheted a diák fejléceit és lábléceit az Aspose.Slides for .NET segítségével. Testreszabhatod prezentációidat könnyedén és precízen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

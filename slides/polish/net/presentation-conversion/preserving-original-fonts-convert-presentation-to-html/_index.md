@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zachowywanie oryginalnych czcionek - konwersja prezentacji do HTML
-
 
 W tym kompleksowym przewodniku przeprowadzimy Cię przez proces zachowywania oryginalnych czcionek podczas konwersji prezentacji do HTML przy użyciu Aspose.Slides dla .NET. Dostarczymy Ci niezbędny kod źródłowy C# i wyjaśnimy każdy krok szczegółowo. Pod koniec tego samouczka będziesz w stanie upewnić się, że czcionki w przekonwertowanym dokumencie HTML pozostaną wierne oryginalnej prezentacji.
 
@@ -106,12 +99,3 @@ Aspose.Slides for .NET koncentruje się głównie na prezentacjach PowerPoint. A
 ### P5: Gdzie mogę uzyskać dostęp do dodatkowych zasobów i wsparcia?
 
 Więcej dokumentacji, samouczków i pomocy znajdziesz na stronie internetowej Aspose. Odwiedź [Dokumentacja Aspose.Slides dla .NET](https://reference.aspose.com/slides/net/) Aby uzyskać szczegółowe informacje.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

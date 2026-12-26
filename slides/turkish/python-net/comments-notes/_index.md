@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python için PowerPoint Yorumları ve Notları Eğitimleri
 
 Yorumlar ve notlar eğitimlerimiz, Python için Aspose.Slides kullanarak PowerPoint belgelerinde iş birliği özelliklerini nasıl uygulayacağınızı gösterir. Bu adım adım kılavuzlar, konuşmacı notları oluşturma ve biçimlendirme, inceleme yorumlarını yönetme, notların ve yorumların görünürlüğünü kontrol etme ve iş birliği araçlarıyla programatik olarak çalışma konularını kapsar. Her eğitim, sunumlarınızı açıklayıcı notlar ve ekip iş birliğini desteklemek için geri bildirim mekanizmalarıyla nasıl geliştireceğinizi gösteren pratik Python kod örnekleri içerir.
@@ -44,11 +39,3 @@ Aspose.Slides for Python kullanarak PowerPoint sunumlarındaki yorum hiyerarşil
 - [Python-net için Aspose.Slides'ı indirin](https://releases.aspose.com/slides/python-net/)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

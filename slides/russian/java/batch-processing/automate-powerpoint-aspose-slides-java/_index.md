@@ -72,11 +72,6 @@ url: /ru/java/batch-processing/automate-powerpoint-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Удалить обрезку изображения из PowerPoint с помощью Aspose.Slides for Java – Полное руководство по пакетной обработке
 
 ## Введение
@@ -355,12 +350,3 @@ IShape shape = slide.getShapes().get_Item(0);
 - [Настройка фигур в PowerPoint с помощью Aspose.Slides for Java: Полное руководство](/slides/java/shapes-text-frames/adjust-shapes-ppt-aspose-slides-java/)
 - [Пакетная обработка PowerPoint Java — Руководства по Aspose.Slides](/slides/java/batch-processing/)
 - [Автоматизация клонирования фигур в PowerPoint с Aspose.Slides Java: Полное руководство](/slides/java/shapes-text-frames/automate-shape-cloning-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

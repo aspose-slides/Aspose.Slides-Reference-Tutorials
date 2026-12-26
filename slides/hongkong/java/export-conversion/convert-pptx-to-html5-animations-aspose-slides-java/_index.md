@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Java 中的 Aspose.Slides 將 PPTX 轉換為帶有動畫的 HTML5
 
 ## 介紹
@@ -174,11 +169,3 @@ pres.save(outFilePath, SaveFormat.Html5, options);
 - [支援論壇](https://forum.aspose.com/c/slides/11)
 
 在您繼續使用 Aspose.Slides 和 Java 時探索這些資源。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

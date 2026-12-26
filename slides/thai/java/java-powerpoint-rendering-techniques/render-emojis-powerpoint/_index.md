@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เรนเดอร์อีโมจิใน PowerPoint
 
 ## การแนะนำ
@@ -60,11 +54,3 @@ Aspose.Slides สำหรับ Java รองรับการเรนเด
 ใช่ Aspose.Slides สำหรับ Java สามารถใช้งานได้กับ PowerPoint ทุกเวอร์ชัน ช่วยให้สามารถเรนเดอร์อิโมจิได้อย่างราบรื่นบนแพลตฟอร์มต่างๆ
 ### มีเวอร์ชันทดลองใช้สำหรับ Aspose.Slides สำหรับ Java หรือไม่
 ใช่ คุณสามารถดาวน์โหลด Aspose.Slides สำหรับ Java เวอร์ชันทดลองใช้งานฟรีได้จาก [เว็บไซต์](https://releases.aspose.com/) เพื่อสำรวจคุณสมบัติก่อนการซื้อ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

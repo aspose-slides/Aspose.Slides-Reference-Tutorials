@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تخصيص خط الأسطورة في مخططات .NET باستخدام Aspose.Slides
 
 ## مقدمة
@@ -177,11 +172,3 @@ pres.Save("YOUR_DOCUMENT_DIRECTORY/output.pptx", SaveFormat.Pptx);
 - **منتدى الدعم**: [دعم مجتمع Aspose](https://forum.aspose.com/c/slides/11)
 
 ابدأ رحلتك لإنشاء عروض تقديمية أكثر جاذبية من خلال تخصيص أساطير المخططات اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

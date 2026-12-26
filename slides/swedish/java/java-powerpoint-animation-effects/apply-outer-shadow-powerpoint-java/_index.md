@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använd yttre skugga i PowerPoint med Java
 
 ## Introduktion
@@ -129,11 +123,3 @@ Ja, du kan tillämpa effekter inte bara på former utan även på enskilda textd
 
 ### Var kan jag hitta fler resurser och support för Aspose.Slides?
 Du kan hänvisa till [dokumentation](https://reference.aspose.com/slides/java/) för detaljerade API-referenser och utforska [Aspose.Slides-forum](https://forum.aspose.com/c/slides/11) för stöd och diskussioner i samhället.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

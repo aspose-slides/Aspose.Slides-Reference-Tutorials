@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java PowerPoint 中向表格添加单元格边框
 
 ## 介绍
@@ -104,11 +98,3 @@ if (pres != null) pres.dispose();
 是的，您可以通过循环幻灯片并将表格创建逻辑应用于每张幻灯片来自动化该过程。
 ### Aspose.Slides 支持哪些文件格式？
 Aspose.Slides 支持各种格式，包括 PPT、PPTX、PDF 等。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

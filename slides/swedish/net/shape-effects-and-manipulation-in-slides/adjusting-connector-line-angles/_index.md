@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Justera vinklar på kopplingslinjer i PowerPoint med Aspose.Slides
 
 ## Introduktion
@@ -95,11 +89,3 @@ Dokumentationen finns tillgänglig [här](https://reference.aspose.com/slides/ne
 Du kan få en tillfällig licens [här](https://purchase.aspose.com/temporary-license/).
 ### Finns det ett supportforum för Aspose.Slides?
 Ja, du kan besöka supportforumet [här](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint 页眉、页脚和注释教程（适用于 Aspose.Slides Java）
 
 使用我们详细的 Aspose.Slides 教程（Java 版）来掌握演示文稿元数据，包括页眉、页脚和注释。这些实用指南演示了如何通过配置页眉和页脚、管理幻灯片编号以及以编程方式实现全面的演讲者注释来创建专业的演示文稿。每个教程都包含 Java 代码示例，展示如何在多张幻灯片中实现一致的补充内容，确保您的演示文稿包含观众和演讲者所需的所有必要上下文信息。
@@ -47,11 +42,3 @@
 - [下载 Aspose.Slides for Java](https://releases.aspose.com/slides/java/)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

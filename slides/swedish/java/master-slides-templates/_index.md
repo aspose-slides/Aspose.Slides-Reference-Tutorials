@@ -5,11 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-huvudbilder och mallar - handledning för Aspose.Slides Java
 
 Våra handledningar för sidmallar och mallar ger djupgående vägledning för att skapa konsekventa presentationsdesigner med Aspose.Slides i Java. Dessa steg-för-steg-guider visar hur du skapar och ändrar bildmallar, implementerar anpassade layouter, designar återanvändbara mallar och bibehåller formateringskonsekvens i presentationer. Varje handledning innehåller detaljerade Java-kodexempel för mallbaserad presentationsgenerering, vilket hjälper dig att bygga applikationer som producerar professionellt designade bilder med konsekvent varumärkesbyggande och layouter.
@@ -44,11 +39,3 @@ Lär dig hur du ställer in bakgrundsfärgen för huvudbilden i PowerPoint-prese
 - [Ladda ner Aspose.Slides för Java](https://releases.aspose.com/slides/java/)
 - [Gratis support](https://forum.aspose.com/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

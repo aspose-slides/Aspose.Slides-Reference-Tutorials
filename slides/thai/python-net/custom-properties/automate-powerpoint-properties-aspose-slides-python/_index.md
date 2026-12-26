@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การจัดการคุณสมบัติของ PowerPoint โดยอัตโนมัติด้วย Aspose.Slides ใน Python: คู่มือการจัดการคุณสมบัติแบบกำหนดเอง
 
 ## การแนะนำ
@@ -139,11 +134,3 @@ info.write_binded_presentation(document_path)
 - **เอกสารประกอบ**:สำรวจคำแนะนำที่ครอบคลุมและการอ้างอิง API ได้ที่ [เอกสารประกอบ Aspose](https://reference-aspose.com/slides/python-net/).
 - **ดาวน์โหลด**:รับ Aspose.Slides เวอร์ชันล่าสุดจาก [หน้าดาวน์โหลด](https://releases-aspose.com/slides/python-net/).
 - **ซื้อ**:ควรพิจารณาซื้อใบอนุญาตเพื่อใช้คุณสมบัติเต็มรูปแบบบน [หน้าการซื้อ](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

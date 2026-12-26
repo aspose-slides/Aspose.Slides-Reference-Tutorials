@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SmartArt Çocuk Notu Küçük Resmi Oluştur
 
 ## giriiş
@@ -78,11 +72,3 @@ Evet, Aspose.Slides kurumsal düzeydeki PowerPoint otomasyon görevlerini etkin 
 Elbette! Aspose.Slides, farklı karmaşıklık düzeylerindeki SmartArt diyagramlarının oluşturulması ve düzenlenmesi için kapsamlı destek sağlar.
 ### Aspose.Slides geliştiricilere teknik destek sunuyor mu?
 Evet, Aspose.Slides geliştiricilere özel teknik destek sağlar [forum](https://forum.aspose.com/c/slides/11) ve diğer kanallar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

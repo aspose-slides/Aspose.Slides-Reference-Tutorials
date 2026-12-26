@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पावरपॉइंट में आकृति क्रम बदलें
 
 ## परिचय
@@ -81,11 +75,3 @@ Aspose.Slides for Java एक जावा एपीआई है, जो मा
 आप यहां से निःशुल्क परीक्षण डाउनलोड कर सकते हैं [Aspose.Slides for Java डाउनलोड पृष्ठ](https://releases.aspose.com/).
 ### मैं Aspose.Slides for Java पर अधिक दस्तावेज़ कहां पा सकता हूं?
 आप विस्तृत दस्तावेज यहाँ पा सकते हैं [Aspose.Slides for Java दस्तावेज़न पृष्ठ](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

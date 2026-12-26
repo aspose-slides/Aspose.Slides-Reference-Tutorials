@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Περικοπή ήχου στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Java
 
 Βελτιώστε τις παρουσιάσεις PowerPoint σας περικόπτοντας αποτελεσματικά ηχητικά αποσπάσματα με το Aspose.Slides για Java. Είτε δημιουργείτε εταιρικές παρουσιάσεις είτε εκπαιδευτικό υλικό, η απρόσκοπτη διαχείριση του ήχου είναι το κλειδί για τη διατήρηση της εμπλοκής του κοινού.
@@ -163,11 +158,3 @@ A: Συνιστάται το JDK 16 ή νεότερη έκδοση για να �
 - **Υποστήριξη:** Επισκεφθείτε το [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11) για υποστήριξη από την κοινότητα και την επίσημη κοινότητα.
 
 Τώρα που είστε έτοιμοι, μπορείτε να περικόψετε με σιγουριά ηχητικά αποσπάσματα σε παρουσιάσεις PowerPoint χρησιμοποιώντας το Aspose.Slides για Java. Καλές παρουσιάσεις!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

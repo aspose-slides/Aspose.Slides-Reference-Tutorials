@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menerapkan Efek Bevel pada Bentuk di PowerPoint
 
 ## Perkenalan
@@ -100,11 +94,3 @@ Anda dapat menambahkan berbagai bentuk seperti persegi panjang, elips, garis, da
 Ya, Aspose.Slides untuk Java memungkinkan Anda menerapkan berbagai efek 3D, termasuk kedalaman, pencahayaan, dan efek kamera.
 ### Di mana saya bisa mendapatkan dukungan untuk Aspose.Slides untuk Java?
 Anda bisa mendapatkan dukungan dari komunitas Aspose dan tim dukungan di [forum dukungan](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer el formato de relleno de viñetas en SmartArt mediante Java
 
 ## Introducción
@@ -79,11 +73,3 @@ De hecho, Aspose.Slides le permite personalizar cada aspecto de las formas Smart
 Sí, puedes explorar las funciones de Aspose.Slides con una prueba gratuita. Simplemente descárgala desde [sitio web](https://releases.aspose.com/slides/java/) y empezar a explorar.
 ### ¿Dónde puedo encontrar soporte para Aspose.Slides para Java?
 Para cualquier consulta o asistencia, puede visitar el foro de Aspose.Slides en [este enlace](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # एक बाह्य कार्यपुस्तिका को चार्ट डेटा स्रोत के रूप में सेट करने के लिए Aspose.Slides .NET का उपयोग कैसे करें
 ## परिचय
 डेटा-संचालित अंतर्दृष्टि को प्रभावी ढंग से संप्रेषित करने के लिए प्रस्तुतियों में आकर्षक चार्ट बनाना महत्वपूर्ण है। प्रस्तुति फ़ाइलों से अलग चार्ट डेटा को प्रबंधित करना बोझिल हो सकता है। Aspose.Slides for .NET के साथ, आप अपने चार्ट के लिए डेटा स्रोत के रूप में एक बाहरी कार्यपुस्तिका को लिंक कर सकते हैं, अपने वर्कफ़्लो को सुव्यवस्थित कर सकते हैं और अपने डेटा को व्यवस्थित रख सकते हैं। यह ट्यूटोरियल आपको Aspose.Slides .NET का उपयोग करके "बाहरी कार्यपुस्तिका से चार्ट डेटा सेट करें" सुविधा को लागू करने के माध्यम से मार्गदर्शन करेगा।
@@ -143,11 +138,3 @@ Aspose.Slides के साथ काम करते समय, इष्टत
 - [मूल्यांकन के लिए निःशुल्क परीक्षण](https://releases.aspose.com/slides/net/)
 - [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

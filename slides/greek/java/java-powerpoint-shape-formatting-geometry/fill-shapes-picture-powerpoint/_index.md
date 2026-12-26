@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Γέμισμα σχημάτων με εικόνα στο PowerPoint
 
 ## Εισαγωγή
@@ -88,11 +82,3 @@ pres.save(dataDir + "RectShpPic_out.pptx", SaveFormat.Pptx);
 Το Aspose.Slides για Java υποστηρίζει ένα ευρύ φάσμα μορφών εικόνας, όπως JPEG, PNG, GIF, BMP και TIFF, μεταξύ άλλων.
 ### Μπορώ να εφαρμόσω εφέ στα γεμισμένα σχήματα;
 Ναι, το Aspose.Slides για Java παρέχει ολοκληρωμένα API για την εφαρμογή διαφόρων εφέ, όπως σκιές, αντανακλάσεις και περιστροφές 3D, σε γεμισμένα σχήματα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

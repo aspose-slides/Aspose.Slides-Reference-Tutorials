@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sao chép Slide vào Phần được Chỉ định trong PowerPoint
 
 ## Giới thiệu
@@ -84,11 +78,3 @@ Bạn có thể tải xuống bản dùng thử miễn phí từ [Trang dùng th
 Phiên bản dùng thử có một số hạn chế. Để có đầy đủ tính năng, hãy cân nhắc mua [giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
 ### Tôi có thể tìm tài liệu chi tiết hơn ở đâu?
 Tài liệu chi tiết có sẵn trên [Trang tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

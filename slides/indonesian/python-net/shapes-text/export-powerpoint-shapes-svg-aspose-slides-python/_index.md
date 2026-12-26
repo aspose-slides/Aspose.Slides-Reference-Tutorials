@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengekspor Bentuk PowerPoint ke SVG Menggunakan Aspose.Slides di Python
 
 ## Perkenalan
@@ -164,11 +159,3 @@ Anda telah berhasil mempelajari cara mengekspor bentuk PowerPoint ke SVG menggun
 - [Uji Coba Gratis dan Lisensi Sementara](https://releases.aspose.com/slides/python-net/)
 
 Untuk bantuan lebih lanjut, bergabunglah dengan [Forum Komunitas Aspose](https://forum.aspose.com/c/slides/11) untuk terhubung dengan pengembang lain. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

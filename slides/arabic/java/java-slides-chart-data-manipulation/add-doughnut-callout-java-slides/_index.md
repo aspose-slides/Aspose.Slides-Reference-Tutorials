@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة تعليق توضيحي على شكل كعكة في شرائح Java
-
 
 ## مقدمة لإضافة تعليق توضيحي على شكل كعكة في شرائح Java باستخدام Aspose.Slides لـ Java
 
@@ -188,11 +181,3 @@ pres.save(dataDir + "chart.pptx", SaveFormat.Pptx);
 ### كيف يمكنني تعديل موضع وحجم مخطط الدونات على الشريحة؟
 
 يمكنك تغيير موضع وحجم مخطط الدونات عن طريق تعديل المعلمات في `addChart` الطريقة. الأرقام الأربعة في هذه الطريقة تتوافق مع إحداثيات X وY للزاوية العلوية اليسرى من الرسم البياني وعرضه وارتفاعه، على التوالي.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

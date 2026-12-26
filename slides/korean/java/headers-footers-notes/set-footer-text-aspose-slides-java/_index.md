@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java를 사용하여 프레젠테이션에 바닥글 텍스트를 구현하는 방법
 
 오늘날의 경쟁적인 비즈니스 환경에서는 전문적인 프레젠테이션을 만드는 것이 매우 중요합니다. 브랜드 푸터는 연락처 정보나 세션 노트를 제공하여 프레젠테이션을 더욱 돋보이게 할 수 있습니다. Aspose.Slides를 사용하여 Java로 이 과정을 자동화한다면 푸터 설정이 그 어느 때보다 쉬워집니다. 이 튜토리얼에서는 Aspose.Slides for Java에서 "푸터 텍스트 설정" 기능을 구현하는 방법을 안내합니다.
@@ -184,11 +179,3 @@ A5: 포괄적인 내용을 탐색하세요 [Aspose.Slides 문서](https://refere
 - **지원 포럼**: [Aspose 커뮤니티 지원](https://forum.aspose.com/c/slides/11)
 
 이제 이 모든 것을 갖추셨으니, 오늘부터 프레젠테이션 푸터 설정을 시작해 보시는 건 어떠세요? 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

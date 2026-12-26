@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Java 建立並新增形狀到投影片
 
 ## 介紹
@@ -30,7 +25,6 @@
 ### 所需的庫和依賴項
 - **Aspose.Slides for Java** 庫版本 25.4 或更高版本。
   
-
 ### 環境設定要求
 - 您的機器上安裝了 JDK 16。
 
@@ -162,11 +156,3 @@ A5：訪問 [Aspose.Slides文檔](https://reference.aspose.com/slides/java/) 以
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/slides/11)
 
 現在您已經掌握了工具和知識，是時候使用 Aspose.Slides for Java 建立動態簡報了！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

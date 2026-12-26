@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 掌握 Aspose.Slides for .NET 中的双色调效果
 
 ## 介绍
@@ -89,11 +83,3 @@ Aspose.Slides 提供一系列图像转换效果，包括灰度、棕褐色等。
 当然。查看 Aspose.Slides 文档，了解高级自定义选项。
 ### Aspose.Slides 有试用版吗？
 是的，您可以下载免费试用版 [这里](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

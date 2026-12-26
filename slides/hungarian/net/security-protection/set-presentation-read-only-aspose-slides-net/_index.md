@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemutató beállítása írásvédett módba az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -142,11 +137,3 @@ Készen állsz a továbbiakra? Próbálj ki más védelmi beállításokat az As
 - **Támogatási fórum:** [Aspose támogatás](https://forum.aspose.com/c/slides/11)
 
 Ezen lépések és források megértésével felkészült leszel arra, hogy hatékonyan kezeld a prezentációk biztonságát az Aspose.Slides for .NET segítségével. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

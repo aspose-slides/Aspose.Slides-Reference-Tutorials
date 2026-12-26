@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint Grafiklerini Aspose.Slides for Python ile Excel'e Bağlama
 
 ## giriiş
@@ -169,11 +164,3 @@ Bu öğreticiyi takip ederek, Python için Aspose.Slides kullanarak PowerPoint s
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Python için Aspose.Slides'ın gücünden yararlanarak iş akışınızı kolaylaştırabilir ve öne çıkan veri odaklı sunumlar oluşturabilirsiniz. Sunum yeteneklerinizi nasıl dönüştürdüğünü görmek için bu çözümü bir sonraki projenizde uygulamaya çalışın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint diák konvertálása EMF formátumba az Aspose.Slides for Python használatával
 
 ## Bevezetés
@@ -138,11 +133,3 @@ További kutatáshoz:
 - **Ingyenes próbaverzió és licenc**: [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/)
 
 Indulj el az utazásra az Aspose.Slides Pythonhoz készült verziójával, és tárd fel a dokumentumkonverzió új lehetőségeit még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

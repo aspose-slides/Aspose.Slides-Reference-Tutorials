@@ -5,11 +5,6 @@ weight: 14
 url: "/java/headers-footers-notes/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint Headers, Footers, and Notes Tutorials for Aspose.Slides Java
 
 Master presentation metadata with our detailed Aspose.Slides tutorials for headers, footers, and notes in Java. These practical guides demonstrate how to create professional presentations by configuring headers and footers, managing slide numbers, and implementing comprehensive speaker notes programmatically. Each tutorial includes working Java code examples that show how to implement consistent supplementary content across multiple slides, ensuring your presentations include all necessary contextual information for both audiences and presenters.
@@ -47,11 +42,3 @@ Learn how to efficiently manage headers, footers, slide numbers, and dates in Po
 - [Download Aspose.Slides for Java](https://releases.aspose.com/slides/java/)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

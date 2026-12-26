@@ -7,12 +7,6 @@ weight: 14
 url: /net/image-and-video-manipulation-in-slides/creating-thumbnail-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create PowerPoint Shape Thumbnails - Aspose.Slides .NET
 
 ## Introduction
@@ -65,11 +59,3 @@ A: You can implement error handling mechanisms using try-catch blocks to manage 
 A: Aspose.Slides provides flexibility for creating thumbnails for various shapes, including text boxes, images, and more.
 ### Q: Can I customize the size and resolution of the generated thumbnails?
 A: Yes, you can adjust the parameters when calling the `GetThumbnail` method to control the size and resolution.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

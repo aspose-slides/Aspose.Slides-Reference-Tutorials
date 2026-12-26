@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint で SmartArt にアシスタントノードを追加する
 
 ## 導入
@@ -78,11 +72,3 @@ Aspose.Slides は、PowerPoint バージョン 97 ～ 2003 から最新バージ
 はい、Aspose.Slides が提供するさまざまなプロパティとメソッドを使用して外観をカスタマイズできます。
 ### SmartArt 内のノードの数に制限はありますか?
 PowerPoint の SmartArt は多数のノードをサポートしますが、読みやすさを向上させるために適切な数に抑えることをお勧めします。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

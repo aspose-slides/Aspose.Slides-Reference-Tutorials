@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Riempi le forme con un'immagine in PowerPoint
 
 ## Introduzione
@@ -88,11 +82,3 @@ Aspose.Slides per Java genera presentazioni compatibili con PowerPoint 97 e vers
 Aspose.Slides per Java supporta un'ampia gamma di formati immagine, tra cui JPEG, PNG, GIF, BMP e TIFF, tra gli altri.
 ### Posso applicare effetti alle forme riempite?
 Sì, Aspose.Slides per Java fornisce API complete per applicare vari effetti, come ombre, riflessi e rotazioni 3D, alle forme riempite.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

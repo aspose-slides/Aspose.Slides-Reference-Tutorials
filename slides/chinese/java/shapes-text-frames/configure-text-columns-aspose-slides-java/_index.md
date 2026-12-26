@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 Aspose.Slides for Java 中配置文本列：分步指南
 
 ## 介绍
@@ -217,11 +212,3 @@ try {
 - **免费试用：** 从...开始 [Aspose 免费试用](https://releases.aspose.com/slides/java/) 测试功能。
 - **临时执照：** 通过以下方式获得扩展测试能力 [临时执照](https://purchase。aspose.com/temporary-license/).
 - **支持：** 与社区或 Aspose 支持联系 [Aspose 论坛](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

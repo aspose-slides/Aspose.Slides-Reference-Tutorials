@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PowerPoint 中設定連接樣式的格式
 
 ## 介紹
@@ -120,11 +114,3 @@ Aspose.Slides for Java 是一個強大的 API，用於以程式設計方式建�
 線連接樣式是指兩條線相交處的角的形狀。常見風格包括斜接、斜面和圓形。
 ### 在哪裡可以找到有關 Aspose.Slides for Java 的更多文件？
 您可以找到詳細的文檔 [這裡](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Efek Transisi Slide
-
 
 ## Perkenalan:
 
@@ -45,11 +38,3 @@ Pelajari cara menambahkan efek transisi yang memukau ke slide presentasi Anda me
 pelajari cara mengatur jenis morph transisi pada slide menggunakan Aspose.Slides for .NET. Panduan langkah demi langkah dengan contoh kode. Sempurnakan presentasi Anda sekarang! 
 ### [Transisi Slide Sederhana](./simple-slide-transitions/)
 Pelajari cara menyempurnakan presentasi PowerPoint Anda dengan transisi slide sederhana menggunakan Aspose.Slides for .NET. Panduan langkah demi langkah dengan kode sumber. Buat audiens Anda tertarik dengan visual yang memikat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

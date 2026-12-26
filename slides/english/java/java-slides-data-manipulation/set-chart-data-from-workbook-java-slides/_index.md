@@ -7,14 +7,7 @@ weight: 15
 url: /java/data-manipulation/set-chart-data-from-workbook-java-slides/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Chart Data From Workbook in Java Slides
-
 
 ## Introduction to Set Chart Data From Workbook in Java Slides
 
@@ -150,11 +143,3 @@ Yes, you can update chart data dynamically in a presentation by modifying the un
 ### Where can I find more examples and resources for working with Aspose.Slides for Java?
 
 You can explore additional examples and resources on the [Aspose website](https://www.aspose.com/). Additionally, the Aspose.Slides for Java documentation provides comprehensive guidance on working with the library.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

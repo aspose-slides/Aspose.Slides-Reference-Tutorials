@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zarządzanie plikami głównymi i manipulacja kształtami w Javie z Aspose.Slides
 
 ## Wstęp
@@ -212,11 +207,3 @@ Używać `File.exists()` aby sprawdzić czy katalog istnieje, użyj `mkdirs()` a
 
 **P3: Co się stanie, jeśli zapomnę usunąć obiekt Presentation w Aspose.Slides?**
 Zapomnienie o usunięciu danych może prowadzić do wycieków pamięci i nieefektywnego wykorzystania zasobów, co może mieć wpływ na wydajność aplikacji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

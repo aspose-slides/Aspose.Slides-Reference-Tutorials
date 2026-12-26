@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer et formater une forme rectangulaire dans PowerPoint avec Aspose.Slides pour Python
 ## Introduction
 Avez-vous déjà eu besoin d'ajouter rapidement des formes personnalisées à vos présentations PowerPoint, mais le manque d'automatisation vous a-t-il empêché de les utiliser ? Si vous en avez assez de formater manuellement des rectangles diapositive par diapositive, ce tutoriel est là pour vous aider. Grâce à « Aspose.Slides pour Python », nous automatiserons l'ajout et le style d'une forme rectangulaire en quelques lignes de code. À la fin de ce guide, vous maîtriserez :
@@ -90,11 +85,3 @@ Ensuite, nous appliquerons la mise en forme à notre forme rectangulaire, y comp
    ```python
    pres.save("YOUR_OUTPUT_DIRECTORY/shapes_formatted_rectangle_out.pptx\
    ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

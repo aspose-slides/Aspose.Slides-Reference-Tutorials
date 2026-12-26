@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอนคุณลักษณะความคิดเห็นและการตรวจสอบของ PowerPoint สำหรับ Aspose.Slides .NET
 
 บทช่วยสอนเกี่ยวกับความคิดเห็นและการทบทวนของเราจะแสดงให้คุณเห็นถึงวิธีการนำคุณลักษณะการทำงานร่วมกันไปใช้ในเอกสาร PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET คำแนะนำทีละขั้นตอนเหล่านี้ครอบคลุมถึงการสร้างและจัดการความคิดเห็น การนำเวิร์กโฟลว์การตรวจสอบไปใช้ การควบคุมการมองเห็นความคิดเห็น และการทำงานกับคุณลักษณะมาร์กอัปด้วยโปรแกรม บทช่วยสอนแต่ละบทประกอบด้วยตัวอย่างโค้ด C# ในทางปฏิบัติที่แสดงให้เห็นถึงวิธีการปรับปรุงการนำเสนอของคุณด้วยความสามารถในการใส่คำอธิบายประกอบร่วมกันเพื่อรองรับกระบวนการตรวจสอบของทีม
@@ -41,11 +36,3 @@
 - [ดาวน์โหลด Aspose.Slides สำหรับ Net](https://releases.aspose.com/slides/net/)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

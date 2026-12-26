@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Accéder aux diapositives dans Aspose.Slides
-
 
 ## Introduction à Aspose.Slides pour .NET
 
@@ -142,11 +135,3 @@ Vous pouvez accéder aux notes du conférencier en utilisant le `NotesSlideManag
 ### Aspose.Slides est-il adapté à la création de présentations à partir de zéro ?
 
 Absolument ! Aspose.Slides vous permet de créer de nouvelles présentations de A à Z, d'ajouter des diapositives, de définir des mises en page et de les enrichir de contenu, offrant ainsi un contrôle total sur le processus de création.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

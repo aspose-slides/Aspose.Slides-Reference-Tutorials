@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τον αυτοματισμό PowerPoint με το Aspose.Slides .NET: Δημιουργία και αποθήκευση παρουσιάσεων
 
 ## Εισαγωγή
@@ -156,11 +151,3 @@ A5: Ναι, μπορείτε να αποκτήσετε πρόσβαση σε φ�
 - **Υποστήριξη**: Για οποιεσδήποτε ερωτήσεις, επισκεφθείτε το [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Ξεκινήστε το ταξίδι σας προς την τελειοποίηση του αυτοματισμού του PowerPoint με το Aspose.Slides για .NET και βελτιώστε τις δυνατότητες των παρουσιάσεών σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

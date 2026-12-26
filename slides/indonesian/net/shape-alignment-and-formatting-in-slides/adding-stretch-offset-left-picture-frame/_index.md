@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Stretch Offset ke Kiri di PowerPoint dengan Aspose.Slide
 
 ## Perkenalan
@@ -93,11 +87,3 @@ A: Aspose.Slides diperbarui secara berkala untuk memastikan kompatibilitas denga
 A: Jelajahi [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/) untuk contoh dan panduan yang komprehensif.
 ### T: Dapatkah saya menerapkan beberapa stretch offset ke bentuk yang tunggal?
 A: Ya, Anda dapat menggabungkan beberapa peregangan offset untuk mencapai efek visual yang kompleks dan disesuaikan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

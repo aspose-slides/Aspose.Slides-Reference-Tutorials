@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides for Java：高效的演示文稿部分管理
 ## 介绍
 管理 PowerPoint 演示文稿的各个部分可能非常耗时。使用 Aspose.Slides for Java 自动化此过程可以节省时间并减少错误。本教程将指导您无缝管理演示文稿的各个部分，从而提高工作流程的效率。
@@ -173,11 +168,3 @@ pres.save(dataDir + "/result_rename_section.pptx", SaveFormat.Pptx);
 2. **教育材料：** 重新组织内容，使教学材料更加清晰、逻辑流畅。
 3. **营销活动：** 通过重组幻灯片来改进促销演示文稿以增强影响力。
 4. **活动策划：** 通过将大型演示文稿划分为明确定义的部分来管理它们。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

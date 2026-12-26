@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Grafik PowerPoint dengan Aspose.Slides .NET
 
 ## Perkenalan
@@ -276,11 +271,3 @@ class Program
 ## Kesimpulan
 
 Dengan mengikuti panduan komprehensif ini, Anda dapat menguasai pembuatan dan penyesuaian bagan PowerPoint menggunakan **Aspose.Slides untuk .NET**Tutorial ini mencakup semuanya, mulai dari menyiapkan lingkungan hingga menyempurnakan visual bagan dan menyimpan presentasi Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

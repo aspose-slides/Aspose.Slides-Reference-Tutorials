@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment intégrer des polices personnalisées dans du code HTML avec Aspose.Slides pour .NET
 
 ## Introduction
@@ -119,11 +114,3 @@ A5 : Aspose.Slides intègre actuellement les polices pour l'ensemble de la pré
 - **Essai gratuit**: Commencez par un essai gratuit disponible sur le [Page des versions d'Aspose](https://releases.aspose.com/slides/net/).
 - **Permis temporaire**:Obtenez une licence temporaire pour une évaluation prolongée à [Licences Aspose](https://purchase.aspose.com/temporary-license/).
 - **Soutien**:Rejoignez les discussions et demandez de l'aide dans le [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

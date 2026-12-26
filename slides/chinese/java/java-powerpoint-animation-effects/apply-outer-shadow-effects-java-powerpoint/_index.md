@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java PowerPoint 中应用外阴影效果
 
 ## 介绍
@@ -122,11 +116,3 @@ Aspose.Slides for Java 是一个功能强大的库，允许您在 Java 应用程
 您可以从 [Aspose 网站](https://purchase。aspose.com/temporary-license/).
 ### 在哪里可以找到 Aspose.Slides 的更多示例和文档？
 您可以在 [Aspose.Slides 文档页面](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

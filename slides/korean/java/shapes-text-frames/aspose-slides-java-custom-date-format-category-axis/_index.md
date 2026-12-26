@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java에서 범주 축에 사용자 지정 날짜 형식을 설정하는 방법 | 데이터 시각화 가이드
 
 오늘날 데이터 중심 세상에서 효과적인 의사 결정을 위해서는 정보를 명확하게 표현하는 것이 매우 중요합니다. Aspose.Slides for Java를 사용하여 차트를 만들 때 범주 축의 날짜 형식을 사용자 지정하면 이해도와 프레젠테이션 품질을 크게 향상시킬 수 있습니다. 이 가이드에서는 Aspose.Slides에서 사용자 지정 날짜 형식을 설정하여 슬라이드의 시각적 매력과 데이터 명확성을 향상시키는 방법을 안내합니다.
@@ -187,11 +182,3 @@ public class OADateConversionFeature {
 - **프로젝트 일정:** 특정 기간이나 이정표를 강조합니다.
 
 이 가이드를 따르면 Aspose.Slides for Java를 사용하여 정확하고 시각적으로 매력적인 날짜 형식으로 프레젠테이션을 향상시킬 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

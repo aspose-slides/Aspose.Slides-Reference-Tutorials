@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Właściwości czcionki dla indywidualnej legendy w slajdach Java
-
 
 ## Wprowadzenie do właściwości czcionki dla indywidualnej legendy w slajdach Java
 
@@ -121,11 +114,3 @@ Pamiętaj, aby pozbyć się obiektu prezentacji po zakończeniu zwalniania zasob
 ```java
 if (pres != null) pres.dispose();
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

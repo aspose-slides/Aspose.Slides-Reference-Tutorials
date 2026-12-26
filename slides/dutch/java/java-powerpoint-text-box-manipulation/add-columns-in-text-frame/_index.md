@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kolommen toevoegen aan een tekstkader met Aspose.Slides voor Java
 
 ## Invoering
@@ -89,11 +83,3 @@ Ja, u kunt een gratis proefversie downloaden [hier](https://releases.aspose.com/
 Gedetailleerde documentatie is beschikbaar [hier](https://reference.aspose.com/slides/java/).
 ### Hoe kan ik technische ondersteuning krijgen voor Aspose.Slides voor Java?
 U kunt steun zoeken bij de community [hier](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý phông chữ nhúng trong Java PowerPoint
 
 ## Giới thiệu
@@ -112,11 +106,3 @@ Aspose.Slides for Java tương thích với JDK 8 và các phiên bản mới h�
 Quản lý phông chữ nhúng đảm bảo rằng bài thuyết trình của bạn trông nhất quán trên nhiều thiết bị và nền tảng khác nhau, đồng thời giúp giảm kích thước tệp bằng cách loại bỏ các phông chữ không cần thiết.
 ### Tôi có thể nhận hỗ trợ cho Aspose.Slides for Java ở đâu?
 Bạn có thể nhận được sự hỗ trợ từ [Diễn đàn hỗ trợ Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

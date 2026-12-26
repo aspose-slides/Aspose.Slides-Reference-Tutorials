@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ضغط الصور في PowerPoint باستخدام Aspose.Slides لـ Java: دليل خطوة بخطوة
 
 ## مقدمة
@@ -197,11 +192,3 @@ public class FeatureSavePresentation {
 - "ضغط الصور في PowerPoint"
 - "Aspose.Slides لـ Java"
 - "أدوات تحسين PowerPoint"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

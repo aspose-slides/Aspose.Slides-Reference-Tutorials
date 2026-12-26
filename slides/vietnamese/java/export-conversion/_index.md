@@ -5,11 +5,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn xuất và chuyển đổi PowerPoint cho Aspose.Slides Java
 
 Hướng dẫn xuất và chuyển đổi của chúng tôi cung cấp hướng dẫn toàn diện để chuyển đổi các bài thuyết trình PowerPoint thành nhiều định dạng đầu ra khác nhau bằng Aspose.Slides trong Java. Các hướng dẫn từng bước này bao gồm chuyển đổi sang PDF, HTML, SVG, định dạng hình ảnh, video và các loại tài liệu khác với khả năng kiểm soát chính xác các thiết lập đầu ra. Mỗi hướng dẫn bao gồm các ví dụ mã Java đang hoạt động cho các tình huống chuyển đổi phổ biến, giúp bạn xây dựng chức năng xuất linh hoạt duy trì độ trung thực của bản trình bày trên các định dạng phân phối khác nhau.
@@ -134,11 +129,3 @@ Tìm hiểu cách thiết lập kích thước trang PDF tùy chỉnh cho bài t
 - [Tải xuống Aspose.Slides cho Java](https://releases.aspose.com/slides/java/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

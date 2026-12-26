@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มกล่องข้อความบนสไลด์ด้วยโปรแกรมด้วย Java
 
 ## การแนะนำ
@@ -75,11 +69,3 @@ pres.save(dataDir + "TextBox_out.pptx", SaveFormat.Pptx);
 คุณสามารถรับได้ [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/) จาก Aspose
 ### Aspose.Slides รองรับการแปลงงานนำเสนอเป็นรูปแบบอื่นหรือไม่
 ใช่ รองรับรูปแบบต่างๆ รวมถึง PDF และรูปภาพ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

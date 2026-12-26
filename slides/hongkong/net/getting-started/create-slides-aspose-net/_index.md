@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 建立和設定投影片
 
 ## 介紹
@@ -209,11 +204,3 @@ Aspose.Slides for .NET 可用於各種場景，例如：
 - [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 
 如果您還有其他問題或遇到特定挑戰，請隨時透過 Aspose 論壇與我們聯絡。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

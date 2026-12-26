@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将幻灯片复制到不同演示文稿中的精确位置
-
 
 ## Aspose.Slides for .NET简介
 
@@ -102,11 +95,3 @@ destinationPresentation.Save("modified.pptx", SaveFormat.Pptx);
 ### 在哪里可以找到 Aspose.Slides 的更多文档和示例？
 
 您可以在文档中找到 Aspose.Slides for .NET 的全面文档和示例： [Aspose.Slides for .NET 文档](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

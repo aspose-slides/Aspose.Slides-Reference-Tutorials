@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kolekce záložních pravidel v PowerPointu v Javě
 
 ## Zavedení
@@ -81,11 +75,3 @@ Ano, můžete získat bezplatnou zkušební verzi [zde](https://releases.aspose.
 Podrobná dokumentace je k dispozici [zde](https://reference.aspose.com/slides/java/).
 ### Jak získám podporu pro Aspose.Slides pro Javu?
 Pro podporu navštivte fórum Aspose.Slides [zde](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

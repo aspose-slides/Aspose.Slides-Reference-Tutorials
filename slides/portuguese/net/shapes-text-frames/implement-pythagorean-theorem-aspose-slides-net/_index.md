@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como implementar o Teorema de Pitágoras no PowerPoint usando Aspose.Slides .NET
 
 ## Introdução
@@ -180,11 +175,3 @@ A5: Visita [Fórum de Suporte da Aspose](https://forum.aspose.com/c/slides/11) p
 - **Comprar uma licença**Visita [Página de compra](https://purchase.aspose.com/buy) para obter mais informações sobre licenciamento.
 - **Teste grátis**: Comece a explorar com [Teste gratuito do Aspose](https://releases.aspose.com/slides/net/).
 - **Licença Temporária**: Obtenha uma licença temporária de [Página de Licença Temporária](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

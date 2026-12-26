@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aprimorando gráficos do PowerPoint com bordas arredondadas no Aspose.Slides
 
 ## Introdução
@@ -166,11 +161,3 @@ Tente implementar essas técnicas em seu próximo projeto de apresentação!
 - [Fórum de Suporte](https://forum.aspose.com/c/slides/11)
 
 Comece a aprimorar suas apresentações do PowerPoint com o Aspose.Slides para Python hoje mesmo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

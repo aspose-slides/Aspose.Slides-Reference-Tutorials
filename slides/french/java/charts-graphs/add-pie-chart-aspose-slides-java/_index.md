@@ -37,11 +37,6 @@ url: /fr/java/charts-graphs/add-pie-chart-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment ajouter un diagramme circulaire à une présentation avec Aspose.Slides Java
 
 ## Introduction
@@ -240,12 +235,3 @@ R : Oui, l’artifact Maven `aspose-slides` contient le moteur complet de grap
 - [Comment personnaliser les couleurs d’un diagramme circulaire en Java avec Aspose.Slides – Guide complet](/slides/java/charts-graphs/aspose-slides-java-pie-charts-tutorial/)
 - [Créer un diagramme circulaire imbriqué en Java avec Aspose.Slides : guide complet](/slides/java/charts-graphs/create-pie-of-pie-chart-aspose-slides-java/)
 - [Animer les graphiques PowerPoint avec Aspose.Slides pour Java – Guide étape par étape](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

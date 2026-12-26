@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtener las coordenadas de posición de una porción en diapositivas de Java
-
 
 ## Introducción a la obtención de coordenadas de posición de una porción en diapositivas de Java
 
@@ -128,11 +121,3 @@ Sí, Aspose.Slides para Java admite varios formatos de archivos de PowerPoint, i
 ### ¿Cómo puedo obtener más ayuda o asistencia con Aspose.Slides para Java?
 
 Puede acceder a soporte y recursos adicionales en el sitio web de Aspose. Ofrecen foros, documentación y opciones de soporte premium para los usuarios.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

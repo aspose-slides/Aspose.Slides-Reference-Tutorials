@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Contrôle d'animation des diapositives
-
 
 ## Introduction:
 
@@ -44,11 +37,3 @@ Apprenez à contrôler les types d'animation dans les diapositives PowerPoint av
 Apprenez à répéter des animations sur une diapositive avec Aspose.Slides pour .NET. Ce guide étape par étape fournit le code source et des instructions claires pour ajouter des animations captivantes à vos présentations PowerPoint par programmation.
 ### [Animation de rembobinage sur diapositive](./rewind-animation-on-slide/)
 Apprenez à rembobiner les animations de vos diapositives PowerPoint avec Aspose.Slides pour .NET. Suivez ce guide étape par étape avec des exemples de code source complets pour dynamiser vos présentations.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jelszóval védett PowerPoint prezentációk megnyitása és mentése az Aspose.Slides .NET használatával
 
 ## Bevezetés
@@ -167,11 +162,3 @@ A következő lépések közé tartozik az Aspose.Slides további funkcióinak f
 - **Letöltés**Hozzáférés a kiadásokhoz a következőn keresztül: [Aspose kiadások](https://releases.aspose.com/slides/net/).
 - **Vásárlás**: Fontolja meg a teljes licenc megvásárlását, ha bővített funkciókra és támogatásra van szüksége.
 - **Ingyenes próbaverzió**: Kezdje egy ingyenes próbaverzióval, hogy felfedezhesse az Aspose.Slides képességeit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

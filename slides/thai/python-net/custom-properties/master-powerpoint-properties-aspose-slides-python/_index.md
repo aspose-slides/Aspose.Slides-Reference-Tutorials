@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้คุณสมบัติของ PowerPoint ด้วย Aspose.Slides ใน Python: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -186,11 +181,3 @@ def use_ipresentationinfo_to_modify_properties():
    - ใช้ `pip install aspose.slides` เพื่อเพิ่มลงในโครงการของคุณ
 3. **ฉันสามารถใช้ Aspose.Slides ได้โดยไม่ต้องซื้อใบอนุญาตหรือไม่**
    - ใช่ คุณสามารถเริ่มต้นด้วยการทดลองใช้ฟรีหรือรับใบอนุญาตชั่วคราวเพื่อการเข้าถึงแบบเต็มรูปแบบ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

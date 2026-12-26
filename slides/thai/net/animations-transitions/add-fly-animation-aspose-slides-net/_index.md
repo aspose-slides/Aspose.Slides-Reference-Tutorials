@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเพิ่มเอฟเฟ็กต์แอนิเมชั่น 'บิน' ลงในย่อหน้าโดยใช้ Aspose.Slides .NET
 ## การแนะนำ
 การสร้างงานนำเสนอที่น่าสนใจถือเป็นสิ่งสำคัญไม่ว่าคุณจะกำลังเสนอแนวคิดหรือกล่าวสุนทรพจน์สำคัญ วิธีหนึ่งในการดึงดูดผู้ฟังคือการใช้แอนิเมชั่นแบบไดนามิก เช่น เอฟเฟกต์ "บิน" ใน PowerPoint บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการเพิ่มแอนิเมชั่นนี้ในย่อหน้าเฉพาะภายในสไลด์ของคุณโดยใช้ Aspose.Slides สำหรับ .NET
@@ -126,11 +121,3 @@ presentation.Save(outputPath, SaveFormat.Pptx);
 - **ฟอรั่มสนับสนุน**- [ถามคำถาม](https://forum.aspose.com/c/slides/11)
 
 สำรวจทรัพยากรเหล่านี้เพื่อเพิ่มความเข้าใจและเพิ่มศักยภาพของ Aspose.Slides ในโครงการของคุณ สนุกกับการสร้างแอนิเมชั่น!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

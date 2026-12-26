@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить PowerPoint в файл
 
 ## Введение
@@ -72,11 +66,3 @@ Aspose.Slides для Java поддерживает различные форма
 Да, вы можете динамически добавлять анимацию, переходы и другие визуальные эффекты к слайдам, используя богатые возможности, предоставляемые Aspose.Slides для Java.
 ### Где я могу получить помощь или поддержку, если у меня возникнут какие-либо проблемы с Aspose.Slides для Java?
 Если у вас возникли вопросы или проблемы при использовании Aspose.Slides для Java, вы можете обратиться за помощью на форумы сообщества. [здесь](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

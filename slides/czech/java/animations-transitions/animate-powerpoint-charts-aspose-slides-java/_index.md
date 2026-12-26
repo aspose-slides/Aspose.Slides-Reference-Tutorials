@@ -69,10 +69,6 @@ url: /cs/java/animations-transitions/animate-powerpoint-charts-aspose-slides-jav
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat animaci do grafů pptx pomocí Javy a Aspose.Slides
 
 ## Jak vytvořit animované PowerPoint prezentace v Javě: krok za krokem
@@ -251,11 +247,3 @@ presentation.dispose();
 - [Vytvořit dynamický PowerPoint v Javě – Průvodce typy animací Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [Jak animovat PowerPoint pomocí Aspose.Slides v Javě – Načíst a animovat prezentace bez námahy](/slides/java/animations-transitions/master-aspose-slides-java-powerpoint-animations/)
 - [Jak přidat graf do PowerPointu pomocí Aspose.Slides pro Javu: Průvodce krok za krokem](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

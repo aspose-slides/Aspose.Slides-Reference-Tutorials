@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides で PDF/A および PDF/UA 準拠を実現する
-
 
 ## 導入
 
@@ -135,11 +128,3 @@ PDF/UAドキュメントのアクセシビリティを確保するには、Aspos
 ### すべてのドキュメントで PDF/UA 準拠が必要ですか?
 
 PDF/UA準拠は、障害のあるユーザーがアクセスできるように設計されたドキュメントにとって特に重要です。ただし、PDF/UA準拠の必要性は、対象読者の具体的な要件によって異なります。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

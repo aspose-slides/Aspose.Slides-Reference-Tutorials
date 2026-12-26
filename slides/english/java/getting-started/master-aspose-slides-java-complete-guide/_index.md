@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java: A Complete Guide to Presentation Creation and Slide Management
 
 Welcome to your comprehensive guide on using **Aspose.Slides for Java**, a powerful library designed to simplify the creation and manipulation of presentations in Java applications. If you've ever struggled with managing slides programmatically or needed a robust solution to enhance presentation features, this tutorial is crafted just for you.
@@ -186,11 +181,3 @@ Ready to take your presentation management to the next level? Experiment with mo
 - [Free Trial Access](https://releases.aspose.com/slides/java/)
 - [Obtain a Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

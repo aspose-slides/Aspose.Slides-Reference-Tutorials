@@ -5,11 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python을 위한 PowerPoint 보안 및 보호 튜토리얼
 
 Python 개발자를 위한 포괄적인 Aspose.Slides 보안 튜토리얼을 통해 PowerPoint 문서의 보안을 강화하는 방법을 알아보세요. 이 상세한 가이드는 암호 보호 구현, 디지털 서명 적용, 문서 암호화 관리, 편집 권한 제어 방법을 프로그래밍 방식으로 보여줍니다. 각 튜토리얼은 일반적인 보안 시나리오에 대한 Python 코드 예제를 제공하여 프레젠테이션 콘텐츠에 대한 적절한 협업을 지원하는 동시에 데이터 기밀성과 무결성을 유지하는 애플리케이션을 구축하는 데 도움을 줍니다.
@@ -53,11 +48,3 @@ Aspose.Slides for Python을 사용하여 암호로 보호된 PowerPoint 프레�
 - [Python-net용 Aspose.Slides 다운로드](https://releases.aspose.com/slides/python-net/)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

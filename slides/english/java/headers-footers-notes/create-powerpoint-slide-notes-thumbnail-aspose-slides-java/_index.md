@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Create PowerPoint Slide Notes Thumbnails Using Aspose.Slides for Java
 
 In today's fast-paced digital world, creating visually appealing and informative presentations is crucial. One often overlooked yet vital aspect of enhancing presentation slides is the effective use of slide notes as thumbnails. This tutorial explores how you can leverage Aspose.Slides for Java to create a thumbnail image from the notes associated with a PowerPoint slide.
@@ -163,11 +158,3 @@ A: Check compatibility in the Aspose.Slides documentation for specific version r
 - **Support**: [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 By following this guide, you're well on your way to enhancing your presentations with Aspose.Slides for Java. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

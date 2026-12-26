@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides を使用して .NET のスライドにハイパーリンクを追加する
-
 
 デジタルプレゼンテーションの世界では、インタラクティブ性が鍵となります。スライドにハイパーリンクを追加すると、プレゼンテーションをより魅力的で情報豊かなものにすることができます。Aspose.Slides for .NETは、PowerPointプレゼンテーションをプログラムで作成、変更、操作できる強力なライブラリです。このチュートリアルでは、Aspose.Slides for .NETを使ってスライドにハイパーリンクを追加する方法を説明します。 
 
@@ -114,11 +107,3 @@ Aspose.Slides は、アクション ボタン、マルチメディア要素、�
 ### 5. Aspose.Slides は他のプログラミング言語でも使用できますか?
 
 はい、Aspose.Slides は、Java や Python を含むさまざまなプログラミング言語で利用できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

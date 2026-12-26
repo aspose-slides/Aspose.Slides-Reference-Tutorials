@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастерство создания и трансляции презентаций с помощью Aspose.Slides Java
 
 ## Введение
@@ -167,11 +162,3 @@ A: Конечно. Вы можете транслировать презента
 ## Ресурсы
 Для дальнейшего изучения и поддержки:
 - **Документация:** [Справочник по Aspose.Slides для Java](https://reference.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

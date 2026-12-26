@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удалить сегмент из геометрической фигуры в PowerPoint
 
 ## Введение
@@ -79,11 +73,3 @@ Aspose.Slides для Java — это мощный API для программн�
 Да, вам нужна лицензия для полной функциональности. Вы можете приобрести ее [здесь](https://purchase.aspose.com/buy) или получите временную лицензию [здесь](https://purchase.aspose.com/temporary-license/).
 ### Где я могу найти дополнительную документацию по Aspose.Slides для Java?
 Доступна полная документация [здесь](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

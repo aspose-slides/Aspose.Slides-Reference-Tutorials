@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 更改 PowerPoint 中的圖表分類軸：逐步指南
 
 ## 介紹
@@ -160,11 +155,3 @@ presentation.save(out_dir + "charts_change_chart_category_axis_out.pptx", slides
 - **購買許可證：** [立即購買](https://purchase.aspose.com/buy)
 - **免費試用和臨時許可證：** [從這裡開始](https://releases.aspose.com/slides/python-net/) / [臨時執照](https://purchase.aspose.com/temporary-license/)
 - **支援論壇：** [Aspose 支援](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

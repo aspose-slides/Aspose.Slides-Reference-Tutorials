@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial sulla creazione di grafici e diagrammi in PowerPoint con Aspose.Slides Python
 
 Visualizzazione dei dati master in PowerPoint con i nostri tutorial completi sui grafici Aspose.Slides per Python. Queste guide pratiche mostrano come creare diversi tipi di grafici, personalizzare gli elementi dei grafici, formattare i componenti visivi e utilizzare origini dati dinamiche. Ogni tutorial fornisce esempi dettagliati di codice Python per l'implementazione di grafici dall'aspetto professionale che visualizzano efficacemente i dati, migliorando le capacità analitiche delle applicazioni Python basate su PowerPoint.
@@ -251,11 +246,3 @@ Scopri come recuperare in modo efficiente le fonti dati dei grafici dalle presen
 - [Scarica Aspose.Slides per Python-net](https://releases.aspose.com/slides/python-net/)
 - [Supporto gratuito](https://forum.aspose.com/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

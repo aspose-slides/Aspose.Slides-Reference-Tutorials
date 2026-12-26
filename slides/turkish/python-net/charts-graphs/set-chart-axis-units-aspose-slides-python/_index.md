@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanılarak PowerPoint'te Grafik Eksen Birimleri Nasıl Ayarlanır
 
 ## giriiş
@@ -142,11 +137,3 @@ Sunum becerilerinizi daha da geliştirmek için farklı grafik türleri ve yapı
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Python için Aspose.Slides'ı kullanarak, PowerPoint sunumlarınızı özel grafik eksen birimleriyle geliştirebilir, verilerinizin hem erişilebilir hem de profesyonel olmasını sağlayabilirsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन में Aspose.Slides का उपयोग करके PowerPoint स्लाइड्स को A4 आकार में बदलें: एक व्यापक गाइड
 
 ## परिचय
@@ -192,11 +187,3 @@ Aspose.Slides के साथ काम करते समय, इन सु�
 ## संसाधन
 - **प्रलेखन**: विस्तृत गाइड यहां देखें [Aspose दस्तावेज़ीकरण](https://reference.aspose.com/slides/python-net/)
 - **Aspose.Slides डाउनलोड करें**: नवीनतम संस्करण प्राप्त करें [Aspose की वेबसाइट](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maak geschetste vormen in .NET met Aspose.Slides: een stapsgewijze handleiding
 
 ## Invoering
@@ -195,11 +190,3 @@ Klaar om unieke, geschetste vormen te creëren? Probeer deze oplossing eens in j
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Door gebruik te maken van deze bronnen kunt u uw vaardigheden verder verbeteren en het volledige potentieel van Aspose.Slides voor .NET verkennen. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vormminiatuur maken in PowerPoint
 
 ## Invoering
@@ -68,11 +62,3 @@ Ja, Aspose.Slides biedt commerciële licenties voor bedrijven en organisaties. U
 Absoluut! Je kunt een gratis proefversie van Aspose.Slides downloaden van [hier](https://releases.aspose.com/) om de kenmerken en mogelijkheden ervan te evalueren.
 ### Waar kan ik ondersteuning vinden voor Aspose.Slides?
 Als u vragen heeft of hulp nodig heeft met Aspose.Slides, kunt u terecht op de [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) voor ondersteuning.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

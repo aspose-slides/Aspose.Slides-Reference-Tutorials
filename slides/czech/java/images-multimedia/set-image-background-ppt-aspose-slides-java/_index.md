@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak nastavit obrázek jako pozadí v PowerPointu pomocí Aspose.Slides pro Javu
 
 ## Zavedení
@@ -161,11 +156,3 @@ A: Navštivte [Stránka s dočasnou licencí společnosti Aspose](https://purcha
 - **Podpora:** [Připojte se k komunitnímu fóru a požádejte o pomoc](https://forum.aspose.com/c/slides/11)
 
 S touto příručkou jste nyní vybaveni k vylepšení svých prezentací v PowerPointu pomocí Aspose.Slides pro Javu. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

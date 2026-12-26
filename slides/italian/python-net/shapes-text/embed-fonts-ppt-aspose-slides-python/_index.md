@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Incorpora i font nelle presentazioni di PowerPoint con Aspose.Slides per Python
 
 ## Introduzione
@@ -146,11 +141,3 @@ R5: La funzionalità di incorporamento dei font è specifica di Aspose.Slides; t
 - **Forum di supporto**: [Supporto alla comunità Aspose](https://forum.aspose.com/c/slides/11)
 
 Sfruttando queste risorse, puoi migliorare le tue competenze e sfruttare al massimo Aspose.Slides per Python. Buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

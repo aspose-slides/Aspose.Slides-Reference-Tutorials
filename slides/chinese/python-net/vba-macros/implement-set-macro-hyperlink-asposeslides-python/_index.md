@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Python 在 Aspose.Slides 中实现“设置宏超链接点击”：分步指南
 
 ## 介绍
@@ -162,11 +157,3 @@ A5：Aspose.Slides 支持多种 PowerPoint 格式，但如果您使用的是旧�
 - **支持：** 如有疑问，请加入社区论坛 [Aspose 论坛](https://forum。aspose.com/c/slides/11).
 
 希望本指南能帮助您提升演示文稿的互动性和效率。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

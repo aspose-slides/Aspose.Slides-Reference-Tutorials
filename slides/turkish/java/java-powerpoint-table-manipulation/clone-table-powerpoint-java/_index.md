@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile PowerPoint'te Tablo Klonlama
 
 ## giriiş
@@ -127,11 +121,3 @@ Evet, ücretsiz deneme sürümünü şu adresten indirebilirsiniz: [indirme sayf
 Evet, üretim kullanımı için bir lisansa ihtiyacınız var. Geçici bir lisans alabilirsiniz [Burada](https://purchase.aspose.com/temporary-license/).
 ### Aspose.Slides için desteği nereden alabilirim?
 Aspose.Slides'tan destek alabilirsiniz [destek forumu](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

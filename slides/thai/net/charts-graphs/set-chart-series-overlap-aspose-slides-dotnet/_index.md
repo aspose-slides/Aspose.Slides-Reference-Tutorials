@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการปรับการทับซ้อนของชุดแผนภูมิใน Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -175,11 +170,3 @@ presentation.Save(dataDir + "SetChartSeriesOverlap.pptx", SaveFormat.Pptx);
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 คู่มือที่ครอบคลุมนี้ควรช่วยให้คุณจัดการการทับซ้อนของชุดแผนภูมิในงานนำเสนอของคุณได้อย่างมีประสิทธิภาพโดยใช้ Aspose.Slides สำหรับ .NET ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

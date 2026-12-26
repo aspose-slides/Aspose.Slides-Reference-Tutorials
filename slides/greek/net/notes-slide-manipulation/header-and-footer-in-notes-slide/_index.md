@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχείριση κεφαλίδας και υποσέλιδου σε σημειώσεις με το Aspose.Slides .NET
-
 
 Στη σημερινή ψηφιακή εποχή, η δημιουργία ελκυστικών και ενημερωτικών παρουσιάσεων είναι μια ζωτικής σημασίας δεξιότητα. Στο πλαίσιο αυτής της διαδικασίας, μπορεί συχνά να χρειαστεί να συμπεριλάβετε κεφαλίδες και υποσέλιδα στις διαφάνειες των σημειώσεών σας για να παρέχετε επιπλέον περιεχόμενο και πληροφορίες. Το Aspose.Slides για .NET είναι ένα ισχυρό εργαλείο που σας επιτρέπει να διαχειρίζεστε εύκολα τις ρυθμίσεις κεφαλίδας και υποσέλιδου στις διαφάνειες σημειώσεων. Σε αυτόν τον αναλυτικό οδηγό, θα εξερευνήσουμε πώς να το πετύχετε αυτό χρησιμοποιώντας το Aspose.Slides για .NET.
 
@@ -128,11 +121,3 @@ using (Presentation presentation = new Presentation("presentation.pptx"))
 
 ### Είναι διαθέσιμη τεχνική υποστήριξη για το Aspose.Slides για χρήστες .NET;
 Ναι, μπορείτε να βρείτε υποστήριξη και βοήθεια από την κοινότητα Aspose και ειδικούς στο [Φόρουμ υποστήριξης Aspose](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

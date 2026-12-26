@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание вращающегося текста в PowerPoint с помощью Aspose.Slides для Python
 
 ## Введение
@@ -163,11 +158,3 @@ A: Большие формы могут повлиять на производи
 - **Форумы поддержки:** [Форум Aspose](https://forum.aspose.com/c/slides/11)
 
 Воспользуйтесь этими ресурсами, чтобы углубить свое понимание и мастерство Aspose.Slides для Python. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

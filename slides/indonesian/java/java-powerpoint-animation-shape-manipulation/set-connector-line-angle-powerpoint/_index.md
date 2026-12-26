@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Sudut Garis Konektor di PowerPoint
 
 ## Perkenalan
@@ -88,11 +82,3 @@ Aspose.Slides berupaya mendukung sebagian besar fitur PowerPoint. Namun, untuk f
 Tentu saja! Aspose.Slides menyediakan berbagai opsi untuk menyesuaikan garis penghubung, termasuk gaya, ketebalan, dan titik akhir, yang memungkinkan Anda membuat presentasi yang menarik secara visual.
 ### Di mana saya dapat menemukan dukungan untuk kueri terkait Aspose.Slides?
 Anda dapat mengunjungi [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) untuk bantuan terkait pertanyaan atau masalah yang Anda temui selama proses pengembangan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

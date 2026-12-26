@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képek beágyazása PowerPoint táblázatcellákba az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -192,11 +187,3 @@ V: Bár az Aspose.Slides hatékony eszköz, nagy felbontású képek kezeléseko
 - **Ingyenes próbaverzió**: [Ingyenes próbaverzió az Aspose Slides-ből](https://releases.aspose.com/slides/net/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**Bármilyen kérdés vagy probléma esetén látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

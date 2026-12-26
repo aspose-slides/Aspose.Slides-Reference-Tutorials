@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเข้าถึงและจัดการโหนดย่อยของ SmartArt ใน Aspose.Slides .NET | คำแนะนำและบทช่วยสอน
 
 ## วิธีการเข้าถึงโหนดย่อย SmartArt เฉพาะโดยใช้โปรแกรมโดยใช้ Aspose.Slides .NET
@@ -167,11 +162,3 @@ A5: ตรวจสอบให้แน่ใจว่าดัชนีอย�
 - **ฟอรั่มการสนับสนุน:** [รองรับสไลด์ Aspose](https://forum.aspose.com/c/slides/11)
 
 หากปฏิบัติตามคำแนะนำนี้ คุณจะสามารถเข้าถึงและจัดการโหนดย่อยของ SmartArt ในงานนำเสนอของคุณได้อย่างมีประสิทธิภาพโดยใช้ Aspose.Slides .NET ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

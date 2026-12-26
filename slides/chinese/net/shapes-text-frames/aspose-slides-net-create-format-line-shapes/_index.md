@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 Aspose.Slides .NET 中创建和格式化线条形状：分步指南
 
 在当今的数字世界中，创建视觉上引人入胜的演示文稿至关重要。无论您是商务人士、教育工作者还是设计师，生成具有自定义格式的动态幻灯片都能显著提升您的信息传递效果。使用 Aspose.Slides for .NET，在演示文稿中添加和设置线条形状变得轻而易举。本指南将引导您完成每个步骤，确保您能够亲身体验这个强大的库。
@@ -189,11 +184,3 @@ pres.Save(outputDir + \"LineShape2_out.pptx\", SaveFormat.Pptx);
 
 3. **如何有效地管理大型演示文稿？**
    - 使用高效的数据结构、批处理并在使用后处理对象以优化性能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

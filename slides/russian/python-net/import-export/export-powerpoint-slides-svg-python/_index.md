@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как экспортировать слайды PowerPoint в SVG с помощью Python
 ## Введение
 Хотите ли вы преобразовать слайды PowerPoint в высококачественные файлы SVG программным способом? Независимо от того, являетесь ли вы разработчиком, создающим автоматизированные инструменты отчетности, или вам нужна масштабируемая векторная графика для презентаций, Aspose.Slides для Python — это идеальное решение. Это всеобъемлющее руководство покажет вам, как экспортировать слайды презентации в SVG с помощью Aspose.Slides, мощной библиотеки для обработки файлов PowerPoint в Python.
@@ -130,11 +125,3 @@ with slides.Presentation(os.path.join(document_directory, 'welcome-to-powerpoint
 - [Бесплатная пробная версия](https://releases.aspose.com/slides/python-net/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

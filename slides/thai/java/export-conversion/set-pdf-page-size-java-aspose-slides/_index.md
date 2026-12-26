@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีตั้งค่าขนาดหน้า PDF สำหรับการนำเสนอโดยใช้ Aspose.Slides สำหรับ Java
 ## การแนะนำ
 คุณกำลังมองหาวิธีปรับขนาดหน้ากระดาษของ PDF ที่ส่งออกจากงานนำเสนอของคุณโดยใช้ Java หรือไม่ ไม่ว่าคุณจะเตรียมสไลด์สำหรับการพิมพ์หรือแชร์ในรูปแบบดิจิทัล การกำหนดขนาดหน้ากระดาษที่เหมาะสมถือเป็นสิ่งสำคัญ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Slides สำหรับ Java เพื่อกำหนดขนาดหน้ากระดาษเมื่อส่งออกงานนำเสนอไปยัง PDF การฝึกฝนทักษะนี้จะช่วยให้คุณมั่นใจได้ว่างานนำเสนอของคุณจะตรงตามข้อกำหนดการจัดรูปแบบเฉพาะอย่างราบรื่น
@@ -107,11 +102,3 @@ A3: อัปเดตเป็นเวอร์ชันล่าสุดเ�
 - [ซื้อใบอนุญาต](https://purchase.aspose.com/buy)
 - [ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว](https://releases.aspose.com/slides/java/)
 สำรวจทรัพยากรเหล่านี้เพื่อขยายความรู้และความสามารถของคุณด้วย Aspose.Slides สำหรับ Java ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

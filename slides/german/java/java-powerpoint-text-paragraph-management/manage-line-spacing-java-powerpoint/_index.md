@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zeilenabstand in Java PowerPoint verwalten
 
 ## Einführung
@@ -70,11 +64,3 @@ Sie können die ausführliche Dokumentation einsehen [Hier](https://reference.as
 Ja, Sie können eine kostenlose Testversion herunterladen von [Hier](https://releases.aspose.com/).
 ### Wie erhalte ich technischen Support für Aspose.Slides?
 Technische Unterstützung erhalten Sie auf Aspose.Slides [Support-Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

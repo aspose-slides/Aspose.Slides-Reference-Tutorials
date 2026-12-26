@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان مدة التلاشي الصوتي في PowerPoint باستخدام Aspose.Slides لـ Java
 
 ## مقدمة
@@ -178,11 +173,3 @@ pres.save(outPath, com.aspose.slides.SaveFormat.Pptx);
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 باستخدام Aspose.Slides لجافا، يمكنك إنشاء عروض تقديمية ديناميكية وجذابة مع انتقالات صوتية احترافية. تعرّف على إمكانيات المكتبة لاكتشاف كامل إمكاناتها.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

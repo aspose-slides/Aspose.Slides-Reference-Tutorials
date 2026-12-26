@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java prezentációk konvertálása PDF-be nem támogatott betűtípusokkal az Aspose.Slides használatával
 
 ## Bevezetés
@@ -165,11 +160,3 @@ Készen állsz kipróbálni? Látogasd meg az alábbi forrásokat, és kezdd el 
 - **Ingyenes próbaverzió:** [Ingyenes próbaverzió](https://releases.aspose.com/slides/java/)
 - **Ideiglenes engedély:** [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

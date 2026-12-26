@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare i font di PowerPoint: una guida completa alla modifica dei paragrafi con Aspose.Slides .NET
 
 ## Introduzione
@@ -171,11 +166,3 @@ A: Assicurati che i font specificati siano installati sul tuo sistema o accessib
 - **Supporto**: [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Speriamo che questo tutorial ti sia stato utile. Per qualsiasi domanda o ulteriore assistenza, non esitare a contattarci tramite il forum di supporto!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

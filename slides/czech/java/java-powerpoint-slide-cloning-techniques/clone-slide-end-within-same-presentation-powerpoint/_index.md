@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Klonovat snímek na konec v rámci stejné prezentace
 
 ## Zavedení
@@ -72,11 +66,3 @@ Aspose.Slides pro Javu je placená knihovna, ale můžete si ji stáhnout [bezpl
 Podporu můžete získat od [Fórum podpory Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### Mohu použít Aspose.Slides pro Javu k převodu prezentací do PDF?
 Ano, Aspose.Slides pro Javu podporuje převod prezentací do různých formátů, včetně PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

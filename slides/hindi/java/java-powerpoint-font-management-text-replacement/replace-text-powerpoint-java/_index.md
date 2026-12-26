@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके PowerPoint में टेक्स्ट बदलें
 
 ## परिचय
@@ -88,11 +82,3 @@ JAR फ़ाइल को यहाँ से डाउनलोड करे�
 हां, Aspose.Slides for Java को बड़ी और जटिल प्रस्तुतियों को कुशलतापूर्वक संभालने के लिए डिज़ाइन किया गया है।
 ### मैं और अधिक उदाहरण और दस्तावेज कहां पा सकता हूं?
 आप विस्तृत दस्तावेज और उदाहरण यहां पा सकते हैं [Aspose.Slides for Java दस्तावेज़न पृष्ठ](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

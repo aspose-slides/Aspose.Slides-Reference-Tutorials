@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มภาพ Blob ลงในงานนำเสนอใน Java Slides
-
 
 ## บทนำเกี่ยวกับการเพิ่มภาพ Blob ลงในงานนำเสนอใน Java Slides
 
@@ -141,11 +134,3 @@ pres.save(dataDir + "presentationWithBlobImage.pptx", SaveFormat.Pptx);
 ### Aspose.Slides เหมาะกับงานอัตโนมัติ PowerPoint ขั้นสูงหรือไม่
 
 แน่นอน! Aspose.Slides นำเสนอความสามารถขั้นสูงสำหรับการทำงานอัตโนมัติของ PowerPoint รวมถึงการสร้างสไลด์ การแก้ไข และการดึงข้อมูล เป็นเครื่องมืออันทรงพลังสำหรับปรับปรุงงานที่เกี่ยวข้องกับ PowerPoint ของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قفل نسبة العرض إلى الارتفاع في PowerPoint باستخدام Java
 
 ## مقدمة
@@ -69,11 +63,3 @@ pres.save(dataDir + "pres-out.pptx", SaveFormat.Pptx);
 يمكنك طلب الدعم من مجتمع Aspose.Slides [هنا](https://forum.aspose.com/c/slides/11).
 ### كيف يمكنني تجربة Aspose.Slides لـ Java قبل الشراء؟
 يمكنك الحصول على نسخة تجريبية مجانية [هنا](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

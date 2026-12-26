@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak odstranit oříznuté oblasti obrázku v PowerPointu pomocí Aspose.Slides .NET
 
 ## Zavedení
@@ -160,11 +155,3 @@ Nyní jste se naučili, jak efektivně odstranit oříznuté oblasti obrázků z
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
 
 Neváhejte si prohlédnout tyto zdroje a pokud narazíte na nějaké problémy, zeptejte se na fóru podpory. Přeji vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

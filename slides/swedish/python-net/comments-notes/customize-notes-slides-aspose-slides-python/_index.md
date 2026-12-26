@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Anpassa PowerPoint-anteckningsbilder med Aspose.Slides för Python
 
 ## Introduktion
@@ -193,11 +188,3 @@ Redo att ta dina presentationer till nästa nivå? Testa att implementera dessa 
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Ge dig ut på din resa för att skapa mer professionella och anpassade presentationer med Aspose.Slides för Python. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

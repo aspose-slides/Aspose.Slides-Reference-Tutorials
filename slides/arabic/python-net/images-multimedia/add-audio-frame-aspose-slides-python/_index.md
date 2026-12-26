@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة إطار صوتي في PowerPoint باستخدام Aspose.Slides للغة Python
 
 ## مقدمة
@@ -144,11 +139,3 @@ A4: استخدم كتل try-except لالتقاط وإدارة الاستثنا�
 - **نسخة تجريبية مجانية:** [نسخة تجريبية مجانية من Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **رخصة مؤقتة:** [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم:** [منتدى Aspose للشرائح](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides .NET 掌握 PowerPoint 動畫
 
 ## 介紹
@@ -74,11 +68,3 @@ Aspose.Slides 支援多種 PowerPoint 版本，確保與新舊版本的相容性
 訪問 [這裡](https://purchase.aspose.com/temporary-license/) 有關取得臨時許可證的資訊。
 ### 需要幫助或有更多問題嗎？
 與 Aspose.Slides 社區互動 [支援論壇](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

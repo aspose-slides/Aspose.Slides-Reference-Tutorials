@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta cartella di lavoro esterna con aggiornamento dei dati del grafico in Java Slides
-
 
 ## Introduzione all'impostazione di una cartella di lavoro esterna con aggiornamento dei dati del grafico in Java Slides
 
@@ -107,11 +100,3 @@ Sì, puoi personalizzare l'aspetto del grafico, inclusi titolo, etichette, color
 ### Dove posso trovare ulteriore documentazione e risorse per Aspose.Slides per Java?
 
 Per documentazione dettagliata e risorse aggiuntive, visitare la documentazione di Aspose.Slides per Java all'indirizzo [Qui](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การจัดการความคิดเห็นใน PowerPoint ด้วย Aspose.Slides Java
 
 **เพิ่มและลบความคิดเห็นของผู้ปกครองอย่างมีประสิทธิภาพในงานนำเสนอ PowerPoint โดยใช้ Aspose.Slides Java**
@@ -191,11 +186,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/remove_comment.pptx", SaveFormat.Pptx);
    - เยี่ยมชม [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11) สำหรับการสนับสนุนชุมชนหรือติดต่อฝ่ายบริการลูกค้าเพื่อขอความช่วยเหลือเพิ่มเติม
 
 ## ทรัพยากร
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

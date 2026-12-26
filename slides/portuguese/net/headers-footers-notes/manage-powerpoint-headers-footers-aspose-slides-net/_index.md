@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gerencie com eficiência cabeçalhos e rodapés do PowerPoint usando Aspose.Slides .NET
 
 ## Introdução
@@ -185,11 +180,3 @@ Nós encorajamos você a tentar implementar essas soluções em seus projetos e 
 - [Download de teste gratuito](https://releases.aspose.com/slides/net/)
 - [Solicitar Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

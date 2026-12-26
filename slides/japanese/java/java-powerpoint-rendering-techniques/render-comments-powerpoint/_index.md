@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPointでコメントをレンダリングする
 
 ## 導入
@@ -80,11 +74,3 @@ try {
 はい、Aspose.Slides を使用すると、PowerPoint アプリケーションを開かずに画像にコメントをレンダリングできます。
 ### PDF ドキュメントに直接コメントをレンダリングする方法はありますか?
 はい、Aspose.Slides は PDF ドキュメントにコメントを直接レンダリングする機能を提供しており、ドキュメント ワークフローへのシームレスな統合を可能にします。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

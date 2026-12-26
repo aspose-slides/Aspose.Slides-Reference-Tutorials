@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo reemplazar el título del marco de un objeto OLE con una imagen en PowerPoint usando Aspose.Slides para Python
 
 ¿Quieres mejorar tus presentaciones de PowerPoint integrando contenido dinámico? Con Aspose.Slides para Python, puedes reemplazar fácilmente el título de un marco de objeto OLE por una imagen. Este tutorial te guiará a través de esta función y te mostrará cómo puede transformar tus presentaciones.
@@ -157,11 +152,3 @@ R: Las pruebas gratuitas pueden tener restricciones de uso. Considere adquirir u
 - **Prueba gratuita**: [Comience una prueba gratuita](https://releases.aspose.com/slides/python-net/)
 - **Licencia temporal**: [Obtener una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**: [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

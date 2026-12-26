@@ -5,11 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники PowerPoint SmartArt и диаграмм для Aspose.Slides Python
 
 Освойте создание визуальных диаграмм с помощью наших подробных учебных пособий Aspose.Slides SmartArt для Python. Эти пошаговые руководства показывают, как создавать различные типы SmartArt, настраивать элементы диаграмм, внедрять организационные диаграммы и создавать визуализации процессов программным способом. Каждое учебное пособие включает полные примеры кода Python для работы с этими мощными функциями PowerPoint, помогая вам создавать презентации, которые эффективно передают сложные отношения и иерархическую информацию с помощью визуальных диаграмм.
@@ -86,11 +81,3 @@
 - [Загрузить Aspose.Slides для Python-net](https://releases.aspose.com/slides/python-net/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

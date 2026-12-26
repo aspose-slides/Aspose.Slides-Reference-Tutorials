@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เชื่อมต่อรูปทรงด้วยตัวเชื่อมต่อใน Python โดยใช้ Aspose.Slides
 
 ## การแนะนำ
@@ -161,11 +156,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/shapes_connect_shapes_using_connectors_out.pptx
 - **สนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 ด้วยความรู้ดังกล่าว คุณก็พร้อมที่จะเริ่มสร้างงานนำเสนอที่ซับซ้อนโดยใช้ Aspose.Slides สำหรับ Python แล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

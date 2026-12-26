@@ -72,10 +72,6 @@ url: /vi/java/charts-graphs/aspose-slides-java-add-charts-formulas/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm chủ Aspose.Slides Java: thêm biểu đồ và công thức vào bản trình bày PowerPoint
 
 ## Giới thiệu
@@ -304,17 +300,8 @@ Khám phá thêm tài nguyên qua các liên kết dưới đây:
 **Kiểm tra với:** Aspose.Slides 25.4 (JDK 16)  
 **Tác giả:** Aspose  
 
-
 ## Các hướng dẫn liên quan
 
 - [aspose slides maven dependency: Add and Configure Charts in Presentations Using Aspose.Slides for Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Create Chart Creation Guide in Java with Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
 - [Java create powerpoint chart using Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-chart-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

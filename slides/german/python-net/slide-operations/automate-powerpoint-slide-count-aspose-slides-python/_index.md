@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisieren Sie die PowerPoint-Folienzählung in Python mit Aspose.Slides
 
 ## So öffnen und zählen Sie Folien in einer PowerPoint-Präsentation mit Aspose.Slides für Python
@@ -146,11 +141,3 @@ Sind Sie bereit, Ihre Fähigkeiten zu erweitern? Implementieren Sie diese Lösun
 - **Kostenlose Testversion:** [Kostenlose Aspose-Testversion](https://releases.aspose.com/slides/python-net/)
 - **Temporäre Lizenz:** [Temporäre Lizenz anfordern](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum:** [Aspose-Unterstützung](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

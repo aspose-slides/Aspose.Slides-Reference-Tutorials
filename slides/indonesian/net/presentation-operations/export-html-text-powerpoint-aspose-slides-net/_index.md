@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengekspor Teks HTML dari Slide PowerPoint dengan Aspose.Slides .NET
 
 ## Perkenalan
@@ -168,11 +163,3 @@ J: Periksa format dan gaya teks dalam presentasi asli Anda. Beberapa gaya mungki
 - **Forum Dukungan**: [Ajukan Pertanyaan](https://forum.aspose.com/c/slides/11)
 
 Jelajahi sumber daya ini untuk meningkatkan pemahaman dan kemampuan Anda dengan Aspose.Slides. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanarak PowerPoint'te Kenarlıklı Tablolar Nasıl Oluşturulur ve Biçimlendirilir
 
 ## giriiş
@@ -167,11 +162,3 @@ A5: Evet, kullanarak bireysel genişlikler ayarlayabilirsiniz. `border_top.width
 - **Satın almak**: Lisansı güvence altına alın [Aspose Satın Alma](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme**: Özellikleri bir [Ücretsiz Deneme Lisansı](https://releases.aspose.com/slides/python-net/)
 - **Geçici Lisans**: Geçici bir süre elde edin
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

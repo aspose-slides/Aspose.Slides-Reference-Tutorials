@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Xoay tiêu đề trục biểu đồ trong PowerPoint bằng Aspose.Slides cho .NET: Hướng dẫn từng bước
 ## Giới thiệu
 Việc tạo các bài thuyết trình hấp dẫn về mặt hình ảnh thường liên quan đến việc tùy chỉnh biểu đồ để truyền tải tốt hơn câu chuyện dữ liệu của bạn. Một thách thức phổ biến là điều chỉnh hướng của tiêu đề trục biểu đồ, đặc biệt là khi xử lý không gian hạn chế hoặc hướng đến tính thẩm mỹ thiết kế cụ thể. Hướng dẫn này tập trung vào cách bạn có thể dễ dàng thiết lập góc xoay của tiêu đề trục biểu đồ bằng Aspose.Slides cho .NET.
@@ -117,11 +112,3 @@ Bằng cách thiết lập góc xoay của tiêu đề trục biểu đồ bằn
 - **Dùng thử miễn phí**: [Bản dùng thử miễn phí của Aspose](https://releases.aspose.com/slides/net/)
 - **Giấy phép tạm thời**: [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Schrijfbeveiliging uit PowerPoint verwijderen met Aspose.Slides in Python
 
 ## Invoering
@@ -147,11 +142,3 @@ Je beschikt nu over de vaardigheden om schrijfbeveiliging in PowerPoint-bestande
 - **Gratis proefperiode**: Begin met een gratis proefperiode bij [Aspose gratis proefperiode](https://releases.aspose.com/slides/python-net/).
 - **Tijdelijke licentie**: Vraag een tijdelijke licentie aan bij [Aspose Tijdelijke Licentie](https://purchase.aspose.com/temporary-license/).
 - **Steun**: Krijg hulp op de [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

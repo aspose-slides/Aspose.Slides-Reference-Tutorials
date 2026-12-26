@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak stosować dwukolorowe gradienty w programie PowerPoint za pomocą Aspose.Slides dla platformy .NET
 
 ## Wstęp
@@ -156,11 +151,3 @@ Spróbuj zastosować te kroki w swoim kolejnym projekcie i przekonaj się, jak �
 - **Wsparcie:** [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Rozpocznij przygodę z automatyzacją prezentacji dzięki Aspose.Slides for .NET już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

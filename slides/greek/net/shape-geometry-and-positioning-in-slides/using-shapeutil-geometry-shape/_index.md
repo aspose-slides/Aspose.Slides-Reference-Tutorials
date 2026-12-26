@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κατακτήστε τα γεωμετρικά σχήματα με το ShapeUtil - Aspose.Slides .NET
 
 ## Εισαγωγή
@@ -96,11 +90,3 @@ pres.Save(resultPath, SaveFormat.Pptx);
 Επισκεφθείτε το φόρουμ υποστήριξης της κοινότητας [εδώ](https://forum.aspose.com/c/slides/11).
 ### Μπορώ να αγοράσω μια προσωρινή άδεια χρήσης για το Aspose.Slides για .NET;
 Ναι, μπορείτε να αποκτήσετε προσωρινή άδεια [εδώ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

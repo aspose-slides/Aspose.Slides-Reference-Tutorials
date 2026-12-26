@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ฝังวิดีโอใน PowerPoint โดยใช้ Aspose.Slides และตัวควบคุม ActiveX: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -175,11 +170,3 @@ newPresentation.Save(dataDir + "LinkingVideoActiveXControl_out.pptx");
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 เริ่มต้นการเดินทางสู่การสร้างงานนำเสนอแบบไดนามิกวันนี้ด้วย Aspose.Slides สำหรับ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ενσωμάτωση μακροεντολών VBA στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Java
 
 Στο σημερινό γρήγορο επιχειρηματικό περιβάλλον, η αυτοματοποίηση επαναλαμβανόμενων εργασιών μπορεί να βελτιώσει σημαντικά την παραγωγικότητα και να εξοικονομήσει χρόνο. Ένας αποτελεσματικός τρόπος για να το πετύχετε αυτό είναι ενσωματώνοντας μακροεντολές της Visual Basic for Applications (VBA) στις διαφάνειες του PowerPoint χρησιμοποιώντας το Aspose.Slides for Java. Αυτό το σεμινάριο θα σας καθοδηγήσει στη διαδικασία δημιουργίας ενός αντικειμένου παρουσίασης, προσθήκης έργων VBA, διαμόρφωσής τους με τις απαραίτητες αναφορές και αποθήκευσης της τελικής σας παρουσίασης με δυνατότητα μακροεντολών σε μορφή PPTM.
@@ -108,11 +103,3 @@ import com.aspose.slides.*;
 VbaReferenceOleTypeLib stdoleReference = new VbaReferenceOleTypeLib(
         "stdole\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

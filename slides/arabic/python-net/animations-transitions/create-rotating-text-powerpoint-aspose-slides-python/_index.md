@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء نص دوار في PowerPoint باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -163,11 +158,3 @@ drawing = slides.drawing
 - **منتديات الدعم:** [منتدى أسبوزي](https://forum.aspose.com/c/slides/11)
 
 استفد من هذه الموارد لتعميق فهمك وإتقانك لـ Aspose.Slides لـ Python. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

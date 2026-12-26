@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides for .NET 实现强大的图表动画
-
 
 在演示领域，动画可以让您的内容栩栩如生，尤其是在处理图表时。Aspose.Slides for .NET 提供了一系列强大的功能，可让您为图表创建令人惊叹的动画。在本分步指南中，我们将引导您完成使用 Aspose.Slides for .NET 为图表中的类别元素添加动画的过程。
 
@@ -131,12 +124,3 @@ Aspose.Slides for .NET 设计用于与各种 PowerPoint 版本配合使用，确
 
 ### 5. 是否有针对 Aspose.Slides for .NET 支持的社区论坛？
 是的，您可以找到 Aspose.Slides for .NET 的支持社区论坛 [这里](https://forum。aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

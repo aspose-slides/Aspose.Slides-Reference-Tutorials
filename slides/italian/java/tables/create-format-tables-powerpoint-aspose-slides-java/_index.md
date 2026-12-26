@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Creare e formattare tabelle in PowerPoint utilizzando Aspose.Slides Java: una guida completa
 
 ## Introduzione
@@ -187,11 +182,3 @@ Ti invitiamo a sperimentare queste funzionalità e ad integrarle nei tuoi proget
 - **Supporto**: [Forum della comunità Aspose](https://forum.aspose.com/c/slides/11)
 
 Speriamo che questo tutorial ti sia stato utile. Buon lavoro di programmazione e buon divertimento con le tue presentazioni PowerPoint con Aspose.Slides per Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

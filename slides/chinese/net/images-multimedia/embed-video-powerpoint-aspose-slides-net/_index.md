@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides .NET 在 PowerPoint 幻灯片中嵌入视频
 
 ## 介绍
@@ -183,11 +178,3 @@ using (Presentation pres = new Presentation())
 - **支持论坛：** [Aspose 支持社区](https://forum.aspose.com/c/slides/11)
 
 掌握这些步骤后，您就能使用 Aspose.Slides for .NET 创建动态且多媒体丰富的演示文稿。立即开始尝试，见证它为您的演示文稿带来的非凡效果！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

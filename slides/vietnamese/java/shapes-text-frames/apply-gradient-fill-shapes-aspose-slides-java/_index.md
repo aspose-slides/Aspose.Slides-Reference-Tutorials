@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách áp dụng Gradient Fill cho các hình dạng bằng Aspose.Slides Java
 Tạo các bài thuyết trình hấp dẫn về mặt thị giác là điều cần thiết, cho dù bạn đang trình bày một ý tưởng hay giới thiệu tác phẩm của mình. Một cách để nâng cao các slide PowerPoint của bạn là áp dụng hiệu ứng tô màu chuyển sắc cho các hình dạng. Trong hướng dẫn này, chúng ta sẽ tìm hiểu cách bạn có thể sử dụng thư viện Aspose.Slides for Java để áp dụng hiệu ứng tô màu chuyển sắc tuyệt đẹp cho hình elip trong bài thuyết trình PowerPoint.
 
@@ -168,11 +163,3 @@ A5: Tiếp cận thông qua [Diễn đàn hỗ trợ Aspose](https://forum.aspos
 - **Tài liệu:** Tìm hiểu thêm về các tính năng của Aspose.Slides tại [Tài liệu Aspose](https://reference.aspose.com/slides/java/).
 - **Tải xuống:** Nhận phiên bản mới nhất từ [Phát hành](https://releases.aspose.com/slides/java/).
 - **Mua giấy phép:** Mua giấy phép sử dụng thương mại trên [Trang mua hàng của Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menyesuaikan Legenda Bagan di PowerPoint Menggunakan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -140,11 +135,3 @@ Langkah selanjutnya termasuk menjelajahi fitur Aspose.Slides lainnya atau mendal
 - **Forum Dukungan**: [Komunitas Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Mulailah perjalanan Anda untuk membuat presentasi yang lebih dinamis dan menarik secara visual dengan Aspose.Slides untuk Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

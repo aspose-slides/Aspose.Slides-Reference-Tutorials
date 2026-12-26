@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thiết lập tỷ lệ trục biểu đồ bằng TimeUnitType trong Aspose.Slides .NET để trực quan hóa dữ liệu theo thời gian
 
 ## Giới thiệu
@@ -154,11 +149,3 @@ Thử nghiệm với các khác nhau `TimeUnitType` giá trị và khám phá c�
 - **Dùng thử miễn phí:** [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) 
 
 Bây giờ bạn đã hiểu rõ về cách thiết lập tỷ lệ trục biểu đồ bằng TimeUnitType trong Aspose.Slides cho .NET, hãy tiếp tục và triển khai kiến thức này vào các dự án của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

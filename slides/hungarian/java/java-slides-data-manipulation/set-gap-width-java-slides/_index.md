@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A rés szélességének beállítása Java diákban
-
 
 ## Bevezetés a rés szélességének beállításába az Aspose.Slides Java-ban
 
@@ -166,11 +159,3 @@ Igen, az Aspose.Slides Java-ban elérhető, széleskörű diagram-testreszabási
 ### Hol találok további forrásokat és dokumentációt?
 
 Átfogó dokumentációt és további forrásokat talál az Aspose.Slides for Java oldalon a következő címen: [Aspose weboldal](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

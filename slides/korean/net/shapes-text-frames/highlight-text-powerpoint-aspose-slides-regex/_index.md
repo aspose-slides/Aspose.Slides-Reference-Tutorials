@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides 및 정규식을 사용하여 PowerPoint에서 텍스트 강조 표시 자동화
 
 ## 소개
@@ -159,11 +154,3 @@ Presentation presentation = new Presentation("YourPresentationPath.pptx");
 - [무료 체험판을 받아보세요](https://releases.aspose.com/slides/net/)
 - [임시 면허 취득](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

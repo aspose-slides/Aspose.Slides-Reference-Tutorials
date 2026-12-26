@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo bài thuyết trình chuyên nghiệp bằng Java: Hướng dẫn Aspose.Slides để thêm và tùy chỉnh Slide
 
 Tạo bài thuyết trình chuyên nghiệp có thể là một thách thức, nhưng với các công cụ phù hợp như Aspose.Slides for Java, việc này trở nên liền mạch. Hướng dẫn này bao gồm cách thêm slide, tùy chỉnh hình nền, chèn hộp văn bản, áp dụng khung thu phóng và lưu công việc của bạn một cách hiệu quả.
@@ -235,11 +230,3 @@ Aspose.Slides for Java rất linh hoạt và có thể được sử dụng tron
 
 ## Phần kết luận
 Bằng cách làm theo hướng dẫn này, bạn có thể sử dụng Aspose.Slides for Java một cách hiệu quả để hợp lý hóa việc tạo bản trình bày. Cho dù là thêm slide, tùy chỉnh bố cục hay tích hợp vào các hệ thống lớn hơn, các kỹ thuật này đều nâng cao năng suất và đảm bảo kết quả chuyên nghiệp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

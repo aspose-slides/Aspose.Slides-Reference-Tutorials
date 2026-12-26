@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cancella i punti dati delle serie di grafici in PowerPoint con Aspose.Slides per .NET
 
 ## Introduzione
@@ -153,11 +148,3 @@ Pronti a mettere in pratica queste conoscenze? Provate a implementare la soluzio
 - **Prova gratuita**: Inizia con una prova gratuita per esplorare le funzionalità di base.
 - **Licenza temporanea**: Sblocca temporaneamente tutte le funzionalità tramite questo [collegamento](https://purchase.aspose.com/temporary-license/).
 - **Supporto**: Unisciti alla comunità e ricevi aiuto [forum di supporto](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

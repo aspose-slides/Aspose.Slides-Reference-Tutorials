@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment supprimer les hyperliens des présentations PowerPoint avec Aspose.Slides pour .NET
 
 ## Introduction
@@ -165,11 +160,3 @@ Prêt à l'essayer ? Implémentez la solution dans vos projets et constatez le 
 - **Essai gratuit :** Commencez par un essai gratuit disponible sur le [Page de téléchargements](https://releases.aspose.com/slides/net/)
 - **Licence temporaire :** Obtenir un permis temporaire auprès de [Licences Aspose](https://purchase.aspose.com/temporary-license/)
 - **Soutien:** Posez des questions et obtenez de l'aide à [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

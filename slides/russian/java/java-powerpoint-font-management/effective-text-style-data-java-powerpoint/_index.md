@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Эффективные данные стиля текста в Java PowerPoint
 
 ## Введение
@@ -84,11 +78,3 @@ try {
 Да, Aspose.Slides для Java предоставляет комплексные API для программного управления стилями текста, позволяя создавать динамический контент.
 ### Куда я могу обратиться за помощью, если у меня возникнут проблемы при использовании Aspose.Slides для Java?
 Вы можете посетить [Форум Aspose.Slides](https://forum.aspose.com/c/slides/11) для получения поддержки сообщества или обратитесь к технической команде Aspose за прямой помощью.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

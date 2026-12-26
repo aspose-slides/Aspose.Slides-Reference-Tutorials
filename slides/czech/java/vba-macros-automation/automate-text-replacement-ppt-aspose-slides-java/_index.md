@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizujte nahrazování textu v PowerPointu pomocí Aspose.Slides v Javě
 
 ## Zavedení
@@ -191,11 +186,3 @@ A5: Ujistěte se, že likvidujete `Presentation` objekt správně a že cesty k 
 - **Stáhnout**: [Nejnovější vydání](https://releases.aspose.com/slides/java/)
 - **Nákup**: [Koupit licenci](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze**: [Začněte svou bezplatnou zkušební verzi](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

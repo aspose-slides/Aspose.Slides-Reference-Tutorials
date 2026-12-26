@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer une forme de groupe dans PowerPoint
 
 ## Introduction
@@ -83,11 +77,3 @@ Absolument, vous pouvez ajouter des images avec d'autres formes pour regrouper d
 Aspose.Slides pour Java n'impose aucune limitation stricte sur le nombre de formes pouvant être ajoutées à une forme de groupe.
 ### Puis-je appliquer des animations à des formes de groupe à l'aide d'Aspose.Slides pour Java ?
 Oui, Aspose.Slides pour Java fournit une prise en charge complète pour l'application d'animations aux formes de groupe, permettant des présentations dynamiques.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

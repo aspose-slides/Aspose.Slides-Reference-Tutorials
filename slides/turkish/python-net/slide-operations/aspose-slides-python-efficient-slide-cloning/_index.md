@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanarak PowerPoint Slaytlarını Verimli Şekilde Nasıl Kopyalayabilirsiniz
 
 ### giriiş
@@ -169,11 +164,3 @@ Daha derine dalmaya hazır mısınız? Bu çözümleri projelerinize uygulamaya 
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu kapsamlı kılavuzla artık Python için Aspose.Slides'ı kullanarak slaytları etkili bir şekilde klonlama donanımına sahipsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

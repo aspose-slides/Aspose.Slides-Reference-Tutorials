@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi bài thuyết trình sang PDF với Slide ẩn
-
 
 ## Giới thiệu về Aspose.Slides cho .NET
 
@@ -103,11 +96,3 @@ Bạn có thể tải xuống thư viện Aspose.Slides cho .NET từ [đây](ht
 ### Có tài liệu nào về Aspose.Slides cho .NET không?
 
 Có, bạn có thể tìm thấy tài liệu và ví dụ sử dụng cho Aspose.Slides cho .NET tại [đây](https://reference.aspose.com/slides/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحويل PPTX إلى TIFF في Java: تنسيق بكسل مخصص باستخدام Aspose.Slides
 
 ## مقدمة
@@ -169,11 +164,3 @@ presentation.save("YOUR_DOCUMENT_DIRECTORY/Tiff_With_Notes_And_Comments_Out.tiff
    - ضبط إعدادات تنسيق البكسل أو الدقة في `TiffOptions` لملفات ذات أحجام أصغر.
 4. **كيف أتعامل مع الاستثناءات أثناء التحويل؟**
    - قم بتنفيذ كتل try-catch لإدارة الاستثناءات بشكل فعال.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

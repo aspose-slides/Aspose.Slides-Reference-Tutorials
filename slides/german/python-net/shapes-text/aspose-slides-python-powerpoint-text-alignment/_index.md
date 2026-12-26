@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Textausrichtung in PowerPoint mit Aspose.Slides Python meistern
 
 ## Einführung
@@ -229,11 +224,3 @@ Zu den nächsten Schritten könnte die Erkundung anderer Funktionen von Aspose.S
 - **Unterstützung:** [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Wenn Sie dieser Anleitung folgen, sind Sie auf dem besten Weg, die PowerPoint-Textausrichtung mit Aspose.Slides in Python zu meistern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

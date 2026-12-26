@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konversi FODP ke PPTX dan Kembali dengan Aspose.Slides untuk .NET
 
 Dalam dunia digital yang serba cepat, konversi file presentasi yang lancar antara berbagai format sangat penting untuk produktivitas dan kolaborasi. Baik Anda seorang pengembang yang mengintegrasikan fitur konversi file ke dalam aplikasi atau profesional bisnis yang mengelola dokumen secara efisien, Aspose.Slides untuk .NET menawarkan solusi yang optimal. Panduan lengkap ini akan memandu Anda mengonversi file FODP ke PPTX dan sebaliknya dengan Aspose.Slides untuk .NET.
@@ -139,11 +134,3 @@ Anda kini memiliki keterampilan untuk mengonversi antara format file FODP dan PP
 - [Uji Coba Gratis](https://releases.aspose.com/slides/net/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

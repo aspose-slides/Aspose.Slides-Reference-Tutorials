@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 从 SmartArt 节点提取文本
 
 ## 介绍
@@ -157,11 +152,3 @@ foreach (ISmartArtNode smartArtNode in smartArtNodes)
 - **支持**： [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 
 按照本指南操作，您现在可以使用 Aspose.Slides for .NET 自动从 PowerPoint 演示文稿中的 SmartArt 节点提取文本。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

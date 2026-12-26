@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatiseer kop- en voettekstupdates in presentaties met Aspose.Slides voor Python
 
 ## Invoering
@@ -157,11 +152,3 @@ Door deze handleiding te volgen, hebt u geleerd hoe u het proces van het bijwerk
 - **Gratis proefversie en tijdelijke licentie:** [Ontvang uw gratis proefversie of tijdelijke licentie](https://releases.aspose.com/slides/python-net/)
 
 Ontdek deze bronnen om je begrip en toepassing van Aspose.Slides voor Python te verdiepen. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

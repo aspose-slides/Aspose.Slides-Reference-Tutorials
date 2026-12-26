@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozzáférés a Java diák tulajdonságainak módosításához
-
 
 ## Bevezetés az Accessbe, tulajdonságok módosítása Java diákban
 
@@ -125,11 +118,3 @@ A hibákat a Java kivételkezelési mechanizmusainak használatával kezelheted.
 ### Hol találok további dokumentációt és példákat?
 
 Az Aspose.Slides for Java átfogó dokumentációját és kódpéldáit itt találja: [itt](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

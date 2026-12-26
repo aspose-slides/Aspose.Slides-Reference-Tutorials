@@ -64,11 +64,6 @@ url: /ja/java/charts-graphs/aspose-slides-java-chart-customization-net-presentat
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET プレゼンテーションで Aspose.Slides for Java を使用したチャート カスタマイズのマスター
 
 ## はじめに
@@ -244,16 +239,8 @@ A: `new Presentation("existing.pptx")` でファイルをロードし、同じ A
 **テスト環境:** Aspose.Slides for Java 25.4 (JDK 16)  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.Slides を使用した .NET でパーセンテージベースの積み上げ縦棒グラフの作成方法](/slides/net/charts-graphs/create-stacked-column-charts-asposeslides-dotnet/)
 - [効果的なデータ可視化のための Aspose.Slides .NET におけるマスターチャートシリーズの作成と操作](/slides/net/charts-graphs/create-manipulate-chart-series-aspose-slides-net/)
 - [Aspose.Slides .NET で特定のチャートシリーズ データ ポイントをクリアする方法](/slides/net/additional-chart-features/clear-specific-chart-series-data-points-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

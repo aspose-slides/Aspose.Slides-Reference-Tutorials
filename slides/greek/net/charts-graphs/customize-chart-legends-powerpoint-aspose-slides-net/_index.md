@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ορίσετε επιλογές προσαρμοσμένων υπομνημάτων σε γραφήματα PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -178,11 +173,3 @@ presentation.Save(dataDir + "Shapes_out.pptx", SaveFormat.Pptx);
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
 
 Αξιοποιώντας τις δυνατότητες του Aspose.Slides για .NET, μπορείτε να μετατρέψετε τις παρουσιάσεις PowerPoint σας σε δυναμικές και ενημερωτικές οθόνες. Ξεκινήστε να πειραματίζεστε σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

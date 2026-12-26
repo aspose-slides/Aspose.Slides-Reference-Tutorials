@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint 텍스트 강조 표시 및 대체 규칙
-
 
 ## 소개
 
@@ -34,11 +27,3 @@
 Aspose.Slides for Java를 사용하여 PowerPoint에서 텍스트를 강조 표시하는 방법을 알아보세요. 자세한 가이드를 통해 프레젠테이션을 손쉽게 자동화하고 개선해 보세요.
 ### [Java PowerPoint의 폴백 규칙 컬렉션](./fallback-rules-collection-java-powerpoint/)
 Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션에서 글꼴 대체 규칙을 관리하는 방법을 알아보세요. 여러 기기 간의 호환성을 손쉽게 향상하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

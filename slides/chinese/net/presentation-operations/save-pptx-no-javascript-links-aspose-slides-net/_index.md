@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 保存不带 JavaScript 超链接的 PowerPoint 演示文稿
 
 ## 介绍
@@ -146,11 +141,3 @@ pres.Save(resultPath, SaveFormat.Pptx, new PptxOptions()
 - [支持论坛](https://forum.aspose.com/c/slides/11)
 
 通过实施此解决方案，您可以增强 PowerPoint 演示文稿的安全性，同时充分利用 Aspose.Slides for .NET 的强大功能。立即试用，探索 Aspose.Slides 的更多功能！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

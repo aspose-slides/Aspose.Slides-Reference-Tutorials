@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diapositivas sobre gráficos normales en Java
-
 
 ## Diapositivas de introducción a los gráficos normales en Java
 
@@ -248,11 +241,3 @@ Puede personalizar aún más el título del gráfico modificando las propiedades
 ### ¿Cómo guardo el gráfico en un formato de archivo diferente?
 
 Para guardar el gráfico en un formato de archivo diferente, cambie el `SaveFormat` parámetro en el `pres.save()` método al formato deseado (por ejemplo, PDF, PNG, JPEG).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

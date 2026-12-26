@@ -71,11 +71,6 @@ url: /nl/java/batch-processing/automate-powerpoint-slides-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master PowerPoint-dia-automatisering met Aspose.Slides Java
 
 ## Inleiding
@@ -308,12 +303,3 @@ A: Ja, gebruik de `Slide.getThumbnail()`‑methode om elke dia te renderen als e
 - [Batchverwerking PowerPoint Java - Tutorials voor Aspose.Slides](/slides/java/batch-processing/)
 - [Presentatie programmatically maken in Java - PowerPoint-transities automatiseren met Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
 - [Hoe grafieken toevoegen aan PowerPoint met Aspose.Slides voor Java: Een stapsgewijze gids](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

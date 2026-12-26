@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wykres histogramu w slajdach Java
-
 
 ## Wprowadzenie do wykresu histogramu w slajdach Java przy użyciu Aspose.Slides
 
@@ -120,11 +113,3 @@ Wykres histogramu służy do wizualizacji rozkładu danych w ciągłym przedzial
 ### Czy mogę dostosować wygląd wykresu histogramu?
 
 Tak, możesz dostosować wygląd wykresu, w tym jego kolory, etykiety i osie, korzystając z interfejsu API Aspose.Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

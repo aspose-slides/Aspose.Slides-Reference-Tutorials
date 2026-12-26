@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak získat přístup k vlastnostem PowerPointu pomocí Aspose.Slides pro Javu
 
 ## Zavedení
@@ -174,11 +169,3 @@ Jste připraveni jít dál? Zkuste implementovat toto řešení ve svém další
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
 
 Využijte sílu Aspose.Slides v Javě pro vaše potřeby správy prezentací ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

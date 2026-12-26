@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Slides का उपयोग करके PowerPoint में ज्यामिति आकृतियों से एक सेगमेंट कैसे निकालें
 ## परिचय
 चाहे आप कोई विचार प्रस्तुत कर रहे हों या कोई व्याख्यान दे रहे हों, दिखने में आकर्षक प्रस्तुतिकरण बनाना बहुत ज़रूरी है। लेकिन क्या होगा जब आपकी स्लाइड में आकृतियों को सटीक समायोजन की आवश्यकता हो? यह ट्यूटोरियल आपको Aspose.Slides for Java का उपयोग करके ज्यामिति आकृतियों से विशिष्ट खंडों को हटाने के बारे में मार्गदर्शन करता है। प्रस्तुति डिज़ाइनरों और सॉफ़्टवेयर डेवलपर्स दोनों के लिए आदर्श, यह सुविधा आकृति हेरफेर पर बारीक नियंत्रण प्रदान करती है।
@@ -124,11 +119,3 @@ Java के लिए Aspose.Slides के साथ काम करते स�
 - **मुफ्त परीक्षण**: [Aspose.Slides निःशुल्क डाउनलोड](https://releases.aspose.com/slides/java/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: [Aspose फ़ोरम](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

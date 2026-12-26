@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके स्लाइड में ऑडियो एम्बेड करें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -166,11 +161,3 @@ Aspose.Slides के साथ काम करते समय प्रदर�
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
 
 आज ही Aspose.Slides for .NET के साथ प्रस्तुतियों में ऑडियो एम्बेडिंग को स्वचालित करने की अपनी यात्रा शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

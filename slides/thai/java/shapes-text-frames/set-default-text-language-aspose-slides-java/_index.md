@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการใช้ภาษาข้อความเริ่มต้นในงานนำเสนอ Java โดยใช้ Aspose.Slides
 
 ## การแนะนำ
@@ -186,12 +181,3 @@ public class Main {
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
 
 อย่าลังเลที่จะติดต่อเราหากมีคำถามหรือแบ่งปันประสบการณ์ของคุณในการใช้ Aspose.Slides ในความคิดเห็นด้านล่าง ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -78,10 +78,6 @@ url: /id/java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan animasi terbang PowerPoint dengan Aspose.Slides untuk Java
 
 ## Pendahuluan
@@ -267,10 +263,3 @@ Mulailah mengotomatisasi deck slide Anda hari ini dan nikmati peningkatan produk
 - [Buat Powerpoint Dinamis Java – Panduan Tipe Animasi Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [Cara Membuat Alat Analisis Animasi - Mengambil Efek Animasi PowerPoint Menggunakan Aspose.Slides untuk Java](/slides/java/animations-transitions/retrieve-powerpoint-animations-aspose-slides-java/)
 - [Cara Mengatur Transisi pada Slide PowerPoint Menggunakan Aspose.Slides untuk Java](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

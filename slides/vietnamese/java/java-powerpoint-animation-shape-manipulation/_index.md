@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoạt hình Java PowerPoint và thao tác hình dạng
-
 
 ## Giới thiệu
 
@@ -98,11 +91,3 @@ Tìm hiểu cách áp dụng hiệu ứng Duotone cho hình ảnh trong PowerPoi
 Tìm hiểu cách nhúng khung video vào PowerPoint bằng Aspose.Slides for Java với hướng dẫn từng bước này. Cải thiện bài thuyết trình của bạn một cách dễ dàng.
 ### [Trích xuất dữ liệu tệp nhúng từ đối tượng OLE trong PowerPoint](./extract-embedded-file-data-ole-object-powerpoint/)
 Tìm hiểu cách trích xuất dữ liệu tệp nhúng từ bản trình bày PowerPoint bằng Aspose.Slides for Java, nâng cao khả năng quản lý tài liệu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

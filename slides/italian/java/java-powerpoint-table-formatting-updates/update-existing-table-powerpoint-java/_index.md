@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiornare la tabella esistente in PowerPoint utilizzando Java
 
 ## Introduzione
@@ -100,11 +94,3 @@ Sì, Aspose.Slides consente di aggiungere o rimuovere righe e colonne utilizzand
 Sì, Aspose.Slides supporta diversi linguaggi di programmazione, tra cui .NET, Python e C++.
 ### Come posso ottenere una licenza temporanea per Aspose.Slides?
 È possibile ottenere una licenza temporanea dal [Pagina di acquisto di Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

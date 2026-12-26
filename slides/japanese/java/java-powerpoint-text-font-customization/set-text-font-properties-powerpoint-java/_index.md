@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使用してPowerPointでテキストフォントプロパティを設定する
 
 ## 導入
@@ -93,11 +87,3 @@ if (presentation != null) {
 はい、Aspose.Slides では、プレゼンテーションを PDF を含むさまざまな形式でエクスポートできます。
 ### Aspose.Slides に関する詳細なヘルプとサポートはどこで入手できますか?
 訪問 [Aspose.Slides フォーラム](https://forum.aspose.com/c/slides/11) コミュニティのサポートとガイダンスのため。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

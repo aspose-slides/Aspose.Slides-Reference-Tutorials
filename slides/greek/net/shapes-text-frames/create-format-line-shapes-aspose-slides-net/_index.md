@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργία και μορφοποίηση σχημάτων γραμμών σε .NET με το Aspose.Slides: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -171,11 +166,3 @@ using (Presentation pres = new Presentation())
    Εγκαταστήστε το μέσω του NuGet, της Κονσόλας Διαχείρισης Πακέτων ή του .NET CLI όπως περιγράφεται στην ενότητα εγκατάστασης.
 3. **Μπορώ να χρησιμοποιήσω το Aspose.Slides με άλλες γλώσσες προγραμματισμού;**
    Ναι, η Aspose προσφέρει παρόμοιες βιβλιοθήκες για Java, C++ και άλλα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

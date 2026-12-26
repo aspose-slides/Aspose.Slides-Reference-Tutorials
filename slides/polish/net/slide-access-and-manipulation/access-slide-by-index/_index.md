@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dostęp do slajdu według indeksu sekwencyjnego
-
 
 ## Wprowadzenie do Access Slide według indeksu sekwencyjnego
 
@@ -94,11 +87,3 @@ Aspose.Slides dla .NET oferuje szeroki zakres funkcjonalności, w tym tworzenie 
 ### Jak mogę dowiedzieć się więcej o automatyzacji programu PowerPoint za pomocą Aspose.Slides?
 
 Aby dowiedzieć się więcej o automatyzacji programu PowerPoint za pomocą Aspose.Slides, możesz zapoznać się ze szczegółową dokumentacją i przykładami kodu dostępnymi na ich stronie [dokumentacja](https://reference.aspose.com/slides/net/) strona.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

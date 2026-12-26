@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra radformatering i PowerPoint med Aspose.Slides för Python: En komplett guide
 
 ## Introduktion
@@ -209,11 +204,3 @@ Ta med dig dessa insikter till ditt nästa presentationsprojekt och höj dess vi
 - **Köp en licens**För alla funktioner, överväg att köpa en licens via [Aspose-köp](https://purchase.aspose.com/buy).
 - **Gratis provperiod**Utvärdera med en tillfällig licens tillgänglig på [Tillfällig licens](https://purchase.aspose.com/temporary-license/).
 - **Stöd**Få tillgång till hjälp och stöd från samhället via [Aspose-forumet](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengatur Warna Latar Belakang Slide di PowerPoint menggunakan Aspose.Slides untuk .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -155,11 +150,3 @@ Jelajahi lebih banyak fitur Aspose.Slides seperti menambahkan animasi atau mengi
 - [Uji Coba Gratis](https://releases.aspose.com/slides/net/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

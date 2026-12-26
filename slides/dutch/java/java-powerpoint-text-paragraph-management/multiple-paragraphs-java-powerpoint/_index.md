@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Meerdere alinea's in Java PowerPoint
 
 ## Invoering
@@ -121,11 +115,3 @@ Aspose.Slides ondersteunt verschillende PowerPoint-indelingen, waardoor compatib
 Ja, u kunt een gratis proefversie downloaden [hier](https://releases.aspose.com/).
 ### Hoe kan ik technische ondersteuning krijgen als ik dat nodig heb?
 U kunt ondersteuning krijgen van de Aspose.Slides-community [hier](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

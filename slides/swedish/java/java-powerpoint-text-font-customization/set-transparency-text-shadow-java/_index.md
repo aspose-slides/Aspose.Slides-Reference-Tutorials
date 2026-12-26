@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in transparens för text i skugga med hjälp av Java
 
 ## Introduktion
@@ -78,11 +72,3 @@ Ja, du kan hämta en gratis testversion från [här](https://releases.aspose.com
 Dokumentationen för Aspose.Slides för Java finns [här](https://reference.aspose.com/slides/java/).
 ### Hur kan jag få support för Aspose.Slides för Java?
 För support och interaktion med communityn, besök Aspose.Slides-forumet. [här](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

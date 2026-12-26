@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание пользовательских диаграмм в .NET с использованием Aspose.Slides
 ## Как создавать и настраивать диаграммы в .NET с помощью Aspose.Slides
 ### Введение
@@ -160,11 +155,3 @@ pres.Dispose();
 ### Ресурсы
 - [Документация по слайдам Aspose](https://reference.aspose.com/slides/net/)
 - [Загрузить Aspose.Slides](https://releases.aspose.com/slides/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

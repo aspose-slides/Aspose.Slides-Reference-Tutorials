@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ฝัง Excel ใน PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET: คู่มือ OLE Object Frames ฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -22,7 +17,6 @@
 - เทคนิคในการแทนที่ภาพไอคอนเริ่มต้นด้วยภาพไอคอนแบบกำหนดเอง
 - วิธีการตั้งค่าคำบรรยายบนไอคอนวัตถุ OLE เพื่อปรับปรุงความชัดเจนและคุณภาพการนำเสนอ
   
-
 ก่อนที่จะเจาะลึกโค้ด เรามาสรุปสิ่งที่คุณต้องเริ่มต้นกันก่อน
 
 ## ข้อกำหนดเบื้องต้น
@@ -211,11 +205,3 @@ using (Presentation pres = new Presentation()) {
    - แม้ว่าคุณจะสามารถโต้ตอบกับเอกสารที่ฝังไว้ได้ แต่การแก้ไขจะต้องเปิดรูปแบบไฟล์ต้นฉบับ
 5. **ฉันสามารถใช้ Aspose.Slides สำหรับ .NET โดยไม่ต้องมีใบอนุญาตได้หรือไม่**
    - คุณสามารถลองใช้งานได้โดยมีข้อจำกัด การซื้อใบอนุญาตจะลบลายน้ำและปลดล็อคฟังก์ชันต่างๆ ทั้งหมด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

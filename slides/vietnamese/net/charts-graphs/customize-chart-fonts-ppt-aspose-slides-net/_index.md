@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tùy chỉnh phông chữ biểu đồ trong PowerPoint với Aspose.Slides cho .NET
 ## Thiết kế bài thuyết trình tổng thể
 
@@ -140,11 +135,3 @@ Tùy chỉnh phông chữ biểu đồ trong bản trình bày PowerPoint bằng
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Bây giờ bạn đã có kiến thức để tùy chỉnh phông chữ biểu đồ trong PowerPoint bằng Aspose.Slides cho .NET, đã đến lúc áp dụng những kỹ năng này và tạo ra các bài thuyết trình hấp dẫn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

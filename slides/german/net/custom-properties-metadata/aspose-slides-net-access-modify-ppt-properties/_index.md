@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zugriff auf und Änderung von PowerPoint-Eigenschaften mit Aspose.Slides .NET
 
 Im digitalen Zeitalter ist die effektive Verwaltung von Präsentationsdokumenten für Fachleute aller Branchen unerlässlich. Ob Entwickler, die Dokumenten-Workflows automatisieren, oder Geschäftsprofi, der Effizienz anstrebt: Das Wissen, wie man auf Dokumenteigenschaften zugreift und diese ändert, kann die Produktivität deutlich steigern. Diese umfassende Anleitung zeigt Ihnen, wie Sie mit Aspose.Slides für .NET Präsentationsmetadaten nahtlos verwalten.
@@ -230,11 +225,3 @@ Nächste Schritte? Entdecken Sie die umfangreiche Dokumentation unter [Aspose.Sl
 
 **F4: Wie bewältige ich große Präsentationen effizient?**
 - Führen Sie die Verarbeitung in Stapeln durch und stellen Sie eine ordnungsgemäße Ressourcenverwaltung sicher.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

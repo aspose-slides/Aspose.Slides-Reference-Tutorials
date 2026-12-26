@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Efficiënt hyperlinkbeheer in Java-presentaties met Aspose.Slides
 
 ## Invoering
@@ -130,11 +125,3 @@ A: Loop door alle vormen en tekstgedeelten om indien nodig hyperlinkgegevens te 
 - **Gratis proefperiode:** https://releases.aspose.com/slides/java/
 - **Tijdelijke licentie:** https://purchase.aspose.com/tijdelijke-licentie/
 - **Steun:** https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

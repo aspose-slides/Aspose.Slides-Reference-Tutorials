@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java Kullanarak PowerPoint Sunumlarında Satır Aralığını Ustalaştırma
 
 ## giriiş
@@ -142,11 +137,3 @@ C5: Bellek kullanımını izleyin, aynı anda yüklenen slayt sayısını optimi
 - **İndirmek**: En son kütüphane sürümlerini şu adresten edinin: [Aspose.Slides Sürümleri](https://releases.aspose.com/slides/java/).
 - **Satın almak**: Satın alma seçenekleri hakkında daha fazla bilgi edinmek için şu adresi ziyaret edin: [Aspose.Slides'ı satın al](https://purchase.aspose.com/buy).
 - **Ücretsiz Deneme ve Geçici Lisans**: Geçici bir lisansla özellikleri test etmek için şu adresi ziyaret edin: [Geçici Lisans](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

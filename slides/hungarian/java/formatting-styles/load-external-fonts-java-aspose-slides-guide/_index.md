@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Külső betűtípusok betöltése Java-ban az Aspose.Slides használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -177,11 +172,3 @@ Külső erőforrásokkal, például betűtípusokkal való munka során vegye fi
 
 ## Következtetés
 Most már megtanultad, hogyan tölthetsz be külső betűtípusokat az Aspose.Slides Java-ba, amivel javíthatod a prezentációid vizuális megjelenését. A következő lépéseket követve zökkenőmentesen integrálhatsz egyéni betűtípusokat, professzionális jelleget adva a dokumentumaidnak.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

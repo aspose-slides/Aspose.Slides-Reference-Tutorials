@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mevcut Sunumun Sonuna Slayt Kopyala
-
 
 ## .NET için Aspose.Slides'a Giriş
 
@@ -104,11 +97,3 @@ Evet, Aspose.Slides PPT, PPTX, PPS ve daha fazlası dahil olmak üzere çeşitli
 ### Aspose.Slides'ı kullanarak slayt içeriğini değiştirebilir miyim?
 
 Kesinlikle! Aspose.Slides yalnızca slaytları kopyalamanıza değil, aynı zamanda metin, resim, şekil ve animasyonlar gibi içeriklerini programlı bir şekilde düzenlemenize de olanak tanır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

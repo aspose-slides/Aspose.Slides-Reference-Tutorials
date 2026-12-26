@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Aspose.Slides Java για χειρισμό παρουσιάσεων PowerPoint
 
 Ανακαλύψτε τη δύναμη του Aspose.Slides για Java στην αυτοματοποίηση και τον χειρισμό παρουσιάσεων PowerPoint. Αυτό το ολοκληρωμένο σεμινάριο θα σας καθοδηγήσει σε βασικές λειτουργίες όπως η φόρτωση παρουσιάσεων, η πρόσβαση σε σχήματα διαφανειών και ο υπολογισμός των κατευθύνσεων των σχημάτων.
@@ -199,11 +194,3 @@ A5: Επεξεργαστείτε μία διαφάνεια κάθε φορά κ�
 - **Υποστήριξη:** [Φόρουμ Aspose](https://forum.aspose.com/c/slides/)
 
 Ξεκινήστε το ταξίδι σας προς την τελειοποίηση του Aspose.Slides Java για αποτελεσματικό χειρισμό του PowerPoint.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

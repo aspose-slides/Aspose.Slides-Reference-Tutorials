@@ -5,11 +5,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-sjabloon en rapportagehandleidingen voor Aspose.Slides Python
 
 Leer krachtige rapportageoplossingen bouwen met onze Aspose.Slides-sjabloontutorials voor Python. Deze gedetailleerde handleidingen laten zien hoe u PowerPoint-sjablonen maakt en gebruikt, databinding implementeert, dynamische presentaties genereert en programmatisch geautomatiseerde rapportagesystemen creëert. Elke tutorial bevat werkende Python-codevoorbeelden voor veelvoorkomende rapportagescenario's, waarmee u flexibele documentgeneratiesystemen kunt bouwen die consistente, professioneel ogende PowerPoint-rapporten produceren op basis van uw applicatiegegevens.
@@ -26,11 +21,3 @@ Leer hoe u Aspose.Slides voor Python kunt gebruiken om automatisch dia's te make
 - [Download Aspose.Slides voor Python-net](https://releases.aspose.com/slides/python-net/)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

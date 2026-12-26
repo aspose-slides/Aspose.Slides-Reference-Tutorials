@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi ke Animasi di Java Slides
-
 
 # Pengantar Konversi ke Animasi di Slide Java dengan Aspose.Slides untuk Java
 
@@ -138,12 +131,3 @@ Ya, Anda dapat menyesuaikan format berkas bingkai yang diekspor. Dalam contoh ka
 ### Di mana saya dapat menemukan lebih banyak sumber daya dan dokumentasi untuk Aspose.Slides untuk Java?
 
 Anda dapat menemukan dokumentasi dan sumber daya yang luas untuk Aspose.Slides untuk Java di [Referensi API Aspose.Slides untuk Java](https://reference.aspose.com/slides/java/) halaman.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

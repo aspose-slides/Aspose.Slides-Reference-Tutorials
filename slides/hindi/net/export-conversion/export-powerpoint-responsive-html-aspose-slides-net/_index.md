@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके PowerPoint को Responsive HTML में निर्यात करें: एक व्यापक गाइड
 
 ## परिचय
@@ -141,11 +136,3 @@ Aspose.Slides for .NET का उपयोग करके PowerPoint प्र�
 - **खरीदना**: लाइसेंसिंग विकल्प यहां पाए गए [Aspose खरीद](https://purchase.aspose.com/buy)
 - **मुफ्त परीक्षण**: निःशुल्क परीक्षण के साथ आरंभ करें [Aspose डाउनलोड](https://releases.aspose.com/slides/net/)
 - **अस्थायी लाइसेंस**: पूर्ण-सुविधा पहुँच के लिए अस्थायी लाइसेंस का अनुरोध करें [Aspose अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

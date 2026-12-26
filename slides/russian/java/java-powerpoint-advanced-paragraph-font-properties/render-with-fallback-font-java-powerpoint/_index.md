@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Визуализация с резервным шрифтом в Java PowerPoint
 
 ## Введение
@@ -96,11 +90,3 @@ Aspose.Slides для Java — это библиотека, которая поз
 Да, вы можете добавить несколько резервных правил для обработки различных диапазонов и шрифтов Unicode.
 ### Где я могу получить поддержку по Aspose.Slides?
 Вы можете получить поддержку от [Форум поддержки Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

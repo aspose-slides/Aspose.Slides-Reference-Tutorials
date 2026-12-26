@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Efektivní styl textu v PowerPointu v Javě
 
 ## Zavedení
@@ -84,11 +78,3 @@ Ano, pro komerční použití Aspose.Slides pro Javu je vyžadována platná lic
 Ano, Aspose.Slides pro Javu poskytuje komplexní API pro programovou manipulaci s textovými styly, což umožňuje generování dynamického obsahu.
 ### Kam mohu hledat pomoc, pokud narazím na problémy s používáním Aspose.Slides pro Javu?
 Můžete navštívit [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) pro podporu komunity nebo se obraťte na technický tým Aspose s žádostí o přímou pomoc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

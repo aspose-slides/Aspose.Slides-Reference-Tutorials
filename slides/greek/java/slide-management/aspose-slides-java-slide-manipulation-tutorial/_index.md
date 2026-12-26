@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με το Aspose.Slides για Java: Υλοποίηση χειρισμού διαφανειών
 
 ## Εισαγωγή
@@ -33,7 +28,6 @@
 ### Απαιτούμενες βιβλιοθήκες και εκδόσεις
 - **Aspose.Slides για Java**Βεβαιωθείτε ότι έχετε την έκδοση 25.4 ή νεότερη, συμβατή με το JDK16.
   
-
 ### Απαιτήσεις Ρύθμισης Περιβάλλοντος
 - Θα πρέπει να έχετε εγκατεστημένο στον υπολογιστή σας ένα Java Development Kit (JDK) (κατά προτίμηση JDK16 που να ταιριάζει με τις απαιτήσεις της βιβλιοθήκης).
 - Ένα Ολοκληρωμένο Περιβάλλον Ανάπτυξης (IDE) όπως το IntelliJ IDEA ή το Eclipse μπορεί να είναι επωφελές.
@@ -193,12 +187,3 @@ System.out.println("Text Added!");
 - [Λήψη](https://releases.aspose.com/slides/java/)
 - [Αγορά Άδειας Χρήσης](https://purchase.aspose.com/buy)
 - [Δωρεάν δοκιμή](https://start.aspose.com/slides/java)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

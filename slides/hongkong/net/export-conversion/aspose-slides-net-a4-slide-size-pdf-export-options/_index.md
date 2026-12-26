@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides .NET 中的幻燈片大小和 PDF 匯出選項
 
 ## 介紹
@@ -163,11 +158,3 @@ Presentation presentation = new Presentation();
 - **免費試用：** [開始](https://releases.aspose.com/slides/net/)
 - **臨時執照：** [在此請求](https://purchase.aspose.com/temporary-license/)
 - **支援論壇：** [Aspose 社區](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

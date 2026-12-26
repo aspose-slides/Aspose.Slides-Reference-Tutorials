@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างภาพขนาดเต็มของสไลด์โดยใช้ Aspose.Slides สำหรับ Java: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -184,11 +179,3 @@ finally {
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 เริ่มสำรวจความสามารถทั้งหมดของ Aspose.Slides สำหรับ Java วันนี้ และยกระดับการจัดการการนำเสนอของคุณไปสู่อีกระดับ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

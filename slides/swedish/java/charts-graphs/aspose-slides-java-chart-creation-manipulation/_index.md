@@ -60,11 +60,6 @@ url: /sv/java/charts-graphs/aspose-slides-java-chart-creation-manipulation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar områdesdiagram i Java i presentationer med Aspose.Slides
 
 ## Introduktion
@@ -314,17 +309,8 @@ I den här guiden vet du nu hur du **java skapar områdesdiagram**‑objekt, lä
 **Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Hur man skapar diagram i Java med Aspose.Slides – Mästarens diagramskapande och validering](/slides/java/charts-graphs/aspose-slides-chart-creation-validation-java/)
 - [Spara presentationer med diagram med Aspose.Slides för Java&#58; En komplett guide](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
 - [Skapa dynamiska diagram i Java‑presentationer&#58; Länka till externa arbetsböcker med Aspose.Slides](/slides/java/charts-graphs/dynamic-charts-aspose-slides-java-external-workbook/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

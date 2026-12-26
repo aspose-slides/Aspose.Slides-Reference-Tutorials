@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как добавить столбцы в текстовый фрейм с помощью Aspose.Slides для Python
 
 ## Введение
@@ -157,11 +152,3 @@ if __name__ == "__main__":
 - **Временная лицензия**: [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 
 Удачной презентации! Не стесняйтесь экспериментировать с Aspose.Slides, чтобы вывести свои презентации PowerPoint на новый уровень!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

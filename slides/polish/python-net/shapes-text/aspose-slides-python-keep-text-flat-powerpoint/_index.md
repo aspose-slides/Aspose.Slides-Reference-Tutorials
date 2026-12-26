@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Aspose.Slides w Pythonie: Jak zmodyfikować właściwość „Keep Text Flat” dla kształtów i tekstu programu PowerPoint
 
 ## Wstęp
@@ -179,11 +174,3 @@ Gotowy do startu? Wdróż te zmiany w swoim kolejnym projekcie prezentacji!
 - **Forum wsparcia:** [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Ten samouczek zawiera kompleksowy przewodnik po implementacji Aspose.Slides Python do zarządzania właściwościami tekstu w programie PowerPoint. Miłego kodowania i oby Twoje prezentacje były coraz bardziej wpływowe!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

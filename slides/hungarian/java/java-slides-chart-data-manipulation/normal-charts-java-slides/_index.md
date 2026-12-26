@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Normál diagramok Java diákban
-
 
 ## Bevezetés a Java normál diagramjaiba - Diák
 
@@ -248,11 +241,3 @@ A diagram címét tovább testreszabhatja a tulajdonságok módosításával. `c
 ### Hogyan menthetem el a diagramot egy másik fájlformátumban?
 
 A diagram más fájlformátumba mentéséhez módosítsa a `SaveFormat` paraméter a `pres.save()` módszert a kívánt formátumra (pl. PDF, PNG, JPEG).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

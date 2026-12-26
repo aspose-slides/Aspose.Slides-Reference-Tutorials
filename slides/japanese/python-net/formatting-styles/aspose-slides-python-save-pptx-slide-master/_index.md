@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python で PPTX をスライドマスターとして保存する方法
 
 プレゼンテーションの世界では、効率性と制御性が何よりも重要です。ビジネス提案書の作成でも、教育講演でも、スライドをプログラムで操作できれば、時間を節約し、一貫性を保つことができます。このチュートリアルでは、Aspose.Slides for Python を使用して、PowerPoint プレゼンテーションをスライドマスタービューで保存する方法を説明します。スライド管理プロセスを自動化したい開発者に最適です。
@@ -130,11 +125,3 @@ A: コミュニティーと関わり、 [Asposeフォーラム](https://forum.as
 - **一時ライセンス**： [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 
 Aspose.Slides for Pythonで自動プレゼンテーション管理の世界に飛び込み、スライドの扱い方を変革しましょう。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

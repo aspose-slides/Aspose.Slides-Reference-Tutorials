@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Доступ к слайдам по индексу в Java: полное руководство с использованием Aspose.Slides
 
 ## Как получить доступ к слайду по индексу в Java с помощью Aspose.Slides
@@ -153,11 +148,3 @@ try {
 - **Поддерживать:** [Форум Aspose](https://forum.aspose.com/c/slides/11)
 
 Начните свое путешествие с Aspose.Slides для Java уже сегодня и используйте возможности программного управления презентациями!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

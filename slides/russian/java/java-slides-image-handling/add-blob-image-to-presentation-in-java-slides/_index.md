@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить изображение Blob в презентацию в Java Slides
-
 
 ## Введение в добавление изображения Blob в презентацию в Java Slides
 
@@ -141,11 +134,3 @@ Aspose.Slides для Java можно легко установить, загру
 ### Подходит ли Aspose.Slides для сложных задач автоматизации PowerPoint?
 
 Конечно! Aspose.Slides предлагает расширенные возможности для автоматизации PowerPoint, включая создание слайдов, изменение и извлечение данных. Это мощный инструмент для оптимизации задач, связанных с PowerPoint.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

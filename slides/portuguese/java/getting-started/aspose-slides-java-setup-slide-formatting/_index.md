@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Java Aspose.Slides: Configuração, formatação de slides e gerenciamento de documentos
 ## Introdução ao Aspose.Slides para Java
 **Automatize a criação de apresentações do PowerPoint em Java usando Aspose.Slides**
@@ -214,11 +209,3 @@ Integrar o Aspose.Slides com outros sistemas, como bancos de dados ou armazename
 ## Considerações de desempenho
 Ao trabalhar com apresentações grandes:
 - **Otimize o uso da memória:** Use estruturas de dados e técnicas com eficiência de memória para lidar com grandes conjuntos de dados.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

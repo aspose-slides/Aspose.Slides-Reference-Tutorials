@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách xóa hình dạng khỏi trang chiếu PowerPoint bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -190,11 +185,3 @@ Hãy thoải mái thử nghiệm với mã được cung cấp và xem cách b�
 - **Dùng thử miễn phí**: Bắt đầu với bản dùng thử miễn phí từ [Tải xuống Aspose](https://releases.aspose.com/slides/net/)
 - **Giấy phép tạm thời**: Xin giấy phép tạm thời thông qua [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**:Tham gia thảo luận về [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11) để được trợ giúp thêm.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

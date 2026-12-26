@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Slayt Görünümü ve Düzen Düzenlemesi
-
 
 ## giriiş
 
@@ -37,11 +30,3 @@ Aspose.Slides for .NET kullanarak normal görünüm durumunda sunumları nasıl 
 Aspose.Slides for .NET kullanarak videoları PowerPoint slaytlarına nasıl bağlayacağınızı öğrenin. Bu adım adım kılavuz, bağlantılı videolarla etkileşimli ve ilgi çekici sunumlar oluşturmak için kaynak kodu ve ipuçları içerir.
 ### [Sunumda ActiveX Denetimini Yönetin](./manage-activex-control/)
 Aspose.Slides for .NET kullanarak PowerPoint sunumlarını ActiveX denetimleriyle nasıl geliştireceğinizi öğrenin. Adım adım kılavuzumuz ekleme, düzenleme, özelleştirme, olay işleme ve daha fazlasını kapsar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

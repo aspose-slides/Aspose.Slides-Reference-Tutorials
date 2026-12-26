@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial di formattazione e stile di PowerPoint per Aspose.Slides Python
 
 Scopri come creare presentazioni PowerPoint dallo stile professionale con i nostri tutorial di formattazione Python per Aspose.Slides. Queste guide dettagliate illustrano come applicare e gestire i temi delle presentazioni, utilizzare gli schemi di diapositiva, implementare una formattazione coerente, personalizzare le combinazioni di colori e controllare gli stili di testo e oggetti. Ogni tutorial include esempi di codice Python funzionanti che mostrano come creare presentazioni visivamente accattivanti con uno stile coerente che migliora la leggibilità dei contenuti e l'impatto visivo.
@@ -107,11 +102,3 @@ Scopri come impostare uno sfondo blu uniforme sulle diapositive di PowerPoint ut
 - [Scarica Aspose.Slides per Python-net](https://releases.aspose.com/slides/python-net/)
 - [Supporto gratuito](https://forum.aspose.com/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

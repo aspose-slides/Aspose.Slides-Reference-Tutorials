@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة حدود الخلايا إلى الجدول في Java PowerPoint
 
 ## مقدمة
@@ -104,11 +98,3 @@ if (pres != null) pres.dispose();
 نعم، يمكنك أتمتة العملية عن طريق التكرار عبر الشرائح وتطبيق منطق إنشاء الجدول على كل شريحة.
 ### ما هي تنسيقات الملفات التي يدعمها Aspose.Slides؟
 يدعم Aspose.Slides تنسيقات مختلفة بما في ذلك PPT و PPTX و PDF والمزيد.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 16
 url: /net/printing-and-rendering-in-slides/setting-slide-numbers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Setting Slide Numbers for Presentations using Aspose.Slides
 
 ## Introduction
@@ -71,11 +65,3 @@ Refer to the [Aspose.Slides licensing page](https://purchase.aspose.com/buy) for
 Visit the [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) for community-based support or explore premium support options.
 ### Can I try Aspose.Slides before purchasing?
 Yes, you can download a free trial version from [here](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

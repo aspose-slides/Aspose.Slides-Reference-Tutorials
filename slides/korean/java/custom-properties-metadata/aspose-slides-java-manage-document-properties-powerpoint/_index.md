@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides를 사용하여 PowerPoint에서 사용자 지정 문서 속성 관리
 ## 소개
 Aspose.Slides for Java를 사용하여 사용자 지정 문서 속성을 추가, 액세스 및 제거하여 PowerPoint 프레젠테이션을 더욱 풍부하게 만들어 보세요. 이 튜토리얼은 프레젠테이션 메타데이터를 관리하여 특정 비즈니스 요구에 맞게 콘텐츠를 맞춤 설정하는 원활한 프로세스를 안내합니다.
@@ -144,11 +139,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 - **무료 체험:** [Aspose.Slides 무료 체험판](https://releases.aspose.com/slides/java/)
 - **임시 면허:** [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원하다:** [Aspose 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

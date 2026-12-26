@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 슬라이드 배경 마스터 설정에 대한 포괄적인 가이드
-
 
 프레젠테이션 디자인 분야에서는 매력적이고 시각적으로 매력적인 배경이 큰 차이를 만들어낼 수 있습니다. 비즈니스, 교육 또는 기타 목적의 프레젠테이션을 제작할 때 배경은 시각적 효과를 높이는 데 중요한 역할을 합니다. Aspose.Slides for .NET은 프레젠테이션을 원활하게 조작하고 사용자 지정할 수 있는 강력한 라이브러리입니다. 이 단계별 가이드에서는 Aspose.Slides for .NET을 사용하여 슬라이드 배경 마스터를 설정하는 과정을 자세히 살펴보겠습니다. 
 
@@ -145,17 +138,6 @@ Aspose.Slides for .NET은 프레젠테이션을 위한 시작점으로 사용할
 
 Aspose.Slides for .NET은 최신 버전을 포함한 다양한 PowerPoint 형식과 호환되도록 설계되었습니다. 하지만 대상 PowerPoint 버전에서 특정 기능의 호환성을 확인하는 것이 중요합니다.
 
-
-
-
 **제목(최대 60자):** Aspose.Slides for .NET에서 마스터 슬라이드 배경 설정
 
 Aspose.Slides for .NET으로 프레젠테이션 디자인을 더욱 돋보이게 하세요. 시선을 사로잡는 시각적 효과를 위해 슬라이드 배경 마스터를 설정하는 방법을 알아보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # اضبط مستويات التكبير/التصغير بسهولة باستخدام Aspose.Slides .NET
 
 ## مقدمة
@@ -68,11 +62,3 @@ presentation.Save(dataDir + "Zoom_out.pptx", SaveFormat.Pptx);
 لأي استفسارات أو مشاكل، قم بزيارة منتدى Aspose.Slides [هنا](https://forum.aspose.com/c/slides/11) السعي للحصول على المجتمع والدعم.
 ### 5. كيف يمكنني شراء Aspose.Slides لـ .NET؟
 لشراء Aspose.Slides لـ .NET، انقر فوق [هنا](https://purchase.aspose.com/buy) لاستكشاف خيارات الترخيص.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

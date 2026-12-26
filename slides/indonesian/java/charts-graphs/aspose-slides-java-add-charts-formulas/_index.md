@@ -72,10 +72,6 @@ url: /id/java/charts-graphs/aspose-slides-java-add-charts-formulas/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai Aspose.Slides Java: menambahkan diagram dan rumus ke presentasi PowerPoint
 
 ## Pendahuluan
@@ -304,17 +300,8 @@ Jelajahi lebih banyak sumber daya melalui tautan di bawah ini:
 **Diuji Dengan:** Aspose.Slides 25.4 (JDK 16)  
 **Penulis:** Aspose  
 
-
 ## Tutorial Terkait
 
 - [dependensi maven aspose slides: Menambahkan dan Mengonfigurasi Diagram dalam Presentasi Menggunakan Aspose.Slides untuk Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Panduan Pembuatan Diagram di Java dengan Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
 - [Java membuat diagram PowerPoint menggunakan Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-chart-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

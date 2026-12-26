@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # प्रस्तुति को GIF एनीमेशन में बदलें
-
 
 आज के डिजिटल युग में, दृश्य सामग्री संचार में महत्वपूर्ण भूमिका निभाती है। कभी-कभी, आपको किसी प्रस्तुति को अधिक आकर्षक और साझा करने योग्य बनाने के लिए उसे GIF एनीमेशन में बदलने की आवश्यकता हो सकती है। सौभाग्य से, Aspose.Slides for .NET की सहायता से, यह कार्य सरल हो जाता है। इस ट्यूटोरियल में, हम आपको निम्नलिखित स्रोत कोड का उपयोग करके प्रस्तुति को GIF एनीमेशन में बदलने की प्रक्रिया से परिचित कराएँगे।
 
@@ -88,11 +81,3 @@ presentation.Save(outPath, SaveFormat.Gif, new GifOptions
 
 ### प्रश्न 5: मैं इस ट्यूटोरियल के लिए स्रोत कोड कहां से प्राप्त कर सकता हूं?
 आप Aspose.Slides पर स्रोत कोड और अधिक ट्यूटोरियल दस्तावेज़ में पा सकते हैं [यहाँ](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

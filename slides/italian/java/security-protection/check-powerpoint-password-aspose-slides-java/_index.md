@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Verifica le password di PowerPoint utilizzando Aspose.Slides per Java
 
 ## Introduzione
@@ -182,11 +177,3 @@ Pronti per l'implementazione? Immergetevi nel codice e guardatelo in azione!
 - **Supporto:** [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Ora che hai le conoscenze e le risorse, prova a implementare questa soluzione nei tuoi progetti Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

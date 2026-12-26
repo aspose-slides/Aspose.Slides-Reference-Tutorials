@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So löschen Sie zugeschnittene Bildbereiche in PowerPoint mit Aspose.Slides .NET
 
 ## Einführung
@@ -160,11 +155,3 @@ Sie haben nun gelernt, wie Sie mit Aspose.Slides für .NET beschnittene Bildbere
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
 
 Erkunden Sie diese Ressourcen und stellen Sie Fragen im Support-Forum, wenn Sie auf Probleme stoßen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

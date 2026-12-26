@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como adicionar hiperlinks ao texto em slides .NET usando Aspose.Slides para maior interatividade
 
 ## Introdução
@@ -153,11 +148,3 @@ R: Verifique a URL e certifique-se de que esteja formatada corretamente. Verifiq
 - **Apoiar:** [Junte-se ao Fórum Aspose](https://forum.aspose.com/c/slides/11)
 
 Este guia completo garante que você esteja bem equipado para adicionar hiperlinks com eficiência, tornando suas apresentações mais dinâmicas e criativas. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

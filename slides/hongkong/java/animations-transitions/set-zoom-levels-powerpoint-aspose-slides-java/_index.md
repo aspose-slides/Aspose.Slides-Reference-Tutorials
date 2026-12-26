@@ -64,10 +64,6 @@ url: /zh-hant/java/animations-transitions/set-zoom-levels-powerpoint-aspose-slid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides for Java 設定 PowerPoint 投影片縮放 – 指南
 
 ## 介紹
@@ -251,11 +247,3 @@ presentation.getViewProperties().getNotesViewProperties().setScale(100);
 - [如何使用 Aspose.Slides for Java 程式化變更 PowerPoint 投影片母片檢視](/slides/java/animations-transitions/set-presentation-view-type-aspose-slides-java/)
 - [使用 Aspose.Slides for Java 建立 PowerPoint 投影片備註縮圖](/slides/java/headers-footers-notes/create-powerpoint-slide-notes-thumbnail-aspose-slides-java/)
 - [如何使用 Aspose.Slides for Java 將 PowerPoint 投影片與備註轉換為 PDF](/slides/java/presentation-operations/convert-powerpoint-slide-to-pdf-notes-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

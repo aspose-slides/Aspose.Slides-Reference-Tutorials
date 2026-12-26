@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Εκμάθηση Java: Ρύθμιση, Μορφοποίηση Διαφανειών & Διαχείριση Εγγράφων
 ## Ξεκινώντας με το Aspose.Slides για Java
 **Αυτοματοποίηση δημιουργίας παρουσίασης PowerPoint σε Java χρησιμοποιώντας το Aspose.Slides**
@@ -214,11 +209,3 @@ This is third line");
 ## Παράγοντες Απόδοσης
 Όταν εργάζεστε με μεγάλες παρουσιάσεις:
 - **Βελτιστοποίηση χρήσης μνήμης:** Χρησιμοποιήστε δομές δεδομένων και τεχνικές που αξιοποιούν αποτελεσματικά τη μνήμη για να χειριστείτε μεγάλα σύνολα δεδομένων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية الوصول إلى تعليقات شرائح PowerPoint وإدارتها باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -161,11 +156,3 @@ foreach (var comment1 in author.Comments)
 - **نسخة تجريبية مجانية**:ابدأ بفترة تجريبية مجانية في [صفحة الإصدارات](https://releases.aspose.com/slides/net/)
 - **رخصة مؤقتة**:طلب ترخيص مؤقت من [صفحة ترخيص Aspose المؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم**:انضم إلى المناقشات واطلب المساعدة بشأن [منتدى أسبوزي](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

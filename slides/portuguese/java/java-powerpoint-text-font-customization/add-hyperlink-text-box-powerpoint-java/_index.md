@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar hiperlink à caixa de texto no PowerPoint usando Java
 
 ## Introdução
@@ -84,11 +78,3 @@ Você pode obter suporte da comunidade Aspose [aqui](https://forum.aspose.com/c/
 Sim, licenças temporárias estão disponíveis para compra [aqui](https://purchase.aspose.com/temporary-license/).
 ### O Aspose.Slides é compatível com outras bibliotecas Java?
 O Aspose.Slides integra-se bem com várias bibliotecas Java para manipulação abrangente do PowerPoint.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

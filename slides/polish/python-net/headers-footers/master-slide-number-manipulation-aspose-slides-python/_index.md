@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Efektywne numerowanie slajdów w programie PowerPoint przy użyciu Aspose.Slides dla języka Python
 
 dzisiejszym dynamicznym środowisku zawodowym prezentacje są niezbędnymi narzędziami komunikacji. Efektywne zarządzanie numerami slajdów może znacznie poprawić przejrzystość i porządek prezentacji. Ten samouczek nauczy Cię, jak ustawiać i renderować numery slajdów za pomocą Aspose.Slides dla Pythona, zapewniając, że Twoje prezentacje PowerPoint zachowają zamierzoną kolejność.
@@ -160,11 +155,3 @@ Gotowy, aby to wypróbować? Zanurz się w kodzie, dostosuj go do swoich potrzeb
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Rozpocznij przygodę z Aspose.Slides for Python i zmień sposób, w jaki obsługujesz prezentacje!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

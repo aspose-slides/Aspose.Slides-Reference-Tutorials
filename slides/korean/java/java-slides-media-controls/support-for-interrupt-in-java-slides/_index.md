@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides에서 인터럽트 지원
 
 # Aspose.Slides for Java를 사용한 Java Slides의 인터럽트 지원 소개
@@ -141,11 +135,3 @@ Java Slides의 인터럽트 처리 기능은 PowerPoint 프레젠테이션 처�
 ### Java용 Aspose.Slides에 대한 더 많은 리소스와 문서는 어디에서 볼 수 있나요?
 
 Aspose.Slides for Java에 대한 포괄적인 문서, 튜토리얼 및 예제는 다음에서 찾을 수 있습니다. [Aspose 웹사이트](https://reference.aspose.com/slides/java/)또한, 특정 사용 사례에 대한 도움이 필요하면 Aspose 지원팀에 문의하실 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

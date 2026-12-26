@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie niestandardowych linii w slajdach Java
-
 
 ## Wprowadzenie do dodawania niestandardowych linii w slajdach Java
 
@@ -116,11 +109,3 @@ shape.getLineFormat().setWidth(2); // Ustaw grubość linii na 2 punkty
 ### Czy można dodać wiele wierszy do slajdu?
 
 Tak, możesz dodać wiele wierszy do slajdu, powtarzając kroki wymienione w tym samouczku. Każdy wiersz można dostosować niezależnie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

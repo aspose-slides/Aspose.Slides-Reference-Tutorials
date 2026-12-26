@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crie gráficos de linhas com marcadores de imagem usando Aspose.Slides para Python: um guia passo a passo
 
 ## Introdução
@@ -218,11 +213,3 @@ Agora você sabe como criar gráficos de linhas com marcadores de imagem usando 
 - **Teste grátis**: [Comece um teste gratuito](https://releases.aspose.com/slides/python-net/)
 - **Licença Temporária**: [Solicitar Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

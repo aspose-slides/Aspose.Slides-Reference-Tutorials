@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Java 中的 PowerPoint 圖表：Aspose.Slides 用於動態簡報增強
 
 ## 介紹
@@ -187,11 +182,3 @@ A：透過迭代訪問每個圖表 `presentation.getSlides().get_Item(index).get
 - **購買和授權：** [購買 Aspose.Slides](https://purchase.aspose.com/buy) 或者 [臨時執照](https://purchase.aspose.com/temporary-license/)
 - **免費試用：** [立即試用](https://releases.aspose.com/slides/java/)
 - **支持：** [Aspose 論壇](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

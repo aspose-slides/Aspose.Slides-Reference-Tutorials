@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить автоподгонку текстовой рамки в Java PowerPoint
 
 ## Введение
@@ -94,11 +88,3 @@ Aspose.Slides для Java — это надежный API Java, который �
 Подробную документацию по Aspose.Slides для Java вы можете найти [здесь](https://reference.aspose.com/slides/java/).
 ### Как я могу получить поддержку по Aspose.Slides для Java?
 Вы можете получить поддержку сообщества и профессиональную поддержку для Aspose.Slides for Java по адресу [здесь](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # พิมพ์สไลด์การนำเสนอด้วย Aspose.Slides ใน .NET
 
 ## การแนะนำ
@@ -67,11 +61,3 @@ A: เยี่ยมชม Aspose.Slides [ฟอรั่มสนับสน�
 A: แน่นอน! คุณสามารถดาวน์โหลดเวอร์ชันทดลองใช้งานฟรีได้ [ที่นี่](https://releases-aspose.com/).
 ### ถาม: ฉันจะซื้อ Aspose.Slides สำหรับ .NET ได้อย่างไร
 A: คุณสามารถซื้อห้องสมุดได้ [ที่นี่](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

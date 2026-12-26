@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Efektivní rozdělení textu do sloupců v PowerPointu pomocí Aspose.Slides pro Javu
 
 ## Zavedení
@@ -194,11 +189,3 @@ Zvažte prozkoumání dalších funkcí Aspose.Slides nebo integraci tohoto ře�
 - **Fórum podpory:** [Zapojte se do diskuse](https://forum.aspose.com/c/slides/11)
 
 Nebojte se experimentovat a prozkoumávat dále s Aspose.Slides pro Javu a vylepšete své prezentace způsoby, které jste nikdy nepovažovali za možné!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

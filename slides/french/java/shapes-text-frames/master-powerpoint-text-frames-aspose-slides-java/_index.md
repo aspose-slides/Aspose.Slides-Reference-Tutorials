@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser les cadres de texte PowerPoint avec Aspose.Slides Java
 
 ## Introduction
@@ -158,11 +153,3 @@ To continue exploring what Aspose.Slides can offer, consider experimenting with 
 A1: The latest version at the time of writing is 25.4. You can find updates on the [Aspose releases page](https://releases.aspose.com/slides/java/).
 **Q2: How do I obtain a license for Aspose.Slides?**
 A2: Visit the [purchase page](https://purchase.aspose.com/buy) to buy a full license or request a temporary license through the [temp
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

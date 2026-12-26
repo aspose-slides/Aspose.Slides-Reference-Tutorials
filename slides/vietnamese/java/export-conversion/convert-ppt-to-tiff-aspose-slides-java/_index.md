@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển đổi bài thuyết trình PowerPoint sang TIFF bằng Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -137,11 +132,3 @@ Bây giờ bạn đã biết cách chuyển đổi bản trình bày PowerPoint 
 - **Mua**: Để truy cập đầy đủ các tính năng, hãy cân nhắc mua giấy phép tại [Đặt ra](https://purchase.aspose.com/buy).
 - **Dùng thử miễn phí và Giấy phép tạm thời**:Bắt đầu bằng bản dùng thử miễn phí hoặc đăng ký giấy phép tạm thời thông qua các liên kết được cung cấp.
 - **Ủng hộ**:Tham gia thảo luận và đặt câu hỏi trên [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

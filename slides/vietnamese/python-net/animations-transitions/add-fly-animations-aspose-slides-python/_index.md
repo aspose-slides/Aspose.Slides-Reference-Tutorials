@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thêm hiệu ứng hoạt hình bay vào PowerPoint bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -186,11 +181,3 @@ Bạn đã sẵn sàng bắt đầu tạo hoạt ảnh chưa? Hãy thử áp d�
    - Tối ưu hóa bằng cách xử lý từng phần nhỏ riêng lẻ hoặc điều chỉnh nội dung trang chiếu khi cần.
 5. **Làm thế nào tôi có thể tự động hóa các tác vụ lặp đi lặp lại với Aspose.Slides?**
    - Sử dụng tập lệnh Python để tự động hóa các tác vụ phổ biến và hợp lý hóa quy trình làm việc của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

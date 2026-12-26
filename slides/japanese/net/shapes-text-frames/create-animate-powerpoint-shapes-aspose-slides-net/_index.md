@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET で PowerPoint の図形を作成し、アニメーション化する: 包括的なガイド
 
 ## 導入
@@ -34,7 +29,6 @@ Aspose.Slides for .NET のパワーを活用して、PowerPoint プレゼンテ�
 ### 環境設定要件
 - .NET がインストールされた開発環境 (Visual Studio など)。
   
-
 ### 知識の前提条件
 - C# の基本的な理解とオブジェクト指向プログラミングの知識。
 - PowerPoint でのプレゼンテーションの操作に関する知識があると役立ちます。
@@ -141,11 +135,3 @@ using (Presentation presentation = new Presentation())
     // プレゼンテーションをPPTX形式で指定したパスに保存します
     presentation.Save(dataDir + "presentation-out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

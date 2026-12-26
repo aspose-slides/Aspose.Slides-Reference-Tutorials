@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Create and Customize TreeMap Charts with Aspose.Slides for Python
 
 ## Introduction
@@ -184,11 +179,3 @@ A5: Absolutely! Use loops to programmatically generate and configure multiple ch
 ## Resources
 - **Documentation:** Visit the [Aspose.Slides Documentation](https://docs.aspose.com/slides/python/) for detailed information on all features.
 - **Community Forum:** Join discussions or ask questions in the [Aspose Community Forum](https://forum.aspose.com/c/slides/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

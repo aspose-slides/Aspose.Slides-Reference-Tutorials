@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสร้างข้อความแนวตั้งใน PowerPoint โดยใช้ Aspose.Slides
 
 Aspose.Slides สำหรับ .NET มอบความสามารถอันทรงพลังสำหรับการสร้างและจัดการการนำเสนอ PowerPoint ด้วยโปรแกรม ตัวอย่างนี้แสดงวิธีการสร้างการนำเสนอที่มีรูปสี่เหลี่ยมผืนผ้าพร้อมข้อความที่หมุนในแนวตั้ง ข้อความจะถูกวางในมุม 270 องศา ทำให้สามารถอ่านจากล่างขึ้นบนได้ เทคนิคนี้มีประโยชน์สำหรับการสร้างป้ายด้านข้าง เค้าโครงข้อความเฉพาะ หรือองค์ประกอบการออกแบบเฉพาะในการนำเสนอของคุณ
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/rotating-text" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## คำแนะนำในการติดตั้ง
 
 1. ติดตั้ง Aspose.Slides สำหรับ .NET
@@ -53,11 +42,3 @@ Aspose.Slides สำหรับ .NET มอบความสามารถอ
 สำหรับข้อมูลเพิ่มเติมโปรดดูที่ทรัพยากรต่อไปนี้:
 - [เอกสาร Aspose.Slides สำหรับ .NET](https://docs.aspose.com/slides/net/)
 - [เอกสารอ้างอิง Aspose.Slides สำหรับ API ของ .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een rechthoekige vorm maken en opmaken in PowerPoint met Aspose.Slides voor .NET
 ## Invoering
 Het maken van visueel aantrekkelijke presentaties kan de impact van je boodschap aanzienlijk vergroten, of je nu een zakelijke pitch geeft of complexe gegevens presenteert. Een manier om je dia's te laten opvallen, is door aangepaste vormen met een precieze opmaak te gebruiken – zoals rechthoeken die de aandacht trekken door hun kleur en randstijl.
@@ -131,11 +126,3 @@ Experimenteer met verschillende kleuren en randstijlen en ontdek hoe ze uw prese
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Begin vandaag nog met het automatiseren van het maken en opmaken van PowerPoint-presentaties met Aspose.Slides voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Slides का उपयोग करके PowerPoint में छवियों को संपीड़ित करें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -197,11 +192,3 @@ Aspose.Slides बहुमुखी क्षमताएं प्रदान 
 - "पावरपॉइंट में छवियों को संपीड़ित करें"
 - "Aspose.Slides for Java"
 - "पावरपॉइंट अनुकूलन उपकरण"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

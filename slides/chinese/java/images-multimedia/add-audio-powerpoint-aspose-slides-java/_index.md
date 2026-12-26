@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 将音频添加到 PowerPoint
 
 ## 介绍
@@ -158,11 +153,3 @@ Aspose.Slides 支持多种格式，例如 MP3 和 M4A。请务必检查其与您
 - **临时执照：** [获得临时许可证](https://purchase.aspose.com/temporary-license/)
 
 现在，您已准备好为演示文稿添加听觉维度。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

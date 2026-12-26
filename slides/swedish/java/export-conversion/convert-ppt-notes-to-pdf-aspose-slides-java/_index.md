@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konvertera PowerPoint-anteckningar till PDF med hjälp av Aspose.Slides Java
 
 ## Introduktion
@@ -175,11 +170,3 @@ Du har nu lärt dig hur du konverterar PowerPoint-bildanteckningar till PDF-file
 - **Gratis provperiod**: https://releases.aspose.com/slides/java/
 - **Tillfällig licens**https://purchase.aspose.com/temporary-license/
 - **Stöd**: https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

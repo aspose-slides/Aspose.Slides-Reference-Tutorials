@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formato de estilos de unión en PowerPoint
 
 ## Introducción
@@ -120,11 +114,3 @@ Sí, puedes obtener una prueba gratuita desde [aquí](https://releases.aspose.co
 Los estilos de unión de líneas se refieren a la forma de las esquinas donde se unen dos líneas. Los estilos más comunes son inglete, bisel y redondeo.
 ### ¿Dónde puedo encontrar más documentación sobre Aspose.Slides para Java?
 Puede encontrar documentación detallada [aquí](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

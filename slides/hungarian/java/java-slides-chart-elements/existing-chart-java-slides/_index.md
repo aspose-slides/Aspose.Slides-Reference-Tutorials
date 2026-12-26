@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Meglévő diagram Java diákban
-
 
 ## Bevezetés a meglévő diagramok használatába Java diákban az Aspose.Slides for Java használatával
 
@@ -192,11 +185,3 @@ A sorozatnevek módosításához használja a `fact.getCell(worksheetIndex, colu
 ### Van mód arra, hogy egy sorozatot eltávolítsak a diagramról?
 
 Igen, eltávolíthat egy sorozatot a diagramról a használatával. `chart.getChartData().getSeries().removeAt(index)` módszer, ahol `index` az eltávolítani kívánt sorozat indexe.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

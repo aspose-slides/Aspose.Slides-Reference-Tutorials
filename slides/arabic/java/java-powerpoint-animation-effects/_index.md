@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الرسوم المتحركة والتأثيرات في PowerPoint من Java
 
 ## مقدمة
@@ -43,11 +37,3 @@
 تعلّم كيفية تطبيق تأثيرات الظل الداخلي على الأشكال في عروض PowerPoint التقديمية بلغة جافا باستخدام Aspose.Slides. حسّن عروضك التقديمية بهذا الدليل المفصل.
 ### [تطبيق الظل الخارجي في PowerPoint باستخدام Java](./apply-outer-shadow-powerpoint-java/)
 تعلّم كيفية تطبيق تأثير الظل الخارجي في PowerPoint باستخدام جافا مع Aspose.Slides. حسّن عروضك التقديمية بعمق وجاذبية بصرية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

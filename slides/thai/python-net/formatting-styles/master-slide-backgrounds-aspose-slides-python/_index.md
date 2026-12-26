@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้พื้นหลังสไลด์ด้วย Aspose.Slides สำหรับ Python
 ปลดล็อกศักยภาพของการนำเสนอ PowerPoint โดยการเรียนรู้วิธีการเข้าถึงและจัดการค่าพื้นหลังของสไลด์โดยใช้ Aspose.Slides สำหรับ Python บทช่วยสอนที่ครอบคลุมนี้จะแนะนำคุณในแต่ละขั้นตอนที่จำเป็นเพื่อนำฟีเจอร์นี้ไปใช้ได้อย่างมีประสิทธิภาพ เพื่อให้แน่ใจว่าการนำเสนอของคุณโดดเด่น
 
@@ -150,11 +145,3 @@ get_background_effective_values()
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/slides/python-net/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

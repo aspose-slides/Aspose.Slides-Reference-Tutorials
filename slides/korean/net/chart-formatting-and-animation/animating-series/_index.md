@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET을 사용하여 차트 시리즈 애니메이션 만들기
-
 
 애니메이션 차트로 프레젠테이션에 활력을 더하고 싶으신가요? Aspose.Slides for .NET을 사용하면 차트에 생동감을 불어넣을 수 있습니다. 이 단계별 가이드에서는 Aspose.Slides for .NET을 사용하여 차트에 시리즈 애니메이션을 적용하는 방법을 보여드리겠습니다. 하지만 본격적으로 시작하기 전에 먼저 필요한 사항을 살펴보겠습니다.
 
@@ -31,7 +24,6 @@ Aspose.Slides for .NET 라이브러리가 설치되어 있는지 확인하세요
 애니메이션을 적용하려는 기존 차트로 PowerPoint 프레젠테이션(PPTX)을 준비합니다.
 
 이제 전제 조건을 충족했으므로 차트 시리즈에 애니메이션을 적용하기 위한 프로세스를 여러 단계로 나누어 보겠습니다.
-
 
 ## 1단계: 필요한 네임스페이스 가져오기
 
@@ -117,11 +109,3 @@ Aspose.Slides for .NET은 PowerPoint 2007 이상을 포함한 다양한 PowerPoi
 
 ### Aspose.Slides for .NET 라이선스는 어디에서 구매할 수 있나요?
 구매 페이지에서 Aspose.Slides for .NET 라이선스를 구매할 수 있습니다. [여기](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

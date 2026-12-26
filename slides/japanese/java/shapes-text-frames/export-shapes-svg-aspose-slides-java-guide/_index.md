@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java を使用して図形を SVG としてエクスポートする方法: ステップバイステップガイド
 
 ## 導入
@@ -215,11 +210,3 @@ Aspose.Slides の機能をさらに詳しく調べるには、包括的なドキ
 - [サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 これらのリソースを活用して理解を深め、Aspose.Slides for Java の可能性を最大限に活用しましょう。楽しいコーディングを！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

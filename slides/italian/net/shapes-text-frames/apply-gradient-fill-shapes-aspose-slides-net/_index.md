@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come applicare il riempimento sfumato alle forme utilizzando Aspose.Slides per .NET
 
 Creare presentazioni visivamente accattivanti è fondamentale nell'attuale panorama digitale. Che tu stia preparando diapositive per riunioni di lavoro o per scopi didattici, l'aggiunta di riempimenti sfumati può trasformare le tue forme di PowerPoint da ordinarie a straordinarie. Questa guida completa ti guiderà nell'utilizzo di Aspose.Slides per .NET per applicare un riempimento sfumato a una forma ellittica in una presentazione di PowerPoint.
@@ -156,11 +151,3 @@ Ora hai imparato come applicare riempimenti sfumati alle forme nelle presentazio
 - [Forum di supporto](https://forum.aspose.com/c/slides/11)
 
 Intraprendi oggi stesso il tuo viaggio per creare presentazioni straordinarie sfruttando la potenza di Aspose.Slides per .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

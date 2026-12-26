@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisera sparande av presentationer med Aspose.Slides för Java
 
 ## Introduktion
@@ -120,11 +115,3 @@ try {
     // Spara presentationen till en angiven katalog med önskat format
     presentation.save(YOUR_OUTPUT_DIRECTORY + "/Saved_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

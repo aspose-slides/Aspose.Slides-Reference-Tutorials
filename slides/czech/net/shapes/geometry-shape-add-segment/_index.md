@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidávání segmentů do GeometryShape v prezentacích PowerPointu
 
 Tento příklad ukazuje, jak přistupovat k geometrickým cestám tvarů v prezentacích PowerPointu a jak je upravovat pomocí Aspose.Slides pro .NET. Přidáním vlastních úseček k obdélníkovému tvaru můžete vytvářet složitější geometrické obrazce, které nejsou k dispozici prostřednictvím standardních typů tvarů. Tato technika je užitečná pro vytváření vlastních diagramů, vývojových diagramů a dalších vizuálních prvků ve vašich prezentacích.
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/shapes/geometry-shape-add-segment" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Pokyny k instalaci
 
@@ -53,11 +41,3 @@ Tento příklad ukazuje, jak přistupovat k geometrickým cestám tvarů v preze
 - [Dokumentace k Aspose.Slides pro .NET](https://docs.aspose.com/slides/net/)
 - [Referenční příručka k Aspose.Slides pro .NET API](https://reference.aspose.com/slides/net/)
 - [Stáhnout bezplatnou zkušební verzi](https://releases.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

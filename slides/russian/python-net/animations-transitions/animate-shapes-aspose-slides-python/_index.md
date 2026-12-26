@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Анимация фигур в презентациях с помощью Aspose.Slides и Python: пошаговое руководство
 
 ## Введение
@@ -184,11 +179,3 @@ def save_presentation():
    Он предлагает обширные возможности для программного создания и анимации слайдов.
 5. **Где я могу найти больше ресурсов по Aspose.Slides для Python?**  
    Посетите [Документация Aspose](https://reference.aspose.com/slides/python-net/) для получения подробных руководств и примеров.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

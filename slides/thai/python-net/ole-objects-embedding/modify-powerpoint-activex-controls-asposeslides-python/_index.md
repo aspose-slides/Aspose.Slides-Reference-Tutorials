@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้ Aspose.Slides สำหรับ Python: การปรับเปลี่ยนตัวควบคุม ActiveX ของ PowerPoint
 
 ในภูมิทัศน์ดิจิทัลที่เปลี่ยนแปลงอย่างรวดเร็วในปัจจุบัน การปรับแต่งการนำเสนอ Microsoft PowerPoint ถือเป็นสิ่งสำคัญสำหรับการสร้างเนื้อหาที่น่าสนใจ ไม่ว่าคุณจะกำลังพัฒนาโมดูลการฝึกอบรมแบบโต้ตอบหรือปรับปรุงการนำเสนอทางธุรกิจด้วยความสามารถในการป้อนข้อมูลจากผู้ใช้ การปรับแต่งตัวควบคุม ActiveX ของ PowerPoint สามารถเพิ่มฟังก์ชันการทำงานของการนำเสนอของคุณได้อย่างมาก บทช่วยสอนนี้จะอธิบายเกี่ยวกับการใช้ Aspose.Slides สำหรับ Python เพื่อเปลี่ยนข้อความ TextBox และคำบรรยายของปุ่ม แทนที่รูปภาพ เปลี่ยนตำแหน่ง หรือลบตัวควบคุม ActiveX จากสไลด์
@@ -191,11 +186,3 @@
 - "Aspose.Slides สำหรับ Python"
 - “เปลี่ยนข้อความ TextBox ใน PowerPoint”
 - “การแทนที่รูปภาพในตัวควบคุม ActiveX”
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

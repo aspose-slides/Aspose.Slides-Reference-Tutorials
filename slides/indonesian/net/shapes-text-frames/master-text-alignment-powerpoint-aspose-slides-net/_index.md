@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Penyelarasan Teks dalam Tabel PowerPoint dengan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -178,11 +173,3 @@ Siap menerapkan ini dalam proyek Anda? Pelajari sumber daya di bawah ini dan mul
 - **Forum Dukungan**: [Bantuan Komunitas Aspose](https://forum.aspose.com/c/slides/11)
 
 Dengan mengikuti panduan ini, Anda sudah berada di jalur yang benar untuk menguasai penyelarasan teks dalam tabel PowerPoint menggunakan Aspose.Slides for .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

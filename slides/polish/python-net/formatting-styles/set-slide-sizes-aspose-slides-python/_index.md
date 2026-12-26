@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak ustawić rozmiary slajdów za pomocą Aspose.Slides dla Pythona
 
 Czy chcesz programowo dostosować rozmiary slajdów prezentacji PowerPoint za pomocą Pythona? Ten kompleksowy przewodnik przeprowadzi Cię przez ustawianie rozmiarów slajdów w plikach PowerPoint za pomocą Aspose.Slides dla Pythona. Postępując zgodnie z tym samouczkiem, będziesz w stanie dostosować układy prezentacji dokładnie do swoich potrzeb.
@@ -141,11 +136,3 @@ tym samouczku omówiono ustawianie rozmiarów slajdów w programie PowerPoint pr
 - [Bezpłatna wersja próbna i licencja tymczasowa](https://releases.aspose.com/slides/python-net/)
 
 Zapoznaj się z tymi zasobami, aby jeszcze bardziej udoskonalić swoje umiejętności automatyzacji prezentacji za pomocą Aspose.Slides dla języka Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

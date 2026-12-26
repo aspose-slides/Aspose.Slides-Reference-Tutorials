@@ -5,11 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint képek és multimédiás oktatóanyagok Aspose.Slides Pythonhoz
 
 Kép- és multimédiás oktatóanyagaink bemutatják, hogyan javíthatja PowerPoint-bemutatóit az Aspose.Slides segítségével Pythonban. Ezek a lépésről lépésre szóló útmutatók a képek beszúrását és formázását, a hang- és videotartalom hozzáadását, a médiatömörítés kezelését és a lejátszási beállítások programozott vezérlését tárgyalják. Minden oktatóanyag teljes Python-kódpéldákat tartalmaz a gyakori médiaintegrációs forgatókönyvekhez, segítve Önt abban, hogy lebilincselő prezentációkat készítsen, amelyek hatékonyan ötvözik a vizuális elemeket a gazdag multimédiás tartalommal.
@@ -122,11 +117,3 @@ Tanuld meg, hogyan vághatsz és ágyazhatsz be videókat zökkenőmentesen Powe
 - [Aspose.Slides letöltése Python-nethez](https://releases.aspose.com/slides/python-net/)
 - [Ingyenes támogatás](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Lås upp lösenordsskyddade PPT-filer med Aspose.Slides i Python: En steg-för-steg-guide
 
 ## Introduktion
@@ -145,11 +140,3 @@ Utforska fler funktioner i Aspose.Slides genom att dyka ner i dess omfattande do
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Den här omfattande guiden ger dig allt du behöver för att effektivt utnyttja Aspose.Slides för Python, vilket gör det enklare än någonsin att hantera lösenordsskyddade presentationer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

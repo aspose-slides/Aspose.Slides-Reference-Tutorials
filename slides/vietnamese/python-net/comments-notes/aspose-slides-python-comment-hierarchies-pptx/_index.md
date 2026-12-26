@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ phân cấp chú thích trong PPTX với Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -233,11 +228,3 @@ Bằng cách tích hợp Aspose.Slides for Python vào quy trình làm việc c�
 - **Giấy phép tạm thời:** [Nhận Giấy phép tạm thời của bạn](https://purchase.aspose.com/temporary-license/)
 
 Với hướng dẫn này, bạn đang trên đường thành thạo việc quản lý bình luận trong PowerPoint bằng Aspose.Slides for Python. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment enregistrer un fichier PPTX comme masque de diapositives avec Aspose.Slides pour Python
 
 Dans le monde des présentations, efficacité et contrôle sont primordiaux. Que vous prépariez une proposition commerciale ou une conférence pédagogique, manipuler les diapositives par programmation permet de gagner du temps et de garantir la cohérence. Ce tutoriel vous guidera dans l'utilisation d'Aspose.Slides pour Python pour enregistrer une présentation PowerPoint en mode Masque des diapositives. Idéal pour les développeurs souhaitant automatiser la gestion de leurs diapositives.
@@ -130,11 +125,3 @@ A : S'engager auprès de la communauté à travers le [Forum Aspose](https://for
 - **Permis temporaire**: [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 
 Plongez dans l'univers de la gestion automatisée des présentations avec Aspose.Slides pour Python et transformez votre façon de gérer vos diapositives. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

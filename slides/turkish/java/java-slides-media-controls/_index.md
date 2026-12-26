@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java için Aspose.Slides Kullanarak Medya Kontrolleri
-
 
 Günümüzün dijital çağında, sunumlar yalnızca metin ve görseller içeren statik slaytlardan ibaret değildir. İzleyicileri etkileyen ve büyüleyen dinamik, etkileşimli deneyimlere dönüşmüştür. Sunumlarınıza yeni bir boyut katmak isteyen bir Java geliştiricisiyseniz, doğru yerdesiniz. Bu makalede, Java için Aspose.Slides eğitimlerini kullanarak Java slaytlarında medya denetimlerinin nasıl uygulanacağını inceleyeceğiz.
 
@@ -59,11 +52,3 @@ Java için Aspose.Slides ile Java Slides kesinti işleme konusunda uzmanlaşın.
 Java için Aspose.Slides'ı kullanarak Java slaytlarındaki sunum özelliklerini nasıl güncelleyeceğinizi öğrenin. Etkili sunumlar için yazarı, başlığı ve daha fazlasını özelleştirin.
 ### [Java Slaytlarında Şablon Olarak Başka Bir Sunuyu Kullanarak Sunu Özelliklerini Güncelleme](./update-presentation-properties-using-another-presentation-as-a-template-in-java-slides/)
 Aspose.Slides for Java kullanarak PowerPoint sunumlarını güncellenmiş meta verilerle geliştirin. Java Slides'daki şablonları kullanarak yazar, başlık ve anahtar sözcükler gibi özellikleri güncellemeyi öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

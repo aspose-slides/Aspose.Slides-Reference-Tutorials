@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter un cadre d'objet OLE dans PowerPoint
 
 ## Introduction
@@ -88,11 +82,3 @@ Absolument ! Aspose.Slides offre de nombreuses options pour personnaliser l'app
 Oui, vous pouvez télécharger une version d'essai gratuite à partir de [ici](https://releases.aspose.com/).
 ### Où puis-je trouver du support pour Aspose.Slides pour Java ?
 Vous pouvez demander de l'aide et de l'assistance sur le forum Aspose.Slides [ici](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

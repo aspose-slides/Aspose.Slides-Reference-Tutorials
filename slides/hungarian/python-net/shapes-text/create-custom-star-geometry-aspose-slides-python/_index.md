@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Egyéni csillaggeometria létrehozása Pythonban az Aspose.Slides használatával prezentációkhoz
 
 ## Bevezetés
@@ -203,11 +198,3 @@ Az Aspose.Slides képességeinek további felfedezéséhez érdemes lehet elmél
 - **Támogatási fórum:** [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Készen állsz kipróbálni az egyéni geometriák létrehozását a prezentációidban? Kezdd el még ma az Aspose.Slides Pythonhoz készült verziójával!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

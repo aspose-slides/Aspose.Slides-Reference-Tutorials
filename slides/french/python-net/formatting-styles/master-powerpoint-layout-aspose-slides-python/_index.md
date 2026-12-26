@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser les présentations PowerPoint avec Aspose.Slides pour Python
 Créer des présentations PowerPoint dynamiques et visuellement attrayantes est crucial dans le monde professionnel actuel, où une communication efficace peut influencer positivement votre message. En utilisant différentes mises en page de diapositives de manière stratégique, vous pouvez considérablement améliorer vos diapositives. Si vous souhaitez ajouter des diapositives personnalisées à vos présentations PowerPoint avec Aspose.Slides pour Python, ce tutoriel est fait pour vous. Découvrons comment simplifier la création de diapositives avec simplicité et flexibilité.
 
@@ -144,11 +139,3 @@ Explorez ces ressources pour approfondir les fonctionnalités d'Aspose.Slides :
 - **Essai gratuit**: [Démarrer l'essai gratuit](https://releases.aspose.com/slides/python-net/)
 - **Permis temporaire**: [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 N'hésitez pas à explorer ces ressources et à faire passer vos compétences en présentation au niveau supérieur !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

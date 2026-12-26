@@ -67,11 +67,6 @@ url: /pl/java/charts-graphs/create-validate-chart-layouts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Utwórz układy wykresów PowerPoint przy użyciu Aspose.Slides dla Javy
 
 Tworzenie **wykresu PowerPoint**, który wygląda profesjonalnie i pasuje do Twojej historii danych, może być czasochłonne, gdy robi się to ręcznie. Dzięki **Aspose.Slides for Java** możesz programowo generować i weryfikować układy wykresów, zapewniając spójność w dużych zestawach slajdów. Ten samouczek przeprowadzi Cię przez cały proces — od konfiguracji biblioteki po dodanie wykresu słupkowego grupowanego, weryfikację jego układu oraz wyodrębnienie wymiarów obszaru wykresu w celu precyzyjnego pozycjonowania.
@@ -259,12 +254,3 @@ A: Oficjalna dokumentacja Aspose.Slides zawiera obszerne przykłady i odniesieni
 - [Jak dodać wykresy do PowerPoint przy użyciu Aspose.Slides for Java: Przewodnik krok po kroku](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Jak dodać wykres słupkowy grupowany w PowerPoint przy użyciu Aspose.Slides for Java](/slides/java/charts-graphs/create-grouped-column-chart-aspose-slides-java/)
 - [Animowanie wykresów w PowerPoint przy użyciu Aspose.Slides for Java – Przewodnik krok po kroku](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

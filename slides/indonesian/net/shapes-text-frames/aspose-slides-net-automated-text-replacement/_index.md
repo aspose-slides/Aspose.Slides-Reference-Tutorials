@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Otomatiskan Penggantian Teks di Slide PowerPoint Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -185,11 +180,3 @@ Untuk eksplorasi lebih lanjut dan fitur-fitur lanjutan:
 - [Forum Dukungan Komunitas](https://forum.aspose.com/c/slides/11)
 
 Manfaatkan kekuatan otomatisasi dengan Aspose.Slides untuk .NET dan ubah cara Anda mengelola presentasi hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

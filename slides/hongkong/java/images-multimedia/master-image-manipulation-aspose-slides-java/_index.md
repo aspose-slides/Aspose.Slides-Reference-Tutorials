@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides Java 掌握影像處理和簡報保存
 
 ## 介紹
@@ -213,11 +208,3 @@ presentation.save(outputDir + "/Adding Picture Frame with Relative Scale_out.ppt
 - **免費試用：** 免費試用以下功能 [Aspose 版本](https://releases。aspose.com/slides/java/).
 - **臨時執照：** 取得擴展測試版本 [臨時執照](https://purchase。aspose.com/temporary-license/).
 - **支援論壇：** 加入關於 Aspose 的討論 [支援論壇](https://forum.aspose.com/) 如有任何疑問。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

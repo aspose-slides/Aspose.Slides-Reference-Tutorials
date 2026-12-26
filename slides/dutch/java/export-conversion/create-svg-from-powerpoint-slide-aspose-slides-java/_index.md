@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-dia's naar SVG converteren met Aspose.Slides voor Java
 
 ## Invoering
@@ -191,11 +186,3 @@ A4: Veelvoorkomende problemen zijn onder andere onjuiste padspecificaties of het
 
 **V5: Hoe zorg ik voor hoge prestaties met Aspose.Slides?**
 A5: Gebruik efficiënte geheugenbeheerpraktijken, zoals het verwijderen van objecten wanneer u klaar bent en het gebruiken van gebufferde stromen voor bestandsbewerkingen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recursos adicionais do gráfico
-
 
 ## Introdução
 
@@ -40,11 +33,3 @@ Aprenda a extrair dados de gráficos de forma eficiente usando o Aspose.Slides p
 Aprenda a recuperar uma pasta de trabalho de um gráfico usando o Aspose.Slides para .NET. Extraia dados de gráficos e crie pastas de trabalho do Excel programaticamente.
 ### [Limpar pontos de dados de séries de gráficos específicos](./clear-specific-chart-series-data-points-data/)
 Aprenda a limpar pontos de dados específicos de um gráfico no Aspose.Slides para .NET. Guia passo a passo com código-fonte incluído.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como aplicar preenchimento de gradiente a formas usando Aspose.Slides para .NET
 
 Criar apresentações visualmente atraentes é crucial no cenário digital atual. Seja para preparar slides para reuniões de negócios ou para fins educacionais, adicionar preenchimentos de gradiente pode transformar suas formas do PowerPoint de comuns em extraordinárias. Este guia completo mostrará como usar o Aspose.Slides para .NET para aplicar um preenchimento de gradiente a uma forma de elipse em uma apresentação do PowerPoint.
@@ -156,11 +151,3 @@ Agora você aprendeu a aplicar preenchimentos de gradiente a formas em apresenta
 - [Fórum de Suporte](https://forum.aspose.com/c/slides/11)
 
 Embarque hoje mesmo em sua jornada para criar apresentações impressionantes aproveitando o poder do Aspose.Slides para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

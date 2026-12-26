@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay thế phông chữ một cách rõ ràng trong Java PowerPoint
 
 ## Giới thiệu
@@ -94,11 +88,3 @@ Aspose.Slides for Java là một thư viện thương mại, nhưng bạn có th
 Không, sau khi bạn đã tải xuống và đưa thư viện Aspose.Slides vào dự án của mình, bạn có thể sử dụng nó ngoại tuyến.
 ### Tôi có thể nhận hỗ trợ ở đâu nếu gặp sự cố với Aspose.Slides?
 Bạn có thể nhận được sự hỗ trợ từ [Diễn đàn hỗ trợ Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

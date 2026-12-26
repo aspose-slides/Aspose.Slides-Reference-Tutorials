@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschen der Hyperlink-Extraktion in PowerPoint mit Aspose.Slides für .NET
 
 Entdecken Sie die Techniken zum nahtlosen Extrahieren von angezeigten (gefälschten) URLs und echten Hyperlinks aus PowerPoint-Folien mit Aspose.Slides für .NET. Dieses Tutorial ist Ihr ultimativer Leitfaden zur perfekten Hyperlink-Extraktion, zur Optimierung der Dokumentenautomatisierung und zur Verbesserung der Datengenauigkeit.
@@ -169,11 +164,3 @@ Sie haben gelernt, wie Sie Aspose.Slides einrichten, gefälschte und echte Hyper
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
 
 Dieses Lernprogramm bietet einen strukturierten Ansatz zum Erlernen der Hyperlink-Extraktion in PowerPoint-Dateien mit Aspose.Slides für .NET, sodass Sie komplexe Aufgaben zur Dokumentautomatisierung effizient bewältigen können.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

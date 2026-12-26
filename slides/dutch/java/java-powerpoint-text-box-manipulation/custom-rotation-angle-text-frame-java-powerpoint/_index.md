@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aangepaste rotatiehoek voor tekstkader in Java PowerPoint
 
 ## Invoering
@@ -72,11 +66,3 @@ Gedetailleerde documentatie voor Aspose.Slides voor Java is beschikbaar [hier](h
 Ja, Aspose.Slides is ontworpen om te voldoen aan de vereisten op ondernemingsniveau voor het maken en beheren van PowerPoint-presentaties.
 ### Hoe krijg ik ondersteuning voor Aspose.Slides voor Java?
 Voor technische ondersteuning en interactie met de community, bezoek de [Aspose.Slides forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

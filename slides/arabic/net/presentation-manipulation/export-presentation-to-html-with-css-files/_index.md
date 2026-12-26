@@ -7,14 +7,7 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير العرض التقديمي إلى HTML باستخدام ملفات CSS
-
 
 في عصرنا الرقمي، يُعدّ إنشاء عروض تقديمية ديناميكية وتفاعلية أمرًا بالغ الأهمية للتواصل الفعال. يُمكّن Aspose.Slides for .NET المطورين من تصدير العروض التقديمية إلى HTML باستخدام ملفات CSS، مما يسمح لك بمشاركة محتواك بسلاسة عبر منصات متعددة. في هذا البرنامج التعليمي المفصل، سنرشدك خلال عملية استخدام Aspose.Slides for .NET لتحقيق ذلك.
 
@@ -81,12 +74,3 @@ Aspose.Slides for .NET مخصص في المقام الأول للغة C#، ول�
 باستخدام Aspose.Slides لـ .NET، يمكنك تحويل عروض PowerPoint التقديمية إلى HTML باستخدام ملفات CSS بسهولة، مما يضمن تجربة مشاهدة سلسة لجمهورك.
 
 الآن، يمكنك المضي قدمًا وإنشاء عروض تقديمية HTML مذهلة باستخدام Aspose.Slides لـ .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

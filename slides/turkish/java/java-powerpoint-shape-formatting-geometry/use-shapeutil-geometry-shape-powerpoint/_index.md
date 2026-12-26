@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te Geometri Şekli için ShapeUtil'i kullanın
 
 ## giriiş
@@ -83,11 +77,3 @@ Aspose.Slides, şu adresten indirebileceğiniz ücretsiz bir deneme sürümü su
 The `ShapeUtil` Aspose.Slides'daki sınıf, grafiksel yolları geometrik yollara dönüştürme gibi şekillerle çalışmak için yardımcı yöntemler sağlar.
 ### Aspose.Slides için desteği nereden alabilirim?
 Destek alabilirsiniz [Aspose.Slides forumu](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

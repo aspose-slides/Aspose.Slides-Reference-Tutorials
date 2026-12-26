@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint 動畫與形狀操作
-
 
 ## 介紹
 
@@ -98,11 +91,3 @@ PowerPoint 簡報可以改變任何項目，無論是商業推廣、教育課程
 透過本逐步教學了解如何使用 Aspose.Slides for Java 在 PowerPoint 中嵌入影片影格。輕鬆增強您的簡報。
 ### [從 PowerPoint 中的 OLE 物件提取嵌入文件數據](./extract-embedded-file-data-ole-object-powerpoint/)
 了解如何使用 Aspose.Slides for Java 從 PowerPoint 簡報中提取嵌入的文件數據，增強文件管理功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

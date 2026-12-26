@@ -7,14 +7,7 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint SmartArt 操作
-
 
 ## 導入
 
@@ -79,11 +72,3 @@ Aspose.Slides で Java を使用して SmartArt のチャートのレイアウ�
 Aspose.Slides for Java を使用して、PowerPoint プレゼンテーションの SmartArt からノードを効率的かつプログラム的に削除する方法を学習します。
 ### [SmartArt の特定の位置にあるノードを削除する](./remove-node-specific-position-smartart-java/)
 Aspose.Slides for Java を使用して、SmartArt 内の特定の位置にあるノードを削除する方法を学びます。プレゼンテーションのカスタマイズを簡単に強化できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

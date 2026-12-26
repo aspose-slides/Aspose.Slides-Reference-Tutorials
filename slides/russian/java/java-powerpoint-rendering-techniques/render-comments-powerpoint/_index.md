@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Отображать комментарии в PowerPoint
 
 ## Введение
@@ -80,11 +74,3 @@ try {
 Да, с помощью Aspose.Slides вы можете добавлять комментарии к изображениям, не открывая приложение PowerPoint.
 ### Есть ли способ вставлять комментарии непосредственно в PDF-документ?
 Да, Aspose.Slides предоставляет функционал для отображения комментариев непосредственно в PDF-документах, обеспечивая бесшовную интеграцию в ваш документооборот.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

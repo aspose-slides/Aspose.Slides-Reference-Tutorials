@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحويل PowerPoint إلى PDF مع تخطيط النشرة باستخدام Aspose.Slides Java
 
 ## مقدمة
@@ -163,11 +158,3 @@ if (pres != null) pres.dispose();
 - **منتدى الدعم:** [دعم مجتمع Aspose](https://forum.aspose.com/c/slides/11)
 
 يُزوِّدك هذا البرنامج التعليمي بالمعرفة اللازمة لتطبيق ميزات تحويل العروض التقديمية المتطورة باستخدام Aspose.Slides لجافا. ابدأ بتجربة هذه الإمكانيات ودمجها في مشاريعك اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

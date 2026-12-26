@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides για Java: Εξοικείωση με τον χειρισμό πινάκων και κειμένου PPTX σε παρουσιάσεις PowerPoint
 
 Αυτοματοποιήστε τις εργασίες σας στο PowerPoint χωρίς κόπο χρησιμοποιώντας **Aspose.Slides για Java** για να χειριστείτε πίνακες και κείμενο μέσα σε αρχεία PPTX. Αυτό το σεμινάριο σας καθοδηγεί στην αρχικοποίηση παρουσιάσεων, την πρόσβαση σε διαφάνειες, την προσθήκη και προσαρμογή πινάκων, τον χειρισμό κειμένου κελιών, την κλωνοποίηση γραμμών και στηλών και την αποτελεσματική αποθήκευση των αλλαγών σας.
@@ -216,11 +211,3 @@ table.get_Item(1, 0).getTextFrame().setText("Γραμμή 1 Κελί 2");
 - "Aspose.Slides για Java"
 - "Χειρισμός πίνακα PPTX"
 - "Αυτοματοποίηση PowerPoint με Java"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

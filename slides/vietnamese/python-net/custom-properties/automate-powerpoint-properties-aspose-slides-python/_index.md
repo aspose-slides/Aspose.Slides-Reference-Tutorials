@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động hóa Thuộc tính PowerPoint với Aspose.Slides trong Python: Hướng dẫn Quản lý Thuộc tính Tùy chỉnh
 
 ## Giới thiệu
@@ -139,11 +134,3 @@ Sẵn sàng kiểm soát việc chỉnh sửa bài thuyết trình của bạn? 
 - **Tài liệu**: Khám phá các hướng dẫn toàn diện và tài liệu tham khảo API tại [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/).
 - **Tải về**: Nhận phiên bản mới nhất của Aspose.Slides từ [trang tải xuống](https://releases.aspose.com/slides/python-net/).
 - **Mua**: Hãy cân nhắc mua giấy phép cho đầy đủ các tính năng trên [trang mua hàng](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

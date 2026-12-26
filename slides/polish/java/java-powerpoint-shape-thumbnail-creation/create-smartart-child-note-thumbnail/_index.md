@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz miniaturę notatki dziecka SmartArt
 
 ## Wstęp
@@ -78,11 +72,3 @@ Tak, Aspose.Slides jest narzędziem zaprojektowanym do wydajnej i niezawodnej ob
 Oczywiście! Aspose.Slides zapewnia kompleksowe wsparcie dla tworzenia i manipulowania diagramami SmartArt o różnym stopniu złożoności.
 ### Czy Aspose.Slides oferuje wsparcie techniczne dla programistów?
 Tak, Aspose.Slides zapewnia dedykowane wsparcie techniczne dla programistów za pośrednictwem swoich [forum](https://forum.aspose.com/c/slides/11) i inne kanały.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

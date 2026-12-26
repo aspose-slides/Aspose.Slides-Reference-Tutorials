@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan azonosítsuk az egyesített cellákat PowerPoint táblázatokban az Aspose.Slides Java használatával
 
 ## Bevezetés
@@ -196,11 +191,3 @@ Igazítsa az indexet `get_Item()` módszerek a megfelelő alakzat elérésére.
 - **Ingyenes próbaverzió**: Kezdje egy ingyenes próbaverzióval, hogy kiértékelhesse a funkciókat a következő címen: [Aspose ingyenes próbaverzió](https://releases.aspose.com/slides/java/).
 - **Ideiglenes engedély**: Ideiglenes engedélyt kérek a hosszabbított értékeléshez a következőtől: [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**Csatlakozz a közösségi beszélgetésekhez, vagy kérj segítséget a következő oldalon: [Aspose Fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

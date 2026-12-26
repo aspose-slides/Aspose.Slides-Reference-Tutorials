@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Alakzatok díszítőként való megjelölése PowerPointban az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -154,11 +149,3 @@ Miért ne próbálnád meg megvalósítani ezt a megoldást a következő prezen
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Böngészd át ezeket az anyagokat, hogy elmélyítsd az Aspose.Slides for .NET ismereteidet és fejleszd a vele kapcsolatos készségeidet. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

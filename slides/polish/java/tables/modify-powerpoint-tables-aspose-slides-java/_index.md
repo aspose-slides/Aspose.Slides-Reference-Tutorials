@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak skutecznie modyfikować tabele programu PowerPoint za pomocą Aspose.Slides dla języka Java
 
 ## Wstęp
@@ -180,11 +175,3 @@ A: Tak, możesz użyć takich metod jak `getRows().addClone()` aby powielić ist
 - **Bezpłatna wersja próbna:** Rozpocznij bezpłatny okres próbny, pobierając aplikację ze strony [Aspose wydaje](https://releases.aspose.com/slides/java/).
 - **Licencja tymczasowa:** Uzyskaj tymczasową licencję na pełny dostęp do funkcji za pośrednictwem [tymczasowa strona licencji](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie:** Odwiedź [Forum Aspose](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

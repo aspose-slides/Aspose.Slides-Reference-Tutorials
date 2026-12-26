@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange dataetiketter Procentuell inloggning i Java Slides
-
 
 ## Introduktion till att ställa in dataetiketter Procentuell inloggning i Aspose.Slides för Java
 
@@ -184,12 +177,3 @@ Ja, du kan anpassa teckenstorleken på dataetiketter genom att ställa in `setFo
 ### Hur kan jag lägga till fler serier i diagrammet?
 
 Du kan lägga till ytterligare serier i diagrammet med hjälp av `add` metod på `IChartSeriesCollection` objekt.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

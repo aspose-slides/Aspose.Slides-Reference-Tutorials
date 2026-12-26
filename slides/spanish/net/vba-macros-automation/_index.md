@@ -5,11 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriales de macros y automatización de PowerPoint VBA para Aspose.Slides .NET
 
 Domine la automatización de presentaciones con nuestros tutoriales de Aspose.Slides para VBA y la gestión de macros en .NET. Estas completas guías muestran cómo trabajar con macros existentes, implementar la automatización de presentaciones, crear secuencias con scripts y controlar programáticamente el comportamiento de PowerPoint. Cada tutorial incluye ejemplos detallados de código C# para escenarios de automatización comunes, lo que le ayudará a crear aplicaciones que aprovechen la automatización existente de PowerPoint y amplíen sus funciones más allá de las limitaciones nativas de PowerPoint.
@@ -50,11 +45,3 @@ Aprenda a configurar hipervínculos de macros en formas de PowerPoint mediante p
 - [Descargar Aspose.Slides para Net](https://releases.aspose.com/slides/net/)
 - [Soporte gratuito](https://forum.aspose.com/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

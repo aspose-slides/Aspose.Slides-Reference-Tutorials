@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Rotera former i PowerPoint med hjälp av Aspose.Slides för Python
 
 ## Introduktion
@@ -166,11 +161,3 @@ A5: Ställ in `shape.rotation` till önskat gradvärde, och se till att det ligg
 - **Stöd**: [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Fördjupa din förståelse och utöka dina färdigheter med Aspose.Slides för Python genom att fördjupa dessa resurser!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

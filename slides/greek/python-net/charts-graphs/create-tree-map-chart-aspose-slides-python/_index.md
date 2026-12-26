@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργήστε και προσαρμόστε γραφήματα TreeMap με το Aspose.Slides για Python
 
 ## Εισαγωγή
@@ -179,11 +174,3 @@ A5: Απολύτως! Χρησιμοποιήστε βρόχους για να δ
 ## Πόροι
 - **Απόδειξη με έγγραφα:** Επισκεφθείτε το [Τεκμηρίωση Aspose.Slides](https://docs.aspose.com/slides/python/) για λεπτομερείς πληροφορίες σχετικά με όλα τα χαρακτηριστικά.
 - **Φόρουμ Κοινότητας:** Συμμετέχετε σε συζητήσεις ή υποβάλετε ερωτήσεις στο [Φόρουμ Κοινότητας Aspose](https://forum.aspose.com/c/slides/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint 도형 축소판 만들기 - Aspose.Slides .NET
 
 ## 소개
@@ -65,11 +59,3 @@ A: try-catch 블록을 사용하여 예외를 관리하여 오류 처리 메커�
 답변: Aspose.Slides는 텍스트 상자, 이미지 등 다양한 모양의 썸네일을 만드는 데 있어 유연성을 제공합니다.
 ### 질문: 생성된 썸네일의 크기와 해상도를 사용자 지정할 수 있나요?
 A: 네, 호출 시 매개변수를 조정할 수 있습니다. `GetThumbnail` 크기와 해상도를 제어하는 방법.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

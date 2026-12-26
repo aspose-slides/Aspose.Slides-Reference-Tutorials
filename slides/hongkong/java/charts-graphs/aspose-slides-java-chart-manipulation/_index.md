@@ -36,11 +36,6 @@ url: /zh-hant/java/charts-graphs/aspose-slides-java-chart-manipulation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 的 Java 建立 PowerPoint 圖表
 
 ## 簡介
@@ -229,11 +224,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 - [如何在 Java 使用 Aspose.Slides 建立叢集柱狀圖](/slides/java/charts-graphs/aspose-slides-java-clustered-column-charts/)
 - [如何在簡報中加入與設定圖表（使用 Aspose.Slides for Java）](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [建立動畫 PowerPoint（Java）– 使用 Aspose.Slides 為 PowerPoint 圖表加入動畫](/slides/java/animations-transitions/animate-powerpoint-charts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

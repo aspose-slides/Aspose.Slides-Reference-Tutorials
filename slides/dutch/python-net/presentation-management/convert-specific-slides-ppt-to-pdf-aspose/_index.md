@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Specifieke PowerPoint-dia's naar PDF converteren met Aspose.Slides voor Python: een stapsgewijze handleiding
 
 ## Invoering

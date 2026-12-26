@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rückspulanimationen in Präsentationen mit Aspose.Slides meistern
 
 ## Einführung
@@ -88,11 +82,3 @@ Ja, Sie können die Funktionen erkunden, indem Sie eine kostenlose Testversion v
 Besuchen Sie die [Aspose.Slides-Forum](https://forum.aspose.com/c/slides/11) um Hilfe zu suchen und sich in der Community zu engagieren.
 ### Kann ich eine temporäre Lizenz für Aspose.Slides für .NET erwerben?
 Ja, Sie können eine temporäre Lizenz erwerben von [Hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

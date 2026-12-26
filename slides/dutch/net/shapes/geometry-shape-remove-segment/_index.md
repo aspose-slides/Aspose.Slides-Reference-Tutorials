@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wijzig geometrische paden in PowerPoint-vormen met Aspose.Slides
 
 Aspose.Slides voor .NET biedt krachtige mogelijkheden voor het programmatisch aanpassen van PowerPoint-presentaties, inclusief geavanceerde vormmanipulatie. Dit voorbeeld laat zien hoe u aangepaste vormen kunt maken door het geometrische pad van een bestaande vorm aan te passen - met name door een segment uit een hartvorm te verwijderen om een unieke variant te creëren.
@@ -19,11 +13,6 @@ Het geometrische pad definieert de omtrek van een vorm door middel van een reeks
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/geometry-shape-remove-segment" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installatie-instructies
 
 1. Installeren via NuGet Package Manager:
@@ -52,11 +41,3 @@ Het geometrische pad definieert de omtrek van een vorm door middel van een reeks
 ## Documentatiebronnen
 - [Aspose.Slides voor .NET-documentatie](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides voor .NET API-referentie](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

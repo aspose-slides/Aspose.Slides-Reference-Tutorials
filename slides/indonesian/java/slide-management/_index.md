@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Manajemen Slide PowerPoint untuk Aspose.Slides Java
 
 Kuasai manipulasi slide dengan tutorial Java Aspose.Slides kami yang terperinci. Panduan langkah demi langkah ini menunjukkan cara membuat slide baru, menyalin slide antar presentasi, mengelola tata letak slide dan slide master, serta mengatur presentasi PowerPoint Anda secara terprogram. Setiap tutorial mencakup contoh kode Java yang berfungsi, catatan implementasi, dan praktik terbaik untuk membantu Anda membangun aplikasi yang mengelola presentasi multi-slide secara efisien dengan kode yang bersih dan mudah dikelola.
@@ -86,11 +81,3 @@ Pelajari cara mengotomatiskan dan menyempurnakan proses pembuatan presentasi And
 - [Unduh Aspose.Slides untuk Java](https://releases.aspose.com/slides/java/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

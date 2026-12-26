@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET을 사용한 차트 색상 지정
-
 
 이 단계별 가이드에서는 Aspose.Slides for .NET을 사용하여 차트의 데이터 요소에 색상을 추가하는 과정을 안내합니다. Aspose.Slides는 .NET 애플리케이션에서 PowerPoint 프레젠테이션 작업을 위한 강력한 라이브러리입니다. 차트의 데이터 요소에 색상을 추가하면 프레젠테이션을 시각적으로 더욱 매력적이고 이해하기 쉽게 만들 수 있습니다.
 
@@ -39,7 +32,6 @@ Aspose.Slides for .NET을 사용하려면 먼저 필요한 네임스페이스를
 using Aspose.Slides.Export;
 using Aspose.Slides;
 ```
-
 
 이 예에서는 Sunburst 차트 유형을 사용하여 차트의 데이터 포인트에 색상을 추가해 보겠습니다.
 
@@ -123,11 +115,3 @@ pres.Save(dataDir + "AddColorToDataPoints.pptx", SaveFormat.Pptx);
 
 ### .NET용 Aspose.Slides에 대한 지원은 어떻게 받을 수 있나요?
    지원 및 토론을 위해 다음을 방문하세요. [Aspose.Slides 포럼](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

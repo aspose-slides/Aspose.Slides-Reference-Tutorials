@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment connecter des formes à l'aide de connecteurs dans PowerPoint avec Aspose.Slides pour .NET
 
 ## Introduction
@@ -160,11 +155,3 @@ Prochaines étapes : envisagez d’explorer des fonctionnalités avancées tell
 - **Essai gratuit**: [Essais gratuits d'Aspose](https://releases.aspose.com/slides/net/)
 - **Permis temporaire**: [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance**: [Poser des questions](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

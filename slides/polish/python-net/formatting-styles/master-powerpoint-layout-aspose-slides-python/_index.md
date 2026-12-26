@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie układów slajdów programu PowerPoint za pomocą Aspose.Slides dla języka Python
 Tworzenie dynamicznych i wizualnie atrakcyjnych prezentacji PowerPoint jest kluczowe w dzisiejszym profesjonalnym krajobrazie, w którym skuteczna komunikacja może zadecydować o sukcesie lub porażce przekazu. Strategicznie wykorzystując różne układy slajdów, możesz znacznie ulepszyć swoje slajdy. Jeśli chcesz dodać niestandardowe układy slajdów do swoich prezentacji PowerPoint za pomocą Aspose.Slides for Python, ten samouczek jest dostosowany właśnie do Ciebie. Zanurzmy się w tym, jak możesz usprawnić tworzenie slajdów z łatwością i elastycznością.
 
@@ -144,11 +139,3 @@ Aby dowiedzieć się więcej na temat funkcjonalności Aspose.Slides, przejrzyj 
 - **Bezpłatna wersja próbna**: [Rozpocznij bezpłatny okres próbny](https://releases.aspose.com/slides/python-net/)
 - **Licencja tymczasowa**: [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 Zachęcamy do zapoznania się z tymi zasobami i przeniesienia swoich umiejętności prezentacyjnych na wyższy poziom!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

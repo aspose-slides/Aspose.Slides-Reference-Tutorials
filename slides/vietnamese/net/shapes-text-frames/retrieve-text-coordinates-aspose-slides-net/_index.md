@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách lấy tọa độ phần văn bản bằng Aspose.Slides .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -170,11 +165,3 @@ A5: Mặc dù Aspose.Slides rất mạnh mẽ, nhưng các tệp rất lớn có
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
 
 Hãy bắt đầu triển khai các giải pháp này vào dự án của bạn và khám phá toàn bộ tiềm năng của Aspose.Slides dành cho .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

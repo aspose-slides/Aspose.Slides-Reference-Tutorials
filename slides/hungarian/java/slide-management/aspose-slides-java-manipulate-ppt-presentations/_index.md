@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides mesterképzés Java-hoz: PowerPoint-manipuláció és SmartArt-szerkesztés automatizálása
 
 ## Bevezetés
@@ -256,11 +251,3 @@ Ez a kód szöveget nyer ki a SmartArt-ábrán belüli alakzatokból.
 ## Következtetés
 
 Az útmutató követésével hatékonyan automatizálhatja a PowerPoint-kezelést az Aspose.Slides for Java segítségével. Ez magában foglalja a prezentációk betöltését, bizonyos diák és alakzatok elérését, a SmartArt-elemek kezelését és a szöveges adatok kinyerését. Ezek a képességek elengedhetetlenek azoknak a fejlesztőknek, akik automatizált prezentációkezeléssel szeretnék egyszerűsíteni munkafolyamataikat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # スライドのヘッダーとフッターを管理する
-
 
 # Aspose.Slides for .NET で動的なヘッダーとフッターを作成する
 
@@ -139,11 +132,3 @@ A4: 臨時免許証は取得可能です [ここ](https://purchase。aspose.com/
 
 ### Q5: Aspose.Slides for .NET のコミュニティまたはサポート フォーラムはありますか?
 A5: はい、Aspose.Slides for .NETのサポートフォーラムをご覧ください。 [ここ](https://forum。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo implementar Aspose.Slides en Python: crear gráficos de libros externos en PowerPoint
 
 ## Introducción
@@ -186,11 +181,3 @@ Siguiendo esta guía, ha aprendido a integrar eficazmente datos de Excel en pres
 
 5. **¿Cómo obtengo una licencia temporal para tener acceso a todas las funciones?**
    - Visita [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/) solicitar uno, proporcionando tiempo adicional para evaluar las capacidades del producto.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

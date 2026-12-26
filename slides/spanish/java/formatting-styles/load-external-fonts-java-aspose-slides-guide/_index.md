@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo cargar fuentes externas en Java con Aspose.Slides: guía paso a paso
 
 ## Introducción
@@ -177,11 +172,3 @@ Al trabajar con recursos externos como fuentes, tenga en cuenta lo siguiente:
 
 ## Conclusión
 Ya aprendiste a cargar fuentes externas en Aspose.Slides para Java, lo que mejora el aspecto visual de tus presentaciones. Siguiendo estos pasos, podrás integrar tipografías personalizadas sin problemas, dándole un toque profesional a tus documentos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

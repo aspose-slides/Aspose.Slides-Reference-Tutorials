@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก PowerPoint ด้วยแบบอักษรปกติเริ่มต้นโดยใช้ Java
 
 ## การแนะนำ
@@ -77,11 +71,3 @@ Aspose.Slides สำหรับ Java ต้องใช้ JDK 1.8 ขึ้น
 ใช่ คุณสามารถรับการสนับสนุนจากชุมชนได้ [ที่นี่](https://forum-aspose.com/c/slides/11).
 ### ฉันสามารถทดลองใช้ Aspose.Slides สำหรับ Java ได้ฟรีหรือไม่?
 ใช่ ดาวน์โหลดเวอร์ชันทดลองใช้งานฟรี [ที่นี่](https://releases-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

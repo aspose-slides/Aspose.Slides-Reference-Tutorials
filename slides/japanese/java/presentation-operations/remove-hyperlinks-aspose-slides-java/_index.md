@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java を使用して PowerPoint プレゼンテーションからハイパーリンクを削除する方法
 
 ## 導入
@@ -169,11 +164,3 @@ A5: はい、ディレクトリをループし、プログラムで各ファイ�
 - **サポートフォーラム:** ディスカッションに参加してサポートを受けるには [Aspose フォーラム](https://forum。aspose.com/c/slides/11).
 
 Aspose.Slides を実装して PowerPoint ファイルを管理すると、ドキュメント処理能力が大幅に向上します。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Controleer wachtwoordvoorbeeld in Java-dia's
-
 
 ## Inleiding tot het controleren van wachtwoorden in Java-dia's
 
@@ -107,11 +100,3 @@ presentationInfo.removePassword("current_password");
 ### Waar kan ik meer documentatie vinden voor Aspose.Slides voor Java?
 
 Uitgebreide documentatie voor Aspose.Slides voor Java vindt u op de Aspose-website [hier](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

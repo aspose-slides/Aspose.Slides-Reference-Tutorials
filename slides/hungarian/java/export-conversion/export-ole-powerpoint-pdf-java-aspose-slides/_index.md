@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # OLE objektumok exportálása PowerPointból PDF-be Aspose.Slides Java használatával
 
 A mai digitális korban a dokumentumok hatékony kezelése és konvertálása elengedhetetlen a vállalkozások és a szakemberek számára. Ez az oktatóanyag bemutatja, hogyan használhatja ki ezt a lehetőséget **Aspose.Slides Java-hoz** OLE (Objektumcsatolás és beágyazás) objektumok exportálása PowerPoint (PPTX) fájlokból PDF fájlokba a beágyazott adatok megőrzése mellett.
@@ -161,11 +156,3 @@ A következő lépések magukban foglalhatják ennek a funkciónak az integrál�
 - **Licenc vásárlása**: Tekintse meg a vásárlási lehetőségeket itt: [Aspose vásárlás](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió és ideiglenes licenc**: Kezdje ingyenes próbaverzióval, vagy igényeljen ideiglenes licencet a következő címen: [Ideiglenes licenc link](https://purchase.aspose.com/temporary-license/).
 - **Támogatási fórum**További kérdésekkel kapcsolatban látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

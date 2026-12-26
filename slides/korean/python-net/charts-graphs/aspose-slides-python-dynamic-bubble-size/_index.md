@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint 차트의 동적 버블 크기 마스터하기
 
 ## 소개
@@ -168,12 +163,3 @@ Aspose.Slides를 사용할 때 코드와 리소스를 최적화하면 효율성�
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
 
 Python용 Aspose.Slides를 사용하여 여정을 시작하고 오늘부터 역동적인 프레젠테이션을 만들어 보세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

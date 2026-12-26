@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python onder de knie krijgen: afbeeldingen met opsommingstekens toevoegen aan PowerPoint-presentaties
 
 ## Invoering
@@ -184,11 +179,3 @@ Klaar om het uit te proberen? Implementeer deze technieken in je volgende presen
 - **Tijdelijke licentie:** [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 
 Met deze hulpmiddelen en deze gids bent u goed op weg om dynamischere en visueel aantrekkelijkere presentaties te maken!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

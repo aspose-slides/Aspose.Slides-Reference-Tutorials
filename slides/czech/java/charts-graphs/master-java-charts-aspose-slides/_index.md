@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí tvorby a správy grafů v Javě - prezentace s Aspose.Slides
 
 **Zavedení**
@@ -200,11 +195,3 @@ A4: Používejte efektivní datové struktury, minimalizujte vytváření zbyte�
 
 **Q5: Kde najdu další příklady použití Aspose.Slides pro Javu?**
 A5: Ten/Ta/To [Dokumentace Aspose](https://reference.aspose.com/slides/java) nabízí komplexní návody a příklady.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

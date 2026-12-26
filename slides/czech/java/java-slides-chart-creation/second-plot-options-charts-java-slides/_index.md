@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Možnosti druhého vykreslení grafů v Javě Slides
-
 
 ## Úvod do možností druhého vykreslování grafů v Javě (prezentace)
 
@@ -101,11 +94,3 @@ Ten/Ta/To `PieSplitBy` Vlastnost určuje, jak je koláčový graf rozdělen. Mů
 ### Jak nastavím pozici rozdělení v koláčovém grafu?
 
 Polohu rozdělení v koláčovém grafu můžete nastavit pomocí `setPieSplitPosition` metoda. Upravte hodnotu pro určení požadované polohy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

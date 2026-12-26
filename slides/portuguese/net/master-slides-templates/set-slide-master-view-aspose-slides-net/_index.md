@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como definir a visualização do slide mestre em PPTX usando Aspose.Slides .NET: um guia completo
 
 ## Introdução
@@ -155,11 +150,3 @@ Envolva seu código em blocos try-catch para gerenciar possíveis erros com eleg
 - **Apoiar:** [Fórum Aspose](https://forum.aspose.com/c/slides/11)
 
 Seguindo este guia, você estará pronto para aproveitar o poder do Aspose.Slides para .NET em seus projetos. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

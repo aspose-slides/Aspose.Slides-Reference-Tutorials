@@ -7,14 +7,7 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل إلى XAML في شرائح Java
-
 
 ## مقدمة تحويل إلى XAML في شرائح Java
 
@@ -169,11 +162,3 @@ XAML (لغة ترميز التطبيقات القابلة للتوسيع) هي �
 ### هل هناك أي تنسيقات إخراج أخرى يدعمها Aspose.Slides؟
 
 نعم، يدعم Aspose.Slides مجموعة واسعة من تنسيقات الإخراج، بما في ذلك PDF وHTML والصور وغيرها. يمكنك استكشاف هذه الخيارات في وثائق واجهة برمجة التطبيقات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

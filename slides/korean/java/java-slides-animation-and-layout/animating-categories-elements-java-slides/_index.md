@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 슬라이드의 카테고리 요소 애니메이션
-
 
 ## Java 슬라이드의 카테고리 요소 애니메이션 소개
 
@@ -73,7 +66,6 @@ presentation.save(dataDir + "AnimatingCategoriesElements_out.pptx", SaveFormat.P
 
 마지막으로 애니메이션 차트가 포함된 수정된 프레젠테이션을 새 파일로 저장합니다. 바꾸기 `"AnimatingCategoriesElements_out.pptx"` 원하는 출력 파일 이름을 입력하세요.
 
-
 ## Java 슬라이드에서 카테고리 요소에 애니메이션을 적용하기 위한 완전한 소스 코드
 ```java
 // 문서 디렉토리의 경로입니다.
@@ -125,12 +117,3 @@ Aspose.Slides for Java를 사용하여 Java 슬라이드의 카테고리 요소�
 ### Java용 Aspose.Slides에 대해 자세히 알아보려면 어떻게 해야 하나요?
 
 포괄적인 문서 및 추가 리소스를 보려면 다음을 방문하세요. [Java용 Aspose.Slides API 참조](https://reference.aspose.com/slides/java/). 또한 라이브러리를 다운로드할 수도 있습니다. [여기](https://releases.aspose.com/slides/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

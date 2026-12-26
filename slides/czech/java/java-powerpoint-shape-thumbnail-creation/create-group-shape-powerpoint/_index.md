@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření skupinového tvaru v PowerPointu
 
 ## Zavedení
@@ -83,11 +77,3 @@ Rozhodně můžete přidávat obrázky spolu s dalšími tvary do skupiny tvarů
 Aspose.Slides pro Javu nestanovuje žádná striktní omezení počtu tvarů, které lze přidat do skupinového tvaru.
 ### Mohu použít animace na seskupení tvarů pomocí Aspose.Slides pro Javu?
 Ano, Aspose.Slides pro Javu poskytuje komplexní podporu pro aplikaci animací na seskupené tvary, což umožňuje dynamické prezentace.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

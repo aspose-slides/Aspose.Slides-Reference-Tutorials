@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra geometriska former i Java med Aspose.Slides
 ## Introduktion
 Att skapa och manipulera PowerPoint-presentationer programmatiskt kan vara en kraftfull tillgång, särskilt när man automatiserar presentationsgenerering eller anpassar bilder. Med Aspose.Slides för Java blir det sömlöst och effektivt att lägga till komplexa former. Den här handledningen guidar dig genom processen att lägga till och modifiera geometriska former i dina Java-applikationer.
@@ -130,11 +125,3 @@ Ja, du kan komma åt bilder via deras index och manipulera deras egenskaper på 
 **5. Var kan jag hitta fler exempel på hur man använder Aspose.Slides för Java?**
 Besök [Aspose-dokumentation](https://reference.aspose.com/slides/java/) för omfattande guider och exempelkod.
 Vi hoppas att du tyckte att den här handledningen var hjälpsam. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ PowerPoint للبث
 
 ## مقدمة
@@ -73,11 +67,3 @@ if (presentation != null) presentation.dispose();
 نعم، يمكنك تنزيل نسخة تجريبية مجانية من [موقع إلكتروني](https://releases.aspose.com/).
 ### أين يمكنني العثور على الدعم لـ Aspose.Slides لـ Java؟
 للحصول على المساعدة الفنية ودعم المجتمع، قم بزيارة [منتدى Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

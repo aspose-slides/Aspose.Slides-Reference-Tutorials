@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pijlvormige lijnen toevoegen aan presentatieslides met Aspose.Slides
 
 ## Invoering
@@ -87,11 +81,3 @@ Verken de documentatie [hier](https://reference.aspose.com/slides/net/) voor die
 Ja, u kunt Aspose.Slides gratis uitproberen met een proefversie. Download het [hier](https://releases.aspose.com/).
 ### Hoe kan ik ondersteuning krijgen voor Aspose.Slides?
 Bezoek de gemeenschap [forum](https://forum.aspose.com/c/slides/11) voor hulp of vragen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

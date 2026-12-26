@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 建立形狀：自訂簡報設計完整指南
 
 ## 介紹
@@ -194,11 +189,3 @@ public class SavePresentationFeature {
 1. **教育內容**：利用圖表和流程圖增強學習材料。
 2. **商業報告**：使用獨特的圖表和數據視覺化創建引人入勝的幻燈片。
 3. **創意故事**：使用自訂形狀來動態地說明故事或概念。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

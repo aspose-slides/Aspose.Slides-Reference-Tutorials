@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj efekt animacji w akapicie za pomocą Aspose.Slides dla Java
 
 ## Wstęp
@@ -89,11 +83,3 @@ Aspose.Slides obsługuje szeroką gamę animacji, w tym efekty wejścia, wyjści
 Tak, Aspose.Slides jest przeznaczony do pracy z prezentacjami utworzonymi w różnych wersjach programu PowerPoint.
 ### Gdzie mogę uzyskać pomoc, jeśli napotkam problemy?
 Możesz odwiedzić [forum wsparcia](https://forum.aspose.com/c/slides/11) Aby uzyskać pomoc od społeczności Aspose.Slides i zespołu wsparcia.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

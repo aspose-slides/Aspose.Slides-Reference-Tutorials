@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คุณสมบัติแผนภูมิเพิ่มเติม
-
 
 ## การแนะนำ
 
@@ -40,11 +33,3 @@ Aspose.Slides สำหรับ .NET นำเสนอคุณลักษณ
 เรียนรู้วิธีการกู้คืนเวิร์กบุ๊กจากแผนภูมิโดยใช้ Aspose.Slides สำหรับ .NET ดึงข้อมูลแผนภูมิและสร้างเวิร์กบุ๊ก Excel ด้วยโปรแกรม
 ### [ชัดเจนจุดข้อมูลชุดแผนภูมิเฉพาะ](./clear-specific-chart-series-data-points-data/)
 เรียนรู้วิธีการล้างจุดข้อมูลแผนภูมิเฉพาะใน Aspose.Slides สำหรับ .NET พร้อมคำแนะนำทีละขั้นตอนพร้อมโค้ดต้นฉบับ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

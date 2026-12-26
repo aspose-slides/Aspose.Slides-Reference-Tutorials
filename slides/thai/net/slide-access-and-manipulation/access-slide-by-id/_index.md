@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเข้าถึงสไลด์โดยใช้ตัวระบุเฉพาะ
-
 
 ## บทนำสู่ Aspose.Slides สำหรับ .NET
 
@@ -120,11 +113,3 @@ Aspose.Slides รองรับทั้งดัชนีสไลด์แล
 ### ฉันสามารถหาเอกสารและทรัพยากรโดยละเอียดเพิ่มเติมได้ที่ไหน
 
 คุณสามารถค้นหาเอกสารประกอบที่ครอบคลุม ตัวอย่างโค้ด บทช่วยสอน และอื่นๆ ได้ที่ Aspose.Slides สำหรับ .NET ใน [เอกสารประกอบ](https://reference-aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

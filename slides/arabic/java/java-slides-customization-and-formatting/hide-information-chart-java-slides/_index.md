@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إخفاء المعلومات من الرسم البياني في شرائح Java
-
 
 ## مقدمة لإخفاء المعلومات من الرسم البياني في شرائح Java
 
@@ -180,11 +173,3 @@ finally
 ### كيف يمكنني تغيير عنوان الرسم البياني وعلامات المحور برمجيًا؟
 
 بإمكانك تعيين عنوان وتسميات الرسم البياني والمحاور من خلال الوصول إلى خصائصها الخاصة وتعيين النص والتنسيق المطلوب.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

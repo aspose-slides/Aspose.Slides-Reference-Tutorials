@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用した PowerPoint でのハイパーリンク抽出の習得
 
 Aspose.Slides for .NET を使用して、PowerPoint スライドに埋め込まれた表示用（偽の）URL と実際のハイパーリンクの両方をシームレスに抽出するテクニックを学びます。このチュートリアルは、ハイパーリンク抽出をマスターし、ドキュメントの自動化を強化し、データの精度を向上させるための決定版ガイドです。
@@ -169,11 +164,3 @@ Aspose.Slides の設定方法、PowerPoint スライドから偽のハイパー�
 - [サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 このチュートリアルでは、Aspose.Slides for .NET を使用して PowerPoint ファイル内のハイパーリンク抽出を習得するための構造化されたアプローチを提供し、複雑なドキュメント自動化タスクを効率的に処理できるようにします。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

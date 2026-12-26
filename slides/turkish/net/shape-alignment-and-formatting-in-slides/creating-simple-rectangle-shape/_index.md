@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET ile Dikdörtgen Şekiller Oluşturma
 
 ## giriiş
@@ -69,11 +63,3 @@ Ziyaret edin [Aspose.Slides forumu](https://forum.aspose.com/c/slides/11) Toplum
 Evet, geçici bir lisans satın alabilirsiniz [Burada](https://purchase.aspose.com/temporary-license/).
 ### Aspose.Slides for .NET'in belgelerini nerede bulabilirim?
 Belgelere bakın [Burada](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange teckensnittsegenskaper i PowerPoint med Java
 
 ## Introduktion
@@ -93,11 +87,3 @@ Ja, du kan använda Aspose.Slides för att arbeta med PowerPoint-mallar.
 Ja, Aspose.Slides tillåter export av presentationer till olika format, inklusive PDF.
 ### Var kan jag hitta mer hjälp och support för Aspose.Slides?
 Besök [Aspose.Slides-forumet](https://forum.aspose.com/c/slides/11) för stöd och vägledning från samhället.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

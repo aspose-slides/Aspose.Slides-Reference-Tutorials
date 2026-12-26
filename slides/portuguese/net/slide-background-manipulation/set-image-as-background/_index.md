@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir imagem como plano de fundo do slide usando Aspose.Slides
-
 
 No mundo do design e automação de apresentações, o Aspose.Slides para .NET é uma ferramenta poderosa e versátil que permite aos desenvolvedores manipular apresentações do PowerPoint com facilidade. Seja para criar relatórios personalizados, apresentações impressionantes ou automatizar a geração de slides, o Aspose.Slides para .NET é um recurso valioso. Neste guia passo a passo, mostraremos como definir uma imagem como plano de fundo de slide usando esta biblioteca incrível.
 
@@ -123,11 +116,3 @@ O Aspose.Slides para .NET foi desenvolvido principalmente para ambientes Windows
 ### 5. O Aspose.Slides para .NET oferece uma versão de teste?
 
 Sim, você pode obter uma avaliação gratuita do Aspose.Slides para .NET no site em [este link](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

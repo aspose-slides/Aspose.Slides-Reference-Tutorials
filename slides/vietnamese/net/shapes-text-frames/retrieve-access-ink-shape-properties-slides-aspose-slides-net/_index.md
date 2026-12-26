@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách lấy và truy cập các thuộc tính hình dạng mực trong Slides bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -160,11 +155,3 @@ Sẵn sàng áp dụng kiến thức này vào thực tế? Hãy thử triển k
 - [Phiên bản dùng thử miễn phí](https://releases.aspose.com/slides/net/)
 - [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ cộng đồng Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

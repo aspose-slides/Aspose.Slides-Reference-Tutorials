@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen und formatieren Sie Formen in Java mit Aspose.Slides
 
 **Meistern Sie die Präsentationsautomatisierung mit Aspose.Slides für Java: Erstellen Sie effizient Verzeichnisse, instanziieren Sie Präsentationen und fügen Sie professionell formatierte Ellipsenformen hinzu**
@@ -213,11 +208,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie Aspose.Slides für Java einrichten
 - „Aspose.Slides für Java“
 - "Verzeichnisse in Java erstellen"
 - „Formen mit Aspose.Slides formatieren“
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

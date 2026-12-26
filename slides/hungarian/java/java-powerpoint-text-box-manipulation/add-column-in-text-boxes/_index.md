@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oszlop hozzáadása szövegdobozokhoz az Aspose.Slides segítségével Java-ban
 
 ## Bevezetés
@@ -90,11 +84,3 @@ Ideiglenes jogosítványt szerezhet [itt](https://purchase.aspose.com/temporary-
 Nem, az Aspose.Slides használatához nem szükséges a Microsoft Office telepítése a gépre.
 ### Hol találok további dokumentációt az Aspose.Slides for Java-ról?
 Részletes dokumentáció elérhető [itt](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

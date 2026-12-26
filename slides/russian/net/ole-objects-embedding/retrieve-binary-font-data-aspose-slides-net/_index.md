@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как извлечь двоичные данные шрифта из PowerPoint с помощью Aspose.Slides для .NET
 ## Введение
 Вам когда-нибудь требовалось извлечь данные шрифтов непосредственно из презентаций PowerPoint? Будь то создание индивидуальных дизайнов или обеспечение согласованности между документами, извлечение двоичных данных шрифтов может оказаться бесценным. В этом руководстве используется мощь **Aspose.Slides для .NET** чтобы с легкостью выполнить эту задачу.
@@ -115,11 +110,3 @@ File.WriteAllBytes(outFilePath, bytes);
 - **Поддерживать**: [Форум Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 Отправьтесь в путешествие, чтобы раскрыть весь потенциал презентаций с Aspose.Slides для .NET. Попробуйте реализовать эти методы сегодня и откройте новые возможности в своих приложениях!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

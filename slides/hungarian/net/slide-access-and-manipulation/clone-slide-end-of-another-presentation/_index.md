@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dia replikálása különálló prezentáció végén
-
 
 ## Bevezetés az Aspose.Slides .NET-hez használatába
 
@@ -111,11 +104,3 @@ Természetesen! A replikált dia tartalmát ugyanúgy módosíthatod, mint bárm
 ### Az Aspose.Slides for .NET csak diákkal működik?
 
 Nem, az Aspose.Slides for .NET a diákon túlmutató lehetőségeket kínál. Alakzatokkal, diagramokkal, animációkkal dolgozhatsz, sőt akár szöveget és képeket is kinyerhetsz a prezentációkból.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prezentáció konvertálása HTML5 formátumba
 
 ## Prezentáció konvertálása HTML5 formátumba az Aspose.Slides for .NET használatával
@@ -89,11 +83,3 @@ Igen, az Aspose.Slides for .NET támogatja az animációkat és átmeneteket tar
 ### Van elérhető próbaverzió az Aspose.Slides-ból?
 
 Igen, letöltheti az Aspose.Slides .NET-hez készült ingyenes próbaverzióját a következő címről: [letöltési oldal](https://releases.aspose.com/slides/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

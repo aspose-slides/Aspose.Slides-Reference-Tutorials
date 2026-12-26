@@ -64,11 +64,6 @@ url: /zh/java/animations-transitions/master-aspose-slides-java-powerpoint-animat
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides 在 Java 中为 PowerPoint 添加动画 – 轻松加载和动画演示文稿
 
 ## 介绍
@@ -323,17 +318,8 @@ try {
 **测试环境：** Aspose.Slides for Java 25.4 (jdk16)  
 **作者：** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [aspose slides maven - 在 Java 中掌握高级幻灯片动画](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [创建动态 Powerpoint Java – Aspose.Slides 动画类型指南](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [精通 Aspose.Slides Java，实现动态 PowerPoint 演示文稿：全面指南](/slides/java/data-integration/aspose-slides-java-dynamic-presentations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

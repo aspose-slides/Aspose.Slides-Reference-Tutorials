@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 将 EMF 图像添加到 PowerPoint
 
 ## 介绍
@@ -144,11 +139,3 @@ p.Save(outputDirectory + "Saved.pptx");
 - **临时执照：** [获得临时许可证](https://purchase.aspose.com/temporary-license/)
 
 立即踏上创建精彩演示文稿的旅程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση PowerPoint σε αρχείο
 
 ## Εισαγωγή
@@ -72,11 +66,3 @@ presentation.save(dataDir + "Saved_out.pptx", SaveFormat.Pptx);
 Ναι, μπορείτε να προσθέσετε δυναμικά κινούμενα σχέδια, μεταβάσεις και άλλα οπτικά εφέ σε διαφάνειες χρησιμοποιώντας τις πλούσιες λειτουργίες που παρέχονται από το Aspose.Slides για Java.
 ### Πού μπορώ να λάβω βοήθεια ή υποστήριξη εάν αντιμετωπίσω οποιοδήποτε πρόβλημα με το Aspose.Slides για Java;
 Εάν έχετε οποιεσδήποτε ερωτήσεις ή αντιμετωπίσετε προβλήματα κατά τη χρήση του Aspose.Slides για Java, μπορείτε να ζητήσετε βοήθεια από τα φόρουμ της κοινότητας. [εδώ](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

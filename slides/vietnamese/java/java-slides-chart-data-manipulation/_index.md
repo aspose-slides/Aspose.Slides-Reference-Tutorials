@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thao tác dữ liệu biểu đồ Java Slides
 
 Bạn đã sẵn sàng đưa các bài thuyết trình slide dựa trên Java của mình lên một tầm cao mới chưa? Với Aspose.Slides for Java, bạn có thể dễ dàng thao tác dữ liệu biểu đồ, tạo ra các bài thuyết trình trực quan tuyệt đẹp và sâu sắc thu hút khán giả của bạn. Trong bài viết này, chúng ta sẽ khám phá cách Aspose.Slides trao quyền cho các nhà phát triển Java để tạo ra các biểu đồ dựa trên dữ liệu trở nên sống động.
@@ -62,11 +56,3 @@ Tạo biểu đồ bình thường trong Java Slides với Aspose.Slides cho Jav
 Tìm hiểu cách tạo biểu đồ tổ chức tuyệt đẹp trong Java Slides với hướng dẫn từng bước của Aspose.Slides. Tùy chỉnh và trực quan hóa cấu trúc tổ chức của bạn một cách dễ dàng.
 ### [Biểu đồ hình tròn trong Java Slides](./pie-chart-java-slides/)
 Tìm hiểu cách tạo Biểu đồ hình tròn tuyệt đẹp trong bài thuyết trình PowerPoint bằng Aspose.Slides for Java. Hướng dẫn từng bước có mã nguồn dành cho nhà phát triển Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

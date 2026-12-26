@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in anpassade punkttal i Java PowerPoint
 
 ## Introduktion
@@ -90,11 +84,3 @@ Besök [Aspose.Slides-forumet](https://forum.aspose.com/c/slides/11) för teknis
 Ja, du kan ladda ner en gratis provversion från [här](https://releases.aspose.com/).
 ### Var kan jag köpa Aspose.Slides?
 Du kan köpa Aspose.Slides från [här](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

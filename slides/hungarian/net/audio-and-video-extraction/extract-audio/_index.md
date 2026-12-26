@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hang kinyerése diáról
-
 
 A prezentációk világában a diákhoz hanganyag hozzáadása fokozhatja az összhatást és a lebilincselő hatást. Az Aspose.Slides for .NET hatékony eszközöket kínál a prezentációkkal való munkához, és ebben az oktatóanyagban lépésről lépésre bemutatjuk, hogyan lehet hangot kinyerni egy diákból. Akár fejlesztő vagy, aki automatizálni szeretné ezt a folyamatot, akár csak szeretnéd megérteni, hogyan kell csinálni, ez az oktatóanyag végigvezet a folyamaton.
 
@@ -95,11 +88,3 @@ Igen, az Aspose.Slides for .NET számos funkciót kínál a prezentációkkal va
 
 ### 5. Hol találhatok további támogatást vagy tehetek fel kérdéseket az Aspose.Slides for .NET-tel kapcsolatban?
 Meglátogathatod a [Aspose.Slides .NET-hez támogatási fórum](https://forum.aspose.com/) segítséget kérni, kérdéseket feltenni, vagy megosztani tapasztalatait az Aspose közösséggel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

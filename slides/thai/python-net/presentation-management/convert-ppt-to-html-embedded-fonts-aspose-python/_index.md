@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # แปลง PPT เป็น HTML ด้วยแบบอักษรฝังตัวโดยใช้ Aspose.Slides สำหรับ Python
 
 ## การแนะนำ
@@ -184,11 +179,3 @@ A: ปัญหาทั่วไป ได้แก่ แบบอักษร
 - **ทดลองใช้งานฟรี**- [ลองดูสิ](https://releases.aspose.com/slides/python-net/)
 - **ใบอนุญาตชั่วคราว**- [ขอคำร้องได้ที่นี่](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Teks Vertikal di PowerPoint Menggunakan Aspose.Slides
 
 Aspose.Slides untuk .NET menyediakan kemampuan hebat untuk membuat dan memanipulasi presentasi PowerPoint secara terprogram. Contoh ini menunjukkan cara membuat presentasi yang berisi bentuk persegi panjang dengan teks yang diputar secara vertikal. Teks diorientasikan pada sudut 270 derajat, sehingga dapat dibaca dari bawah ke atas. Teknik ini berguna untuk membuat label samping, tata letak teks unik, atau elemen desain khusus dalam presentasi Anda.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/rotating-text" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Petunjuk Instalasi
 
 1. Instal Aspose.Slides untuk .NET
@@ -53,11 +42,3 @@ Aspose.Slides untuk .NET menyediakan kemampuan hebat untuk membuat dan memanipul
 Untuk informasi lebih lanjut, rujuk pada sumber daya berikut:
 - [Dokumentasi Aspose.Slides untuk .NET](https://docs.aspose.com/slides/net/)
 - [Referensi API Aspose.Slides untuk .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

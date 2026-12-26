@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere l'offset di allungamento a sinistra in PowerPoint con Aspose.Slide
 
 ## Introduzione
@@ -93,11 +87,3 @@ R: Aspose.Slides viene aggiornato regolarmente per garantire la compatibilità c
 A: Esplora il [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/net/) per esempi e indicazioni esaustivi.
 ### D: Posso applicare più offset di allungamento a una singola forma?
 R: Sì, è possibile combinare più offset di estensione per ottenere effetti visivi complessi e personalizzati.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

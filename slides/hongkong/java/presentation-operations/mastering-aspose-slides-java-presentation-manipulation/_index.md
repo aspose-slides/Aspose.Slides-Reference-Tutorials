@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides Java 的 PowerPoint 簡報操作
 
 探索 Aspose.Slides for Java 在自動化和處理 PowerPoint 簡報方面的強大功能。本綜合教學將引導您完成基本操作，例如載入簡報、存取投影片形狀和計算形狀方向。
@@ -199,11 +194,3 @@ A5：一次處理一張投影片，並確保檔案句柄等資源得到妥善管
 - **支持：** [Aspose 論壇](https://forum.aspose.com/c/slides/)
 
 踏上掌握 Aspose.Slides Java 的旅程，以實現高效的 PowerPoint 操作。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

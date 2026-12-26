@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa engagerande presentationer med bildmarkörer i Aspose.Slides Java
 
 ## Introduktion
@@ -221,11 +216,3 @@ Genom att följa dessa steg kan du skapa visuellt engagerande presentationer med
 - "Skapa engagerande presentationer"
 - "Bildmarkörer i diagram"
 - "Aspose.Slides för Java"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

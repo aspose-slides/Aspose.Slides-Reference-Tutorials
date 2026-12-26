@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κατανόηση της δημιουργίας και διαχείρισης γραφημάτων σε παρουσιάσεις Java με το Aspose.Slides
 
 **Εισαγωγή**
@@ -200,11 +195,3 @@ A4: Χρησιμοποιήστε αποτελεσματικές δομές δε�
 
 **Ε5: Πού μπορώ να βρω περισσότερα παραδείγματα του Aspose.Slides για χρήση σε Java;**
 A5: Το [Τεκμηρίωση Aspose](https://reference.aspose.com/slides/java) προσφέρει ολοκληρωμένους οδηγούς και παραδείγματα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

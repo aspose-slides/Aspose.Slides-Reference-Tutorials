@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建边界形状缩略图
 
 ## 介绍
@@ -65,11 +59,3 @@ Aspose.Slides for Java 支持各种 PowerPoint 文件格式，包括 PPT、PPTX�
 是的，Aspose.Slides for Java 提供了处理 PowerPoint 演示文稿的广泛功能，包括幻灯片操作、文本提取和图表生成。
 ### Aspose.Slides for Java 有试用版吗？
 是的，您可以从下载免费试用版 [这里](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

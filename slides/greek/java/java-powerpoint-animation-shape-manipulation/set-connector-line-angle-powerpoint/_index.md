@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός γωνίας γραμμής σύνδεσης στο PowerPoint
 
 ## Εισαγωγή
@@ -88,11 +82,3 @@ public static double getDirection(float w, float h, boolean flipH, boolean flipV
 Σίγουρα! Το Aspose.Slides παρέχει εκτεταμένες επιλογές για την προσαρμογή των γραμμών σύνδεσης, συμπεριλαμβανομένων των στυλ, του πάχους και των τελικών σημείων, επιτρέποντάς σας να δημιουργείτε οπτικά ελκυστικές παρουσιάσεις.
 ### Πού μπορώ να βρω υποστήριξη για ερωτήματα που σχετίζονται με το Aspose.Slides;
 Μπορείτε να επισκεφθείτε το [Φόρουμ Aspose.Slides](https://forum.aspose.com/c/slides/11) για βοήθεια σχετικά με τυχόν ερωτήσεις ή προβλήματα που αντιμετωπίζετε κατά τη διαδικασία ανάπτυξης.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

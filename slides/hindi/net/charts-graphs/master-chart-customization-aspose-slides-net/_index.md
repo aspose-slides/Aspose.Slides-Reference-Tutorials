@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET में मास्टर चार्ट अनुकूलन: चार्ट तत्वों को छिपाना और बढ़ाना
 
 ## परिचय
@@ -177,11 +172,3 @@ series.Format.Line.DashStyle = LineDashStyle.Solid;
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
 
 यह गाइड आपको .NET के लिए Aspose.Slides का उपयोग करके अपनी प्रस्तुतियों में चार्ट को अनुकूलित करने के लिए एक व्यापक दृष्टिकोण प्रदान करता है। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

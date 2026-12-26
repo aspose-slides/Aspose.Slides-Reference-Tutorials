@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Параметры маркера диаграммы на точке данных в слайдах Java
-
 
 ## Введение в параметры маркера диаграммы в точке данных в слайдах Java
 
@@ -162,11 +155,3 @@ pres.save(dataDir + "AsposeScatterChart.pptx", SaveFormat.Pptx);
 ### Где я могу получить доступ к документации и загрузкам Aspose.Slides для Java?
 
 Документацию можно найти по адресу [здесь](https://reference.aspose.com/slides/java/) и загрузите библиотеку по адресу [здесь](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java Kullanarak SmartArt Şekil Renk Stili Nasıl Değiştirilir
 
 ## giriiş
@@ -160,11 +155,3 @@ PowerPoint'te Aspose.Slides for Java kullanarak bir SmartArt şeklinin renk stil
 - [Ücretsiz Deneme Sürümü](https://releases.aspose.com/slides/java/)
 - [Geçici Lisans Talebinde Bulunun](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

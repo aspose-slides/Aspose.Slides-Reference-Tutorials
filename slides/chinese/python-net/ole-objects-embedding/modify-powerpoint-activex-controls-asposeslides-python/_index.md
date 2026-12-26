@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides for Python：修改 PowerPoint ActiveX 控件
 
 在当今动态的数字环境中，自定义 Microsoft PowerPoint 演示文稿对于创建引人入胜的内容至关重要。无论您是开发交互式培训模块，还是通过用户输入功能增强商务演示文稿，修改 PowerPoint ActiveX 控件都可以显著提升演示文稿的功能。本教程探讨如何使用 Aspose.Slides for Python 更改 TextBox 文本和按钮标题、替换图像、重新定位或从幻灯片中删除 ActiveX 控件。
@@ -191,11 +186,3 @@ def move_active_x_controls_and_save()：
 - “Aspose.Slides for Python”
 - “在 PowerPoint 中更改文本框文本”
 - “在 ActiveX 控件中替换图像”
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

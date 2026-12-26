@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Výpočet vzorců v Javě Slides
-
 
 ## Úvod do výpočtu vzorců v Javě Slides pomocí Aspose.Slides
 
@@ -122,12 +115,3 @@ Hodnoty pro datové buňky grafu můžete nastavit pomocí `setValue` metoda `IC
 ### Jak vypočítám vzorce v sešitu?
 
 Vzorce v sešitu můžete vypočítat pomocí `calculateFormulas` metoda `IChartDataWorkbook` v Aspose.Slides.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

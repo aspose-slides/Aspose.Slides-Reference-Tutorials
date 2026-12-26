@@ -45,10 +45,6 @@ url: /zh-hant/java/charts-graphs/aspose-slides-java-clustered-column-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.Slides 建立叢集柱狀圖
 
 ## 介紹
@@ -243,10 +239,3 @@ A: 前往官方文件與範例倉庫：[Aspose.Slides Documentation](https://ref
 - [建立 PowerPoint 圖表 Java – 使用 Aspose.Slides 儲存含圖表的簡報](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
 - [aspose slides maven 相依性：使用 Aspose.Slides for Java 在簡報中加入與設定圖表](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [使用 Aspose.Slides for Java 為 PowerPoint 圖表加入動畫 – 步驟指南](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

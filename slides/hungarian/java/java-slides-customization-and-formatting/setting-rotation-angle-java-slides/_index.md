@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Forgatási szög beállítása Java diákban
-
 
 ## Bevezetés az elforgatási szög beállításába Java diákban
 
@@ -108,11 +101,3 @@ Az Aspose.Slides for Java különféle formázási lehetőségeket kínál a dia
 ### Lehetséges animálni a szöveg elforgatását egy diagramtengely címében?
 
 Igen, animációs effektusokat adhatsz hozzá szöveges elemekhez, beleértve a diagramtengelyek címeit is, az Aspose.Slides for Java segítségével. Az animációk prezentációkhoz való hozzáadásáról a dokumentációban találsz információkat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hubungkan Bentuk menggunakan Konektor di PowerPoint
 
 ## Perkenalan
@@ -90,11 +84,3 @@ Ya, Anda dapat menghubungkan beberapa bentuk menggunakan konektor kompleks yang 
 Tentu saja, Anda dapat dengan mudah menambahkan teks ke bentuk dan konektor secara terprogram menggunakan Aspose.Slides untuk Java.
 ### Apakah ada forum komunitas atau saluran dukungan yang tersedia untuk pengguna Aspose.Slides untuk Java?
 Ya, Anda dapat menemukan sumber daya yang bermanfaat, mengajukan pertanyaan, dan berinteraksi dengan pengguna lain di forum Aspose.Slides [Di Sini](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

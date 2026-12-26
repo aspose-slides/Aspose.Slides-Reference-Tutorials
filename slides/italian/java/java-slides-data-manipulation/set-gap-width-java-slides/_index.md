@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta la larghezza dello spazio nelle diapositive Java
-
 
 ## Introduzione all'impostazione della larghezza dello spazio in Aspose.Slides per Java
 
@@ -166,11 +159,3 @@ Sì, Aspose.Slides per Java offre ampie funzionalità per la personalizzazione d
 ### Dove posso trovare ulteriori risorse e documentazione?
 
 Puoi trovare documentazione completa e risorse aggiuntive su Aspose.Slides per Java su [Sito web di Aspose](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

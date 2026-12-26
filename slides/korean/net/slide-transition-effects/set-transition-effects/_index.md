@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET에서 슬라이드에 전환 효과를 설정하는 방법
-
 
 역동적이고 매력적인 프레젠테이션에서 시각적 전환은 매우 중요한 역할을 합니다. Aspose.Slides for .NET은 놀라운 전환 효과를 갖춘 프레젠테이션을 제작할 수 있는 강력하고 다재다능한 플랫폼을 제공합니다. 이 단계별 가이드에서는 Aspose.Slides for .NET을 사용하여 슬라이드에 전환 효과를 적용하고 프레젠테이션을 매력적인 걸작으로 만드는 방법을 살펴보겠습니다.
 
@@ -124,11 +117,3 @@ Aspose.Slides for .NET은 다양한 버전의 PowerPoint와 호환되므로 프�
 ### 5. Aspose.Slides for .NET에 대한 무료 평가판이 있나요?
 
 예, 무료 평가판을 다운로드하여 Aspose.Slides for .NET을 탐색할 수 있습니다. [여기](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

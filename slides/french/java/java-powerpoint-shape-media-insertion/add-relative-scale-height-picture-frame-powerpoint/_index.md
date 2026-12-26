@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter un cadre d'image à échelle relative dans PowerPoint
 
 ## Introduction
@@ -76,11 +70,3 @@ Absolument, vous pouvez ajuster les paramètres de position et de taille dans le
 Oui, Aspose.Slides pour Java prend en charge divers formats d'image, notamment PNG, GIF, BMP, etc.
 ### Existe-t-il un forum communautaire ou un canal d'assistance disponible pour les utilisateurs d'Aspose.Slides ?
 Oui, vous pouvez visiter le forum Aspose.Slides pour toute question, discussion ou assistance concernant la bibliothèque.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

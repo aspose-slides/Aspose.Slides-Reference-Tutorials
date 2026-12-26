@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ẩn hình dạng trong PowerPoint với hướng dẫn Aspose.Slides .NET
 
 ## Giới thiệu
@@ -81,11 +75,3 @@ Khám phá tài liệu [đây](https://reference.aspose.com/slides/net/) để b
 Có, bạn có thể xin giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/) với mục đích thử nghiệm.
 ### Làm thế nào tôi có thể nhận được sự hỗ trợ của cộng đồng cho Aspose.Slides?
 Tham gia cộng đồng Aspose.Slides trên [diễn đàn](https://forum.aspose.com/c/slides/11) để thảo luận và hỗ trợ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

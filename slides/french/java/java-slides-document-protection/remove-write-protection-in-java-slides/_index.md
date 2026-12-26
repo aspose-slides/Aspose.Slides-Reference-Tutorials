@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer la protection en écriture dans les diapositives Java
-
 
 ## Introduction à la suppression de la protection en écriture dans Java (diapositives)
 
@@ -116,11 +109,3 @@ Oui, la suppression de la protection en écriture par programmation doit être e
 ### Où puis-je trouver plus d'informations sur Aspose.Slides pour Java ?
 
 Vous pouvez vous référer à la documentation d'Aspose.Slides pour Java à l'adresse [ici](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

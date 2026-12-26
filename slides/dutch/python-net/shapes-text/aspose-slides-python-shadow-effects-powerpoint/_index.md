@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Schaduweffecten toevoegen aan vormen in PowerPoint met Aspose.Slides Python
 ## Invoering
 Verbeter je PowerPoint-presentaties door visueel aantrekkelijke schaduweffecten toe te voegen aan vormen met Python en de krachtige Aspose.Slides-bibliotheek. Deze tutorial begeleidt je bij het programmatisch toepassen van dynamische schaduwen, wat zowel de esthetiek als de interactie verbetert.
@@ -109,11 +104,3 @@ Sla uw presentatie op in een bestand in de opgegeven uitvoermap:
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/text_ShadowEffects_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

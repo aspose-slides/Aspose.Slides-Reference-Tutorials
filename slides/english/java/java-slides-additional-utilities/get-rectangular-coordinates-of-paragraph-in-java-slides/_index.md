@@ -7,14 +7,7 @@ weight: 13
 url: /java/additional-utilities/get-rectangular-coordinates-of-paragraph-in-java-slides/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Rectangular Coordinates of Paragraph in Java Slides
-
 
 ## Introduction to Retrieving Rectangular Coordinates of a Paragraph in Aspose.Slides for Java
 
@@ -120,11 +113,3 @@ You can find more code examples and detailed documentation for Aspose.Slides for
 ### Do I need a license to use Aspose.Slides for Java?
 
 Yes, you typically need a valid license to use Aspose.Slides for Java in a production environment. You can obtain a license from the Aspose website. However, they may offer a trial version for testing and evaluation purposes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

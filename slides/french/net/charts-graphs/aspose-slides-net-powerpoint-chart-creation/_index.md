@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Création de graphiques maîtres dans PowerPoint avec Aspose.Slides pour .NET
 
 ## Introduction
@@ -219,11 +214,3 @@ R : Oui, les graphiques créés à l’aide d’Aspose.Slides sont compatibles a
 
 **Q : Comment puis-je personnaliser davantage l’apparence de mon graphique ?**
 A : Explorez la documentation Aspose.Slides pour des options de personnalisation avancées telles que les schémas de couleurs et le formatage des étiquettes de données.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumvédelem Aspose.Slides használatával Java-ban
 
 digitális dokumentumok folyamatosan fejlődő világában a tartalom biztonságának és integritásának garantálása kiemelkedő fontosságú. A Java Slides dokumentumok sem kivételek ez alól a szabály alól, és itt jön a képbe az Aspose.Slides for Java. Ebben az átfogó útmutatóban végigvezetjük Önt az Aspose.Slides for Java használatával történő dokumentumvédelem alapvető oktatóanyagain.
@@ -42,11 +36,3 @@ Ebben a cikkben mélyebben beleástuk magunkat a dokumentumvédelem fontosságá
 ## Java Slides dokumentumvédelmi oktatóanyagok
 ### [Írásvédelem eltávolítása Java Slides-ben](./remove-write-protection-in-java-slides/)
 Tanuld meg, hogyan távolíthatod el az írásvédelmet a Java Slides prezentációkban az Aspose.Slides for Java használatával. Lépésről lépésre útmutató forráskóddal együtt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

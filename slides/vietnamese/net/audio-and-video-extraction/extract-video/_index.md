@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách trích xuất video từ slide bằng Aspose.Slides cho .NET
-
 
 Aspose.Slides for .NET là một thư viện mạnh mẽ cho phép bạn làm việc với các bài thuyết trình PowerPoint trong môi trường .NET. Một trong những tính năng hữu ích mà nó cung cấp là khả năng trích xuất video từ các slide. Trong hướng dẫn từng bước này, chúng tôi sẽ chỉ cho bạn cách trích xuất video từ một slide PowerPoint bằng Aspose.Slides for .NET.
 
@@ -118,11 +111,3 @@ Bạn có thể yêu cầu giấy phép tạm thời từ [liên kết này](htt
 
 ### Tôi có thể nhận hỗ trợ cho Aspose.Slides cho .NET ở đâu?
 Bạn có thể tìm thấy sự hỗ trợ trên [Diễn đàn Aspose.Slides](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

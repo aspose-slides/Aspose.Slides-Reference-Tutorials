@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเรียนรู้ Aspose.Slides Java อย่างเชี่ยวชาญ: การกำหนดวัฒนธรรมที่ต้องการและการคำนวณสูตรสเปรดชีตเพื่อความถูกต้องทางวัฒนธรรม
 
 ## การแนะนำ
@@ -184,11 +179,3 @@ A: ในขณะที่ตั้งค่าวัฒนธรรมเร�
 - **ดาวน์โหลด**: รับเวอร์ชันล่าสุดได้จาก [การเปิดตัว Aspose.Slides](https://releases-aspose.com/slides/java/).
 - **ซื้อ**:ซื้อใบอนุญาตผ่านทาง [การซื้อ Aspose](https://purchase-aspose.com/buy).
 - **ทดลองใช้งานฟรี**: ลองใช้ Aspose ดูสิ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

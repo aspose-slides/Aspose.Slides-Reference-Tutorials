@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SmartArt bewerken in Java met Aspose.Slides: een uitgebreide handleiding
 
 ## Invoering
@@ -215,11 +210,3 @@ Je hebt nu geleerd hoe je presentaties met SmartArt kunt laden, doorlopen, wijzi
 - **Downloaden:** [Download Aspose.Slides voor Java](https://releases.aspose.com/slides/java/)
 - **Aankoop:** [Koop Aspose.Slides](https://purchase.aspose.com/buy)
 - **Licentieverwerving:** [Aspose-licentieopties](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

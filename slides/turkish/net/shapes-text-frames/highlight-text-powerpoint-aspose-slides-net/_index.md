@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak PowerPoint'te Metni Vurgulama: Adım Adım Kılavuz
 
 ## giriiş
@@ -139,11 +134,3 @@ A: Her slaydın şekillerini yineleyin ve uygulayın `HighlightText` İhtiyaca g
 - **Ücretsiz Deneme**: Özellikleri şuradan indirerek deneyin: [sürüm sitesi](https://releases.aspose.com/slides/net/).
 - **Geçici Lisans**: Geçici bir lisans alın [Burada](https://purchase.aspose.com/temporary-license/).
 - **Destek**: Tartışmalara katılın [Aspose Forumları](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

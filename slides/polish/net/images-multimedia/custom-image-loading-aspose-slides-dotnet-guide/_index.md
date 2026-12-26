@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Niestandardowe ładowanie obrazów za pomocą Aspose.Slides dla .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -187,11 +182,3 @@ Dlaczego nie spróbować wdrożyć tego rozwiązania w swoim kolejnym projekcie?
 - [Kup licencję](https://purchase.aspose.com/buy)
 - [Bezpłatna wersja próbna](https://releases.aspose.com/slides/net/)
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

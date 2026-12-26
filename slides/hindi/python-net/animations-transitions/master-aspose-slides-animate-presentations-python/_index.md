@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # मास्टर Aspose.Slides: पायथन में पावरपॉइंट प्रेजेंटेशन को एनिमेट करें
 
 ## परिचय
@@ -173,11 +168,3 @@ Aspose.Slides सिर्फ स्लाइडों को लोड कर�
 ### अगले कदम
 - अपनी स्लाइडों में एनिमेशन और प्रभाव जोड़कर प्रयोग करें।
 - अपनी प्रस्तुतियों को बेहतर बनाने के लिए Aspose.Slides की अतिरिक्त क्षमताओं का अन्वेषण करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

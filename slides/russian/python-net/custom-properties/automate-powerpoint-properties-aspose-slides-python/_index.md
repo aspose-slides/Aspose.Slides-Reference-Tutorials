@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Автоматизация свойств PowerPoint с помощью Aspose.Slides в Python: руководство по управлению пользовательскими свойствами
 
 ## Введение
@@ -139,11 +134,3 @@ info.write_binded_presentation(document_path)
 - **Документация**: Изучите подробные руководства и справочники по API на сайте [Документация Aspose](https://reference.aspose.com/slides/python-net/).
 - **Скачать**: Получите последнюю версию Aspose.Slides с их сайта [страница загрузки](https://releases.aspose.com/slides/python-net/).
 - **Покупка**: Рассмотрите возможность покупки лицензии на полный функционал [страница покупки](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

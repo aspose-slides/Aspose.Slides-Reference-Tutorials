@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Slides باستخدام بايثون: كيفية إضافة صور نقطية في عروض PowerPoint التقديمية
 
 ## مقدمة
@@ -184,11 +179,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/modified_slide.pptx", slides.export.Sav
 - **رخصة مؤقتة:** [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 
 بفضل هذه الموارد وهذا الدليل، ستكون على الطريق الصحيح لإنشاء عروض تقديمية أكثر ديناميكية وجاذبية بصريًا!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samouczki dotyczące bezpieczeństwa i ochrony programu PowerPoint dla Aspose.Slides Python
 
 Naucz się zabezpieczać dokumenty PowerPoint dzięki naszym kompleksowym samouczkom Aspose.Slides dotyczącym bezpieczeństwa dla programistów Pythona. Te szczegółowe przewodniki pokazują, jak wdrożyć ochronę hasłem, stosować podpisy cyfrowe, zarządzać szyfrowaniem dokumentów i programowo kontrolować uprawnienia do edycji. Każdy samouczek zawiera działające przykłady kodu Pythona dla typowych scenariuszy bezpieczeństwa, pomagając w tworzeniu aplikacji, które zachowują poufność i integralność danych, jednocześnie wspierając odpowiednią współpracę nad treścią prezentacji.
@@ -53,11 +48,3 @@ Opanuj otwieranie chronionych hasłem prezentacji PowerPoint za pomocą Aspose.S
 - [Pobierz Aspose.Slides dla Python-net](https://releases.aspose.com/slides/python-net/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

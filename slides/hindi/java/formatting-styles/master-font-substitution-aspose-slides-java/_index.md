@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides के साथ जावा प्रस्तुतियों में फ़ॉन्ट प्रतिस्थापन में महारत हासिल करें
 
 ## परिचय
@@ -180,11 +175,3 @@ A5: निःशुल्क परीक्षण कार्यक्षम�
 - **मुफ्त परीक्षण**: [यहाँ से शुरू](https://releases.aspose.com/slides/java/)
 - **अस्थायी लाइसेंस**: [एक अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

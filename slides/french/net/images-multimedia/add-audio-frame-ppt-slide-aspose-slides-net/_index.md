@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment ajouter un cadre audio à une diapositive PowerPoint avec Aspose.Slides pour .NET
 
 ## Introduction
@@ -172,11 +167,3 @@ Pour une exploration et un soutien plus approfondis :
 - **Essayez l'essai gratuit :** [Commencez ici](https://releases.aspose.com/slides/net/)
 - **Demande de licence temporaire :** [Demander un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance :** [Soutien communautaire Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

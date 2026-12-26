@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar ett histogramdiagram i PowerPoint med hjälp av Aspose.Slides för Python
 
 ## Introduktion
@@ -177,11 +172,3 @@ Redo att förbättra dina presentationsfärdigheter? Testa att implementera den 
 - [Supportforum](https://forum.aspose.com/c/slides/11)
 
 Den här handledningen ger en strukturerad metod för att skapa histogramdiagram i PowerPoint med hjälp av Aspose.Slides för Python, vilket ger dig de verktyg som behövs för att skapa övertygande datadrivna presentationer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

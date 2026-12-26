@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحسين العروض التقديمية: إضافة أشكال رياضية إلى الشرائح باستخدام Aspose.Slides لـ Java
 
 ## مقدمة
@@ -199,11 +194,3 @@ private static void forEachMathElement(IMathElement root) {
 - **التوثيق:** [توثيق Aspose.Slides لـ Java](https://reference.aspose.com/slides/java/)
 - **تحميل:** [أحدث الإصدارات](https://releases.aspose.com/slides/java/)
 - **شراء:** [شراء Aspose.Slides لـ Java](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

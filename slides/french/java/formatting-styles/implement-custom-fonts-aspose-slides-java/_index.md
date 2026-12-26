@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment implémenter des polices personnalisées dans Aspose.Slides pour Java : guide complet
 
 ## Introduction
@@ -166,11 +161,3 @@ Ensuite, essayez différentes combinaisons de polices pour trouver celle qui con
 - Essai gratuit : [Essai gratuit d'Aspose Slides pour Java](https://releases.aspose.com/slides/java/)
 - Licence temporaire : [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - Soutien: [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

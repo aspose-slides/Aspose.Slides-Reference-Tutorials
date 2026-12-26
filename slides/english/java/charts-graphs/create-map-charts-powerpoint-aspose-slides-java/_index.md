@@ -10,11 +10,6 @@ keywords:
 - Java PowerPoint presentation
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Create Map Charts in PowerPoint with Aspose.Slides for Java
 
 ## Introduction
@@ -223,11 +218,3 @@ A: Use `presentation.getProtectionManager().setPassword("yourPassword");` before
 **Author:** Aspose  
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

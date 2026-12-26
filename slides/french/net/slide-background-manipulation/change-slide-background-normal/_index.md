@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment modifier l'arrière-plan d'une diapositive dans Aspose.Slides .NET
-
 
 Dans le monde de la conception de présentations, créer des diapositives attrayantes et captivantes est essentiel. Aspose.Slides pour .NET est un outil puissant qui vous permet de manipuler vos présentations PowerPoint par programmation. Dans ce guide étape par étape, nous vous montrerons comment modifier l'arrière-plan d'une diapositive avec Aspose.Slides pour .NET. Cela vous aidera à améliorer l'attrait visuel de vos présentations et à les rendre plus percutantes. 
 
@@ -107,11 +100,3 @@ Oui, vous pouvez essayer Aspose.Slides pour .NET gratuitement. Vous pouvez le t�
 ### 5. Comment obtenir une licence temporaire pour Aspose.Slides pour .NET ?
 
 Si vous avez besoin d'une licence temporaire pour votre projet, vous pouvez en obtenir une auprès de [ici](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

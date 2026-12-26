@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 從 PowerPoint 中提取嵌入視頻
 ## 介紹
 您是否需要提取 PowerPoint 簡報中嵌入的影片？無論是為了重新利用內容還是存檔，提取這些媒體檔案都可以節省時間並保存有價值的資訊。在本綜合指南中，我們將探討如何使用 Aspose.Slides for .NET 從 PowerPoint 簡報中有效率地擷取嵌入的影片。
@@ -133,11 +128,3 @@ if (shape is VideoFrame vf) {
 - [免費試用](https://releases.aspose.com/slides/net/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
 - [支援論壇](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

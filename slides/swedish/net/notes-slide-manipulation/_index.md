@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulation av anteckningar
 
 ## Introduktion
@@ -47,11 +41,3 @@ Lär dig hur du anpassar sidhuvud och sidfot i anteckningsbilder med Aspose.Slid
 Lär dig hur du tar bort anteckningar från en specifik bild i PowerPoint-presentationer med Aspose.Slides för .NET. Följ vår steg-för-steg-guide med komplett källkod för att smidigt manipulera dina bilder programmatiskt.
 ### [Ta bort anteckningar från alla bilder](./remove-notes-from-all-slides/)
 Lär dig hur du tar bort anteckningar från alla bilder i dina PowerPoint-presentationer med Aspose.Slides för .NET. Följ den här steg-för-steg-guiden med kompletta källkodsexempel för att enkelt uppnå ditt mål.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

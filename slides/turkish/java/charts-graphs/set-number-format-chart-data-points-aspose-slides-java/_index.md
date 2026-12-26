@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Slides Kullanılarak Grafik Veri Noktalarında Sayı Biçimleri Nasıl Ayarlanır
 
 Java kullanarak grafiklerdeki veri noktalarını biçimlendirme konusunda zorluk mu çekiyorsunuz? İster sunumlar hazırlıyor olun, ister kesin sayı biçimlerine ihtiyacınız olsun, bu eğitim Aspose.Slides ile grafik veri noktalarınızı kurma ve özelleştirme konusunda size rehberlik edecektir. 
@@ -215,11 +210,3 @@ Daha derinlere dalmaya hazır mısınız? Daha fazla kaynağa göz atın:
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Umarız bu rehber faydalı olmuştur. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

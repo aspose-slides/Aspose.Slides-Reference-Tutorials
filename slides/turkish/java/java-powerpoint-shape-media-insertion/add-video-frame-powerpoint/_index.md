@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te Video Çerçevesi Ekleme
 
 ## giriiş
@@ -68,11 +62,3 @@ Parametreleri değiştirerek video karesinin boyutlarını ve koordinatlarını 
 Evet, video karesinin oynatma modunu ve ses seviyesini kendi tercihlerinize göre ayarlayabilirsiniz.
 ### Aspose.Slides için daha fazla destek ve kaynağı nerede bulabilirim?
 Ziyaret edin [Aspose.Slides forumu](https://forum.aspose.com/c/slides/11) yardım, dokümantasyon ve toplum desteği için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

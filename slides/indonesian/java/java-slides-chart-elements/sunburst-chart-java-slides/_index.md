@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bagan Sunburst dalam Java Slides
-
 
 ## Pengenalan Grafik Sunburst di Java Slides dengan Aspose.Slides
 
@@ -176,11 +169,3 @@ Untuk menambahkan keterangan alat ke bagan Sunburst, Anda dapat mengatur format 
 ### Mungkinkah membuat grafik Sunburst interaktif dengan hyperlink?
 
 Ya, Anda dapat membuat bagan Sunburst interaktif dengan hyperlink dengan menambahkan hyperlink ke elemen atau segmen bagan tertentu. Lihat dokumentasi Aspose.Slides untuk detail tentang cara menambahkan hyperlink.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

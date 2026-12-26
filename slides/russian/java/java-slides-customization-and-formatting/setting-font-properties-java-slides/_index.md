@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка свойств шрифта в слайдах Java
-
 
 ## Введение в настройку свойств шрифта в Java Slides
 
@@ -145,11 +138,3 @@ for (ISlide slide : pres.getSlides()) {
     // Доступ к свойствам шрифта текстовых элементов и их настройка здесь
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

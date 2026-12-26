@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Çörek Grafiği Deliği
-
 
 ## Java Slaytlarında Delikli Halka Grafiğine Giriş
 
@@ -102,11 +95,3 @@ Evet, halka grafik bölümlerine etiket ekleyebilirsiniz. `setDataPointsLabelVal
 ### Tabloya bir başlık eklemek mümkün mü?
 
 Elbette! Grafiğe bir başlık ekleyebilirsiniz. `setTitle` yöntem üzerinde `IChart` nesne ve istenilen başlık metnini sağlamak.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

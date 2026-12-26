@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 在 PowerPoint 中实现幻灯片切换
 
 ## 介绍
@@ -146,11 +141,3 @@ presentation.Save(outputDir + "/SampleTransition_out.pptx", SaveFormat.Pptx);
 - **文档：** 访问指南和 API 参考 [Aspose 文档](https://reference。aspose.com/slides/net/).
 - **下载：** 通过以下方式查找最新版本 [Aspose 下载](https://releases。aspose.com/slides/net/).
 - **购买和试用：** 探索许可选项 [Aspose 购买](https://purchase.aspose.com/buy) 或开始免费试用 [Aspose 免费试用](https://releases。aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

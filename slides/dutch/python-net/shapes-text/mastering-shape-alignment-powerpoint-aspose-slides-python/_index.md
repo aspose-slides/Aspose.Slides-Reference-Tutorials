@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastervormuitlijning in PowerPoint met Aspose.Slides voor Python
 
 ## Invoering
@@ -236,11 +231,3 @@ A: Ja, u kunt vormen verticaal of horizontaal uitlijnen, individueel of binnen g
 
 **V3: Is er een gratis versie beschikbaar?**
 A: Aspose.Slides biedt een gratis proeflicentie om de functies te verkennen. Voor langdurig gebruik is het raadzaam een licentie aan te schaffen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

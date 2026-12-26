@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usar fuentes personalizadas en PowerPoint con Java
 
 ## Introducción
@@ -78,11 +72,3 @@ Asegúrese de tener las licencias adecuadas para distribuir cualquier fuente per
 Aspose.Slides para Java admite el uso de una amplia gama de fuentes personalizadas y no hay ningún límite inherente impuesto por la biblioteca.
 ### ¿Puedo incrustar fuentes personalizadas directamente en el archivo de PowerPoint usando Aspose.Slides para Java?
 Sí, Aspose.Slides para Java le permite integrar fuentes personalizadas en el archivo de presentación para una distribución perfecta.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

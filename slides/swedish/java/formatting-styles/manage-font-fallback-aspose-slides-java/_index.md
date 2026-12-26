@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hantera alternativa teckensnitt i Java med Aspose.Slides: En komplett guide
 
 ## Introduktion
@@ -186,11 +181,3 @@ A: Fokusera på att hantera minne effektivt genom att göra dig av med oanvända
 
 **F: Var kan jag hitta fler exempel på hur man använder Aspose.Slides?**
 A: Utforska [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/) för omfattande guider, kodexempel och handledningar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

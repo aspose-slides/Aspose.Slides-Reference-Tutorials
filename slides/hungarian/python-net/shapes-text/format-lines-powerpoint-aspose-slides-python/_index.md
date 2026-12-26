@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vonalformázás elsajátítása PowerPointban az Aspose.Slides Pythonhoz segítségével: Teljes körű útmutató
 
 ## Bevezetés
@@ -209,11 +204,3 @@ Vigye ezeket a meglátásokat a következő prezentációs projektjébe, és nö
 - **Licenc vásárlása**A teljes funkcionalitás eléréséhez érdemes licencet vásárolni a következő címen: [Aspose vásárlás](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió**Értékelés ideiglenes engedéllyel, amely elérhető a következő címen: [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**: Közösségi segítség és támogatás igénybevétele a következőn keresztül: [Aspose Fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

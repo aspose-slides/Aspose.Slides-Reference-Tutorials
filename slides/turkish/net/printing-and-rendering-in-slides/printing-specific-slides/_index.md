@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET'te Aspose.Slides ile Sunum Slaytlarını Yazdırın
 
 ## giriiş
@@ -67,11 +61,3 @@ A: Aspose.Slides'ı ziyaret edin [destek forumu](https://forum.aspose.com/c/slid
 A: Kesinlikle! Ücretsiz deneme sürümünü indirebilirsiniz [Burada](https://releases.aspose.com/).
 ### S: Aspose.Slides for .NET'i nasıl satın alabilirim?
 A: Kütüphaneyi satın alabilirsiniz [Burada](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

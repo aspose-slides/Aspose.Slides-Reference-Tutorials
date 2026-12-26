@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie miniatur notatek slajdów programu PowerPoint za pomocą Aspose.Slides dla języka Java
 
 W dzisiejszym szybko zmieniającym się cyfrowym świecie tworzenie atrakcyjnych wizualnie i informacyjnych prezentacji jest kluczowe. Często pomijanym, ale istotnym aspektem ulepszania slajdów prezentacji jest skuteczne wykorzystanie notatek slajdów jako miniatur. Ten samouczek pokazuje, jak można wykorzystać Aspose.Slides for Java do tworzenia obrazu miniatury z notatek powiązanych ze slajdem programu PowerPoint.
@@ -158,11 +153,3 @@ A: Sprawdź zgodność w dokumentacji Aspose.Slides, aby poznać wymagania dotyc
 - **Wsparcie**: [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Postępując zgodnie z tym przewodnikiem, jesteś na dobrej drodze do ulepszenia swoich prezentacji za pomocą Aspose.Slides dla Java. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

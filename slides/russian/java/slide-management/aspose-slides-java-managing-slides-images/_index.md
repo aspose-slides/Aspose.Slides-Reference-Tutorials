@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Slides Java: полное руководство по эффективному управлению слайдами и изображениями
 
 ## Введение
@@ -187,11 +182,3 @@ try {
    - Да, вы можете открывать, редактировать и сохранять существующие файлы PPTX с помощью Aspose.Slides.
 3. **Как обрабатывать большие файлы изображений?**
    - Оптимизируйте изображения, изменив их размер, чтобы повысить производительность.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

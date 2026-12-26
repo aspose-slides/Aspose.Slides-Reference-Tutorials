@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में बहु-श्रेणी चार्ट
-
 
 ## Aspose.Slides के साथ जावा स्लाइड्स में मल्टी-कैटेगरी चार्ट का परिचय
 
@@ -165,11 +158,3 @@ pres.save(dataDir + "AsposeChart_out.pptx", SaveFormat.Pptx);
 ### मैं चार्ट में शीर्षक कैसे जोड़ सकता हूँ?
 
 आप चार्ट में शीर्षक जोड़ सकते हैं `ch.getChartTitle().getTextFrame().setText("Chart Title");` तरीका।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

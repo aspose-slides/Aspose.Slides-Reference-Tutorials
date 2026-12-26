@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τον χειρισμό πλαισίων κειμένου στο PowerPoint με το Aspose.Slides για .NET
 ## Εισαγωγή
 Έχετε αντιμετωπίσει ποτέ την πρόκληση της προσαρμογής πλαισίων κειμένου σε μια παρουσίαση PowerPoint μέσω προγραμματισμού; Είτε αυτοματοποιείτε τη δημιουργία αναφορών είτε προσαρμόζετε πρότυπα, ο χειρισμός των παρουσιάσεων μπορεί να εξοικονομήσει χρόνο και να βελτιώσει την αποτελεσματικότητα. Αυτό το σεμινάριο θα σας καθοδηγήσει στη χρήση. **Aspose.Slides για .NET** για να φορτώσετε ένα αρχείο PowerPoint και να προσαρμόσετε απρόσκοπτα τις ιδιότητες του πλαισίου κειμένου.
@@ -120,11 +115,3 @@ shape2.TextFrame.TextFrameFormat.KeepTextFlat = true;
 - **Δωρεάν δοκιμή**: [Έναρξη δωρεάν δοκιμής](https://releases.aspose.com/slides/net/)
 - **Προσωρινή Άδεια**: [Αποκτήστε Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ Κοινότητας Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

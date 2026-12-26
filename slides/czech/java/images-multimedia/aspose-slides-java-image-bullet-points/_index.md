@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Přidání odrážek obrázků v Aspose.Slides pro Javu: Komplexní průvodce
 
 ## Zavedení
@@ -221,11 +216,3 @@ Pravidelně používejte `System.gc()` po zpracování velkých prezentací pro 
 - **Dokumentace:** [Aspose.Slides pro referenční příručku Javy](https://reference.aspose.com/slides/java/)
 - **Stáhnout:** [Nejnovější vydání](https://releases.aspose.com/slides/java/)
 - **Nákup:** Koupit plnou licenci [zde](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # أتمتة عروض PowerPoint التقديمية باستخدام Aspose.Slides لـ Java: دليل شامل
 
 ## مقدمة
@@ -187,11 +182,3 @@ public class AccessGroupShapesAltText {
 
 **س4: كيف أحصل على المساعدة إذا واجهت مشاكل؟**
 أ: قم بزيارة [منتدى دعم Aspose](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

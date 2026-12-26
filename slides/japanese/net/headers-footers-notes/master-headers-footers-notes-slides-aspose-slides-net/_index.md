@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用してノートスライドにヘッダーとフッターを設定する方法
 ## 導入
 プレゼンテーションのすべてのスライドで、ヘッダー、フッター、スライド番号、日付と時刻を統一して設定したいと思いませんか？Aspose.Slides for .NETを使えば、この作業はシームレスに行えます。このチュートリアルでは、C#を使ってマスターノートのスライドのヘッダーとフッターを設定する方法を解説します。ビジネスレポートの作成でも、教育資料の作成でも、これらの機能をマスターすれば、大幅な時間節約になります。
@@ -140,11 +135,3 @@ Aspose.Slides for .NET を使ってヘッダーとフッターの設定をマス
 - [サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 これらのリソースを活用することで、Aspose.Slides for .NET をより深く理解し、プロジェクトでその可能性を最大限に引き出すための準備が整います。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

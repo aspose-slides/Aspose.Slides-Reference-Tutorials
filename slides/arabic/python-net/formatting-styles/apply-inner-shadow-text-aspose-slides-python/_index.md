@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تطبيق تأثير الظل الداخلي على النص في PowerPoint باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -143,11 +138,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/text_apply_inner_shadow_out.pptx")
 - **نسخة تجريبية مجانية**:جرب النسخة التجريبية المجانية عن طريق التنزيل من [إصدارات Aspose](https://releases.aspose.com/slides/python-net/)
 
 الآن بعد أن أصبحت مجهزًا بهذه المعرفة، يمكنك المضي قدمًا والبدء في تجربة Aspose.Slides for Python لإنشاء عروض تقديمية مذهلة على PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

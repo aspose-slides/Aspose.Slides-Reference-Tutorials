@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java를 위한 PowerPoint 주석 및 검토 기능 튜토리얼
 
 저희의 댓글 및 검토 튜토리얼은 Aspose.Slides for Java를 사용하여 PowerPoint 문서에 협업 기능을 구현하는 방법을 보여줍니다. 이 단계별 가이드는 댓글 생성 및 관리, 검토 워크플로 구현, 댓글 표시 여부 제어, 그리고 프로그래밍 방식으로 마크업 기능을 사용하는 방법을 다룹니다. 각 튜토리얼에는 팀 검토 프로세스를 지원하는 협업 주석 기능으로 프레젠테이션을 개선하는 방법을 보여주는 실용적인 Java 코드 예제가 포함되어 있습니다.
@@ -32,11 +27,3 @@ Aspose.Slides for Java를 사용하여 PowerPoint 슬라이드에 댓글과 답�
 - [Java용 Aspose.Slides 다운로드](https://releases.aspose.com/slides/java/)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

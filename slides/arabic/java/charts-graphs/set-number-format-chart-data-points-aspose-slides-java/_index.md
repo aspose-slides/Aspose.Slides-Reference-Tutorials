@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تعيين تنسيقات الأرقام في نقاط بيانات الرسم البياني باستخدام Aspose.Slides لـ Java
 
 هل تواجه صعوبة في تنسيق نقاط البيانات في المخططات البيانية باستخدام جافا؟ سواء كنت تُعِدّ عروضًا تقديمية أو تحتاج إلى تنسيقات أرقام دقيقة، سيرشدك هذا البرنامج التعليمي خلال إعداد نقاط بيانات المخطط البياني وتخصيصها باستخدام Aspose.Slides. 
@@ -215,11 +210,3 @@ public class DirectoryManagement {
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
 
 نأمل أن يكون هذا الدليل مفيدًا. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

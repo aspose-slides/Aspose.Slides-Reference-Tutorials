@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دليل إضافة أدلة الرسم في PowerPoint باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -158,11 +153,3 @@ pres.Save(outFilePath, SaveFormat.Pptx);
 - **يدعم**: [منتديات أسبوزي](https://forum.aspose.com/c/slides/11)
 
 باتباع هذا الدليل، ستكون على الطريق الصحيح لإتقان فن إضافة أدلة الرسم في PowerPoint باستخدام Aspose.Slides لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

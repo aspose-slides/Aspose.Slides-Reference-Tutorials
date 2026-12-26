@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo và tùy chỉnh biểu đồ radar trong PowerPoint bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -248,11 +243,3 @@ with Presentation() as pres:
 ### Phần kết luận
 
 Bằng cách làm theo hướng dẫn này, bạn đã học cách tạo, cấu hình và tùy chỉnh biểu đồ radar trong PowerPoint bằng Aspose.Slides for Python. Những kỹ năng này sẽ giúp bạn trình bày dữ liệu phức tạp hiệu quả hơn, giúp bài thuyết trình của bạn hấp dẫn và nhiều thông tin hơn. Để biết thêm các tùy chọn tùy chỉnh, hãy khám phá [Tài liệu Aspose.Slides](https://docs.aspose.com/slides/python/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

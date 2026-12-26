@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine el formato de tablas de PowerPoint con Aspose.Slides Java: una guía completa
 
 Aproveche la potencia de Aspose.Slides para Java para extraer y aplicar fácilmente formatos de tabla efectivos en sus presentaciones de PowerPoint. Esta guía proporciona instrucciones completas para recuperar propiedades de formato, como los formatos de relleno, para que sus presentaciones sean visualmente impactantes y con un acabado profesional.
@@ -174,11 +169,3 @@ Optimice la asignación de recursos, utilice el procesamiento selectivo de diapo
 - **Descargar**: [Aspose.Slides para versiones de Java](https://releases.aspose.com/slides/java/)
 - **Compra**: [Comprar Aspose.Slides](https://purchase.aspose.com/buy)
 - **Prueba gratuita**: [Comience con una prueba gratuita](https://downloads.aspose.com/slides/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

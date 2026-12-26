@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη μετατόπισης τεντώματος προς τα αριστερά στο PowerPoint με το Aspose.Slide
 
 ## Εισαγωγή
@@ -93,11 +87,3 @@ pres.Save(dataDir + "StretchOffsetLeftForPictureFrame_out.pptx", SaveFormat.Pptx
 Α: Εξερευνήστε το [Τεκμηρίωση Aspose.Slides](https://reference.aspose.com/slides/net/) για αναλυτικά παραδείγματα και καθοδήγηση.
 ### Ε: Μπορώ να εφαρμόσω πολλαπλές μετατοπίσεις τάνυσης σε ένα μόνο σχήμα;
 Α: Ναι, μπορείτε να συνδυάσετε πολλαπλές μετατοπίσεις τεντώματος για να επιτύχετε σύνθετα και προσαρμοσμένα οπτικά εφέ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

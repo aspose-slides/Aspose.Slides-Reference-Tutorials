@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisera PowerPoint: Hitta och manipulera former i bilder med hjälp av Aspose.Slides för Python
 
 ## Introduktion
@@ -174,12 +169,3 @@ För att utforska mer om vad Aspose.Slides erbjuder, överväg att utforska mer 
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Den här handledningen är utformad för att hjälpa dig att komma igång med att automatisera PowerPoint-presentationer med Python. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

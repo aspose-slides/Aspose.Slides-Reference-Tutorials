@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod s vlastní velikostí v Java Slides
-
 
 ## Úvod do převodu s vlastní velikostí v Javě Slides
 
@@ -145,11 +138,3 @@ Rozhodně! Vlastní velikost obrázku si můžete nastavit pomocí `setImageSize
 ### Kde najdu více informací o Aspose.Slides pro Javu?
 
 Podrobnou dokumentaci a další informace o Aspose.Slides pro Javu naleznete v dokumentaci: [Referenční příručka k Aspose.Slides pro Java API](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

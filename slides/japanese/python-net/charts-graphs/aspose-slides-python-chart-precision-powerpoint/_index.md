@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使って PowerPoint のグラフ精度をマスターする
 ## 導入
 データアナリストであれビジネスプロフェッショナルであれ、PowerPointで視覚的に魅力的かつ正確なデータプレゼンテーションを作成すれば、プロフェッショナルな成果物の質を大幅に向上させることができます。小数点1桁までの精度を実現することは不可欠です。このチュートリアルでは、Aspose.Slides for Pythonを活用して、このプロセスを簡素化します。
@@ -114,11 +109,3 @@ Aspose.Slides for Pythonを使って、グラフを正確に作成し、書式�
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/slides/11)
 これらのリソースを活用して理解を深め、Aspose.Slides for Python を最大限に活用しましょう。楽しいコーディングを！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用して PowerPoint でマスター シェイプの位置合わせを行う
 
 ## 導入
@@ -236,11 +231,3 @@ A: はい、図形を個別に、またはグループ内で垂直または水�
 
 **Q3: 無料版はありますか？**
 A: Aspose.Slides では、機能をお試しいただくために無料トライアルライセンスをご提供しています。長期的にご利用いただく場合は、ライセンスのご購入をお勧めします。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

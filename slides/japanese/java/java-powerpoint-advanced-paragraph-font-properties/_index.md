@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint の高度な段落とフォントのプロパティ
 
 ## 導入
@@ -43,11 +37,3 @@ Aspose.Slides for Java を使用して、PowerPoint スライドにカスタム�
 Aspose.Slides for Javaを使ってPowerPointで部分四角形を取得する方法を、ステップバイステップで詳しく解説するチュートリアルです。Java開発者に最適です。
 ### [Java PowerPointでフォールバックフォントを使用してレンダリングする](./render-with-fallback-font-java-powerpoint/)
 Aspose.Slidesを使用して、Java PowerPointプレゼンテーションでフォールバックフォントを使用してテキストをレンダリングする方法を学びます。このステップバイステップガイドに従って、シームレスに実装してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

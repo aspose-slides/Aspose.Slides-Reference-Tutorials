@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Přístup k obrázkům a jejich ukládání v prezentacích pomocí Aspose.Slides v Javě
 
 dnešním digitálním světě je efektivní správa obsahu prezentací klíčová pro jasné a efektivní sdělování informací. Tento tutoriál poskytuje komplexní návod, jak používat Aspose.Slides pro Javu k přístupu k obrázkům z prezentací, jejich ukládání a optimalizaci.
@@ -177,11 +172,3 @@ Další kroky by mohly zahrnovat prozkoumání pokročilejších funkcí Aspose.
 - [Bezplatná zkušební verze](https://releases.aspose.com/slides/java/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

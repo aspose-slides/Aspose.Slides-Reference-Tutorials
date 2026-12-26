@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج الأشكال والوسائط في Java PowerPoint
-
 
 ## مقدمة
 
@@ -61,11 +54,3 @@
 تعلّم كيفية دمج محتوى الفيديو بسلاسة في عروض PowerPoint التقديمية باستخدام Aspose.Slides لجافا. شرائحك مزودة بعناصر وسائط متعددة لجذب جمهورك.
 ### [إضافة إطار فيديو من مصدر الويب في PowerPoint](./add-video-frame-web-source-powerpoint/)
 تعرف على كيفية تحسين عروض PowerPoint الخاصة بك عن طريق إضافة إطارات فيديو من مصادر الويب باستخدام Aspose.Slides لـ Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

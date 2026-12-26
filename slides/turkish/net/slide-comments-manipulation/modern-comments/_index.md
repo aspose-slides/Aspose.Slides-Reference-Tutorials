@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides Kullanarak Modern Yorum Yönetimi
-
 
 Aspose.Slides for .NET, geliştiricilerin PowerPoint sunumlarıyla programatik olarak çalışmasına olanak tanıyan güçlü bir kütüphanedir. Sunduğu özelliklerden biri, sunumlarınızdaki yorumları sorunsuz bir şekilde eklemenizi, değiştirmenizi ve onlarla etkileşime girmenizi sağlayan modern yorum yönetimidir. Bu adım adım kılavuzda, Aspose.Slides for .NET kullanarak modern yorumları yönetme sürecinde size yol göstereceğiz.
 
@@ -117,11 +110,3 @@ Aspose.Slides'ta sağlanan yöntemleri kullanarak ve yorum nesnelerine erişerek
 ### 5. Aspose.Slides for .NET'i satın almadan önce deneyebilir miyim?
 
 Elbette! Aspose.Slides for .NET'in ücretsiz deneme sürümüne şuradan erişebilirsiniz: [ücretsiz deneme bağlantısı](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

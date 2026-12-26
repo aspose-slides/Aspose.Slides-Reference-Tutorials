@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načtení externího písma v PowerPointu pomocí Javy
 
 ## Zavedení
@@ -71,11 +65,3 @@ Ano, můžete načíst více externích písem opakováním postupu pro každý 
 Pokud je soubor s písmem ve formátu TrueType (.ttf) a jeho velikost je v rozumných mezích, mělo by se vám ho podařit úspěšně načíst.
 ### Ovlivňuje načítání externích písem kompatibilitu prezentace s různými verzemi PowerPointu?
 Ne, prezentace zůstává kompatibilní mezi různými verzemi PowerPointu, pokud jsou písma vložena nebo načtena externě.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

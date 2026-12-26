@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างแผนผังองค์กรโดยใช้ Aspose.Slides สำหรับ .NET: คู่มือที่ครอบคลุม
 การสร้างแผนภูมิองค์กรอาจยุ่งยากหากทำด้วยตนเอง โดยเฉพาะอย่างยิ่งสำหรับทีมงานขนาดใหญ่หรือโครงสร้างที่ซับซ้อน ด้วย **Aspose.Slides สำหรับ .NET**คุณสามารถทำให้กระบวนการนี้เป็นแบบอัตโนมัติได้อย่างมีประสิทธิภาพและแม่นยำ คู่มือนี้จะแนะนำคุณเกี่ยวกับการสร้างแผนผังองค์กรขั้นพื้นฐานโดยใช้ Aspose.Slides สำหรับ .NET
 
@@ -135,11 +130,3 @@ presentation.Save(outputDir + "OrganizeChartLayoutType_out.pptx", SaveFormat.Ppt
 - **สนับสนุน:** [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11)
 
 พร้อมที่จะลองใช้งานหรือยัง เริ่มต้นด้วยการตั้งค่าสภาพแวดล้อมของคุณและบูรณาการ Aspose.Slides เข้ากับโปรเจ็กต์ถัดไปของคุณเพื่อสร้างแผนผังองค์กรที่ราบรื่น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

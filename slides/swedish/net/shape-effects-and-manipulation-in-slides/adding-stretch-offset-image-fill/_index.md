@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägga till sträckningsförskjutning för bildfyllning i PowerPoint-presentationer
 
 ## Introduktion
@@ -79,11 +73,3 @@ Besök [Aspose.Slides-forum](https://forum.aspose.com/c/slides/11) för samhäll
 Se [dokumentation](https://reference.aspose.com/slides/net/) för detaljerad information.
 ### Kan jag köpa Aspose.Slides för .NET?
 Ja, du kan köpa produkten [här](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

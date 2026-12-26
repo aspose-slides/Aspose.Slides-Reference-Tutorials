@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint 맵 차트를 만드는 방법
 
 ## 소개
@@ -221,11 +216,3 @@ PowerPoint에서 지도 차트를 활용하여 큰 이점을 얻을 수 있는 �
 - [Aspose.Slides 다운로드](https://releases.aspose.com/slides/python-net/)
 - [라이센스 구매](https://purchase.aspose.com/buy)
 - [무료 체험판](https://www.aspose.com/purchase/default.aspx?product=slides&fileformat=pptx&platform=python)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

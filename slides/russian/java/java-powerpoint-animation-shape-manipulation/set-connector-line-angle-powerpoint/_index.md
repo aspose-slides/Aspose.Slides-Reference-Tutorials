@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить угол соединительной линии в PowerPoint
 
 ## Введение
@@ -88,11 +82,3 @@ Aspose.Slides стремится поддерживать большинство
 Конечно! Aspose.Slides предоставляет обширные возможности для настройки соединительных линий, включая стили, толщину и конечные точки, что позволяет создавать визуально привлекательные презентации.
 ### Где я могу найти поддержку по вопросам, связанным с Aspose.Slides?
 Вы можете посетить [Форум Aspose.Slides](https://forum.aspose.com/c/slides/11) для получения помощи по любым вопросам или проблемам, с которыми вы столкнетесь в процессе разработки.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

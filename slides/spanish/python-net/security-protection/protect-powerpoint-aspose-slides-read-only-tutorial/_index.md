@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo hacer que una presentación de PowerPoint sea de solo lectura con Aspose.Slides en Python
 
 ## Introducción
@@ -147,11 +142,3 @@ En este tutorial, aprendiste a configurar presentaciones como de solo lectura re
 - **Apoyo:** [Foro de Aspose](https://forum.aspose.com/c/slides/11)
 
 Explora estos recursos para profundizar tu comprensión y aprovechar al máximo el potencial de Aspose.Slides en tus proyectos. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come scambiare righe e colonne in un grafico utilizzando Aspose.Slides per Java
 
 ## Introduzione
@@ -170,11 +165,3 @@ Esplora altre funzionalità di Aspose.Slides, come l'aggiunta di animazioni o la
 - Prova gratuita: [Prova Aspose.Slides per Java](https://releases.aspose.com/slides/java/)
 - Licenza temporanea: [Richiedi una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - Supporto: [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

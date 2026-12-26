@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschen Sie die Verwaltung von Kopf- und Fußzeilen in PowerPoint mit Aspose.Slides für Java
 
 ## Einführung
@@ -212,11 +207,3 @@ A: Ja, verwenden `setFooterAndChildFootersVisibility(true)` für konsistente Sic
 - [Dokumentation](https://reference.aspose.com/slides/java/)
 - [Laden Sie Aspose.Slides für Java herunter](https://releases.aspose.com/slides/java/)
 - [Lizenz erwerben](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển đổi PPTX sang TIFF trong Java: Định dạng pixel tùy chỉnh với Aspose.Slides
 
 ## Giới thiệu
@@ -169,11 +164,3 @@ Sẵn sàng triển khai các giải pháp này? Hãy thử chuyển đổi mộ
    - Điều chỉnh định dạng pixel hoặc cài đặt độ phân giải trong `TiffOptions` dành cho các tệp có kích thước nhỏ hơn.
 4. **Tôi phải xử lý những trường hợp ngoại lệ trong quá trình chuyển đổi như thế nào?**
    - Triển khai các khối try-catch để quản lý ngoại lệ một cách hiệu quả.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

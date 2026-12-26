@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Múltiples párrafos en PowerPoint con Java
 
 ## Introducción
@@ -121,11 +115,3 @@ Aspose.Slides admite varios formatos de PowerPoint, lo que garantiza la compatib
 Sí, puedes descargar una versión de prueba gratuita [aquí](https://releases.aspose.com/).
 ### ¿Cómo puedo obtener soporte técnico si lo necesito?
 Puede obtener soporte de la comunidad Aspose.Slides [aquí](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

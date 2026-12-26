@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides 中的许可
-
 
 在 .NET 开发领域，Aspose.Slides 是一个功能强大且用途广泛的库，可让您以编程方式处理 Microsoft PowerPoint 文件。无论您需要创建、操作还是转换 PowerPoint 演示文稿，Aspose.Slides 都能满足您的需求。为了充分利用其功能，您需要了解许可的重要性。在本分步指南中，我们将探讨如何为 .NET 的 Aspose.Slides 申请许可，并确保您的应用程序能够无缝运行。
 
@@ -100,11 +93,3 @@ Aspose.Slides for .NET 是一个功能强大的库，用于在 .NET 应用程序
 
 ### Aspose.Slides 为 .NET 用户提供哪些类型的支持？
 Aspose 提供了一个社区论坛，您可以在此寻求支持并与其他 Aspose 用户互动。您可以访问论坛： [https://forum.aspose.com/](https://forum。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

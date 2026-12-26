@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opciones de conversión de PDF personalizadas para presentaciones
-
 
 En el mundo de la gestión y manipulación de documentos, Aspose.Slides para .NET destaca como una potente herramienta para trabajar con presentaciones. Permite convertir presentaciones a varios formatos, incluyendo PDF, con un alto nivel de personalización. En este tutorial paso a paso, exploraremos cómo usar Aspose.Slides para .NET para realizar conversiones de PDF personalizadas. ¡Prepara tus herramientas de programación y a trabajar!
 
@@ -102,11 +95,3 @@ Sí, disponemos de licencias temporales para su comodidad. Más información. [a
 Para cualquier consulta técnica o relacionada con el uso, puede visitar el foro de la comunidad de Aspose para obtener ayuda. [aquí](https://forum.aspose.com/).
 
 Ahora que tiene el conocimiento para realizar conversiones de PDF personalizadas, ¡siga adelante y descubra nuevas posibilidades en la gestión de documentos con Aspose.Slides para .NET! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

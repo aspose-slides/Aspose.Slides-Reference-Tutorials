@@ -5,11 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python के लिए PowerPoint VBA मैक्रो प्रबंधन ट्यूटोरियल
 
 पायथन डेवलपर्स के लिए हमारे विस्तृत Aspose.Slides ट्यूटोरियल के साथ VBA मैक्रो हैंडलिंग में महारत हासिल करें। ये व्यापक गाइड प्रदर्शित करते हैं कि PowerPoint प्रस्तुतियों में VBA प्रोजेक्ट और मैक्रो को प्रोग्रामेटिक रूप से कैसे निकाला, संरक्षित, संशोधित और प्रबंधित किया जाए। प्रत्येक ट्यूटोरियल में सामान्य मैक्रो प्रबंधन परिदृश्यों के लिए कार्यशील पायथन कोड उदाहरण शामिल हैं, जो आपको ऐसे एप्लिकेशन बनाने में मदद करते हैं जो उचित सुरक्षा नियंत्रण बनाए रखते हुए स्वचालन कोड वाले प्रस्तुतियों को प्रभावी ढंग से संभाल सकते हैं।
@@ -35,11 +30,3 @@ Aspose.Slides और Python के साथ VBA मैक्रोज़ जो
 - [Python-net के लिए Aspose.Slides डाउनलोड करें](https://releases.aspose.com/slides/python-net/)
 - [निःशुल्क सहायता](https://forum.aspose.com/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

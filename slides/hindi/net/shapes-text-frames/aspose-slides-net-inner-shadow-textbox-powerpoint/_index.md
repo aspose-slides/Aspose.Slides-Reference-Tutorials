@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके आंतरिक छाया के साथ एक टेक्स्ट बॉक्स कैसे जोड़ें
 
 ## परिचय
@@ -174,11 +169,3 @@ class Program
 - **सहयता मंच**: [Aspose स्लाइड्स समर्थन](https://forum.aspose.com/c/slides/11)
 
 इस गाइड का पालन करके, आप Aspose.Slides for .NET का उपयोग करके उन्नत दृश्य प्रभावों के साथ शानदार प्रस्तुतियाँ बनाने की राह पर हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

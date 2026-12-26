@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python के साथ PowerPoint में चार्ट निर्माण और सूत्र गणना में महारत हासिल करें
 
 पावरपॉइंट प्रेजेंटेशन में गतिशील चार्ट बनाना और फ़ॉर्मूला गणना करना आपकी स्लाइड्स की दृश्य अपील और डेटा-संचालित अंतर्दृष्टि को महत्वपूर्ण रूप से बढ़ा सकता है। **पायथन के लिए Aspose.Slides**, आप इन कार्यों को कुशलतापूर्वक स्वचालित कर सकते हैं, जिससे यह प्रोग्रामेटिक रूप से पेशेवर प्रस्तुतियाँ बनाने की चाह रखने वाले डेवलपर्स के लिए एक अमूल्य उपकरण बन जाता है। यह ट्यूटोरियल आपको Aspose.Slides for Python का उपयोग करके क्लस्टर किए गए कॉलम चार्ट बनाने और चार्ट डेटा वर्कबुक में फ़ार्मुलों की गणना करने में मार्गदर्शन करेगा।
@@ -209,11 +204,3 @@ def calculate_formulas():
 - **प्राथमिक कीवर्ड**: पायथन के लिए Aspose.Slides
 - **द्वितीयक कीवर्ड 1**: पावरपॉइंट चार्ट निर्माण
 - **द्वितीयक कीवर्ड 2**: पावरपॉइंट में सूत्र गणना
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

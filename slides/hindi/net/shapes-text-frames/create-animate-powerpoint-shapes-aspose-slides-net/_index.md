@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides के साथ PowerPoint आकृतियाँ बनाएँ और एनिमेट करें: एक व्यापक गाइड
 
 ## परिचय
@@ -34,7 +29,6 @@ Aspose.Slides for .NET की शक्ति के साथ अपने Powe
 ### पर्यावरण सेटअप आवश्यकताएँ
 - .NET स्थापित एक विकास वातावरण (उदाहरणार्थ, विजुअल स्टूडियो)।
   
-
 ### ज्ञान पूर्वापेक्षाएँ
 - C# की बुनियादी समझ और ऑब्जेक्ट-ओरिएंटेड प्रोग्रामिंग से परिचित होना।
 - पावरपॉइंट में प्रस्तुतीकरण के साथ काम करने के बारे में कुछ ज्ञान लाभदायक होगा।
@@ -141,11 +135,3 @@ using (Presentation presentation = new Presentation())
     // प्रस्तुति को PPTX प्रारूप में निर्दिष्ट पथ पर सहेजें
     presentation.Save(dataDir + "presentation-out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

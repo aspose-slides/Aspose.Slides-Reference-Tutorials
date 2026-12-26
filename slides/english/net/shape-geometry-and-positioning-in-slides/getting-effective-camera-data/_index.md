@@ -7,12 +7,6 @@ weight: 18
 url: /net/shape-geometry-and-positioning-in-slides/getting-effective-camera-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mastering Effective Camera Data Extraction with Aspose.Slides
 
 ## Introduction
@@ -76,11 +70,3 @@ Visit the [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) for commun
 A temporary license can be obtained [here](https://purchase.aspose.com/temporary-license/).
 ### Where can I purchase Aspose.Slides for .NET?
 To buy Aspose.Slides, visit the [purchase page](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

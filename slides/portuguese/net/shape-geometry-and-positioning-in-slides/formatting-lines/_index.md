@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial de formatação de linhas de apresentação com Aspose.Slides .NET
 
 ## Introdução
@@ -83,11 +77,3 @@ Visite o [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) para apoio
 Você pode obter uma licença temporária em [Licença temporária Aspose.Slides](https://purchase.aspose.com/temporary-license/).
 ### Q5: Onde posso comprar o Aspose.Slides para .NET?
 Você pode comprar o produto em [Compra de Aspose.Slides](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

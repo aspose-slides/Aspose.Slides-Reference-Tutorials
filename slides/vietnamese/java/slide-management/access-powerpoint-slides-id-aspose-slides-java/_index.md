@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Truy cập Slides PowerPoint theo ID bằng Aspose.Slides Java: Hướng dẫn toàn diện
 
 ### Giới thiệu
@@ -144,11 +139,3 @@ Bước tiếp theo, hãy cân nhắc khám phá các tính năng khác của As
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose Slides](https://forum.aspose.com/c/slides/11)
 
 Tận dụng sức mạnh của Aspose.Slides for Java và đơn giản hóa tác vụ quản lý bài thuyết trình của bạn ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

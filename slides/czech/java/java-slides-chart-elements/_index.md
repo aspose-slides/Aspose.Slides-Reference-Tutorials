@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prvky grafů v Javě Slides
-
 
 Jste připraveni posunout své prezentační dovednosti na další úroveň? Ponořte se do světa dynamických grafů v Javě s pomocí Aspose.Slides pro Javu. V této komplexní příručce vás provedeme vším, co potřebujete vědět, abyste zvládli prvky grafů a dosáhli toho, aby vaše prezentace skutečně vynikly.
 
@@ -66,11 +59,3 @@ Prozkoumejte Aspose.Slides pro Javu s podrobnými návody. Vytvářejte úžasn�
 Vytvářejte úžasné mapové grafy v prezentacích v PowerPointu s Aspose.Slides pro Javu. Podrobný návod a zdrojový kód pro vývojáře v Javě.
 ### [Sunburst graf v Javě Slides](./sunburst-chart-java-slides/)
 Vytvořte úžasné Sunburst grafy v Java Slides s Aspose.Slides. Naučte se krok za krokem vytvářet grafy a manipulovat s daty.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

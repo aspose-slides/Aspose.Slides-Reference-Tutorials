@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come impostare una cartella di lavoro esterna per un grafico in Aspose.Slides .NET: una guida passo passo
 
 ## Introduzione
@@ -183,11 +178,3 @@ Sì, recuperando e impostando periodicamente la cartella di lavoro esterna, i gr
 - **Supporto**: [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Con queste risorse, sarai pronto a sfruttare appieno il potenziale di Aspose.Slides nei tuoi progetti .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

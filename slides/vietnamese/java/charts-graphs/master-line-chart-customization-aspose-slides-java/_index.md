@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ tùy chỉnh biểu đồ đường trong Java với Aspose.Slides
 
 ## Giới thiệu
@@ -291,11 +286,3 @@ Mã này lưu bản trình bày tùy chỉnh của bạn dưới dạng tệp PP
 ## Phần kết luận
 
 Bằng cách làm theo hướng dẫn này, bạn có thể sử dụng Aspose.Slides for Java một cách hiệu quả để tạo và tùy chỉnh biểu đồ đường trong bài thuyết trình của mình. Thử nghiệm với các thành phần và kiểu biểu đồ khác nhau để tăng cường sức hấp dẫn trực quan cho dữ liệu của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

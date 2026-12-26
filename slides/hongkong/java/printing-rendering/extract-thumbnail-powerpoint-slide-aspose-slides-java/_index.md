@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Java 和 Aspose.Slides 擷取 PowerPoint 投影片縮圖
 
 ## 介紹
@@ -168,11 +163,3 @@ A4：Aspose.Slides 主要適用於 PPTX 等投影片格式。對於 PDF，請考
 
 **Q5：如果我遇到 `MemoryLeakException` 處理大檔案時？**
 A5：確保您正確處置所有資源並考慮增加分配給 JVM 的堆疊大小。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

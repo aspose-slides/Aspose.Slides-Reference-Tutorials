@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulering av hyperlänkar
-
 
 ## Introduktion:
 
@@ -35,11 +28,3 @@ Lär dig hur du lägger till hyperlänkar till bilder i PowerPoint med Aspose.Sl
 Lär dig hur du effektivt hanterar hyperlänkar i presentationer med Aspose.Slides för .NET. Automatisera uppgifter, skapa interaktiva menyer och förbättra användarengagemang.
 ### [Skapande av föränderlig hyperlänk](./mutable-hyperlink/)
 Lär dig skapa modifierbara hyperlänkar med Aspose.Slides för .NET. Steg-för-steg-guide med källkod för dynamiska presentationer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ url: /ar/java/animations-transitions/mastering-pptx-transitions-java-aspose-slid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان تعديل انتقالات PPTX في Java باستخدام Aspose.Slides
 
 في هذا الدليل ستكتشف **كيفية إضافة تبعية Aspose Slides Maven** ثم استخدامها **لتعديل انتقالات PPTX** برمجياً. سواء كنت بحاجة لتغيير توقيت الرسوم المتحركة، أو تطبيق نمط انتقال موحد، أو أتمتة مجموعات الشرائح لخطوط أنابيب CI/CD، فإن الخطوات أدناه تمنحك التحكم الكامل في كل تأثير شريحة في سير عمل مبني على Java.
@@ -270,10 +266,3 @@ effect.getTiming().setRepeatUntilNextClick(true);
 - [اعتماد Maven لـ Aspose Slides: إضافة وتكوين المخططات في العروض باستخدام Aspose.Slides for Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [رسوم متحركة شرائح متقدمة Aspose Slides Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [تحويل PPTX إلى HTML5 مع الرسوم المتحركة باستخدام Aspose.Slides في Java](/slides/java/export-conversion/convert-pptx-to-html5-animations-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládněte vytváření PowerPointových slidů s vnitřním stínovaným textem pomocí Aspose.Slides .NET
 ## Zavedení
 Vytváření vizuálně poutavých prezentací je nezbytné, zejména pokud chcete, aby vaše snímky vynikly. Přidání sofistikovaných textových efektů, jako jsou vnitřní stíny, může výrazně zvýšit vizuální atraktivitu vašich snímků. Tento tutoriál vás provede vytvořením snímku v PowerPointu pomocí Aspose.Slides pro .NET a aplikací působivého efektu vnitřního stínu na váš text.
@@ -152,11 +147,3 @@ A4: Rozhodně. Můžete skriptovat tvorbu snímků a dynamicky aplikovat efekty,
 
 **Q5: Jak si mohu zakoupit licenci na rozšířené funkce?**
 A5: Navštivte [stránka nákupu](https://purchase.aspose.com/buy) prozkoumat možnosti licencování, které vyhovují vašim potřebám.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Penggantian Font Berbasis Aturan di PowerPoint Java
 
 ## Perkenalan
@@ -85,11 +79,3 @@ Ya, Aspose.Slides memungkinkan pengembang untuk menentukan aturan penggantian fo
 Ya, Aspose.Slides menawarkan dukungan yang kuat untuk aplikasi Java, memungkinkan integrasi dan manipulasi file PowerPoint yang mulus.
 ### Di mana saya dapat menemukan lebih banyak sumber daya dan dukungan untuk Aspose.Slides?
 Untuk sumber daya, dokumentasi, dan dukungan tambahan, kunjungi [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

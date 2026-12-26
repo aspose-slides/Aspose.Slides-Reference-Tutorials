@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Verbessern Sie Ihre PowerPoint-Präsentationen mit Aspose.Slides .NET: Anwenden von Abschrägungseffekten auf Formen
 
 ## Einführung
@@ -185,12 +180,3 @@ In diesem Tutorial haben wir gezeigt, wie Sie mit Aspose.Slides für .NET Abschr
 - **Kostenlose Testversion:** Starten Sie mit einer kostenlosen Testversion unter [Aspose-Studien](https://releases.aspose.com/slides/net/).
 - **Temporäre Lizenz:** Erhalten Sie eine temporäre Lizenz von [Seite „Temporäre Lizenz“](https://purchase.aspose.com/temporary-license/).
 - **Support-Forum:** Besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/slides/11) um Hilfe.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

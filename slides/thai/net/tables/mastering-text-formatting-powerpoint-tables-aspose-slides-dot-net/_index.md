@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การจัดรูปแบบข้อความในตาราง PowerPoint ด้วย Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -167,11 +162,3 @@ presentation.Save("YOUR_OUTPUT_DIRECTORY\result.pptx", SaveFormat.Pptx);
 - **ใบอนุญาตชั่วคราว**- [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 
 ก้าวแรกสู่การออกแบบงานนำเสนอแบบมืออาชีพด้วย Aspose.Slides และยกระดับสไลด์ PowerPoint ของคุณสู่ระดับใหม่!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

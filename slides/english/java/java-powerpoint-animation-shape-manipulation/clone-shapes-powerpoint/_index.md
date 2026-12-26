@@ -7,12 +7,6 @@ weight: 16
 url: /java/java-powerpoint-animation-shape-manipulation/clone-shapes-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Clone Shapes in PowerPoint
 
 ## Introduction
@@ -65,11 +59,3 @@ Absolutely, once the shapes are cloned and added to a slide, you can modify thei
 Yes, you can clone slides, text, images, and other elements within a PowerPoint presentation using Aspose.Slides for Java.
 ### Is there a trial version available for Aspose.Slides for Java?
 Yes, you can download a free trial version of Aspose.Slides for Java from the [website](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

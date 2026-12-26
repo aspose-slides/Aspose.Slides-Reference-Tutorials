@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 在 PowerPoint 中自動建立表格
 
 在當今快節奏的專業環境中，創建具有視覺吸引力且組織良好的幻燈片至關重要。和 **Aspose.Slides for Java**，您可以自動建立和格式化 PowerPoint 簡報中的表格，從而節省時間並提高簡報品質。
@@ -176,11 +171,3 @@ A4：大型簡報會消耗大量記憶體。透過正確處理物件和有效管
 
 **Q5：如何使用 Aspose.Slides 將條件格式套用至 PowerPoint 中的表格儲存格？**
 A5：雖然無法像 Excel 那樣直接支援條件格式，但您可以使用程式碼中的邏輯透過以程式設計方式變更樣式或顏色來根據條件設定儲存格的格式。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

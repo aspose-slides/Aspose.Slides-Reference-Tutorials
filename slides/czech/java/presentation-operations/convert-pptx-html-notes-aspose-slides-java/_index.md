@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Převod PPTX do HTML s poznámkami mluvčího pomocí Aspose.Slides pro Javu: Komplexní průvodce
 ## Zavedení
 Transformujte své prezentace v PowerPointu na dynamické, interaktivní stránky HTML a zároveň zachovejte poznámky přednášejícího pomocí Aspose.Slides pro Javu. Tento tutoriál vás provede převodem souboru .pptx do formátu HTML, který zachovává informativní anotace ve spodní části každého snímku.
@@ -110,11 +105,3 @@ A5: Zkontrolujte si `HtmlOptions` nastavení a ujistěte se, že všechna konfig
 - **Podpora:** [Fórum komunity Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 touto příručkou jste nyní vybaveni k bezproblémové konverzi vašich prezentací a zároveň zachování všech důležitých poznámek. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

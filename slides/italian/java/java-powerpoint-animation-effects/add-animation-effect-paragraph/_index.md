@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi effetto animazione al paragrafo con Aspose.Slides per Java
 
 ## Introduzione
@@ -89,11 +83,3 @@ Aspose.Slides supporta un'ampia gamma di animazioni, tra cui effetti di ingresso
 Sì, Aspose.Slides è progettato per funzionare con presentazioni create in varie versioni di PowerPoint.
 ### Dove posso trovare aiuto se riscontro dei problemi?
 Puoi visitare il [forum di supporto](https://forum.aspose.com/c/slides/11) per ricevere assistenza dalla community e dal team di supporto di Aspose.Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zastępowanie czcionek oparte na regułach w programie Java PowerPoint
 
 ## Wstęp
@@ -85,11 +79,3 @@ Tak, Aspose.Slides pozwala programistom definiować niestandardowe reguły podmi
 Tak, Aspose.Slides oferuje rozbudowaną obsługę aplikacji Java, umożliwiając bezproblemową integrację i edycję plików PowerPoint.
 ### Gdzie mogę znaleźć więcej materiałów i pomocy dla Aspose.Slides?
 Aby uzyskać dodatkowe zasoby, dokumentację i pomoc, odwiedź stronę [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

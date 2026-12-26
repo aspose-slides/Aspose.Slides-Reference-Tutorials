@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formuły komórek danych wykresu w slajdach Java
-
 
 ## Wprowadzenie do formuł komórek danych wykresu w Aspose.Slides dla Java
 
@@ -130,11 +123,3 @@ Tak, w formułach komórek danych można używać różnych typów formuł, w ty
 ### Jak zmienić typ wykresu?
 
 Możesz zmienić typ wykresu, używając `setChartType` metoda na `IChart` obiekt i określenie pożądanego `ChartType`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

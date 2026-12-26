@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wdrożyć i pobrać hiperłącza makr w Aspose.Slides dla Java
 
 W nowoczesnej erze prezentacji cyfrowych dodawanie dynamicznych elementów, takich jak hiperłącza makro, może przekształcić Twoje slajdy w interaktywne narzędzia. Ten kompleksowy przewodnik przeprowadzi Cię przez implementację i pobieranie funkcjonalności hiperłączy makro za pomocą Aspose.Slides for Java — potężnej biblioteki, która wzbogaca możliwości prezentacji.
@@ -170,11 +165,3 @@ tym samouczku przyjrzeliśmy się sposobowi dodawania i pobierania hiperłączy 
 - **Opcje zakupu**: Przeglądaj opcje zakupu tutaj: [Zakup Aspose](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna i licencja tymczasowa**: Rozpocznij bezpłatny okres próbny lub uzyskaj tymczasową licencję na stronie: [Bezpłatne wersje próbne](https://releases.aspose.com/slides/java/) | [Licencje tymczasowe](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**:Dołącz do forum społeczności, aby uzyskać wsparcie: [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

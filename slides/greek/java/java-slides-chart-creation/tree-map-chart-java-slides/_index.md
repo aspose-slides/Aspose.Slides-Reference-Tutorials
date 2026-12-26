@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Γράφημα χάρτη δέντρων σε διαφάνειες Java
-
 
 ## Εισαγωγή στο διάγραμμα χάρτη δέντρων σε διαφάνειες Java
 
@@ -160,11 +153,3 @@ finally
 ### Πώς μπορώ να αποθηκεύσω την παρουσίαση με το γράφημα "Χάρτης δέντρου";
 
 Χρησιμοποιήστε το `pres.save()` μέθοδος για να αποθηκεύσετε την παρουσίαση με το διάγραμμα Δενδρικού Χάρτη στην επιθυμητή μορφή (π.χ., PPTX).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

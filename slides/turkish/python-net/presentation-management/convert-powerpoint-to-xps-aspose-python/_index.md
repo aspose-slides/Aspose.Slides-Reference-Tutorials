@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanarak PowerPoint'i XPS'e Dönüştürme
 
 Python'daki güçlü Aspose.Slides kütüphanesini kullanarak bir PowerPoint sunumunu XPS belgesine dönüştürmeye yönelik bu kapsamlı kılavuza hoş geldiniz. Sunumlarınızı yüksek doğrulukla korumayı veya iş akışlarını kolaylaştırmayı hedefliyorsanız, bu çözüm sizin için mükemmeldir.
@@ -132,11 +127,3 @@ Animasyonlar ekleme veya sıfırdan sunumlar oluşturma gibi Aspose.Slides'ın d
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for Python'ın gücünü kucaklayın ve belge yönetiminizi bir üst seviyeye taşıyın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

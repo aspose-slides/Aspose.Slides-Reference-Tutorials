@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra Aspose.Slides Java: Ställa in önskade kulturer och beräkna kalkylbladsformler för kulturell noggrannhet
 
 ## Introduktion
@@ -184,11 +179,3 @@ A: Besök [Aspose-dokumentation](https://reference.aspose.com/slides/java/) för
 - **Ladda ner**Hämta den senaste versionen från [Aspose.Slides-utgåvor](https://releases.aspose.com/slides/java/).
 - **Köpa**Köp en licens via [Aspose-köp](https://purchase.aspose.com/buy).
 - **Gratis provperiod**Försök med Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

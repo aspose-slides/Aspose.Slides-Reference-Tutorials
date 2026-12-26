@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # คู่มือฉบับสมบูรณ์: การนำการตรวจสอบการป้องกันการเขียนการนำเสนอไปใช้โดยใช้ Aspose.Slides Java
 
 ## การแนะนำ
@@ -171,12 +166,3 @@ if (presentationInfo.isPasswordProtected()) {
    คุณสามารถเพิ่มเป็นการพึ่งพา Maven หรือ Gradle หรือดาวน์โหลดไฟล์ JAR ได้โดยตรงจากเพจการเผยแพร่
 3. **ฉันสามารถตรวจสอบการป้องกันด้วยรหัสผ่านในการเปิดและบันทึกการดำเนินการแยกกันได้หรือไม่**  
    ใช่ครับ ใช้ `IPresentationInfo` สำหรับรหัสผ่านแบบเปิดและ `IProtectionManager` เพื่อจัดการการป้องกันการเขียนที่เกี่ยวข้องกับการบันทึก
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

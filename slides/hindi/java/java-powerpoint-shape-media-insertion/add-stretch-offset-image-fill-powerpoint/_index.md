@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पावरपॉइंट में छवि भरने के लिए स्ट्रेच ऑफसेट जोड़ें
 
 ## परिचय
@@ -72,11 +66,3 @@ Aspose.Slides for Java विभिन्न आकारों की छवि
 हां, आप Aspose.Slides for Java के व्यापक API का उपयोग करके छवियों पर प्रभावों और परिवर्तनों की एक विस्तृत श्रृंखला लागू कर सकते हैं।
 ### मैं Aspose.Slides for Java के लिए और अधिक संसाधन और समर्थन कहां पा सकता हूं?
 आप यहां जा सकते हैं [Aspose.Slides for Java दस्तावेज़](https://reference.aspose.com/slides/java/) विस्तृत गाइड के लिए और अन्वेषण करें [Aspose.Slides फ़ोरम](https://forum.aspose.com/c/slides/11) सामुदायिक समर्थन के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

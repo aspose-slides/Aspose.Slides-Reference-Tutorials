@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ลบบันทึกสไลด์จาก PowerPoint อย่างมีประสิทธิภาพโดยใช้ Aspose.Slides Python
 
 ## การแนะนำ
@@ -140,11 +135,3 @@ def remove_notes_from_specific_slide():
 - **ฟอรั่มการสนับสนุน:** [ชุมชนสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 เราหวังว่าบทช่วยสอนนี้จะเป็นประโยชน์ในการสาธิตวิธีใช้ Aspose.Slides ร่วมกับ Python สำหรับความต้องการในการนำเสนอของคุณ เริ่มใช้งานวันนี้และสำรวจความสามารถอันมากมายของไลบรารีอันทรงพลังนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

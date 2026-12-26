@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java के साथ आकृतियाँ बनाएँ: कस्टम प्रेजेंटेशन डिज़ाइन के लिए एक संपूर्ण गाइड
 
 ## परिचय
@@ -194,11 +189,3 @@ public class SavePresentationFeature {
 1. **शैक्षिक सामग्री**: आरेखों और प्रवाह-चार्टों के साथ शिक्षण सामग्री को बेहतर बनाएं।
 2. **व्यापार रिपोर्ट**: अद्वितीय ग्राफ़ और डेटा विज़ुअलाइज़ेशन के साथ आकर्षक स्लाइड बनाएं।
 3. **रचनात्मक कहानी सुनाना**कहानियों या अवधारणाओं को गतिशील रूप से चित्रित करने के लिए कस्टम आकृतियों का उपयोग करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изменение геометрических контуров в фигурах PowerPoint с помощью Aspose.Slides
 
 Aspose.Slides для .NET предоставляет мощные возможности для программного изменения презентаций PowerPoint, включая расширенные манипуляции с фигурами. Этот пример демонстрирует, как создавать пользовательские фигуры, изменяя геометрический контур существующей фигуры — в частности, удаляя сегмент из фигуры сердца, чтобы создать уникальный вариант.
@@ -19,11 +13,6 @@ Aspose.Slides для .NET предоставляет мощные возможн
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/geometry-shape-remove-segment" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Инструкция по установке
 
 1. Установка через менеджер пакетов NuGet:
@@ -52,11 +41,3 @@ Aspose.Slides для .NET предоставляет мощные возможн
 ## Ресурсы документации
 - [Документация Aspose.Slides для .NET](https://docs.aspose.com/slides/net/)
 - [Справочник API Aspose.Slides для .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

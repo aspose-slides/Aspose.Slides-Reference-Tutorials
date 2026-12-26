@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides .NET 克隆 PowerPoint 幻灯片：幻灯片管理综合指南
 
 ## 介绍
@@ -159,11 +154,3 @@ destPres.Save(dataDir + "/YOUR_OUTPUT_DIRECTORY/CloneAnotherPresentationAtSpecif
 - [支持论坛](https://forum.aspose.com/c/slides/11)
 
 利用这些资源进一步探索 Aspose.Slides 并增强您的演示文稿！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

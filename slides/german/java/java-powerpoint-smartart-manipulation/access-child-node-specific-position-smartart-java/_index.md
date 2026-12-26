@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zugriff auf untergeordneten Knoten an einer bestimmten Position in SmartArt
 
 ## Einführung
@@ -106,11 +100,3 @@ Aspose.Slides unterstützt verschiedene SmartArt-Layouts wie Liste, Prozess, Zyk
 Unterstützung erhalten Sie von der [Aspose-Community-Forum](https://forum.aspose.com/c/slides/11) oder beziehen Sie sich auf die umfangreiche [Dokumentation](https://reference.aspose.com/slides/java/).
 ### Kann ich eine Volllizenz für Aspose.Slides für Java kaufen?
 Ja, Sie können eine Volllizenz erwerben von der [Kaufseite](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

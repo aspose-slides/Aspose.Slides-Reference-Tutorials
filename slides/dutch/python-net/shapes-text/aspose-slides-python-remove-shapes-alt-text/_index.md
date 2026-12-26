@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vormen verwijderen met behulp van Alt-tekst met Aspose.Slides voor Python
 
 ## Invoering
@@ -150,11 +145,3 @@ Je zou nu een goed begrip moeten hebben van hoe je vormen uit PowerPoint-dia's k
 - [Aankooplicentie](https://purchase.aspose.com/buy)
 - [Gratis proefversie en tijdelijke licenties](https://releases.aspose.com/slides/python-net/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

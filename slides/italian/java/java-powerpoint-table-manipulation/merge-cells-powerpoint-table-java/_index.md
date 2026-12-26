@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Unisci le celle in una tabella di PowerPoint con Java
 
 ## Introduzione
@@ -100,11 +94,3 @@ Sì, puoi ottenere una prova gratuita di Aspose.Slides per Java da [Qui](https:/
 Puoi trovare la documentazione [Qui](https://reference.aspose.com/slides/java/).
 ### Come posso ottenere supporto per Aspose.Slides per Java?
 Puoi ottenere supporto dal forum della community Aspose.Slides [Qui](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

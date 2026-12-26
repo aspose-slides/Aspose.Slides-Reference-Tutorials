@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Обрезка и вставка видео в PowerPoint с помощью Aspose.Slides Python: полное руководство
 
 ## Введение
@@ -158,11 +153,3 @@ with slides.Presentation() as pres:
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/slides/11)
 
 Погрузитесь в мир, изучите возможности и улучшите свои презентации с помощью Aspose.Slides для Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

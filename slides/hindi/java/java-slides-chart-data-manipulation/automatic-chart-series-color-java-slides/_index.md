@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में स्वचालित चार्ट श्रृंखला रंग
-
 
 ## Aspose.Slides for Java में स्वचालित चार्ट श्रृंखला रंग का परिचय
 
@@ -198,11 +191,3 @@ series.getFormat().getFill().setFillType(FillType.NotDefined);
 ### मैं Java के लिए Aspose.Slides के साथ काम करने के बारे में अधिक जानकारी कहां पा सकता हूं?
 
 Aspose.Slides for Java पर अधिक जानकारी और विस्तृत दस्तावेज़ीकरण के लिए, आप संदर्भ दस्तावेज़ देख सकते हैं [यहाँ](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jämför bilder i presentationen
-
 
 ## Introduktion till att jämföra bilder i en presentation
 
@@ -151,11 +144,3 @@ Du kan exportera jämförelserapporter till format som PDF, DOCX och HTML för e
 ### Finns det några bästa metoder för att optimera prestandan för presentationsjämförelse?
 
 Ja, att implementera effektiva algoritmer och hantera minnesanvändning är nyckeln till att optimera prestandan för presentationsjämförelse.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

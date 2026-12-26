@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportera former till SVG-format från presentation
-
 
 dagens digitala värld spelar presentationer en avgörande roll för att förmedla information effektivt. Ibland behöver vi dock exportera specifika former från våra presentationer till olika format för olika ändamål. Ett sådant format är SVG (Scalable Vector Graphics), känt för sin skalbarhet och anpassningsförmåga. I den här handledningen guidar vi dig genom processen att exportera former till SVG-format från en presentation med Aspose.Slides för .NET.
 
@@ -91,11 +84,3 @@ Du kan besöka [Aspose.Slides-forum](https://forum.aspose.com/) för stöd och d
 Nu när du har lärt dig hur man exporterar former till SVG-format kan du förbättra dina presentationer och göra dem mer mångsidiga för olika ändamål. Lycka till med kodningen!
 
 För mer information och avancerade funktioner, se [Aspose.Slides för .NET API-referens](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

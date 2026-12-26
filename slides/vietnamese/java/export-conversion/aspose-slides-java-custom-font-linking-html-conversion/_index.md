@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ liên kết phông chữ tùy chỉnh trong chuyển đổi HTML với Aspose.Slides Java
 
 ## Giới thiệu
@@ -181,11 +176,3 @@ A5: Đảm bảo máy chủ lưu trữ phông chữ tuân thủ chính sách b�
 - **Ủng hộ**:Tham gia thảo luận trong Aspose [diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11) để được giải đáp thắc mắc hoặc hỗ trợ khắc phục sự cố.
 
 Bằng cách thực hiện các bước này, bạn sẽ có thể chuyển đổi bài thuyết trình một cách liền mạch với liên kết phông chữ tùy chỉnh bằng Aspose.Slides Java, đảm bảo tệp của bạn trông tuyệt vời bất kể chúng được xem ở đâu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint alakzatok konvertálása SVG-vé Aspose.Slides Java használatával: Teljes útmutató
 
 ## Bevezetés
@@ -212,11 +207,3 @@ A3: Bár az Aspose.Slides kiterjedt funkciókat támogat, az összetett animáci
 - **Dokumentáció**Részletes útmutatókat és API-referenciákat itt talál: [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/).
 - **Letöltés**: Szerezd meg a legújabb verziót innen: [Aspose.Slides Java kiadásokhoz](https://releases.aspose.com/slides/java/).
 - **Vásárlás**: Fontolja meg a licenc megvásárlását a funkciók teljes eléréséhez a következő címen: [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

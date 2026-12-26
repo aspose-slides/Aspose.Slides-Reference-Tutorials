@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java PowerPoint 中取得有效字體值
 
 ## 介紹
@@ -70,11 +64,3 @@ Aspose.Slides 為各種 PowerPoint 格式提供全面支持，確保跨不同版
 是的，只要您提供正確的憑證，Aspose.Slides 允許您存取受密碼保護的簡報中的字體值。
 ### 可檢索的字體屬性有什麼限制嗎？
 Aspose.Slides 提供了廣泛的字體屬性檢索功能，涵蓋了最常見的格式方面。但是，某些高級或專門的字體功能可能無法透過此方法存取。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

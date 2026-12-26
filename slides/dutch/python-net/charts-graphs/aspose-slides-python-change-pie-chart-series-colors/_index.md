@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u de kleuren van cirkeldiagrammen in Python kunt wijzigen met behulp van Aspose.Slides: een stapsgewijze handleiding
 
 ## Invoering
@@ -185,11 +180,3 @@ Wij moedigen u aan om deze oplossingen in uw projecten te implementeren!
 - **Gratis proefperiode:** [Aspose Slides gratis proefversie](https://releases.aspose.com/slides/python-net/)
 - **Tijdelijke licentie:** [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Steun:** [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

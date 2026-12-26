@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw czcionkę zapasową w programie Java PowerPoint
 
 ## Wstęp
@@ -61,11 +55,3 @@ Tak, Aspose.Slides for Java jest kompatybilny z popularnymi środowiskami IDE Ja
 Tak, tymczasowe licencje na produkty Aspose można uzyskać od [Tutaj](https://purchase.aspose.com/temporary-license/).
 ### Gdzie mogę znaleźć pomoc techniczną dotyczącą Aspose.Slides dla Java?
 Aby uzyskać pomoc dotyczącą Aspose.Slides dla Java, odwiedź stronę [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

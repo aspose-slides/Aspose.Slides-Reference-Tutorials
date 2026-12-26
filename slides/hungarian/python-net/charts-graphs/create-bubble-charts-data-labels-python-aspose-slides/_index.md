@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan készítsünk buborékdiagramokat adatcímkékkel Pythonban az Aspose.Slides használatával
 ## Bevezetés
 Az adatvizualizáció elengedhetetlen az információk és trendek hatékony közvetítéséhez. Az adatcímkék manuális hozzáadása nehézkes és hibalehetőségekkel teli lehet. Ez az oktatóanyag bemutatja, hogyan automatizálható ez a folyamat az Aspose.Slides Pythonhoz használatával, lehetővé téve buborékdiagramok létrehozását automatikus adatcímkézéssel a prezentációidban szereplő cellaértékekből.
@@ -133,11 +128,3 @@ A: Jelentkezzen a következőn keresztül: [vásárlási oldal](https://purchase
 V: Különféle diagramokat támogat, beleértve a buborék-, sáv-, vonal- és egyéb diagramokat.
 **5. kérdés: Hogyan frissíthetem a diagramban található meglévő adatfeliratokat?**
 A: Módosítsa a `value_from_cell` tulajdonságot, hogy új cellaértékekre mutasson, a fent bemutatott módon.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

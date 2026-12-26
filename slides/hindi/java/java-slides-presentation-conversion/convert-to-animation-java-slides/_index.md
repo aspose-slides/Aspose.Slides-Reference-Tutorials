@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स को एनीमेशन में बदलें
-
 
 # Aspose.Slides for Java के साथ जावा स्लाइड्स को एनिमेशन में बदलने का परिचय
 
@@ -138,12 +131,3 @@ try {
 ### मैं Aspose.Slides for Java के लिए और अधिक संसाधन और दस्तावेज़ कहां पा सकता हूं?
 
 आप Aspose.Slides for Java के लिए विस्तृत दस्तावेज और संसाधन यहाँ पा सकते हैं [Aspose.Slides for Java API संदर्भ](https://reference.aspose.com/slides/java/) पृष्ठ.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

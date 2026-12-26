@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 별도 프레젠테이션의 마지막에 슬라이드 복제
-
 
 ## .NET용 Aspose.Slides 소개
 
@@ -111,11 +104,3 @@ Aspose.Slides for .NET은 .NET 개발자가 PowerPoint 프레젠테이션을 프
 ### Aspose.Slides for .NET은 슬라이드에서만 작동합니까?
 
 아니요, Aspose.Slides for .NET은 슬라이드 외에도 다양한 기능을 제공합니다. 도형, 차트, 애니메이션 작업은 물론 프레젠테이션에서 텍스트와 이미지를 추출할 수도 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

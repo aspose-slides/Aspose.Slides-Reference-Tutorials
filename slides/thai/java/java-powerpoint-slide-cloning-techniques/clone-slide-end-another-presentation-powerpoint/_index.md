@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โคลนสไลด์ที่ตอนท้ายของการนำเสนออื่น
 
 ## การแนะนำ
@@ -89,11 +83,3 @@ Aspose.Slides สำหรับ Java เป็นผลิตภัณฑ์เ
 ไม่ เมื่อคุณดาวน์โหลดไลบรารีแล้ว คุณไม่จำเป็นต้องเชื่อมต่ออินเทอร์เน็ตเพื่อใช้งานมัน
 ### ฉันจะได้รับการสนับสนุนได้ที่ไหนหากประสบปัญหา?
 คุณสามารถรับการสนับสนุนจากฟอรัมชุมชน Aspose ได้ [ที่นี่](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

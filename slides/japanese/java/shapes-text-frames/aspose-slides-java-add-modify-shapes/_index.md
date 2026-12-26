@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java によるスライド操作の習得: 図形の追加と変更
 
 ## 導入
@@ -193,11 +188,3 @@ Aspose.Slides for Javaをマスターすることで、スライドの作成、�
    - コードの周囲に try-catch ブロックを使用して、例外を適切に管理し、フォールバック メカニズムを提供します。
 2. **Aspose.Slides for Java を使用してカスタム図形を追加できますか?**
    - はい、座標とプロパティを定義することでカスタム図形を作成できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

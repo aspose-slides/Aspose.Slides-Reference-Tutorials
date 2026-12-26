@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إدارة الخطوط الرئيسية في جافا باستخدام Aspose.Slides
 
 ## مقدمة
@@ -183,11 +178,3 @@ A5: لا يقوم بإدارة اتفاقيات الترخيص للخطوط؛ ت
 ## موارد
 - **التوثيق**: [مرجع Aspose.Slides Java](https://reference.aspose.com/slides/java/)
 - **تحميل**: [أحدث الإصدارات](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

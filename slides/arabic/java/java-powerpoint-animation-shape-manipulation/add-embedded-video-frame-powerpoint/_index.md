@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة إطار فيديو مضمن في PowerPoint
 
 ## مقدمة
@@ -101,11 +95,3 @@ if (pres != null) pres.dispose();
 نعم، تحتاج إلى ترخيص صالح لاستخدام Aspose.Slides. يمكنك الحصول على ترخيص مؤقت للتقييم.
 ### هل يمكنني تخصيص حجم وموضع إطار الفيديو؟
 نعم، يمكنك تخصيص الحجم والموضع عن طريق تعيين المعلمات المناسبة عند إضافة إطار الفيديو.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

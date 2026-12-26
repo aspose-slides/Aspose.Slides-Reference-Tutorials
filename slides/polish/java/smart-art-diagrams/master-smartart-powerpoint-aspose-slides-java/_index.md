@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie SmartArt w programie PowerPoint z Aspose.Slides Java
 
 ## Twórz angażujące prezentacje za pomocą Aspose.Slides Java: automatyzuj grafikę SmartArt w programie PowerPoint
@@ -265,11 +260,3 @@ To polecenie zapisuje zmodyfikowaną prezentację w formacie PPTX w określonej 
 Dzięki temu samouczkowi nauczyłeś się automatyzować i ulepszać prezentacje PowerPoint za pomocą Aspose.Slides for Java. Teraz możesz programowo tworzyć grafiki SmartArt, dostosowywać je za pomocą tekstu i kolorów oraz wydajnie zapisywać swoją pracę. Poznaj dalsze funkcje Aspose.Slides, aby rozszerzyć funkcjonalność swoich aplikacji.
 
 Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

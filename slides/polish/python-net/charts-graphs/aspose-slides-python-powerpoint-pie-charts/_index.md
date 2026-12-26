@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie wykresów kołowych programu PowerPoint za pomocą Aspose.Slides dla języka Python
 
 **Kategoria:** Wykresy i grafy
@@ -211,11 +206,3 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak utworzyć wykres
 - „Aspose.Slides dla Pythona”
 - „Wykres kołowy programu PowerPoint”
 - „Wykresy PowerPoint w języku Python”
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

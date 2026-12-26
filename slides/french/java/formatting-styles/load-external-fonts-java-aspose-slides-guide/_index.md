@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment charger des polices externes en Java avec Aspose.Slides : guide étape par étape
 
 ## Introduction
@@ -177,11 +172,3 @@ Lorsque vous travaillez avec des ressources externes telles que des polices, ten
 
 ## Conclusion
 Vous savez maintenant comment charger des polices externes dans Aspose.Slides pour Java et améliorer l'attrait visuel de vos présentations. En suivant ces étapes, vous pourrez intégrer facilement des polices personnalisées et apporter une touche professionnelle à vos documents.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

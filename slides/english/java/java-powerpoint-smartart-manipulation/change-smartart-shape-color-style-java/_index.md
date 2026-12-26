@@ -7,12 +7,6 @@ weight: 20
 url: /java/java-powerpoint-smartart-manipulation/change-smartart-shape-color-style-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Change SmartArt Shape Color Style using Java
 
 ## Introduction
@@ -71,11 +65,3 @@ Absolutely, you can incorporate this code into batch processing scripts to handl
 Yes, Aspose.Slides supports a wide range of PowerPoint versions, ensuring compatibility with most presentation files.
 ### Where can I get support for Aspose.Slides-related queries?
 You can visit the [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) for assistance from the community and Aspose support staff.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

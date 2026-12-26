@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kết nối các hình dạng bằng cách sử dụng Connectors trong PowerPoint
 
 ## Giới thiệu
@@ -90,11 +84,3 @@ Có, bạn có thể kết nối nhiều hình dạng bằng các trình kết n
 Hoàn toàn có thể, bạn có thể dễ dàng thêm văn bản vào hình dạng và kết nối theo chương trình bằng Aspose.Slides for Java.
 ### Có diễn đàn cộng đồng hoặc kênh hỗ trợ nào dành cho người dùng Aspose.Slides for Java không?
 Có, bạn có thể tìm thấy các tài nguyên hữu ích, đặt câu hỏi và tương tác với những người dùng khác trên diễn đàn Aspose.Slides [đây](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

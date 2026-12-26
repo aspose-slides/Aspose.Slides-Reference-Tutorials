@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint táblázatok átláthatóságának manipulálása Aspose.Slides segítségével Java nyelven
 
 ## Bevezetés
@@ -210,11 +205,3 @@ V5: Mindig az Aspose.Slides könyvtár verziójával kompatibilis JDK verziót h
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/slides/11)
 
 Merülj el ezekben az anyagokban, hogy elmélyítsd az Aspose.Slides Java-val kapcsolatos ismereteidet és képességeidet. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

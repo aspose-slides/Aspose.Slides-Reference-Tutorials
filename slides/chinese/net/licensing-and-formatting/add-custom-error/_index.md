@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 向图表添加自定义误差线
-
 
 在动态演示领域，图表在以易于理解的方式传达复杂数据方面发挥着关键作用。Aspose.Slides for .NET 助您提升演示水平。在本分步指南中，我们将深入讲解如何使用 Aspose.Slides for .NET 为图表添加自定义误差线。无论您是经验丰富的开发人员还是新手，本教程都将引导您顺利完成整个过程。
 
@@ -136,11 +129,3 @@ Aspose.Slides for .NET 为创建带有自定义图表和误差线的引人入胜
 现在，是时候运用您新获得的知识并创建引人入胜、给人留下深刻印象的演示文稿了。
 
 记住，有了 Aspose.Slides for .NET，演示文稿的定制和创新将无所不能。祝您演示愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pijlvormige lijn toevoegen aan dia
 
 ## Invoering
@@ -82,11 +76,3 @@ Aspose.Slides ondersteunt verschillende PowerPoint-indelingen, waardoor compatib
 Ja, u kunt tekst aan de regel toevoegen door een TextFrame te maken en de eigenschappen hiervan naar wens in te stellen.
 ### Waar kan ik meer bronnen en ondersteuning voor Aspose.Slides vinden?
 Bezoek de [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) voor ondersteuning en verkenning van de [documentatie](https://reference.aspose.com/slides/java/) voor gedetailleerde informatie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

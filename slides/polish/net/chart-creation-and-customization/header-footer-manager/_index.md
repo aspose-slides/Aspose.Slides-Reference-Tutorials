@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zarządzanie nagłówkiem i stopką w slajdach
-
 
 # Tworzenie dynamicznych nagłówków i stopek w Aspose.Slides dla .NET
 
@@ -139,11 +132,3 @@ A4: Można uzyskać licencje tymczasowe [Tutaj](https://purchase.aspose.com/temp
 
 ### P5: Czy istnieje społeczność lub forum wsparcia dla Aspose.Slides dla .NET?
 A5: Tak, możesz odwiedzić forum pomocy technicznej Aspose.Slides dla .NET [Tutaj](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

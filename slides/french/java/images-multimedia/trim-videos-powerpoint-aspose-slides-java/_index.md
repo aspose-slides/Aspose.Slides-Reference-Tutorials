@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Découper et ajouter des vidéos dans PowerPoint à l'aide d'Aspose.Slides pour Java
 
 À l'ère du numérique, créer des présentations captivantes est essentiel pour capter l'attention de votre public. L'ajout d'éléments multimédias, comme des vidéos, est un moyen efficace d'y parvenir. Cependant, l'intégration de contenu vidéo dans une présentation peut s'avérer complexe, notamment lorsqu'il faut respecter des exigences spécifiques comme le découpage des heures de début et de fin. Ce tutoriel vous guidera dans l'utilisation d'Aspose.Slides pour Java pour ajouter et découper facilement des vidéos dans vos présentations PowerPoint.
@@ -191,11 +186,3 @@ Prêt à améliorer vos présentations ? Essayez cette implémentation et déco
 - [Accès d'essai gratuit](https://releases.aspose.com/slides/java/)
 - [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

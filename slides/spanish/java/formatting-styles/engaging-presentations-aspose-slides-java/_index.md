@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Creación de presentaciones atractivas con Aspose.Slides para Java
 
 En el mundo digital actual, crear presentaciones visualmente atractivas e interactivas es crucial para captar la atención del público. Esta guía completa le guiará en el uso de... **Aspose.Slides para Java** para agregar animaciones y formas a tus proyectos de presentación, haciéndolos más dinámicos y cautivadores.
@@ -229,11 +224,3 @@ Ahora has aprendido a mejorar las presentaciones usando **Aspose.Slides para Jav
 - "Aspose.Slides para Java"
 - Presentaciones en Java
 - "diapositivas dinámicas"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

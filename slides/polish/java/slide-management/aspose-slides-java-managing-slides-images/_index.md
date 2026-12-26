@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Aspose.Slides Java: kompleksowy przewodnik po efektywnym zarządzaniu slajdami i obrazami
 
 ## Wstęp
@@ -187,11 +182,3 @@ Masz teraz solidne podstawy do zarządzania slajdami i obrazami za pomocą Aspos
    - Tak, możesz otwierać, edytować i zapisywać istniejące pliki PPTX za pomocą Aspose.Slides.
 3. **Jak postępować z dużymi plikami obrazów?**
    - Zoptymalizuj swoje obrazy, zmieniając ich rozmiar w celu zwiększenia wydajności.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

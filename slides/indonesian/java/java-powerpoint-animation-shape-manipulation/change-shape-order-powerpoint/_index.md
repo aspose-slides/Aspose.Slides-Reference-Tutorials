@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengubah Urutan Bentuk di PowerPoint
 
 ## Perkenalan
@@ -81,11 +75,3 @@ Ya, Aspose.Slides untuk Java mendukung PPT, PPTX, dan format PowerPoint lainnya.
 Anda dapat mengunduh uji coba gratis dari [Halaman unduhan Aspose.Slides untuk Java](https://releases.aspose.com/).
 ### Di mana saya dapat menemukan dokumentasi lebih lanjut tentang Aspose.Slides untuk Java?
 Anda dapat menemukan dokumentasi terperinci di [Halaman dokumentasi Aspose.Slides untuk Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

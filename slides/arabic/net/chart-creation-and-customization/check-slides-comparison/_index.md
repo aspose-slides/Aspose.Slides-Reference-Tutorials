@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مقارنة الشرائح داخل العرض التقديمي
-
 
 ## مقدمة لمقارنة الشرائح داخل العرض التقديمي
 
@@ -151,11 +144,3 @@
 ### هل هناك أي أفضل الممارسات لتحسين أداء مقارنة العرض التقديمي؟
 
 نعم، يعد تنفيذ الخوارزميات الفعالة وإدارة استخدام الذاكرة أمرًا أساسيًا لتحسين أداء مقارنة العرض التقديمي.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

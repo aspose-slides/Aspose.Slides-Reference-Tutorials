@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zarządzanie tekstem i akapitami w programie Java PowerPoint
 
 ## Wstęp
@@ -63,11 +57,3 @@ Dowiedz się, jak dodawać punkty akapitów w slajdach programu PowerPoint za po
 Dowiedz się, jak programowo ustawić wcięcia akapitów w slajdach programu PowerPoint, używając Aspose.Slides dla Java. Ulepsz formatowanie swojej prezentacji bez wysiłku.
 ### [Wyrównywanie akapitów w programie PowerPoint za pomocą języka Java](./align-paragraphs-powerpoint-java/)
 Dowiedz się, jak wyrównywać akapity w prezentacjach PowerPoint za pomocą Aspose.Slides for Java. Postępuj zgodnie z naszym przewodnikiem krok po kroku, aby uzyskać precyzyjne formatowanie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

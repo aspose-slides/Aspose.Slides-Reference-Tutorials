@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการระบุเซลล์ที่ผสานกันในตาราง PowerPoint โดยใช้ Aspose.Slides Java
 
 ## การแนะนำ
@@ -196,11 +191,3 @@ if (pres != null) pres.dispose();
 - **ทดลองใช้งานฟรี**:เริ่มต้นด้วยการทดลองใช้ฟรีเพื่อประเมินคุณสมบัติต่างๆ ที่ [ทดลองใช้ Aspose ฟรี](https://releases-aspose.com/slides/java/).
 - **ใบอนุญาตชั่วคราว**:ขอใบอนุญาตชั่วคราวเพื่อการประเมินขยายเวลาจาก [ใบอนุญาตชั่วคราว Aspose](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน**: เข้าร่วมการสนทนาในชุมชนหรือขอความช่วยเหลือเกี่ยวกับ [ฟอรั่ม Aspose](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.Slides का उपयोग करके PowerPoint में आकृतियों को समायोजित करना
 ## अपने पावरपॉइंट अनुकूलन कौशल में निपुणता प्राप्त करें!
 आज के डिजिटल परिदृश्य में, प्रभावशाली पावरपॉइंट प्रेजेंटेशन बनाना पेशेवरों और शिक्षाविदों दोनों के लिए महत्वपूर्ण है। आयतों और तीरों जैसी आकृतियों को कस्टमाइज़ करना आपकी स्लाइड्स की दृश्य अपील को काफी हद तक बढ़ा सकता है। हालाँकि, इन तत्वों को मैन्युअल रूप से समायोजित करना थकाऊ हो सकता है। यह मार्गदर्शिका आपको सिखाएगी कि Aspose.Slides for Java का उपयोग करके PowerPoint प्रेजेंटेशन में आयत और तीर के आकार को आसानी से कैसे समायोजित किया जाए, जिससे पेशेवर दिखने वाले परिणामों के लिए अनुकूलन प्रक्रिया को सरल बनाया जा सके।
@@ -160,11 +155,3 @@ demo pres.save(outFilePath, SaveFormat.Pptx);
 ### अगले कदम
 - अन्य आकार प्रकारों और समायोजनों के साथ प्रयोग करें।
 - Aspose.Slides सुविधाओं को बड़ी परियोजनाओं या प्रणालियों में एकीकृत करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

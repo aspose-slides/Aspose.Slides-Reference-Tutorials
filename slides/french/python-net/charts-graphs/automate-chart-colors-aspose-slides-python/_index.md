@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisez les couleurs des séries de graphiques PowerPoint avec Aspose.Slides pour Python
 
 ## Introduction
@@ -194,11 +189,3 @@ A4 : Utilisez une boucle pour ajouter des séries de manière dynamique et appl
 
 **Q5 : Que se passe-t-il si les données de mon graphique proviennent d’une source externe comme une base de données ?**
 A5 : Intégrez Aspose.Slides aux connecteurs de base de données Python (par exemple, SQLAlchemy, PyODBC) pour récupérer et insérer des données directement dans les graphiques.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chia văn bản thành các cột hiệu quả trong PowerPoint bằng Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -194,11 +189,3 @@ Hãy cân nhắc khám phá thêm các tính năng của Aspose.Slides hoặc t�
 - **Diễn đàn hỗ trợ:** [Tham gia thảo luận](https://forum.aspose.com/c/slides/11)
 
 Hãy thoải mái thử nghiệm và khám phá thêm với Aspose.Slides for Java, nâng cao bài thuyết trình của bạn theo những cách mà bạn chưa bao giờ nghĩ là có thể!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

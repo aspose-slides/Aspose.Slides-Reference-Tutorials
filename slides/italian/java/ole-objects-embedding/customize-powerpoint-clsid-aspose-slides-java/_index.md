@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come impostare un CLSID personalizzato in PowerPoint utilizzando Aspose.Slides per Java
 
 ## Introduzione
@@ -148,11 +143,3 @@ R: Quando salvi i file, verifica il percorso e le autorizzazioni e usa il SaveFo
 - **Prova gratuita**: [Per iniziare](https://releases.aspose.com/slides/java/)
 - **Licenza temporanea**: [Richiedi qui](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

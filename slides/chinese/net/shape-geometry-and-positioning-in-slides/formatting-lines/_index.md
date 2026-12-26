@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides .NET 教程格式化演示文稿行
 
 ## 介绍
@@ -83,11 +77,3 @@ Aspose.Slides for .NET 简化了以编程方式操作演示文稿元素的过程
 您可以从 [Aspose.Slides临时许可证](https://purchase。aspose.com/temporary-license/).
 ### Q5：我可以在哪里购买 Aspose.Slides for .NET？
 您可以从 [Aspose.Slides 购买](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

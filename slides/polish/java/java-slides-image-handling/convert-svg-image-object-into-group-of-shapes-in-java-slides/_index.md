@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj obiekt obrazu SVG na grupę kształtów w slajdach Java
-
 
 ## Wprowadzenie do konwersji obiektu obrazu SVG na grupę kształtów w slajdach Java
 
@@ -137,11 +130,3 @@ Tak, Aspose.Slides wymaga ważnej licencji do użytku komercyjnego. Licencję mo
 ### Czy mogę dostosować wygląd konwertowanych kształtów?
 
 Oczywiście! Możesz dostosować wygląd, rozmiar i pozycjonowanie konwertowanych kształtów zgodnie ze swoimi wymaganiami. Aspose.Slides zapewnia rozbudowane API do manipulacji kształtami.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

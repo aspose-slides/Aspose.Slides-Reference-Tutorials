@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握使用 Aspose.Slides for Java 创建 PowerPoint 的技巧：分步指南
 
 欢迎阅读这份关于使用 Aspose.Slides for Java 创建功能强大的 PowerPoint 演示文稿的全面指南。无论您是初学者还是希望提升技能，都可以按照以下步骤制作引人入胜的幻灯片。
@@ -189,11 +184,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/presentation-out.pptx", SaveFormat.Pptx
 - **支持**：加入社区讨论并获得支持 [Aspose 的论坛](https://forum。aspose.com/c/slides/11).
 
 希望本指南对您有所帮助。现在，使用 Aspose.Slides for Java，自信地创建您的动态 PowerPoint 演示文稿吧！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@ weight: 9
 url: "/net/animations-transitions/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint Animations and Transitions Tutorials for Aspose.Slides .NET
 
 Our animation tutorials demonstrate how to create dynamic presentations using Aspose.Slides for .NET. These detailed guides cover implementing slide transitions, applying entrance and exit effects, creating custom animation sequences, and controlling timing and triggers programmatically. Each tutorial includes working C# code examples for common animation scenarios, helping you build applications that produce engaging, interactive PowerPoint presentations with professional motion effects.
@@ -71,11 +66,3 @@ Learn how to programmatically apply dynamic slide transitions in PowerPoint pres
 - [Download Aspose.Slides for Net](https://releases.aspose.com/slides/net/)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

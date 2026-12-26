@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Förbättra dina Java-presentationer med SmartArt med Aspose.Slides
 
 ## Introduktion
@@ -191,11 +186,3 @@ A5: Kassera objekt omedelbart och undvik att behålla referenser längre än nö
 - **Gratis provperiod:** [Starta gratis provperiod](https://releases.aspose.com/slides/java/)
 - **Tillfällig licens:** [Få tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd:** [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

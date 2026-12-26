@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine as propriedades do PowerPoint com Aspose.Slides em Python: um guia completo
 
 ## Introdução
@@ -186,11 +181,3 @@ Seguindo este guia, você aprendeu a acessar, modificar e salvar propriedades de
    - Usar `pip install aspose.slides` para adicioná-lo ao seu projeto.
 3. **Posso usar o Aspose.Slides sem comprar uma licença?**
    - Sim, você pode começar com um teste gratuito ou obter uma licença temporária para acesso total.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

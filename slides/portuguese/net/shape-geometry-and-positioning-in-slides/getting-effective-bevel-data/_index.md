@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Revelando a magia da recuperação eficaz de dados de chanfro em slides
 
 ## Introdução
@@ -77,11 +71,3 @@ Adquira uma licença temporária de [aqui](https://purchase.aspose.com/temporary
 Sim, você pode comprar o Aspose.Slides para .NET [aqui](https://purchase.aspose.com/buy) para desbloquear seus recursos premium para projetos comerciais.
 ### E se eu encontrar problemas durante a implementação?
 Procure ajuda da comunidade Aspose.Slides for .NET no [fórum de suporte](https://forum.aspose.com/c/slides/11) para soluções rápidas e úteis.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

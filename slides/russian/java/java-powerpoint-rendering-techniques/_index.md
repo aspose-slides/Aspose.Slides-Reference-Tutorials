@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Методы визуализации Java PowerPoint
-
 
 ## Введение
 
@@ -46,11 +39,3 @@
 Узнайте, как легко отображать эмодзи в презентациях PowerPoint с помощью Aspose.Slides для Java. Повышайте вовлеченность с помощью выразительных визуальных эффектов.
 ### [Параметры визуализации в PowerPoint](./render-options-powerpoint/)
 Узнайте, как управлять параметрами рендеринга в презентациях PowerPoint с помощью Aspose.Slides для Java. Настройте слайды для оптимального визуального воздействия.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

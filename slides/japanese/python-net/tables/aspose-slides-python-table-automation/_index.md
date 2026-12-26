@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python で PowerPoint の表作成を自動化する: ステップバイステップガイド
 
 ## 導入
@@ -150,11 +145,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/table_border_no_fill_out.pptx", slides.export.S
 - **サポート：** [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 このガイドに従えば、Python を使った PowerPoint の表操作をマスターできるはずです。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

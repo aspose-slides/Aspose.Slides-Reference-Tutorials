@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή κειμένου HTML στο PowerPoint χρησιμοποιώντας Java
 
 ## Εισαγωγή
@@ -86,11 +80,3 @@ if (pres != null) {
 Ναι, χρειάζεστε έγκυρη άδεια χρήσης για να χρησιμοποιήσετε το Aspose.Slides σε εμπορικές εφαρμογές.
 ### Πού μπορώ να βρω περισσότερα παραδείγματα και τεκμηρίωση για το Aspose.Slides;
 Επισκεφθείτε το [Aspose.Slides για τεκμηρίωση Java](https://reference.aspose.com/slides/java/) για ολοκληρωμένους οδηγούς και αναφορές API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

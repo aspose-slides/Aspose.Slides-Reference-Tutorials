@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # भिन्न प्रस्तुति से स्लाइड को निर्दिष्ट स्थान पर क्लोन करें
-
 
 ## विभिन्न प्रस्तुतियों से निर्दिष्ट स्थान पर स्लाइड क्लोनिंग का परिचय
 
@@ -145,11 +138,3 @@ namespace SlideCloningDemo
 ### मैं Aspose.Slides for .NET के बारे में अधिक जानकारी कहां पा सकता हूं?
 
 आप इसका संदर्भ ले सकते हैं [प्रलेखन](https://reference.aspose.com/slides/net/) Aspose.Slides for .NET से संबंधित विस्तृत जानकारी, उदाहरण और API संदर्भ के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

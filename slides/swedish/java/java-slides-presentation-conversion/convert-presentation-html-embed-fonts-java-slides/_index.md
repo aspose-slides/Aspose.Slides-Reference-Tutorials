@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera presentation till HTML med Bädda in alla teckensnitt i Java Slides
-
 
 ## Introduktion till att konvertera presentationer till HTML med bädda in alla teckensnitt i Java-presentationer
 
@@ -116,11 +109,3 @@ Ja, den här metoden fungerar för presentationer med komplext innehåll, inklus
 ### Var kan jag hitta fler resurser och dokumentation för Aspose.Slides för Java?
 
 Du kan få tillgång till omfattande dokumentation och resurser för Aspose.Slides för Java på [Aspose.Slides för Java API-referenser](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

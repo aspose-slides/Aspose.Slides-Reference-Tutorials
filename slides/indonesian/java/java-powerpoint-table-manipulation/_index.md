@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulasi Tabel PowerPoint Java
 
 ## Perkenalan
@@ -68,11 +62,3 @@ Pelajari cara mengatur baris pertama sebagai tajuk dalam tabel PowerPoint menggu
 Pelajari cara memformat teks di dalam tabel PowerPoint menggunakan Aspose.Slides untuk Java. Panduan langkah demi langkah dengan contoh kode untuk pengembang.
 ### [Membuat Tabel Standar di PowerPoint dengan Java](./create-standard-tables-powerpoint-java/)
 Pelajari cara membuat tabel standar di PowerPoint dengan Java menggunakan Aspose.Slides. Ikuti panduan terperinci kami, langkah demi langkah, untuk pengalaman yang lancar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides ile Python'da PowerPoint Sunumunu Salt Okunur Hale Getirme
 
 ## giriiş
@@ -147,11 +142,3 @@ Bu çözümü projelerinize uygulamayı hemen bugün deneyebilirsiniz!
 - **Destek:** [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Projelerinizde Aspose.Slides'ın tüm potansiyelinden yararlanmak ve anlayışınızı derinleştirmek için bu kaynakları keşfetmekten çekinmeyin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

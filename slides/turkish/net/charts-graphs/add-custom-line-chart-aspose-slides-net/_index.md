@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak PowerPoint'teki Grafiklere Özel Çizgiler Nasıl Eklenir
 
 ## giriiş
@@ -185,11 +180,3 @@ A5: Aspose'da yardım bulabilirsiniz [destek forumu](https://forum.aspose.com/c/
 - **Ücretsiz Deneme:** [Aspose.Slides'ı deneyin](https://releases.aspose.com/slides/net/)
 - **Geçici Lisans:** [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek:** [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

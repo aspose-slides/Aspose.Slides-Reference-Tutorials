@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Inverter cor de preenchimento em gráficos .NET com Aspose.Slides: um guia para desenvolvedores
 ## Introdução
 Criar apresentações visualmente atraentes geralmente requer a adição de gráficos que comuniquem insights de dados de forma eficaz. Se você estiver desenvolvendo apresentações usando o Aspose.Slides para .NET, este guia mostrará como criar um gráfico básico e implementar um recurso de cor de preenchimento invertida — uma ferramenta poderosa para destacar valores negativos em seus conjuntos de dados. Este tutorial foi desenvolvido para desenvolvedores que desejam aprimorar suas apresentações aproveitando os recursos robustos do Aspose.Slides.
@@ -141,11 +136,3 @@ Para uma exploração mais aprofundada, considere integrar gráficos em apresent
 - **Comprar**: Compre licenças diretamente através de [Página de compra da Aspose](https://purchase.aspose.com/buy).
 - **Teste gratuito e licença temporária**: Teste os recursos por meio do [página de teste](https://releases.aspose.com/slides/net/) ou obter uma licença temporária em seu [página de licença](https://purchase.aspose.com/temporary-license/).
 - **Apoiar**: Para obter assistência, visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

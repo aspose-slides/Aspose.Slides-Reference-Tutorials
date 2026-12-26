@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides ile Dinamik Sunumlar: .NET'te Slayt Ekleme ve Yakınlaştırma
 
 ## giriiş
@@ -166,11 +161,3 @@ Aspose.Slides'ın daha fazla işlevselliğini keşfetmek için şuraya göz atı
 - **Ücretsiz Deneme**: Ücretsiz deneme sürümüyle test işlevleri şu adreste mevcuttur: [Aspose Denemeleri](https://releases.aspose.com/slides/net/)
 - **Geçici Lisans**: Geçici lisansınızı şu adresten talep edin: [Aspose Lisanslama](https://purchase.aspose.com/temporary-license/)
 - **Destek**Toplulukla etkileşime geçin veya yardım isteyin [Aspose Forumları](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

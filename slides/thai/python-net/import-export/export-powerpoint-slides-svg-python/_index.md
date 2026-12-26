@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการส่งออกสไลด์ PowerPoint เป็น SVG โดยใช้ Python
 ## การแนะนำ
 คุณกำลังมองหาวิธีแปลงสไลด์ PowerPoint เป็นไฟล์ SVG คุณภาพสูงด้วยโปรแกรมอยู่หรือไม่ ไม่ว่าคุณจะเป็นนักพัฒนาที่สร้างเครื่องมือรายงานอัตโนมัติหรือต้องการกราฟิกเวกเตอร์ที่ปรับขนาดได้สำหรับการนำเสนอ Aspose.Slides สำหรับ Python ก็เป็นโซลูชันที่เหมาะสำหรับคุณ คู่มือที่ครอบคลุมนี้จะแสดงวิธีการส่งออกสไลด์การนำเสนอเป็น SVG โดยใช้ Aspose.Slides ซึ่งเป็นไลบรารีอันทรงพลังสำหรับการจัดการไฟล์ PowerPoint ใน Python
@@ -130,11 +125,3 @@ with slides.Presentation(os.path.join(document_directory, 'welcome-to-powerpoint
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/slides/python-net/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java'yı Kullanarak Sunumlardaki Görüntülere Erişim ve Kaydetme
 
 Günümüzün dijital dünyasında, sunum içeriğini etkili bir şekilde yönetmek, bilgileri açık ve etkili bir şekilde iletmek için çok önemlidir. Bu eğitim, sunumlardaki görsellere erişmek, bunları kaydetmek ve optimize etmek için Aspose.Slides for Java'yı kullanma konusunda kapsamlı bir kılavuz sağlar.
@@ -177,11 +172,3 @@ Sonraki adımlar Aspose.Slides'ın daha gelişmiş özelliklerini keşfetmeyi ve
 - [Ücretsiz Deneme](https://releases.aspose.com/slides/java/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

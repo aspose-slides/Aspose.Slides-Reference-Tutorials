@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握使用 Aspose.Slides .NET 创建带有内阴影文本的 PowerPoint 幻灯片
 ## 介绍
 创建视觉吸引力十足的演示文稿至关重要，尤其是在您希望幻灯片脱颖而出时。添加诸如内阴影之类的精致文本效果可以显著增强幻灯片的视觉吸引力。本教程将指导您使用 Aspose.Slides for .NET 创建 PowerPoint 幻灯片，并为文本应用令人印象深刻的内阴影效果。
@@ -152,11 +147,3 @@ A4：当然可以。您可以编写幻灯片创建脚本并动态应用效果，
 
 **Q5：如何购买扩展功能的许可证？**
 A5：访问 [购买页面](https://purchase.aspose.com/buy) 探索适合您需求的许可选项。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

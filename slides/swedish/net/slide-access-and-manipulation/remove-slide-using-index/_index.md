@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Radera bild efter sekventiellt index
-
 
 ## Introduktion till att radera bild med sekventiellt index
 
@@ -94,11 +87,3 @@ Absolut, du kan radera bilder baserat på villkor som bildinnehåll, anteckninga
 ### Hur kan jag lära mig mer om Aspose.Slides för .NET?
 
 Du kan utforska den detaljerade dokumentationen och API-referensen för Aspose.Slides för .NET på [dokumentationssida](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görsellerde Ustalaşma - .NET'te Aspose.Slides ile Segmentler Ekleme
 
 ## giriiş
@@ -80,11 +74,3 @@ Ziyaret edin [Aspose.Slides forumu](https://forum.aspose.com/c/slides/11) Toplul
 Keşfedin [belgeleme](https://reference.aspose.com/slides/net/) Kapsamlı kılavuzlar ve örnekler için.
 ### Satın almadan önce Aspose.Slides'ı ücretsiz deneyebilir miyim?
 Evet, ücretsiz deneme sürümünü şu adresten indirebilirsiniz: [Burada](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python을 위한 PowerPoint 수학 방정식 튜토리얼
 
 Aspose.Slides의 Python용 수식 튜토리얼을 통해 PowerPoint에서 수학적 콘텐츠를 다루는 방법을 배워보세요. 이 단계별 가이드는 수학 방정식, 과학적 표기법, 복잡한 수식을 프로그래밍 방식으로 만들고, 편집하고, 서식을 지정하는 방법을 보여줍니다. 각 튜토리얼은 일반적인 수식 시나리오에 대한 실용적인 Python 코드 예제를 제공하여, 적절한 서식을 갖춘 수식을 사용하여 수학적 및 과학적 개념을 효과적으로 전달하는 프레젠테이션을 제작하는 데 도움을 줍니다.
@@ -35,11 +30,3 @@ Aspose.Slides for Python을 사용하여 프레젠테이션의 복잡한 수학 
 - [Python-net용 Aspose.Slides 다운로드](https://releases.aspose.com/slides/python-net/)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

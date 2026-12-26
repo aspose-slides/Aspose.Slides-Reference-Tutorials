@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Xóa các điểm dữ liệu chuỗi biểu đồ trong PowerPoint với Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -153,11 +148,3 @@ Sẵn sàng áp dụng kiến thức này vào thực tế? Hãy thử áp dụn
 - **Dùng thử miễn phí**: Bắt đầu bằng bản dùng thử miễn phí để khám phá các tính năng cơ bản.
 - **Giấy phép tạm thời**: Mở khóa toàn bộ khả năng tạm thời thông qua điều này [liên kết](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**:Tham gia cộng đồng và nhận trợ giúp về [diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

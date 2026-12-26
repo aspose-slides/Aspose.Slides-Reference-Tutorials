@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Klonování slidů a hlavních rozvržení v PowerPointu pomocí Aspose.Slides pro Javu
 
 ## Zavedení
@@ -32,7 +27,6 @@ Než začnete, ujistěte se, že je vaše vývojové prostředí správně nasta
 ### Požadované knihovny a verze
 - **Aspose.Slides pro Javu** verze 25.4 nebo novější.
   
-
 ### Požadavky na nastavení prostředí
 - Ujistěte se, že máte nakonfigurovaný Maven nebo Gradle, nebo se připravte na přímé stažení JAR souboru.
 
@@ -180,12 +174,3 @@ Jste připraveni vyzkoušet implementaci tohoto řešení? Začněte nastavením
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Prozkoumejte tyto zdroje, abyste prohloubili své znalosti a rozšířili možnosti svých Java aplikací pomocí Aspose.Slides. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

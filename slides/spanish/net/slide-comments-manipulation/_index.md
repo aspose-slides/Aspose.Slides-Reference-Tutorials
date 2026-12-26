@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulación de comentarios de diapositivas
-
 
 ## Introducción
 
@@ -35,11 +28,3 @@ Aprenda a mejorar sus presentaciones con elementos interactivos añadiendo comen
 Añade profundidad e interacción a tus presentaciones con la API de Aspose.Slides. Aprende a integrar fácilmente comentarios en tus diapositivas con .NET. Aumenta la participación y cautiva a tu audiencia.
 ### [Gestión moderna de comentarios](./modern-comments/)
 Mejore la colaboración y la retroalimentación con la gestión moderna de comentarios de Aspose.Slides. Aprenda a optimizar la comunicación en sus presentaciones y maximizar la productividad.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

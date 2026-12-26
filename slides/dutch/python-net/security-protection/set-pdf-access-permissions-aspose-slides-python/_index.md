@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF-toegangsrechten instellen met Aspose.Slides in Python
 
 In het digitale tijdperk van vandaag is het beveiligen van uw documenten belangrijker dan ooit. Of u nu een professional of freelancer bent, het kan een uitdaging zijn om ervoor te zorgen dat gevoelige informatie vertrouwelijk blijft en tegelijkertijd de benodigde toegang mogelijk te maken. Deze uitgebreide handleiding begeleidt u bij het instellen van toegangsrechten voor een PDF-document dat is gemaakt op basis van een PowerPoint-presentatie met Aspose.Slides in Python.
@@ -167,11 +162,3 @@ Klaar om deze technieken in uw projecten te implementeren? Probeer het vandaag n
 - **Download**: Bekijk de nieuwste release op [Aspose-releases](https://releases.aspose.com/slides/python-net/).
 - **Aankoop en licenties**: Ontdek de aankoopopties of vraag een tijdelijke licentie aan op [Aspose Aankoop](https://purchase.aspose.com/buy) En [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/), respectievelijk.
 - **Steun**: Voor extra hulp kunt u het Aspose-ondersteuningsforum raadplegen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

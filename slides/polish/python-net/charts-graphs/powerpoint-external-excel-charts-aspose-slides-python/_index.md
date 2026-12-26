@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie programu PowerPoint z zewnętrznymi wykresami programu Excel przy użyciu Aspose.Slides dla języka Python
 
 ## Jak zintegrować wykresy programu Excel z prezentacjami programu PowerPoint za pomocą Aspose.Slides dla języka Python
@@ -160,11 +155,3 @@ Gotowy pójść o krok dalej? Spróbuj wdrożyć te techniki w swoim kolejnym pr
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - [Pobierz Aspose.Slides dla Pythona](https://releases.aspose.com/slides/python-net/)
 - [Kup licencję](https://purchase.aspose.com/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

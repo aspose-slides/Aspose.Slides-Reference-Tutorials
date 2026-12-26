@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tùy chỉnh các điểm đầu dòng trong bài thuyết trình bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -208,11 +203,3 @@ A4: Xác minh thiết lập môi trường Python của bạn, đảm bảo tấ
 
 **Câu hỏi 5: Có bất kỳ hạn chế nào khi sử dụng Aspose.Slides trong bản dùng thử miễn phí không?**
 A5: Bản dùng thử miễn phí có thể giới hạn một số tính năng nhất định; hãy cân nhắc việc mua giấy phép tạm thời để có đầy đủ chức năng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

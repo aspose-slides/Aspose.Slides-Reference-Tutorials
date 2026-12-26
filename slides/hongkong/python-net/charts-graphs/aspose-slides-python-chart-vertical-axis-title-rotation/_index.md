@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 Aspose.Slides for Python 中設定圖表的垂直軸標題旋轉
 
 ## 介紹
@@ -117,11 +112,3 @@ def main():
         # 儲存簡報
         pres.save("YOUR_OUTPUT_DIRECTORY/charts_setting_rotation_angle_out.pptx
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

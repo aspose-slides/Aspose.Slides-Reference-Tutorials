@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cambiar datos de objetos OLE en una presentación con Aspose.Slides
 
 ## Introducción
@@ -96,11 +90,3 @@ Puede descargar la biblioteca desde la página de lanzamiento. [aquí](https://r
 Sí, puedes acceder a la prueba gratuita. [aquí](https://releases.aspose.com/).
 ### ¿Dónde puedo obtener soporte para Aspose.Slides para .NET?
 Para obtener ayuda y participar en debates, visite el sitio [Foro de Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 在演示文稿中添加动画形状
 
 ## 介绍
@@ -223,11 +218,3 @@ using (Presentation pres = new Presentation())
 
 5. **在哪里可以找到有关 Aspose.Slides 的更多资源或支持？**
    - 访问 [Aspose 社区论坛](https://forum.aspose.com/c/slides/11) 向其他用户提问并分享经验。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

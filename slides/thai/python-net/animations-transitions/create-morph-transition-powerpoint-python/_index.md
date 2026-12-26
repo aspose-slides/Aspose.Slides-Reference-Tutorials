@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างการเปลี่ยนภาพแบบ Morph ใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Python
 ## การแนะนำ
 คุณกำลังมองหาวิธีเพิ่มการเปลี่ยนภาพแบบไดนามิกให้กับงานนำเสนอ PowerPoint อยู่หรือไม่ การเปลี่ยนภาพแบบ "Morph" ที่ Microsoft นำเสนอ จะทำให้การเปลี่ยนแปลงระหว่างสไลด์เป็นไปอย่างราบรื่น เหมาะอย่างยิ่งสำหรับการสร้างงานนำเสนอที่น่าสนใจและเป็นมืออาชีพ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้งานฟีเจอร์นี้โดยใช้ไลบรารี Aspose.Slides ที่ทรงพลังร่วมกับ Python
@@ -82,11 +77,3 @@ presentation.slides[1].slide_show_transition.type = slides.slideshow.TransitionT
     # บันทึกการนำเสนอไปที่ไดเร็กทอรีเอาท์พุตที่ระบุ
 presentation.save("YOUR_OUTPUT_DIRECTORY/transition_SupportOfMorphTransition_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

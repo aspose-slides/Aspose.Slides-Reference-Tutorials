@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Morph átmenet létrehozása PowerPointban az Aspose.Slides for Python használatával
 ## Bevezetés
 Dinamikus átmeneteket szeretne hozzáadni PowerPoint-bemutatóihoz? A Microsoft által bevezetett „Morph” átmenet zökkenőmentesen animálja a diák közötti váltásokat – tökéletes a lebilincselő és professzionális prezentációk készítéséhez. Ez az oktatóanyag végigvezeti Önt a funkció megvalósításán a hatékony Aspose.Slides könyvtár Pythonnal történő használatával.
@@ -82,11 +77,3 @@ Mentsd el a munkádat:
     # Mentse el a prezentációt a megadott kimeneti könyvtárba.
 presentation.save("YOUR_OUTPUT_DIRECTORY/transition_SupportOfMorphTransition_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

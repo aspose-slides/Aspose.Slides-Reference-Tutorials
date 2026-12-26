@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengekstrak Video Tertanam dari PowerPoint menggunakan Aspose.Slides untuk .NET
 ## Perkenalan
 Pernahkah Anda perlu mengekstrak video yang disematkan dalam presentasi PowerPoint? Baik untuk penggunaan ulang konten atau pengarsipan, mengekstrak file media ini dapat menghemat waktu dan menyimpan informasi yang berharga. Dalam panduan lengkap ini, kami akan membahas cara mengekstrak video yang disematkan dari presentasi PowerPoint secara efisien menggunakan Aspose.Slides for .NET.
@@ -133,11 +128,3 @@ Dalam tutorial ini, Anda telah mempelajari cara mengekstrak video yang disematka
 - [Uji Coba Gratis](https://releases.aspose.com/slides/net/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

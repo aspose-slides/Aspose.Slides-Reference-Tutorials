@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके बिना लोड किए PowerPoint प्रारूप को कैसे सत्यापित करें
 
 ## परिचय
@@ -167,11 +162,3 @@ Aspose.Slides का उपयोग करते समय प्रदर्�
 - **मुफ्त परीक्षण**: पर उपलब्ध निःशुल्क परीक्षण के साथ आरंभ करें [Aspose डाउनलोड](https://releases.aspose.com/slides/net/).
 - **अस्थायी लाइसेंस**: विस्तारित परीक्षण के लिए अस्थायी लाइसेंस प्राप्त करें [Aspose अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/).
 - **सहायता**किसी भी प्रश्न या समस्या के लिए, यहां जाएं [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

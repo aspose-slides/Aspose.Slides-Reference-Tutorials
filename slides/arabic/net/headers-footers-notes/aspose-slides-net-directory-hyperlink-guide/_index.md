@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Slides .NET: إنشاء عروض تقديمية باستخدام وظيفة الدليل والارتباط التشعبي
 
 ## مقدمة
@@ -175,11 +170,3 @@ cpptxPresentation.Save("YOUR_DOCUMENT_DIRECTORY/hLinkPPTX_out.pptx", Aspose.Slid
 ## قسم الأسئلة الشائعة
 **1. كيف أقوم بتثبيت Aspose.Slides لـ .NET؟**
    - يمكنك تثبيته عبر .NET CLI أو Package Manager Console أو NuGet Package Manager UI.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

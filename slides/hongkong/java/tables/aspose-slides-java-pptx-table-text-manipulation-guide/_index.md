@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java：掌握 PowerPoint 簡報中的 PPTX 表格和文字操作
 
 使用以下方法輕鬆自動化您的 PowerPoint 任務 **Aspose.Slides for Java** 操作 PPTX 檔案中的表格和文字。本教學將引導您初始化簡報、存取投影片、新增和自訂表格、操作儲存格文字、複製行和列以及有效地儲存變更。
@@ -216,11 +211,3 @@ Aspose.Slides for Java 提供了許多實際應用程式：
 - “Aspose.Slides for Java”
 - “PPTX表格操作”
 - “使用 Java 實現 PowerPoint 自動化”
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

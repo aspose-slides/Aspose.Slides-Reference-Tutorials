@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Omgekeerde vulkleurgrafiek instellen in Java-dia's
-
 
 ## Inleiding tot het instellen van de omgekeerde vulkleurkaart in Java-dia's
 
@@ -161,11 +154,3 @@ Ja, u kunt verschillende aspecten van de weergave van de grafiek aanpassen, zoal
 ### Kan ik het diagram in verschillende formaten opslaan?
 
 Ja, u kunt de grafiek in verschillende formaten opslaan met Aspose.Slides voor Java. In het gegeven codevoorbeeld hebben we de presentatie opgeslagen als een PPTX-bestand. U kunt verschillende formaten gebruiken. `SaveFormat` opties om het op te slaan in andere formaten, zoals PDF, PNG of SVG, afhankelijk van uw vereisten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

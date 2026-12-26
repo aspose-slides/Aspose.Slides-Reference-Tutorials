@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление аудиокадров к слайдам презентации с помощью Aspose.Slides
 
 ## Введение
@@ -71,11 +65,3 @@ Aspose.Slides для .NET поддерживает различные аудио
 Посетите [Форум Aspose.Slides](https://forum.aspose.com/c/slides/11) обращаться за помощью и взаимодействовать с обществом.
 ### Как приобрести Aspose.Slides для .NET?
 Вы можете приобрести библиотеку у [Магазин Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

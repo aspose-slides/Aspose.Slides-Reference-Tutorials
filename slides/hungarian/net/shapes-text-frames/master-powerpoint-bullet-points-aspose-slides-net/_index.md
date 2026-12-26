@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint felsorolásjelek elsajátítása: Az Aspose.Slides .NET használata
 
 Üdvözlünk az Aspose.Slides for .NET segítségével PowerPointban létrehozható és testreszabható felsorolásjelek átfogó útmutatójában. Akár prezentációk létrehozását automatizáló fejlesztő vagy, akár a PowerPoint haladó funkcióinak elsajátítója vagy, ez az oktatóanyag neked szól. Fedezd fel, hogyan alakíthatja át az Aspose.Slides a diák felsorolásjeleinek kezeléséhez való hozzáállásodat.
@@ -193,12 +188,3 @@ Készen állsz a képességeid fejlesztésére? Kísérletezz különböző fels
    - Használat `para.ParagraphFormat.Bullet.Char = Convert.ToChar(yourCharacterCode);` ahol `yourCharacterCode` a kívánt szimbólum Unicode kódja.
 3. **Mi van, ha a könyvtár elérési útja szóközöket vagy speciális karaktereket tartalmaz?**
    - Tedd idézőjelek közé az elérési utat, pl. `outputDir + "\Your Path Here\"`
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

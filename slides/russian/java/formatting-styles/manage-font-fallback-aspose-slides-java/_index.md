@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Управление резервным шрифтом в Java с помощью Aspose.Slides: полное руководство
 
 ## Введение
@@ -186,11 +181,3 @@ A: Сосредоточьтесь на эффективном управлени
 
 **В: Где я могу найти больше примеров использования Aspose.Slides?**
 А: Исследуйте [Документация Aspose.Slides](https://reference.aspose.com/slides/java/) для получения подробных руководств, примеров кода и учебных пособий.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

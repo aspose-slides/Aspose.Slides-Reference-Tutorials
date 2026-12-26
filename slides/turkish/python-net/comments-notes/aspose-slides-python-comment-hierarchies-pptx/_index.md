@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python ile PPTX'te Yorum Hiyerarşilerinde Ustalaşma
 
 ## giriiş
@@ -233,11 +228,3 @@ Aspose.Slides for Python'ı iş akışınıza entegre ederek, PowerPoint sunumla
 - **Geçici Lisans:** [Geçici Lisansınızı Alın](https://purchase.aspose.com/temporary-license/)
 
 Bu kılavuzla, Aspose.Slides for Python kullanarak PowerPoint'te yorum yönetiminde ustalaşma yolunda iyi bir mesafe kat edeceksiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

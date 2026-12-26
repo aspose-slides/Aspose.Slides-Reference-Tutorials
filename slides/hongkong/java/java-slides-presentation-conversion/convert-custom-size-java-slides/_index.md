@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java Slides 中使用自訂大小進行轉換
-
 
 ## Java Slides 中自訂大小轉換簡介
 
@@ -145,11 +138,3 @@ TIFF 影像中的註解位置可以使用 `setNotesPosition` 方法具有 Bottom
 ### 在哪裡可以找到有關 Aspose.Slides for Java 的更多資訊？
 
 有關 Aspose.Slides for Java 的詳細文件和其他信息，請訪問文件： [Aspose.Slides for Java API參考](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

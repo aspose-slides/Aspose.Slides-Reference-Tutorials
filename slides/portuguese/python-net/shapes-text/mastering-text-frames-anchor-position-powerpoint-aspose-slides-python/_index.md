@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como definir a posição de âncora de quadros de texto no PowerPoint usando Aspose.Slides para Python
 
 ## Introdução
@@ -148,11 +143,3 @@ Por fim, salve sua apresentação no local desejado:
 ```python
 # Defina o diretório de saída e salve a apresentação\presentation.save("SEU_DIRETÓRIO_DE_SAÍDA/text_set_anchor_text_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

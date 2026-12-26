@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint diagram testreszabásának mesteri lépései az Aspose.Slides Pythonhoz segítségével: Lépésről lépésre útmutató
 
 ## Bevezetés
@@ -178,11 +173,3 @@ Most már szilárd alapokkal rendelkezik a PowerPoint-diagramok létrehozásáho
    - Használat `pip install aspose.slides` hogy hozzáadd a környezetedhez.
 2. **Használhatom ezt a könyvtárat más diagramtípusokkal?**
    - Igen, az Aspose.Slides különféle diagramtípusokat támogat; további részletekért lásd a dokumentációt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

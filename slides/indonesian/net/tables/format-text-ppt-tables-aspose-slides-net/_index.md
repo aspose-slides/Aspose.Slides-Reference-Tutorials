@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pemformatan Teks dalam Tabel PowerPoint dengan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -156,11 +151,3 @@ Untuk lebih mengeksplorasi kemampuan Aspose.Slides, pertimbangkan untuk mempelaj
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
 
 Dengan mengikuti panduan ini, Anda akan diperlengkapi dengan baik untuk memformat teks dalam kolom tabel menggunakan Aspose.Slides untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

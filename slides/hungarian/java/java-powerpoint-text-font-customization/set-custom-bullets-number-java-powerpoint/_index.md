@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyéni felsorolásszám beállítása Java PowerPointban
 
 ## Bevezetés
@@ -90,11 +84,3 @@ Látogatás [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11) technik
 Igen, letölthetsz egy ingyenes próbaverziót innen [itt](https://releases.aspose.com/).
 ### Hol tudom megvásárolni az Aspose.Slides-t?
 Az Aspose.Slides megvásárolható innen: [itt](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

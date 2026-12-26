@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So sperren Sie das Tabellenseitenverhältnis in PowerPoint mit Aspose.Slides für Python
 
 ## Einführung
@@ -162,11 +157,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie Tabellenseitenverhältnisse in Pow
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Beginnen Sie noch heute, Ihre Präsentationen mit Aspose.Slides für Python zu verbessern!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

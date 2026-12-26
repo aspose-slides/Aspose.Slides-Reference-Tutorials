@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar columnas en cuadros de texto con Aspose.Slides para Java
 
 ## Introducción
@@ -90,11 +84,3 @@ Puede obtener una licencia temporal [aquí](https://purchase.aspose.com/temporar
 No, Aspose.Slides no requiere que Microsoft Office esté instalado en la máquina.
 ### ¿Dónde puedo encontrar más documentación sobre Aspose.Slides para Java?
 La documentación detallada está disponible [aquí](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

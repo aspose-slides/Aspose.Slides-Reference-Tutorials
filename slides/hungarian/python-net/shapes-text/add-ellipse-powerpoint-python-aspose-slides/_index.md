@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ellipszis alakzat hozzáadása PowerPoint diához az Aspose.Slides használatával Pythonban
 
 ## Bevezetés
@@ -136,11 +131,3 @@ Az Aspose.Slides Pythonhoz való mélyebb megismeréséhez:
 - **Támogatási fórum**: [Csatlakozz a közösséghez](https://forum.aspose.com/c/slides/11)
 
 Kezdje el prezentációi fejlesztését még ma az Aspose.Slides beépítésével a munkafolyamatába. Jó programozást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

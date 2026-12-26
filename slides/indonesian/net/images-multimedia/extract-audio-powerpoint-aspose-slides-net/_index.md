@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengekstrak Audio dari Timeline Slide PowerPoint menggunakan Aspose.Slides untuk .NET
 ## Perkenalan
 Apakah Anda mencari cara yang efisien? **ekstrak audionya** dari linimasa slide PowerPoint Anda? Baik untuk penggunaan ulang konten multimedia atau mengintegrasikan presentasi slide ke aplikasi lain, mengekstrak audio bisa sangat berguna. Tutorial ini memandu Anda dalam menggunakan **Aspose.Slides untuk .NET** untuk mencapai tugas ini.
@@ -128,11 +123,3 @@ A: Itu [Forum Aspose](https://forum.aspose.com/c/slides/11) merupakan sumber yan
 - **Uji Coba Gratis**: Mulailah dengan uji coba gratis yang tersedia di [Uji Coba Gratis Aspose](https://releases.aspose.com/slides/net/).
 - **Lisensi Sementara**:Minta dari [Aspose Lisensi Sementara](https://purchase.aspose.com/temporary-license/).
 - **Mendukung**:Untuk bantuan lebih lanjut, kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

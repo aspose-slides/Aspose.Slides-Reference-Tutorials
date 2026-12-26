@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment implémenter le remplacement de polices basé sur des règles dans les présentations avec Aspose.Slides pour Python
 
 ## Introduction
@@ -171,11 +166,3 @@ En suivant ce guide, vous avez appris à implémenter le remplacement de polices
 - [Forum d'assistance](https://forum.aspose.com/c/slides/11)
 
 Prêt à mettre vos nouvelles compétences en pratique ? Explorez dès aujourd'hui tout le potentiel d'Aspose.Slides pour Python !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

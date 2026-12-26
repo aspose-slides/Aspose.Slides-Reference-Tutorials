@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wiele akapitów w programie PowerPoint Java
 
 ## Wstęp
@@ -121,11 +115,3 @@ Aspose.Slides obsługuje różne formaty programu PowerPoint, zapewniając kompa
 Tak, możesz pobrać bezpłatną wersję próbną [Tutaj](https://releases.aspose.com/).
 ### Jak mogę uzyskać pomoc techniczną, jeśli będzie potrzebna?
 Możesz uzyskać pomoc od społeczności Aspose.Slides [Tutaj](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

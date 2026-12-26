@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser les mises en page de diapositives avec Aspose.Slides .NET : un guide complet pour les développeurs
 
 ## Introduction
@@ -232,11 +227,3 @@ A2 : Les problèmes courants incluent l'absence de types de mise en page dans v
 
 **Q3 : Comment gérer différentes mises en page de diapositives pour différentes sections d’une présentation ?**
 A3 : Utilisez Aspose.Slides pour sélectionner et appliquer par programmation les types de mise en page appropriés en fonction des exigences de la section, garantissant ainsi une mise en forme cohérente dans l'ensemble de votre présentation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

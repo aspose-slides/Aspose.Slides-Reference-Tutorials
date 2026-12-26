@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modificar trazados geométricos en formas de PowerPoint con Aspose.Slides
 
 Aspose.Slides para .NET ofrece potentes funciones para modificar presentaciones de PowerPoint mediante programación, incluyendo la manipulación avanzada de formas. Este ejemplo muestra cómo crear formas personalizadas modificando la ruta geométrica de una forma existente, concretamente eliminando un segmento de una forma de corazón para crear una variante única.
@@ -19,11 +13,6 @@ La ruta de geometría define el contorno de una forma mediante una serie de punt
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/geometry-shape-remove-segment" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrucciones de instalación
 
 1. Instalar a través del Administrador de paquetes NuGet:
@@ -52,11 +41,3 @@ La ruta de geometría define el contorno de una forma mediante una serie de punt
 ## Recursos de documentación
 - [Documentación de Aspose.Slides para .NET](https://docs.aspose.com/slides/net/)
 - [Referencia de la API de Aspose.Slides para .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

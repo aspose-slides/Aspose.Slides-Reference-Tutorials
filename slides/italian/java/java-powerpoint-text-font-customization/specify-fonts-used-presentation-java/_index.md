@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Specificare i font utilizzati nella presentazione con Java
 
 ## Introduzione
@@ -79,11 +73,3 @@ Sì, è possibile specificare i font a vari livelli, tra cui diapositiva, forma 
 Aspose.Slides non impone limitazioni rigorose sul numero di font personalizzati; tuttavia, occorre considerare le implicazioni sulle prestazioni.
 ### Posso caricare dinamicamente i font durante l'esecuzione senza incorporarli nella mia applicazione?
 Sì, puoi caricare i font da fonti esterne o dalla memoria, come illustrato in questo tutorial.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

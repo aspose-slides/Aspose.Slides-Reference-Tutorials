@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anker van tekstframe in PowerPoint instellen met Java
 
 ## Invoering
@@ -79,11 +73,3 @@ U kunt een tijdelijke licentie krijgen [hier](https://purchase.aspose.com/tempor
 Ja, u kunt een gratis proefversie downloaden [hier](https://releases.aspose.com/).
 ### Waar kan ik ondersteuning krijgen voor Aspose.Slides voor Java?
 U kunt het ondersteuningsforum bezoeken [hier](https://forum.aspose.com/c/slides/11) voor vragen of hulp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

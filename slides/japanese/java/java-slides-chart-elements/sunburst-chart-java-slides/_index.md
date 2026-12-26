@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドのサンバーストチャート
-
 
 ## Aspose.Slides を使用した Java スライドでのサンバースト チャートの紹介
 
@@ -176,11 +169,3 @@ finally
 ### ハイパーリンク付きのインタラクティブなサンバースト チャートを作成することは可能ですか?
 
 はい、特定のグラフ要素またはセグメントにハイパーリンクを追加することで、インタラクティブなサンバーストグラフを作成できます。ハイパーリンクの追加方法の詳細については、Aspose.Slides のドキュメントをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

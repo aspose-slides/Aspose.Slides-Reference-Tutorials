@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides에서 다른 프레젠테이션을 템플릿으로 사용하여 프레젠테이션 속성 업데이트
-
 
 ## Java Slides에서 다른 프레젠테이션을 템플릿으로 사용하여 프레젠테이션 속성 업데이트 소개
 
@@ -130,11 +123,3 @@ private static void updateByTemplate(String path, IDocumentProperties template)
 ### 업데이트할 수 있는 프레젠테이션 유형에 제한이 있나요?
 
 아니요, PPTX, ODP, PPT 등 다양한 형식의 프레젠테이션에 대한 속성을 업데이트할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

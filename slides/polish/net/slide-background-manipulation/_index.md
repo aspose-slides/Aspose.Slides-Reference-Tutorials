@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulacja tłem slajdu za pomocą Aspose.Slides
-
 
 ## Wstęp
 
@@ -45,11 +38,3 @@ Dowiedz się, jak ustawić obraz jako tło slajdu za pomocą Aspose.Slides dla .
 Dowiedz się, jak opanować ustawianie tła slajdów za pomocą Aspose.Slides w tym przewodniku krok po kroku. Przenieś swoje prezentacje na wyższy poziom dzięki angażującym wizualizacjom.
 ### [Zmień normalne tło slajdu](./change-slide-background-normal/)
 Dowiedz się, jak zmienić normalne tło slajdu, aby oczarować odbiorców. Postępuj zgodnie z tym kompleksowym przewodnikiem dotyczącym korzystania z Aspose.Slides dla .NET, zawierającym instrukcje krok po kroku i przykłady kodu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

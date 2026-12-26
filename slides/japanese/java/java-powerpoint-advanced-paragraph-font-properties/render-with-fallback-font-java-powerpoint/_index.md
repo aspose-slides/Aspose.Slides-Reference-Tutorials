@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPointでフォールバックフォントを使用してレンダリングする
 
 ## 導入
@@ -96,11 +90,3 @@ Aspose.Slides for Java は、開発者が Java アプリケーションで Power
 はい、異なる Unicode 範囲とフォントを処理するために複数のフォールバック ルールを追加できます。
 ### Aspose.Slides のサポートはどこで受けられますか?
 サポートを受けるには [Aspose.Slides サポートフォーラム](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

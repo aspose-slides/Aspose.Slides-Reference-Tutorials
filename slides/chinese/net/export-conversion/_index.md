@@ -5,11 +5,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint 导出和转换 Aspose.Slides .NET 教程
 
 我们的导出和转换教程提供了全面的指导，指导您如何使用 .NET 中的 Aspose.Slides 将 PowerPoint 演示文稿转换为各种输出格式。这些分步指南涵盖了如何转换为 PDF、HTML、SVG、图像格式、视频和其他文档类型，并可精确控制输出设置。每个教程都包含针对常见转换场景的 C# 代码示例，帮助您构建灵活的导出功能，确保演示文稿在不同分发格式之间保持保真度。
@@ -155,11 +150,3 @@
 - [下载 Aspose.Slides for Net](https://releases.aspose.com/slides/net/)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

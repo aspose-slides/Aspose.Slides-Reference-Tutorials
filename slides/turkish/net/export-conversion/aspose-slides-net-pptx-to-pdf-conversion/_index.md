@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PPTX'i Aspose.Slides for .NET Kullanarak PDF'ye Nasıl Dönüştürebilirsiniz: Eksiksiz Bir Kılavuz
 
 ## giriiş
@@ -153,11 +148,3 @@ Bu eğitimde, PowerPoint sunumlarını zahmetsizce PDF formatına dönüştürme
 - [Ücretsiz Deneme ve Geçici Lisanslar](https://releases.aspose.com/slides/net/)
 
 Bu kılavuzu takip ederek, Aspose.Slides for .NET kullanarak sunumları dönüştürmeye başlamak için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

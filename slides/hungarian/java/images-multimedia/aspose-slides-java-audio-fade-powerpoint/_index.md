@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hanghalványulási időtartamok elsajátítása PowerPointban az Aspose.Slides for Java használatával
 
 ## Bevezetés
@@ -178,11 +173,3 @@ A: Az Aspose.Slides lehetővé teszi a hangerő tulajdonságainak beállításá
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Az Aspose.Slides Java-alapú változatának használatával dinamikus és lebilincselő prezentációkat hozhat létre professzionális minőségű hangátmenetekkel. Merüljön el mélyebben a könyvtár képességeiben, hogy kiaknázhassa a benne rejlő összes lehetőséget.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

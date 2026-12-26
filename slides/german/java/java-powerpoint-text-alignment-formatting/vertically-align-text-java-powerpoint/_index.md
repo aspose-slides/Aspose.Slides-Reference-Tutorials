@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text in Java PowerPoint vertikal ausrichten
 
 ## Einführung
@@ -99,11 +93,3 @@ Aspose.Slides unterstützt das Erstellen von Präsentationen, die mit allen wich
 Besuchen Sie die [Aspose.Slides-Dokumentation](https://reference.aspose.com/slides/java/) für umfassende Anleitungen, API-Referenzen und Codebeispiele.
 ### Wie erhalte ich Support für Aspose.Slides?
 Technische Hilfe und Community-Support erhalten Sie auf der [Aspose.Slides-Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

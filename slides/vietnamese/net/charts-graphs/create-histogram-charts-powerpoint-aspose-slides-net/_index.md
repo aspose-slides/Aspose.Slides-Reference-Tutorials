@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo biểu đồ Histogram trong PowerPoint bằng Aspose.Slides cho .NET
 ## Giới thiệu
 Việc tạo biểu diễn trực quan của dữ liệu là điều cần thiết trong các bài thuyết trình và biểu đồ tần suất là công cụ tuyệt vời để hiển thị phân phối tần suất. Việc tạo thủ công các biểu đồ này trong PowerPoint có thể tốn thời gian. Hướng dẫn này tận dụng **Aspose.Slides cho .NET**, một thư viện mạnh mẽ tự động tạo biểu đồ histogram trong các bài thuyết trình PowerPoint. Bằng cách tích hợp Aspose.Slides vào quy trình làm việc của bạn, bạn sẽ tiết kiệm thời gian và nâng cao chất lượng bài thuyết trình của mình.
@@ -129,11 +124,3 @@ Tham gia [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11) 
 - **Dùng thử miễn phí**Bắt đầu với bản dùng thử miễn phí thông qua [trang phát hành](https://releases.aspose.com/slides/net/)
 - **Giấy phép tạm thời**: Xin giấy phép tạm thời để đánh giá mở rộng thông qua [liên kết](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ**: Tương tác với các nhà phát triển khác trên [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

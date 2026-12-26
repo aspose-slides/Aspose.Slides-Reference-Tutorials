@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java를 활용한 프레젠테이션 제작 및 스트리밍 마스터링
 
 ## 소개
@@ -167,11 +162,3 @@ A: 물론입니다. Java의 네트워킹 기능을 사용하여 프레젠테이�
 ## 자원
 추가 탐색 및 지원을 위해:
 - **선적 서류 비치:** [Java용 Aspose.Slides 참조](https://reference.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

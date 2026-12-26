@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memutar Judul Sumbu Bagan di PowerPoint Menggunakan Aspose.Slides untuk Java: Panduan Langkah demi Langkah
 ## Perkenalan
 Kesulitan dengan orientasi judul sumbu bagan dalam presentasi PowerPoint Anda? Memutar judul sumbu bagan dapat meningkatkan keterbacaan dan daya tarik estetika presentasi Anda secara signifikan. Dalam tutorial ini, kita akan membahas cara mengatur sudut rotasi untuk judul sumbu bagan menggunakan Aspose.Slides untuk Java, yang menawarkan Anda kendali yang tepat atas bagan PowerPoint Anda.
@@ -117,11 +112,3 @@ Dalam tutorial ini, kami telah membahas cara memutar judul sumbu grafik mengguna
 - [Permintaan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 Kami harap panduan ini membantu Anda menguasai seni memutar judul sumbu grafik di PowerPoint menggunakan Aspose.Slides untuk Java. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

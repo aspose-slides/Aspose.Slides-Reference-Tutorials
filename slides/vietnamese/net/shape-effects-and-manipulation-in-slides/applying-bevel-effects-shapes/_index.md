@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm chủ hiệu ứng Bevel trong Aspose.Slides - Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -83,11 +77,3 @@ Có, Aspose.Slides được cập nhật thường xuyên để đảm bảo kh�
 Mặc dù không phổ biến, bạn có thể thử nghiệm xếp chồng nhiều hình dạng hoặc điều chỉnh các thuộc tính vát để đạt được hiệu ứng tương tự.
 ### 5. Có các hiệu ứng 3D nào khác có sẵn trong Aspose.Slides không?
 Hoàn toàn đúng! Aspose.Slides cung cấp nhiều hiệu ứng 3D để tăng thêm chiều sâu và tính chân thực cho các thành phần trình bày của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

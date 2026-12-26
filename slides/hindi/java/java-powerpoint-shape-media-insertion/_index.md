@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा पावरपॉइंट आकार और मीडिया सम्मिलन
-
 
 ## परिचय
 
@@ -61,11 +54,3 @@ Aspose.Slides for Java का उपयोग करके PowerPoint प्र�
 Aspose.Slides for Java का उपयोग करके PowerPoint प्रस्तुतियों में वीडियो सामग्री को सहजता से एकीकृत करना सीखें। अपने दर्शकों को आकर्षित करने के लिए मल्टीमीडिया तत्वों के साथ आपकी स्लाइड्स।
 ### [वेब स्रोत से PowerPoint में वीडियो फ़्रेम जोड़ें](./add-video-frame-web-source-powerpoint/)
 जानें कि Aspose.Slides for Java का उपयोग करके वेब स्रोतों से वीडियो फ़्रेम जोड़कर अपने पावरपॉइंट प्रस्तुतियों को कैसे बेहतर बनाया जाए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

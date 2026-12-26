@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη προσαρμοσμένων γραμμών σε διαφάνειες Java
-
 
 ## Εισαγωγή στην προσθήκη προσαρμοσμένων γραμμών σε διαφάνειες Java
 
@@ -116,11 +109,3 @@ shape.getLineFormat().setWidth(2); // Ορισμός πάχους γραμμής
 ### Είναι δυνατόν να προσθέσω πολλές γραμμές σε μια διαφάνεια;
 
 Ναι, μπορείτε να προσθέσετε πολλές γραμμές σε μια διαφάνεια επαναλαμβάνοντας τα βήματα που αναφέρονται σε αυτό το σεμινάριο. Κάθε γραμμή μπορεί να προσαρμοστεί ανεξάρτητα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

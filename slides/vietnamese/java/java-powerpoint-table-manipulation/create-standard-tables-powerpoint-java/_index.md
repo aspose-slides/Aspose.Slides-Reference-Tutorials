@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo bảng chuẩn trong PowerPoint bằng Java
 
 ## Giới thiệu
@@ -109,11 +103,3 @@ Có, bạn có thể tải xuống bản dùng thử miễn phí từ [trang web
 Bạn có thể mua giấy phép từ [Trang mua hàng Aspose](https://purchase.aspose.com/buy).
 ### Aspose.Slides for Java có hỗ trợ tất cả các định dạng PowerPoint không?
 Có, Aspose.Slides for Java hỗ trợ tất cả các định dạng PowerPoint chính bao gồm PPT, PPTX, PPS, v.v.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

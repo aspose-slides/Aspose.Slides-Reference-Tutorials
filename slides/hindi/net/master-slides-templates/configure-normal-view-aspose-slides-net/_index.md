@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET में सामान्य दृश्य कॉन्फ़िगर करना: प्रस्तुतियों के लिए एक व्यापक गाइड
 
 ## परिचय
@@ -168,11 +163,3 @@ Aspose.Slides के साथ सामान्य दृश्य स्थ�
 - [निःशुल्क परीक्षण पहुँच](https://releases.aspose.com/slides/net/)
 - [अस्थायी लाइसेंस अनुरोध](https://purchase.aspose.com/temporary-license/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

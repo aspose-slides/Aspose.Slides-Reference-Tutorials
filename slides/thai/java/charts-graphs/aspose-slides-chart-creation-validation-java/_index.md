@@ -58,11 +58,6 @@ url: /th/java/charts-graphs/aspose-slides-chart-creation-validation-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีสร้างแผนภูมิด้วย Aspose.Slides for Java
 
 การสร้างงานนำเสนอระดับมืออาชีพพร้อมแผนภูมิแบบไดนามิกเป็นสิ่งสำคัญสำหรับผู้ที่ต้องการการแสดงข้อมูลที่รวดเร็วและมีประสิทธิภาพ—ไม่ว่าจะเป็นนักพัฒนาที่ทำการสร้างรายงานอัตโนมัติหรือผู้วิเคราะห์ที่นำเสนอชุดข้อมูลซับซ้อน ในบทแนะนำนี้คุณจะได้เรียนรู้ **วิธีสร้างแผนภูมิ** วัตถุ, เพิ่มแผนภูมิคอลัมน์แบบกลุ่มลงในสไลด์ PowerPoint, และตรวจสอบการจัดวางโดยใช้ Aspose.Slides for Java.
@@ -274,11 +269,3 @@ A: ตรวจสอบให้แน่ใจว่าดัชนีสไ�
 - [วิธีเพิ่มแผนภูมิลงใน PowerPoint ด้วย Aspose.Slides for Java: คู่มือขั้นตอน](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [สร้าง PowerPoint แบบเคลื่อนไหว Java – ทำแอนิเมชันแผนภูมิ PowerPoint ด้วย Aspose.Slides](/slides/java/animations-transitions/animate-powerpoint-charts-aspose-slides-java/)
 - [วิธีสร้างแผนภูมิคอลัมน์แบบกลุ่มใน Java ด้วย Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-clustered-column-charts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

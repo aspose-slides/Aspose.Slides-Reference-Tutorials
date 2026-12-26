@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 다른 프레젠테이션의 끝에서 특정 위치에 슬라이드 복제
 
 ## 소개
@@ -83,11 +77,3 @@ Aspose.Slides for Java는 무료 체험판을 제공합니다. 모든 기능을 
 대용량 프레젠테이션의 경우 프레젠테이션을 적절히 처리하고 Aspose의 고급 기능을 사용하여 대용량 파일을 처리함으로써 효율적인 메모리 관리를 확보하세요.
 ### 복제된 슬라이드를 사용자 정의할 수 있나요?
 물론입니다. 복제 후에는 Aspose.Slides for Java의 광범위한 API를 사용하여 필요에 맞게 슬라이드를 조작할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

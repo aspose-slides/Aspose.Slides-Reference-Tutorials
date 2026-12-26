@@ -59,11 +59,6 @@ url: /ja/java/charts-graphs/create-line-charts-precision-data-formatting-java-as
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Javaで正確な折れ線グラフのデータ ラベルをフォーマットする方法
 
 ## はじめに
@@ -242,11 +237,3 @@ A: もちろんです – ライブラリは典型的な 100 行データセッ�
 - [Aspose.Slides for Java を使用してデフォルトマーカー付き折れ線グラフを作成する](/slides/java/charts-graphs/create-line-charts-aspose-slides-java/)
 - [Aspose.Slides を使用して Java でチャートを作成・フォーマットする包括的ガイド](/slides/java/charts-graphs/create-format-charts-aspose-slides-java/)
 - [Aspose.Slides for Java を使用してプレゼンテーションにチャートを追加・設定する方法](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

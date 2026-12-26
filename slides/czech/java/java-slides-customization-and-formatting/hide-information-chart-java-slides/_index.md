@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skrýt informace z grafu v Javě Slides
-
 
 ## Úvod do skrytí informací z grafu v Javě Slides
 
@@ -180,11 +173,3 @@ Ano, typ grafu můžete dynamicky změnit vytvořením nového grafu požadovan�
 ### Jak mohu programově změnit název a popisky os grafu?
 
 Název a popisky grafu a os můžete nastavit tak, že otevřete jejich příslušné vlastnosti a nastavíte požadovaný text a formátování.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@ weight: 15
 url: /java/presentation-conversion/convert-notes-slide-view-java-slides/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert Notes Slide View in Java Slides
-
 
 ## Introduction to Convert Notes Slide View in Java Slides Using Aspose.Slides
 
@@ -109,12 +102,3 @@ Aspose.Slides is designed to work with various PowerPoint formats, including the
 ### Where can I find more code examples and tutorials for Aspose.Slides for Java?
 
 You can find a wealth of code examples and tutorials in the [Aspose.Slides for Java documentation](https://reference.aspose.com/slides/java/). Explore the documentation to learn more about the capabilities of this powerful library.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

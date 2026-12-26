@@ -5,11 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-handledning för säkerhet och skydd för Aspose.Slides Python
 
 Lär dig säkra PowerPoint-dokument med våra omfattande säkerhetshandledningar om Aspose.Slides för Python-utvecklare. Dessa detaljerade guider visar hur man implementerar lösenordsskydd, tillämpar digitala signaturer, hanterar dokumentkryptering och kontrollerar redigeringsbehörigheter programmatiskt. Varje handledning ger exempel på fungerande Python-kod för vanliga säkerhetsscenarier, vilket hjälper dig att bygga applikationer som upprätthåller datakonfidentialitet och integritet samtidigt som de stöder lämpligt samarbete kring presentationsinnehåll.
@@ -53,11 +48,3 @@ Lär dig öppna lösenordsskyddade PowerPoint-presentationer med Aspose.Slides f
 - [Ladda ner Aspose.Slides för Python-net](https://releases.aspose.com/slides/python-net/)
 - [Gratis support](https://forum.aspose.com/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

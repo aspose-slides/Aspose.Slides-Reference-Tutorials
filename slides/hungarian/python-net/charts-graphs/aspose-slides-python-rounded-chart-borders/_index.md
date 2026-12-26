@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-diagramok lekerekített szegélyekkel való javítása az Aspose.Slides-ban
 
 ## Bevezetés
@@ -166,11 +161,3 @@ Próbáld meg alkalmazni ezeket a technikákat a következő prezentációs proj
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
 
 Kezdje el PowerPoint prezentációinak fejlesztését az Aspose.Slides Pythonhoz segítségével még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

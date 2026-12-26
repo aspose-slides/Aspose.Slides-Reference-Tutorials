@@ -7,14 +7,7 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में XPS विकल्प के बिना कनवर्ट करें
-
 
 ## परिचय Aspose.Slides for Java में XPS विकल्पों के बिना PowerPoint को XPS में बदलें
 
@@ -101,11 +94,3 @@ finally
 ### मैं रूपांतरण प्रक्रिया के दौरान अपवादों को कैसे संभाल सकता हूँ?
 
 आप रूपांतरण प्रक्रिया के दौरान होने वाली किसी भी त्रुटि को सुचारू रूप से संभालने के लिए अपवाद हैंडलिंग को लागू कर सकते हैं। जैसा कि कोड में दिखाया गया है, `try` और `finally` ब्लॉक का उपयोग उचित संसाधन निपटान सुनिश्चित करने के लिए किया जाता है, भले ही कोई अपवाद उत्पन्न हो।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

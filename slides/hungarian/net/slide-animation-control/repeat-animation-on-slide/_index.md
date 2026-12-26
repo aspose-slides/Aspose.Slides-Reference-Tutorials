@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint animációk elsajátítása az Aspose.Slides .NET segítségével
 
 ## Bevezetés
@@ -74,11 +68,3 @@ Fedezze fel a [dokumentáció](https://reference.aspose.com/slides/net/) átfog�
 Látogatás [itt](https://purchase.aspose.com/temporary-license/) információkért az ideiglenes jogosítvány megszerzésével kapcsolatban.
 ### Segítségre van szüksége, vagy további kérdései vannak?
 Lépj kapcsolatba az Aspose.Slides közösséggel a következő oldalon: [támogató fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

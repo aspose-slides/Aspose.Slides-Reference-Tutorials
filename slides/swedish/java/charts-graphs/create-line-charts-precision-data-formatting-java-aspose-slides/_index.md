@@ -60,11 +60,6 @@ url: /sv/java/charts-graphs/create-line-charts-precision-data-formatting-java-as
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man formaterar diagramdatapunktsetiketter för precisa linjediagram i Java
 
 ## Introduktion
@@ -236,12 +231,3 @@ Du har nu ett komplett **java linjediagramexempel** som formaterar diagramdatapu
 - [Skapa linjediagram med standardmarkörer med Aspose.Slides för Java](/slides/java/charts-graphs/create-line-charts-aspose-slides-java/)
 - [Skapa och formatera diagram i Java med Aspose.Slides: En omfattande guide](/slides/java/charts-graphs/create-format-charts-aspose-slides-java/)
 - [Hur man lägger till och konfigurerar diagram i presentationer med Aspose.Slides för Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak nastavit formáty čísel v datových bodech grafu pomocí Aspose.Slides pro Javu
 
 Máte potíže s formátováním datových bodů v grafech pomocí Javy? Ať už připravujete prezentace nebo potřebujete přesné číselné formáty, tento tutoriál vás provede nastavením a přizpůsobením datových bodů grafu pomocí Aspose.Slides. 
@@ -215,11 +210,3 @@ Připraveni se ponořit hlouběji? Podívejte se na další zdroje:
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
 
 Doufáme, že vám tento návod pomohl. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

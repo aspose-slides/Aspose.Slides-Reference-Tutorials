@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Укажите шрифты, используемые в презентации с помощью Java
 
 ## Введение
@@ -79,11 +73,3 @@ try {
 Aspose.Slides не накладывает строгих ограничений на количество пользовательских шрифтов; однако следует учитывать влияние на производительность.
 ### Могу ли я динамически загружать шрифты во время выполнения, не встраивая их в свое приложение?
 Да, вы можете загружать шрифты из внешних источников или памяти, как показано в этом уроке.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

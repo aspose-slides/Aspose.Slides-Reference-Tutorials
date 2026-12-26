@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automate Text Highlighting in PowerPoint with Aspose.Slides: A Python Guide
 
 ## Introduction
@@ -162,11 +157,3 @@ A: Ensure search options are correctly set and that the text exists exactly as s
 - **Free Trial**: [Get a Free Trial](https://releases.aspose.com/slides/python-net/)
 - **Temporary License**: [Acquire a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support Forum**: [Aspose Slides Support](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

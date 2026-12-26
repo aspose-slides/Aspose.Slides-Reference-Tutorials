@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mendapatkan Koordinat Persegi Panjang Paragraf di Java Slides
-
 
 ## Pengantar untuk Mengambil Koordinat Persegi Panjang Paragraf di Aspose.Slides untuk Java
 
@@ -120,11 +113,3 @@ Anda dapat menemukan lebih banyak contoh kode dan dokumentasi terperinci untuk A
 ### Apakah saya memerlukan lisensi untuk menggunakan Aspose.Slides untuk Java?
 
 Ya, Anda biasanya memerlukan lisensi yang valid untuk menggunakan Aspose.Slides for Java dalam lingkungan produksi. Anda dapat memperoleh lisensi dari situs web Aspose. Namun, mereka mungkin menawarkan versi uji coba untuk tujuan pengujian dan evaluasi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

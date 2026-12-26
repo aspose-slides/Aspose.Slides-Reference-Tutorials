@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare le proprietà dei caratteri di paragrafo in PowerPoint con Aspose.Slides per Python
 
 Migliora le tue presentazioni PowerPoint personalizzando dinamicamente i font dei paragrafi con Python. Questo tutorial ti guiderà nella gestione delle proprietà dei font dei paragrafi nelle diapositive di PowerPoint utilizzando la potente libreria Aspose.Slides, consentendoti di creare presentazioni visivamente accattivanti e dallo stile professionale senza sforzo.
@@ -190,11 +185,3 @@ R: Anche se questo esempio modifica diapositive specifiche, è possibile scorrer
 - **Forum di supporto**: [Supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Ora che hai completato questo tutorial, inizia a sperimentare con Aspose.Slides per dare vita al contenuto della tua presentazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

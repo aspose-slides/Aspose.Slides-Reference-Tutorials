@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργία γραφημάτων σε Python με το Aspose.Slides: Ένας ολοκληρωμένος οδηγός
 
 ## Εισαγωγή
@@ -181,11 +176,3 @@ presentation.save(f"{directory}/charts_set_data_labels_percentage_sign_out.pptx"
 - [Δωρεάν δοκιμή](https://releases.aspose.com/slides/python-net/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memuat Presentasi PowerPoint dengan Pengaturan Font Kustom Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -172,11 +167,3 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara memuat presentasi Powe
 - **Uji Coba Gratis**: [Uji Coba Gratis 30 Hari](https://releases.aspose.com/slides/net/)
 - **Lisensi Sementara**: [Minta di sini](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

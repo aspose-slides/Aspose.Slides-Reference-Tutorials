@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí manipulace s tabulkami v PowerPointu pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -208,11 +203,3 @@ A5: I když je to obecně flexibilní, ujistěte se, že se nacházíte v mezíc
 - **Bezplatná zkušební verze:** [Vyzkoušejte bezplatnou zkušební verzi](https://releases.aspose.com/slides/net/)
 - **Dočasná licence:** [Získat dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory:** [Fóra Aspose](https://forum.aspose.com/c/slides/11) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 슬라이드에서 시리즈 요소 애니메이션 만들기
-
 
 ## Java 슬라이드에서 시리즈 요소 애니메이션 소개
 
@@ -134,11 +127,3 @@ Java용 Aspose.Slides를 프로젝트에 통합하려면 빌드 경로에 라이
 ### Java용 Aspose.Slides에서 더욱 고급 애니메이션 옵션을 사용할 수 있나요?
 
 네, Aspose.Slides for Java는 모션 경로, 타이밍, 인터랙티브 애니메이션 등 다양한 고급 애니메이션 옵션을 제공합니다. Aspose.Slides에서 제공하는 설명서와 예제를 활용하여 프레젠테이션에 고급 애니메이션을 구현할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tô hình dạng bằng hình ảnh trong PowerPoint
 
 ## Giới thiệu
@@ -88,11 +82,3 @@ Bạn có thể thay đổi kích thước hình ảnh trong hình dạng bằng
 Aspose.Slides for Java hỗ trợ nhiều định dạng hình ảnh, bao gồm JPEG, PNG, GIF, BMP và TIFF, cùng nhiều định dạng khác.
 ### Tôi có thể áp dụng hiệu ứng cho các hình đã tô màu không?
 Có, Aspose.Slides for Java cung cấp các API toàn diện để áp dụng nhiều hiệu ứng khác nhau, chẳng hạn như bóng đổ, phản chiếu và xoay 3D, cho các hình dạng được tô màu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

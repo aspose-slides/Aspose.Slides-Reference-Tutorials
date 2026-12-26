@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Yazı Tipi Özelliklerini Ayarlama
-
 
 ## Java Slaytlarında Yazı Tipi Özelliklerini Ayarlamaya Giriş
 
@@ -145,11 +138,3 @@ for (ISlide slide : pres.getSlides()) {
     // Metin öğelerinin yazı tipi özelliklerine buradan erişin ve özelleştirin
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

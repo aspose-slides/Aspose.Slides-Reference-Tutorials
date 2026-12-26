@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konwersja PPTX do TIFF za pomocą Aspose.Slides w Pythonie: przewodnik krok po kroku
 
 ## Wstęp
@@ -159,11 +154,3 @@ Gotowy, aby to wypróbować? Zacznij konwertować swoje prezentacje już dziś!
 - [Bezpłatna wersja próbna do pobrania](https://releases.aspose.com/slides/python-net/)
 - [Uzyskanie licencji tymczasowej](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

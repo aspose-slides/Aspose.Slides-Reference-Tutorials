@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 3D-vormweergave in PowerPoint onder de knie krijgen met Aspose.Slides voor Python
 
 ## Invoering
@@ -171,11 +166,3 @@ Volgende stappen kunnen bestaan uit het verkennen van geavanceerdere functies va
 - [Informatie over gratis proefversie en licenties](https://releases.aspose.com/slides/python-net/)
 
 We hopen dat deze gids je helpt om de kracht van 3D-vormen in je presentaties te benutten. Veel plezier met presenteren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

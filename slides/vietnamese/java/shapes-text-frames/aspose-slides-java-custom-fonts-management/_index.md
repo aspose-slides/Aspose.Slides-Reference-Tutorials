@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Quản lý Phông chữ Tùy chỉnh với Aspose.Slides Java
 
 ## Giới thiệu
@@ -157,11 +152,3 @@ Trong hướng dẫn này, bạn đã học cách tải, hiển thị và quản
 - [Hỗ trợ cộng đồng Aspose](https://forum.aspose.com/c/slides/11)
 
 Bằng cách thành thạo các kỹ thuật này, bạn sẽ được trang bị đầy đủ để tạo ra các bài thuyết trình ấn tượng với phông chữ tùy chỉnh bằng Aspose.Slides for Java. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

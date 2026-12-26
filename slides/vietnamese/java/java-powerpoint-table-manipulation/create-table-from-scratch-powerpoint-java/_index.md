@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo bảng từ đầu trong PowerPoint bằng Java
 
 ## Giới thiệu
@@ -94,11 +88,3 @@ Bạn có thể yêu cầu giấy phép tạm thời từ [địa điểm](https
 Aspose.Slides tương thích với Java SE 6 trở lên.
 ### Tôi có thể tìm tài liệu về Aspose.Slides ở đâu?
 Tài liệu có sẵn [đây](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

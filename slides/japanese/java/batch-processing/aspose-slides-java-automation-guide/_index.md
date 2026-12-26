@@ -60,11 +60,6 @@ url: /ja/java/batch-processing/aspose-slides-java-automation-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用した PowerPoint タスクの自動化：PPTX ファイルのバッチ処理完全ガイド
 
 ## はじめに
@@ -262,16 +257,8 @@ A: はい、標準的な Java I/O ストリームを使用して AWS S3、Azure 
 **Tested With:** Aspose.Slides for Java 25.4  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.Slides for Java を使用した PowerPoint のテキスト置換自動化 | チュートリアル](/slides/java/shapes-text-frames/aspose-slides-java-text-replacement-powerpoint/)
 - [Aspose.Slides で Java のプレゼンテーション保存を自動化：ステップバイステップガイド](/slides/java/presentation-operations/automate-presentation-saving-aspose-slides-java/)
 - [Aspose.Slides for Java で PPTX ファイルを最適化：パフォーマンス最適化完全ガイド](/slides/java/performance-optimization/aspose-slides-java-pptx-optimization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm chủ trích xuất âm thanh và video với Aspose.Slides cho .NET
-
 
 ## Giới thiệu
 
@@ -143,12 +136,3 @@ Aspose cung cấp nhiều tùy chọn cấp phép khác nhau, bao gồm bản d�
 
 ### Tôi có thể thực hiện những tác vụ nào khác với Aspose.Slides cho .NET?
 Aspose.Slides for .NET cung cấp nhiều tính năng, bao gồm tạo, chỉnh sửa và chuyển đổi bản trình bày PowerPoint. Bạn có thể khám phá tài liệu để biết thêm chi tiết: [Aspose.Slides cho Tài liệu .NET](https://reference.aspose.com/slides/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

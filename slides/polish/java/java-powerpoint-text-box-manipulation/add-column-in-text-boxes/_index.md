@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie kolumn w polach tekstowych za pomocą Aspose.Slides dla Java
 
 ## Wstęp
@@ -90,11 +84,3 @@ Możesz uzyskać tymczasową licencję [Tutaj](https://purchase.aspose.com/tempo
 Nie, Aspose.Slides nie wymaga zainstalowania na komputerze pakietu Microsoft Office.
 ### Gdzie mogę znaleźć więcej dokumentacji na temat Aspose.Slides dla Java?
 Dostępna jest szczegółowa dokumentacja [Tutaj](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

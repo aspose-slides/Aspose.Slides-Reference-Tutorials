@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra identifiering av bildformer: Hitta former med alternativ text med Aspose.Slides för .NET
 
 ## Introduktion
@@ -164,11 +159,3 @@ A: Överväg att använda API:er eller mellanprogramvara som kan interagera med 
 - [Gratis provperiod och tillfällig licens](https://releases.aspose.com/slides/net/)
 
 Genom att bemästra dessa färdigheter kan du avsevärt förbättra dina dokumenthanteringsmöjligheter med Aspose.Slides för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

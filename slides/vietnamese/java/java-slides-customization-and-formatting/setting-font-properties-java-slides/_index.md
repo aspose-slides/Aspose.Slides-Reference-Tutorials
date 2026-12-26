@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập Thuộc tính Phông chữ trong Java Slides
-
 
 ## Giới thiệu về Thiết lập Thuộc tính Phông chữ trong Java Slides
 
@@ -145,11 +138,3 @@ for (ISlide slide : pres.getSlides()) {
     // Truy cập và tùy chỉnh các thuộc tính phông chữ của phần tử văn bản tại đây
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

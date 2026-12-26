@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将幻灯片从不同的演示文稿克隆到指定位置
-
 
 ## 克隆不同演示文稿中的幻灯片到指定位置的介绍
 
@@ -145,11 +138,3 @@ namespace SlideCloningDemo
 ### 在哪里可以找到有关 Aspose.Slides for .NET 的更多信息？
 
 您可以参考 [文档](https://reference.aspose.com/slides/net/) 有关 Aspose.Slides for .NET 的详细信息、示例和 API 参考。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

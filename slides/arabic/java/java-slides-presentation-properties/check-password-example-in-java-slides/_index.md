@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحقق من مثال كلمة المرور في شرائح Java
-
 
 ## مقدمة لمثال التحقق من كلمة المرور في شرائح Java
 
@@ -107,11 +100,3 @@ presentationInfo.removePassword("current_password");
 ### أين يمكنني العثور على مزيد من الوثائق الخاصة بـ Aspose.Slides لـ Java؟
 
 يمكنك العثور على وثائق شاملة لـ Aspose.Slides for Java على موقع Aspose الإلكتروني [هنا](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

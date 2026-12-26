@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java में महारत हासिल करना: PowerPoint प्रस्तुतियों को प्रबंधित और अनुकूलित करना
 
 ## परिचय
@@ -213,11 +208,3 @@ Aspose.Slides Java के लिए कुछ वास्तविक दुन
 
 1. **प्रश्न: Aspose.Slides के साथ काम करते समय मैं अपवादों को कैसे संभालूँ?**
    - उत्तर: अपवादों का प्रबंधन करने और संसाधनों का सही तरीके से निपटान सुनिश्चित करने के लिए try-catch-finally ब्लॉक का उपयोग करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

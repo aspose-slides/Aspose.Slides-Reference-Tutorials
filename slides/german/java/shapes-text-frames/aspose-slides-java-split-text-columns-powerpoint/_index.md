@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Teilen Sie Text in PowerPoint effizient in Spalten auf, indem Sie Aspose.Slides für Java verwenden
 
 ## Einführung
@@ -194,11 +189,3 @@ Entdecken Sie weitere Funktionen von Aspose.Slides oder integrieren Sie diese L�
 - **Support-Forum:** [Diskutieren Sie mit](https://forum.aspose.com/c/slides/11)
 
 Experimentieren Sie mit Aspose.Slides für Java und erkunden Sie die Welt weiter. Verbessern Sie Ihre Präsentationen auf eine Art und Weise, die Sie nie für möglich gehalten hätten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

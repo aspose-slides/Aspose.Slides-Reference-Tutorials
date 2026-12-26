@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Thêm Biểu đồ Phân tán vào Bài thuyết trình Sử dụng Aspose.Slides .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -190,11 +185,3 @@ Mã này lưu tệp trình bày của bạn vào một vị trí đã chỉ đ�
 
 ## Phần kết luận
 Bây giờ bạn đã thêm thành công biểu đồ phân tán vào bài thuyết trình của mình bằng Aspose.Slides for .NET. Tiếp tục khám phá các tính năng bổ sung và tùy chỉnh có sẵn trong thư viện để nâng cao kỹ năng trực quan hóa dữ liệu của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

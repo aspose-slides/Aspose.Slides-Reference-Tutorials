@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET を使用して PowerPoint 図形を SVG にエクスポートする: 完全ガイド
 
 ## 導入
@@ -161,11 +156,3 @@ Aspose.Slides for .NET を使用して、PowerPoint スライドの図形を SVG
 - **購入とライセンス**： 訪問 [Aspose 購入](https://purchase.aspose.com/buy) ライセンス オプションについて。
 - **無料トライアル**Aspose.Slides を無料トライアルで試してみましょう [ここ](https://releases。aspose.com/slides/net/).
 - **サポート**コミュニティに参加したり、質問したりするには [Aspose サポートフォーラム](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master-Diagrammanpassung in Aspose.Slides .NET: Ausblenden und Verbessern von Diagrammelementen
 
 ## Einführung
@@ -177,11 +172,3 @@ Sind Sie bereit, Ihre Präsentationsfähigkeiten auf das nächste Level zu heben
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
 
 Dieser Leitfaden bietet Ihnen einen umfassenden Ansatz zum Anpassen von Diagrammen in Ihren Präsentationen mit Aspose.Slides für .NET. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

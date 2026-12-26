@@ -7,14 +7,7 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # プレゼンテーションを CSS ファイル付き HTML にエクスポートする
-
 
 今日のデジタル時代において、ダイナミックでインタラクティブなプレゼンテーションを作成することは、効果的なコミュニケーションに不可欠です。Aspose.Slides for .NET を使用すると、開発者はプレゼンテーションを CSS 付き HTML ファイルとしてエクスポートできるため、コンテンツをさまざまなプラットフォーム間でシームレスに共有できます。このステップバイステップのチュートリアルでは、Aspose.Slides for .NET を使用してこれを実現する手順を解説します。
 
@@ -81,12 +74,3 @@ Aspose.Slides for .NET は主に C# 向けですが、Aspose では Java やそ�
 Aspose.Slides for .NET を使用すると、PowerPoint プレゼンテーションを CSS ファイル付きの HTML に簡単に変換でき、視聴者にシームレスな表示エクスペリエンスを提供できます。
 
 さあ、Aspose.Slides for .NET を使って魅力的な HTML プレゼンテーションを作成しましょう。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

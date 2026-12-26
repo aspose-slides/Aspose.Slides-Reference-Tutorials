@@ -5,11 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint VBA makrókezelési oktatóanyagok Aspose.Slides Pythonhoz
 
 Sajátítsa el a VBA makrókezelést részletes Aspose.Slides Python fejlesztőknek szóló oktatóanyagainkkal. Ezek az átfogó útmutatók bemutatják, hogyan lehet programozottan kinyerni, megőrizni, módosítani és kezelni a VBA projekteket és makrókat PowerPoint-bemutatókban. Minden oktatóanyag működő Python kódpéldákat tartalmaz a gyakori makrókezelési forgatókönyvekhez, segítve olyan alkalmazások létrehozását, amelyek hatékonyan kezelik az automatizálási kódot tartalmazó prezentációkat, miközben fenntartják a megfelelő biztonsági ellenőrzéseket.
@@ -35,11 +30,3 @@ Tanuld meg, hogyan távolíthatsz el VBA-makrókat PowerPoint-bemutatókból az 
 - [Aspose.Slides letöltése Python-nethez](https://releases.aspose.com/slides/python-net/)
 - [Ingyenes támogatás](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

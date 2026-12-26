@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buku Kerja Pemulihan Bagan di Java Slides
-
 
 ## Pengenalan Buku Kerja Pemulihan Bagan di Slide Java
 
@@ -117,11 +110,3 @@ Tentu saja! Aspose.Slides untuk Java adalah pustaka yang hebat untuk mengotomati
 ### Bagaimana saya dapat mengakses dokumentasi lebih lanjut untuk Aspose.Slides untuk Java?
 
 Untuk dokumentasi dan referensi terperinci tentang Aspose.Slides untuk Java, kunjungi halaman dokumentasi di [Di Sini](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

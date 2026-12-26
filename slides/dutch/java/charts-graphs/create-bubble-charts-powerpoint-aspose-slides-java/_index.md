@@ -72,10 +72,6 @@ url: /nl/java/charts-graphs/create-bubble-charts-powerpoint-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak bubble‑diagram PowerPoint met Aspose.Slides voor Java
 
 ## Inleiding
@@ -252,11 +248,3 @@ A: Absoluut. U kunt kleuren, lettertypen, randen en gegevenslabels aanpassen via
 - [Hoe diagram toevoegen aan PowerPoint met Aspose.Slides voor Java: Een stap‑voor‑stap gids](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Java PowerPoint‑diagram maken met Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-chart-manipulation/)
 - [PowerPoint‑diagram maken Java – Presentaties met diagrammen opslaan met Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

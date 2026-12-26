@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Slides ile Slayt Düzenlemede Ustalaşma: Şekil Ekleme ve Değiştirme
 
 ## giriiş
@@ -193,11 +188,3 @@ Java için Aspose.Slides'ı öğrenmek, slayt oluşturmayı, şekil eklemeyi ve 
    - İstisnaları zarif bir şekilde yönetmek ve geri dönüş mekanizmaları sağlamak için kodunuzun etrafında try-catch bloklarını kullanın.
 2. **Aspose.Slides for Java'yı kullanarak özel şekiller ekleyebilir miyim?**
    - Evet, koordinatlarını ve özelliklerini tanımlayarak özel şekiller oluşturabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

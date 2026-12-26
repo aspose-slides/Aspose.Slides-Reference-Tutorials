@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo và tùy chỉnh bảng PowerPoint bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -127,11 +122,3 @@ Cuối cùng, lưu bài thuyết trình của bạn vào một tệp trên đĩa
 // Lưu bản trình bày với tên tệp và định dạng đã chỉ định.
 pres.Save("StandardTables_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

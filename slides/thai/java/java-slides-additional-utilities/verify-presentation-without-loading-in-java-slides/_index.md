@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตรวจสอบการนำเสนอโดยไม่ต้องโหลดใน Java Slides
-
 
 ## การแนะนำการตรวจสอบการนำเสนอโดยไม่ต้องโหลดใน Java Slides
 
@@ -88,11 +81,3 @@ int format = PresentationFactory.getInstance().getPresentationInfo(dataDir + "He
 ### ฉันสามารถหาทรัพยากรและเอกสารเพิ่มเติมสำหรับ Aspose.Slides สำหรับ Java ได้จากที่ใด
 
 คุณสามารถเข้าถึงเอกสารและทรัพยากรที่ครอบคลุมสำหรับ Aspose.Slides สำหรับ Java ได้ที่ [ที่นี่](https://reference.aspose.com/slides/java/)เอกสารนี้จะช่วยคุณในการเชี่ยวชาญ API และฟังก์ชันต่างๆ ของมัน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

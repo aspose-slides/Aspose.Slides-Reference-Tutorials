@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides を使用した Java での折れ線グラフのカスタマイズの習得
 
 ## 導入
@@ -291,11 +286,3 @@ class LineChartExample {
 ## 結論
 
 このガイドに従うことで、Aspose.Slides for Java を効果的に活用し、プレゼンテーションで折れ線グラフを作成・カスタマイズできるようになります。さまざまなグラフ要素やスタイルを試して、データの視覚的な魅力を高めましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

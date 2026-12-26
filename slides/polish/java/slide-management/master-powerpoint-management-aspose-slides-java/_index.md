@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie zarządzania nagłówkami i stopkami programu PowerPoint za pomocą Aspose.Slides dla języka Java
 
 ## Wstęp
@@ -212,11 +207,3 @@ A: Tak, użyj `setFooterAndChildFootersVisibility(true)` dla uzyskania spójnych
 - [Dokumentacja](https://reference.aspose.com/slides/java/)
 - [Pobierz Aspose.Slides dla Java](https://releases.aspose.com/slides/java/)
 - [Kup licencję](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

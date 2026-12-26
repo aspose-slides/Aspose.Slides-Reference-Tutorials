@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل العروض التقديمية الرئيسية ومعالجة PowerPoint
-
 
 يقدم Aspose.Slides for .NET دروسًا تعليمية شاملة لمختلف جوانب معالجة PowerPoint. يركز أحد هذه الدروس على تحويل العروض التقديمية، مرشدًا المستخدمين خلال عملية تحويلها بسلاسة إلى صيغ مختلفة. يُزود هذا البرنامج التعليمي المطورين بالمعرفة اللازمة لتحويل العروض التقديمية بكفاءة وفعالية، مما يعزز قدراتهم على إنتاج مخرجات متعددة الاستخدامات.
 
@@ -27,7 +20,6 @@
 
 ## معالجة PowerPoint: 
 حسّن قدراتك في معالجة PowerPoint مع دروس Aspose.Slides لـ .NET التعليمية التي تغطي مجموعة من التقنيات المتقدمة. اكتشف كيفية التعامل مع ملفات PowerPoint برمجيًا، وأتمتة المهام المتكررة، وتحسين كفاءة سير عمل عروضك التقديمية. من استخراج البيانات إلى إنشاء محتوى ديناميكي، تُمكّنك هذه الدروس التعليمية من تحقيق أقصى استفادة من معالجة PowerPoint.
-
 
 ## دروس تحويل العروض التقديمية
 ### [تحويل العروض التقديمية إلى تنسيق TIFF باستخدام Notes](./converting-presentations-to-tiff-format-with-notes/)
@@ -70,11 +62,3 @@
 تعلّم كيفية تحويل عروض PowerPoint التقديمية إلى صيغة SWF باستخدام Aspose.Slides لـ .NET. أنشئ محتوى ديناميكيًا بكل سهولة!
 ### [تحويل العرض التقديمي إلى PDF باستخدام تحديث التقدم](./convert-presentation-to-pdf-with-progress-update/)
 تعرّف على كيفية تحويل العروض التقديمية إلى ملفات PDF مع تحديثات التقدم باستخدام Aspose.Slides لـ .NET. دليل خطوة بخطوة مع الكود المصدري.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

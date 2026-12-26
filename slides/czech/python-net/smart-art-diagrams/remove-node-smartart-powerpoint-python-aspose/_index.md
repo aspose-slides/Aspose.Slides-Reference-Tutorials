@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak odstranit uzel ze SmartArt v PowerPointu pomocí Pythonu a Aspose.Slides
 
 V dnešním rychle se měnícím digitálním světě je vytváření efektivních prezentací nezbytné pro jasnou komunikaci. Udržování těchto prezentací může být náročné, zejména pokud jsou vyžadovány přesné úpravy, jako je například odebrání konkrétních uzlů z obrázků SmartArt. Tento tutoriál vás provede použitím Aspose.Slides pro Python k odebrání konkrétního podřízeného uzlu z objektu SmartArt ve vašich snímcích PowerPointu.
@@ -138,11 +133,3 @@ Pro další informace:
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 S tímto komplexním průvodcem jste dobře vybaveni k zefektivnění vašich prezentací v PowerPointu pomocí Aspose.Slides pro Python. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

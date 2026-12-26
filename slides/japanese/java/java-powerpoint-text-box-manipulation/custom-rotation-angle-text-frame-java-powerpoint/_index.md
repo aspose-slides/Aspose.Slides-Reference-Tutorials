@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint のテキストフレームの回転角度をカスタマイズする
 
 ## 導入
@@ -72,11 +66,3 @@ Aspose.Slides for Javaの詳細なドキュメントが利用可能です [こ�
 はい、Aspose.Slides は、PowerPoint プレゼンテーションの作成と管理に関するエンタープライズ レベルの要件に対応するように設計されています。
 ### Aspose.Slides for Java のサポートを受けるにはどうすればよいですか?
 技術サポートやコミュニティ交流については、 [Aspose.Slides フォーラム](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

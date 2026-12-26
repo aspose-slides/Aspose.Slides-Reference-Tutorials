@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建摘要 在 PowerPoint 中放大
 
 ## 介绍
@@ -115,11 +109,3 @@ Aspose.Slides for Java 是一个功能强大的库，允许开发人员使用 Ja
 您可以从 [Aspose购买页面](https://purchase。aspose.com/temporary-license/).
 ### 在哪里可以找到更多 Aspose.Slides for Java 的示例和支持？
 您可以在 [Aspose.Slides 支持论坛](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Převod konkrétních snímků do PDF pomocí Aspose.Slides pro .NET: Podrobný návod
 
 ## Zavedení
@@ -149,11 +144,3 @@ Pro další zkoumání a podporu:
 - **Fórum podpory**: [Podpora Aspose](https://forum.aspose.com/c/slides/11)
 
 Vydejte se na cestu s Aspose.Slides .NET a transformujte způsob, jakým pracujete s prezentacemi ve svých aplikacích!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

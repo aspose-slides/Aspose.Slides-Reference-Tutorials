@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java API के साथ प्रस्तुतियों के बीच कुशलतापूर्वक स्लाइड क्लोनिंग करें
 
 ## परिचय
@@ -193,11 +188,3 @@ destPres.save("YOUR_OUTPUT_DIRECTORY/Aspose_CloneToEnd_out.pptx", SaveFormat.Ppt
 - [Aspose.Slides सदस्यता खरीदें](https://purchase.aspose.com/buy)
 - [निःशुल्क परीक्षण और अस्थायी लाइसेंस की जानकारी](https://purchase.aspose.com/temporary-license/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

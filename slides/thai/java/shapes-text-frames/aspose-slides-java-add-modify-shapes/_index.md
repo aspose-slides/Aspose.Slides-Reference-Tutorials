@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การจัดการสไลด์ด้วย Aspose.Slides สำหรับ Java: การเพิ่มและแก้ไขรูปร่าง
 
 ## การแนะนำ
@@ -193,11 +188,3 @@ class ModifyShapeProperties {
    - ใช้บล็อค try-catch รอบๆ โค้ดของคุณเพื่อจัดการข้อยกเว้นอย่างมีระเบียบและจัดเตรียมกลไกสำรอง
 2. **ฉันสามารถเพิ่มรูปร่างแบบกำหนดเองโดยใช้ Aspose.Slides สำหรับ Java ได้หรือไม่**
    - ใช่ คุณสามารถสร้างรูปร่างที่กำหนดเองได้โดยการกำหนดพิกัดและคุณสมบัติของรูปร่างนั้น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

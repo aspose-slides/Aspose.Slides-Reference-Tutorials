@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan módosítsuk a diagram kategóriatengelyét PowerPointban az Aspose.Slides .NET használatával
 
 ## Bevezetés
@@ -111,11 +106,3 @@ Végül mentse el a módosított diagrammal ellátott bemutatót egy új fájlba
     // Mentse el a frissített prezentációt
     presentation.Save(dataDir + "/ChangeChartCategoryAxis_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat dan Memformat Tabel Berbatas di PowerPoint Menggunakan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -167,11 +162,3 @@ A5: Ya, Anda dapat mengatur lebar individual menggunakan `border_top.width`Bahas
 - **Pembelian**: Dapatkan lisensi melalui [Aspose Pembelian](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis**: Uji fitur dengan [Lisensi Uji Coba Gratis](https://releases.aspose.com/slides/python-net/)
 - **Lisensi Sementara**:Dapatkan sementara
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

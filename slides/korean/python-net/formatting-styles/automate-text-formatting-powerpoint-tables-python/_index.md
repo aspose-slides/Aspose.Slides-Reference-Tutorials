@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python과 Aspose.Slides를 사용하여 PowerPoint 표 텍스트 서식 자동화
 ## 소개
 PowerPoint 프레젠테이션에서 표 안의 텍스트 서식을 수동으로 조정하는 데 지치셨나요? 글꼴 크기 변경, 텍스트 정렬, 세로 정렬 설정 등 이러한 작업을 수동으로 수행하는 것은 시간이 많이 걸리고 오류가 발생하기 쉽습니다. 이 튜토리얼에서는 Python용 Aspose.Slides를 사용하여 표의 특정 열의 텍스트 서식을 자동화하는 방법을 살펴보겠습니다. Aspose.Slides는 이러한 작업을 정밀하게 간소화하는 강력한 라이브러리입니다.
@@ -133,11 +128,3 @@ Aspose.Slides의 기능을 더 자세히 알아보려면 광범위한 문서를 
    - Aspose.Slides는 PowerPoint 프레젠테이션용으로 설계되었습니다. Excel 관련 작업에는 Aspose.Cells를 사용하는 것을 고려해 보세요.
 4. **Aspose.Slides를 사용하여 큰 테이블을 효율적으로 처리하려면 어떻게 해야 하나요?**
    - 객체를 신속하게 닫아 데이터를 청크로 처리하고 리소스 사용을 최적화합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

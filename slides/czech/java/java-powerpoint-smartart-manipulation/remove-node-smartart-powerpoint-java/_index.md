@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odebrání uzlu ze SmartArt v PowerPointu pomocí Javy
 
 ## Zavedení
@@ -72,11 +66,3 @@ Jistě! Aspose.Slides pro Javu nabízí funkce a robustnost na podnikové úrovn
 Samozřejmě! Zkušební verzi Aspose.Slides pro Javu si můžete stáhnout zdarma z [zde](https://releases.aspose.com/).
 ### Kde mohu získat podporu pro Aspose.Slides pro Javu?
 V případě jakékoli technické pomoci nebo dotazů můžete navštívit [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

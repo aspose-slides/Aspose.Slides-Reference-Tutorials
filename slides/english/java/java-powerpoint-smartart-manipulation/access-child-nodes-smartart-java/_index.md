@@ -7,12 +7,6 @@ weight: 10
 url: /java/java-powerpoint-smartart-manipulation/access-child-nodes-smartart-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Access Child Nodes in SmartArt using Java
 
 ## Introduction
@@ -89,11 +83,3 @@ You can obtain a temporary license from [here](https://purchase.aspose.com/tempo
 The documentation is available [here](https://reference.aspose.com/slides/java/).
 ### What is the best IDE for developing with Aspose.Slides for Java?
 IntelliJ IDEA and Eclipse are popular IDEs that work well with Aspose.Slides for Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

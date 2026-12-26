@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanarak PowerPoint'te SmartArt'a Erişim ve Gezinme
 
 ## giriiş
@@ -164,11 +159,3 @@ Bir sonraki adım olarak, kapsamlı içeriklerine dalarak Aspose.Slides'ın daha
 - **Destek Forumu**: [Aspose.Slides Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu kılavuzun Python projelerinizde Aspose.Slides'ın tüm potansiyelinden yararlanmanızı sağlamasını umuyoruz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint フォント管理
 
 ## 導入
@@ -80,11 +74,3 @@ Aspose.Slides を使用して、Java PowerPoint プレゼンテーションで�
 Aspose.Slides for Javaを使って、Java PowerPointプレゼンテーションのテキストフレームの書式設定方法を学びましょう。スライドのビジュアル効果を簡単に高めることができます。
 ### [Java PowerPoint で効果的なテキスト スタイル データを使用する](./effective-text-style-data-java-powerpoint/)
 Aspose.Slides for Java を使えば、Java PowerPoint プレゼンテーションのテキストスタイル操作をマスターできます。書式を動的にカスタマイズして、インパクトのあるコンテンツを作成できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

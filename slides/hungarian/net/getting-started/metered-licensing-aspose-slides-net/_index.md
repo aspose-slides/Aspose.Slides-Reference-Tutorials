@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mért licencelés megvalósítása az Aspose.Slides .NET-hez: Fejlesztői útmutató
 
 ## Bevezetés
@@ -169,11 +164,3 @@ Miért ne próbálnád ki a mért licencelés bevezetését a következő projek
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
 
 Ezt az átfogó útmutatót követve most már felkészült vagy a mért licencelés megvalósítására az Aspose.Slides for .NET-ben. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

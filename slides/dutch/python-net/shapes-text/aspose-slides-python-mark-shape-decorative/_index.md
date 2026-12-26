@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vormen als decoratief markeren in Aspose.Slides voor Python: een uitgebreide handleiding
 
 In de snelle wereld van presentaties is controle over elk detail cruciaal. Of je nu dia's voorbereidt voor een conferentie of een teamvergadering, visueel aantrekkelijke content kan het verschil maken. Een vaak over het hoofd geziene, maar krachtige functie in presentatieontwerp is het markeren van bepaalde vormen als decoratief. Deze tutorial begeleidt je bij het gebruik van Aspose.Slides voor Python om naadloos vormen te creëren en te markeren als decoratief, waardoor de esthetiek van je dia's wordt verbeterd zonder de kernfunctionaliteit te veranderen.
@@ -138,11 +133,3 @@ Je hebt geleerd hoe je Aspose.Slides voor Python kunt gebruiken om vormen toe te
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Deze tutorial was bedoeld om een uitgebreid begrip te geven van het markeren van vormen als decoratief met Aspose.Slides voor Python. Probeer het eens en zie hoe het je presentatieontwerpen kan verbeteren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo hình thu nhỏ hình dạng trong PowerPoint bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -147,11 +142,3 @@ A: Tối ưu hóa kích thước hình ảnh và giải phóng tài nguyên kị
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Khám phá các tài nguyên này để hiểu sâu hơn và nâng cao khả năng của bạn với Aspose.Slides. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

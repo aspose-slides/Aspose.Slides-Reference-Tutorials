@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Seitenverhältnis in PowerPoint mit Java sperren
 
 ## Einführung
@@ -69,11 +63,3 @@ Ja, Aspose.Slides für Java ist darauf ausgelegt, komplexe Szenarien in Unterneh
 Sie können Unterstützung von der Aspose.Slides-Community erhalten [Hier](https://forum.aspose.com/c/slides/11).
 ### Wie kann ich Aspose.Slides für Java vor dem Kauf testen?
 Sie können eine kostenlose Testversion erhalten [Hier](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz PowerPoint za pomocą hasła
 
 ## Wstęp
@@ -75,11 +69,3 @@ Tak, Aspose.Slides pozwala na ustawienie oddzielnych haseł dla uprawnień edycj
 Tak, możesz pobrać bezpłatną wersję próbną ze strony Aspose [strona internetowa](https://releases.aspose.com/).
 ### Jak mogę uzyskać pomoc techniczną dotyczącą Aspose.Slides?
 Aby uzyskać pomoc techniczną od społeczności i personelu wsparcia Aspose, odwiedź forum Aspose.Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

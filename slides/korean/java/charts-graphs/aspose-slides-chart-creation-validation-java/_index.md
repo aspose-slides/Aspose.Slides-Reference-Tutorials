@@ -58,11 +58,6 @@ url: /ko/java/charts-graphs/aspose-slides-chart-creation-validation-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java를 사용하여 차트 만들기
 
 전문적인 프레젠테이션에 동적 차트를 포함하는 것은 빠르고 효과적인 데이터 시각화가 필요한 모든 사람에게 필수적입니다—보고서 생성을 자동화하는 개발자이든 복잡한 데이터 세트를 발표하는 분석가이든 관계없이. 이 튜토리얼에서는 **차트 만들기** 객체를 생성하고, PowerPoint 슬라이드에 클러스터드 컬럼 차트를 추가하며, Aspose.Slides for Java를 사용해 레이아웃을 검증하는 방법을 배웁니다.
@@ -274,12 +269,3 @@ A: 슬라이드 인덱스가 존재하는지(`pres.getSlides().get_Item(0)`) 확
 - [Aspose.Slides for Java를 사용하여 PowerPoint에 차트 추가: 단계별 가이드](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Java로 애니메이션 PowerPoint 만들기 – Aspose.Slides로 PowerPoint 차트 애니메이션](/slides/java/animations-transitions/animate-powerpoint-charts-aspose-slides-java/)
 - [Aspose.Slides를 사용하여 Java에서 클러스터드 컬럼 차트 만들기](/slides/java/charts-graphs/aspose-slides-java-clustered-column-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

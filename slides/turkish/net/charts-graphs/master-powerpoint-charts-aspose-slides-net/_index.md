@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET ile PowerPoint Grafiklerinde Ustalaşma
 
 ## giriiş
@@ -276,11 +271,3 @@ class Program
 ## Çözüm
 
 Bu kapsamlı kılavuzu takip ederek, PowerPoint grafiklerini oluşturma ve özelleştirme konusunda ustalaşabilirsiniz. **.NET için Aspose.Slides**Bu eğitim, ortamınızı kurmaktan grafik görsellerini geliştirmeye ve sunumunuzu kaydetmeye kadar her şeyi kapsıyor.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

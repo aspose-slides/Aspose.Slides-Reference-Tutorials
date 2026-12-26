@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 프레젠테이션의 일반 뷰 상태 마스터하기
 ## 소개
 프레젠테이션 뷰를 효과적으로 관리하는 것은 사용자 참여도를 높이고 워크플로를 간소화하는 데 매우 중요합니다. 이 튜토리얼에서는 Python용 Aspose.Slides를 사용하여 일반 뷰 설정을 사용자 지정하는 방법을 보여줍니다. 이를 통해 가로 및 세로 막대 상태 조정, 상단 복원 속성 구성, 윤곽선 아이콘 가시성 관리가 더욱 쉬워집니다.
@@ -119,11 +114,3 @@ Aspose.Slides를 사용할 때 다음 팁을 고려하세요.
 - **무료 체험**: [무료 체험판 시작하기](https://releases.aspose.com/slides/python-net/)
 - **임시 면허**: [임시 면허 취득](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides Java：在演示文稿中添加和隐藏形状
 
 想要通过添加动态形状或以编程方式控制其可见性来增强您的 PowerPoint 演示文稿吗？本教程将指导您使用 Aspose.Slides for Java，这是一个功能强大的库，旨在轻松创建和操作 PowerPoint 文件。无论您是要自动创建幻灯片还是定制内容可见性，掌握这些技能都可以显著简化您的工作流程。
@@ -189,11 +184,3 @@ for (int i = 0; i < iCount; i++) {
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/slides/11)
 
 立即踏上掌握 Aspose.Slides for Java 的旅程，改变您处理演示内容的方式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

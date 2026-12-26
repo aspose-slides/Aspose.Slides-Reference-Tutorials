@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển đổi SVG sang Shapes trong Aspose.Slides Java: Hướng dẫn đầy đủ
 ## Giới thiệu
 Bạn có muốn cải thiện bài thuyết trình của mình bằng cách tích hợp hình ảnh SVG thành một nhóm hình dạng có thể chỉnh sửa không? Với Aspose.Slides for Java, bạn có thể dễ dàng chuyển đổi đồ họa SVG phức tạp thành các nhóm hình dạng linh hoạt. Hướng dẫn này sẽ hướng dẫn bạn cách chuyển đổi hình ảnh SVG thành các bộ sưu tập hình dạng trong các ứng dụng thuyết trình dựa trên Java.
@@ -146,11 +141,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách chuyển đ�
 - **Dùng thử miễn phí:** [Hãy thử phiên bản miễn phí](https://releases.aspose.com/slides/java/)
 - **Giấy phép tạm thời:** [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ:** [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

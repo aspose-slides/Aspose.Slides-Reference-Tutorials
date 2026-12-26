@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して PowerPoint で円グラフを作成する方法
 
 ## 導入
@@ -164,11 +159,3 @@ Aspose.Slides .NET を使用して、PowerPoint スライドに円グラフを�
 - **サポートフォーラム**： [Aspose サポート](https://forum.aspose.com/c/slides/11)
 
 このチュートリアルが、Aspose.Slides を使ったプレゼンテーションの質を高める一助となれば幸いです。ぜひこれらの機能を実装して、その可能性を探ってみてください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

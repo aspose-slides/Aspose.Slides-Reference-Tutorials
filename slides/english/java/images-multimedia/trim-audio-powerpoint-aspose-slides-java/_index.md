@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Trim Audio in PowerPoint Using Aspose.Slides for Java
 
 Enhance your PowerPoint presentations by efficiently trimming audio clips with Aspose.Slides for Java. Whether you're crafting corporate presentations or educational materials, managing audio seamlessly is key to maintaining audience engagement.
@@ -168,11 +163,3 @@ A: Visit [Aspose's website](https://purchase.aspose.com/temporary-license/) and 
 - **Support:** Visit the [Aspose Forum](https://forum.aspose.com/c/slides/11) for community and official support.
 
 Now that you're equipped, confidently trim audio clips in PowerPoint presentations using Aspose.Slides for Java. Happy presenting!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

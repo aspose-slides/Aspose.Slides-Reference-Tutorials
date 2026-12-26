@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo SVG với ID hình dạng tùy chỉnh trong bài thuyết trình
-
 
 Bạn có muốn khai thác sức mạnh của Aspose.Slides cho .NET để tạo tệp SVG với ID hình dạng tùy chỉnh không? Bạn đã đến đúng nơi rồi! Trong hướng dẫn từng bước này, chúng tôi sẽ hướng dẫn bạn thực hiện quy trình bằng cách sử dụng đoạn mã nguồn sau. Cuối cùng, bạn sẽ được trang bị đầy đủ để tạo tệp SVG với ID hình dạng tùy chỉnh trong bài thuyết trình của mình.
 
@@ -86,12 +79,3 @@ Và bạn đã có nó! Bạn đã tạo thành công các tệp SVG với ID h�
    Để biết thêm tài liệu, hãy truy cập [Tài liệu tham khảo API Aspose.Slides cho .NET](https://reference.aspose.com/slides/net/).
 
 Bây giờ, hãy tiếp tục và khám phá những khả năng vô tận của việc tạo SVG với Aspose.Slides cho .NET. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

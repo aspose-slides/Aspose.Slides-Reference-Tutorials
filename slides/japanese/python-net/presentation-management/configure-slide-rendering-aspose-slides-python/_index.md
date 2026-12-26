@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides を使用して Python でスライドのレンダリング オプションを設定する方法
 
 ## 導入
@@ -166,11 +161,3 @@ Aspose.Slides を使用する場合:
 - **ライセンスを購入**： [Aspose製品を購入する](https://purchase.aspose.com/buy)
 - **無料トライアル**： [Asposeを無料でお試しください](https://releases.aspose.com/slides/python-net/)
 - **一時ライセンス**： [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

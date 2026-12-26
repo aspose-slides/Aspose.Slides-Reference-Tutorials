@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Graf Získat Rozsah v Javě Slides
-
 
 ## Úvod do funkce Získání rozsahu grafů v Javě Slides
 
@@ -106,12 +99,3 @@ Ano, vzhled grafů si můžete přizpůsobit, například změnit barvy, písma 
 ### Kde najdu další zdroje a dokumentaci k Aspose.Slides pro Javu?
 
 Komplexní dokumentaci a zdroje pro Aspose.Slides pro Javu naleznete na webu: [Dokumentace k Aspose.Slides pro Javu](https://reference.aspose.com/slides/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

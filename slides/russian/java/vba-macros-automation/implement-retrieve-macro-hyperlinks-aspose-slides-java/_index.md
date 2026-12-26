@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как реализовать и получить макроссылки в Aspose.Slides для Java
 
 В современную эпоху цифровых презентаций добавление динамических элементов, таких как макроссылки, может превратить ваши слайды в интерактивные инструменты. Это всеобъемлющее руководство проведет вас через реализацию и извлечение функциональности макроссылки с помощью Aspose.Slides для Java — мощной библиотеки, которая обогащает ваши возможности презентации.
@@ -170,11 +165,3 @@ System.out.println("Shape action type is " + actionType);
 - **Варианты покупки**: Изучите варианты покупки здесь: [Покупка Aspose](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия и временная лицензия**: Начните бесплатную пробную версию или получите временную лицензию по адресу: [Бесплатные пробные версии](https://releases.aspose.com/slides/java/) | [Временные лицензии](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: Присоединяйтесь к форуму сообщества для получения поддержки: [Форум Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

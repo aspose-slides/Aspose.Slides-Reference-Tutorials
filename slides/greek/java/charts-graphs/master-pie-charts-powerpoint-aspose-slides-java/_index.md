@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργήστε και προσαρμόστε γραφήματα πίτας στο PowerPoint με το Aspose.Slides για Java
 
 ## Εισαγωγή
@@ -189,11 +184,3 @@ A3: Βελτιστοποίηση της διαχείρισης δεδομένω�
 
 **Ε4: Είναι δυνατή η εξαγωγή γραφημάτων πίτας σε άλλες μορφές;**
 A4: Ναι, το Aspose.Slides υποστηρίζει την εξαγωγή γραφημάτων σε διάφορες μορφές εικόνας και εγγράφου για ευρύτερη συμβατότητα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

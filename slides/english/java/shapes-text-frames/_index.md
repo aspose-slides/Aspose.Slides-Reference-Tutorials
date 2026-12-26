@@ -5,11 +5,6 @@ weight: 4
 url: "/java/shapes-text-frames/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint Shapes and Text Manipulation Tutorials for Aspose.Slides Java
 
 Our shapes and text manipulation tutorials provide detailed guidance for creating and modifying presentation elements with Java. Follow these practical guides to learn how to add various shapes, create and format text frames, apply text effects, and implement dynamic text content. These tutorials include complete Java code examples for common shape and text operations, helping you build applications that can precisely control PowerPoint content with professional typography and design elements.
@@ -269,11 +264,3 @@ Learn how to rotate text in PowerPoint slides with Aspose.Slides for Java. Follo
 - [Download Aspose.Slides for Java](https://releases.aspose.com/slides/java/)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

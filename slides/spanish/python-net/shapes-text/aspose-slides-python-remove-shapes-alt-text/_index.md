@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo eliminar formas mediante texto alternativo con Aspose.Slides para Python
 
 ## Introducción
@@ -150,11 +145,3 @@ A estas alturas, ya deberías tener una sólida comprensión de cómo eliminar f
 - [Licencia de compra](https://purchase.aspose.com/buy)
 - [Prueba gratuita y licencias temporales](https://releases.aspose.com/slides/python-net/)
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

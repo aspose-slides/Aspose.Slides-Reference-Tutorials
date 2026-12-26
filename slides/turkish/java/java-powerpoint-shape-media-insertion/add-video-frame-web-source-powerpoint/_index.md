@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te Web Kaynağından Video Çerçevesi Ekleme
 
 ## giriiş
@@ -92,11 +86,3 @@ Kesinlikle! Aspose.Slides, video karelerinin görünümünü ve davranışını 
 Aspose.Slides, farklı platformlarda uyumluluğu garanti altına alarak geniş yelpazede PowerPoint sürümlerini destekler.
 ### Aspose.Slides için daha fazla kaynak ve desteği nerede bulabilirim?
 Ziyaret edebilirsiniz [Aspose.Slides forumu](https://forum.aspose.com/c/slides/11) yardım, dokümantasyon ve toplum desteği için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

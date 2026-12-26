@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Definir plano de fundo do slide mestre com Aspose.Slides para Java
 
 ## Introdução
@@ -170,11 +165,3 @@ Pronto para aprimorar suas apresentações? Comece a implementar estas etapas ho
 - **Teste gratuito:** Comece com um teste gratuito para testar o Aspose.Slides [aqui](https://releases.aspose.com/slides/java/).
 - **Licença temporária:** Solicitar uma licença temporária de [Licenciamento Aspose](https://purchase.aspose.com/temporary-license/).
 - **Fórum de suporte:** Junte-se à comunidade para obter suporte em [Suporte Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

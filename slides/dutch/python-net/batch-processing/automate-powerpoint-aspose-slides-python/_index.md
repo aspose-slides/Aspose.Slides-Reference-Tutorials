@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-presentaties automatiseren met Aspose.Slides Python: een handleiding voor batchverwerking
 
 ## Invoering
@@ -158,11 +153,3 @@ A5: Om de volledige functionaliteit te ontgrendelen, is een geldige licentie ver
 - **Gratis proefperiode**: Probeer gratis functies uit met de proefversie op [Aspose's releasepagina](https://releases.aspose.com/slides/python-net/).
 - **Tijdelijke licentie**: Een tijdelijke licentie verkrijgen [hier](https://purchase.aspose.com/temporary-license/).
 - **Steun**: Krijg hulp van de community in het ondersteuningsforum van Aspose op [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

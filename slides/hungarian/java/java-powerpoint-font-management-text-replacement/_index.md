@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint betűtípus-kezelés és szövegcsere
 
 ## Bevezetés
@@ -43,11 +37,3 @@ Könnyedén kezelheted a beágyazott betűtípusokat Java PowerPoint prezentáci
 Könnyedén lecserélheted a betűtípusokat PowerPoint prezentációkban Java használatával az Aspose.Slides segítségével. Kövesd részletes útmutatónkat a zökkenőmentes betűtípus-átmeneti folyamathoz.
 ### [Szöveg cseréje PowerPointban Java használatával](./replace-text-powerpoint-java/)
 Ismerd meg, hogyan cserélhetsz le szöveget PowerPoint-bemutatókban az Aspose.Slides for Java segítségével. Kövesd ezt a lépésről lépésre szóló útmutatót a prezentációid frissítéseinek automatizálásához.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

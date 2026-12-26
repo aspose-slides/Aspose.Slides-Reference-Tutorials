@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java का उपयोग करके PowerPoint प्रस्तुतियों में फ़ॉन्ट कैसे बदलें
 
 ## परिचय
@@ -169,11 +164,3 @@ presentation.save(dataDir + "/UpdatedFont_out.pptx", SaveFormat.Pptx);
 - **सहायता**: https://forum.aspose.com/c/slides/11
 
 किसी भी प्रश्न या सहायता के लिए कृपया Aspose फोरम पर संपर्क करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

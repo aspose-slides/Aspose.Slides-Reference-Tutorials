@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengekspor Teks PowerPoint ke HTML Menggunakan Aspose.Slides & Python: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -180,11 +175,3 @@ Siap untuk menyelami lebih dalam? Terapkan solusi ini hari ini dan lihat bagaima
 - **Forum Dukungan:** [Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Panduan ini membekali Anda dengan pengetahuan untuk memanfaatkan Aspose.Slides for Python dalam proyek Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

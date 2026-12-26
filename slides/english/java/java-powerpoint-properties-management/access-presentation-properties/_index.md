@@ -7,12 +7,6 @@ weight: 11
 url: /java/java-powerpoint-properties-management/access-presentation-properties/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Access Presentation Properties
 
 ## Introduction
@@ -72,11 +66,3 @@ Yes, you can explore the functionalities of Aspose.Slides by availing of the fre
 For any queries or assistance, you can visit the [Aspose.Slides forum](https://forum.aspose.com/c/slides/11), where experts and the community are readily available to help.
 ### Can I obtain a temporary license for Aspose.Slides?
 Yes, temporary licenses are available for evaluation or testing purposes. You can acquire a temporary license from the [purchase page](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

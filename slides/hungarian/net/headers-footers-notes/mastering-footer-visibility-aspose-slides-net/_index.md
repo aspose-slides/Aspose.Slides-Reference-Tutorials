@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Fő lábléc láthatósága PowerPointban az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -186,11 +181,3 @@ Javasoljuk, hogy próbálja ki ezeket a megoldásokat saját projektjeiben. Fede
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Ezekkel az anyagokkal felkészült leszel arra, hogy elkezdhesd PowerPoint prezentációid fejlesztését az Aspose.Slides for .NET segítségével. Jó programozást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

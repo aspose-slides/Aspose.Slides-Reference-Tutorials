@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-Raster mit Aspose.Slides Python optimieren: Eine Schritt-für-Schritt-Anleitung
 ## Einführung
 Möchten Sie sich von den Einschränkungen des Standardabstands in PowerPoint-Folien lösen? Optimale Rastereigenschaften können Ihre Präsentationen deutlich verbessern und ihnen mehr Wirkung und Professionalität verleihen. Dieses Tutorial führt Sie durch die Optimierung der Folienrastereigenschaften mit Aspose.Slides für Python.
@@ -120,11 +115,3 @@ Bereit, es auszuprobieren? Setzen Sie diese Techniken ein und sehen Sie die Tran
 - **Temporäre Lizenz**: [Temporäre Lizenz anfordern](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 Nutzen Sie diese Ressourcen, um Ihre Kenntnisse in PowerPoint-Präsentationen mit Aspose.Slides Python zu verbessern!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

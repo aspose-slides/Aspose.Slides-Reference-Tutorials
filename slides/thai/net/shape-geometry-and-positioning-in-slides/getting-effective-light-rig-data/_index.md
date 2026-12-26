@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เรียนรู้ข้อมูลแท่นขุดเจาะน้ำหนักเบาอย่างมีประสิทธิภาพด้วย Aspose.Slides
 
 ## การแนะนำ
@@ -72,11 +66,3 @@ Aspose.Slides รองรับภาษา .NET เช่น C# เป็น�
 เยี่ยมชมฟอรั่มการสนับสนุน [ที่นี่](https://forum-aspose.com/c/slides/11).
 ### ฉันสามารถซื้อใบอนุญาตชั่วคราวสำหรับ Aspose.Slides สำหรับ .NET ได้หรือไม่
 ใช่ คุณสามารถขอใบอนุญาตชั่วคราวได้ [ที่นี่](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beállítási nyelv és szövegformázás Java-ban
 
 ## Bevezetés
@@ -77,11 +71,3 @@ Igen, ingyenes próbaverziót kaphatsz a következőtől: [itt](https://releases
 Részletes dokumentáció elérhető [itt](https://reference.aspose.com/slides/java/).
 ### Milyen támogatási lehetőségek érhetők el az Aspose.Slides for Java verzióhoz?
 Látogass el az Aspose.Slides fórumra [itt](https://forum.aspose.com/c/slides/11) közösségi támogatásért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

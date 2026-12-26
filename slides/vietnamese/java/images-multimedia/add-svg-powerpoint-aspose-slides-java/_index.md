@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thêm hình ảnh SVG vào bản trình bày PowerPoint bằng Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -191,11 +186,3 @@ Bây giờ bạn đã biết cách thêm hình ảnh SVG vào bản trình bày 
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Hãy bắt đầu hành trình tạo ra các bài thuyết trình năng động và hấp dẫn với Aspose.Slides for Java ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

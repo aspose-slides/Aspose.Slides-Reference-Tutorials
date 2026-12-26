@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides를 사용하여 PowerPoint 속성에 액세스하는 방법
 
 ## 소개
@@ -174,11 +169,3 @@ Aspose.Slides를 사용할 때 성능을 최적화하려면 다음 사항을 고
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
 
 지금 당장 Aspose.Slides Java의 강력한 기능을 활용해 프레젠테이션 관리를 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So legen Sie Übergangseffekte auf Folien in Aspose.Slides für .NET fest
-
 
 In der Welt dynamischer und ansprechender Präsentationen spielen visuelle Übergänge eine zentrale Rolle. Aspose.Slides für .NET bietet eine leistungsstarke und vielseitige Plattform zum Erstellen von Präsentationen mit beeindruckenden Übergangseffekten. In dieser Schritt-für-Schritt-Anleitung erfahren Sie, wie Sie mit Aspose.Slides für .NET Übergangseffekte auf Folien festlegen und Ihre Präsentationen in fesselnde Meisterwerke verwandeln.
 
@@ -124,11 +117,3 @@ Ausführliche Dokumentation und Zugriff auf die Support-Community finden Sie auf
 ### 5. Gibt es eine kostenlose Testversion für Aspose.Slides für .NET?
 
 Ja, Sie können Aspose.Slides für .NET erkunden, indem Sie eine kostenlose Testversion herunterladen von [Hier](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

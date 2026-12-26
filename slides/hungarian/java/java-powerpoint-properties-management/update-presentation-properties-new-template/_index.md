@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prezentációs tulajdonságok frissítése új sablonnal
 
 ## Bevezetés
@@ -83,11 +77,3 @@ Valóban, az Aspose.Slides vállalati szintű funkciókat és megbízhatóságot
 Az Aspose.Slides természetesen széleskörű testreszabási lehetőségeket kínál a prezentációs tulajdonságokhoz, lehetővé téve, hogy azokat az Ön egyedi igényeihez igazítsa.
 ### Hol találok további támogatást és forrásokat az Aspose.Slides-hez?
 Böngészheted az Aspose.Slides dokumentációját, csatlakozhatsz a közösségi fórumokhoz, vagy felveheted a kapcsolatot az Aspose ügyfélszolgálatával segítségért vagy kérdésekért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

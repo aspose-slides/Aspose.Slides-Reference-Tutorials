@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ruotare il testo in PowerPoint utilizzando Aspose.Slides per Java: una guida completa
 ## Introduzione
 Vuoi aggiungere un tocco creativo alle tue presentazioni PowerPoint? Ruotare il testo può rendere le tue diapositive più accattivanti e accattivanti, soprattutto quando devi inserire più informazioni in uno spazio limitato o evidenziare sezioni specifiche. In questo tutorial, ti guideremo nella rotazione del testo in PowerPoint utilizzando Aspose.Slides per Java.
@@ -171,11 +166,3 @@ R5: Le applicazioni possono essere eseguite su qualsiasi piattaforma che support
 - **Prova gratuita:** [Prova ora](https://releases.aspose.com/slides/java/)
 - **Licenza temporanea:** [Richiedi qui](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto:** [Supporto alla comunità Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,11 +36,6 @@ url: /ko/java/charts-graphs/add-pie-chart-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java를 사용하여 프레젠테이션에 파이 차트 추가하기
 
 ## 소개
@@ -239,12 +234,3 @@ A: 예, `aspose-slides` Maven 아티팩트에는 전체 차트 엔진이 포함�
 - [Java에서 Aspose.Slides로 파이 차트 색상 맞춤 방법 – 완전 가이드](/slides/java/charts-graphs/aspose-slides-java-pie-charts-tutorial/)
 - [Java에서 Aspose.Slides로 파이 오브 파이 차트 만들기: 종합 가이드](/slides/java/charts-graphs/create-pie-of-pie-chart-aspose-slides-java/)
 - [Aspose.Slides for Java를 사용한 PowerPoint 차트 애니메이션 – 단계별 가이드](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

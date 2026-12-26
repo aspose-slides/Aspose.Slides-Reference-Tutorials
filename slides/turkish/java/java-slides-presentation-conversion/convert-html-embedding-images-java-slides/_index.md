@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında HTML Yerleştirmeli Resimleri Dönüştürme
-
 
 ## Java Slaytlarında HTML Gömülü Resimleri Dönüştürmeye Giriş
 
@@ -133,12 +126,3 @@ Evet, Aspose.Slides tarafından oluşturulan HTML ve CSS dosyalarını değişti
 ### Dönüştürme sırasında oluşan hataları nasıl düzeltebilirim?
 
 Dönüştürme işlemi sırasında oluşabilecek istisnaları ele almak için dönüştürme kodunu bir try-catch bloğunun içine sarabilirsiniz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

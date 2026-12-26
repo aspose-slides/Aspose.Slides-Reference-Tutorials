@@ -5,11 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # รูปภาพ PowerPoint และบทช่วยสอนมัลติมีเดียสำหรับ Aspose.Slides Python
 
 บทช่วยสอนเกี่ยวกับรูปภาพและมัลติมีเดียของเราจะแสดงวิธีการปรับปรุงการนำเสนอ PowerPoint โดยใช้ Aspose.Slides ใน Python คำแนะนำทีละขั้นตอนเหล่านี้ครอบคลุมถึงการแทรกและการจัดรูปแบบรูปภาพ การเพิ่มเนื้อหาเสียงและวิดีโอ การจัดการการบีบอัดสื่อ และการควบคุมการตั้งค่าการเล่นด้วยโปรแกรม บทช่วยสอนแต่ละบทประกอบด้วยตัวอย่างโค้ด Python ที่สมบูรณ์สำหรับสถานการณ์การรวมสื่อทั่วไป ช่วยให้คุณสร้างการนำเสนอที่น่าสนใจซึ่งรวมองค์ประกอบภาพเข้ากับเนื้อหามัลติมีเดียที่หลากหลายได้อย่างมีประสิทธิภาพ
@@ -122,11 +117,3 @@
 - [ดาวน์โหลด Aspose.Slides สำหรับ Python-net](https://releases.aspose.com/slides/python-net/)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

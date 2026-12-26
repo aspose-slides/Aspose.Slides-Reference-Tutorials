@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पावरपॉइंट चार्ट में महारत हासिल करना: पायथन के लिए Aspose.Slides के साथ श्रेणी अक्ष लेबल दूरी सेट करना
 
 ## परिचय
@@ -185,11 +180,3 @@ save_presentation(presentation, "YOUR_OUTPUT_DIRECTORY/charts_set_category_axis_
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
 
 अपनी प्रस्तुतियों को बेहतर बनाने के लिए Aspose.Slides की शक्ति को अपनाएँ, और इस बहुमुखी उपकरण के साथ आगे की संभावनाओं का पता लगाने में संकोच न करें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

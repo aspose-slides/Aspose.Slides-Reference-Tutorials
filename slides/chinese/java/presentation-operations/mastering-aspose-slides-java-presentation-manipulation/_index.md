@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides Java 的 PowerPoint 演示文稿操作
 
 探索 Aspose.Slides for Java 在自动化和处理 PowerPoint 演示文稿方面的强大功能。本教程将指导您完成基本操作，例如加载演示文稿、访问幻灯片形状以及计算形状方向。
@@ -199,11 +194,3 @@ A5：一次处理一张幻灯片，并确保文件句柄等资源得到妥善管
 - **支持：** [Aspose 论坛](https://forum.aspose.com/c/slides/)
 
 踏上掌握 Aspose.Slides Java 的旅程，以实现高效的 PowerPoint 操作。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

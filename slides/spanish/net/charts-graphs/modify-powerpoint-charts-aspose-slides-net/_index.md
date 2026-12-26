@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo modificar gráficos de PowerPoint con Aspose.Slides para .NET
 
 ## Introducción
@@ -169,11 +164,3 @@ R: El límite depende de los recursos de su sistema; las presentaciones más gra
 - **Prueba gratuita:** [Pruebe Aspose.Slides gratis](https://releases.aspose.com/slides/net/)
 - **Licencia temporal:** [Obtenga una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Foro de soporte:** [Foros de la comunidad de Aspose](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

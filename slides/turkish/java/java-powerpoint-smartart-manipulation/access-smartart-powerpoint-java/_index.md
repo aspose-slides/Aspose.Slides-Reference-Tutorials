@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak PowerPoint'te SmartArt'a erişin
 
 ## giriiş
@@ -92,11 +86,3 @@ Bir talepte bulunabilirsiniz [geçici lisans](https://purchase.aspose.com/tempor
 Aspose.Slides, organizasyon şemaları, listeler, döngüler ve daha fazlası dahil olmak üzere PowerPoint'te bulunan tüm SmartArt düzenlerini destekler.
 ### Aspose.Slides for Java için desteği nereden alabilirim?
 Destek için şu adresi ziyaret edin: [Aspose.Slides forumu](https://forum.aspose.com/c/slides/11)Sorularınızı sorabileceğiniz ve topluluktan ve Aspose geliştiricilerinden yardım alabileceğiniz bir yer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

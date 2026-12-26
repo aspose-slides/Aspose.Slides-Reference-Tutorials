@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με το Aspose.Slides .NET: Χειρισμός του SmartArt σε παρουσιάσεις PowerPoint
 
 ## Εισαγωγή
@@ -173,11 +168,3 @@ pres.Save(outputDir + "/RemoveSmartArtNodeByPosition_out.pptx", Aspose.Slides.Ex
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Ξεκινήστε να εφαρμόζετε αυτές τις ισχυρές λειτουργίες σήμερα για να μεταμορφώσετε τον τρόπο που χειρίζεστε τις παρουσιάσεις του PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

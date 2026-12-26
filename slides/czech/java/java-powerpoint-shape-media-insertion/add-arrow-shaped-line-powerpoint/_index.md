@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání čáry ve tvaru šipky v PowerPointu
 
 ## Zavedení
@@ -84,11 +78,3 @@ Dokumentaci, knihovnu si můžete stáhnout a navštěvovat fóra podpory prost�
 Dokumentace: [Dokumentace k Aspose.Slides pro Javu](https://reference.aspose.com/slides/java/)
 Stáhnout: [Stažení Aspose.Slides pro Javu](https://releases.aspose.com/slides/java/)
 Podpora: [Fórum podpory Aspose.Slides pro Javu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

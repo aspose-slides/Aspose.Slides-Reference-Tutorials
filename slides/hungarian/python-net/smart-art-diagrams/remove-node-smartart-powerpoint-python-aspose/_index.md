@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan távolítsunk el egy csomópontot a SmartArtból PowerPointban Python és Aspose.Slides használatával
 
 A mai gyors tempójú digitális világban a hatékony prezentációk készítése elengedhetetlen a világos kommunikációhoz. Ezeknek a prezentációknak a karbantartása kihívást jelenthet, különösen akkor, ha precíz módosításokra van szükség, például bizonyos csomópontok eltávolítására a SmartArt grafikákból. Ez az oktatóanyag bemutatja, hogyan használhatod az Aspose.Slides for Python programot egy adott gyermekcsomópont eltávolításához egy SmartArt objektumból a PowerPoint diáin belül.
@@ -138,11 +133,3 @@ További információért:
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Ezzel az átfogó útmutatóval minden szükséges eszközzel felvértezve gördülékenyebbé teheted PowerPoint-bemutatóidat az Aspose.Slides Pythonhoz való használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

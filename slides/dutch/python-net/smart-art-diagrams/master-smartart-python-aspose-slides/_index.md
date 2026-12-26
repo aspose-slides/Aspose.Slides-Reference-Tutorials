@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SmartArt in Python onder de knie krijgen met Aspose.Slides: dynamische presentaties maken
 
 ## Invoering
@@ -158,11 +153,3 @@ A: Zorg ervoor dat u uitzonderingsafhandeling in Python gebruikt (try-except-blo
 - **Tijdelijke licentie**:Verkrijg een tijdelijke licentie om het product volledig te kunnen evalueren.
 
 **Ondersteuningsforum**: Als u problemen ondervindt, bezoek dan de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11) voor hulp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

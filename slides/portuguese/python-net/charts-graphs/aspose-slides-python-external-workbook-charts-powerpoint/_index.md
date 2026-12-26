@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como implementar Aspose.Slides em Python: Crie gráficos de pasta de trabalho externa no PowerPoint
 
 ## Introdução
@@ -186,11 +181,3 @@ Pronto para experimentar esta solução? Mergulhe no código e comece a criar ap
 
 5. **Como obtenho uma licença temporária para acesso a todos os recursos?**
    - Visita [Página de licença temporária da Aspose](https://purchase.aspose.com/temporary-license/) para solicitar um, fornecendo tempo adicional para avaliar os recursos do produto.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

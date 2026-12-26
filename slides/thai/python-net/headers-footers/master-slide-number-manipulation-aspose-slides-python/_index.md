@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การนับหมายเลขสไลด์อย่างมีประสิทธิภาพใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Python
 
 ในสภาพแวดล้อมการทำงานที่เร่งรีบในปัจจุบัน การนำเสนอถือเป็นเครื่องมือสื่อสารที่สำคัญ การจัดการหมายเลขสไลด์อย่างมีประสิทธิภาพสามารถปรับปรุงความชัดเจนและลำดับของการนำเสนอได้อย่างมาก บทช่วยสอนนี้จะสอนคุณถึงวิธีตั้งค่าและแสดงหมายเลขสไลด์โดยใช้ Aspose.Slides สำหรับ Python เพื่อให้แน่ใจว่าการนำเสนอ PowerPoint ของคุณรักษาลำดับที่ต้องการไว้
@@ -160,11 +155,3 @@ print(f"Presentation saved with new slide numbering at {output_path}")
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 เริ่มต้นการเดินทางของคุณด้วย Aspose.Slides สำหรับ Python และเปลี่ยนแปลงวิธีการจัดการการนำเสนอของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

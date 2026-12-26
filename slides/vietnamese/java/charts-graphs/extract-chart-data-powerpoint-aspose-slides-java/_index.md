@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách trích xuất dữ liệu biểu đồ từ bản trình bày PowerPoint bằng Aspose.Slides Java
 
 **Nắm vững cách trích xuất dữ liệu biểu đồ trực tiếp từ bản trình bày PowerPoint bằng Aspose.Slides Java để phân tích dữ liệu và báo cáo nâng cao.**
@@ -203,11 +198,3 @@ Sẵn sàng nâng cao kỹ năng của bạn hơn nữa? Hãy thử triển khai
 - [Đơn xin cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Khám phá thế giới trích xuất dữ liệu với Aspose.Slides Java và thay đổi cách bạn tương tác với các bài thuyết trình PowerPoint của mình.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

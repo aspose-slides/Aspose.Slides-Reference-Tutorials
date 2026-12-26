@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドのプロパティの変更にアクセスする
-
 
 ## Javaスライドでのプロパティの変更とアクセスの紹介
 
@@ -125,11 +118,3 @@ Javaの例外処理メカニズムを使用してエラーを処理できます�
 ### さらに詳しいドキュメントや例はどこで見つかりますか?
 
 Aspose.Slides for Javaの包括的なドキュメントとコード例は、以下から参照できます。 [ここ](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

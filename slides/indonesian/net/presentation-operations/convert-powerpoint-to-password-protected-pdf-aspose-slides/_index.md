@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konversi Presentasi PowerPoint ke PDF yang Dilindungi Kata Sandi Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -149,11 +144,3 @@ Anda kini telah mempelajari cara mengonversi presentasi PowerPoint ke PDF yang d
 - [Uji Coba Gratis](https://releases.aspose.com/slides/net/)
 - [Aplikasi Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

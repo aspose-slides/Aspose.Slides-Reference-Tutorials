@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Klonowanie slajdów w prezentacjach przy użyciu Aspose.Slides .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -164,11 +159,3 @@ A: Zoptymalizuj wykorzystanie pamięci, zarządzając zasobami i stosując wydaj
 - **Forum wsparcia**:Współpracuj ze społecznością lub poszukaj wsparcia na [Forum Aspose'a](https://forum.aspose.com/c/slides/11).
 
 Mamy nadzieję, że ten samouczek był pomocny. Miłego kodowania i ciesz się korzystaniem z Aspose.Slides w swoich prezentacjach!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

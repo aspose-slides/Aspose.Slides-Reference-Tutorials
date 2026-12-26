@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή ήχου και βίντεο
-
 
 ## Εισαγωγή:
 
@@ -39,11 +32,3 @@
 Μάθετε πώς να εξάγετε ήχο από χρονοδιαγράμματα PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET. Ένας οδηγός βήμα προς βήμα με παραδείγματα κώδικα.
 ### [Εξαγωγή βίντεο από διαφάνεια](./extract-video/)
 Εξασκηθείτε στην εξαγωγή βίντεο από διαφάνειες PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET. Ακολουθήστε τον οδηγό μας με παραδείγματα κώδικα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyimpan PowerPoint dengan Font Reguler Default menggunakan Java
 
 ## Perkenalan
@@ -77,11 +71,3 @@ Jelajahi dokumentasi yang komprehensif [Di Sini](https://reference.aspose.com/sl
 Ya, Anda bisa mendapatkan dukungan komunitas [Di Sini](https://forum.aspose.com/c/slides/11).
 ### Dapatkah saya mencoba Aspose.Slides untuk Java secara gratis?
 Ya, unduh versi uji coba gratis [Di Sini](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Embedding Custom HTML Headers and Fonts in Aspose.Slides for .NET
 
 ## Introduction
@@ -167,11 +162,3 @@ Ready to try it out? Implement the solution in your next project!
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Embark on your journey to enhance document presentations with Aspose.Slides and take full control of how your content is displayed online!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

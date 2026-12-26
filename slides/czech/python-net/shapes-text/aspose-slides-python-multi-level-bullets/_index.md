@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvářet víceúrovňové odrážky v prezentacích pomocí Aspose.Slides pro Python
 
 ## Zavedení
@@ -194,11 +189,3 @@ Naučili jste se, jak vytvářet víceúrovňové odrážky v prezentaci pomocí
 ## Zdroje
 
 - **Dokumentace**Prozkoumejte podrobné průvodce a reference API na [Dokumentace Aspose](https://reference.aspose.com/slides/python-net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

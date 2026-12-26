@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak Bir PowerPoint Sunumu Nasıl Oluşturulur ve Akış Olarak Kaydedilir
 
 ## giriiş
@@ -188,11 +183,3 @@ Daha fazla bilgi ve destek için şu kaynakları inceleyin:
 - **Ücretsiz Deneme**: [Aspose.Slides'a Başlayın](https://releases.aspose.com/slides/net/)
 - **Geçici Lisans**: [Burada Talep Edin](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu**: [Sorular Sorun](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

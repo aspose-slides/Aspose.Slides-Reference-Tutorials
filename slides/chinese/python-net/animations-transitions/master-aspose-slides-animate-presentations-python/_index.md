@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides：使用 Python 制作 PowerPoint 演示文稿动画
 
 ## 介绍
@@ -173,11 +168,3 @@ Aspose.Slides 不仅仅用于加载和制作幻灯片动画；它是一种多功
 ### 后续步骤
 - 通过在幻灯片中添加动画和效果进行实验。
 - 探索 Aspose.Slides 的更多功能以增强您的演示文稿。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

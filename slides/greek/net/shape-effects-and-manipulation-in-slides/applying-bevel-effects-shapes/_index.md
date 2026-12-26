@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κατανόηση των Εφέ Κλίσης στο Aspose.Slides - Βήμα προς βήμα οδηγός
 
 ## Εισαγωγή
@@ -83,11 +77,3 @@ pres.Save(dataDir + "Bevel_out.pptx", SaveFormat.Pptx);
 Αν και δεν είναι συνηθισμένο, μπορείτε να πειραματιστείτε με τη στοίβαξη πολλαπλών σχημάτων ή με τον χειρισμό των ιδιοτήτων της λοξοτομής για να επιτύχετε ένα παρόμοιο αποτέλεσμα.
 ### 5. Υπάρχουν άλλα διαθέσιμα εφέ 3D στο Aspose.Slides;
 Απολύτως! Το Aspose.Slides προσφέρει μια ποικιλία από τρισδιάστατα εφέ για να προσθέσετε βάθος και ρεαλισμό στα στοιχεία της παρουσίασής σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

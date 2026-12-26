@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा पावरपॉइंट में प्रभावी टेक्स्ट फ़्रेम फ़ॉर्मेट डेटा
 
 ## परिचय
@@ -80,11 +74,3 @@ System.out.println("   Bottom: " + effectiveTextFrameFormat.getMarginBottom());
 हां, आप Aspose.Slides for Java का उपयोग करके अपने PowerPoint प्रस्तुतियों में टेक्स्ट फ़्रेम और अन्य तत्वों पर एनिमेशन लागू कर सकते हैं।
 ### क्या Aspose.Slides for Java के लिए तकनीकी सहायता उपलब्ध है?
 हां, Aspose.Slides for Java के लिए तकनीकी सहायता उपलब्ध है [मंच](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

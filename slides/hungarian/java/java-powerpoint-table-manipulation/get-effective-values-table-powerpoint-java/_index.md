@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázat effektív értékeinek lekérése PowerPointban Java segítségével
 
 ## Bevezetés
@@ -69,11 +63,3 @@ Igen, letölthet egy ingyenes próbaverziót innen [itt](https://releases.aspose
 Látogassa meg a közösségi támogatási fórumot [itt](https://forum.aspose.com/c/slides/11) segítségért.
 ### Vásárolhatok ideiglenes licencet az Aspose.Slides for Java-hoz?
 Igen, vásárolhat ideiglenes jogosítványt [itt](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

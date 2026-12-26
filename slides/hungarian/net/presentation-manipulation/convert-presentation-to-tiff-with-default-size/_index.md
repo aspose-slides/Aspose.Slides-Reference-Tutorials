@@ -7,14 +7,7 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bemutató konvertálása TIFF formátumba alapértelmezett mérettel
-
 
 ## Bevezetés
 
@@ -94,11 +87,3 @@ Abszolút! Az Aspose.Slides for .NET számos lehetőséget kínál a TIFF konver
 ### Hol találok további információt az Aspose.Slides for .NET-ről?
 
 Átfogó dokumentációért és példákért látogasson el a következő oldalra: [Aspose.Slides .NET dokumentációhoz](https://reference.aspose.com/slides/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

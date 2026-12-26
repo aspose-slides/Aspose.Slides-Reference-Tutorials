@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके पावरपॉइंट प्रेजेंटेशन कैसे बनाएं और सेव करें
 
 आज के तेज़-तर्रार कारोबारी माहौल में, जल्दी से पेशेवर प्रस्तुतियाँ बनाना महत्वपूर्ण है। चाहे आप कोई पिच तैयार कर रहे हों या कोई रिपोर्ट संकलित कर रहे हों, इस प्रक्रिया को स्वचालित करने से समय की बचत होती है और स्थिरता सुनिश्चित होती है। यह ट्यूटोरियल आपको "Aspose.Slides for Python" का उपयोग करके एक दीर्घवृत्त आकार के साथ एक PowerPoint प्रस्तुति बनाने और इसे आसानी से सहेजने के बारे में मार्गदर्शन करेगा।
@@ -147,11 +142,3 @@ Aspose.Slides का उपयोग विभिन्न परिदृश्
 - [लाइसेंस खरीदें](https://purchase.aspose.com/buy)
 - [निःशुल्क परीक्षण और अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

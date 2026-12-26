@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides Java 从 PowerPoint 演示文稿中提取图表数据
 
 **掌握使用 Aspose.Slides Java 直接从 PowerPoint 演示文稿中提取图表数据，以增强数据分析和报告。**
@@ -203,11 +198,3 @@ try {
 - [临时执照申请](https://purchase.aspose.com/temporary-license/)
 
 使用 Aspose.Slides Java 深入数据提取的世界并改变您与 PowerPoint 演示文稿的交互方式。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

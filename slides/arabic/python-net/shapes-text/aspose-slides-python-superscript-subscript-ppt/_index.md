@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة حروف علوية وسفلية في PowerPoint باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -189,11 +184,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/text_add_superscript_and_subscript_out.
 - **يدعم**:انضم إلى منتدى المجتمع للحصول على الدعم والمناقشات الإضافية على [منتدى أسبوزي](https://forum.aspose.com/c/slides/11).
 
 مع هذا الدليل، أنت الآن جاهز لإنشاء عروض تقديمية ديناميكية تستفيد بفعالية من تنسيق النص العلوي والسفلي. عرض تقديمي سعيد!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafiekbereik ophalen in Java-dia's
-
 
 ## Inleiding tot het verkrijgen van een grafiekbereik in Java-dia's
 
@@ -106,12 +99,3 @@ Ja, u kunt het uiterlijk van diagrammen aanpassen, zoals het wijzigen van kleure
 ### Waar kan ik meer bronnen en documentatie vinden voor Aspose.Slides voor Java?
 
 Uitgebreide documentatie en bronnen voor Aspose.Slides voor Java vindt u op de site: [Aspose.Slides voor Java-documentatie](https://reference.aspose.com/slides/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

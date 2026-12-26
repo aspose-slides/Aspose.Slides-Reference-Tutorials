@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como adicionar colunas em quadros de texto usando Aspose.Slides para Java: um guia passo a passo
 
 No mundo dinâmico das apresentações, aumentar a eficiência e a personalização é crucial. Ajustar os layouts de texto no PowerPoint pode melhorar significativamente a eficácia da sua apresentação. Este guia o orientará no uso **Aspose.Slides para Java** para adicionar colunas a um quadro de texto dentro de um slide de apresentação, garantindo ao mesmo tempo o gerenciamento adequado de recursos, descartando o objeto de apresentação.
@@ -176,11 +171,3 @@ Pronto para implementar? Mergulhe, experimente e veja como o layout de texto apr
 - **Apoiar**: [Fóruns Aspose](https://forum.aspose.com/c/slides/11)
 
 Com este guia, você está pronto para aprimorar suas apresentações do PowerPoint usando o Aspose.Slides para Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

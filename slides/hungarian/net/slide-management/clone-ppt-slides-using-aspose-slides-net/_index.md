@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint diák klónozása az Aspose.Slides .NET segítségével: Átfogó útmutató a diakezeléshez
 
 ## Bevezetés
@@ -159,11 +154,3 @@ A diák klónozása az Aspose.Slides for .NET segítségével egy hatékony tech
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
 
 Használd ki ezeket az anyagokat, hogy jobban felfedezhesd az Aspose.Slides-t, és még ma jobbá tedd a prezentációidat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

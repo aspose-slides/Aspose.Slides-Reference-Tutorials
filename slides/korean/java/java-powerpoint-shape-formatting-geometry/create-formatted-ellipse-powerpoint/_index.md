@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint에서 서식 있는 타원 만들기
 
 ## 소개
@@ -103,11 +97,3 @@ Java용 Aspose.Slides는 개발자가 PowerPoint 프레젠테이션을 프로그
 Java용 Aspose.Slides에 대한 자세한 설명서를 찾을 수 있습니다. [문서 페이지](https://reference.aspose.com/slides/java/).
 ### Aspose.Slides에 대한 지원이 있나요?
 예, Aspose는 다음을 통해 지원을 제공합니다. [법정](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

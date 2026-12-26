@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen Sie ganz einfach Miniaturansichten von PowerPoint-Folien mit Aspose.Slides für .NET
 
 ## Einführung
@@ -173,11 +168,3 @@ A5: Ja, für den vollständigen Funktionszugriff über den Testzeitraum hinaus i
 - **Kaufen**: Informationen zu Lizenzanforderungen finden Sie unter [Aspose Kauf](https://purchase.aspose.com/buy).
 - **Kostenlose Testversion und temporäre Lizenz**: Entdecken Sie Testoptionen unter [Aspose-Veröffentlichungen](https://releases.aspose.com/slides/net/) und erhalten Sie eine temporäre Lizenz über [Seite „Temporäre Lizenz“](https://purchase.aspose.com/temporary-license/).
 - **Unterstützung**: Bei Fragen wenden Sie sich bitte an die [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

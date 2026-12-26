@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 投影片中單一系列若為負則反轉
-
 
 ## Java 投影片中單一系列的「如果為負則反轉」介紹
 
@@ -139,11 +132,3 @@ Aspose.Slides for Java 中的「如果為負則反轉」功能可讓您直觀地
 ### 在哪裡可以存取 Aspose.Slides for Java 文件？
 
 您可以存取 Aspose.Slides for Java 的文檔 [這裡](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

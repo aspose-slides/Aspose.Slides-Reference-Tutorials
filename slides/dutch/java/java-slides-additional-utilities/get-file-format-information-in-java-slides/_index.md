@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Informatie over bestandsindelingen ophalen in Java-dia's
-
 
 ## Inleiding tot het verkrijgen van informatie over bestandsindelingen in Java-dia's
 
@@ -121,11 +114,3 @@ Aspose.Slides voor Java is een commerciële bibliotheek, maar biedt een gratis p
 ### Hoe kan ik contact opnemen met de Aspose-ondersteuning voor hulp?
 
 kunt contact opnemen met de klantenservice van Aspose via hun website. Ze bieden speciale ondersteuningskanalen om u te helpen met eventuele vragen of problemen die u tegenkomt tijdens het gebruik van hun producten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

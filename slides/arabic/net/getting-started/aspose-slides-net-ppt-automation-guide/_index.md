@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان أتمتة PowerPoint باستخدام Aspose.Slides .NET: إنشاء العروض التقديمية وحفظها
 
 ## مقدمة
@@ -156,11 +151,3 @@ presentation.Save(outputFile, SaveFormat.Pptx);
 - **يدعم**:لأي استفسارات، قم بزيارة [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 ابدأ رحلتك نحو إتقان أتمتة PowerPoint باستخدام Aspose.Slides لـ .NET وعزز قدرات العرض التقديمي لديك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

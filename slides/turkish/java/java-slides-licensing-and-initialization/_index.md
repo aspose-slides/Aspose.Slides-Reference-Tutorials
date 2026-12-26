@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytları Lisanslama ve Başlatma
-
 
 Java Slides dünyasında, lisanslama ve başlatma kritik ilk adımlardır. Aspose.Slides for Java, çarpıcı sunumlar ve slayt gösterileri oluşturmak için güçlü bir platform sağlar. Bu makalede, Aspose.Slides for Java'yı lisanslama ve başlatma sürecinde size rehberlik ederek, büyüleyici sunumlar oluşturmak için ihtiyacınız olan tüm araçlara sahip olmanızı sağlayacağız.
 
@@ -46,11 +39,3 @@ Sonuç olarak, Aspose.Slides for Java'yı lisanslamak ve başlatmak, görsel ola
 ## Java Slaytları Lisanslama ve Başlatma Eğitimleri
 ### [Java Slaytlarında Ölçülü Lisanslama](./metered-licensing-java-slides/)
 Aspose.Slides'ınızı Java kullanımı için Ölçülü Lisanslama ile optimize edin. Nasıl kuracağınızı öğrenin ve API tüketiminizi izleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

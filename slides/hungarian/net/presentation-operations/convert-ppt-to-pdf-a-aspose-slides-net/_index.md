@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PPT konvertálása PDF/A-1a, PDF/A-1b és PDF/UA formátumra az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -166,11 +161,3 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan menthetünk PowerPoint prez
 - **Dokumentáció:** [Aspose.Slides .NET dokumentáció](https://reference.aspose.com/slides/net/)
 - **Aspose.Slides letöltése:** [Szerezd meg a könyvtárat](https://downloads.aspose.com/slides/net)
 - **Támogatási fórum:** [Kérdések feltevése](https://forum.aspose.com/c/slides/15) és kapjanak támogatást a közösségtől.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

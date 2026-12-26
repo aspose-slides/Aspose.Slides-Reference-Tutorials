@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 슬라이드에서 채우기 색상 반전 설정
-
 
 ## Java 슬라이드에서 채우기 색상 반전 차트 설정 소개
 
@@ -161,11 +154,3 @@ Java 프로젝트에 Aspose.Slides JAR 파일을 포함하면 Java용 Aspose.Sli
 ### 차트를 다른 형식으로 저장할 수 있나요?
 
 네, Aspose.Slides for Java를 사용하여 차트를 다양한 형식으로 저장할 수 있습니다. 제공된 코드 예제에서는 프레젠테이션을 PPTX 파일로 저장했습니다. `SaveFormat` 요구 사항에 따라 PDF, PNG, SVG 등 다른 형식으로 저장하는 옵션도 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

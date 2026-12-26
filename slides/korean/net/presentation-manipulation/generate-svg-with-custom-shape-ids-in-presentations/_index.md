@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 프레젠테이션에서 사용자 정의 모양 ID로 SVG 생성
-
 
 Aspose.Slides for .NET의 강력한 기능을 활용하여 사용자 지정 도형 ID가 있는 SVG 파일을 생성하고 싶으신가요? 잘 찾아오셨습니다! 이 단계별 튜토리얼에서는 다음 소스 코드 조각을 사용하여 과정을 안내해 드립니다. 튜토리얼을 마치면 프레젠테이션에서 사용자 지정 도형 ID가 있는 SVG 파일을 만드는 데 필요한 모든 기능을 갖추게 될 것입니다.
 
@@ -86,12 +79,3 @@ using (FileStream stream = new FileStream(dataDir + "pptxFileName.svg", FileMode
    추가 문서는 다음을 방문하세요. [.NET API 참조용 Aspose.Slides](https://reference.aspose.com/slides/net/).
 
 이제 Aspose.Slides for .NET을 사용하여 SVG 생성의 무한한 가능성을 탐험해 보세요. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

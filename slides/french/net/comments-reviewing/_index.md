@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriels sur les commentaires et les fonctionnalités de révision de PowerPoint pour Aspose.Slides .NET
 
 Nos tutoriels de commentaires et de révision vous expliquent comment implémenter des fonctionnalités collaboratives dans vos documents PowerPoint avec Aspose.Slides pour .NET. Ces guides pas à pas abordent la création et la gestion des commentaires, la mise en œuvre de workflows de révision, le contrôle de la visibilité des commentaires et l'utilisation programmatique des fonctionnalités de balisage. Chaque tutoriel inclut des exemples pratiques de code C# qui illustrent comment enrichir vos présentations grâce à des fonctionnalités d'annotation collaborative pour soutenir les processus de révision en équipe.
@@ -41,11 +36,3 @@ Découvrez comment afficher facilement les commentaires de votre présentation s
 - [Télécharger Aspose.Slides pour le Web](https://releases.aspose.com/slides/net/)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

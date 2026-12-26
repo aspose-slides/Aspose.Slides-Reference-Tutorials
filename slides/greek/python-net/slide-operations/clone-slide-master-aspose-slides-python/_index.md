@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να κλωνοποιήσετε μια διαφάνεια με μια κύρια διαφάνεια χρησιμοποιώντας το Aspose.Slides για Python
 
 ## Εισαγωγή
@@ -162,11 +157,3 @@ dest_pres.save("YOUR_OUTPUT_DIRECTORY/crud_clone_with_master_out.pptx")
 - **Δωρεάν δοκιμή**Ξεκινήστε με μια δωρεάν δοκιμαστική περίοδο για να δοκιμάσετε λειτουργίες στο [Λήψεις Aspose](https://releases.aspose.com/slides/python-net/).
 - **Προσωρινή Άδεια**: Υποβάλετε αίτηση για προσωρινή άδεια [εδώ](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη**Γίνετε μέλος του φόρουμ της κοινότητας για ερωτήσεις και συζητήσεις στη διεύθυνση [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

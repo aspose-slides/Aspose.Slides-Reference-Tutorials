@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحقق من خاصية SmartArt المخفية باستخدام Java
 
 ## مقدمة
@@ -84,11 +78,3 @@ presentation.save(dataDir + "CheckSmartArtHiddenProperty_out.pptx", SaveFormat.P
 نعم، يدعم Aspose.Slides for Java مجموعة واسعة من تنسيقات ملفات PowerPoint، بما في ذلك PPT، وPPTX، وPOT، وPOTX، وPPS، والمزيد.
 ### هل يوجد مجتمع أو منتدى حيث يمكنني الحصول على المساعدة مع Aspose.Slides لـ Java؟
 نعم، يمكنك زيارة منتدى Aspose.Slides (https://forum.aspose.com/c/slides/11) لطرح الأسئلة ومشاركة الأفكار والحصول على الدعم من المجتمع.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

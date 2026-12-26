@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg módosítása a SmartArt Node-on Java használatával
 
 ## Bevezetés
@@ -68,11 +62,3 @@ Természetesen az Aspose.Slides API segítségével módosíthatsz különböző
 Igen, az Aspose.Slides a SmartArt elrendezések széles skáláját támogatja, így kiválaszthatod a prezentációs igényeidnek leginkább megfelelőt.
 ### Hol találok további forrásokat és támogatást az Aspose.Slides-hez?
 Meglátogathatod a [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/) részletes API-referenciákért és oktatóanyagokért. Ezenkívül segítséget kérhet a következőtől: [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11) vagy fontolja meg egy vásárlását [ideiglenes engedély](https://purchase.aspose.com/temporary-license/) szakmai támogatásért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

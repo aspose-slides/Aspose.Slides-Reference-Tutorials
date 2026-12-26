@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างรูปภาพขนาดย่อจากบันทึกย่อสไลด์โดยใช้ Aspose.Slides สำหรับ .NET
 ## การแนะนำ
 การสร้างเนื้อหาวิดีโอจากงานนำเสนอถือเป็นสิ่งสำคัญเมื่อคุณต้องการข้อมูลโดยละเอียด เช่น บันทึกย่อสไลด์ในรูปแบบภาพขนาดย่อ คู่มือฉบับสมบูรณ์นี้จะสาธิตวิธีการสร้างภาพขนาดย่อของบันทึกย่อสไลด์โดยใช้ Aspose.Slides สำหรับ .NET ซึ่งเป็นไลบรารีที่มีประสิทธิภาพที่ช่วยลดความซับซ้อนของงานจัดการงานนำเสนอ
@@ -118,11 +113,3 @@ img.Save(outputDir + "/Notes_thumbnail_out.jpg", ImageFormat.Jpeg);
 - [ดาวน์โหลดทดลองใช้งานฟรี](https://releases.aspose.com/slides/net/)
 - [ใบสมัครใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

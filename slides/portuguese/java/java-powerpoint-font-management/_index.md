@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gerenciamento de fontes do PowerPoint em Java
 
 ## Introdução
@@ -80,11 +74,3 @@ Aprenda a substituir fontes em apresentações do PowerPoint em Java usando o As
 Aprenda a formatar quadros de texto em apresentações do PowerPoint em Java com o Aspose.Slides para Java. Aprimore o apelo visual dos seus slides sem esforço.
 ### [Dados de estilo de texto eficazes no PowerPoint Java](./effective-text-style-data-java-powerpoint/)
 Domine a manipulação de estilo de texto em apresentações do PowerPoint em Java com o Aspose.Slides para Java. Personalize a formatação dinamicamente para criar conteúdo impactante.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

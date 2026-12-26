@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إنشاء العروض التقديمية وتخصيصها باستخدام Aspose.Slides Java
 
 ## مقدمة
@@ -203,11 +198,3 @@ pres.save(YOUR_OUTPUT_DIRECTORY + "/Bavel_out.pptx", SaveFormat.Pptx);
 - راقب استخدام الذاكرة أثناء معالجة العرض التقديمي.
 
 من خلال تطبيق هذه التحسينات، يمكنك تعزيز السرعة والكفاءة في تطبيقات العرض التقديمي المستندة إلى Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

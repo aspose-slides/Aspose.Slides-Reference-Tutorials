@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ปรับปรุงสไลด์ PowerPoint ด้วย Aspose.Slides .NET: เพิ่มและจัดรูปแบบกรอบรูป
 
 ## วิธีการเพิ่มและจัดรูปแบบกรอบรูปใน PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET
@@ -173,11 +168,3 @@ pres.Save(dataDir + "RectPicFrameFormat_out.pptx", SaveFormat.Pptx);
 - **ทดลองใช้งานฟรี:** [เริ่มต้นใช้งาน](https://releases.aspose.com/slides/net/)
 - **ใบอนุญาตชั่วคราว:** [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มการสนับสนุน:** [การสนับสนุนชุมชน Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een groepsvorm maken in PowerPoint met Aspose.Slides voor Java
 
 ## Invoering
@@ -169,11 +164,3 @@ Je hebt geleerd hoe je groepsvormen in PowerPoint kunt maken en configureren met
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Deze uitgebreide handleiding helpt je om Aspose.Slides voor Java efficiënt te gebruiken bij het maken en beheren van groepsvormen in je PowerPoint-presentaties. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

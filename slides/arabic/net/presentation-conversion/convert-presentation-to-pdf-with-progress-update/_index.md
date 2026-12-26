@@ -7,14 +7,7 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل العرض التقديمي إلى PDF باستخدام تحديث التقدم
-
 
 في عصرنا الرقمي، يُعد تحويل العروض التقديمية إلى PDF مطلبًا شائعًا، لا سيما في قطاعي الأعمال والتعليم. يوفر Aspose.Slides for .NET حلاً فعالاً لإنجاز هذه المهمة بسهولة. في هذا البرنامج التعليمي المفصل، سنرشدك خلال عملية تحويل عرض تقديمي إلى PDF مع متابعة تقدم عملية التحويل.
 
@@ -93,11 +86,3 @@ class ExportProgressHandler : IProgressCallback
 
 ### س: أين يمكنني الحصول على الدعم لـ Aspose.Slides لـ .NET؟
 أ: يمكنك العثور على الدعم ومناقشات المجتمع في [https://forum.aspose.com/](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

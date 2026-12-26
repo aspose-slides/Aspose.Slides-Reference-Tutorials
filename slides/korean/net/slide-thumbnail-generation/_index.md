@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 슬라이드 썸네일 생성
-
 
 ## 소개:
 
@@ -45,11 +38,3 @@ Aspose.Slides for .NET을 사용하여 PowerPoint 슬라이드에서 썸네일 �
 Aspose.Slides for .NET을 사용하여 노트가 포함된 슬라이드에서 썸네일을 생성해 보세요. 노트를 추출하고, 썸네일을 만들고, PowerPoint 기능을 개선하는 방법을 단계별로 알아보세요. 
 ### [사용자 정의 치수로 썸네일 생성](./generate-thumbnail-with-custom-dimensions/)
 Aspose.Slides for .NET을 사용하여 슬라이드에 사용자 지정 크기 썸네일을 생성하는 방법을 알아보세요. 소스 코드가 포함된 단계별 가이드입니다. 매력적인 시각 자료로 프레젠테이션을 더욱 풍성하게 만들어 보세요. 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

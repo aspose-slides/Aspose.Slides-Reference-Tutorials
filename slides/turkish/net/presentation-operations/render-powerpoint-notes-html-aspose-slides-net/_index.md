@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint Sunum Notlarını Aspose.Slides .NET ile HTML'ye Dönüştürün
 ## giriiş
 PowerPoint sunumlarınızı ve bunlara eşlik eden notları kolayca paylaşılabilir bir HTML biçimine dönüştürmek Aspose.Slides .NET ile basittir. Bu kapsamlı kılavuz, sunum slaytlarını ve notlarını işleme, .pptx dosyalarınızı kolayca HTML belgelerine dönüştürme konusunda size yol gösterecektir.
@@ -117,11 +112,3 @@ Onları ziyaret edin [belgeleme](https://reference.aspose.com/slides/net/) kapsa
 - **Ücretsiz Deneme**: [Başlayın](https://releases.aspose.com/slides/net/)
 - **Geçici Lisans**: [Burada Talep Edin](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu**: [Aspose Topluluk Yardımı](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

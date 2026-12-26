@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Slides के साथ PPTX चार्ट और लीडर लाइन्स में महारत हासिल करना
 
 ## परिचय
@@ -201,11 +196,3 @@ Aspose.Slides for Java आपको पावरपॉइंट प्रस्�
 - **दस्तावेज़ीकरण:** [Aspose.Slides दस्तावेज़ीकरण](https://reference.aspose.com/slides/java/)
 - **डाउनलोड करना:** [नवीनतम रिलीज़](https://releases.aspose.com/slides/java/)
 - **खरीदना:** [अभी खरीदें](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

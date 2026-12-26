@@ -5,11 +5,6 @@
 "weight": 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriels sur les opérations de fichiers PowerPoint avec Aspose.Slides pour .NET
 
 Nos tutoriels sur les opérations de présentation fournissent des conseils complets pour gérer les fichiers PowerPoint par programmation dans .NET. Suivez ces guides étape par étape pour apprendre à créer des présentations, ouvrir des fichiers existants provenant de différentes sources, enregistrer dans différents formats et convertir entre différents types de présentations courants. Ces tutoriels pratiques incluent des exemples de code complets pour la conversion de fichiers, la gestion des propriétés de présentation et des techniques d'optimisation pour créer des applications de traitement PowerPoint robustes dans .NET.
@@ -92,11 +87,3 @@ Découvrez comment enregistrer en toute sécurité des présentations PowerPoint
 - [Télécharger Aspose.Slides pour le Web](https://releases.aspose.com/slides/net/)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

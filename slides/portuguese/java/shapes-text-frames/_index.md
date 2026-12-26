@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriais de formas do PowerPoint e manipulação de texto para Aspose.Slides Java
 
 Nossos tutoriais de manipulação de formas e texto fornecem orientações detalhadas para criar e modificar elementos de apresentação com Java. Siga estes guias práticos para aprender a adicionar diversas formas, criar e formatar molduras de texto, aplicar efeitos de texto e implementar conteúdo de texto dinâmico. Estes tutoriais incluem exemplos completos de código Java para operações comuns com formas e texto, ajudando você a criar aplicativos que podem controlar com precisão o conteúdo do PowerPoint com tipografia e elementos de design profissionais.
@@ -269,11 +264,3 @@ Aprenda a girar texto em slides do PowerPoint com o Aspose.Slides para Java. Sig
 - [Baixe Aspose.Slides para Java](https://releases.aspose.com/slides/java/)
 - [Suporte gratuito](https://forum.aspose.com/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Chart Customization med Aspose.Slides för Python: Dölja information och Styling-serien
 
 ## Introduktion
@@ -207,11 +202,3 @@ Markera den första serien för att ändra dess markörstil och linjeegenskaper.
 - **Optimera resurser**Se till att din kod är effektiv för att hantera stora datamängder utan prestandaproblem.
 - **Felhantering**Implementera felhantering för att hantera potentiella problem med filåtkomst eller datamanipulation.
 - **Skalbarhet**Utforma dina skript så att de är skalbara för framtida behov, till exempel ytterligare anpassningar av diagram.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

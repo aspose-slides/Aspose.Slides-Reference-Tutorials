@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen Sie Histogrammdiagramme in PowerPoint mit Aspose.Slides für .NET
 ## Einführung
 Die visuelle Darstellung von Daten ist für Präsentationen unerlässlich, und Histogramme eignen sich hervorragend zur Darstellung von Häufigkeitsverteilungen. Die manuelle Erstellung dieser Diagramme in PowerPoint kann zeitaufwändig sein. Dieses Tutorial nutzt **Aspose.Slides für .NET**, eine leistungsstarke Bibliothek, die die Erstellung von Histogrammen in PowerPoint-Präsentationen automatisiert. Durch die Integration von Aspose.Slides in Ihren Workflow sparen Sie Zeit und verbessern die Qualität Ihrer Präsentationen.
@@ -129,11 +124,3 @@ Treten Sie der [Aspose Support Forum](https://forum.aspose.com/c/slides/11) um F
 - **Kostenlose Testversion**Starten Sie mit einer kostenlosen Testversion über die [Veröffentlichungsseite](https://releases.aspose.com/slides/net/)
 - **Temporäre Lizenz**: Erhalten Sie eine temporäre Lizenz zur erweiterten Evaluierung über diese [Link](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum**: Tauschen Sie sich mit anderen Entwicklern aus auf der [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

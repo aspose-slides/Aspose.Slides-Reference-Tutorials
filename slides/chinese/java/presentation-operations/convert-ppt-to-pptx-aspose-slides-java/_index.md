@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Java 将 PPT 转换为 PPTX：开发人员指南
 
 ## 介绍
@@ -191,11 +186,3 @@ Aspose.Slides 旨在高效处理大型演示文稿。然而，其性能可能会
 - **免费试用：** 先免费试用一下，评估一下图书馆的功能 [Aspose Slides 免费试用](https://releases。aspose.com/slides/java/).
 - **临时执照：** 获取临时执照 [Aspose临时许可证](https://purchase。aspose.com/temporary-license/).
 - **支持：** 加入社区并在 [Aspose 论坛](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

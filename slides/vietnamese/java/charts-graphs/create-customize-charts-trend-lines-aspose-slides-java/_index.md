@@ -91,10 +91,6 @@ url: /vi/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo biểu đồ cột nhóm và thêm các đường xu hướng bằng Aspose.Slides cho Java
 
 Việc tạo các bài thuyết trình hấp dẫn thường bắt đầu bằng một hình ảnh rõ ràng về dữ liệu của bạn. Trong hướng dẫn này, bạn sẽ **tạo biểu đồ cột nhóm** đối tượng, sau đó làm phong phú chúng với nhiều loại đường xu hướng—exponential, linear, logarithmic, moving average, polynomial, và power—bằng cách sử dụng API mạnh mẽ của Aspose.Slides cho Java.
@@ -275,11 +271,3 @@ A: Có, giấy phép Aspose.Slides mua sẽ loại bỏ các giới hạn đánh
 - [phụ thuộc maven aspose slides: Thêm và cấu hình biểu đồ trong bản trình bày bằng Aspose.Slides cho Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Thêm hoạt ảnh vào biểu đồ PowerPoint bằng Aspose.Slides cho Java – Hướng dẫn từng bước](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
 - [Tạo biểu đồ PowerPoint Java – Lưu bản trình bày với biểu đồ bằng Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

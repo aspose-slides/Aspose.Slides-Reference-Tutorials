@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lenyűgöző vázlatos alakzatok létrehozása az Aspose.Slides segítségével
 
 ## Bevezetés
@@ -82,11 +76,3 @@ Bármilyen segítségért vagy kérdésért látogassa meg a [Aspose.Slides fór
 Az Aspose.Slides .NET-hez való megvásárlásához látogassa meg a következő weboldalt: [vásárlási oldal](https://purchase.aspose.com/buy).
 ### 5. Kínálnak ideiglenes engedélyeket?
 Igen, ideiglenes engedélyek kaphatók [itt](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

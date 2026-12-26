@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides を使用した Python プレゼンテーションのヘッダーとフッターの管理をマスターする
 
 ## 導入
@@ -180,11 +175,3 @@ Aspose.Slides の他の機能を試して、プレゼンテーションをさら
 ## FAQセクション（H2）
 1. **カスタムフッターテキストを設定するにはどうすればよいですか?**
    - 使用 `set_footer_and_child_footers_text` 希望するテキストをパラメータとして指定するメソッド。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

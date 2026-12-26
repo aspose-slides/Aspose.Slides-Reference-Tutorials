@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengelola Font Family di Java PowerPoint
 
 ## Perkenalan
@@ -74,11 +68,3 @@ Ya, Aspose.Slides memungkinkan Anda untuk menyematkan font khusus dalam presenta
 Ya, Aspose.Slides menyediakan API untuk membuat, memodifikasi, dan memanipulasi presentasi PowerPoint sepenuhnya melalui kode.
 ### Apakah ada versi uji coba yang tersedia untuk Aspose.Slides untuk Java?
 Ya, Anda dapat mengunduh versi uji coba gratis Aspose.Slides untuk Java dari [Di Sini](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

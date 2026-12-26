@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare SmartArt in Python con Aspose.Slides: creare presentazioni dinamiche
 
 ## Introduzione
@@ -158,11 +153,3 @@ R: Assicurati di utilizzare la gestione delle eccezioni in Python (blocchi try-e
 - **Licenza temporanea**: Ottieni una licenza temporanea per valutare completamente il prodotto.
 
 **Forum di supporto**: Se riscontri problemi, visita il [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11) per assistenza.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

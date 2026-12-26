@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Slides को मास्टर करें: पावरपॉइंट मैनिपुलेशन और स्मार्टआर्ट संपादन को स्वचालित करें
 
 ## परिचय
@@ -256,11 +251,3 @@ try {
 ## निष्कर्ष
 
 इस गाइड का पालन करके, आप Aspose.Slides for Java का उपयोग करके PowerPoint में हेरफेर को प्रभावी ढंग से स्वचालित कर सकते हैं। इसमें प्रस्तुतियाँ लोड करना, विशिष्ट स्लाइड और आकृतियों तक पहुँचना, SmartArt तत्वों में हेरफेर करना और टेक्स्ट डेटा निकालना शामिल है। ये क्षमताएँ उन डेवलपर्स के लिए आवश्यक हैं जो स्वचालित प्रस्तुति प्रबंधन के साथ अपने वर्कफ़्लो को सुव्यवस्थित करना चाहते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mejora de gráficos de PowerPoint: personalización de fuentes y ejes con Aspose.Slides para Java
 
 Crear gráficos visualmente atractivos es crucial al presentar datos, pero es igualmente importante que sean legibles y transmitan con precisión el mensaje deseado. Con **Aspose.Slides para Java**Puede personalizar fácilmente sus gráficos en presentaciones de PowerPoint ajustando el tamaño de fuente de las leyendas y configurando los valores de los ejes. Este tutorial le guiará para mejorar la estética de los gráficos con estas funciones.
@@ -184,11 +179,3 @@ Al personalizar las leyendas de los gráficos y los valores de los ejes, puede m
 - Foro de soporte: [Soporte de Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 Te animamos a experimentar con estas funciones y explorar las mejoras que ofrece Aspose.Slides para Java. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как реализовать Aspose.Slides Python: создание внешних диаграмм рабочей книги в PowerPoint
 
 ## Введение
@@ -186,11 +181,3 @@ def create_presentation_with_external_chart():
 
 5. **Как получить временную лицензию для доступа ко всем функциям?**
    - Посещать [Страница временной лицензии Aspose](https://purchase.aspose.com/temporary-license/) запросить его, что даст дополнительное время для оценки возможностей продукта.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

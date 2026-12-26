@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak pomocí Aspose.Slides .NET nastavit externí sešit jako zdroj dat grafu
 ## Zavedení
 Vytváření vizuálně poutavých grafů v prezentacích je klíčové pro efektivní sdělování poznatků založených na datech. Správa dat grafů odděleně od souborů prezentací může být pracná. S Aspose.Slides pro .NET můžete propojit externí sešit jako zdroj dat pro vaše grafy, což zefektivní váš pracovní postup a udrží vaše data organizovaná. Tento tutoriál vás provede implementací funkce „Nastavení dat grafu z externího sešitu“ pomocí Aspose.Slides .NET.
@@ -143,11 +138,3 @@ Doporučujeme vám, abyste si tyto techniky vyzkoušeli ve svých projektech. Pr
 - [Bezplatná zkušební verze pro ohodnocení](https://releases.aspose.com/slides/net/)
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

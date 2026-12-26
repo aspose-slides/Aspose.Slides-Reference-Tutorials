@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Nomor Slide untuk Presentasi menggunakan Aspose.Slides
 
 ## Perkenalan
@@ -71,11 +65,3 @@ Mengacu kepada [Halaman lisensi Aspose.Slides](https://purchase.aspose.com/buy) 
 Kunjungi [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) untuk dukungan berbasis komunitas atau jelajahi opsi dukungan premium.
 ### Bisakah saya mencoba Aspose.Slides sebelum membeli?
 Ya, Anda dapat mengunduh versi uji coba gratis dari [Di Sini](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

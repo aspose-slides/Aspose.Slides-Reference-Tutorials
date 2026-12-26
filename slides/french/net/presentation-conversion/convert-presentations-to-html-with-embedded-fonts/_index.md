@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir des présentations en HTML avec des polices intégrées
-
 
 À l'ère du numérique, partager des présentations et des documents en ligne est devenu une pratique courante. Cependant, l'un des défis récurrents est de garantir l'affichage correct des polices lors de la conversion des présentations au format HTML. Ce tutoriel vous guidera pas à pas dans l'utilisation d'Aspose.Slides pour .NET pour convertir des présentations au format HTML avec polices intégrées, garantissant ainsi un rendu fidèle à vos attentes.
 
@@ -128,12 +121,3 @@ Oui, Aspose.Slides pour .NET prend en charge un large éventail de formats de so
 ### 5. Où puis-je trouver des ressources et une assistance supplémentaires pour Aspose.Slides pour .NET ?
 
 Vous pouvez accéder à une multitude de ressources, y compris de la documentation, sur le [Référence de l'API Aspose.Slides pour .NET](https://reference.aspose.com/slides/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

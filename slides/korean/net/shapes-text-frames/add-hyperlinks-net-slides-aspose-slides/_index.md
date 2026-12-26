@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용하여 .NET 슬라이드의 텍스트에 하이퍼링크를 추가하여 상호 작용성을 향상시키는 방법
 
 ## 소개
@@ -153,11 +148,3 @@ A: 다음을 통해 사용자 정의 `HyperlinkClick.Tooltip` 지원되는 경�
 - **지원하다:** [Aspose 포럼에 가입하세요](https://forum.aspose.com/c/slides/11)
 
 이 종합 가이드는 하이퍼링크를 효과적으로 추가하여 프레젠테이션을 더욱 역동적이고 효과적으로 만드는 방법을 알려드립니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

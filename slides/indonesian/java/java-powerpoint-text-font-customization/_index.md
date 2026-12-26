@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kustomisasi Teks dan Font PowerPoint Java
 
 ## Perkenalan
@@ -110,11 +104,3 @@ Pelajari cara menambahkan kotak teks ke slide PowerPoint secara terprogram mengg
 Pelajari cara mengintegrasikan font khusus ke dalam presentasi PowerPoint menggunakan Aspose.Slides untuk Java. Tingkatkan daya tarik visual dengan mudah.
 ### [Membuat WordArt di PowerPoint menggunakan Java](./create-wordart-powerpoint-java/)
 Pelajari cara membuat WordArt yang menarik dalam presentasi PowerPoint menggunakan Java dengan Aspose.Slides. Tutorial langkah demi langkah untuk pengembang.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

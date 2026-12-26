@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides와 Python을 사용하여 PowerPoint에 VBA 매크로를 추가하는 방법
 
 ## 소개
@@ -200,11 +195,3 @@ Aspose.Slides for Python을 사용하여 PowerPoint 프레젠테이션에 VBA �
 - **구입**: 라이선스 옵션을 살펴보세요. [Aspose 구매 페이지](https://purchase.aspose.com/buy).
 - **무료 체험**: 무료로 기능을 사용해 보세요 [Aspose 무료 체험판](https://releases.aspose.com/slides/python-net/).
 - **임시 면허**: Aspose 웹사이트에서 임시 라이센스를 신청하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

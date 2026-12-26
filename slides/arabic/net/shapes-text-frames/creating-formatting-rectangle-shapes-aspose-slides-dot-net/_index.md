@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء شكل مستطيل وتنسيقه في PowerPoint باستخدام Aspose.Slides لـ .NET
 ## مقدمة
 إن إنشاء عروض تقديمية جذابة بصريًا يُعزز تأثير رسالتك بشكل كبير، سواءً كنت تُلقي عرضًا تقديميًا تجاريًا أو تُقدم بيانات مُعقدة. إحدى طرق إبراز شرائحك هي دمج أشكال مُخصصة بتنسيق دقيق، مثل المستطيلات التي تجذب الانتباه بلونها ونمط حدودها.
@@ -131,11 +126,3 @@ pres.Save(dataDir + "/RectShp2_out.pptx", Aspose.Slides.Export.SaveFormat.Pptx);
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 ابدأ رحلتك لأتمتة إنشاء PowerPoint وتنسيقه باستخدام Aspose.Slides لـ .NET اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

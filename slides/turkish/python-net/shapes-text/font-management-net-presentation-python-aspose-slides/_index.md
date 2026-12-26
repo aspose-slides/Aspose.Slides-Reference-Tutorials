@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python ve Aspose.Slides Kullanarak .NET Sunumlarında Font Yönetimi
 ## giriiş
 Python kullanarak .NET PowerPoint sunumlarınızda font yönetiminde ustalaşmak mı istiyorsunuz? İster sıfırdan bir sunum oluşturun ister mevcut bir sunumu geliştirin, etkili font yönetimi içeriğinizin nasıl algılandığını değiştirebilir. Bu eğitim, PowerPoint dosya düzenlemesini basitleştiren güçlü bir kütüphane olan Python için Aspose.Slides ile .NET sunumlarındaki fontları yönetmenizde size rehberlik eder.
@@ -142,11 +137,3 @@ Artık Python için Aspose.Slides'ı kullanarak .NET sunumlarında font yönetim
 - **Belgeleme**: [Aspose.Slides Python Referansı](https://reference.aspose.com/slides/python-net/)
 - **İndirmek**: [Aspose.Slides Sürümleri](https://releases.aspose.com/slides/python-net/)
 - **Satın almak**: [Aspose.Slides'ı satın al](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

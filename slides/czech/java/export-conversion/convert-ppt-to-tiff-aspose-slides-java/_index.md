@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Převod prezentací PowerPointu do formátu TIFF pomocí Aspose.Slides pro Javu
 
 ## Zavedení
@@ -137,11 +132,3 @@ Nyní jste se naučili, jak převádět prezentace PowerPointu do obrázků TIFF
 - **Nákup**Chcete-li získat přístup ke všem funkcím, zvažte zakoupení licence na adrese [Aspose](https://purchase.aspose.com/buy).
 - **Bezplatná zkušební verze a dočasná licence**Začněte s bezplatnou zkušební verzí nebo si požádejte o dočasnou licenci prostřednictvím uvedených odkazů.
 - **Podpora**Zapojte se do diskusí a ptejte se na [Fóra Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

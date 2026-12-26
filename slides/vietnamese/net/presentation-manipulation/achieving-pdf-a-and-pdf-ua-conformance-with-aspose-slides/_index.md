@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đạt được sự phù hợp PDF/A và PDF/UA với Aspose.Slides
-
 
 ## Giới thiệu
 
@@ -135,11 +128,3 @@ Có, các ví dụ mã nguồn được cung cấp tương thích với nhiều 
 ### Có cần tuân thủ PDF/UA cho tất cả tài liệu không?
 
 Tuân thủ PDF/UA đặc biệt quan trọng đối với các tài liệu có mục đích giúp người dùng khuyết tật có thể truy cập. Tuy nhiên, tính cần thiết của việc tuân thủ PDF/UA phụ thuộc vào các yêu cầu cụ thể của đối tượng mục tiêu của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

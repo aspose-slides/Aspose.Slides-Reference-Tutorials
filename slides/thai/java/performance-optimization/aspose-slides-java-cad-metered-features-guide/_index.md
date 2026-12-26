@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การนำคุณลักษณะการวัด CAD ไปใช้ใน Aspose.Slides Java เพื่อการจัดการข้อมูลที่มีประสิทธิภาพ
 
 ## การแนะนำ
@@ -206,11 +201,3 @@ System.out.println("Is Metered License Active: " + isLicensed);
 - **สนับสนุน**: หากมีข้อสงสัยใด ๆ โปรดไปที่ [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 ด้วยคู่มือนี้ คุณจะพร้อมอย่างเต็มที่ในการใช้ Aspose.Slides Java และฟีเจอร์การวัดของมัน สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

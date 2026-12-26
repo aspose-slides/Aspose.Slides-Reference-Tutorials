@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriales de encabezados, pies de página y notas de PowerPoint para Aspose.Slides Java
 
 Domine los metadatos de sus presentaciones con nuestros detallados tutoriales de Aspose.Slides para encabezados, pies de página y notas en Java. Estas guías prácticas le muestran cómo crear presentaciones profesionales configurando encabezados y pies de página, gestionando la numeración de diapositivas e implementando notas completas para el orador mediante programación. Cada tutorial incluye ejemplos de código Java que muestran cómo implementar contenido complementario consistente en varias diapositivas, garantizando que sus presentaciones incluyan toda la información contextual necesaria tanto para el público como para los presentadores.
@@ -47,11 +42,3 @@ Aprenda a gestionar eficientemente encabezados, pies de página, números de dia
 - [Descargar Aspose.Slides para Java](https://releases.aspose.com/slides/java/)
 - [Soporte gratuito](https://forum.aspose.com/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

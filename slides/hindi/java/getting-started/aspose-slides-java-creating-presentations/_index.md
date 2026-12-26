@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java के साथ प्रोग्रामेटिक रूप से पावरपॉइंट प्रेजेंटेशन बनाना
 
 ## परिचय
@@ -182,11 +177,3 @@ Aspose.Slides के साथ काम करते समय, प्रदर
 - **मुफ्त परीक्षण:** सुविधाओं के साथ प्रयोग करें [मुफ्त परीक्षण](https://releases.aspose.com/slides/java/).
 - **अस्थायी लाइसेंस:** अस्थायी लाइसेंस के लिए आवेदन करें [Aspose अस्थायी लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/).
 - **सहायता:** चर्चा में शामिल हों या मदद लें [एस्पोज फोरम](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

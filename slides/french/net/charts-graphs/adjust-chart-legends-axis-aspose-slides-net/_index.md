@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment ajuster les légendes et les valeurs des axes des graphiques avec Aspose.Slides .NET
 
 Vous souhaitez améliorer l'esthétique de vos présentations PowerPoint en ajustant les légendes et les valeurs des axes des graphiques ? Que vous soyez développeur souhaitant créer des rapports dynamiques ou que vous souhaitiez améliorer l'esthétique de vos présentations, maîtriser ces fonctionnalités dans Aspose.Slides pour .NET peut être une véritable révolution. Ce tutoriel vous guidera dans l'utilisation d'Aspose.Slides .NET pour ajuster la taille de police des légendes et configurer les valeurs minimales et maximales des axes verticaux de vos graphiques.
@@ -173,11 +168,3 @@ Prêt à améliorer vos compétences en présentation ? Essayez dès aujourd'hu
 - [Essai gratuit](https://releases.aspose.com/slides/net/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

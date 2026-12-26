@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extra grafiekfuncties
-
 
 ## Invoering
 
@@ -40,11 +33,3 @@ Leer hoe u efficiënt grafiekgegevens kunt extraheren met Aspose.Slides voor .NE
 Leer hoe u een werkmap uit een grafiek kunt herstellen met Aspose.Slides voor .NET. Extraheer grafiekgegevens en maak programmatisch Excel-werkmappen.
 ### [Specifieke grafiekreeksgegevenspunten wissen](./clear-specific-chart-series-data-points-data/)
 Leer hoe u specifieke grafiekgegevenspunten wist in Aspose.Slides voor .NET. Stapsgewijze handleiding met broncode inbegrepen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

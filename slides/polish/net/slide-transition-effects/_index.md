@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Efekty przejścia slajdów
-
 
 ## Wstęp:
 
@@ -45,11 +38,3 @@ Dowiedz się, jak dodawać oszałamiające efekty przejścia do slajdów prezent
 dowiedz się, jak ustawić typ morphingu przejścia na slajdach za pomocą Aspose.Slides dla .NET. Przewodnik krok po kroku z przykładami kodu. Ulepsz swoje prezentacje już teraz! 
 ### [Proste przejścia slajdów](./simple-slide-transitions/)
 Dowiedz się, jak ulepszyć swoje prezentacje PowerPoint za pomocą prostych przejść slajdów przy użyciu Aspose.Slides dla .NET. Przewodnik krok po kroku z kodem źródłowym. Zaangażuj odbiorców za pomocą wciągających wizualizacji!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

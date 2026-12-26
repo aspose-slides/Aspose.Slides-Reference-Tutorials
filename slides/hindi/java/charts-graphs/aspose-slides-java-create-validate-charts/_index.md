@@ -63,11 +63,6 @@ url: /hi/java/charts-graphs/aspose-slides-java-create-validate-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java में Aspose.Slides के साथ क्लस्टर्ड कॉलम चार्ट कैसे जोड़ें
 
 आज के डेटा‑ड्रिवन विश्व में, चार्ट के माध्यम से जानकारी को विज़ुअलाइज़ करना कच्चे आंकड़ों को स्पष्ट अंतर्दृष्टियों में बदलने के लिए आवश्यक है। यदि आपको प्रोग्रामेटिक रूप से PowerPoint डेक में **add clustered column chart** जोड़ने की आवश्यकता है, तो Aspose.Slides for Java एक साफ़, पूरी तरह प्रबंधित API प्रदान करता है जो आपको PowerPoint खोले बिना चार्ट बनाने, कॉन्फ़िगर करने और वैध करने की सुविधा देता है। चाहे आप रिपोर्टिंग इंजन, शैक्षिक ऐप, या रियल‑टाइम डैशबोर्ड बना रहे हों, यह ट्यूटोरियल आपको प्रत्येक चरण के माध्यम से ले जाता है—लाइब्रेरी सेटअप से लेकर अंतिम प्रेज़ेंटेशन को सेव करने तक।
@@ -252,17 +247,8 @@ A: The Java version is cross‑platform and runs on Windows, Linux, and macOS.
 **परीक्षण किया गया:** Aspose.Slides for Java 25.4  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [How to Create Chart in Java with Aspose.Slides: A Comprehensive Guide](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
 - [Create and Validate Chart Layouts in PowerPoint Using Aspose.Slides for Java | SEO-Optimized Guide](/slides/java/charts-graphs/create-validate-chart-layouts-aspose-slides-java/)
 - [How to Add and Configure Charts in Presentations Using Aspose.Slides for Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thiết lập ngôn ngữ trong PowerPoint Shapes bằng Aspose.Slides cho .NET
 
 Trong thế giới thuyết trình kỹ thuật số, đảm bảo nội dung của bạn có thể truy cập được và định dạng đúng trên nhiều ngôn ngữ khác nhau có thể là một thách thức. Với Aspose.Slides for .NET, bạn có thể dễ dàng thiết lập các thuộc tính ngôn ngữ cho văn bản trong các hình dạng trong slide PowerPoint. Tính năng này đặc biệt có lợi khi chuẩn bị các tài liệu đa ngôn ngữ hoặc đảm bảo tính nhất quán trong giao tiếp toàn cầu.
@@ -108,11 +103,3 @@ Cuối cùng, lưu bài thuyết trình của bạn vào đường dẫn đã ch
 ```csharp
 pres.Save("YOUR_OUTPUT_DIRECTORY\	est1.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

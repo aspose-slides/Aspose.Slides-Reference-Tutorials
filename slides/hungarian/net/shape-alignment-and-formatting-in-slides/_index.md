@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alakzatok igazítása és formázása diákon
-
 
 ## Bevezetés
 
@@ -52,11 +45,3 @@ Tanuld meg, hogyan készíthetsz lebilincselő prezentációs diákat vázlatos 
 Tanuld meg, hogyan adhatsz hozzá balra nyújtást egy képkerethez PowerPointban az Aspose.Slides for .NET használatával. Lépésről lépésre útmutató teljes forráskód példával.
 ### [OLE objektumkeret képcímének helyettesítése prezentációs diákon](./substituting-picture-title-ole-object-frame/)
 Tanuld meg, hogyan helyettesítheted be a prezentációs diák OLE objektumkereteinek képcímeit az Aspose.Slides for .NET használatával. Lépésről lépésre útmutató teljes forráskóddal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

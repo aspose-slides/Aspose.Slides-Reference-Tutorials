@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертируйте слайды в PDF с примечаниями в Java Slides
-
 
 ## Введение в преобразование слайдов в PDF с помощью заметок в Java
 
@@ -132,11 +125,3 @@ finally
 ### Где я могу найти дополнительную документацию по Aspose.Slides для Java?
 
 Подробную документацию по Aspose.Slides для Java вы можете найти на сайте: [Справочник API Aspose.Slides для Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

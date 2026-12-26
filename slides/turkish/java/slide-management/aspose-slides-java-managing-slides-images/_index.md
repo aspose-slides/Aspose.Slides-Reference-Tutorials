@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java'da Ustalaşma: Slaytları ve Görüntüleri Etkili Şekilde Yönetmek İçin Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -187,11 +182,3 @@ Artık Aspose.Slides Java kullanarak slaytları ve görselleri yönetmek için s
    - Evet, Aspose.Slides'ı kullanarak mevcut PPTX dosyalarını açabilir, düzenleyebilir ve kaydedebilirsiniz.
 3. **Büyük resim dosyalarını nasıl işlerim?**
    - Performansı artırmak için görsellerinizi yeniden boyutlandırarak optimize edin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان خصائص خطوط الفقرات في PowerPoint باستخدام Aspose.Slides لـ Python
 
 حسّن عروض PowerPoint التقديمية بتخصيص خطوط الفقرات ديناميكيًا باستخدام بايثون. يرشدك هذا البرنامج التعليمي إلى كيفية إدارة خصائص خطوط الفقرات في شرائح PowerPoint باستخدام مكتبة Aspose.Slides القوية، مما يُمكّنك من إنشاء عروض تقديمية جذابة بصريًا وذات تصميم احترافي بكل سهولة.
@@ -190,11 +185,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/text_manage_paragraph_font_properties_o
 - **منتدى الدعم**: [دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 الآن بعد أن أكملت هذا البرنامج التعليمي، ابدأ في تجربة Aspose.Slides لإضفاء الحيوية على محتوى العرض التقديمي الخاص بك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

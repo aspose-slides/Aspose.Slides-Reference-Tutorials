@@ -5,22 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytváření formátovaných textových polí v PowerPointu pomocí Aspose.Slides
 
 Aspose.Slides pro .NET je výkonné API, které umožňuje vývojářům vytvářet, upravovat a převádět prezentace v aplikaci Microsoft PowerPoint bez nutnosti instalace sady Microsoft Office. Tento příklad ukazuje, jak vytvořit prezentaci s formátovaným textovým polem s použitím vlastních stylů písma, velikostí a barev pro zvýšení vizuální přitažlivosti.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/font-family" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci
 
 1. Instalace přes Správce balíčků NuGet:
@@ -49,11 +39,3 @@ Aspose.Slides pro .NET je výkonné API, které umožňuje vývojářům vytvá�
 - [Dokumentace k Aspose.Slides pro .NET](https://docs.aspose.com/slides/net/)
 - [Referenční příručka k Aspose.Slides pro .NET API](https://reference.aspose.com/slides/net/)
 - [Fórum podpory Aspose.Slides zdarma](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

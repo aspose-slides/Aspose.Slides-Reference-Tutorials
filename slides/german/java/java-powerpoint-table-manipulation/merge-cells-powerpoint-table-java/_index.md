@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zellen in PowerPoint-Tabellen mit Java zusammenführen
 
 ## Einführung
@@ -100,11 +94,3 @@ Ja, Sie können eine kostenlose Testversion von Aspose.Slides für Java erhalten
 Die Dokumentation finden Sie [Hier](https://reference.aspose.com/slides/java/).
 ### Wie erhalte ich Support für Aspose.Slides für Java?
 Sie können Unterstützung vom Aspose.Slides-Community-Forum erhalten [Hier](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

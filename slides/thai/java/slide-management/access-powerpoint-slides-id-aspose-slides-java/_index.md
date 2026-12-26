@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เข้าถึงสไลด์ PowerPoint โดยใช้ ID โดยใช้ Aspose.Slides Java: คู่มือที่ครอบคลุม
 
 ### การแนะนำ
@@ -144,11 +139,3 @@ IBaseSlide slide = presentation.getSlideById(id);
 - **ฟอรั่มสนับสนุน**- [รองรับสไลด์ Aspose](https://forum.aspose.com/c/slides/11)
 
 ใช้พลังของ Aspose.Slides สำหรับ Java และปรับปรุงงานการจัดการการนำเสนอของคุณวันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

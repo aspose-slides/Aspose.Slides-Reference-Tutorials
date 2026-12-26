@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Snadná konverze PDF do PPTX s detekcí tabulek pomocí Aspose.Slides pro Javu
 
 ## Zavedení
@@ -185,11 +180,3 @@ Rozhodně! Aspose.Slides pro Javu lze použít na straně serveru ke zpracován�
 - **Fórum podpory**: [Podpora Aspose](https://forum.aspose.com/c/slides/11)
 
 Vydejte se na cestu k zvládnutí konverzí PDF s Aspose.Slides pro Javu a odemkněte plný potenciál svých dokumentů v prezentacích PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

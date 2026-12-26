@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python के साथ PowerPoint में ऑडियो एम्बेड और ट्रिम करें
 
 ## परिचय
@@ -149,11 +144,3 @@ Aspose.Slides और Python के साथ काम करते समय, �
   - अस्थायी लाइसेंस: [अस्थायी लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/)
 
 आज ही Aspose.Slides Python के साथ गतिशील, मल्टीमीडिया-समृद्ध प्रस्तुतियाँ बनाने की अपनी यात्रा शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

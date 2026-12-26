@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser Aspose.Slides Java : ajouter des lignes en forme de flèche aux diapositives PowerPoint
 
 ## Introduction
@@ -175,12 +170,3 @@ A5 : Téléchargez la dernière version à partir de [Versions d'Aspose.Slides 
 - **Télécharger:** [Dernières sorties](https://releases.aspose.com/slides/java/)
 - **Achat:** [Acheter Aspose.Slides](https://purchase.aspose.com/buy)
 - **Essai gratuit :** [Essai gratuit d'Aspose](
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

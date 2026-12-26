@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Efekty přechodu snímků
-
 
 ## Zavedení:
 
@@ -45,11 +38,3 @@ Naučte se, jak přidat úžasné přechodové efekty do snímků prezentace pom
 Naučte se, jak nastavit typ přechodu morfingu na slidech pomocí Aspose.Slides pro .NET. Podrobný návod s příklady kódu. Vylepšete své prezentace hned teď! 
 ### [Jednoduché přechody mezi snímky](./simple-slide-transitions/)
 Naučte se, jak vylepšit své prezentace v PowerPointu pomocí jednoduchých přechodů mezi snímky pomocí Aspose.Slides pro .NET. Podrobný návod se zdrojovým kódem. Zaujměte své publikum poutavými vizuály!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

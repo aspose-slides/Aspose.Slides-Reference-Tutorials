@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 PowerPoint 속성에 액세스하고 수정하세요
 
 오늘날의 디지털 시대에는 다양한 산업 분야의 전문가에게 프레젠테이션 문서를 효과적으로 관리하는 것이 매우 중요합니다. 문서 워크플로를 자동화하는 개발자든 효율성을 추구하는 비즈니스 전문가든, 문서 속성에 액세스하고 수정하는 방법을 이해하면 생산성을 크게 향상시킬 수 있습니다. 이 종합 가이드에서는 Aspose.Slides for .NET을 사용하여 프레젠테이션 메타데이터를 원활하게 관리하는 방법을 보여줍니다.
@@ -230,11 +225,3 @@ Aspose.Slides for .NET을 완벽하게 활용하면 문서 관리 역량을 크�
 
 **Q4: 대규모 프레젠테이션을 효율적으로 처리하려면 어떻게 해야 하나요?**
 - 일괄 처리로 처리하고 적절한 자원 관리를 보장합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

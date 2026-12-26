@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere colonne nelle caselle di testo con Aspose.Slides per Java
 
 ## Introduzione
@@ -90,11 +84,3 @@ Puoi ottenere una licenza temporanea [Qui](https://purchase.aspose.com/temporary
 No, Aspose.Slides non richiede che Microsoft Office sia installato sul computer.
 ### Dove posso trovare ulteriore documentazione su Aspose.Slides per Java?
 È disponibile la documentazione dettagliata [Qui](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

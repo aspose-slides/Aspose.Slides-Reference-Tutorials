@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xóa ghi chú tại một slide cụ thể bằng Aspose.Slides .NET
-
 
 Trong hướng dẫn từng bước này, chúng tôi sẽ hướng dẫn bạn quy trình xóa ghi chú tại một slide cụ thể trong bản trình bày PowerPoint bằng Aspose.Slides for .NET. Aspose.Slides là một thư viện mạnh mẽ cho phép bạn làm việc với các tệp PowerPoint theo chương trình. Cho dù bạn là nhà phát triển hay người muốn tự động hóa các tác vụ trong bản trình bày PowerPoint, hướng dẫn này sẽ giúp bạn thực hiện điều này một cách dễ dàng.
 
@@ -90,11 +83,3 @@ Mặc dù một số kiến thức lập trình sẽ hữu ích, Aspose.Slides v
 
 ### Có phiên bản dùng thử của Aspose.Slides cho .NET không?
 Có, bạn có thể khám phá Aspose.Slides bằng cách tải xuống bản dùng thử miễn phí từ [đây](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

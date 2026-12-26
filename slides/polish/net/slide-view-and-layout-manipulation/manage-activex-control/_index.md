@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zarządzanie kontrolką ActiveX w programie PowerPoint
 
 Kontrolki ActiveX to potężne elementy, które mogą zwiększyć funkcjonalność i interaktywność prezentacji PowerPoint. Kontrolki te umożliwiają osadzanie i manipulowanie obiektami, takimi jak odtwarzacze multimedialne, formularze wprowadzania danych i wiele innych, bezpośrednio w slajdach. W tym artykule przyjrzymy się sposobowi zarządzania kontrolkami ActiveX w programie PowerPoint przy użyciu Aspose.Slides for .NET, wszechstronnej biblioteki, która umożliwia bezproblemową integrację i manipulowanie plikami PowerPoint w aplikacjach .NET.
@@ -157,11 +151,3 @@ Oczywiście, możesz dostosować wygląd kontrolek ActiveX, korzystając z `SetP
 ### Czy mogę usunąć kontrolkę ActiveX ze slajdu?
 
 Tak, możesz usunąć kontrolkę ActiveX ze slajdu za pomocą `Remove` metoda `Shapes` kolekcja. Przekaż odniesienie do `IOleObjectFrame` reprezentując kontrolę jako argument dla `Remove` metody, a kontrolka zostanie usunięta ze slajdu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

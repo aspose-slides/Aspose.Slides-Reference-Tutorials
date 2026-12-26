@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengakses Slide PowerPoint berdasarkan ID Menggunakan Aspose.Slides Java: Panduan Lengkap
 
 ### Perkenalan
@@ -144,11 +139,3 @@ Untuk informasi dan sumber daya lebih lanjut:
 - **Forum Dukungan**: [Dukungan Aspose Slides](https://forum.aspose.com/c/slides/11)
 
 Manfaatkan kekuatan Aspose.Slides untuk Java dan sederhanakan tugas manajemen presentasi Anda hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

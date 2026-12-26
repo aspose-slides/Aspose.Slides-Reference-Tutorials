@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - Προσθήκη ενσωματωμένων βίντεο σε παρουσιάσεις .NET
 
 ## Εισαγωγή
@@ -83,11 +77,3 @@ pres.Save(resultPath, SaveFormat.Pptx);
 Ο αριθμός των ενσωματωμένων βίντεο συνήθως περιορίζεται από τη χωρητικότητα του λογισμικού παρουσιάσεων που χρησιμοποιείτε.
 ### Πώς μπορώ να ζητήσω περαιτέρω βοήθεια ή να μοιραστώ την εμπειρία μου;
 Επισκεφθείτε το [Φόρουμ Aspose.Slides](https://forum.aspose.com/c/slides/11) για υποστήριξη και συζήτηση από την κοινότητα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

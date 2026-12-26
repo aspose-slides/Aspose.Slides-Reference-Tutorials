@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser Aspose.Slides Java : Surligner du texte dans PowerPoint avec Regex
 
 Bienvenue dans ce guide complet expliquant comment manipuler des présentations PowerPoint avec Aspose.Slides Java en surlignant du texte avec des expressions régulières (regex). Ce tutoriel vous guidera dans le chargement d'une présentation, la compilation de modèles d'expressions régulières, leur application pour surligner du texte dans vos diapositives et l'enregistrement du fichier mis à jour. En suivant ce guide étape par étape, vous obtiendrez des informations précieuses sur l'automatisation des modifications de présentation.
@@ -182,11 +177,3 @@ Pour une exploration plus approfondie, envisagez d'explorer d'autres fonctionnal
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Nous espérons que ce tutoriel vous a été utile. Commencez à expérimenter avec Aspose.Slides Java et découvrez comment il peut transformer votre flux de travail !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

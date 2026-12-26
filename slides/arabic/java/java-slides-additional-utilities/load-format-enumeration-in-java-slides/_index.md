@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحميل تنسيق التعداد في شرائح Java
-
 
 ## مقدمة لتحميل تنسيق العرض التقديمي في شرائح Java
 
@@ -76,12 +69,3 @@ boolean isOldFormat = PresentationFactory.getInstance().getPresentationInfo(data
 ### هل Aspose.Slides for Java مناسب للمشاريع التجارية؟
 
 نعم، يُعد Aspose.Slides for Java مناسبًا للمشاريع التجارية. فهو يوفر مجموعة قوية من الميزات للعمل مع عروض PowerPoint التقديمية في تطبيقات Java، ويُستخدم على نطاق واسع في البيئات التجارية والمؤسسية.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

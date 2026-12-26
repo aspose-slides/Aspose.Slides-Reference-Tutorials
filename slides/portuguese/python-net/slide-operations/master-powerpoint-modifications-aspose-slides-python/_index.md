@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatize modificações de slides do PowerPoint com Aspose.Slides em Python
 
 ## Introdução
@@ -163,11 +158,3 @@ Explore outros recursos do Aspose.Slides para descobrir mais possibilidades, com
 - [Informações sobre o teste gratuito](https://releases.aspose.com/slides/python-net/)
 - [Detalhes da licença temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

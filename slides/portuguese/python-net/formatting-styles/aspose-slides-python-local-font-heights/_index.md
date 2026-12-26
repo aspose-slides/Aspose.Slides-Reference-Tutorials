@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Definir alturas de fontes locais em apresentações usando Aspose.Slides para Python
 
 No mundo atual, impulsionado por apresentações, personalizar slides é essencial. Seja para fazer um pitch para investidores ou apresentar em conferências, a forma como você apresenta pode ser tão crucial quanto o que você apresenta. É aí que **Aspose.Slides para Python** chega, oferecendo ferramentas para criar apresentações visualmente impressionantes com facilidade. Este tutorial orienta você na configuração de alturas de fonte locais em quadros de texto usando o Aspose.Slides — um recurso que garante que suas mensagens principais se destaquem.
@@ -139,11 +134,3 @@ A5: Use loops para iterar sobre coleções de slides e aplicar o código de pers
 - **Comprar**: Para comprar uma licença, vá para [Página de compra da Aspose](https://purchase.aspose.com/buy).
 - **Teste grátis**: Comece com um teste gratuito em [Testes gratuitos do Aspose](https://releases.aspose.com/slides/python-net/).
 - **Apoiar**:Para dúvidas ou suporte, visite o [Fórum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

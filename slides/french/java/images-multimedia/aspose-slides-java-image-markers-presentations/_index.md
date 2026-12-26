@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Créer des présentations attrayantes avec des marqueurs d'image dans Aspose.Slides Java
 
 ## Introduction
@@ -221,11 +216,3 @@ En suivant ces étapes, vous pouvez créer des présentations visuellement attra
 - « Créer des présentations attrayantes »
 - « Marqueurs d'image dans les graphiques »
 - « Aspose.Slides pour Java »
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

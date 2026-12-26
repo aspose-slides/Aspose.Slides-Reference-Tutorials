@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Folienhintergründe mit Aspose.Slides für Python meistern
 Entfesseln Sie das Potenzial Ihrer PowerPoint-Präsentationen, indem Sie lernen, wie Sie mit Aspose.Slides für Python auf Folienhintergrundwerte zugreifen und diese bearbeiten. Dieses umfassende Tutorial führt Sie Schritt für Schritt durch die effektive Implementierung dieser Funktion und sorgt dafür, dass Ihre Präsentation hervorsticht.
 
@@ -150,11 +145,3 @@ Sie beherrschen nun den Zugriff auf Folienhintergrundwerte und deren Bearbeitung
 - [Kostenlose Testversion](https://releases.aspose.com/slides/python-net/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

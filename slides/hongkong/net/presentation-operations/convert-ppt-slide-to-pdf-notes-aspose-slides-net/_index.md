@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 將 PPT 投影片轉換為附註解的 PDF
 
 ## 掌握簡報操作：使用 Aspose.Slides 無縫轉換投影片
@@ -175,11 +170,3 @@ using (Presentation presentation = new Presentation(dataDir + "/Sample.pptx"))
 - [支援論壇](https://forum.aspose.com/c/slides/11)
 
 遵循本指南，您可以使用 Aspose.Slides for .NET 輕鬆處理簡報。深入了解圖書館的功能並改變您管理和分享簡報內容的方式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

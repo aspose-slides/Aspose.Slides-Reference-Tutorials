@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alakzat keresése a dián
 
 ## Bevezetés
@@ -92,11 +86,3 @@ Igen, az Aspose.Slides számos fájlformátumot támogat, beleértve a .ppt, .pp
 Igen, ingyenes próbaverziót kaphatsz a következőtől: [Az Aspose ingyenes próbaoldala](https://releases.aspose.com/).
 ### Hol kaphatok támogatást az Aspose.Slides-hez?
 Támogatást találhatsz a [Aspose Slides fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

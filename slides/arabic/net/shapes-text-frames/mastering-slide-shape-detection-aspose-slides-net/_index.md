@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان اكتشاف شكل الشريحة: العثور على الأشكال من خلال النص البديل باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -164,11 +159,3 @@ public static IShape FindShape(ISlide slide, string altText) {
 - [نسخة تجريبية مجانية وترخيص مؤقت](https://releases.aspose.com/slides/net/)
 
 بإتقان هذه المهارات، يمكنك تحسين قدراتك في إدارة المستندات بشكل ملحوظ باستخدام Aspose.Slides لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

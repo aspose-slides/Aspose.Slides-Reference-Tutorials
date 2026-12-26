@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bild aus SVG-Objekt in Java-Folien hinzufügen
-
 
 ## Einführung zum Hinzufügen eines Bilds aus einem SVG-Objekt in Java-Folien
 
@@ -128,11 +121,3 @@ Aspose.Slides für Java kann eine Vielzahl von SVG-Bildern verarbeiten. Sehr gro
 ### Kann ich das Erscheinungsbild des SVG-Bilds, beispielsweise Farben oder Stile, anpassen, nachdem ich es zur Folie hinzugefügt habe?
 
 Ja, Sie können das Erscheinungsbild des SVG-Bildes mithilfe der umfangreichen API von Aspose.Slides für Java anpassen. Sie können Farben ändern, Stile anwenden und bei Bedarf weitere Anpassungen vornehmen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

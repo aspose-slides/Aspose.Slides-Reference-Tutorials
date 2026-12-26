@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como usar o Aspose.Slides .NET para definir uma pasta de trabalho externa como uma fonte de dados de gráfico
 ## Introdução
 Criar gráficos visualmente atraentes em apresentações é crucial para comunicar insights baseados em dados de forma eficaz. Gerenciar os dados dos gráficos separadamente dos arquivos de apresentação pode ser trabalhoso. Com o Aspose.Slides para .NET, você pode vincular uma pasta de trabalho externa como fonte de dados para seus gráficos, otimizando seu fluxo de trabalho e mantendo seus dados organizados. Este tutorial guiará você pela implementação do recurso "Definir Dados do Gráfico a partir da Pasta de Trabalho Externa" usando o Aspose.Slides .NET.
@@ -143,11 +138,3 @@ Incentivamos você a tentar implementar essas técnicas em seus projetos. Para m
 - [Teste gratuito para avaliação](https://releases.aspose.com/slides/net/)
 - [Solicitar Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

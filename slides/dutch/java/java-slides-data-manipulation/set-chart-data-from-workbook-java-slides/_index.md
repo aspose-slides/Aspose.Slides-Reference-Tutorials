@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafiekgegevens uit werkmap instellen in Java-dia's
-
 
 ## Inleiding tot het instellen van grafiekgegevens uit een werkmap in Java-dia's
 
@@ -150,11 +143,3 @@ Ja, u kunt grafiekgegevens dynamisch bijwerken in een presentatie door de onderl
 ### Waar kan ik meer voorbeelden en bronnen vinden voor het werken met Aspose.Slides voor Java?
 
 U kunt aanvullende voorbeelden en bronnen bekijken op de [Aspose-website](https://www.aspose.com/)Bovendien biedt de Aspose.Slides voor Java-documentatie uitgebreide richtlijnen voor het werken met de bibliotheek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw przezroczystość tabeli w programie PowerPoint za pomocą Aspose.Slides
 
 Aspose.Slides for .NET umożliwia programistom manipulowanie prezentacjami PowerPoint programowo. Ten przykład pokazuje, jak dostosować poziom przezroczystości tabeli w prezentacji, co może być przydatne do tworzenia atrakcyjnych wizualnie slajdów, w których tekst lub inne elementy muszą być widoczne przez tabelę.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/tables/table-transparency" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrukcje instalacji
 
 1. Zainstaluj Aspose.Slides dla .NET:
@@ -47,11 +36,3 @@ Aspose.Slides for .NET umożliwia programistom manipulowanie prezentacjami Power
 - [Dokumentacja Aspose.Slides dla .NET](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides dla .NET API Reference](https://reference.aspose.com/slides/net/)
 - [Pobierz Aspose.Slides dla .NET](https://releases.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

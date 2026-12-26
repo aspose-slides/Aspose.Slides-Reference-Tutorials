@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crear miniaturas de diapositivas con notas usando Aspose.Slides Java
 ## Impresión y renderizado
 ### Una guía paso a paso
@@ -159,11 +154,3 @@ A estas alturas, ya deberías tener una sólida comprensión de cómo usar Aspos
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 Explora estos recursos para obtener información más detallada y soporte al comenzar a implementar Aspose.Slides en tus proyectos Java. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

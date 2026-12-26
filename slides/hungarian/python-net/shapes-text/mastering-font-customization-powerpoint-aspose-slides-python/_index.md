@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # A betűtípusok testreszabásának mesteri lépései PowerPoint diákban az Aspose.Slides for Python használatával
 Fedezd fel a prezentációd szövegstílusainak egyszerű javításának erejét az Aspose.Slides Pythonhoz készült könyvtárával. Ez az átfogó útmutató végigvezet a betűtípus-tulajdonságok alakzatokon belüli beállításán, hogy diák vizuálisan vonzóbbak legyenek.
 
@@ -171,11 +166,3 @@ Próbáld meg alkalmazni a tanultakat egy valós projekthez igazított prezentá
 ## Erőforrás
 - [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/python-net/)
 - [Aspose.Slides letöltése Pythonhoz](https://downloads.aspose.com/slides/python)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Форматирование основных таблиц и текста в PowerPoint с помощью Aspose.Slides для Python
 
 ## Введение
@@ -240,11 +235,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/text_draw_rect_out.pptx", slides.export.SaveFor
 
 2. **Можно ли форматировать текст внутри фигур?**
    - Да, вы можете добавлять и оформлять текст различными способами, чтобы подчеркнуть важные моменты.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

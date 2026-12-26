@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Γέμισμα σχημάτων με μοτίβο στο PowerPoint
 
 ## Εισαγωγή
@@ -102,11 +96,3 @@ if (pres != null) pres.dispose();
 Ναι, το Aspose.Slides για Java σάς επιτρέπει να ανοίγετε, να επεξεργάζεστε και να αποθηκεύετε υπάρχουσες παρουσιάσεις PowerPoint.
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.Slides για Java;
 Μπορείτε να λάβετε υποστήριξη από το [Φόρουμ υποστήριξης Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

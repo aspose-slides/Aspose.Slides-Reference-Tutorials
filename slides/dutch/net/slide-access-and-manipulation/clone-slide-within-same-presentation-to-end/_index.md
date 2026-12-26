@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dia dupliceren naar het einde van de bestaande presentatie
-
 
 ## Inleiding tot Aspose.Slides voor .NET
 
@@ -104,11 +97,3 @@ Ja, Aspose.Slides ondersteunt verschillende PowerPoint-formaten, waaronder PPT, 
 ### Kan ik de inhoud van dia's wijzigen met Aspose.Slides?
 
 Absoluut! Met Aspose.Slides kun je niet alleen dia's dupliceren, maar ook de inhoud ervan, zoals tekst, afbeeldingen, vormen en animaties, programmatisch bewerken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

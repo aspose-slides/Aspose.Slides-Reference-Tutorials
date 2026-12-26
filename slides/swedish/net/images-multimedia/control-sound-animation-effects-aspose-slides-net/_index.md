@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man styr ljud i PowerPoint-animationer med Aspose.Slides .NET
 
 Välkommen till den här omfattande guiden om hur du styr ljud i animationseffekter med Aspose.Slides .NET. Om du någonsin har kämpat med överlappande ljud som gör dina animationer mindre effektiva, är den här handledningen för dig! Vi utforskar hur `StopPreviousSound` egenskapen kan säkerställa sömlösa ljudövergångar mellan bilder.
@@ -158,11 +153,3 @@ Implementera gärna dessa lösningar i dina projekt och dela med dig av eventuel
 - **Gratis provperiod**: [Ladda ner testversion](https://releases.aspose.com/slides/net/)
 - **Tillfällig licens**: [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

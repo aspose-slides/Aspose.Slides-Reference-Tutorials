@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 掌握 PowerPoint 中的上標和下標文本
 
 ## 介紹
@@ -219,12 +214,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 ## 其他資源
 - [Aspose.Slides文檔](https://docs.aspose.com/slides/java/)
 - [Java開發環境建置指南](https://www.oracle.com/java/technologies/javase-jdk11-downloads.html)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

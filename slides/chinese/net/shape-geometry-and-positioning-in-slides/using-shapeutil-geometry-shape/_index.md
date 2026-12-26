@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 ShapeUtil 掌握几何形状 - Aspose.Slides .NET
 
 ## 介绍
@@ -96,11 +90,3 @@ Aspose.Slides 主要支持 .NET 语言。不过，Aspose 也为其他平台和�
 访问社区支持论坛 [这里](https://forum。aspose.com/c/slides/11).
 ### 我可以购买 Aspose.Slides for .NET 的临时许可证吗？
 是的，您可以获得临时驾照 [这里](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

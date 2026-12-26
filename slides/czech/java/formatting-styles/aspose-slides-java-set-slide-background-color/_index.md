@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Nastavení barvy pozadí snímku pomocí Aspose.Slides v Javě: Komplexní průvodce
 
 ## Zavedení
@@ -156,11 +151,3 @@ A5: Ano, iterovat přes snímky pomocí `pres.getSlides().get_Item(index)` a pod
 - **Fórum podpory**: [Podpora komunity Aspose](https://forum.aspose.com/c/slides/11)
 
 Zvládnutím těchto technik jste na dobré cestě k využití Aspose.Slides v Javě pro výkonnou automatizaci a přizpůsobení prezentací. Přeji vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

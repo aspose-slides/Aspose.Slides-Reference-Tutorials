@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تنفيذ انتقالات الشرائح في PowerPoint باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -146,11 +141,3 @@ presentation.Save(outputDir + "/SampleTransition_out.pptx", SaveFormat.Pptx);
 - **التوثيق:** أدلة الوصول ومراجع واجهة برمجة التطبيقات في [وثائق Aspose](https://reference.aspose.com/slides/net/).
 - **التنزيلات:** ابحث عن أحدث الإصدارات عبر [تنزيلات Aspose](https://releases.aspose.com/slides/net/).
 - **الشراء والتجربة:** استكشف خيارات الترخيص في [شراء Aspose](https://purchase.aspose.com/buy) أو ابدأ تجربة مجانية في [نسخة تجريبية مجانية من Aspose](https://releases.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

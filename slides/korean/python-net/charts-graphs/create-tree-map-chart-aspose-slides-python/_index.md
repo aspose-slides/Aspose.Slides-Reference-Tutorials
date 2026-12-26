@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 TreeMap 차트 만들기 및 사용자 지정
 
 ## 소개
@@ -179,11 +174,3 @@ A5: 물론입니다! 루프를 사용하여 동적 데이터 세트를 기반으
 ## 자원
 - **선적 서류 비치:** 방문하세요 [Aspose.Slides 문서](https://docs.aspose.com/slides/python/) 모든 기능에 대한 자세한 내용은 다음을 참조하세요.
 - **커뮤니티 포럼:** 토론에 참여하거나 질문을 하세요. [Aspose 커뮤니티 포럼](https://forum.aspose.com/c/slides/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

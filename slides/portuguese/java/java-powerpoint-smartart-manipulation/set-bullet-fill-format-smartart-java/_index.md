@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir formato de preenchimento de marcadores no SmartArt usando Java
 
 ## Introdução
@@ -79,11 +73,3 @@ De fato, o Aspose.Slides permite que você personalize todos os aspectos das for
 Sim, você pode explorar os recursos do Aspose.Slides com um teste gratuito. Basta baixá-lo do site [site](https://releases.aspose.com/slides/java/) e comece a explorar.
 ### Onde posso encontrar suporte para o Aspose.Slides para Java?
 Para qualquer dúvida ou assistência, você pode visitar o fórum Aspose.Slides em [este link](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

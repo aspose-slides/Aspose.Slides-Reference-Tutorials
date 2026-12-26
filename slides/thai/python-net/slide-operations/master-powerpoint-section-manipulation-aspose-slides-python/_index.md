@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การจัดการส่วน PowerPoint ที่มีประสิทธิภาพโดยใช้ Aspose.Slides ใน Python
 
 ค้นพบวิธีจัดการส่วนต่างๆ ในงานนำเสนอ PowerPoint ได้อย่างง่ายดายโดยใช้ Aspose.Slides สำหรับ Python คำแนะนำโดยละเอียดนี้ครอบคลุมถึงการโหลด การเรียงลำดับใหม่ การลบ การเพิ่ม การเปลี่ยนชื่อส่วนต่างๆ และการบันทึกงานนำเสนอของคุณอย่างมีประสิทธิภาพ
@@ -156,11 +151,3 @@ A5: ตรวจสอบให้แน่ใจว่าดัชนีส่�
 - **สนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 คู่มือนี้จะช่วยให้คุณจัดการส่วนต่างๆ ของ PowerPoint ได้โดยใช้ Aspose.Slides ใน Python ลองนำโซลูชันเหล่านี้ไปใช้ในโครงการของคุณวันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

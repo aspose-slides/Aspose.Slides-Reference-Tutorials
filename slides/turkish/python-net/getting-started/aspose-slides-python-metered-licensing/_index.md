@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python için Aspose.Slides'ta Ölçülü Lisanslamanın Uygulanması: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -182,11 +177,3 @@ Daha fazla yardım için:
 - **Ücretsiz Deneme:** Bunu deneyin [Bültenler Sayfası](https://releases.aspose.com/slides/python-net/)
 - **Geçici Lisans:** Başvuruda bulunun [Aspose'un Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu:** Tartışmalara katılın [Aspose'un Destek Forumları](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

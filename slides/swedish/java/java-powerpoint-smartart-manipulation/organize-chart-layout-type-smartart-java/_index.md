@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Organisera diagramlayout Skriv i SmartArt med Java
 
 ## Introduktion
@@ -63,11 +57,3 @@ Ja, utvecklare kan hänvisa till den detaljerade dokumentationen som tillhandah�
 Ja, du kan få tillgång till en gratis testversion av Aspose.Slides för att utforska dess funktioner innan du fattar ett köpbeslut.
 ### Var kan jag söka support för Aspose.Slides-relaterade frågor?
 För hjälp eller frågor gällande Aspose.Slides kan du besöka supportforumet. [här](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint에서 섹션 확대/축소 만들기
-
 
 ## 소개
 이 튜토리얼에서는 Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션에 섹션 확대 기능을 만드는 방법을 자세히 알아보겠습니다. 섹션 확대 기능은 프레젠테이션의 여러 섹션을 원활하게 탐색할 수 있는 강력한 기능으로, 구성과 전반적인 사용자 경험을 향상시킵니다. 복잡한 프레젠테이션을 이해하기 쉬운 섹션으로 나누어 메시지를 효과적으로 전달하고 청중의 참여를 유도할 수 있습니다.
@@ -80,11 +73,3 @@ Aspose.Slides for Java는 PPTX, PPT 등 다양한 PowerPoint 형식에서 섹션
 네, 이 튜토리얼에 설명된 것과 유사한 단계에 따라 Aspose.Slides for Java를 사용하여 기존 프레젠테이션에 섹션 확대/축소를 추가할 수 있습니다.
 ### Aspose.Slides for Java에 대한 추가 지원이나 도움말은 어디에서 찾을 수 있나요?
 추가 지원이나 도움이 필요하면 Aspose.Slides for Java 포럼을 방문하세요. [여기](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

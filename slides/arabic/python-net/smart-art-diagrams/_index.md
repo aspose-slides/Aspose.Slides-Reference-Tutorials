@@ -5,11 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس PowerPoint SmartArt والرسوم البيانية لـ Aspose.Slides Python
 
 أتقن إنشاء المخططات المرئية مع دروسنا التعليمية المفصلة لـ Aspose.Slides SmartArt بلغة بايثون. توضح هذه الأدلة خطوة بخطوة كيفية إنشاء أنواع مختلفة من SmartArt، وتخصيص عناصر المخطط، وتنفيذ المخططات التنظيمية، وإنشاء تصورات برمجية للعمليات. يتضمن كل درس أمثلة برمجية كاملة بلغة بايثون لاستخدام ميزات PowerPoint القوية هذه، مما يساعدك على إنشاء عروض تقديمية تُظهر العلاقات المعقدة والمعلومات الهرمية بفعالية من خلال المخططات المرئية.
@@ -86,11 +81,3 @@
 - [تنزيل Aspose.Slides لـ Python-net](https://releases.aspose.com/slides/python-net/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

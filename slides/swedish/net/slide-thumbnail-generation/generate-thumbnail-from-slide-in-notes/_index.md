@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generera miniatyrbild från bild i anteckningar
-
 
 den moderna presentationsvärlden är visuellt innehåll kung. Att skapa tilltalande bilder är avgörande för effektiv kommunikation. Ett sätt att förbättra dina presentationer är att generera miniatyrbilder från bilder, särskilt när du vill betona specifika detaljer eller dela en översikt. Aspose.Slides för .NET är ett kraftfullt verktyg som kan hjälpa dig att uppnå detta smidigt. I den här steg-för-steg-guiden guidar vi dig genom processen att generera miniatyrbilder från bilder i anteckningsavsnittet i en presentation med Aspose.Slides för .NET.
 
@@ -122,11 +115,3 @@ Absolut! Aspose.Slides för .NET erbjuder alternativ för att anpassa utseendet 
 
 ### Var kan jag få support eller ytterligare hjälp med Aspose.Slides för .NET?
 Du kan hitta hjälp och engagera dig i Aspose-communityn på [Aspose Supportforum](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

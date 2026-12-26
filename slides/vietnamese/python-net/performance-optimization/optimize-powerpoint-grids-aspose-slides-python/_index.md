@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tối ưu hóa lưới PowerPoint với Aspose.Slides Python: Hướng dẫn từng bước
 ## Giới thiệu
 Bạn đang muốn thoát khỏi những ràng buộc về khoảng cách mặc định trong các slide PowerPoint? Đạt được các thuộc tính lưới tối ưu có thể cải thiện đáng kể các bài thuyết trình của bạn, khiến chúng có tác động và chuyên nghiệp hơn. Hướng dẫn này sẽ hướng dẫn bạn cách tối ưu hóa các thuộc tính lưới slide bằng Aspose.Slides for Python.
@@ -120,11 +115,3 @@ Sẵn sàng thử chưa? Hãy áp dụng các kỹ thuật này và xem sự tha
 - **Giấy phép tạm thời**: [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 Hãy tận dụng những tài nguyên này để nâng cao khả năng làm chủ các bài thuyết trình PowerPoint với Aspose.Slides Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

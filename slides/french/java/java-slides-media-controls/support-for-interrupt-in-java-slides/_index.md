@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prise en charge des interruptions dans les diapositives Java
 
 # Introduction à la prise en charge des interruptions dans les diapositives Java avec Aspose.Slides pour Java
@@ -141,11 +135,3 @@ La gestion des interruptions est particulièrement utile dans les situations où
 ### Où puis-je accéder à plus de ressources et de documentation pour Aspose.Slides pour Java ?
 
 Vous pouvez trouver une documentation complète, des tutoriels et des exemples pour Aspose.Slides pour Java sur le [Site Web d'Aspose](https://reference.aspose.com/slides/java/)De plus, vous pouvez contacter l'équipe d'assistance Aspose pour obtenir de l'aide concernant votre cas d'utilisation spécifique.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

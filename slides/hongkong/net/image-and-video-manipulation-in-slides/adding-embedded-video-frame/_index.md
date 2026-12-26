@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - 在.NET簡報中新增嵌入式視頻
 
 ## 介紹
@@ -83,11 +77,3 @@ Aspose.Slides 支援多種視訊格式，包括 MP4、AVI 和 WMV。
 嵌入影片的數量通常受演示軟體容量的限制。
 ### 我如何尋求進一步的幫助或分享我的經驗？
 訪問 [Aspose.Slides論壇](https://forum.aspose.com/c/slides/11) 以獲得社區支持和討論。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

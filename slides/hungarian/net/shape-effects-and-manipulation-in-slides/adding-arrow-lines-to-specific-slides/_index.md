@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nyíl alakú vonalak hozzáadása adott diákhoz az Aspose.Slides segítségével
 
 ## Bevezetés
@@ -84,11 +78,3 @@ V: Látogassa meg a [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11)
 V: Ideiglenes jogosítványt szerezhet. [itt](https://purchase.aspose.com/temporary-license/).
 ### K: Hol vásárolhatom meg az Aspose.Slides .NET-hez készült verzióját?
 V: Megvásárolhatod az Aspose.Slides-t [itt](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -45,11 +45,6 @@ url: /el/java/charts-graphs/aspose-slides-java-chart-creation-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργία Clustered Column Chart σε Java με Aspose.Slides
 
 ## Πώς να δημιουργήσετε Chart σε Java: Εισαγωγή
@@ -261,12 +256,3 @@ A: Load the presentation again with `new Presentation("file.pptx")`, modify the 
 - [Πώς να δημιουργήσετε στοίβαγμα στήλης διάγραμμα σε Java με Aspose.Slides – Ένας Πλήρης Οδηγός](/slides/java/charts-graphs/aspose-slides-java-stacked-column-charts/)
 - [Πώς να Δημιουργήσετε Chart σε Java με Aspose.Slides – Κατάκτηση της Δημιουργίας και Επικύρωσης Διαγραμμάτων](/slides/java/charts-graphs/aspose-slides-chart-creation-validation-java/)
 - [Δημιουργία & Μορφοποίηση Διαγραμμάτων σε Java με Aspose.Slides: Ένας Πλήρης Οδηγός](/slides/java/charts-graphs/create-format-charts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

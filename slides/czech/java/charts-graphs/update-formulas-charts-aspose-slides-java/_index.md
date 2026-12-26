@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak aktualizovat vzorce v grafech pomocí Aspose.Slides pro Javu
 
 ## Zavedení
@@ -179,11 +174,3 @@ A: Prozkoumejte vlastní datové řady, úpravy stylů a integrované animace pr
 - **Bezplatná zkušební verze**: [Bezplatná zkušební verze Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Dočasná licence**: [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fóra Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

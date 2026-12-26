@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz miniaturę kształtu granic
 
 ## Wstęp
@@ -65,11 +59,3 @@ Tak, możesz dostosować właściwości miniatur, takie jak rozmiar i jakość, 
 Tak, Aspose.Slides for Java oferuje rozbudowaną funkcjonalność do pracy z prezentacjami PowerPoint, w tym edycję slajdów, wyodrębnianie tekstu i generowanie wykresów.
 ### Czy jest dostępna wersja próbna Aspose.Slides dla Java?
 Tak, możesz pobrać bezpłatną wersję próbną ze strony [Tutaj](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

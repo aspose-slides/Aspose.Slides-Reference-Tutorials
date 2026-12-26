@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET を使用して PowerPoint プレゼンテーションからビデオとオーディオをエクスポートする
 
 ## 導入
@@ -192,11 +187,3 @@ PowerPoint プレゼンテーションからメディアを抽出してみませ
    - 豊富なドキュメントを備えた堅牢な API。
 2. **プレゼンテーションから他の種類のメディアを抽出できますか?**
    - このチュートリアルでは、現在ビデオとオーディオに焦点を当てています。ただし、Aspose.Slides はさまざまな種類のメディアの抽出をサポートしています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

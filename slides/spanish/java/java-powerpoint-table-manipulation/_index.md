@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulación de tablas de PowerPoint en Java
 
 ## Introducción
@@ -68,11 +62,3 @@ Aprenda a configurar la primera fila como encabezado en tablas de PowerPoint con
 Aprende a formatear texto dentro de tablas de PowerPoint con Aspose.Slides para Java. Guía paso a paso con ejemplos de código para desarrolladores.
 ### [Crear tablas estándar en PowerPoint con Java](./create-standard-tables-powerpoint-java/)
 Aprenda a crear tablas estándar en PowerPoint con Java usando Aspose.Slides. Siga nuestra guía detallada paso a paso para una experiencia fluida.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

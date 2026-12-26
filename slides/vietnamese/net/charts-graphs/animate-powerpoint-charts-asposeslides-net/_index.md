@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ biểu đồ PowerPoint hoạt hình với Aspose.Slides cho .NET: Hướng dẫn dành cho nhà phát triển
 ## Giới thiệu
 Việc tạo ra các bài thuyết trình năng động và hấp dẫn về mặt hình ảnh là rất quan trọng, đặc biệt là khi tạo hoạt ảnh cho biểu đồ trong các tệp PowerPoint theo chương trình. Với **Aspose.Slides cho .NET**, bạn có thể tích hợp liền mạch các hoạt ảnh vào các danh mục biểu đồ trực tiếp từ các ứng dụng .NET của mình. Hướng dẫn này hướng dẫn bạn cách sử dụng Aspose.Slides để tải, thao tác, tạo hoạt ảnh và lưu các bài thuyết trình PowerPoint với trọng tâm là hoạt ảnh biểu đồ.
@@ -161,11 +156,3 @@ Sẵn sàng đưa bài thuyết trình PowerPoint của bạn lên một tầm c
 - **Tải xuống Aspose.Slides**: Nhận phiên bản mới nhất từ [Aspose phát hành](https://releases.aspose.com/slides/net/).
 - **Mua giấy phép**: Để sử dụng cho mục đích thương mại, hãy truy cập [Mua Aspose](https://purchase.aspose.com/buy).
 - **Dùng thử miễn phí**: Bắt đầu với bản dùng thử miễn phí tại [Bản dùng thử miễn phí của Aspose](https://releases.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

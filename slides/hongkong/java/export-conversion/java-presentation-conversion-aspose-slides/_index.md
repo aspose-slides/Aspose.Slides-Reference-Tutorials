@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 掌握 Java 簡報轉換
 ## 介紹
 在當今快節奏的數位環境中，高效管理簡報文件對於企業和個人來說都至關重要。無論您是將簡報轉換為不同的格式還是最佳化資源使用，正確的工具都可以發揮重要作用。本綜合指南將指導您使用 **Aspose.Slides for Java** 從文件初始化演示物件並將其儲存為另一種格式 - 簡化工作流程，同時確保最佳資源管理。
@@ -121,11 +116,3 @@ try (Presentation pres = new Presentation("YOUR_DOCUMENT_DIRECTORY/Convert_XPS.p
 - [免費試用](https://releases.aspose.com/slides/java/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
 - [支援論壇](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

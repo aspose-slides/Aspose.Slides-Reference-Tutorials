@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafici normali in Java Slides
-
 
 ## Introduzione ai grafici normali in Java Slides
 
@@ -248,11 +241,3 @@ Sì, puoi modificare i colori delle serie di grafici impostando il colore di rie
 ### Come posso salvare il grafico in un formato di file diverso?
 
 Per salvare il grafico in un formato di file diverso, modificare il `SaveFormat` parametro nel `pres.save()` metodo nel formato desiderato (ad esempio, PDF, PNG, JPEG).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

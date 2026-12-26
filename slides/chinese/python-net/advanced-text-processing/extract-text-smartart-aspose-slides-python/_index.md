@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides for Python：从 SmartArt 中提取文本
 
 解锁 Aspose.Slides for Python 的强大功能，无缝提取 PowerPoint 演示文稿中 SmartArt 图形的文本。本指南将指导您高效地实现此功能，确保您的项目高效且专业。
@@ -146,11 +141,3 @@ Aspose.Slides for Python 提供了一系列应用程序，包括：
    - 访问 [Aspose 文档](https://reference.aspose.com/slides/python-net/) 以获得详细的指南和示例。
 
 立即踏上 Aspose.Slides for Python 之旅，改变您以编程方式管理 PowerPoint 演示文稿的方式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

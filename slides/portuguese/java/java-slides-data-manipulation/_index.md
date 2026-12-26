@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulação de dados de slides Java
-
 
 Pronto para dominar a arte da manipulação de dados do Java Slides? Não procure mais. Neste guia completo, mostraremos os detalhes do uso do Aspose.Slides para Java para criar, modificar e aprimorar suas apresentações de slides. Seja você um desenvolvedor experiente ou esteja apenas começando sua jornada no mundo do Java Slides, nossos tutoriais irão equipá-lo com o conhecimento e as habilidades necessárias.
 
@@ -104,11 +97,3 @@ Aprenda a criar gráficos de pizza dinâmicos com cores de fatias automáticas e
 Aprenda a configurar chamadas para rótulos de dados no Aspose.Slides para Java. Guia passo a passo com código-fonte.
 ### [Definindo o formato de data para o eixo de categoria em slides Java](./setting-date-format-category-axis-java-slides/)
 Aprenda a definir um formato de data para o eixo de categorias em um gráfico do PowerPoint usando o Aspose.Slides para Java. Guia passo a passo com código-fonte.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

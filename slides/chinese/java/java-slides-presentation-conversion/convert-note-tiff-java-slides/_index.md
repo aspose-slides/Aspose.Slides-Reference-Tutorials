@@ -7,14 +7,7 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java Slides 中将注释转换为 TIFF
-
 
 ## Java 幻灯片中将注释转换为 TIFF 的介绍
 
@@ -119,11 +112,3 @@ finally
 ### 在我的项目中使用 Aspose.Slides for Java 是否有任何许可注意事项？
 
 是的，Aspose.Slides for Java 需要有效的许可证才能用于商业用途。您可以在 Aspose 网站上找到许可详细信息。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

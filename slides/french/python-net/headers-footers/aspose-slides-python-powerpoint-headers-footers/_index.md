@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gérer les en-têtes et pieds de page PowerPoint avec Aspose.Slides en Python
 
 ## Introduction
@@ -181,11 +176,3 @@ A5 : Utilisez des scripts Python pour modifier les présentations par programma
 - **Forum d'assistance**: [Soutien communautaire Aspose](https://forum.aspose.com/c/slides/11)
 
 En suivant ce guide, vous pourrez gérer efficacement les éléments de votre présentation avec Aspose.Slides pour Python et créer facilement des diapositives professionnelles. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

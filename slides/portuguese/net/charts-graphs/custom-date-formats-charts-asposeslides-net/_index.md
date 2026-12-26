@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como personalizar formatos de data em eixos de categorias em gráficos usando Aspose.Slides para .NET
 
 ## Introdução
@@ -254,11 +249,3 @@ R3: Sim, você pode integrá-lo com sistemas como Excel ou bancos de dados SQL p
 - "Personalizar formatos de data em gráficos"
 - "Aspose.Slides para .NET"
 - "Tutorial de personalização de gráficos"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

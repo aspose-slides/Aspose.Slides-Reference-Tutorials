@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie manipulacji slajdami za pomocą Aspose.Slides dla Java: dodawanie i modyfikowanie kształtów
 
 ## Wstęp
@@ -193,11 +188,3 @@ Opanowanie Aspose.Slides for Java umożliwia wydajne automatyzowanie tworzenia s
    - Stosuj bloki try-catch w kodzie, aby sprawnie zarządzać wyjątkami i zapewnić mechanizmy zapasowe.
 2. **Czy mogę dodawać niestandardowe kształty za pomocą Aspose.Slides dla Java?**
    - Tak, możesz tworzyć niestandardowe kształty, definiując ich współrzędne i właściwości.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

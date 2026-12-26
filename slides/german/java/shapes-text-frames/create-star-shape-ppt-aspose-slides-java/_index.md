@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen Sie benutzerdefinierte Sternformen in PowerPoint mit Aspose.Slides für Java
 ## Einführung
 Die Erstellung optisch ansprechender PowerPoint-Präsentationen erfordert oft individuelle Formen, die Aufmerksamkeit erregen und Ihre Botschaft effektiv vermitteln. Wenn Sie mit Java einzigartige sternförmige Pfade in Ihre Folien integrieren möchten, führt Sie dieses Tutorial mithilfe der leistungsstarken Aspose.Slides-Bibliothek durch den Prozess.
@@ -164,11 +159,3 @@ A3: Durchlaufen Sie die Folien mit `pres.getSlides()` und wenden Sie die gleiche
 
 **F4: Wie kann ich die Farbe der Sternform ändern?**
 A4: Verwenden Sie die Füllformateinstellungen von Aspose.Slides, um Farben und Stile nach dem Erstellen der Form anzupassen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

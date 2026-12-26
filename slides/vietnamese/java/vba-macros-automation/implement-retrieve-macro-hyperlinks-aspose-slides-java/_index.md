@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách triển khai và truy xuất siêu liên kết macro trong Aspose.Slides cho Java
 
 Trong kỷ nguyên hiện đại của các bài thuyết trình kỹ thuật số, việc thêm các thành phần động như siêu liên kết macro có thể biến các slide của bạn thành các công cụ tương tác. Hướng dẫn toàn diện này sẽ hướng dẫn bạn cách triển khai và truy xuất chức năng siêu liên kết macro bằng Aspose.Slides for Java—một thư viện mạnh mẽ giúp nâng cao khả năng thuyết trình của bạn.
@@ -170,11 +165,3 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách thêm và truy xu�
 - **Tùy chọn mua hàng**: Khám phá các tùy chọn mua hàng tại đây: [Mua Aspose](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí và Giấy phép tạm thời**: Bắt đầu dùng thử miễn phí hoặc nhận giấy phép tạm thời tại: [Dùng thử miễn phí](https://releases.aspose.com/slides/java/) | [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**:Tham gia diễn đàn cộng đồng để được hỗ trợ: [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

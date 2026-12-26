@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint에서 모양 정렬 마스터하기
 
 ## 소개
@@ -236,11 +231,3 @@ Python용 Aspose.Slides를 완벽하게 활용하면 PowerPoint 프레젠테이�
 
 **질문 3: 무료 버전이 있나요?**
 A: Aspose.Slides는 기능을 체험해 볼 수 있는 무료 체험판 라이선스를 제공합니다. 장기적으로 사용하려면 라이선스 구매를 권장합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

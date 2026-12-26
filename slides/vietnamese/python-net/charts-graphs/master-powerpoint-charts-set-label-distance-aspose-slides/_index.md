@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ biểu đồ PowerPoint: Thiết lập khoảng cách nhãn trục danh mục bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -185,11 +180,3 @@ Các bước tiếp theo có thể bao gồm khám phá các tùy chọn tùy ch
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 
 Tận dụng sức mạnh của Aspose.Slides để nâng cao bài thuyết trình của bạn và đừng ngần ngại khám phá thêm nhiều khả năng khác với công cụ đa năng này. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

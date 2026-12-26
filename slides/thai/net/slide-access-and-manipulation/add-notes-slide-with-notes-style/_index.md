@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเพิ่มรูปแบบบันทึกที่มีสไตล์ด้วย Aspose.Slides สำหรับ .NET
-
 
 ในโลกแห่งการนำเสนอ ไม่ใช่แค่เนื้อหาที่คุณนำเสนอเท่านั้น แต่ยังรวมถึงวิธีที่คุณนำเสนอด้วย การจัดรูปแบบบันทึกย่อที่มีสไตล์สามารถสร้างความแตกต่างอย่างมากต่อผลกระทบของการนำเสนอของคุณ ด้วย Aspose.Slides สำหรับ .NET คุณสามารถปรับปรุงการนำเสนอ PowerPoint ของคุณได้อย่างง่ายดายโดยการเพิ่มบันทึกย่อที่มีสไตล์พร้อมจุดหัวข้อย่อยและสัญลักษณ์ ในคู่มือทีละขั้นตอนนี้ เราจะแนะนำคุณเกี่ยวกับกระบวนการเพิ่มการจัดรูปแบบบันทึกย่อที่มีสไตล์ให้กับสไลด์ PowerPoint ของคุณ
 
@@ -117,11 +110,3 @@ Aspose.Slides สำหรับ .NET เป็นไลบรารีเชิ
 
 ### มีฟอรัมชุมชนหรือการสนับสนุนสำหรับ Aspose.Slides สำหรับ .NET หรือไม่
 ใช่ คุณสามารถขอความช่วยเหลือและเข้าร่วมการอภิปรายบนฟอรัมชุมชน Aspose.Slides สำหรับ .NET ได้ [ที่นี่](https://forum-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

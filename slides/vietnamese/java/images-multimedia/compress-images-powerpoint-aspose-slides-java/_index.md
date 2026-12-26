@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Nén hình ảnh trong PowerPoint bằng Aspose.Slides cho Java: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -197,11 +192,3 @@ Hướng dẫn này cung cấp hướng dẫn toàn diện về cách sử dụn
 - "Nén hình ảnh trong PowerPoint"
 - "Aspose.Slides cho Java"
 - "Công cụ tối ưu hóa PowerPoint"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

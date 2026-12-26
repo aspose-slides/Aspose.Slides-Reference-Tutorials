@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converteer notitiediaweergave naar PDF-formaat
-
 
 In deze uitgebreide handleiding leiden we je door het proces van het converteren van Notes Slide View naar PDF-formaat met Aspose.Slides voor .NET. Je vindt gedetailleerde instructies en codefragmenten om deze taak moeiteloos uit te voeren.
 
@@ -86,11 +79,3 @@ Absoluut! Aspose.Slides voor .NET biedt diverse opties om de PDF-uitvoer aan te 
 U kunt aanvullende tutorials en voorbeelden bekijken op de [Aspose.Slides voor .NET API-documentatie](https://reference.aspose.com/slides/net/).
 
 Nu u de notitiediaweergave succesvol naar PDF-formaat hebt geconverteerd, kunt u meer functies en mogelijkheden van Aspose.Slides voor .NET verkennen om uw PowerPoint-automatiseringstaken te verbeteren. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

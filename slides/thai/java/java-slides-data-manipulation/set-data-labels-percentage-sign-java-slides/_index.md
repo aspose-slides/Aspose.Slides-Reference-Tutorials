@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าป้ายข้อมูลเปอร์เซ็นต์เครื่องหมายใน Java Slides
-
 
 ## บทนำสู่การตั้งค่าป้ายข้อมูลเครื่องหมายเปอร์เซ็นต์ใน Aspose.Slides สำหรับ Java
 
@@ -184,12 +177,3 @@ presentation.save(dataDir + "SetDataLabelsPercentageSign_out.pptx", SaveFormat.P
 ### ฉันจะเพิ่มซีรีส์เพิ่มเติมลงในแผนภูมิได้อย่างไร
 
 คุณสามารถเพิ่มซีรีส์เพิ่มเติมลงในแผนภูมิได้โดยใช้ `add` วิธีการบน `IChartSeriesCollection` วัตถุ.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

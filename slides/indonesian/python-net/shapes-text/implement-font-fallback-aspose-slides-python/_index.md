@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menerapkan Font Fallback dalam Presentasi Menggunakan Aspose.Slides untuk Python
 ## Perkenalan
 Saat membuat presentasi, memastikan teks Anda ditampilkan dengan benar di berbagai bahasa dan set karakter sangatlah penting. Ini bisa menjadi tantangan ketika font tertentu tidak mendukung rentang Unicode tertentu. Dengan **Aspose.Slides untuk Python**, Anda dapat mengelola aturan penggantian font secara efektif untuk menjaga integritas visual slide Anda terlepas dari karakter yang digunakan.
@@ -106,11 +101,3 @@ Siap untuk mencobanya? Terapkan langkah-langkah ini pada proyek Anda berikutnya 
 - [Uji Coba Gratis](https://releases.aspose.com/slides/python-net/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Pemformatan Teks di Dalam Tabel di PowerPoint menggunakan Java
 
 ## Perkenalan
@@ -88,11 +82,3 @@ Ya, Anda dapat membuat dan memformat tabel secara dinamis berdasarkan sumber dat
 Terapkan teknik penanganan kesalahan seperti blok try-catch untuk mengelola pengecualian secara efektif selama manipulasi presentasi.
 ### Di mana saya dapat menemukan lebih banyak sumber daya dan dukungan untuk Aspose.Slides untuk Java?
 Kunjungi [Dokumentasi Aspose.Slides untuk Java](https://reference.aspose.com/slides/java/) Dan [forum dukungan](https://forum.aspose.com/c/slides/11) untuk panduan lengkap, contoh, dan bantuan komunitas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

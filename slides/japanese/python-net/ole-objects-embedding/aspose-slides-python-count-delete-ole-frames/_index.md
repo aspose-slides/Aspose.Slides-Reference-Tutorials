@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python で OLE オブジェクト フレームをカウントして削除する
 
 現代のデジタル環境では、効果的なプレゼンテーション管理が不可欠です。このチュートリアルでは、 **Python 用 Aspose.Slides** PowerPoint プレゼンテーション内の OLE (オブジェクトのリンクと埋め込み) フレームをカウントおよび削除し、コンテンツの品質とファイル パフォーマンスの両方を最適化します。
@@ -149,11 +144,3 @@ Aspose.Slides for Pythonを活用することで、プレゼンテーション�
 - [Aspose.Slides for Python をダウンロード](https://releases.aspose.com/slides/python-net/)
 - [ライセンスを購入](https://purchase.aspose.com/buy)
 - [無料トライアルと一時ライセンス](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

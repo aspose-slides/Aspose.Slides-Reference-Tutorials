@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Padroneggiare le animazioni di riavvolgimento nelle presentazioni con Aspose.Slides
 
 ## Introduzione
@@ -88,11 +82,3 @@ Sì, puoi esplorare le funzionalità ottenendo una prova gratuita da [Qui](https
 Visita il [Forum di Aspose.Slides](https://forum.aspose.com/c/slides/11) per cercare assistenza e interagire con la comunità.
 ### Posso acquistare una licenza temporanea per Aspose.Slides per .NET?
 Sì, puoi acquisire una licenza temporanea da [Qui](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

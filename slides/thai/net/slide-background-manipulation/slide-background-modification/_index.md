@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การปรับแต่งพื้นหลังสไลด์ใน Aspose.Slides
-
 
 เมื่อต้องสร้างงานนำเสนอที่ดึงดูดสายตา พื้นหลังมีบทบาทสำคัญ Aspose.Slides สำหรับ .NET ช่วยให้คุณสามารถปรับแต่งพื้นหลังของสไลด์ได้อย่างง่ายดาย ในบทช่วยสอนนี้ เราจะมาดูวิธีการปรับเปลี่ยนพื้นหลังของสไลด์โดยใช้ Aspose.Slides สำหรับ .NET 
 
@@ -131,12 +124,3 @@ Aspose.Slides สำหรับ .NET มีคุณสมบัติมาก
 ### 5. ฉันสามารถปรับแต่งพื้นหลังสไลด์สำหรับสไลด์หลาย ๆ แผ่นในงานนำเสนอได้หรือไม่
 
 ใช่ คุณสามารถปรับเปลี่ยนพื้นหลังสไลด์สำหรับสไลด์ใดๆ ในงานนำเสนอได้โดยใช้ Aspose.Slides สำหรับ .NET เพียงกำหนดสไลด์ที่คุณต้องการปรับแต่งและทำตามขั้นตอนเดียวกับที่อธิบายไว้ในบทช่วยสอนนี้
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

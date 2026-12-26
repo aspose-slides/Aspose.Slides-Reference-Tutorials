@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw dane wykresu z skoroszytu w slajdach Java
-
 
 ## Wprowadzenie do ustawiania danych wykresu z skoroszytu w slajdach Java
 
@@ -150,11 +143,3 @@ Tak, możesz dynamicznie aktualizować dane na wykresie w prezentacji, modyfikuj
 ### Gdzie mogę znaleźć więcej przykładów i materiałów dotyczących pracy z Aspose.Slides dla Java?
 
 Możesz zapoznać się z dodatkowymi przykładami i zasobami na stronie [Strona internetowa Aspose](https://www.aspose.com/). Ponadto dokumentacja Aspose.Slides for Java zapewnia kompleksowe wskazówki dotyczące pracy z tą biblioteką.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

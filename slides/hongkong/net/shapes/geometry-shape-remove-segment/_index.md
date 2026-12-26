@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 修改 PowerPoint 形狀中的幾何路徑
 
 Aspose.Slides for .NET 提供了強大的功能，可以透過程式設計修改 PowerPoint 簡報，包括進階形狀操作。此範例示範如何透過修改現有形狀的幾何路徑來建立自訂形狀 - 具體來說，透過從心形中刪除一個部分來建立獨特的變體。
@@ -19,11 +13,6 @@ Aspose.Slides for .NET 提供了強大的功能，可以透過程式設計修改
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/geometry-shape-remove-segment" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安裝說明
 
 1. 透過 NuGet 套件管理器安裝：
@@ -52,11 +41,3 @@ Aspose.Slides for .NET 提供了強大的功能，可以透過程式設計修改
 ## 文檔資源
 - [Aspose.Slides for .NET 文檔](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides for .NET API 參考](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

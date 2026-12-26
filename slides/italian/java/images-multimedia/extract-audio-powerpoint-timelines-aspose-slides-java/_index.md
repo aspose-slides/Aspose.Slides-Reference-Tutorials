@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come estrarre l'audio dalle timeline delle diapositive di PowerPoint utilizzando Aspose.Slides Java: una guida passo passo
 
 ## Introduzione
@@ -167,11 +162,3 @@ A5: Valuta la possibilità di suddividere le attività e di elaborare le diaposi
 - **Acquistare**: Ottieni la tua licenza direttamente su [Negozio Aspose](https://purchase.aspose.com/buy).
 - **Prova gratuita e licenza temporanea**: Inizia a sperimentare con una licenza temporanea disponibile sul loro sito web.
 - **Forum di supporto**: Unisciti alla community e ricevi supporto su [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java で Java ドキュメントの作成とテキストのフォーマットを自動化
 
 ## 導入
@@ -210,11 +205,3 @@ Aspose.Slides の他の機能を調べたり、大規模なプロジェクトに
 
 ## リソース
 - **ドキュメント:** 詳細ガイドを見る
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

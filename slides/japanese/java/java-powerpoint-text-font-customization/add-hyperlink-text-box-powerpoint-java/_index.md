@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使用してPowerPointのテキストボックスにハイパーリンクを追加する
 
 ## 導入
@@ -84,11 +78,3 @@ Asposeコミュニティからサポートを受けることができます [こ
 はい、一時ライセンスは購入できます [ここ](https://purchase。aspose.com/temporary-license/).
 ### Aspose.Slides は他の Java ライブラリと互換性がありますか?
 Aspose.Slides は、さまざまな Java ライブラリと適切に統合され、包括的な PowerPoint 操作を実現します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

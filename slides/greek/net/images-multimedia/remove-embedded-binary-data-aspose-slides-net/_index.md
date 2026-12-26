@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να αφαιρέσετε ενσωματωμένα δυαδικά δεδομένα από αρχεία PPTX χρησιμοποιώντας το Aspose.Slides .NET | Οδηγός βήμα προς βήμα
 ## Εισαγωγή
 Θέλετε να καθαρίσετε μια παρουσίαση PowerPoint αφαιρώντας περιττά ενσωματωμένα δυαδικά δεδομένα; Είτε ο στόχος σας είναι η βελτιστοποίηση των μεγεθών των αρχείων είτε η προετοιμασία παρουσιάσεων για διανομή, αυτή η εργασία μπορεί να βελτιστοποιηθεί με τα κατάλληλα εργαλεία. Σε αυτόν τον οδηγό, θα δείξουμε πώς να βελτιώσετε τη ροή εργασίας σας χρησιμοποιώντας το Aspose.Slides .NET—μια ισχυρή βιβλιοθήκη σχεδιασμένη για τον χειρισμό αρχείων PowerPoint σε περιβάλλοντα .NET.
@@ -167,11 +162,3 @@ Presentation pres = new Presentation("path_to_your_presentation.pptx", loadOptio
 
 **Ε: Πώς μπορώ να ενσωματώσω το Aspose.Slides με άλλα συστήματα ή πλατφόρμες;**
 Α: Χρησιμοποιήστε τα API του για να συνδεθείτε με υπηρεσίες web, βάσεις δεδομένων ή λύσεις αποθήκευσης cloud για αυτοματοποιημένες ροές εργασίας επεξεργασίας εγγράφων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

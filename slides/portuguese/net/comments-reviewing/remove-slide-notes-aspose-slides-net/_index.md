@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como remover notas de um slide específico usando o Aspose.Slides para .NET
 
 ## Introdução
@@ -138,11 +133,3 @@ R: O Aspose.Slides não oferece funcionalidade de pré-visualização direta. Co
 - **Apoiar:** [Fórum Aspose](https://forum.aspose.com/c/slides/11)
 
 Embarque em sua jornada com o Aspose.Slides para .NET hoje mesmo e transforme a maneira como você gerencia apresentações do PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

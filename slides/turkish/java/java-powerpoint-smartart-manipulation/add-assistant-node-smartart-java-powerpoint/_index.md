@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint'te SmartArt'a Yardımcı Düğüm Ekleme
 
 ## giriiş
@@ -78,11 +72,3 @@ Aspose.Slides, PowerPoint'in 97-2003 sürümlerinden son sürüme kadar olan tü
 Evet, Aspose.Slides tarafından sağlanan çeşitli özellikleri ve yöntemleri kullanarak görünümü özelleştirebilirsiniz.
 ### SmartArt'ta düğüm sayısının bir sınırı var mıdır?
 PowerPoint'teki SmartArt çok sayıda düğümü destekler, ancak daha iyi okunabilirlik için bunu makul düzeyde tutmanız önerilir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

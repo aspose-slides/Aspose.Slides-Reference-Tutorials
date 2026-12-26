@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides 在 Java 中加载外部字体：分步指南
 
 ## 介绍
@@ -177,11 +172,3 @@ public class FileHandling {
 
 ## 结论
 现在您已经学习了如何在 Aspose.Slides for Java 中加载外部字体，从而提升演示文稿的视觉效果。按照以下步骤操作，您可以无缝集成自定义字体，为您的文档增添专业质感。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

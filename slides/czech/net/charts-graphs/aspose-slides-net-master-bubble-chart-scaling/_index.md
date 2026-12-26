@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí škálování bublinového grafu v Aspose.Slides pro .NET
 
 ## Zavedení
@@ -163,11 +158,3 @@ Pro další čtení a zdroje:
 - **Zakoupení licence:** [Koupit nyní](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze a dočasná licence:** [Začít](https://releases.aspose.com/slides/net/) a [Dočasné licence](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory:** [Podpora komunity Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn tạo biểu đồ và đồ thị PowerPoint với Aspose.Slides Python
 
 Làm chủ trực quan hóa dữ liệu trong PowerPoint với hướng dẫn biểu đồ Aspose.Slides toàn diện của chúng tôi dành cho Python. Những hướng dẫn thực tế này chỉ cho bạn cách tạo nhiều loại biểu đồ, tùy chỉnh các thành phần biểu đồ, định dạng các thành phần trực quan và làm việc với các nguồn dữ liệu động. Mỗi hướng dẫn cung cấp các ví dụ mã Python chi tiết để triển khai các biểu đồ trông chuyên nghiệp giúp trực quan hóa dữ liệu của bạn một cách hiệu quả, nâng cao khả năng phân tích của các ứng dụng Python dựa trên PowerPoint của bạn.
@@ -251,11 +246,3 @@ Tìm hiểu cách lấy dữ liệu biểu đồ hiệu quả từ các bản tr
 - [Tải xuống Aspose.Slides cho Python-net](https://releases.aspose.com/slides/python-net/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

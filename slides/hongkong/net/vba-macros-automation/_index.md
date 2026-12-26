@@ -5,11 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint VBA 巨集與 Aspose.Slides .NET 自動化教學
 
 使用我們的 Aspose.Slides 教學掌握 .NET 中的 VBA 和巨集處理示範自動化。這些全面的指南示範如何使用現有的巨集、實現簡報自動化、建立腳本序列以及以程式方式控制 PowerPoint 行為。每個教學都包含常見自動化場景的詳細 C# 程式碼範例，幫助您建立可以利用現有 PowerPoint 自動化的應用程序，同時擴展超越原生 PowerPoint 限制的功能。
@@ -50,11 +45,3 @@
 - [下載 Aspose.Slides for Net](https://releases.aspose.com/slides/net/)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

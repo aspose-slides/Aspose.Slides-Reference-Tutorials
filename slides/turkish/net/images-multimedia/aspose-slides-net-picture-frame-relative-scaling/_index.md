@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET'te Göreceli Ölçekleme ile Resim Çerçeveleri Nasıl Eklenir: Adım Adım Kılavuz
 
 ## giriiş

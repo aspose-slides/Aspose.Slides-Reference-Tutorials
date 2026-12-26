@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Μετατροπή PowerPoint σε PDF με διάταξη φυλλαδίου χρησιμοποιώντας το Aspose.Slides Java
 
 ## Εισαγωγή
@@ -163,11 +158,3 @@ if (pres != null) pres.dispose();
 - **Φόρουμ υποστήριξης:** [Υποστήριξη Κοινότητας Aspose](https://forum.aspose.com/c/slides/11)
 
 Αυτό το σεμινάριο σας εξοπλίζει με τις γνώσεις για την υλοποίηση εξελιγμένων λειτουργιών μετατροπής παρουσιάσεων χρησιμοποιώντας το Aspose.Slides για Java. Ξεκινήστε να πειραματίζεστε και να ενσωματώνετε αυτές τις δυνατότητες στα έργα σας σήμερα κιόλας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tartalék betűtípussal történő renderelés Java PowerPointban
 
 ## Bevezetés
@@ -96,11 +90,3 @@ A tartalék betűtípusok alternatív betűtípusok, amelyeket akkor használunk
 Igen, több tartalék szabályt is hozzáadhat a különböző Unicode-tartományok és betűtípusok kezeléséhez.
 ### Hol kaphatok támogatást az Aspose.Slides-hez?
 Támogatást kaphatsz a [Aspose.Slides támogatási fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python と Aspose.Slides を使用して PowerPoint の表のテキスト書式設定を自動化する
 ## 導入
 PowerPointプレゼンテーションの表内のテキスト書式を手動で調整するのにうんざりしていませんか？フォントサイズの変更、テキストの配置、垂直方向の配置など、これらの作業を手動で行うと時間がかかり、エラーが発生しやすくなります。このチュートリアルでは、これらの作業を高精度に簡素化する強力なライブラリであるAspose.Slides for Pythonを使用して、表の特定の列内のテキスト書式設定を自動化する方法を説明します。
@@ -133,11 +128,3 @@ Aspose.Slides の機能をさらに詳しく調べるには、豊富なドキュ
    - Aspose.Slides は PowerPoint プレゼンテーション用に設計されています。Excel 関連のタスクには Aspose.Cells の使用を検討してください。
 4. **Aspose.Slides を使用して大きなテーブルを効率的に処理するにはどうすればよいですか?**
    - データをチャンク単位で処理し、オブジェクトをすぐに閉じることでリソースの使用を最適化します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

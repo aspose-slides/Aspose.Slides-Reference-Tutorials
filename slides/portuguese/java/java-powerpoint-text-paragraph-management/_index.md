@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gerenciamento de texto e parágrafos do PowerPoint em Java
 
 ## Introdução
@@ -63,11 +57,3 @@ Aprenda a adicionar marcadores de parágrafo em slides do PowerPoint usando o As
 Aprenda a definir recuos de parágrafo em slides do PowerPoint programaticamente usando o Aspose.Slides para Java. Aprimore a formatação da sua apresentação sem esforço.
 ### [Alinhar parágrafos no PowerPoint usando Java](./align-paragraphs-powerpoint-java/)
 Aprenda a alinhar parágrafos em apresentações do PowerPoint usando o Aspose.Slides para Java. Siga nosso guia passo a passo para uma formatação precisa.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

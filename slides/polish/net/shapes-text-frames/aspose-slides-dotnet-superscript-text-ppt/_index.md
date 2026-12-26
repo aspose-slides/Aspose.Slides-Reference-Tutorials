@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dodać tekst w indeksie górnym w programie PowerPoint za pomocą Aspose.Slides dla platformy .NET
 
 ## Wstęp
@@ -170,11 +165,3 @@ Tak, możesz także zastosować indeks dolny, pogrubienie lub kursywę i wiele w
 - **Bezpłatna wersja próbna**:Możliwość bezpłatnego testowania funkcji przy użyciu wersji próbnej dostępnej na stronie [Wydania](https://releases.aspose.com/slides/net/).
 - **Licencja tymczasowa**: W razie potrzeby poproś o tymczasowy dostęp pod adresem [Licencja tymczasowa Aspose](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie**:Dołącz do dyskusji i poszukaj pomocy na [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

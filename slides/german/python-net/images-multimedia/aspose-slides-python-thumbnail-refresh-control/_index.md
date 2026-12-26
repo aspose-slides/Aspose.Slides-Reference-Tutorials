@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschen der Miniaturbild-Aktualisierungssteuerung mit Aspose.Slides Python
 
 ## Einführung
@@ -156,11 +151,3 @@ A: Besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 - **Unterstützung**: Wenden Sie sich für weitere Unterstützung an das Support-Team im Forum.
 
 Tauchen Sie ein in Aspose.Slides und entdecken Sie seine leistungsstarken Funktionen zur Verbesserung Ihres Präsentationsmanagement-Workflows!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

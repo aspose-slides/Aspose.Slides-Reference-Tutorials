@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός μορφής ημερομηνίας για τον άξονα κατηγορίας σε διαφάνειες Java
-
 
 ## Εισαγωγή στον ορισμό μορφής ημερομηνίας για άξονα κατηγορίας σε διαφάνειες Java
 
@@ -147,11 +140,3 @@ public static String convertToOADate(GregorianCalendar date) throws ParseExcepti
 ### Πώς μπορώ να προσθέσω περισσότερα σημεία δεδομένων στο γράφημα;
 
 Για να προσθέσετε περισσότερα σημεία δεδομένων στο γράφημα, χρησιμοποιήστε το `getDataPoints().addDataPointForLineSeries` μέθοδος στη σειρά δεδομένων και παρέχετε τις τιμές δεδομένων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Slides Java: En omfattande guide till att hantera bilder och bilder effektivt
 
 ## Introduktion
@@ -187,11 +182,3 @@ Nu har du en solid grund för att hantera bilder och bilder med Aspose.Slides Ja
    - Ja, du kan öppna, redigera och spara befintliga PPTX-filer med Aspose.Slides.
 3. **Hur hanterar jag stora bildfiler?**
    - Optimera dina bilder genom att ändra storlek på dem för att förbättra prestandan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

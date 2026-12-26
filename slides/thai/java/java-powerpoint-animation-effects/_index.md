@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แอนิเมชั่นและเอฟเฟกต์ Java PowerPoint
 
 ## การแนะนำ
@@ -43,11 +37,3 @@
 เรียนรู้วิธีใช้เอฟเฟกต์เงาภายในกับรูปร่างในงานนำเสนอ PowerPoint ของ Java โดยใช้ Aspose.Slides ปรับปรุงสไลด์ของคุณด้วยคู่มือทีละขั้นตอนนี้
 ### [ใช้เงาภายนอกใน PowerPoint ด้วย Java](./apply-outer-shadow-powerpoint-java/)
 เรียนรู้วิธีใช้เอฟเฟกต์เงาภายนอกใน PowerPoint โดยใช้ Java ด้วย Aspose.Slides ปรับปรุงการนำเสนอของคุณด้วยความลึกและความสวยงาม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # قص وإضافة مقاطع الفيديو في PowerPoint باستخدام Aspose.Slides لـ Java
 
 في عصرنا الرقمي، يُعدّ إنشاء عروض تقديمية جذابة أمرًا بالغ الأهمية لجذب انتباه جمهورك. ومن الطرق الفعّالة لتحقيق ذلك إضافة عناصر الوسائط المتعددة، مثل مقاطع الفيديو. ومع ذلك، قد يكون دمج محتوى الفيديو في العرض التقديمي أمرًا صعبًا، خاصةً عند التعامل مع متطلبات محددة مثل اختصار أوقات البدء والانتهاء. سيرشدك هذا البرنامج التعليمي خلال عملية استخدام Aspose.Slides لجافا لإضافة مقاطع الفيديو واختصارها بسلاسة في عروض PowerPoint التقديمية.
@@ -191,11 +186,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/VideoTrimming-out.pptx", SaveFormat.Pptx);
 - [الوصول إلى النسخة التجريبية المجانية](https://releases.aspose.com/slides/java/)
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

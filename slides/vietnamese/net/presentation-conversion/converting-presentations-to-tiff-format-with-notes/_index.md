@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi bài thuyết trình sang định dạng TIFF với ghi chú
-
 
 Trong thế giới thuyết trình kỹ thuật số, khả năng chuyển đổi chúng thành các định dạng khác nhau có thể cực kỳ hữu ích. Một định dạng như vậy là TIFF, viết tắt của Tagged Image File Format. Các tệp TIFF nổi tiếng với hình ảnh chất lượng cao và khả năng tương thích với nhiều ứng dụng khác nhau. Trong hướng dẫn từng bước này, chúng tôi sẽ chỉ cho bạn cách chuyển đổi các bài thuyết trình sang định dạng TIFF, hoàn chỉnh với các ghi chú, bằng cách sử dụng Aspose.Slides for .NET API.
 
@@ -86,11 +79,3 @@ Bạn có thể lấy giấy phép tạm thời cho Aspose.Slides cho .NET từ 
  Có, Aspose.Slides for .NET hỗ trợ nhiều định dạng đầu ra, bao gồm PDF, hình ảnh, v.v. Kiểm tra tài liệu để biết chi tiết.
 
 Bây giờ bạn đã có kiến thức để chuyển đổi bài thuyết trình sang định dạng TIFF có ghi chú bằng Aspose.Slides cho .NET, hãy tiếp tục và khám phá khả năng của API mạnh mẽ này trong các dự án của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

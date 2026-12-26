@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So fügen Sie mit Aspose.Slides für Java gekachelte Bilder zu Folien hinzu
 
 ## Einführung
@@ -186,11 +181,3 @@ A: Ja, es unterstützt verschiedene Formate, darunter PPTX, PDF und mehr.
 - **Unterstützung**: [Aspose-Foren](https://forum.aspose.com/c/slides/11) 
 
 Probieren Sie Aspose.Slides für Java noch heute aus und verbessern Sie Ihre Präsentationsfähigkeiten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

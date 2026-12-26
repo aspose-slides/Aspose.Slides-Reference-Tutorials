@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по управлению таблицами PowerPoint с помощью Aspose.Slides для Java
 
 Узнайте, как эффективно работать с таблицами в презентациях PowerPoint с помощью наших всеобъемлющих учебных пособий по Java Aspose.Slides. Эти пошаговые руководства научат вас создавать таблицы, форматировать ячейки и границы, объединять ячейки, применять стили и заполнять таблицы данными программным способом. Каждое учебное пособие содержит практические примеры кода Java для распространенных задач по манипулированию таблицами, помогая вам создавать более эффективные приложения, которые могут четко и профессионально представлять табличные данные в ваших презентациях.
@@ -74,11 +69,3 @@
 - [Загрузить Aspose.Slides для Java](https://releases.aspose.com/slides/java/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

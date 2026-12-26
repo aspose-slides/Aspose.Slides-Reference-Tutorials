@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงงานนำเสนอเป็น HTML ที่ตอบสนองได้ใน Java Slides
-
 
 ## บทนำการแปลงงานนำเสนอเป็น HTML ที่ตอบสนองใน Java Slides
 
@@ -116,11 +109,3 @@ finally
 ### ฉันสามารถแปลงงานนำเสนอเป็นรูปแบบอื่นได้หรือไม่
 
 ใช่ Aspose.Slides รองรับรูปแบบเอาต์พุตหลากหลาย รวมถึง PDF รูปภาพ และอื่นๆ อีกมากมาย คุณสามารถศึกษาตัวเลือกการแปลงเพิ่มเติมได้จากเอกสารประกอบ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

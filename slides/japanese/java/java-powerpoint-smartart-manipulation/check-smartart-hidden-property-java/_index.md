@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使用してSmartArtの非表示プロパティを確認する
 
 ## 導入
@@ -84,11 +78,3 @@ presentation.save(dataDir + "CheckSmartArtHiddenProperty_out.pptx", SaveFormat.P
 はい、Aspose.Slides for Java は、PPT、PPTX、POT、POTX、PPS など、幅広い PowerPoint ファイル形式をサポートしています。
 ### Aspose.Slides for Java に関するサポートを得られるコミュニティやフォーラムはありますか?
 はい、Aspose.Slides フォーラム (https://forum.aspose.com/c/slides/11) にアクセスして、質問したり、アイデアを共有したり、コミュニティからサポートを受けることができます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

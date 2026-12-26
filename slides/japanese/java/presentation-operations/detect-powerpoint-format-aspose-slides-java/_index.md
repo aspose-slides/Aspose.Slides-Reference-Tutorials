@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java で Aspose.Slides を使用して PowerPoint 形式を検出する: 開発者ガイド
 
 ## 導入
@@ -176,11 +171,3 @@ Java メモリ管理のベスト プラクティスに従うと、大規模な�
 - [無料試用版](https://releases.aspose.com/slides/java/)
 - [一時ライセンス申請](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

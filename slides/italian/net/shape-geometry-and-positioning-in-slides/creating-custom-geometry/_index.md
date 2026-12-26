@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creazione di geometria personalizzata in C# con Aspose.Slides per .NET
 
 ## Introduzione
@@ -102,11 +96,3 @@ Sì, puoi esplorare un [prova gratuita](https://releases.aspose.com/) per provar
 Cerca assistenza e interagisci con la comunità presso [Forum di Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### 5. Dove posso acquistare Aspose.Slides per .NET?
 Puoi acquistare Aspose.Slides per .NET [Qui](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

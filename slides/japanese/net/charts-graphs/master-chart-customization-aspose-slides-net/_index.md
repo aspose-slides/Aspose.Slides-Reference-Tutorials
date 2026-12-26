@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET でのチャートのカスタマイズをマスターする: チャート要素の非表示と強調
 
 ## 導入
@@ -177,11 +172,3 @@ Aspose.Slides for .NET プレゼンテーションで不要なグラフ要素を
 - [サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 このガイドでは、Aspose.Slides for .NET を使用してプレゼンテーション内のグラフをカスタマイズするための包括的なアプローチを紹介します。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

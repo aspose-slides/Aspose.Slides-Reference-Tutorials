@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تضمين ملفات ZIP في PowerPoint باستخدام Aspose.Slides Java
 
 في عالمنا اليوم الذي يعتمد على البيانات، يُمكن لدمج الملفات بسلاسة في العروض التقديمية أن يُبسط سير العمل ويُعزز التعاون. سيُرشدك هذا الدليل الشامل خلال عملية تضمين ملف ZIP ككائن OLE داخل شريحة PowerPoint باستخدام Aspose.Slides for Java، وهي مكتبة فعّالة تُوفر وظائف شاملة للتعامل مع ملفات PowerPoint في تطبيقات Java.
@@ -205,12 +200,3 @@ if (pres != null) pres.dispose();
 - [نسخة تجريبية مجانية](https://releases.aspose.com/slides/java/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license)
 - [استكشاف الميزات](https://products.aspose.com/slides)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

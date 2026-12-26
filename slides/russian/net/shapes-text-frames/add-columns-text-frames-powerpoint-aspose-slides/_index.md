@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как добавить столбцы в текстовые рамки в PowerPoint с помощью Aspose.Slides для .NET
 ## Введение
 Организация контента в столбцы внутри фигуры в PowerPoint может значительно улучшить ваши презентации. Это руководство проведет вас через добавление столбцов в текстовые рамки с помощью Aspose.Slides для .NET, улучшая как эстетику, так и эффективность рабочего процесса.
@@ -130,11 +125,3 @@ pres.Save(outPptxFileName, Aspose.Slides.Export.SaveFormat.Pptx);
 - [Лицензии на покупку](https://purchase.aspose.com/buy)
 - [Бесплатная пробная версия и временная лицензия](https://releases.aspose.com/slides/net/)
 - [Форум поддержки](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

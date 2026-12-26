@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint에서 상대적 크기 조절 높이 그림 프레임 추가
 
 ## 소개
@@ -76,11 +70,3 @@ Aspose.Slides for Java는 다양한 버전의 PowerPoint와 호환되므로 프�
 네, Aspose.Slides for Java는 PNG, GIF, BMP 등 다양한 이미지 형식을 지원합니다.
 ### Aspose.Slides 사용자를 위한 커뮤니티 포럼이나 지원 채널이 있나요?
 네, 라이브러리에 관한 질문, 토론 또는 지원이 있으면 Aspose.Slides 포럼을 방문하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

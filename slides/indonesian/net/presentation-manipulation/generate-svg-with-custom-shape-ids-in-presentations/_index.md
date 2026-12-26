@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hasilkan SVG dengan ID Bentuk Kustom dalam Presentasi
-
 
 Apakah Anda ingin memanfaatkan kekuatan Aspose.Slides for .NET untuk membuat file SVG dengan ID bentuk khusus? Anda berada di tempat yang tepat! Dalam tutorial langkah demi langkah ini, kami akan memandu Anda melalui proses tersebut menggunakan cuplikan kode sumber berikut. Pada akhirnya, Anda akan diperlengkapi dengan baik untuk membuat file SVG dengan ID bentuk khusus dalam presentasi Anda.
 
@@ -86,12 +79,3 @@ Nah, itu dia! Anda telah berhasil membuat file SVG dengan ID bentuk khusus mengg
    Untuk dokumentasi tambahan, kunjungi [Referensi API Aspose.Slides untuk .NET](https://reference.aspose.com/slides/net/).
 
 Sekarang, lanjutkan dan jelajahi kemungkinan tak terbatas pembuatan SVG dengan Aspose.Slides untuk .NET. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Slides .NET: эффективная загрузка и экспорт презентаций
 ## Введение
 Управление файлами презентаций может быть сложной задачей, особенно при работе с несогласованными стилями шрифтов в разных системах. В этом руководстве показано, как использовать **Aspose.Slides для .NET** для загрузки презентаций с указанными шрифтами по умолчанию и их бесшовного экспорта в различные форматы. Независимо от того, готовите ли вы слайды для международной аудитории или обеспечиваете единообразие на разных платформах, эти функции улучшат ваш рабочий процесс.
@@ -154,11 +149,3 @@ pptx.Save(xpsOutputDir + "/output_out.xps", SaveFormat.Xps);
 - **Форум поддержки**: [Поддержка сообщества Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 Начните свой путь к мастерству управления презентациями с Aspose.Slides для .NET уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

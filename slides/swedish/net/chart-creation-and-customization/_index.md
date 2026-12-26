@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapande och anpassning av diagram
-
 
 ## Introduktion:
 
@@ -35,11 +28,3 @@ Lär dig hur du jämför bilder i presentationer med Aspose.Slides för .NET. St
 Lär dig hur du använder Aspose.Slides för .NET för att skapa dynamiska PowerPoint-presentationer med grundläggande platshållare.
 ### [Hantera sidhuvud och sidfot i presentationer](./header-footer-manager/)
 Lär dig hur du hanterar sidhuvuden och sidfot i bilder med Aspose.Slides för .NET. Anpassa dina presentationer med enkelhet och precision.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

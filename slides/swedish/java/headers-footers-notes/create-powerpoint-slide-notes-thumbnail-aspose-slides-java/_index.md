@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa miniatyrbilder för PowerPoint-bilder med hjälp av Aspose.Slides för Java
 
 I dagens snabba digitala värld är det avgörande att skapa visuellt tilltalande och informativa presentationer. En ofta förbisedd men viktig aspekt av att förbättra presentationsbilder är den effektiva användningen av bildanteckningar som miniatyrbilder. Den här handledningen utforskar hur du kan använda Aspose.Slides för Java för att skapa en miniatyrbild från anteckningarna som är kopplade till en PowerPoint-bild.
@@ -158,11 +153,3 @@ A: Kontrollera kompatibiliteten i Aspose.Slides-dokumentationen för specifika v
 - **Stöd**: [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Genom att följa den här guiden är du på god väg att förbättra dina presentationer med Aspose.Slides för Java. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

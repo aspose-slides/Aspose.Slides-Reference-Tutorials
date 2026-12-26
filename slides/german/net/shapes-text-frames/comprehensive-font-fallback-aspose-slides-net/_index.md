@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementierung von Font Fallback in Aspose.Slides für .NET: Ein umfassender Leitfaden
 
 ## Einführung
@@ -175,11 +170,3 @@ Zur weiteren Erkundung:
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Wir hoffen, dass dieser Leitfaden Ihnen hilft, Schriftart-Fallbacks in Ihren .NET-Anwendungen mit Aspose.Slides effektiv zu handhaben. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formater les styles de jointure dans PowerPoint
 
 ## Introduction
@@ -120,11 +114,3 @@ Oui, vous pouvez obtenir un essai gratuit à partir de [ici](https://releases.as
 Les styles de jonction de lignes font référence à la forme des angles où deux lignes se rencontrent. Les styles courants sont : onglet, biseau et arrondi.
 ### Où puis-je trouver plus de documentation sur Aspose.Slides pour Java ?
 Vous pouvez trouver une documentation détaillée [ici](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

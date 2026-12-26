@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sunum Slaytlarını GIF Formatına Dönüştür
-
 
 ## .NET için Aspose.Slides'a Giriş
 
@@ -141,11 +134,3 @@ Evet, Aspose.Slides for .NET hem kişisel hem de ticari projelerde kullanılabil
 ### Daha fazla kod örneği ve dokümanı nerede bulabilirim?
 
 .NET için Aspose.Slides'ı kullanma hakkında daha fazla kod örneği ve ayrıntılı belgeler bulabilirsiniz. [belgeleme](https://reference.aspose.com).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

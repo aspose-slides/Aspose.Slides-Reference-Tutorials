@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Åtkomst till alternativ text för former i PowerPoint med Aspose.Slides för Python
 
 ## Introduktion
@@ -164,11 +159,3 @@ Redo att använda dina nya färdigheter? Implementera den här lösningen i ditt
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Ge dig ut på din resa för att automatisera och förbättra dina presentationer med Aspose.Slides, och kontakta gärna communityn för stöd eller dela dina framgångshistorier!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

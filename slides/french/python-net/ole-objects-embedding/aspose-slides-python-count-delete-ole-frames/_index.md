@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Compter et supprimer les cadres d'objets OLE avec Aspose.Slides pour Python
 
 Dans le paysage numérique moderne, une gestion efficace des présentations est cruciale. Ce tutoriel vous apprendra à l'utiliser. **Aspose.Slides pour Python** pour compter et supprimer les cadres OLE (Object Linking and Embedding) dans les présentations PowerPoint, optimisant ainsi à la fois la qualité du contenu et les performances du fichier.
@@ -149,11 +144,3 @@ Prochaines étapes ? Essayez d'intégrer ces fonctionnalités dans un pipeline 
 - [Télécharger Aspose.Slides pour Python](https://releases.aspose.com/slides/python-net/)
 - [Licence d'achat](https://purchase.aspose.com/buy)
 - [Essai gratuit et licence temporaire](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

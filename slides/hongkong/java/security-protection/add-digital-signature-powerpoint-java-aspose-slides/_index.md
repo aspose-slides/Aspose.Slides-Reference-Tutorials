@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Java 和 Aspose.Slides 為 PowerPoint 簡報新增數位簽名
 
 在當今數位時代，確保文件的真實性和完整性至關重要。無論您是展示敏感資訊還是跨團隊協作，在 PowerPoint 簡報中新增數位簽章都可以提供額外的安全性。本教學將指導您使用 Aspose.Slides for Java 在 PowerPoint 檔案中實作數位簽章。
@@ -169,11 +164,3 @@ PowerPoint簡報中的數位簽章可套用於各種場景：
 - **支援**如有任何疑問，請訪問 [Aspose 支援論壇](https://forum。aspose.com/c/slides/11).
 
 使用 Aspose.Slides 進行安全文件處理並提升您的簡報等級！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

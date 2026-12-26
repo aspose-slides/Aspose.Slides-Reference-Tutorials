@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java를 사용하여 슬라이드에서 텍스트 처리 자동화
 ## 소개
 슬라이드에서 텍스트를 직접 편집하거나 추출하는 데 지치셨나요? 이 과정을 자동화하면 시간을 절약하고 오류를 줄일 수 있습니다. **Java용 Aspose.Slides**프레젠테이션을 손쉽게 로드하고, 슬라이드 내 텍스트 부분을 처리하고, 다양한 조작을 프로그래밍 방식으로 수행할 수 있습니다. 이 튜토리얼은 Java에서 Aspose.Slides를 사용하여 생산성을 향상시키는 방법을 안내합니다.
@@ -125,11 +120,3 @@ A: 네, 메모리를 효율적으로 관리하고 필요에 따라 JVM 설정을
 - **임시 면허**: [임시 면허를 받으세요](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/slides/11)
 Aspose.Slides for Java에 대한 이해를 심화하고 기술을 확장할 수 있는 리소스를 탐색해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

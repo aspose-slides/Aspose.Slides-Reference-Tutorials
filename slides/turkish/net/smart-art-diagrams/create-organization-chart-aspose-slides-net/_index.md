@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET için Aspose.Slides Kullanarak Organizasyon Şemaları Oluşturma: Kapsamlı Bir Kılavuz
 Bir organizasyon şeması oluşturmak, özellikle büyük ekipler veya karmaşık yapılar için, manuel olarak yapılırsa zahmetli olabilir. **.NET için Aspose.Slides**, bu süreci verimli ve doğru bir şekilde otomatikleştirebilirsiniz. Bu kılavuz, .NET için Aspose.Slides kullanarak temel bir organizasyon şeması oluşturma konusunda size yol gösterir.
 
@@ -135,11 +130,3 @@ Daha detaylı bilgi için şu kaynakları inceleyin:
 - **Destek:** [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Denemeye hazır mısınız? Ortamınızı ayarlayarak ve Aspose.Slides'ı bir sonraki projenize entegre ederek sorunsuz organizasyon şeması oluşturmaya başlayın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

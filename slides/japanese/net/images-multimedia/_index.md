@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET 向け PowerPoint 画像とマルチメディア チュートリアル
 
 画像とマルチメディアに関するチュートリアルでは、Aspose.Slides in .NET を用いてPowerPointプレゼンテーションにリッチメディアを追加する方法をご紹介します。これらの実践的なガイドでは、画像の挿入と書式設定、オーディオクリップとビデオクリップの追加、画像アルバムの作成、メディア再生設定の管理などについて解説します。各チュートリアルには、一般的なマルチメディアシナリオに対応した詳細なC#コード例が含まれており、スライドとビジュアル要素およびオーディオ要素を効果的に組み合わせた、より魅力的なプレゼンテーションアプリケーションの構築に役立ちます。
@@ -131,11 +126,3 @@ Aspose.Slides for .NET を使用して、SVG ファイルを EMF 形式に効率
 - [Aspose.Slides for Net をダウンロード](https://releases.aspose.com/slides/net/)
 - [無料サポート](https://forum.aspose.com/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

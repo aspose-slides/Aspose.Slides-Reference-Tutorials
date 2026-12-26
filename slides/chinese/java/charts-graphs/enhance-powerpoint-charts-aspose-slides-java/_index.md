@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 增强 PowerPoint 图表：使用 Aspose.Slides for Java 自定义字体和轴
 
 在呈现数据时，创建视觉上吸引人的图表至关重要，但图表的可读性以及准确传达预期信息也同样重要。 **Aspose.Slides for Java**，您可以通过调整图例的字体大小和配置轴值来轻松自定义 PowerPoint 演示文稿中的图表。本教程将指导您使用这些功能来增强图表的美观度。
@@ -184,11 +179,3 @@ try {
 - 支持论坛： [Aspose.Slides 支持](https://forum.aspose.com/c/slides/11)
 
 我们鼓励您试用这些功能，并探索 Aspose.Slides for Java 提供的更多增强功能。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επαλήθευση παρουσίασης χωρίς φόρτωση σε διαφάνειες Java
-
 
 ## Εισαγωγή στην επαλήθευση παρουσίασης χωρίς φόρτωση σε διαφάνειες Java
 
@@ -88,11 +81,3 @@ int format = PresentationFactory.getInstance().getPresentationInfo(dataDir + "He
 ### Πού μπορώ να βρω περισσότερους πόρους και τεκμηρίωση για το Aspose.Slides για Java;
 
 Μπορείτε να αποκτήσετε πρόσβαση σε ολοκληρωμένη τεκμηρίωση και πόρους για το Aspose.Slides για Java στη διεύθυνση [εδώ](https://reference.aspose.com/slides/java/)Αυτή η τεκμηρίωση θα σας βοηθήσει να κατανοήσετε το API και τις λειτουργίες του.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

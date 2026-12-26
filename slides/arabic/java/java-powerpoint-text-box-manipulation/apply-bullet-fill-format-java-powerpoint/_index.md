@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تطبيق تنسيق التعبئة النقطية بشكل فعال في Java PowerPoint
 
 ## مقدمة
@@ -98,11 +92,3 @@ if (bulletFormatEffective.getType() != BulletType.None) {
 نعم، يوفر Aspose.Slides for Java واجهات برمجة التطبيقات للتكاملات المستندة إلى السحابة.
 ### هل يمكنني تجربة Aspose.Slides لـJava قبل الشراء؟
 نعم يمكنك البدء بـ [نسخة تجريبية مجانية](https://releases.aspose.com/) لتقييم ميزاته.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

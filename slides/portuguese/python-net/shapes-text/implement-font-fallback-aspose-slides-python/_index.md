@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como implementar fallback de fonte em apresentações usando Aspose.Slides para Python
 ## Introdução
 Ao criar apresentações, é crucial garantir que o texto seja exibido corretamente em diferentes idiomas e conjuntos de caracteres. Isso pode ser desafiador quando certas fontes não suportam intervalos Unicode específicos. Com **Aspose.Slides para Python**, você pode gerenciar efetivamente as regras de fallback de fontes para manter a integridade visual dos seus slides, independentemente dos caracteres usados.
@@ -106,11 +101,3 @@ Pronto para experimentar? Implemente estes passos no seu próximo projeto e veja
 - [Teste grátis](https://releases.aspose.com/slides/python-net/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

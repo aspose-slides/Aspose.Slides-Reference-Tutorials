@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přístup k tvaru SmartArt v PowerPointu pomocí Javy
 
 ## Zavedení
@@ -92,11 +86,3 @@ Ano, licenci si můžete koupit [zde](https://purchase.aspose.com/buy).
 Ano, můžete získat podporu od komunity Aspose [zde](https://forum.aspose.com/c/slides/11).
 ### Jak získám dočasnou licenci pro Aspose.Slides pro Javu?  
 Můžete získat dočasnou licenci [zde](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

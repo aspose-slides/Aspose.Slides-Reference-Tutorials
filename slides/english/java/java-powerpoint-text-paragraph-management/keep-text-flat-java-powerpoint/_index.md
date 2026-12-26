@@ -7,12 +7,6 @@ weight: 11
 url: /java/java-powerpoint-text-paragraph-management/keep-text-flat-java-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Keep Text Flat in Java PowerPoint
 
 ## Introduction
@@ -72,11 +66,3 @@ Visit [here](https://releases.aspose.com/) to download a free trial.
 Yes, you can purchase a license [here](https://purchase.aspose.com/buy).
 ### Where can I get community support for Aspose.Slides for Java?
 Join the Aspose.Slides community forum [here](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

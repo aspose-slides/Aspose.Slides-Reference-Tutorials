@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie punktów akapitu w programie PowerPoint za pomocą języka Java
 
 ## Wstęp
@@ -97,11 +91,3 @@ Tak, możesz programowo stosować unikalne style punktowania do różnych slajd�
 Tak, Aspose.Slides obsługuje Java 11 i nowsze wersje.
 ### Gdzie mogę znaleźć więcej przykładów i dokumentacji?
 Odwiedzać [Aspose.Slides dla dokumentacji Java](https://reference.aspose.com/slides/java/) aby uzyskać kompleksowe przewodniki i przykłady.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

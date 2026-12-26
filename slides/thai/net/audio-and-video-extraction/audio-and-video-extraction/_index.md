@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เรียนรู้การแยกไฟล์เสียงและวิดีโอด้วย Aspose.Slides สำหรับ .NET
-
 
 ## การแนะนำ
 
@@ -143,12 +136,3 @@ Aspose นำเสนอตัวเลือกการออกใบอน�
 
 ### ฉันสามารถดำเนินการงานอื่นๆ อะไรได้อีกบ้างด้วย Aspose.Slides สำหรับ .NET
 Aspose.Slides สำหรับ .NET มีคุณลักษณะมากมาย รวมถึงการสร้าง แก้ไข และแปลงงานนำเสนอ PowerPoint คุณสามารถศึกษารายละเอียดเพิ่มเติมได้จากเอกสารประกอบ: [เอกสาร Aspose.Slides สำหรับ .NET](https://reference-aspose.com/slides/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

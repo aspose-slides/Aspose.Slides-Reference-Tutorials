@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 掌握 PPTX 图表和引线
 
 ## 介绍
@@ -201,11 +196,3 @@ Aspose.Slides for Java 允许您自动执行涉及 PowerPoint 演示文稿的各
 - **文档：** [Aspose.Slides文档](https://reference.aspose.com/slides/java/)
 - **下载：** [最新发布](https://releases.aspose.com/slides/java/)
 - **购买：** [立即购买](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

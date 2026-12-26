@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagramme en entonnoir dans les diapositives Java
-
 
 ## Introduction à la création d'un graphique en entonnoir dans Aspose.Slides pour Java
 
@@ -145,11 +138,3 @@ Vous pouvez ajuster la position et la taille du graphique en entonnoir en modifi
 ### Puis-je exporter le graphique vers différents formats, tels que PDF ou image ?
 
 Oui, Aspose.Slides pour Java vous permet d'exporter la présentation avec le graphique en entonnoir vers différents formats, notamment PDF, image, etc. Vous pouvez utiliser l'outil `SaveFormat` options permettant de spécifier le format de sortie souhaité lors de l'enregistrement de la présentation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

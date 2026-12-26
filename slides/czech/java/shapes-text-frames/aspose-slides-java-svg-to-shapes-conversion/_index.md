@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Převod SVG na tvary v Aspose.Slides v Javě: Kompletní průvodce
 ## Zavedení
 Chcete vylepšit své prezentace integrací obrázků SVG jako skupiny upravitelných tvarů? S Aspose.Slides pro Javu můžete snadno transformovat složitou grafiku SVG do flexibilních skupin tvarů. Tato příručka vás provede převodem obrázků SVG do kolekcí tvarů v prezentačních aplikacích založených na Javě.
@@ -146,11 +141,3 @@ Dodržováním tohoto návodu jste se naučili, jak převádět obrázky SVG do 
 - **Bezplatná zkušební verze:** [Vyzkoušejte bezplatnou verzi](https://releases.aspose.com/slides/java/)
 - **Dočasná licence:** [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora:** [Fóra Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

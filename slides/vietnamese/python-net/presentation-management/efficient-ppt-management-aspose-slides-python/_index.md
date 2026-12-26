@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ các bài thuyết trình PowerPoint lớn: Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -160,11 +155,3 @@ A1: Có, khi cấu hình Tùy chọn quản lý Blob phù hợp, Aspose.Slides c
 
 **Câu hỏi 2: Tôi có cần phải trả phí để sử dụng những tính năng này không?**
 A2: Bản dùng thử miễn phí cho phép sử dụng đầy đủ chức năng. Để sử dụng lâu dài, hãy cân nhắc mua
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

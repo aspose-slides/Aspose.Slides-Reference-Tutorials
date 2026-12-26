@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment ajouter des colonnes dans des cadres de texte avec Aspose.Slides pour Java : guide étape par étape
 
 Dans le monde dynamique des présentations, l'amélioration de l'efficacité et de la personnalisation est cruciale. Ajuster la mise en page du texte dans PowerPoint peut améliorer considérablement l'efficacité de votre présentation. Ce guide vous guidera dans son utilisation. **Aspose.Slides pour Java** pour ajouter des colonnes à un cadre de texte dans une diapositive de présentation tout en garantissant une gestion appropriée des ressources en supprimant l'objet de présentation.
@@ -176,11 +171,3 @@ Prêt à mettre en œuvre ? Lancez-vous, expérimentez et découvrez comment un
 - **Soutien**: [Forums Aspose](https://forum.aspose.com/c/slides/11)
 
 Avec ce guide, vous êtes prêt à améliorer vos présentations PowerPoint à l'aide d'Aspose.Slides pour Java !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

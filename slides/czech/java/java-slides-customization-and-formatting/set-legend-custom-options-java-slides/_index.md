@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení vlastních možností legendy v prezentaci Java
-
 
 ## Úvod do nastavení vlastních možností legendy v Javě Slides
 
@@ -139,11 +132,3 @@ Velikost legendy můžete upravit pomocí `setWidth` a `setHeight` metody objekt
 ## Mohu si přizpůsobit další atributy legendy?
 
 Ano, můžete si přizpůsobit různé atributy legendy, jako je styl písma, ohraničení, barva pozadí a další. Pro podrobnější informace o dalším přizpůsobení legend si prohlédněte dokumentaci k Aspose.Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment définir un clic sur un lien hypertexte macro dans Aspose.Slides pour .NET
-
 
 Dans le monde du développement logiciel moderne, la création de présentations dynamiques et interactives est essentielle. Aspose.Slides pour .NET est une bibliothèque puissante qui vous permet de travailler avec des présentations de manière fluide. Que vous créiez une présentation professionnelle ou un diaporama pédagogique, la possibilité de définir des clics sur des macros hyperliens peut grandement améliorer l'expérience utilisateur. Dans ce guide étape par étape, nous vous expliquerons comment définir un clic sur un macro hyperlien avec Aspose.Slides pour .NET. 
 
@@ -114,11 +107,3 @@ Oui, vous pouvez personnaliser l'apparence de la forme automatique en ajustant s
 
 ### Où puis-je obtenir de l'aide ou du support pour Aspose.Slides pour .NET ?
 Si vous rencontrez des problèmes ou avez des questions, vous pouvez demander de l'aide sur le forum d'assistance Aspose [ici](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

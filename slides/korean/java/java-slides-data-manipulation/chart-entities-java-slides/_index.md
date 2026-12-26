@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 슬라이드의 차트 엔터티
-
 
 ## Java 슬라이드의 차트 엔터티 소개
 
@@ -309,11 +302,3 @@ finally
 ### Aspose.Slides for Java는 최신 Java 버전과 호환됩니까?
 
 네, Aspose.Slides for Java는 최신 Java 버전을 지원하도록 정기적으로 업데이트되며 다양한 Java 환경에서 호환성을 제공합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

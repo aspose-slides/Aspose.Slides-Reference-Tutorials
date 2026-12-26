@@ -46,11 +46,6 @@ url: /zh-hant/java/charts-graphs/create-doughnut-charts-java-aspose-slides/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 Java 中使用 Aspose.Slides 添加環形圖
 
 ## 介紹
@@ -346,11 +341,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/chart_presentation.pptx", SaveFormat.Pptx);
 - [如何使用 Aspose.Slides for Java 在 PowerPoint 中加入圖表：一步一步指南](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [如何在 Java 中使用 Aspose.Slides 自訂圓餅圖顏色 – 完整指南](/slides/java/charts-graphs/aspose-slides-java-pie-charts-tutorial/)
 - [使用 Aspose.Slides for Java 為 PowerPoint 圖表類別添加動畫 | 步驟指南](/slides/java/charts-graphs/animate-ppt-chart-categories-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

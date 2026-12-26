@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zarządzanie nagłówkiem i stopką w notatkach za pomocą Aspose.Slides .NET
-
 
 W dzisiejszej erze cyfrowej tworzenie angażujących i informacyjnych prezentacji jest kluczową umiejętnością. W ramach tego procesu często musisz uwzględniać nagłówki i stopki w slajdach notatek, aby zapewnić dodatkowy kontekst i informacje. Aspose.Slides for .NET to potężne narzędzie, które umożliwia łatwe zarządzanie ustawieniami nagłówków i stopek w slajdach notatek. W tym przewodniku krok po kroku pokażemy, jak to osiągnąć, używając Aspose.Slides for .NET.
 
@@ -128,11 +121,3 @@ Zdecydowanie tak, Aspose.Slides for .NET umożliwia automatyzację prezentacji P
 
 ### Czy użytkownicy Aspose.Slides for .NET mają dostęp do pomocy technicznej?
 Tak, możesz uzyskać wsparcie i pomoc od społeczności Aspose i ekspertów na stronie [Forum wsparcia Aspose](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

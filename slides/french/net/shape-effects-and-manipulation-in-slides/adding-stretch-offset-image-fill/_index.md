@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajout d'un décalage d'étirement pour le remplissage d'image dans les présentations PowerPoint
 
 ## Introduction
@@ -79,11 +73,3 @@ Visitez le [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) pour le s
 Se référer à la [documentation](https://reference.aspose.com/slides/net/) pour des informations détaillées.
 ### Puis-je acheter Aspose.Slides pour .NET ?
 Oui, vous pouvez acheter le produit [ici](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

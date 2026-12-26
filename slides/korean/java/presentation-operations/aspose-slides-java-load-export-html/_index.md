@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java 마스터하기: 프레젠테이션을 HTML로 로드하고 내보내기
 
 오늘날의 디지털 시대에는 동적 콘텐츠 공유에 의존하는 기업과 개인에게 프레젠테이션 파일을 효율적으로 관리하는 것이 매우 중요합니다. 교육 매뉴얼을 업데이트하거나 마케팅 자료를 배포할 때 프레젠테이션을 원활하게 로드하고 내보내는 기능은 시간을 절약하고 생산성을 향상하는 데 도움이 됩니다. 이 튜토리얼에서는 Aspose.Slides for Java를 활용하여 기존 프레젠테이션 파일을 HTML로 변환하는 방법을 살펴보겠습니다. HTML은 콘텐츠 배포의 새로운 지평을 여는 다재다능한 포맷입니다.
@@ -206,11 +201,3 @@ Aspose.Slides를 사용하여 각 기능과 Java에서의 구현에 초점을 �
 ## 성능 고려 사항
 
 - **메모리 관리:** 사용 `dispose()` 부지런히 리소스를 확보하고 메모리 누수를 방지합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PowerPoint 中新增段落項目符號
 
 ## 介紹
@@ -97,11 +91,3 @@ if (pres != null) {
 是的，Aspose.Slides 支援 Java 11 及更高版本。
 ### 在哪裡可以找到更多範例和文件？
 訪問 [Aspose.Slides for Java 文檔](https://reference.aspose.com/slides/java/) 以獲得全面的指南和範例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

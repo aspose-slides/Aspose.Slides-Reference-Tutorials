@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint diák PDF-be konvertálása az Aspose.Slides Pythonhoz használatával: lépésről lépésre útmutató
 
 ## Bevezetés

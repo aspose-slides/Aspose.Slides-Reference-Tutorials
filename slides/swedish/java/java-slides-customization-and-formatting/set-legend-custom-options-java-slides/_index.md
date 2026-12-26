@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange anpassade alternativ för förklaring i Java-presentationer
-
 
 ## Introduktion till att ange anpassade alternativ för förklaring i Java-presentationer
 
@@ -139,11 +132,3 @@ Du kan justera storleken på förklaringen med hjälp av `setWidth` och `setHeig
 ## Kan jag anpassa andra förklaringsattribut?
 
 Ja, du kan anpassa olika attribut för förklaringen, till exempel teckensnitt, kantlinje, bakgrundsfärg med mera. Utforska Aspose.Slides-dokumentationen för detaljerad information om hur du anpassar förklaringar ytterligare.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

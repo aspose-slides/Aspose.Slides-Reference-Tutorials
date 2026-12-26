@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Java 将 PPT 转换为带有嵌入字体的 HTML
 
 ## 介绍
@@ -182,11 +177,3 @@ pres.save(outputDir, SaveFormat.Html, htmlOptionsEmbed);
 - **下载**：从获取最新版本 [Aspose 版本](https://releases。aspose.com/slides/java/).
 - **购买和试用**：访问购买选项并开始免费试用 [Aspose 购买](https://purchase.aspose.com/buy) 和 [免费试用](https://releases。aspose.com/slides/java/).
 - **支持论坛**：加入 Aspose 社区以提出问题并获取支持。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

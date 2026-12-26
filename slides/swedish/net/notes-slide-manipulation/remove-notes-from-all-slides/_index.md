@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort anteckningar från alla bilder
-
 
 Om du är en .NET-utvecklare som arbetar med PowerPoint-presentationer kan du stöta på behovet av att ta bort anteckningar från alla bilder i din presentation. Detta kan vara användbart när du vill rensa upp dina bilder och ta bort all ytterligare information som inte är avsedd för din publik. I den här steg-för-steg-guiden guidar vi dig genom processen att använda Aspose.Slides för .NET för att effektivt utföra denna uppgift.
 
@@ -105,11 +98,3 @@ Du kan begära en tillfällig licens för test- och utvecklingsändamål från [
 ### 5. Stöder Aspose.Slides för .NET de senaste PowerPoint-formaten?
 
 Ja, Aspose.Slides för .NET stöder en mängd olika PowerPoint-format, inklusive de senaste versionerna. Du kan läsa dokumentationen för mer information.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

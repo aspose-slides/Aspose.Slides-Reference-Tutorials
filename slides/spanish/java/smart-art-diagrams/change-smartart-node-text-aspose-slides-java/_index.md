@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo cambiar el texto en un nodo SmartArt con Aspose.Slides para Java
 
 Descubra cómo modificar sin esfuerzo el texto dentro de un nodo específico de un gráfico SmartArt en una presentación de PowerPoint usando **Aspose.Slides para Java**.
@@ -173,11 +168,3 @@ Ya aprendió a cambiar el texto dentro de un nodo SmartArt con Aspose.Slides par
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 ¡Aproveche el poder de Aspose.Slides para Java para llevar sus habilidades de automatización de PowerPoint a nuevas alturas!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

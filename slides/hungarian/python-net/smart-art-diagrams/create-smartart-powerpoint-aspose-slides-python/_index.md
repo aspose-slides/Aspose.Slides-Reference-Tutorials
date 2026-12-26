@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SmartArt-ábra létrehozása PowerPointban az Aspose.Slides for Python használatával
 ## Bevezetés
 Dobd fel PowerPoint prezentációidat vizuálisan lebilincselő SmartArt grafikákkal az Aspose.Slides Pythonhoz segítségével. Ez az átfogó útmutató végigvezet a SmartArt alakzatok létrehozásán és testreszabásán, amelyek tökéletesek üzleti vagy oktatási prezentációkhoz.
@@ -110,11 +105,3 @@ Készen állsz a diáid fejlesztésére? Kezdj el lebilincselő prezentációkat
 - **Ingyenes próbaverzió**Próbálja ki a funkciókat egy ingyenes próbaverzióval, amely elérhető a címen [Aspose kiadások](https://releases.aspose.com/slides/python-net/).
 - **Ideiglenes engedély**Ideiglenes engedély igénylése a következőn keresztül: [Vásároljon Aspose-t](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**: Csatlakozz a beszélgetésekhez és kérj segítséget a következő oldalon: [Aspose Fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Truy cập và sửa đổi thuộc tính tùy chỉnh của PowerPoint bằng Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -175,11 +170,3 @@ Các bước tiếp theo bao gồm khám phá các tính năng nâng cao hơn c�
 - **Tài liệu**: [Tài liệu Aspose.Slides cho Java](https://reference.aspose.com/slides/java/)
 - **Tải về**: Nhận phiên bản mới nhất từ [Bản phát hành Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Mua**: Mua giấy phép tại [Mua Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Slides में कस्टम फ़ॉन्ट्स कैसे लागू करें: एक व्यापक गाइड
 
 ## परिचय
@@ -166,11 +161,3 @@ Aspose.Slides for Java में कस्टम फ़ॉन्ट के उ�
 - मुफ्त परीक्षण: [Aspose Slides for Java निःशुल्क परीक्षण](https://releases.aspose.com/slides/java/)
 - अस्थायी लाइसेंस: [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - सहायता: [एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

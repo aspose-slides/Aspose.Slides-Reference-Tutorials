@@ -7,12 +7,6 @@ weight: 12
 url: /java/java-powerpoint-animation-shape-manipulation/apply-3d-rotation-effect-shapes-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Apply 3D Rotation Effect on Shapes in PowerPoint
 
 ## Introduction
@@ -92,11 +86,3 @@ You can add 3D effects to various shapes like rectangles, lines, ellipses, and c
 You can visit the [support forum](https://forum.aspose.com/c/slides/11) for assistance and to discuss any issues.
 ### Can I use Aspose.Slides for Java in commercial projects?
 Yes, but you need to purchase a license. You can buy one from the [purchase page](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

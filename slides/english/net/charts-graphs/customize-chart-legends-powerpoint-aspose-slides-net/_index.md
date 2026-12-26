@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Set Custom Legend Options in PowerPoint Charts Using Aspose.Slides for .NET
 
 ## Introduction
@@ -183,11 +178,3 @@ Customizing chart legends using Aspose.Slides for .NET can significantly improve
 - [Support Forum](https://forum.aspose.com/c/slides/11)
 
 By leveraging the features of Aspose.Slides for .NET, you can transform your PowerPoint presentations into dynamic and informative displays. Start experimenting today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

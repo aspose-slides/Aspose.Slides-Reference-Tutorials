@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment définir la taille d'une page PDF avec Aspose.Slides en Python : Guide du développeur
 
 ## Introduction
@@ -170,11 +165,3 @@ Prêt à exporter vos présentations comme un pro ? Essayez-le !
 - **Licence temporaire :** [Demander une licence temporaire](https://purchase.aspose.com/temporary-license/)
 
 Implémentez cette solution dès aujourd’hui et améliorez vos capacités de gestion de présentation !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

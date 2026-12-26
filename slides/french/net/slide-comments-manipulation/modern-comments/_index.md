@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestion moderne des commentaires avec Aspose.Slides
-
 
 Aspose.Slides pour .NET est une bibliothèque puissante qui permet aux développeurs de travailler avec des présentations PowerPoint par programmation. Elle offre notamment une gestion moderne des commentaires, vous permettant d'ajouter, de modifier et d'interagir avec eux en toute simplicité. Dans ce guide étape par étape, nous vous expliquerons comment gérer les commentaires modernes avec Aspose.Slides pour .NET.
 
@@ -117,11 +110,3 @@ Vous pouvez mettre à jour ou supprimer des commentaires modernes par programmat
 ### 5. Puis-je essayer Aspose.Slides pour .NET avant de l'acheter ?
 
 Bien sûr ! Vous pouvez accéder à une version d'essai gratuite d'Aspose.Slides pour .NET depuis le [lien d'essai gratuit](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

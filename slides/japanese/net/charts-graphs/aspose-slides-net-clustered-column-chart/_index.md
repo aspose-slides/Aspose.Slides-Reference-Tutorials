@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET を使用した集合縦棒グラフの作成と検証
 
 動的なデータプレゼンテーションの世界では、複雑な情報を効率的に伝えるためにグラフは欠かせないツールです。このチュートリアルでは、集合縦棒グラフの作成と検証方法を解説します。 **Aspose.Slides .NET 版**。
@@ -143,11 +138,3 @@ A5: 追加の構成については、Aspose.Slides のドキュメントを参�
 - **サポートフォーラム**： [Aspose スライドのサポート](https://forum.aspose.com/c/slides/11)
 
 これらのテクニックをマスターすれば、プレゼンテーションの質を高める、視覚的に美しく機能的なグラフを作成できます。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

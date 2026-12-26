@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python과 Aspose.Slides를 사용하여 PowerPoint에서 분산형 차트를 만들고 사용자 지정하는 방법
 
 시각적으로 매력적인 프레젠테이션을 만드는 것은 데이터 기반 인사이트를 효과적으로 전달하는 데 필수적입니다. 데이터 시각화의 발전과 함께 Aspose.Slides for Python과 같은 도구를 사용하면 산점도와 같은 동적 차트를 프레젠테이션에 통합하는 것이 그 어느 때보다 쉬워졌습니다. 이 튜토리얼에서는 Python을 사용하여 PowerPoint 프레젠테이션에서 산점도를 만들고 사용자 지정하는 방법을 안내합니다.
@@ -203,11 +198,3 @@ def create_and_add_scatter_chart():
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이 튜토리얼을 따라 하면 Aspose.Slides를 사용하여 Python으로 역동적이고 시각적으로 매력적인 프레젠테이션을 만드는 데 큰 도움이 될 것입니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

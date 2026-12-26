@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение распознавания формы слайда: поиск фигур по альтернативному тексту с использованием Aspose.Slides для .NET
 
 ## Введение
@@ -164,11 +159,3 @@ A: Рассмотрите возможность использования API 
 - [Бесплатная пробная версия и временная лицензия](https://releases.aspose.com/slides/net/)
 
 Освоив эти навыки, вы сможете значительно расширить свои возможности управления документами с помощью Aspose.Slides для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te Şekilleri Gradyanla Doldurma
 
 ## giriiş
@@ -114,11 +108,3 @@ Gradyan durakları, rengi ve gradyan içindeki konumunu tanımlayan gradyan içi
 Destek için şu adresi ziyaret edin: [Aspose.Slides forumu](https://forum.aspose.com/c/slides/11).
 ### Aspose.Slides for Java'nın son sürümünü nereden indirebilirim?
 En son sürümü şu adresten indirebilirsiniz: [Aspose.Slides indirme sayfası](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

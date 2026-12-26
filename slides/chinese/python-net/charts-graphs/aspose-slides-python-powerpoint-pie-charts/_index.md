@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 创建 PowerPoint 饼图
 
 **类别：** 图表和图形
@@ -211,11 +206,3 @@ import aspose.pydrawing as drawing
 - “Aspose.Slides for Python”
 - “PowerPoint 饼图”
 - 《Python PowerPoint 图表》
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

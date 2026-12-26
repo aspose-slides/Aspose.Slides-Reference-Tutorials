@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kolom toevoegen in tekstvakken met Aspose.Slides voor Java
 
 ## Invoering
@@ -90,11 +84,3 @@ U kunt een tijdelijke licentie verkrijgen [hier](https://purchase.aspose.com/tem
 Nee, Aspose.Slides vereist geen installatie van Microsoft Office op de machine.
 ### Waar kan ik meer documentatie vinden over Aspose.Slides voor Java?
 Gedetailleerde documentatie is beschikbaar [hier](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

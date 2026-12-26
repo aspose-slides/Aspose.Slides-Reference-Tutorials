@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando Aspose.Slides Java: Configuración de fuentes predeterminadas y conversión de presentaciones
 
 ## Introducción
@@ -206,11 +201,3 @@ En este tutorial, aprendiste a configurar fuentes predeterminadas en presentacio
 - [Foro de soporte](https://forum.aspose.com/c/slides/11)
 
 ¡Embárquese en su viaje con Aspose.Slides para Java y mejore sus capacidades de presentación hoy mismo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

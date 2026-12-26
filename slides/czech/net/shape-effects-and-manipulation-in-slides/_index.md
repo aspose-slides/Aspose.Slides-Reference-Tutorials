@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Efekty tvarů a manipulace s nimi ve slidech
-
 
 ## Zavedení
 
@@ -71,11 +64,3 @@ Naučte se, jak vylepšit snímky prezentace úpravou úhlů spojovacích čar p
 Zlepšete si své prezentační dovednosti tím, že se naučíte, jak propojovat tvary pomocí spojnic v prezentačních snímcích s Aspose.Slides. Posuňte své vizuální vyprávění na vyšší úroveň ještě dnes!
 ### [Propojení tvaru pomocí spojovacího místa v prezentačních snímcích s Aspose.Slides](./connecting-shape-using-connection-site/)
 Vylepšete si prezentační dovednosti tím, že se naučíte, jak propojovat tvary pomocí spojovacích míst v prezentačních snímcích s Aspose.Slides. Postupujte podle našeho podrobného návodu a příkladů kódu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

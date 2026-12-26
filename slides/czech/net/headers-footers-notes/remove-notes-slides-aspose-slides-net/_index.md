@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak odstranit poznámky ze všech snímků pomocí Aspose.Slides .NET
 
 ## Zavedení
@@ -173,11 +168,3 @@ Jste připraveni to vyzkoušet? Implementujte toto řešení ve svém dalším p
 - **Nákup**Pro komerční licenci navštivte [Nákupní stránka Aspose](https://purchase.aspose.com/buy).
 - **Bezplatná zkušební verze**Začněte se zkušební verzí, abyste si mohli vyzkoušet funkce na [Vydání Aspose Slides](https://releases.aspose.com/slides/net/).
 - **Dočasná licence**Získejte bezplatnou dočasnou licenci od [Stránka s dočasnou licencí Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

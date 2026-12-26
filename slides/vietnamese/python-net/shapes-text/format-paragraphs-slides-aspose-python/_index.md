@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Định dạng đoạn văn trong Slides bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -163,11 +158,3 @@ Bước tiếp theo, hãy cân nhắc khám phá các tính năng khác do Aspos
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Bằng cách tận dụng Aspose.Slides for Python, bạn có thể nâng cao bài thuyết trình của mình bằng định dạng văn bản động và hấp dẫn về mặt thị giác. Hãy thử triển khai các tính năng này ngay hôm nay để đưa các sáng tạo slide của bạn lên một tầm cao mới!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

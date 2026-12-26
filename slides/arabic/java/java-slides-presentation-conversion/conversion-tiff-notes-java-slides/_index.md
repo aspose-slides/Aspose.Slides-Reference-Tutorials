@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحويل إلى TIFF مع الملاحظات في شرائح Java
-
 
 ## مقدمة لتحويل TIFF مع ملاحظات في شرائح Java
 
@@ -96,11 +89,3 @@ finally
 ### أين يمكنني العثور على مزيد من الوثائق والأمثلة لـ Aspose.Slides لـ Java؟
 
 يمكنك استكشاف الوثائق الشاملة وأمثلة التعليمات البرمجية على صفحة مراجع واجهة برمجة تطبيقات Aspose.Slides لـ Java [هنا](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

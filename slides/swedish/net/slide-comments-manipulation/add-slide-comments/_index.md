@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till kommentarer till bilden
-
 
 I presentationshanteringens värld kan möjligheten att lägga till kommentarer till bilder vara revolutionerande. Kommentarer förbättrar inte bara samarbetet utan hjälper också till att förstå och revidera bildinnehållet. Med Aspose.Slides för .NET, ett kraftfullt och mångsidigt bibliotek, kan du enkelt integrera kommentarer i dina presentationsbilder. I den här steg-för-steg-guiden guidar vi dig genom processen att lägga till kommentarer till en bild med Aspose.Slides för .NET. Oavsett om du är en erfaren utvecklare eller nybörjare i .NET-utvecklingens värld, kommer den här handledningen att ge dig alla insikter du behöver.
 
@@ -112,11 +105,3 @@ För att integrera Aspose.Slides för .NET i din .NET-applikation kan du läsa d
 ### 5. Kan jag prova Aspose.Slides för .NET innan jag köper det?
 
 Ja, du kan utforska Aspose.Slides för .NET genom att använda en gratis provperiod. Besök [Aspose.Slides gratis provsida](https://releases.aspose.com/) att komma igång.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

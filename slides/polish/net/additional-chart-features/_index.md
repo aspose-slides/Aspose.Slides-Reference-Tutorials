@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodatkowe funkcje wykresu
-
 
 ## Wstęp
 
@@ -40,11 +33,3 @@ Dowiedz się, jak wydajnie wyodrębniać dane wykresu za pomocą Aspose.Slides d
 Dowiedz się, jak odzyskać skoroszyt z wykresu za pomocą Aspose.Slides dla .NET. Wyodrębnij dane wykresu i utwórz programowo skoroszyty programu Excel.
 ### [Wyczyść określone punkty danych serii wykresów](./clear-specific-chart-series-data-points-data/)
 Dowiedz się, jak wyczyścić określone punkty danych wykresu w Aspose.Slides dla .NET. Przewodnik krok po kroku z dołączonym kodem źródłowym.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

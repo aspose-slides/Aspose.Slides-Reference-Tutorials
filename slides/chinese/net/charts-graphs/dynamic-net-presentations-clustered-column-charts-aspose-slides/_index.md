@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 在 .NET 中创建带有簇状柱形图的动态演示文稿
 
 ## 介绍
@@ -192,11 +187,3 @@ pres.Save(outputPath + "/AsposeChart_out.pptx", Aspose.Slides.Export.SaveFormat.
    - 使用 NuGet 包管理器或 .NET CLI 将包添加到您的项目，如安装部分所述。
 3. **我可以将 Aspose.Slides 用于商业应用吗？**
    - 是的，你可以从购买商业使用许可证 [Aspose 的购买页面](https://purchase。aspose.com/slide).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man lägger till en ljudram till en PowerPoint-bild med hjälp av Aspose.Slides för .NET
 
 ## Introduktion
@@ -172,11 +167,3 @@ För vidare utforskning och stöd:
 - **Prova gratis:** [Börja här](https://releases.aspose.com/slides/net/)
 - **Ansökan om tillfällig licens:** [Ansök om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum:** [Aspose Community Support](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

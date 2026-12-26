@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Ters Doldurma Renk Tablosunu Ayarla
-
 
 ## Java Slaytlarında Set Invert Fill Renk Tablosuna Giriş
 
@@ -161,11 +154,3 @@ Evet, Aspose.Slides for Java kullanarak eksen etiketleri, başlıklar, açıklam
 ### Tabloyu farklı formatlarda kaydedebilir miyim?
 
 Evet, Java için Aspose.Slides'ı kullanarak grafiği farklı biçimlerde kaydedebilirsiniz. Sağlanan kod örneğinde, sunumu bir PPTX dosyası olarak kaydettik. Farklı kullanabilirsiniz `SaveFormat` İhtiyaçlarınıza bağlı olarak PDF, PNG veya SVG gibi diğer formatlarda kaydetme seçenekleri.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

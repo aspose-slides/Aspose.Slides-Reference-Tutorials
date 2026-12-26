@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Folienerstellung meistern mit Aspose.Slides für Java
 
 **Automatisieren Sie die Präsentationserstellung mit Aspose.Slides für Java**
@@ -231,11 +226,3 @@ Sie beherrschen nun die Grundlagen der Erstellung und Verwaltung von Präsentati
 - „Aspose.Slides für Java“
 - „Automatisieren Sie die Folienerstellung“
 - „Präsentationsmanagement in Java“
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

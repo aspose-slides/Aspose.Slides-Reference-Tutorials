@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengatur Format Angka pada Titik Data Bagan Menggunakan Aspose.Slides untuk Java
 
 Apakah Anda kesulitan memformat titik data dalam bagan menggunakan Java? Baik Anda sedang mempersiapkan presentasi atau memerlukan format angka yang tepat, tutorial ini akan memandu Anda dalam menyiapkan dan menyesuaikan titik data bagan dengan Aspose.Slides. 
@@ -215,11 +210,3 @@ Siap untuk menyelami lebih dalam? Lihat sumber daya lainnya:
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
 
 Kami harap panduan ini bermanfaat. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

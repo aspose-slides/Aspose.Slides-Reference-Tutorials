@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschen der Foliengröße und Skalierung in Aspose.Slides für Java
 ## Einführung
 Haben Sie Schwierigkeiten, Präsentationsinhalte in bestimmte Foliengrößen einzupassen? Mit Aspose.Slides für Java können Sie Foliengrößen einfach anpassen und die Funktion „Skalieren“ nutzen, um sicherzustellen, dass Ihre Inhalte perfekt passen. Diese umfassende Anleitung zeigt Ihnen, wie Sie diese Einstellungen effektiv in Ihre Präsentationen integrieren.
@@ -128,11 +123,3 @@ A5: Ja, solange Sie Ihr Projekt mit Aspose.Slides und seinen Abhängigkeiten kor
 - **Kaufoptionen**: Erwägen Sie den Kauf einer Lizenz für ununterbrochenen Zugriff unter [Aspose Kauf](https://purchase.aspose.com/buy).
 - **Kostenlose Testversion und Lizenzierung**: Beginnen Sie mit einer kostenlosen Testversion oder fordern Sie eine temporäre Lizenz an über [Kostenlose Aspose-Testversion](https://releases.aspose.com/slides/java/) Und [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/).
 - **Support-Community**: Nehmen Sie an Diskussionen teil und suchen Sie Hilfe bei der [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

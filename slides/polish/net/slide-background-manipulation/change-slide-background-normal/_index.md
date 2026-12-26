@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zmienić tło slajdu w Aspose.Slides .NET
-
 
 świecie projektowania prezentacji tworzenie przyciągających wzrok i angażujących slajdów jest niezbędne. Aspose.Slides for .NET to potężne narzędzie, które umożliwia programowe manipulowanie prezentacjami PowerPoint. W tym przewodniku krok po kroku pokażemy, jak zmienić tło slajdu za pomocą Aspose.Slides for .NET. Może to pomóc w zwiększeniu atrakcyjności wizualnej prezentacji i sprawić, że będą one bardziej efektowne. 
 
@@ -107,11 +100,3 @@ Tak, możesz wypróbować Aspose.Slides dla .NET z bezpłatną wersją próbną.
 ### 5. W jaki sposób mogę uzyskać tymczasową licencję na Aspose.Slides dla platformy .NET?
 
 Jeśli potrzebujesz tymczasowej licencji na swój projekt, możesz ją uzyskać w [Tutaj](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

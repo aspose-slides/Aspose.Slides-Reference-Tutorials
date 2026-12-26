@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργήστε τυπικούς πίνακες στο PowerPoint με Java
 
 ## Εισαγωγή
@@ -109,11 +103,3 @@ finally {
 Μπορείτε να αγοράσετε μια άδεια χρήσης από το [Σελίδα αγοράς Aspose](https://purchase.aspose.com/buy).
 ### Υποστηρίζει το Aspose.Slides για Java όλες τις μορφές PowerPoint;
 Ναι, το Aspose.Slides για Java υποστηρίζει όλες τις κύριες μορφές PowerPoint, συμπεριλαμβανομένων των PPT, PPTX, PPS και άλλων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

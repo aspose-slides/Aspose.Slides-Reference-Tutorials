@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak importovat PDF snímky do PowerPointu pomocí Pythonu a Aspose.Slides
 
 ## Zavedení
@@ -151,11 +146,3 @@ Zvažte prozkoumání dalších funkcí Aspose.Slides, jako je manipulace se sn�
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
 
 Doufáme, že vám tento průvodce pomohl. Máte-li další otázky, neváhejte si prohlédnout dostupné zdroje nebo se spojit s komunitou Aspose na jejich fóru podpory. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

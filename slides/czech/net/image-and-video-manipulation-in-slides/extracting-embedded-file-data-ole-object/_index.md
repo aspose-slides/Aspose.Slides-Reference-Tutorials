@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides pro .NET - Výukový program pro extrakci dat objektů OLE
 
 ## Zavedení
@@ -89,11 +83,3 @@ Prozkoumejte dokumentaci k Aspose.Slides [zde](https://reference.aspose.com/slid
 Ano, můžete získat bezplatnou zkušební verzi [zde](https://releases.aspose.com/).
 ### Jak mohu získat podporu pro dotazy týkající se Aspose.Slides?
 Navštivte fórum podpory Aspose.Slides [zde](https://forum.aspose.com/c/slides/11) o pomoc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

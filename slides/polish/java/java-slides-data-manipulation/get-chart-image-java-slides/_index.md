@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobierz obraz wykresu w slajdach Java
-
 
 ## Wprowadzenie do pobierania obrazów wykresów w slajdach Java
 
@@ -100,11 +93,3 @@ Tak, Aspose.Slides for Java może być używany w celach komercyjnych. Zapewnia 
 ### Czy mogę zapisać obraz wykresu w innym formacie?
 
 Oczywiście! Możesz zapisać obraz wykresu w różnych formatach, takich jak JPEG lub GIF, określając odpowiednie rozszerzenie pliku w `ImageIO.write` metoda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

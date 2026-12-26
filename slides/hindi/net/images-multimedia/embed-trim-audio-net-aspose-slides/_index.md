@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides का उपयोग करके .NET प्रस्तुतियों में ऑडियो एम्बेड और ट्रिम कैसे करें
 
 ## परिचय
@@ -170,11 +165,3 @@ Aspose समुदाय मंच एक उत्कृष्ट संसा
 - **मुफ्त परीक्षण**: [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 
 यह व्यापक गाइड आपको Aspose.Slides का उपयोग करके अपने .NET अनुप्रयोगों में ऑडियो एकीकृत करने के लिए सुसज्जित करता है। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

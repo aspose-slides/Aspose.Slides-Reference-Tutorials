@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # スライドトランジション効果
-
 
 ## 導入：
 
@@ -45,11 +38,3 @@ Aspose.Slides for .NET を使って、プレゼンテーションのスライド
 Aspose.Slides for .NET を使用してスライドにトランジションモーフを設定する方法を学びましょう。コード例付きのステップバイステップガイドで、プレゼンテーションを今すぐ強化しましょう！ 
 ### [シンプルなスライドトランジション](./simple-slide-transitions/)
 Aspose.Slides for .NET を使って、シンプルなスライドトランジションで PowerPoint プレゼンテーションを効果的に演出する方法を学びましょう。ソースコード付きのステップバイステップガイドで、魅力的なビジュアルで視聴者を魅了しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

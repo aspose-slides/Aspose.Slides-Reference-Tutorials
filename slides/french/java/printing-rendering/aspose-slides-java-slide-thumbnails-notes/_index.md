@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Créer des miniatures de diapositives avec des notes à l'aide d'Aspose.Slides Java
 ## Impression et rendu
 ### Un guide étape par étape
@@ -159,11 +154,3 @@ Vous devriez maintenant maîtriser l'utilisation d'Aspose.Slides pour Java pour 
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
 
 N'hésitez pas à explorer ces ressources pour obtenir des informations plus détaillées et un accompagnement lors de l'implémentation d'Aspose.Slides dans vos projets Java. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

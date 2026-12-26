@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách sử dụng Picture Bullets trong PowerPoint với Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -176,11 +171,3 @@ Bạn đã học cách cải thiện bài thuyết trình PowerPoint bằng Aspo
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 
 Hãy bắt đầu triển khai các kỹ thuật này và nâng cao kỹ năng thuyết trình của bạn lên một tầm cao mới với Aspose.Slides cho .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Форматирование текста внутри столбца таблицы в PowerPoint с помощью Java
 
 ## Введение
@@ -96,11 +90,3 @@ Aspose.Slides поддерживает широкий спектр формат�
 Вы можете загрузить бесплатную пробную версию с сайта [Страница бесплатной пробной версии Aspose](https://releases.aspose.com/).
 ### Где я могу найти больше примеров и документации?
 Проверьте [Документация Aspose.Slides](https://reference.aspose.com/slides/java/) для получения подробных примеров и руководств.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách trích xuất âm thanh từ các chuyển tiếp trang chiếu PowerPoint bằng Python và Aspose.Slides
 
 ## Giới thiệu
@@ -174,11 +169,3 @@ Ghé thăm trang web chính thức của họ [tài liệu](https://reference.as
 - **Ủng hộ:** [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11) 
 
 Hãy bắt đầu hành trình cùng Aspose.Slides ngay hôm nay và khai thác toàn bộ tiềm năng của các bài thuyết trình PowerPoint bằng Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

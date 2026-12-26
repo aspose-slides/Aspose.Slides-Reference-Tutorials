@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αντικατάσταση κειμένου στο PowerPoint χρησιμοποιώντας Java
 
 ## Εισαγωγή
@@ -88,11 +82,3 @@ try {
 Ναι, το Aspose.Slides για Java έχει σχεδιαστεί για να χειρίζεται αποτελεσματικά μεγάλες και σύνθετες παρουσιάσεις.
 ### Πού μπορώ να βρω περισσότερα παραδείγματα και τεκμηρίωση;
 Μπορείτε να βρείτε λεπτομερή τεκμηρίωση και παραδείγματα στο [Σελίδα τεκμηρίωσης Aspose.Slides για Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

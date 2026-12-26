@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides के साथ जावा में आकार थंबनेल कैसे बनाएं: एक चरण-दर-चरण मार्गदर्शिका
 
 अपने पावरपॉइंट स्लाइड्स के विज़ुअल रिप्रेजेंटेशन बनाने से आपकी प्रेजेंटेशन की पहुंच और उपयोगिता बढ़ सकती है, खासकर जब आपको थंबनेल या प्रीव्यू की आवश्यकता होती है। यह ट्यूटोरियल शक्तिशाली Aspose.Slides for Java लाइब्रेरी का उपयोग करके पावरपॉइंट स्लाइड के भीतर किसी आकृति के स्वरूप की थंबनेल छवि बनाने का तरीका बताता है।
@@ -164,11 +159,3 @@ Aspose.Slides के साथ काम करते समय, इष्टत
 - [निःशुल्क परीक्षण जानकारी](https://releases.aspose.com/slides/java/)
 - [अस्थायी लाइसेंस विवरण](https://purchase.aspose.com/temporary-license/)
 - [Aspose.Slides समर्थन फ़ोरम](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

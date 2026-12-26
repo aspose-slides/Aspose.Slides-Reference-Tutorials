@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So ändern Sie den Hintergrund einer Folie in Aspose.Slides .NET
-
 
 Im Präsentationsdesign ist die Erstellung ansprechender und ansprechender Folien unerlässlich. Aspose.Slides für .NET ist ein leistungsstarkes Tool zur programmgesteuerten Bearbeitung von PowerPoint-Präsentationen. In dieser Schritt-für-Schritt-Anleitung zeigen wir Ihnen, wie Sie den Folienhintergrund mit Aspose.Slides für .NET ändern. So können Sie die visuelle Attraktivität Ihrer Präsentationen steigern und ihre Wirkung verstärken. 
 
@@ -107,11 +100,3 @@ Ja, Sie können Aspose.Slides für .NET kostenlos testen. Sie können es herunte
 ### 5. Wie erhalte ich eine temporäre Lizenz für Aspose.Slides für .NET?
 
 Wenn Sie für Ihr Projekt eine temporäre Lizenz benötigen, erhalten Sie diese bei [Hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

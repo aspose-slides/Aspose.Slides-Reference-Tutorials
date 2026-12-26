@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guia completo: converter PowerPoint para SWF usando Aspose.Slides em Java
 
 ## Introdução
@@ -175,11 +170,3 @@ R5: Com certeza! O Aspose.Slides suporta uma ampla gama de opções de conversã
 - **Teste grátis**: Comece com uma versão de teste gratuita [aqui](https://releases.aspose.com/slides/java/)
 - **Licença Temporária**: Obtenha um para avaliação estendida em [Página de licença temporária da Aspose](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: Junte-se à discussão em [Fóruns Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

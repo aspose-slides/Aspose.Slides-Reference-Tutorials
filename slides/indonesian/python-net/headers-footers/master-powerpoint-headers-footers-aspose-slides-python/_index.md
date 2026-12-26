@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Manajemen Header dan Footer di PowerPoint dengan Aspose.Slides untuk Python
 
 Di era digital saat ini, menyusun presentasi profesional sangatlah penting. Baik Anda sedang mempersiapkan promosi bisnis atau menyampaikan kuliah pendidikan, slide yang bagus dengan header dan footer yang sesuai sangatlah penting. Tutorial ini memandu Anda menggunakan Aspose.Slides untuk Python guna mengelola header dan footer dalam slide catatan PowerPoint secara efisien.
@@ -180,11 +175,3 @@ Cobalah menerapkan teknik manajemen header dan footer ini di proyek Anda berikut
 - **Dokumentasi:** [Referensi API Python Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - **Unduh Perpustakaan:** [Unduhan Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **Beli Lisensi:** [Beli Aspose.Slides](https://purchase.aspose.com/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

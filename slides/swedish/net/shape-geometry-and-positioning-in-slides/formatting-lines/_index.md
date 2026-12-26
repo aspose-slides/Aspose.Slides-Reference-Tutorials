@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatera presentationsrader med Aspose.Slides .NET-handledning
 
 ## Introduktion
@@ -83,11 +77,3 @@ Besök [Aspose.Slides-forumet](https://forum.aspose.com/c/slides/11) för stöd 
 Du kan få en tillfällig licens från [Aspose.Slides Tillfällig Licens](https://purchase.aspose.com/temporary-license/).
 ### F5: Var kan jag köpa Aspose.Slides för .NET?
 Du kan köpa produkten från [Aspose.Slides Köp](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

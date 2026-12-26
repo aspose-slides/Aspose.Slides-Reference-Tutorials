@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Kullanarak Python'da Font Klasörleri Nasıl Alınır: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -144,11 +139,3 @@ Bu eğitimde, Python için Aspose.Slides kullanarak font klasörlerinin nasıl a
 - **Destek**: [Aspose Forum'a katılın](https://forum.aspose.com/c/slides/11)
 
 Bu kılavuzu takip ederek, Python için Aspose.Slides'ı kullanarak font dizinlerini etkili bir şekilde yönetmek için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

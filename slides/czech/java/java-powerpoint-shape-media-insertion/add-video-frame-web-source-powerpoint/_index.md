@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání videorámečku z webového zdroje v PowerPointu
 
 ## Zavedení
@@ -92,11 +86,3 @@ Rozhodně! Aspose.Slides nabízí rozsáhlé možnosti pro přizpůsobení vzhle
 Aspose.Slides podporuje širokou škálu verzí PowerPointu, což zajišťuje kompatibilitu napříč různými platformami.
 ### Kde najdu další zdroje a podporu pro Aspose.Slides?
 Můžete navštívit [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) za pomoc, dokumentaci a podporu komunity.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

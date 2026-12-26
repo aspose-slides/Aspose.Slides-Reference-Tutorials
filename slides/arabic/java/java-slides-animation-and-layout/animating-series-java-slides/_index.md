@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # سلسلة الرسوم المتحركة في شرائح جافا
-
 
 ## مقدمة إلى تحريك المسلسلات في Aspose.Slides لـ Java
 
@@ -133,11 +126,3 @@ finally
 ### كيف يمكنني تخصيص مدة الرسوم المتحركة والتأخير؟
 
 يمكنك تخصيص مدة الرسوم المتحركة وتأخيرها من خلال ضبط خصائص تأثيرات الرسوم المتحركة. راجع وثائق Aspose.Slides لجافا لمزيد من التفاصيل حول خيارات التخصيص المتاحة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

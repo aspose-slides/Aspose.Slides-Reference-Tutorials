@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Java 向 PowerPoint 幻灯片添加线条形状
 
 欢迎阅读我们的分步指南，了解如何使用强大的 Aspose.Slides for Java 库添加线条形状来增强您的 PowerPoint 演示文稿。无论您是要自动创建演示文稿还是通过编程自定义幻灯片，掌握幻灯片元素的操作都至关重要。在本教程中，我们将向您展示如何轻松地在 PowerPoint 幻灯片中添加简单的线条形状。
@@ -179,11 +174,3 @@ public class DirectoryManagement {
 - **免费试用**： [从免费试用开始](https://releases.aspose.com/slides/java/)
 - **临时执照**： [获得临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持论坛**： [Aspose 论坛](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

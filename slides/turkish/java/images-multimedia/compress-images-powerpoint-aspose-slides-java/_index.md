@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java Kullanarak PowerPoint'te Görüntüleri Sıkıştırma: Adım Adım Kılavuz
 
 ## giriiş
@@ -197,11 +192,3 @@ Bu kılavuz, PowerPoint sunumlarını yüklemek, düzenlemek, sıkıştırmak ve
 - "PowerPoint'teki resimleri sıkıştır"
 - "Java için Aspose.Slides"
 - "PowerPoint optimizasyon araçları"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

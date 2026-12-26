@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή παρουσιάσεων σε HTML με ενσωματωμένες γραμματοσειρές
-
 
 Στη σημερινή ψηφιακή εποχή, η κοινή χρήση παρουσιάσεων και εγγράφων στο διαδίκτυο έχει γίνει μια κοινή πρακτική. Ωστόσο, μια πρόκληση που προκύπτει συχνά είναι η διασφάλιση ότι οι γραμματοσειρές σας εμφανίζονται σωστά κατά τη μετατροπή παρουσιάσεων σε HTML. Αυτό το βήμα προς βήμα σεμινάριο θα σας καθοδηγήσει στη διαδικασία χρήσης του Aspose.Slides για .NET για τη μετατροπή παρουσιάσεων σε HTML με ενσωματωμένες γραμματοσειρές, διασφαλίζοντας ότι τα έγγραφά σας θα φαίνονται ακριβώς όπως τα θέλατε.
 
@@ -128,12 +121,3 @@ pres.Save("pres.html", SaveFormat.Html, htmlOptionsEmbed);
 ### 5. Πού μπορώ να βρω πρόσθετους πόρους και υποστήριξη για το Aspose.Slides για .NET;
 
 Μπορείτε να αποκτήσετε πρόσβαση σε μια πληθώρα πόρων, συμπεριλαμβανομένης της τεκμηρίωσης, στο [Aspose.Slides για αναφορά API .NET](https://reference.aspose.com/slides/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

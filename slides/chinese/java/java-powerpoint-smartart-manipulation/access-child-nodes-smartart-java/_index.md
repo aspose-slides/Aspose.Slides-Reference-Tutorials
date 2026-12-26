@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 访问 SmartArt 中的子节点
 
 ## 介绍
@@ -89,11 +83,3 @@ Aspose.Slides for Java 提供免费试用。如需继续使用，请从 [网站]
 文档可用 [这里](https://reference。aspose.com/slides/java/).
 ### 使用 Aspose.Slides for Java 进行开发的最佳 IDE 是什么？
 IntelliJ IDEA 和 Eclipse 是流行的 IDE，可以与 Aspose.Slides for Java 良好配合。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

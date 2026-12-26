@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Условные обозначения размера шрифта в слайдах Java
-
 
 ## Введение в обозначение размера шрифта в слайдах Java
 
@@ -143,11 +136,3 @@ chart.getAxes().getVerticalAxis().setMaxValue(10);
 ### Где я могу найти дополнительную информацию и документацию по Aspose.Slides?
 
 Вы можете найти полную документацию и справочные материалы по API для Aspose.Slides для Java на веб-сайте документации Aspose. Посетить [здесь](https://reference.aspose.com/slides/java/) для получения подробной информации об использовании библиотеки.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo agregar figuras matemáticas en presentaciones Java con Aspose.Slides para Java
 
 **Mejore sus presentaciones en Java añadiendo expresiones matemáticas con Aspose.Slides para Java**
@@ -197,11 +192,3 @@ Siguiendo esta guía, has aprendido a crear y configurar presentaciones con cont
 - [Comprar licencias](https://purchase.aspose.com/buy)
 - [Prueba gratuita y licencia temporal](https://releases.aspose.com/slides/java/)
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

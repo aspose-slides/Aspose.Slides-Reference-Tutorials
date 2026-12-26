@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تعديل أشكال PowerPoint باستخدام Aspose.Slides لـ Python: دليل شامل
 
 ## مقدمة
@@ -141,11 +136,3 @@ pres.save('YOUR_OUTPUT_DIRECTORY/PresetGeometry_out.pptx', slides.export.SaveFor
 - **يدعم**: [منتديات أسبوزي](https://forum.aspose.com/c/slides/11)
 
 ابدأ رحلتك لإتقان عروض PowerPoint باستخدام Aspose.Slides وPython اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

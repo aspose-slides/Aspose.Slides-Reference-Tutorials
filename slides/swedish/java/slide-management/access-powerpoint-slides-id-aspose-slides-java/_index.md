@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Åtkomst till PowerPoint-bilder via ID med hjälp av Aspose.Slides Java: En omfattande guide
 
 ### Introduktion
@@ -144,11 +139,3 @@ För mer information och resurser:
 - **Supportforum**: [Stöd för Aspose-bilder](https://forum.aspose.com/c/slides/11)
 
 Omfamna kraften i Aspose.Slides för Java och effektivisera dina presentationshanteringsuppgifter idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

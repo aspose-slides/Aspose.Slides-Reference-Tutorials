@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός χρώματος αυτόματης συμπλήρωσης σειράς σε διαφάνειες Java
-
 
 ## Εισαγωγή στον ορισμό χρώματος αυτόματης συμπλήρωσης σειρών σε διαφάνειες Java
 
@@ -134,11 +127,3 @@ finally
 ### Πού μπορώ να βρω περισσότερους πόρους και τεκμηρίωση;
 
 Μπορείτε να αποκτήσετε πρόσβαση σε ολοκληρωμένη τεκμηρίωση για το Aspose.Slides για Java στη διεύθυνση [εδώ](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

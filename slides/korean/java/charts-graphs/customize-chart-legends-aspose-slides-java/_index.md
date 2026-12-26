@@ -69,11 +69,6 @@ url: /ko/java/charts-graphs/customize-chart-legends-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java에서 범례 글꼴 색상 변경 방법
 
 ## 소개
@@ -255,12 +250,3 @@ A: 차트는 최대 256개의 범례 항목을 가질 수 있으며, 이는 추�
 - [Aspose.Slides for Java를 사용한 PowerPoint 차트 향상: 글꼴 및 축 사용자 정의](/slides/java/charts-graphs/enhance-powerpoint-charts-aspose-slides-java/)
 - [Aspose.Slides for Java: 동적 텍스트 프레임 및 글꼴 사용자 정의 가이드](/slides/java/shapes-text-frames/aspose-slides-java-dynamic-text-frames-fonts/)
 - [Aspose.Slides for Java로 PowerPoint 차트 애니메이션 – 단계별 가이드](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

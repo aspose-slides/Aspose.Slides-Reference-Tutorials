@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET mesterképzés: Hatékonyan hozzáférhet és manipulálhatja a prezentációs diákat
 
 ## Bevezetés
@@ -171,11 +166,3 @@ További információkért és részletes dokumentációért látogassa meg az a
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
 
 Ezzel az útmutatóval felkészülhetsz arra, hogy kihasználd az Aspose.Slides for .NET lehetőségeit, és átalakítsd a prezentációs fájlokkal való munkát az alkalmazásaidban. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

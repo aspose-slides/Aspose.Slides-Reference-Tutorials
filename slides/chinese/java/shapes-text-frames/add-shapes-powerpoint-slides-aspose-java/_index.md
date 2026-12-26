@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Java 创建并添加形状到幻灯片
 
 ## 介绍
@@ -30,7 +25,6 @@
 ### 所需的库和依赖项
 - **Aspose.Slides for Java** 库版本 25.4 或更高版本。
   
-
 ### 环境设置要求
 - 您的机器上安装了 JDK 16。
 
@@ -162,11 +156,3 @@ A5：访问 [Aspose.Slides文档](https://reference.aspose.com/slides/java/) 以
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/slides/11)
 
 现在您已经掌握了工具和知识，是时候使用 Aspose.Slides for Java 创建动态演示文稿了！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

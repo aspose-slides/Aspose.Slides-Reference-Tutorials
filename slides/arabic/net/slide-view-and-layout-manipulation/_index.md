@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عرض الشرائح والتلاعب بالتخطيط
-
 
 ## مقدمة
 
@@ -37,11 +30,3 @@
 تعرّف على كيفية ربط مقاطع الفيديو بشرائح PowerPoint باستخدام Aspose.Slides لـ .NET. يتضمن هذا الدليل خطوة بخطوة شفرة المصدر ونصائح لإنشاء عروض تقديمية تفاعلية وجذابة باستخدام مقاطع فيديو مرتبطة.
 ### [إدارة عنصر تحكم ActiveX في العرض التقديمي](./manage-activex-control/)
 تعرّف على كيفية تحسين عروض PowerPoint التقديمية باستخدام عناصر تحكم ActiveX باستخدام Aspose.Slides لـ .NET. يغطي دليلنا خطوة بخطوة الإدراج، والتعديل، والتخصيص، ومعالجة الأحداث، والمزيد.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

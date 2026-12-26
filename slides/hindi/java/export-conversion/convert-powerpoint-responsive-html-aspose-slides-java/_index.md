@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Slides का उपयोग करके PowerPoint प्रस्तुतियों को रिस्पॉन्सिव HTML में बदलें
 
 ## परिचय
@@ -162,11 +157,3 @@ Aspose.Slides क्या प्रदान कर सकता है, इस
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for Java के साथ आज ही गतिशील, उत्तरदायी वेब प्रस्तुतियाँ बनाने की अपनी यात्रा शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

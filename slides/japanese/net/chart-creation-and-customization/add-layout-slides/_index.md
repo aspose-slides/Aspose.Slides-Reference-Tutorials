@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # プレゼンテーションにレイアウトスライドを追加する
-
 
 今日のデジタル時代において、インパクトのあるプレゼンテーションを作成することは不可欠なスキルです。構成がしっかりしていて視覚的に魅力的なプレゼンテーションは、メッセージを効果的に伝えることができます。Aspose.Slides for .NETは、魅力的なプレゼンテーションをあっという間に作成できる強力なツールです。このステップバイステップガイドでは、Aspose.Slides for .NETを使ってプレゼンテーションにレイアウトスライドを追加する方法を解説します。プロセスを分かりやすい手順に分解することで、概念をしっかりと理解していただけます。さあ、始めましょう！
 
@@ -112,11 +105,3 @@ Aspose.Slides for .NET は、開発者がプログラムから PowerPoint プレ
 
 ### Aspose.Slides for .NET に関するサポートやヘルプはどこで受けられますか?
 ご質問やサポートが必要な場合は、Aspose.Slides for .NET フォーラムをご覧ください。 [Aspose コミュニティフォーラム](https://forum.aspose.com/)コミュニティは活発に活動しており、ユーザーの質問への対応に役立ちます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

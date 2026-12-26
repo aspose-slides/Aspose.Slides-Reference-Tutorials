@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Personnaliser des graphiques PowerPoint avec Aspose.Slides pour Python : ajuster les légendes et les axes
 
 ## Introduction
@@ -212,11 +207,3 @@ Pour une exploration plus approfondie, explorez les fonctionnalités plus avanc�
 - **Essai gratuit**: [Commencez avec l'essai gratuit d'Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **Permis temporaire**: [Demander un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance**: [Soutien communautaire Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

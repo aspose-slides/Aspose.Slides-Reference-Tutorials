@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 슬라이드에 주석 추가
-
 
 프레젠테이션 관리 분야에서 슬라이드에 주석을 추가하는 기능은 획기적인 변화를 가져올 수 있습니다. 주석은 협업을 향상시킬 뿐만 아니라 슬라이드 내용을 이해하고 수정하는 데에도 도움이 됩니다. 강력하고 다재다능한 라이브러리인 Aspose.Slides for .NET을 사용하면 프레젠테이션 슬라이드에 주석을 손쉽게 추가할 수 있습니다. 이 단계별 가이드에서는 Aspose.Slides for .NET을 사용하여 슬라이드에 주석을 추가하는 과정을 안내합니다. 숙련된 개발자든 .NET 개발 초보자든 이 튜토리얼은 필요한 모든 정보를 제공할 것입니다.
 
@@ -112,11 +105,3 @@ Aspose.Slides for .NET을 .NET 애플리케이션에 통합하려면 설치 및 
 ### 5. Aspose.Slides for .NET을 구매하기 전에 먼저 사용해 볼 수 있나요?
 
 네, 무료 평가판을 사용하여 Aspose.Slides for .NET을 탐색해 보세요. [Aspose.Slides 무료 체험 페이지](https://releases.aspose.com/) 시작하려면.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

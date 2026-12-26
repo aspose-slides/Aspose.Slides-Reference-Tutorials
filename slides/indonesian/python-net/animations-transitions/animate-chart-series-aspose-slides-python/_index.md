@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menganimasikan Rangkaian Bagan di PowerPoint Menggunakan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -171,11 +166,3 @@ Jelajahi fitur Aspose.Slides lainnya untuk menyesuaikan presentasi Anda lebih la
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Mulailah meningkatkan presentasi Anda hari ini dengan Aspose.Slides untuk Python dan hidupkan data Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

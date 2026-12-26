@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatiseer het maken van PowerPoint-grafieken met Aspose.Slides voor Python - Stapsgewijze handleiding
 
 Het automatiseren van het maken van diagrammen in PowerPoint kan de visuele impact van uw presentatie aanzienlijk vergroten en tegelijkertijd tijd besparen op handmatige datavisualisatietaken. Deze uitgebreide handleiding richt zich op het gebruik van Aspose.Slides voor Python om diagrammen in PowerPoint-presentaties te maken en aan te passen, ideaal voor ontwikkelaars die hun workflow willen stroomlijnen.
@@ -185,11 +180,3 @@ Je hebt geleerd hoe je een PowerPoint-presentatie initialiseert en grafieken toe
 - [Download Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - [Koop een licentie](https://purchase.aspose.com/buy)
 - [Gratis proefversie](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

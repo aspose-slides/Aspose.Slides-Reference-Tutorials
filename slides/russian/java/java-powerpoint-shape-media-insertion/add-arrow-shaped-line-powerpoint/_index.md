@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить линию в форме стрелки в PowerPoint
 
 ## Введение
@@ -84,11 +78,3 @@ Aspose.Slides для Java поддерживает совместимость с
 Документация: [Aspose.Slides для документации Java](https://reference.aspose.com/slides/java/)
 Скачать: [Aspose.Slides для загрузки Java](https://releases.aspose.com/slides/java/)
 Поддерживать: [Форум поддержки Aspose.Slides для Java](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

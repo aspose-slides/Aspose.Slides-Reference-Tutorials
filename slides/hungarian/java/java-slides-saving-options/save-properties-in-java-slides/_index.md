@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tulajdonságok mentése Java diákban
-
 
 ## Bevezetés a tulajdonságok mentéséhez Java diákban
 
@@ -178,11 +171,3 @@ Ez segít megelőzni a memóriaszivárgásokat az alkalmazásban.
 ### Hogyan tudhatok meg többet az Aspose.Slides Java-beli verziójáról és annak funkcióiról?
 
 Az Aspose.Slides Java dokumentációját itt tekintheti meg: [itt](https://docs.aspose.com/slides/java/) részletes információkért, oktatóanyagokért és példákért a könyvtár használatáról.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

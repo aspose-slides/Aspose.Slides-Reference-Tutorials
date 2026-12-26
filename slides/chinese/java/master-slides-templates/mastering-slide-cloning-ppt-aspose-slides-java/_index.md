@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 掌握 PowerPoint 演示文稿中的幻灯片克隆
 
 您是否希望简化 PowerPoint 演示文稿中的幻灯片复制流程？本指南介绍了一种使用 Aspose.Slides for Java 的强大解决方案，使您能够以编程方式克隆幻灯片并节省时间。了解如何高效地自动化此过程。
@@ -128,11 +123,3 @@ pres.save(dataDir + "/Aspose_CloneWithInSamePresentation_out.pptx", SaveFormat.P
 - 免费试用： [从免费试用开始](https://releases.aspose.com/slides/java/)
 - 临时执照： [申请临时许可证](https://purchase.aspose.com/temporary-license/)
 - 支持： [Aspose 社区论坛](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint 評論與審查功能教學（適用於 Aspose.Slides .NET）
 
 我們的評論和審查教學向您展示如何使用 Aspose.Slides for .NET 在 PowerPoint 文件中實現協作功能。這些逐步指南涵蓋建立和管理評論、實施審查工作流程、控制評論可見性以及以程式設計方式使用標記功能。每個教學課程都包含實用的 C# 程式碼範例，示範如何使用協作註釋功能增強您的簡報以支援團隊審查流程。
@@ -41,11 +36,3 @@
 - [下載 Aspose.Slides for Net](https://releases.aspose.com/slides/net/)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

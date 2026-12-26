@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PPTX konvertálása XAML-lé az Aspose.Slides for .NET segítségével: lépésről lépésre útmutató
 
 Üdvözöljük átfogó oktatóanyagunkban, amely bemutatja a PowerPoint-bemutatók (PPTX) XAML-fájlokká konvertálását az Aspose.Slides for .NET segítségével. Ez az útmutató olyan fejlesztőknek szól, akik automatizálni szeretnék a prezentációk konvertálását, valamint olyan szervezeteknek, amelyek diaexportálási funkciókat szeretnének integrálni alkalmazásaikba.
@@ -210,11 +205,3 @@ V5: Igen, az Aspose.Slides exportálási lehetőségein keresztül széleskörű
 - **Vásárlás:** [Vásárolja meg az Aspose.Slides-t](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió:** [Próbáld ki az Aspose.Slides-t ingyen](https://releases.aspose.com/slides/net/)
 - **Ideiglenes engedély:** [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

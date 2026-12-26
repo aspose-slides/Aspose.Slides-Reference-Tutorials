@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použití efektů zkosení na tvary v PowerPointu
 
 ## Zavedení
@@ -100,11 +94,3 @@ Pomocí Aspose.Slides pro Javu můžete přidat různé tvary, jako jsou obdéln
 Ano, Aspose.Slides pro Javu umožňuje aplikovat různé 3D efekty, včetně efektů hloubky, osvětlení a kamery.
 ### Kde mohu získat podporu pro Aspose.Slides pro Javu?
 Podporu můžete získat od komunity a týmu podpory Aspose na jejich [fórum podpory](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

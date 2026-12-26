@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Önceden Tanımlanmış Görünüm Türü Olarak Kaydet
-
 
 ## Java Slaytlarında Önceden Tanımlanmış Görünüm Türü Olarak Kaydetmeye Giriş
 
@@ -117,11 +110,3 @@ Evet, Java için Aspose.Slides toplu işleme görevleri için oldukça uygundur.
 ### Aspose.Slides for Java hakkında daha fazla bilgi ve belgeyi nerede bulabilirim?
 
 Aspose.Slides for Java ile ilgili kapsamlı dokümantasyon ve referanslar için lütfen dokümantasyon web sitesini ziyaret edin: [Java Belgeleri için Aspose.Slides](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

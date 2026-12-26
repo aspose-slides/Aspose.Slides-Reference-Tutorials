@@ -71,11 +71,6 @@ url: /id/java/charts-graphs/aspose-slides-java-pie-chart-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tambahkan Excel ke PowerPoint: Presentasi Dinamis dengan Diagram Lingkaran Menggunakan Aspose.Slides untuk Java
 
 Di lingkungan yang didorong oleh data saat ini, **tambahkan Excel ke PowerPoint** dengan cepat dan andal sehingga audiens Anda dapat melihat angka dalam format visual. Tutorial ini memandu Anda melalui pembuatan PowerPoint dari Excel, membuat diagram lingkaran dengan Java, dan mengonfigurasi rentang data diagram—semua dengan Aspose.Slides untuk Java. Pada akhir tutorial Anda akan memiliki presentasi siap pakai yang mengambil data langsung dari buku kerja Excel.
@@ -303,17 +298,8 @@ J: Ya – setelah mengambil seri, Anda dapat mengatur `series.getDataPoints().ge
 **Diuji Dengan:** Aspose.Slides 25.4 untuk Java (JDK 16) & Aspose.Cells 25.4  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Cara Memperbarui Rentang Data Diagram PowerPoint Menggunakan Aspose.Slides untuk Java](/slides/java/charts-graphs/aspose-slides-java-modify-chart-data-range/)
 - [Cara Menambahkan Diagram Lingkaran ke PowerPoint dengan Aspose.Slides untuk Java](/slides/java/charts-graphs/aspose-slides-java-create-pie-chart/)
 - [Cara Menambahkan Diagram ke PowerPoint Menggunakan Aspose.Slides untuk Java: Panduan Langkah‑demi‑Langkah](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

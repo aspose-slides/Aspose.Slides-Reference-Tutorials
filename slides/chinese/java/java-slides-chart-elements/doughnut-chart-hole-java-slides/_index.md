@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 幻灯片中的甜甜圈图漏洞
-
 
 ## Java 幻灯片中带孔甜甜圈图的介绍
 
@@ -102,11 +95,3 @@ finally
 ### 可以给图表添加标题吗？
 
 当然！您可以使用 `setTitle` 方法 `IChart` 对象并提供所需的标题文本。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

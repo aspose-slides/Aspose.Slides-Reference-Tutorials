@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # คู่มือครอบคลุมเกี่ยวกับตัวเลือกการส่งออก PDF ใน Aspose.Slides สำหรับ Java
 
 ## การแนะนำ
@@ -188,11 +183,3 @@ A5: เข้าถึงเอกสารรายละเอียดได�
 - **ฟอรั่มสนับสนุน**- [การสนับสนุนชุมชน Aspose](https://forum.aspose.com/c/slides/11)
 
 เริ่มต้นการเดินทางของคุณในการเชี่ยวชาญการส่งออก PDF ด้วย Aspose.Slides Java และเปลี่ยนแปลงวิธีการนำเสนอข้อมูลในรูปแบบดิจิทัล!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

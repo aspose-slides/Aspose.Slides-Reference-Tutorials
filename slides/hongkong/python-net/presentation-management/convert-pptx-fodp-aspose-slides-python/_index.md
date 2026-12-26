@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Python 中的 Aspose.Slides 將 PPTX 轉換為 FODP 或反之
 
 ## 介紹
@@ -161,11 +156,3 @@ def convert_fodp_to_pptx():
 - **支援論壇**： [Aspose 支援](https://forum.aspose.com/c/slides/11)
 
 使用 Aspose.Slides for Python 踏上示範管理之旅，立即增強您的應用程式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

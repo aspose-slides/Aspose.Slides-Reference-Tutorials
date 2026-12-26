@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschen des Folienklonens und der Folienanpassung mit Aspose.Slides Python
 
 Willkommen zum ultimativen Leitfaden zum Festlegen der Foliengröße und zum Klonen von Folien mit Aspose.Slides für Python! Wenn Sie beim Duplizieren von Präsentationsfolien schon einmal Schwierigkeiten hatten, konsistente Folienabmessungen beizubehalten, zeigt Ihnen dieses Tutorial, wie es geht. Mit Aspose.Slides stellen Sie sicher, dass Ihre geklonten Folien in Bezug auf die Größe perfekt mit der Quelle übereinstimmen und sorgen so für ein nahtloses Erlebnis bei jeder PowerPoint-Automatisierungsaufgabe.
@@ -185,11 +180,3 @@ A5: Viele Bibliotheken arbeiten gut zusammen. Verwenden Sie beispielsweise Panda
 - **Kostenlose Testversion:** [Kostenlose Testversion starten](https://releases.aspose.com/slides/python-net/)
 - **Temporäre Lizenz:** [Holen Sie sich eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum:** [Aspose-Unterstützung](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

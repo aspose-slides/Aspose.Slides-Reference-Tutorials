@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python에서 Aspose.Slides를 사용하여 PowerPoint 프레젠테이션에서 글꼴을 추출하고 저장하는 방법
 
 ## 소개
@@ -163,11 +158,3 @@ Python용 Aspose.Slides의 최신 버전을 다운로드하고 자세한 정보�
 - [지원 받기](https://forum.aspose.com/c/slides/11)
 
 이 자료들을 활용하면 Aspose.Slides for Python을 사용하여 PowerPoint 편집의 세계를 더욱 깊이 있게 탐구할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Presentasi PowerPoint dengan TextBox di Aspose.Slides untuk .NET
 
 Aspose.Slides untuk .NET adalah API canggih yang memungkinkan pengembang membuat, memodifikasi, dan mengonversi presentasi PowerPoint tanpa memerlukan Microsoft PowerPoint. Contoh ini menunjukkan cara membuat presentasi dengan kotak teks yang disesuaikan, menerapkan pemformatan, dan menyimpannya sebagai file PPTX.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/apply-inner-shadow" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Petunjuk Instalasi
 
 1. Instal melalui Manajer Paket NuGet:
@@ -42,11 +31,3 @@ Aspose.Slides untuk .NET adalah API canggih yang memungkinkan pengembang membuat
 
 - [Dokumentasi Aspose.Slides untuk .NET](https://docs.aspose.com/slides/net/)
 - [Referensi API Aspose.Slides untuk .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

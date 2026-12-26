@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides के साथ जावा में पाई चार्ट पर महारत हासिल करें
 
 ## परिचय
@@ -181,11 +176,3 @@ Aspose.Slides के साथ काम करते समय:
 - **खरीदना**: के माध्यम से लाइसेंस प्राप्त करें [Aspose खरीद पृष्ठ](https://purchase.aspose.com/buy).
 - **निःशुल्क परीक्षण और अस्थायी लाइसेंस**: निःशुल्क परीक्षण से शुरुआत करें या विस्तारित उपयोग के लिए अस्थायी लाइसेंस का अनुरोध करें।
 - **सहायता**: Aspose फ़ोरम पर सहायता लें.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Эффективное применение формата заполнения маркеров в Java PowerPoint
 
 ## Введение
@@ -98,11 +92,3 @@ if (bulletFormatEffective.getType() != BulletType.None) {
 Да, Aspose.Slides для Java предлагает API для облачной интеграции.
 ### Могу ли я попробовать Aspose.Slides для Java перед покупкой?
 Да, вы можете начать с [бесплатная пробная версия](https://releases.aspose.com/) оценить его особенности.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

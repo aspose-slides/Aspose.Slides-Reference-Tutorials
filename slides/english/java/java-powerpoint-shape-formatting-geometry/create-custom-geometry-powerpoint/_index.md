@@ -7,12 +7,6 @@ weight: 21
 url: /java/java-powerpoint-shape-formatting-geometry/create-custom-geometry-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Custom Geometry in PowerPoint
 
 ## Introduction
@@ -114,11 +108,3 @@ Aspose.Slides for Java offers a free trial. For extended use, you need to purcha
 No special setup is required other than having JDK installed and including the Aspose.Slides library in your project.
 ### Where can I get support for Aspose.Slides?
 You can get support from the [Aspose.Slides support forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

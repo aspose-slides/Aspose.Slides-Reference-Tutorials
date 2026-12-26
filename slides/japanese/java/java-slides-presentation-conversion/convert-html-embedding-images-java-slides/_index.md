@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaスライドにHTML埋め込み画像を変換する
-
 
 ## JavaスライドにHTML埋め込み画像を変換する方法の紹介
 
@@ -133,12 +126,3 @@ try {
 ### 変換中にエラーが発生した場合、どうすれば処理できますか?
 
 変換コードを try-catch ブロックでラップして、変換プロセス中に発生する可能性のある例外を処理できます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

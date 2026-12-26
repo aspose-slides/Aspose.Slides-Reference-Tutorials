@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Memuat dan Menampilkan Data Bagan Menggunakan Aspose.Slides .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -149,11 +144,3 @@ Sepanjang tutorial ini, Anda telah mempelajari cara memuat dan menampilkan titik
 - **Forum Dukungan**: [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Dengan menerapkan langkah-langkah dan sumber daya ini, Anda sudah berada di jalur yang benar untuk menguasai manipulasi grafik dalam presentasi PowerPoint menggunakan Aspose.Slides for .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

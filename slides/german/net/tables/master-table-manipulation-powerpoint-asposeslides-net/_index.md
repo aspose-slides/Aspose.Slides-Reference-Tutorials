@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tabellenmanipulation in PowerPoint mit Aspose.Slides für .NET meistern
 
 ## Einführung
@@ -208,11 +203,3 @@ A5: Obwohl grundsätzlich Flexibilität geboten ist, sollten Sie darauf achten, 
 - **Kostenlose Testversion:** [Kostenlose Testversion ausprobieren](https://releases.aspose.com/slides/net/)
 - **Temporäre Lizenz:** [Beantragung einer temporären Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum:** [Aspose-Foren](https://forum.aspose.com/c/slides/11) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

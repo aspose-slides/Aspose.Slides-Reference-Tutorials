@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la manipulation de PowerPoint en Java : extraire les données de biseau de forme avec Aspose.Slides
 
 ## Introduction
@@ -31,7 +26,6 @@ Passons maintenant aux prérequis nécessaires avant de plonger dans les détail
 Pour implémenter cette fonctionnalité, vous aurez besoin de :
 - **Aspose.Slides pour Java**: Une bibliothèque puissante conçue spécifiquement pour la gestion des fichiers PowerPoint. La version utilisée dans ce tutoriel est `25.4` avec un `jdk16` classificateur.
   
-
 ### Configuration requise pour l'environnement
 
 Assurez-vous d’avoir la configuration suivante sur votre machine :
@@ -190,11 +184,3 @@ R : Bien que performants, certains effets complexes ou animations personnalisé
 - **Essai gratuit**: [Démarrer l'essai gratuit](https://releases.aspose.com/slides/java/)
 - **Permis temporaire**: [Demandez ici](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как добавлять комментарии в презентации с помощью Aspose.Slides Java
 
 ## Введение
@@ -255,11 +250,3 @@ try {
 ## Заключение
 
 Добавление комментариев к презентациям с помощью Aspose.Slides Java — это мощный способ улучшить механизмы совместной работы и обратной связи. Следуя этому руководству, вы получите инструменты, необходимые для эффективного управления комментариями к презентациям. Продолжайте изучать функции Aspose.Slides, чтобы еще больше улучшить рабочие процессы презентаций.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में पिक्चरफ्रेम से क्रॉप किए गए क्षेत्रों को कैसे हटाएं
 
 PowerPoint इमेज में अनचाहे कटे हुए हिस्सों से जूझ रहे हैं? यह ट्यूटोरियल आपको Python के लिए Aspose.Slides लाइब्रेरी का उपयोग करके इन क्षेत्रों को हटाने के बारे में मार्गदर्शन करता है। इस चरण-दर-चरण प्रक्रिया का पालन करके, आप PowerPoint स्लाइड में छवियों को प्रभावी ढंग से हेरफेर करने की अपनी क्षमता को बढ़ाएँगे।
@@ -111,11 +106,3 @@ A5: त्रुटि संदेशों को प्रभावी ढं
 - [निःशुल्क परीक्षण लाइसेंस](https://releases.aspose.com/slides/python-net/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

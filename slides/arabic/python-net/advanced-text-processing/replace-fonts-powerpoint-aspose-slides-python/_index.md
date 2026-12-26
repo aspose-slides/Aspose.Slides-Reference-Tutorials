@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # أتمتة استبدال الخطوط في PowerPoint باستخدام Aspose.Slides لـ Python
 ## كيفية استبدال الخطوط في ملفات PowerPoint باستخدام Aspose.Slides لـ Python
 ### مقدمة
@@ -122,11 +117,3 @@ presentation.save(YOUR_OUTPUT_DIRECTORY + "text_updated_font_out.pptx")
 - [شراء ترخيص](https://purchase.aspose.com/buy)
 - [نسخة تجريبية مجانية وترخيص مؤقت](https://releases.aspose.com/slides/python-net/)
 استكشف هذه الموارد لتعميق فهمك وقدراتك مع Aspose.Slides لبايثون. إذا واجهت أي مشاكل، [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11) مكان رائع لطلب المساعدة. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

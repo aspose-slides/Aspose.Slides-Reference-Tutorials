@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الوصول إلى العقدة الفرعية في موضع محدد في SmartArt
 
 ## مقدمة
@@ -106,11 +100,3 @@ System.out.println(outString);
 يمكنك الحصول على الدعم من [منتدى مجتمع Aspose](https://forum.aspose.com/c/slides/11) أو الرجوع إلى واسعة النطاق [التوثيق](https://reference.aspose.com/slides/java/).
 ### هل يمكنني شراء ترخيص كامل لـ Aspose.Slides لـ Java؟
 نعم، يمكنك شراء ترخيص كامل من [صفحة الشراء](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

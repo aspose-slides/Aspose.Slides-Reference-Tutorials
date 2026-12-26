@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Grafik İçin Yazı Tipi Özellikleri
-
 
 ## Java Slaytlarında Grafik için Yazı Tipi Özelliklerine Giriş
 
@@ -110,11 +103,3 @@ Evet, yazı tipini değiştirebilirsiniz. Kullan `chart.getTextFormat().getPorti
 ### Belirli grafik öğeleri için yazı tipi özelliklerini nasıl özelleştirebilirim?
 
 Eksen etiketleri veya gösterge metni gibi belirli grafik öğelerinin yazı tipi özelliklerini özelleştirmek için, bu öğelere erişebilir ve yukarıda gösterilen benzer yöntemleri kullanarak yazı tipi özelliklerini ayarlayabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -75,11 +75,6 @@ url: /nl/java/charts-graphs/creating-pie-charts-java-presentations-aspose-slides
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe maak je taartdiagrammen in Java‑presentaties met Aspose.Slides
 
 ## Inleiding
@@ -259,12 +254,3 @@ A: Integreer Aspose.Slides met een gegevensbron (bijv. een SQL‑query) en bouw 
 - [Hoe diagrammen toe te voegen en te configureren in presentaties met Aspose.Slides voor Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Diagrammen maken en aanpassen in Java‑presentaties met Aspose.Slides](/slides/java/charts-graphs/java-charts-aspose-slides-setup-chart-percentage-saving/)
 - [Hoe presentaties te maken en configureren met Aspose.Slides Java: een stapsgewijze gids](/slides/java/getting-started/create-configure-presentation-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hình chữ nhật có định dạng trong PowerPoint
 
 ## Giới thiệu
@@ -99,11 +93,3 @@ Bạn có thể tải xuống bản dùng thử miễn phí của Aspose.Slides 
 Vâng, xử lý `Presentation` đối tượng giúp giải phóng tài nguyên và tránh rò rỉ bộ nhớ.
 ### Tôi có thể tìm tài liệu về Aspose.Slides cho Java ở đâu?
 Tài liệu có sẵn [đây](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

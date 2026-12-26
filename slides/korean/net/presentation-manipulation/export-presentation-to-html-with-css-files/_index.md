@@ -7,14 +7,7 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CSS 파일을 사용하여 프레젠테이션을 HTML로 내보내기
-
 
 오늘날의 디지털 시대에는 역동적이고 인터랙티브한 프레젠테이션을 제작하는 것이 효과적인 커뮤니케이션에 필수적입니다. Aspose.Slides for .NET을 사용하면 개발자가 프레젠테이션을 CSS가 포함된 HTML 파일로 내보내 다양한 플랫폼에서 콘텐츠를 원활하게 공유할 수 있습니다. 이 단계별 튜토리얼에서는 Aspose.Slides for .NET을 사용하여 이를 달성하는 과정을 안내합니다.
 
@@ -81,12 +74,3 @@ Aspose.Slides for .NET은 주로 C#용이지만 Aspose는 Java 및 기타 언어
 Aspose.Slides for .NET을 사용하면 PowerPoint 프레젠테이션을 CSS 파일을 포함한 HTML로 손쉽게 변환하여 청중에게 원활한 시청 환경을 보장할 수 있습니다.
 
 이제 Aspose.Slides for .NET을 사용하여 멋진 HTML 프레젠테이션을 만들어 보세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

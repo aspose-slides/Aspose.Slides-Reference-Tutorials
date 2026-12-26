@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie tabeli od podstaw w programie PowerPoint za pomocą języka Java
 
 ## Wstęp
@@ -94,11 +88,3 @@ Możesz poprosić o tymczasową licencję [strona](https://purchase.aspose.com/t
 Aspose.Slides jest kompatybilny z Java SE 6 i nowszymi wersjami.
 ### Gdzie mogę znaleźć dokumentację Aspose.Slides?
 Dokumentacja jest dostępna [Tutaj](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

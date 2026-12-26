@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس تعليمية حول رؤوس وتذييلات PowerPoint لـ Aspose.Slides Python
 
 توضح لك دروسنا التعليمية حول الرؤوس والتذييلات كيفية تطبيق هوية تجارية ومعلومات متسقة عبر الشرائح باستخدام Aspose.Slides في بايثون. توضح هذه الأدلة الشاملة كيفية إضافة شعارات الشركات، وأرقام الصفحات، ومعلومات التاريخ والوقت، وبيانات تعريفية مخصصة إلى العروض التقديمية برمجيًا. يوفر كل درس أمثلة عملية على أكواد بايثون لحالات الرؤوس والتذييلات الشائعة، مما يساعدك على بناء تطبيقات تُنتج عروضًا تقديمية ذات هوية تجارية احترافية مع عرض معلومات متسقة عبر جميع الشرائح.
@@ -38,11 +33,3 @@
 - [تنزيل Aspose.Slides لـ Python-net](https://releases.aspose.com/slides/python-net/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

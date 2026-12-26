@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crie Organogramas Usando Aspose.Slides para .NET: Um Guia Completo
 Criar um organograma pode ser trabalhoso se feito manualmente, especialmente para equipes grandes ou estruturas complexas. Com **Aspose.Slides para .NET**, você pode automatizar esse processo com eficiência e precisão. Este guia explica como criar um organograma básico usando o Aspose.Slides para .NET.
 
@@ -135,11 +130,3 @@ Para obter informações mais detalhadas, explore estes recursos:
 - **Apoiar:** [Fórum Aspose](https://forum.aspose.com/c/slides/11)
 
 Pronto para experimentar? Comece configurando seu ambiente e integrando o Aspose.Slides ao seu próximo projeto para criar organogramas de forma integrada.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

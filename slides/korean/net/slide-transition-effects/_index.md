@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 슬라이드 전환 효과
-
 
 ## 소개:
 
@@ -45,11 +38,3 @@ Aspose.Slides for .NET을 사용하여 프레젠테이션 슬라이드에 멋진
 Aspose.Slides for .NET을 사용하여 슬라이드에 전환 효과 모핑 유형을 설정하는 방법을 알아보세요. 코드 예제가 포함된 단계별 가이드입니다. 지금 바로 프레젠테이션을 더욱 풍성하게 만들어 보세요! 
 ### [간단한 슬라이드 전환](./simple-slide-transitions/)
 Aspose.Slides for .NET을 사용하여 간단한 슬라이드 전환 효과로 PowerPoint 프레젠테이션을 더욱 돋보이게 하는 방법을 알아보세요. 소스 코드가 포함된 단계별 가이드입니다. 매력적인 시각 효과로 청중의 관심을 사로잡으세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

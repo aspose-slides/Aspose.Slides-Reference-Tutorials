@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java Kullanarak PowerPoint Slayt Zaman Çizelgelerinden Ses Nasıl Çıkarılır: Adım Adım Kılavuz
 
 ## giriiş
@@ -167,11 +162,3 @@ C5: Bellek kullanımını daha iyi yönetmek için görevlerinizi parçalara ay�
 - **Satın almak**: Lisansınızı doğrudan şu adresten alın: [Aspose Mağazası](https://purchase.aspose.com/buy).
 - **Ücretsiz Deneme ve Geçici Lisans**:Web sitelerinde bulunan geçici lisansı denemeye başlayın.
 - **Destek Forumu**: Topluluğa katılın ve destek alın [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 13
 url: /java/java-powerpoint-font-management/get-fonts-folders-powerpoint-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Fonts Folders in PowerPoint using Java
 
 ## Introduction
@@ -54,11 +48,3 @@ Yes, you can obtain temporary licenses for evaluation purposes from [here](https
 You can visit the Aspose.Slides forum [here](https://forum.aspose.com/c/slides/11) to seek support from the community or the Aspose support team.
 ### Where can I purchase Aspose.Slides for Java?
 You can purchase Aspose.Slides for Java from the website [here](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

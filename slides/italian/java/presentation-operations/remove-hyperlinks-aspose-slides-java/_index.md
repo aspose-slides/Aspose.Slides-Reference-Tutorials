@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come rimuovere i collegamenti ipertestuali da una presentazione di PowerPoint utilizzando Aspose.Slides Java
 
 ## Introduzione
@@ -169,11 +164,3 @@ R5: Sì, è possibile scorrere le directory e applicare la stessa logica a ciasc
 - **Forum di supporto:** Partecipa alle discussioni e ricevi aiuto su [Forum di Aspose](https://forum.aspose.com/c/slides/11).
 
 L'implementazione di Aspose.Slides per la gestione dei file PowerPoint può migliorare significativamente le capacità di gestione dei documenti. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

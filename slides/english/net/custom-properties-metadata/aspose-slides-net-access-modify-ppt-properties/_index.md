@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Access & Modify PowerPoint Properties with Aspose.Slides .NET
 
 In today's digital age, effectively managing presentation documents is crucial for professionals across industries. Whether you're a developer automating document workflows or a business professional seeking efficiency, understanding how to access and modify document properties can significantly boost productivity. This comprehensive guide will show you how to use Aspose.Slides for .NET to manage presentation metadata seamlessly.
@@ -235,11 +230,3 @@ Next steps? Explore the extensive documentation available at [Aspose.Slides Docu
 
 **Q4: How do I handle large presentations efficiently?**
 - Process in batches and ensure proper resource management.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

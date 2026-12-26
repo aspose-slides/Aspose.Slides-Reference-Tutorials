@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # أتمتة إنشاء المخططات باستخدام Aspose.Slides في Python: دليل شامل
 
 ## كيفية إنشاء مخطط بياني والتحقق من صحته باستخدام Aspose.Slides لـ Python
@@ -157,11 +152,3 @@
 - **يدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 ابدأ باستكشاف Aspose.Slides for Python اليوم وخذ مهارات العرض التقديمي الخاصة بك إلى المستوى التالي!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

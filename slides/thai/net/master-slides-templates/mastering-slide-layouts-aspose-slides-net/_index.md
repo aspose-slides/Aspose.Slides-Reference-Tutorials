@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การวางเค้าโครงสไลด์ด้วย Aspose.Slides .NET: คู่มือฉบับสมบูรณ์สำหรับนักพัฒนา
 
 ## การแนะนำ
@@ -232,11 +227,3 @@ A2: ปัญหาทั่วไป ได้แก่ ประเภทเ�
 
 **คำถามที่ 3: ฉันจะจัดการเค้าโครงสไลด์ที่แตกต่างกันสำหรับส่วนต่างๆ ของการนำเสนอได้อย่างไร**
 A3: ใช้ Aspose.Slides เพื่อเลือกและใช้ประเภทเค้าโครงที่เหมาะสมตามข้อกำหนดของแต่ละส่วนโดยโปรแกรม เพื่อให้แน่ใจว่าการจัดรูปแบบจะสอดคล้องกันตลอดงานนำเสนอของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

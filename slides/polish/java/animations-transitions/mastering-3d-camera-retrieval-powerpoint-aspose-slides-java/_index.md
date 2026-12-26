@@ -55,10 +55,6 @@ url: /pl/java/animations-transitions/mastering-3d-camera-retrieval-powerpoint-as
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ustawić pole widzenia i manipulować kamerą 3D w PowerPoint przy użyciu Aspose.Slides Java
 
 Odblokuj możliwość **ustawiania pola widzenia** i **manipulowania kamerą 3D** w PowerPoint przy użyciu aplikacji Java. Ten szczegółowy przewodnik wyjaśnia, jak wyodrębnić, dostosować i ponownie wykorzystać właściwości kamery 3D z kształtów na slajdach PowerPoint przy użyciu Aspose.Slides dla Javy.
@@ -205,11 +201,3 @@ A: Korzystaj z wersji licencjonowanej, utrzymuj bibliotekę aktualną, niezwłoc
 - [Jak ustawić przejścia w slajdach PowerPoint przy użyciu Aspose.Slides dla Javy](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
 - [Ustaw powiększenie slajdu w PowerPoint przy użyciu Aspose.Slides dla Javy – Poradnik](/slides/java/animations-transitions/set-zoom-levels-powerpoint-aspose-slides-java/)
 - [Jak zmienić widok Master Slide w PowerPoint programowo przy użyciu Aspose.Slides dla Javy](/slides/java/animations-transitions/set-presentation-view-type-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

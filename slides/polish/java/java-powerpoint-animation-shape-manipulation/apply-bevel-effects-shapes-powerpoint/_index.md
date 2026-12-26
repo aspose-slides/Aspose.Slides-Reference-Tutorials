@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zastosuj efekty fazowania do kształtów w programie PowerPoint
 
 ## Wstęp
@@ -100,11 +94,3 @@ Za pomocą Aspose.Slides for Java można dodawać różne kształty, takie jak p
 Tak, Aspose.Slides for Java pozwala na stosowanie różnych efektów 3D, w tym efektów głębi, oświetlenia i kamery.
 ### Gdzie mogę uzyskać pomoc dotyczącą Aspose.Slides dla Java?
 Możesz uzyskać wsparcie od społeczności Aspose i zespołu wsparcia na ich stronie [forum wsparcia](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

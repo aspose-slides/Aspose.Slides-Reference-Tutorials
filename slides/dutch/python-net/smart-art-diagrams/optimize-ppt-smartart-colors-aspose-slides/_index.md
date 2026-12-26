@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u de kleuren van PowerPoint SmartArt kunt wijzigen met Aspose.Slides voor Python
 
 ## Invoering
@@ -160,11 +155,3 @@ De volgende stappen omvatten het verkennen van andere functies van Aspose.Slides
 - **Gratis proefperiode:** Probeer Aspose.Slides zonder beperkingen uit met de gratis proefversie die beschikbaar is [hier](https://releases.aspose.com/slides/python-net/).
 - **Tijdelijke licentie:** Evalueer de volledige functies met een tijdelijke licentie door naar [deze pagina](https://purchase.aspose.com/temporary-license/).
 - **Steun:** Hulp nodig? Doe mee aan de discussie op [Aspose-forums](https://forum.aspose.com/c/slides/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint에서 다단계 글머리 기호 만들기
 
 ## 소개
@@ -117,11 +111,3 @@ Aspose.Slides는 Microsoft PowerPoint 2007 이상 버전과 호환되는 프레�
 네, Aspose.Slides는 PowerPoint 프레젠테이션의 생성, 수정, 조작을 자동화하는 API를 제공합니다.
 ### Java용 Aspose.Slides에 대한 지원은 어디에서 받을 수 있나요?
 Aspose.Slides 커뮤니티와 전문가로부터 지원을 받을 수 있습니다. [Aspose.Slides 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,11 +54,6 @@ url: /hu/java/animations-transitions/master-slide-transitions-aspose-slides-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mester Diavetítés Átmenetek Java-ban az Aspose.Slides használatával
 
 **Category**: Animations & Transitions  
@@ -184,12 +179,3 @@ Most már tudod, **hogyan állíts be átmeneteket** a PowerPointban az Aspose.S
 - [Dinamikus PowerPoint létrehozása Java‑ban – Aspose.Slides animációtípusok útmutató](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [aspose slides maven – Haladó diavetítés animációk Java-ban](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [Prezentáció programozott létrehozása Java‑ban – PowerPoint átmenetek automatizálása az Aspose.Slides segítségével](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

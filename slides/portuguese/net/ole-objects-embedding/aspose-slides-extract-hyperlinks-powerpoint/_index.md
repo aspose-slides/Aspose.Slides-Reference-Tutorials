@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando a extração de hiperlinks no PowerPoint usando Aspose.Slides para .NET
 
 Descubra as técnicas para extrair perfeitamente URLs de exibição (falsas) e hiperlinks reais incorporados em slides do PowerPoint usando o Aspose.Slides para .NET. Este tutorial é o seu guia definitivo para dominar a extração de hiperlinks, aprimorar a automação de documentos e melhorar a precisão dos dados.
@@ -169,11 +164,3 @@ Você aprendeu a configurar o Aspose.Slides, extrair hiperlinks falsos e reais d
 - [Fórum de Suporte](https://forum.aspose.com/c/slides/11)
 
 Este tutorial fornece uma abordagem estruturada para dominar a extração de hiperlinks em arquivos do PowerPoint usando o Aspose.Slides para .NET, permitindo que você lide com tarefas complexas de automação de documentos com eficiência.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

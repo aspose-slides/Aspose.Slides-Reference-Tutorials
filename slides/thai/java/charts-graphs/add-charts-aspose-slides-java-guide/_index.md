@@ -66,11 +66,6 @@ url: /th/java/charts-graphs/add-charts-aspose-slides-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # aspose slides maven dependency: เพิ่มและกำหนดค่าแผนภูมิในงานนำเสนอโดยใช้ Aspose.Slides for Java
 
 ## บทนำ
@@ -278,11 +273,3 @@ pres.save(outputDir + "/resultchart.pptx", SaveFormat.Pptx);
 - [วิธีสร้างและกำหนดค่าการนำเสนอด้วย Aspose.Slides Java: คู่มือขั้นตอนต่อขั้นตอน](/slides/java/getting-started/create-configure-presentation-aspose-slides-java/)
 - [สร้าง PPTX ด้วย Java และ Aspose.Slides Maven – คู่มือการอัตโนมัติ](/slides/java/batch-processing/aspose-slides-java-automate-presentation-management/)
 - [วิธีสร้างแผนภูมิใน Java ด้วย Aspose.Slides: คู่มือเชิงลึก](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

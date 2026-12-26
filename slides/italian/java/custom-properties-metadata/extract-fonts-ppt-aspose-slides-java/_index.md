@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Estrarre i font da PowerPoint utilizzando Aspose.Slides per Java: una guida passo passo
 
 Nell'era digitale odierna, gestire efficacemente gli stili di presentazione è fondamentale per il successo professionale. Che si tratti di automatizzare la generazione di report o di garantire la coerenza del design, estrarre i font dai file di PowerPoint è essenziale. Questa guida completa illustra l'utilizzo di Aspose.Slides per Java, una libreria affidabile progettata per gestire le presentazioni di PowerPoint.
@@ -184,11 +179,3 @@ A: Smaltire `Presentation` oggetti subito dopo l'uso e valutare la possibilità 
 - **Forum di supporto:** Ricevi aiuto dalla comunità su [Forum di Aspose](https://forum.aspose.com/c/slides/11)
 
 Seguendo questa guida, migliorerai le tue competenze nella gestione di file PowerPoint a livello di programmazione con Java e Aspose.Slides. Buon divertimento!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

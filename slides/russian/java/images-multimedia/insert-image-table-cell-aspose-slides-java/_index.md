@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как вставить изображение в ячейку таблицы с помощью Aspose.Slides для Java
 
 ## Введение
@@ -175,11 +170,3 @@ A4: Конкретных ограничений нет, но следует по
 
 **В5: Как я могу получить поддержку, если у меня возникнут проблемы?**
 А5: Посетить [Форум поддержки Aspose](https://forum.aspose.com/) за помощь.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 자바 슬라이드 차트 요소
-
 
 프레젠테이션 실력을 한 단계 끌어올릴 준비가 되셨나요? Aspose.Slides for Java를 사용하여 Java 슬라이드에서 역동적인 차트의 세계를 경험해 보세요. 이 종합 가이드에서는 차트 요소를 완벽하게 활용하고 프레젠테이션을 더욱 돋보이게 만드는 데 필요한 모든 것을 안내해 드립니다.
 
@@ -66,11 +59,3 @@ Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션을 더욱 �
 Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션에서 멋진 지도 차트를 만들어 보세요. Java 개발자를 위한 단계별 가이드와 소스 코드입니다.
 ### [Java 슬라이드의 선버스트 차트](./sunburst-chart-java-slides/)
 Aspose.Slides를 사용하여 Java Slides에서 멋진 선버스트 차트를 만들어 보세요. 단계별 차트 생성 및 데이터 조작 방법을 익혀보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

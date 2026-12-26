@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके स्ट्रीम के रूप में PowerPoint प्रस्तुति कैसे बनाएं और सहेजें
 
 ## परिचय
@@ -188,11 +183,3 @@ namespace PresentationToStreamExample
 - **मुफ्त परीक्षण**: [Aspose.Slides के साथ आरंभ करें](https://releases.aspose.com/slides/net/)
 - **अस्थायी लाइसेंस**: [यहां अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच**: [प्रश्न पूछें](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustawianie właściwości czcionki w slajdach Java
-
 
 ## Wprowadzenie do ustawiania właściwości czcionki w slajdach Java
 
@@ -145,11 +138,3 @@ for (ISlide slide : pres.getSlides()) {
     // Tutaj uzyskasz dostęp i dostosujesz właściwości czcionki elementów tekstowych
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Truy cập và thao tác các hình dạng SmartArt trong PowerPoint với Aspose.Slides .NET
 
 Trong thế giới kỹ thuật số phát triển nhanh như hiện nay, việc tạo ra các bài thuyết trình năng động và hấp dẫn về mặt thị giác là rất quan trọng. Nếu bạn đang xử lý các tệp PowerPoint phức tạp bao gồm các sơ đồ SmartArt phức tạp, việc biết cách truy cập và thao tác hiệu quả các hình dạng này có thể giúp bạn tiết kiệm thời gian và tăng cường tác động của bài thuyết trình. Hướng dẫn này sẽ hướng dẫn bạn sử dụng Aspose.Slides cho .NET để xác định và làm việc liền mạch với các hình dạng SmartArt trong bài thuyết trình của bạn.
@@ -167,11 +162,3 @@ Khám phá thêm các chức năng của Aspose.Slides bằng cách kiểm tra [
 - [Dùng thử miễn phí](https://releases.aspose.com/slides/net/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

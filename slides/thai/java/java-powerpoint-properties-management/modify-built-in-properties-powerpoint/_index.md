@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปรับเปลี่ยนคุณสมบัติในตัวของ PowerPoint
 
 ## การแนะนำ
@@ -73,11 +67,3 @@ Aspose.Slides รองรับรูปแบบ PowerPoint ต่างๆ �
 แม้ว่า Aspose.Slides จะมีฟังก์ชันมากมาย แต่คุณลักษณะขั้นสูงบางประการอาจมีข้อจำกัด ขึ้นอยู่กับรูปแบบและเวอร์ชันของ PowerPoint
 ### มีการสนับสนุนด้านเทคนิคสำหรับ Aspose.Slides หรือไม่
 ใช่ คุณสามารถขอความช่วยเหลือและเข้าร่วมการอภิปรายได้ [ฟอรั่ม Aspose.Slides](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

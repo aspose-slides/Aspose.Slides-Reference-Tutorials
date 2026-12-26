@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET ile PowerPoint'te Şekil Hizalamada Ustalaşma
 
 ## giriiş
@@ -190,11 +185,3 @@ Sunum becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Bu çözüm
 - **Ücretsiz Deneme**: Ücretsiz deneme sürümüyle başlayın [Siteyi yayınla](https://releases.aspose.com/slides/net/)
 - **Geçici Lisans**Geçici lisans için başvuruda bulunun [Lisans Sayfası](https://purchase.aspose.com/temporary-license/)
 - **Destek**: Tartışmalara katılın ve yardım isteyin [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحريك عناصر السلسلة في المخطط
-
 
 هل ترغب في تحسين عروض PowerPoint التقديمية بمخططات ورسوم متحركة جذابة؟ يُمكن لـ Aspose.Slides for .NET مساعدتك في تحقيق ذلك. في هذا البرنامج التعليمي المُفصّل، سنوضح لك كيفية تحريك عناصر السلسلة في مخطط باستخدام Aspose.Slides for .NET. تُتيح لك هذه المكتبة القوية إنشاء عروض PowerPoint التقديمية وتعديلها وتخصيصها برمجيًا، مما يمنحك تحكمًا كاملاً في شرائحك ومحتواها.
 
@@ -111,12 +104,3 @@ Aspose.Slides لـ .NET هي مكتبة تجارية، ولكن يمكنك اس�
 ### 5. كيف يمكنني الحصول على دعم المجتمع أو المساعدة فيما يتعلق بـ Aspose.Slides لـ .NET؟
 
 إذا كانت لديك أسئلة أو تحتاج إلى مساعدة، يمكنك زيارة [منتدى Aspose.Slides لـ .NET](https://forum.aspose.com/) لدعم المجتمع.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء عروض تقديمية لبرنامج PowerPoint برمجيًا باستخدام Aspose.Slides لـ Java
 
 ## مقدمة
@@ -182,11 +177,3 @@ presentation.save(dataDir + "AutoshapesExample_out.pptx", SaveFormat.Pptx); // �
 - **نسخة تجريبية مجانية:** تجربة الميزات باستخدام [نسخة تجريبية مجانية](https://releases.aspose.com/slides/java/).
 - **رخصة مؤقتة:** التقدم بطلب للحصول على ترخيص مؤقت على [صفحة ترخيص Aspose المؤقت](https://purchase.aspose.com/temporary-license/).
 - **يدعم:** انضم إلى المناقشة أو اطلب المساعدة في [منتدى أسبوزي](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

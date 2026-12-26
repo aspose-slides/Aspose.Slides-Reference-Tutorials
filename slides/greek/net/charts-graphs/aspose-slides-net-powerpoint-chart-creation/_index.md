@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργία κύριου γραφήματος στο PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -219,11 +214,3 @@ presentation.Save(dataDir + "/ConfigureRotationAndDataPoints_out.pptx", SaveForm
 
 **Ε: Πώς μπορώ να προσαρμόσω περαιτέρω την εμφάνιση του γραφήματός μου;**
 Α: Εξερευνήστε την τεκμηρίωση του Aspose.Slides για προηγμένες επιλογές προσαρμογής, όπως συνδυασμούς χρωμάτων και μορφοποίηση ετικετών δεδομένων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

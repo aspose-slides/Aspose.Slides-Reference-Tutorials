@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan szúrjunk be képet egy táblázatcellába az Aspose.Slides for Java használatával
 
 ## Bevezetés
@@ -175,11 +170,3 @@ A3: Ellenőrizze a fájl elérési útját, és győződjön meg arról, hogy eg
 
 **5. kérdés: Hogyan kaphatok támogatást, ha problémákba ütközöm?**
 A5: Látogatás [Aspose támogatói fóruma](https://forum.aspose.com/) segítségért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Slides का उपयोग करके PowerPoint में समूह आकार कैसे बनाएं
 
 ## परिचय
@@ -169,11 +164,3 @@ try {
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 यह व्यापक गाइड आपको अपने पावरपॉइंट प्रेजेंटेशन में समूह आकृतियों को बनाने और प्रबंधित करने में Aspose.Slides for Java का कुशलतापूर्वक उपयोग करने में सक्षम बनाएगी। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

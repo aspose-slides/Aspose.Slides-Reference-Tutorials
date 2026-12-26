@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.Slides v Pythonu: Extrakce formátů snímků rozvržení z PowerPointu
 
 ## Zavedení
@@ -148,11 +143,3 @@ Prozkoumejte dále integrací Aspose.Slides s jinými systémy nebo vylepšením
 - **Dočasná licence:** [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 
 Dodržováním tohoto průvodce budete dobře vybaveni k vylepšení svých prezentací v PowerPointu pomocí programového přístupu a manipulace s formáty rozvržení snímků.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

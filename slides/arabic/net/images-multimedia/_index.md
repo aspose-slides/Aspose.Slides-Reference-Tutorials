@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # صور PowerPoint ودروس الوسائط المتعددة لـ Aspose.Slides .NET
 
 توضح لك دروسنا التعليمية للصور والوسائط المتعددة كيفية تحسين عروض PowerPoint التقديمية باستخدام الوسائط الغنية باستخدام Aspose.Slides في .NET. تشرح هذه الأدلة العملية كيفية إدراج الصور وتنسيقها، وإضافة مقاطع الصوت والفيديو، وإنشاء ألبومات الصور، وإدارة إعدادات تشغيل الوسائط. يتضمن كل درس أمثلة مفصلة لأكواد C# لسيناريوهات الوسائط المتعددة الشائعة، مما يساعدك على بناء تطبيقات عروض تقديمية أكثر جاذبية تجمع بفعالية بين الشرائح والعناصر المرئية والصوتية.
@@ -131,11 +126,3 @@
 - [تنزيل Aspose.Slides للشبكة](https://releases.aspose.com/slides/net/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

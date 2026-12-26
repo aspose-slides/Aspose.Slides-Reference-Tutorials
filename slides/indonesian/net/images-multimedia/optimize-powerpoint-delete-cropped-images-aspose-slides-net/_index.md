@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menghapus Area Gambar yang Dipotong di PowerPoint Menggunakan Aspose.Slides .NET
 
 ## Perkenalan
@@ -160,11 +155,3 @@ Anda kini telah mempelajari cara menghapus area gambar yang dipotong dari presen
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
 
 Jangan ragu untuk menjelajahi sumber daya ini dan mengajukan pertanyaan di forum dukungan jika Anda menemui kendala. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

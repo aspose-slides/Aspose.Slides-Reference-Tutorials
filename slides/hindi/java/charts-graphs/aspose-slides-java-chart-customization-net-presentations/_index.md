@@ -65,11 +65,6 @@ url: /hi/java/charts-graphs/aspose-slides-java-chart-customization-net-presentat
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java का उपयोग करके .NET प्रस्तुतियों में चार्ट अनुकूलन में महारत
 
 ## परिचय
@@ -243,17 +238,8 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/Set_GapWidth.pptx", SaveFormat.Pptx);
 **टेस्टेड विद:** Aspose.Slides for Java 25.4 (JDK 16)  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.Slides का उपयोग करके .NET में प्रतिशत-आधारित स्टैक्ड कॉलम चार्ट बनाना](/slides/net/charts-graphs/create-stacked-column-charts-asposeslides-dotnet/)
 - [प्रभावी डेटा विज़ुअलाइज़ेशन के लिए Aspose.Slides .NET के साथ मास्टर चार्ट सीरीज़ निर्माण और हेरफेर](/slides/net/charts-graphs/create-manipulate-chart-series-aspose-slides-net/)
 - [Aspose.Slides .NET के साथ विशिष्ट चार्ट सीरीज़ डेटा पॉइंट्स साफ़ करना](/slides/net/additional-chart-features/clear-specific-chart-series-data-points-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint prezentációk automatizálása az Aspose.Slides for Java használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -187,11 +182,3 @@ V: Igen, az Aspose.Slides számos prezentációs formátumot támogat, beleértv
 
 **4. kérdés: Hogyan kaphatok segítséget, ha problémákba ütközöm?**
 V: Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกเป็นแบบอ่านอย่างเดียวใน Java Slides
-
 
 ## บทนำสู่การบันทึกเป็นอ่านอย่างเดียวใน Java Slides โดยใช้ Aspose.Slides สำหรับ Java
 
@@ -135,11 +128,3 @@ presentation.getProtectionManager().removeWriteProtection();
 ### ฉันสามารถเปลี่ยนรหัสผ่านแบบอ่านอย่างเดียวหลังจากตั้งค่าแล้วได้หรือไม่
 
 ใช่ คุณสามารถเปลี่ยนรหัสผ่านแบบอ่านอย่างเดียวได้หลังจากตั้งค่าแล้ว ใช้ `setReadProtection(String newPassword)` วิธีการด้วยรหัสผ่านใหม่เพื่ออัพเดตรหัสผ่านการป้องกันแบบอ่านอย่างเดียว
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

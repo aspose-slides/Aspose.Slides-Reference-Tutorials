@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Formen in Präsentationen mit Aspose.Slides und Python animieren: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -184,11 +179,3 @@ Um die Funktionen von Aspose.Slides für Python weiter zu erkunden, können Sie 
    Es bietet umfangreiche Funktionen zum programmgesteuerten Erstellen und Animieren von Folien.
 5. **Wo finde ich weitere Ressourcen zu Aspose.Slides für Python?**  
    Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/slides/python-net/) für umfassende Anleitungen und Beispiele.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

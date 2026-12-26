@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حذف الشريحة عبر المرجع
-
 
 بصفتي كاتبًا محترفًا في تحسين محركات البحث (SEO)، أقدم لكم دليلًا شاملًا حول استخدام Aspose.Slides لـ .NET لحذف شريحة من عرض تقديمي في PowerPoint. في هذا البرنامج التعليمي المفصل، سنُقسّم العملية إلى خطوات سهلة، مما يضمن سهولة متابعتها. هيا بنا نبدأ!
 
@@ -109,11 +102,3 @@ Aspose.Slides for .NET هي مكتبة تجارية، ولكنها تُقدم ن
 
 ### هل يمكنني التراجع عن حذف شريحة باستخدام Aspose.Slides لـ .NET؟
 بمجرد إزالة الشريحة، لا يُمكن التراجع عنها بسهولة. يُنصح بالاحتفاظ بنسخ احتياطية من عروضك التقديمية قبل إجراء أي تغييرات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo clonar diapositivas en .NET con Aspose.Slides: guía paso a paso
 
 ## Introducción
@@ -172,11 +167,3 @@ R: Más allá de la clonación, use Aspose.Slides para fusionar presentaciones, 
 - **Foro de soporte**: [Foros de Aspose](https://forum.aspose.com/c/slides/11)
 
 Explora estos recursos para mejorar tu comprensión y tus capacidades con Aspose.Slides para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Legen Sie die Textformatierung in Tabellen in PowerPoint mit Java fest
 
 ## Einführung
@@ -88,11 +82,3 @@ Ja, Sie können Tabellen basierend auf Datenquellen oder vordefinierten Vorlagen
 Implementieren Sie Fehlerbehandlungstechniken wie Try-Catch-Blöcke, um Ausnahmen während der Präsentationsmanipulation effektiv zu verwalten.
 ### Wo finde ich weitere Ressourcen und Support für Aspose.Slides für Java?
 Besuchen Sie die [Aspose.Slides für Java-Dokumentation](https://reference.aspose.com/slides/java/) Und [Support-Forum](https://forum.aspose.com/c/slides/11) für umfassende Anleitungen, Beispiele und Community-Unterstützung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

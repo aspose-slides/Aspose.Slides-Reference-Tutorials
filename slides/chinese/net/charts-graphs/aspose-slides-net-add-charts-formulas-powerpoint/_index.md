@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides .NET：向 PowerPoint 演示文稿添加图表和公式
 
 ## 介绍
@@ -194,11 +189,3 @@ Aspose.Slides的图表和公式功能可以应用于各种实际场景：
   是的，Aspose 为 Java、C++、Python 等提供了类似的库。
 - **在哪里可以找到有关使用 Aspose.Slides 的更多资源？**
   访问 [Aspose 文档](https://docs.aspose.com/slides/net/) 或加入他们的社区论坛以获得支持。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

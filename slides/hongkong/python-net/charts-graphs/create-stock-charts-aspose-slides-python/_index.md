@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Python 中的 Aspose.Slides 建立股票圖表
 
 在當今數據驅動的世界中，視覺化財務資訊對於做出明智的決策至關重要。無論您是展示投資機會還是分析市場趨勢，股票圖表都能提供一種清晰簡潔的方式來表示複雜的資料集。本逐步指南將幫助您使用 Python 中強大的 Aspose.Slides 庫建立股票圖表。
@@ -162,11 +157,3 @@ pres.save("charts_stock_chart_out.pptx", slides.export.SaveFormat.PPTX)
 - [購買許可證](https://purchase.aspose.com/buy)
 - [免費試用和臨時許可證](https://releases.aspose.com/slides/python-net/)
 - [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

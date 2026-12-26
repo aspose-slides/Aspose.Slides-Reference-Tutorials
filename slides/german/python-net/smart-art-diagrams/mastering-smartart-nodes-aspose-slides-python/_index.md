@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SmartArt-Knoten in PowerPoint mit Aspose.Slides für Python meistern
 
 ## Einführung
@@ -151,11 +146,3 @@ Sie können nun SmartArt in PowerPoint mit Aspose.Slides für Python bearbeiten.
 - **Lizenz erwerben**: [Jetzt kaufen](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion und temporäre Lizenz**: [Erste Schritte](https://releases.aspose.com/slides/python-net/)
 - **Support-Forum**: [Fragen stellen](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

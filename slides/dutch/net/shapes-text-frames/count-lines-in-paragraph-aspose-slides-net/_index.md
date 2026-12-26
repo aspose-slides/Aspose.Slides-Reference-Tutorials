@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Regels in alinea's tellen met Aspose.Slides .NET
 
 ## Invoering
@@ -161,11 +156,3 @@ Klaar om er dieper in te duiken? Probeer deze oplossing eens in je volgende proj
 - [Informatie over gratis proefperiode](https://releases.aspose.com/slides/net/)
 - [Tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

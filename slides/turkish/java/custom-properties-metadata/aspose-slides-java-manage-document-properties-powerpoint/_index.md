@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java ile PowerPoint'te Özel Belge Özelliklerini Yönetin
 ## giriiş
 Aspose.Slides for Java kullanarak özel belge özelliklerini ekleyerek, erişerek ve kaldırarak PowerPoint sunumlarınızı geliştirin. Bu eğitim, belirli iş ihtiyaçlarına göre içerikleri uyarlamak için sunum meta verilerini yönetme konusunda sorunsuz bir süreçte size rehberlik edecektir.
@@ -144,11 +139,3 @@ Sonraki adımlar? Bu teknikleri projelerinize entegre etmeyi deneyin veya Aspose
 - **Ücretsiz Deneme:** [Aspose.Slides Ücretsiz Deneme](https://releases.aspose.com/slides/java/)
 - **Geçici Lisans:** [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - **Destek:** [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

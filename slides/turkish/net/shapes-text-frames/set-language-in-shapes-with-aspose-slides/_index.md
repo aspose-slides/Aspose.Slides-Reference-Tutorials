@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak PowerPoint Şekillerinde Dil Nasıl Ayarlanır
 
 Dijital sunumlar dünyasında, içeriğinizin erişilebilir ve farklı dillerde doğru biçimde biçimlendirilmiş olmasını sağlamak zor olabilir. Aspose.Slides for .NET ile PowerPoint slaytlarındaki şekillerin içindeki metinler için dil niteliklerini zahmetsizce ayarlayabilirsiniz. Bu özellik, çok dilli belgeler hazırlarken veya küresel iletişimlerde tutarlılığı sağlarken özellikle faydalıdır.
@@ -108,11 +103,3 @@ Son olarak sununuzu belirtilen yola kaydedin:
 ```csharp
 pres.Save("YOUR_OUTPUT_DIRECTORY\	est1.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

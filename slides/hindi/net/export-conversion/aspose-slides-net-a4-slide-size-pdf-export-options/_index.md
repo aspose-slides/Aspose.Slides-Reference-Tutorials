@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET में स्लाइड आकार और PDF निर्यात विकल्पों में महारत हासिल करना
 
 ## परिचय
@@ -163,11 +158,3 @@ Presentation presentation = new Presentation();
 - **मुफ्त परीक्षण:** [शुरू हो जाओ](https://releases.aspose.com/slides/net/)
 - **अस्थायी लाइसेंस:** [यहां अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच:** [एस्पोज समुदाय](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

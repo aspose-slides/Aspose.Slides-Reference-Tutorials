@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تخصيص تنسيق نص خلية الجدول في Aspose.Slides .NET لتحسين العروض التقديمية
 
 في عالمنا الرقمي المتسارع، يُعدّ إنشاء عروض تقديمية جذابة بصريًا وغنية بالمعلومات أمرًا بالغ الأهمية. سواء كنت تُحضّر عرضًا تقديميًا تجاريًا أو ندوة تعليمية، فإن طريقة تنسيق محتواك تؤثر بشكل كبير على فعاليته. يرشدك هذا البرنامج التعليمي إلى كيفية تخصيص تنسيق نص خلايا الجدول باستخدام Aspose.Slides لـ .NET، وهي أداة فعّالة تُبسّط إنشاء العروض التقديمية ومعالجتها.
@@ -224,11 +219,3 @@ Presentation presentation = new Presentation();
 - **يدعم:** [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 اتخذ الخطوة التالية وابدأ في تجربة Aspose.Slides .NET لإنشاء عروض تقديمية مذهلة تجذب جمهورك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создать SmartArt и извлечь миниатюры с помощью Aspose.Slides в Java
 
 Создание визуально привлекательных презентаций имеет решающее значение, независимо от того, готовите ли вы бизнес-отчет или образовательное слайд-шоу. Один из способов улучшить ваши презентации — использовать графику SmartArt для эффективной передачи информации. Это руководство проведет вас через создание фигуры SmartArt в презентации и извлечение миниатюры из ее дочерней заметки с помощью Aspose.Slides для Java.
@@ -166,11 +161,3 @@ public class FeatureSmartArtThumbnail {
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Поэкспериментируйте с Aspose.Slides для Java и раскройте весь потенциал своих презентаций!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

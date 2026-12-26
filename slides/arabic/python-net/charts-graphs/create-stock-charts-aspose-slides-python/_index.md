@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء مخططات الأسهم باستخدام Aspose.Slides في Python
 
 في عالمنا اليوم الذي يعتمد على البيانات، يُعدّ تصوّر المعلومات المالية أمرًا بالغ الأهمية لاتخاذ قرارات مدروسة. سواءً كنت تعرض فرصًا استثمارية أو تحلل اتجاهات السوق، تُوفّر مخططات الأسهم طريقة واضحة وموجزة لتمثيل مجموعات البيانات المعقدة. سيساعدك هذا الدليل المُفصّل على إنشاء مخطط أسهم باستخدام مكتبة Aspose.Slides الفعّالة في بايثون.
@@ -162,11 +157,3 @@ pres.save("charts_stock_chart_out.pptx", slides.export.SaveFormat.PPTX)
 - [شراء ترخيص](https://purchase.aspose.com/buy)
 - [نسخة تجريبية مجانية وترخيص مؤقت](https://releases.aspose.com/slides/python-net/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

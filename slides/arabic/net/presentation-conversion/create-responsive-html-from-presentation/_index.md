@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء HTML مستجيب من العرض التقديمي
-
 
 إنشاء HTML متجاوب من عرض تقديمي باستخدام Aspose.Slides لـ .NET مهارة قيّمة للمطورين الذين يتطلعون إلى تحويل عروض PowerPoint التقديمية إلى تنسيقات متوافقة مع الويب. في هذا البرنامج التعليمي، سنرشدك خلال العملية خطوة بخطوة، باستخدام شفرة المصدر المُرفقة.
 
@@ -88,11 +81,3 @@ presentation.Save(outPath + "ConvertPresentationToResponsiveHTML_out.html", Save
 يمكنك الانضمام إلى منتدى مجتمع Aspose للحصول على الدعم والمناقشات [هنا](https://forum.aspose.com/).
 
 الآن وقد أصبحتَ لديكَ المعرفةُ اللازمةُ لتحويلِ العروضِ التقديميةِ إلى HTML مُتجاوب، انطلقْ واجعلَ محتواك متاحًا لجمهورٍ أوسع. برمجةٌ ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

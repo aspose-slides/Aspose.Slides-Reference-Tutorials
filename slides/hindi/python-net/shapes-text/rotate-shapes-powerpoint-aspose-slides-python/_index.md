@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में आकृतियों को घुमाएँ
 
 ## परिचय
@@ -166,11 +161,3 @@ A5: सेट `shape.rotation` अपने इच्छित डिग्र�
 - **सहायता**: [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 अपनी समझ को गहरा करने और पायथन के लिए Aspose.Slides के साथ अपने कौशल का विस्तार करने के लिए इन संसाधनों में गोता लगाएँ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SVG konvertálása alakzatokká Aspose.Slides Java-ban: Teljes útmutató
 ## Bevezetés
 Szeretnéd a prezentációidat SVG képek szerkeszthető alakzatokként való integrálásával feldobni? Az Aspose.Slides for Java segítségével könnyedén alakíthatsz át összetett SVG grafikákat rugalmas alakzatcsoportokká. Ez az útmutató végigvezet azon, hogyan konvertálhatsz SVG képeket alakzatgyűjteményekké Java alapú prezentációs alkalmazásokban.
@@ -146,11 +141,3 @@ Az útmutató követésével megtanultad, hogyan konvertálhatsz SVG képeket al
 - **Ingyenes próbaverzió:** [Próbálja ki az ingyenes verziót](https://releases.aspose.com/slides/java/)
 - **Ideiglenes engedély:** [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás:** [Aspose Fórumok](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

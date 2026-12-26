@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment intégrer une vidéo dans une diapositive PowerPoint avec Aspose.Slides .NET
 
 ## Introduction
@@ -183,11 +178,3 @@ Pour plus de lectures et de ressources :
 - **Forum d'assistance :** [Communauté de soutien Aspose](https://forum.aspose.com/c/slides/11)
 
 En maîtrisant ces étapes, vous serez parfaitement équipé pour créer des présentations dynamiques et riches en contenu multimédia avec Aspose.Slides pour .NET. Commencez à expérimenter dès aujourd'hui et constatez l'impact positif que cela peut avoir sur la présentation de vos projets !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

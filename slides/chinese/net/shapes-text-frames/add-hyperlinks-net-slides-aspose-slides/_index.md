@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides 在 .NET 幻灯片中添加文本超链接以增强交互性
 
 ## 介绍
@@ -153,11 +148,3 @@ presentation.Save(Path.Combine(YOUR_OUTPUT_DIRECTORY, "presentation-out.pptx"), 
 - **支持：** [加入 Aspose 论坛](https://forum.aspose.com/c/slides/11)
 
 这份全面的指南将确保您能够有效地添加超链接，让您的演示文稿更具活力，内容更丰富。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

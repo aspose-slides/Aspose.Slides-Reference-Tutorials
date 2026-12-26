@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak używać Aspose.Slides dla .NET: Wartości komórek programu Excel jako etykiety wykresów PPT
 
 ## Wstęp
@@ -150,11 +145,3 @@ Następnym krokiem może być zapoznanie się z innymi typami wykresów i funkcj
 - [Bezpłatna wersja próbna i licencja tymczasowa](https://releases.aspose.com/slides/net/)
 
 Gotowy, aby przenieść swoje prezentacje na wyższy poziom? Zanurz się w Aspose.Slides dla .NET już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

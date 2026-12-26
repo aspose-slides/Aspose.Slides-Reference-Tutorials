@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển đổi các slide PowerPoint cụ thể sang PDF bằng Aspose.Slides cho Python: Hướng dẫn từng bước
 
 ## Giới thiệu

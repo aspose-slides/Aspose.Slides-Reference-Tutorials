@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir cor de preenchimento automático de série em slides Java
-
 
 ## Introdução à definição de cores de preenchimento automático de séries em slides Java
 
@@ -134,11 +127,3 @@ Sim, o Aspose.Slides para Java oferece uma ampla gama de recursos, incluindo man
 ### Onde posso encontrar mais recursos e documentação?
 
 Você pode acessar a documentação abrangente do Aspose.Slides para Java em [aqui](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

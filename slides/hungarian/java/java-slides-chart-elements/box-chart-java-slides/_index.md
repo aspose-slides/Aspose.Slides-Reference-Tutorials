@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dobozdiagram Java diákban
-
 
 ## Bevezetés a dobozdiagramba az Aspose.Slides Java-ban
 
@@ -156,11 +149,3 @@ Igen, több adatsort is hozzáadhat a Dobozdiagramhoz továbbiak létrehozásáv
 ### Mit jelent a QuartileMethodType.Exclusive?
 
 A `QuartileMethodType.Exclusive` beállítás azt határozza meg, hogy a kvartilis számításokat kizárólagos módszerrel kell elvégezni. Az adataitól és a követelményektől függően különböző kvartilis számítási módszereket választhat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

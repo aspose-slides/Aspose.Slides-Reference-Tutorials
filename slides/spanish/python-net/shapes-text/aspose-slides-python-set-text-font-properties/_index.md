@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando Aspose.Slides para Python: Configurar las propiedades de fuente del texto en presentaciones de PowerPoint
 
 ## Introducción
@@ -184,11 +179,3 @@ Configurar las propiedades de fuente de texto con Aspose.Slides para Python mejo
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 ¡Embárcate hoy mismo en tu viaje para crear presentaciones impresionantes con Aspose.Slides y Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

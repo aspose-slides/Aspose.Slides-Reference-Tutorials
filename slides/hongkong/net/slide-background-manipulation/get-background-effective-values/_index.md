@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 取得投影片的有效背景值
-
 
 在動態且引人入勝的簡報世界中，Aspose.Slides for .NET 是一款強大的工具，可協助開發人員和專業人員操作和控制 PowerPoint 檔案的各個方面。在本逐步指南中，我們將引導您完成使用 Aspose.Slides for .NET 取得投影片有效背景值的過程。當您需要使用簡報的背景設計和配色方案來創建視覺上令人驚嘆的幻燈片時，此技能特別有用。 
 
@@ -119,12 +112,3 @@ Aspose.Slides for .NET 是一個功能強大的函式庫，可讓開發人員以
 ### 在哪裡可以獲得 Aspose.Slides for .NET 的支援？
 
 您可以在 [Aspose.Slides論壇](https://forum。aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

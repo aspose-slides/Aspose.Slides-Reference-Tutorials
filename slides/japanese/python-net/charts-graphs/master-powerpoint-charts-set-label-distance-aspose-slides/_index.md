@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint チャートのマスター: Aspose.Slides for Python でカテゴリ軸ラベルの距離を設定する
 
 ## 導入
@@ -185,11 +180,3 @@ save_presentation(presentation, "YOUR_OUTPUT_DIRECTORY/charts_set_category_axis_
 - [サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides のパワーを活用してプレゼンテーションを強化し、この多機能ツールの可能性をさらに探求してみてください。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

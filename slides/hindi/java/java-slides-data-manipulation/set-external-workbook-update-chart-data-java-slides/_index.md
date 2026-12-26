@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में चार्ट डेटा अपडेट के साथ बाह्य कार्यपुस्तिका सेट करें
-
 
 ## जावा स्लाइड्स में चार्ट डेटा अपडेट के साथ बाह्य कार्यपुस्तिका सेट करने का परिचय
 
@@ -107,11 +100,3 @@ finally
 ### मैं Aspose.Slides for Java के लिए और अधिक दस्तावेज़ और संसाधन कहां पा सकता हूं?
 
 विस्तृत दस्तावेज़ीकरण और अतिरिक्त संसाधनों के लिए, Aspose.Slides for Java दस्तावेज़ीकरण पर जाएँ [यहाँ](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

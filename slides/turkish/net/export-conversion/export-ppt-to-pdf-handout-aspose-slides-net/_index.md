@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET Kullanarak El İlanı Düzeninde Bir Sunumu PDF'ye Nasıl Aktarabilirsiniz
 
 ## giriiş
@@ -166,12 +161,3 @@ C5: Evet, PDF çıktınızı ek seçenekleri kullanarak filigranlarla özelleşt
 - **Destek Forumu**: [Aspose Destek Topluluğu](https://forum.aspose.com/c/slides/11)
 
 Bu kapsamlı rehber, Aspose.Slides: Export PPT to PDF Handout'u C# dilinde etkili bir şekilde uygulamanıza yardımcı olacaktır. Deneyin ve yaratabileceği farkı görün!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

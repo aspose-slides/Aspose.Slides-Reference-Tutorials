@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint에서 연결선을 사용하여 도형 연결
 
 ## 소개
@@ -90,11 +84,3 @@ Aspose.Slides for Java는 PPTX, PPT, ODP를 포함한 다양한 PowerPoint 형�
 물론입니다. Aspose.Slides for Java를 사용하면 모양과 커넥터에 텍스트를 프로그래밍 방식으로 쉽게 추가할 수 있습니다.
 ### Java용 Aspose.Slides 사용자를 위한 커뮤니티 포럼이나 지원 채널이 있나요?
 예, Aspose.Slides 포럼에서 유용한 리소스를 찾고, 질문을 하고, 다른 사용자와 소통할 수 있습니다. [여기](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

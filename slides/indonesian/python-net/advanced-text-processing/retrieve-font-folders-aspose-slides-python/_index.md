@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengambil Folder Font di Python Menggunakan Aspose.Slides: Panduan Lengkap
 
 ## Perkenalan
@@ -144,11 +139,3 @@ Dalam tutorial ini, kami telah membahas cara mengambil folder font menggunakan A
 - **Mendukung**: [Bergabunglah dengan Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Dengan mengikuti panduan ini, Anda akan diperlengkapi dengan baik untuk mengelola direktori font secara efektif menggunakan Aspose.Slides untuk Python. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

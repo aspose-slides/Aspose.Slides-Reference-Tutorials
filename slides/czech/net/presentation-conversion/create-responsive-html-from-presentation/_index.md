@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte responzivní HTML z prezentace
-
 
 Vytváření responzivního HTML kódu z prezentace pomocí Aspose.Slides pro .NET je cenná dovednost pro vývojáře, kteří chtějí převést prezentace v PowerPointu do webových formátů. V tomto tutoriálu vás krok za krokem provedeme tímto procesem s využitím poskytnutého zdrojového kódu.
 
@@ -88,11 +81,3 @@ Možnosti dočasného licencování naleznete na [tento odkaz](https://purchase.
 Můžete se připojit k fóru komunity Aspose, kde najdete podporu a diskuze. [zde](https://forum.aspose.com/).
 
 Nyní, když máte znalosti o převodu prezentací do responzivního HTML, můžete svůj obsah zpřístupnit širšímu publiku. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

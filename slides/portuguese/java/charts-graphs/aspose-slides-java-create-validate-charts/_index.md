@@ -63,11 +63,6 @@ url: /pt/java/charts-graphs/aspose-slides-java-create-validate-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como adicionar um gráfico de colunas agrupadas em Java com Aspose.Slides
 
 No mundo atual orientado por dados, visualizar informações por meio de gráficos é essencial para transformar números brutos em insights claros. Se você precisa **adicionar gráfico de colunas agrupadas** a um deck PowerPoint programaticamente, o Aspose.Slides for Java oferece uma API limpa e totalmente gerenciada que permite criar, configurar e validar gráficos sem jamais abrir o PowerPoint. Seja construindo um mecanismo de relatórios, um aplicativo educacional ou um painel em tempo real, este tutorial orienta você em cada passo — da configuração da biblioteca à gravação da apresentação final.
@@ -250,17 +245,8 @@ A: A versão Java é multiplataforma e funciona no Windows, Linux e macOS.
 **Testado com:** Aspose.Slides for Java 25.4  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais Relacionados
 
 - [Como Criar Gráficos em Java com Aspose.Slides: Um Guia Abrangente](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
 - [Criar e Validar Layouts de Gráficos no PowerPoint Usando Aspose.Slides para Java | Guia Otimizado para SEO](/slides/java/charts-graphs/create-validate-chart-layouts-aspose-slides-java/)
 - [Como Adicionar e Configurar Gráficos em Apresentações Usando Aspose.Slides para Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

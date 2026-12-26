@@ -7,12 +7,6 @@ weight: 15
 url: /net/image-and-video-manipulation-in-slides/creating-thumbnail-smartart-child-note/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creating Thumbnail for SmartArt Child Note in Aspose.Slides
 
 ## Introduction
@@ -70,11 +64,3 @@ A: Yes, you can obtain a temporary license from [here](https://purchase.aspose.c
 A: Visit the [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) to engage with the community, ask questions, and find solutions.
 ### Q: Can I purchase Aspose.Slides for .NET?
 A: Certainly! Explore the purchase options [here](https://purchase.aspose.com/buy) to unlock the full potential of Aspose.Slides in your projects.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

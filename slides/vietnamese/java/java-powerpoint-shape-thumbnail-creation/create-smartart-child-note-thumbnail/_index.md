@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hình thu nhỏ ghi chú SmartArt Child
 
 ## Giới thiệu
@@ -78,11 +72,3 @@ Có, Aspose.Slides được thiết kế để xử lý các tác vụ tự đ�
 Chắc chắn rồi! Aspose.Slides cung cấp hỗ trợ toàn diện cho việc tạo và thao tác sơ đồ SmartArt với nhiều mức độ phức tạp khác nhau.
 ### Aspose.Slides có cung cấp hỗ trợ kỹ thuật cho nhà phát triển không?
 Có, Aspose.Slides cung cấp hỗ trợ kỹ thuật chuyên dụng cho các nhà phát triển thông qua [diễn đàn](https://forum.aspose.com/c/slides/11) và các kênh khác.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

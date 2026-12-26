@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مخططات شرائح Java
-
 
 هل أنت مستعد لإطلاق العنان لقوة المخططات الديناميكية في شرائح جافا؟ مع Aspose.Slides لجافا، يمكنك إنشاء مخططات جذابة بكل سهولة. سيرشدك هذا الدليل الشامل خلال الخطوات الأساسية، من التثبيت إلى إتقان المخطط.
 
@@ -43,11 +36,3 @@
 تعرّف على كيفية تخصيص المخططات البيانية في Java Slides باستخدام Aspose.Slides لـ Java. استكشف خيارات المخططات البيانية الإضافية وحسّن عروضك التقديمية.
 ### [مخطط خريطة الشجرة في شرائح Java](./tree-map-chart-java-slides/)
 أنشئ مخططات خرائط شجرية في شرائح جافا باستخدام Aspose.Slides لجافا. دليل خطوة بخطوة مع الكود المصدري لعرض البيانات الهرمية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

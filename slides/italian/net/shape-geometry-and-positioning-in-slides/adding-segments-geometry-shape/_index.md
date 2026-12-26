@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Padroneggiare gli elementi visivi: aggiungere segmenti con Aspose.Slides in .NET
 
 ## Introduzione
@@ -80,11 +74,3 @@ Visita il [Forum di Aspose.Slides](https://forum.aspose.com/c/slides/11) per il 
 Esplora il [documentazione](https://reference.aspose.com/slides/net/) per guide ed esempi completi.
 ### Posso provare Aspose.Slides gratuitamente prima di acquistarlo?
 Sì, puoi scaricare una versione di prova gratuita da [Qui](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

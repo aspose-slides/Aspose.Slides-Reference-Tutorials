@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer un graphique en aires dans PowerPoint avec Aspose.Slides pour .NET
 
 ## Introduction
@@ -153,11 +148,3 @@ A5 : La version d'essai vous permet de tester toutes les fonctionnalités, mais
 - **Essai gratuit :** [Commencez avec la version gratuite](https://releases.aspose.com/slides/net/)
 - **Licence temporaire :** [Demander une licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance :** [Assistance communautaire Aspose.Slides](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

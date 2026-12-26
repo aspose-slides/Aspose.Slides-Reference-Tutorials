@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java Kullanarak PowerPoint'te Özel Numaralandırılmış Madde İşaretleri Oluşturun
 
 İlgi çekici ve iyi organize edilmiş PowerPoint sunumları oluşturmak, özellikle karmaşık verilerle veya ayrıntılı talimatlarla uğraşırken önemlidir. Slaytlarınızın netliğini ve profesyonelliğini artırabilecek güçlü bir özellik, özel numaralandırılmış madde işaretleridir. Bu eğitim, bu işlevselliği Aspose.Slides for Java kullanarak uygulamanızda size rehberlik edecektir.
@@ -199,11 +194,3 @@ A: Yaygın sorunlar arasında yanlış paragraf biçimlendirmesi veya metin çer
 - **Ücretsiz Deneme**: [Aspose Ücretsiz Deneme](https://releases.aspose.com/slides/java/)
 - **Geçici Lisans**: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/slides/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

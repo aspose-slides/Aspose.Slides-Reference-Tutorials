@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างภาพขนาดย่อแบบกำหนดเองใน Java ด้วย Aspose.Slides
 
 ## การแนะนำ
@@ -171,11 +166,3 @@ A: ใช่แล้ว คุณสามารถสร้างภาพข�
 - **ทดลองใช้งานฟรี**:ทดสอบคุณสมบัติด้วย [ทดลองใช้งานฟรี](https://releases-aspose.com/slides/java/).
 - **ใบอนุญาตชั่วคราว**:สมัครขอขยายเวลาการเข้าใช้งานผ่าน [ใบอนุญาตชั่วคราว](https://purchase-aspose.com/temporary-license/).
 - **ฟอรั่มสนับสนุน**: เข้าร่วมการสนทนาและรับความช่วยเหลือเกี่ยวกับ [ฟอรั่ม Aspose](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

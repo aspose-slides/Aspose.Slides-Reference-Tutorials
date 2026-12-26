@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как клонировать слайды между разделами с помощью Aspose.Slides для Python: подробное руководство
 
 ## Введение
@@ -156,11 +151,3 @@ A5: Он поддерживает множество форматов, вклю�
 - [Бесплатная пробная версия и временная лицензия](https://releases.aspose.com/slides/python-net/)
 
 Для получения дополнительной помощи посетите [Форум Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

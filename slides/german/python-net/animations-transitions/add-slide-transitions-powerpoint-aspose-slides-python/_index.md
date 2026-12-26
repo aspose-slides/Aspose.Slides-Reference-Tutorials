@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So implementieren Sie einfache Folienübergänge in PowerPoint mit Aspose.Slides für Python
 
 ## Einführung
@@ -140,11 +135,3 @@ Verwenden Sie Try-Except-Blöcke um Ihren Code, um potenzielle Fehler ordnungsge
 - **Support-Forum**: [Aspose Community-Unterstützung](https://forum.aspose.com/c/slides/11)
 
 Dieser umfassende Leitfaden bietet Ihnen alles, was Sie für den Einstieg in Aspose.Slides für Python und die Erstellung herausragender Präsentationen benötigen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

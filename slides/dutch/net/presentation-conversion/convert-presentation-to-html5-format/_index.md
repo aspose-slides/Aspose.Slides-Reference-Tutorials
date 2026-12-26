@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Presentatie converteren naar HTML5-indeling
 
 ## Converteer presentatie naar HTML5-formaat met Aspose.Slides voor .NET
@@ -89,11 +83,3 @@ Ja, Aspose.Slides voor .NET ondersteunt het converteren van presentaties met ani
 ### Is er een proefversie van Aspose.Slides beschikbaar?
 
 Ja, u kunt een gratis proefversie van Aspose.Slides voor .NET verkrijgen via de [downloadpagina](https://releases.aspose.com/slides/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

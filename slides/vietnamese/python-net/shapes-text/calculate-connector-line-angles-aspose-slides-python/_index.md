@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tính toán góc đường kết nối trong PowerPoint bằng Aspose.Slides cho Python
 ## Giới thiệu
 Bạn đã bao giờ đối mặt với thách thức xác định góc chính xác của các đường kết nối trong bản trình bày PowerPoint chưa? Cho dù bạn đang tự động hóa thiết kế slide hay tạo bản trình bày động, việc tính toán các góc này một cách chính xác có thể rất khó khăn nếu không có đúng công cụ. Nhập **Aspose.Slides cho Python**—một thư viện mạnh mẽ giúp đơn giản hóa quá trình này một cách dễ dàng.
@@ -155,11 +150,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tính góc đ
    - Hướng dẫn này tập trung vào các đường thẳng và đường kết nối; các hình dạng khác có thể yêu cầu cách tiếp cận khác.
 4. **Làm thế nào để tích hợp hệ thống này với các hệ thống khác?**
    - Sử dụng các thư viện Python như `requests` hoặc `smtplib` để chia sẻ dữ liệu tính toán với các ứng dụng bên ngoài.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

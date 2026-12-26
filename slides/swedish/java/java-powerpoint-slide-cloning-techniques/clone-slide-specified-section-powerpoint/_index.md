@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Klona bild till angivet avsnitt i PowerPoint
 
 ## Introduktion
@@ -84,11 +78,3 @@ Du kan ladda ner en gratis provversion från [Aspose.Slides gratis provsida](htt
 Testversionen har vissa begränsningar. För att få alla funktioner, överväg att skaffa en [tillfällig licens](https://purchase.aspose.com/temporary-license/).
 ### Var kan jag hitta mer detaljerad dokumentation?
 Detaljerad dokumentation finns tillgänglig på [Dokumentationssida för Aspose.Slides](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

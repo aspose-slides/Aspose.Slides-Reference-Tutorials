@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 Python 中使用 Aspose.Slides 渲染具有渐变样式的 PowerPoint 幻灯片
 
 无论您是商务人士还是教育工作者，创建具有视觉吸引力的演示文稿都至关重要。增强幻灯片效果的一个有效方法是加入渐变样式——这项功能可以为您的视觉效果增添深度和维度。本分步指南将向您展示如何使用 Aspose.Slides for Python 渲染具有渐变样式的 PowerPoint 幻灯片。
@@ -153,11 +148,3 @@ img.save(OUTPUT_DIRECTORY + 'GradientStyleExample-out.png', slides.ImageFormat.P
 - **支持**：访问 [Aspose 论坛](https://forum.aspose.com/c/slides/11) 以获得支持和社区讨论。
 
 今天就开始在您的项目中实施这些技术，让您的演示文稿更具优势！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

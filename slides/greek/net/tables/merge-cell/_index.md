@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία και μορφοποίηση πινάκων στο PowerPoint με το Aspose.Slides
 
 Το Aspose.Slides για .NET παρέχει ισχυρές δυνατότητες για τη δημιουργία εξελιγμένων δομών πινάκων σε παρουσιάσεις PowerPoint. Με αυτήν τη βιβλιοθήκη, μπορείτε να δημιουργήσετε πίνακες με προσαρμοσμένες διαστάσεις, να εφαρμόσετε λεπτομερή μορφοποίηση στα περιγράμματα κελιών και να συγχωνεύσετε στρατηγικά κελιά για να δημιουργήσετε σύνθετες διατάξεις. Αυτό το παράδειγμα δείχνει πώς να δημιουργήσετε έναν πίνακα 4x4, να εφαρμόσετε ομοιόμορφα κόκκινα περιγράμματα με πλάτος 5px σε όλα τα κελιά και να εφαρμόσετε ένα συγκεκριμένο μοτίβο συγχώνευσης κελιών για να δημιουργήσετε μια προσαρμοσμένη διάταξη.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/tables/merge-cell" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Οδηγίες εγκατάστασης
 
 1. Εγκατάσταση μέσω του NuGet Package Manager:
@@ -44,11 +33,3 @@
 ## Πόροι
 - [Aspose.Slides για τεκμηρίωση .NET](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides για αναφορά API .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionando quadros de objetos OLE à apresentação com Aspose.Slides
 
 ## Introdução
@@ -92,11 +86,3 @@ R: Sim, o Aspose.Slides suporta os formatos de arquivo mais recentes do PowerPoi
 R: Com certeza, você pode ajustar o tamanho, a posição e outras propriedades do OLE Object Frame de acordo com suas preferências.
 ### P: Onde posso buscar assistência se encontrar desafios durante a implementação?
 A: Visite o [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) para apoio e orientação da comunidade.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

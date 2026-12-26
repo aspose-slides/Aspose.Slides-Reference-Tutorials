@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ hiệu ứng hoạt hình tùy chỉnh trong bài thuyết trình với Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -172,11 +167,3 @@ Trong hướng dẫn này, bạn đã học cách triển khai nhiều hiệu �
 - [Tải về](https://releases.aspose.com/slides/net/)
 - [Mua](https://purchase.aspose.com/buy)
 - [Dùng thử miễn phí](https://purchase.aspose.com/trial)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Betűtípus-kezelés elsajátítása PowerPointban az Aspose.Slides Java segítségével
 
 ## Bevezetés
@@ -181,11 +176,3 @@ A5: Igen, kérjen segítséget a [Aspose Fórumok](https://forum.aspose.com/c/sl
 - **Támogatás:** [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Kezdje el útját, hogy dinamikus és vizuálisan vonzó PowerPoint prezentációkat készíthessen még ma az Aspose.Slides Java használatával!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

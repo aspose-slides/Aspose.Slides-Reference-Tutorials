@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bloquear proporção de aspecto no PowerPoint usando Java
 
 ## Introdução
@@ -69,11 +63,3 @@ Sim, o Aspose.Slides para Java foi projetado para lidar com cenários complexos 
 Você pode buscar suporte na comunidade Aspose.Slides [aqui](https://forum.aspose.com/c/slides/11).
 ### Como posso testar o Aspose.Slides para Java antes de comprar?
 Você pode obter uma versão de teste gratuita [aqui](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

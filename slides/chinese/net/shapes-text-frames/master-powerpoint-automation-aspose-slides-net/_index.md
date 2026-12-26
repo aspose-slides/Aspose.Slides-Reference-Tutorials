@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides .NET 自动创建 PowerPoint
 
 ## 介绍
@@ -174,11 +169,3 @@ Aspose.Slides for .NET 与各种系统无缝集成，包括数据库和 CRM 软�
 - [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 
 立即开始使用 Aspose.Slides .NET 掌握 PowerPoint 自动化的旅程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

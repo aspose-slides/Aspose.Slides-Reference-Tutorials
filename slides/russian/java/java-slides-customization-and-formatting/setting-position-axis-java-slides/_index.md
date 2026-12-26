@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка оси положения в слайдах Java
-
 
 ## Введение в настройку осей положения в Aspose.Slides для Java
 
@@ -108,11 +101,3 @@ if (pres != null) pres.dispose();
 ```
 
 Вот и все для этого урока. Вы узнали, как задать положение оси в диаграмме с помощью Aspose.Slides для Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

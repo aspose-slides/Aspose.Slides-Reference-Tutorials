@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides Python：从 PowerPoint 中提取布局幻灯片格式
 
 ## 介绍
@@ -148,11 +143,3 @@ def access_layout_slide_formats():
 - **临时执照：** [申请临时执照](https://purchase.aspose.com/temporary-license/)
 
 通过遵循本指南，您将能够通过编程访问和操作布局幻灯片格式来增强您的 PowerPoint 演示文稿。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

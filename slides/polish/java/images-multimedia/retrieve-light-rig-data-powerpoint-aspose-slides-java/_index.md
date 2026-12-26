@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak pobrać dane o oświetleniu ze slajdu programu PowerPoint za pomocą Aspose.Slides dla języka Java
 
 ## Wstęp
@@ -154,11 +149,3 @@ Nauczyłeś się, jak pobierać efektywne dane dotyczące montażu oświetlenia 
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Przeglądaj te zasoby, aby pogłębić swoją wiedzę na temat Aspose.Slides dla Java. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

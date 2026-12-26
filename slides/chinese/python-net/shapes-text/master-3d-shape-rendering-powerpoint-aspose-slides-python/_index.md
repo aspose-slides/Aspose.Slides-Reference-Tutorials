@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 掌握 PowerPoint 中的 3D 形状渲染
 
 ## 介绍
@@ -171,11 +166,3 @@ def render_3d_shape():
 - [免费试用和许可信息](https://releases.aspose.com/slides/python-net/)
 
 希望本指南能帮助您在演示文稿中充分发挥 3D 形状的威力。祝您演示愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

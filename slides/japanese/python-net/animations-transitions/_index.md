@@ -5,11 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python 向け PowerPoint アニメーションとトランジションのチュートリアル
 
 Python開発者向けのAspose.Slidesアニメーションチュートリアルで、ダイナミックなプレゼンテーションの作成方法を学びましょう。これらの詳細なガイドでは、スライドのトランジションの追加、要素アニメーションの実装、タイミングとエフェクトの設定、そしてプログラムによるインタラクティブなシーケンスの作成方法を解説します。各チュートリアルには、コンテンツの配信と視聴者のエンゲージメントを高めるプロフェッショナルなアニメーション効果を用いた魅力的なプレゼンテーションの作成方法を示す、実践的なPythonコードサンプルが含まれています。
@@ -92,11 +87,3 @@ Aspose.Slides for Python を使用して PowerPoint のアニメーション後�
 - [Python-net 用 Aspose.Slides をダウンロード](https://releases.aspose.com/slides/python-net/)
 - [無料サポート](https://forum.aspose.com/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

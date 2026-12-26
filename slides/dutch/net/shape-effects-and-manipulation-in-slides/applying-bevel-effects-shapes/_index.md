@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Het beheersen van afschuineffecten in Aspose.Slides - Stapsgewijze tutorial
 
 ## Invoering
@@ -83,11 +77,3 @@ Ja, Aspose.Slides wordt regelmatig bijgewerkt om compatibiliteit met de nieuwste
 Hoewel dit niet vaak voorkomt, kunt u experimenteren met het stapelen van meerdere vormen of het manipuleren van de afschuining om een vergelijkbaar effect te bereiken.
 ### 5. Zijn er andere 3D-effecten beschikbaar in Aspose.Slides?
 Absoluut! Aspose.Slides biedt een verscheidenheid aan 3D-effecten om diepte en realisme toe te voegen aan uw presentatie-elementen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

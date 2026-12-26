@@ -11,11 +11,6 @@ url: /el/java/charts-graphs/create-java-presentations-charts-aspose-slides/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να Προσθέσετε Chart σε Παρουσίαση Χρησιμοποιώντας το Aspose.Slides για Java
 
 ## Εισαγωγή
@@ -273,11 +268,3 @@ A: Ναι. Ανακτήστε δεδομένα με JDBC, στη συνέχει�
 **Τελευταία Ενημέρωση:** 2026-03-20  
 **Δοκιμή Με:** Aspose.Slides for Java 25.4 (JDK 16)  
 **Συγγραφέας:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

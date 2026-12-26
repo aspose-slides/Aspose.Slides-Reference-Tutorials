@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides 在 Java 中创建形状缩略图：分步指南
 
 创建 PowerPoint 幻灯片的可视化呈现可以增强演示文稿的可访问性和可用性，尤其是在需要缩略图或预览时。本教程将探讨如何使用强大的 Aspose.Slides for Java 库在 PowerPoint 幻灯片中生成形状外观的缩略图。
@@ -164,11 +159,3 @@ try {
 - [免费试用信息](https://releases.aspose.com/slides/java/)
 - [临时许可证详情](https://purchase.aspose.com/temporary-license/)
 - [Aspose.Slides 支持论坛](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Aspose.Slides Java: Ustawianie domyślnych czcionek i konwertowanie prezentacji
 
 ## Wstęp
@@ -206,11 +201,3 @@ W tym samouczku nauczyłeś się, jak ustawić domyślne czcionki w prezentacjac
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
 
 Rozpocznij przygodę z Aspose.Slides for Java i rozszerz możliwości swoich prezentacji już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 从 PowerPoint 演示文稿中提取嵌入的视频
 
 ## 介绍
@@ -173,11 +168,3 @@ fop.close();
 - [支持论坛](https://forum.aspose.com/c/slides/11)
 
 本指南内容全面，将帮助您了解如何使用 Aspose.Slides for Java 高效管理 PowerPoint 演示文稿中嵌入的视频内容。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

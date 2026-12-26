@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Slides Kullanarak İlgi Çekici Sunumlar Oluşturun: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -208,11 +203,3 @@ Sonraki adımlar arasında farklı grafik türlerini denemek ve diğer sistemler
 ## SSS Bölümü
 **S1: Java için Aspose.Slides nedir?**
 C1: Microsoft PowerPoint'e ihtiyaç duymadan Java uygulamalarının sunum belgeleri oluşturmasını, düzenlemesini ve dönüştürmesini sağlayan sağlam bir kütüphanedir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

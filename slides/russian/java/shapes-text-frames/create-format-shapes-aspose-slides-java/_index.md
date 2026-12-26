@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создавать и форматировать фигуры в Java с помощью Aspose.Slides
 
 **Освойте автоматизацию презентаций с помощью Aspose.Slides для Java: эффективно создавайте каталоги, создавайте презентации и добавляйте профессионально отформатированные эллипсы**
@@ -213,11 +208,3 @@ Aspose.Slides можно интегрировать в различные реа
 - «Aspose.Slides для Java»
 - «Создание каталогов в Java»
 - «Форматирование фигур с помощью Aspose.Slides»
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

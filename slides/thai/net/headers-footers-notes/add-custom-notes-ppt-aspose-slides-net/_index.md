@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เพิ่มบันทึกที่กำหนดเองลงในสไลด์ PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET: คู่มือที่ครอบคลุม
 ## การแนะนำ
 เพิ่มประสิทธิภาพการนำเสนอ PowerPoint ของคุณด้วยการเพิ่มบันทึกย่อแบบกำหนดเองได้อย่างราบรื่น ไม่ว่าคุณจะเป็นนักพัฒนาที่มีประสบการณ์หรือเพิ่งเริ่มต้น คู่มือนี้จะช่วยให้คุณฝังบันทึกย่อส่วนบุคคลโดยใช้ Aspose.Slides สำหรับ .NET
@@ -124,11 +119,3 @@ presentation.Save(System.IO.Path.Combine(outputDir, "ModifiedPresentation.pptx")
 - [ดาวน์โหลดทดลองใช้งานฟรี](https://releases.aspose.com/slides/net/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

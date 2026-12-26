@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trechterdiagram in Java-dia's
-
 
 ## Inleiding tot het maken van een trechterdiagram in Aspose.Slides voor Java
 
@@ -145,11 +138,3 @@ U kunt de positie en de grootte van het trechterdiagram aanpassen door de coörd
 ### Kan ik de grafiek exporteren naar verschillende formaten, zoals PDF of afbeelding?
 
 Ja, met Aspose.Slides voor Java kunt u de presentatie met de trechtergrafiek exporteren naar verschillende formaten, waaronder PDF, afbeeldingsformaten en meer. U kunt de `SaveFormat` opties om het gewenste uitvoerformaat op te geven bij het opslaan van de presentatie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

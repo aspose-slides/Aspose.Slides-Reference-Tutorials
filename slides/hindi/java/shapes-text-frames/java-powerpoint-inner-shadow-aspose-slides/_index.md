@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा पावरपॉइंट में महारत हासिल करना: Aspose.Slides के साथ टेक्स्ट पर इनर शैडो लगाना
 
 ## परिचय
@@ -192,11 +187,3 @@ Aspose.Slides द्वारा प्रस्तुत अन्य टेक
 - **प्रलेखन**: विस्तृत मार्गदर्शन के लिए यहां जाएं [Aspose.Slides दस्तावेज़ीकरण](https://reference.aspose.com/slides/java/).
 - **डाउनलोड करना**: नवीनतम संस्करण प्राप्त करें [विज्ञप्ति](https://releases.aspose.com/slides/java/).
 - **खरीदना**: सीधे लाइसेंस प्राप्त करें [Aspose खरीद पृष्ठ](https://www.aspose.com/purchase/default.aspx).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

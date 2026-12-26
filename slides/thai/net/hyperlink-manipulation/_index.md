@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการไฮเปอร์ลิงก์
-
 
 ## การแนะนำ:
 
@@ -35,11 +28,3 @@
 เรียนรู้วิธีการจัดการไฮเปอร์ลิงก์ในงานนำเสนออย่างมีประสิทธิภาพโดยใช้ Aspose.Slides สำหรับ .NET สร้างงานอัตโนมัติ สร้างเมนูแบบโต้ตอบ และเพิ่มการมีส่วนร่วมของผู้ใช้
 ### [การสร้างไฮเปอร์ลิงก์แบบเปลี่ยนแปลงได้](./mutable-hyperlink/)
 เรียนรู้การสร้างไฮเปอร์ลิงก์ที่เปลี่ยนแปลงได้โดยใช้ Aspose.Slides สำหรับ .NET คำแนะนำทีละขั้นตอนพร้อมโค้ดต้นฉบับสำหรับการนำเสนอแบบไดนามิก
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

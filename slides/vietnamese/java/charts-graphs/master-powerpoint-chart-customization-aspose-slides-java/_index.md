@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc tạo và tùy chỉnh biểu đồ trong PowerPoint với Aspose.Slides Java
 ## Giới thiệu
 Việc tạo biểu đồ hấp dẫn trực quan là điều cần thiết để trình bày dữ liệu có tác động. Tuy nhiên, việc tạo thủ công có thể tốn thời gian và dễ xảy ra lỗi. Với Aspose.Slides for Java, tự động tùy chỉnh biểu đồ hiệu quả trong các slide PowerPoint của bạn. Hướng dẫn này sẽ hướng dẫn bạn cách tạo, tùy chỉnh và cải thiện biểu đồ cột nhóm bằng Aspose.Slides.
@@ -175,11 +170,3 @@ Bạn đã sẵn sàng thử chưa? Hãy bắt đầu triển khai các giải p
 - [Mua giấy phép](https://purchase.aspose.com/buy)
 - [Phiên bản dùng thử miễn phí](https://releases.aspose.com/slides/java/)
 - [Yêu cầu cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanuj tworzenie prezentacji PowerPoint za pomocą Aspose.Slides dla Java: przewodnik krok po kroku
 
 Witamy w tym kompleksowym przewodniku po tworzeniu efektownych prezentacji PowerPoint przy użyciu Aspose.Slides for Java. Niezależnie od tego, czy dopiero zaczynasz, czy chcesz rozwinąć swoje umiejętności, wykonaj poniższe kroki, aby tworzyć angażujące slajdy.
@@ -189,11 +184,3 @@ Aby lepiej poznać możliwości pakietu Aspose.Slides, zapoznaj się z jego doku
 - **Wsparcie**:Dołącz do dyskusji społeczności i uzyskaj wsparcie [Forum Aspose'a](https://forum.aspose.com/c/slides/11).
 
 Mamy nadzieję, że ten przewodnik był pomocny. Teraz śmiało twórz swoje dynamiczne prezentacje PowerPoint, używając Aspose.Slides dla Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

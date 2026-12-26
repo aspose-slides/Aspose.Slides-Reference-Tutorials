@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使用してPowerPointでSmartArt図形を作成する
 
 ## 導入
@@ -71,11 +65,3 @@ pres.save(dataDir + "SimpleSmartArt_out.pptx", SaveFormat.Pptx);
 ### 購入前に Aspose.Slides for Java を試すことはできますか?
 もちろんです！Aspose.Slides for Javaの機能を試すには、無料トライアル版をダウンロードしてください。 [ここ](https://releases。aspose.com/).
 Aspose.Slides を使って、Java でダイナミックな PowerPoint プレゼンテーションを作成します。SmartArt 図形をプログラムで追加し、ビジュアル効果を高める方法を学びます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

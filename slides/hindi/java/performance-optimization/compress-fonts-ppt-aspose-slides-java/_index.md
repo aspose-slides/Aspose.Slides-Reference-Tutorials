@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # छोटे फ़ाइल आकारों के लिए Aspose.Slides Java का उपयोग करके PowerPoint फ़ॉन्ट्स को संपीड़ित करें
 
 ## परिचय
@@ -167,11 +162,3 @@ pres.save(outPath, SaveFormat.Pptx);
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 क्या आप इस समाधान को अपनी प्रस्तुतियों में लागू करने के लिए तैयार हैं? Aspose.Slides for Java में गोता लगाएँ और स्वचालित फ़ॉन्ट संपीड़न की पूरी क्षमता का पता लगाएँ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

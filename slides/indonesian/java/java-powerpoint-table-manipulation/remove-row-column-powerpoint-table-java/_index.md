@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hapus Baris atau Kolom di Tabel PowerPoint menggunakan Java
 
 ## Perkenalan
@@ -82,11 +76,3 @@ Dokumentasi dan contoh terperinci dapat ditemukan di [Dokumentasi Aspose.Slides 
 Ya, Aspose.Slides digunakan secara luas di lingkungan perusahaan untuk mengotomatisasi tugas-tugas PowerPoint karena fitur dan kinerjanya yang tangguh.
 ### Bisakah saya mencoba Aspose.Slides sebelum membeli?
 Ya, Anda dapat mengunduh uji coba gratis Aspose.Slides dari [Di Sini](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

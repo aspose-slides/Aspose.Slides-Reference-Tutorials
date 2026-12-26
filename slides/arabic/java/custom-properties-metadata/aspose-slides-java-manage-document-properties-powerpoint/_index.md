@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إدارة خصائص المستندات المخصصة في PowerPoint باستخدام Aspose.Slides لـ Java
 ## مقدمة
 حسّن عروض PowerPoint التقديمية بإضافة خصائص مستند مخصصة والوصول إليها وإزالتها باستخدام Aspose.Slides لجافا. سيرشدك هذا البرنامج التعليمي خلال عملية إدارة بيانات العرض التقديمي بسلاسة لتخصيص المحتوى لتلبية احتياجات العمل المحددة.
@@ -144,11 +139,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 - **نسخة تجريبية مجانية:** [نسخة تجريبية مجانية من Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **رخصة مؤقتة:** [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم:** [منتدى أسبوزي](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

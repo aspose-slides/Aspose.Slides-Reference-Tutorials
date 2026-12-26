@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Stretch Offset untuk Pengisian Gambar dalam Presentasi PowerPoint
 
 ## Perkenalan
@@ -79,11 +73,3 @@ Kunjungi [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) untuk dukun
 Mengacu kepada [dokumentasi](https://reference.aspose.com/slides/net/) untuk informasi lebih rinci.
 ### Bisakah saya membeli Aspose.Slides untuk .NET?
 Ya, Anda dapat membeli produknya [Di Sini](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

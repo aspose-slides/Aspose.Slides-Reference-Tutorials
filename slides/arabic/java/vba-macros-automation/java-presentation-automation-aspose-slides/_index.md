@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # أتمتة العروض التقديمية بلغة جافا باستخدام Aspose.Slides: إضافة الأشكال وتنسيقها
 
 في بيئة الأعمال المتسارعة اليوم، يُعدّ إنشاء عروض تقديمية جذابة أمرًا بالغ الأهمية لعرض الأفكار بفعالية. قد تكون إضافة الأشكال وتفاصيل التنسيق يدويًا في PowerPoint أمرًا مُملًا وعرضةً للأخطاء. يُوظّف هذا البرنامج التعليمي قوة Aspose.Slides لجافا لأتمتة هذه المهام بكفاءة. اتبع هذا الدليل لتتعلم كيفية إنشاء المجلدات، وتهيئة العروض التقديمية، وإضافة الأشكال التلقائية، وتعيين ألوان التعبئة، وتنسيق الخطوط، وحفظ عرضك التقديمي - كل ذلك بسهولة.
@@ -215,11 +210,3 @@ pres.save(outputDir + "/RectShpLn_out.pptx", SaveFormat.Pptx); // حفظ الع�
 
 4. **هل هناك حد لعدد الشرائح التي يمكنني إنشاؤها باستخدام هذه المكتبة؟**
    - على الرغم من أن الحدود العملية تعتمد على موارد النظام لديك، فقد تم تصميم Aspose.Slides للتعامل مع العروض التقديمية الكبيرة بكفاءة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

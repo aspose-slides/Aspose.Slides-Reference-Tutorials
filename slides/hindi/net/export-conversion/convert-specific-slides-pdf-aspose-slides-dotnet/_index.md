@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके विशिष्ट स्लाइड्स को PDF में बदलें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -149,11 +144,3 @@ A5: हाँ, आप अतिरिक्त मापदंडों के �
 - **सहयता मंच**: [Aspose समर्थन](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides .NET के साथ अपनी यात्रा शुरू करें और अपने अनुप्रयोगों में प्रस्तुतियों को संभालने के तरीके को बदलें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

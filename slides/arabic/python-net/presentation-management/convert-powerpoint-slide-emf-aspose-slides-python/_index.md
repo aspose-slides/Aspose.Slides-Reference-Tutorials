@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحويل شرائح PowerPoint إلى تنسيق EMF باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -138,11 +133,3 @@ pres.slides[0].write_as_emf(fs)
 - **نسخة تجريبية مجانية وترخيص**: [الحصول على ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 
 ابدأ رحلتك مع Aspose.Slides لـ Python، واكتشف إمكانات جديدة في تحويل المستندات اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

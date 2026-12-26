@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 在 PowerPoint 中建立多層項目符號
 
 Aspose.Slides for .NET 提供了強大的 API，可以透過程式設計方式建立和操作 PowerPoint 簡報。此範例示範如何建立具有多層項目符號的簡報，展示如何新增帶有文字方塊的自動形狀以及如何使用不同的項目符號樣式和縮排等級設定段落格式。您可以輕鬆建立具有每個縮排層級的自訂項目符號的分層內容，非常適合建立結構化和專業的簡報，而無需安裝 Microsoft PowerPoint。
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/mutilevel-bullets" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安裝說明
 
 1. 透過 NuGet 套件管理器安裝：
@@ -47,11 +36,3 @@ Aspose.Slides for .NET 提供了強大的 API，可以透過程式設計方式�
 
 - [Aspose.Slides for .NET 文檔](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides for .NET API 參考](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

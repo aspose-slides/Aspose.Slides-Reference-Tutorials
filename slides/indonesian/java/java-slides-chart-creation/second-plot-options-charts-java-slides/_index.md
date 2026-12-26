@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opsi Plot Kedua untuk Bagan di Slide Java
-
 
 ## Pengenalan Opsi Plot Kedua untuk Bagan di Slide Java
 
@@ -101,11 +94,3 @@ Itu `PieSplitBy` properti mengontrol bagaimana diagram pai dibagi. Anda dapat me
 ### Bagaimana cara mengatur posisi pemisahan pada diagram Pie of Pie?
 
 Anda dapat mengatur posisi split pada diagram Pie of Pie menggunakan `setPieSplitPosition` metode. Sesuaikan nilai untuk menentukan posisi yang diinginkan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter des bordures de cellules à un tableau dans Java PowerPoint
 
 ## Introduction
@@ -104,11 +98,3 @@ Absolument ! Vous pouvez insérer des images dans les cellules d'un tableau ave
 Oui, vous pouvez automatiser le processus en parcourant les diapositives et en appliquant la logique de création de tableau à chaque diapositive.
 ### Quels formats de fichiers Aspose.Slides prend-il en charge ?
 Aspose.Slides prend en charge divers formats, notamment PPT, PPTX, PDF, etc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

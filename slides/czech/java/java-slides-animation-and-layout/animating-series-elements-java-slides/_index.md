@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animace prvků série v Javě Slides
-
 
 ## Úvod do animace prvků série v Javě - Slides
 
@@ -134,11 +127,3 @@ Ano, po uložení prezentace ji můžete otevřít v aplikaci PowerPoint, zobraz
 ### Jsou v Aspose.Slides pro Javu k dispozici pokročilejší možnosti animace?
 
 Ano, Aspose.Slides pro Javu nabízí širokou škálu pokročilých možností animace, včetně tras pohybu, načasování a interaktivních animací. Můžete si prohlédnout dokumentaci a příklady poskytované Aspose.Slides a implementovat pokročilé animace do svých prezentací.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

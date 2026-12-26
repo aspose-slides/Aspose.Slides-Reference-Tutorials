@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bảo vệ tài liệu bằng Aspose.Slides cho Java
 
 Trong thế giới tài liệu kỹ thuật số không ngừng phát triển, việc đảm bảo tính bảo mật và toàn vẹn của nội dung là tối quan trọng. Tài liệu Java Slides cũng không ngoại lệ với quy tắc này và đó chính là lúc Aspose.Slides for Java xuất hiện để giải cứu. Trong hướng dẫn toàn diện này, chúng tôi sẽ hướng dẫn bạn các hướng dẫn thiết yếu để bảo vệ tài liệu bằng Aspose.Slides for Java.
@@ -42,11 +36,3 @@ Trong bài viết này, chúng tôi đã đi sâu vào tầm quan trọng của 
 ## Hướng dẫn bảo vệ tài liệu Java Slides
 ### [Xóa bỏ tính năng bảo vệ ghi trong Java Slides](./remove-write-protection-in-java-slides/)
 Tìm hiểu cách xóa bảo vệ ghi trong các bài thuyết trình Java Slides bằng Aspose.Slides for Java. Hướng dẫn từng bước có kèm mã nguồn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

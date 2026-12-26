@@ -7,12 +7,6 @@ weight: 15
 url: /java/java-powerpoint-shape-formatting-geometry/format-join-styles-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Format Join Styles in PowerPoint
 
 ## Introduction
@@ -120,11 +114,3 @@ Yes, you can get a free trial from [here](https://releases.aspose.com/).
 Line join styles refer to the shape of the corners where two lines meet. Common styles include Miter, Bevel, and Round.
 ### Where can I find more documentation on Aspose.Slides for Java?
 You can find detailed documentation [here](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

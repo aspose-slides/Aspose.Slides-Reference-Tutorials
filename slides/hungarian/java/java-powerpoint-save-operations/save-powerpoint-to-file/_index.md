@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint mentése fájlba
 
 ## Bevezetés
@@ -72,11 +66,3 @@ Abszolút! Az Aspose.Slides Java-hoz készült változata széleskörű támogat
 Igen, dinamikusan hozzáadhatsz animációkat, átmeneteket és egyéb vizuális effekteket a diákhoz az Aspose.Slides for Java által biztosított gazdag funkciók segítségével.
 ### Hol kaphatok segítséget vagy támogatást, ha bármilyen problémába ütközöm az Aspose.Slides for Java használatával?
 Ha bármilyen kérdése van, vagy problémába ütközik az Aspose.Slides Java-alapú használata során, kérjen segítséget a közösségi fórumokon. [itt](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

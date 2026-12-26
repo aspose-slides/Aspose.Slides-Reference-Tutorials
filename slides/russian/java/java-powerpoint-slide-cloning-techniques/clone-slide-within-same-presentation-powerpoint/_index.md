@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Клонировать слайд в той же презентации
 
 ## Введение
@@ -75,11 +69,3 @@ Aspose.Slides for Java — мощный API для работы с презен�
 Документация по Aspose.Slides для Java доступна на [Сайт Aspose](https://reference.aspose.com/slides/java/).
 ### Как я могу приобрести Aspose.Slides для Java?
 Вы можете приобрести Aspose.Slides для Java, посетив [страница покупки](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

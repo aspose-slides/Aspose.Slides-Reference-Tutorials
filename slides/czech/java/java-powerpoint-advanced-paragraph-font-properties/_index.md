@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pokročilé vlastnosti odstavců a písma v PowerPointu v Javě
 
 ## Zavedení
@@ -43,11 +37,3 @@ Naučte se, jak přidat vlastní obrázkové odrážky do slajdů PowerPointu po
 Naučte se, jak získat obdélník porce v PowerPointu pomocí Aspose.Slides pro Javu v tomto podrobném návodu krok za krokem. Ideální pro vývojáře v Javě.
 ### [Vykreslení s náhradním písmem v PowerPointu v Javě](./render-with-fallback-font-java-powerpoint/)
 Naučte se, jak vykreslit text s náhradními fonty v prezentacích v PowerPointu v Javě pomocí Aspose.Slides. Pro bezproblémovou implementaci postupujte podle tohoto podrobného návodu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

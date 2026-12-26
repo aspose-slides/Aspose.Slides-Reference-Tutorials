@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exploration des courbes de tendance des graphiques dans Aspose.Slides pour .NET
-
 
 Dans le monde de la visualisation et de la présentation de données, l'intégration de graphiques peut être un moyen efficace de transmettre des informations. Aspose.Slides pour .NET offre un ensemble complet d'outils pour travailler avec des graphiques, notamment la possibilité d'y ajouter des courbes de tendance. Dans ce tutoriel, nous allons explorer étape par étape le processus d'ajout de courbes de tendance à un graphique avec Aspose.Slides pour .NET. 
 
@@ -153,11 +146,3 @@ Pour acheter Aspose.Slides pour .NET, visitez la page d'achat [ici](https://purc
 
 ### Ai-je besoin d’une licence temporaire pour Aspose.Slides pour .NET ?
 Vous pouvez obtenir une licence temporaire pour Aspose.Slides pour .NET auprès de [ce lien](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

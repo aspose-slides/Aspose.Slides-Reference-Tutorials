@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استنساخ الشريحة إلى النهاية ضمن نفس العرض التقديمي
 
 ## مقدمة
@@ -72,11 +66,3 @@ Aspose.Slides for Java هي مكتبة مدفوعة، ولكن يمكنك تنز
 يمكنك الحصول على الدعم من [منتدى دعم Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### هل يمكنني استخدام Aspose.Slides لـ Java لتحويل العروض التقديمية إلى PDF؟
 نعم، يدعم Aspose.Slides for Java تحويل العروض التقديمية إلى تنسيقات مختلفة، بما في ذلك PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

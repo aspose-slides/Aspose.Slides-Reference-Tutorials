@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengaktifkan Kontrol Media dalam Mode Slideshow Menggunakan Aspose.Slides untuk Java: Panduan Lengkap
 
 ## Perkenalan
@@ -161,11 +156,3 @@ Sebagai langkah selanjutnya, pertimbangkan untuk menjelajahi fitur-fitur tambaha
 - **Mendukung:** [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Kami harap panduan ini bermanfaat. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

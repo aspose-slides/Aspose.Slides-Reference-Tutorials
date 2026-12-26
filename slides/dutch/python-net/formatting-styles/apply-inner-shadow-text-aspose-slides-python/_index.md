@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe je een binnenschaduweffect op tekst in PowerPoint toepast met Aspose.Slides voor Python
 
 ## Invoering
@@ -143,11 +138,3 @@ Als u nog meer wilt ontdekken wat Aspose.Slides te bieden heeft, kunt u experime
 - **Gratis proefperiode**: Probeer de gratis proefversie door te downloaden van [Aspose-releases](https://releases.aspose.com/slides/python-net/)
 
 Nu u over deze kennis beschikt, kunt u gaan experimenteren met Aspose.Slides voor Python en prachtige PowerPoint-presentaties maken!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

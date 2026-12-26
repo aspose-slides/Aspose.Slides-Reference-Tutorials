@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Náhled tiskového výstupu prezentací v Aspose.Slides
 
 ## Zavedení
@@ -79,11 +73,3 @@ Dokumentace je k dispozici na adrese [Dokumentace k Aspose.Slides .NET](https://
 Návštěva [Dočasná licence](https://purchase.aspose.com/temporary-license/) získat dočasnou licenci pro účely testování.
 ### Potřebujete podporu nebo máte další otázky?
 Navštivte [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) získat pomoc a spojit se s komunitou.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

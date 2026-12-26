@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Label Data Persentase Masuk di Java Slides
-
 
 ## Pengantar untuk Mengatur Label Data Persentase Masuk di Aspose.Slides untuk Java
 
@@ -184,12 +177,3 @@ Ya, Anda dapat menyesuaikan ukuran font label data dengan mengatur `setFontHeigh
 ### Bagaimana cara menambahkan lebih banyak seri ke bagan?
 
 Anda dapat menambahkan seri tambahan ke bagan dengan menggunakan `add` metode pada `IChartSeriesCollection` obyek.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

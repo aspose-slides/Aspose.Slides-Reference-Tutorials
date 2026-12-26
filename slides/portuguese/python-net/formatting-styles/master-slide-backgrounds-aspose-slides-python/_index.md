@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando fundos de slides com Aspose.Slides para Python
 Libere o potencial das apresentações do PowerPoint aprendendo a acessar e manipular valores de fundo de slides usando o Aspose.Slides para Python. Este tutorial abrangente guia você por cada etapa necessária para implementar esse recurso com eficácia, garantindo que sua apresentação se destaque.
 
@@ -150,11 +145,3 @@ Agora você domina como acessar e manipular valores de plano de fundo de slides 
 - [Teste grátis](https://releases.aspose.com/slides/python-net/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

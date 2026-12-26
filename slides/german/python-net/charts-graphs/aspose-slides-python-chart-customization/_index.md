@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diagrammanpassung mit Aspose.Slides für Python meistern: Informationen verbergen und Serien gestalten
 
 ## Einführung
@@ -207,11 +202,3 @@ Wählen Sie die erste Reihe aus, um ihren Markierungsstil und ihre Linieneigensc
 - **Ressourcen optimieren**: Stellen Sie sicher, dass Ihr Code große Datensätze effizient und ohne Leistungsprobleme verarbeiten kann.
 - **Fehlerbehandlung**: Implementieren Sie eine Fehlerbehandlung, um potenzielle Probleme beim Dateizugriff oder bei der Datenmanipulation zu bewältigen.
 - **Skalierbarkeit**: Entwerfen Sie Ihre Skripte so, dass sie für zukünftige Anforderungen skalierbar sind, beispielsweise für zusätzliche Diagrammanpassungen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

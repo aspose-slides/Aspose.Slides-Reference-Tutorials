@@ -78,10 +78,6 @@ url: /el/java/batch-processing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή PPTX σε PDF χρησιμοποιώντας επεξεργασία παρτίδας Java
 
 Αν χρειάζεστε **convert PPTX to PDF** και επεξεργασία παρτίδας παρουσιάσεων PowerPoint Java σε μεγάλη κλίμακα, βρίσκεστε στο σωστό μέρος. Αυτό το κέντρο συγκεντρώνει πρακτικά tutorials που δείχνουν πώς να αυτοματοποιήσετε μαζικές μετατροπές, να χειριστείτε διαφάνειες προγραμματιστικά και να προγραμματίσετε επαναλαμβανόμενες εργασίες—όλα χρησιμοποιώντας Aspose.Slides for Java. Είτε δημιουργείτε μια υπηρεσία server‑side, ένα desktop utility, ή μια επιχειρηματική ροή εργασίας, αυτά τα guides σας παρέχουν τον κώδικα που χρειάζεστε για να ξεκινήσετε γρήγορα και αξιόπιστα.
@@ -190,11 +186,3 @@ A: Ναι. Μπορείτε να έχετε πρόσβαση στις σημει
 - [Μετατροπή PPTX σε PDF χρησιμοποιώντας Aspose.Slides Java: Ένας ολοκληρωμένος οδηγός](/slides/java/export-conversion/convert-pptx-pdf-aspose-slides-java/)
 - [Πώς να μετατρέψετε συγκεκριμένες διαφάνειες PowerPoint σε PDF χρησιμοποιώντας Aspose.Slides for Java | Οδηγός Εξαγωγής & Μετατροπής](/slides/java/export-conversion/convert-powerpoint-slides-pdf-aspose-java/)
 - [Μετατροπή PPT σε PDF με διάταξη Handout χρησιμοποιώντας Aspose.Slides Java | Οδηγός Εξαγωγής & Μετατροπής](/slides/java/export-conversion/aspose-slides-java-ppt-to-pdf-handout-layout-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

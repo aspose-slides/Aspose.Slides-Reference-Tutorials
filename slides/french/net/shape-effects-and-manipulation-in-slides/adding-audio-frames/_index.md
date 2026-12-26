@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajout de cadres audio aux diapositives de présentation à l'aide d'Aspose.Slides
 
 ## Introduction
@@ -71,11 +65,3 @@ Oui, vous pouvez explorer les fonctionnalités d'Aspose.Slides pour .NET avec le
 Visitez le [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) pour rechercher de l’aide et s’engager auprès de la communauté.
 ### Comment acheter Aspose.Slides pour .NET ?
 Vous pouvez acheter la bibliothèque auprès du [Magasin Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

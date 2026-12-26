@@ -70,11 +70,6 @@ url: /zh/java/batch-processing/automate-powerpoint-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 从 PowerPoint 中删除图像裁剪 – 批处理的综合指南
 
 ## 介绍
@@ -353,12 +348,3 @@ IShape shape = slide.getShapes().get_Item(0);
 - [使用 Aspose.Slides for Java 调整 PowerPoint 形状：综合指南](/slides/java/shapes-text-frames/adjust-shapes-ppt-aspose-slides-java/)
 - [批处理 PowerPoint Java - Aspose.Slides 教程](/slides/java/batch-processing/)
 - [使用 Aspose.Slides Java 自动化形状克隆：综合指南](/slides/java/shapes-text-frames/automate-shape-cloning-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

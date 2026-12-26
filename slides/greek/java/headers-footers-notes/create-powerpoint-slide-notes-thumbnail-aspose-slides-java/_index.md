@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργήστε μικρογραφίες σημειώσεων διαφανειών PowerPoint χρησιμοποιώντας το Aspose.Slides για Java
 
 Στον σημερινό ταχύτατα εξελισσόμενο ψηφιακό κόσμο, η δημιουργία οπτικά ελκυστικών και ενημερωτικών παρουσιάσεων είναι ζωτικής σημασίας. Μια συχνά παραβλεπόμενη αλλά ζωτικής σημασίας πτυχή της βελτίωσης των διαφανειών παρουσίασης είναι η αποτελεσματική χρήση των σημειώσεων των διαφανειών ως μικρογραφίες. Αυτό το σεμινάριο εξερευνά πώς μπορείτε να αξιοποιήσετε το Aspose.Slides για Java για να δημιουργήσετε μια μικρογραφία από τις σημειώσεις που σχετίζονται με μια διαφάνεια του PowerPoint.
@@ -158,11 +153,3 @@ if (pres != null) pres.dispose();
 - **Υποστήριξη**: [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Ακολουθώντας αυτόν τον οδηγό, είστε σε καλό δρόμο για να βελτιώσετε τις παρουσιάσεις σας με το Aspose.Slides για Java. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

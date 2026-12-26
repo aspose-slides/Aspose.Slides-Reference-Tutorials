@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine marcadores numerados personalizados no PowerPoint usando Aspose.Slides para Java
 
 Criar apresentações de PowerPoint envolventes e bem organizadas é essencial, especialmente ao lidar com dados complexos ou instruções detalhadas. Um recurso poderoso que pode aprimorar a clareza e o profissionalismo dos seus slides são os marcadores numerados personalizados. Este tutorial guiará você na implementação dessa funcionalidade usando o Aspose.Slides para Java.
@@ -199,11 +194,3 @@ R: Problemas comuns incluem formatação incorreta de parágrafos ou erros de ac
 - **Teste grátis**: [Teste gratuito do Aspose](https://releases.aspose.com/slides/java/)
 - **Licença Temporária**: [Obtenha uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/slides/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

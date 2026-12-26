@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الطباعة والعرض في الشرائح
-
 
 ## مقدمة:
 
@@ -49,11 +42,3 @@
 تعرّف على كيفية طباعة شرائح مُحددة من عروض PowerPoint التقديمية باستخدام Aspose.Slides لـ .NET. يُغطي دليلنا المُفصّل التثبيت والتخصيص ومعالجة الاستثناءات، مُوفرًا طريقةً سلسةً لأتمتة مهام PowerPoint.
 ### [دعم التوقيعات الرقمية في Aspose.Slides](./digital-signature-support/)
 عزز أمان عروضك التقديمية بالتوقيعات الرقمية باستخدام Aspose.Slides لـ .NET. تعلم كيفية إضافة التوقيعات والتحقق منها في PowerPoint خطوة بخطوة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

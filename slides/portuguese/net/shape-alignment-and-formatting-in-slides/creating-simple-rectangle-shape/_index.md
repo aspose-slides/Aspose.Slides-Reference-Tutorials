@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criando formas retangulares com Aspose.Slides para .NET
 
 ## Introdução
@@ -69,11 +63,3 @@ Visite o [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) para apoio
 Sim, você pode comprar uma licença temporária [aqui](https://purchase.aspose.com/temporary-license/).
 ### Onde posso encontrar a documentação do Aspose.Slides para .NET?
 Consulte a documentação [aqui](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

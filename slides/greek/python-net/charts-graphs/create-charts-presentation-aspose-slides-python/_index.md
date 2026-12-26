@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργία και μορφοποίηση γραφημάτων σε παρουσιάσεις PowerPoint χρησιμοποιώντας το Aspose.Slides για Python
 
 ## Εισαγωγή
@@ -211,11 +206,3 @@ populate_and_format_series_data()
 3. **Παρουσιάσεις Έργων:** Χρησιμοποιήστε γραφήματα για να απεικονίσετε αποτελεσματικά την πρόοδο και τα αποτελέσματα του έργου.
 
 Ακολουθώντας αυτόν τον οδηγό, μπορείτε να αξιοποιήσετε το Aspose.Slides για Python για να δημιουργήσετε εντυπωσιακές παρουσιάσεις που ξεχωρίζουν.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

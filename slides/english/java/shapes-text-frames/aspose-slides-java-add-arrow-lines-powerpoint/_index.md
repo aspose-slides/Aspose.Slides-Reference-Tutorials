@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Slides Java: Adding Arrow Shaped Lines to PowerPoint Slides
 
 ## Introduction
@@ -180,12 +175,3 @@ A5: Download the latest release from [Aspose.Slides for Java releases](https://r
 - **Download:** [Latest Releases](https://releases.aspose.com/slides/java/)
 - **Purchase:** [Buy Aspose.Slides](https://purchase.aspose.com/buy)
 - **Free Trial:** [Aspose Free Trial](
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

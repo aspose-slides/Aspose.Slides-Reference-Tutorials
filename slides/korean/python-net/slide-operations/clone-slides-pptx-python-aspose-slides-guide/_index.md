@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides와 Python을 활용한 PowerPoint PPTX 슬라이드 복제 마스터링
 
 ## 소개
@@ -153,11 +148,3 @@ pres.save('YOUR_OUTPUT_DIRECTORY/crud_add_clone3_out.pptx', slides.export.SaveFo
 - **지원하다**: [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 Python용 Aspose.Slides를 사용하여 여정을 시작하고 PowerPoint 프레젠테이션을 처리하는 방식을 바꿔보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

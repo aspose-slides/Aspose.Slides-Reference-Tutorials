@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat dan Memformat Tabel di PowerPoint Menggunakan Aspose.Slides untuk Java
 Membuat tabel dalam presentasi PowerPoint merupakan keterampilan penting untuk mengatur data secara jelas dan efektif. Dengan kekuatan Aspose.Slides untuk Java, Anda dapat mengotomatiskan proses ini secara terprogram, menghemat waktu, dan memastikan konsistensi di seluruh presentasi Anda. Panduan langkah demi langkah ini akan memandu Anda membuat tabel, menyesuaikan batasnya, dan menyimpannya sebagai file PPTX menggunakan Aspose.Slides.
 
@@ -167,11 +162,3 @@ Untuk informasi lebih lanjut, rujuk sumber daya berikut:
 - **Uji Coba Gratis:** [Unduh Uji Coba Aspose Gratis](https://releases.aspose.com/slides/java/)
 - **Lisensi Sementara:** [Minta Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Forum Dukungan:** [Dukungan Aspose Slides](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

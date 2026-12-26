@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # แปลงบันทึกการนำเสนอ PowerPoint เป็น HTML ด้วย Aspose.Slides .NET
 ## การแนะนำ
 การแปลงงานนำเสนอ PowerPoint และบันทึกที่เกี่ยวข้องให้เป็นรูปแบบ HTML ที่แชร์ได้ง่ายนั้นเป็นเรื่องง่ายด้วย Aspose.Slides .NET คำแนะนำที่ครอบคลุมนี้จะแนะนำคุณเกี่ยวกับการสร้างสไลด์และบันทึกการนำเสนอ และเปลี่ยนไฟล์ .pptx ของคุณให้เป็นเอกสาร HTML ได้อย่างง่ายดาย
@@ -117,11 +112,3 @@ pres.Save(outputDir + "/Output.html", SaveFormat.Html, opt);
 - **ทดลองใช้งานฟรี**- [เริ่มต้นใช้งาน](https://releases.aspose.com/slides/net/)
 - **ใบอนุญาตชั่วคราว**- [ขอคำร้องได้ที่นี่](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มสนับสนุน**- [ความช่วยเหลือชุมชน Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

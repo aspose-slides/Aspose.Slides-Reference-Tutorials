@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 在 PowerPoint 中应用双色渐变
 
 ## 介绍
@@ -156,11 +151,3 @@ img.Save(outPath, ImageFormat.Png);
 - **支持：** [Aspose 论坛](https://forum.aspose.com/c/slides/11)
 
 立即开始使用 Aspose.Slides for .NET 掌握演示自动化的旅程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

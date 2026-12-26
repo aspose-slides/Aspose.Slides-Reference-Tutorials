@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak PowerPoint'te Şekilleri Yeniden Sıralama
 ## giriiş
 Sunum dosyalarını programlı olarak yönetmek için güçlü bir kütüphane olan Aspose.Slides for .NET'i kullanarak şekilleri dinamik olarak yeniden sıralayarak PowerPoint sunularınızı geliştirin.
@@ -123,11 +118,3 @@ Diğer şekil düzenleme tekniklerini deneyerek veya kütüphaneyi daha büyük 
 - **Ücretsiz Deneme:** [Aspose.Slides'ı deneyin](https://releases.aspose.com/slides/net/)
 - **Geçici Lisans:** [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek:** [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

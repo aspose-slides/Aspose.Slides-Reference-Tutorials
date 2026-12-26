@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides를 사용하여 PowerPoint 프레젠테이션에서 OLE 개체를 효율적으로 관리
 ## 소개
 PowerPoint 프레젠테이션에 포함된 바이너리 개체 때문에 어려움을 겪고 계신가요? OLE(개체 연결 및 포함) 개체 처리는 복잡할 수 있지만, 이 튜토리얼을 통해 그 과정을 간소화할 수 있습니다. Aspose.Slides for Java를 활용하여 프레젠테이션을 로드하고, 포함된 바이너리를 삭제하고, OLE 개체 프레임을 효과적으로 계산하는 방법을 안내해 드리겠습니다.
@@ -155,11 +150,3 @@ Aspose.Slides for Java를 사용하여 내장된 바이너리를 관리하고 OL
 - **무료 체험**: https://releases.aspose.com/slides/java/
 - **임시 면허**: https://purchase.aspose.com/temporary-license/
 - **지원하다**: https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء شكل بيضاوي منسق في PowerPoint
 
 ## مقدمة
@@ -103,11 +97,3 @@ Aspose.Slides for Java هي مكتبة قوية تسمح للمطورين بإن
 يمكنك العثور على وثائق مفصلة على Aspose.Slides لـ Java [صفحة التوثيق](https://reference.aspose.com/slides/java/).
 ### هل هناك دعم متاح لـ Aspose.Slides؟
 نعم، تقدم Aspose الدعم من خلال [المنتدى](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

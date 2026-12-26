@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Verbessern Sie Ihre PowerPoint-Präsentationen: Fügen Sie Diagramme und benutzerdefinierte Linien mit Aspose.Slides hinzu
 ## So fügen Sie mit Aspose.Slides für Python Diagramme und benutzerdefinierte Linien zu PowerPoint-Präsentationen hinzu
 Willkommen zu diesem umfassenden Leitfaden. Wir zeigen Ihnen, wie Sie Ihre PowerPoint-Präsentationen mit Diagrammen und benutzerdefinierten Linien mithilfe von Aspose.Slides für Python optimieren können. Ob Datenanalyst, Wirtschaftsexperte oder Pädagoge: Die Verbesserung von Präsentationen mit visuellen Elementen wie Diagrammen ist entscheidend für eine effektive Kommunikation. In diesem Tutorial lernen Sie Schritt für Schritt, wie Sie gruppierte Säulendiagramme hinzufügen und diese mit zusätzlichen grafischen Funktionen in Ihren Folien anpassen.
@@ -182,11 +177,3 @@ In diesem Tutorial haben wir gezeigt, wie Sie mit Aspose.Slides für Python Diag
 - **Herunterladen:** Beginnen Sie mit Aspose.Slides über [Python-Versionen](https://releases.aspose.com/slides/python-net/).
 - **Kaufen:** Kaufen Sie eine Lizenz für den vollen Zugriff auf alle Funktionen bei [Aspose Kauf](https://purchase.aspose.com/buy).
 - **Kostenlose Testversion:** Erhalten Sie Zugriff auf eine eingeschränkte Version ohne Kauf über die [Seite „Kostenlose Testversion“](https://releases.aspose.com/slides/python-net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

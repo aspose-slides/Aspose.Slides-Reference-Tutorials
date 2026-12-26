@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Emoji en speciale tekens weergeven in Aspose.Slides
 
 ## Invoering
@@ -59,11 +53,3 @@ Ja, probeer een gratis proefperiode [hier](https://releases.aspose.com/) om de m
 Word lid van de Aspose.Slides-community [forum](https://forum.aspose.com/c/slides/11) voor hulp en discussies.
 ### Kan ik Aspose.Slides gebruiken zonder permanente licentie?
 Ja, vraag een tijdelijk rijbewijs aan [hier](https://purchase.aspose.com/temporary-license/) voor kortdurend gebruik.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

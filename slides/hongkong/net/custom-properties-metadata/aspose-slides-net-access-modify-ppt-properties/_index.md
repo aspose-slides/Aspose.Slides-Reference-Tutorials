@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides .NET 存取和修改 PowerPoint 屬性
 
 在當今數位時代，有效管理簡報文件對於各行各業的專業人士來說至關重要。無論您是自動化文件工作流程的開發人員還是追求效率的商業專業人士，了解如何存取和修改文件屬性都可以顯著提高工作效率。本綜合指南將向您展示如何使用 Aspose.Slides for .NET 無縫管理簡報元資料。
@@ -230,11 +225,3 @@ documentInfo.WriteBindedPresentation(resultPath);
 
 **Q4：如何有效率地處理大型簡報？**
 - 分批處理並確保適當的資源管理。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

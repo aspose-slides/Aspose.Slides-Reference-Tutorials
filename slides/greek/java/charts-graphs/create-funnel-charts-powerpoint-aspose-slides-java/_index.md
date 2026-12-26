@@ -62,10 +62,6 @@ url: /el/java/charts-graphs/create-funnel-charts-powerpoint-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κατάκτηση της δημιουργίας διαγράμματος χωνιού στο PowerPoint με το Aspose.Slides for Java
 
 ## Εισαγωγή
@@ -371,11 +367,3 @@ A: Μια προσωρινή άδεια είναι επαρκής για αξι�
 - [Πώς να προσθέσετε διάγραμμα σε PowerPoint χρησιμοποιώντας Aspose.Slides for Java: Οδηγός βήμα‑βήμα](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Πώς να επεξεργαστείτε δεδομένα διαγράμματος PowerPoint χρησιμοποιώντας Aspose.Slides for Java: Αναλυτικός οδηγός](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
 - [Προσθήκη animation σε διάγραμμα PowerPoint χρησιμοποιώντας Aspose.Slides for Java – Οδηγός βήμα‑βήμα](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

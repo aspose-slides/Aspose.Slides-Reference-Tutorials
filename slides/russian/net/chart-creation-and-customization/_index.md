@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание и настройка диаграмм
-
 
 ## Введение:
 
@@ -35,11 +28,3 @@
 Узнайте, как использовать Aspose.Slides для .NET для создания динамических презентаций PowerPoint с базовыми заполнителями.
 ### [Управление верхним и нижним колонтитулами в слайдах](./header-footer-manager/)
 Узнайте, как управлять верхними и нижними колонтитулами в слайдах с помощью Aspose.Slides для .NET. Настраивайте свои презентации с легкостью и точностью.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

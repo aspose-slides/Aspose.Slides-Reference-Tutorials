@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके PowerPoint चार्ट में फ़ॉन्ट अनुकूलन में महारत हासिल करें
 
 ## Aspose.Slides .NET का उपयोग करके चार्ट टेक्स्ट के लिए फ़ॉन्ट गुण कैसे सेट करें
@@ -189,11 +184,3 @@ A: व्यक्तिगत कोशिकाओं तक पहुंच�
 - **मुफ्त परीक्षण**: सुविधाओं का उपयोग करके देखें [निःशुल्क परीक्षण संस्करण](https://releases.aspose.com/slides/net/).
 - **अस्थायी लाइसेंस**: क्षमताओं का पता लगाने के लिए अधिक समय प्राप्त करें [अस्थायी लाइसेंसिंग](https://purchase.aspose.com/temporary-license/).
 - **सहायता**: चर्चा में शामिल हों या प्रश्न पूछें [एस्पोज फोरम](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

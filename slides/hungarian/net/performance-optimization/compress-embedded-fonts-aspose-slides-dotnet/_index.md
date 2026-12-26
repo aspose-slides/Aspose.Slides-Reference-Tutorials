@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-bemutatók optimalizálása: Beágyazott betűtípusok tömörítése az Aspose.Slides for .NET használatával
 ## Teljesítményoptimalizálási útmutató
 **URL-cím**: optimalizálja-powerpoint-aspose-slides-net
@@ -145,11 +140,3 @@ Készen áll a további optimalizálásra? Kísérletezzen különböző prezent
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Próbáld ki az Aspose.Slides for .NET programot a prezentációs munkafolyamatok egyszerűsítéséhez. Oszd meg sikertörténeteidet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Java 中的 Aspose.Slides 建立 SmartArt 並提取縮圖
 
 無論您準備的是商業報告還是教育幻燈片，創建具有視覺吸引力的簡報都至關重要。增強簡報的一種方法是使用 SmartArt 圖形有效地傳達訊息。本教學將指導您使用 Aspose.Slides for Java 在簡報中建立 SmartArt 形狀並從其子註解中提取縮圖。
@@ -166,11 +161,3 @@ public class FeatureSmartArtThumbnail {
 - [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 
 嘗試使用 Aspose.Slides for Java 並釋放簡報的全部潛力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

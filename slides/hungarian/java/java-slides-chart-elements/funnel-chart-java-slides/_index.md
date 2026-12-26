@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tölcsérdiagram Java diákban
-
 
 ## Bevezetés a Java diákban található tölcsérdiagramokba
 
@@ -152,11 +145,3 @@ A hibákat és kivételeket a szabványos Java kivételkezelési mechanizmusokka
 ### Hol találok további példákat és dokumentációt az Aspose.Slides for Java-hoz?
 
 További példákat és részletes dokumentációt az Aspose.Slides Java-ban való használatáról a következő helyen talál: [dokumentáció](https://docs.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

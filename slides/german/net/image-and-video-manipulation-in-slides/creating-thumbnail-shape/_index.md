@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen Sie PowerPoint-Form-Miniaturansichten – Aspose.Slides .NET
 
 ## Einführung
@@ -65,11 +59,3 @@ A: Sie können Fehlerbehandlungsmechanismen mithilfe von Try-Catch-Blöcken impl
 A: Aspose.Slides bietet Flexibilität beim Erstellen von Miniaturansichten für verschiedene Formen, einschließlich Textfelder, Bilder und mehr.
 ### F: Kann ich die Größe und Auflösung der generierten Miniaturansichten anpassen?
 A: Ja, Sie können die Parameter beim Aufruf des `GetThumbnail` Methode zur Steuerung der Größe und Auflösung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

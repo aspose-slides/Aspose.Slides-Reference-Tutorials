@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-formaterings- och stylinghandledning för Aspose.Slides Python
 
 Lär dig hur du skapar professionellt utformade PowerPoint-presentationer med våra Aspose.Slides Python-formateringshandledningar. Dessa detaljerade guider visar hur du tillämpar och hanterar presentationsteman, arbetar med bildmallar, implementerar konsekvent formatering, anpassar färgscheman och kontrollerar text- och objektstilar. Varje handledning innehåller exempel på fungerande Python-kod som visar hur du skapar visuellt tilltalande presentationer med konsekvent stil som förbättrar innehållets läsbarhet och visuella effekt.
@@ -107,11 +102,3 @@ Lär dig hur du ställer in en helblå bakgrund på PowerPoint-bilder med hjälp
 - [Ladda ner Aspose.Slides för Python-net](https://releases.aspose.com/slides/python-net/)
 - [Gratis support](https://forum.aspose.com/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

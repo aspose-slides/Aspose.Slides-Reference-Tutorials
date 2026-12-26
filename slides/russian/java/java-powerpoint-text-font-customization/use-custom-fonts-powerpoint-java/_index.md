@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Использование пользовательских шрифтов в PowerPoint с Java
 
 ## Введение
@@ -78,11 +72,3 @@ FontsLoader.clearCache();
 Aspose.Slides для Java поддерживает использование широкого спектра пользовательских шрифтов, и библиотека не накладывает никаких ограничений.
 ### Можно ли встраивать пользовательские шрифты непосредственно в файл PowerPoint с помощью Aspose.Slides для Java?
 Да, Aspose.Slides для Java позволяет встраивать пользовательские шрифты в сам файл презентации для беспрепятственного распространения.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

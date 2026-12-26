@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Licencjonowanie i inicjalizacja slajdów Java
-
 
 W świecie Java Slides licencjonowanie i inicjalizacja to kluczowe pierwsze kroki. Aspose.Slides for Java zapewnia potężną platformę do tworzenia oszałamiających prezentacji i pokazów slajdów. W tym artykule przeprowadzimy Cię przez proces licencjonowania i inicjalizacji Aspose.Slides for Java, zapewniając, że masz wszystkie narzędzia potrzebne do tworzenia wciągających prezentacji.
 
@@ -46,11 +39,3 @@ Podsumowując, licencjonowanie i inicjalizacja Aspose.Slides dla Java to podstaw
 ## Java Slides Samouczki dotyczące licencjonowania i inicjalizacji
 ### [Licencjonowanie licznikowe w Java Slajdy](./metered-licensing-java-slides/)
 Zoptymalizuj Aspose.Slides pod kątem wykorzystania Java dzięki licencjonowaniu licznikowemu. Dowiedz się, jak je skonfigurować i monitorować zużycie API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

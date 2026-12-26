@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como definir o plano de fundo do slide mestre no PowerPoint usando o Aspose.Slides para .NET: um guia completo
 
 ## Introdução
@@ -136,11 +131,3 @@ Agora você domina a configuração do plano de fundo do slide mestre usando o A
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
 
 Agora que você está equipado com esse conhecimento, vá em frente e aplique essas técnicas no seu próximo projeto de apresentação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

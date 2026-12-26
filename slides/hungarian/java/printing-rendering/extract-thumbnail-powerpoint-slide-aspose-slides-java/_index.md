@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan lehet PowerPoint dia bélyegképét kibontani Java és Aspose.Slides használatával
 
 ## Bevezetés
@@ -168,11 +163,3 @@ A4: Az Aspose.Slides elsősorban olyan diaformátumokkal működik, mint a PPTX.
 
 **5. kérdés: Mi van, ha találkozom egy `MemoryLeakException` nagy fájlok feldolgozásakor?**
 5. válasz: Győződjön meg róla, hogy minden erőforrást megfelelően kezel, és fontolja meg a JVM-hez lefoglalt heap méretének növelését.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

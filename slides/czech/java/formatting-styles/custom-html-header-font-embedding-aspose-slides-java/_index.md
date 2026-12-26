@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vkládání vlastních HTML záhlaví a písem v Javě s Aspose.Slides
 
 ## Zavedení
@@ -184,11 +179,3 @@ Chcete-li dále prozkoumat funkce Aspose.Slides, zvažte ponoření se do jeho k
    - Ano, Aspose poskytuje knihovny pro .NET, C++, PHP, Python, Android, Node.js a další.
 4. **Co když se mi písma po převodu nezobrazují správně?**
    - Ujistěte se, že soubory písem jsou přístupné a správně odkazované.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

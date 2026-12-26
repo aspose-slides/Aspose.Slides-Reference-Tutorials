@@ -5,11 +5,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriales de objetos OLE e incrustación de PowerPoint para Aspose.Slides Java
 
 Domine los componentes complejos de presentación con nuestros tutoriales de Aspose.Slides para objetos OLE e incrustación en Java. Estas guías detalladas muestran cómo insertar, extraer y manipular objetos incrustados, administrar archivos vinculados y trabajar con presentaciones compuestas mediante programación. Cada tutorial incluye ejemplos de código Java que muestran cómo implementar documentos de PowerPoint enriquecidos con contenido incrustado de diversas fuentes, mejorando sus diapositivas con elementos interactivos y funcionalidades de aplicaciones externas.
@@ -44,11 +39,3 @@ Aprenda a personalizar presentaciones de PowerPoint configurando un CLSID person
 - [Descargar Aspose.Slides para Java](https://releases.aspose.com/slides/java/)
 - [Soporte gratuito](https://forum.aspose.com/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint egyéni tulajdonságok és metaadatok oktatóanyagai Aspose.Slides Java-hoz
 
 Egyéni tulajdonságokkal foglalkozó oktatóanyagaink bemutatják, hogyan kezelheti a dokumentumok metaadatait az Aspose.Slides segítségével Java nyelven. Ezek a gyakorlati útmutatók bemutatják, hogyan olvashat és írhat beépített dokumentumtulajdonságokat, hogyan hozhat létre egyéni metaadatmezőket, hogyan valósíthat meg kategorizálási rendszereket, és hogyan használhatja ki a metaadatokat a dokumentumkezelésben. Minden oktatóanyag működő Java kódpéldákat tartalmaz a gyakori metaadat-forgatókönyvekhez, segítve olyan alkalmazások létrehozását, amelyek átfogó prezentációs információkat tartanak fenn a jobb szervezés és kereshetőség érdekében.
@@ -53,11 +48,3 @@ Tanuld meg, hogyan frissítheted és olvashatod hatékonyan a prezentációk met
 - [Aspose.Slides letöltése Java-hoz](https://releases.aspose.com/slides/java/)
 - [Ingyenes támogatás](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

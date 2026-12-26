@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java로 마스터 프레젠테이션 만들기: 슬라이드 추가 및 사용자 지정을 위한 Aspose.Slides 튜토리얼
 
 전문적인 프레젠테이션을 만드는 것은 어려울 수 있지만, Aspose.Slides for Java와 같은 적절한 도구를 사용하면 매끄럽게 작업할 수 있습니다. 이 가이드에서는 슬라이드 추가, 배경 사용자 지정, 텍스트 상자 삽입, 확대/축소 프레임 적용, 그리고 작업물의 효율적인 저장 방법을 다룹니다.
@@ -235,11 +230,3 @@ Aspose.Slides for Java는 다재다능하여 다양한 시나리오에서 사용
 
 ## 결론
 이 가이드를 따르면 Aspose.Slides for Java를 효과적으로 활용하여 프레젠테이션 제작을 간소화할 수 있습니다. 슬라이드 추가, 레이아웃 사용자 지정, 대규모 시스템 통합 등 어떤 작업을 수행하든 이러한 기술을 통해 생산성을 향상시키고 전문적인 결과물을 얻을 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Kullanarak Java'da Yorumlar ve Notlarla Slaytlar Nasıl Oluşturulur
 ## giriiş
 Slaytları yorumlar ve notlarla işlemek, sunumları geliştirmek için çok önemlidir. Java için Aspose.Slides, tüm sunum yönlerini görselleştirmenize olanak tanır ve hiçbir kritik geri bildirimin veya bilginin gözden kaçırılmamasını sağlar. İster bir rapor hazırlayın ister ekip geri bildirimlerini inceleyin, yorumları ve notları doğrudan slayt işlemelerine entegre etmek sürecinizi hızlandırabilir.
@@ -132,11 +127,3 @@ Aspose.Slides'ın yeteneklerini daha fazla keşfetmek için farklı düzen yapı
 - **İndirmek:** En son sürümü şu adresten edinin: [Aspose.Slides İndirmeleri](https://releases.aspose.com/slides/java/).
 - **Satın Alma ve Deneme Lisansları:** Ziyaret etmek [Aspose Satın Alma Sayfası](https://purchase.aspose.com/buy) veya ücretsiz denemeye başlayın [Aspose Ücretsiz Deneme](https://releases.aspose.com/slides/java/).
 - **Destek Forumu:** Sorularınız için şuraya göz atın: [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET で PowerPoint スライドのテキストを中央揃えする
 
 このチュートリアルでは、Aspose.Slides for .NET を使用して、PowerPoint プレゼンテーションのスライド内のテキストをプログラムで中央揃えにする方法を説明します。この例では、既存のプレゼンテーションの読み込み、図形内のテキストフレームへのアクセス、テキストコンテンツの変更、段落の中央揃えの適用方法を示します。これは、統一された書式のプレゼンテーションを作成したり、複数のスライドにわたるテキストの配置プロセスを自動化したりするのに役立ちます。
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/paragraphs-alignment" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## インストール手順
 
 1. NuGet パッケージ マネージャー経由でインストールします。
@@ -48,11 +37,3 @@
 
 - [Aspose.Slides for .NET ドキュメント](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides for .NET API リファレンス](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat Diagram Donat di Python Menggunakan Aspose.Slides: Panduan Langkah demi Langkah
 
 Dalam bidang visualisasi data, penyajian informasi yang efektif dapat berdampak signifikan pada pemahaman dan pengambilan keputusan. Baik Anda sedang menyusun presentasi bisnis atau menganalisis kumpulan data yang kompleks, bagan merupakan alat yang penting. Di antara berbagai jenis bagan, bagan donat menyediakan cara yang menarik untuk merepresentasikan data proporsional dengan lubang tengah yang intuitif. Panduan langkah demi langkah ini akan memandu Anda membuat bagan donat dalam Python menggunakan Aspose.Slides—pustaka yang hebat untuk memanipulasi presentasi.
@@ -179,11 +174,3 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara membuat bagan donat di
 - [Beli Lisensi](https://purchase.aspose.com/buy)
 - [Uji Coba Gratis dan Lisensi Sementara](https://releases.aspose.com/slides/python-net/)
 - [Forum Komunitas Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

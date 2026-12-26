@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usuwanie wiersza lub kolumny w tabeli programu PowerPoint za pomocą języka Java
 
 ## Wstęp
@@ -82,11 +76,3 @@ Szczegółową dokumentację i przykłady można znaleźć na stronie [Aspose.Sl
 Tak, Aspose.Slides jest powszechnie używany w środowiskach korporacyjnych do automatyzacji zadań związanych z programem PowerPoint ze względu na swoje rozbudowane funkcje i wydajność.
 ### Czy mogę wypróbować Aspose.Slides przed zakupem?
 Tak, możesz pobrać bezpłatną wersję próbną Aspose.Slides ze strony [Tutaj](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

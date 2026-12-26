@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dodać kształt linii do slajdów programu PowerPoint za pomocą Aspose.Slides dla języka Python
 
 ### Wstęp
@@ -149,11 +144,3 @@ Gotowy pójść o krok dalej? Spróbuj wdrożyć te techniki w swoich projektach
 - **Forum wsparcia**: https://forum.aspose.com/c/slides/11
 
 Wykorzystując Aspose.Slides dla Pythona, możesz skutecznie automatyzować i ulepszać swoje prezentacje PowerPoint. Zacznij włączać te techniki do swojego przepływu pracy już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 刪除投影片：綜合指南
 
 歡迎閱讀我們的詳細指南 **使用 Aspose.Slides for Python** 透過引用以程式設計方式從簡報中刪除投影片。無論您是自動化 PowerPoint 幻燈片管理還是與其他系統集成，此功能都是不可或缺的。
@@ -152,11 +147,3 @@ def remove_slides_using_reference():
 - [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 
 我們希望本指南能協助您掌握使用 Aspose.Slides for Python 進行投影片移除的操作。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

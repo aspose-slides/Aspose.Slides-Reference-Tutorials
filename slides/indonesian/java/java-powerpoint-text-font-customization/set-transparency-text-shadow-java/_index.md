@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Transparansi Teks dalam Bayangan menggunakan Java
 
 ## Perkenalan
@@ -78,11 +72,3 @@ Ya, Anda bisa mendapatkan versi uji coba gratis dari [Di Sini](https://releases.
 Dokumentasi untuk Aspose.Slides untuk Java dapat ditemukan [Di Sini](https://reference.aspose.com/slides/java/).
 ### Bagaimana saya bisa mendapatkan dukungan untuk Aspose.Slides untuk Java?
 Untuk dukungan dan interaksi komunitas, kunjungi forum Aspose.Slides [Di Sini](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

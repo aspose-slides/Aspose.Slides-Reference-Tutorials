@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 投影片中的直方圖
-
 
 ## 使用 Aspose.Slides 在 Java Slides 中製作直方圖的介紹
 
@@ -120,11 +113,3 @@ finally
 ### 我可以自訂直方圖的外觀嗎？
 
 是的，您可以使用 Aspose.Slides API 自訂圖表的外觀，包括其顏色、標籤和軸。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

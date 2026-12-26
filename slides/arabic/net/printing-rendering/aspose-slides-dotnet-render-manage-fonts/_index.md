@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استخدام Aspose.Slides لـ .NET لعرض وإدارة شرائح PowerPoint
 
 ## مقدمة
@@ -175,11 +170,3 @@ foreach (IFontData fontData in embeddedFonts)
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
 
 لا تتردد في تجربة هذه الحلول ودمجها في مشاريعك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

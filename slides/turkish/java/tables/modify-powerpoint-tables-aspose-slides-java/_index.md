@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java Kullanarak PowerPoint Tablolarını Verimli Şekilde Nasıl Değiştirirsiniz
 
 ## giriiş
@@ -180,11 +175,3 @@ A: Evet, şu yöntemleri kullanabilirsiniz: `getRows().addClone()` mevcut satır
 - **Ücretsiz Deneme:** Ücretsiz denemeye başlamak için şuradan indirin: [Aspose sürümleri](https://releases.aspose.com/slides/java/).
 - **Geçici Lisans:** Özelliklere tam erişim için geçici bir lisans edinin [geçici lisans sayfası](https://purchase.aspose.com/temporary-license/).
 - **Destek:** Ziyaret edin [Aspose forumu](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

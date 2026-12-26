@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Individuele dia's converteren naar Java-dia's
-
 
 ## Inleiding tot het converteren van individuele dia's naar Java-dia's
 
@@ -178,11 +171,3 @@ Ja, u kunt de code aanpassen om door meerdere presentatiebestanden te loopen en 
 ### Hoe pas ik extra opmaak toe voor vormen en tekst in dia's?
 
 Je kunt de `CustomFormattingController` klasse om vormspecifieke opmaak te verwerken door de implementatie van de `writeShapeStart` En `writeShapeEnd` methoden en het toepassen van aangepaste opmaaklogica binnen deze methoden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

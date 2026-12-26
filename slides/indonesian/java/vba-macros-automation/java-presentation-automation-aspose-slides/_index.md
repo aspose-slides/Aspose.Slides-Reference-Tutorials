@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Otomatisasi Presentasi Java dengan Aspose.Slides: Menambahkan dan Memformat Bentuk
 
 Dalam lingkungan bisnis yang serba cepat saat ini, membuat presentasi yang menarik sangat penting untuk menyampaikan ide secara efektif. Menambahkan bentuk dan memformat detail secara manual di PowerPoint bisa jadi membosankan dan rawan kesalahan. Tutorial ini memanfaatkan kekuatan Aspose.Slides untuk Java untuk mengotomatiskan tugas-tugas ini secara efisien. Ikuti panduan ini untuk mempelajari cara membuat direktori, menginisialisasi presentasi, menambahkan bentuk otomatis, mengatur warna isian, memformat garis, dan menyimpan presentasi Anda—semuanya dengan mudah.
@@ -215,11 +210,3 @@ Siap untuk mencobanya? Terapkan solusi ini pada proyek Anda berikutnya dan lihat
 
 4. **Apakah ada batasan berapa banyak slide yang dapat saya buat dengan pustaka ini?**
    - Meskipun batasan praktis bergantung pada sumber daya sistem Anda, Aspose.Slides dirancang untuk menangani presentasi besar secara efisien.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

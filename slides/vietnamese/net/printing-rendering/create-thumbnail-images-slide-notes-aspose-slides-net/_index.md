@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo hình ảnh thu nhỏ từ ghi chú slide bằng Aspose.Slides cho .NET
 ## Giới thiệu
 Tạo nội dung trực quan từ các bài thuyết trình là điều cần thiết khi bạn cần thông tin chi tiết như ghi chú slide dưới dạng hình thu nhỏ. Hướng dẫn toàn diện này sẽ trình bày cách tạo hình thu nhỏ của ghi chú slide bằng Aspose.Slides for .NET, một thư viện mạnh mẽ giúp đơn giản hóa các tác vụ quản lý bài thuyết trình.
@@ -118,11 +113,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tạo hình �
 - [Tải xuống dùng thử miễn phí](https://releases.aspose.com/slides/net/)
 - [Đơn xin cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

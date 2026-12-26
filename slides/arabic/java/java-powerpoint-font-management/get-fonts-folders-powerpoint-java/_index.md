@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على مجلدات الخطوط في PowerPoint باستخدام Java
 
 ## مقدمة
@@ -54,11 +48,3 @@ String[] fontFolders = FontsLoader.getFontFolders();
 يمكنك زيارة منتدى Aspose.Slides [هنا](https://forum.aspose.com/c/slides/11) لطلب الدعم من المجتمع أو فريق دعم Aspose.
 ### أين يمكنني شراء Aspose.Slides لـ Java؟
 يمكنك شراء Aspose.Slides لـ Java من موقع الويب [هنا](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

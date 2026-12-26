@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python'da Aspose.Slides'a Hakim Olma: PowerPoint Şekilleri ve Metinleri için 'Metni Düz Tut' Özelliğini Nasıl Değiştirirsiniz
 
 ## giriiş
@@ -179,11 +174,3 @@ Başlamaya hazır mısınız? Bu değişiklikleri bir sonraki sunum projenizde u
 - **Destek Forumu:** [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu eğitim, PowerPoint'te metin özelliklerini yönetmek için Aspose.Slides Python'u uygulamaya yönelik kapsamlı bir kılavuz sağladı. Mutlu kodlamalar ve sunumlarınızın daha da etkili olması dileğiyle!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zonnestraaldiagram in Java-dia's
-
 
 ## Inleiding tot Sunburst-diagrammen in Java-dia's met Aspose.Slides
 
@@ -176,11 +169,3 @@ Om tooltips aan het Sunburst-diagram toe te voegen, kunt u de indeling van het g
 ### Is het mogelijk om interactieve Sunburst-grafieken met hyperlinks te maken?
 
 Ja, u kunt interactieve Sunburst-grafieken met hyperlinks maken door hyperlinks toe te voegen aan specifieke grafiekelementen of segmenten. Raadpleeg de Aspose.Slides-documentatie voor meer informatie over het toevoegen van hyperlinks.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

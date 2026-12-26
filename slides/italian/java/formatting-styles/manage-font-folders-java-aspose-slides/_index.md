@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la gestione dei font in Java utilizzando Aspose.Slides
 
 ## Introduzione
@@ -183,11 +178,3 @@ A5: Non gestisce gli accordi di licenza per i font; assicurati della conformità
 ## Risorse
 - **Documentazione**: [Riferimento Java per Aspose.Slides](https://reference.aspose.com/slides/java/)
 - **Scaricamento**: [Ultime uscite](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

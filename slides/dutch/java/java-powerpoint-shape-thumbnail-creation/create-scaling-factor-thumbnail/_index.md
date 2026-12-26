@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Miniatuur voor schaalfactor maken
 
 ## Invoering
@@ -74,11 +68,3 @@ Ondersteuning voor Aspose.Slides voor Java vindt u op de [Aspose.Slides forum](h
 U kunt Aspose.Slides voor Java kopen bij de [aankooppagina](https://purchase.aspose.com/buy).
 ### Heb ik een tijdelijke licentie nodig om Aspose.Slides voor Java te gebruiken?
 Ja, u kunt een tijdelijke vergunning verkrijgen bij de [tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

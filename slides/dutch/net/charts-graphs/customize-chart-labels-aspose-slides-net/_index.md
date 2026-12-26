@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-grafieklabels aanpassen met Aspose.Slides .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -170,11 +165,3 @@ Klaar om actie te ondernemen? Implementeer deze oplossing in uw volgende project
 - **Steun**Voor extra hulp kunt u deelnemen aan discussies in de [Aspose Forum](https://forum.aspose.com/c/slides/11).
 
 Begin vandaag nog met het maken van dynamische en visueel aantrekkelijke presentaties!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

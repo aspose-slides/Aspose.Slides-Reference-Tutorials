@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přidat dlaždicové obrázky do snímků pomocí Aspose.Slides pro Javu
 
 ## Zavedení
@@ -186,11 +181,3 @@ A: Ano, podporuje různé formáty včetně PPTX, PDF a dalších.
 - **Podpora**: [Fóra Aspose](https://forum.aspose.com/c/slides/11) 
 
 Vyzkoušejte Aspose.Slides pro Javu ještě dnes a posuňte svou prezentaci na vyšší úroveň!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

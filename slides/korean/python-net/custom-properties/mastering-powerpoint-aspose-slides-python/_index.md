@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python에서 Aspose.Slides를 사용하여 PowerPoint 파일에 사용자 지정 속성을 추가하는 방법
 ## 소개
 작성자 세부 정보나 버전 추적과 같은 세부적이고 사용자 정의된 메타데이터가 필요한 PowerPoint 프레젠테이션을 관리하는 것은 어려울 수 있습니다. **Python용 Aspose.Slides** PowerPoint 파일에 사용자 지정 문서 속성을 원활하게 추가하여 이러한 작업을 간소화합니다. 이 강력한 라이브러리를 활용하면 프레젠테이션 관리 작업을 손쉽게 자동화하고 사용자 지정할 수 있습니다.
@@ -122,11 +117,3 @@ Aspose.Slides를 사용할 때 다음 팁을 고려하세요.
 - [무료 체험](https://releases.aspose.com/slides/python-net/)
 - [임시 면허 취득](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

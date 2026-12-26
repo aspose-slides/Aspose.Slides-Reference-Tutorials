@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การปรับแต่งและการจัดรูปแบบสไลด์ Java
-
 
 ในบทความนี้ เราจะเจาะลึกถึงการปรับแต่งและจัดรูปแบบสไลด์ Java โดยใช้ Aspose.Slides สำหรับ Java ไม่ว่าคุณจะเป็นนักพัฒนาที่มีประสบการณ์หรือเพิ่งเริ่มต้นกับการนำเสนอด้วย Java รายการบทช่วยสอนของเราจะเป็นแนวทางให้คุณใช้ประโยชน์จากศักยภาพทั้งหมดของ Aspose.Slides |
 
@@ -57,11 +50,3 @@ Aspose.Slides สำหรับ Java เป็นไลบรารีที่
 ปรับปรุงแผนภูมิของคุณด้วย Aspose.Slides สำหรับ Java เรียนรู้วิธีการตั้งค่าแกนตำแหน่งในสไลด์ Java สร้างการนำเสนอที่สวยงาม และปรับแต่งเค้าโครงแผนภูมิได้อย่างง่ายดาย
 ### [การตั้งค่ามุมการหมุนใน Java Slides](./setting-rotation-angle-java-slides/)
 เพิ่มประสิทธิภาพสไลด์ Java ของคุณด้วย Aspose.Slides สำหรับ Java เรียนรู้วิธีตั้งค่ามุมหมุนสำหรับองค์ประกอบข้อความ คำแนะนำทีละขั้นตอนพร้อมโค้ดต้นฉบับ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

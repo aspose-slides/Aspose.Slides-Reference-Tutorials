@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como adicionar segmentos a formas geométricas no Aspose.Slides para .NET: um guia passo a passo
 
 ## Introdução
@@ -153,11 +148,3 @@ A5: Visita [Página de lançamentos da Aspose](https://releases.aspose.com/slide
 - **Teste grátis**: Comece a explorar com um teste gratuito em [Página de lançamentos da Aspose](https://releases.aspose.com/slides/net/).
 - **Licença Temporária**: Solicite-o [aqui](https://purchase.aspose.com/temporary-license/).
 - **Apoiar**: Junte-se à comunidade e procure ajuda em [Fórum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

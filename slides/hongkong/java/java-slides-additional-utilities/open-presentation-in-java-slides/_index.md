@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 投影片中開啟簡報
-
 
 ## 如何在 Aspose.Slides for Java 中開啟簡報
 
@@ -120,11 +113,3 @@ Aspose.Slides for Java 設計用於與一系列 Java 版本相容。確保您檢
 ### 我可以使用 Aspose.Slides for Java 將 PowerPoint 簡報轉換為其他格式嗎？
 
 是的，Aspose.Slides for Java 可讓您將 PowerPoint 簡報轉換為各種格式，例如 PDF、圖片、HTML 等。您可以瀏覽庫的文檔和範例來了解如何以程式設計方式執行這些轉換。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

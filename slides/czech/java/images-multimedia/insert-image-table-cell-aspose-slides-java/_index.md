@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vložit obrázek do buňky tabulky pomocí Aspose.Slides pro Javu
 
 ## Zavedení
@@ -175,11 +170,3 @@ A4: Neexistuje žádný konkrétní limit, ale mějte na paměti dopady na výko
 
 **Q5: Jak mohu získat podporu, pokud narazím na problémy?**
 A5: Návštěva [Fórum podpory Aspose](https://forum.aspose.com/) o pomoc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

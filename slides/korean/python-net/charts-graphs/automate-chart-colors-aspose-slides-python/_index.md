@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint 차트 시리즈 색상 자동화
 
 ## 소개
@@ -194,11 +189,3 @@ A4: 루프를 사용하여 동적으로 시리즈를 추가하고 루프 반복 
 
 **질문 5: 차트 데이터가 데이터베이스와 같은 외부 소스에서 오는 경우는 어떻게 되나요?**
 A5: Aspose.Slides를 Python의 데이터베이스 커넥터(예: SQLAlchemy, PyODBC)와 통합하여 데이터를 직접 가져와 차트에 삽입합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

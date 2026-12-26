@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides sektionszoom - Förhöj dina presentationer
 
 ## Introduktion
@@ -78,11 +72,3 @@ Absolut! Du har full kontroll över dimensioner, placering och stil för sektion
 Ja, du kan utforska funktionerna i Aspose.Slides genom att använda [gratis provperiod](https://releases.aspose.com/).
 ### Var kan jag få support för Aspose.Slides-relaterade frågor?
 För support eller frågor, besök [Aspose.Slides-forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा पावरपॉइंट में अंतिम पैराग्राफ गुण
 
 ## परिचय
@@ -93,11 +87,3 @@ if (pres != null) {
 हां, आप Aspose.Slides API के माध्यम से स्लाइड्स में एनिमेशन और ट्रांज़िशन जोड़ सकते हैं।
 ### यदि मुझे कोई समस्या आती है या कोई प्रश्न हो तो मैं सहायता कहां से प्राप्त कर सकता हूं?
 आप यहां जा सकते हैं [Aspose.Slides फ़ोरम](https://forum.aspose.com/c/slides/11) समर्थन और सामुदायिक चर्चा के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj hiperłącze do pola tekstowego w programie PowerPoint za pomocą języka Java
 
 ## Wstęp
@@ -84,11 +78,3 @@ Możesz uzyskać wsparcie od społeczności Aspose [Tutaj](https://forum.aspose.
 Tak, licencje tymczasowe są dostępne do kupienia [Tutaj](https://purchase.aspose.com/temporary-license/).
 ### Czy Aspose.Slides jest kompatybilny z innymi bibliotekami Java?
 Aspose.Slides dobrze integruje się z różnymi bibliotekami Java, umożliwiając kompleksową obsługę prezentacji PowerPoint.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides for .NET 将 PowerPoint 幻灯片中的文本居中
 
 本教程演示如何使用 Aspose.Slides for .NET 以编程方式在 PowerPoint 演示文稿幻灯片中居中对齐文本。该示例展示了如何加载现有演示文稿、访问形状内的文本框架、修改文本内容以及对段落应用居中对齐。这对于创建格式一致的演示文稿或自动执行跨多张幻灯片的文本对齐过程非常有用。
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/paragraphs-alignment" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安装说明
 
 1. 通过 NuGet 包管理器安装：
@@ -48,11 +37,3 @@
 
 - [Aspose.Slides for .NET 文档](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides for .NET API 参考](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

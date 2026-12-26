@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial de adição de molduras com Aspose.Slides .NET
 
 ## Introdução
@@ -72,11 +66,3 @@ Sim, você pode obter um [teste gratuito](https://releases.aspose.com/) para ava
 Visite o [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) para buscar assistência da comunidade e dos especialistas da Aspose.
 ### Onde posso comprar o Aspose.Slides para .NET?
 Você pode comprar Aspose.Slides para .NET no [página de compra](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

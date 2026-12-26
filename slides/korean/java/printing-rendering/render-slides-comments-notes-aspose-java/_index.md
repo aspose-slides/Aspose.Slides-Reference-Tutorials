@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용하여 Java에서 주석과 메모가 포함된 슬라이드를 렌더링하는 방법
 ## 소개
 슬라이드에 주석과 메모를 추가하는 것은 프레젠테이션을 향상시키는 데 매우 중요합니다. Aspose.Slides for Java를 사용하면 프레젠테이션의 모든 측면을 시각화하여 중요한 피드백이나 정보를 간과하지 않도록 할 수 있습니다. 보고서를 작성하거나 팀 피드백을 검토할 때, 주석과 메모를 슬라이드 렌더링에 직접 통합하면 프로세스를 간소화할 수 있습니다.
@@ -132,11 +127,3 @@ Aspose.Slides의 기능을 더욱 자세히 알아보려면 다양한 레이아�
 - **다운로드:** 최신 버전을 받으세요 [Aspose.Slides 다운로드](https://releases.aspose.com/slides/java/).
 - **구매 및 체험판 라이센스:** 방문하다 [Aspose 구매 페이지](https://purchase.aspose.com/buy) 또는 무료 체험판을 시작하세요 [Aspose 무료 체험판](https://releases.aspose.com/slides/java/).
 - **지원 포럼:** 질문이 있으시면 다음을 확인하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

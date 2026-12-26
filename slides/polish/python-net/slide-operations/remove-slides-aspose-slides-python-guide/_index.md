@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak usunąć slajdy za pomocą Aspose.Slides dla Pythona: kompleksowy przewodnik
 
 Witamy w naszym szczegółowym przewodniku **używanie Aspose.Slides dla Pythona** aby programowo usuwać slajdy z prezentacji przez odniesienie. Niezależnie od tego, czy automatyzujesz zarządzanie slajdami programu PowerPoint, czy integrujesz je z innymi systemami, ta funkcja jest niezbędna.
@@ -152,11 +147,3 @@ tym samouczku dowiedziałeś się, jak usunąć slajd z prezentacji PowerPoint z
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Mamy nadzieję, że ten przewodnik był pomocny w opanowaniu usuwania slajdów za pomocą Aspose.Slides dla Pythona. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

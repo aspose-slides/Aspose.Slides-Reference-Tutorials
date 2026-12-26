@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 슬라이드의 파이 차트
-
 
 ## Aspose.Slides를 사용하여 Java Slides에서 파이 차트 만들기 소개
 
@@ -291,11 +284,3 @@ presentation.save(dataDir + "PieChart_out.pptx", SaveFormat.Pptx);
 ### Java용 Aspose.Slides 사용에 대한 자세한 정보와 예제는 어디에서 찾을 수 있나요?
 
 자세한 내용, 자세한 문서 및 추가 예제는 다음을 방문하세요. [Java용 Aspose.Slides 문서](https://reference.aspose.com/slides/java/)도서관을 효과적으로 이용하는 데 도움이 되는 포괄적인 자료를 제공합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

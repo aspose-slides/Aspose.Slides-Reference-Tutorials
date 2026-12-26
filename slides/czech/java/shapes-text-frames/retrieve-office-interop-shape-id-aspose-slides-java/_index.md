@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak načíst ID tvaru pro interoperabilitu Office v Javě pomocí Aspose.Slides: Podrobný návod
 
 ## Zavedení
@@ -164,11 +159,3 @@ Jste připraveni to vyzkoušet? Implementujte toto řešení ve svém dalším p
 - [Bezplatná zkušební verze](https://releases.aspose.com/slides/java/)
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

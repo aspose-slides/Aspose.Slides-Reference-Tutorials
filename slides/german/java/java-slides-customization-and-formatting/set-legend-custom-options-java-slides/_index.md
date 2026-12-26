@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Legen Sie benutzerdefinierte Legendenoptionen in Java-Folien fest
-
 
 ## Einführung in das Festlegen benutzerdefinierter Legendenoptionen in Java-Folien
 
@@ -139,11 +132,3 @@ Sie können die Größe der Legende anpassen, indem Sie die `setWidth` Und `setH
 ## Kann ich andere Legendenattribute anpassen?
 
 Ja, Sie können verschiedene Attribute der Legende anpassen, z. B. Schriftart, Rahmen, Hintergrundfarbe und mehr. Detaillierte Informationen zur weiteren Anpassung von Legenden finden Sie in der Aspose.Slides-Dokumentation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

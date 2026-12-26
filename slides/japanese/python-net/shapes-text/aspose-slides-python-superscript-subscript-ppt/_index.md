@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用して PowerPoint に上付き文字と下付き文字を追加する方法
 
 ## 導入
@@ -189,11 +184,3 @@ Aspose.Slides は、さまざまな実際のシナリオで活用できます。
 - **サポート**追加のサポートやディスカッションについては、コミュニティフォーラムに参加してください。 [Asposeフォーラム](https://forum。aspose.com/c/slides/11).
 
 このガイドを読めば、上付き文字と下付き文字の書式設定を効果的に活用したダイナミックなプレゼンテーションを作成できるようになります。プレゼンテーションを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

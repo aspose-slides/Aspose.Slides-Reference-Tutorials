@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Преобразование презентаций PowerPoint в адаптивный HTML с помощью Aspose.Slides для Java
 
 ## Введение
@@ -162,11 +157,3 @@ A: Конечно! Вы можете использовать CSS для сти�
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/slides/11)
 
 Начните свой путь создания динамичных, адаптивных веб-презентаций уже сегодня с Aspose.Slides для Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

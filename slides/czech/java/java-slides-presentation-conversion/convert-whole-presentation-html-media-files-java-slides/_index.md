@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod celé prezentace do HTML s mediálními soubory v Java Slides
-
 
 ## Úvod do převodu celé prezentace do HTML s mediálními soubory v aplikaci Java Slides
 
@@ -133,11 +126,3 @@ Ano, Aspose.Slides pro Javu je robustní a komerčně životaschopné řešení 
 ### Jak mohu získat přístup k převedené HTML prezentaci?
 
 Jakmile dokončíte převod, můžete zobrazit HTML prezentaci vyhledáním souboru uvedeného v `htmlDocumentFileName` proměnná.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

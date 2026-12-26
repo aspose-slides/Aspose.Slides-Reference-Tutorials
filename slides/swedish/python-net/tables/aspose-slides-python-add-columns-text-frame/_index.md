@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man lägger till kolumner i en textram med hjälp av Aspose.Slides för Python
 
 ## Introduktion
@@ -157,11 +152,3 @@ Vid det här laget bör du ha en god förståelse för hur man lägger till kolu
 - **Tillfällig licens**: [Begär en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 
 Lycka till med presentationerna, och experimentera gärna med Aspose.Slides för att förbättra dina PowerPoint-presentationer!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

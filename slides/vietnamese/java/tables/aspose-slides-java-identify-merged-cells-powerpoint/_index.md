@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách xác định các ô đã hợp nhất trong bảng PowerPoint bằng Aspose.Slides Java
 
 ## Giới thiệu
@@ -196,11 +191,3 @@ Tập trung vào việc quản lý bộ nhớ hiệu quả và hợp lý hóa lo
 - **Dùng thử miễn phí**: Bắt đầu với bản dùng thử miễn phí để đánh giá các tính năng tại [Dùng thử miễn phí Aspose](https://releases.aspose.com/slides/java/).
 - **Giấy phép tạm thời**: Yêu cầu cấp giấy phép tạm thời để đánh giá mở rộng từ [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**: Tham gia thảo luận cộng đồng hoặc tìm kiếm sự trợ giúp trên [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

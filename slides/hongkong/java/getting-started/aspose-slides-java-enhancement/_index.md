@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 增強 Java 應用程式：建立和自訂簡報
 ## 介紹
 在當今快節奏的數位世界中，有效的演示對於清晰、引人入勝地傳達想法至關重要。無論您是準備演講的商業人士還是設計互動課程的教育工作者，創建動態簡報都是關鍵。和 **Aspose.Slides for Java**，開發人員可以利用強大的功能直接在其 Java 應用程式中自動建立和操作簡報。
@@ -202,11 +197,3 @@ Aspose.Slides for Java 可用於各種實際應用程序，例如：
 - 開發具有可縮放幻燈片的互動式教育工具。
 - 建立適合不同受眾的動態銷售宣傳。
 透過掌握這些功能，開發人員可以顯著增強其應用程式的演示能力。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

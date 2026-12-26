@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Legenda velikosti písma v Java Slides
-
 
 ## Úvod do legendy velikosti písma v Javě Slides
 
@@ -143,11 +136,3 @@ Zde vypneme automatické škálování os a zadáme minimální a maximální ho
 ### Kde najdu více informací a dokumentace k Aspose.Slides?
 
 Komplexní dokumentaci a reference API pro Aspose.Slides pro Javu naleznete na webových stránkách dokumentace Aspose. Navštivte [zde](https://reference.aspose.com/slides/java/) pro podrobné informace o používání knihovny.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

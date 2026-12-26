@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maak en formatteer grafieken in PowerPoint-presentaties met Aspose.Slides voor Python
 
 ## Invoering
@@ -211,11 +206,3 @@ Het gebruik van Aspose.Slides om grafieken aan presentaties toe te voegen en op 
 3. **Projectpresentaties:** Gebruik grafieken om de voortgang en resultaten van projecten effectief te illustreren.
 
 Door deze handleiding te volgen, kunt u Aspose.Slides voor Python gebruiken om indrukwekkende presentaties te maken die opvallen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách hiệu quả để sửa đổi bảng PowerPoint bằng Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -180,11 +175,3 @@ A: Có, bạn có thể sử dụng các phương pháp như `getRows().addClone
 - **Dùng thử miễn phí:** Bắt đầu với bản dùng thử miễn phí bằng cách tải xuống từ [Aspose phát hành](https://releases.aspose.com/slides/java/).
 - **Giấy phép tạm thời:** Nhận giấy phép tạm thời để truy cập đầy đủ vào các tính năng thông qua [trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ:** Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

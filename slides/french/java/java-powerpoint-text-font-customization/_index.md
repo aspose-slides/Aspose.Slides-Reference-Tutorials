@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Personnalisation du texte et des polices de Java PowerPoint
 
 ## Introduction
@@ -110,11 +104,3 @@ Apprenez à ajouter par programmation une zone de texte à vos diapositives Powe
 Apprenez à intégrer des polices personnalisées à vos présentations PowerPoint avec Aspose.Slides pour Java. Améliorez l'attrait visuel de vos présentations sans effort.
 ### [Créer un WordArt dans PowerPoint à l'aide de Java](./create-wordart-powerpoint-java/)
 Apprenez à créer des WordArt captivants dans vos présentations PowerPoint avec Java et Aspose.Slides. Tutoriel pas à pas pour les développeurs.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

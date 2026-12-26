@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementeer FadedZoom-effecten in PowerPoint met Aspose.Slides .NET
 ## Animaties en overgangen
 
@@ -176,11 +171,3 @@ Door deze handleiding te volgen, hebt u geleerd hoe u uw PowerPoint-presentaties
 Om uw vaardigheden met Aspose.Slides verder te verbeteren, kunt u de volgende bronnen raadplegen:
 - **Documentatie:** [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/)
 - **Downloaden:** Download de nieuwste versie op [Releases-pagina](https://releases.aspose.com/slides/net/")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

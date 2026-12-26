@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET Kullanarak PowerPoint Izgara Aralık Yapılandırmasını Otomatikleştirin
 
 ## giriiş
@@ -166,11 +161,3 @@ Daha fazla okuma ve araçlar için:
 - **Destek Forumu:** Topluluk yardımına ve çözümlerine erişin.
 
 Bu eğitim, PowerPoint sunumlarını yapılandırma deneyiminizi olabildiğince sorunsuz hale getirmeyi amaçlamaktadır. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

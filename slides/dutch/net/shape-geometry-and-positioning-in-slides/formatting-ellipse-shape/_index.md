@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial over het opmaken van ellipsvormen met Aspose.Slides voor .NET
 
 ## Invoering
@@ -89,11 +83,3 @@ Bezoek [deze link](https://purchase.aspose.com/temporary-license/) om een tijdel
 Zoek hulp bij de gemeenschap op de [Aspose.Slides forum](https://forum.aspose.com/c/slides/11).
 ### Is er een directe aankoopoptie voor Aspose.Slides voor .NET?
 Ja, u kunt de bibliotheek rechtstreeks aanschaffen [hier](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

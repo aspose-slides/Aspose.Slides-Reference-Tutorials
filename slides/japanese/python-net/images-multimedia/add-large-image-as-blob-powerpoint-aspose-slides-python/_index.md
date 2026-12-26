@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用して PowerPoint に大きな画像を BLOB として効率的に追加する方法
 
 ## 導入
@@ -134,11 +129,3 @@ A5: スライドを自動的に更新するために、データベースまた�
 - [サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 より詳しい情報やサポートについては、これらのリソースをぜひご覧ください。楽しいコーディングを！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint 中的多個段落
 
 ## 介紹
@@ -121,11 +115,3 @@ Aspose.Slides 支援各種 PowerPoint 格式，確保跨不同版本的相容性
 是的，您可以下載免費試用版 [這裡](https://releases。aspose.com/).
 ### 如果需要，我如何獲得技術支援？
 您可以從 Aspose.Slides 社區獲得支持 [這裡](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

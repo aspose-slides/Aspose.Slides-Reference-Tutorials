@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come implementare un'immagine personalizzata in SmartArt utilizzando Aspose.Slides per .NET
 
 ## Introduzione
@@ -167,11 +162,3 @@ Seguendo questa guida, hai personalizzato con successo un nodo SmartArt con un'i
 - [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Sfrutta la potenza di Aspose.Slides per .NET per creare presentazioni che si distinguono e comunicano il tuo messaggio in modo efficace. Buon divertimento!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

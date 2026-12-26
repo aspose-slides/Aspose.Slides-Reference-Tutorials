@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドのチャートエンティティ
-
 
 ## Javaスライドにおけるチャートエンティティの紹介
 
@@ -309,11 +302,3 @@ finally
 ### Aspose.Slides for Java は最新の Java バージョンと互換性がありますか?
 
 はい、Aspose.Slides for Java は最新の Java バージョンをサポートするために定期的に更新され、幅広い Java 環境間で互換性を提供します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

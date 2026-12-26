@@ -5,29 +5,11 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 ## giriiş 
  
 PowerPoint'teki tablolar, yapılandırılmış verileri açık ve düzenli bir şekilde sunmak için olmazsa olmazdır. İstatistikler, karşılaştırmalar veya ayrıntılı noktalar gibi bilgileri görsel olarak çekici bir biçimde görüntülemenize olanak tanır. PowerPoint, renkleri, kenarlıkları ve stilleri sunum temanıza uyacak şekilde özelleştirmenize olanak tanıyan çok yönlü tablo tasarım araçları sunar. İster iş raporları, ister akademik sunumlar veya proje zaman çizelgeleri oluşturuyor olun, tablolarda ustalaşmak slaytlarınızın netliğini ve etkisini önemli ölçüde artırabilir.  
 
 Basit bir ızgara eklemekten karmaşık veri tabloları tasarlamaya kadar, PowerPoint ihtiyaçlarınızı karşılamak için güçlü özellikler sunar. Başlıkları kolayca ekleyebilir, hücre aralığını ayarlayabilir, hücreleri birleştirebilir ve daha iyi okunabilirlik için biçimlendirme uygulayabilirsiniz. Bu araçlardan yararlanarak, tablolarınızın hem bilgilendirici hem de görsel olarak ilgi çekici olmasını sağlayabilir ve hedef kitlenizin önemli içgörüleri zahmetsizce kavramasına yardımcı olabilirsiniz.
-
-{{< tutorial-card link="./add-image-inside-table-cell/" title="Aspose.Slides ile PowerPoint'te Tablo Hücrelerine Resim Ekleme" imgSrc="./add-image-inside-table-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./merge-cell/" title="Aspose.Slides ile PowerPoint'te Tablolar Oluşturun ve Biçimlendirin" imgSrc="./merge-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./standard-tables/" title="Aspose.Slides ile PowerPoint'te Standartlaştırılmış Tablolar Oluşturun" imgSrc="./standard-tables/images/thumb.png" >}}
-
-{{< tutorial-card link="./table-transparency/" title="Aspose.Slides ile PowerPoint'te Tablo Şeffaflığını Ayarlama" imgSrc="./table-transparency/images/thumb.png" >}}
-
-{{< tutorial-card link="./table-with-cell-borders/" title="PowerPoint Sunumlarında Kenarlıksız Tablolar Oluşturma" imgSrc="./table-with-cell-borders/images/thumb.png" >}}
-
-{{< tutorial-card link="./vertically-align-text/" title="PowerPoint Sunumlarında Dikey Metinli Tablolar Oluşturma" imgSrc="./vertically-align-text/images/thumb.png" >}}
 
 ## Daha Fazla Eğitim
 
@@ -104,11 +86,3 @@ Aspose.Slides for .NET kullanarak PowerPoint tablolarında metin biçimlendirme 
 - [Aspose.Slides'ı Net'e indirin](https://releases.aspose.com/slides/net/)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

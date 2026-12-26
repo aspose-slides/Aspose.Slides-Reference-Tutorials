@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как удалить обрезанные области из рамок изображений в PowerPoint с помощью Aspose.Slides для Python
 
 Боретесь с нежелательными обрезанными разделами в изображениях PowerPoint? Это руководство поможет вам удалить эти области с помощью библиотеки Aspose.Slides для Python. Следуя этому пошаговому процессу, вы повысите свою способность эффективно манипулировать изображениями на слайдах PowerPoint.
@@ -111,11 +106,3 @@ A5: Используйте инструменты отладки Python и об�
 - [Бесплатная пробная лицензия](https://releases.aspose.com/slides/python-net/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

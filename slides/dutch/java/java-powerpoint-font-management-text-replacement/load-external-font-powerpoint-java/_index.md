@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extern lettertype laden in PowerPoint met Java
 
 ## Invoering
@@ -71,11 +65,3 @@ Ja, u kunt meerdere externe lettertypen laden door het proces voor elk lettertyp
 Zolang het lettertypebestand in TrueType-formaat (.ttf) is en binnen een redelijke bestandsgrootte valt, zou u het succesvol moeten kunnen laden.
 ### Heeft het laden van externe lettertypen invloed op de compatibiliteit van de presentatie met verschillende PowerPoint-versies?
 Nee, de presentatie blijft compatibel met verschillende PowerPoint-versies, zolang de lettertypen zijn ingesloten of extern worden geladen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guida all'aggiunta di guide di disegno in PowerPoint utilizzando Aspose.Slides per .NET
 
 ## Introduzione
@@ -158,11 +153,3 @@ R: Sì, supporta vari formati come PDF e immagini per le attività di conversion
 - **Supporto**: [Forum di Aspose](https://forum.aspose.com/c/slides/11)
 
 Seguendo questa guida, sarai sulla buona strada per padroneggiare l'arte di aggiungere guide di disegno in PowerPoint utilizzando Aspose.Slides per .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

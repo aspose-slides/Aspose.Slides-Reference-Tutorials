@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как настроить эффекты перехода слайдов с помощью Aspose.Slides с Python
 
 ## Введение
@@ -148,11 +143,3 @@ A: Убедитесь, что ваша среда настроена прави�
 - **Бесплатная пробная версия**: [Получите бесплатную пробную версию](https://releases.aspose.com/slides/python-net/)
 - **Временная лицензия**: [Запросить здесь](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки**: [Форум Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

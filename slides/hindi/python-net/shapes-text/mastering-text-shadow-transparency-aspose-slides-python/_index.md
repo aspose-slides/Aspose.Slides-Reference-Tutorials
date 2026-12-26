@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides के साथ PowerPoint में टेक्स्ट छाया पारदर्शिता समायोजित करें
 
 ## परिचय
@@ -150,11 +145,3 @@ Aspose.Slides में अन्य प्रभावों के साथ �
 - **अस्थायी लाइसेंस**: यहां से प्राप्त करें: [Aspose अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 
 यह गाइड आपको Aspose.Slides for Python का उपयोग करके अपने PowerPoint प्रेजेंटेशन को प्रभावी ढंग से बेहतर बनाने में सक्षम बनाती है। आसानी से शानदार दृश्य बनाने का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

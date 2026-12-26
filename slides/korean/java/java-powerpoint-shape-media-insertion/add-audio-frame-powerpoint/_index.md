@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint에 오디오 프레임 추가
 
 ## 소개
@@ -83,11 +77,3 @@ pres.save(dataDir + "AudioFrameEmbed_out.pptx", SaveFormat.Pptx);
 Java용 Aspose.Slides는 광범위한 사용자 정의 옵션을 제공하여 사용자의 선호도에 맞게 오디오 플레이어의 모양을 조정할 수 있습니다.
 ### Java용 Aspose.Slides의 평가판이 있나요?
 예, Aspose.Slides for Java의 무료 평가판에 액세스할 수 있습니다. [웹사이트](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

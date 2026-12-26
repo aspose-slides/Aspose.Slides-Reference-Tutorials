@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till videobild från webbkälla i PowerPoint
 
 ## Introduktion
@@ -92,11 +86,3 @@ Absolut! Aspose.Slides erbjuder omfattande alternativ för att anpassa utseendet
 Aspose.Slides stöder ett brett utbud av PowerPoint-versioner, vilket säkerställer kompatibilitet mellan olika plattformar.
 ### Var kan jag hitta fler resurser och support för Aspose.Slides?
 Du kan besöka [Aspose.Slides-forum](https://forum.aspose.com/c/slides/11) för hjälp, dokumentation och stöd från samhället.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

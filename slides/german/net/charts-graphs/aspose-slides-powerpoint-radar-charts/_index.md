@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen dynamischer PowerPoint-Radardiagramme mit Aspose.Slides für .NET
 
 ## Einführung
@@ -222,11 +217,3 @@ A5: Die [Aspose Support Forum](https://forum.aspose.com/c/slides/11) steht Ihnen
 - **Unterstützung**: [Holen Sie sich Hilfe im Forum](https://forum.aspose.com/c/slides/11)
 
 Entdecken Sie Aspose.Slides für .NET, um Ihre Präsentationen mit beeindruckenden Radardiagrammen und mehr aufzuwerten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

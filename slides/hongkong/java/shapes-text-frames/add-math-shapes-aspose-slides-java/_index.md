@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 增強簡報：使用 Aspose.Slides for Java 為投影片新增數學形狀
 
 ## 介紹
@@ -199,11 +194,3 @@ private static void forEachMathElement(IMathElement root) {
 - **文件:** [Aspose.Slides for Java 文檔](https://reference.aspose.com/slides/java/)
 - **下載：** [最新發布](https://releases.aspose.com/slides/java/)
 - **購買：** [購買 Aspose.Slides for Java](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

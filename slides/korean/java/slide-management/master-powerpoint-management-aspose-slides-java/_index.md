@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides를 활용한 PowerPoint 머리글 및 바닥글 관리 마스터하기
 
 ## 소개
@@ -212,11 +207,3 @@ A: 네, 사용하세요 `setFooterAndChildFootersVisibility(true)` 일관된 가
 - [선적 서류 비치](https://reference.aspose.com/slides/java/)
 - [Java용 Aspose.Slides 다운로드](https://releases.aspose.com/slides/java/)
 - [라이센스 구매](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

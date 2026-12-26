@@ -66,10 +66,6 @@ url: /nl/java/animations-transitions/set-zoom-levels-powerpoint-aspose-slides-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stel diazoom PowerPoint in met Aspose.Slides voor Java – gids
 
 ## Inleiding
@@ -254,11 +250,3 @@ Verken deze bronnen om je begrip te verdiepen en je PowerPoint‑presentaties te
 - [Hoe dia‑masterweergave te wijzigen in PowerPoint programmatically met Aspose.Slides voor Java](/slides/java/animations-transitions/set-presentation-view-type-aspose-slides-java/)
 - [PowerPoint‑dia‑notities miniaturen maken met Aspose.Slides voor Java](/slides/java/headers-footers-notes/create-powerpoint-slide-notes-thumbnail-aspose-slides-java/)
 - [Hoe een PowerPoint‑dia naar PDF te converteren met notities met Aspose.Slides voor Java](/slides/java/presentation-operations/convert-powerpoint-slide-to-pdf-notes-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

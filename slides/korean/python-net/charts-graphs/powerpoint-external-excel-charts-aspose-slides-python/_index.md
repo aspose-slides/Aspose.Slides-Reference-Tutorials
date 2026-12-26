@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 외부 Excel 차트로 PowerPoint 만들기
 
 ## Python용 Aspose.Slides를 사용하여 Excel 차트를 PowerPoint 프레젠테이션에 통합하는 방법
@@ -160,11 +155,3 @@ Aspose.Slides for Python을 워크플로에 통합하면 동적이고 데이터 
 - [Aspose.Slides 문서](https://reference.aspose.com/slides/python-net/)
 - [Python용 Aspose.Slides 다운로드](https://releases.aspose.com/slides/python-net/)
 - [라이센스 구매](https://purchase.aspose.com/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Personalización de texto y fuentes de PowerPoint en Java
 
 ## Introducción
@@ -110,11 +104,3 @@ Aprenda a agregar un cuadro de texto a las diapositivas de PowerPoint mediante p
 Aprende a integrar fuentes personalizadas en presentaciones de PowerPoint con Aspose.Slides para Java. Mejora el atractivo visual sin esfuerzo.
 ### [Crear WordArt en PowerPoint usando Java](./create-wordart-powerpoint-java/)
 Aprende a crear WordArt cautivador en presentaciones de PowerPoint usando Java con Aspose.Slides. Tutorial paso a paso para desarrolladores.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

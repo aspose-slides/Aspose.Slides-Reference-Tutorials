@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hiệu ứng chuyển màu tuyệt đẹp trong PowerPoint với Aspose.Slides
 
 ## Giới thiệu
@@ -81,11 +75,3 @@ A: Có, bạn có thể truy cập dùng thử miễn phí [đây](https://relea
 A: Tìm kiếm sự hỗ trợ và tham gia với cộng đồng trên [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### H: Tôi có thể mua giấy phép tạm thời cho Aspose.Slides dành cho .NET không?
 A: Chắc chắn là bạn có thể xin được giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

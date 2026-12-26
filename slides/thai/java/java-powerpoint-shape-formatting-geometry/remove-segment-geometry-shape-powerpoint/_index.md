@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบส่วนออกจากรูปทรงเรขาคณิตใน PowerPoint
 
 ## การแนะนำ
@@ -79,11 +73,3 @@ Aspose.Slides สำหรับ Java เป็น API อันทรงพล�
 ใช่ คุณต้องมีใบอนุญาตจึงจะใช้งานได้เต็มรูปแบบ คุณสามารถซื้อได้ [ที่นี่](https://purchase.aspose.com/buy) หรือรับใบอนุญาตชั่วคราว [ที่นี่](https://purchase-aspose.com/temporary-license/).
 ### ฉันสามารถหาเอกสารเพิ่มเติมเกี่ยวกับ Aspose.Slides สำหรับ Java ได้ที่ไหน
 มีเอกสารประกอบที่ครอบคลุม [ที่นี่](https://reference-aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

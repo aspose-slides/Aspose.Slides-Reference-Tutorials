@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การปรับแต่งแผนภูมิเส้นใน Java ด้วย Aspose.Slides
 
 ## การแนะนำ
@@ -291,11 +286,3 @@ class LineChartExample {
 ## บทสรุป
 
 หากทำตามคำแนะนำนี้ คุณจะสามารถใช้ Aspose.Slides สำหรับ Java เพื่อสร้างและปรับแต่งแผนภูมิเส้นในงานนำเสนอของคุณได้อย่างมีประสิทธิภาพ ทดลองใช้องค์ประกอบและรูปแบบแผนภูมิต่างๆ เพื่อเพิ่มความสวยงามให้กับข้อมูลของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

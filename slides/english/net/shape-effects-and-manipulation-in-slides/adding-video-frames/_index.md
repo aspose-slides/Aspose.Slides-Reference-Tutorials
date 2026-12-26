@@ -7,12 +7,6 @@ weight: 19
 url: /net/shape-effects-and-manipulation-in-slides/adding-video-frames/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adding Video Frames Tutorial with Aspose.Slides for .NET
 
 ## Introduction
@@ -75,11 +69,3 @@ Absolutely! You have full control over playback options, such as play mode and v
 Yes, you can explore the capabilities of Aspose.Slides for .NET by downloading the trial version [here](https://releases.aspose.com/).
 ### Q5: Where can I find support for Aspose.Slides for .NET?
 For any queries or assistance, visit the [Aspose.Slides Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samengestelde vormen maken in .NET met Aspose.Slides
 ## Invoering
 Het ontwerpen van complexe presentaties vereist vaak het combineren van meerdere geometrische vormen tot samenhangende ontwerpen. Met Aspose.Slides voor .NET wordt het maken van samengestelde, aangepaste vormen een fluitje van een cent. Deze bibliotheek met uitgebreide functionaliteit stelt u in staat om verschillende geometrische paden naadloos samen te voegen, perfect voor het maken van opvallende dia's voor zakelijke of academische presentaties.
@@ -131,11 +126,3 @@ Voor meer informatie, zie:
 - **Steun**: [Aspose Forums](https://forum.aspose.com/c/slides/11)
 
 Veel plezier met coderen en ik hoop dat uw presentaties net zo dynamisch en boeiend zijn als uw ideeën!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

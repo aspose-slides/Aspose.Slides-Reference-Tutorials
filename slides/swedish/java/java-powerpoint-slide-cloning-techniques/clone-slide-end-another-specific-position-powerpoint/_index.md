@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Klona bild i slutet av en annan presentation vid en specifik position
 
 ## Introduktion
@@ -83,11 +77,3 @@ Ja, Aspose.Slides för Java stöder kloning av bilder mellan presentationer i ol
 För stora presentationer, säkerställ effektiv minneshantering genom att kassera presentationerna på rätt sätt och överväg att använda Asposes avancerade funktioner för hantering av stora filer.
 ### Kan jag anpassa de klonade bilderna?
 Absolut. Efter kloning kan du manipulera bilderna med hjälp av Aspose.Slides för Javas omfattande API för att passa dina behov.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python का उपयोग करके PowerPoint से स्लाइड नोट्स को कुशलतापूर्वक हटाएँ
 
 ## परिचय
@@ -140,11 +135,3 @@ def remove_notes_from_specific_slide():
 - **सहयता मंच:** [Aspose समर्थन समुदाय](https://forum.aspose.com/c/slides/11)
 
 हमें उम्मीद है कि यह ट्यूटोरियल आपकी प्रेजेंटेशन आवश्यकताओं के लिए पायथन के साथ Aspose.Slides का उपयोग करने के तरीके को प्रदर्शित करने में सहायक रहा है। आज ही कार्यान्वयन शुरू करें और इस शक्तिशाली लाइब्रेरी की विशाल क्षमताओं का पता लगाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bewerk PowerPoint-vormen met Aspose.Slides voor Python
 
 ## Invoering
@@ -204,11 +199,3 @@ Probeer wat je hebt geleerd toe te passen op een echt project of maak je eigen p
 - **Download**: Download de nieuwste versie van [Aspose-releases](https://releases.aspose.com/slides/python-net/).
 - **Aankoop en licenties**Bezoek [Aspose Aankoop](https://purchase.aspose.com/buy) voor licentieopties.
 - **Ondersteuningsforum**: Neem deel aan discussies of stel vragen op [Aspose Forums](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

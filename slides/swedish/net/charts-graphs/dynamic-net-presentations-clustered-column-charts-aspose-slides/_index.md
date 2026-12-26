@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa dynamiska presentationer med klustrade kolumndiagram i .NET med hjälp av Aspose.Slides
 
 ## Introduktion
@@ -192,11 +187,3 @@ För att fortsätta förbättra dina färdigheter:
    - Använd NuGet Package Manager eller .NET CLI för att lägga till paketet i ditt projekt, enligt beskrivningen i installationsavsnittet.
 3. **Kan jag använda Aspose.Slides för kommersiella tillämpningar?**
    - Ja, du kan köpa en licens för kommersiellt bruk från [Asposes köpsida](https://purchase.aspose.com/slide).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

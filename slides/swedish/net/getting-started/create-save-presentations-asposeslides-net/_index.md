@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar och sparar en presentation med Aspose.Slides .NET
 
 ## Introduktion
@@ -148,11 +143,3 @@ A: Kontrollera dokumentationen och communityforumen för lösningar, eller se [A
 - **Köp en licens:** Köp en licens för produktionsanvändning via [Aspose-köp](https://purchase.aspose.com/buy).
 - **Prova en gratis provperiod:** Börja med en gratis provperiod för att utvärdera funktioner på [Aspose-försök](https://releases.aspose.com/slides/net/).
 - **Tillfällig licens:** Ansök om en tillfällig licens från [Aspose tillfälliga licenser](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

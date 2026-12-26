@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET Kullanarak Parola Korumalı PowerPoint'leri Nasıl Açar ve Kaydedersiniz
 
 ## giriiş
@@ -167,11 +162,3 @@ Sonraki adımlar arasında Aspose.Slides'ın slayt düzenleme, multimedya öğel
 - **İndirmek**: Erişim bültenlerine şu şekilde erişin: [Aspose Sürümleri](https://releases.aspose.com/slides/net/).
 - **Satın almak**:Genişletilmiş özelliklere ve desteğe ihtiyacınız varsa tam lisans satın almayı düşünün.
 - **Ücretsiz Deneme**: Aspose.Slides'ın yeteneklerini keşfetmek için ücretsiz denemeye başlayın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

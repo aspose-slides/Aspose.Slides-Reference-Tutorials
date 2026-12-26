@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použití možností značek grafu na datovém bodě v Aspose.Slides .NET
-
 
 Při práci s prezentacemi a vizualizací dat nabízí Aspose.Slides pro .NET širokou škálu výkonných funkcí pro vytváření, úpravy a manipulaci s grafy. V tomto tutoriálu se podíváme na to, jak pomocí možností značek grafu na datových bodech vylepšit prezentace grafů. Tato podrobná příručka vás provede celým procesem, počínaje předpoklady a importem jmenných prostorů až po rozdělení každého příkladu do několika kroků.
 
@@ -156,11 +149,3 @@ Další návody a zdroje si můžete prohlédnout v [Dokumentace k Aspose.Slides
 
 ### Je k dispozici zkušební verze Aspose.Slides pro .NET?
 Ano, Aspose.Slides pro .NET si můžete vyzkoušet stažením bezplatné zkušební verze z [zde](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

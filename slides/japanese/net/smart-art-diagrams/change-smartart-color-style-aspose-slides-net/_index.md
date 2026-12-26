@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET を使用して SmartArt 図形の色スタイルを変更する方法
 
 ## 導入
@@ -170,11 +165,3 @@ A3: `SmartArtColorType` 定義済みのテーマを列挙し、必要に応じ�
 - **サポートフォーラム:** [Aspose サポート](https://forum.aspose.com/c/slides/11)
 
 今すぐ Aspose.Slides を使用して PowerPoint プレゼンテーションを強化し始めましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

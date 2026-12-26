@@ -67,10 +67,6 @@ url: /pt/java/animations-transitions/
 weight: 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar animação de texto estilo máquina de escrever e definir nível de zoom em Java
 
 Se você precisa adicionar programaticamente efeitos de texto estilo máquina de escrever atraentes **e** controlar o zoom da visualização de um arquivo PowerPoint, você chegou ao tutorial certo. Neste guia, vamos mostrar como o Aspose.Slides for Java permite animar texto letra por letra, ajustar o zoom ao nível do slide e encadear essas ações com transições de slide suaves — tudo sem abrir o PowerPoint manualmente.
@@ -257,11 +253,3 @@ A: Você pode renderizar o slide animado em uma série de imagens usando `Presen
 - [Como Animar Texto por Letra em Java Usando Aspose.Slides – Um Guia Completo](/slides/java/animations-transitions/animate-text-by-letter-aspose-slides-java/)
 - [Definir Níveis de Zoom PowerPoint Aspose Slides Java](/slides/java/animations-transitions/set-zoom-levels-powerpoint-aspose-slides-java/)
 - [Animações Avançadas de Slide Aspose Slides Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

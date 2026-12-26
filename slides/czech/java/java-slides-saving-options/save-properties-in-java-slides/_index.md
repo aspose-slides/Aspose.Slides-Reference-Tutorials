@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení vlastností v Java Slides
-
 
 ## Úvod do ukládání vlastností v Javě Slides
 
@@ -178,11 +171,3 @@ To pomáhá předcházet únikům paměti ve vaší aplikaci.
 ### Jak se mohu dozvědět více o Aspose.Slides pro Javu a jeho funkcích?
 
 Dokumentaci k Aspose.Slides pro Javu si můžete prohlédnout na adrese [zde](https://docs.aspose.com/slides/java/) pro podrobné informace, návody a příklady používání knihovny.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

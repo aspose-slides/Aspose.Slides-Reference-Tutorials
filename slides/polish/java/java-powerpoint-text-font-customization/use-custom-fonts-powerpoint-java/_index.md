@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Używaj niestandardowych czcionek w programie PowerPoint z Java
 
 ## Wstęp
@@ -78,11 +72,3 @@ Upewnij się, że posiadasz odpowiednie licencje pozwalające na dystrybucję ni
 Aspose.Slides for Java umożliwia korzystanie z szerokiej gamy niestandardowych czcionek, bez żadnych ograniczeń narzuconych przez bibliotekę.
 ### Czy mogę osadzić niestandardowe czcionki bezpośrednio w pliku PowerPoint za pomocą Aspose.Slides dla Java?
 Tak, Aspose.Slides for Java pozwala na osadzanie niestandardowych czcionek bezpośrednio w pliku prezentacji, co umożliwia jej bezproblemową dystrybucję.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

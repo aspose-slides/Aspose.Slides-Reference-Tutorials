@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides를 사용하여 PowerPoint에 디지털 서명 추가
 
 ## 소개
@@ -70,11 +64,3 @@ Aspose.Slides는 디지털 서명을 프로그래밍 방식으로 검증하는 �
 문서가 제공됩니다 [여기](https://reference.aspose.com/slides/net/).
 ### 지원이 필요하거나 추가 질문이 있으신가요?
 방문하세요 [Aspose.Slides 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

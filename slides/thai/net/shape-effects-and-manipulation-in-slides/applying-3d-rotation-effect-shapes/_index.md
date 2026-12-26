@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เรียนรู้การหมุน 3 มิติในงานนำเสนอด้วย Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -68,11 +62,3 @@ pres.Save("Your Document Directory" + "Rotation_out.pptx", SaveFormat.Pptx);
 ใช่ คุณสามารถขอใบอนุญาตชั่วคราวได้ [ที่นี่](https://purchase-aspose.com/temporary-license/).
 ### ฉันสามารถหาเอกสารโดยละเอียดเกี่ยวกับ Aspose.Slides สำหรับ .NET ได้จากที่ไหน
 เอกสารประกอบมีให้ใช้งาน [ที่นี่](https://reference-aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

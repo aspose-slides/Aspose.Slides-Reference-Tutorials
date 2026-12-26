@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Überlappende Diagrammreihen in PowerPoint mit Aspose.Slides für Python meistern
 
 **Einführung**
@@ -145,11 +140,3 @@ Bereit, Ihre Präsentationen zu verbessern? Probieren Sie es noch heute aus!
 - Kostenlose Testversion: [Aspose Slides Release-Downloads](https://releases.aspose.com/slides/python-net/)
 - Temporäre Lizenz: [Fordern Sie eine temporäre Lizenz an](https://purchase.aspose.com/temporary-license/)
 - Unterstützung: [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

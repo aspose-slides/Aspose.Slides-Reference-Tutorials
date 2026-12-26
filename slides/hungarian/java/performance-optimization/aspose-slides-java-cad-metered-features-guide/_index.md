@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # CAD mért funkciók megvalósítása Aspose.Slides Java-ban a hatékony adatkezeléshez
 
 ## Bevezetés
@@ -206,11 +201,3 @@ A következő lépések közé tartozik a könyvtár fejlettebb funkcióinak fel
 - **Támogatás**Bármilyen kérdés esetén látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Ezzel az útmutatóval felkészülhetsz arra, hogy kihasználd az Aspose.Slides Java és mérési funkcióinak erejét. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

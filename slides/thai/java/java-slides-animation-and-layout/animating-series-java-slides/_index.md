@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสร้างแอนิเมชั่นซีรีย์ใน Java Slides
-
 
 ## บทนำสู่การสร้างแอนิเมชันซีรีส์ใน Aspose.Slides สำหรับ Java
 
@@ -133,11 +126,3 @@ finally
 ### ฉันจะกำหนดระยะเวลาและความล่าช้าของแอนิเมชั่นได้อย่างไร
 
 คุณสามารถปรับแต่งระยะเวลาและความล่าช้าของแอนิเมชันได้โดยตั้งค่าคุณสมบัติของเอฟเฟกต์แอนิเมชัน ตรวจสอบเอกสาร Aspose.Slides สำหรับ Java เพื่อดูรายละเอียดเกี่ยวกับตัวเลือกการปรับแต่งที่มีให้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

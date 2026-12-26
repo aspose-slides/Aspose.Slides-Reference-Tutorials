@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanarak PowerPoint Animasyonlarında Önceki Ses Nasıl Durdurulur
 
 ## giriiş
@@ -146,11 +141,3 @@ Artık PowerPoint sunumlarındaki ses deneyimlerini geliştirebilirsiniz. Slayt 
 - **Destek Forumu**: [Aspose Destek Topluluğu](https://forum.aspose.com/c/slides/11)
 
 PowerPoint ses geçişlerinizin kontrolünü ele almak için bu çözümü bugün uygulayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

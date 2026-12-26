@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai Rotasi 3D dalam Presentasi dengan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -68,11 +62,3 @@ Kunjungi [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) untuk dukun
 Ya, Anda bisa mendapatkan lisensi sementara [Di Sini](https://purchase.aspose.com/temporary-license/).
 ### Di mana saya dapat menemukan dokumentasi terperinci untuk Aspose.Slides for .NET?
 Dokumentasinya tersedia [Di Sini](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

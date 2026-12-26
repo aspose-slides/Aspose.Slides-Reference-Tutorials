@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 将媒体从 PowerPoint 导出为 HTML：完整指南
 
 ## 介绍
@@ -180,11 +175,3 @@ pres.Save(Path.Combine(outputDir, fileName), SaveFormat.Html, htmlOptions);
 - [支持论坛](https://forum.aspose.com/c/slides/11)
 
 现在您已经掌握了这些知识，请继续自信地将媒体从 PowerPoint 演示文稿导出为 HTML！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

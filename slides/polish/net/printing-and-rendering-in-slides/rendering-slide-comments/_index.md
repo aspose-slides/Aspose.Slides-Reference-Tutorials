@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderowanie komentarzy slajdów w Aspose.Slides
 
 ## Wstęp
@@ -94,11 +88,3 @@ A: Zapoznaj się z dokumentacją [Tutaj](https://reference.aspose.com/slides/net
 A: Możesz uzyskać tymczasową licencję [Tutaj](https://purchase.aspose.com/temporary-license/).
 ### P: Gdzie mogę szukać pomocy i wsparcia w związku z Aspose.Slides?
 A: Odwiedź [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) o wsparcie społeczności.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการแทนที่ OLE Object Frame Title ด้วยรูปภาพใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Python
 
 คุณกำลังมองหาวิธีปรับปรุงการนำเสนอ PowerPoint ของคุณโดยผสานรวมเนื้อหาแบบไดนามิกอยู่หรือไม่ ด้วย Aspose.Slides สำหรับ Python คุณสามารถแทนที่ชื่อของเฟรมวัตถุ OLE ด้วยรูปภาพได้อย่างง่ายดาย บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับฟีเจอร์นี้ โดยแสดงให้เห็นว่าฟีเจอร์นี้สามารถเปลี่ยนแปลงความสามารถในการนำเสนอของคุณได้อย่างไร
@@ -157,11 +152,3 @@ A: การทดลองใช้ฟรีอาจมีข้อจำก�
 - **ทดลองใช้งานฟรี**- [เริ่มทดลองใช้งานฟรี](https://releases.aspose.com/slides/python-net/)
 - **ใบอนุญาตชั่วคราว**- [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

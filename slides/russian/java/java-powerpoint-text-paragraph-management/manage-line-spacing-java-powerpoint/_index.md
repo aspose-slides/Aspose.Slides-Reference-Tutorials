@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управление межстрочным интервалом в Java PowerPoint
 
 ## Введение
@@ -70,11 +64,3 @@ Aspose.Slides поддерживает как старые (.ppt), так и н�
 Да, вы можете загрузить бесплатную пробную версию с сайта [здесь](https://releases.aspose.com/).
 ### Как я могу получить техническую поддержку по Aspose.Slides?
 Для получения технической помощи посетите Aspose.Slides [форум поддержки](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

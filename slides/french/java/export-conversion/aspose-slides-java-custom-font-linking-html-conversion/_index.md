@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser les liens de polices personnalisées lors de la conversion HTML avec Aspose.Slides Java
 
 ## Introduction
@@ -181,11 +176,3 @@ A5 : Assurez-vous que votre serveur hébergeant les polices est conforme aux po
 - **Soutien**:Rejoignez la discussion dans Aspose's [forum d'assistance](https://forum.aspose.com/c/slides/11) pour des questions ou une assistance en matière de dépannage.
 
 En mettant en œuvre ces étapes, vous serez en mesure de convertir de manière transparente des présentations avec des liens de polices personnalisés à l'aide d'Aspose.Slides Java, garantissant ainsi que vos fichiers ont une belle apparence, quel que soit l'endroit où ils sont visualisés.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

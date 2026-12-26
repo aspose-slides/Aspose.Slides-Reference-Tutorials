@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Sajátítsd el az egyéni számozott felsoroláspontokat PowerPointban az Aspose.Slides for Java használatával
 
 lebilincselő és jól szervezett PowerPoint-prezentációk készítése elengedhetetlen, különösen összetett adatok vagy részletes utasítások kezelésekor. Az egyéni számozott felsorolásjelek egy hatékony funkciója, amely javíthatja a diák érthetőségét és professzionalizmusát. Ez az oktatóanyag végigvezeti Önt ezen funkció megvalósításán az Aspose.Slides for Java használatával.
@@ -199,11 +194,3 @@ A: Gyakori problémák közé tartozik a helytelen bekezdésformázás vagy a sz
 - **Ingyenes próbaverzió**: [Aspose ingyenes próbaverzió](https://releases.aspose.com/slides/java/)
 - **Ideiglenes engedély**: [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/slides/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

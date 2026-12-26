@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عرض التعليقات في PowerPoint
 
 ## مقدمة
@@ -80,11 +74,3 @@ try {
 نعم، باستخدام Aspose.Slides، يمكنك تقديم تعليقات على الصور دون فتح تطبيق PowerPoint.
 ### هل هناك طريقة لتقديم التعليقات مباشرة إلى مستند PDF؟
 نعم، يوفر Aspose.Slides وظيفة لعرض التعليقات مباشرة على مستندات PDF، مما يسمح بالتكامل السلس في سير عمل المستندات لديك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

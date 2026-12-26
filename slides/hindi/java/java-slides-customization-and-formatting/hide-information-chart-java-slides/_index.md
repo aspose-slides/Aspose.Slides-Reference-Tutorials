@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में चार्ट से जानकारी छिपाएँ
-
 
 ## जावा स्लाइड्स में चार्ट से जानकारी छिपाने का परिचय
 
@@ -180,11 +173,3 @@ finally
 ### मैं चार्ट का शीर्षक और अक्ष लेबल प्रोग्रामेटिक रूप से कैसे बदल सकता हूँ?
 
 आप चार्ट और अक्षों के शीर्षक और लेबल को उनके संबंधित गुणों तक पहुंचकर और वांछित पाठ और स्वरूपण सेट करके सेट कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

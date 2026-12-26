@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Textrahmenmanipulation in PowerPoint mit Aspose.Slides für .NET meistern
 ## Einführung
 Standen Sie schon einmal vor der Herausforderung, Textrahmen in einer PowerPoint-Präsentation programmgesteuert anzupassen? Ob automatisierte Berichterstellung oder individuelle Vorlagen – die Bearbeitung von Präsentationen spart Zeit und steigert die Effizienz. Dieses Tutorial führt Sie durch die Verwendung von **Aspose.Slides für .NET** um eine PowerPoint-Datei zu laden und die Eigenschaften des Textrahmens nahtlos anzupassen.
@@ -120,11 +115,3 @@ Tauchen Sie tiefer in Aspose.Slides ein, um erweiterte Funktionen wie Animations
 - **Kostenlose Testversion**: [Kostenlose Testversion starten](https://releases.aspose.com/slides/net/)
 - **Temporäre Lizenz**: [Erhalten Sie eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Community Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

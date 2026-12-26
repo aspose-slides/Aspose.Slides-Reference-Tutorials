@@ -92,10 +92,6 @@ url: /zh/java/charts-graphs/clear-data-points-ppt-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Slides for Java 清除 PowerPoint 图表中的数据点
 
 ## 介绍
@@ -268,12 +264,3 @@ A: 将清除代码包装在循环中，遍历 PPTX 文件目录，对每个文�
 - [如何使用 Aspose.Slides for Java 编辑 PowerPoint 图表数据：综合指南](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
 - [如何使用 Aspose.Slides for Java 向 PowerPoint 添加图表：分步指南](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [在 Java Slides 中清除特定图表系列数据点](/slides/java/java-slides-chart-data-manipulation/clear-specific-chart-series-data-points-java-slides/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Acessar nós filhos do SmartArt com Aspose.Slides para Java: um guia passo a passo
 
 ## Introdução
@@ -176,11 +171,3 @@ R5: Sim, ele suporta uma ampla variedade de formatos do PowerPoint de diferentes
 ## Recursos
 - **Documentação**: [Aspose.Slides para Referência Java](https://reference.aspose.com/slides/java/)
 - **Download**: [Últimos lançamentos](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

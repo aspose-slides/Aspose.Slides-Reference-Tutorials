@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hämta textdelskoordinater i PowerPoint-bilder med hjälp av Aspose.Slides för Java
 
 ## Introduktion
@@ -146,11 +141,3 @@ Att hämta koordinater för textdelar med Aspose.Slides för Java möjliggör au
 - **Ladda ner:** Hämta biblioteket från [Aspose.Slides-utgåvor](https://releases.aspose.com/slides/java/)
 - **Köp och licensiering:** Läs mer om köp och licensiering på [Aspose-köp](https://purchase.aspose.com/buy)
 - **Gratis provperiod:** Starta en gratis provperiod med [Aspose tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

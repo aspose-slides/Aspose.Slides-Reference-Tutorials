@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come salvare e proteggere in modo sicuro i file PPTX utilizzando Aspose.Slides per .NET
 
 ## Introduzione
@@ -165,11 +160,3 @@ Come passo successivo, valuta la possibilità di esplorare le funzionalità avan
 - **Prova gratuita**: [Prove gratuite di Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Licenza temporanea**: [Richiedi licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Γράφημα γραμμών τάσης σε διαφάνειες Java
-
 
 ## Εισαγωγή στις γραμμές τάσης γραφημάτων σε διαφάνειες Java: Ένας οδηγός βήμα προς βήμα
 
@@ -198,11 +191,3 @@ pres.save(dataDir + "ChartTrendLines_out.pptx", SaveFormat.Pptx);
 ### Πώς μπορώ να έχω πρόσβαση σε περισσότερους πόρους και παραδείγματα για το Aspose.Slides για Java;
 
 Μπορείτε να αποκτήσετε πρόσβαση σε πρόσθετους πόρους, τεκμηρίωση και παραδείγματα για το Aspose.Slides για Java στο [Ιστότοπος Aspose](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

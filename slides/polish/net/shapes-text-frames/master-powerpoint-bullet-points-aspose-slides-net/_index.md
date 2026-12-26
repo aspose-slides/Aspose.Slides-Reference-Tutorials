@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie punktów wypunktowanych w programie PowerPoint: korzystanie z Aspose.Slides .NET
 
 Witamy w kompleksowym przewodniku po tworzeniu i dostosowywaniu punktów wypunktowania w programie PowerPoint przy użyciu Aspose.Slides dla .NET. Niezależnie od tego, czy jesteś programistą automatyzującym tworzenie prezentacji, czy opanowujesz zaawansowane funkcje programu PowerPoint, ten samouczek jest dostosowany do Ciebie. Odkryj, w jaki sposób Aspose.Slides może zmienić Twoje podejście do obsługi punktów wypunktowania w slajdach.
@@ -193,12 +188,3 @@ Gotowy na rozwinięcie swoich umiejętności? Eksperymentuj z różnymi stylami 
    - Używać `para.ParagraphFormat.Bullet.Char = Convert.ToChar(yourCharacterCode);` Gdzie `yourCharacterCode` jest kodem Unicode żądanego symbolu.
 3. **Co zrobić, jeśli ścieżka katalogu zawiera spacje lub znaki specjalne?**
    - Umieść ścieżkę w cudzysłowie, np. `outputDir + "\Your Path Here\"`
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

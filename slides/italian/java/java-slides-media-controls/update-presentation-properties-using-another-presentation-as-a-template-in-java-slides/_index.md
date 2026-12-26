@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiornare le proprietà della presentazione utilizzando un'altra presentazione come modello in Java Slides
-
 
 ## Introduzione all'aggiornamento delle proprietà della presentazione utilizzando un'altra presentazione come modello in Java Slides
 
@@ -130,11 +123,3 @@ Sì, puoi personalizzare il codice per aggiornare proprietà specifiche in base 
 ### Ci sono limitazioni al tipo di presentazioni che possono essere aggiornate?
 
 No, puoi aggiornare le proprietà delle presentazioni in vari formati, tra cui PPTX, ODP e PPT.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

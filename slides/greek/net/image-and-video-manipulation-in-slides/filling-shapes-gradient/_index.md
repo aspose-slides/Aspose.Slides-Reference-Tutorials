@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργήστε εκπληκτικές διαβαθμίσεις στο PowerPoint με το Aspose.Slides
 
 ## Εισαγωγή
@@ -81,11 +75,3 @@ pres.Save(dataDir + "EllipseShpGrad_out.pptx", SaveFormat.Pptx);
 Α: Ζητήστε βοήθεια και επικοινωνήστε με την κοινότητα στο [Φόρουμ Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### Ε: Μπορώ να αγοράσω μια προσωρινή άδεια χρήσης για το Aspose.Slides για .NET;
 Α: Βεβαίως, μπορείτε να αποκτήσετε προσωρινή άδεια [εδώ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

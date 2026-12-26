@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaスライドでHTML5に変換する
-
 
 ## Aspose.Slides を使用して Java で PowerPoint プレゼンテーションを HTML5 に変換する方法の紹介
 
@@ -113,11 +106,3 @@ HTML5出力をさらにカスタマイズするには、 `Html5Options` クラ�
 ### Aspose.Slides は最新の Java バージョンと互換性がありますか?
 
 Aspose.Slides は最新の Java バージョンをサポートするために定期的に更新されるため、互換性のあるバージョンのライブラリを使用していることを確認してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอนเกี่ยวกับส่วนหัว ส่วนท้าย และบันทึกของ PowerPoint สำหรับ Aspose.Slides Java
 
 เรียนรู้เมตาดาต้าของงานนำเสนอด้วยบทช่วยสอน Aspose.Slides โดยละเอียดของเราสำหรับส่วนหัว ส่วนท้าย และหมายเหตุในภาษา Java คำแนะนำที่เป็นประโยชน์เหล่านี้จะแสดงวิธีการสร้างงานนำเสนอระดับมืออาชีพโดยการกำหนดค่าส่วนหัวและส่วนท้าย การจัดการหมายเลขสไลด์ และการนำบันทึกย่อของผู้บรรยายที่ครอบคลุมไปใช้ในโปรแกรม บทช่วยสอนแต่ละบทประกอบด้วยตัวอย่างโค้ด Java ที่ใช้งานได้จริง ซึ่งจะแสดงวิธีการนำเนื้อหาเสริมที่สอดคล้องกันไปใช้ในหลายสไลด์ เพื่อให้แน่ใจว่างานนำเสนอของคุณมีข้อมูลบริบทที่จำเป็นทั้งหมดสำหรับทั้งผู้ฟังและผู้บรรยาย
@@ -47,11 +42,3 @@
 - [ดาวน์โหลด Aspose.Slides สำหรับ Java](https://releases.aspose.com/slides/java/)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

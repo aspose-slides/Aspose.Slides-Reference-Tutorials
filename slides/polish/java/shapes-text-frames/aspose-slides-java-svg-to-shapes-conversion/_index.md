@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konwersja SVG do kształtów w Aspose.Slides Java: Kompletny przewodnik
 ## Wstęp
 Czy chcesz ulepszyć swoje prezentacje, integrując obrazy SVG jako grupę edytowalnych kształtów? Dzięki Aspose.Slides for Java możesz łatwo przekształcić złożone grafiki SVG w elastyczne grupy kształtów. Ten przewodnik przeprowadzi Cię przez konwersję obrazów SVG na kolekcje kształtów w aplikacjach prezentacyjnych opartych na Javie.
@@ -146,11 +141,3 @@ Dzięki temu przewodnikowi nauczyłeś się, jak konwertować obrazy SVG na grup
 - **Bezpłatna wersja próbna:** [Wypróbuj darmową wersję](https://releases.aspose.com/slides/java/)
 - **Licencja tymczasowa:** [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie:** [Fora Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

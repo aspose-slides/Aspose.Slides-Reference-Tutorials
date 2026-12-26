@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία μικρογραφίας για τη σημείωση SmartArt Child στο Aspose.Slides
 
 ## Εισαγωγή
@@ -70,11 +64,3 @@ bmp.Save(dataDir + "SmartArt_ChildNote_Thumbnail_out.jpeg", ImageFormat.Jpeg);
 Α: Επισκεφθείτε το [Φόρουμ Aspose.Slides](https://forum.aspose.com/c/slides/11) να έρθουν σε επαφή με την κοινότητα, να θέσουν ερωτήσεις και να βρουν λύσεις.
 ### Ε: Μπορώ να αγοράσω το Aspose.Slides για .NET;
 Α: Σίγουρα! Εξερευνήστε τις επιλογές αγοράς [εδώ](https://purchase.aspose.com/buy) για να ξεκλειδώσετε όλες τις δυνατότητες του Aspose.Slides στα έργα σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

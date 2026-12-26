@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με το Aspose.Slides Java: Δημιουργία και Προσαρμογή του SmartArt
 
 Αξιοποιήστε τη δύναμη του Aspose.Slides Java για να δημιουργήσετε συναρπαστικές παρουσιάσεις ενσωματώνοντας απρόσκοπτα γραφικά SmartArt. Ακολουθήστε αυτό το ολοκληρωμένο σεμινάριο για να φορτώσετε, να προετοιμάσετε, να προσθέσετε, να προσαρμόσετε και να αποθηκεύσετε μια παρουσίαση με το SmartArt χρησιμοποιώντας το Aspose.Slides για Java.
@@ -219,11 +214,3 @@ pres.save(outputDir + "SmartArt.pptx", SaveFormat.Pptx);
 
 **Ε: Μπορώ να χρησιμοποιήσω αυτόν τον οδηγό για εμπορικά έργα;**
 Α: Ναι, αλλά βεβαιωθείτε ότι συμμορφώνεστε με τους όρους αδειοδότησης της Aspose εάν σκοπεύετε να διανείμετε ή να πουλήσετε εφαρμογές χρησιμοποιώντας τη βιβλιοθήκη τους.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

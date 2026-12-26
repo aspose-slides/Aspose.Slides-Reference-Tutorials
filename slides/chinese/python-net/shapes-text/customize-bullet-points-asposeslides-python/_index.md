@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 自定义演示文稿中的项目符号
 
 ## 介绍
@@ -208,11 +203,3 @@ A4：验证您的 Python 环境设置，确保所有依赖项都已安装，并�
 
 **问题5：免费试用 Aspose.Slides 有什么限制吗？**
 A5：免费试用可能会限制某些功能；请考虑获取临时许可证以获得完整功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

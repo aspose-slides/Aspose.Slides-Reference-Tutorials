@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 幻灯片中创建雷达图
-
 
 ## Java 幻灯片中雷达图创建简介
 
@@ -276,11 +269,3 @@ series.getFormat().getLine().getFillFormat().getSolidFillColor().setColor(Color.
 ### 如何将图表保存为不同的文件格式？
 
 您可以通过修改文件扩展名来更改输出格式 `outPath` 变量并使用适当的 `SaveFormat`。例如，要保存为 PDF，请使用 `SaveFormat。Pdf`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

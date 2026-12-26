@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw nakładanie się serii wykresów w slajdach Java
-
 
 ## Wprowadzenie do nakładania się serii wykresów w slajdach Java
 
@@ -118,11 +111,3 @@ Oczywiście! Aspose.Slides for Java udostępnia API do tworzenia prezentacji od 
 ### Gdzie mogę znaleźć więcej materiałów i przykładów dla Aspose.Slides dla Java?
 
 Pełną dokumentację i przykłady znajdziesz na stronie referencyjnej Aspose.Slides for Java: [Aspose.Slides dla Java API Reference](https://reference.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

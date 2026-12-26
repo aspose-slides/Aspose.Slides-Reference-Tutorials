@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint maken en opslaan met Aspose.Slides in Python
 
 ## Aspose.Slides voor Python onder de knie krijgen: PowerPoint-presentaties rechtstreeks in een stream maken en opslaan
@@ -162,11 +157,3 @@ Wij moedigen u aan om de implementatie die in deze gids wordt besproken, uit te 
 - **Download**: [Download Aspose.Slides voor Python](https://releases.aspose.com/slides/python-net/)
 - **Aankoop & gratis proefperiode**: [Verwerf uw licentie](https://purchase.aspose.com/buy) en begin met een [gratis proefperiode](https://releases.aspose.com/slides/python-net/).
 - **Steun**: Voor verdere hulp kunt u zich bij de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

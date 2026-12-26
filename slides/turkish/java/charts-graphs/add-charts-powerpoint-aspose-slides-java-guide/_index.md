@@ -65,11 +65,6 @@ url: /tr/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint'e Grafik Ekleme Aspose.Slides for Java Kullanarak: Adım Adım Kılavuz
 
 ## Giriş
@@ -248,17 +243,8 @@ C: Grafik başına veri noktası sayısını sınırlayın, mümkün olduğunda 
 **Test Edilen:** Aspose.Slides for Java 24.11  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [PowerPoint'te Grafik Eksen Başlıklarını Döndürme Aspose.Slides for Java Kullanarak: Adım Adım Kılavuz](/slides/java/charts-graphs/rotate-chart-axis-titles-aspose-slides-java/)
 - [PowerPoint'te Grafikleri Canlandırma Aspose.Slides for Java ile – Adım Adım Kılavuz](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
 - [Java'da Aspose.Slides ile Pasta Grafiği Renklerini Özelleştirme – Tam Kılavuz](/slides/java/charts-graphs/aspose-slides-java-pie-charts-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

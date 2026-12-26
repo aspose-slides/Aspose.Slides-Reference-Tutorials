@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra överlappning av diagramserier i PowerPoint med Aspose.Slides för Python
 
 **Introduktion**
@@ -145,11 +140,3 @@ Redo att förbättra dina presentationer? Testa det idag!
 - Gratis provperiod: [Nedladdningar av Aspose Slides-versioner](https://releases.aspose.com/slides/python-net/)
 - Tillfällig licens: [Begär en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - Stöd: [Aspose-forumet](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

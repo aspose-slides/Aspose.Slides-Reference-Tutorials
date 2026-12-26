@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dölj former i PowerPoint
 
 ## Introduktion
@@ -89,11 +83,3 @@ Aspose.Slides finns tillgängligt för olika programmeringsspråk, inklusive .NE
 Ja, du kan ladda ner en gratis provversion från [här](https://releases.aspose.com/).
 ### Var kan jag få support för Aspose.Slides?
 Du kan få stöd från [Aspose.Slides supportforum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

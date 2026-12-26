@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint HTML-be konvertálása az Aspose.Slides for .NET segítségével
 
 ## Bevezetés
@@ -201,11 +196,3 @@ Próbáld ki ezt a megoldást a következő projektedben, és nézd meg a külö
 - Letöltés: [Kiadások oldala](https://releases.aspose.com/slides/net/)
 - Vásárlás: [Vásároljon most](https://purchase.aspose.com/buy)
 - Ingyenes próbaverzió: [Próbálja ki ingyen](https://purchase.aspose.com/trial)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

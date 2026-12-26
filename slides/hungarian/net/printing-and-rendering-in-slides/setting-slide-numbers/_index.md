@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diaszámok beállítása prezentációkhoz az Aspose.Slides használatával
 
 ## Bevezetés
@@ -71,11 +65,3 @@ Lásd a [Aspose.Slides licencelési oldal](https://purchase.aspose.com/buy) rés
 Látogassa meg a [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11) közösségi alapú támogatásért, vagy fedezze fel a prémium támogatási lehetőségeket.
 ### Kipróbálhatom az Aspose.Slides-t vásárlás előtt?
 Igen, letölthet egy ingyenes próbaverziót innen [itt](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία σχημάτων έλλειψης με διαβάθμιση στο PowerPoint με το Aspose.Slides
 
 Αυτό το παράδειγμα δείχνει πώς να δημιουργήσετε μέσω προγραμματισμού μια παρουσίαση PowerPoint που περιέχει ένα σχήμα έλλειψης με ένα προσαρμοσμένο εφέ γεμίσματος με διαβάθμιση. Ο κώδικας δημιουργεί μια νέα παρουσίαση, προσθέτει μια έλλειψη στην πρώτη διαφάνεια και εφαρμόζει ένα γραμμικό γέμισμα με διαβάθμιση με κόκκινα και μοβ χρωματικά στοπ. Το Aspose.Slides για .NET παρέχει ένα ολοκληρωμένο API για τη δημιουργία και τον χειρισμό παρουσιάσεων PowerPoint με ακριβή έλεγχο των σχημάτων, της μορφοποίησης και των εφέ.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/fill-shapes-gradient" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Οδηγίες εγκατάστασης
 
 1. Εγκαταστήστε το Aspose.Slides για .NET χρησιμοποιώντας μία από τις ακόλουθες μεθόδους:
@@ -39,11 +28,3 @@
 
 - [Aspose.Slides για τεκμηρίωση .NET](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides για αναφορά API .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

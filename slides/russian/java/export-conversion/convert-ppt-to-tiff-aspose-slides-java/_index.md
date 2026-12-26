@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Конвертируйте презентации PowerPoint в TIFF с помощью Aspose.Slides для Java
 
 ## Введение
@@ -137,11 +132,3 @@ try {
 - **Покупка**: Чтобы получить доступ ко всем функциям, рассмотрите возможность приобретения лицензии на сайте [Aspose](https://purchase.aspose.com/buy).
 - **Бесплатная пробная версия и временная лицензия**: Начните с бесплатной пробной версии или подайте заявку на временную лицензию по предоставленным ссылкам.
 - **Поддерживать**: Присоединяйтесь к обсуждениям и задавайте вопросы на [Форумы Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الوصول إلى النص البديل في أشكال المجموعة باستخدام Aspose.Slides
-
 
 عندما يتعلق الأمر بإدارة العروض التقديمية ومعالجتها، يوفر Aspose.Slides لـ .NET مجموعة أدوات فعّالة. في هذه المقالة، سنتناول جانبًا محددًا من واجهة برمجة التطبيقات هذه - الوصول إلى النص البديل في أشكال المجموعات. سواء كنت مطورًا خبيرًا أو مبتدئًا في استخدام Aspose.Slides، سيرشدك هذا الدليل الشامل خلال العملية، موفرًا تعليمات برمجية خطوة بخطوة وأمثلة توضيحية. في النهاية، ستكتسب فهمًا متينًا لكيفية التعامل بفعالية مع النص البديل في أشكال المجموعات باستخدام Aspose.Slides.
 
@@ -126,11 +119,3 @@ presentation.Save("modified-presentation.pptx", SaveFormat.Pptx);
 ### هل Aspose.Slides مناسب للمبتدئين والمطورين ذوي الخبرة؟
 
 نعم، صُمم Aspose.Slides لتلبية احتياجات المطورين من جميع مستويات المهارة. يمكن للمبتدئين اتباع الدليل المفصل الموضح في الوثائق، بينما يمكن للمطورين ذوي الخبرة الاستفادة من ميزاته المتقدمة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

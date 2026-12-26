@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides का उपयोग करके प्रगति अपडेट के साथ .NET में PowerPoint को PDF में बदलें
 
 ## परिचय
@@ -145,11 +140,3 @@ Aspose.Slides की अन्य विशेषताओं का अन्�
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides के साथ प्रस्तुति रूपांतरण में महारत हासिल करने के लिए अपनी यात्रा शुरू करें, और आज ही अपने अनुप्रयोगों को बढ़ाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

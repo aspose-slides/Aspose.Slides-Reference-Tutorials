@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการตั้งค่ารูปแบบวันที่แบบกำหนดเองบนแกนหมวดหมู่ใน Aspose.Slides Java | คู่มือการสร้างภาพข้อมูล
 
 ในโลกปัจจุบันที่ขับเคลื่อนด้วยข้อมูล การนำเสนอข้อมูลอย่างชัดเจนถือเป็นสิ่งสำคัญสำหรับการตัดสินใจที่มีประสิทธิผล เมื่อสร้างแผนภูมิโดยใช้ Aspose.Slides สำหรับ Java การปรับแต่งรูปแบบวันที่บนแกนหมวดหมู่สามารถปรับปรุงทั้งความเข้าใจและคุณภาพการนำเสนอได้อย่างมาก คู่มือนี้จะแนะนำคุณเกี่ยวกับการตั้งค่ารูปแบบวันที่แบบกำหนดเองใน Aspose.Slides เพื่อปรับปรุงความน่าสนใจทางภาพและความชัดเจนของข้อมูลของสไลด์ของคุณ
@@ -187,11 +182,3 @@ public class OADateConversionFeature {
 - **กำหนดเวลาโครงการ:** การเน้นกรอบเวลาหรือจุดสำคัญที่เฉพาะเจาะจง
 
 หากทำตามคู่มือนี้ คุณจะสามารถปรับปรุงการนำเสนอของคุณด้วยรูปแบบวันที่ที่แม่นยำและน่าสนใจด้วย Aspose.Slides สำหรับ Java
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

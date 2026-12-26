@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Γέμισμα σχημάτων με διαβάθμιση στο PowerPoint
 
 ## Εισαγωγή
@@ -114,11 +108,3 @@ finally {
 Για υποστήριξη, επισκεφθείτε την [Φόρουμ Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### Πού μπορώ να κατεβάσω την τελευταία έκδοση του Aspose.Slides για Java;
 Μπορείτε να κατεβάσετε την πιο πρόσφατη έκδοση από το [Σελίδα λήψης Aspose.Slides](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

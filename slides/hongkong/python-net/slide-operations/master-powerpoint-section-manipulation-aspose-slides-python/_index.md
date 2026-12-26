@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Python 中的 Aspose.Slides 實現高效的 PowerPoint 分區管理
 
 了解如何使用 Aspose.Slides for Python 輕鬆管理 PowerPoint 簡報中的各個部分。本詳細指南涵蓋如何有效地載入、重新排序、刪除、新增、重新命名部分以及儲存簡報。
@@ -156,11 +151,3 @@ A5：確保正確引用章節索引。透過列印中間步驟進行調試以便
 - **支援**： [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 
 透過本指南，您可以使用 Python 中的 Aspose.Slides 處理 PowerPoint 部分。今天就嘗試在您的專案中實施這些解決方案吧！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java-presentatieautomatisering met Aspose.Slides: vormen toevoegen en opmaken
 
 In de huidige, snelle zakelijke omgeving is het maken van boeiende presentaties cruciaal om ideeën effectief over te brengen. Het handmatig toevoegen van vormen en opmaakdetails in PowerPoint kan omslachtig en foutgevoelig zijn. Deze tutorial maakt gebruik van de kracht van Aspose.Slides voor Java om deze taken efficiënt te automatiseren. Volg deze handleiding om te leren hoe u mappen aanmaakt, presentaties initialiseert, automatische vormen toevoegt, opvulkleuren instelt, lijnen opmaakt en uw presentatie opslaat – allemaal met gemak.
@@ -215,11 +210,3 @@ Klaar om het uit te proberen? Implementeer deze oplossing in uw volgende project
 
 4. **Zit er een limiet aan het aantal dia's dat ik met deze bibliotheek kan maken?**
    - Hoewel de praktische beperkingen afhankelijk zijn van uw systeembronnen, is Aspose.Slides ontworpen om grote presentaties efficiënt te verwerken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

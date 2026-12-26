@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So wenden Sie mit Aspose.Slides für .NET eine Verlaufsfüllung auf Formen an
 
 Visuell ansprechende Präsentationen sind in der heutigen digitalen Welt unerlässlich. Ob Sie Folien für Geschäftstreffen oder Schulungszwecke erstellen – mit Farbverlaufsfüllungen können Sie Ihre PowerPoint-Formen von gewöhnlich zu außergewöhnlich machen. Diese umfassende Anleitung führt Sie durch die Verwendung von Aspose.Slides für .NET, um eine Farbverlaufsfüllung auf eine Ellipsenform in einer PowerPoint-Präsentation anzuwenden.
@@ -156,11 +151,3 @@ Sie haben nun gelernt, wie Sie mit Aspose.Slides für .NET Verlaufsfüllungen au
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
 
 Begeben Sie sich noch heute auf die Reise, um beeindruckende Präsentationen zu erstellen, indem Sie die Leistungsfähigkeit von Aspose.Slides für .NET nutzen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

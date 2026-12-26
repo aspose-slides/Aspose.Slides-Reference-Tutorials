@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تطبيق تأثير الدوران ثلاثي الأبعاد على الأشكال في PowerPoint
 
 ## مقدمة
@@ -92,11 +86,3 @@ Aspose.Slides for Java عبارة عن واجهة برمجة تطبيقات قو
 يمكنك زيارة [منتدى الدعم](https://forum.aspose.com/c/slides/11) للحصول على المساعدة ومناقشة أي مشاكل.
 ### هل يمكنني استخدام Aspose.Slides لـ Java في المشاريع التجارية؟
 نعم، ولكن عليك شراء ترخيص. يمكنك شراء ترخيص من [صفحة الشراء](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

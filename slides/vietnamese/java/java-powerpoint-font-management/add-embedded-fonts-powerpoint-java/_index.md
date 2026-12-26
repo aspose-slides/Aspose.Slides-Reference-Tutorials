@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Phông chữ nhúng vào PowerPoint bằng Java
 
 ## Giới thiệu
@@ -77,11 +71,3 @@ Có, việc nhúng phông chữ có thể làm tăng nhẹ kích thước tệp 
 Aspose.Slides for Java hỗ trợ nhúng phông chữ TrueType, bao gồm nhiều phông chữ thường dùng trong các bài thuyết trình.
 ### Tôi có thể nhúng phông chữ theo chương trình bằng Aspose.Slides cho Java không?
 Có, như đã trình bày trong hướng dẫn này, bạn có thể nhúng phông chữ theo chương trình bằng cách sử dụng API Aspose.Slides for Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

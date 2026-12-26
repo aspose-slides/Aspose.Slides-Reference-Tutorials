@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Többszintű felsorolásjelek létrehozása prezentációkban az Aspose.Slides for Python használatával
 
 ## Bevezetés
@@ -194,11 +189,3 @@ Megtanultad, hogyan hozhatsz létre többszintű felsorolásjeleket egy prezent�
 ## Erőforrás
 
 - **Dokumentáció**Részletes útmutatókat és API-referenciákat itt talál: [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

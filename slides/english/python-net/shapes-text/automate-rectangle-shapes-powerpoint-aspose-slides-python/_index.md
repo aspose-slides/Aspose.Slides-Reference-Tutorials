@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Create and Format a Rectangle Shape in PowerPoint using Aspose.Slides for Python
 ## Introduction
 Ever found yourself needing to quickly add custom shapes to your PowerPoint presentations but struggling with the lack of automation? If you're tired of manually formatting rectangles slide by slide, then this tutorial is here to save the day. Leveraging "Aspose.Slides for Python," we'll automate adding and styling a rectangle shape in just a few lines of code. By the end of this guide, you'll master:
@@ -95,11 +90,3 @@ Next, we'll apply formatting to our rectangle shape, including fill color and li
    ```python
    pres.save("YOUR_OUTPUT_DIRECTORY/shapes_formatted_rectangle_out.pptx\
    ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

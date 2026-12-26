@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PowerPoint에서 로컬 글꼴 높이 값 설정
 
 ## 소개
@@ -73,11 +67,3 @@ Java용 Aspose.Slides는 PowerPoint 프레젠테이션을 프로그래밍 방식
 지원을 받으려면 다음을 방문하세요. [Aspose.Slides 포럼](https://forum.aspose.com/c/slides/11).
 ### Aspose.Slides for Java 라이선스는 어디에서 구매할 수 있나요?
 라이센스를 구매할 수 있습니다 [여기](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

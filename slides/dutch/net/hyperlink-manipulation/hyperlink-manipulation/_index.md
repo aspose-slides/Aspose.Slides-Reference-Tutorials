@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hyperlinkmanipulatie in Aspose.Slides
-
 
 Hyperlinks zijn essentiële elementen in presentaties, omdat ze een handige manier bieden om tussen dia's te navigeren of toegang te krijgen tot externe bronnen. Aspose.Slides voor .NET biedt krachtige functies voor het toevoegen en verwijderen van hyperlinks in uw presentatieslides. In deze tutorial begeleiden we u door het proces van hyperlinkmanipulatie met Aspose.Slides voor .NET. We behandelen het toevoegen en verwijderen van hyperlinks aan een dia. Laten we beginnen!
 
@@ -129,11 +122,3 @@ Voor uitgebreide documentatie en community-ondersteuning kunt u terecht op de [A
 
 ### Hoe kan ik een tijdelijke licentie voor Aspose.Slides verkrijgen?
 Als u een tijdelijke licentie voor Aspose.Slides nodig hebt, kunt u deze verkrijgen [hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

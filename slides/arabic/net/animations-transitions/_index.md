@@ -5,11 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس الرسوم المتحركة والانتقالات في PowerPoint لـ Aspose.Slides .NET
 
 توضح دروسنا التعليمية للرسوم المتحركة كيفية إنشاء عروض تقديمية ديناميكية باستخدام Aspose.Slides لـ .NET. تغطي هذه الأدلة التفصيلية تنفيذ انتقالات الشرائح، وتطبيق تأثيرات الدخول والخروج، وإنشاء تسلسلات رسوم متحركة مخصصة، والتحكم في التوقيت والمشغلات برمجيًا. يتضمن كل درس أمثلة عملية لأكواد C# لسيناريوهات الرسوم المتحركة الشائعة، مما يساعدك على بناء تطبيقات تُنتج عروض PowerPoint تفاعلية وجذابة مع تأثيرات حركية احترافية.
@@ -71,11 +66,3 @@
 - [تنزيل Aspose.Slides للشبكة](https://releases.aspose.com/slides/net/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

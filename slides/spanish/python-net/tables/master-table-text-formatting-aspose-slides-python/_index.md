@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine el formato de tablas y texto en PowerPoint con Aspose.Slides para Python
 
 ## Introducción
@@ -240,11 +235,3 @@ Los próximos pasos incluyen experimentar con diferentes diseños de mesa, estil
 
 2. **¿Puedo dar formato al texto dentro de las formas?**
    - Sí, puedes agregar y diseñar texto en varias formas para enfatizar puntos importantes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidat komentáře ke snímku
-
 
 Ve světě správy prezentací může být možnost přidávat komentáře ke snímkům průlomová. Komentáře nejen zlepšují spolupráci, ale také pomáhají s porozuměním a revizí obsahu snímků. S Aspose.Slides pro .NET, výkonnou a všestrannou knihovnou, můžete snadno začlenit komentáře do snímků vaší prezentace. V tomto podrobném návodu vás provedeme procesem přidávání komentářů ke snímku pomocí Aspose.Slides pro .NET. Ať už jste zkušený vývojář nebo nováček ve světě vývoje v .NET, tento tutoriál vám poskytne všechny potřebné informace.
 
@@ -112,11 +105,3 @@ Chcete-li integrovat Aspose.Slides pro .NET do vaší .NET aplikace, můžete se
 ### 5. Mohu si Aspose.Slides pro .NET vyzkoušet před zakoupením?
 
 Ano, můžete si prohlédnout Aspose.Slides pro .NET pomocí bezplatné zkušební verze. Navštivte [Bezplatná zkušební verze Aspose.Slides](https://releases.aspose.com/) začít.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

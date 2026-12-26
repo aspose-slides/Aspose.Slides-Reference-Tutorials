@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A SmartArt alakzatstílus módosítása PowerPointban Java használatával
 
 ## Bevezetés
@@ -77,11 +71,3 @@ Az Aspose.Slides Java-hoz készült verziójához támogatást a következő cí
 Igen, vásárolhat ideiglenes licencet az Aspose.Slides for Java-hoz a következő címen: [itt](https://purchase.aspose.com/temporary-license/).
 ### Hol találok részletes dokumentációt az Aspose.Slides Java-hoz?
 Az Aspose.Slides for Java részletes dokumentációját itt találod. [itt](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

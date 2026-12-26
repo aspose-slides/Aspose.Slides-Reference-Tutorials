@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Манипуляции с гиперссылками в Aspose.Slides
-
 
 Гиперссылки являются важными элементами презентаций, поскольку они обеспечивают удобный способ навигации между слайдами или доступа к внешним ресурсам. Aspose.Slides для .NET предлагает мощные функции для добавления и удаления гиперссылок на слайдах презентации. В этом руководстве мы проведем вас через процесс манипуляции гиперссылками с помощью Aspose.Slides для .NET. Мы рассмотрим добавление гиперссылок на слайд и удаление гиперссылок со слайда. Итак, давайте погрузимся!
 
@@ -129,11 +122,3 @@ Aspose.Slides for .NET предлагает широкий спектр функ
 
 ### Как получить временную лицензию для Aspose.Slides?
 Если вам нужна временная лицензия для Aspose.Slides, вы можете получить ее [здесь](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Indexképfrissítés-vezérlés elsajátítása Aspose.Slides Pythonnal
 
 ## Bevezetés
@@ -156,11 +151,3 @@ V: Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/slid
 - **Támogatás**További segítségért forduljon a támogató csapathoz a fórumukon.
 
 Merülj el az Aspose.Slides világában, és fedezd fel a prezentációkezelési munkafolyamatod fejlesztéséhez szükséges hatékony lehetőségeket!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

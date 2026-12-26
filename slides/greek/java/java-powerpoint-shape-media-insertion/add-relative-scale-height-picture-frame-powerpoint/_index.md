@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη πλαισίου εικόνας σχετικής κλίμακας ύψους στο PowerPoint
 
 ## Εισαγωγή
@@ -76,11 +70,3 @@ presentation.save(dataDir + "Adding Picture Frame with Relative Scale_out.pptx",
 Ναι, το Aspose.Slides για Java υποστηρίζει διάφορες μορφές εικόνας, όπως PNG, GIF, BMP και άλλα.
 ### Υπάρχει κάποιο φόρουμ κοινότητας ή κανάλι υποστήριξης διαθέσιμο για τους χρήστες του Aspose.Slides;
 Ναι, μπορείτε να επισκεφθείτε το φόρουμ Aspose.Slides για οποιεσδήποτε ερωτήσεις, συζητήσεις ή βοήθεια σχετικά με τη βιβλιοθήκη.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

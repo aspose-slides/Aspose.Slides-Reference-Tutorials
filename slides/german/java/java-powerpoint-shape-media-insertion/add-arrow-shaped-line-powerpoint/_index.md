@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pfeilförmige Linie in PowerPoint hinzufügen
 
 ## Einführung
@@ -84,11 +78,3 @@ Sie können die Dokumentation erkunden, die Bibliothek herunterladen und über d
 Dokumentation: [Aspose.Slides für Java-Dokumentation](https://reference.aspose.com/slides/java/)
 Herunterladen: [Aspose.Slides für Java herunterladen](https://releases.aspose.com/slides/java/)
 Unterstützung: [Aspose.Slides für Java-Supportforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

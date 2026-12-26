@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till vanlig linje till bilden
 
 ## Introduktion
@@ -70,11 +64,3 @@ Absolut! Aspose.Slides erbjuder ett brett utbud av formtyper, inklusive rektangl
 Ja, du kan lägga till text, bilder och annat innehåll i bilden med hjälp av Aspose.Slides API.
 ### Finns det en gratis provversion av Aspose.Slides?
 Ja, du kan ladda ner en gratis provversion av Aspose.Slides från [här](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

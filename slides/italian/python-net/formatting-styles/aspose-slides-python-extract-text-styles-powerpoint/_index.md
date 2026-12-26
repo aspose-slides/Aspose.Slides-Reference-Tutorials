@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Estrazione di stili di testo da PowerPoint con Aspose.Slides per Python
 
 ## Introduzione
@@ -159,11 +154,3 @@ Per informazioni più dettagliate e risorse aggiuntive:
 - [Forum di supporto](https://forum.aspose.com/c/slides/11)
 
 Esplora queste risorse per approfondire la tua conoscenza e sfruttare al massimo il potenziale di Aspose.Slides per Python nei tuoi progetti!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

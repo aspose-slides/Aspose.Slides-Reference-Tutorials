@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τη συμπλήρωση σχημάτων με το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -157,11 +152,3 @@ tPresentation.Save(dataDir + "/RectShpSolid_out.pptx", SaveFormat.Pptx);
 - **Υποστήριξη**: [Φόρουμ Aspose Slides](https://forum.aspose.com/c/slides/11)
 
 Με αυτόν τον οδηγό, είστε πλήρως εξοπλισμένοι για να βελτιώσετε τις παρουσιάσεις σας χρησιμοποιώντας το Aspose.Slides για .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

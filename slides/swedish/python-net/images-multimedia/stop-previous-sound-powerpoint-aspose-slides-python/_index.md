@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man stoppar föregående ljud i PowerPoint-animationer med hjälp av Aspose.Slides för Python
 
 ## Introduktion
@@ -146,11 +141,3 @@ Nu kan du förbättra ljudupplevelsen i PowerPoint-presentationer. Utforska ytte
 - **Supportforum**: [Aspose Support Community](https://forum.aspose.com/c/slides/11)
 
 Implementera den här lösningen idag för att ta kontroll över dina PowerPoint-ljudövergångar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

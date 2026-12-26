@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint Metin ve Paragraf Yönetimi
 
 ## giriiş
@@ -63,11 +57,3 @@ Aspose.Slides for Java kullanarak PowerPoint slaytlarına paragraf madde işaret
 Aspose.Slides for Java kullanarak PowerPoint slaytlarında paragraf girintilerini programatik olarak nasıl ayarlayacağınızı öğrenin. Sunum biçimlendirmenizi zahmetsizce geliştirin.
 ### [Java kullanarak PowerPoint'te Paragrafları Hizala](./align-paragraphs-powerpoint-java/)
 Aspose.Slides for Java kullanarak PowerPoint sunumlarındaki paragrafları nasıl hizalayacağınızı öğrenin. Hassas biçimlendirme için adım adım kılavuzumuzu izleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

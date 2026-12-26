@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alakzatok klónozása PowerPointban
 
 ## Bevezetés
@@ -65,11 +59,3 @@ Természetesen, miután a formákat klónozta és hozzáadta egy diához, szüks
 Igen, klónozhatsz diákat, szöveget, képeket és más elemeket egy PowerPoint bemutatón belül az Aspose.Slides for Java segítségével.
 ### Van elérhető próbaverzió az Aspose.Slides for Java-hoz?
 Igen, letöltheti az Aspose.Slides ingyenes próbaverzióját Java-hoz innen: [weboldal](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

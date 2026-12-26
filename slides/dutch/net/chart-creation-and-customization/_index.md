@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafiek maken en aanpassen
-
 
 ## Invoering:
 
@@ -35,11 +28,3 @@ Leer hoe u dia's in presentaties kunt vergelijken met Aspose.Slides voor .NET. S
 Leer hoe u Aspose.Slides voor .NET gebruikt om dynamische PowerPoint-presentaties met basisplaatsaanduidingen te maken.
 ### [Koptekst en voettekst in dia's beheren](./header-footer-manager/)
 Leer hoe u kop- en voetteksten in dia's beheert met Aspose.Slides voor .NET. Pas uw presentaties eenvoudig en nauwkeurig aan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

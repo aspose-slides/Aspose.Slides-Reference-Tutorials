@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint egyéni tulajdonságok oktatóanyagai Aspose.Slides Pythonhoz
 
 Egyéni tulajdonságokkal foglalkozó oktatóanyagaink átfogó útmutatást nyújtanak a prezentációk metaadatainak kezeléséhez az Aspose.Slides segítségével Pythonban. Ezek a gyakorlati útmutatók bemutatják, hogyan adhat hozzá, szerkeszthet és kérhet le szabványos és egyéni dokumentumtulajdonságokat, hogyan valósíthat meg dokumentumkövető rendszereket, és hogyan integrálhatja a metaadatokat külső rendszerekkel. Minden oktatóanyag teljes Python kódpéldákat tartalmaz a gyakori metaadat-kezelési forgatókönyvekhez, segítve Önt abban, hogy olyan robusztus alkalmazásokat hozzon létre, amelyek a PowerPoint-fájlokkal kapcsolatos kritikus információkat teljes életciklusuk alatt megőrzik.
@@ -50,11 +45,3 @@ Ismerje meg, hogyan kezelheti és testreszabhatja a PowerPoint dokumentumok tula
 - [Aspose.Slides letöltése Python-nethez](https://releases.aspose.com/slides/python-net/)
 - [Ingyenes támogatás](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

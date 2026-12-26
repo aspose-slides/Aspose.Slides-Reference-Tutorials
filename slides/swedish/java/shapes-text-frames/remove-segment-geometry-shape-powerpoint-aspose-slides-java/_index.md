@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man tar bort ett segment från geometriska former i PowerPoint med hjälp av Aspose.Slides för Java
 ## Introduktion
 Att skapa visuellt tilltalande presentationer är viktigt, oavsett om du presenterar en idé eller håller en föreläsning. Men vad händer när formerna i dina bilder behöver exakta justeringar? Den här handledningen guidar dig genom att ta bort specifika segment från geometriska former med hjälp av Aspose.Slides för Java. Den här funktionen är idealisk för både presentationsdesigners och mjukvaruutvecklare och erbjuder finjusterad kontroll över formmanipulation.
@@ -124,11 +119,3 @@ A: Absolut. Köp eller skaffa en tillfällig licens för att säkerställa full 
 - **Gratis provperiod**: [Aspose.Slides Gratis Nedladdningar](https://releases.aspose.com/slides/java/)
 - **Tillfällig licens**: [Begär tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose-forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

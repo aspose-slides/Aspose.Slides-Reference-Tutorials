@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين مصنف خارجي مع تحديث بيانات الرسم البياني في شرائح Java
-
 
 ## مقدمة لتعيين مصنف خارجي مع تحديث بيانات الرسم البياني في شرائح Java
 
@@ -107,11 +100,3 @@ finally
 ### أين يمكنني العثور على مزيد من الوثائق والموارد الخاصة بـ Aspose.Slides لـ Java؟
 
 للحصول على توثيق مفصل وموارد إضافية، قم بزيارة توثيق Aspose.Slides لـ Java على [هنا](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

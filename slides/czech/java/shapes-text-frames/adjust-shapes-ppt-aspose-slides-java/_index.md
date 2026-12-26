@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Úprava tvarů v PowerPointu pomocí Aspose.Slides pro Javu
 ## Zvládněte své dovednosti v úpravě PowerPointu!
 V dnešní digitální krajině je vytváření působivých prezentací v PowerPointu klíčové jak pro profesionály, tak pro akademiky. Úprava tvarů, jako jsou obdélníky a šipky, může výrazně zlepšit vizuální atraktivitu vašich snímků. Ruční úprava těchto prvků však může být zdlouhavá. Tato příručka vás naučí, jak snadno upravovat tvary obdélníků a šipek v prezentacích v PowerPointu pomocí Aspose.Slides pro Javu, a zefektivnit tak proces přizpůsobení pro profesionálně vypadající výsledky.
@@ -160,11 +155,3 @@ V tomto tutoriálu jste se naučili, jak upravovat tvary obdélníků a šipek v
 ### Další kroky
 - Experimentujte s jinými typy tvarů a úpravami.
 - Integrujte funkce Aspose.Slides do větších projektů nebo systémů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

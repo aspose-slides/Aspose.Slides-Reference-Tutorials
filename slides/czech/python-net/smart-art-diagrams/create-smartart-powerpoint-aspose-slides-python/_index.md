@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytvořte SmartArt v PowerPointu pomocí Aspose.Slides pro Python
 ## Zavedení
 Vylepšete své prezentace v PowerPointu přidáním vizuálně poutavé grafiky SmartArt pomocí Aspose.Slides pro Python. Tato komplexní příručka vás provede vytvářením a úpravami tvarů SmartArt, které jsou ideální pro firemní nebo vzdělávací prezentace.
@@ -110,11 +105,3 @@ Jste připraveni vylepšit své slajdy? Začněte vytvářet poutavé prezentace
 - **Bezplatná zkušební verze**Vyzkoušejte si funkce s bezplatnou zkušební verzí dostupnou na [Aspose Releases](https://releases.aspose.com/slides/python-net/).
 - **Dočasná licence**Požádejte o dočasnou licenci prostřednictvím [Nákup Aspose](https://purchase.aspose.com/temporary-license/).
 - **Podpora**Zapojte se do diskusí a vyhledejte pomoc na [Fórum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

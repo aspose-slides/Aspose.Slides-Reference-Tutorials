@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wykresy linii trendu w slajdach Java
-
 
 ## Wprowadzenie do wykresów linii trendu w Java Slides: Przewodnik krok po kroku
 
@@ -198,11 +191,3 @@ Tak, możesz dostosować wyświetlanie równania linii trendu za pomocą `setDis
 ### Jak mogę uzyskać dostęp do większej ilości materiałów i przykładów dla Aspose.Slides dla Java?
 
 Dodatkowe zasoby, dokumentację i przykłady dotyczące Aspose.Slides dla języka Java można uzyskać na stronie [Strona internetowa Aspose](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

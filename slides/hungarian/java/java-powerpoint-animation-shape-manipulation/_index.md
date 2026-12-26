@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint animáció és alakzatmanipuláció
-
 
 ## Bevezetés
 
@@ -98,11 +91,3 @@ Tanuld meg, hogyan alkalmazhatsz kéttónusú effekteket képekre PowerPointban 
 Tanuld meg, hogyan ágyazhatsz be videokereteket PowerPointba az Aspose.Slides for Java használatával ezzel a lépésről lépésre szóló útmutatóval. Tedd még vonzóbbá prezentációidat könnyedén.
 ### [Beágyazott fájladatok kinyerése OLE objektumból PowerPointban](./extract-embedded-file-data-ole-object-powerpoint/)
 Tanulja meg, hogyan lehet beágyazott fájladatokat kinyerni PowerPoint-bemutatókból az Aspose.Slides for Java használatával, amivel továbbfejlesztheti a dokumentumkezelési képességeit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

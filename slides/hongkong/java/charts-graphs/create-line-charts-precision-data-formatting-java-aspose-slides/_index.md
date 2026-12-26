@@ -58,11 +58,6 @@ url: /zh-hant/java/charts-graphs/create-line-charts-precision-data-formatting-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 Java 中為精確折線圖格式化圖表資料標籤
 
 ## 介紹
@@ -238,12 +233,3 @@ A：完全可以 – 函式庫在處理一般 100 筆資料時，耗時低於 20
 - [Create Line Charts with Default Markers Using Aspose.Slides for Java](/slides/java/charts-graphs/create-line-charts-aspose-slides-java/)
 - [Create & Format Charts in Java Using Aspose.Slides: A Comprehensive Guide](/slides/java/charts-graphs/create-format-charts-aspose-slides-java/)
 - [How to Add and Configure Charts in Presentations Using Aspose.Slides for Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

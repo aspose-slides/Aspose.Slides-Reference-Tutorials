@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Importar texto HTML no PowerPoint usando Java
 
 ## Introdução
@@ -76,11 +70,3 @@ O Aspose.Slides manipula automaticamente a maioria das formatações HTML, inclu
 Sim, o Aspose.Slides fornece APIs para processamento em lote eficiente de arquivos do PowerPoint em Java.
 ### Onde posso encontrar mais exemplos e suporte para o Aspose.Slides?
 Visite o [Documentação do Aspose.Slides](https://reference.aspose.com/slides/java/) e [fórum de suporte](https://forum.aspose.com/c/slides/11) para obter exemplos detalhados e assistência.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

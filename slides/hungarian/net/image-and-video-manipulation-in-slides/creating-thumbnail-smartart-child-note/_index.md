@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SmartArt gyermekjegyzet indexképének létrehozása az Aspose.Slides-ben
 
 ## Bevezetés
@@ -70,11 +64,3 @@ V: Igen, ideiglenes jogosítványt szerezhet be. [itt](https://purchase.aspose.c
 V: Látogassa meg a [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11) kapcsolatba lépni a közösséggel, kérdéseket feltenni és megoldásokat találni.
 ### K: Megvásárolhatom az Aspose.Slides .NET-hez készült verzióját?
 V: Természetesen! Fedezze fel a vásárlási lehetőségeket [itt](https://purchase.aspose.com/buy) hogy kiaknázd az Aspose.Slides teljes potenciálját a projektjeidben.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

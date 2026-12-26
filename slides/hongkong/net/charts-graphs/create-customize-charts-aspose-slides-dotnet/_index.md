@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides .NET 建立和自訂圖表：將百分比顯示為標籤
 
 ## 介紹
@@ -191,11 +186,3 @@ A2：是的，它可以整合到 ASP.NET 應用程式中。確保適當的伺服
 
 **Q3：是否可以將使用 Aspose.Slides 建立的圖表匯出為其他格式？**
 A3：當然！您可以使用庫的功能將包含自訂圖表的簡報匯出為各種格式，例如 PDF 和圖像檔案。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

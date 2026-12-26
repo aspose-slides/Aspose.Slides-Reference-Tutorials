@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में डेटा रेंज सेट करें
-
 
 ## जावा स्लाइड्स में डेटा रेंज सेट करने का परिचय
 
@@ -105,11 +98,3 @@ Java के लिए Aspose.Slides स्थापित करने के �
 ### मैं Aspose.Slides for Java के लिए और अधिक दस्तावेज़ और उदाहरण कहां पा सकता हूं?
 
 आप Aspose प्रलेखन वेबसाइट पर Aspose.Slides for Java के लिए विस्तृत प्रलेखन और उदाहरण पा सकते हैं: [Aspose.Slides for Java API संदर्भ](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

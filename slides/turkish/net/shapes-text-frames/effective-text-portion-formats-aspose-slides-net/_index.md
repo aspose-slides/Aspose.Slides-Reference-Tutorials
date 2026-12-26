@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET ile PowerPoint'te Metin ve Bölüm Biçimlerinde Ustalaşma
 ## Şekiller ve Metin Çerçeveleri
 **Mevcut URL:** mastering-metin-bölüm-biçimleri-aspose-slaytlar-net
@@ -146,11 +141,3 @@ Aspose.Slides, PPT, PPTX ve diğerleri gibi çeşitli formatları destekleyerek 
 - **Destek Forumu:** [Aspose Desteği](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET ile yolculuğunuza başlayın ve PowerPoint sunumlarınızın tam kontrolünü programatik olarak ele alın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा पावरपॉइंट में रेगेक्स का उपयोग करके टेक्स्ट हाइलाइट करें
 
 ## परिचय
@@ -70,11 +64,3 @@ presentation.save(dataDir + "SomePresentation-out.pptx", SaveFormat.Pptx);
 निश्चित रूप से, यह हाइलाइटिंग से परे व्यापक टेक्स्ट हेरफेर सुविधाएँ प्रदान करता है, जिसमें फ़ॉन्ट स्टाइलिंग, संरेखण और बहुत कुछ शामिल है।
 ### क्या मैं खरीदने से पहले Aspose.Slides for Java आज़मा सकता हूँ?
 हां, आप शुरुआत कर सकते हैं [मुफ्त परीक्षण](https://releases.aspose.com/) अपनी क्षमताओं का मूल्यांकन करने के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

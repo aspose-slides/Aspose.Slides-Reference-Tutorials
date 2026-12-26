@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Handleiding voor het toevoegen van tekenhulplijnen in PowerPoint met Aspose.Slides voor .NET
 
 ## Invoering
@@ -158,11 +153,3 @@ A: Ja, het ondersteunt verschillende formaten zoals PDF en afbeeldingen voor con
 - **Steun**: [Aspose Forums](https://forum.aspose.com/c/slides/11)
 
 Door deze handleiding te volgen, bent u goed op weg om de kunst van het toevoegen van tekenhulplijnen in PowerPoint met Aspose.Slides voor .NET onder de knie te krijgen. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

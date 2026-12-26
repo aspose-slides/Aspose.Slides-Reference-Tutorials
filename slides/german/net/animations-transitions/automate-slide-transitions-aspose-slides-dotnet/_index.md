@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisieren Sie PowerPoint-Folienübergänge mit Aspose.Slides für .NET
 
 ### Einführung
@@ -196,11 +191,3 @@ In diesem Tutorial haben wir untersucht, wie Sie Folienübergänge anwenden und 
 - **Kostenlose Testversion**: [Probieren Sie Aspose.Slides kostenlos aus](https://releases.aspose.com/slides/net/)
 - **Temporäre Lizenz**: [Fordern Sie eine temporäre Lizenz an](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Treten Sie dem Aspose-Forum bei, um Support zu erhalten](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

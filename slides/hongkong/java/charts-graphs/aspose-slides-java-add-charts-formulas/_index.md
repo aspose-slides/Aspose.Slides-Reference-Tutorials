@@ -70,10 +70,6 @@ url: /zh-hant/java/charts-graphs/aspose-slides-java-add-charts-formulas/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 精通 Aspose.Slides Java：在 PowerPoint 簡報中新增圖表與公式
 
 ## 介紹
@@ -299,17 +295,8 @@ A: 可以——直接操作圖表資料工作簿並重新計算公式。
 **測試環境：** Aspose.Slides 25.4 (JDK 16)  
 **作者：** Aspose  
 
-
 ## 相關教學
 
 - [aspose slides maven 相依性：使用 Aspose.Slides for Java 在簡報中新增與設定圖表](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [使用 Aspose.Slides 的 Java 圖表建立指南](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
 - [使用 Aspose.Slides 的 Java 建立 PowerPoint 圖表](/slides/java/charts-graphs/aspose-slides-java-chart-manipulation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

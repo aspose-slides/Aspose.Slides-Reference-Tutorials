@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Editar formas de PowerPoint con Aspose.Slides para Python
 
 ## Introducción
@@ -204,11 +199,3 @@ Intenta aplicar lo aprendido a un proyecto real o crea tu propia plantilla de pr
 - **Descargar**: Obtenga la última versión de [Lanzamientos de Aspose](https://releases.aspose.com/slides/python-net/).
 - **Compra y Licencias**Visita [Compra de Aspose](https://purchase.aspose.com/buy) para opciones de licencia.
 - **Foro de soporte**:Únase a las discusiones o haga preguntas en [Foros de Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して新しいサムネイルを生成せずにプレゼンテーションを保存する方法
 
 ## 導入
@@ -155,11 +150,3 @@ Aspose.Slides の使用中にパフォーマンスを最適化するには:
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/slides/11)
 
 これらのリソースを活用することで、Aspose.Slides の理解を深め、その可能性を最大限に引き出すことができます。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

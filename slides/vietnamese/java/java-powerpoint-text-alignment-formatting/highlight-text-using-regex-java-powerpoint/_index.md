@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đánh dấu văn bản bằng Regex trong Java PowerPoint
 
 ## Giới thiệu
@@ -70,11 +64,3 @@ Bạn có thể khám phá các ví dụ chi tiết và tài liệu toàn diện
 Hoàn toàn đúng, nó cung cấp nhiều tính năng chỉnh sửa văn bản ngoài việc tô sáng, bao gồm kiểu phông chữ, căn chỉnh và nhiều tính năng khác.
 ### Tôi có thể dùng thử Aspose.Slides cho Java trước khi mua không?
 Vâng, bạn có thể bắt đầu với một [dùng thử miễn phí](https://releases.aspose.com/) để đánh giá khả năng của nó.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

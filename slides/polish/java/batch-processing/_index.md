@@ -78,10 +78,6 @@ url: /pl/java/batch-processing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj PPTX do PDF przy użyciu przetwarzania wsadowego w Javie
 
 Jeśli potrzebujesz **convert PPTX to PDF** i przetwarzać wsadowo prezentacje PowerPoint w Javie na dużą skalę, trafiłeś we właściwe miejsce. To centrum gromadzi praktyczne samouczki, które pokazują, jak automatyzować masowe konwersje, programowo manipulować slajdami i planować powtarzalne zadania — wszystko przy użyciu Aspose.Slides for Java. Niezależnie od tego, czy tworzysz usługę po stronie serwera, narzędzie desktopowe, czy przepływ pracy w przedsiębiorstwie, te przewodniki dostarczają kod, którego potrzebujesz, aby szybko i niezawodnie rozpocząć.
@@ -204,11 +200,3 @@ Odp: Tak. Możesz uzyskać dostęp do notatek slajdów i ukrytych kształtów po
 - [Konwertuj PPTX do PDF przy użyciu Aspose.Slides Java: Kompletny przewodnik](/slides/java/export-conversion/convert-pptx-pdf-aspose-slides-java/)
 - [Jak konwertować określone slajdy PowerPoint do PDF przy użyciu Aspose.Slides for Java | Przewodnik eksportu i konwersji](/slides/java/export-conversion/convert-powerpoint-slides-pdf-aspose-java/)
 - [Konwertuj PPT do PDF z układem notatek przy użyciu Aspose.Slides Java | Przewodnik eksportu i konwersji](/slides/java/export-conversion/aspose-slides-java-ppt-to-pdf-handout-layout-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

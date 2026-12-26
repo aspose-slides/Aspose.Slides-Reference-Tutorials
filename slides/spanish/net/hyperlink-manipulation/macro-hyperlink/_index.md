@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo configurar un hipervínculo de macro en Aspose.Slides para .NET
-
 
 En el mundo del desarrollo de software moderno, crear presentaciones dinámicas e interactivas es fundamental. Aspose.Slides para .NET es una potente biblioteca que permite trabajar con presentaciones de forma fluida. Tanto si crea una presentación empresarial como una educativa, la posibilidad de configurar clics en macros de hipervínculo puede mejorar enormemente la experiencia del usuario. En esta guía paso a paso, le guiaremos en el proceso de configurar un clic en macros de hipervínculo con Aspose.Slides para .NET. 
 
@@ -114,11 +107,3 @@ Sí, puede personalizar la apariencia de la autoforma ajustando sus propiedades,
 
 ### ¿Dónde puedo obtener ayuda o soporte para Aspose.Slides para .NET?
 Si tiene problemas o preguntas, puede buscar ayuda en el foro de soporte de Aspose. [aquí](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

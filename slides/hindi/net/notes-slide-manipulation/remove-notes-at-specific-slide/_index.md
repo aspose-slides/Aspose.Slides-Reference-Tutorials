@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides .NET के साथ किसी विशिष्ट स्लाइड पर नोट्स कैसे निकालें?
-
 
 इस चरण-दर-चरण मार्गदर्शिका में, हम आपको .NET के लिए Aspose.Slides का उपयोग करके PowerPoint प्रस्तुति में किसी विशिष्ट स्लाइड पर नोट्स हटाने की प्रक्रिया से परिचित कराएँगे। Aspose.Slides एक शक्तिशाली लाइब्रेरी है जो आपको प्रोग्रामेटिक रूप से PowerPoint फ़ाइलों के साथ काम करने की अनुमति देती है। चाहे आप डेवलपर हों या PowerPoint प्रस्तुतियों में कार्यों को स्वचालित करने की तलाश करने वाले व्यक्ति हों, यह ट्यूटोरियल आपको इसे आसानी से प्राप्त करने में मदद करेगा।
 
@@ -90,11 +83,3 @@ Aspose.Slides for .NET एक वाणिज्यिक लाइब्रे�
 
 ### क्या .NET के लिए Aspose.Slides का कोई परीक्षण संस्करण उपलब्ध है?
 हां, आप यहां से निःशुल्क परीक्षण डाउनलोड करके Aspose.Slides का पता लगा सकते हैं [यहाँ](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

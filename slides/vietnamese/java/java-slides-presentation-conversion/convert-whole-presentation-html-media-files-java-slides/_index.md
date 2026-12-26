@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi toàn bộ bài thuyết trình sang HTML với các tệp phương tiện trong Java Slides
-
 
 ## Giới thiệu về Chuyển đổi toàn bộ bài thuyết trình sang HTML với các tệp phương tiện trong Java Slides
 
@@ -133,11 +126,3 @@ Có, Aspose.Slides for Java là giải pháp mạnh mẽ và khả thi về mặ
 ### Tôi có thể truy cập vào bản trình bày HTML đã chuyển đổi như thế nào?
 
 Sau khi hoàn tất quá trình chuyển đổi, bạn có thể truy cập vào bản trình bày HTML bằng cách định vị tệp được chỉ định trong `htmlDocumentFileName` biến đổi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

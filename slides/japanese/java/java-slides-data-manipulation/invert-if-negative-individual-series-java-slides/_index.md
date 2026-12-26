@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドで個々のシリーズの負の値を反転する
-
 
 ## Javaスライドで各系列の負の反転を実行する方法の紹介
 
@@ -139,11 +132,3 @@ Aspose.SlidesライブラリをJavaプロジェクトに含めるには、ライ
 ### Aspose.Slides for Java のドキュメントにはどこでアクセスできますか?
 
 Aspose.Slides for Javaのドキュメントは以下からアクセスできます。 [ここ](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

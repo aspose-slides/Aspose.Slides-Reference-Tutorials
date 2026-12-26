@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เปลี่ยนแบบอักษรอัตโนมัติใน PowerPoint ด้วย Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -172,11 +167,3 @@ A5: แน่นอน! เยี่ยมชม [ฟอรั่มสนับ
 - **ทดลองใช้งานฟรี**:ทดสอบ Aspose.Slides ด้วยการทดลองใช้ 30 วัน [ที่นี่](https://releases-aspose.com/slides/net/).
 - **ใบอนุญาตชั่วคราว**:การขอใบอนุญาตชั่วคราวเพื่อการทดสอบขยายเวลา [ที่นี่](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน**:รับความช่วยเหลือจากชุมชน Aspose ได้ที่ [ฟอรั่ม Aspose](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

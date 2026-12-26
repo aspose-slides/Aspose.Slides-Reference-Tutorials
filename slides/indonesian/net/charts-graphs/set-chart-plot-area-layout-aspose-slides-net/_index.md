@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengatur Tata Letak Area Plot Bagan di PowerPoint Menggunakan Aspose.Slides .NET
 
 ## Perkenalan
@@ -150,11 +145,3 @@ Untuk lebih mengeksplorasi kemampuan Aspose.Slides, pertimbangkan untuk berekspe
 - **Forum Dukungan**:Berinteraksi dengan komunitas dan dapatkan dukungan di [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Dengan tutorial ini, Anda kini siap untuk menyempurnakan presentasi Anda menggunakan Aspose.Slides .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Greifen Sie mit Aspose.Slides auf Folienkommentare zu
-
 
 In der Welt dynamischer und interaktiver Präsentationen kann die Verwaltung von Kommentaren in Ihren Folien ein entscheidender Bestandteil der Zusammenarbeit sein. Aspose.Slides für .NET bietet eine robuste und vielseitige Lösung für den Zugriff auf und die Bearbeitung von Folienkommentaren und verbessert so Ihren Präsentations-Workflow. In dieser Schritt-für-Schritt-Anleitung erläutern wir den Zugriff auf Folienkommentare mit Aspose.Slides für .NET.
 
@@ -120,11 +113,3 @@ Sie können auf die Dokumentation zugreifen unter [reference.aspose.com/slides/n
 
 ### Kann ich eine Lizenz für Aspose.Slides für .NET erwerben?
 Ja, Sie können eine Lizenz für Aspose.Slides für .NET erwerben von [dieser Link](https://purchase.aspose.com/buy) um das volle Potenzial der Bibliothek in Ihren Projekten auszuschöpfen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

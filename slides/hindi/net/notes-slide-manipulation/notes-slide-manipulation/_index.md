@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides का उपयोग करके नोट्स स्लाइड हेरफेर
-
 
 आज के डिजिटल युग में, आकर्षक प्रस्तुतियाँ बनाना एक आवश्यक कौशल है। Aspose.Slides for .NET एक शक्तिशाली उपकरण है जो आपको अपनी प्रस्तुति स्लाइड्स को आसानी से हेरफेर और अनुकूलित करने की अनुमति देता है। इस चरण-दर-चरण मार्गदर्शिका में, हम आपको Aspose.Slides for .NET का उपयोग करके कुछ आवश्यक कार्यों के बारे में बताएँगे। हम नोट्स स्लाइड्स में हेडर और फ़ुटर को प्रबंधित करने, विशिष्ट स्लाइड्स पर नोट्स हटाने और सभी स्लाइड्स से नोट्स हटाने का तरीका बताएंगे।
 
@@ -173,12 +166,3 @@ Aspose.Slides for .NET आपको अपने PowerPoint प्रेजे�
 ### क्या मैं Aspose.Slides for .NET के साथ PowerPoint प्रस्तुतियों के अन्य पहलुओं में हेरफेर कर सकता हूँ?
 
 हां, Aspose.Slides for .NET पावरपॉइंट प्रेजेंटेशन में हेरफेर के लिए कई तरह की सुविधाएँ प्रदान करता है, जिसमें स्लाइड, आकार, टेक्स्ट और बहुत कुछ शामिल है। विवरण के लिए दस्तावेज़ देखें।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

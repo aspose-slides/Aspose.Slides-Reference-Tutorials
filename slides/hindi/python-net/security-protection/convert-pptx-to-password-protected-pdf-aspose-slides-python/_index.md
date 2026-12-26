@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके पावरपॉइंट प्रेजेंटेशन को पासवर्ड-संरक्षित पीडीएफ में कैसे बदलें
 
 आज के डिजिटल युग में, प्रस्तुतियों को सुरक्षित रूप से साझा करना महत्वपूर्ण है। कल्पना करें कि आपको अपने व्यावसायिक प्रस्ताव या शैक्षिक सामग्री को वितरित करने की आवश्यकता है, जबकि यह सुनिश्चित करना है कि केवल अधिकृत व्यक्ति ही इसे एक्सेस कर सकें। यहीं पर आपके पावरपॉइंट प्रेजेंटेशन को पासवर्ड-संरक्षित पीडीएफ में बदलना काम आता है। यह ट्यूटोरियल आपको इस कार्यक्षमता को सहजता से प्राप्त करने के लिए पायथन के लिए Aspose.Slides का उपयोग करने के बारे में मार्गदर्शन करेगा।
@@ -99,11 +94,3 @@ def save(presentation, path, format, options):
 # चित्रण प्रयोजनों के लिए वास्तविक Aspose.Slides फ़ंक्शनों का अनुकरण करने के लिए नकली विधियों का उपयोग करना।
 save(presentation, output_dir + "secure_pptx.pdf\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

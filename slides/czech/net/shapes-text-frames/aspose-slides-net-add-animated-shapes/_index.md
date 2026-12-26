@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Přidání animovaných tvarů do prezentací pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -223,11 +218,3 @@ Nyní byste měli být vybaveni znalostmi pro vytváření adresářů, přidáv
 
 5. **Kde najdu další zdroje nebo podporu pro Aspose.Slides?**
    - Navštivte [Fórum komunity Aspose](https://forum.aspose.com/c/slides/11) klást otázky a sdílet zkušenosti s ostatními uživateli.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

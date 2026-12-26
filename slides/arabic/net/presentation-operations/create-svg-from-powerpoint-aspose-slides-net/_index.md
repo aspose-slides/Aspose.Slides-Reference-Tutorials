@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحويل شرائح PowerPoint إلى SVG باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -188,11 +183,3 @@ using (Stream fileStream = System.IO.File.OpenWrite(dataDir + "/Aspose_out.svg")
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 باتباع هذا الدليل، ستكون على الطريق الصحيح للاستفادة من Aspose.Slides لـ .NET بفعالية في مشاريعك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

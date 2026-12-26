@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Slides для Python: добавление линий тренда к диаграммам в презентациях
 
 ## Введение
@@ -246,11 +241,3 @@ save_presentation_with_trend_lines()
 ### Заключение
 
 Следуя этому руководству, вы узнали, как использовать Aspose.Slides для Python для создания и настройки линий тренда в диаграммах в презентациях. Эти методы могут значительно улучшить визуальную привлекательность и аналитическую глубину ваших слайдов, основанных на данных.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

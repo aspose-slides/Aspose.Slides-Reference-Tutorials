@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة صورة من كائن SVG في شرائح Java
-
 
 ## مقدمة لإضافة صورة من كائن SVG في شرائح Java
 
@@ -128,11 +121,3 @@ finally
 ### هل يمكنني تخصيص مظهر صورة SVG، مثل الألوان أو الأنماط، بعد إضافتها إلى الشريحة؟
 
 نعم، يمكنك تخصيص مظهر صورة SVG باستخدام Aspose.Slides لواجهة برمجة تطبيقات Java الشاملة. يمكنك تغيير الألوان وتطبيق الأنماط وإجراء تعديلات أخرى حسب الحاجة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Allineamento e formattazione delle forme nelle diapositive
-
 
 ## Introduzione
 
@@ -52,11 +45,3 @@ Scopri come creare slide di presentazione accattivanti con forme abbozzate utili
 Scopri come aggiungere un offset di estensione a sinistra per una cornice in PowerPoint utilizzando Aspose.Slides per .NET. Guida dettagliata con esempio di codice sorgente completo.
 ### [Sostituzione del titolo dell'immagine della cornice dell'oggetto OLE nelle diapositive della presentazione](./substituting-picture-title-ole-object-frame/)
 Scopri come sostituire i titoli delle immagini delle cornici degli oggetti OLE nelle diapositive di una presentazione utilizzando Aspose.Slides per .NET. Guida dettagliata con codice sorgente completo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

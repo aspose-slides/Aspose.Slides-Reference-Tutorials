@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Organisieren Sie den Diagrammlayouttyp in SmartArt mit Java
 
 ## Einführung
@@ -63,11 +57,3 @@ Ja, Entwickler können auf die ausführliche Dokumentation von Aspose.Slides fü
 Ja, Sie können auf eine kostenlose Testversion von Aspose.Slides zugreifen, um die Funktionen zu erkunden, bevor Sie eine Kaufentscheidung treffen.
 ### Wo kann ich Unterstützung bei Fragen zu Aspose.Slides erhalten?
 Für Hilfe oder Fragen zu Aspose.Slides können Sie das Support-Forum besuchen [Hier](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

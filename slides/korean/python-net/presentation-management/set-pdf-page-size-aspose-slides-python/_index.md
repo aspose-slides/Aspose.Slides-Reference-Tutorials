@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python에서 Aspose.Slides를 사용하여 PDF 페이지 크기를 설정하는 방법: 개발자 가이드
 
 ## 소개
@@ -170,11 +165,3 @@ Python용 Aspose.Slides를 사용하여 PDF 페이지 크기를 설정하면 프
 - **임시 면허:** [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 
 오늘 이 솔루션을 구현하여 프레젠테이션 관리 역량을 향상시켜 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

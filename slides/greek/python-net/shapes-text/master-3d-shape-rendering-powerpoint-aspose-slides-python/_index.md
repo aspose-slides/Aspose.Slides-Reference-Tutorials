@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κατακτήστε την απόδοση τρισδιάστατων σχημάτων στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Python
 
 ## Εισαγωγή
@@ -171,11 +166,3 @@ def render_3d_shape():
 - [Δωρεάν δοκιμή και πληροφορίες αδειοδότησης](https://releases.aspose.com/slides/python-net/)
 
 Ελπίζουμε ότι αυτός ο οδηγός θα σας βοηθήσει να αξιοποιήσετε τη δύναμη των τρισδιάστατων σχημάτων στις παρουσιάσεις σας. Καλή παρουσίαση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

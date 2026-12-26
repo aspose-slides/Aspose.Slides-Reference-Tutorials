@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställa in positionsaxeln i Java-bilder
-
 
 ## Introduktion till att ställa in positionsaxeln i Aspose.Slides för Java
 
@@ -108,11 +101,3 @@ if (pres != null) pres.dispose();
 ```
 
 Det var allt för den här handledningen. Du har lärt dig hur man ställer in positionsaxeln i ett diagram med hjälp av Aspose.Slides för Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa anpassade diagram i .NET med hjälp av Aspose.Slides
 ## Hur man skapar och anpassar diagram i .NET med hjälp av Aspose.Slides
 ### Introduktion
@@ -160,11 +155,3 @@ Redo att testa det? Börja bygga effektfulla diagram idag!
 ### Resurser
 - [Aspose Slides-dokumentation](https://reference.aspose.com/slides/net/)
 - [Ladda ner Aspose.Slides](https://releases.aspose.com/slides/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides ile Java'da PowerPoint Şekillerinde Ustalaşma: Dinamik Sunumlar için Şekiller Oluşturun ve Bağlayın
 
 **Dinamik Sunumların Gücünü Açığa Çıkarın: Java için Aspose.Slides ile Şekil Oluşturma ve Bağlantılarda Ustalaşma**
@@ -184,11 +179,3 @@ Artık Aspose.Slides for Java kullanarak PowerPoint'te şekiller oluşturma ve b
 - [Ücretsiz Deneme](https://releases.aspose.com/slides/java/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

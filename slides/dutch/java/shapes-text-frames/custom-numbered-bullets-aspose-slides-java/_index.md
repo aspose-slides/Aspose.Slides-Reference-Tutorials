@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beheers aangepaste genummerde opsommingstekens in PowerPoint met Aspose.Slides voor Java
 
 Het maken van boeiende en overzichtelijke PowerPoint-presentaties is essentieel, vooral wanneer u met complexe gegevens of gedetailleerde instructies werkt. Een krachtige functie die de helderheid en professionaliteit van uw dia's kan verbeteren, zijn aangepaste genummerde opsommingstekens. Deze tutorial begeleidt u bij de implementatie van deze functionaliteit met Aspose.Slides voor Java.
@@ -199,11 +194,3 @@ A: Veelvoorkomende problemen zijn onder andere onjuiste alinea-opmaak of fouten 
 - **Gratis proefperiode**: [Aspose gratis proefperiode](https://releases.aspose.com/slides/java/)
 - **Tijdelijke licentie**: [Een tijdelijke licentie verkrijgen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/slides/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

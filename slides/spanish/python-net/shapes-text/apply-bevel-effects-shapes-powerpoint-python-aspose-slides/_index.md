@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo aplicar efectos de bisel a formas en PowerPoint con Aspose.Slides y Python
 
 ## Introducción
@@ -175,11 +170,3 @@ Si sigue estas prácticas recomendadas, podrá mantener un funcionamiento fluido
 - [Foro de soporte](https://forum.aspose.com/c/slides/11)
 
 ¡Comience a explorar las amplias capacidades de Aspose.Slides para Python y mejore sus presentaciones hoy mismo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

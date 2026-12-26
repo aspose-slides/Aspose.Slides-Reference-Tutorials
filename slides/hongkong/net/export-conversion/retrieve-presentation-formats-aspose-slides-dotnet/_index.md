@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 擷取簡報檔案格式：逐步指南
 
 ## 介紹
@@ -183,11 +178,3 @@ switch (info.LoadFormat)
 - **支援**： [Aspose 論壇 - 幻燈片](https://forum.aspose.com/c/slides/11) 
 
 踏上 Aspose.Slides 之旅，釋放 .NET 中自動示範管理的潛力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में प्रस्तुति गुण अपडेट करें
-
 
 ## जावा स्लाइड्स में प्रेजेंटेशन गुण अपडेट करने का परिचय
 
@@ -120,11 +113,3 @@ Aspose.Slides for Java आपको दस्तावेज़ गुणों 
 ### मैं Aspose.Slides for Java के दस्तावेज़ों तक कैसे पहुंच सकता हूं?
 
 आप निम्न लिंक पर जाकर Aspose.Slides for Java के दस्तावेज़ तक पहुँच सकते हैं: [Aspose.Slides for Java दस्तावेज़ीकरण](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

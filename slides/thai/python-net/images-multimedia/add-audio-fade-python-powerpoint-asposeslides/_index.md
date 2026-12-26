@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เพิ่มประสิทธิภาพการนำเสนอ PowerPoint: เพิ่มการเฟดเสียงเข้า/ออกโดยใช้ Aspose.Slides สำหรับ Python
 
 ## การแนะนำ
@@ -208,11 +203,3 @@ A5: ใช้ Aspose.Slides ร่วมกับไลบรารี เช่
 - **ดาวน์โหลด:** [รับ Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **ซื้อ:** [ซื้อใบอนุญาต](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี:** [เริ่มต้นที่นี่](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

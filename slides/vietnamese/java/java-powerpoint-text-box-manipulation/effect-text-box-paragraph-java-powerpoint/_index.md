@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hiệu ứng đoạn văn bản hộp văn bản trong Java PowerPoint
 
 ## Giới thiệu
@@ -68,11 +62,3 @@ Tài liệu chi tiết có sẵn [đây](https://reference.aspose.com/slides/jav
 Bạn có thể nhận được giấy phép tạm thời từ [đây](https://purchase.aspose.com/temporary-license/).
 ### Aspose.Slides for Java có hỗ trợ các định dạng tệp PowerPoint khác ngoài .pptx không?
 Có, nó hỗ trợ nhiều định dạng PowerPoint khác nhau bao gồm .ppt, .pptx, .pptm, v.v.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

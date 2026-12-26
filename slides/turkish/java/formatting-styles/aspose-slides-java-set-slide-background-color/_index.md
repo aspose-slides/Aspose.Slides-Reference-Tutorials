@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java Kullanarak Slayt Arkaplan Rengini Ayarlama: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -156,11 +151,3 @@ A5: Evet, slaytlar üzerinde yineleme yapın `pres.getSlides().get_Item(index)` 
 - **Destek Forumu**: [Aspose Topluluk Desteği](https://forum.aspose.com/c/slides/11)
 
 Bu tekniklerde ustalaşarak, güçlü sunum otomasyonu ve özelleştirmesi için Aspose.Slides Java'yı kullanma yolunda iyi bir mesafe kat etmiş olursunuz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

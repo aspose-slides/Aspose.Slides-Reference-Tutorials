@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Měřené licencování v Javě Slides
-
 
 ## Úvod do měřeného licencování v Aspose.Slides pro Javu
 
@@ -115,12 +108,3 @@ Pokud překročíte svůj limit měření, možná budete muset upgradovat licen
 ### Potřebuji pro licencování na základě měření připojení k internetu?
 
 Ano, k nastavení a ověření licencí na základě měření je vyžadováno připojení k internetu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

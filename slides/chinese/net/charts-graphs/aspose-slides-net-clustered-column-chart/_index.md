@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides .NET 创建和验证簇状柱形图
 
 在动态的数据呈现世界中，图表是高效传达复杂信息不可或缺的工具。本教程将指导您使用 **Aspose.Slides for .NET**。
@@ -143,11 +138,3 @@ A5：浏览 Aspose.Slides 文档以了解其他配置。
 - **支持论坛**： [Aspose Slides 支持](https://forum.aspose.com/c/slides/11)
 
 掌握这些技巧，你就能创建出视觉震撼、功能强大的图表，提升你的演示效果。祝你编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

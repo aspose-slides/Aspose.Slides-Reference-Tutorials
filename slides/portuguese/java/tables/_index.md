@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriais de gerenciamento de tabelas do PowerPoint com Aspose.Slides para Java
 
 Descubra como trabalhar efetivamente com tabelas em apresentações do PowerPoint com nossos tutoriais completos de Java do Aspose.Slides. Estes guias passo a passo ensinam como criar tabelas, formatar células e bordas, mesclar células, aplicar estilos e preencher tabelas com dados programaticamente. Cada tutorial fornece exemplos práticos de código Java para tarefas comuns de manipulação de tabelas, ajudando você a criar aplicativos mais eficientes que podem apresentar dados tabulares de forma clara e profissional em suas apresentações.
@@ -74,11 +69,3 @@ Aprenda a atualizar tabelas do PowerPoint programaticamente usando o Aspose.Slid
 - [Baixe Aspose.Slides para Java](https://releases.aspose.com/slides/java/)
 - [Suporte gratuito](https://forum.aspose.com/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

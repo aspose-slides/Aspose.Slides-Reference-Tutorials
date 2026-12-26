@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementace záložního písma v Aspose.Slides v Javě
 ## Zavedení
 Zajistit, aby se ve vaší prezentaci zobrazovala správná písma, zejména při práci s více jazyky a písmy, může být náročné. Aspose.Slides pro Javu poskytuje robustní řešení pro bezproblémovou správu pravidel pro záložní písma, což vám pomáhá zachovat vizuální integritu napříč různými systémy a zařízeními.
@@ -117,11 +112,3 @@ A5: Pro komerční aplikace si zakupte licenci od [Nákupní stránka Aspose](ht
 - **Stáhnout**Získejte nejnovější verzi z [Vydání Aspose.Slides](https://releases.aspose.com/slides/java/).
 - **Nákup a zkušební verze**Více informací o možnostech licencování naleznete na [Nákupní stránka Aspose](https://purchase.aspose.com/buy) a začněte s bezplatnou zkušební verzí.
 - **Podpora**V případě dotazů navštivte [Fórum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

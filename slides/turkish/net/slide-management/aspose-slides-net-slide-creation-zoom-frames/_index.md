@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gelişmiş Sunumlar için Aspose.Slides .NET ile Slayt Oluşturma ve Yakınlaştırma Çerçevelerinde Ustalaşma
 
 ## giriiş
@@ -189,11 +184,3 @@ A: Sunumunuzu farklı PowerPoint sürümlerinde test ederek uyumluluğu sağlay�
 - [Satın almak](https://purchase.aspose.com/buy)
 - [Ücretsiz Deneme](https://releases.aspose.com/slides/net/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

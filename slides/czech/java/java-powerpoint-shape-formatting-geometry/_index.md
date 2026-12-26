@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formátování a geometrie tvarů v PowerPointu v Javě
 
 ## Zavedení
@@ -82,11 +76,3 @@ Naučte se, jak v tomto podrobném návodu krok za krokem načíst data o efekti
 Naučte se, jak v PowerPointu načíst efektivní data pro zkosení tvarů pomocí Aspose.Slides pro Javu. Vylepšete své prezentace ohromujícími vizuálními efekty.
 ### [Skrýt tvary v PowerPointu](./hide-shapes-powerpoint/)
 Naučte se, jak skrýt tvary v PowerPointu pomocí Aspose.Slides pro Javu s naším podrobným návodem krok za krokem. Ideální pro vývojáře Javy všech úrovní.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

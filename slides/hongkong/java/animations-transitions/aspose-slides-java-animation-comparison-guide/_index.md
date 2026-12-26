@@ -67,10 +67,6 @@ url: /zh-hant/java/animations-transitions/aspose-slides-java-animation-compariso
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立動態 PowerPoint Java – Aspose.Slides 動畫類型指南
 
 ## 簡介
@@ -280,11 +276,3 @@ A: 重複使用 `EffectType` 實例，及時釋放簡報，並考慮快取動畫
 - [新增 Fly 動畫 PowerPoint Aspose Slides Java](/slides/java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-java/)
 - [精通 PowerPoint 動畫 Aspose Slides Java](/slides/java/animations-transitions/master-powerpoint-animations-aspose-slides-java/)
 - [取得 PowerPoint 動畫 Aspose Slides Java](/slides/java/animations-transitions/retrieve-powerpoint-animations-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเรียนรู้แผนภูมิ PowerPoint อย่างเชี่ยวชาญ: การกำหนดระยะห่างของป้ายแกนหมวดหมู่ด้วย Aspose.Slides สำหรับ Python
 
 ## การแนะนำ
@@ -185,11 +180,3 @@ save_presentation(presentation, "YOUR_OUTPUT_DIRECTORY/charts_set_category_axis_
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
 
 ใช้พลังของ Aspose.Slides เพื่อเพิ่มประสิทธิภาพการนำเสนอของคุณ และอย่าลังเลที่จะสำรวจความเป็นไปได้เพิ่มเติมด้วยเครื่องมืออเนกประสงค์นี้ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

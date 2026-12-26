@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como girar os títulos dos eixos do gráfico no PowerPoint usando o Aspose.Slides para Java: um guia passo a passo
 ## Introdução
 Com dificuldades para orientar os títulos dos eixos dos gráficos em suas apresentações do PowerPoint? Girar os títulos dos eixos dos gráficos pode melhorar significativamente a legibilidade e o apelo estético da sua apresentação. Neste tutorial, exploraremos como definir o ângulo de rotação dos títulos dos eixos dos gráficos usando o Aspose.Slides para Java, oferecendo controle preciso sobre seus gráficos do PowerPoint.
@@ -117,11 +112,3 @@ Neste tutorial, abordamos como girar os títulos dos eixos dos gráficos usando 
 - [Solicitação de Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
 Esperamos que este guia ajude você a dominar a arte de girar títulos de eixos de gráficos no PowerPoint usando o Aspose.Slides para Java. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

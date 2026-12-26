@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสร้างภาพขนาดย่อของสไลด์
-
 
 ## การแนะนำ:
 
@@ -45,11 +38,3 @@
 สร้างภาพขนาดย่อจากสไลด์ที่มีบันทึกย่อโดยใช้ Aspose.Slides สำหรับ .NET เรียนรู้ทีละขั้นตอนเกี่ยวกับการแยกบันทึกย่อ สร้างภาพขนาดย่อ และปรับปรุงการจัดการ PowerPoint ของคุณ 
 ### [สร้างภาพขนาดย่อด้วยขนาดที่กำหนดเอง](./generate-thumbnail-with-custom-dimensions/)
 เรียนรู้วิธีสร้างภาพขนาดย่อที่กำหนดเองในสไลด์โดยใช้ Aspose.Slides สำหรับ .NET คำแนะนำทีละขั้นตอนพร้อมโค้ดต้นฉบับ ปรับปรุงการนำเสนอของคุณด้วยภาพที่น่าสนใจ 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

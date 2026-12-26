@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Groepsvormen maken in PowerPoint met Aspose.Slides
 
 Aspose.Slides voor .NET biedt uitgebreide API's om PowerPoint-presentaties programmatisch te maken en te bewerken. Dit voorbeeld laat zien hoe u een groepsvorm maakt, er meerdere rechthoekige vormen aan toevoegt, de vormen correct positioneert, een kader toevoegt en de presentatie opslaat. Groepsvormen zijn essentieel voor het ordenen van gerelateerde vormen die als één geheel moeten worden bewerkt, waardoor u meer structuur en controle over uw presentatie-elementen krijgt.
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/shapes/create-group-shape" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Installatie-instructies
 
@@ -59,11 +47,3 @@ Aspose.Slides voor .NET biedt uitgebreide API's om PowerPoint-presentaties progr
 
 - [Aspose.Slides voor .NET-documentatie](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides voor .NET API-referentie](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

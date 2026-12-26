@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládněte zarovnání textu v tabulkách PowerPointu pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -178,11 +173,3 @@ Jste připraveni implementovat toto ve svých projektech? Ponořte se do níže 
 - **Fórum podpory**: [Nápověda komunity Aspose](https://forum.aspose.com/c/slides/11)
 
 Dodržováním tohoto návodu jste na dobré cestě k zvládnutí zarovnání textu v tabulkách PowerPointu pomocí Aspose.Slides pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

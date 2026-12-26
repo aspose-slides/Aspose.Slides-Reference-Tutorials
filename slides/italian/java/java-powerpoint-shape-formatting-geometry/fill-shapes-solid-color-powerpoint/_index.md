@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Riempire le forme con un colore pieno in PowerPoint
 
 ## Introduzione
@@ -93,11 +87,3 @@ Sì, Aspose.Slides per Java consente di aprire, modificare e salvare le presenta
 Sì, puoi scaricare una versione di prova gratuita da [Sito web di Aspose](https://releases.aspose.com/).
 ### Dove posso trovare ulteriore documentazione e supporto?
 La documentazione dettagliata è disponibile su [Sito web di Aspose](https://reference.aspose.com/slides/java/), e puoi cercare supporto su [Forum di Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

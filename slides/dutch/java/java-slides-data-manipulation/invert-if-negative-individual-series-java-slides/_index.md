@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Omkeren indien negatief voor individuele series in Java-dia's
-
 
 ## Inleiding tot het omkeren indien negatief voor individuele series in Java-dia's
 
@@ -139,11 +132,3 @@ Ja, u kunt de weergave van de omgekeerde datapunten aanpassen. Aspose.Slides voo
 ### Waar kan ik de documentatie voor Aspose.Slides voor Java vinden?
 
 U kunt de documentatie voor Aspose.Slides voor Java raadplegen op [hier](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

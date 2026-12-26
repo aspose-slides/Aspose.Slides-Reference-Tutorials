@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Folie an die genaue Position in einer anderen Präsentation kopieren
-
 
 ## Einführung in Aspose.Slides für .NET
 
@@ -102,11 +95,3 @@ Ja, mit Aspose.Slides können Sie Folieninhalte, einschließlich Text, Bilder, F
 ### Wo finde ich weitere Dokumentation und Beispiele für Aspose.Slides?
 
 Eine umfassende Dokumentation und Beispiele zu Aspose.Slides für .NET finden Sie in der Dokumentation: [Aspose.Slides für .NET-Dokumentation](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

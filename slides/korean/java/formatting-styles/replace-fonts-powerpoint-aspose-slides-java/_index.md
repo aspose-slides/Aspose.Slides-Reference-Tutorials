@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java를 사용하여 PowerPoint 프레젠테이션의 글꼴을 바꾸는 방법
 
 ## 소개
@@ -169,11 +164,3 @@ Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션 전체에�
 - **지원하다**: https://forum.aspose.com/c/slides/11
 
 질문이나 도움이 필요하면 Aspose 포럼에 문의하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

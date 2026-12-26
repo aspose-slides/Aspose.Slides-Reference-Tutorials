@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Τεχνικές απόδοσης PowerPoint σε Java
-
 
 ## Εισαγωγή
 
@@ -46,11 +39,3 @@
 Μάθετε πώς να αποδίδετε emoji σε παρουσιάσεις PowerPoint χωρίς κόπο χρησιμοποιώντας το Aspose.Slides για Java. Βελτιώστε την αλληλεπίδραση με εκφραστικά γραφικά.
 ### [Επιλογές απόδοσης στο PowerPoint](./render-options-powerpoint/)
 Μάθετε πώς να χειρίζεστε επιλογές απόδοσης σε παρουσιάσεις PowerPoint χρησιμοποιώντας το Aspose.Slides για Java. Προσαρμόστε τις διαφάνειές σας για βέλτιστο οπτικό αποτέλεσμα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

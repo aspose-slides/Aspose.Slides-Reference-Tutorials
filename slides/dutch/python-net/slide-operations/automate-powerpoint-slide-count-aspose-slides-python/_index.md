@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatiseer het tellen van PowerPoint-dia's in Python met Aspose.Slides
 
 ## Dia's openen en tellen in een PowerPoint-presentatie met Aspose.Slides voor Python
@@ -146,11 +141,3 @@ Klaar om je vaardigheden verder te ontwikkelen? Implementeer deze oplossing en z
 - **Gratis proefperiode:** [Aspose gratis proefperiode](https://releases.aspose.com/slides/python-net/)
 - **Tijdelijke licentie:** [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum:** [Aspose-ondersteuning](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

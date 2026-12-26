@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Aspose.Slides: สร้างภาพเคลื่อนไหวสำหรับงานนำเสนอ PowerPoint ใน Python
 
 ## การแนะนำ
@@ -173,11 +168,3 @@ Aspose.Slides ไม่ใช่แค่เพียงสำหรับกา
 ### ขั้นตอนต่อไป
 - ทดลองโดยการเพิ่มแอนิเมชันและเอฟเฟ็กต์ลงในสไลด์ของคุณ
 - สำรวจความสามารถเพิ่มเติมของ Aspose.Slides เพื่อเพิ่มประสิทธิภาพการนำเสนอของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

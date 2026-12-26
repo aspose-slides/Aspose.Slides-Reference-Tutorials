@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipolazione delle diapositive delle note
 
 ## Introduzione
@@ -47,11 +41,3 @@ Scopri come personalizzare intestazione e piè di pagina nelle diapositive di No
 Scopri come rimuovere note da una diapositiva specifica nelle presentazioni di PowerPoint utilizzando Aspose.Slides per .NET. Segui la nostra guida passo passo con il codice sorgente completo per gestire le tue diapositive in modo semplice e intuitivo.
 ### [Rimuovi note da tutte le diapositive](./remove-notes-from-all-slides/)
 Scopri come rimuovere le note da tutte le diapositive delle tue presentazioni PowerPoint utilizzando Aspose.Slides per .NET. Segui questa guida passo passo con esempi completi di codice sorgente per raggiungere facilmente il tuo obiettivo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

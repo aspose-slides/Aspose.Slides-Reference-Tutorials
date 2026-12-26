@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Befintligt diagram i Java-presentationer
-
 
 ## Introduktion till befintliga diagram i Java-presentationer med Aspose.Slides för Java
 
@@ -192,11 +185,3 @@ För att ändra serienamn, använd `fact.getCell(worksheetIndex, columnIndex, ro
 ### Finns det något sätt att ta bort en serie från diagrammet?
 
 Ja, du kan ta bort en serie från diagrammet med hjälp av `chart.getChartData().getSeries().removeAt(index)` metod, där `index` är indexet för den serie du vill ta bort.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

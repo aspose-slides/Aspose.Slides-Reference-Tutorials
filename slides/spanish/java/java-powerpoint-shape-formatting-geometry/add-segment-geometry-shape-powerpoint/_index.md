@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar segmento a una forma geométrica en PowerPoint
 
 ## Introducción
@@ -86,11 +80,3 @@ Aspose.Slides para Java es una biblioteca paga, pero puedes descargar una [prueb
 Puede agregar varias formas, incluidos rectángulos, elipses, líneas y formas geométricas personalizadas.
 ### ¿Cómo puedo obtener soporte para Aspose.Slides para Java?
 Puede obtener ayuda de la [Foro de Aspose.Slides](https://forum.aspose.com/c/slides/11) Donde puedes hacer preguntas y obtener ayuda de la comunidad y los desarrolladores.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen Sie ein Kreisdiagramm in PowerPoint mit Aspose.Slides für Python
 
 Visuell ansprechende Diagramme wie das Kreisdiagramm können Ihre PowerPoint-Präsentationen deutlich verbessern, indem sie komplexe Informationen verständlicher machen. Dieses Tutorial führt Sie durch die Erstellung eines Kreisdiagramms mit Aspose.Slides für Python.
@@ -152,11 +147,3 @@ A: Ja, durchlaufen Sie Ihre Datensätze und verwenden Sie die `add_chart` Method
 - **Herunterladen**: Holen Sie sich die neueste Version von [Veröffentlichungen](https://releases.aspose.com/slides/python-net/).
 - **Kauf und kostenlose Testversion**: Zugriff auf Lizenzoptionen unter [Aspose Kauf](https://purchase.aspose.com/buy) oder versuchen Sie eine [Kostenlose Testversion](https://releases.aspose.com/slides/python-net/).
 - **Unterstützung**: Diskutieren Sie mit auf [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

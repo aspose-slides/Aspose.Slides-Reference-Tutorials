@@ -5,11 +5,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Integrasi Data PowerPoint untuk Aspose.Slides Java
 
 Tutorial integrasi data kami menunjukkan kepada Anda cara membuat presentasi berbasis data menggunakan Aspose.Slides di Java. Panduan terperinci ini menunjukkan cara menghubungkan ke berbagai sumber data, menerapkan pembuatan bagan dinamis, membuat tabel yang terikat data, dan mengisi konten presentasi secara otomatis. Setiap tutorial menyertakan contoh kode Java praktis untuk skenario integrasi data umum, membantu Anda membangun aplikasi yang dapat mengubah data bisnis menjadi presentasi visual yang menarik dengan upaya manual yang minimal.
@@ -32,11 +27,3 @@ Pelajari cara menggunakan Aspose.Slides untuk Java guna membuat presentasi yang 
 - [Unduh Aspose.Slides untuk Java](https://releases.aspose.com/slides/java/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

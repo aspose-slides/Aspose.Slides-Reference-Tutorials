@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint को स्वचालित करें: Python के लिए Aspose.Slides का उपयोग करके स्लाइड्स में आकृतियों का पता लगाएं और उनमें बदलाव करें
 
 ## परिचय
@@ -174,12 +169,3 @@ Aspose.Slides क्या प्रदान करता है, इसके 
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 यह ट्यूटोरियल आपको पायथन का उपयोग करके पावरपॉइंट प्रेजेंटेशन को स्वचालित करने में मदद करने के लिए डिज़ाइन किया गया है। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Format Baris Presentasi dengan Tutorial Aspose.Slides .NET
 
 ## Perkenalan
@@ -83,11 +77,3 @@ Kunjungi [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) untuk dukun
 Anda bisa mendapatkan lisensi sementara dari [Lisensi Sementara Aspose.Slides](https://purchase.aspose.com/temporary-license/).
 ### Q5: Di mana saya dapat membeli Aspose.Slides untuk .NET?
 Anda dapat membeli produk dari [Pembelian Aspose.Slides](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تغيير لون سلسلة المخططات في PowerPoint باستخدام Aspose.Slides .NET
 
 ## مقدمة
@@ -165,11 +160,3 @@ pres.Save(dataDir + "/output.pptx");
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
 
 بإتقان Aspose.Slides، ستكون جاهزًا تمامًا لإنشاء عروض تقديمية ديناميكية وجذابة بصريًا، مصممة خصيصًا لتلبية احتياجاتك المحددة. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

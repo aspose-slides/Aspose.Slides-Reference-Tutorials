@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 統計並刪除 OLE 物件框架
 
 在現代數位領域，有效的演示管理至關重要。本教學將教你如何使用 **Aspose.Slides for Python** 統計和刪除 PowerPoint 簡報中的 OLE（物件連結和嵌入）框架，優化內容品質和文件效能。
@@ -149,11 +144,3 @@ def delete_embedded_binary_objects():
 - [下載 Aspose.Slides for Python](https://releases.aspose.com/slides/python-net/)
 - [購買許可證](https://purchase.aspose.com/buy)
 - [免費試用和臨時許可證](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

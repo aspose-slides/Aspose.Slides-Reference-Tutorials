@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides for .NET 格式化橢圓形狀教學課程
 
 ## 介紹
@@ -89,11 +83,3 @@ Aspose.Slides 確保與各種 PowerPoint 版本（包括最新版本）相容。
 向社區尋求協助 [Aspose.Slides論壇](https://forum。aspose.com/c/slides/11).
 ### 是否有直接購買 Aspose.Slides for .NET 的選項？
 是的，您可以直接購買圖書館 [這裡](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

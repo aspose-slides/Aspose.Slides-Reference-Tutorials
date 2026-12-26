@@ -45,11 +45,6 @@ url: /de/java/charts-graphs/aspose-slides-java-chart-creation-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen eines gruppierten Säulendiagramms in Java mit Aspose.Slides
 
 ## Wie man ein Diagramm in Java erstellt: Einführung
@@ -258,12 +253,3 @@ A: Laden Sie die Präsentation erneut mit `new Presentation("file.pptx")`, ände
 - [Wie man ein gestapeltes Säulendiagramm in Java mit Aspose.Slides erstellt – Ein umfassender Leitfaden](/slides/java/charts-graphs/aspose-slides-java-stacked-column-charts/)
 - [Wie man ein Diagramm in Java mit Aspose.Slides erstellt – Diagrammerstellung und Validierung meistern](/slides/java/charts-graphs/aspose-slides-chart-creation-validation-java/)
 - [Diagramme in Java mit Aspose.Slides erstellen & formatieren: Ein umfassender Leitfaden](/slides/java/charts-graphs/create-format-charts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

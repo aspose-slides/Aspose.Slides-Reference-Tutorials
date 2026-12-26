@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Převod PowerPointu do PDF s rozvržením podkladů pomocí Aspose.Slides v Javě
 
 ## Zavedení
@@ -163,11 +158,3 @@ A: Možnosti rozvržení umožňují konfigurace jako čtyři nebo devět snímk
 - **Fórum podpory:** [Podpora komunity Aspose](https://forum.aspose.com/c/slides/11)
 
 Tento tutoriál vás vybaví znalostmi pro implementaci sofistikovaných funkcí pro převod prezentací pomocí Aspose.Slides pro Javu. Začněte experimentovat a integrovat tyto funkce do svých projektů ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

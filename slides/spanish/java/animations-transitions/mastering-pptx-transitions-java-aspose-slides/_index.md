@@ -48,10 +48,6 @@ url: /es/java/animations-transitions/mastering-pptx-transitions-java-aspose-slid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dominar la modificación de transiciones PPTX en Java con Aspose.Slides
 
 En esta guía descubrirás **cómo agregar la dependencia Maven de Aspose Slides** y luego usarla para **modificar transiciones PPTX** de forma programática. Ya sea que necesites cambiar el tiempo de animación, aplicar un estilo de transición uniforme o automatizar presentaciones para pipelines CI/CD, los pasos a continuación te brindan control total sobre cada efecto de diapositiva en un flujo de trabajo basado en Java.
@@ -272,11 +268,3 @@ A: Sí—sigue buenas prácticas como liberar objetos rápidamente y agrupar cam
 - [dependencia maven de aspose slides: agregar y configurar gráficos en presentaciones usando Aspose.Slides para Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Animaciones avanzadas de diapositivas Aspose Slides Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [Convertir PPTX a HTML5 con animaciones usando Aspose.Slides en Java](/slides/java/export-conversion/convert-pptx-to-html5-animations-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

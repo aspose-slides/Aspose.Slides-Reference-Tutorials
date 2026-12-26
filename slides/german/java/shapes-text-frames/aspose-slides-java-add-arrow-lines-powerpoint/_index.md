@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java meistern: Pfeilförmige Linien zu PowerPoint-Folien hinzufügen
 
 ## Einführung
@@ -175,12 +170,3 @@ A5: Laden Sie die neueste Version herunter von [Aspose.Slides für Java-Versione
 - **Herunterladen:** [Neuerscheinungen](https://releases.aspose.com/slides/java/)
 - **Kaufen:** [Aspose.Slides kaufen](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion:** [Kostenlose Aspose-Testversion](
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

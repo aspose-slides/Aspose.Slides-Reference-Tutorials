@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvořit a nakonfigurovat prezentaci pomocí Aspose.Slides v Javě
 
 Programové vytváření dynamických prezentací může zefektivnit pracovní postupy, zejména při práci s vizualizací dat, jako jsou grafy. V tomto tutoriálu se naučíte, jak vytvářet a konfigurovat prezentace pomocí Aspose.Slides pro Javu, což umožňuje automatizaci generování vizuálně poutavých a informativních prezentací.
@@ -194,11 +189,3 @@ A5: Zajistěte, aby všechny prostředky byly správně odstraněny, a zkontrolu
 - **Bezplatná zkušební verze**: [Začněte s bezplatnou zkušební verzí](https://releases.aspose.com/slides/java/)
 - **Dočasná licence**: [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

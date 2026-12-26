@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा पावरपॉइंट रेंडरिंग तकनीक
-
 
 ## परिचय
 
@@ -46,11 +39,3 @@ Aspose.Slides for Java का उपयोग करके PowerPoint में 
 Aspose.Slides for Java का उपयोग करके PowerPoint प्रस्तुतियों में इमोजी को आसानी से प्रस्तुत करना सीखें। अभिव्यंजक दृश्यों के साथ सहभागिता बढ़ाएँ।
 ### [पावरपॉइंट में रेंडर विकल्प](./render-options-powerpoint/)
 Aspose.Slides for Java का उपयोग करके PowerPoint प्रस्तुतियों में रेंडरिंग विकल्पों में हेरफेर करना सीखें। इष्टतम दृश्य प्रभाव के लिए अपनी स्लाइड्स को कस्टमाइज़ करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

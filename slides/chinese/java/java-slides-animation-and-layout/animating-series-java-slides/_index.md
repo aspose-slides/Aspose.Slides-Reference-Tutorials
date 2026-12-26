@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 幻灯片中的动画系列
-
 
 ## Aspose.Slides for Java 动画系列简介
 
@@ -133,11 +126,3 @@ finally
 ### 如何自定义动画持续时间和延迟？
 
 您可以通过设置动画效果的属性来自定义动画的时长和延迟。查看 Aspose.Slides for Java 文档，了解可用的自定义选项详情。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

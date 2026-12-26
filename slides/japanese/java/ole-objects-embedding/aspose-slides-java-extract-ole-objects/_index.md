@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java をマスターする: プレゼンテーションから OLE オブジェクトデータを抽出する
 
 今日のデジタル環境において、プレゼンテーションを効率的に管理することは非常に重要です。特に、スプレッドシートやPowerPointスライド内のドキュメントなどの埋め込みオブジェクトを扱う場合はなおさらです。このチュートリアルでは、Aspose.Slides for Javaを使用してプレゼンテーションファイルを読み込み、コンテンツにアクセスし、埋め込まれたOLE（オブジェクトのリンクと埋め込み）オブジェクトからシームレスにデータを抽出する方法を説明します。
@@ -173,11 +168,3 @@ try (FileOutputStream fstr = new FileOutputStream(extractedPath)) {
 - [無料トライアルと一時ライセンス](https://releases.aspose.com/slides/java/)
 
 このチュートリアルでは、Aspose.Slides for Java を使用してプレゼンテーション内の OLE オブジェクトを管理するための知識を習得し、複雑なファイル タイプを処理するワークフローを効率化します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

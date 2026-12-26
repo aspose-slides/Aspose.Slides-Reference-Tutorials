@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Widok slajdu i manipulacja układem
-
 
 ## Wstęp
 
@@ -37,11 +30,3 @@ Dowiedz się, jak zarządzać prezentacjami w normalnym stanie widoku, używają
 Dowiedz się, jak łączyć filmy ze slajdami programu PowerPoint za pomocą Aspose.Slides dla .NET. Ten przewodnik krok po kroku zawiera kod źródłowy i wskazówki dotyczące tworzenia interaktywnych i angażujących prezentacji z połączonymi filmami.
 ### [Zarządzaj kontrolką ActiveX w prezentacji](./manage-activex-control/)
 Dowiedz się, jak ulepszyć prezentacje PowerPoint za pomocą kontrolek ActiveX przy użyciu Aspose.Slides dla .NET. Nasz przewodnik krok po kroku obejmuje wstawianie, manipulację, dostosowywanie, obsługę zdarzeń i wiele więcej.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

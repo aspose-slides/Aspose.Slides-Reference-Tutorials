@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Manajemen Font Kustom dengan Aspose.Slides Java
 
 ## Perkenalan
@@ -157,11 +152,3 @@ Dalam tutorial ini, Anda telah mempelajari cara memuat, merender, dan mengelola 
 - [Dukungan Komunitas Aspose](https://forum.aspose.com/c/slides/11)
 
 Dengan menguasai teknik-teknik ini, Anda akan diperlengkapi dengan baik untuk membuat presentasi yang memukau dengan font khusus menggunakan Aspose.Slides untuk Java. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

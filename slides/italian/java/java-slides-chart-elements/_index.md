@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elementi del grafico di Java Slides
-
 
 Siete pronti a portare le vostre capacità di presentazione a un livello superiore? Immergetevi nel mondo dei grafici dinamici nelle diapositive Java utilizzando Aspose.Slides per Java. In questa guida completa, vi guideremo attraverso tutto ciò che dovete sapere per padroneggiare gli elementi dei grafici e rendere le vostre presentazioni davvero uniche.
 
@@ -66,11 +59,3 @@ Esplora Aspose.Slides per Java con tutorial passo passo. Crea splendidi grafici 
 Crea mappe spettacolari nelle presentazioni PowerPoint con Aspose.Slides per Java. Guida passo passo e codice sorgente per sviluppatori Java.
 ### [Grafico a raggiera in Java Slides](./sunburst-chart-java-slides/)
 Crea splendidi grafici a raggiera in Java Slides con Aspose.Slides. Impara passo dopo passo come creare grafici e manipolare i dati.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

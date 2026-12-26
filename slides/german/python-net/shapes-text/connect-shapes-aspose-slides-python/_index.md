@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Verbinden Sie Formen mit Konnektoren in Python mithilfe von Aspose.Slides
 
 ## Einführung
@@ -161,11 +156,3 @@ Umfassende Anleitungen und zusätzliche Anwendungsfälle finden Sie in der Aspos
 - **Unterstützung**: [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Mit diesem Wissen sind Sie bestens gerüstet, um mit Aspose.Slides für Python anspruchsvolle Präsentationen zu erstellen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

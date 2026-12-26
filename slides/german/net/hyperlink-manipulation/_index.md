@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hyperlink-Manipulation
-
 
 ## Einführung:
 
@@ -35,11 +28,3 @@ Erfahren Sie, wie Sie mit Aspose.Slides für .NET Hyperlinks zu Folien in PowerP
 Erfahren Sie, wie Sie Hyperlinks in Präsentationen mit Aspose.Slides für .NET effektiv verwalten. Automatisieren Sie Aufgaben, erstellen Sie interaktive Menüs und verbessern Sie die Benutzerinteraktion.
 ### [Erstellung veränderlicher Hyperlinks](./mutable-hyperlink/)
 Erfahren Sie, wie Sie mit Aspose.Slides für .NET veränderbare Hyperlinks erstellen. Schritt-für-Schritt-Anleitung mit Quellcode für dynamische Präsentationen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

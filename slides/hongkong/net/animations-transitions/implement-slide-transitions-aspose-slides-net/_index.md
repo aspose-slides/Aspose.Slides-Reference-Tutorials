@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 在 PowerPoint 中實作投影片切換
 
 ## 介紹
@@ -146,11 +141,3 @@ presentation.Save(outputDir + "/SampleTransition_out.pptx", SaveFormat.Pptx);
 - **文件:** 存取指南和 API 參考 [Aspose 文檔](https://reference。aspose.com/slides/net/).
 - **下載：** 透過以下方式尋找最新版本 [Aspose 下載](https://releases。aspose.com/slides/net/).
 - **購買和試用：** 探索授權選項 [Aspose 購買](https://purchase.aspose.com/buy) 或開始免費試用 [Aspose 免費試用](https://releases。aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

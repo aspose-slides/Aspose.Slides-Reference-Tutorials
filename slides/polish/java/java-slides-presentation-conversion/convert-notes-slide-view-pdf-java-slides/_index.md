@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj widok slajdu notatek do pliku PDF w slajdach Java
-
 
 ## Wprowadzenie do konwersji widoku slajdu notatek do formatu PDF w slajdach Java
 
@@ -114,11 +107,3 @@ Tak, Aspose.Slides wymaga ważnej licencji do użytku komercyjnego. Licencję mo
 ### Gdzie mogę znaleźć więcej dokumentacji i przykładów?
 
 Pełną dokumentację i przykłady dla Aspose.Slides dla Java można znaleźć pod adresem [Tutaj](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

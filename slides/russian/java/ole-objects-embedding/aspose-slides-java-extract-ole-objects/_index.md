@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Slides Java: извлечение данных объектов OLE из презентаций
 
 В современном цифровом ландшафте эффективное управление презентациями имеет решающее значение, особенно при работе со встроенными объектами, такими как электронные таблицы или документы в слайдах PowerPoint. Это руководство проведет вас через использование Aspose.Slides для Java для загрузки файла презентации, доступа к его содержимому и извлечения данных из встроенных объектов OLE (Object Linking and Embedding) без проблем.
@@ -173,11 +168,3 @@ try (FileOutputStream fstr = new FileOutputStream(extractedPath)) {
 - [Бесплатная пробная версия и временная лицензия](https://releases.aspose.com/slides/java/)
 
 Это руководство даст вам знания по управлению объектами OLE в презентациях с помощью Aspose.Slides для Java, оптимизируя рабочий процесс при обработке сложных типов файлов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

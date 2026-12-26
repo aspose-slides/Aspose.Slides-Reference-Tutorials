@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man extraherar ljud från en PowerPoint-tidslinje med Aspose.Slides för .NET
 ## Introduktion
 Letar du efter att effektivt **extrahera ljud** från tidslinjen för dina PowerPoint-bilder? Oavsett om det gäller att återanvända multimediainnehåll eller integrera bildpresentationer i andra program, kan det vara otroligt användbart att extrahera ljud. Den här handledningen guidar dig genom hur du använder **Aspose.Slides för .NET** för att uppnå denna uppgift.
@@ -128,11 +123,3 @@ A: Den [Aspose-forumet](https://forum.aspose.com/c/slides/11) är en utmärkt re
 - **Gratis provperiod**Börja med en gratis provperiod tillgänglig på [Aspose Gratis Provperiod](https://releases.aspose.com/slides/net/).
 - **Tillfällig licens**Begär det från [Aspose tillfällig licens](https://purchase.aspose.com/temporary-license/).
 - **Stöd**För ytterligare hjälp, besök [Aspose Supportforum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

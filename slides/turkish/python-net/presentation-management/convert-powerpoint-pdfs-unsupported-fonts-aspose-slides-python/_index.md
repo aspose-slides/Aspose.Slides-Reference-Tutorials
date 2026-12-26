@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanılarak PowerPoint Sunumları Desteklenmeyen Yazı Tipleriyle PDF'lere Nasıl Dönüştürülür
 
 ## giriiş
@@ -170,11 +165,3 @@ Sonraki adımlar Aspose.Slides'ın daha gelişmiş özelliklerini keşfetmeyi ve
    - Evet, Aspose.Slides PPTX, XLSX ve daha fazlası gibi çeşitli dışa aktarma formatlarını destekler.
 4. **Sunumum resim veya multimedya dosyaları içeriyorsa ne yapmalıyım?**
    - Aspose.Slides, dönüştürme sırasında sunumlar içindeki gömülü medyayı etkili bir şekilde işler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

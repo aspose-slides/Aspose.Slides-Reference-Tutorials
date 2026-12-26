@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získání hodnot a měřítka jednotek z osy v Java Slides
-
 
 ## Úvod do získávání hodnot a měřítka jednotek z osy v Javě Slides
 
@@ -130,11 +123,3 @@ Ano, Aspose.Slides pro Javu můžete použít v komerčních projektech. Nabíz�
 ### Kde najdu další zdroje a dokumentaci k Aspose.Slides pro Javu?
 
 Komplexní dokumentaci a další zdroje naleznete na [Dokumentace k Aspose.Slides pro Javu](https://reference.aspose.com/slides/java/) webové stránky.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

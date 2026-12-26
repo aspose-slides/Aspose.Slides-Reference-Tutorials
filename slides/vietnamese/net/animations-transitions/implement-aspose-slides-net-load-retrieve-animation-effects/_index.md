@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách sử dụng Aspose.Slides cho .NET: Tải và lấy hiệu ứng hoạt hình trong bản trình bày PowerPoint
 
 Trong thế giới kỹ thuật số phát triển nhanh như hiện nay, các bài thuyết trình là công cụ thiết yếu để truyền tải thông tin hiệu quả. Tuy nhiên, việc quản lý và thao tác các bài thuyết trình này theo chương trình có thể là một thách thức. Hướng dẫn này sẽ hướng dẫn bạn cách sử dụng Aspose.Slides cho .NET để tải các bài thuyết trình PowerPoint và lấy hiệu ứng hoạt hình từ các hình dạng—hợp lý hóa quy trình làm việc của bạn và mở ra những khả năng mới trong quản lý bài thuyết trình.
@@ -169,11 +164,3 @@ Sẵn sàng bắt đầu chưa? Hãy thử áp dụng các giải pháp trên v�
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Hướng dẫn này cung cấp cho bạn các công cụ và kiến thức để sử dụng Aspose.Slides cho .NET một cách hiệu quả. Chúc bạn viết code vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

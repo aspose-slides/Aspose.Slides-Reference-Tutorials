@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Memutar Judul Sumbu Bagan di PowerPoint Menggunakan Aspose.Slides untuk .NET: Panduan Langkah demi Langkah
 ## Perkenalan
 Membuat presentasi yang menarik secara visual sering kali melibatkan penyesuaian diagram untuk menyampaikan cerita data Anda dengan lebih baik. Salah satu tantangan umum adalah menyesuaikan orientasi judul sumbu diagram, terutama saat berhadapan dengan ruang terbatas atau menginginkan estetika desain tertentu. Tutorial ini berfokus pada cara mudah mengatur sudut rotasi judul sumbu diagram menggunakan Aspose.Slides for .NET.
@@ -117,11 +112,3 @@ Dengan mengatur sudut rotasi judul sumbu bagan menggunakan Aspose.Slides untuk .
 - **Uji Coba Gratis**: [Uji Coba Gratis Aspose](https://releases.aspose.com/slides/net/)
 - **Lisensi Sementara**: [Minta Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

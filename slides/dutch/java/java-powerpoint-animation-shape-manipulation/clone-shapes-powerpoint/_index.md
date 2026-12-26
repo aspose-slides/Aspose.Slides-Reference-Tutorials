@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vormen klonen in PowerPoint
 
 ## Invoering
@@ -65,11 +59,3 @@ Jazeker. Nadat u de vormen hebt gekloond en aan een dia hebt toegevoegd, kunt u 
 Ja, u kunt dia's, tekst, afbeeldingen en andere elementen in een PowerPoint-presentatie klonen met Aspose.Slides voor Java.
 ### Is er een proefversie beschikbaar voor Aspose.Slides voor Java?
 Ja, u kunt een gratis proefversie van Aspose.Slides voor Java downloaden van de [website](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

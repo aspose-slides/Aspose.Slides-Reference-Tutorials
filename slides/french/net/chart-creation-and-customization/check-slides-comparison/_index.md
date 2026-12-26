@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comparer les diapositives dans la présentation
-
 
 ## Introduction à la comparaison de diapositives dans une présentation
 
@@ -151,11 +144,3 @@ Vous pouvez exporter des rapports de comparaison vers des formats tels que PDF, 
 ### Existe-t-il des bonnes pratiques pour optimiser les performances de la comparaison de présentations ?
 
 Oui, la mise en œuvre d’algorithmes efficaces et la gestion de l’utilisation de la mémoire sont essentielles pour optimiser les performances de la comparaison de présentations.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

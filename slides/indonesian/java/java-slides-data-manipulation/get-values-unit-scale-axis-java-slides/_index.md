@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mendapatkan Nilai dan Skala Unit dari Axis di Java Slides
-
 
 ## Pengantar untuk Mendapatkan Nilai dan Skala Unit dari Axis di Java Slides
 
@@ -130,11 +123,3 @@ Ya, Anda dapat menggunakan Aspose.Slides untuk Java dalam proyek komersial. Apli
 ### Di mana saya dapat menemukan lebih banyak sumber daya dan dokumentasi untuk Aspose.Slides untuk Java?
 
 Anda dapat menemukan dokumentasi lengkap dan sumber daya tambahan di [Dokumentasi Aspose.Slides untuk Java](https://reference.aspose.com/slides/java/) situs web.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Slides 中渲染表情符号和特殊字符
 
 ## 介绍
@@ -59,11 +53,3 @@ Aspose.Slides 支持多种表情符号，包括自定义表情符号。请确保
 加入 Aspose.Slides 社区 [论坛](https://forum.aspose.com/c/slides/11) 寻求帮助和讨论。
 ### 我可以在没有永久许可证的情况下使用 Aspose.Slides 吗？
 是的，获得临时驾照 [这里](https://purchase.aspose.com/temporary-license/) 适合短期使用。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

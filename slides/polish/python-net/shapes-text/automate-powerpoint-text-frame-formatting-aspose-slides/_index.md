@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatyzacja formatowania ramki tekstowej programu PowerPoint za pomocą Aspose.Slides
 
 ## Opanowanie dostosowywania slajdów w Pythonie: wyodrębnianie efektywnych danych formatu ramki tekstowej
@@ -167,11 +162,3 @@ Biblioteka sprawnie obsługuje duże prezentacje, ale zawsze testuj przy użyciu
 - **Bezpłatny dostęp próbny**: [Rozpocznij bezpłatny okres próbny](https://releases.aspose.com/slides/python-net/)
 - **Informacje o licencji tymczasowej**: [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia**: [Społeczność wsparcia Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

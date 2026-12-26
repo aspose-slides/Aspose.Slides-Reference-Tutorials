@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 將 PowerPoint 簡報轉換為 TIFF
 
 ## 介紹
@@ -168,11 +163,3 @@ presentation.Save(outputDir + "/Tiffoutput_out.tiff", Aspose.Slides.Export.SaveF
 - [臨時許可證申請](https://purchase.aspose.com/temporary-license/)
 
 這些資源將引導您完成專案所需的任何附加功能或故障排除步驟。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

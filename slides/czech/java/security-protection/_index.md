@@ -5,11 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Výukové programy pro zabezpečení a ochranu PowerPointu pro Aspose.Slides v Javě
 
 Naučte se zabezpečit dokumenty PowerPointu s našimi komplexními bezpečnostními tutoriály Aspose.Slides pro vývojáře v Javě. Tyto podrobné průvodce ukazují, jak implementovat ochranu heslem, používat digitální podpisy, spravovat šifrování dokumentů a programově ovládat oprávnění k úpravám. Každý tutoriál poskytuje funkční příklady kódu Java pro běžné bezpečnostní scénáře a pomáhá vám vytvářet aplikace, které zachovávají důvěrnost a integritu dat a zároveň podporují vhodnou spolupráci na obsahu prezentací.
@@ -50,11 +45,3 @@ Naučte se, jak pomocí Aspose.Slides pro Javu zkontrolovat, zda lze prezentaci 
 - [Stáhněte si Aspose.Slides pro Javu](https://releases.aspose.com/slides/java/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

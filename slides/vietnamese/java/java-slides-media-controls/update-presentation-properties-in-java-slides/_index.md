@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cập nhật Thuộc tính Trình bày trong Java Slides
-
 
 ## Giới thiệu về Cập nhật Thuộc tính Trình bày trong Java Slides
 
@@ -120,11 +113,3 @@ Có, Aspose.Slides for Java có thể được sử dụng cho cả dự án cá
 ### Làm thế nào tôi có thể truy cập tài liệu về Aspose.Slides cho Java?
 
 Bạn có thể truy cập tài liệu về Aspose.Slides for Java bằng cách truy cập liên kết sau: [Tài liệu Aspose.Slides cho Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

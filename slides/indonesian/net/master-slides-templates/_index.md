@@ -5,11 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Slide Master dan Template PowerPoint untuk Aspose.Slides .NET
 
 Tutorial slide master dan template kami menyediakan panduan mendalam untuk membuat desain presentasi yang konsisten menggunakan Aspose.Slides di .NET. Panduan langkah demi langkah ini menunjukkan cara membuat dan memodifikasi slide master, menerapkan tata letak khusus, mendesain template yang dapat digunakan kembali, dan mempertahankan konsistensi format di seluruh presentasi. Setiap tutorial menyertakan contoh kode C# terperinci untuk pembuatan presentasi berbasis template, membantu Anda membangun aplikasi yang menghasilkan slide yang dirancang secara profesional dengan branding dan tata letak yang konsisten.
@@ -68,11 +63,3 @@ Pelajari cara mengelola tata letak slide dalam presentasi secara terprogram meng
 - [Unduh Aspose.Slides untuk Net](https://releases.aspose.com/slides/net/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

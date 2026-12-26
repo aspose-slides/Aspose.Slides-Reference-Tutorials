@@ -5,11 +5,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Объекты PowerPoint OLE и руководства по внедрению для Aspose.Slides Java
 
 Освойте сложные компоненты презентации с нашими руководствами Aspose.Slides для объектов OLE и встраивания в Java. Эти подробные руководства показывают, как вставлять, извлекать и манипулировать встроенными объектами, управлять связанными файлами и работать с составными презентациями программно. Каждое руководство включает рабочие примеры кода Java, которые показывают, как реализовать насыщенные документы PowerPoint, содержащие встроенный контент из различных источников, улучшая слайды интерактивными элементами и функциональностью внешних приложений.
@@ -44,11 +39,3 @@
 - [Загрузить Aspose.Slides для Java](https://releases.aspose.com/slides/java/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

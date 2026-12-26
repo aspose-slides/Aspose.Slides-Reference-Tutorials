@@ -5,11 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Pencetakan dan Rendering PowerPoint untuk Aspose.Slides Java
 
 Tutorial pencetakan dan rendering kami menyediakan panduan komprehensif untuk mengonversi konten PowerPoint ke berbagai format output menggunakan Aspose.Slides di Java. Panduan praktis ini menunjukkan cara merender slide sebagai gambar, menghasilkan cetakan berkualitas tinggi, membuat gambar mini, dan mengontrol resolusi rendering serta pengaturan kualitas. Setiap tutorial menyertakan contoh kode Java lengkap untuk skenario rendering umum, membantu Anda membangun aplikasi tangguh yang dapat mereproduksi visual presentasi dengan tepat di berbagai media output.
@@ -35,11 +30,3 @@ Pelajari cara menampilkan slide dengan komentar dan catatan menggunakan Aspose.S
 - [Unduh Aspose.Slides untuk Java](https://releases.aspose.com/slides/java/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java का उपयोग करके प्रेजेंटेशन कैसे बनाएं और कॉन्फ़िगर करें
 
 प्रोग्रामेटिक रूप से गतिशील प्रस्तुतियाँ बनाना वर्कफ़्लो को सुव्यवस्थित कर सकता है, खासकर जब चार्ट जैसे डेटा विज़ुअलाइज़ेशन से निपटना हो। इस ट्यूटोरियल में, आप सीखेंगे कि Aspose.Slides for Java का उपयोग करके प्रस्तुतियाँ कैसे बनाएँ और कॉन्फ़िगर करें, जिससे नेत्रहीन आकर्षक और जानकारीपूर्ण प्रस्तुति निर्माण का स्वचालन सक्षम हो।
@@ -194,11 +189,3 @@ A5: सुनिश्चित करें कि सभी संसाधन
 - **मुफ्त परीक्षण**: [निःशुल्क परीक्षण के साथ शुरुआत करें](https://releases.aspose.com/slides/java/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: [Aspose.Slides फ़ोरम](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

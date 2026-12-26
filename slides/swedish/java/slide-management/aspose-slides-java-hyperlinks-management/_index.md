@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Effektiv hyperlänkhantering i Java-presentationer med Aspose.Slides
 
 ## Introduktion
@@ -130,11 +125,3 @@ A: Iterera igenom alla former och textdelar för att extrahera hyperlänkdata ef
 - **Gratis provperiod:** https://releases.aspose.com/slides/java/
 - **Tillfällig licens:** https://purchase.aspose.com/temporary-license/
 - **Stöd:** https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

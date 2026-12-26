@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Formátování hlavní tabulky a textu v PowerPointu s Aspose.Slides pro Python
 
 ## Zavedení
@@ -240,11 +235,3 @@ Další kroky zahrnují experimentování s různými rozvrženími tabulek, sty
 
 2. **Mohu formátovat text uvnitř obrazců?**
    - Ano, můžete přidat a upravit text v různých tvarech, abyste zdůraznili důležité body.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

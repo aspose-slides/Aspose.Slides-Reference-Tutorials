@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra skapande av PowerPoint-bilder med inre skuggtext med Aspose.Slides .NET
 ## Introduktion
 Att skapa visuellt tilltalande presentationer är viktigt, särskilt när du vill att dina bilder ska sticka ut. Att lägga till sofistikerade texteffekter som inre skuggor kan avsevärt förbättra dina bilders visuella attraktionskraft. Den här handledningen guidar dig genom att skapa en PowerPoint-bild med Aspose.Slides för .NET och tillämpa en imponerande inre skuggeffekt på din text.
@@ -152,11 +147,3 @@ A4: Absolut. Du kan skapa skript för att skapa bilder och dynamiskt tillämpa e
 
 **F5: Hur köper jag en licens för utökade funktioner?**
 A5: Besök [köpsida](https://purchase.aspose.com/buy) för att utforska licensalternativ som passar dina behov.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man tar bort anteckningar på en specifik bild med Aspose.Slides .NET
-
 
 den här steg-för-steg-guiden guidar vi dig genom processen att ta bort anteckningar på en specifik bild i en PowerPoint-presentation med hjälp av Aspose.Slides för .NET. Aspose.Slides är ett kraftfullt bibliotek som låter dig arbeta med PowerPoint-filer programmatiskt. Oavsett om du är en utvecklare eller någon som vill automatisera uppgifter i PowerPoint-presentationer, kommer den här handledningen att hjälpa dig att enkelt uppnå detta.
 
@@ -90,11 +83,3 @@ Aspose.Slides för .NET är ett kommersiellt bibliotek, och du kan hitta prisinf
 
 ### Finns det en testversion av Aspose.Slides för .NET tillgänglig?
 Ja, du kan utforska Aspose.Slides genom att ladda ner en gratis provversion från [här](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

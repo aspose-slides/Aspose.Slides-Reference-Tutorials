@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET で線図形を作成し、書式設定する方法: ステップバイステップガイド
 
 今日のデジタル世界では、視覚的に魅力的なプレゼンテーションを作成することが不可欠です。ビジネスプロフェッショナル、教育者、デザイナーなど、誰にとっても、カスタムフォーマットを使用したダイナミックなスライドを作成することは、メッセージを大幅に強化することができます。Aspose.Slides for .NETを使えば、プレゼンテーションに線図形を簡単に追加し、スタイルを設定できます。このガイドでは、この強力なライブラリを実際に使いこなせるよう、すべての手順を丁寧に解説します。
@@ -189,11 +184,3 @@ Aspose.Slides を使用する際に最適なパフォーマンスを確保する
 
 3. **大規模なプレゼンテーションを効率的に管理するにはどうすればよいでしょうか?**
    - 効率的なデータ構造、バッチ処理を使用し、使用後のオブジェクトを破棄してパフォーマンスを最適化します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

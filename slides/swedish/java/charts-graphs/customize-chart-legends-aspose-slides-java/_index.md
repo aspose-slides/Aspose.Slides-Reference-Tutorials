@@ -71,11 +71,6 @@ url: /sv/java/charts-graphs/customize-chart-legends-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man ändrar legendens teckensnittsfärg i Aspose.Slides för Java
 
 ## Introduktion
@@ -256,12 +251,3 @@ A: Ett diagram kan ha upp till 256 legendposter, begränsat endast av antalet da
 - [Förbättra PowerPoint-diagram: teckensnitt- och axelanpassning med Aspose.Slides för Java](/slides/java/charts-graphs/enhance-powerpoint-charts-aspose-slides-java/)
 - [Aspose.Slides for Java: Dynamiska textramar & teckensnittsanpassningsguide](/slides/java/shapes-text-frames/aspose-slides-java-dynamic-text-frames-fonts/)
 - [Animera diagram i PowerPoint med Aspose.Slides för Java – En steg‑för‑steg‑guide](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man anpassar teckensnittet för förklaringar i .NET-diagram med hjälp av Aspose.Slides
 
 ## Introduktion
@@ -177,11 +172,3 @@ Absolut! Biblioteket integreras även sömlöst i webbapplikationer.
 - **Supportforum**: [Aspose Community Support](https://forum.aspose.com/c/slides/11)
 
 Ge dig ut på din resa för att skapa mer engagerande presentationer genom att anpassa diagramförklaringar idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando a precisão de rótulos de dados em gráficos do PowerPoint com Aspose.Slides .NET
 
 ## Introdução
@@ -162,11 +157,3 @@ A Aspose oferece integrações para soluções de armazenamento em nuvem que voc
 - **Teste gratuito:** [Comece com um teste gratuito](https://releases.aspose.com/slides/net/)
 - **Licença temporária:** [Candidate-se a um](https://purchase.aspose.com/temporary-license/)
 - **Apoiar:** Para perguntas, visite o [Fórum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zvětšení sekce Aspose.Slides – Posuňte své prezentace na vyšší úroveň
 
 ## Zavedení
@@ -78,11 +72,3 @@ Rozhodně! Máte plnou kontrolu nad rozměry, umístěním a stylem rámečku pr
 Ano, funkce Aspose.Slides si můžete prohlédnout pomocí [bezplatná zkušební verze](https://releases.aspose.com/).
 ### Kde mohu získat podporu pro dotazy týkající se Aspose.Slides?
 případě jakékoli podpory nebo dotazů navštivte [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

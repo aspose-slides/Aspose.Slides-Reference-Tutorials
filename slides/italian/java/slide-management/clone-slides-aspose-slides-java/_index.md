@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come clonare le diapositive nelle presentazioni Java utilizzando Aspose.Slides per Java
 
 ## Introduzione
@@ -167,11 +162,3 @@ R: Sì, puoi scorrere la raccolta di diapositive di origine e aggiungere cloni a
 - [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Intraprendi il tuo viaggio con Aspose.Slides per Java e migliora subito la gestione delle tue presentazioni!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

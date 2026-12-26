@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان تأثيرات الحواف في Aspose.Slides - برنامج تعليمي خطوة بخطوة
 
 ## مقدمة
@@ -83,11 +77,3 @@ pres.Save(dataDir + "Bevel_out.pptx", SaveFormat.Pptx);
 على الرغم من عدم شيوع ذلك، يمكنك تجربة تكديس أشكال متعددة أو التلاعب بخصائص الشطب لتحقيق تأثير مماثل.
 ### 5. هل هناك تأثيرات ثلاثية الأبعاد أخرى متوفرة في Aspose.Slides؟
 بالتأكيد! يوفر Aspose.Slides مجموعة متنوعة من التأثيرات ثلاثية الأبعاد لإضافة عمق وواقعية إلى عناصر عرضك التقديمي.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้เอฟเฟกต์แอนิเมชันแบบกำหนดเองในงานนำเสนอด้วย Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -172,11 +167,3 @@ foreach (IEffect effect in seq)
 - [ดาวน์โหลด](https://releases.aspose.com/slides/net/)
 - [ซื้อ](https://purchase.aspose.com/buy)
 - [ทดลองใช้งานฟรี](https://purchase.aspose.com/trial)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

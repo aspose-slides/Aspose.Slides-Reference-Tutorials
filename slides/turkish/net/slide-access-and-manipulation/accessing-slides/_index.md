@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides'da Slaytlara Erişim
-
 
 ## .NET için Aspose.Slides'a Giriş
 
@@ -142,11 +135,3 @@ Konuşmacı notlarına erişmek için şu yöntemi kullanabilirsiniz: `NotesSlid
 ### Aspose.Slides sıfırdan sunum oluşturmak için uygun mudur?
 
 Kesinlikle! Aspose.Slides, sıfırdan yeni sunumlar oluşturmanıza, slayt eklemenize, düzenleri ayarlamanıza ve bunları içerikle doldurmanıza olanak tanır; böylece sunum oluşturma süreci üzerinde tam kontrol sağlar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

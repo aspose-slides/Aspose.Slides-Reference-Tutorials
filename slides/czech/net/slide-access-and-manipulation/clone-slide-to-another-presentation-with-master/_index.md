@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopírování snímku do nové prezentace pomocí hlavního snímku
-
 
 Ve světě návrhu a správy prezentací je efektivita klíčová. Jako tvůrce obsahu vás provedu procesem kopírování snímku do nové prezentace s hlavním snímkem pomocí Aspose.Slides pro .NET. Ať už jste zkušený vývojář nebo nováček v této oblasti, tento podrobný tutoriál vám pomůže zvládnout tuto základní dovednost. Pojďme se rovnou do toho pustit.
 
@@ -109,7 +102,6 @@ Tento kód uloží cílovou prezentaci se zkopírovaným snímkem.
 
 tomto podrobném návodu jste se naučili, jak zkopírovat snímek do nové prezentace s hlavním snímkem pomocí Aspose.Slides pro .NET. Tato dovednost je neocenitelná pro každého, kdo pracuje s prezentacemi, protože vám umožňuje efektivně znovu používat obsah snímků a zachovat konzistentní design. Nyní můžete snadněji vytvářet dynamické a poutavé prezentace.
 
-
 ## Často kladené otázky
 
 ### Co je Aspose.Slides pro .NET?
@@ -126,11 +118,3 @@ Licenci si můžete zakoupit na webových stránkách Aspose: [Zakoupit Aspose.S
 
 ### Kde mohu získat podporu komunity a prodiskutovat Aspose.Slides pro .NET?
 Můžete se připojit ke komunitě Aspose a vyhledat podporu na adrese [Fórum podpory Aspose.Slides pro .NET](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

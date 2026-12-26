@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Modyfikowanie tekstu węzła SmartArt w programie PowerPoint za pomocą języka Python i Aspose.Slides
 
 ## Wstęp
@@ -133,11 +128,3 @@ A: Odkryj dodatkowe funkcje, takie jak animacje, przejścia i integracja multime
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Wdrożenie tego rozwiązania nie tylko ulepszy Twoje prezentacje PowerPoint, ale także usprawni proces aktualizacji treści, oszczędzając Twój czas i wysiłek. Wypróbuj już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

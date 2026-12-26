@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí přechodů mezi snímky v PowerPointu s Aspose.Slides pro Python
 
 ## Zavedení
@@ -140,11 +135,3 @@ Naučili jste se, jak pomocí Aspose.Slides pro Python aplikovat dynamické pře
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Vylepšete své prezentace s Aspose.Slides pro Python a posuňte svou prezentaci na vyšší úroveň ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

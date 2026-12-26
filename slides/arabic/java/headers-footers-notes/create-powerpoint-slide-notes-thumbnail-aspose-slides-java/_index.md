@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء صور مصغرة لشرائح PowerPoint باستخدام Aspose.Slides لـ Java
 
 في عالمنا الرقمي سريع الخطى، يُعدّ إنشاء عروض تقديمية جذابة بصريًا وغنية بالمعلومات أمرًا بالغ الأهمية. ومن الجوانب المهمة، وإن كانت غالبًا ما تُغفل، في تحسين شرائح العرض التقديمي، الاستخدام الفعال لملاحظات الشرائح كصور مصغّرة. يستكشف هذا البرنامج التعليمي كيفية الاستفادة من Aspose.Slides لجافا لإنشاء صورة مصغّرة من الملاحظات المرتبطة بشريحة PowerPoint.
@@ -158,11 +153,3 @@ if (pres != null) pres.dispose();
 - **يدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 باتباع هذا الدليل، ستكون على الطريق الصحيح لتحسين عروضك التقديمية باستخدام Aspose.Slides لجافا. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

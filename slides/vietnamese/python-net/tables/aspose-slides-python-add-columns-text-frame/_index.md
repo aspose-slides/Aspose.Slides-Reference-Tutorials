@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thêm cột vào khung văn bản bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -157,11 +152,3 @@ Bây giờ, bạn hẳn đã hiểu rõ cách thêm cột vào khung văn bản 
 - **Giấy phép tạm thời**: [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Chúc bạn thuyết trình vui vẻ và thoải mái thử nghiệm với Aspose.Slides để nâng cao bài thuyết trình PowerPoint của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

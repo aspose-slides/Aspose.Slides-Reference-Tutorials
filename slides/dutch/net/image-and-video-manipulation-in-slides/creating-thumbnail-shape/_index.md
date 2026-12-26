@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak PowerPoint-vormminiaturen - Aspose.Slides .NET
 
 ## Invoering
@@ -65,11 +59,3 @@ A: U kunt foutverwerkingsmechanismen implementeren met behulp van try-catch-blok
 A: Aspose.Slides biedt flexibiliteit voor het maken van miniaturen voor verschillende vormen, waaronder tekstvakken, afbeeldingen en meer.
 ### V: Kan ik de grootte en resolutie van de gegenereerde miniaturen aanpassen?
 A: Ja, u kunt de parameters aanpassen wanneer u de `GetThumbnail` Methode om de grootte en resolutie te regelen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

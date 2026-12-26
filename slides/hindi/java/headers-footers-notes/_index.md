@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java के लिए PowerPoint हेडर, फूटर और नोट्स ट्यूटोरियल
 
 जावा में हेडर, फ़ुटर और नोट्स के लिए हमारे विस्तृत Aspose.Slides ट्यूटोरियल के साथ प्रेजेंटेशन मेटाडेटा को मास्टर करें। ये व्यावहारिक गाइड हेडर और फ़ुटर को कॉन्फ़िगर करके, स्लाइड नंबरों को प्रबंधित करके और व्यापक स्पीकर नोट्स को प्रोग्रामेटिक रूप से लागू करके पेशेवर प्रेजेंटेशन बनाने का तरीका प्रदर्शित करते हैं। प्रत्येक ट्यूटोरियल में कार्यशील जावा कोड उदाहरण शामिल हैं जो दिखाते हैं कि कई स्लाइडों में सुसंगत पूरक सामग्री को कैसे लागू किया जाए, यह सुनिश्चित करते हुए कि आपकी प्रस्तुतियों में दर्शकों और प्रस्तुतकर्ताओं दोनों के लिए सभी आवश्यक प्रासंगिक जानकारी शामिल हो।
@@ -47,11 +42,3 @@ Aspose.Slides for Java का उपयोग करके PowerPoint प्र�
 - [Java के लिए Aspose.Slides डाउनलोड करें](https://releases.aspose.com/slides/java/)
 - [निःशुल्क सहायता](https://forum.aspose.com/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

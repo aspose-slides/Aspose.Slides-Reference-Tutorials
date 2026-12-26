@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Helyi betűmagasságok beállítása prezentációkban az Aspose.Slides for Python használatával
 
 A mai prezentációkra épülő világban elengedhetetlen a diák testreszabása. Akár befektetőknek tartasz bemutatót, akár konferenciákon tartasz előadást, az előadás módja ugyanolyan fontos lehet, mint az, hogy mit mutatsz be. Itt jön képbe… **Aspose.Slides Pythonhoz** belép, és eszközöket kínál a vizuálisan lenyűgöző prezentációk egyszerű létrehozásához. Ez az oktatóanyag végigvezeti Önt a helyi betűmagasságok beállításán a szövegkeretekben az Aspose.Slides használatával – ez egy olyan funkció, amely biztosítja, hogy a legfontosabb üzenetei kiemelkedjenek.
@@ -139,11 +134,3 @@ A5: Ciklusok használatával haladjon végig a diagyűjteményeken, és alkalmaz
 - **Vásárlás**Licenc vásárlásához látogasson el a következő oldalra: [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió**Kezdje egy ingyenes próbaverzióval a következő címen: [Aspose ingyenes próbaverziók](https://releases.aspose.com/slides/python-net/).
 - **Támogatás**Kérdésekért vagy támogatásért látogassa meg a következőt: [Aspose Fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

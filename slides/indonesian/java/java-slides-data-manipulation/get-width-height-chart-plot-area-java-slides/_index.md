@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mendapatkan Lebar dan Tinggi dari Area Plot Grafik di Java Slides
-
 
 ## Perkenalan
 
@@ -117,12 +110,3 @@ Ya, Aspose.Slides untuk Java adalah pustaka yang hebat untuk mengotomatiskan tug
 ### Bagaimana saya dapat mempelajari lebih lanjut tentang Aspose.Slides untuk Java?
 
 Anda dapat menemukan dokumentasi dan contoh yang lengkap di halaman dokumentasi Aspose.Slides untuk Java [Di Sini](https://reference.aspose.com/slides/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

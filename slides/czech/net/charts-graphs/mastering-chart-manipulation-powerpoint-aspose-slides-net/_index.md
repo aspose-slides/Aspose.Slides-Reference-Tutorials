@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí manipulace s grafy v PowerPointu pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -163,11 +158,3 @@ Prozkoumejte další funkce, jako jsou přechody mezi snímky nebo animace, kter
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/slides/11)
 
 Vydejte se na cestu k zvládnutí manipulace s grafy v PowerPointu s Aspose.Slides .NET ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

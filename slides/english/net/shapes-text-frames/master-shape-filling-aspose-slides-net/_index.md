@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Shape Filling with Aspose.Slides for .NET
 
 ## Introduction
@@ -162,11 +157,3 @@ You've now mastered filling shapes with solid colors using Aspose.Slides for .NE
 - **Support**: [Aspose Slides Forum](https://forum.aspose.com/c/slides/11)
 
 With this guide, you're well-equipped to enhance your presentations using Aspose.Slides for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

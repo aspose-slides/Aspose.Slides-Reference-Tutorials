@@ -80,11 +80,6 @@ url: /th/java/charts-graphs/aspose-slides-java-create-pie-chart/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เพิ่มแผนภูมิวงกลม PowerPoint ด้วย Aspose.Slides for Java
 
 ## บทนำ
@@ -238,17 +233,8 @@ A: ดูที่ [Aspose.Slides Documentation](https://reference.aspose.com/sl
 **Tested With:** Aspose.Slides for Java 25.4 (JDK 16 classifier)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [วิธีเพิ่มแผนภูมิลงใน PowerPoint ด้วย Aspose.Slides for Java: คู่มือขั้นตอน](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [ทำแอนิเมชันแผนภูมิ PowerPoint ด้วย Aspose.Slides for Java – คู่มือขั้นตอน](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
 - [สร้างและตรวจสอบการจัดวางแผนภูมิใน PowerPoint ด้วย Aspose.Slides for Java | คู่มือ SEO-Optimized](/slides/java/charts-graphs/create-validate-chart-layouts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

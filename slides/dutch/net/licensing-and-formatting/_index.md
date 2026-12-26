@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Licentieverlening en opmaak
-
 
 ## Invoering
 
@@ -39,11 +32,3 @@ Leer hoe u Metered Licensing efficiënt kunt gebruiken met Aspose.Slides voor .N
 Ontdek hoe u diagrammen kunt verbeteren met Aspose.Slides voor .NET. Voeg dynamische kleuren toe aan datapunten voor krachtigere presentaties.
 ### [Aangepaste foutbalken toevoegen aan grafiek](./add-custom-error/)
 Leer hoe u aangepaste foutbalken aan grafieken toevoegt met Aspose.Slides voor .NET. Maak, style en pas foutbalken aan voor nauwkeurige datavisualisatie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come contrassegnare le forme come decorative in Aspose.Slides per Python: una guida completa
 
 Nel frenetico mondo delle presentazioni, avere il controllo su ogni dettaglio è fondamentale. Che si tratti di preparare slide per una conferenza o una riunione di gruppo, un contenuto visivamente accattivante può fare la differenza. Una funzionalità spesso trascurata ma potente nella progettazione di presentazioni è la possibilità di contrassegnare determinate forme come decorative. Questo tutorial vi guiderà nell'utilizzo di Aspose.Slides per Python per creare e contrassegnare le forme come decorative in modo fluido, migliorando l'estetica delle vostre slide senza alterarne le funzionalità principali.
@@ -138,11 +133,3 @@ Hai imparato a utilizzare Aspose.Slides per Python per aggiungere e contrassegna
 - [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Questo tutorial mirava a fornire una comprensione completa di come contrassegnare le forme come decorative utilizzando Aspose.Slides per Python. Provatelo e scoprite come può migliorare il design delle vostre presentazioni!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

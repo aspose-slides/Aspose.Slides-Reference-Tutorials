@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides Java：建立動態 PowerPoint 簡報
 
 ## 介紹
@@ -217,11 +212,3 @@ Aspose.Slides for Java 可用於各種場景：
 
 **Q：如何有效率地處理大型簡報？**
 答：利用記憶體管理技術並優化幻燈片內容以提高效能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

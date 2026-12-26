@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Déverrouiller des présentations PowerPoint protégées par mot de passe avec Aspose.Slides en Python : guide étape par étape
 
 ## Introduction
@@ -145,11 +140,3 @@ Explorez davantage de fonctionnalités d'Aspose.Slides en plongeant dans sa docu
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
 
 Ce guide complet fournit tout ce dont vous avez besoin pour exploiter efficacement Aspose.Slides pour Python, ce qui facilite plus que jamais la gestion des présentations protégées par mot de passe.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

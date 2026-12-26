@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # OLE objektumok hatékony kezelése PowerPoint prezentációkban az Aspose.Slides for Java használatával
 ## Bevezetés
 Problémád van a beágyazott bináris objektumokkal a PowerPoint-bemutatóidban? Az objektumcsatolási és -beágyazási (OLE) objektumok kezelése bonyolult lehet, de ez az oktatóanyag leegyszerűsíti a folyamatot. Végigvezetünk az Aspose.Slides Java-ban való használatán, amellyel hatékonyan betöltheted a prezentációkat, törölheted a beágyazott bináris fájlokat és számolhatod az OLE objektum kereteit.
@@ -155,11 +150,3 @@ Megtanultad, hogyan tölthetsz be prezentációkat a beágyazott binárisok keze
 - **Ingyenes próbaverzió**https://releases.aspose.com/slides/java/
 - **Ideiglenes engedély**https://purchase.aspose.com/temporary-license/
 - **Támogatás**https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

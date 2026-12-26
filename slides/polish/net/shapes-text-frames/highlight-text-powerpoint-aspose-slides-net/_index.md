@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wyróżnić tekst w programie PowerPoint za pomocą Aspose.Slides dla platformy .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -139,11 +134,3 @@ A: Przejrzyj kształty każdego slajdu i zastosuj je `HighlightText` metodę w r
 - **Bezpłatna wersja próbna**:Wypróbuj funkcje, pobierając je z [strona wydań](https://releases.aspose.com/slides/net/).
 - **Licencja tymczasowa**:Zabezpiecz tymczasową licencję [Tutaj](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie**:Dołącz do dyskusji na temat [Fora Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

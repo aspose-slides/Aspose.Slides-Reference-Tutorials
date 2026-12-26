@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Заполните фигуры изображением в PowerPoint
 
 ## Введение
@@ -88,11 +82,3 @@ Aspose.Slides для Java создает презентации, совмест�
 Aspose.Slides для Java поддерживает широкий спектр форматов изображений, включая JPEG, PNG, GIF, BMP и TIFF, а также другие.
 ### Можно ли применять эффекты к заполненным фигурам?
 Да, Aspose.Slides для Java предоставляет комплексные API-интерфейсы для применения различных эффектов, таких как тени, отражения и 3D-вращение, к заполненным фигурам.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

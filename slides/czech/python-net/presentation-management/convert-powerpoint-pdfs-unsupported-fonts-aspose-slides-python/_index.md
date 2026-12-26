@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak převést prezentace v PowerPointu do PDF s nepodporovanými fonty pomocí Aspose.Slides pro Python
 
 ## Zavedení
@@ -170,11 +165,3 @@ Dalšími kroky by mohlo být prozkoumání pokročilejších funkcí Aspose.Sli
    - Ano, Aspose.Slides podporuje různé exportní formáty, jako například PPTX, XLSX a další.
 4. **Co když moje prezentace obsahuje obrázky nebo multimediální soubory?**
    - Aspose.Slides efektivně zpracovává vložená média v prezentacích během konverze.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

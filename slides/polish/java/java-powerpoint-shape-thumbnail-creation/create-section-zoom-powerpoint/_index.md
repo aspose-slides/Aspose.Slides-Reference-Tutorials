@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz sekcję Powiększ w programie PowerPoint
-
 
 ## Wstęp
 W tym samouczku zagłębimy się w tworzenie powiększeń sekcji w prezentacjach PowerPoint przy użyciu Aspose.Slides for Java. Powiększenia sekcji to potężna funkcja, która umożliwia płynne poruszanie się po różnych sekcjach prezentacji, poprawiając zarówno organizację, jak i ogólne wrażenia użytkownika. Dzieląc złożone prezentacje na łatwe do przyswojenia sekcje, możesz skutecznie przekazać swoją wiadomość i zaangażować odbiorców.
@@ -80,11 +73,3 @@ Aspose.Slides for Java obsługuje powiększanie sekcji w różnych formatach pro
 Tak, możesz dodać powiększenia sekcji do istniejących prezentacji, korzystając z Aspose.Slides for Java, wykonując podobne kroki opisane w tym samouczku.
 ### Gdzie mogę znaleźć dodatkową pomoc lub wsparcie dotyczące Aspose.Slides dla Java?
 Aby uzyskać dodatkową pomoc lub wsparcie, możesz odwiedzić forum Aspose.Slides for Java [Tutaj](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

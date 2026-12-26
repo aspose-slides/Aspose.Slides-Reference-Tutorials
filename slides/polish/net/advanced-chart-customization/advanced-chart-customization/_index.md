@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zaawansowana personalizacja wykresów w Aspose.Slides
-
 
 Tworzenie atrakcyjnych wizualnie i informacyjnych wykresów jest istotną częścią prezentacji danych w wielu aplikacjach. Aspose.Slides for .NET zapewnia solidne narzędzia do dostosowywania wykresów, umożliwiając dostrojenie każdego aspektu wykresów. W tym samouczku przyjrzymy się zaawansowanym technikom dostosowywania wykresów przy użyciu Aspose.Slides for .NET.
 
@@ -312,11 +305,3 @@ Tak, Aspose.Slides dla .NET oferuje opcje eksportowania prezentacji z wykresami 
 
 ### Gdzie mogę znaleźć więcej samouczków i przykładów dla Aspose.Slides dla .NET?
 Na stronie Aspose.Slides znajdziesz mnóstwo samouczków, przykładów kodu i dokumentacji [strona internetowa](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

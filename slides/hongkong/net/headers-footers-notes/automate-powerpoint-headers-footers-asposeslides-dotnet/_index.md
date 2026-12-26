@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 自動化 PowerPoint 頁首和頁尾
 ## 使用 Aspose.Slides for .NET 管理 PowerPoint 投影片中的頁首、頁尾、投影片編號和日期時間佔位符
 ### 介紹
@@ -129,11 +124,3 @@ presentation.Save(outputDir + "ModifiedPresentation.pptx", SaveFormat.Pptx);
 - [購買許可證](https://purchase.aspose.com/buy)
 - [免費試用和臨時許可證](https://releases.aspose.com/slides/net/)
 - [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

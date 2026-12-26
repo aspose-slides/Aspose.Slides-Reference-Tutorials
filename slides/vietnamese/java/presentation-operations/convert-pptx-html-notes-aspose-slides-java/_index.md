@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển đổi PPTX sang HTML bằng Speaker Notes sử dụng Aspose.Slides cho Java: Hướng dẫn toàn diện
 ## Giới thiệu
 Chuyển đổi bài thuyết trình PowerPoint của bạn thành các trang HTML động, tương tác trong khi vẫn giữ nguyên ghi chú của diễn giả bằng Aspose.Slides for Java. Hướng dẫn này sẽ hướng dẫn bạn cách chuyển đổi tệp .pptx sang định dạng HTML giữ lại các chú thích thông tin ở cuối mỗi slide.
@@ -110,11 +105,3 @@ A5: Kiểm tra của bạn `HtmlOptions` cài đặt và đảm bảo tất cả
 - **Ủng hộ:** [Diễn đàn cộng đồng Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 Với hướng dẫn này, giờ đây bạn đã có thể chuyển đổi bài thuyết trình của mình một cách liền mạch trong khi vẫn giữ nguyên mọi ghi chú quan trọng. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

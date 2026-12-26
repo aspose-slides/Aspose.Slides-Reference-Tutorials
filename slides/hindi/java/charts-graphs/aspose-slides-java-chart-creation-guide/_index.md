@@ -44,11 +44,6 @@ url: /hi/java/charts-graphs/aspose-slides-java-chart-creation-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java में Aspose.Slides के साथ क्लस्टर्ड कॉलम चार्ट बनाएं
 
 ## Java में चार्ट कैसे बनाएं: परिचय
@@ -257,12 +252,3 @@ try {
 - [Java में Aspose.Slides के साथ स्टैक्ड कॉलम चार्ट कैसे बनाएं – एक व्यापक गाइड](/slides/java/charts-graphs/aspose-slides-java-stacked-column-charts/)
 - [Java में Aspose.Slides के साथ चार्ट कैसे बनाएं – चार्ट निर्माण और वैलिडेशन में महारत](/slides/java/charts-graphs/aspose-slides-chart-creation-validation-java/)
 - [Aspose.Slides का उपयोग करके Java में चार्ट बनाएं और फ़ॉर्मेट करें: एक व्यापक गाइड](/slides/java/charts-graphs/create-format-charts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

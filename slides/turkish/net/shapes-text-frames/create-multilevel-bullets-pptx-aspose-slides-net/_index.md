@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET ile PowerPoint'te Çok Düzeyli Madde İşaretleri Nasıl Oluşturulur
 
 ## giriiş
@@ -197,11 +192,3 @@ Aspose.Slides for .NET kullanarak çok seviyeli madde işaretli bir PowerPoint s
 - **Destek Forumu:** [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Sunumlarınızı bir üst seviyeye taşımaya hazır mısınız? Aspose.Slides for .NET'e dalın ve bugün oluşturmaya başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

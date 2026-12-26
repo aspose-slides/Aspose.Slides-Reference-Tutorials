@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java で PowerPoint プレゼンテーションの図形配置をマスターする
 視覚的に魅力的なプレゼンテーションを作成することは、効果的なコミュニケーションに不可欠です。スライドをプロフェッショナルで整然とした印象にするために、図形を正確に配置することはよくある課題の一つです。このチュートリアルでは、Aspose.Slides for Javaを使用して、PowerPointプレゼンテーションで図形を効率的に作成し、配置する方法を説明します。
 
@@ -195,11 +190,3 @@ Aspose.Slides for Javaで図形の配置をマスターすれば、プロフェ�
 - 「図形の配置 PowerPoint」
 - 「Aspose.Slides Java チュートリアル」
 - 「Javaプレゼンテーションライブラリ」
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सीमा आकार थंबनेल बनाएँ
 
 ## परिचय
@@ -65,11 +59,3 @@ Aspose.Slides for Java विभिन्न PowerPoint फ़ाइल स्�
 हां, Aspose.Slides for Java पावरपॉइंट प्रस्तुतियों के साथ काम करने के लिए व्यापक कार्यक्षमता प्रदान करता है, जिसमें स्लाइड मैनीपुलेशन, टेक्स्ट निष्कर्षण और चार्ट निर्माण शामिल है।
 ### क्या Java के लिए Aspose.Slides का कोई परीक्षण संस्करण उपलब्ध है?
 हां, आप यहां से निःशुल्क परीक्षण संस्करण डाउनलोड कर सकते हैं [यहाँ](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าคุณสมบัติแบบอักษรข้อความใน PowerPoint ด้วย Java
 
 ## การแนะนำ
@@ -93,11 +87,3 @@ if (presentation != null) {
 ใช่ Aspose.Slides อนุญาตให้ส่งออกงานนำเสนอเป็นรูปแบบต่างๆ รวมถึง PDF
 ### ฉันสามารถหาความช่วยเหลือและการสนับสนุนเพิ่มเติมสำหรับ Aspose.Slides ได้จากที่ใด
 เยี่ยม [ฟอรั่ม Aspose.Slides](https://forum.aspose.com/c/slides/11) สำหรับการสนับสนุนและคำแนะนำจากชุมชน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

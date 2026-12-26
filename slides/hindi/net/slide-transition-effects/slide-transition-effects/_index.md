@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides में स्लाइड संक्रमण प्रभाव
 
 # Aspose.Slides में स्लाइड संक्रमण प्रभाव
@@ -126,11 +120,3 @@ presentation.Save("SampleTransition_out.pptx", SaveFormat.Pptx);
 
 ### क्या .NET के लिए Aspose.Slides का निःशुल्क परीक्षण उपलब्ध है?
    हां, आप इस लिंक से निःशुल्क परीक्षण डाउनलोड करके .NET के लिए Aspose.Slides आज़मा सकते हैं: [मुफ्त परीक्षण](https://releases.aspose.com/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

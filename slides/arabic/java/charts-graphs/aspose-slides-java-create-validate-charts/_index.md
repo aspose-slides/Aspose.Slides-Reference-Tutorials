@@ -62,11 +62,6 @@ url: /ar/java/charts-graphs/aspose-slides-java-create-validate-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة مخطط عمودي متجمع في Java باستخدام Aspose.Slides
 
 في عالم اليوم القائم على البيانات، يعتبر تصور المعلومات عبر المخططات أمرًا أساسيًا لتحويل الأرقام الخام إلى رؤى واضحة. إذا كنت بحاجة إلى **إضافة مخطط عمودي متجمع** إلى عرض PowerPoint برمجيًا، فإن Aspose.Slides for Java يوفر واجهة برمجة تطبيقات نظيفة ومُدارة بالكامل تتيح لك إنشاء المخططات وتكوينها والتحقق منها دون الحاجة لفتح PowerPoint. سواء كنت تبني محرك تقارير، أو تطبيقًا تعليميًا، أو لوحة تحكم في الوقت الفعلي، فإن هذا الدرس يرافقك في كل خطوة—من إعداد المكتبة إلى حفظ العرض النهائي.
@@ -249,17 +244,8 @@ pres.save("YOUR_OUTPUT_DIRECTORY/Chart_out.pptx", SaveFormat.Pptx);
 **تم الاختبار مع:** Aspose.Slides for Java 25.4  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [How to Create Chart in Java with Aspose.Slides: A Comprehensive Guide](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
 - [Create and Validate Chart Layouts in PowerPoint Using Aspose.Slides for Java | SEO-Optimized Guide](/slides/java/charts-graphs/create-validate-chart-layouts-aspose-slides-java/)
 - [How to Add and Configure Charts in Presentations Using Aspose.Slides for Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

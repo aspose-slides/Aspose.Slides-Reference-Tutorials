@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thao tác dữ liệu Java Slides
-
 
 Bạn đã sẵn sàng để thành thạo nghệ thuật thao tác dữ liệu Java Slides chưa? Không cần tìm đâu xa. Trong hướng dẫn toàn diện này, chúng tôi sẽ hướng dẫn bạn cách sử dụng Aspose.Slides for Java để tạo, chỉnh sửa và cải thiện các bài thuyết trình slide của bạn. Cho dù bạn là một nhà phát triển dày dạn kinh nghiệm hay chỉ mới bắt đầu hành trình khám phá thế giới Java Slides, các hướng dẫn của chúng tôi sẽ trang bị cho bạn kiến thức và kỹ năng cần thiết.
 
@@ -104,11 +97,3 @@ Tìm hiểu cách tạo biểu đồ hình tròn động với màu lát cắt t
 Tìm hiểu cách thiết lập chú thích cho nhãn dữ liệu trong Aspose.Slides cho Java. Hướng dẫn từng bước có mã nguồn.
 ### [Thiết lập định dạng ngày cho trục danh mục trong Java Slides](./setting-date-format-category-axis-java-slides/)
 Tìm hiểu cách thiết lập định dạng ngày cho trục danh mục trong biểu đồ PowerPoint bằng Aspose.Slides for Java. Hướng dẫn từng bước có mã nguồn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

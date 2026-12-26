@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides でプレゼンテーションの印刷出力をプレビューする
 
 ## 導入
@@ -79,11 +73,3 @@ pres.Print(printerSettings);
 訪問 [一時ライセンス](https://purchase.aspose.com/temporary-license/) テスト目的で臨時ライセンスを取得するため。
 ### サポートが必要ですか、あるいはさらに質問がありますか?
 訪問 [Aspose.Slides フォーラム](https://forum.aspose.com/c/slides/11) サポートを受け、コミュニティとつながることができます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

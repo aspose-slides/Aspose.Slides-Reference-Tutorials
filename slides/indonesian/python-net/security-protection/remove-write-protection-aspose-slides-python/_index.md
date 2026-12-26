@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hapus Proteksi Penulisan dari PowerPoint Menggunakan Aspose.Slides di Python
 
 ## Perkenalan
@@ -147,11 +142,3 @@ Kini Anda memiliki keterampilan untuk menangani proteksi penulisan pada file Pow
 - **Uji Coba Gratis**: Mulailah dengan uji coba gratis di [Uji Coba Gratis Aspose](https://releases.aspose.com/slides/python-net/).
 - **Lisensi Sementara**: Dapatkan lisensi sementara dari [Aspose Lisensi Sementara](https://purchase.aspose.com/temporary-license/).
 - **Mendukung**:Dapatkan bantuan di [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

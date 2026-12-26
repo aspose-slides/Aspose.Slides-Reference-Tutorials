@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn về bình luận và ghi chú PowerPoint cho Aspose.Slides Python
 
 Hướng dẫn về bình luận và ghi chú của chúng tôi sẽ chỉ cho bạn cách triển khai các tính năng cộng tác trong tài liệu PowerPoint bằng Aspose.Slides for Python. Các hướng dẫn từng bước này bao gồm việc tạo và định dạng ghi chú của người nói, quản lý bình luận đánh giá, kiểm soát khả năng hiển thị của ghi chú và bình luận, và làm việc với các công cụ cộng tác theo chương trình. Mỗi hướng dẫn đều bao gồm các ví dụ mã Python thực tế minh họa cách nâng cao bài thuyết trình của bạn bằng các ghi chú giải thích và cơ chế phản hồi để hỗ trợ cộng tác nhóm.
@@ -44,11 +39,3 @@ Tìm hiểu cách quản lý hiệu quả hệ thống phân cấp bình luận 
 - [Tải xuống Aspose.Slides cho Python-net](https://releases.aspose.com/slides/python-net/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

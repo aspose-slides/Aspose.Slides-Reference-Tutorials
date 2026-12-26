@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Манипулирование таблицами Java PowerPoint
 
 ## Введение
@@ -68,11 +62,3 @@
 Узнайте, как форматировать текст внутри таблиц PowerPoint с помощью Aspose.Slides для Java. Пошаговое руководство с примерами кода для разработчиков.
 ### [Создание стандартных таблиц в PowerPoint с помощью Java](./create-standard-tables-powerpoint-java/)
 Узнайте, как создавать стандартные таблицы в PowerPoint с помощью Java с помощью Aspose.Slides. Следуйте нашему подробному пошаговому руководству для бесперебойного опыта.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

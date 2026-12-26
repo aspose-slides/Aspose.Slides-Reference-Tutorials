@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides के साथ प्रस्तुतियों में कस्टम एनीमेशन प्रभावों में महारत हासिल करें
 
 ## परिचय
@@ -172,11 +167,3 @@ foreach (IEffect effect in seq)
 - [डाउनलोड करना](https://releases.aspose.com/slides/net/)
 - [खरीदना](https://purchase.aspose.com/buy)
 - [मुफ्त परीक्षण](https://purchase.aspose.com/trial)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

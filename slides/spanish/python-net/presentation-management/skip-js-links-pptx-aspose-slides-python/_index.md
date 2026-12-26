@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo omitir enlaces de JavaScript en las exportaciones de PowerPoint con Aspose.Slides para Python
 
 ## Introducción
@@ -140,11 +135,3 @@ Hemos explicado cómo omitir enlaces de JavaScript en las exportaciones de Power
 - [Foro de soporte](https://forum.aspose.com/c/slides/11)
 
 ¡Embárcate en tu viaje con Aspose.Slides y desbloquea todo el potencial de tus presentaciones de PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides'ı kullanarak Sunum Slaytlarına Düz Çizgiler Ekleme
 
 ## giriiş
@@ -75,11 +69,3 @@ A: Belgeleri inceleyin [Burada](https://reference.aspose.com/slides/net/).
 A: Ziyaret [Burada](https://purchase.aspose.com/temporary-license/) geçici lisanslar için.
 ### S: Sorunlarla mı karşı karşıyayım? Nereden destek alabilirim?
 A: Yardım isteyin [Aspose.Slides Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

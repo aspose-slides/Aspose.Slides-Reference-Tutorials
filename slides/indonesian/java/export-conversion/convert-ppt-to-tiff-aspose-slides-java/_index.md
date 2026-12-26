@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengonversi Presentasi PowerPoint ke TIFF Menggunakan Aspose.Slides untuk Java
 
 ## Perkenalan
@@ -137,11 +132,3 @@ Anda kini telah mempelajari cara mengonversi presentasi PowerPoint ke gambar TIF
 - **Pembelian**:Untuk mengakses fitur lengkap, pertimbangkan untuk membeli lisensi di [Asumsikan](https://purchase.aspose.com/buy).
 - **Uji Coba Gratis dan Lisensi Sementara**: Mulailah dengan uji coba gratis atau ajukan lisensi sementara melalui tautan yang disediakan.
 - **Mendukung**: Bergabunglah dalam diskusi dan ajukan pertanyaan tentang [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

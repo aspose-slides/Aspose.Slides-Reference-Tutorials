@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear gráficos de anillos en Python con Aspose.Slides: guía paso a paso
 
 En el ámbito de la visualización de datos, presentar la información eficazmente puede influir significativamente en la comprensión y la toma de decisiones. Tanto si creas una presentación empresarial como si analizas conjuntos de datos complejos, los gráficos son herramientas esenciales. Entre los diversos tipos de gráficos, los gráficos de anillos ofrecen una forma atractiva de representar datos proporcionales con un orificio central intuitivo. Esta guía paso a paso te guiará en la creación de un gráfico de anillos en Python con Aspose.Slides, una potente biblioteca para manipular presentaciones.
@@ -179,11 +174,3 @@ Siguiendo esta guía, aprendiste a crear gráficos de anillos dinámicos con Asp
 - [Comprar una licencia](https://purchase.aspose.com/buy)
 - [Prueba gratuita y licencia temporal](https://releases.aspose.com/slides/python-net/)
 - [Foro de la comunidad de Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

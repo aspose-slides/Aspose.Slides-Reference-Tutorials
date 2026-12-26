@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nén phông chữ nhúng trong Java PowerPoint
 
 ## Giới thiệu
@@ -72,11 +66,3 @@ Có, bạn có thể truy cập bản dùng thử miễn phí của Aspose.Slide
 Chắc chắn rồi! Bạn có thể tìm kiếm sự hỗ trợ từ cộng đồng Aspose.Slides thông qua [diễn đàn](https://forum.aspose.com/c/slides/11) hoặc cân nhắc việc xin giấy phép tạm thời để được hỗ trợ ưu tiên.
 ### Làm thế nào tôi có thể mua phiên bản có giấy phép của Aspose.Slides cho Java?
 Bạn có thể mua phiên bản được cấp phép của Aspose.Slides cho Java từ trang web bằng cách sử dụng [mua liên kết](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

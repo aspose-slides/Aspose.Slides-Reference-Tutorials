@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργήστε και δώστε κίνηση σε σχήματα PowerPoint με το Aspose.Slides για .NET: Ένας ολοκληρωμένος οδηγός
 
 ## Εισαγωγή
@@ -34,7 +29,6 @@
 ### Απαιτήσεις Ρύθμισης Περιβάλλοντος
 - Ένα περιβάλλον ανάπτυξης με εγκατεστημένο .NET (π.χ., Visual Studio).
   
-
 ### Προαπαιτούμενα Γνώσεων
 - Βασική κατανόηση της C# και εξοικείωση με τον αντικειμενοστρεφή προγραμματισμό.
 - Κάποιες γνώσεις σχετικά με την εργασία με παρουσιάσεις στο PowerPoint θα ήταν χρήσιμες.
@@ -141,11 +135,3 @@ using (Presentation presentation = new Presentation())
     // Αποθήκευση της παρουσίασης σε μια καθορισμένη διαδρομή σε μορφή PPTX
     presentation.Save(dataDir + "presentation-out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

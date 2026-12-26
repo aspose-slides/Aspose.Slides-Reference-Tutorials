@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan szabályozhatjuk a betűtípus-ligatúrákat prezentációk HTML-be exportálásakor az Aspose.Slides for .NET használatával?
 
 ## Bevezetés
@@ -177,11 +172,3 @@ V: Az Aspose.Slides segítségével a háttérkódban szükség szerint feldolgo
 - **Támogatási fórum**: [Aspose.Slides támogató közösség](https://forum.aspose.com/c/slides/11)
 
 Az útmutató követésével felkészült leszel a betűtípus-ligatúrák kezelésére a prezentációid exportjaiban az Aspose.Slides for .NET használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

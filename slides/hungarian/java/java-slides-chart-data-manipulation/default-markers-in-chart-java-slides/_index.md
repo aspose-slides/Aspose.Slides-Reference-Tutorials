@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alapértelmezett jelölők a Java diák diagramjában
-
 
 ## Bevezetés az alapértelmezett jelölőkbe a Java diák diagramjaiban
 
@@ -150,11 +143,3 @@ A diagram színeinek módosításához használhatja a `IChartSeriesFormat` és 
 ### Hozzáadhatok címkéket az adatpontokhoz?
 
 Igen, címkéket adhatsz hozzá az adatpontokhoz a használatával. `IDataPoint.getLabel()` módszert, és szükség szerint testreszabhatja azokat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

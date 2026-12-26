@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra anpassade teckensnittslänkning i HTML-konvertering med Aspose.Slides Java
 
 ## Introduktion
@@ -181,11 +176,3 @@ A5: Se till att din server som värdar teckensnitten följer din organisations s
 - **Stöd**Delta i diskussionen i Asposes [supportforum](https://forum.aspose.com/c/slides/11) för frågor eller felsökningshjälp.
 
 Genom att implementera dessa steg kan du sömlöst konvertera presentationer med anpassade teckensnittslänkning med Aspose.Slides Java, vilket säkerställer att dina filer ser bra ut oavsett var de visas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

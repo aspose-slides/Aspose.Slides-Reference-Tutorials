@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Výukový program pro přidání obrazových rámů pomocí Aspose.Slides .NET
 
 ## Zavedení
@@ -72,11 +66,3 @@ Ano, můžete získat [bezplatná zkušební verze](https://releases.aspose.com/
 Navštivte [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) vyhledat pomoc od komunity a odborníků z Aspose.
 ### Kde mohu zakoupit Aspose.Slides pro .NET?
 Aspose.Slides pro .NET si můžete koupit od [stránka nákupu](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

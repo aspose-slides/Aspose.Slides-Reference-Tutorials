@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides और Python का उपयोग करके PowerPoint तालिकाओं में छवियाँ जोड़ें
 ## परिचय
 Aspose.Slides for Python का उपयोग करके टेबल सेल के भीतर इमेज को एकीकृत करके अपने PowerPoint प्रेजेंटेशन को बेहतर बनाएँ। यह ट्यूटोरियल आपको PowerPoint स्लाइड में टेबल सेल के अंदर इमेज जोड़ने के बारे में मार्गदर्शन करेगा, जिससे आप गतिशील और आकर्षक स्लाइड बना सकेंगे।
@@ -132,11 +127,3 @@ Aspose.Slides के साथ काम करते समय इष्टत�
 - **मुफ्त परीक्षण**: [निःशुल्क परीक्षण शुरू करें](https://releases.aspose.com/slides/python-net/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच**: [Aspose समुदाय समर्थन](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

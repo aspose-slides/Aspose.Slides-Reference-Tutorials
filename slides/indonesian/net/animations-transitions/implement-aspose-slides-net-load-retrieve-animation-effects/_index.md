@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menggunakan Aspose.Slides untuk .NET: Memuat dan Mengambil Efek Animasi dalam Presentasi PowerPoint
 
 Dalam dunia digital yang serba cepat saat ini, presentasi merupakan alat penting untuk menyampaikan informasi secara efektif. Namun, mengelola dan memanipulasi presentasi ini secara terprogram dapat menjadi tantangan. Tutorial ini akan memandu Anda menggunakan Aspose.Slides for .NET untuk memuat presentasi PowerPoint dan mengambil efek animasi dari bentuk—menyederhanakan alur kerja Anda dan membuka kemungkinan baru dalam manajemen presentasi.
@@ -169,11 +164,3 @@ Siap untuk memulai? Cobalah menerapkan solusi di atas pada proyek Anda berikutny
 - **Mendukung**: [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Tutorial ini telah membekali Anda dengan berbagai alat dan pengetahuan untuk menggunakan Aspose.Slides for .NET secara efektif. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

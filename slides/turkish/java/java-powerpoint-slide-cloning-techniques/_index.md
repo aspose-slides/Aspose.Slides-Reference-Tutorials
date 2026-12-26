@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint Slayt Kopyalama Teknikleri
 
 ##  giriiş
@@ -57,11 +51,3 @@ Aspose.Slides kullanarak Java'da sunular arasında slaytları nasıl klonlayaca�
 Aspose.Slides for Java ile aynı sunumdaki slaytları klonlayın ve kılavuzumuzla birlikte PowerPoint manipülasyonlarını kolaylaştırmak isteyen geliştiriciler için mükemmeldir.
 ### [Aynı Sunumda Sonlanacak Klon Slayt](./clone-slide-end-within-same-presentation-powerpoint/)
 Bu adım adım kılavuzla Aspose.Slides for Java'yı kullanarak bir slaydı sunumun sonuna nasıl kopyalayacağınızı öğrenin. Java geliştiricileri için mükemmel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Folie am Ende einer separaten Präsentation replizieren
-
 
 ## Einführung in Aspose.Slides für .NET
 
@@ -111,11 +104,3 @@ Absolut! Sie können den Inhalt der replizierten Folie wie jede andere Folie bea
 ### Funktioniert Aspose.Slides für .NET nur mit Folien?
 
 Nein, Aspose.Slides für .NET bietet umfangreiche Funktionen über Folien hinaus. Sie können mit Formen, Diagrammen und Animationen arbeiten und sogar Text und Bilder aus Präsentationen extrahieren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usuwanie węzła ze SmartArt w programie PowerPoint przy użyciu języka Java
 
 ## Wstęp
@@ -72,11 +66,3 @@ Oczywiście! Aspose.Slides for Java oferuje funkcje i solidność na poziomie pr
 Oczywiście! Możesz pobrać darmową wersję próbną Aspose.Slides dla Javy z [Tutaj](https://releases.aspose.com/).
 ### Gdzie mogę uzyskać pomoc dotyczącą Aspose.Slides dla Java?
 W przypadku pytań lub pomocy technicznej można odwiedzić stronę [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides에서 속성 저장
-
 
 ## Java Slides에서 속성 저장 소개
 
@@ -178,11 +171,3 @@ finally {
 ### Aspose.Slides for Java와 그 기능에 대해 자세히 알아보려면 어떻게 해야 하나요?
 
 Java용 Aspose.Slides 설명서를 다음에서 탐색할 수 있습니다. [여기](https://docs.aspose.com/slides/java/) 라이브러리 사용에 대한 자세한 정보, 튜토리얼, 예제를 확인하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come identificare le celle unite nelle tabelle di PowerPoint utilizzando Aspose.Slides per .NET
 
 ## Introduzione
@@ -168,11 +163,3 @@ Pronti a provarlo? Implementate questa soluzione nel vostro prossimo progetto e 
 - [Forum di supporto](https://forum.aspose.com/c/slides/11)
 
 Seguendo questa guida, ora sarai in grado di gestire con sicurezza le celle unite nelle tabelle di PowerPoint. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

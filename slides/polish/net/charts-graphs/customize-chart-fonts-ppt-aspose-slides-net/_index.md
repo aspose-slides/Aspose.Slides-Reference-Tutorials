@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dostosuj czcionki wykresów w programie PowerPoint za pomocą Aspose.Slides dla platformy .NET
 ## Mistrz projektowania prezentacji
 
@@ -140,11 +135,3 @@ Dostosowywanie czcionek wykresów w prezentacjach PowerPoint przy użyciu Aspose
 - **Forum wsparcia**: [Wsparcie Aspose](https://forum.aspose.com/c/slides/11)
 
 Teraz, gdy posiadasz wiedzę pozwalającą na dostosowywanie czcionek wykresów w programie PowerPoint za pomocą pakietu Aspose.Slides for .NET, czas zastosować te umiejętności w praktyce i tworzyć atrakcyjne prezentacje!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

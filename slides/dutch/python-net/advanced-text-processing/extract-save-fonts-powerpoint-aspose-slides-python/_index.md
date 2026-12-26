@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Lettertypen uit PowerPoint-presentaties extraheren en opslaan met Aspose.Slides in Python
 
 ## Invoering
@@ -163,11 +158,3 @@ Voor meer informatie en om de nieuwste versie van Aspose.Slides voor Python te d
 - [Krijg ondersteuning](https://forum.aspose.com/c/slides/11)
 
 Met deze hulpmiddelen bent u goed toegerust om dieper in de wereld van PowerPoint-manipulatie te duiken met Aspose.Slides voor Python. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

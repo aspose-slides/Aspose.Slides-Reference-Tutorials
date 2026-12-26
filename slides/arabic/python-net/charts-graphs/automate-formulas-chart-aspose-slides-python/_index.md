@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # أتمتة صيغ المخططات في بايثون باستخدام Aspose.Slides: دليل شامل
 
 ## مقدمة
@@ -185,11 +180,3 @@ def create_presentation():
 - **رخصة الشراء:** [شراء Aspose.Slides](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية:** [التراخيص المؤقتة](https://purchase.aspose.com/temporary-license/)
 - **منتديات الدعم:** [منتدى مجتمع Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bekezdésképek kezelése Java PowerPointban
 
 ## Bevezetés
@@ -112,11 +106,3 @@ Az Aspose.Slides Java-hoz való teljes funkcionalitás eléréséhez licenc szü
 Igen, több, különböző felsorolásjelstílusú bekezdést is hozzáadhat egyetlen alakzathoz, ha az egyes bekezdéseket külön hozza létre és konfigurálja.
 ### Hol találok további példákat és támogatást?
 További példákat találhat a [dokumentáció](https://reference.aspose.com/slides/java/) és kérjen támogatást az Aspose közösségtől a [fórumok](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

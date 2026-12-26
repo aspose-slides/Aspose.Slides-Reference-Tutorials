@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Prezentációk létrehozása és testreszabása az Aspose.Slides használatával Java-ban: Útmutató kezdőknek
 
 ## Bevezetés
@@ -207,12 +202,3 @@ A5: Használja a `setTransitionType` módszer diákon különböző átmeneti ef
 - **Dokumentáció**: [Aspose.Slides Java referenciaként](https://reference.aspose.com/slides/java/)
 - **Letöltés**: [Legújabb verzió](https://releases.aspose.com/slides/java/)
 - **Licencinformációk**: [Licenc beszerzése](https://purchase.aspose.com/purchase/slide)  
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

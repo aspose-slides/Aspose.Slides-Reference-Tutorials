@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo và định dạng bảng có đường viền trong PowerPoint bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -167,11 +162,3 @@ A5: Có, bạn có thể thiết lập chiều rộng riêng lẻ bằng cách s
 - **Mua**: Đảm bảo giấy phép thông qua [Mua Aspose](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí**: Kiểm tra các tính năng với một [Giấy phép dùng thử miễn phí](https://releases.aspose.com/slides/python-net/)
 - **Giấy phép tạm thời**: Có được một tạm thời
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

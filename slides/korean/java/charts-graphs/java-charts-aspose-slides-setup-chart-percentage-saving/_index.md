@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용하여 Java 프레젠테이션에서 차트 만들기 및 사용자 지정
 
 ## 소개
@@ -211,11 +206,3 @@ public void savePresentation(Presentation presentation, String outputPath) {
 - **메모리 관리**: 폐기하다 `Presentation` 객체를 신속하게 처리하여 리소스를 확보합니다.
 - **차트 로딩 최적화**: 가능하면 필수적인 차트 요소만 메모리에 로드합니다.
 - **일괄 처리**: 여러 프레젠테이션을 처리할 때 리소스 소비를 효과적으로 관리하기 위해 일괄 처리로 처리하는 것을 고려하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

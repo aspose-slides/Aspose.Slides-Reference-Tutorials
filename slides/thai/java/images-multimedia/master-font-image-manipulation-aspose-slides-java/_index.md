@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การจัดการแบบอักษรและรูปภาพใน PowerPoint ด้วย Aspose.Slides สำหรับ Java
 
 ในยุคดิจิทัลทุกวันนี้ การสร้างงานนำเสนอที่ดึงดูดสายตาถือเป็นสิ่งสำคัญสำหรับการสื่อสารที่มีประสิทธิภาพ ความท้าทายทั่วไปอย่างหนึ่งคือการจัดการแบบอักษรที่ไม่มีอยู่หรือดึงภาพจากสไลด์อย่างมีประสิทธิภาพ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการแทนที่แบบอักษรและการแยกภาพโดยใช้ **Aspose.Slides สำหรับ Java**เพื่อให้แน่ใจว่าการนำเสนอของคุณมีความเป็นมืออาชีพและสวยงาม
@@ -185,11 +180,3 @@ class PresentationSetup {
 - [ดาวน์โหลด](https://releases.aspose.com/slides/java/)
 - [ซื้อ](https://purchase.aspose.com/buy)
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

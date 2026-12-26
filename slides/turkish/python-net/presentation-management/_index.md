@@ -5,11 +5,6 @@
 "weight": 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python ile PowerPoint Sunum Yönetimi Eğitimleri
 
 Sunum yönetimi eğitimlerimiz Python'da PowerPoint dosyalarını programatik olarak işlemek için kapsamlı rehberlik sağlar. Yeni sunumlar oluşturmayı, çeşitli kaynaklardan mevcut dosyaları açmayı, farklı formatlarda kaydetmeyi ve popüler sunum türleri arasında dönüştürmeyi öğrenmek için bu adım adım kılavuzları izleyin. Bu pratik eğitimler, Python'da sağlam PowerPoint işleme uygulamaları oluşturmak için dosya dönüştürme, sunum özellikleri yönetimi ve optimizasyon teknikleri için eksiksiz kod örnekleri içerir.
@@ -164,11 +159,3 @@ Aspose.Slides for Python'ı kullanarak PowerPoint slaytlarının A4 boyutuna nas
 - [Python-net için Aspose.Slides'ı indirin](https://releases.aspose.com/slides/python-net/)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

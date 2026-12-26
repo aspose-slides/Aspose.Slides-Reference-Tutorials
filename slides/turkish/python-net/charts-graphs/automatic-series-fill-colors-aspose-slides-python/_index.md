@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python için Aspose.Slides ile Grafiklerde Seri Doldurma Renklerini Otomatik Olarak Ayarlama
 
 ## giriiş
@@ -162,11 +157,3 @@ Bu teknikleri uygulamaya çalışın ve ne kadar zaman ve emek tasarrufu sağlay
 - **Ücretsiz Deneme**: [Aspose.Slides'ı Ücretsiz Deneyin](https://releases.aspose.com/slides/python-net/)
 - **Geçici Lisans**: [Geçici Erişim için Başvuruda Bulunun](https://purchase.aspose.com/temporary-license/)
 - **Destek**: Ziyaret edin [Aspose Forum](https://forum.aspose.com/c/slides/11) yardım için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

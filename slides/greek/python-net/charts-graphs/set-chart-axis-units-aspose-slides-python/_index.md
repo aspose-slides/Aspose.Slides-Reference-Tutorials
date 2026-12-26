@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ορίσετε μονάδες άξονα γραφήματος στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Python
 
 ## Εισαγωγή
@@ -142,11 +137,3 @@ import aspose.slides as slides
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Αξιοποιώντας το Aspose.Slides για Python, μπορείτε να βελτιώσετε τις παρουσιάσεις σας στο PowerPoint με προσαρμοσμένες μονάδες αξόνων γραφήματος, διασφαλίζοντας ότι τα δεδομένα σας είναι προσβάσιμα και επαγγελματικά. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

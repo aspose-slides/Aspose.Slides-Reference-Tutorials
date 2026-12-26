@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvořit styly skici v PowerPointu pomocí Aspose.Slides pro Javu
 
 ## Zavedení
@@ -200,11 +195,3 @@ Gratulujeme! Naučili jste se, jak v PowerPointu vytvářet tvary ve stylu skici
 - **Dokumentace**Prozkoumejte podrobné průvodce na [Dokumentace k Aspose.Slides](https://reference.aspose.com/slides/java/).
 - **Stáhnout**Získejte nejnovější verzi z [Aspose Releases](https://releases.aspose.com/slides/java/).
 - **Nákup**Zakupte si licenci pro komerční použití.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

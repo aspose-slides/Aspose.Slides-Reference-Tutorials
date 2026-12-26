@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stromová mapa v Javě Slides
-
 
 ## Úvod do stromové mapy v Javě - Slidy
 
@@ -160,11 +153,3 @@ Ano, v jedné prezentaci můžete vytvořit více stromových map podle stejnýc
 ### Jak uložím prezentaci s grafem Stromová mapa?
 
 Použijte `pres.save()` metodu pro uložení prezentace s grafem Stromová mapa v požadovaném formátu (např. PPTX).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

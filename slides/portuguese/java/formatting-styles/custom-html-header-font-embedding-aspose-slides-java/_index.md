@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cabeçalho HTML personalizado e incorporação de fontes em Java com Aspose.Slides
 
 ## Introdução
@@ -184,11 +179,3 @@ Para explorar mais os recursos do Aspose.Slides, considere consultar sua documen
    - Sim, o Aspose fornece bibliotecas para .NET, C++, PHP, Python, Android, Node.js e muito mais.
 4. **E se minhas fontes não forem exibidas corretamente após a conversão?**
    - Certifique-se de que os arquivos de fonte estejam acessíveis e referenciados corretamente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

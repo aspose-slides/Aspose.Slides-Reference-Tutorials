@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint szövegkiemelés és tartalék szabályok
-
 
 ## Bevezetés
 
@@ -34,11 +27,3 @@ Ezeket az oktatóanyagokat követve felkészült leszel arra, hogy kiemelt szöv
 Tanuld meg, hogyan emelhetsz ki szöveget PowerPointban az Aspose.Slides for Java segítségével. Automatizáld és javítsd a prezentációidat könnyedén részletes útmutatónkkal.
 ### [Tartalék szabályok gyűjteménye Java PowerPointban](./fallback-rules-collection-java-powerpoint/)
 Tanuld meg, hogyan kezelheted a betűtípus-tartalék szabályokat PowerPoint-bemutatókban az Aspose.Slides for Java segítségével. Növeld az eszközök közötti kompatibilitást könnyedén.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

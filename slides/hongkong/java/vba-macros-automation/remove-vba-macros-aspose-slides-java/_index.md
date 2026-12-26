@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Java 從 PowerPoint 簡報中刪除 VBA 宏
 
 ## 介紹
@@ -157,11 +152,3 @@ A5：是的，但是您需要適當的許可證。查看他們的 [購買選項]
 - **下載**：從取得最新版本 [Aspose 版本](https://releases。aspose.com/slides/java/).
 - **購買和許可**：詳細了解購買選項和取得許可證 [Aspose 購買](https://purchase.aspose.com/buy) 和 [臨時執照](https://purchase。aspose.com/temporary-license/).
 - **社區支持**加入討論 [Aspose 論壇](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

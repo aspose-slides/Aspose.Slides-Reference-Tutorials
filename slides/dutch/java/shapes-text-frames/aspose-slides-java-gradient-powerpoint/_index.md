@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides voor Java onder de knie krijgen: maak verbluffende gradiëntachtergronden in PowerPoint-dia's
 
 ## Invoering
@@ -176,11 +171,3 @@ Bezoek [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/) e
 - **Tijdelijke licentie:** https://purchase.aspose.com/tijdelijke-licentie/
 
 We hopen dat deze tutorial je helpt om boeiendere en professionelere presentaties te maken. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

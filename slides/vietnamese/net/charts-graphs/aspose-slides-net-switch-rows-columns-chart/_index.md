@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển đổi hàng và cột trong biểu đồ bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -183,11 +178,3 @@ A5: Bạn có thể tìm kiếm sự trợ giúp thông qua [Diễn đàn hỗ t
 - **Giấy phép mua và dùng thử:** Thông tin có sẵn trên [Mua Aspose](https://purchase.aspose.com/buy) Và [Dùng thử miễn phí](https://releases.aspose.com/slides/net/).
 
 Hướng dẫn toàn diện này sẽ giúp bạn chuyển đổi hàng và cột trong biểu đồ một cách hiệu quả bằng Aspose.Slides cho .NET, nâng cao khả năng trình bày dữ liệu của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

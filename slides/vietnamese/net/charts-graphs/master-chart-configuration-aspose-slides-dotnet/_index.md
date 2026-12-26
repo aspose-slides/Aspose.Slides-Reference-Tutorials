@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ cấu hình biểu đồ trong .NET với Aspose.Slides
 
 ## Giới thiệu
@@ -207,11 +202,3 @@ Với các bước này, bạn đã học cách cấu hình biểu đồ hiệu 
 - "Aspose.Slides cho .NET"
 - "cấu hình biểu đồ trong .NET"
 - "Tùy chỉnh biểu đồ Aspose.Slides"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

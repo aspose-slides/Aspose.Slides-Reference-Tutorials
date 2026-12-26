@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Presentatiemanipulatie
 
 Op het gebied van PowerPoint-verwerking is Aspose.Slides voor .NET een krachtige tool voor het bewerken van presentaties. Deze verzameling tutorials biedt uitgebreide begeleiding bij het benutten van de mogelijkheden van Aspose.Slides om presentaties programmatisch te bewerken en te verbeteren. Van het maken, wijzigen en rangschikken van dia's tot het beheren van tekst, afbeeldingen en multimedia-elementen, deze tutorials bieden een stapsgewijze reis door de wereld van dynamische presentatiegeneratie en -aanpassing. Of u nu presentatietaken automatiseert, rapporten genereert of interactieve diavoorstellingen maakt, deze tutorials geven ontwikkelaars de kennis om Aspose.Slides effectief te gebruiken.
@@ -59,11 +53,3 @@ Leer hoe je PowerPoint-presentaties exporteert naar HTML met CSS-bestanden met A
 Leer hoe u SVG-conversie uitvoert voor presentaties met Aspose.Slides voor .NET. Deze uitgebreide handleiding bevat stapsgewijze instructies, broncodevoorbeelden en diverse SVG-conversieopties.
 ### [SVG's opmaken in presentaties](./formatting-svgs-in-presentations/)
 Optimaliseer je presentaties met verbluffende SVG's met Aspose.Slides voor .NET. Leer stap voor stap hoe je SVG's opmaakt voor impactvolle beelden. Verbeter je presentatie vandaag nog! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Penghubungan Font Kustom dalam Konversi HTML dengan Aspose.Slides Java
 
 ## Perkenalan
@@ -181,11 +176,3 @@ A5: Pastikan server yang menghosting font tersebut mematuhi kebijakan keamanan o
 - **Mendukung**: Bergabunglah dalam diskusi di Aspose [forum dukungan](https://forum.aspose.com/c/slides/11) untuk pertanyaan atau bantuan pemecahan masalah.
 
 Dengan menerapkan langkah-langkah ini, Anda akan dapat mengonversi presentasi dengan mudah menggunakan penautan font kustom menggunakan Aspose.Slides Java, yang memastikan berkas Anda tampak hebat di mana pun ia dilihat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

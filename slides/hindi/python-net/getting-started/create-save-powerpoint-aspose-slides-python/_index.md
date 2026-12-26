@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन में Aspose.Slides के साथ पावरपॉइंट बनाएं और सहेजें
 
 ## पायथन के लिए Aspose.Slides में महारत हासिल करना: पावरपॉइंट प्रेजेंटेशन को सीधे स्ट्रीम में बनाएँ और सेव करें
@@ -162,11 +157,3 @@ demo_ppt_stream = save_to_stream(demo_presentation)
 - **डाउनलोड करना**: [पायथन के लिए Aspose.Slides प्राप्त करें](https://releases.aspose.com/slides/python-net/)
 - **खरीदें और निःशुल्क परीक्षण करें**: [अपना लाइसेंस प्राप्त करें](https://purchase.aspose.com/buy) और एक से शुरू करें [मुफ्त परीक्षण](https://releases.aspose.com/slides/python-net/).
 - **सहायता**: अधिक सहायता के लिए, जुड़ें [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

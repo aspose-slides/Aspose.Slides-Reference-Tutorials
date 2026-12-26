@@ -7,12 +7,6 @@ weight: 15
 url: /java/java-powerpoint-shape-thumbnail-creation/create-smartart-child-note-thumbnail/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create SmartArt Child Note Thumbnail
 
 ## Introduction
@@ -78,11 +72,3 @@ Yes, Aspose.Slides is designed to handle enterprise-level PowerPoint automation 
 Certainly! Aspose.Slides provides comprehensive support for creating and manipulating SmartArt diagrams of varying complexities.
 ### Does Aspose.Slides offer technical support for developers?
 Yes, Aspose.Slides provides dedicated technical support for developers through their [forum](https://forum.aspose.com/c/slides/11) and other channels.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

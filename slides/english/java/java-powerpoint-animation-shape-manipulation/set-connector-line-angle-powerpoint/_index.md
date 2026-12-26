@@ -7,12 +7,6 @@ weight: 17
 url: /java/java-powerpoint-animation-shape-manipulation/set-connector-line-angle-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Connector Line Angle in PowerPoint
 
 ## Introduction
@@ -88,11 +82,3 @@ Aspose.Slides strives to support most PowerPoint features. However, for specific
 Certainly! Aspose.Slides provides extensive options for customizing connector lines, including styles, thickness, and endpoints, allowing you to create visually appealing presentations.
 ### Where can I find support for Aspose.Slides-related queries?
 You can visit the [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) for assistance with any queries or issues you encounter during your development process.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

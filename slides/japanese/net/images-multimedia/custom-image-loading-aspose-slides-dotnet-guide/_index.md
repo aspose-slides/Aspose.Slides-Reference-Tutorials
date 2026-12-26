@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET によるカスタム画像の読み込み: 包括的なガイド
 
 ## 導入
@@ -187,11 +182,3 @@ Presentation presentation = new Presentation(Path.Combine(dataDir, "presentation
 - [ライセンスを購入](https://purchase.aspose.com/buy)
 - [無料試用版](https://releases.aspose.com/slides/net/)
 - [臨時免許申請](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

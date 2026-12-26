@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 掌握 PowerPoint 中的文本和部分格式
 ## 形状和文本框架
 **当前网址：** 掌握文本部分格式-aspose-slides-net
@@ -146,11 +141,3 @@ Aspose.Slides 支持 PPT、PPTX 等各种格式，确保与大多数 PowerPoint 
 - **支持论坛：** [Aspose 支持](https://forum.aspose.com/c/slides/11)
 
 踏上 Aspose.Slides for .NET 之旅，以编程方式完全控制 PowerPoint 演示文稿！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

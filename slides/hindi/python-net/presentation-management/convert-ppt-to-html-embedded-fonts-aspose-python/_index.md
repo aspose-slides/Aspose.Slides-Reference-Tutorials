@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके एम्बेडेड फ़ॉन्ट्स के साथ PPT को HTML में बदलें
 
 ## परिचय
@@ -184,11 +179,3 @@ pres.save(output_path, slides.export.SaveFormat.HTML, html_options_embed)
 - **मुफ्त परीक्षण**: [कोशिश करके देखो](https://releases.aspose.com/slides/python-net/)
 - **अस्थायी लाइसेंस**: [यहां अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

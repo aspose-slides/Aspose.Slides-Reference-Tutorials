@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan adhatunk hozzá vonalat egy PowerPoint diához az Aspose.Slides for Java használatával
 
 Üdvözlünk lépésről lépésre bemutatott útmutatónkban, amely bemutatja, hogyan teheted jobbá PowerPoint-bemutatóidat vonalalakzatok hozzáadásával a hatékony Aspose.Slides for Java könyvtár segítségével. Akár automatizálod a prezentációk létrehozását, akár programozottan szabod testre a diákat, a diaelemek manipulálásának elsajátítása kulcsfontosságú. Ebben az oktatóanyagban megmutatjuk, hogyan adhatsz hozzá könnyedén egy egyszerű vonalalakzatot PowerPoint-diáidhoz.
@@ -179,11 +174,3 @@ Most már megtanultad, hogyan teheted jobbá a PowerPoint prezentációidat vona
 - **Ingyenes próbaverzió**: [Kezdje ingyenes próbaverzióval](https://releases.aspose.com/slides/java/)
 - **Ideiglenes engedély**: [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: [Aspose Fórumok](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

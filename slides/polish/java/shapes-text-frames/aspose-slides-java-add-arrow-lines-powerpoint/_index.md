@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Aspose.Slides Java: Dodawanie linii w kształcie strzałek do slajdów programu PowerPoint
 
 ## Wstęp
@@ -175,12 +170,3 @@ A5: Pobierz najnowszą wersję z [Aspose.Slides dla wydań Java](https://release
 - **Pobierać:** [Najnowsze wydania](https://releases.aspose.com/slides/java/)
 - **Zakup:** [Kup Aspose.Slides](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna:** [Wypróbuj bezpłatnie](
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

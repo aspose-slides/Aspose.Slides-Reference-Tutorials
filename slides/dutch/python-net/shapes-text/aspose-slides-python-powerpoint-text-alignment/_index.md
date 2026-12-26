@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tekstuitlijning in PowerPoint onder de knie krijgen met Aspose.Slides Python
 
 ## Invoering
@@ -229,11 +224,3 @@ Volgende stappen kunnen zijn dat u andere functies van Aspose.Slides gaat verken
 - **Steun:** [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Door deze handleiding te volgen, bent u goed op weg om PowerPoint-tekstuitlijning met Aspose.Slides in Python onder de knie te krijgen. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

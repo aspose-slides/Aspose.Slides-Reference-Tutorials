@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa miniatyrbild av skalningsfaktor
 
 ## Introduktion
@@ -74,11 +68,3 @@ Du hittar stöd för Aspose.Slides för Java på [Aspose.Slides-forum](https://f
 Du kan köpa Aspose.Slides för Java från [köpsida](https://purchase.aspose.com/buy).
 ### Behöver jag en tillfällig licens för att använda Aspose.Slides för Java?
 Ja, du kan få ett tillfälligt körkort från [sida för tillfällig licens](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

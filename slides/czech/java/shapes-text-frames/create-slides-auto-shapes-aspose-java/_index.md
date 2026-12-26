@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytvářejte snímky PowerPointu s automatickými tvary pomocí Aspose.Slides pro Javu
 ## Zavedení
 Programové vytváření dynamických prezentací může ušetřit čas a zvýšit konzistenci napříč projekty. Ať už automatizujete sestavy nebo generujete okamžité balíčky snímků, zvládnutí tvorby snímků v Javě je neocenitelné. Tato příručka vás provede vytvářením adresářů, generováním prezentací v PowerPointu, přidáváním automatických tvarů, formátováním textu pomocí odrážek a ukládáním vaší práce pomocí Aspose.Slides pro Javu.
@@ -147,11 +142,3 @@ Pro podrobnější informace a podporu:
 - **Bezplatná zkušební verze a dočasná licence:** [Soubory ke stažení Aspose](https://releases.aspose.com/slides/java/) a [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory:** [Ptejte se na fóru Aspose](https://forum.aspose.com/c/slides/11)
 Experimentujte s těmito technikami a prozkoumejte, jak se hodí do vašich projektů. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

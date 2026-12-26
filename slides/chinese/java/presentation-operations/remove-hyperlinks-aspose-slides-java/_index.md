@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides Java 从 PowerPoint 演示文稿中删除超链接
 
 ## 介绍
@@ -169,11 +164,3 @@ A5：是的，您可以循环遍历目录并以编程方式将相同的逻辑应
 - **支持论坛：** 加入讨论并获得帮助 [Aspose 论坛](https://forum。aspose.com/c/slides/11).
 
 使用 Aspose.Slides 管理 PowerPoint 文件可以显著提升您的文档处理能力。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

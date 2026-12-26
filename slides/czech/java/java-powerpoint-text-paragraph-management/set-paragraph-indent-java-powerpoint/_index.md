@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení odsazení odstavce v PowerPointu v Javě
 
 ## Zavedení
@@ -93,11 +87,3 @@ Můžete si ho stáhnout z [zde](https://releases.aspose.com/slides/java/).
 Ano, můžete získat bezplatnou zkušební verzi od [zde](https://releases.aspose.com/).
 ### Kde mohu získat podporu pro Aspose.Slides pro Javu?
 Podporu můžete získat na komunitním fóru [zde](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

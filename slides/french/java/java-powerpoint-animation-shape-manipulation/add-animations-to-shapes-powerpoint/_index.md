@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter des animations aux formes dans PowerPoint
 
 ## Introduction
@@ -116,11 +110,3 @@ Aspose.Slides prend en charge Java SE 6 et supérieur.
 Vous pouvez ajouter différentes animations à plusieurs formes en répétant les étapes pour chaque forme et en spécifiant différents effets selon vos besoins.
 ### Où puis-je trouver plus d'exemples et de documentation ?
 Découvrez le [documentation](https://reference.aspose.com/slides/java/) et [forum d'assistance](https://forum.aspose.com/c/slides/11) pour plus d'exemples et d'aide.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

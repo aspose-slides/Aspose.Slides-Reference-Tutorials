@@ -6,17 +6,4 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 "# إتقان Aspose.Slides .NET: استرداد بيانات تنسيق إطار النص الفعّالة وإدارتها في PowerPoint\n\n## المقدمة\nهل تبحث عن أتمتة استخراج وإدارة خصائص إطار النص داخل شرائح PowerPoint الخاصة بك؟ **Aspose.Slides لـ .NET** يجعل هذه المهمة سهلة. في هذا البرنامج التعليمي
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

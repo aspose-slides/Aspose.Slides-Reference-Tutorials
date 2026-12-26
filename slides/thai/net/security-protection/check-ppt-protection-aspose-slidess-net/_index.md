@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ตรวจสอบการป้องกัน PPT ด้วย Aspose.Slides สำหรับ .NET: คู่มือที่ครอบคลุม
 
 เมื่อทำการรักษาความปลอดภัยของงานนำเสนอ การตรวจสอบการป้องกันนั้นถือเป็นสิ่งสำคัญ ไม่ว่าจะเป็นการจัดการข้อมูลทางธุรกิจที่ละเอียดอ่อนหรือโครงการส่วนตัว การรู้วิธีตรวจสอบการป้องกันไฟล์ PowerPoint นั้นถือเป็นสิ่งสำคัญ คู่มือนี้จะอธิบายเกี่ยวกับการใช้ไลบรารี Aspose.Slides สำหรับ .NET เพื่อตรวจสอบการป้องกันงานนำเสนอด้วย `IPresentationInfo` และอื่นๆอีกมากมาย
@@ -160,11 +155,3 @@ A: วิธีการนี้จะส่งคืนค่าเท็จ �
 - **สนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 การนำคุณลักษณะเหล่านี้มาใช้จะช่วยเพิ่มความปลอดภัยให้กับแอปพลิเคชันของคุณและทำให้คุณอุ่นใจเมื่อต้องจัดการไฟล์ PowerPoint ที่ละเอียดอ่อน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

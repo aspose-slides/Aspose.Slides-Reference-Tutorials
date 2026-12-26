@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان تعبئة الأنماط في PowerPoint باستخدام Aspose.Slides .NET
 
 ## مقدمة
@@ -177,11 +172,3 @@ pres.Save(Path.Combine(dataDir, "RectShpPatt_out.pptx"), SaveFormat.Pptx);
 - **منتدى الدعم**: [منتديات Aspose - الشرائح](https://forum.aspose.com/c/slides/11)
 
 ابدأ رحلتك لإنشاء عروض تقديمية مذهلة باستخدام Aspose.Slides لـ .NET اليوم، ودع إبداعك يتدفق بطرق لم تتخيلها أبدًا!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

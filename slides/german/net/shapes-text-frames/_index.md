@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorials zu PowerPoint-Formen und Textbearbeitung für Aspose.Slides .NET
 
 Unsere Tutorials zur Formen- und Textbearbeitung bieten detaillierte Anleitungen zum Erstellen und Bearbeiten von Präsentationselementen mit .NET. Folgen Sie diesen praktischen Anleitungen, um zu lernen, wie Sie verschiedene Formen hinzufügen, Textrahmen erstellen und formatieren, Texteffekte anwenden und dynamische Textinhalte implementieren. Diese Tutorials enthalten vollständige C#-Codebeispiele für gängige Form- und Textoperationen und unterstützen Sie beim Erstellen von Anwendungen, mit denen Sie PowerPoint-Inhalte mit professioneller Typografie und Designelementen präzise steuern können.
@@ -290,11 +285,3 @@ Erfahren Sie, wie Sie Text in PowerPoint-Präsentationen mit Aspose.Slides für 
 - [Laden Sie Aspose.Slides für Net herunter](https://releases.aspose.com/slides/net/)
 - [Kostenloser Support](https://forum.aspose.com/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение диаграмм PowerPoint с помощью Aspose.Slides .NET
 
 ## Введение
@@ -276,11 +271,3 @@ class Program
 ## Заключение
 
 Следуя этому подробному руководству, вы сможете освоить создание и настройку диаграмм PowerPoint с помощью **Aspose.Slides для .NET**В этом руководстве рассматривается все: от настройки среды до улучшения визуальных эффектов диаграмм и сохранения презентации.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

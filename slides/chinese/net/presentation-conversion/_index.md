@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 掌握演示文稿转换和 PowerPoint 处理
-
 
 Aspose.Slides for .NET 提供了涵盖 PowerPoint 处理各个方面的全面教程。其中一个教程侧重于演示文稿的转换，指导用户将演示文稿无缝转换为不同的格式。本教程将帮助开发人员掌握高效处理演示文稿转换的知识，从而扩展他们制作多样化输出的能力。
 
@@ -27,7 +20,6 @@ Aspose.Slides for .NET 提供了涵盖 PowerPoint 处理各个方面的全面教
 
 ## PowerPoint 处理： 
 使用涵盖一系列高级技术的 Aspose.Slides for .NET 教程来提升您的 PowerPoint 处理能力。了解如何以编程方式操作 PowerPoint 文件、自动执行重复性任务以及提高演示工作流程的效率。从数据提取到动态内容生成，这些教程将帮助您最大限度地发挥 PowerPoint 处理的潜力。
-
 
 ## 演示文稿转换教程
 ### [使用 Notes 将演示文稿转换为 TIFF 格式](./converting-presentations-to-tiff-format-with-notes/)
@@ -70,11 +62,3 @@ Aspose.Slides for .NET 提供了涵盖 PowerPoint 处理各个方面的全面教
 了解如何使用 Aspose.Slides for .NET 将 PowerPoint 演示文稿转换为 SWF 格式。轻松创建动态内容！
 ### [将演示文稿转换为 PDF 并更新进度](./convert-presentation-to-pdf-with-progress-update/)
 学习如何使用 Aspose.Slides for .NET 将演示文稿转换为 PDF 并显示进度更新。包含源代码的分步指南。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

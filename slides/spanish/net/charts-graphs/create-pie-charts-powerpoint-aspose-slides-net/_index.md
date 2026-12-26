@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear un gráfico circular en PowerPoint con Aspose.Slides para .NET
 
 ## Introducción
@@ -164,11 +159,3 @@ Para mayor exploración:
 - **Foro de soporte**: [Soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 Esperamos que este tutorial te ayude a mejorar tus presentaciones con Aspose.Slides. ¡Prueba a implementar estas funciones y explora las posibilidades!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

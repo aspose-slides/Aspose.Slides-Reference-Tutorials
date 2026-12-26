@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء عروض تقديمية ديناميكية باستخدام مخططات الأعمدة المجمعة في .NET باستخدام Aspose.Slides
 
 ## مقدمة
@@ -192,11 +187,3 @@ pres.Save(outputPath + "/AsposeChart_out.pptx", Aspose.Slides.Export.SaveFormat.
    - استخدم NuGet Package Manager أو .NET CLI لإضافة الحزمة إلى مشروعك، كما هو مفصل في قسم التثبيت.
 3. **هل يمكنني استخدام Aspose.Slides للتطبيقات التجارية؟**
    - نعم، يمكنك شراء ترخيص للاستخدام التجاري من [صفحة شراء Aspose](https://purchase.aspose.com/slide).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

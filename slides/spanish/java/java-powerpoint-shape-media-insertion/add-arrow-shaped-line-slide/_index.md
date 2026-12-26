@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar línea en forma de flecha a la diapositiva
 
 ## Introducción
@@ -82,11 +76,3 @@ Aspose.Slides admite varios formatos de PowerPoint, lo que garantiza la compatib
 Sí, puedes agregar texto a la línea creando un TextFrame y configurando sus propiedades en consecuencia.
 ### ¿Dónde puedo encontrar más recursos y soporte para Aspose.Slides?
 Visita el [Foro de Aspose.Slides](https://forum.aspose.com/c/slides/11) Para obtener apoyo y explorar el [documentación](https://reference.aspose.com/slides/java/) para obtener información detallada.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

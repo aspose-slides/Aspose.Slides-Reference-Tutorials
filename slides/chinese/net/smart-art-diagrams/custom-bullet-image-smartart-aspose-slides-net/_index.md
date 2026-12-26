@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 在 SmartArt 中实现自定义项目符号图像
 
 ## 介绍
@@ -167,11 +162,3 @@ Install-Package Aspose.Slides
 - [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 
 拥抱 Aspose.Slides for .NET 的强大功能，创建出众的演示文稿，有效传达您的信息。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -61,11 +61,6 @@ url: /hu/java/charts-graphs/aspose-slides-java-chart-creation-manipulation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan hozzunk létre területdiagramot Java-val a prezentációkban az Aspose.Slides segítségével
 
 ## Bevezetés
@@ -314,17 +309,8 @@ Ebben az útmutatóban most már tudja, hogyan **java create area chart** objekt
 **Tested With:** Aspose.Slides for Java 25.4 (JDK 16)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó tutorialok
 
 - [Hogyan hozzunk létre diagramot Java-val az Aspose.Slides segítségével – Diagramkészítés és validálás](/slides/java/charts-graphs/aspose-slides-chart-creation-validation-java/)
 - [Prezentációk mentése diagramokkal az Aspose.Slides for Java használatával&#58; Teljes útmutató](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
 - [Dinamikus diagramok létrehozása Java prezentációkban&#58; Külső munkafüzetekhez való csatolás az Aspose.Slides segítségével](/slides/java/charts-graphs/dynamic-charts-aspose-slides-java-external-workbook/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

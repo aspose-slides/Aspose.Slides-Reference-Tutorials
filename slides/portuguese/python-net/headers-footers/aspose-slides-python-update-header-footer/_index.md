@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatize atualizações de cabeçalho e rodapé em apresentações usando Aspose.Slides para Python
 
 ## Introdução
@@ -157,11 +152,3 @@ Seguindo este guia, você aprendeu a automatizar o processo de atualização de 
 - **Teste gratuito e licença temporária:** [Obtenha sua licença de teste gratuita ou temporária](https://releases.aspose.com/slides/python-net/)
 
 Explore estes recursos para aprofundar seu conhecimento e aplicação do Aspose.Slides para Python. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

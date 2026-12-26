@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides का उपयोग करके पायथन में स्मार्टआर्ट तक पहुंचें और उसमें हेरफेर करें
 
 ## परिचय
@@ -171,11 +166,3 @@ with slides.Presentation('YOUR_DOCUMENT_DIRECTORY/iterate_shapes.pptx') as pres:
 - **सहयता मंच:** [Aspose स्लाइड्स समर्थन](https://forum.aspose.com/c/slides/11)
 
 पायथन के लिए Aspose.Slides में महारत हासिल करने और प्रस्तुति स्वचालन की पूरी क्षमता को अनलॉक करने की अपनी यात्रा शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างแผนภูมิแผนที่แบบโต้ตอบใน PowerPoint โดยใช้ Aspose.Slides .NET
 
 ## การแนะนำ
@@ -158,11 +153,3 @@ using (Presentation presentation = new Presentation())
 - **สนับสนุน**: https://forum.aspose.com/c/slides/11
 
 เริ่มต้นการเดินทางของคุณในการสร้างแผนภูมิแผนที่แบบไดนามิกและให้ข้อมูลด้วย Aspose.Slides สำหรับ .NET วันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

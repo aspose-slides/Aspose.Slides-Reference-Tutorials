@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides के साथ PowerPoint में आकार वैकल्पिक पाठ तक पहुँचना
 
 ## परिचय
@@ -164,11 +159,3 @@ def retrieve_alt_text(shapes):
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides के साथ अपनी प्रस्तुतियों को स्वचालित और बेहतर बनाने की अपनी यात्रा शुरू करें, और समर्थन के लिए समुदाय तक पहुंचने या अपनी सफलता की कहानियों को साझा करने के लिए स्वतंत्र महसूस करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

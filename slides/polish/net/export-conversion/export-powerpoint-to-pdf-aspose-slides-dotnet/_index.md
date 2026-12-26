@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Eksportowanie programu PowerPoint do formatu PDF za pomocą programu Aspose.Slides dla platformy .NET: kompleksowy przewodnik zgodności
 
 ## Wstęp
@@ -168,11 +163,3 @@ Podczas tworzenia oprogramowania upewnij się, że ścieżki są bezwzględne, i
 - **Forum wsparcia:** [Wsparcie Aspose](https://forum.aspose.com/c/slides/11)
 
 Gotowy, aby przenieść swoje umiejętności przetwarzania dokumentów na wyższy poziom? Spróbuj wdrożyć to rozwiązanie już dziś i zobacz, jak może ono zwiększyć możliwości zgodności Twojego projektu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

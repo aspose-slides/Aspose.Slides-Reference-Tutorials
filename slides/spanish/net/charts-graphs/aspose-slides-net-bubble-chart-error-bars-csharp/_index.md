@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando la visualización de datos: Creación de un gráfico de burbujas con barras de error usando Aspose.Slides .NET
 
 ## Introducción
@@ -216,11 +211,3 @@ Para un rendimiento óptimo al trabajar con Aspose.Slides:
 Siguiendo esta guía, ha aprendido a crear y personalizar un gráfico de burbujas con barras de error en PowerPoint con Aspose.Slides y C#. Esta habilidad mejorará su capacidad para presentar datos eficazmente, haciendo que sus presentaciones sean más informativas y atractivas. Explore más experimentando con los diferentes tipos de gráficos y opciones de personalización que ofrece la biblioteca Aspose.Slides.
 
 ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 슬라이드 제작 마스터하기: Aspose.Slides를 사용하여 .NET 슬라이드에 텍스트 추가 및 사용자 지정
 
 ## 소개
@@ -159,11 +154,3 @@ Aspose.Slides for .NET은 단순히 텍스트를 추가하는 데 그치지 않�
 - **선적 서류 비치:** 자세한 가이드를 살펴보세요 [Aspose 문서](https://reference.aspose.com/slides/net/).
 - **다운로드:** 최신 버전에 액세스하세요 [출시 페이지](https://releases.aspose.com/slides/net/).
 - **구매 및 체험:** 라이선스 옵션과 무료 평가판에 대해 자세히 알아보세요. [구매 페이지](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

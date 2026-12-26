@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удалить защиту от записи в Java Slides
-
 
 ## Введение в снятие защиты от записи в слайдах Java
 
@@ -116,11 +109,3 @@ finally
 ### Где я могу найти более подробную информацию об Aspose.Slides для Java?
 
 Вы можете обратиться к документации по Aspose.Slides для Java по адресу [здесь](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

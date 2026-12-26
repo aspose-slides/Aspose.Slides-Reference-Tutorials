@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir la police de secours dans Java PowerPoint
 
 ## Introduction
@@ -61,11 +55,3 @@ Oui, Aspose.Slides pour Java est compatible avec les IDE Java populaires comme I
 Oui, des licences temporaires pour les produits Aspose peuvent être obtenues auprès de [ici](https://purchase.aspose.com/temporary-license/).
 ### Où puis-je trouver du support pour Aspose.Slides pour Java ?
 Pour obtenir de l'aide concernant Aspose.Slides pour Java, visitez le [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

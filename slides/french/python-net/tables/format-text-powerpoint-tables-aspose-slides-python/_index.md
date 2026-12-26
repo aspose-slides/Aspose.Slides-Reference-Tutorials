@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment mettre en forme du texte dans une ligne de tableau PowerPoint avec Aspose.Slides Python
 
 ## Introduction
@@ -180,11 +175,3 @@ Ce tutoriel vous explique étape par étape comment mettre en forme du texte dan
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
 
 Faites passer ces ressources au niveau supérieur et commencez à créer des présentations époustouflantes en toute simplicité !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

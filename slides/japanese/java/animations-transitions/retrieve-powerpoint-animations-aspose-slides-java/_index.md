@@ -67,10 +67,6 @@ url: /ja/java/animations-transitions/retrieve-powerpoint-animations-aspose-slide
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for Java を使用した PowerPoint アニメーション効果の抽出
 
 ## はじめに
@@ -268,11 +264,3 @@ A: ライブラリのバージョンを確認し、プレゼンテーション�
 - [動的 PowerPoint Java の作成 – Aspose.Slides アニメーションタイプガイド](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [Aspose.Slides for Java を使用して PowerPoint チャートにアニメーションを追加 – ステップバイステップガイド](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
 - [Aspose.Slides Java で PowerPoint 自動化をマスター – ステップバイステップガイド](/slides/java/getting-started/mastering-presentation-loading-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

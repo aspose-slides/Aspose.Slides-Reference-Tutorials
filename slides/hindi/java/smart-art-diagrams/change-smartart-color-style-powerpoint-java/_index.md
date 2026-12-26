@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java का उपयोग करके स्मार्टआर्ट आकार रंग शैली कैसे बदलें
 
 ## परिचय
@@ -160,11 +155,3 @@ presentation.save("YOUR_DOCUMENT_DIRECTORY/ModifiedSmartArtShape.pptx", SaveForm
 - [निःशुल्क परीक्षण संस्करण](https://releases.aspose.com/slides/java/)
 - [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как сохранить большие презентации PowerPoint на Python с помощью режима Aspose.Slides ZIP64
 
 ## Введение
@@ -160,11 +155,3 @@ class LargePresentationHandler:
 - **Поддерживать:** Присоединяйтесь к обсуждению и обратитесь за помощью по [Форум Aspose](https://forum.aspose.com/c/slides/11).
 
 Воспользуйтесь возможностями Aspose.Slides в своих проектах Python уже сегодня и измените свой подход к работе с презентациями PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

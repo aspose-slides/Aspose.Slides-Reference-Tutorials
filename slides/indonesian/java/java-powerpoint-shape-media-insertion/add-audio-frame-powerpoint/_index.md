@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Bingkai Audio di PowerPoint
 
 ## Perkenalan
@@ -83,11 +77,3 @@ Ya, Anda dapat membuat presentasi PowerPoint dengan bingkai audio tertanam yang 
 Aspose.Slides untuk Java menawarkan opsi penyesuaian yang luas, memungkinkan Anda menyesuaikan tampilan pemutar audio agar sesuai dengan preferensi Anda.
 ### Apakah ada versi uji coba yang tersedia untuk Aspose.Slides untuk Java?
 Ya, Anda dapat mengakses uji coba gratis Aspose.Slides untuk Java dari [situs web](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

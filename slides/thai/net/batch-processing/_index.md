@@ -5,11 +5,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอนการประมวลผลแบบแบตช์ PowerPoint สำหรับ Aspose.Slides .NET
 
 บทช่วยสอนการประมวลผลแบบแบตช์ของเราจะแสดงให้คุณเห็นถึงวิธีการทำงานกับไฟล์ PowerPoint หลายไฟล์อย่างมีประสิทธิภาพโดยใช้ Aspose.Slides ใน .NET บทช่วยสอนเหล่านี้จะแสดงเทคนิคต่างๆ สำหรับการแปลงไฟล์จำนวนมาก การนำเวิร์กโฟลว์อัตโนมัติไปใช้ และการสร้างการดำเนินการตามกำหนดเวลาสำหรับการจัดการงานนำเสนอ บทช่วยสอนแต่ละบทประกอบด้วยตัวอย่างโค้ด C# ที่ใช้งานได้จริงสำหรับสถานการณ์การประมวลผลแบบแบตช์ทั่วไป ช่วยให้คุณสร้างระบบที่แข็งแกร่งซึ่งสามารถจัดการการประมวลผลงานนำเสนอที่มีปริมาณมากได้โดยมีการแทรกแซงด้วยตนเองน้อยที่สุด
@@ -29,11 +24,3 @@
 - [ดาวน์โหลด Aspose.Slides สำหรับ Net](https://releases.aspose.com/slides/net/)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

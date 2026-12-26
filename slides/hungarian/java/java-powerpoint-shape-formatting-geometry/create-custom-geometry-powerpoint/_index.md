@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyéni geometria létrehozása PowerPointban
 
 ## Bevezetés
@@ -114,11 +108,3 @@ Az Aspose.Slides Java-hoz ingyenes próbaverziót kínál. Hosszabb távú haszn
 Nincs szükség különleges beállításra a JDK telepítésén és az Aspose.Slides könyvtár projektbe foglalásán kívül.
 ### Hol kaphatok támogatást az Aspose.Slides-hez?
 Támogatást kaphatsz a [Aspose.Slides támogatási fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

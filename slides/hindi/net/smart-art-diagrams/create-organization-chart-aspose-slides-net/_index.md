@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके संगठन चार्ट बनाएं: एक व्यापक गाइड
 यदि मैन्युअल रूप से संगठन चार्ट बनाया जाए तो यह बोझिल हो सकता है, खासकर बड़ी टीमों या जटिल संरचनाओं के लिए। **.NET के लिए Aspose.Slides**, आप इस प्रक्रिया को कुशलतापूर्वक और सटीक रूप से स्वचालित कर सकते हैं। यह गाइड आपको .NET के लिए Aspose.Slides का उपयोग करके एक बुनियादी संगठन चार्ट बनाने के माध्यम से चलता है।
 
@@ -135,11 +130,3 @@ presentation.Save(outputDir + "OrganizeChartLayoutType_out.pptx", SaveFormat.Ppt
 - **सहायता:** [एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
 
 इसे आज़माने के लिए तैयार हैं? अपने परिवेश को सेट अप करके और सहज संगठन चार्ट निर्माण के लिए Aspose.Slides को अपने अगले प्रोजेक्ट में एकीकृत करके शुरू करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

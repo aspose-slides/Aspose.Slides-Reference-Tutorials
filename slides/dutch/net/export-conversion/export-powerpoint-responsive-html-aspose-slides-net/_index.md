@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint exporteren naar responsieve HTML met Aspose.Slides voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -141,11 +136,3 @@ A: Controleer de documentatie of forums zoals [Aspose Ondersteuningsforum](https
 - **Aankoop**: Licentieopties gevonden op [Aspose Aankoop](https://purchase.aspose.com/buy)
 - **Gratis proefperiode**: Begin met een gratis proefperiode vanaf [Aspose-downloads](https://releases.aspose.com/slides/net/)
 - **Tijdelijke licentie**: Vraag een tijdelijke licentie aan voor volledige toegang tot de functies op [Aspose Tijdelijke Licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

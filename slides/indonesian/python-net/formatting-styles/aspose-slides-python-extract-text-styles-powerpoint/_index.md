@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengekstrak Gaya Teks dari PowerPoint dengan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -159,11 +154,3 @@ Untuk informasi lebih rinci dan sumber daya tambahan:
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
 
 Jelajahi sumber daya ini untuk memperdalam pemahaman Anda dan memaksimalkan potensi Aspose.Slides untuk Python dalam proyek Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

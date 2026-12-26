@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kiểm tra bảo vệ PPT bằng Aspose.Slides cho .NET: Hướng dẫn toàn diện
 
 Khi bảo mật các bài thuyết trình, việc xác minh khả năng bảo vệ của chúng là rất quan trọng. Cho dù xử lý dữ liệu kinh doanh nhạy cảm hay các dự án cá nhân, việc biết cách kiểm tra khả năng bảo vệ tệp PowerPoint có thể rất quan trọng. Hướng dẫn này khám phá cách sử dụng thư viện Aspose.Slides cho .NET để xác minh khả năng bảo vệ bài thuyết trình với `IPresentationInfo` và nhiều hơn nữa.
@@ -160,11 +155,3 @@ A: Đóng gói các đoạn mã được cung cấp trong hướng dẫn này v�
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Việc triển khai các tính năng này sẽ tăng cường tính bảo mật cho ứng dụng của bạn và mang lại sự an tâm khi quản lý các tệp PowerPoint nhạy cảm.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

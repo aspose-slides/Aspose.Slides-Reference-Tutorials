@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wyodrębnić współrzędne prostokątne z tekstu w programie PowerPoint za pomocą Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -179,11 +174,3 @@ Wypróbuj to rozwiązanie w swoim kolejnym zadaniu związanym z przetwarzaniem p
 - **Pobierać**:Pobierz najnowszą wersję z [Wydania Aspose](https://releases.aspose.com/slides/python-net/).
 - **Zakup i bezpłatna wersja próbna**:Uzyskaj dostęp do większej ilości zasobów za pośrednictwem [Zakup Aspose](https://purchase.aspose.com/buy) lub zacznij od bezpłatnego okresu próbnego na [Pobieranie Aspose](https://releases.aspose.com/slides/python-net/).
 - **Wsparcie**:Dołącz do społeczności, aby uzyskać wsparcie w [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

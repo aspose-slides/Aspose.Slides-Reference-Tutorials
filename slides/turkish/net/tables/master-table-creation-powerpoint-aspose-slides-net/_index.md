@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET ile PowerPoint'te Tablo Oluşturma ve Özelleştirmede Ustalaşma
 
 ## giriiş
@@ -204,11 +199,3 @@ Daha ileri götürmeye hazır mısınız? Bu özellikleri bir sonraki projenizde
 ## Kaynaklar
 - [Resmi Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)
 - [Aspose.Slides Ürün Sayfası](https://products.aspose.com/slides/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

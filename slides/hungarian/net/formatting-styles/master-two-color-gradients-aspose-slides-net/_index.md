@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kétszínű színátmenetek alkalmazása PowerPointban az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -156,11 +151,3 @@ Próbáld ki ezeket a lépéseket a következő projektedben, hogy meglásd, mil
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/slides/11)
 
 Kezdje el a prezentációautomatizálás mesteri útját még ma az Aspose.Slides for .NET segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

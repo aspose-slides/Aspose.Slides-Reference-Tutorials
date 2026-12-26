@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Embed Blob Images in PowerPoint Using Aspose.Slides .NET
 
 ## Introduction
@@ -184,11 +179,3 @@ Try implementing this solution in your next project to experience the benefits f
 - **Documentation**: [Aspose.Slides .NET Documentation](https://reference.aspose.com/slides/net/)
 - **Download**: [Aspose.Slides for .NET Releases](https://releases.aspose.com/slides/net/)
 - **Purchase**: [Buy Aspose.Slides](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

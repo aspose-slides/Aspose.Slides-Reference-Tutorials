@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Lägg till och ta bort videotexter i Aspose.Slides .NET: En omfattande guide
 
 dagens digitala era är det viktigare än någonsin att fånga publikens uppmärksamhet under presentationer. Att lägga till textning till videor i bilder kan avsevärt förbättra engagemang och tillgänglighet. Oavsett om du är utvecklare eller presentationsdesigner är det viktigt att bemästra hantering av videotextning med Aspose.Slides för .NET.
@@ -192,11 +187,3 @@ A5: Även om Aspose.Slides hanterar stora filer effektivt, bör du överväga at
 - **Köplicens**: [Köp nu](https://purchase.aspose.com/buy)
 - **Gratis provperiod**: [Starta gratis provperiod](https://releases.aspose.com/slides/net/)
 - **Tillfällig licens**: [Få tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

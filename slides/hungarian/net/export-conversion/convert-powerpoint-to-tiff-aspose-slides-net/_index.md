@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan konvertáljunk PowerPoint prezentációkat TIFF formátumba az Aspose.Slides for .NET használatával?
 
 ## Bevezetés
@@ -168,11 +163,3 @@ További információkért és támogatásért vegye figyelembe ezeket a forrás
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 
 Ezek az anyagok végigvezetnek a projektedhez szükséges további funkciókon vagy hibaelhárítási lépéseken. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

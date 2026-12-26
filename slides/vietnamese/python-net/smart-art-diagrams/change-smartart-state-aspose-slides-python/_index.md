@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thay đổi trạng thái SmartArt trong bài thuyết trình bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -172,11 +167,3 @@ Bạn đã sẵn sàng thử những kỹ năng này chưa? Hãy bắt đầu tr
 - [Dùng thử miễn phí](https://releases.aspose.com/slides/python-net/)
 - [Đơn xin cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

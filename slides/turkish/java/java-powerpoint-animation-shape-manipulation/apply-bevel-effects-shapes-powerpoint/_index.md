@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te Şekillere Eğim Efektleri Uygulama
 
 ## giriiş
@@ -100,11 +94,3 @@ Aspose.Slides for Java'yı kullanarak dikdörtgenler, elipsler, çizgiler ve öz
 Evet, Java için Aspose.Slides derinlik, aydınlatma ve kamera efektleri de dahil olmak üzere çeşitli 3D efektleri uygulamanıza olanak tanır.
 ### Aspose.Slides for Java için desteği nereden alabilirim?
 Aspose topluluğundan ve destek ekibinden destek alabilirsiniz. [destek forumu](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creare elenchi puntati multilivello in Java PowerPoint
 
 ## Introduzione
@@ -117,11 +111,3 @@ Aspose.Slides genera presentazioni compatibili con Microsoft PowerPoint 2007 e v
 Sì, Aspose.Slides fornisce API per automatizzare la creazione, la modifica e la manipolazione delle presentazioni PowerPoint.
 ### Dove posso ottenere supporto per Aspose.Slides per Java?
 Puoi ottenere supporto dalla community e dagli esperti di Aspose.Slides su [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

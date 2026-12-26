@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء صورة مصغرة لملاحظة فرعية في SmartArt في Aspose.Slides
 
 ## مقدمة
@@ -70,11 +64,3 @@ bmp.Save(dataDir + "SmartArt_ChildNote_Thumbnail_out.jpeg", ImageFormat.Jpeg);
 أ: قم بزيارة [منتدى Aspose.Slides](https://forum.aspose.com/c/slides/11) للتواصل مع المجتمع وطرح الأسئلة وإيجاد الحلول.
 ### س: هل يمكنني شراء Aspose.Slides لـ .NET؟
 أ: بالتأكيد! استكشف خيارات الشراء [هنا](https://purchase.aspose.com/buy) لإطلاق العنان للإمكانات الكاملة لـ Aspose.Slides في مشاريعك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

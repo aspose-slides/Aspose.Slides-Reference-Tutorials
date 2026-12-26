@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Grafik Veri Noktası Dizini
-
 
 ## Java Slaytlarında Grafik Veri Noktası İndeksine Giriş
 
@@ -106,11 +99,3 @@ Grafikler içeren bir PowerPoint sunumunu Aspose.Slides for Java kullanarak PDF 
 ### Aspose.Slides for Java için daha fazla örnek ve dokümanı nerede bulabilirim?
 
 Aspose.Slides for Java için kapsamlı örnekleri ve belgeleri Aspose belgeleri web sitesinde bulabilirsiniz [Burada](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

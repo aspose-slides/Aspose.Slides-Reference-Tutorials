@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # หลายย่อหน้าใน Java PowerPoint
 
 ## การแนะนำ
@@ -121,11 +115,3 @@ Aspose.Slides รองรับรูปแบบ PowerPoint ต่างๆ �
 ใช่ คุณสามารถดาวน์โหลดเวอร์ชันทดลองใช้งานฟรีได้ [ที่นี่](https://releases-aspose.com/).
 ### ฉันจะได้รับการสนับสนุนด้านเทคนิคได้อย่างไรหากจำเป็น?
 คุณสามารถรับการสนับสนุนจากชุมชน Aspose.Slides ได้ [ที่นี่](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

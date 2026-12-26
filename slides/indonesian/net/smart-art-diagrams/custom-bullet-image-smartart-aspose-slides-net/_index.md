@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menerapkan Gambar Bullet Kustom di SmartArt Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -167,11 +162,3 @@ Dengan mengikuti panduan ini, Anda telah berhasil menyesuaikan simpul SmartArt d
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Manfaatkan kekuatan Aspose.Slides untuk .NET untuk membuat presentasi yang menonjol dan mengomunikasikan pesan Anda secara efektif. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

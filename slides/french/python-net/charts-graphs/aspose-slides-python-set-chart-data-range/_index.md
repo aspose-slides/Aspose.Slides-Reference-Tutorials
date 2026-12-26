@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment définir la plage de données d'un graphique dans PowerPoint avec Aspose.Slides pour Python
 
 ## Introduction
@@ -192,11 +187,3 @@ Prêt à mettre en œuvre cette fonctionnalité ? Lancez-vous et transformez vo
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Lancez-vous dès aujourd'hui dans votre parcours vers la maîtrise d'Aspose.Slides et améliorez vos présentations PowerPoint grâce à une intégration de données dynamique !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

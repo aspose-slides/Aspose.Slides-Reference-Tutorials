@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 활용한 PowerPoint 자동화 마스터링: 텍스트 및 도형
 
 ## 소개
@@ -168,11 +163,3 @@ Aspose.Slides for .NET을 사용할 수 있는 실제 시나리오는 다음과 
 - **지원 포럼**: [Aspose.Slides 지원](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET을 사용하여 더 깊이 이해하고 애플리케이션을 개선할 수 있는 리소스를 살펴보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

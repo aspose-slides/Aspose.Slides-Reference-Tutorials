@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Quản lý phông chữ trong các bài thuyết trình .NET bằng Python và Aspose.Slides
 ## Giới thiệu
 Bạn có muốn thành thạo quản lý phông chữ trong các bài thuyết trình PowerPoint .NET của mình bằng Python không? Cho dù tạo bài thuyết trình từ đầu hay cải thiện bài thuyết trình hiện có, quản lý phông chữ hiệu quả có thể thay đổi cách nội dung của bạn được nhận thức. Hướng dẫn này hướng dẫn bạn cách quản lý phông chữ trong các bài thuyết trình .NET bằng Aspose.Slides for Python—một thư viện mạnh mẽ giúp đơn giản hóa thao tác tệp PowerPoint.
@@ -142,11 +137,3 @@ Bây giờ bạn đã thành thạo quản lý phông chữ trong các bài thuy
 - **Tài liệu**: [Tài liệu tham khảo Python Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - **Tải về**: [Bản phát hành Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **Mua**: [Mua Aspose.Slides](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

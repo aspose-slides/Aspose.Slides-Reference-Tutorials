@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Riempi le forme con i pattern in Aspose.Slides per Python
 
 Benvenuti alla nostra guida completa su come migliorare le presentazioni riempiendo le forme con motivi utilizzando **Aspose.Slides per Python**Che tu sia uno sviluppatore esperto o alle prime armi con l'automazione delle presentazioni, questo tutorial ti guiderà passo passo in ogni fase del processo. Scopri come creare slide visivamente accattivanti senza sforzo.
@@ -151,11 +146,3 @@ Ti invitiamo ad applicare queste competenze al tuo prossimo progetto e a scoprir
 - [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Esplora queste risorse per approfondire la tua conoscenza di Aspose.Slides per Python e non esitare a unirti ai forum della community se hai bisogno di ulteriore assistenza. Divertiti a creare presentazioni straordinarie!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

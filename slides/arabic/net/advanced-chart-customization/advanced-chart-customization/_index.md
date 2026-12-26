@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تخصيص المخططات المتقدمة في Aspose.Slides
-
 
 يُعد إنشاء مخططات بيانية جذابة بصريًا وغنية بالمعلومات جزءًا أساسيًا من عرض البيانات في العديد من التطبيقات. يوفر Aspose.Slides for .NET أدوات فعّالة لتخصيص المخططات، مما يتيح لك ضبط جميع جوانبها بدقة. في هذا البرنامج التعليمي، سنستكشف تقنيات متقدمة لتخصيص المخططات باستخدام Aspose.Slides for .NET.
 
@@ -312,11 +305,3 @@ pres.Save(dataDir + "FormattedChart_out.pptx", SaveFormat.Pptx);
 
 ### أين يمكنني العثور على المزيد من البرامج التعليمية والأمثلة لـ Aspose.Slides لـ .NET؟
 يمكنك العثور على مجموعة كبيرة من البرامج التعليمية وأمثلة التعليمات البرمجية والوثائق على Aspose.Slides [موقع إلكتروني](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертировать без параметров XPS в Java Slides
-
 
 ## Введение Преобразование PowerPoint в XPS без параметров XPS в Aspose.Slides для Java
 
@@ -101,11 +94,3 @@ finally
 ### Как обрабатывать исключения в процессе конвертации?
 
 Вы можете реализовать обработку исключений, чтобы изящно обрабатывать любые ошибки, которые могут возникнуть в процессе преобразования. Как показано в коде, `try` и `finally` Блоки используются для обеспечения правильного использования ресурсов даже в случае возникновения исключения.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

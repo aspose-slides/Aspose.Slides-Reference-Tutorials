@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come impostare le opzioni di legenda personalizzate nei grafici di PowerPoint utilizzando Aspose.Slides per .NET
 
 ## Introduzione
@@ -178,11 +173,3 @@ Personalizzare le legende dei grafici con Aspose.Slides per .NET può migliorare
 - [Forum di supporto](https://forum.aspose.com/c/slides/11)
 
 Sfruttando le funzionalità di Aspose.Slides per .NET, puoi trasformare le tue presentazioni PowerPoint in visualizzazioni dinamiche e informative. Inizia a sperimentare oggi stesso!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

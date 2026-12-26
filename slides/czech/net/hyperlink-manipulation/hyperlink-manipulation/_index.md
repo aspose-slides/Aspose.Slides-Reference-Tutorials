@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulace s hypertextovými odkazy v Aspose.Slides
-
 
 Hypertextové odkazy jsou nezbytnými prvky v prezentacích, protože poskytují pohodlný způsob procházení mezi snímky nebo přístup k externím zdrojům. Aspose.Slides pro .NET nabízí výkonné funkce pro přidávání a odebírání hypertextových odkazů ve snímcích prezentace. V tomto tutoriálu vás provedeme procesem manipulace s hypertextovými odkazy pomocí Aspose.Slides pro .NET. Probereme přidávání hypertextových odkazů na snímek a jejich odebírání. Tak se do toho pusťme!
 
@@ -129,11 +122,3 @@ Podrobnou dokumentaci a podporu komunity naleznete na [Dokumentace k Aspose.Slid
 
 ### Jak mohu získat dočasnou licenci pro Aspose.Slides?
 Pokud potřebujete dočasnou licenci pro Aspose.Slides, můžete si ji pořídit [zde](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

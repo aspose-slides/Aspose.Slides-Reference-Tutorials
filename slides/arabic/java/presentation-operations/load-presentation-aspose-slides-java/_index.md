@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحميل عرض تقديمي باستخدام Aspose.Slides لـ Java
 
 ## مقدمة
@@ -150,11 +145,3 @@ try {
 - **التوثيق:** أدلة شاملة ومراجع API في [توثيق Aspose.Slides](https://reference.aspose.com/slides/java/).
 - **تحميل:** قم بالوصول إلى أحدث إصدار من Aspose.Slides من [إصدارات Aspose](https://releases.aspose.com/slides/java/).
 - **شراء:** استكشف خيارات الشراء للاستخدام التجاري [هنا](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar PowerPoint con contraseña
 
 ## Introducción
@@ -75,11 +69,3 @@ Sí, Aspose.Slides le permite establecer contraseñas separadas para permisos de
 Sí, puedes descargar una versión de prueba gratuita desde Aspose [sitio web](https://releases.aspose.com/).
 ### ¿Cómo puedo obtener soporte técnico para Aspose.Slides?
 Puede visitar el foro Aspose.Slides para obtener asistencia técnica de la comunidad y del personal de soporte de Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

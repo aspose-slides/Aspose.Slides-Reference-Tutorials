@@ -36,11 +36,6 @@ url: /hi/java/charts-graphs/aspose-slides-java-chart-manipulation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides के साथ Java में PowerPoint चार्ट बनाएं
 
 ## परिचय
@@ -227,11 +222,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 - [Java में Aspose.Slides के साथ clustered column chart कैसे बनाएं](/slides/java/charts-graphs/aspose-slides-java-clustered-column-charts/)
 - [Aspose.Slides for Java का उपयोग करके प्रस्तुतियों में चार्ट कैसे जोड़ें और कॉन्फ़िगर करें](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Java में एनीमेटेड PowerPoint – Aspose.Slides के साथ PowerPoint चार्ट एनीमेट करें](/slides/java/animations-transitions/animate-powerpoint-charts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

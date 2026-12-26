@@ -75,10 +75,6 @@ url: /el/java/animations-transitions/animate-charts-pptx-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη κίνησης σε διάγραμμα PowerPoint χρησιμοποιώντας το Aspose.Slides για Java
 
 ## Εισαγωγή
@@ -314,10 +310,3 @@ A: Ορίστε την ιδιότητα `Timing` στο αντικείμενο `
 - [Πώς να προσθέσετε διάγραμμα σε PowerPoint χρησιμοποιώντας το Aspose.Slides για Java: Οδηγός βήμα‑βήμα](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Δημιουργία δυναμικού PowerPoint Java – Οδηγός τύπων κίνησης Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [Πώς να μετατρέψετε PowerPoint σε GIF χρησιμοποιώντας το Aspose.Slides για Java: Οδηγός βήμα‑βήμα](/slides/java/export-conversion/convert-powerpoint-gif-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

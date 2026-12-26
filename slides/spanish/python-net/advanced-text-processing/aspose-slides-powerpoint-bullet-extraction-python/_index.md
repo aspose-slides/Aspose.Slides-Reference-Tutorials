@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo dominar la extracción del formato de relleno de viñetas en PowerPoint con Aspose.Slides para desarrolladores de Python
 
 ## Introducción
@@ -171,11 +166,3 @@ A4: Por supuesto. Aspose.Slides permite configurar y actualizar los estilos de v
 
 **P5: ¿Existe un límite en la cantidad de diapositivas que puedo procesar con este método?**
 A5: El límite práctico depende de la memoria y el rendimiento del sistema, especialmente para presentaciones muy grandes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie niestandardowych wykresów w .NET przy użyciu Aspose.Slides
 ## Jak tworzyć i dostosowywać wykresy w .NET przy użyciu Aspose.Slides
 ### Wstęp
@@ -160,11 +155,3 @@ Gotowy, aby to wypróbować? Zacznij budować efektowne wykresy już dziś!
 ### Zasoby
 - [Dokumentacja slajdów Aspose](https://reference.aspose.com/slides/net/)
 - [Pobierz Aspose.Slides](https://releases.aspose.com/slides/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

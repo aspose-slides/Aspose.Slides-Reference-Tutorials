@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحفاظ على الخطوط الأصلية - تحويل العرض التقديمي إلى HTML
-
 
 في هذا الدليل الشامل، سنشرح لك عملية الحفاظ على الخطوط الأصلية عند تحويل عرض تقديمي إلى HTML باستخدام Aspose.Slides لـ .NET. سنزودك بشيفرة المصدر C# اللازمة، وسنشرح كل خطوة بالتفصيل. بنهاية هذا البرنامج التعليمي، ستتمكن من ضمان تطابق الخطوط في مستند HTML المُحوّل مع العرض التقديمي الأصلي.
 
@@ -106,12 +99,3 @@ pres.Save("output.html", SaveFormat.Html, htmlOptionsEmbed);
 ### س5: أين يمكنني الوصول إلى الموارد والدعم الإضافي؟
 
 يمكنك العثور على المزيد من الوثائق والبرامج التعليمية والدعم على موقع Aspose الإلكتروني. تفضل بزيارة [توثيق Aspose.Slides لـ .NET](https://reference.aspose.com/slides/net/) لمزيد من المعلومات التفصيلية.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

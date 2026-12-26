@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Prezentáció tulajdonságainak automatizálása az Aspose.Slides segítségével Pythonban
 
 ## Bevezetés
@@ -156,11 +151,3 @@ V: Bár itt nem tárgyaljuk, a Python szálkezelő vagy többprocesszoros modulj
 - **Támogatási fórum**: [Aspose közösségi támogatás](https://forum.aspose.com/c/slides/11)
 
 Ezt az átfogó útmutatót követve hatékonyan kezelheted és automatizálhatod a prezentációs tulajdonságok frissítését az Aspose.Slides for Python segítségével. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

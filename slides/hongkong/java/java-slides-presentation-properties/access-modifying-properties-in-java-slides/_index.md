@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java Slides 中存取修改屬性
-
 
 ## Java 投影片中存取修改屬性的介紹
 
@@ -125,11 +118,3 @@ Aspose.Slides for Java 是一個商業函式庫，但您可以使用免費試用
 ### 在哪裡可以找到更多文件和範例？
 
 您可以在以下位置找到 Aspose.Slides for Java 的全面文件和程式碼範例 [這裡](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

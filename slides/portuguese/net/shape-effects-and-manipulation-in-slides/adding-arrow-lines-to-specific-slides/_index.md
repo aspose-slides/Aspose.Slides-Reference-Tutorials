@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionando linhas em forma de seta a slides específicos com Aspose.Slides
 
 ## Introdução
@@ -84,11 +78,3 @@ A: Visite o [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) para ap
 R: Você pode obter uma licença temporária [aqui](https://purchase.aspose.com/temporary-license/).
 ### P: Onde posso comprar o Aspose.Slides para .NET?
 R: Você pode comprar o Aspose.Slides [aqui](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Python 中的 Aspose.Slides 掌握 PowerPoint 屬性：綜合指南
 
 ## 介紹
@@ -186,11 +181,3 @@ def use_ipresentationinfo_to_modify_properties():
    - 使用 `pip install aspose.slides` 將其添加到您的項目中。
 3. **我可以在不購買許可證的情況下使用 Aspose.Slides 嗎？**
    - 是的，您可以先免費試用，或取得臨時許可證以獲得完全存取權限。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

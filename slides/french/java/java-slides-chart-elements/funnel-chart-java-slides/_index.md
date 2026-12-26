@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagramme en entonnoir dans les diapositives Java
-
 
 ## Introduction au diagramme en entonnoir en Java (diapositives)
 
@@ -152,11 +145,3 @@ Vous pouvez gérer les erreurs et les exceptions à l'aide des mécanismes Java 
 ### Où puis-je trouver plus d'exemples et de documentation pour Aspose.Slides pour Java ?
 
 Vous pouvez trouver plus d'exemples et une documentation détaillée sur l'utilisation d'Aspose.Slides pour Java dans le [documentation](https://docs.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

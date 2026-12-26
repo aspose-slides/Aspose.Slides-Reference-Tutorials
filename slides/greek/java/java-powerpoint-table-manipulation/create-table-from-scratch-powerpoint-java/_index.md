@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία πίνακα από την αρχή στο PowerPoint με Java
 
 ## Εισαγωγή
@@ -94,11 +88,3 @@ if (presentation != null) presentation.dispose();
 Το Aspose.Slides είναι συμβατό με Java SE 6 και νεότερες εκδόσεις.
 ### Πού μπορώ να βρω την τεκμηρίωση του Aspose.Slides;
 Η τεκμηρίωση είναι διαθέσιμη [εδώ](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

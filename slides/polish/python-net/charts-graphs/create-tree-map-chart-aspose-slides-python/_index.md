@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie i dostosowywanie wykresów TreeMap za pomocą Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -179,11 +174,3 @@ A5: Oczywiście! Użyj pętli, aby programowo generować i konfigurować wiele w
 ## Zasoby
 - **Dokumentacja:** Odwiedź [Dokumentacja Aspose.Slides](https://docs.aspose.com/slides/python/) Aby uzyskać szczegółowe informacje na temat wszystkich funkcji.
 - **Forum społeczności:** Dołącz do dyskusji lub zadawaj pytania w [Forum społeczności Aspose](https://forum.aspose.com/c/slides/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

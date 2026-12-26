@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как задать числовые форматы в точках данных диаграммы с помощью Aspose.Slides для Java
 
 У вас возникли проблемы с форматированием точек данных в диаграммах с помощью Java? Независимо от того, готовите ли вы презентации или вам нужны точные числовые форматы, это руководство поможет вам настроить и настроить точки данных диаграммы с помощью Aspose.Slides. 
@@ -215,11 +210,3 @@ public class DirectoryManagement {
 - [Форум поддержки](https://forum.aspose.com/c/slides/11)
 
 Надеемся, это руководство было полезным. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

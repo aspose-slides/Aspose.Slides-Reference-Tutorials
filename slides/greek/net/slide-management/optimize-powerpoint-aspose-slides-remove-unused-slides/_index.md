@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να αφαιρέσετε αχρησιμοποίητες διαφάνειες κύριων αρχείων και διάταξης στο PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -177,11 +172,3 @@ Aspose.Slides.LowCode.Compress.RemoveUnusedLayoutSlides(pres);
 - **Φόρουμ υποστήριξης:** [Γίνετε μέλος της κοινότητας](https://forum.aspose.com/c/slides/11)
 
 Είστε έτοιμοι να βελτιστοποιήσετε τις παρουσιάσεις σας στο PowerPoint; Ξεκινήστε εφαρμόζοντας αυτές τις λύσεις με το Aspose.Slides για .NET σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Presisi Bagan di PowerPoint Menggunakan Aspose.Slides untuk Python
 ## Perkenalan
 Membuat presentasi data yang menarik dan akurat secara visual di PowerPoint dapat meningkatkan hasil kerja profesional Anda secara signifikan, baik Anda seorang analis data atau profesional bisnis. Mencapai presisi hingga titik desimal terakhir sangatlah penting. Tutorial ini memanfaatkan Aspose.Slides untuk Python untuk menyederhanakan proses ini.
@@ -114,11 +109,3 @@ Siap untuk mencobanya? Terapkan teknik ini dalam presentasi Anda berikutnya dan 
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
 Manfaatkan sumber daya ini untuk memperdalam pemahaman Anda dan memaksimalkan Aspose.Slides untuk Python. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีตั้งค่าภาษาใน PowerPoint Shapes โดยใช้ Aspose.Slides สำหรับ .NET
 
 ในโลกของการนำเสนอแบบดิจิทัล การทำให้แน่ใจว่าเนื้อหาของคุณสามารถเข้าถึงได้และมีรูปแบบที่ถูกต้องในภาษาต่างๆ อาจเป็นเรื่องท้าทาย ด้วย Aspose.Slides สำหรับ .NET คุณสามารถตั้งค่าแอตทริบิวต์ภาษาสำหรับข้อความภายในรูปร่างในสไลด์ PowerPoint ได้อย่างง่ายดาย คุณสมบัตินี้มีประโยชน์อย่างยิ่งเมื่อเตรียมเอกสารหลายภาษาหรือทำให้แน่ใจว่าการสื่อสารทั่วโลกมีความสอดคล้องกัน
@@ -108,11 +103,3 @@ shape.TextFrame.Paragraphs[0].Portions[0].PortionFormat.LanguageId = "en-EN";
 ```csharp
 pres.Save("YOUR_OUTPUT_DIRECTORY\	est1.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

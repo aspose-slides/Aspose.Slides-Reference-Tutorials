@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekstlettertype-eigenschappen instellen in PowerPoint met Java
 
 ## Invoering
@@ -93,11 +87,3 @@ Ja, u kunt Aspose.Slides gebruiken om met PowerPoint-sjablonen te werken.
 Ja, met Aspose.Slides kunt u presentaties exporteren naar verschillende formaten, waaronder PDF.
 ### Waar kan ik meer hulp en ondersteuning voor Aspose.Slides vinden?
 Bezoek [Aspose.Slides Forum](https://forum.aspose.com/c/slides/11) voor ondersteuning en begeleiding van de gemeenschap.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

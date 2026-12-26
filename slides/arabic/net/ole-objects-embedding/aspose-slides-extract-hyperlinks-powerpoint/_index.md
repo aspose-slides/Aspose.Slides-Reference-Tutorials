@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان استخراج الارتباطات التشعبية في PowerPoint باستخدام Aspose.Slides لـ .NET
 
 اكتشف تقنيات استخراج عناوين URL (الوهمية) المعروضة والروابط التشعبية الحقيقية المضمنة في شرائح PowerPoint بسلاسة باستخدام Aspose.Slides لـ .NET. هذا البرنامج التعليمي هو دليلك الشامل لإتقان استخراج الروابط التشعبية، وتحسين أتمتة المستندات، وتحسين دقة البيانات.
@@ -169,11 +164,3 @@ string realHyperlink = portion.PortionFormat.AsIHyperlinkContainer.HyperlinkClic
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
 
 يوفر هذا البرنامج التعليمي نهجًا منظمًا لإتقان استخراج الارتباطات التشعبية في ملفات PowerPoint باستخدام Aspose.Slides لـ .NET، مما يتيح لك التعامل مع مهام أتمتة المستندات المعقدة بكفاءة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 슬라이드 차트 데이터 조작
 
 Java 기반 슬라이드 프레젠테이션을 한 단계 더 발전시킬 준비가 되셨나요? Aspose.Slides for Java를 사용하면 차트 데이터를 손쉽게 조작하여 시각적으로 아름답고 통찰력 있는 프레젠테이션을 만들어 청중을 사로잡을 수 있습니다. 이 글에서는 Aspose.Slides를 통해 Java 개발자가 데이터 기반 차트를 생동감 있게 구현하는 방법을 살펴보겠습니다.
@@ -62,11 +56,3 @@ Aspose.Slides for Java를 사용하여 Java 슬라이드에서 일반 차트를 
 Aspose.Slides의 단계별 튜토리얼을 통해 Java Slides에서 멋진 조직도를 만드는 방법을 알아보세요. 조직 구조를 손쉽게 맞춤 설정하고 시각화하세요.
 ### [Java 슬라이드의 파이 차트](./pie-chart-java-slides/)
 Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션에서 멋진 원형 차트를 만드는 방법을 알아보세요. Java 개발자를 위한 소스 코드가 포함된 단계별 가이드입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

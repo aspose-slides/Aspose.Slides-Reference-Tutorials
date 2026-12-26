@@ -65,11 +65,6 @@ url: /de/java/charts-graphs/aspose-slides-java-chart-customization-net-presentat
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Meisterung der Diagrammanpassung in .NET-Präsentationen mit Aspose.Slides für Java
 
 ## Einleitung
@@ -245,17 +240,8 @@ Sie haben nun einen vollständigen End‑zu‑Ende‑Leitfaden, wie Sie **add se
 **Getestet mit:** Aspose.Slides for Java 25.4 (JDK 16)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Verwandte Tutorials
 
 - [Wie man prozentbasierte gestapelte Säulendiagramme in .NET mit Aspose.Slides erstellt](/slides/net/charts-graphs/create-stacked-column-charts-asposeslides-dotnet/)
 - [Meisterhafte Erstellung und Manipulation von Diagrammserien mit Aspose.Slides .NET für effektive Datenvisualisierung](/slides/net/charts-graphs/create-manipulate-chart-series-aspose-slides-net/)
 - [Spezifische Diagrammserien‑Datenpunkte mit Aspose.Slides .NET löschen](/slides/net/additional-chart-features/clear-specific-chart-series-data-points-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

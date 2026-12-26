@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين خصائص خط النص في PowerPoint باستخدام Java
 
 ## مقدمة
@@ -93,11 +87,3 @@ if (presentation != null) {
 نعم، يسمح لك Aspose.Slides بتصدير العروض التقديمية إلى تنسيقات مختلفة بما في ذلك PDF.
 ### أين يمكنني العثور على مزيد من المساعدة والدعم لـ Aspose.Slides؟
 يزور [منتدى Aspose.Slides](https://forum.aspose.com/c/slides/11) للحصول على الدعم والتوجيه المجتمعي.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

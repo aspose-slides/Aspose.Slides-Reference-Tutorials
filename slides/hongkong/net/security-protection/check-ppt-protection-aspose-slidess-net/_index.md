@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 檢查 PPT 保護：綜合指南
 
 在保護簡報時，驗證其保護至關重要。無論是處理敏感的商業資料還是個人項目，了解如何檢查 PowerPoint 文件保護都至關重要。本指南探討如何使用 Aspose.Slides for .NET 程式庫來驗證簡報的保護 `IPresentationInfo` 等等。
@@ -160,11 +155,3 @@ if (presentationInfo.IsPasswordProtected)
 - **支援**： [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 
 實現這些功能可以增強應用程式的安全性，並在管理敏感的 PowerPoint 文件時讓您安心無憂。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cải thiện bài thuyết trình - Định dạng hình chữ nhật với Aspose.Slides
 
 ## Giới thiệu
@@ -84,11 +78,3 @@ Bạn có thể tham khảo tài liệu [đây](https://reference.aspose.com/sli
 Có, bạn có thể truy cập bản dùng thử miễn phí [đây](https://releases.aspose.com/).
 ### Câu hỏi 5: Tôi có thể mua Aspose.Slides cho .NET ở đâu?
 Bạn có thể mua Aspose.Slides cho .NET [đây](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

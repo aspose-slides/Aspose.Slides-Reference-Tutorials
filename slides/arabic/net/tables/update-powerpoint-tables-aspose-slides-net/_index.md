@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحديث جداول PowerPoint بكفاءة باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -171,11 +166,3 @@ void SaveFile(string fileName, byte[] content)
 - **منتدى الدعم**: [دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 يوفر هذا البرنامج التعليمي دليلاً شاملاً لتحديث جداول PowerPoint باستخدام Aspose.Slides في .NET، مما يضمن لك القدرة على إدارة محتوى العرض التقديمي الخاص بك بكفاءة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,11 +10,6 @@ url: /zh-hant/java/charts-graphs/create-line-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 建立帶預設標記的折線圖
 
 ## 簡介
@@ -208,11 +203,3 @@ A: 您可透過每個資料點的 `Marker` 屬性來修改標記格式。
 **最後更新：** 2026-03-23  
 **測試環境：** Aspose.Slides for Java 25.4 (jdk16)  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

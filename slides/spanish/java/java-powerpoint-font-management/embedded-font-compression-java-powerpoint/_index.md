@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Compresión de fuentes integrada en PowerPoint con Java
 
 ## Introducción
@@ -72,11 +66,3 @@ Sí, puedes acceder a una prueba gratuita de Aspose.Slides desde la página prop
 ¡Por supuesto! Puedes buscar ayuda de la comunidad de Aspose.Slides a través del sitio web dedicado. [foro](https://forum.aspose.com/c/slides/11) o considere adquirir una licencia temporal para recibir asistencia prioritaria.
 ### ¿Cómo puedo comprar una versión con licencia de Aspose.Slides para Java?
 Puede comprar una versión con licencia de Aspose.Slides para Java desde el sitio web utilizando el formulario proporcionado. [enlace de compra](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

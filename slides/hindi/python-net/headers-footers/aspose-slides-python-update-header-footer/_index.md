@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके प्रस्तुतियों में हेडर और फ़ुटर अपडेट को स्वचालित करें
 
 ## परिचय
@@ -157,11 +152,3 @@ def manage_header_footer_text():
 - **निःशुल्क परीक्षण एवं अस्थायी लाइसेंस:** [अपना निःशुल्क परीक्षण या अस्थायी लाइसेंस प्राप्त करें](https://releases.aspose.com/slides/python-net/)
 
 पायथन के लिए Aspose.Slides की अपनी समझ और अनुप्रयोग को गहरा करने के लिए इन संसाधनों का अन्वेषण करें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

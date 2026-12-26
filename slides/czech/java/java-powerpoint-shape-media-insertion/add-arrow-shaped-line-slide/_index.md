@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidat na snímek čáru ve tvaru šipky
 
 ## Zavedení
@@ -82,11 +76,3 @@ Aspose.Slides podporuje různé formáty PowerPointu, což zajišťuje kompatibi
 Ano, text na řádek můžete přidat vytvořením textového rámce TextFrame a odpovídajícím nastavením jeho vlastností.
 ### Kde najdu další zdroje a podporu pro Aspose.Slides?
 Navštivte [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) pro podporu a prozkoumání [dokumentace](https://reference.aspose.com/slides/java/) pro podrobné informace.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

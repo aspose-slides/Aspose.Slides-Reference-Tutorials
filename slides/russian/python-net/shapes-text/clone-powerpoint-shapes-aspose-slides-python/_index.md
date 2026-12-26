@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Клонирование фигур PowerPoint с помощью Aspose.Slides в Python: руководство разработчика
 
 ## Введение
@@ -163,11 +158,3 @@ pres.save(dir + "shapes_clone_out.pptx", slides.export.SaveFormat.PPTX)
 - **Покупка**: [Купите лицензию сегодня](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия и временная лицензия**: Доступно на официальном сайте Aspose
 - **Форум поддержки**Посещать [Поддержка Aspose](https://forum.aspose.com/c/slides/11) для помощи
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

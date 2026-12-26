@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi Presentasi ke Format PDF
-
 
 ## Pengantar Aspose.Slides untuk .NET
 
@@ -115,11 +108,3 @@ Ya, Aspose.Slides menyediakan dukungan untuk banyak animasi dan transisi PowerPo
 ### Apakah ada versi uji coba yang tersedia?
 
 Ya, Anda dapat mengunduh versi uji coba gratis Aspose.Slides untuk .NET dari [Di Sini](https://products.aspose.com/slides/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

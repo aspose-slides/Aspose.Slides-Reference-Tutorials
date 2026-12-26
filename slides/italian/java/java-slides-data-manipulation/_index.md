@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipolazione dei dati con Java Slides
-
 
 Siete pronti a padroneggiare l'arte della manipolazione dei dati con Java Slides? Non cercate oltre. In questa guida completa, vi guideremo attraverso le complessità dell'utilizzo di Aspose.Slides per Java per creare, modificare e migliorare le vostre presentazioni. Che siate sviluppatori esperti o che stiate appena iniziando il vostro percorso nel mondo di Java Slides, i nostri tutorial vi forniranno le conoscenze e le competenze necessarie.
 
@@ -104,11 +97,3 @@ Scopri come creare grafici a torta dinamici con colori automatici per le sezioni
 Scopri come impostare i callout per le etichette dati in Aspose.Slides per Java. Guida passo passo con codice sorgente.
 ### [Impostazione del formato data per l'asse delle categorie in Java Slides](./setting-date-format-category-axis-java-slides/)
 Scopri come impostare un formato data per l'asse delle categorie in un grafico di PowerPoint utilizzando Aspose.Slides per Java. Guida passo passo con codice sorgente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

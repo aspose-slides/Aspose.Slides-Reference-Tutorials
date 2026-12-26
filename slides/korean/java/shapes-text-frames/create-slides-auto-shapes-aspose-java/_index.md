@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides를 사용하여 자동 모양이 있는 PowerPoint 슬라이드 만들기
 ## 소개
 프로그래밍 방식으로 동적 프레젠테이션을 만들면 시간을 절약하고 프로젝트 전반의 일관성을 높일 수 있습니다. 보고서 자동화든 즉석 슬라이드 제작이든, Java로 슬라이드를 만드는 방법을 마스터하는 것은 매우 중요합니다. 이 가이드에서는 디렉터리 생성, PowerPoint 프레젠테이션 생성, 도형 추가, 글머리 기호를 사용한 텍스트 서식 지정, 그리고 Aspose.Slides for Java를 사용하여 작업 내용 저장 방법을 안내합니다.
@@ -147,11 +142,3 @@ Aspose.Slides for Java는 단순히 프레젠테이션을 만드는 것이 아�
 - **무료 체험판 및 임시 라이센스:** [Aspose 다운로드](https://releases.aspose.com/slides/java/) & [임시 면허](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼:** [Aspose 포럼에서 질문하세요](https://forum.aspose.com/c/slides/11)
 이러한 기법들을 실험해 보고 여러분의 프로젝트에 어떻게 적용할 수 있는지 살펴보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

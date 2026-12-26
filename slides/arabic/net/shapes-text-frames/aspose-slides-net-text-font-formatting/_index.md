@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان تنسيق النص والخط في العروض التقديمية باستخدام Aspose.Slides لـ .NET
 
 في عصرنا الرقمي، يُعدّ إنشاء عروض تقديمية جذابة بصريًا أمرًا بالغ الأهمية، سواءً لاجتماعات العمل أو المحاضرات التعليمية أو المشاريع الشخصية. يعتمد تصميم العروض التقديمية الفعّال غالبًا على القدرة على تنسيق النص بأشكال مثل المستطيلات أو الدوائر. سيرشدك هذا البرنامج التعليمي خلال استخدام **Aspose.Slides لـ .NET** لرفع مستوى الشرائح الخاصة بك باستخدام أنماط النصوص والخطوط المخصصة.
@@ -204,11 +199,3 @@ using (Presentation pres = new Presentation())
 - [شراء ترخيص](https://purchase.aspose.com/buy)
 - [نسخة تجريبية مجانية](https://releases.aspose.com/slides/net/)
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

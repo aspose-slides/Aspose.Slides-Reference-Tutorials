@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ορίσετε μεγέθη διαφανειών χρησιμοποιώντας το Aspose.Slides για Python
 
 Θέλετε να προσαρμόσετε μέσω προγραμματισμού τα μεγέθη διαφανειών των παρουσιάσεών σας στο PowerPoint χρησιμοποιώντας Python; Αυτός ο ολοκληρωμένος οδηγός θα σας καθοδηγήσει στον ορισμό μεγεθών διαφανειών σε αρχεία PowerPoint χρησιμοποιώντας το Aspose.Slides για Python. Ακολουθώντας αυτό το σεμινάριο, θα μπορείτε να προσαρμόσετε τις διατάξεις των παρουσιάσεών σας ακριβώς στις ανάγκες σας.
@@ -141,11 +136,3 @@ document_path = 'Ο ΚΑΤΑΛΟΓΟΣ_ΕΓΓΡΑΦΩΝ_ΣΑΣ/Καλώς ορί
 - [Δωρεάν δοκιμή και προσωρινή άδεια χρήσης](https://releases.aspose.com/slides/python-net/)
 
 Εξερευνήστε αυτούς τους πόρους για να βελτιώσετε περαιτέρω τις δεξιότητές σας στον αυτοματισμό παρουσιάσεων με το Aspose.Slides για Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

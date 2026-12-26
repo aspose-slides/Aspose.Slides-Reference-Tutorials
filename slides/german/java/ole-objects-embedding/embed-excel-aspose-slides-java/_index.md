@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Betten Sie Excel-Dateien mit Aspose.Slides für Java in PowerPoint-Folien ein
 
 In der heutigen datenzentrierten Welt ist die effektive Integration von Tabellenkalkulationen in Präsentationen entscheidend. Diese Anleitung zeigt Ihnen, wie Sie Microsoft Excel-Dateien mithilfe der leistungsstarken Aspose.Slides für Java-Bibliothek als OLE-Objekte (Object Linking and Embedding) einbetten.
@@ -191,11 +186,3 @@ In dieser Anleitung haben Sie gelernt, wie Sie Excel-Dateien mit Aspose.Slides f
 - **Kostenlose Testversion**: Beginnen Sie mit einer kostenlosen Testversion, um Aspose.Slides zu testen
 - **Temporäre Lizenz**: Hier erhalten Sie eine vorläufige Lizenz: [Beantragung einer temporären Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: Treten Sie der Community bei, um Hilfe zu erhalten unter [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

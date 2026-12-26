@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak změnit styly SmartArt v PowerPointu pomocí Aspose.Slides pro Javu
 Transformujte své prezentace v PowerPointu bezproblémovou změnou stylů SmartArt pomocí Aspose.Slides pro Javu. Tato komplexní příručka vás provede celým procesem a umožní vám bez námahy vylepšit vizuální atraktivitu a profesionalitu.
 
@@ -164,11 +159,3 @@ Díky tomuto tutoriálu jste se naučili, jak využít Aspose.Slides pro Javu ke
 - **Podpora:** [Podpora fóra Aspose](https://forum.aspose.com/c/slides/11) 
 
 Zvládnutím těchto funkcí jste na dobré cestě k vytváření dynamických a poutavých prezentací v PowerPointu s Aspose.Slides pro Javu. Přejeme vám hodně štěstí při programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ربط الأشكال باستخدام الموصلات في PowerPoint
 
 ## مقدمة
@@ -90,11 +84,3 @@ if (input != null) input.dispose();
 بالتأكيد، يمكنك بسهولة إضافة نص إلى الأشكال والموصلات برمجيًا باستخدام Aspose.Slides لـ Java.
 ### هل يوجد منتدى مجتمعي أو قناة دعم متاحة لمستخدمي Aspose.Slides لـ Java؟
 نعم، يمكنك العثور على موارد مفيدة وطرح الأسئلة والتفاعل مع مستخدمين آخرين على منتدى Aspose.Slides [هنا](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

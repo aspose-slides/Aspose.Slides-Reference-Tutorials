@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere testo in apice e pedice in Java PowerPoint
 
 ## Introduzione
@@ -97,11 +91,3 @@ Puoi ottenere una licenza temporanea [Qui](https://purchase.aspose.com/temporary
 Sì, puoi scaricare una versione di prova gratuita da [Qui](https://releases.aspose.com/).
 ### Dove posso ottenere supporto per Aspose.Slides per Java?
 Per supporto e discussioni, visita il [Forum di Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

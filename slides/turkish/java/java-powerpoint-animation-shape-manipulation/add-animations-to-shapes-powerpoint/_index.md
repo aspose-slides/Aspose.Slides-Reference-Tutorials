@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te Şekillere Animasyonlar Ekleme
 
 ## giriiş
@@ -116,11 +110,3 @@ Aspose.Slides Java SE 6 ve üzerini destekler.
 Her şekil için adımları tekrarlayarak ve ihtiyaç duyduğunuzda farklı efektler belirleyerek birden fazla şekle farklı animasyonlar ekleyebilirsiniz.
 ### Daha fazla örnek ve dokümanı nerede bulabilirim?
 Şuna bir göz atın: [belgeleme](https://reference.aspose.com/slides/java/) Ve [destek forumu](https://forum.aspose.com/c/slides/11) Daha fazla örnek ve yardım için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

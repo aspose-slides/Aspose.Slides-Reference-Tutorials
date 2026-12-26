@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PowerPoint 中對形狀套用 3D 旋轉效果
 
 ## 介紹
@@ -92,11 +86,3 @@ Aspose.Slides for Java 是一個強大的 API，可以以程式設計方式建�
 您可以訪問 [支援論壇](https://forum.aspose.com/c/slides/11) 尋求協助並討論任何問題。
 ### 我可以在商業專案中使用 Aspose.Slides for Java 嗎？
 是的，但是您需要購買許可證。您可以從 [購買頁面](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

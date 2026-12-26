@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides .NET 从 PowerPoint 中提取原始文本 - 综合指南
 
 ### 介绍
@@ -150,11 +145,3 @@ using Aspose.Slides;
 - [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 
 本指南全面易懂，可以帮助您使用 Aspose.Slides 将文本提取功能无缝集成到您的 .NET 应用程序中。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

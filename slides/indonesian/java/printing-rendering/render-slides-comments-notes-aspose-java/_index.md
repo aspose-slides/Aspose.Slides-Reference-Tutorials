@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat Slide dengan Komentar dan Catatan di Java Menggunakan Aspose.Slides
 ## Perkenalan
 Menyajikan slide dengan komentar dan catatan sangat penting untuk menyempurnakan presentasi. Aspose.Slides untuk Java memungkinkan Anda memvisualisasikan semua aspek presentasi, memastikan tidak ada umpan balik atau informasi penting yang terlewatkan. Baik saat menyiapkan laporan atau meninjau umpan balik tim, mengintegrasikan komentar dan catatan langsung ke dalam slide yang dirender dapat memperlancar proses Anda.
@@ -132,11 +127,3 @@ Untuk lebih mengeksplorasi kemampuan Aspose.Slides, pertimbangkan untuk berekspe
 - **Unduh:** Dapatkan versi terbaru dari [Unduhan Aspose.Slides](https://releases.aspose.com/slides/java/).
 - **Lisensi Pembelian dan Uji Coba:** Mengunjungi [Halaman Pembelian Aspose](https://purchase.aspose.com/buy) atau mulai dengan uji coba gratis di [Uji Coba Gratis Aspose](https://releases.aspose.com/slides/java/).
 - **Forum Dukungan:** Untuk pertanyaan, silakan cek [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

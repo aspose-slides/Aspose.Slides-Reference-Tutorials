@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint metaadatok automatizálása .NET és Aspose.Slides segítségével: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -177,11 +172,3 @@ Próbáld ki, és nézd meg, hogyan optimalizálhatja ez a funkció a munkafolya
 - [Ingyenes próbaverzió letöltése](https://releases.aspose.com/slides/net/)
 - [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórumok](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

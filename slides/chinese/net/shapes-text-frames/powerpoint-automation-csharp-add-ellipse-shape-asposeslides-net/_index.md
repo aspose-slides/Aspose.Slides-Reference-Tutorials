@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 C# 中的 PowerPoint 自动化：使用 Aspose.Slides .NET 添加椭圆形状
 
 ## 介绍
@@ -163,11 +158,3 @@ using (Presentation pres = new Presentation())
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/slides/11)
 
 探索这些资源，加深您对 Aspose.Slides for .NET 的理解和掌握。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

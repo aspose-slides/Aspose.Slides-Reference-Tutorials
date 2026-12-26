@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa Layout Master không sử dụng trong Java Slides
-
 
 ## Giới thiệu về Xóa Bố cục Master Không sử dụng trong Java Slides
 
@@ -131,11 +124,3 @@ Không, việc xóa các layout master không sử dụng sẽ không ảnh hư�
 ### Tôi có thể truy cập mã nguồn được sử dụng trong bài viết này ở đâu?
 
 Bạn có thể tìm thấy mã nguồn được sử dụng trong bài viết này trong các đoạn mã được cung cấp ở mỗi bước. Chỉ cần sao chép và dán mã vào dự án Java của bạn để thực hiện việc xóa các layout master không sử dụng trong bài thuyết trình của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

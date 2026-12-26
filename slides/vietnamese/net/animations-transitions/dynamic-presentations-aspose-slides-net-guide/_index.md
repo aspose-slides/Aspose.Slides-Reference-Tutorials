@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo bài thuyết trình hấp dẫn với Aspose.Slides.NET: Hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -211,11 +206,3 @@ Bạn đã sẵn sàng tạo các slide thuyết trình hấp dẫn chưa? Hãy 
 - **Ủng hộ:** Tham gia thảo luận và nhận trợ giúp về [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11).
 
 Bắt đầu hành trình tạo các bài thuyết trình năng động bằng Aspose.Slides cho .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

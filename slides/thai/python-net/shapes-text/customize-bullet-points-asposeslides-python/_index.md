@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีปรับแต่งจุดหัวข้อย่อยในงานนำเสนอโดยใช้ Aspose.Slides สำหรับ Python
 
 ## การแนะนำ
@@ -208,11 +203,3 @@ A4: ตรวจสอบการตั้งค่าสภาพแวดล�
 
 **คำถามที่ 5: มีข้อจำกัดใด ๆ ในการใช้ Aspose.Slides ในการทดลองใช้ฟรีหรือไม่**
 A5: การทดลองใช้ฟรีอาจจำกัดคุณสมบัติบางอย่าง โปรดพิจารณารับใบอนุญาตชั่วคราวเพื่อใช้ฟังก์ชันเต็มรูปแบบ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

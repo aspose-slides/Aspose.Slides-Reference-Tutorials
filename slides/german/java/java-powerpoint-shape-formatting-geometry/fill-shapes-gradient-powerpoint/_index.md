@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Füllen Sie Formen mit Farbverlauf in PowerPoint
 
 ## Einführung
@@ -114,11 +108,3 @@ Farbverlaufsstopps sind bestimmte Punkte innerhalb eines Farbverlaufs, die die F
 Für Unterstützung besuchen Sie die [Aspose.Slides-Forum](https://forum.aspose.com/c/slides/11).
 ### Wo kann ich die neueste Version von Aspose.Slides für Java herunterladen?
 Sie können die neueste Version von der [Aspose.Slides-Downloadseite](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

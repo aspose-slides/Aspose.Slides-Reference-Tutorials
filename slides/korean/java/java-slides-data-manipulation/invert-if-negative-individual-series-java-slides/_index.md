@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 슬라이드에서 개별 시리즈의 음수이면 반전
-
 
 ## Java 슬라이드에서 개별 시리즈의 음수이면 반전 소개
 
@@ -139,11 +132,3 @@ Java 프로젝트에 Aspose.Slides 라이브러리를 포함하려면 라이브�
 ### Java용 Aspose.Slides 문서는 어디에서 볼 수 있나요?
 
 Java용 Aspose.Slides에 대한 설명서는 다음에서 볼 수 있습니다. [여기](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

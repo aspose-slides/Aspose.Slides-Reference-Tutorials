@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beágyazott bináris adatok eltávolítása PPTX fájlokból az Aspose.Slides .NET használatával | Lépésről lépésre útmutató
 ## Bevezetés
 Szeretnéd eltávolítani a felesleges beágyazott bináris adatokat egy PowerPoint prezentációból? Akár a fájlméretek optimalizálása, akár a prezentációk terjesztésre való előkészítése a célod, ez a feladat a megfelelő eszközökkel egyszerűsíthető. Ebben az útmutatóban bemutatjuk, hogyan javíthatod a munkafolyamatodat az Aspose.Slides .NET használatával – ez egy hatékony könyvtár, amelyet PowerPoint fájlok .NET környezetekben történő kezelésére terveztek.
@@ -167,11 +162,3 @@ V: Az ingyenes próbaverzió korlátozott funkciókat kínál, és vízjeleket t
 
 **K: Hogyan integrálhatom az Aspose.Slides-t más rendszerekkel vagy platformokkal?**
 A: Használja az API-jait webszolgáltatásokhoz, adatbázisokhoz vagy felhőalapú tárolási megoldásokhoz való csatlakozáshoz az automatizált dokumentumfeldolgozási munkafolyamatok érdekében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

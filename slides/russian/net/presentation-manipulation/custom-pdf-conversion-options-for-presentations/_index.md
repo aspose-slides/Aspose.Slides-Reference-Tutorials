@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Пользовательские параметры преобразования PDF для презентаций
-
 
 В мире управления документами и их обработки Aspose.Slides for .NET выделяется как мощный инструмент для работы с презентациями. Он позволяет конвертировать презентации в различные форматы, включая PDF, с высоким уровнем настройки. В этом пошаговом руководстве мы рассмотрим, как использовать Aspose.Slides for .NET для выполнения пользовательских преобразований PDF. Итак, хватайте свое кодирующее снаряжение, и давайте нырнем!
 
@@ -102,11 +95,3 @@ using (Presentation pres = new Presentation(dataDir + "ConvertToPDF.pptx"))
 По любым техническим или связанным с использованием вопросам вы можете обратиться за поддержкой на форум сообщества Aspose. [здесь](https://forum.aspose.com/).
 
 Теперь, когда у вас есть знания о том, как выполнять пользовательские преобразования PDF-файлов, откройте для себя новые возможности управления документами с помощью Aspose.Slides для .NET! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

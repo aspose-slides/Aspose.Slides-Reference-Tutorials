@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء وتخصيص مخططات الفقاعات في PowerPoint باستخدام Python و Aspose.Slides
 
 ## مقدمة

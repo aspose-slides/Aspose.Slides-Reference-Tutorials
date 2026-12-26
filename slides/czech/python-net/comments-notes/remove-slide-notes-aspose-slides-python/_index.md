@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Efektivní odstranění poznámek ze snímků PowerPointu pomocí Aspose.Slides v Pythonu
 
 ## Zavedení
@@ -140,11 +135,3 @@ Jako další kroky prozkoumejte další funkce Aspose.Slides nebo jej integrujte
 - **Fórum podpory:** [Komunita podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Doufáme, že vám tento tutoriál pomohl s demonstrací používání Aspose.Slides v Pythonu pro vaše prezentační potřeby. Začněte s implementací ještě dnes a prozkoumejte rozsáhlé možnosti této výkonné knihovny!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

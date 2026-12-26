@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dostosowywanie czcionek w tabelach danych wykresu przy użyciu Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -182,11 +177,3 @@ Dzięki temu samouczkowi nauczyłeś się dostosowywać właściwości czcionek 
 - **Bezpłatna wersja próbna:** [Bezpłatne wersje próbne Aspose](https://releases.aspose.com/slides/python-net/)
 - **Licencja tymczasowa:** [Licencja tymczasowa Aspose](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie:** [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

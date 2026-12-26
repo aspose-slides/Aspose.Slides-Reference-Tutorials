@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 在 PowerPoint 中旋轉圖表軸標題：逐步指南
 ## 介紹
 創建視覺上引人注目的簡報通常涉及自訂圖表以更好地傳達數據的故事。一個常見的挑戰是調整圖表軸標題的方向，特別是在處理有限的空間或追求特定的設計美感時。本教學重點在於如何使用 Aspose.Slides for .NET 輕鬆設定圖表軸標題的旋轉角度。
@@ -117,11 +112,3 @@ using (Presentation pres = new Presentation())
 - **免費試用**： [Aspose 免費試用](https://releases.aspose.com/slides/net/)
 - **臨時執照**： [申請臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

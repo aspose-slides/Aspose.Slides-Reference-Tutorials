@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides を使用して Java プレゼンテーションにデフォルトのテキスト言語を実装する方法
 
 ## 導入
@@ -186,12 +181,3 @@ public class Main {
 - [サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 ご質問やAspose.Slidesのご利用体験談などございましたら、お気軽に下のコメント欄までお寄せください。楽しいコーディングを！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обработка изображений Java Slides с помощью Aspose.Slides для Java
-
 
 Вы готовы улучшить свои слайды Java с помощью потрясающих изображений? В этой статье мы погрузимся в мир обработки изображений с помощью учебных пособий Aspose.Slides для Java. Независимо от того, являетесь ли вы опытным разработчиком или только начинаете свой путь, это всеобъемлющее руководство проведет вас через весь процесс шаг за шагом.
 
@@ -50,11 +43,3 @@
 Узнайте, как добавлять векторные изображения SVG из внешних ресурсов в слайды Java с помощью Aspose.Slides. Создавайте потрясающие презентации с высококачественными визуальными эффектами.
 ### [Преобразование объекта изображения SVG в группу фигур в слайдах Java](./convert-svg-image-object-into-group-of-shapes-in-java-slides/)
 Узнайте, как преобразовать изображения SVG в группу фигур в Java Slides с помощью Aspose.Slides для Java. Пошаговое руководство с примерами кода.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να αντικαταστήσετε γραμματοσειρές σε παρουσιάσεις PowerPoint χρησιμοποιώντας το Aspose.Slides Java
 
 ## Εισαγωγή
@@ -169,11 +164,3 @@ presentation.save(dataDir + "/UpdatedFont_out.pptx", SaveFormat.Pptx);
 - **Υποστήριξη**: https://forum.aspose.com/c/slides/11
 
 Μη διστάσετε να επικοινωνήσετε στο φόρουμ του Aspose για οποιεσδήποτε ερωτήσεις ή βοήθεια!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

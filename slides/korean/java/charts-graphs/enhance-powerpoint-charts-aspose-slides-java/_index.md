@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint 차트 향상: Java용 Aspose.Slides를 사용한 글꼴 및 축 사용자 지정
 
 데이터를 제시할 때 시각적으로 매력적인 차트를 만드는 것은 중요하지만, 읽기 쉽고 의도한 메시지를 정확하게 전달하는 것도 마찬가지로 중요합니다. **Java용 Aspose.Slides**PowerPoint 프레젠테이션에서 범례의 글꼴 크기를 조정하고 축 값을 구성하여 차트를 쉽게 사용자 지정할 수 있습니다. 이 튜토리얼에서는 이러한 기능을 사용하여 차트의 미적 감각을 향상시키는 방법을 안내합니다.
@@ -184,11 +179,3 @@ try {
 - 지원 포럼: [Aspose.Slides 지원](https://forum.aspose.com/c/slides/11)
 
 이러한 기능을 직접 사용해 보시고 Aspose.Slides for Java가 제공하는 더욱 향상된 기능을 살펴보시기 바랍니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

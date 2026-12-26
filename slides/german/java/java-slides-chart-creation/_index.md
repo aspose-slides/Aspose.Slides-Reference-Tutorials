@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen von Java-Foliendiagrammen
-
 
 Sind Sie bereit, die Leistungsfähigkeit dynamischer Diagramme in Ihren Java-Folien zu nutzen? Mit Aspose.Slides für Java erstellen Sie mühelos fesselnde Diagramme. Diese umfassende Anleitung führt Sie durch die wichtigsten Schritte – von der Installation bis zur perfekten Diagrammerstellung.
 
@@ -43,11 +36,3 @@ Erfahren Sie, wie Sie mit Aspose.Slides Streudiagramme in Java erstellen. Schrit
 Erfahren Sie, wie Sie Diagramme in Java Slides mit Aspose.Slides für Java anpassen. Entdecken Sie Optionen für zweite Plots und verbessern Sie Ihre Präsentationen.
 ### [Baumdiagramm in Java-Folien](./tree-map-chart-java-slides/)
 Erstellen Sie Treemap-Diagramme in Java Slides mit Aspose.Slides für Java. Schritt-für-Schritt-Anleitung mit Quellcode zur Visualisierung hierarchischer Daten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

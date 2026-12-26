@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diagramkészítés és képletszámítás elsajátítása PowerPointban az Aspose.Slides for Python segítségével
 
 Dinamikus diagramok létrehozása és képletszámítások végrehajtása egy PowerPoint-bemutatón belül jelentősen javíthatja a diák vizuális megjelenését és adatvezérelt elemzéseit. **Aspose.Slides Pythonhoz**, segítségével hatékonyan automatizálhatja ezeket a feladatokat, így felbecsülhetetlen értékű eszközzé válik a fejlesztők számára, akik programozott módon szeretnének professzionális prezentációkat készíteni. Ez az oktatóanyag végigvezeti Önt a fürtözött oszlopdiagramok létrehozásán és a képletek kiszámításán diagramadat-munkafüzetekben az Aspose.Slides for Python használatával.
@@ -209,11 +204,3 @@ Az útmutató követésével hatékonyan használhatod az Aspose.Slides Pythonho
 - **Elsődleges kulcsszó**Aspose.Slides Pythonhoz
 - **1. másodlagos kulcsszó**PowerPoint diagram létrehozása
 - **2. másodlagos kulcsszó**Képletszámítások a PowerPointban
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

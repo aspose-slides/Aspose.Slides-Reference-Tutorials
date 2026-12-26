@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengelola Properti Dokumen Kustom di PowerPoint dengan Aspose.Slides untuk Java
 ## Perkenalan
 Tingkatkan presentasi PowerPoint Anda dengan menambahkan, mengakses, dan menghapus properti dokumen kustom menggunakan Aspose.Slides untuk Java. Tutorial ini akan memandu Anda melalui proses pengelolaan metadata presentasi yang lancar untuk menyesuaikan konten dengan kebutuhan bisnis tertentu.
@@ -144,11 +139,3 @@ Langkah selanjutnya? Bereksperimenlah dengan mengintegrasikan teknik-teknik ini 
 - **Uji Coba Gratis:** [Uji Coba Gratis Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Lisensi Sementara:** [Minta Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung:** [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

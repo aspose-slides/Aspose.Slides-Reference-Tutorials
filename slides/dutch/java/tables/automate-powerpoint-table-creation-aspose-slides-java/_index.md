@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatiseer het maken van tabellen in PowerPoint met Aspose.Slides voor Java
 
 In de huidige, snelle professionele omgeving is het essentieel om visueel aantrekkelijke en goed georganiseerde dia's te maken. **Aspose.Slides voor Java**kunt u het maken en opmaken van tabellen in uw PowerPoint-presentaties automatiseren. Zo bespaart u tijd en verbetert u de presentatiekwaliteit.
@@ -176,11 +171,3 @@ A4: Grote presentaties kunnen veel geheugen in beslag nemen. Optimaliseer dit do
 
 **V5: Hoe pas ik voorwaardelijke opmaak toe op tabelcellen in PowerPoint met behulp van Aspose.Slides?**
 A5: Hoewel er geen directe ondersteuning beschikbaar is voor voorwaardelijke opmaak zoals in Excel, kunt u logica in uw code gebruiken om cellen op te maken op basis van voorwaarden door stijlen of kleuren programmatisch te wijzigen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

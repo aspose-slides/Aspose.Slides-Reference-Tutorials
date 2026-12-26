@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET の PowerPoint コメントとレビュー機能のチュートリアル
 
 コメントとレビューに関するチュートリアルでは、Aspose.Slides for .NET を使用して PowerPoint ドキュメントに共同作業機能を実装する方法を解説します。これらのステップバイステップガイドでは、コメントの作成と管理、レビューワークフローの実装、コメントの表示設定の制御、プログラムによるマークアップ機能の操作について解説します。各チュートリアルには、共同作業による注釈機能を活用してプレゼンテーションを強化し、チームのレビュープロセスをサポートする実用的な C# コード例が含まれています。
@@ -41,11 +36,3 @@ Aspose.Slides for .NET を使用して、プレゼンテーションのコメン
 - [Aspose.Slides for Net をダウンロード](https://releases.aspose.com/slides/net/)
 - [無料サポート](https://forum.aspose.com/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

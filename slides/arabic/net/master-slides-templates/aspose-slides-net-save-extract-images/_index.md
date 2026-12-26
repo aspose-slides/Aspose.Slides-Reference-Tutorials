@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إدارة العروض التقديمية باستخدام Aspose.Slides لـ .NET: حفظ الصور واستخراجها من ملفات PowerPoint
 
 ## مقدمة
@@ -168,11 +163,3 @@ foreach (IPPImage img in slide.Images)
 - **يدعم**:للحصول على مساعدة إضافية، تواصل معنا عبر [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 ابدأ رحلتك مع Aspose.Slides اليوم وأحدث ثورة في طريقة إدارة العروض التقديمية!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # أتمتة تحويل PowerPoint إلى صور GIF متحركة باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -139,11 +134,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/convert_to_gif_out.gif", slides.export.
 - **تحميل:** [إصدارات Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **الشراء والترخيص:** [شراء Aspose.Slides](https://purchase.aspose.com/buy)، [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم:** [منتديات أسبوزي](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

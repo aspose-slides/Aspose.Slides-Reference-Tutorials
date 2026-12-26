@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # नोट्स स्लाइड हेरफेर
 
 ## परिचय
@@ -47,11 +41,3 @@ Aspose.Slides for .NET का उपयोग करके PowerPoint प्र�
 जानें कि Aspose.Slides for .NET का उपयोग करके PowerPoint प्रस्तुतियों में किसी विशिष्ट स्लाइड से नोट्स कैसे निकालें। अपने स्लाइड्स को प्रोग्रामेटिक रूप से सहजता से बदलने के लिए संपूर्ण स्रोत कोड के साथ हमारे चरण-दर-चरण मार्गदर्शिका का पालन करें।
 ### [सभी स्लाइडों से नोट्स हटाएँ](./remove-notes-from-all-slides/)
 जानें कि .NET के लिए Aspose.Slides का उपयोग करके अपने PowerPoint प्रेजेंटेशन में सभी स्लाइड से नोट्स कैसे निकालें। अपने लक्ष्य को आसानी से प्राप्त करने के लिए संपूर्ण स्रोत कोड उदाहरणों के साथ इस चरण-दर-चरण मार्गदर्शिका का पालन करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

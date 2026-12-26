@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET で SmartArt の作成とレイアウト変更をマスターする
 
 ビジネスアイデアのプレゼンテーションでも、技術セミナーの開催でも、視覚的に魅力的なプレゼンテーションを作成することは、効果的なコミュニケーションに不可欠です。スライドをより魅力的に見せる効果的な方法の一つは、SmartArtグラフィックを取り入れることです。これは、プロフェッショナルな外観の図を簡単に追加できるPowerPointの機能です。しかし、これらのグラフィックをさらにカスタマイズしたい場合はどうすればよいでしょうか？このチュートリアルでは、プレゼンテーションファイルをプログラムで操作するための高度なライブラリであるAspose.Slides .NETを使用して、SmartArtレイアウトを作成および変更する方法を説明します。
@@ -149,11 +144,3 @@ Aspose.Slides .NET を使用して、PowerPoint で SmartArt レイアウトを�
 - 「購入」: https://purchase.aspose.com/buy
 - **無料トライアル**https://releases.aspose.com/slides/net/
 - **一時ライセンス**https://purchase.aspose.com/temporary-license/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

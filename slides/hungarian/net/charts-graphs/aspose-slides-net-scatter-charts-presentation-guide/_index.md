@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Pontdiagramok hozzáadása prezentációkhoz az Aspose.Slides .NET használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -190,11 +185,3 @@ Ez a kód a prezentációs fájlt egy megadott helyre menti.
 
 ## Következtetés
 Sikeresen hozzáadtad a szóródási diagramokat a prezentációidhoz az Aspose.Slides for .NET használatával. Folytasd a könyvtárban elérhető további funkciók és testreszabási lehetőségek felfedezését az adatvizualizációs készségeid fejlesztése érdekében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

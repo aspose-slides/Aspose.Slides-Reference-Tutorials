@@ -5,11 +5,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint VBA 宏和 Aspose.Slides Java 自动化教程
 
 使用我们的 Aspose.Slides 教程，掌握 VBA 和 Java 宏处理，掌握演示文稿自动化。这些全面的指南演示了如何使用现有宏、实现演示文稿自动化、创建脚本序列以及以编程方式控制 PowerPoint 行为。每个教程都包含常见自动化场景的详细 Java 代码示例，帮助您构建既能利用现有 PowerPoint 自动化功能，又能扩展 PowerPoint 原生功能的应用程序。
@@ -50,11 +45,3 @@
 - [下载 Aspose.Slides for Java](https://releases.aspose.com/slides/java/)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

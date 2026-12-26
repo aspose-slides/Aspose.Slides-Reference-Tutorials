@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java için PowerPoint Biçimlendirme ve Stil Eğitimleri
 
 Aspose.Slides Java biçimlendirme eğitimlerimizle profesyonelce tasarlanmış PowerPoint sunumları oluşturmayı öğrenin. Bu kapsamlı kılavuzlar, sunum temalarının nasıl uygulanacağını ve yönetileceğini, renk şemalarıyla nasıl çalışılacağını, tutarlı biçimlendirmenin nasıl uygulanacağını ve düzen öğelerinin programatik olarak nasıl kontrol edileceğini gösterir. Her eğitim, bilgi sunumunu geliştiren ve marka kimliğini koruyan tutarlı biçimlendirmeyle görsel olarak çekici slaytların nasıl oluşturulacağını gösteren pratik Java kod örnekleri içerir.
@@ -77,11 +72,3 @@ Aspose.Slides for Java kullanarak PowerPoint sunumlarında slayt arka plan renkl
 - [Java için Aspose.Slides'ı indirin](https://releases.aspose.com/slides/java/)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

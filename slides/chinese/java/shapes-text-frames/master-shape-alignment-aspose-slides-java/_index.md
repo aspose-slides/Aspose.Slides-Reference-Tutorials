@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 掌握 PowerPoint 演示文稿中的形状对齐
 创建视觉吸引力十足的演示文稿对于有效沟通至关重要。一个常见的挑战是如何精确对齐形状，以确保幻灯片看起来专业且井然有序。本教程将指导您使用 Aspose.Slides for Java 在 PowerPoint 演示文稿中高效地创建和对齐形状。
 
@@ -195,11 +190,3 @@ Presentation pres = new Presentation();
 - “形状对齐 PowerPoint”
 - “Aspose.Slides Java 教程”
 - “Java 演示库”
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

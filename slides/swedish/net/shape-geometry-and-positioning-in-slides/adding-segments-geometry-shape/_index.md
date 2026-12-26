@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bemästra visuella element - Lägga till segment med Aspose.Slides i .NET
 
 ## Introduktion
@@ -80,11 +74,3 @@ Besök [Aspose.Slides-forum](https://forum.aspose.com/c/slides/11) för stöd oc
 Utforska [dokumentation](https://reference.aspose.com/slides/net/) för omfattande guider och exempel.
 ### Kan jag prova Aspose.Slides gratis innan jag köper?
 Ja, du kan ladda ner en gratis provversion från [här](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

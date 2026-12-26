@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استنساخ الشريحة في موضع محدد في PowerPoint
 
 ## مقدمة
@@ -88,11 +82,3 @@ destPres.save(dataDir + "CloneAnotherPresentationAtSpecifiedPosition_out.pptx", 
 يوفر Aspose.Slides ميزات قوية ووثائق موسعة ودعمًا ممتازًا، مما يجعله الخيار المفضل للتعامل مع PowerPoint.
 ### أين يمكنني العثور على المزيد من الدروس التعليمية على Aspose.Slides؟
 تحقق من [التوثيق](https://reference.aspose.com/slides/java/) للحصول على دروس وأمثلة شاملة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

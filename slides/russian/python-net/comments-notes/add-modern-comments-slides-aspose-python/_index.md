@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как добавлять современные комментарии в слайды PowerPoint с помощью Aspose.Slides для Python
 
 ## Введение
@@ -172,11 +167,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/comments_add_modern_comment_out.pptx", slides.e
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 А теперь смело применяйте эти приемы, чтобы улучшить свои презентации с помощью современных возможностей комментирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

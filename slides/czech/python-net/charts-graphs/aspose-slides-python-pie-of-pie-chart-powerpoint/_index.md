@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvořit koláčový graf v PowerPointu pomocí Aspose.Slides pro Python
 
 Vytváření vizuálně poutavých grafů, jako je koláčový graf, může výrazně vylepšit vaše prezentace v PowerPointu tím, že zpřístupní složité informace lépe srozumitelně. Tento tutoriál vás provede vytvořením koláčového grafu pomocí Aspose.Slides pro Python.
@@ -152,11 +147,3 @@ A: Ano, projděte si datové sady a použijte `add_chart` metoda v rámci jednoh
 - **Stáhnout**Získejte nejnovější verzi z [Vydání](https://releases.aspose.com/slides/python-net/).
 - **Nákup a bezplatná zkušební verze**Přístup k možnostem licence na adrese [Nákup Aspose](https://purchase.aspose.com/buy) nebo zkuste [Bezplatná zkušební verze](https://releases.aspose.com/slides/python-net/).
 - **Podpora**Zapojte se do diskuse na [Fórum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將簡報轉換為 HTML5 格式
 
 ## 使用 Aspose.Slides for .NET 將簡報轉換為 HTML5 格式
@@ -89,11 +83,3 @@ namespace PresentationToHTML5Converter
 ### 是否有 Aspose.Slides 的試用版？
 
 是的，您可以從 [下載頁面](https://releases。aspose.com/slides/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

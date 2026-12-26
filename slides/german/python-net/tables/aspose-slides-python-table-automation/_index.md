@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisieren Sie die Tabellenerstellung in PowerPoint mit Aspose.Slides für Python: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -150,11 +145,3 @@ Die nächsten Schritte könnten das Erkunden weiterer Aspose.Slides-Funktionen w
 - **Unterstützung:** [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Mit dieser Anleitung sind Sie bestens gerüstet, um die Tabellenbearbeitung in PowerPoint mit Python zu meistern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rellenar formas con degradado en PowerPoint
 
 ## Introducción
@@ -114,11 +108,3 @@ Las paradas de degradado son puntos específicos dentro de un degradado que defi
 Para obtener ayuda, visite el sitio [Foro de Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### ¿Dónde puedo descargar la última versión de Aspose.Slides para Java?
 Puede descargar la última versión desde [Página de descarga de Aspose.Slides](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

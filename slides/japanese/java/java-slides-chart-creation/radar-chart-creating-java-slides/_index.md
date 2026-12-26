@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドでレーダーチャートを作成する
-
 
 ## Javaスライドでレーダーチャートを作成する方法の紹介
 
@@ -276,11 +269,3 @@ series.getFormat().getLine().getFillFormat().getSolidFillColor().setColor(Color.
 ### チャートを別のファイル形式で保存するにはどうすればよいですか?
 
 出力形式を変更するには、ファイル拡張子を変更します。 `outPath` 変数と適切な `SaveFormat`たとえば、PDFとして保存するには、 `SaveFormat。Pdf`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

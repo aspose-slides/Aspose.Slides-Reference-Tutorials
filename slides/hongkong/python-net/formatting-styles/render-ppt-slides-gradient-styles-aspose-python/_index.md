@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 Python 中使用 Aspose.Slides 渲染具有漸層樣式的 PowerPoint 投影片
 
 無論您是商務人士還是教育工作者，創建具有視覺吸引力的簡報都至關重要。增強投影片效果的一個有效方法是加入漸層樣式，該功能可以為視覺效果增加深度和維度。本逐步指南將向您展示如何使用 Aspose.Slides for Python 呈現具有漸層樣式的 PowerPoint 投影片。
@@ -153,11 +148,3 @@ img.save(OUTPUT_DIRECTORY + 'GradientStyleExample-out.png', slides.ImageFormat.P
 - **支援**：訪問 [Aspose 論壇](https://forum.aspose.com/c/slides/11) 以獲得支持和社區討論。
 
 今天就開始在您的專案中實施這些技術，讓您的簡報更具優勢！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

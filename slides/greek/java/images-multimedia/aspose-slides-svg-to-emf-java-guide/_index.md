@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να μετατρέψετε SVG σε EMF χρησιμοποιώντας το Aspose.Slides για Java: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -161,11 +156,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 - [Άδεια Δωρεάν Δοκιμής](https://releases.aspose.com/slides/java/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

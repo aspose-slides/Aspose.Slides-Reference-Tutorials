@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak tworzyć SmartArt i wyodrębniać miniatury za pomocą Aspose.Slides w Javie
 
 Tworzenie atrakcyjnych wizualnie prezentacji jest kluczowe, niezależnie od tego, czy przygotowujesz raport biznesowy, czy edukacyjny pokaz slajdów. Jednym ze sposobów na ulepszenie prezentacji jest wykorzystanie grafiki SmartArt do skutecznego przekazywania informacji. Ten samouczek przeprowadzi Cię przez proces tworzenia kształtu SmartArt w prezentacji i wyodrębniania miniatury z jej notatki podrzędnej za pomocą Aspose.Slides dla Java.
@@ -166,11 +161,3 @@ Zachęcamy Cię do eksperymentowania z tymi możliwościami i odkrycia, w jaki s
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Eksperymentuj z Aspose.Slides dla Java i odkryj pełen potencjał swoich prezentacji!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

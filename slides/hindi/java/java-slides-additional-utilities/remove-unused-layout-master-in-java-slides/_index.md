@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में अप्रयुक्त लेआउट मास्टर को हटाएँ
-
 
 ## जावा स्लाइड्स में अप्रयुक्त लेआउट मास्टर को हटाने का परिचय
 
@@ -131,11 +124,3 @@ Aspose.Slides for Java को लाइब्रेरी से डाउनल
 ### मैं इस आलेख में प्रयुक्त स्रोत कोड कहां से प्राप्त कर सकता हूं?
 
 आप इस लेख में इस्तेमाल किए गए सोर्स कोड को प्रत्येक चरण में दिए गए कोड स्निपेट में पा सकते हैं। अपने प्रेजेंटेशन में अप्रयुक्त लेआउट मास्टर्स को हटाने के लिए कोड को कॉपी करके अपने जावा प्रोजेक्ट में पेस्ट करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение работы со шрифтами и изображениями в PowerPoint с помощью Aspose.Slides для Java
 
 В сегодняшнюю цифровую эпоху создание визуально привлекательных презентаций имеет решающее значение для эффективной коммуникации. Одной из распространенных проблем является обработка недоступных шрифтов или эффективное извлечение изображений из слайдов. Это руководство проведет вас через замену шрифтов и извлечение изображений с помощью **Aspose.Slides для Java**, гарантируя, что ваши презентации будут профессиональными и безупречными.
@@ -185,11 +180,3 @@ class PresentationSetup {
 - [Скачать](https://releases.aspose.com/slides/java/)
 - [Покупка](https://purchase.aspose.com/buy)
 - [Бесплатная пробная версия](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

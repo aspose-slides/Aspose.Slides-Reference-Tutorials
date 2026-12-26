@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить изображение из объекта SVG из внешнего ресурса в слайды Java
-
 
 ## Введение в добавление изображения из объекта SVG из внешнего ресурса в Java Slides
 
@@ -126,11 +119,3 @@ Aspose.Slides для Java поддерживает различные форма
 ### Можно ли применять анимацию к изображениям SVG, добавленным на слайды?
 
 Да, вы можете применять анимацию к изображениям SVG на слайдах с помощью Aspose.Slides для создания динамических презентаций.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

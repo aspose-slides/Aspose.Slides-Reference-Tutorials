@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 更改 SmartArt 節點上的文本
 
 ## 介紹
@@ -68,11 +62,3 @@ presentation.save(dataDir + "ChangeText_On_SmartArt_Node_out.pptx", SaveFormat.P
 是的，Aspose.Slides 支援多種 SmartArt 佈局，讓您可以選擇最適合您簡報需求的佈局。
 ### 在哪裡可以找到有關 Aspose.Slides 的更多資源和支援？
 您可以訪問 [Aspose.Slides 文檔](https://reference.aspose.com/slides/java/) 以取得詳細的 API 參考和教學。此外，您還可以向 [Aspose.Slides論壇](https://forum.aspose.com/c/slides/11) 或考慮購買 [臨時執照](https://purchase.aspose.com/temporary-license/) 以獲得專業支援。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

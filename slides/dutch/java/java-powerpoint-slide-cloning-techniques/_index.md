@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Technieken voor het klonen van Java PowerPoint-dia's
 
 ##  Invoering
@@ -57,11 +51,3 @@ Leer hoe u dia's tussen presentaties kunt klonen in Java met Aspose.Slides. Stap
 Kloon dia's binnen dezelfde presentatie met Aspose.Slides voor Java met onze handleiding. Perfect voor ontwikkelaars die PowerPoint-bewerkingen willen stroomlijnen.
 ### [Dia klonen tot het einde binnen dezelfde presentatie](./clone-slide-end-within-same-presentation-powerpoint/)
 Leer hoe je een dia naar het einde van een presentatie kunt klonen met Aspose.Slides voor Java met deze stapsgewijze handleiding. Perfect voor Java-ontwikkelaars.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dividi le celle in una tabella di PowerPoint usando Java
 
 ## Introduzione
@@ -103,11 +97,3 @@ Sì, puoi ottenere una prova gratuita da [Qui](https://releases.aspose.com/).
 Puoi ottenere supporto dal forum Aspose.Slides [Qui](https://forum.aspose.com/c/slides/11).
 ### Posso ottenere una licenza temporanea per Aspose.Slides per Java?
 Sì, puoi ottenere una licenza temporanea da [Qui](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # อัปเดตส่วนหัวและส่วนท้ายของงานนำเสนอโดยอัตโนมัติโดยใช้ Aspose.Slides สำหรับ Python
 
 ## การแนะนำ
@@ -157,11 +152,3 @@ def manage_header_footer_text():
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว:** [รับสิทธิ์ทดลองใช้งานฟรีหรือใบอนุญาตชั่วคราว](https://releases.aspose.com/slides/python-net/)
 
 สำรวจทรัพยากรเหล่านี้เพื่อทำความเข้าใจและใช้งาน Aspose.Slides สำหรับ Python ของคุณให้ลึกซึ้งยิ่งขึ้น เขียนโค้ดอย่างมีความสุข!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

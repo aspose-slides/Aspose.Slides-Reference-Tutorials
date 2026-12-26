@@ -48,10 +48,6 @@ url: /vi/java/animations-transitions/mastering-pptx-transitions-java-aspose-slid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thành thạo việc chỉnh sửa chuyển đổi PPTX trong Java với Aspose.Slides
 
 Trong hướng dẫn này, bạn sẽ khám phá **cách thêm phụ thuộc Aspose Slides Maven** và sau đó sử dụng nó để **chỉnh sửa chuyển đổi PPTX** một cách lập trình. Cho dù bạn cần thay đổi thời gian hoạt ảnh, áp dụng kiểu chuyển đổi đồng nhất, hoặc tự động hoá các bộ slide cho quy trình CI/CD, các bước dưới đây sẽ cho bạn kiểm soát đầy đủ mọi hiệu ứng slide trong quy trình làm việc dựa trên Java.
@@ -272,11 +268,3 @@ A: Có—tuân thủ các thực hành tốt như giải phóng đối tượng 
 - [phụ thuộc maven aspose slides: Thêm và cấu hình biểu đồ trong bản trình bày bằng Aspose.Slides cho Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Hoạt ảnh slide nâng cao Aspose Slides Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [Chuyển đổi PPTX sang HTML5 với hoạt ảnh bằng Aspose.Slides trong Java](/slides/java/export-conversion/convert-pptx-to-html5-animations-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

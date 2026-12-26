@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides के साथ PPT सुरक्षा की जाँच करें: एक व्यापक गाइड
 
 प्रस्तुतियों को सुरक्षित करते समय, उनकी सुरक्षा की पुष्टि करना महत्वपूर्ण है। चाहे संवेदनशील व्यावसायिक डेटा या व्यक्तिगत प्रोजेक्ट को संभालना हो, PowerPoint फ़ाइल सुरक्षा की जाँच करना जानना महत्वपूर्ण हो सकता है। यह गाइड प्रस्तुति सुरक्षा को सत्यापित करने के लिए Aspose.Slides for .NET लाइब्रेरी का उपयोग करने का पता लगाता है `IPresentationInfo` और अधिक।
@@ -160,11 +155,3 @@ if (presentationInfo.IsPasswordProtected)
 - **सहायता**: [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 इन सुविधाओं को लागू करने से आपके अनुप्रयोग की सुरक्षा बढ़ जाती है और संवेदनशील पावरपॉइंट फाइलों का प्रबंधन करते समय मन की शांति मिलती है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

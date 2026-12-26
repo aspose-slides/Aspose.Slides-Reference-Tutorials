@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python과 Aspose.Slides를 사용한 .NET 프레젠테이션의 글꼴 관리
 ## 소개
 Python을 사용하여 .NET PowerPoint 프레젠테이션에서 글꼴 관리를 완벽하게 구현하고 싶으신가요? 프레젠테이션을 직접 만들든 기존 프레젠테이션을 개선하든, 효과적인 글꼴 관리는 콘텐츠가 인식되는 방식을 혁신할 수 있습니다. 이 튜토리얼에서는 PowerPoint 파일 조작을 간소화하는 강력한 라이브러리인 Aspose.Slides for Python을 사용하여 .NET 프레젠테이션에서 글꼴을 관리하는 방법을 안내합니다.
@@ -142,11 +137,3 @@ Python용 Aspose.Slides를 사용할 때 성능을 최적화하기 위해 다음
 - **선적 서류 비치**: [Aspose.Slides 파이썬 참조](https://reference.aspose.com/slides/python-net/)
 - **다운로드**: [Aspose.Slides 릴리스](https://releases.aspose.com/slides/python-net/)
 - **구입**: [Aspose.Slides 구매](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

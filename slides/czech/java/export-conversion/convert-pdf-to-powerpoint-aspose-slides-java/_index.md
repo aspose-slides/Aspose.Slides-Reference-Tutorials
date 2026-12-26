@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Převod PDF do PowerPointu pomocí Aspose.Slides v Javě
 
 ## Zavedení
@@ -157,11 +152,3 @@ Jste připraveni začít? Ponořte se do níže uvedených zdrojů a prohloubete
 - **Bezplatná zkušební verze:** Stáhněte si zkušební verzi z [Bezplatná zkušební verze Aspose](https://releases.aspose.com/slides/java/).
 - **Dočasná licence:** Získejte dočasnou licenci prostřednictvím [Dočasná licence Aspose](https://purchase.aspose.com/temporary-license/).
 - **Podpora:** V případě dotazů navštivte [Fórum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

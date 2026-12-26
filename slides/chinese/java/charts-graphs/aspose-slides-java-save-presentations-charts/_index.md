@@ -54,11 +54,6 @@ url: /zh/java/charts-graphs/aspose-slides-java-save-presentations-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 创建 PowerPoint 图表（Java）：保存包含图表的演示文稿
 
 ## 介绍
@@ -181,11 +176,3 @@ A: Aspose 提供 **按核** 或 **按服务器** 许可；请联系销售以选�
 - [如何使用 Aspose.Slides for Java 创建 PowerPoint 图表](/slides/java/charts-graphs/aspose-slides-java-add-charts-formulas/)
 - [在 Java 中使用 Aspose.Slides 创建图表 – 添加与验证图表](/slides/java/charts-graphs/aspose-slides-java-create-validate-charts/)
 - [在 Java 演示文稿中创建动态图表：使用 Aspose.Slides 链接外部工作簿](/slides/java/charts-graphs/dynamic-charts-aspose-slides-java-external-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

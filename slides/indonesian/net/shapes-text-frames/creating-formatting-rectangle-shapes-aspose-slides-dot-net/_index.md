@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat dan Memformat Bentuk Persegi Panjang di PowerPoint Menggunakan Aspose.Slides untuk .NET
 ## Perkenalan
 Membuat presentasi yang menarik secara visual dapat meningkatkan dampak pesan Anda secara signifikan, baik saat Anda menyampaikan promosi bisnis atau menyajikan data yang kompleks. Salah satu cara untuk membuat slide Anda menonjol adalah dengan menggabungkan bentuk khusus dengan format yang tepat—seperti persegi panjang yang menarik perhatian dengan warna dan gaya bingkainya.
@@ -131,11 +126,3 @@ Cobalah bereksperimen dengan warna dan gaya batas yang berbeda untuk melihat bag
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Mulailah perjalanan Anda untuk mengotomatiskan pembuatan dan pemformatan PowerPoint dengan Aspose.Slides untuk .NET hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

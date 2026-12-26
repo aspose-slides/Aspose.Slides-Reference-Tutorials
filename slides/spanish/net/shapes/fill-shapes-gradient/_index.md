@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear elipses con relleno de degradado en PowerPoint con Aspose.Slides
 
 Este ejemplo muestra cómo crear programáticamente una presentación de PowerPoint con una elipse y un efecto de relleno degradado personalizado. El código crea una nueva presentación, añade una elipse a la primera diapositiva y aplica un relleno degradado lineal con trazos de color rojo y morado. Aspose.Slides para .NET ofrece una API completa para crear y manipular presentaciones de PowerPoint con un control preciso sobre formas, formato y efectos.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/fill-shapes-gradient" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrucciones de instalación
 
 1. Instale Aspose.Slides para .NET utilizando uno de estos métodos:
@@ -39,11 +28,3 @@ Este ejemplo muestra cómo crear programáticamente una presentación de PowerPo
 
 - [Documentación de Aspose.Slides para .NET](https://docs.aspose.com/slides/net/)
 - [Referencia de la API de Aspose.Slides para .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

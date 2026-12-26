@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come recuperare e accedere alle proprietà delle forme di inchiostro nelle diapositive utilizzando Aspose.Slides per .NET
 
 ## Introduzione
@@ -160,11 +155,3 @@ Pronti a mettere in pratica queste conoscenze? Provate a implementare la soluzio
 - [Versione di prova gratuita](https://releases.aspose.com/slides/net/)
 - [Richiedi licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto della comunità Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

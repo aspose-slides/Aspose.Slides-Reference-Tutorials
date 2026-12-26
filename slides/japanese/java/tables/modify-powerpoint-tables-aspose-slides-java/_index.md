@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用して PowerPoint の表を効率的に変更する方法
 
 ## 導入
@@ -180,11 +175,3 @@ A: はい、次のような方法があります。 `getRows().addClone()` 既�
 - **無料トライアル:** まずは無料トライアルをダウンロードして [Asposeリリース](https://releases。aspose.com/slides/java/).
 - **一時ライセンス:** 機能へのフルアクセスのための一時ライセンスを取得するには、 [一時ライセンスページ](https://purchase。aspose.com/temporary-license/).
 - **サポート：** 訪問 [Asposeフォーラム](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

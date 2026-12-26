@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Slides .NET: Adding Charts and Formulas to PowerPoint Presentations
 
 ## Introduction
@@ -199,11 +194,3 @@ You've now explored how to leverage Aspose.Slides for .NET to add dynamic charts
   Yes, Aspose provides similar libraries for Java, C++, Python, and more.
 - **Where can I find more resources on using Aspose.Slides?**
   Visit the [Aspose documentation](https://docs.aspose.com/slides/net/) or join their community forums for support.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

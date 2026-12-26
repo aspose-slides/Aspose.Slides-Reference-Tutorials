@@ -7,14 +7,7 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertálás XPS-opciókkal Java Slides-ben
-
 
 ## Bevezetés az XPS-beállításokkal való konvertálásba Java Slides-ben
 
@@ -122,12 +115,3 @@ Abszolút! Az Aspose.Slides Java-ban számos exportformátumot támogat, beleér
 ### Hogyan kezeljem a kivételeket az Aspose.Slides Java-ban való használatakor?
 
 A kivételek kezeléséhez try-catch blokkokat használhatsz a kódod körül az Aspose.Slides használatakor. A kivételkezelési irányelvekért lásd a dokumentációt.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

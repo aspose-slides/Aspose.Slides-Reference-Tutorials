@@ -5,11 +5,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Optimasi Performa PowerPoint untuk Aspose.Slides .NET
 
 Pelajari cara membangun aplikasi pemrosesan PowerPoint berperforma tinggi dengan tutorial pengoptimalan Aspose.Slides kami untuk .NET. Panduan praktis ini menunjukkan teknik untuk manajemen memori yang efisien, peningkatan waktu eksekusi, dan strategi untuk menangani presentasi besar secara efektif. Setiap tutorial mencakup contoh kode C# terperinci dan praktik terbaik untuk mengoptimalkan aspek performa yang penting, memastikan aplikasi Anda tetap responsif dan andal bahkan saat bekerja dengan data presentasi dalam jumlah besar.
@@ -38,11 +33,3 @@ Pelajari cara mengoptimalkan ukuran slide menggunakan Aspose.Slides .NET, untuk 
 - [Unduh Aspose.Slides untuk Net](https://releases.aspose.com/slides/net/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

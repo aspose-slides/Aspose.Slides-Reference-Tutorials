@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ulepszanie wykresów PowerPoint za pomocą zaokrąglonych obramowań w Aspose.Slides
 
 ## Wstęp
@@ -166,11 +161,3 @@ Spróbuj zastosować te techniki w swoim kolejnym projekcie prezentacji!
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
 
 Zacznij ulepszać swoje prezentacje PowerPoint dzięki Aspose.Slides for Python już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

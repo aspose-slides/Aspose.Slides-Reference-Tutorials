@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man konverterar PowerPoint-bilder till SVG med hjälp av Aspose.Slides för Java
 
 ## Introduktion
@@ -191,11 +186,3 @@ A4: Vanliga problem inkluderar felaktiga sökvägsspecifikationer eller att unda
 
 **F5: Hur säkerställer jag hög prestanda med Aspose.Slides?**
 A5: Använd effektiva minneshanteringsmetoder, som att kassera objekt när de är klara och använda buffrade strömmar för filoperationer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Propojení tvarů pomocí konektorů v Pythonu pomocí Aspose.Slides
 
 ## Zavedení
@@ -161,11 +156,3 @@ Navštivte dokumentaci k Aspose.Slides, kde najdete komplexní návody a další
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 těmito znalostmi jste dobře vybaveni k tomu, abyste mohli začít vytvářet sofistikované prezentace pomocí Aspose.Slides pro Python. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hang hozzáadása PowerPointhoz az Aspose.Slides for Java segítségével
 
 ## Bevezetés
@@ -158,11 +153,3 @@ Optimalizálja Java környezetét a teljesítmény érdekében, különösen a m
 - **Ideiglenes engedély:** [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 
 Most már készen állsz arra, hogy auditív dimenziót adj a prezentációidhoz. Jó programozást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

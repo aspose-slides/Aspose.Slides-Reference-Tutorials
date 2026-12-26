@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách trích xuất âm thanh từ siêu liên kết PowerPoint bằng Aspose.Slides Java
 
 ## Giới thiệu
@@ -164,11 +159,3 @@ Hãy thoải mái thử nghiệm giải pháp này và điều chỉnh cho phù 
 - **Diễn đàn hỗ trợ:** [Cộng đồng hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Hãy bắt đầu hành trình của bạn với Aspose.Slides for Java và khai thác toàn bộ tiềm năng xử lý các bài thuyết trình PowerPoint theo chương trình!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

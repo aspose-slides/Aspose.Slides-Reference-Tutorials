@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint テキストボックス操作
 
 ## 導入
@@ -60,11 +54,3 @@ Aspose.Slides を使用して、Java PowerPoint のテキストフレームの�
 Aspose.Slides for Java を使用して、Java PowerPoint で箇条書きの塗りつぶし形式を適用する方法を学びます。箇条書きスタイルをマスターして、プレゼンテーションの質を高めましょう。
 ### [Java PowerPointでテキストボックスの段落に効果を適用する](./effect-text-box-paragraph-java-powerpoint/)
 シームレスな統合とカスタマイズを実現する Aspose.Slides を使用して、動的なテキスト効果で Java の PowerPoint プレゼンテーションを強化する方法を学習します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

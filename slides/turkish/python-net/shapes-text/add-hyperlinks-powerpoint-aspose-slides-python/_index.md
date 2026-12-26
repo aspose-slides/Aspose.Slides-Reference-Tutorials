@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanılarak PowerPoint'e Köprüler Nasıl Eklenir
 
 Günümüzün dijital ortamında, ister bir iş profesyoneli ister bir eğitimci olun, ilgi çekici ve etkileşimli sunumlar oluşturmak hayati önem taşır. Köprüler eklemek etkileşimi önemli ölçüde artırır. Python için Aspose.Slides ile PowerPoint slaytlarınıza köprüler entegre etmek basittir. Bu eğitim, Aspose.Slides: Python kullanarak PowerPoint'teki metne köprüler ekleme konusunda size rehberlik edecektir.

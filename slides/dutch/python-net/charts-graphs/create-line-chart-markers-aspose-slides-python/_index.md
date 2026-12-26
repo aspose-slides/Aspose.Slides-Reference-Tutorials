@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een lijndiagram met markeringen maken in PowerPoint met Aspose.Slides voor Python
 
 ## Invoering
@@ -211,11 +206,3 @@ Klaar om deze oplossingen te implementeren? Maak vandaag nog een presentatie en 
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Met Aspose.Slides voor Python kunt u eenvoudig boeiende en informatieve presentaties maken. Veel plezier met het maken van diagrammen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

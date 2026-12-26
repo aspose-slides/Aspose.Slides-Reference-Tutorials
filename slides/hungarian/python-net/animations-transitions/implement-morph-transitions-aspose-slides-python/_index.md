@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Morph átmenetek megvalósítása PowerPoint prezentációkban az Aspose.Slides for Python használatával
 
 ## Bevezetés
@@ -166,11 +161,3 @@ A5: Rendszeresen mentse a prezentációkat, hatékonyan kezelje a memóriát, é
 - **Támogatási fórum**: [Aspose Slides támogatás](https://forum.aspose.com/c/slides/11)
 
 Ezekkel az anyagokkal felkészült leszel arra, hogy felfedezd az Aspose.Slides Pythonhoz készült verziójának teljes képességeit, és a következő szintre emeld PowerPoint-prezentációidat. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

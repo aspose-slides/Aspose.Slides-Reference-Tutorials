@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 슬라이드의 트리 맵 차트
-
 
 ## Java 슬라이드의 트리 맵 차트 소개
 
@@ -160,11 +153,3 @@ finally
 ### 트리 맵 차트가 포함된 프레젠테이션을 어떻게 저장합니까?
 
 사용하세요 `pres.save()` 원하는 형식(예: PPTX)으로 트리 맵 차트가 포함된 프레젠테이션을 저장하는 방법입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

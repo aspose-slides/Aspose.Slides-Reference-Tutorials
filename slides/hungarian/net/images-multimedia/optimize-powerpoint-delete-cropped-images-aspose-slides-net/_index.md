@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan törölhetjük a levágott képterületeket PowerPointban az Aspose.Slides .NET használatával
 
 ## Bevezetés
@@ -160,11 +155,3 @@ Most már megtanultad, hogyan törölheted hatékonyan a kivágott képterülete
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
 
 Nyugodtan böngészd át ezeket az erőforrásokat, és tegyél fel kérdéseket a támogatási fórumon, ha bármilyen kihívásba ütközöl. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

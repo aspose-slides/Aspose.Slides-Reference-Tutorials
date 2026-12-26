@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحسين عروض PowerPoint التقديمية: إضافة مخططات وخطوط مخصصة باستخدام Aspose.Slides
 ## كيفية إضافة مخططات وخطوط مخصصة إلى عروض PowerPoint التقديمية باستخدام Aspose.Slides لـ Python
 أهلاً بكم في هذا الدليل الشامل، حيث سنستكشف كيفية تحويل عروض PowerPoint التقديمية إلى عروض تقديمية مميزة بإضافة مخططات وخطوط مخصصة باستخدام Aspose.Slides للغة بايثون. سواء كنت محلل بيانات، أو خبير أعمال، أو مُعلّماً، فإن تحسين العروض التقديمية بعناصر مرئية كالمخططات أمرٌ بالغ الأهمية للتواصل الفعال. في هذا البرنامج التعليمي، ستتعلم خطوة بخطوة كيفية إضافة مخططات عمودية مجمعة وتخصيصها بميزات رسومية إضافية في شرائحك.
@@ -182,11 +177,3 @@ add_custom_lines_to_chart()
 - **تحميل:** ابدأ باستخدام Aspose.Slides عبر [إصدارات بايثون](https://releases.aspose.com/slides/python-net/).
 - **شراء:** قم بشراء ترخيص للوصول الكامل إلى جميع الميزات في [شراء Aspose](https://purchase.aspose.com/buy).
 - **نسخة تجريبية مجانية:** يمكنك الوصول إلى الإصدار المحدود دون شراء من خلال [صفحة التجربة المجانية](https://releases.aspose.com/slides/python-net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

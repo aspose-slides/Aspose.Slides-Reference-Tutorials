@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية ضبط أساطير المخطط وقيم المحاور باستخدام Aspose.Slides .NET
 
 هل ترغب في تحسين المظهر المرئي لعروض PowerPoint التقديمية الخاصة بك من خلال ضبط رموز المخططات وقيم المحاور؟ سواء كنت مطورًا يسعى لإنشاء تقارير ديناميكية أو شخصًا مكلفًا بتحسين جماليات العرض التقديمي، فإن إتقان هذه الميزات في Aspose.Slides for .NET سيُحدث نقلة نوعية. سيرشدك هذا البرنامج التعليمي خلال استخدام Aspose.Slides .NET لضبط حجم خط الرموز وتكوين الحد الأدنى والحد الأقصى لقيم المحور الرأسي في مخططاتك.
@@ -173,11 +168,3 @@ pres.Save(outputDir, Aspose.Slides.Export.SaveFormat.Pptx);
 - [نسخة تجريبية مجانية](https://releases.aspose.com/slides/net/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

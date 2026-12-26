@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como criar estilos de esboço no PowerPoint usando Aspose.Slides para Java
 
 ## Introdução
@@ -200,11 +195,3 @@ Parabéns! Você aprendeu a criar formas em estilo de esboço no PowerPoint usan
 - **Documentação**: Explore guias detalhados em [Documentação do Aspose.Slides](https://reference.aspose.com/slides/java/).
 - **Download**: Obtenha a versão mais recente em [Lançamentos Aspose](https://releases.aspose.com/slides/java/).
 - **Comprar**: Compre uma licença para uso comercial.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

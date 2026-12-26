@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 许可和格式
-
 
 ## 介绍
 
@@ -39,11 +32,3 @@
 了解如何使用 Aspose.Slides for .NET 增强图表视觉效果。为数据点添加动态颜色，使演示文稿更具影响力。
 ### [向图表添加自定义误差线](./add-custom-error/)
 了解如何使用 Aspose.Slides for .NET 向图表添加自定义误差线。创建、设置样式并自定义误差线，以实现准确的数据可视化。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

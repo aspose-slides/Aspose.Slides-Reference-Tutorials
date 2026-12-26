@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriais de Cabeçalhos, Rodapés e Notas do PowerPoint para Aspose.Slides Java
 
 Domine os metadados da apresentação com nossos tutoriais detalhados do Aspose.Slides para cabeçalhos, rodapés e notas em Java. Estes guias práticos demonstram como criar apresentações profissionais configurando cabeçalhos e rodapés, gerenciando a numeração dos slides e implementando programaticamente notas abrangentes para o palestrante. Cada tutorial inclui exemplos práticos de código Java que mostram como implementar conteúdo complementar consistente em vários slides, garantindo que suas apresentações incluam todas as informações contextuais necessárias para o público e os apresentadores.
@@ -47,11 +42,3 @@ Aprenda a gerenciar com eficiência cabeçalhos, rodapés, numeração de slides
 - [Baixe Aspose.Slides para Java](https://releases.aspose.com/slides/java/)
 - [Suporte gratuito](https://forum.aspose.com/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

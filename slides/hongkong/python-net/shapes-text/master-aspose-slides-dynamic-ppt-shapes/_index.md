@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides 的動態 PowerPoint 形狀
 ## 使用 Python 建立和設定幻燈片樣式：綜合指南
 ### 介紹
@@ -152,11 +147,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/shapes_line_format_out.pptx", slides.export.Sav
    - 是的，使用 `FillType.GRADIENT` 代替 `FILL_TYPE。SOLID`.
 3. **如果我的形狀重疊怎麼辦？**
    - 使用 z-order 屬性調整形狀位置或分層順序。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

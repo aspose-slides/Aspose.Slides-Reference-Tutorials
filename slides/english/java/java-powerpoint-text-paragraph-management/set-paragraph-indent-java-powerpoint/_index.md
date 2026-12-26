@@ -7,12 +7,6 @@ weight: 16
 url: /java/java-powerpoint-text-paragraph-management/set-paragraph-indent-java-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Paragraph Indent in Java PowerPoint
 
 ## Introduction
@@ -93,11 +87,3 @@ You can download it from [here](https://releases.aspose.com/slides/java/).
 Yes, you can get a free trial from [here](https://releases.aspose.com/).
 ### Where can I get support for Aspose.Slides for Java?
 You can get support from the community forum [here](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

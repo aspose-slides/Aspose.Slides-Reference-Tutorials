@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 确定演示文稿文件格式
 
 ## 介绍
@@ -162,11 +157,3 @@ Aspose.Slides 可以识别各种演示文稿格式，例如 PPTX 或未知格式
 - [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 
 有了这些资源，您将能够进一步探索 Aspose.Slides，并在您的 Java 项目中充分发挥其潜力。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

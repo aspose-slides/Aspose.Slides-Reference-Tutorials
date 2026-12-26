@@ -67,10 +67,6 @@ url: /cs/java/animations-transitions/
 weight: 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte animaci textu psaného na psacím stroji a nastavte úroveň přiblížení v Javě
 
 Pokud potřebujete programově přidat poutavé efekty textu ve stylu psacího stroje **a** řídit přiblížení zobrazení souboru PowerPoint, jste na správném tutoriálu. V tomto průvodci si ukážeme, jak Aspose.Slides for Java umožňuje animovat text písmeno po písmenu, upravit přiblížení na úrovni snímku a spojit tyto akce s plynulými přechody mezi snímky – vše bez nutnosti ručně otevírat PowerPoint.
@@ -257,12 +253,3 @@ A: Můžete vykreslit animovaný snímek do série obrázků pomocí `Presentati
 - [Jak animovat text po písmenu v Javě pomocí Aspose.Slides – Kompletní průvodce](/slides/java/animations-transitions/animate-text-by-letter-aspose-slides-java/)
 - [Nastavení úrovní přiblížení PowerPoint Aspose Slides Java](/slides/java/animations-transitions/set-zoom-levels-powerpoint-aspose-slides-java/)
 - [Pokročilé animace snímků Aspose Slides Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

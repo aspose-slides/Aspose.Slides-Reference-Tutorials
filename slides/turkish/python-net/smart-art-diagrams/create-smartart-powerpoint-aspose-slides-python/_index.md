@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanarak PowerPoint'te SmartArt Oluşturma
 ## giriiş
 Aspose.Slides for Python kullanarak görsel olarak ilgi çekici SmartArt grafikleri ekleyerek PowerPoint sunumlarınızı geliştirin. Bu kapsamlı kılavuz, iş veya eğitim sunumları için mükemmel olan SmartArt şekilleri oluşturma ve özelleştirme konusunda size yol gösterecektir.
@@ -110,11 +105,3 @@ Slaytlarınızı geliştirmeye hazır mısınız? Bugünden itibaren ilgi çekic
 - **Ücretsiz Deneme**Ücretsiz deneme sürümüyle yetenekleri deneyin [Aspose Sürümleri](https://releases.aspose.com/slides/python-net/).
 - **Geçici Lisans**: Geçici lisans için başvuruda bulunun [Aspose'u satın al](https://purchase.aspose.com/temporary-license/).
 - **Destek**: Tartışmalara katılın ve yardım isteyin [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

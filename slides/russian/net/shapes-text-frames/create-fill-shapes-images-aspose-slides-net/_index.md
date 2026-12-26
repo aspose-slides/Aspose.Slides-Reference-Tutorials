@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создавать и заполнять фигуры изображениями в Aspose.Slides для .NET
 
 ## Введение
@@ -174,11 +169,3 @@ A5: Убедитесь, что все пути к файлам действит�
 - **Бесплатная пробная версия:** [Начать](https://releases.aspose.com/slides/net/)
 - **Временная лицензия:** [Получить здесь](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать:** [Форумы Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

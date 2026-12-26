@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando controles ActiveX no PowerPoint com Aspose.Slides para .NET
 
 ## Introdução
@@ -199,11 +194,3 @@ Pronto para levar suas habilidades para o próximo nível? Experimente implement
 
 1. **O que é Aspose.Slides para .NET?**
    Aspose.Slides para .NET é uma biblioteca que permite aos desenvolvedores criar, editar e manipular apresentações do PowerPoint programaticamente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

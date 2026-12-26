@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создать миниатюры фигур в PowerPoint с помощью Aspose.Slides для Java: пошаговое руководство
 
 ## Введение
@@ -170,11 +165,3 @@ img.save(dataDir + "/Shape_thumbnail_out.png", ImageFormat.Png);
 - [Купить лицензию](https://purchase.aspose.com/buy)
 - [Бесплатная пробная версия и временные лицензии](https://releases.aspose.com/slides/java/)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

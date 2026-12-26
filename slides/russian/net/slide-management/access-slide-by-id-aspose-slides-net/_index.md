@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Доступ к слайду по идентификатору в PowerPoint с помощью Aspose.Slides для .NET: полное руководство по внедрению
 
 ## Введение
@@ -152,11 +147,3 @@ IBaseSlide slide = presentation.GetSlideById(id);
 - **Бесплатная пробная версия**: [Скачать здесь](https://releases.aspose.com/slides/net/)
 - **Временная лицензия**: [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки**: [Поддержка Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

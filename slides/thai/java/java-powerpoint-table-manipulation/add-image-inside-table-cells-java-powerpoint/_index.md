@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มรูปภาพภายในเซลล์ตารางใน Java PowerPoint
 
 ## การแนะนำ
@@ -112,11 +106,3 @@ Aspose.Slides รองรับรูปแบบภาพต่างๆ ร�
 คุณสามารถอ้างอิงได้ที่ [เอกสารประกอบ](https://reference.aspose.com/slides/java/) สำหรับข้อมูลและตัวอย่างโดยละเอียดเพิ่มเติม
 ### ฉันสามารถซื้อ Aspose.Slides สำหรับ Java ได้อย่างไร?
 คุณสามารถซื้อได้จาก [เว็บไซต์อาโพส](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

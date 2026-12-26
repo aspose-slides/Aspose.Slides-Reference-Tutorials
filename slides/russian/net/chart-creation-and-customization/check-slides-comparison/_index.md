@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сравнение слайдов в презентации
-
 
 ## Введение в сравнение слайдов в презентации
 
@@ -151,11 +144,3 @@
 ### Существуют ли какие-либо передовые методы оптимизации производительности сравнения презентаций?
 
 Да, внедрение эффективных алгоритмов и управление использованием памяти являются ключом к оптимизации производительности сравнения презентаций.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

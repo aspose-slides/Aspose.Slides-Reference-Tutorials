@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint diagramsorozatok színeinek automatizálása az Aspose.Slides for Python segítségével
 
 ## Bevezetés
@@ -194,11 +189,3 @@ A4: Ciklus segítségével dinamikusan adhat hozzá sorozatokat, és színeket a
 
 **5. kérdés: Mi van, ha a diagram adataim külső forrásból, például adatbázisból származnak?**
 A5: Integrálja az Aspose.Slides-t a Python adatbázis-összekötőivel (pl. SQLAlchemy, PyODBC) az adatok diagramokba való közvetlen beolvasásához és beszúrásához.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

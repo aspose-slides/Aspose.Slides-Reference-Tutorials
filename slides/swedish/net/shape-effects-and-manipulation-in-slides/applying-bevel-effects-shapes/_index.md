@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bemästra avfasningseffekter i Aspose.Slides - Steg-för-steg-handledning
 
 ## Introduktion
@@ -83,11 +77,3 @@ Ja, Aspose.Slides uppdateras regelbundet för att säkerställa kompatibilitet m
 Även om det inte är vanligt kan du experimentera med att stapla flera former eller manipulera avfasningsegenskaperna för att uppnå en liknande effekt.
 ### 5. Finns det andra 3D-effekter tillgängliga i Aspose.Slides?
 Absolut! Aspose.Slides erbjuder en mängd olika 3D-effekter för att ge djup och realism till dina presentationselement.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

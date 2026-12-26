@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen Sie ein Ringdiagramm in PowerPoint mit Aspose.Slides für .NET: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -169,11 +164,3 @@ Bereit zum Ausprobieren? Gehen Sie zum Ressourcenbereich unten und fangen Sie an
 - [Kostenlose Testversion](https://releases.aspose.com/slides/net/)
 - [Antrag auf eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

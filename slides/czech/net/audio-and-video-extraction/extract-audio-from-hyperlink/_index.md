@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahujte zvuk z hypertextových odkazů v PowerPointu pomocí Aspose.Slides
-
 
 Ve světě multimediálních prezentací hraje zvuk zásadní roli při zvyšování celkového dopadu vašich slajdů. Narazili jste někdy na prezentaci v PowerPointu se zvukovými hypertextovými odkazy a přemýšleli jste, jak extrahovat zvuk pro jiné účely? S Aspose.Slides pro .NET můžete tento úkol snadno zvládnout. V tomto podrobném návodu vás provedeme procesem extrakce zvuku z hypertextového odkazu v prezentaci v PowerPointu.
 
@@ -113,12 +106,3 @@ Ano, dočasnou licenci pro Aspose.Slides pro .NET, která splní vaše krátkodo
 
 ### Jsou kromě MPG podporovány i jiné audio formáty pro extrakci?
 Aspose.Slides pro .NET umožňuje extrahovat zvuk v různých formátech, nejen MPG. Po extrakci jej můžete převést do vámi preferovaného formátu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

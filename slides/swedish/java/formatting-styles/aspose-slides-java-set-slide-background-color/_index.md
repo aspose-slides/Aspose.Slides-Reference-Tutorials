@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ställ in bakgrundsfärgen för bilder med Aspose.Slides Java: En omfattande guide
 
 ## Introduktion
@@ -156,11 +151,3 @@ A5: Ja, iterera över bilder med hjälp av `pres.getSlides().get_Item(index)` oc
 - **Supportforum**: [Aspose Community Support](https://forum.aspose.com/c/slides/11)
 
 Genom att bemästra dessa tekniker är du på god väg att utnyttja Aspose.Slides Java för kraftfull automatisering och anpassning av presentationer. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Slides for .NET 中设置宏超链接点击
-
 
 在现代软件开发领域，创建动态交互式演示文稿至关重要。Aspose.Slides for .NET 是一个功能强大的库，可让您无缝地处理演示文稿。无论您是构建商业演示文稿还是教育幻灯片，设置宏超链接点击的功能都能极大地提升用户体验。在本分步指南中，我们将引导您完成使用 Aspose.Slides for .NET 设置宏超链接点击的过程。 
 
@@ -114,11 +107,3 @@ Aspose.Slides for .NET 允许您使用宏，但在演示文稿中使用宏时应
 
 ### 我可以在哪里获得有关 Aspose.Slides for .NET 的帮助或支持？
 如果您遇到问题或有疑问，可以在 Aspose 支持论坛寻求帮助 [这里](https://forum。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

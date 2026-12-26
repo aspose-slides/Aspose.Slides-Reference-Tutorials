@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java Slides 中设置旋转角度
-
 
 ## Java Slides 中设置旋转角度的介绍
 
@@ -108,11 +101,3 @@ Aspose.Slides for Java 提供了多种图表标题格式选项，包括字体样
 ### 是否可以为图表轴标题中的文本旋转制作动画？
 
 是的，您可以使用 Aspose.Slides for Java 为文本元素（包括图表轴标题）添加动画效果。有关在演示文稿中添加动画的信息，请参阅文档。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

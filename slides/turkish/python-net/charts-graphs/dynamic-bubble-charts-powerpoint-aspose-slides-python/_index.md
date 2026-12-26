@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanarak PowerPoint'te Çarpıcı Dinamik Baloncuk Grafikleri Oluşturun
 
 ## giriiş
@@ -171,11 +166,3 @@ Daha ileri gitmeye hazır mısınız? Ek grafik türlerini keşfedin veya Aspose
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu kılavuzla artık veri sunumlarınızı geliştiren ilgi çekici dinamik balon grafikleri oluşturmak için donanımlısınız. İyi grafik çizimleri!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

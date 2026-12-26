@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή παρουσίασης σε HTML με διατήρηση των αρχικών γραμματοσειρών σε διαφάνειες Java
-
 
 ## Εισαγωγή στη μετατροπή παρουσίασης σε HTML με διατήρηση των αρχικών γραμματοσειρών σε διαφάνειες Java
 
@@ -119,11 +112,3 @@ finally
 ### Πώς μπορώ να προσαρμόσω περαιτέρω την έξοδο HTML;
 
 Μπορείτε να εξερευνήσετε το `HtmlOptions` κλάση για να προσαρμόσετε διάφορες πτυχές της εξόδου HTML, όπως το μέγεθος της διαφάνειας, την ποιότητα της εικόνας και άλλα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

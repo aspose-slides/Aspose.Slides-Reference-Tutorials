@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Slides का उपयोग करके PowerPoint में सुपरस्क्रिप्ट और सबस्क्रिप्ट टेक्स्ट में महारत हासिल करना
 
 ## परिचय
@@ -219,12 +214,3 @@ Aspose.Slides for Java के साथ काम करते समय, प्
 ## अतिरिक्त संसाधन
 - [Aspose.Slides दस्तावेज़ीकरण](https://docs.aspose.com/slides/java/)
 - [जावा डेवलपमेंट एनवायरनमेंट सेटअप गाइड](https://www.oracle.com/java/technologies/javase-jdk11-downloads.html)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

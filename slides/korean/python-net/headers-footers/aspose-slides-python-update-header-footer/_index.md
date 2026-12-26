@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 프레젠테이션의 머리글 및 바닥글 업데이트 자동화
 
 ## 소개
@@ -157,11 +152,3 @@ Python용 Aspose.Slides를 사용하는 경우:
 - **무료 체험판 및 임시 라이센스:** [무료 평가판 또는 임시 라이센스 받기](https://releases.aspose.com/slides/python-net/)
 
 다음 자료를 통해 Python용 Aspose.Slides에 대한 이해와 활용법을 심화해 보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

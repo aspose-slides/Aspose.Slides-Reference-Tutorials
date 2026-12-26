@@ -5,11 +5,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriales de objetos OLE de PowerPoint y contenido incrustado para Aspose.Slides Python
 
 Nuestros tutoriales sobre objetos OLE muestran cómo trabajar con contenido incrustado en presentaciones de PowerPoint con Aspose.Slides para Python. Estas guías completas abarcan la inserción de hojas de cálculo de Excel, documentos de Word y otros tipos de archivos como objetos incrustados, la gestión de archivos vinculados y el control programático del comportamiento de los objetos. Cada tutorial incluye ejemplos prácticos de código Python para escenarios de incrustación comunes, lo que le ayudará a crear presentaciones completas que integren a la perfección contenido de múltiples fuentes.
@@ -47,11 +42,3 @@ Aprende a modificar el texto de los cuadros de texto, los títulos de los botone
 - [Descargar Aspose.Slides para Python-net](https://releases.aspose.com/slides/python-net/)
 - [Soporte gratuito](https://forum.aspose.com/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

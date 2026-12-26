@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dodać kafelkowe obrazy do slajdów za pomocą Aspose.Slides dla Java
 
 ## Wstęp
@@ -186,11 +181,3 @@ O: Tak, obsługuje różne formaty, w tym PPTX, PDF i inne.
 - **Wsparcie**: [Fora Aspose](https://forum.aspose.com/c/slides/11) 
 
 Wypróbuj Aspose.Slides for Java już dziś i przenieś swoje prezentacje na wyższy poziom!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

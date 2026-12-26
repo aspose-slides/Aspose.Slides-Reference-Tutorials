@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So extrahieren Sie Audio aus einer PowerPoint-Folienzeitleiste mit Aspose.Slides für .NET
 ## Einführung
 Möchten Sie effizient **Audio extrahieren** aus der Zeitleiste Ihrer PowerPoint-Folien? Ob für die Wiederverwendung von Multimedia-Inhalten oder die Integration von Folienpräsentationen in andere Anwendungen – das Extrahieren von Audio kann unglaublich nützlich sein. Dieses Tutorial führt Sie durch die Verwendung **Aspose.Slides für .NET** um diese Aufgabe zu erfüllen.
@@ -128,11 +123,3 @@ A: Die [Aspose Forum](https://forum.aspose.com/c/slides/11) ist eine großartige
 - **Kostenlose Testversion**: Beginnen Sie mit einer kostenlosen Testversion unter [Kostenlose Aspose-Testversion](https://releases.aspose.com/slides/net/).
 - **Temporäre Lizenz**: Fordern Sie es an von [Aspose Temporäre Lizenz](https://purchase.aspose.com/temporary-license/).
 - **Unterstützung**: Weitere Hilfe erhalten Sie auf der [Aspose Support Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python 開發人員入門教學
 
 從這些必備的 Aspose.Slides 教學課程開始您的旅程，這些教學將引導您完成安裝、授權配置以及使用 Python 建立您的第一個 PowerPoint 文件。我們的初學者指南示範如何設定您的開發環境、初始化 Aspose.Slides 函式庫以及執行基本的示範操作。按照這些教程可以快速掌握基礎知識並為 Python 應用程式中更高級的 PowerPoint 自動化任務做好準備。
@@ -38,11 +33,3 @@
 - [下載適用於 Python-net 的 Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

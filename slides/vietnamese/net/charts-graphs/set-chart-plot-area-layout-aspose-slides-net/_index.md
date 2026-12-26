@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Thiết lập Bố cục Biểu đồ Khu vực Vẽ trong PowerPoint Sử dụng Aspose.Slides .NET
 
 ## Giới thiệu
@@ -150,11 +145,3 @@ Bạn đã học cách thiết lập bố cục cho vùng vẽ biểu đồ tron
 - **Diễn đàn hỗ trợ**:Tham gia cộng đồng và nhận hỗ trợ tại [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
 
 Với hướng dẫn này, giờ đây bạn đã có thể nâng cao bài thuyết trình của mình bằng Aspose.Slides .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

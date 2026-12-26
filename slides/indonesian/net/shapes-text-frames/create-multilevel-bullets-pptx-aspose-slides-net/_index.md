@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat Poin-Poin Bertingkat di PowerPoint dengan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -197,11 +192,3 @@ Anda telah berhasil mempelajari cara membuat presentasi PowerPoint dengan poin-p
 - **Forum Dukungan:** [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Siap membawa presentasi Anda ke tingkat berikutnya? Pelajari Aspose.Slides for .NET dan mulailah berkreasi hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

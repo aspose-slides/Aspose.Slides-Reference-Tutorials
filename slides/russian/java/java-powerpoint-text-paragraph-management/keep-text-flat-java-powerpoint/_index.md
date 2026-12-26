@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохраняйте текст плоским в Java PowerPoint
 
 ## Введение
@@ -72,11 +66,3 @@ Aspose.Slides для Java — это API Java, который позволяет
 Да, вы можете приобрести лицензию. [здесь](https://purchase.aspose.com/buy).
 ### Где я могу получить поддержку сообщества для Aspose.Slides для Java?
 Присоединяйтесь к форуму сообщества Aspose.Slides [здесь](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

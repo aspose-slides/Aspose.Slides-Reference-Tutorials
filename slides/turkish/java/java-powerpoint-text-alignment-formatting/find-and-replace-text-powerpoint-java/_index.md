@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak PowerPoint'te Metin Bulma ve Değiştirme
 
 ## giriiş
@@ -83,11 +77,3 @@ Kapsamlı dokümantasyonu ve örnekleri şu adreste keşfedin: [Aspose.Slides Ja
 Evet, Aspose.Slides PPT, PPTX ve diğerleri de dahil olmak üzere çeşitli PowerPoint dosya formatlarını destekler.
 ### Satın almadan önce Aspose.Slides for Java'yı deneyebilir miyim?
 Evet, ücretsiz deneme sürümünü şu adresten indirebilirsiniz: [Burada](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

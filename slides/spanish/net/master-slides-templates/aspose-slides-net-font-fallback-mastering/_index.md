@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo dominar la reserva de fuentes en presentaciones con Aspose.Slides para .NET
 
 ## Introducción
@@ -204,11 +199,3 @@ Ya has explorado cómo gestionar las opciones de reserva de fuentes en presentac
 - [Foro de soporte](https://forum.aspose.com/c/slides/11)
 
 ¡Comience a implementar estas técnicas hoy y mejore sus presentaciones con Aspose.Slides para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

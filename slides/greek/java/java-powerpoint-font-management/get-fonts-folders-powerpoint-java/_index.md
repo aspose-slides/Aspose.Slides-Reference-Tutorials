@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη φακέλων γραμματοσειρών στο PowerPoint χρησιμοποιώντας Java
 
 ## Εισαγωγή
@@ -54,11 +48,3 @@ String[] fontFolders = FontsLoader.getFontFolders();
 Μπορείτε να επισκεφθείτε το φόρουμ Aspose.Slides [εδώ](https://forum.aspose.com/c/slides/11) να ζητήσετε υποστήριξη από την κοινότητα ή την ομάδα υποστήριξης της Aspose.
 ### Πού μπορώ να αγοράσω το Aspose.Slides για Java;
 Μπορείτε να αγοράσετε το Aspose.Slides για Java από τον ιστότοπο [εδώ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

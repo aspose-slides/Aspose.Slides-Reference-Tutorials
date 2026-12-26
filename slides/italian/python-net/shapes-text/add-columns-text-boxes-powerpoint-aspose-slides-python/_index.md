@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come aggiungere colonne alle caselle di testo in PowerPoint utilizzando Aspose.Slides per Python
 
 ## Introduzione
@@ -166,11 +161,3 @@ Per approfondire ulteriormente, valuta la possibilità di sperimentare altre fun
 - Supporto: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Prova a implementare questa soluzione per vedere come può trasformare le tue presentazioni PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

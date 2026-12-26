@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างรูปขนาดย่อของรูปทรงใน PowerPoint
 
 ## การแนะนำ
@@ -68,11 +62,3 @@ ImageIO.write(bitmap, ".png", new File(dataDir + "Shape_thumbnail_out.png"));
 แน่นอน! คุณสามารถดาวน์โหลด Aspose.Slides เวอร์ชันทดลองใช้งานฟรีได้จาก [ที่นี่](https://releases.aspose.com/) เพื่อประเมินคุณสมบัติและความสามารถของมัน
 ### ฉันสามารถค้นหาการสนับสนุนสำหรับ Aspose.Slides ได้ที่ไหน
 หากคุณมีคำถามหรือต้องการความช่วยเหลือเกี่ยวกับ Aspose.Slides คุณสามารถไปที่ [ฟอรั่ม Aspose.Slides](https://forum.aspose.com/c/slides/11) เพื่อรองรับ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

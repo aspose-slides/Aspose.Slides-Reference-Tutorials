@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz wykres kołowy w programie PowerPoint za pomocą Aspose.Slides
 
 Aspose.Slides for .NET to potężna biblioteka, która umożliwia programistom bezproblemowe tworzenie, edytowanie i manipulowanie prezentacjami PowerPoint. W tym samouczku dowiesz się, jak utworzyć niestandardowy wykres kołowy w programie PowerPoint przy użyciu Aspose.Slides for .NET. Przewodnik obejmuje wszystko, od inicjalizacji prezentacji po dodawanie punktów danych, formatowanie etykiet i zapisywanie ostatecznej prezentacji. Postępując zgodnie z tym przewodnikiem krok po kroku, będziesz w stanie tworzyć atrakcyjne wizualnie wykresy PowerPoint w mgnieniu oka. Aby uzyskać szczegółową dokumentację,
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/charts/pie-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrukcje instalacji
 Aby rozpocząć korzystanie z Aspose.Slides dla platformy .NET, wykonaj następujące kroki:
 
@@ -51,11 +40,3 @@ Aby rozpocząć korzystanie z Aspose.Slides dla platformy .NET, wykonaj następu
 ## Zasoby
 [Dokumentacja Aspose.Slides](https://docs.aspose.com/slides/net/)
 [Aspose.Slides API Referencyjny](https://reference.aspose.com/slides/net/).
- 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagramadatok beállítása munkafüzetből Java Slides-ben
-
 
 ## Bevezetés a Java Slides munkafüzetből származó diagramadatok beállításába
 
@@ -150,11 +143,3 @@ Igen, a diagramadatokat dinamikusan frissítheti egy bemutatóban az alapul szol
 ### Hol találok további példákat és forrásokat az Aspose.Slides Java-ban való használathoz?
 
 További példákat és forrásokat találhat a következő címen: [Aspose weboldal](https://www.aspose.com/)Ezenkívül az Aspose.Slides for Java dokumentációja átfogó útmutatást nyújt a könyvtárral való munkához.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

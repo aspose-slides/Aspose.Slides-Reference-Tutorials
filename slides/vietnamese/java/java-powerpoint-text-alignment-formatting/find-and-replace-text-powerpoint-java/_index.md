@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tìm và thay thế văn bản trong PowerPoint bằng Java
 
 ## Giới thiệu
@@ -83,11 +77,3 @@ Khám phá tài liệu và ví dụ toàn diện tại [Tài liệu Java Aspose.
 Có, Aspose.Slides hỗ trợ nhiều định dạng tệp PowerPoint, bao gồm PPT, PPTX và các định dạng khác.
 ### Tôi có thể dùng thử Aspose.Slides cho Java trước khi mua không?
 Có, bạn có thể tải xuống bản dùng thử miễn phí từ [đây](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

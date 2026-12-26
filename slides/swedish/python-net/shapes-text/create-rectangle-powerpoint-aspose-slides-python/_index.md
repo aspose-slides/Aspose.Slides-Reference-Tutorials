@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar och sparar en enkel rektangel i PowerPoint med hjälp av Aspose.Slides Python
 ## Introduktion
 Har du någonsin behövt automatisera skapandet av former i PowerPoint-presentationer? Oavsett om du förbereder bildspel för affärsmöten eller utbildningsändamål kan det avsevärt förbättra din presentations visuella attraktionskraft genom att lägga till konsekventa designelement som rektanglar. Den här handledningen guidar dig genom att skapa och spara en enkel rektangelform på den första bilden i en ny PowerPoint-presentation med Aspose.Slides för Python.
@@ -117,11 +112,3 @@ Du har lärt dig hur man skapar en enkel rektangel i PowerPoint med hjälp av As
 - [Gratis provversion nedladdning](https://releases.aspose.com/slides/python-net/)
 - [Ansök om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Aspose Community Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

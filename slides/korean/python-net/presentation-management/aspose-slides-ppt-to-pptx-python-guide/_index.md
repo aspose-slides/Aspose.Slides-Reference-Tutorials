@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용하여 Python에서 PPT를 PPTX로 변환하기: 포괄적인 가이드
 
 ## 소개
@@ -113,11 +108,3 @@ Aspose.Slides의 추가 기능을 살펴보거나 이 변환 기능을 대규모
 - **선적 서류 비치**: 자세한 가이드를 살펴보세요 [Aspose Slides 문서](https://reference.aspose.com/slides/python-net/).
 - **다운로드**: 최신 버전을 받으세요 [출시 페이지](https://releases.aspose.com/slides/python-net/).
 - **구매 및 라이센스**: 임시 면허증 구매 또는 취득에 대한 자세한 내용은 다음에서 확인할 수 있습니다. [Aspose 구매](https://purchase.aspose.com/buy) 그리고 [임시 면허](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как управлять лигатурами шрифтов при экспорте презентаций в HTML с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -177,11 +172,3 @@ A: Вы можете использовать Aspose.Slides в своем вну
 - **Форум поддержки**: [Сообщество поддержки Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 Следуя этому руководству, вы будете хорошо подготовлены к управлению лигатурами шрифтов в экспортируемых презентациях с использованием Aspose.Slides для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

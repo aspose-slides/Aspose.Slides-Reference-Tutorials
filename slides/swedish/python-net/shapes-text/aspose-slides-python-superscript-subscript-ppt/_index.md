@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man lägger till upphöjd och nedsänkt skrift i PowerPoint med hjälp av Aspose.Slides för Python
 
 ## Introduktion
@@ -189,11 +184,3 @@ Som nästa steg, överväg att utforska andra funktioner i Aspose.Slides eller i
 - **Stöd**Gå med i communityforumet för ytterligare stöd och diskussioner på [Aspose-forumet](https://forum.aspose.com/c/slides/11).
 
 Med den här guiden är du nu rustad för att skapa dynamiska presentationer som effektivt utnyttjar upphöjd och nedsänkt textformatering. Lycka till med presentationen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

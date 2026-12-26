@@ -76,10 +76,6 @@ url: /sv/java/animations-transitions/master-powerpoint-animations-aspose-slides-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Behärska PowerPoint‑animationer i Java med Aspose.Slides
 
 ## Introduktion
@@ -323,12 +319,3 @@ Genom att följa den här guiden vet du nu **hur man animerar PPTX i Java** och 
 - [Hur man ställer in övergångar i PowerPoint‑bilder med Aspose.Slides för Java](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
 - [Lägg till Fly‑animation PowerPoint Aspose Slides Java](/slides/java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-java/)
 - [Skapa dynamisk PowerPoint Java – Aspose.Slides animations‑typer guide](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

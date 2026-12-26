@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java onder de knie krijgen: dia-achtergronden toevoegen en stylen met duotone-effecten
 
 ## Invoering
@@ -204,11 +199,3 @@ public class GetEffectiveDuotoneColors {
 
 ## Conclusie
 Door deze handleiding te volgen, hebt u geleerd hoe u uw presentaties kunt verbeteren met Aspose.Slides voor Java. U kunt nu aangepaste afbeeldingen toevoegen als dia-achtergrond en stijlvolle duotooneffecten toepassen om visueel aantrekkelijke dia's te creëren. Experimenteer met verschillende kleuren en afbeeldingen om de perfecte combinatie voor uw presentaties te vinden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

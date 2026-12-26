@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master-Präsentationsfolien mit Aspose.Slides für .NET
 
 ## Erstellen und Konfigurieren von Präsentationsfolien mit Aspose.Slides für .NET
@@ -185,11 +180,3 @@ Wie geht es weiter? Erweitern Sie diese Funktionalität, indem Sie komplexere Fo
 - **[Aspose Support Forum](https://forum.aspose.com/c/slides/11)**
 
 Nutzen Sie die Leistungsfähigkeit von Aspose.Slides für .NET und verändern Sie noch heute die Art und Weise, wie Sie Präsentationen erstellen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

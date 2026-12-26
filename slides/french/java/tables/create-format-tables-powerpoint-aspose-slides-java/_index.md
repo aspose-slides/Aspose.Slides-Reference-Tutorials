@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Créer et mettre en forme des tableaux dans PowerPoint avec Aspose.Slides Java : un guide complet
 
 ## Introduction
@@ -187,11 +182,3 @@ Nous vous encourageons à expérimenter ces fonctionnalités et à les intégrer
 - **Soutien**: [Forum communautaire Aspose](https://forum.aspose.com/c/slides/11)
 
 Nous espérons que ce tutoriel vous a été utile. Bon codage et profitez-en pour améliorer vos présentations PowerPoint avec Aspose.Slides pour Java !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

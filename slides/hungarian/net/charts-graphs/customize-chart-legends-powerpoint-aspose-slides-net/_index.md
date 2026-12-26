@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Egyéni jelmagyarázat-beállítások beállítása PowerPoint-diagramokban az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -178,11 +173,3 @@ Az Aspose.Slides for .NET segítségével testreszabott diagramjelmagyarázatok 
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
 
 Az Aspose.Slides for .NET funkcióinak kihasználásával PowerPoint prezentációit dinamikus és informatív megjelenítésekké alakíthatja. Kezdje el a kísérletezést még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して PowerPoint で多段階の箇条書きを作成する方法
 
 ## 導入
@@ -197,11 +192,3 @@ Aspose.Slides for .NET を使用して、複数階層の箇条書きを含む Po
 - **サポートフォーラム:** [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 プレゼンテーションを次のレベルに引き上げる準備はできましたか? Aspose.Slides for .NET を使い始めて、今すぐ作成を始めましょう!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

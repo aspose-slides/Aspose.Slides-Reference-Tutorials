@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Редактирование SmartArt в Java с помощью Aspose.Slides: подробное руководство
 
 ## Введение
@@ -215,11 +210,3 @@ The `save()` Метод записывает измененную презент
 - **Скачать:** [Получить Aspose.Slides для Java](https://releases.aspose.com/slides/java/)
 - **Покупка:** [Купить Aspose.Slides](https://purchase.aspose.com/buy)
 - **Приобретение лицензии:** [Варианты лицензии Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

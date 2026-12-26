@@ -5,11 +5,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس تكامل بيانات PowerPoint لـ Aspose.Slides .NET
 
 توضح لك دروسنا التعليمية لدمج البيانات كيفية إنشاء عروض تقديمية قائمة على البيانات باستخدام Aspose.Slides في .NET. توضح هذه الأدلة التفصيلية كيفية الاتصال بمصادر بيانات مختلفة، وتنفيذ إنشاء مخططات ديناميكية، وإنشاء جداول مرتبطة بالبيانات، وتعبئة محتوى العرض التقديمي تلقائيًا. يتضمن كل درس أمثلة عملية على أكواد C# لسيناريوهات تكامل البيانات الشائعة، مما يساعدك على بناء تطبيقات يمكنها تحويل بيانات الأعمال إلى عروض تقديمية مرئية جذابة بأقل جهد يدوي.
@@ -35,11 +30,3 @@
 - [تنزيل Aspose.Slides للشبكة](https://releases.aspose.com/slides/net/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

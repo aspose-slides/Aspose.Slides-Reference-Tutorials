@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Osadź program Excel jako obiekt OLE w programie PowerPoint za pomocą języka Python
 
 ## Wstęp
@@ -162,11 +157,3 @@ A5: Zaktualizuj plik źródłowy programu Excel i ponownie uruchom skrypt osadza
 - **Pobierać**: [Pobieranie Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **Kup licencję**: [Kup Aspose.Slides](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna**: [Uzyskaj bezpłatną wersję próbną](https://releases.aspose.com/slides/python-net/#downloads)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

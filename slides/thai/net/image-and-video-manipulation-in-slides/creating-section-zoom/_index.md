@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การซูมส่วน Aspose.Slides - ยกระดับการนำเสนอของคุณ
 
 ## การแนะนำ
@@ -78,11 +72,3 @@ pres.Save(resultPath, SaveFormat.Pptx);
 ใช่ คุณสามารถสำรวจคุณสมบัติของ Aspose.Slides ได้โดยใช้ [ทดลองใช้งานฟรี](https://releases-aspose.com/).
 ### ฉันจะได้รับการสนับสนุนสำหรับแบบสอบถามที่เกี่ยวข้องกับ Aspose.Slides ได้ที่ไหน
 สำหรับการสนับสนุนหรือข้อสงสัยใด ๆ โปรดไปที่ [ฟอรั่ม Aspose.Slides](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

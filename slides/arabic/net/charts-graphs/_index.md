@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس تعليمية حول المخططات والرسوم البيانية في PowerPoint لـ Aspose.Slides .NET
 
 تعلّم كيفية إنشاء عروض مرئية جذابة للبيانات من خلال دروسنا التعليمية لرسومات Aspose.Slides .NET. توضح هذه الأدلة التفصيلية كيفية إنشاء أنواع مختلفة من الرسوم البيانية، وتخصيص عناصرها، وتنسيق مكوناتها المرئية، والاتصال بمصادر بيانات ديناميكية. يتضمن كل درس أمثلة عملية لأكواد C# توضح كيفية إنشاء رسوم بيانية احترافية تُصوّر بياناتك بفعالية، مما يُعزز القدرات التحليلية لتطبيقات .NET القائمة على PowerPoint.
@@ -266,11 +261,3 @@
 - [تنزيل Aspose.Slides للشبكة](https://releases.aspose.com/slides/net/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

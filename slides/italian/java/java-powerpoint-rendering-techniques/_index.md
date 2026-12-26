@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tecniche di rendering di PowerPoint in Java
-
 
 ## Introduzione
 
@@ -46,11 +39,3 @@ Scopri come creare rendering 3D spettacolari in PowerPoint utilizzando Aspose.Sl
 Scopri come visualizzare facilmente le emoji nelle presentazioni di PowerPoint utilizzando Aspose.Slides per Java. Aumenta il coinvolgimento con elementi visivi espressivi.
 ### [Opzioni di rendering in PowerPoint](./render-options-powerpoint/)
 Scopri come gestire le opzioni di rendering nelle presentazioni di PowerPoint utilizzando Aspose.Slides per Java. Personalizza le tue diapositive per un impatto visivo ottimale.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

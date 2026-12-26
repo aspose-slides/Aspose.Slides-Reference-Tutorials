@@ -74,10 +74,6 @@ url: /zh-hant/java/animations-transitions/add-fly-animation-powerpoint-aspose-sl
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides for Java 為 PowerPoint 添加飛入動畫
 
 ## 介紹
@@ -263,10 +259,3 @@ A: 將檔案存取與動畫程式碼包在 try‑catch 區塊中，並在 finall
 - [建立動態 PowerPoint Java – Aspose.Slides 動畫類型指南](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [如何建立動畫分析工具 - 使用 Aspose.Slides for Java 取得 PowerPoint 動畫效果](/slides/java/animations-transitions/retrieve-powerpoint-animations-aspose-slides-java/)
 - [如何使用 Aspose.Slides for Java 設定 PowerPoint 投影片過場動畫](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

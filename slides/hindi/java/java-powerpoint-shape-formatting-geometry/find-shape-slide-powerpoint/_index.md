@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्लाइड में आकृति खोजें
 
 ## परिचय
@@ -92,11 +86,3 @@ Aspose.Slides for Java एक शक्तिशाली लाइब्रे�
 हां, आप यहां से निःशुल्क परीक्षण प्राप्त कर सकते हैं [Aspose का निःशुल्क परीक्षण पृष्ठ](https://releases.aspose.com/).
 ### मुझे Aspose.Slides के लिए समर्थन कहां मिल सकता है?
 आप यहां पर सहायता पा सकते हैं [Aspose स्लाइड्स फ़ोरम](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

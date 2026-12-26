@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać Aspose.Slides .NET do odzyskiwania skoroszytu z wykresu
-
 
 Jeśli chcesz pracować z prezentacjami PowerPoint w .NET, Aspose.Slides for .NET to potężna biblioteka, która pomoże Ci osiągnąć Twoje cele. W tym samouczku przeprowadzimy Cię przez proces odzyskiwania skoroszytu z wykresu w prezentacji PowerPoint przy użyciu Aspose.Slides for .NET. Ta potężna funkcja może być przydatna, gdy musisz wyodrębnić dane z wykresów w swoich prezentacjach. Podzielimy proces na łatwe do wykonania kroki, zapewniając, że będziesz mieć jasne zrozumienie, jak wykonać to zadanie.
 
@@ -109,11 +102,3 @@ Aby zakupić licencję na Aspose.Slides dla platformy .NET, odwiedź witrynę As
 ### 5. Jaka jest maksymalna długość tytułu w celu optymalizacji SEO?
 
 celu optymalizacji SEO zaleca się, aby tytuł nie przekraczał 60 znaków, aby miał możliwość prawidłowego wyświetlania się w wynikach wyszukiwania.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

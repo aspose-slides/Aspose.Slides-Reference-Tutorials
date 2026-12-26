@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างและปรับแต่งแผนภูมิวงกลมใน PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -192,11 +187,3 @@ presentation.Save(outputDir + "/Pie.pptx", Aspose.Slides.Export.SaveFormat.Pptx)
    - ใช้ `IsColorVaried` บน `ParentSeriesGroup` เพื่อเปิดใช้งานสีชิ้นที่หลากหลาย
 3. **จะเกิดอะไรขึ้นถ้าการนำเสนอของฉันช้าเมื่อต้องจัดการกับแผนภูมิจำนวนมาก?**
    - เพิ่มประสิทธิภาพโดยลดความซับซ้อนของข้อมูลและนำแผนภูมิวัตถุกลับมาใช้ใหม่หากเป็นไปได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

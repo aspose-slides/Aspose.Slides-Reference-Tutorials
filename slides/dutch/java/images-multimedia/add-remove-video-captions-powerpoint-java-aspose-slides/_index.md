@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Videobijschriften toevoegen en verwijderen in PowerPoint met behulp van Java en Aspose.Slides
 
 ## Invoering
@@ -191,11 +186,3 @@ Klaar om je vaardigheden verder te ontwikkelen? Implementeer deze technieken van
 
 ## Bronnen
 - [Aspose.Slides-documentatie](https://docs.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية حفظ عرض تقديمي بتنسيق HTML باستخدام خطوط مخصصة باستخدام Aspose.Slides .NET
 
 ## مقدمة
@@ -154,11 +149,3 @@ pres.Save(outPath + "/Presentation-out-ArialBlack.html", SaveFormat.Html, htmlOp
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
 
 ابدأ رحلتك مع Aspose.Slides لـ .NET اليوم، وقم بتغيير طريقة إدارتك لتحويلات العرض التقديمي بثقة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

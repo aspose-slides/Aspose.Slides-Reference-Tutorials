@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come identificare le celle unite nelle tabelle di PowerPoint utilizzando Aspose.Slides Java
 
 ## Introduzione
@@ -196,11 +191,3 @@ Concentratevi sulla gestione efficiente della memoria e semplificate la logica d
 - **Prova gratuita**: Inizia con una prova gratuita per valutare le funzionalità a [Prova gratuita di Aspose](https://releases.aspose.com/slides/java/).
 - **Licenza temporanea**: Richiedi una licenza temporanea per una valutazione estesa da [Licenza temporanea Aspose](https://purchase.aspose.com/temporary-license/).
 - **Supporto**: Unisciti alle discussioni della comunità o chiedi aiuto su [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

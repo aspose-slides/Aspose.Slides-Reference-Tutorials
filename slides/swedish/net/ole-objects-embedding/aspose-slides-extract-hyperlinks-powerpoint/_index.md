@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra hyperlänksextraktion i PowerPoint med hjälp av Aspose.Slides för .NET
 
 Upptäck teknikerna för att sömlöst extrahera både visnings- (falska) URL:er och riktiga hyperlänkar inbäddade i PowerPoint-bilder med hjälp av Aspose.Slides för .NET. Den här handledningen är din definitiva guide till att bemästra hyperlänkextrahering, förbättra dokumentautomation och förbättra datanoggrannheten.
@@ -169,11 +164,3 @@ Du har lärt dig hur du konfigurerar Aspose.Slides, extraherar falska och riktig
 - [Supportforum](https://forum.aspose.com/c/slides/11)
 
 Den här handledningen ger en strukturerad metod för att bemästra hyperlänkextrahering i PowerPoint-filer med hjälp av Aspose.Slides för .NET, vilket gör att du kan hantera komplexa dokumentautomatiseringsuppgifter effektivt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

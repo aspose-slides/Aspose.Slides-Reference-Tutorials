@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga ytterligare bilder i presentationen
-
 
 ## Introduktion till att infoga ytterligare bilder i en presentation
 
@@ -115,11 +108,3 @@ Absolut. Du kan ändra layout, design och formatering för de infogade bilderna 
 ### Var kan jag hitta mer information om Aspose.Slides för .NET?
 
 För detaljerad dokumentation och exempel, se [Aspose.Slides för .NET-dokumentation](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

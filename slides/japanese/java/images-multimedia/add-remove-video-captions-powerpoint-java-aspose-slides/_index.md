@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # JavaとAspose.Slidesを使用してPowerPointでビデオキャプションを追加および削除する方法
 
 ## 導入
@@ -191,11 +186,3 @@ Aspose.Slides for Javaを使ってPowerPointのビデオフレームにキャプ
 
 ## リソース
 - [Aspose.Slides ドキュメント](https://docs.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

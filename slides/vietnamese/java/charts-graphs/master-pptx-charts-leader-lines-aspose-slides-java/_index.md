@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ biểu đồ PPTX và đường dẫn với Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -201,11 +196,3 @@ Chúng tôi đã khám phá cách thiết lập bản trình bày, truy cập bi
 - **Tài liệu:** [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/)
 - **Tải xuống:** [Bản phát hành mới nhất](https://releases.aspose.com/slides/java/)
 - **Mua:** [Mua ngay](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

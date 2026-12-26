@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizujte vytváření grafů v PowerPointu pomocí Aspose.Slides pro Python - Podrobný návod
 
 Automatizace vytváření grafů v PowerPointu může výrazně zlepšit vizuální dopad vaší prezentace a zároveň ušetřit čas strávený ruční vizualizací dat. Tato komplexní příručka se zaměřuje na použití Aspose.Slides pro Python k vytváření a úpravě grafů v prezentacích PowerPointu, což je ideální pro vývojáře, kteří chtějí zefektivnit svůj pracovní postup.
@@ -185,11 +180,3 @@ Naučili jste se, jak inicializovat prezentaci v PowerPointu, přidávat a form�
 - [Stáhnout Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - [Zakoupit licenci](https://purchase.aspose.com/buy)
 - [Bezplatná zkušební verze](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

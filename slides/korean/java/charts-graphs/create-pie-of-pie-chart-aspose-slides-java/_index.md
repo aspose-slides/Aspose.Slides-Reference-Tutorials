@@ -68,11 +68,6 @@ url: /ko/java/charts-graphs/create-pie-of-pie-chart-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint에 차트 추가 – Aspose.Slides for Java로 파이 오브 파이 차트 만들기
 
 ## 차트 및 그래프
@@ -252,12 +247,3 @@ A: 파일을 저장한 후 `HttpServletResponse`와 `Content-Type: application/v
 - [동적 차트 Java 만들기 – Aspose.Slides용 PowerPoint 차트 튜토리얼](/slides/java/charts-graphs/)
 - [Aspose.Slides for Java로 PowerPoint에 파이 차트 추가하는 방법](/slides/java/charts-graphs/aspose-slides-java-create-pie-chart/)
 - [Aspose.Slides for Java를 사용하여 PowerPoint에 차트 추가하기: 단계별 가이드](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

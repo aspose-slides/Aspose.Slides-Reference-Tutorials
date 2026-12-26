@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 删除形状片段 - Aspose.Slides .NET 教程
 
 ## 介绍
@@ -76,11 +70,3 @@ shape.SetGeometryPath(path);
 不可以，保存后更改将无法恢复。修改前请先备份。
 ### 我可以在哪里寻求额外的支持或帮助？
 访问 [Aspose.Slides论坛](https://forum.aspose.com/c/slides/11) 以获得社区支持和讨论。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

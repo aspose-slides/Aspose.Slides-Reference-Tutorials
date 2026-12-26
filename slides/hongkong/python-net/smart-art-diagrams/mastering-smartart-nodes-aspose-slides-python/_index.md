@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 掌握 PowerPoint 中的 SmartArt 節點
 
 ## 介紹
@@ -151,11 +146,3 @@ def save_presentation():
 - **購買許可證**： [立即購買](https://purchase.aspose.com/buy)
 - **免費試用和臨時許可證**： [開始](https://releases.aspose.com/slides/python-net/)
 - **支援論壇**： [提出問題](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

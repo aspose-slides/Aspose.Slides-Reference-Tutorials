@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Отображение комментариев к слайдам в Aspose.Slides
 
 ## Введение
@@ -94,11 +88,3 @@ A: Изучите документацию [здесь](https://reference.aspose
 A: Вы можете получить временную лицензию. [здесь](https://purchase.aspose.com/temporary-license/).
 ### В: Где я могу найти помощь и поддержку по Aspose.Slides?
 А: Посетите [Форум Aspose.Slides](https://forum.aspose.com/c/slides/11) для поддержки сообщества.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

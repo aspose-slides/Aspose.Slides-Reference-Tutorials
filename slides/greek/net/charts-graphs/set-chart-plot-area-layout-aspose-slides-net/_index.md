@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ορισμός διάταξης περιοχής γραφήματος στο PowerPoint χρησιμοποιώντας το Aspose.Slides .NET
 
 ## Εισαγωγή
@@ -150,11 +145,3 @@ presentation.Save(dataDir, Aspose.Slides.Export.SaveFormat.Pptx);
 - **Φόρουμ Υποστήριξης**: Αλληλεπιδράστε με την κοινότητα και λάβετε υποστήριξη στο [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
 
 Με αυτό το σεμινάριο, είστε πλέον εξοπλισμένοι για να βελτιώσετε τις παρουσιάσεις σας χρησιμοποιώντας το Aspose.Slides .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

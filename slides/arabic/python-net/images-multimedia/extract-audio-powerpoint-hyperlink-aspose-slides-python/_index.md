@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استخراج الصوت من روابط PowerPoint باستخدام Aspose.Slides لـ Python: دليل خطوة بخطوة
 
 ## مقدمة
@@ -147,11 +142,3 @@ with slides.Presentation(input_directory + 'HyperlinkSound.pptx') as pres:
 - [نسخة تجريبية مجانية](https://releases.aspose.com/slides/python-net/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

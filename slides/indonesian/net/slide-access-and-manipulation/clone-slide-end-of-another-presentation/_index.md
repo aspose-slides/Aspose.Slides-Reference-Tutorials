@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Replikasi Slide di Akhir Presentasi Terpisah
-
 
 ## Pengantar Aspose.Slides untuk .NET
 
@@ -111,11 +104,3 @@ Tentu saja! Anda dapat memanipulasi konten slide yang direplikasi seperti halnya
 ### Apakah Aspose.Slides untuk .NET hanya berfungsi dengan slide?
 
 Tidak, Aspose.Slides untuk .NET menyediakan kemampuan yang lebih luas daripada sekadar slide. Anda dapat bekerja dengan bentuk, bagan, animasi, dan bahkan mengekstrak teks dan gambar dari presentasi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

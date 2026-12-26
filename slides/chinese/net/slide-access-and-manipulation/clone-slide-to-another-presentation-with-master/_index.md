@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用母版幻灯片将幻灯片复制到新演示文稿
-
 
 在演示文稿设计和管理领域，效率至关重要。作为一名内容撰写者，我将指导您使用 Aspose.Slides for .NET 将幻灯片复制到带有母版幻灯片的新演示文稿中。无论您是经验丰富的开发人员还是新手，本分步教程都能帮助您掌握这项基本技能。让我们开始吧！
 
@@ -109,7 +102,6 @@ destPres.Save(dataDir + "YourDestinationPresentation.pptx", SaveFormat.Pptx);
 
 在本分步指南中，您学习了如何使用 Aspose.Slides for .NET 将幻灯片复制到带有母版幻灯片的新演示文稿中。这项技能对于任何从事演示文稿工作的人来说都至关重要，因为它可以让您高效地重复使用幻灯片内容并保持一致的设计。现在，您可以更轻松地创建动态且引人入胜的演示文稿。
 
-
 ## 常见问题解答
 
 ### 什么是 Aspose.Slides for .NET？
@@ -126,11 +118,3 @@ Aspose.Slides for .NET 是一个功能强大的库，使 .NET 开发人员能够
 
 ### 在哪里可以获得社区支持并讨论 Aspose.Slides for .NET？
 您可以加入 Aspose 社区并寻求支持 [Aspose.Slides for .NET 支持论坛](https://forum。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

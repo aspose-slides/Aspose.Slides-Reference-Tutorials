@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Slides .NET 刪除特定投影片上的註釋
-
 
 在本逐步指南中，我們將引導您完成使用 Aspose.Slides for .NET 從 PowerPoint 簡報中的特定投影片中刪除註解的過程。 Aspose.Slides 是一個功能強大的函式庫，可讓您以程式設計方式處理 PowerPoint 檔案。無論您是開發人員還是希望自動執行 PowerPoint 簡報中的任務的人，本教學都將幫助您輕鬆實現這一目標。
 
@@ -90,11 +83,3 @@ Aspose.Slides for .NET 是一個商業庫，您可以在其網站上找到定價
 
 ### 是否有 Aspose.Slides for .NET 的試用版？
 是的，您可以透過下載免費試用版來探索 Aspose.Slides [這裡](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

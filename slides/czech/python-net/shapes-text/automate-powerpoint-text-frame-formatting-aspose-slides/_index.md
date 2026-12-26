@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizace formátování textových rámců v PowerPointu pomocí Aspose.Slides
 
 ## Zvládnutí úpravy snímků v Pythonu: Extrakce efektivních dat pro formátování textových rámců
@@ -167,11 +162,3 @@ Knihovna efektivně zpracovává rozsáhlé prezentace, ale vždy je otestujte s
 - **Bezplatný zkušební přístup**: [Začněte svou bezplatnou zkušební verzi](https://releases.aspose.com/slides/python-net/)
 - **Informace o dočasné licenci**: [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory**: [Komunita podpory Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

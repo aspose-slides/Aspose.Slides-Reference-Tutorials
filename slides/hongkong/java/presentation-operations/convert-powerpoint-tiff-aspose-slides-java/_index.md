@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 將 PowerPoint 轉換為 TIFF：綜合指南
 ## 介紹
 您是否需要將 PowerPoint 簡報轉換為 TIFF 等高品質影像格式？無論是為了存檔、跨不支援 PPTX 檔案的平台共享，還是確保列印格式的一致性，轉換簡報都是必不可少的。本指南將引導您使用 Aspose.Slides for Java 輕鬆地將 PowerPoint 投影片轉換為 TIFF 影像。
@@ -141,11 +136,3 @@ A5：利用 [Aspose 的支援論壇](https://forum.aspose.com/c/slides/11) 進�
 ## 資源
 - **文件**： [Aspose.Slides Java 文檔](https://docs.aspose.com/slides/java/)
 - **支援論壇**： [Aspose Slides 支援論壇](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

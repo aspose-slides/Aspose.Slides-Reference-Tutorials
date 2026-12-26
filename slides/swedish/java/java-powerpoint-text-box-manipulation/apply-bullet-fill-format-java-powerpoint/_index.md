@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använd punktfyllningsformat effektivt i Java PowerPoint
 
 ## Introduktion
@@ -98,11 +92,3 @@ Du kan utforska detaljerad dokumentation och exempel [här](https://reference.as
 Ja, Aspose.Slides för Java erbjuder API:er för molnbaserade integrationer.
 ### Kan jag prova Aspose.Slides för Java innan jag köper?
 Ja, du kan börja med en [gratis provperiod](https://releases.aspose.com/) att utvärdera dess egenskaper.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

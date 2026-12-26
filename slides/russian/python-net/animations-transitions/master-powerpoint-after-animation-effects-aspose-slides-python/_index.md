@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение эффектов пост-анимации в PowerPoint с использованием Aspose.Slides для Python
 
 ## Введение
@@ -191,11 +186,3 @@ A1: Установить через pip, используя `pip install aspose.
 
 **В2: Можно ли изменить эффекты анимации на всех слайдах одновременно?**
 A2: Да, вы можете применить изменения к нескольким слайдам, пройдясь по каждому слайду презентации.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

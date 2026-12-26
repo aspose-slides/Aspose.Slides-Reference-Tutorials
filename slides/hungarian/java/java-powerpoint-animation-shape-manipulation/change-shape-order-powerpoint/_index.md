@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alakzatok sorrendjének módosítása a PowerPointban
 
 ## Bevezetés
@@ -81,11 +75,3 @@ Igen, az Aspose.Slides Java-hoz támogatja a PPT, PPTX és más PowerPoint form�
 Ingyenes próbaverziót tölthet le a következő címről: [Aspose.Slides Java letöltési oldalhoz](https://releases.aspose.com/).
 ### Hol találok további dokumentációt az Aspose.Slides for Java-ról?
 Részletes dokumentációt találhat a [Aspose.Slides Java-hoz dokumentációs oldal](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

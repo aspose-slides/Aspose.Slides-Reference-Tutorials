@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Kullanarak Java'da Şekiller Nasıl Oluşturulur ve Biçimlendirilir
 
 **Java için Aspose.Slides ile Sunum Otomasyonunda Ustalaşın: Dizinleri Verimli Şekilde Oluşturun, Sunumları Örneklendirin ve Profesyonel Biçimlendirilmiş Elips Şekilleri Ekleyin**
@@ -213,11 +208,3 @@ Bu öğreticiyi takip ederek, Java için Aspose.Slides'ı nasıl kuracağınız�
 - "Java için Aspose.Slides"
 - "Java'da dizinler oluştur"
 - "Aspose.Slides ile şekilleri biçimlendirin"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Esportare PowerPoint in HTML reattivo utilizzando Aspose.Slides per .NET: una guida completa
 
 ## Introduzione
@@ -141,11 +136,3 @@ A: Controlla la documentazione o forum come [Forum di supporto Aspose](https://f
 - **Acquistare**: Le opzioni di licenza si trovano su [Acquisto Aspose](https://purchase.aspose.com/buy)
 - **Prova gratuita**: Inizia con una prova gratuita da [Download di Aspose](https://releases.aspose.com/slides/net/)
 - **Licenza temporanea**: Richiedi una licenza temporanea per l'accesso completo alle funzionalità su [Licenza temporanea Aspose](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

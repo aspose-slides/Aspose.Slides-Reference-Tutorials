@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python के लिए PowerPoint कस्टम गुण ट्यूटोरियल
 
 हमारे कस्टम प्रॉपर्टी ट्यूटोरियल पायथन में Aspose.Slides का उपयोग करके प्रेजेंटेशन मेटाडेटा को प्रबंधित करने के लिए व्यापक मार्गदर्शन प्रदान करते हैं। ये व्यावहारिक मार्गदर्शिकाएँ मानक और कस्टम दस्तावेज़ गुणों को जोड़ने, संपादित करने और पुनर्प्राप्त करने, दस्तावेज़ ट्रैकिंग सिस्टम को लागू करने और बाहरी सिस्टम के साथ मेटाडेटा को एकीकृत करने का तरीका प्रदर्शित करती हैं। प्रत्येक ट्यूटोरियल में सामान्य मेटाडेटा प्रबंधन परिदृश्यों के लिए पूर्ण पायथन कोड उदाहरण शामिल हैं, जो आपको मजबूत एप्लिकेशन बनाने में मदद करते हैं जो आपके PowerPoint फ़ाइलों के बारे में उनके पूरे जीवनचक्र में महत्वपूर्ण जानकारी बनाए रखते हैं।
@@ -50,11 +45,3 @@ Aspose.Slides for Python का उपयोग करके PowerPoint दस�
 - [Python-net के लिए Aspose.Slides डाउनलोड करें](https://releases.aspose.com/slides/python-net/)
 - [निःशुल्क सहायता](https://forum.aspose.com/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

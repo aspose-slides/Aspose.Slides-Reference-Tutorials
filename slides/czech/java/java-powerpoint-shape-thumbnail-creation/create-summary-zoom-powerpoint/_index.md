@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořit souhrnné přiblížení v PowerPointu
 
 ## Zavedení
@@ -115,11 +109,3 @@ Ano, můžete si stáhnout bezplatnou zkušební verzi Aspose.Slides pro Javu z 
 Dočasné povolení můžete získat od [Nákupní stránka Aspose](https://purchase.aspose.com/temporary-license/).
 ### Kde najdu další příklady a podporu pro Aspose.Slides pro Javu?
 Další příklady a podporu můžete najít na [Fórum podpory Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

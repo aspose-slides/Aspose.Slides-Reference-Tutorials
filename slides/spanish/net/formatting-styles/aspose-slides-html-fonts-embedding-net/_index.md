@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Incrustar encabezados y fuentes HTML personalizados en Aspose.Slides para .NET
 
 ## Introducción
@@ -162,11 +157,3 @@ Has aprendido a personalizar encabezados HTML e incrustar fuentes con Aspose.Sli
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 ¡Embárquese en su viaje para mejorar las presentaciones de documentos con Aspose.Slides y tome el control total de cómo se muestra su contenido en línea!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

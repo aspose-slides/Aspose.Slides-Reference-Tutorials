@@ -7,23 +7,12 @@ keywords: [Aspose.Slides, PowerPoint, .NET, C#, Inner Shadow, TextBox, WordArt, 
 url: /net/text/apply-outer-shadow/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Text with Inner Shadow Effects in PowerPoint
 
 Aspose.Slides for .NET provides powerful capabilities for programmatically creating and modifying PowerPoint presentations. This example demonstrates how to create text with inner shadow effects to achieve professional WordArt-like styling in your slides. Inner shadow effects add depth and dimension to your text, making it stand out and enhancing the visual appeal of your presentations.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/apply-outer-shadow" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 
 1. Install Aspose.Slides via NuGet Package Manager:
@@ -46,11 +35,3 @@ Aspose.Slides for .NET provides powerful capabilities for programmatically creat
 3. Reference the API documentation:
    - [Aspose.Slides for .NET Documentation](https://docs.aspose.com/slides/net/)
    - [Aspose.Slides for .NET API Reference](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

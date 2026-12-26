@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να συνδέσετε ένα εξωτερικό βιβλίο εργασίας του Excel σε ένα γράφημα PowerPoint χρησιμοποιώντας το Aspose.Slides .NET
 
 ## Εισαγωγή
@@ -173,11 +168,3 @@ A4: Συνήθη προβλήματα περιλαμβάνουν σφάλματ�
 
 **Ε5: Πώς μπορώ να χειριστώ μεγάλα αρχεία Excel με πολλά σύνολα δεδομένων συνδεδεμένα με μια παρουσίαση;**
 A5: Για βελτιστοποίηση της απόδοσης, εξετάστε το ενδεχόμενο να διαιρέσετε εκτεταμένα σύνολα δεδομένων σε πολλά βιβλία εργασίας και να συνδέσετε μόνο τα απαραίτητα φύλλα σε κάθε γράφημα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man sparar en PowerPoint-presentation utan JavaScript-hyperlänkar med hjälp av Aspose.Slides för .NET
 
 ## Introduktion
@@ -146,11 +141,3 @@ Genom att följa den här guiden har du lärt dig hur du använder Aspose.Slides
 - [Supportforum](https://forum.aspose.com/c/slides/11)
 
 Genom att implementera den här lösningen förbättrar du säkerheten för dina PowerPoint-presentationer samtidigt som du utnyttjar de kraftfulla funktionerna i Aspose.Slides för .NET. Testa det idag och utforska mer om vad Aspose.Slides kan erbjuda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET ile PowerPoint'teki SmartArt Şekillerine Erişim ve Düzenleme
 
 Günümüzün hızlı dijital dünyasında, dinamik ve görsel olarak çekici sunumlar oluşturmak hayati önem taşır. Karmaşık SmartArt diyagramları içeren karmaşık PowerPoint dosyalarıyla uğraşıyorsanız, bu şekillere etkili bir şekilde nasıl erişeceğinizi ve bunları nasıl kullanacağınızı bilmek size zaman kazandırabilir ve sunumunuzun etkisini artırabilir. Bu eğitim, sunumlarınızdaki SmartArt şekillerini sorunsuz bir şekilde tanımlamak ve bunlarla çalışmak için Aspose.Slides for .NET'i kullanmanızda size rehberlik edecektir.
@@ -167,11 +162,3 @@ Aspose.Slides'ın diğer işlevlerini keşfetmek için şuraya göz atın: [belg
 - [Ücretsiz Deneme](https://releases.aspose.com/slides/net/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

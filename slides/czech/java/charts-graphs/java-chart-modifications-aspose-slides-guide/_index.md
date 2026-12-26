@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí úprav grafů v Javě: Komplexní průvodce používáním Aspose.Slides pro Javu
 
 V dynamickém světě prezentace dat jsou grafy nepostradatelnými nástroji, které sdělují složité informace ve snadno stravitelné formě. Úprava stávajících grafů v prezentacích však může být bez správných nástrojů náročným úkolem. A právě zde se objevují... **Aspose.Slides pro Javu** září a nabízí bezproblémový způsob načítání, úprav a ukládání grafů ve vašich prezentacích. V tomto tutoriálu vás provedeme používáním Aspose.Slides pro snadnou správu dat grafů v souborech PowerPoint.
@@ -158,11 +153,3 @@ Dodržováním tohoto návodu jste se naučili, jak upravovat grafy v PowerPoint
 - **Podpora**: Pro pomoc navštivte [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11).
 
 Šťastné programování a úpravy grafů!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

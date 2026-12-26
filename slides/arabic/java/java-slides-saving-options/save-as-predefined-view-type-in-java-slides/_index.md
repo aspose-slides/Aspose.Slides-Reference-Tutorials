@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ كنوع عرض محدد مسبقًا في شرائح Java
-
 
 ## مقدمة لحفظ نوع العرض المحدد مسبقًا في شرائح Java
 
@@ -117,11 +110,3 @@ finally
 ### أين يمكنني العثور على مزيد من المعلومات والوثائق الخاصة بـ Aspose.Slides for Java؟
 
 للحصول على وثائق ومراجع شاملة تتعلق بـ Aspose.Slides for Java، يرجى زيارة موقع الويب الخاص بالوثائق: [توثيق Aspose.Slides لـ Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

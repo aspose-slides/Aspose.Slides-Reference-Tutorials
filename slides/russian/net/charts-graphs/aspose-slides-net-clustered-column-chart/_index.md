@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание и проверка кластеризованных столбчатых диаграмм с помощью Aspose.Slides .NET
 
 В динамичном мире представления данных диаграммы являются незаменимыми инструментами, которые эффективно передают сложную информацию. Это руководство проведет вас через создание и проверку кластеризованной столбчатой диаграммы с использованием **Aspose.Slides для .NET**.
@@ -143,11 +138,3 @@ A5: Изучите документацию Aspose.Slides, чтобы узнат
 - **Форум поддержки**: [Поддержка слайдов Aspose](https://forum.aspose.com/c/slides/11)
 
 Освоив эти приемы, вы сможете создавать визуально ошеломляющие и функциональные диаграммы, которые улучшат ваши презентации. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

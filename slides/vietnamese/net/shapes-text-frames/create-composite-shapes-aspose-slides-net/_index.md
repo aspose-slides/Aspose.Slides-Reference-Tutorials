@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo hình dạng tổng hợp trong .NET bằng Aspose.Slides
 ## Giới thiệu
 Thiết kế các bài thuyết trình phức tạp thường đòi hỏi phải kết hợp nhiều hình dạng hình học thành các thiết kế gắn kết. Với Aspose.Slides for .NET, việc tạo các hình dạng tùy chỉnh tổng hợp trở nên đơn giản. Thư viện giàu tính năng này cho phép bạn kết hợp các đường dẫn hình học khác nhau một cách liền mạch, hoàn hảo để tạo các slide bắt mắt cho các bài thuyết trình kinh doanh hoặc học thuật.
@@ -131,11 +126,3 @@ Trong hướng dẫn này, bạn đã học cách tạo các hình dạng tùy c
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
 
 Chúc bạn lập trình vui vẻ và bài thuyết trình của bạn sẽ năng động và hấp dẫn như ý tưởng của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

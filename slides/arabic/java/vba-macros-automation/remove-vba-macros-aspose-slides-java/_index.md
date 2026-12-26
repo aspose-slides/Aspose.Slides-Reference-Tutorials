@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إزالة وحدات ماكرو VBA من عروض PowerPoint التقديمية باستخدام Aspose.Slides لـ Java
 
 ## مقدمة
@@ -157,11 +152,3 @@ A4: قم بتنفيذ كتل try-catch حول الكود الخاص بك لال�
 - **تحميل**:احصل على أحدث إصدار من [إصدارات Aspose](https://releases.aspose.com/slides/java/).
 - **الشراء والترخيص**:تعرف على المزيد حول خيارات الشراء والحصول على ترخيص في [شراء Aspose](https://purchase.aspose.com/buy) و [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/).
 - **دعم المجتمع**:انضم إلى المناقشة على [منتديات أسبوزي](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

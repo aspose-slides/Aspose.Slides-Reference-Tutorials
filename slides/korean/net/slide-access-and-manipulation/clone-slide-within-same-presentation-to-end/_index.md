@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 기존 프레젠테이션의 끝까지 슬라이드 복제
-
 
 ## .NET용 Aspose.Slides 소개
 
@@ -104,11 +97,3 @@ presentation.Save("modified-presentation.pptx", SaveFormat.Pptx);
 ### Aspose.Slides를 사용하여 슬라이드 내용을 수정할 수 있나요?
 
 물론입니다! Aspose.Slides를 사용하면 슬라이드를 복제할 수 있을 뿐만 아니라 텍스트, 이미지, 도형, 애니메이션 등의 콘텐츠를 프로그래밍 방식으로 조작할 수도 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách chỉnh sửa biểu đồ PowerPoint bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -169,11 +164,3 @@ A: Giới hạn phụ thuộc vào tài nguyên hệ thống của bạn; các b
 - **Dùng thử miễn phí:** [Dùng thử Aspose.Slides miễn phí](https://releases.aspose.com/slides/net/)
 - **Giấy phép tạm thời:** [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ:** [Diễn đàn cộng đồng Aspose](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

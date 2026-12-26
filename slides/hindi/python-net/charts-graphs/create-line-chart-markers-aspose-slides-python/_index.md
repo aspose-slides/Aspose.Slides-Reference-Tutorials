@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में मार्कर के साथ लाइन चार्ट कैसे बनाएं
 
 ## परिचय
@@ -211,11 +206,3 @@ def create_line_chart_with_markers():
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 पायथन के लिए Aspose.Slides का लाभ उठाकर, आप आसानी से आकर्षक और जानकारीपूर्ण प्रस्तुतियाँ बनाने में सक्षम हैं। चार्टिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

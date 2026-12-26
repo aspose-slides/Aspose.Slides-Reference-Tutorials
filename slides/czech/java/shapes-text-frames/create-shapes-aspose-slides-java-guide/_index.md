@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytváření tvarů pomocí Aspose.Slides pro Javu: Kompletní průvodce návrhem vlastních prezentací
 
 ## Zavedení
@@ -194,11 +189,3 @@ Vlastní tvary v prezentacích mohou sloužit různým účelům:
 1. **Vzdělávací obsah**Vylepšete výukové materiály diagramy a vývojovými diagramy.
 2. **Obchodní zprávy**Vytvářejte poutavé snímky s unikátními grafy a vizualizacemi dat.
 3. **Kreativní vyprávění příběhů**: Používejte vlastní tvary k dynamické ilustraci příběhů nebo konceptů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

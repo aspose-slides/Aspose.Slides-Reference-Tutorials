@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách sử dụng Aspose.Slides cho .NET: Giá trị ô Excel làm nhãn biểu đồ PPT
 
 ## Giới thiệu
@@ -150,11 +145,3 @@ Bước tiếp theo, hãy cân nhắc khám phá các loại biểu đồ và ch
 - [Dùng thử miễn phí và Giấy phép tạm thời](https://releases.aspose.com/slides/net/)
 
 Bạn đã sẵn sàng đưa bài thuyết trình của mình lên một tầm cao mới chưa? Hãy khám phá Aspose.Slides dành cho .NET ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

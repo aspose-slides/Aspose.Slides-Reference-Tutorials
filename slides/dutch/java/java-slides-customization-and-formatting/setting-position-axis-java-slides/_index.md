@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Positie-as instellen in Java-dia's
-
 
 ## Inleiding tot het instellen van de positie-as in Aspose.Slides voor Java
 
@@ -108,11 +101,3 @@ if (pres != null) pres.dispose();
 ```
 
 Dat was het voor deze tutorial. Je hebt geleerd hoe je de positie-as in een grafiek instelt met Aspose.Slides voor Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

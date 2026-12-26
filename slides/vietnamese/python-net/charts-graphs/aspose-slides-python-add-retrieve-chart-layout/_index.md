@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Slides cho Python: Thêm và Lấy Bố cục Biểu đồ
 
 Hình ảnh đóng vai trò quan trọng trong việc thu hút sự chú ý và truyền tải thông tin hiệu quả trong các bài thuyết trình. Với Aspose.Slides for Python, bạn có thể lập trình thêm các biểu đồ phức tạp vào slide của mình và lấy các kích thước bố cục của chúng một cách liền mạch. Hướng dẫn này hướng dẫn bạn cách thêm và quản lý bố cục biểu đồ bằng Aspose.Slides, cho phép bạn tạo các bài thuyết trình hấp dẫn một cách dễ dàng.
@@ -156,11 +151,3 @@ Bạn đã sẵn sàng thử triển khai giải pháp này vào dự án của 
 - [Dùng thử miễn phí](https://releases.aspose.com/slides/python-net/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

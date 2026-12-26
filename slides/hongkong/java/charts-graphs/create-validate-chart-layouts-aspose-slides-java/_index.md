@@ -64,11 +64,6 @@ url: /zh-hant/java/charts-graphs/create-validate-chart-layouts-aspose-slides-jav
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 建立 PowerPoint 圖表版面配置
 
 手動製作看起來專業且符合資料敘事的 **PowerPoint 圖表** 可能相當耗時。使用 **Aspose.Slides for Java**，您可以以程式方式產生並驗證圖表版面配置，確保大型投影片組合的一致性。本教學將帶您完整了解整個流程——從設定函式庫、加入叢集柱狀圖、驗證版面配置，到擷取繪圖區尺寸以進行精細定位。
@@ -254,12 +249,3 @@ A: 官方 Aspose.Slides 文件提供豐富的範例與 API 參考。詳情請見
 - [如何使用 Aspose.Slides for Java 為 PowerPoint 加入圖表：逐步指南](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [如何在 PowerPoint 中使用 Aspose.Slides for Java 加入叢集柱狀圖](/slides/java/charts-graphs/create-grouped-column-chart-aspose-slides-java/)
 - [使用 Aspose.Slides for Java 為 PowerPoint 圖表加入動畫 – 逐步指南](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

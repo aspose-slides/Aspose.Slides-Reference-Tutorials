@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come salvare una presentazione di PowerPoint senza collegamenti ipertestuali JavaScript utilizzando Aspose.Slides per .NET
 
 ## Introduzione
@@ -146,11 +141,3 @@ Seguendo questa guida, hai imparato come utilizzare Aspose.Slides per .NET per s
 - [Forum di supporto](https://forum.aspose.com/c/slides/11)
 
 Implementando questa soluzione, puoi migliorare la sicurezza delle tue presentazioni PowerPoint sfruttando al contempo le potenti funzionalità di Aspose.Slides per .NET. Provala oggi stesso e scopri di più su cosa Aspose.Slides può offrirti!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

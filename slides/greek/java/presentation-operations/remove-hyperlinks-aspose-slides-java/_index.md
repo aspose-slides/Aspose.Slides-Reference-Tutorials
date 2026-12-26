@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να αφαιρέσετε υπερσυνδέσμους από μια παρουσίαση PowerPoint χρησιμοποιώντας το Aspose.Slides Java
 
 ## Εισαγωγή
@@ -169,11 +164,3 @@ A5: Ναι, μπορείτε να κάνετε επανάληψη σε κατα�
 - **Φόρουμ υποστήριξης:** Συμμετέχετε σε συζητήσεις και λάβετε βοήθεια στο [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11).
 
 Η εφαρμογή του Aspose.Slides για τη διαχείριση αρχείων PowerPoint μπορεί να βελτιώσει σημαντικά τις δυνατότητες χειρισμού εγγράφων σας. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

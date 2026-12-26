@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ thao tác PowerPoint .NET với Aspose.Slides
 
 ## Giới thiệu
@@ -202,11 +197,3 @@ A2: Có, Aspose.Slides hỗ trợ nhiều định dạng tệp PowerPoint, bao g
 
 **Câu hỏi 3: Một số trường hợp sử dụng phổ biến của Aspose.Slides trong .NET là gì?**
 A3: Các trường hợp sử dụng phổ biến bao gồm tự động tạo báo cáo, tạo mẫu trình bày, cập nhật trang chiếu bằng dữ liệu từ cơ sở dữ liệu và cải thiện bài thuyết trình bằng SmartArt và các yếu tố trực quan khác.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

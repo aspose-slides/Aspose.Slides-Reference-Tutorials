@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Converteer PowerPoint-presentaties naar HTML met ingebedde media met Aspose.Slides voor Java
 
 ## Invoering
@@ -182,11 +177,3 @@ A5: Ja, u kunt presentaties opslaan en verwerken met behulp van cloudopslagoplos
 - **Gratis proefperiode**: [Probeer Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Tijdelijke licentie**: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengatur Skala Sumbu Grafik ke NONE Menggunakan Aspose.Slides Python
 ## Perkenalan
 Membuat grafik yang menarik secara visual sering kali memerlukan penyempurnaan skala sumbu. Tutorial ini menunjukkan pengaturan skala unit utama sumbu horizontal ke `NONE` untuk bagan menggunakan Aspose.Slides di Python, sempurna untuk menyesuaikan visualisasi data dalam presentasi Anda.
@@ -117,11 +112,3 @@ Terapkan solusi ini dalam proyek untuk meningkatkan penyajian data!
 - [Uji Coba Gratis](https://releases.aspose.com/slides/python-net/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

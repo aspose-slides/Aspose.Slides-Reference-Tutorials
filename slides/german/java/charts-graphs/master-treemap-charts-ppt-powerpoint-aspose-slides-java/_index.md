@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # TreeMap-Diagramme in PowerPoint mit Aspose.Slides für Java meistern
 
 ## Einführung
@@ -194,11 +189,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Slides für Java ein Tr
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
 
 Mit diesen Ressourcen sind Sie gut gerüstet, um die Möglichkeiten von Aspose.Slides zur Verbesserung Ihrer PowerPoint-Präsentationen weiter zu erkunden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

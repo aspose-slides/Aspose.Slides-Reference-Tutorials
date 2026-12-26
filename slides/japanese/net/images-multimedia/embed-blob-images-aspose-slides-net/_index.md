@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET を使用して PowerPoint に BLOB 画像を埋め込む
 
 ## 導入
@@ -179,11 +174,3 @@ Aspose.Slides for .NET を使用して PowerPoint に BLOB 画像を追加する
 - **ドキュメント**： [Aspose.Slides .NET ドキュメント](https://reference.aspose.com/slides/net/)
 - **ダウンロード**： [Aspose.Slides for .NET リリース](https://releases.aspose.com/slides/net/)
 - **購入**： [Aspose.Slides を購入](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

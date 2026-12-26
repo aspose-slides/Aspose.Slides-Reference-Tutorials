@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanarak PowerPoint'te Metne İç Gölge Efekti Nasıl Uygulanır
 
 ## giriiş
@@ -143,11 +138,3 @@ Aspose.Slides'ın sunduklarını daha fazla keşfetmek için kütüphanede bulun
 - **Ücretsiz Deneme**: Ücretsiz denemeyi şu adresten indirerek deneyin: [Aspose Sürümleri](https://releases.aspose.com/slides/python-net/)
 
 Artık bu bilgiye sahip olduğunuza göre, Python için Aspose.Slides'ı deneyerek çarpıcı PowerPoint sunumları oluşturmaya başlayabilirsiniz!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

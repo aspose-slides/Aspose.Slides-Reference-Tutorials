@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение управления шрифтами в PowerPoint с помощью Aspose.Slides Java
 
 Эффективное управление шрифтами имеет решающее значение при создании согласованных и профессионально выглядящих презентаций, особенно если вы хотите, чтобы ваши документы выглядели одинаково на разных платформах и устройствах. Это руководство предоставляет полное руководство по загрузке, отображению и внедрению шрифтов в презентацию PowerPoint с помощью Aspose.Slides для Java.
@@ -180,11 +175,3 @@ public class AddEmbeddedFonts {
    - Размеры файлов могут увеличиться, поэтому встраивайте только необходимые символы и шрифты.
 5. **Можно ли автоматизировать управление шрифтами в нескольких презентациях?**
    - Да, путем интеграции этого кода в скрипты или приложения пакетной обработки.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

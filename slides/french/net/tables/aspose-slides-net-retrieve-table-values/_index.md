@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment récupérer les valeurs d'un tableau avec Aspose.Slides .NET : Guide complet pour les développeurs
 
 Découvrez les bases de l'utilisation d'Aspose.Slides .NET pour récupérer et manipuler les valeurs de tableau dans les présentations PowerPoint, améliorant ainsi vos compétences en gestion de présentation.
@@ -182,11 +177,3 @@ A5 : Une gestion efficace de la mémoire et une utilisation optimale des ressou
 - **Documentation:** [Référence Aspose.Slides pour .NET](https://reference.aspose.com/slides/net/)
 - **Télécharger:** [Lancement d'Aspose.Slides pour .NET](https://releases.aspose.com/slides/net/)
 - **Achat:** [Acheter Aspose.Slides](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

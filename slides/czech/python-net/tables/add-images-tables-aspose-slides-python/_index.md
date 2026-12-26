@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Přidání obrázků do tabulek v PowerPointu pomocí Aspose.Slides a Pythonu
 ## Zavedení
 Vylepšete své prezentace v PowerPointu integrací obrázků do buněk tabulky pomocí Aspose.Slides pro Python. Tento tutoriál vás provede přidáním obrázku do buňky tabulky v snímku PowerPointu, což vám umožní vytvářet dynamické a vizuálně přitažlivé snímky.
@@ -132,11 +127,3 @@ Zvládli jste, jak vkládat obrázky do buněk tabulky v PowerPointu pomocí Asp
 - **Bezplatná zkušební verze**: [Zahájit bezplatnou zkušební verzi](https://releases.aspose.com/slides/python-net/)
 - **Dočasná licence**: [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory**: [Podpora komunity Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

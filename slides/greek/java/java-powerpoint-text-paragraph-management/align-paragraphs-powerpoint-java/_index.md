@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ευθυγράμμιση παραγράφων στο PowerPoint χρησιμοποιώντας Java
 
 ## Εισαγωγή
@@ -80,11 +74,3 @@ pres.save(dataDir + "Centeralign_out.pptx", SaveFormat.Pptx);
 Το Aspose.Slides υποστηρίζει ένα ευρύ φάσμα μορφών PowerPoint, εξασφαλίζοντας συμβατότητα σε διαφορετικές εκδόσεις.
 ### Μπορώ να δοκιμάσω το Aspose.Slides πριν το αγοράσω;
 Ναι, μπορείτε να κατεβάσετε μια δωρεάν δοκιμαστική έκδοση από [εδώ](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

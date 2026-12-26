@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Редактируйте фигуры PowerPoint с помощью Aspose.Slides для Python
 
 ## Введение
@@ -204,11 +199,3 @@ import aspose.pydrawing as drawing
 - **Скачать**: Получите последнюю версию с сайта [Релизы Aspose](https://releases.aspose.com/slides/python-net/).
 - **Покупка и лицензирование**Посещать [Покупка Aspose](https://purchase.aspose.com/buy) для вариантов лицензирования.
 - **Форум поддержки**: Присоединяйтесь к обсуждениям или задавайте вопросы на [Форумы Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

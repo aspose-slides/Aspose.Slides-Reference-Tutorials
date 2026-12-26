@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment définir le type de transition morphing sur une diapositive avec Aspose.Slides
-
 
 Dans l'univers des présentations dynamiques, des transitions judicieuses peuvent faire toute la différence. Aspose.Slides pour .NET permet aux développeurs de créer des présentations PowerPoint époustouflantes, et l'une de ses fonctionnalités intéressantes est la possibilité de définir des effets de transition. Dans ce guide étape par étape, nous vous expliquerons comment définir le type de transition morphing sur une diapositive avec Aspose.Slides pour .NET. Cela ajoute non seulement une touche professionnelle à vos présentations, mais améliore également l'expérience utilisateur globale.
 
@@ -109,13 +102,3 @@ Pour toute question technique ou relative au produit, vous pouvez visiter le [Fo
 ### 5. Quels autres effets de transition puis-je appliquer à l’aide d’Aspose.Slides pour .NET ?
 
 Aspose.Slides pour .NET offre une variété d'effets de transition, notamment des fondus, des poussées, des balayages, etc. Vous pouvez consulter la documentation sur le site [Page de documentation d'Aspose.Slides pour .NET](https://reference.aspose.com/slides/net/) pour plus de détails sur tous les types de transition disponibles.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

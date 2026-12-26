@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kết xuất 3D trong PowerPoint
 
 ## Giới thiệu
@@ -80,11 +74,3 @@ Chắc chắn rồi! Aspose.Slides cung cấp hỗ trợ toàn diện cho việc
 Mặc dù Aspose.Slides cung cấp các tính năng dựng hình 3D tiên tiến, nhưng điều quan trọng là phải cân nhắc đến những tác động về hiệu suất, đặc biệt là khi làm việc với các cảnh phức tạp hoặc bản trình bày lớn.
 ### Tôi có thể tìm thêm tài nguyên và hỗ trợ cho Aspose.Slides ở đâu?
 Bạn có thể ghé thăm [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11) để được hỗ trợ, cung cấp tài liệu và hỗ trợ cộng đồng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

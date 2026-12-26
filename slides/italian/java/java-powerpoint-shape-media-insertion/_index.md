@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserimento di forme e contenuti multimediali in Java PowerPoint
-
 
 ## Introduzione
 
@@ -61,11 +54,3 @@ Scopri come aggiungere un offset di allungamento per il riempimento delle immagi
 Scopri come integrare perfettamente i contenuti video nelle presentazioni PowerPoint utilizzando Aspose.Slides per Java. Le tue diapositive con elementi multimediali coinvolgono il tuo pubblico.
 ### [Aggiungere un fotogramma video da una sorgente Web in PowerPoint](./add-video-frame-web-source-powerpoint/)
 Scopri come migliorare le tue presentazioni PowerPoint aggiungendo fotogrammi video da fonti web utilizzando Aspose.Slides per Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

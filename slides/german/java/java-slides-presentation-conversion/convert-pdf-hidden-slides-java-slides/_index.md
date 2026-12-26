@@ -7,14 +7,7 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertieren in PDF mit versteckten Folien in Java Slides
-
 
 ## Einführung in die Konvertierung von PowerPoint-Präsentationen in PDF mit versteckten Folien mithilfe von Aspose.Slides für Java
 
@@ -123,11 +116,3 @@ slide.setHidden(false);
 ### Wie lade ich Aspose.Slides für Java herunter?
 
 Sie können Aspose.Slides für Java von der Aspose-Website herunterladen. Besuchen Sie die [Aspose.Slides für Java-Downloadseite](https://releases.aspose.com/slides/java/) um die neueste Version zu erhalten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा पावरपॉइंट में फ़ॉलबैक फ़ॉन्ट के साथ रेंडर करें
 
 ## परिचय
@@ -96,11 +90,3 @@ Aspose.Slides for Java एक लाइब्रेरी है जो डे�
 हां, आप विभिन्न यूनिकोड श्रेणियों और फ़ॉन्टों को संभालने के लिए अनेक फ़ॉलबैक नियम जोड़ सकते हैं।
 ### मुझे Aspose.Slides के लिए समर्थन कहां मिल सकता है?
 आप यहाँ से सहायता प्राप्त कर सकते हैं [Aspose.Slides समर्थन मंच](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

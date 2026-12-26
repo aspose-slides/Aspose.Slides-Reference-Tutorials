@@ -7,12 +7,6 @@ weight: 12
 url: /java/java-powerpoint-shape-thumbnail-creation/create-scaling-factor-thumbnail/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Scaling Factor Thumbnail
 
 ## Introduction
@@ -74,11 +68,3 @@ You can find support for Aspose.Slides for Java on the [Aspose.Slides forum](htt
 You can purchase Aspose.Slides for Java from the [purchase page](https://purchase.aspose.com/buy).
 ### Do I need a temporary license for using Aspose.Slides for Java?
 Yes, you can obtain a temporary license from the [temporary license page](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

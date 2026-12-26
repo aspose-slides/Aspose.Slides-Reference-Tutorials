@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके टेक्स्ट फ़्रेम में कॉलम कैसे जोड़ें
 
 ## परिचय
@@ -157,11 +152,3 @@ if __name__ == "__main__":
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 
 प्रस्तुतिकरण का आनंद लें, और अपने पावरपॉइंट प्रस्तुतिकरण को बेहतर बनाने के लिए Aspose.Slides के साथ प्रयोग करने के लिए स्वतंत्र महसूस करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Klonuj slajdy programu PowerPoint i układy wzorcowe za pomocą Aspose.Slides dla języka Java
 
 ## Wstęp
@@ -32,7 +27,6 @@ Zanim zaczniesz, upewnij się, że Twoje środowisko programistyczne jest popraw
 ### Wymagane biblioteki i wersje
 - **Aspose.Slides dla Java** wersja 25.4 lub nowsza.
   
-
 ### Wymagania dotyczące konfiguracji środowiska
 - Upewnij się, że skonfigurowałeś Maven lub Gradle, albo przygotuj się na bezpośrednie pobranie pliku JAR.
 
@@ -180,12 +174,3 @@ Gotowy, aby wypróbować to rozwiązanie? Zacznij od skonfigurowania Aspose.Slid
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Przeglądaj te zasoby, aby pogłębić swoje zrozumienie i rozszerzyć możliwości swoich aplikacji Java przy użyciu Aspose.Slides. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

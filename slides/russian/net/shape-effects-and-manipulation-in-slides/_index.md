@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Эффекты формы и манипуляции в слайдах
-
 
 ## Введение
 
@@ -71,11 +64,3 @@ Aspose.Slides предлагает набор инструментов для м
 Повысьте свое мастерство презентации, научившись соединять фигуры с помощью соединителей в слайдах презентации с помощью Aspose.Slides. Поднимите свой визуальный рассказ на новый уровень уже сегодня!
 ### [Соединение фигур с использованием узла соединения в слайдах презентации с помощью Aspose.Slides](./connecting-shape-using-connection-site/)
 Улучшите свои навыки презентации, научившись соединять фигуры с помощью узлов соединения в слайдах презентации с помощью Aspose.Slides. Следуйте нашему подробному руководству и примерам кода.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

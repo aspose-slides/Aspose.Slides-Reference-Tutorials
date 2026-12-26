@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Manage Embedded Fonts in PowerPoint Using Aspose.Slides for Python
 
 ## Introduction
@@ -174,11 +169,3 @@ We encourage you to implement these techniques in your projects and explore furt
 - **Free Trial:** [Aspose.Slides Python .NET Downloads](https://releases.aspose.com/slides/python-net/)
 - **Temporary License:** [Acquire Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support:** [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

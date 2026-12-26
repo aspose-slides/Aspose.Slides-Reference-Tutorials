@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Özellikleri Kaydetme
-
 
 ## Java Slaytlarında Özellikleri Kaydetmeye Giriş
 
@@ -178,11 +171,3 @@ Bu, uygulamanızda bellek sızıntılarının önlenmesine yardımcı olur.
 ### Aspose.Slides for Java ve özellikleri hakkında daha fazla bilgi nasıl edinebilirim?
 
 Java için Aspose.Slides belgelerini şu adreste inceleyebilirsiniz: [Burada](https://docs.aspose.com/slides/java/) Kütüphanenin kullanımı hakkında detaylı bilgi, eğitimler ve örnekler için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

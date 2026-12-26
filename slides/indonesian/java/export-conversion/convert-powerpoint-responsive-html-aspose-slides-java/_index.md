@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengubah Presentasi PowerPoint ke HTML Responsif Menggunakan Aspose.Slides untuk Java
 
 ## Perkenalan
@@ -162,11 +157,3 @@ A: Tentu saja! Anda dapat menggunakan CSS untuk memberi gaya pada konten HTML re
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Mulailah perjalanan Anda dalam membuat presentasi web yang dinamis dan responsif hari ini dengan Aspose.Slides untuk Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

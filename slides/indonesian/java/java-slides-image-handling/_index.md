@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Penanganan Gambar Slide Java Menggunakan Aspose.Slides Untuk Java
-
 
 Apakah Anda siap untuk menyempurnakan slide Java Anda dengan gambar yang memukau? Dalam artikel ini, kita akan mempelajari dunia penanganan gambar menggunakan tutorial Aspose.Slides untuk Java. Apakah Anda seorang pengembang berpengalaman atau baru memulai perjalanan, panduan komprehensif ini akan memandu Anda melalui prosesnya, langkah demi langkah.
 
@@ -50,11 +43,3 @@ Pelajari cara menambahkan gambar SVG ke Java Slides dengan Aspose.Slides untuk J
 Pelajari cara menambahkan gambar SVG berbasis vektor dari sumber eksternal ke slide Java menggunakan Aspose.Slides. Buat presentasi yang memukau dengan visual berkualitas tinggi.
 ### [Mengubah Objek Gambar SVG menjadi Kelompok Bentuk di Java Slides](./convert-svg-image-object-into-group-of-shapes-in-java-slides/)
 Pelajari cara mengonversi gambar SVG ke dalam kelompok bentuk di Java Slides menggunakan Aspose.Slides untuk Java. Panduan langkah demi langkah dengan contoh kode.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

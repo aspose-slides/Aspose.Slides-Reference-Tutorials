@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-grafieken onder de knie krijgen: de afstand van categorie-aslabels instellen met Aspose.Slides voor Python
 
 ## Invoering
@@ -185,11 +180,3 @@ Volgende stappen kunnen zijn het verkennen van andere aanpassingsopties voor gra
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Omarm de kracht van Aspose.Slides om je presentaties te verbeteren en aarzel niet om de verdere mogelijkheden van deze veelzijdige tool te verkennen. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

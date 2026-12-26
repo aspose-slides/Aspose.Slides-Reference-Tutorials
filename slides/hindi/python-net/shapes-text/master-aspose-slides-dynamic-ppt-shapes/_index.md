@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # गतिशील पावरपॉइंट आकृतियों के लिए मास्टर Aspose.Slides
 ## पायथन में स्लाइड बनाएं और स्टाइल करें: एक व्यापक गाइड
 ### परिचय
@@ -152,11 +147,3 @@ Aspose.Slides for Python का उपयोग करके आकृतिय�
    - हां, उपयोग करें `FillType.GRADIENT` की जगह `FILL_TYPE.SOLID`.
 3. **यदि मेरी आकृतियाँ ओवरलैप हो जाएं तो क्या होगा?**
    - z-order गुण का उपयोग करके आकृति की स्थिति या लेयरिंग क्रम को समायोजित करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

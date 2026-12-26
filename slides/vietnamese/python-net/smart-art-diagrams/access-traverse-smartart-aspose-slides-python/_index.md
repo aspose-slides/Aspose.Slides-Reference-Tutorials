@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Truy cập và duyệt SmartArt trong PowerPoint bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -164,11 +159,3 @@ Bước tiếp theo, hãy khám phá thêm nhiều tính năng của Aspose.Slid
 - **Diễn đàn hỗ trợ**: [Diễn đàn hỗ trợ Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 Chúng tôi hy vọng hướng dẫn này giúp bạn khai thác hết tiềm năng của Aspose.Slides trong các dự án Python của mình. Chúc bạn viết code vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

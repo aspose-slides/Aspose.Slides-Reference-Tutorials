@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Provádění hromadné korespondence v prezentacích
 
 ## Zavedení
@@ -158,11 +152,3 @@ Pro podporu a pomoc můžete navštívit [Fórum Aspose.Slides](https://forum.as
 Jistě! Můžete využít bezplatnou zkušební verzi Aspose.Slides pro .NET od [zde](https://releases.aspose.com/).
 ## Závěr
 tomto tutoriálu jsme prozkoumali vzrušující možnosti Aspose.Slides pro .NET při hromadné korespondenci v prezentacích. Dodržováním podrobných pokynů můžete bez námahy vytvářet dynamické a personalizované prezentace. Posuňte své zkušenosti s vývojem v .NET na vyšší úroveň s Aspose.Slides pro bezproblémové generování prezentací.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

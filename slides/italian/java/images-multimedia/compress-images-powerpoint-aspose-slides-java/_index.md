@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comprimi le immagini in PowerPoint usando Aspose.Slides per Java: una guida passo passo
 
 ## Introduzione
@@ -197,11 +192,3 @@ Questa guida ha fornito una panoramica completa sull'utilizzo di Aspose.Slides p
 - "Comprimi le immagini in PowerPoint"
 - "Aspose.Slides per Java"
 - "Strumenti di ottimizzazione di PowerPoint"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

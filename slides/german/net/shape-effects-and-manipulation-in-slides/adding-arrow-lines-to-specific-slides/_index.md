@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hinzufügen pfeilförmiger Linien zu bestimmten Folien mit Aspose.Slides
 
 ## Einführung
@@ -84,11 +78,3 @@ A: Besuchen Sie die [Aspose.Slides-Forum](https://forum.aspose.com/c/slides/11) 
 A: Sie können eine vorübergehende Lizenz erhalten [Hier](https://purchase.aspose.com/temporary-license/).
 ### F: Wo kann ich Aspose.Slides für .NET kaufen?
 A: Sie können Aspose.Slides kaufen [Hier](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

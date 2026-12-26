@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # خيارات علامة الرسم البياني على نقطة البيانات في شرائح Java
-
 
 ## مقدمة لخيارات علامة الرسم البياني على نقطة البيانات في شرائح Java
 
@@ -162,11 +155,3 @@ pres.save(dataDir + "AsposeScatterChart.pptx", SaveFormat.Pptx);
 ### أين يمكنني الوصول إلى وثائق Aspose.Slides for Java والتنزيلات؟
 
 يمكنك العثور على الوثائق في [هنا](https://reference.aspose.com/slides/java/) وتحميل المكتبة من [هنا](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

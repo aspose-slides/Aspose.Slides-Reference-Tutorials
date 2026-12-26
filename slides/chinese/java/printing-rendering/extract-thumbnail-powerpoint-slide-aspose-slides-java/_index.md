@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Java 和 Aspose.Slides 提取 PowerPoint 幻灯片缩略图
 
 ## 介绍
@@ -168,11 +163,3 @@ A4：Aspose.Slides 主要支持 PPTX 等幻灯片格式。对于 PDF 格式，�
 
 **Q5：如果我遇到 `MemoryLeakException` 处理大文件时？**
 A5：确保您正确处置所有资源并考虑增加分配给 JVM 的堆大小。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python을 사용하여 PowerPoint에서 간단한 사각형을 만들고 저장하는 방법
 ## 소개
 PowerPoint 프레젠테이션에서 도형 생성을 자동화해야 했던 적이 있으신가요? 비즈니스 회의나 교육용 슬라이드쇼를 준비할 때 직사각형과 같은 일관된 디자인 요소를 추가하면 프레젠테이션의 시각적 매력을 크게 향상시킬 수 있습니다. 이 튜토리얼에서는 Aspose.Slides for Python을 사용하여 새 PowerPoint 프레젠테이션의 첫 번째 슬라이드에 간단한 직사각형 도형을 만들고 저장하는 방법을 안내합니다.
@@ -117,11 +112,3 @@ Aspose.Slides 설명서를 더 자세히 살펴보면 도형에 텍스트를 추
 - [무료 체험판 다운로드](https://releases.aspose.com/slides/python-net/)
 - [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - [Aspose 커뮤니티 지원 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

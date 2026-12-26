@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Màu dòng dẫn trong Java Slides
-
 
 ## Giới thiệu về màu đường dẫn trong Aspose.Slides cho Java
 
@@ -124,11 +117,3 @@ Bạn có thể nhận được hỗ trợ kỹ thuật cho Aspose.Slides for Ja
 ### Tôi có thể sử dụng Aspose.Slides for Java với các thư viện và khung Java khác không?
 
 Có, bạn có thể tích hợp Aspose.Slides for Java với các thư viện và khung Java khác khi cần cho dự án của bạn. Aspose.Slides cung cấp API để làm việc với nhiều tính năng PowerPoint khác nhau, giúp bạn có thể kết hợp với các công cụ và công nghệ khác để tạo ra các ứng dụng mạnh mẽ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

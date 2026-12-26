@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Truy cập các nút con SmartArt với Aspose.Slides cho Java: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -176,11 +171,3 @@ A5: Có, nó hỗ trợ nhiều định dạng PowerPoint từ nhiều phiên b�
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Aspose.Slides cho Java](https://reference.aspose.com/slides/java/)
 - **Tải về**: [Bản phát hành mới nhất](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

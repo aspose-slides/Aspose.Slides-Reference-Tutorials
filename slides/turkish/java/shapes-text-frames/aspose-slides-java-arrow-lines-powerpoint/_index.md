@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java Kullanarak PowerPoint'te Ok Çizgileri Nasıl Eklenir
 
 ## giriiş
@@ -178,11 +173,3 @@ Aspose.Slides Java, otomatik sunum özelliklerini çeşitli uygulamalara entegre
 1. **Proje Yönetimi:** İlerlemeyi görselleştirmek için yön oklarıyla zaman çizelgelerini ve görev bağımlılıklarını otomatik olarak oluşturun.
 2. **Eğitim Araçları:** Karmaşık kavramları açık, oklarla gösterilen yollarla açıklamaya yardımcı olan etkileşimli diyagramlar oluşturun.
 3. **İşletme Raporları:** Raporlardaki akış şemalarını ve süreç haritalarını netlik için özelleştirilebilir ok çizgileri kullanarak geliştirin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

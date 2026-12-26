@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدارة الخطوط واستبدال النصوص في Java PowerPoint
 
 ## مقدمة
@@ -43,11 +37,3 @@
 استبدل الخطوط بسهولة في عروض PowerPoint التقديمية باستخدام Java باستخدام Aspose.Slides. اتبع دليلنا المفصل لعملية انتقال سلسة للخطوط.
 ### [استبدال النص في PowerPoint باستخدام Java](./replace-text-powerpoint-java/)
 تعرّف على كيفية استبدال النص في عروض PowerPoint التقديمية باستخدام Aspose.Slides لجافا. اتبع هذا الدليل خطوة بخطوة لأتمتة تحديثات عرضك التقديمي.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

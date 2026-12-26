@@ -7,12 +7,6 @@ weight: 12
 url: /net/slide-animation-control/repeat-animation-on-slide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mastering PowerPoint Animations with Aspose.Slides .NET
 
 ## Introduction
@@ -74,11 +68,3 @@ Explore the [documentation](https://reference.aspose.com/slides/net/) for compre
 Visit [here](https://purchase.aspose.com/temporary-license/) for information on obtaining a temporary license.
 ### Need help or have more questions?
 Engage with the Aspose.Slides community on the [support forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มแอนิเมชั่นให้กับรูปร่างใน PowerPoint
 
 ## การแนะนำ
@@ -116,11 +110,3 @@ Aspose.Slides รองรับ Java SE 6 ขึ้นไป
 คุณสามารถเพิ่มแอนิเมชั่นต่างๆ ให้กับรูปร่างหลายๆ รูปร่างได้โดยการทำซ้ำขั้นตอนสำหรับรูปร่างแต่ละรูปร่างและระบุเอฟเฟกต์ต่างๆ ตามต้องการ
 ### ฉันสามารถหาตัวอย่างและเอกสารเพิ่มเติมได้ที่ไหน
 ตรวจสอบออก [เอกสารประกอบ](https://reference.aspose.com/slides/java/) และ [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11) สำหรับตัวอย่างเพิ่มเติมและความช่วยเหลือ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

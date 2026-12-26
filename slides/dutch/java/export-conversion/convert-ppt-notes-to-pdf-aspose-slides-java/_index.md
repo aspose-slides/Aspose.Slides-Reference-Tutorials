@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Converteer PowerPoint-notities naar PDF met Aspose.Slides Java
 
 ## Invoering
@@ -175,11 +170,3 @@ Je hebt nu geleerd hoe je PowerPoint-dia-notities naar PDF's kunt converteren me
 - **Gratis proefperiode**: https://releases.aspose.com/slides/java/
 - **Tijdelijke licentie**: https://purchase.aspose.com/tijdelijke-licentie/
 - **Steun**: https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

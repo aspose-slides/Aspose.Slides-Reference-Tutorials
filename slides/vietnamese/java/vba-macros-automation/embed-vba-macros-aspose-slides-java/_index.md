@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Nhúng Macro VBA vào PowerPoint bằng Aspose.Slides cho Java
 
 Trong môi trường kinh doanh nhịp độ nhanh ngày nay, việc tự động hóa các tác vụ lặp đi lặp lại có thể cải thiện đáng kể năng suất và tiết kiệm thời gian. Một cách hiệu quả để đạt được điều này là nhúng macro Visual Basic for Applications (VBA) vào các slide PowerPoint của bạn bằng Aspose.Slides for Java. Hướng dẫn này sẽ hướng dẫn bạn qua quy trình tạo đối tượng trình bày, thêm các dự án VBA, định cấu hình chúng với các tham chiếu cần thiết và lưu bản trình bày cuối cùng được hỗ trợ macro của bạn ở định dạng PPTM.
@@ -108,11 +103,3 @@ import com.aspose.slides.*;
 VbaReferenceOleTypeLib stdoleReference = new VbaReferenceOleTypeLib(
         "stdole\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

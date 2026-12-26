@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用して PowerPoint プレゼンテーションを作成し、保存する方法
 
 今日のめまぐるしく変化するビジネス環境では、プロフェッショナルなプレゼンテーションを迅速に作成することが不可欠です。プレゼンテーションの準備でもレポートの作成でも、このプロセスを自動化することで時間を節約し、一貫性を保つことができます。このチュートリアルでは、「Aspose.Slides for Python」を使用して、楕円形のPowerPointプレゼンテーションを作成し、簡単に保存する方法を説明します。
@@ -147,11 +142,3 @@ Aspose.Slides for Python を使って、環境設定からフォーマット済�
 - [ライセンスを購入する](https://purchase.aspose.com/buy)
 - [無料トライアルと一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

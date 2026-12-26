@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení formátu data pro osu kategorií v Java Slides
-
 
 ## Úvod do nastavení formátu data pro osu kategorií v aplikaci Java Slides
 
@@ -147,11 +140,3 @@ Ano, v rámci jedné prezentace můžete nastavit různé formáty data pro osy 
 ### Jak mohu do grafu přidat další datové body?
 
 Chcete-li do grafu přidat další datové body, použijte `getDataPoints().addDataPointForLineSeries` metodu na datové řadě a poskytněte datové hodnoty.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

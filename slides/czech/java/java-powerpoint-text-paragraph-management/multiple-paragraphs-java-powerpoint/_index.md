@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Více odstavců v PowerPointu v Javě
 
 ## Zavedení
@@ -121,11 +115,3 @@ Aspose.Slides podporuje různé formáty PowerPointu, což zajišťuje kompatibi
 Ano, můžete si stáhnout bezplatnou zkušební verzi [zde](https://releases.aspose.com/).
 ### Jak mohu v případě potřeby získat technickou podporu?
 Podporu můžete získat od komunity Aspose.Slides [zde](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

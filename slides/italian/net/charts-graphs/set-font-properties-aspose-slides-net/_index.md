@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Personalizzazione dei font nei grafici di PowerPoint con Aspose.Slides per .NET
 
 ## Come impostare le proprietà dei caratteri per i testi dei grafici utilizzando Aspose.Slides .NET
@@ -189,11 +184,3 @@ R: Non ci sono limitazioni intrinseche da parte di Aspose.Slides, ma tieni d'occ
 - **Prova gratuita**: Prova le funzionalità con il [Versione di prova gratuita](https://releases.aspose.com/slides/net/).
 - **Licenza temporanea**: Ottieni più tempo per esplorare le capacità tramite [Licenza temporanea](https://purchase.aspose.com/temporary-license/).
 - **Supporto**: Partecipa alle discussioni o fai domande su [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

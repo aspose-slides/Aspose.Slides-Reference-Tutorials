@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java का उपयोग करके PowerPoint प्रेजेंटेशन से हाइपरलिंक कैसे हटाएँ
 
 ## परिचय
@@ -169,11 +164,3 @@ A4: प्रस्तुति के आकार से प्रदर्श
 - **सहयता मंच:** चर्चा में शामिल हों और सहायता प्राप्त करें [Aspose फ़ोरम](https://forum.aspose.com/c/slides/11).
 
 PowerPoint फ़ाइलों को प्रबंधित करने के लिए Aspose.Slides को लागू करने से आपकी दस्तावेज़ प्रबंधन क्षमताएँ काफ़ी हद तक बढ़ सकती हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

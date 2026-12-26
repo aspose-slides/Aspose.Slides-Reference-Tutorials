@@ -66,10 +66,6 @@ url: /pl/java/animations-transitions/set-zoom-levels-powerpoint-aspose-slides-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw powiększenie slajdu PowerPoint przy użyciu Aspose.Slides dla Javy – przewodnik
 
 ## Wprowadzenie
@@ -255,11 +251,3 @@ Zapoznaj się z tymi zasobami, aby pogłębić wiedzę i ulepszyć swoje prezent
 - [Jak programowo zmienić widok Master Slide w PowerPoint przy użyciu Aspose.Slides dla Javy](/slides/java/animations-transitions/set-presentation-view-type-aspose-slides-java/)
 - [Tworzenie miniatur notatek slajdu PowerPoint przy użyciu Aspose.Slides dla Javy](/slides/java/headers-footers-notes/create-powerpoint-slide-notes-thumbnail-aspose-slides-java/)
 - [Jak przekonwertować slajd PowerPoint na PDF z notatkami przy użyciu Aspose.Slides dla Javy](/slides/java/presentation-operations/convert-powerpoint-slide-to-pdf-notes-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

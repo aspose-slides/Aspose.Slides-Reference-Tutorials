@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar llamada de dona en diapositivas de Java
-
 
 ## Introducción a la adición de una llamada de dona en diapositivas de Java con Aspose.Slides para Java
 
@@ -188,11 +181,3 @@ Sí, puede agregar tantos puntos de datos como necesite al gráfico de anillos. 
 ### ¿Cómo puedo ajustar la posición y el tamaño del gráfico de anillos en la diapositiva?
 
 Puede cambiar la posición y el tamaño del gráfico de anillos modificando los parámetros en el `addChart` método. Los cuatro números de ese método corresponden a las coordenadas X e Y de la esquina superior izquierda del gráfico y a su ancho y alto, respectivamente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

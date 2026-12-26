@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создать круговую диаграмму в PowerPoint с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -164,11 +159,3 @@ using (Presentation pres = new Presentation())
 - **Форум поддержки**: [Поддержка Aspose](https://forum.aspose.com/c/slides/11)
 
 Мы надеемся, что этот урок поможет вам улучшить ваши презентации с помощью Aspose.Slides. Попробуйте реализовать эти функции и изучите возможности!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

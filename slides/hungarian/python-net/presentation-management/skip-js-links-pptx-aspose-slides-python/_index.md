@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # JavaScript linkek kihagyása PowerPoint exportálásokban az Aspose.Slides for Python használatával
 
 ## Bevezetés
@@ -140,11 +135,3 @@ Készen állsz kipróbálni? Alkalmazd ezt a megoldást a következő projektedb
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
 
 Indulj el az utazásra az Aspose.Slides segítségével, és hozd ki PowerPoint prezentációidban rejlő összes lehetőséget!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

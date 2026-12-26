@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sterowanie multimediami za pomocą Aspose.Slides dla Java
-
 
 dzisiejszej erze cyfrowej prezentacje nie są już tylko statycznymi slajdami z tekstem i obrazami. Ewoluowały w dynamiczne, interaktywne doświadczenia, które angażują i urzekają odbiorców. Jeśli jesteś programistą Java i chcesz dodać nowy wymiar do swoich prezentacji, jesteś we właściwym miejscu. W tym artykule przyjrzymy się, jak implementować kontrolki multimediów w slajdach Java, korzystając z samouczków Aspose.Slides for Java.
 
@@ -59,11 +52,3 @@ Opanuj obsługę przerwań Java Slides za pomocą Aspose.Slides for Java. Ten sz
 Dowiedz się, jak aktualizować właściwości prezentacji w slajdach Java przy użyciu Aspose.Slides for Java. Dostosuj autora, tytuł i inne elementy, aby prezentacje były efektowne.
 ### [Aktualizowanie właściwości prezentacji przy użyciu innej prezentacji jako szablonu w slajdach Java](./update-presentation-properties-using-another-presentation-as-a-template-in-java-slides/)
 Ulepsz prezentacje PowerPoint za pomocą zaktualizowanych metadanych, korzystając z Aspose.Slides for Java. Naucz się aktualizować właściwości, takie jak autor, tytuł i słowa kluczowe, korzystając z szablonów w Java Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

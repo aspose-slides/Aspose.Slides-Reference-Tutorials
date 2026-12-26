@@ -7,14 +7,7 @@ weight: 22
 url: /net/slide-access-and-manipulation/clone-slide-within-same-presentation-to-end/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Duplicate Slide to the End of Existing Presentation
-
 
 ## Introduction to Aspose.Slides for .NET
 
@@ -104,11 +97,3 @@ Yes, Aspose.Slides supports various PowerPoint formats, including PPT, PPTX, PPS
 ### Can I modify slide content using Aspose.Slides?
 
 Absolutely! Aspose.Slides allows you to not only duplicate slides but also manipulate their content, such as text, images, shapes, and animations, programmatically.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

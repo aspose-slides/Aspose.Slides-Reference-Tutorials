@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용하여 Python에서 데이터 레이블이 있는 거품형 차트를 만드는 방법
 ## 소개
 데이터 시각화는 통찰력과 추세를 효과적으로 전달하는 데 필수적입니다. 데이터 레이블을 수동으로 추가하는 것은 번거롭고 오류가 발생하기 쉽습니다. 이 튜토리얼에서는 Python용 Aspose.Slides를 사용하여 이 프로세스를 자동화하는 방법을 보여줍니다. 프레젠테이션의 셀 값을 기반으로 데이터 레이블이 자동으로 지정된 버블 차트를 만들 수 있습니다.
@@ -133,11 +128,3 @@ A: 다음을 통해 신청하세요. [구매 페이지](https://purchase.aspose.
 답변: 버블, 막대, 라인 등 다양한 차트를 지원합니다.
 **질문 5: 차트의 기존 데이터 레이블을 업데이트하려면 어떻게 해야 하나요?**
 A: 수정하다 `value_from_cell` 위에 표시된 대로 새 셀 값을 가리키는 속성입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

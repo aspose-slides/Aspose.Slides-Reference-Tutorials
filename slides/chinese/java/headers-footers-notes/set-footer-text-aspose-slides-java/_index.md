@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Java 在演示文稿中实现页脚文本
 
 在当今竞争激烈的商业环境中，制作专业的演示文稿至关重要。品牌页脚可以通过提供联系信息或会议记录来增强您的演示文稿。如果您使用 Java 并结合 Aspose.Slides 来自动化此过程，那么设置页脚将变得前所未有的简单。本教程将指导您在 Aspose.Slides for Java 中实现“设置页脚文本”功能。
@@ -184,11 +179,3 @@ A5：探索综合 [Aspose.Slides 文档](https://reference。aspose.com/slides/j
 - **支持论坛**： [Aspose 社区支持](https://forum.aspose.com/c/slides/11)
 
 既然你已经掌握了这些知识，为什么不今天就开始设置演示文稿页脚呢？祝你编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

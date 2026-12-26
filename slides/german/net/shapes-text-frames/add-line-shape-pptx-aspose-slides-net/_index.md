@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So fügen Sie PowerPoint-Folien mit Aspose.Slides .NET eine Linienform hinzu: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -116,11 +111,3 @@ Speichern Sie abschließend Ihre Präsentation mit der neu hinzugefügten Form.
 ```csharp
 pres.Save(dataDir + "/LineShape1_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

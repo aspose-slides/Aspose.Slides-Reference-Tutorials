@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java를 사용한 효율적인 PowerPoint 형식 검증
 
 ## 소개
@@ -168,11 +163,3 @@ int loadFormat = PresentationFactory.getInstance().getPresentationInfo(filePath)
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이 포괄적인 가이드를 통해 이제 Aspose.Slides를 사용하여 Java 프로젝트에서 프레젠테이션 형식을 보다 효율적으로 처리할 수 있게 되었습니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

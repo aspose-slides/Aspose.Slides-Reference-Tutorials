@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare testo 3D nelle presentazioni di PowerPoint utilizzando Aspose.Slides per Java
 
 ## Introduzione
@@ -209,11 +204,3 @@ Esplora le funzionalità aggiuntive in [Documentazione di Aspose.Slides](https:/
 - "Aspose.Slides per Java"
 - "Testo 3D nelle presentazioni PowerPoint"
 - "Libreria Java PowerPoint"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

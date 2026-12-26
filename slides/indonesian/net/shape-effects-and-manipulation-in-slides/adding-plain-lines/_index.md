@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Garis Polos ke Slide Presentasi menggunakan Aspose.Slides
 
 ## Perkenalan
@@ -75,11 +69,3 @@ A: Jelajahi dokumentasi [Di Sini](https://reference.aspose.com/slides/net/).
 A: Kunjungi [Di Sini](https://purchase.aspose.com/temporary-license/) untuk lisensi sementara.
 ### T: Menghadapi masalah? Di mana saya bisa mendapatkan dukungan?
 A: Cari bantuan di [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

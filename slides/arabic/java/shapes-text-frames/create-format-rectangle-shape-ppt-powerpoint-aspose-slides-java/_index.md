@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء شكل مستطيل وتنسيقه في PowerPoint باستخدام Aspose.Slides لـ Java
 
 ## مقدمة
@@ -202,11 +197,3 @@ public void addFormattedRectangle(String presPath) {
 
 **س: هل هناك أي قيود عند استخدام Aspose.Slides لـ Java؟**
 ج: المكتبة غنية بالمميزات، ولكن عليك دائمًا مراجعة أحدث الوثائق بحثًا عن أي قيود على الاستخدام.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

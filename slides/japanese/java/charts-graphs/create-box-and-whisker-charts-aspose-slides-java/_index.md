@@ -66,10 +66,6 @@ url: /ja/java/charts-graphs/create-box-and-whisker-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for PowerPoint を使用して Java で箱ひげ図を作成する方法
 
 このガイドでは、Aspose.Slides を使用して **Java で箱ひげ図を作成** し、チャートを PowerPoint スライドに直接埋め込みます。プログラムで箱ひげ図を生成することで、Java コードを離れることなく生の統計データを明確な視覚的インサイトに変換できます。PowerPoint のレポートを自動化する必要がある場合、Aspose.Slides for Java は信頼性が高く高性能な API を提供します。
@@ -306,10 +302,3 @@ Aspose.Slides は、**500 以上のスライド**と **100 000 以上のデー
 - [Aspose.Slides for Java を使用して PowerPoint にチャートを追加する方法：ステップバイステップガイド](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Java で Aspose.Slides を使用して PowerPoint チャートを作成する](/slides/java/charts-graphs/aspose-slides-java-chart-manipulation/)
 - [Aspose.Slides for Java を使用して PowerPoint チャートにアニメーションを追加する – ステップバイステップガイド](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

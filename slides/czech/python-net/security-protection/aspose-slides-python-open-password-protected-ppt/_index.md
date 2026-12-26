@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Odemkněte heslem chráněné PPT prezentace pomocí Aspose.Slides v Pythonu: Podrobný návod
 
 ## Zavedení
@@ -145,11 +140,3 @@ Prozkoumejte další funkce Aspose.Slides ponořením se do jeho rozsáhlé doku
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Tato komplexní příručka poskytuje vše, co potřebujete k efektivnímu využití Aspose.Slides pro Python, a usnadní vám tak práci s prezentacemi chráněnými heslem více než kdy dříve.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengatur Posisi Jangkar Bingkai Teks di PowerPoint Menggunakan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -148,11 +143,3 @@ Terakhir, simpan presentasi Anda ke lokasi yang diinginkan:
 ```python
 # Tentukan direktori keluaran dan simpan presentasi\presentation.save("YOUR_OUTPUT_DIRECTORY/text_set_anchor_text_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

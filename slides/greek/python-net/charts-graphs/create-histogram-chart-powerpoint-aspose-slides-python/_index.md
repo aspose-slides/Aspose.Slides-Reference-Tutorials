@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε ένα γράφημα ιστογράμματος στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Python
 
 ## Εισαγωγή
@@ -177,11 +172,3 @@ def create_histogram_chart():
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
 
 Αυτό το σεμινάριο παρέχει μια δομημένη προσέγγιση για τη δημιουργία γραφημάτων ιστογράμματος στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Python, παρέχοντάς σας τα εργαλεία που χρειάζεστε για να δημιουργήσετε συναρπαστικές παρουσιάσεις που βασίζονται σε δεδομένα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

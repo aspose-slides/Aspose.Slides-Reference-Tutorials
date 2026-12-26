@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # OLE adatok exportálása PDF-be az Aspose.Slides használatával Pythonban: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -165,11 +160,3 @@ Készen állsz kipróbálni? Hajtsd végre ezeket a lépéseket, és nézd meg, 
 - **Támogatás**: Csatlakozz a beszélgetésekhez, vagy kérj segítséget a következő oldalon: [Aspose Fórum](https://forum.aspose.com/c/slides/11)
 
 Merülj el az OLE adatok PDF-be exportálásában az Aspose.Slides segítségével Pythonban még ma, és fejleszd dokumentumkezelési folyamataidat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

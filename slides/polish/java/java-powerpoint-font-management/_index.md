@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zarządzanie czcionkami Java PowerPoint
 
 ## Wstęp
@@ -80,11 +74,3 @@ Dowiedz się, jak wykonać zamianę czcionek w prezentacjach PowerPoint w język
 Naucz się formatować ramki tekstowe w prezentacjach PowerPoint w Javie za pomocą Aspose.Slides dla Javy. Ulepsz atrakcyjność wizualną swoich slajdów bez wysiłku.
 ### [Efektywny styl tekstu w programie Java PowerPoint](./effective-text-style-data-java-powerpoint/)
 Opanuj manipulację stylem tekstu w prezentacjach PowerPoint w Javie z Aspose.Slides dla Javy. Dostosuj formatowanie dynamicznie, aby tworzyć treści o dużym wpływie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

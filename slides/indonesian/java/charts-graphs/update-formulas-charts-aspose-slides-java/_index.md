@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memperbarui Rumus dalam Bagan Menggunakan Aspose.Slides untuk Java
 
 ## Perkenalan
@@ -179,11 +174,3 @@ A: Jelajahi rangkaian data khusus, modifikasi gaya, dan animasi terintegrasi unt
 - **Uji Coba Gratis**: [Uji Coba Gratis Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Lisensi Sementara**: [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

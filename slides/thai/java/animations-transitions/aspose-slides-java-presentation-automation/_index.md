@@ -65,10 +65,6 @@ url: /th/java/animations-transitions/aspose-slides-java-presentation-automation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างการนำเสนอโดยโปรแกรมใน Java: ทำอัตโนมัติการเปลี่ยนสไลด์ PowerPoint ด้วย Aspose.Slides
 
 ## บทนำ
@@ -269,11 +265,3 @@ A: For high‑volume automation, a **temporary license** for evaluation or a **s
 - [เพิ่มการเปลี่ยนสไลด์ – บทแนะนำ Aspose.Slides สำหรับ Java](/slides/java/animations-transitions/)
 - [วิธีสร้างการเปลี่ยนสไลด์ใน Java ด้วย Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-dynamic-slide-transitions/)
 - [วิธีสร้าง PowerPoint ที่มีแอนิเมชันด้วย Aspose.Slides ใน Java - โหลดและทำแอนิเมชันการนำเสนออย่างง่ายดาย](/slides/java/animations-transitions/master-aspose-slides-java-powerpoint-animations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

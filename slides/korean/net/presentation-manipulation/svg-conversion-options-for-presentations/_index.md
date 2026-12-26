@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 프레젠테이션을 위한 SVG 변환 옵션
-
 
 디지털 시대에 시각적 요소는 정보를 효과적으로 전달하는 데 중요한 역할을 합니다. .NET에서 프레젠테이션을 작업할 때 프레젠테이션 요소를 확장 가능한 벡터 그래픽(SVG)으로 변환하는 기능은 매우 유용합니다. Aspose.Slides for .NET은 SVG 변환을 위한 강력한 솔루션을 제공하여 렌더링 프로세스에 대한 유연성과 제어력을 제공합니다. 이 단계별 튜토리얼에서는 Aspose.Slides for .NET을 활용하여 프레젠테이션 도형을 SVG로 변환하는 방법과 필수 코드 조각을 살펴보겠습니다.
 
@@ -89,12 +82,3 @@ SVGOptions 객체를 수정하여 색상, 글꼴 및 기타 스타일 속성을 
 추가 리소스, 문서 및 지원은 다음에서 찾을 수 있습니다. [Aspose.Slides API 참조](https://reference.aspose.com/slides/net/).
 
 이제 Aspose.Slides for .NET을 사용한 SVG 변환에 대한 확실한 이해를 갖추셨으니, 고품질의 확장 가능한 그래픽으로 프레젠테이션을 더욱 풍성하게 만드실 수 있습니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

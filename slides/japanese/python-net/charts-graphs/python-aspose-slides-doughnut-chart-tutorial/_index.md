@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides を使用して Python でドーナツ チャートを作成する方法: ステップバイステップ ガイド
 
 データビジュアライゼーションにおいて、情報を効果的に提示することは、理解と意思決定に大きな影響を与えます。ビジネスプレゼンテーションを作成する場合でも、複雑なデータセットを分析する場合でも、チャートは不可欠なツールです。様々なチャートの種類の中でも、ドーナツチャートは、直感的な中心の穴を通して比例的なデータを表す魅力的な方法です。このステップバイステップガイドでは、プレゼンテーション操作のための強力なライブラリであるAspose.Slidesを使用して、Pythonでドーナツチャートを作成する方法を解説します。
@@ -179,11 +174,3 @@ Aspose.Slides を使用する際に最適なパフォーマンスを確保する
 - [ライセンスを購入する](https://purchase.aspose.com/buy)
 - [無料トライアルと一時ライセンス](https://releases.aspose.com/slides/python-net/)
 - [Aspose コミュニティフォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

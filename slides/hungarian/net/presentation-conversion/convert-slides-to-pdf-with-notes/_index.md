@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diák konvertálása PDF-be a Jegyzetek segítségével
-
 
 # Lépésről lépésre útmutató írása diák PDF-be konvertálásához jegyzetekkel az Aspose.Slides for .NET használatával
 
@@ -106,11 +99,3 @@ Támogatást és közösségi beszélgetéseket találhatsz itt: [https://forum.
 Igen, ideiglenes jogosítványt vásárolhat a következő címen: [https://purchase.aspose.com/temporary-license/](https://purchase.aspose.com/temporary-license/).
 
 Összefoglalva, az Aspose.Slides for .NET használatával könnyedén konvertálhatsz PowerPoint diákat PDF formátumba, a jegyzetek megőrzése mellett. Ez egy értékes eszköz azoknak a szakembereknek, akiknek prezentációkat kell megosztaniuk kollégáikkal és ügyfeleikkel, miközben biztosítják, hogy a fontos kontextus ne vesszen el.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

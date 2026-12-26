@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบ Layout Master ที่ไม่ได้ใช้งานออกจาก Java Slides
-
 
 ## การแนะนำการลบ Layout Master ที่ไม่ได้ใช้งานใน Java Slides
 
@@ -131,11 +124,3 @@ System.out.println("Layout slides number in result presentation = " + pres.getLa
 ### ฉันสามารถเข้าถึงซอร์สโค้ดที่ใช้ในบทความนี้ได้จากที่ไหน
 
 คุณสามารถค้นหาซอร์สโค้ดที่ใช้ในบทความนี้ได้ภายในตัวอย่างโค้ดที่ให้ไว้ในแต่ละขั้นตอน เพียงคัดลอกและวางโค้ดลงในโปรเจ็กต์ Java ของคุณเพื่อลบต้นแบบเค้าโครงที่ไม่ได้ใช้งานในงานนำเสนอของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

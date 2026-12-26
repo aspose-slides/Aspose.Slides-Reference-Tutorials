@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 掌握投影片操作：新增和修改形狀
 
 ## 介紹
@@ -193,11 +188,3 @@ class ModifyShapeProperties {
    - 在程式碼周圍使用 try-catch 區塊來優雅地管理異常並提供回退機制。
 2. **我可以使用 Aspose.Slides for Java 添加自訂形狀嗎？**
    - 是的，您可以透過定義座標和屬性來建立自訂形狀。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

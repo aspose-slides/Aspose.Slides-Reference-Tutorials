@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak nastavit jednotky os grafu v PowerPointu pomocí Aspose.Slides pro Python
 
 ## Zavedení
@@ -142,11 +137,3 @@ Experimentujte s různými typy a konfiguracemi grafů, abyste si dále vylepši
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Využitím Aspose.Slides pro Python můžete vylepšit své prezentace v PowerPointu o vlastní jednotky os grafu, což zajistí, že vaše data budou přístupná i profesionální. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

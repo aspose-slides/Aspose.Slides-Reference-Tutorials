@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Behärska formkopplingar med Aspose.Slides för .NET
 
 ## Introduktion
@@ -86,11 +80,3 @@ Du kan använda try-catch-block för att hantera undantag. Se [dokumentation](ht
 Ja, du kan ladda ner en gratis testversion [här](https://releases.aspose.com/).
 ### Var kan jag få support för Aspose.Slides?
 Besök [Aspose.Slides-forum](https://forum.aspose.com/c/slides/11) för stöd och diskussioner i samhället.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

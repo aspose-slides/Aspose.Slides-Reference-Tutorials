@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sunburst-Diagramm in Java-Folien
-
 
 ## Einführung in das Sunburst-Diagramm in Java-Folien mit Aspose.Slides
 
@@ -176,11 +169,3 @@ Um dem Sunburst-Diagramm QuickInfos hinzuzufügen, können Sie das Datenbeschrif
 ### Ist es möglich, interaktive Sunburst-Diagramme mit Hyperlinks zu erstellen?
 
 Ja, Sie können interaktive Sunburst-Diagramme mit Hyperlinks erstellen, indem Sie Hyperlinks zu bestimmten Diagrammelementen oder -segmenten hinzufügen. Weitere Informationen zum Hinzufügen von Hyperlinks finden Sie in der Aspose.Slides-Dokumentation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides에서 모양에 대한 경계가 있는 썸네일 만들기
 
 ## 소개
@@ -68,11 +62,3 @@ Aspose.Slides for .NET은 PowerPoint 프레젠테이션 작업 과정을 간소�
 방문하세요 [Aspose.Slides 포럼](https://forum.aspose.com/c/slides/11) 커뮤니티에 연결하고 경험이 풍부한 개발자의 도움을 받으세요.
 ### Aspose.Slides에 대한 임시 라이선스를 얻을 수 있나요?
 네, 임시면허를 취득할 수 있습니다. [여기](https://purchase.aspose.com/temporary-license/) 단기 프로젝트에 필요한 경우.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

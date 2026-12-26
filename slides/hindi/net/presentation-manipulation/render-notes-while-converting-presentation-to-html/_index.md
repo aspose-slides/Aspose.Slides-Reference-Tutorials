@@ -7,14 +7,7 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # प्रेजेंटेशन को HTML में परिवर्तित करते समय नोट्स प्रस्तुत करें
-
 
 आज के डिजिटल युग में, प्रेजेंटेशन को HTML फॉर्मेट में बदलना एक आम ज़रूरत बन गई है। यह आपको अपनी प्रेजेंटेशन को वेब पर आसानी से शेयर करने की सुविधा देता है, जिससे वे ज़्यादा लोगों तक पहुँच पाते हैं। Aspose.Slides for .NET एक शक्तिशाली टूल है जो इस प्रक्रिया को आसान बनाता है। इस चरण-दर-चरण ट्यूटोरियल में, हम आपको Aspose.Slides for .NET का उपयोग करके प्रेजेंटेशन को HTML में बदलने की प्रक्रिया के बारे में बताएँगे।
 
@@ -87,12 +80,3 @@ Aspose.Slides for .NET रूपांतरण प्रक्रिया प�
 यदि आपको कोई समस्या आती है या आपके कोई प्रश्न हैं, तो आप सहायता मांग सकते हैं [Aspose.Slides फ़ोरम](https://forum.aspose.com/).
 
 इन चरणों का पालन करके, आप आसानी से Aspose.Slides for .NET का उपयोग करके अपने PowerPoint प्रस्तुतियों को HTML में बदल सकते हैं। अपने प्रस्तुतियों को व्यापक दर्शकों के साथ ऑनलाइन साझा करने का आनंद लें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

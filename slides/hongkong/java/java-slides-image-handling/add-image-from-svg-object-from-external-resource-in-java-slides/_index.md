@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 投影片中從外部資源的 SVG 物件新增映像
-
 
 ## Java 投影片中從外部資源的 SVG 物件新增影像的介紹
 
@@ -126,11 +119,3 @@ Aspose.Slides for Java 支援各種 SVG 格式，但建議確保您的 SVG 檔�
 ### 我可以將動畫套用到幻燈片中新增的 SVG 圖像嗎？
 
 是的，您可以使用 Aspose.Slides 將動畫套用至投影片中的 SVG 圖像以建立動態簡報。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

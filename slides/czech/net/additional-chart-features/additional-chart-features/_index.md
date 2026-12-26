@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prozkoumání pokročilých funkcí grafů s Aspose.Slides pro .NET
-
 
 Ve světě vizualizace dat a návrhu prezentací vyniká Aspose.Slides pro .NET jako výkonný nástroj pro vytváření úžasných grafů a vylepšení vašich prezentací v PowerPointu. Tento podrobný průvodce vás provede různými pokročilými funkcemi grafů, které Aspose.Slides pro .NET nabízí. Ať už jste vývojář nebo nadšenec do prezentací, tento tutoriál vám pomůže plně využít potenciál této knihovny.
 
@@ -156,11 +149,3 @@ Ano, knihovnu si můžete prohlédnout s bezplatnou zkušební verzí dostupnou 
 ### Jak mohu získat podporu nebo pomoc s Aspose.Slides pro .NET?
 
 V případě technických dotazů nebo potřeby podpory můžete navštívit [Fórum Aspose.Slides](https://forum.aspose.com/), kde najdete odpovědi na běžné otázky a získáte pomoc od komunity.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

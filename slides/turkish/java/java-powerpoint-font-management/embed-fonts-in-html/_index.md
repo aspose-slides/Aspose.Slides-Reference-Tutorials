@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for Java kullanarak HTML'e Fontları Gömün
 
 ## giriiş
@@ -66,11 +60,3 @@ Evet, ücretsiz deneme sürümünü şu adresten indirebilirsiniz: [Burada](http
 Ziyaret edebilirsiniz [Aspose.Slides forumu](https://forum.aspose.com/c/slides/11) Topluluk desteği için veya profesyonel yardım için Aspose destek ile iletişime geçin.
 ### Aspose.Slides for Java için geçici bir lisans satın alabilir miyim?
 Evet, geçici bir lisans alabilirsiniz. [satın alma sayfası](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

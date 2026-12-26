@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tulajdonságdiagramok kezelése Java diákban
-
 
 ## Bevezetés a Java diák tulajdonságainak és diagramjainak kezelésébe az Aspose.Slides használatával
 
@@ -206,11 +199,3 @@ Az X és Y tengelyek eltérő forgatási szögének beállításához használja
 ### Milyen egyéb 3D tulajdonságokat testreszabhatok?
 
 A diagram egyéb 3D tulajdonságait, például a mélységet, a perspektívát és a megvilágítást az Aspose.Slides dokumentációjában tekintheti meg.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

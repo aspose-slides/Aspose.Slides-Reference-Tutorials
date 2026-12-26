@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية عرض تسميات المخططات في عروض PowerPoint باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -142,11 +137,3 @@ def display_chart_labels():
 - نسخة تجريبية مجانية: [تنزيل النسخة التجريبية](https://releases.aspose.com/slides/python-net/)
 - رخصة مؤقتة: [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - يدعم: [منتدى أسبوزي](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

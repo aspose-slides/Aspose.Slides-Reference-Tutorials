@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint-Animationen und -Effekte
 
 ## Einführung
@@ -43,11 +37,3 @@ Erfahren Sie in unserer ausführlichen Schritt-für-Schritt-Anleitung, wie Sie m
 Erfahren Sie, wie Sie mit Aspose.Slides Innenschatteneffekte auf Formen in Java PowerPoint-Präsentationen anwenden. Optimieren Sie Ihre Folien mit dieser Schritt-für-Schritt-Anleitung.
 ### [Äußeren Schatten in PowerPoint mit Java anwenden](./apply-outer-shadow-powerpoint-java/)
 Erfahren Sie, wie Sie mit Aspose.Slides mithilfe von Java einen äußeren Schatteneffekt in PowerPoint anwenden. Verleihen Sie Ihren Präsentationen Tiefe und visuelle Attraktivität.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

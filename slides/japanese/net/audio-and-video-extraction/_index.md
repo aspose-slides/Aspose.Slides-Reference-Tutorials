@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # オーディオとビデオの抽出
-
 
 ## 導入：
 
@@ -39,11 +32,3 @@ Aspose.Slides for .NET を使用してハイパーリンクからオーディオ
 Aspose.Slides for .NET を使用して、PowerPoint のタイムラインからオーディオを抽出する方法を学びましょう。コード例を交えたステップバイステップのガイドです。
 ### [スライドからビデオを抽出する](./extract-video/)
 Aspose.Slides for .NET を使って、PowerPoint スライドからビデオを抽出する方法をマスターしましょう。コード例付きのガイドをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

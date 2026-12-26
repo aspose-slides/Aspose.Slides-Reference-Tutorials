@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
- 
 # Crie um gráfico de mapa de árvore no PowerPoint usando Aspose.Slides
   
 Criar um gráfico de mapa de árvore no PowerPoint pode ser fácil com o Aspose.Slides para .NET. Esta poderosa API permite criar apresentações visuais impressionantes usando código. Neste tutorial, você aprenderá a criar um gráfico de mapa de árvore com ramificações, hastes e folhas hierárquicas para representar dados de forma eficaz. Seja gerando relatórios dinâmicos ou visualizando conjuntos de dados complexos, o Aspose.Slides torna tudo simples e eficiente. Siga o guia passo a passo abaixo para implementar esta solução em seu aplicativo .NET.  
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/charts/tree-map-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Instruções de instalação:  
 Para começar a usar o Aspose.Slides para .NET, siga estas etapas:  
@@ -46,11 +34,3 @@ Para começar a usar o Aspose.Slides para .NET, siga estas etapas:
 [Referência da API do Aspose.Slides para .NET](https://reference.aspose.com/slides/net/)
 
 Para suporte e dúvidas, visite o [Fórum de Suporte Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تمييز النص في PowerPoint باستخدام Java
 
 ## مقدمة
@@ -70,11 +64,3 @@ Aspose.Slides for Java عبارة عن واجهة برمجة تطبيقات Java
 يدعم Aspose.Slides for Java حفظ العروض التقديمية بتنسيقات مختلفة بما في ذلك PPTX وPPT وPDF والمزيد.
 ### هل Aspose.Slides for Java متوافق مع Java SE Development Kit؟
 نعم، Aspose.Slides for Java متوافق مع Java SE Development Kit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

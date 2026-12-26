@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u de PDF-paginagrootte voor presentaties instelt met Aspose.Slides voor Java
 ## Invoering
 Wilt u de paginagrootte aanpassen van een PDF die u met Java vanuit uw presentatie hebt geëxporteerd? Of u nu dia's voorbereidt om af te drukken of ze digitaal deelt, het instellen van een geschikte paginagrootte is cruciaal. Deze tutorial begeleidt u bij het gebruik van Aspose.Slides voor Java om de paginagrootte in te stellen bij het exporteren van een presentatie naar PDF. Door deze vaardigheid onder de knie te krijgen, zorgt u ervoor dat uw presentaties naadloos voldoen aan specifieke opmaakvereisten.
@@ -107,11 +102,3 @@ A3: Regelmatig updaten naar de nieuwste versie, licenties goed beheren en presta
 - [Koop een licentie](https://purchase.aspose.com/buy)
 - [Gratis proefversie en tijdelijke licentie](https://releases.aspose.com/slides/java/)
 Ontdek deze bronnen om je kennis en vaardigheden met Aspose.Slides voor Java te vergroten. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

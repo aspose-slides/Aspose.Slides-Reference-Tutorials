@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschen der Formausrichtung in PowerPoint mit Aspose.Slides für .NET
 
 ## Einführung
@@ -190,11 +185,3 @@ Sind Sie bereit, Ihre Präsentationsfähigkeiten auf das nächste Level zu heben
 - **Kostenlose Testversion**: Beginnen Sie mit einer kostenlosen Testversion, die auf ihrer [Veröffentlichungsseite](https://releases.aspose.com/slides/net/)
 - **Temporäre Lizenz**Beantragen Sie eine vorläufige Lizenz über die [Lizenzseite](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: Nehmen Sie an Diskussionen teil und suchen Sie Hilfe bei der [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

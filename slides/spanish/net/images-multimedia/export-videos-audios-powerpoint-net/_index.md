@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exportar vídeos y audios desde presentaciones de PowerPoint con Aspose.Slides .NET
 
 ## Introducción
@@ -192,11 +187,3 @@ Siguiendo esta guía, ha aprendido a extraer vídeos y audios de presentaciones 
    - API robusta con amplia documentación.
 2. **¿Puedo extraer otros tipos de medios de las presentaciones?**
    - Actualmente, este tutorial se centra en vídeos y audios. Sin embargo, Aspose.Slides permite extraer varios tipos de archivos multimedia.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

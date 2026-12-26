@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحويل شرائح PowerPoint إلى EMF باستخدام Aspose.Slides لـ .NET
 ## مقدمة
 هل ترغب في تحويل شرائح PowerPoint بسلاسة إلى تنسيق متعدد الاستخدامات مثل Enhanced Metafile (EMF) للطباعة عالية الجودة أو للتضمين في التطبيقات؟ يرشدك هذا البرنامج التعليمي خلال استخدام **Aspose.Slides لـ .NET** لتحويل الشريحة الأولى من العرض التقديمي الخاص بك إلى ملف EMF.
@@ -132,11 +127,3 @@ presentation.Slides[0].WriteAsEmf(fileStream);
 - **شراء**: شراء ترخيص تجاري في [شراء Aspose](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية**:ابدأ بفترة تجريبية مدتها 30 يومًا في [نسخة تجريبية مجانية](https://releases.aspose.com/slides/net/)
 - **رخصة مؤقتة**:طلب ترخيص مؤقت من [ترخيص Aspose](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

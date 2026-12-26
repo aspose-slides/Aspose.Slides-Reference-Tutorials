@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Contrôles multimédias du diaporama dans Java Slides
-
 
 ## Introduction aux contrôles multimédias de diaporama dans Java Slides
 
@@ -116,11 +109,3 @@ Pour qu'une vidéo soit lue automatiquement lorsqu'une diapositive apparaît, vo
 ### Existe-t-il un moyen d’ajouter des sous-titres ou des légendes aux vidéos dans Java Slides ?
 
 Oui, vous pouvez ajouter des sous-titres ou des légendes à vos vidéos dans Java Slides en ajoutant des blocs de texte ou des formes à la diapositive contenant la vidéo. Vous pouvez ensuite synchroniser le texte avec la lecture de la vidéo grâce aux paramètres de minutage.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

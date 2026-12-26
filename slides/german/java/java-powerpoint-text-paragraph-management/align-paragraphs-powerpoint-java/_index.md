@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Absätze in PowerPoint mit Java ausrichten
 
 ## Einführung
@@ -80,11 +74,3 @@ Umfassende Dokumentation und Codebeispiele finden Sie unter [Aspose.Slides für 
 Aspose.Slides unterstützt eine breite Palette von PowerPoint-Formaten und gewährleistet so die Kompatibilität zwischen verschiedenen Versionen.
 ### Kann ich Aspose.Slides vor dem Kauf ausprobieren?
 Ja, Sie können eine kostenlose Testversion herunterladen von [Hier](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

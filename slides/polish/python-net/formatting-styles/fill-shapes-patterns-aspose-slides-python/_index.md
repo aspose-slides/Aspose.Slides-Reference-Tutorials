@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wypełnianie kształtów wzorami w Aspose.Slides dla Pythona
 
 Witamy w naszym kompleksowym przewodniku dotyczącym ulepszania prezentacji poprzez wypełnianie kształtów wzorami za pomocą **Aspose.Slides dla Pythona**! Niezależnie od tego, czy jesteś doświadczonym programistą, czy nowicjuszem w automatyzacji prezentacji, ten samouczek przeprowadzi Cię przez każdy etap procesu. Dowiedz się, jak bez wysiłku tworzyć atrakcyjne wizualnie slajdy.
@@ -151,11 +146,3 @@ Zachęcamy do zastosowania tych umiejętności w kolejnym projekcie i zobaczenia
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Przeglądaj te zasoby, aby pogłębić swoją wiedzę na temat Aspose.Slides dla Pythona i nie wahaj się dołączyć do forów społeczności, jeśli potrzebujesz dalszej pomocy. Ciesz się tworzeniem oszałamiających prezentacji!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

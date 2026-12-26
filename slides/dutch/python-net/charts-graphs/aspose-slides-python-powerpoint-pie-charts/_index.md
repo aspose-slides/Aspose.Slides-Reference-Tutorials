@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maak PowerPoint-cirkeldiagrammen met Aspose.Slides voor Python
 
 **Categorie:** Grafieken en diagrammen
@@ -211,11 +206,3 @@ Door deze handleiding te volgen, hebt u geleerd hoe u een cirkeldiagram in Power
 - "Aspose.Slides voor Python"
 - "PowerPoint-cirkeldiagram"
 - "Python PowerPoint-grafieken"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formattazione e aggiornamenti delle tabelle di Java PowerPoint
-
 
 ## Introduzione
 
@@ -44,11 +37,3 @@ Scopri come formattare il testo all'interno delle colonne delle tabelle in Power
 Scopri come formattare il testo all'interno delle righe di una tabella in PowerPoint utilizzando Aspose.Slides per Java. Migliora le tue presentazioni con la nostra guida passo passo.
 ### [Aggiornare la tabella esistente in PowerPoint utilizzando Java](./update-existing-table-powerpoint-java/)
 Scopri come aggiornare le tabelle esistenti in PowerPoint utilizzando Java con Aspose.Slides. Guida passo passo, istruzioni dettagliate e FAQ incluse.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

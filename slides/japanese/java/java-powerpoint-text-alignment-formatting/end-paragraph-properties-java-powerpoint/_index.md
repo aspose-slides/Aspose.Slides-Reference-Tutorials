@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint の段落終了プロパティ
 
 ## 導入
@@ -93,11 +87,3 @@ if (pres != null) {
 はい、Aspose.Slides API を通じてスライドにアニメーションやトランジションを追加できます。
 ### 問題が発生した場合や質問がある場合、どこでサポートを受けられますか?
 訪問することができます [Aspose.Slides フォーラム](https://forum.aspose.com/c/slides/11) サポートとコミュニティのディスカッションのため。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

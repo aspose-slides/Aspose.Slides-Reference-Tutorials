@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Accesso e identificazione dei layout SmartArt in PowerPoint tramite Aspose.Slides Python
 
 ## Introduzione
@@ -140,12 +135,3 @@ Prova ad implementare questa soluzione nei tuoi progetti per constatarne in prim
 - **Prova gratuita**: [Prova Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **Licenza temporanea**: [Ottieni la licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

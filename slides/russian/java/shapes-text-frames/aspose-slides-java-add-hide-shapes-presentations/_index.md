@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Slides Java: добавление и скрытие фигур в презентациях
 
 Хотите улучшить презентации PowerPoint, добавив динамические фигуры или программно управляя их видимостью? Это руководство проведет вас через использование Aspose.Slides для Java, надежной библиотеки, разработанной для создания и управления файлами PowerPoint с легкостью. Независимо от того, автоматизируете ли вы создание слайдов или настраиваете видимость контента, освоение этих навыков может значительно оптимизировать ваш рабочий процесс.
@@ -189,11 +184,3 @@ for (int i = 0; i < iCount; i++) {
 - **Поддерживать**: [Форумы Aspose](https://forum.aspose.com/c/slides/11)
 
 Начните свой путь к освоению Aspose.Slides для Java уже сегодня и измените свой подход к работе с контентом презентаций!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

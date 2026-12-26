@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Java PowerPoint: Menerapkan Bayangan Dalam ke Teks dengan Aspose.Slides
 
 ## Perkenalan
@@ -192,11 +187,3 @@ A: Kunjungi [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java
 - **Dokumentasi**:Jelajahi panduan terperinci di [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/).
 - **Unduh**:Dapatkan versi terbaru dari [Rilis](https://releases.aspose.com/slides/java/).
 - **Pembelian**: Dapatkan lisensi secara langsung melalui [Halaman Pembelian Aspose](https://www.aspose.com/purchase/default.aspx).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

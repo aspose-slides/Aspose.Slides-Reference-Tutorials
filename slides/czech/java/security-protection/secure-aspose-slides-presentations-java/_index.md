@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zabezpečit prezentace Aspose.Slides ochranou proti zápisu pomocí Javy
 
 Vítejte v tomto komplexním průvodci zabezpečením vašich prezentací pomocí výkonné knihovny Aspose.Slides v Javě! Dnes se ponoříme do nastavení adresářů, vytváření instancí prezentačních objektů, používání hesel pro ochranu proti zápisu a bezpečného ukládání prezentací. Ať už jste zkušený vývojář, nebo teprve začínáte, tento tutoriál vás vybaví základními dovednostmi pro ochranu citlivých informací ve vašich prezentacích.
@@ -170,11 +165,3 @@ A5: Ujistěte se, že adresář existuje a že máte oprávnění k zápisu. Tak
 - **Zakoupit licenci**: [Koupit Aspose.Slides](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze**: [Bezplatné zkušební verze Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Dočasná licence**: [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

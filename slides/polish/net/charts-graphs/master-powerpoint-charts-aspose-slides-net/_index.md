@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie wykresów PowerPoint za pomocą Aspose.Slides .NET
 
 ## Wstęp
@@ -276,11 +271,3 @@ class Program
 ## Wniosek
 
 Dzięki temu kompleksowemu przewodnikowi opanujesz tworzenie i dostosowywanie wykresów programu PowerPoint za pomocą **Aspose.Slides dla .NET**. Ten samouczek obejmuje wszystko, od konfiguracji środowiska po ulepszanie wizualizacji wykresów i zapisywanie prezentacji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

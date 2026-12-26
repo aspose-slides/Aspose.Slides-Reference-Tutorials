@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustawianie lokalnych wartości wysokości czcionki w programie PowerPoint za pomocą języka Java
 
 ## Wstęp
@@ -73,11 +67,3 @@ Tak, możesz otrzymać bezpłatną wersję próbną [Tutaj](https://releases.asp
 Aby uzyskać pomoc, odwiedź stronę [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### Gdzie mogę nabyć licencję na Aspose.Slides dla Java?
 Możesz kupić licencję [Tutaj](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

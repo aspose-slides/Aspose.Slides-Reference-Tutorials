@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo configurar la transparencia de una tabla en PowerPoint con Aspose.Slides .NET
 
 ## Introducción
@@ -153,11 +148,3 @@ Verifique los índices de forma inspeccionando la estructura de su presentación
 - **Prueba gratuita:** [Comience una prueba gratuita](https://releases.aspose.com/slides/net/)
 - **Licencia temporal:** [Obtener temporalmente](https://purchase.aspose.com/temporary-license/)
 - **Foro de soporte:** [Comunidad Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

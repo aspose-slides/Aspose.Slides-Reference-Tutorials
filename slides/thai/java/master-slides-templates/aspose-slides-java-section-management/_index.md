@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # จัดการส่วนการนำเสนออย่างมีประสิทธิภาพด้วย Aspose.Slides สำหรับ Java
 ## การแนะนำ
 การจัดการส่วนต่างๆ ของงานนำเสนอ PowerPoint อาจใช้เวลานาน การใช้ Aspose.Slides สำหรับ Java เพื่อทำให้กระบวนการนี้เป็นอัตโนมัติจะช่วยประหยัดเวลาและลดข้อผิดพลาด บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการจัดการส่วนต่างๆ ของงานนำเสนออย่างราบรื่น ซึ่งจะช่วยเพิ่มประสิทธิภาพในเวิร์กโฟลว์ของคุณ
@@ -173,11 +168,3 @@ pres.save(dataDir + "/result_rename_section.pptx", SaveFormat.Pptx);
 2. **สื่อการเรียนรู้:** จัดระเบียบเนื้อหาใหม่เพื่อความชัดเจนและการไหลลื่นของตรรกะในสื่อการเรียนการสอน
 3. **แคมเปญการตลาด:** ปรับปรุงการนำเสนอส่งเสริมการขายโดยการปรับโครงสร้างสไลด์เพื่อสร้างผลกระทบ
 4. **การวางแผนกิจกรรม:** จัดการการนำเสนอขนาดใหญ่โดยแบ่งออกเป็นส่วนต่างๆ ที่กำหนดไว้ชัดเจน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

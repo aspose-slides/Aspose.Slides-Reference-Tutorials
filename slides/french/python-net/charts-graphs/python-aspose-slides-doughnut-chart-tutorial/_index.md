@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer des graphiques en anneau en Python avec Aspose.Slides : guide étape par étape
 
 Dans le domaine de la visualisation de données, une présentation efficace des informations peut avoir un impact significatif sur la compréhension et la prise de décision. Que vous rédigiez une présentation commerciale ou analysiez des ensembles de données complexes, les graphiques sont des outils essentiels. Parmi les différents types de graphiques, les graphiques en anneau offrent une façon attrayante de représenter des données proportionnelles grâce à un trou central intuitif. Ce guide étape par étape vous guidera dans la création d'un graphique en anneau en Python avec Aspose.Slides, une puissante bibliothèque pour la manipulation de présentations.
@@ -179,11 +174,3 @@ En suivant ce guide, vous avez appris à créer des graphiques en anneau dynamiq
 - [Acheter une licence](https://purchase.aspose.com/buy)
 - [Essai gratuit et licence temporaire](https://releases.aspose.com/slides/python-net/)
 - [Forum communautaire Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

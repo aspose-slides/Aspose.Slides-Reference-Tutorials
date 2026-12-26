@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Özellik Grafiklerini Yönetin
-
 
 ## Aspose.Slides kullanarak Java Slaytlarında Özellikleri ve Grafikleri Yönetmeye Giriş
 
@@ -206,11 +199,3 @@ X ve Y eksenleri için farklı bir dönüş açısı ayarlamak için şunu kulla
 ### Başka hangi 3B özelliklerini özelleştirebilirim?
 
 Aspose.Slides belgelerine başvurarak grafiğin derinlik, perspektif ve aydınlatma gibi diğer 3B özelliklerini inceleyebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tabelmanipulatie in PowerPoint onder de knie krijgen met Aspose.Slides voor Java
 
 ## Invoering
@@ -249,11 +244,3 @@ Het beheersen van tabelmanipulatie in PowerPoint kan nuttig zijn voor:
 - **Presentaties over gegevensanalyse**: Geef complexe datasets efficiënt weer.
 
 Door deze taken te automatiseren bespaart u tijd en zorgt u voor consistentie in uw presentaties.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

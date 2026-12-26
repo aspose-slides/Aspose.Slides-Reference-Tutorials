@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ta bort bildanteckningar effektivt från PowerPoint med hjälp av Aspose.Slides Python
 
 ## Introduktion
@@ -140,11 +135,3 @@ Som nästa steg, utforska fler funktioner i Aspose.Slides eller integrera det i 
 - **Supportforum:** [Aspose Support Community](https://forum.aspose.com/c/slides/11)
 
 Vi hoppas att den här handledningen har varit till hjälp för att visa hur man använder Aspose.Slides med Python för dina presentationsbehov. Börja implementera idag och utforska de stora möjligheterna i detta kraftfulla bibliotek!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

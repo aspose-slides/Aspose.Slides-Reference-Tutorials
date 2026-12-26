@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με την εφεδρική γραμματοσειρά σε παρουσιάσεις χρησιμοποιώντας το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -204,11 +199,3 @@ using (Presentation pres = new Presentation(dataDir + "input.pptx"))
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
 
 Ξεκινήστε να εφαρμόζετε αυτές τις τεχνικές σήμερα και αναβαθμίστε το επίπεδο των παρουσιάσεών σας με το Aspose.Slides για .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

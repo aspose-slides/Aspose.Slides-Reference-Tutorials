@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyrównywanie kształtów i formatowanie na slajdach
-
 
 ## Wstęp
 
@@ -52,11 +45,3 @@ Dowiedz się, jak tworzyć wciągające slajdy prezentacji ze szkicowanymi kszta
 Dowiedz się, jak dodać przesunięcie rozciągające z lewej strony dla ramki obrazu w programie PowerPoint przy użyciu Aspose.Slides dla .NET. Przewodnik krok po kroku z pełnym przykładem kodu źródłowego.
 ### [Podmiana tytułu obrazu ramki obiektu OLE w slajdach prezentacji](./substituting-picture-title-ole-object-frame/)
 Dowiedz się, jak podmieniać tytuły obrazów ramek obiektów OLE na slajdach prezentacji przy użyciu Aspose.Slides dla .NET. Przewodnik krok po kroku z kompletnym kodem źródłowym.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

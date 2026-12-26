@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Klonování tabulky v PowerPointu pomocí Javy
 
 ## Zavedení
@@ -127,11 +121,3 @@ Ano, můžete si stáhnout bezplatnou zkušební verzi z [stránka ke stažení]
 Ano, pro produkční použití potřebujete licenci. Můžete získat dočasnou licenci. [zde](https://purchase.aspose.com/temporary-license/).
 ### Kde mohu získat podporu pro Aspose.Slides?
 Podporu můžete získat od Aspose.Slides [fórum podpory](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

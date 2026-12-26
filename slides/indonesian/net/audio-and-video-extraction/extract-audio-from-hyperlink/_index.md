@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Audio dari Hyperlink PowerPoint dengan Aspose.Slides
-
 
 Dalam dunia presentasi multimedia, audio memegang peranan penting dalam meningkatkan dampak keseluruhan slide Anda. Pernahkah Anda menemukan presentasi PowerPoint dengan hyperlink audio dan bertanya-tanya bagaimana cara mengekstrak audio untuk penggunaan lain? Dengan Aspose.Slides for .NET, Anda dapat dengan mudah mencapai tugas ini. Dalam panduan langkah demi langkah ini, kami akan memandu Anda melalui proses mengekstrak audio dari hyperlink dalam presentasi PowerPoint.
 
@@ -113,12 +106,3 @@ Ya, Anda dapat memperoleh lisensi sementara untuk Aspose.Slides untuk .NET untuk
 
 ### Apakah ada format audio lain yang didukung untuk ekstraksi, selain MPG?
 Aspose.Slides for .NET memungkinkan Anda mengekstrak audio dalam berbagai format, tidak terbatas pada MPG. Anda dapat mengonversinya ke format pilihan Anda setelah ekstraksi.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

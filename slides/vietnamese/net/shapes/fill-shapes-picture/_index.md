@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hình dạng với hình ảnh được tô theo ô trong PowerPoint bằng Aspose.Slides
 
 Aspose.Slides for .NET cung cấp các khả năng mạnh mẽ để tạo và thao tác các bài thuyết trình PowerPoint theo chương trình. Ví dụ này minh họa cách tạo hình chữ nhật và tô hình chữ nhật đó bằng mẫu hình ảnh xếp gạch. Tô hình ảnh xếp gạch đặc biệt hữu ích để tạo nền có họa tiết, hình mờ hoặc các thành phần trang trí trong bài thuyết trình của bạn.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/fill-shapes-picture" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Hướng dẫn cài đặt
 
 1. Cài đặt thông qua Trình quản lý gói NuGet:
@@ -42,11 +31,3 @@ Aspose.Slides for .NET cung cấp các khả năng mạnh mẽ để tạo và t
 
 - [Aspose.Slides cho Tài liệu .NET](https://docs.aspose.com/slides/net/)
 - [Tài liệu tham khảo API Aspose.Slides cho .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

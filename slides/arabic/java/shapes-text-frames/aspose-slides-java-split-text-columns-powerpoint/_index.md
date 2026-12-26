@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تقسيم النص إلى أعمدة بكفاءة في PowerPoint باستخدام Aspose.Slides لـ Java
 
 ## مقدمة
@@ -194,11 +189,3 @@ String[] columnsText = textFrame.splitTextByColumns();
 - **منتدى الدعم:** [انضم إلى المناقشة](https://forum.aspose.com/c/slides/11)
 
 لا تتردد في التجربة والاستكشاف بشكل أكبر باستخدام Aspose.Slides for Java، مما يعزز عروضك التقديمية بطرق لم تتخيلها أبدًا!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

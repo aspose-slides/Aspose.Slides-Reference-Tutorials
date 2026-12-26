@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengatur Warna Latar Belakang Slide Menggunakan Aspose.Slides Java: Panduan Lengkap
 
 ## Perkenalan
@@ -156,11 +151,3 @@ A5: Ya, ulangi slide menggunakan `pres.getSlides().get_Item(index)` dan menerapk
 - **Forum Dukungan**: [Dukungan Komunitas Aspose](https://forum.aspose.com/c/slides/11)
 
 Dengan menguasai teknik-teknik ini, Anda sudah berada di jalur yang tepat untuk memanfaatkan Java Aspose.Slides untuk otomatisasi dan kustomisasi presentasi yang canggih. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

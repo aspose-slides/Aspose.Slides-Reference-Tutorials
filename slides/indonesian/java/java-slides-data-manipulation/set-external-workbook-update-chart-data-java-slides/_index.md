@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Buku Kerja Eksternal Dengan Memperbarui Data Bagan di Slide Java
-
 
 ## Pengantar untuk Mengatur Buku Kerja Eksternal dengan Memperbarui Data Bagan di Slide Java
 
@@ -107,11 +100,3 @@ Ya, Anda dapat menyesuaikan tampilan bagan, termasuk judul, label, warna, dan la
 ### Di mana saya dapat menemukan lebih banyak dokumentasi dan sumber daya untuk Aspose.Slides untuk Java?
 
 Untuk dokumentasi terperinci dan sumber daya tambahan, kunjungi dokumentasi Aspose.Slides untuk Java di [Di Sini](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

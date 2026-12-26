@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer des segments de forme – Tutoriel Aspose.Slides .NET
 
 ## Introduction
@@ -76,11 +70,3 @@ Implémentez une gestion appropriée des erreurs à l’aide de blocs try-catch.
 Non, les modifications sont irréversibles après enregistrement. Pensez à effectuer des sauvegardes avant toute modification.
 ### Où puis-je chercher un soutien ou une assistance supplémentaire ?
 Visitez le [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) pour le soutien et les discussions de la communauté.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

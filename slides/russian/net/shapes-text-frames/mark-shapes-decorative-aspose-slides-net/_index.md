@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как пометить фигуры как декоративные в PowerPoint с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -154,11 +149,3 @@ pres.Save(outFilePath, SaveFormat.Pptx);
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Изучите эти ресурсы, чтобы углубить свои знания и улучшить навыки работы с Aspose.Slides для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

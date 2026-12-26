@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη εικόνας από αντικείμενο SVG σε διαφάνειες Java
-
 
 ## Εισαγωγή στην Προσθήκη Εικόνας από Αντικείμενο SVG σε Διαφάνειες Java
 
@@ -128,11 +121,3 @@ finally
 ### Μπορώ να προσαρμόσω την εμφάνιση της εικόνας SVG, όπως χρώματα ή στυλ, αφού την προσθέσω στη διαφάνεια;
 
 Ναι, μπορείτε να προσαρμόσετε την εμφάνιση της εικόνας SVG χρησιμοποιώντας το Aspose.Slides για το εκτεταμένο API της Java. Μπορείτε να αλλάξετε χρώματα, να εφαρμόσετε στυλ και να κάνετε άλλες προσαρμογές όπως απαιτείται.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

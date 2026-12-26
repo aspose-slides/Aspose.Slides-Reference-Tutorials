@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # الوصول إلى تأثيرات الرسوم المتحركة للأشكال في بايثون باستخدام Aspose.Slides
 
 ## مقدمة
@@ -155,11 +150,3 @@ master_shape_effects = slide.layout_slide.master_slide.timeline.main_sequence.ge
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
 
 باتباع هذا البرنامج التعليمي، ستكون لديك الآن قاعدة متينة للعمل مع رسوم متحركة للعروض التقديمية باستخدام Aspose.Slides لبايثون. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tekst uit presentaties halen met Aspose.Slides voor Java: een uitgebreide handleiding
 
 ## Invoering
@@ -197,11 +192,3 @@ A5: Deze modus bepaalt of de geëxtraheerde tekst zijn lay-out behoudt (`Arrange
 - **Download**: [Aspose.Slides voor Java-releases](https://releases.aspose.com/slides/java/)
 - **Aankooplicentie**: [Koop Aspose.Slides](https://purchase.aspose.com/buy)
 - **Gratis proefperiode**: [Start een gratis proefperiode](https://start.aspose.com/trial)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

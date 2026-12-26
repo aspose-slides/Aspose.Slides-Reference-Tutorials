@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός ιδιοτήτων γραμματοσειράς σε διαφάνειες Java
-
 
 ## Εισαγωγή στον ορισμό ιδιοτήτων γραμματοσειράς σε διαφάνειες Java
 
@@ -145,11 +138,3 @@ for (ISlide slide : pres.getSlides()) {
     // Αποκτήστε πρόσβαση και προσαρμόστε τις ιδιότητες γραμματοσειράς των στοιχείων κειμένου εδώ
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

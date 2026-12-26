@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat dan Menyesuaikan Tabel PowerPoint Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -127,11 +122,3 @@ Terakhir, simpan presentasi Anda ke dalam file di disk. Langkah ini memastikan s
 // Simpan presentasi dengan nama file dan format yang ditentukan.
 pres.Save("StandardTables_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين مرساة إطار النص في PowerPoint باستخدام Java
 
 ## مقدمة
@@ -79,11 +73,3 @@ Aspose.Slides for Java هي مكتبة قوية تسمح لمطوري Java بإ�
 نعم، يمكنك تنزيل نسخة تجريبية مجانية [هنا](https://releases.aspose.com/).
 ### أين يمكنني الحصول على الدعم لـ Aspose.Slides لـ Java؟
 يمكنك زيارة منتدى الدعم [هنا](https://forum.aspose.com/c/slides/11) لأي استفسارات أو مساعدة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

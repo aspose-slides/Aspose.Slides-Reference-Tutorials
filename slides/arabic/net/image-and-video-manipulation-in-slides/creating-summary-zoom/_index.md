@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - ملخص إتقان التكبير في .NET
 
 ## مقدمة
@@ -87,11 +81,3 @@ pres.Save(resultPath, SaveFormat.Pptx);
 اعتبارًا من الإصدار الأحدث، لا توجد قيود صارمة على عدد الأقسام التي يمكنك إضافتها إلى العرض التقديمي.
 ### هل هناك نسخة تجريبية متاحة لـ Aspose.Slides؟
 نعم، يمكنك استكشاف ميزات Aspose.Slides عن طريق تنزيل [نسخة تجريبية مجانية](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

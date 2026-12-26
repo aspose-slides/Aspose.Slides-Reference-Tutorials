@@ -5,11 +5,6 @@ weight: 11
 url: "/java/master-slides-templates/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint Master Slides and Templates Tutorials for Aspose.Slides Java
 
 Our master slides and templates tutorials provide in-depth guidance for creating consistent presentation designs using Aspose.Slides in Java. These step-by-step guides demonstrate how to create and modify slide masters, implement custom layouts, design reusable templates, and maintain formatting consistency across presentations. Each tutorial includes detailed Java code examples for template-based presentation generation, helping you build applications that produce professionally designed slides with consistent branding and layouts.
@@ -44,11 +39,3 @@ Learn how to set the master slide background color in PowerPoint presentations u
 - [Download Aspose.Slides for Java](https://releases.aspose.com/slides/java/)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

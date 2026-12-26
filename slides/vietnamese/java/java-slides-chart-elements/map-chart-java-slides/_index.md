@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Biểu đồ bản đồ trong Java Slides
-
 
 ## Giới thiệu về Biểu đồ bản đồ trong Java Slides sử dụng Aspose.Slides cho Java
 
@@ -139,11 +132,3 @@ Có, bạn có thể thêm nhiều điểm dữ liệu và danh mục tùy theo 
 ### Làm thế nào để tích hợp Aspose.Slides for Java vào dự án của tôi?
 
 Tải xuống thư viện từ [đây](https://releases.aspose.com/slides/java/) và thêm nó vào classpath của dự án bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

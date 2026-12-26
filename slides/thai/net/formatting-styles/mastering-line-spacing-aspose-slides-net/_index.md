@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้ระยะห่างระหว่างบรรทัดในสไลด์ PowerPoint ด้วย Aspose.Slides สำหรับ .NET
 ## การแนะนำ
 เพิ่มความสามารถในการอ่านของงานนำเสนอ PowerPoint ของคุณโดยเรียนรู้การปรับระยะห่างระหว่างบรรทัด ไม่ว่าคุณจะกำลังสร้างสไลด์โชว์ระดับมืออาชีพหรือการนำเสนอเพื่อการศึกษา การจัดรูปแบบข้อความที่เหมาะสมถือเป็นกุญแจสำคัญในการปรับปรุงความชัดเจนและการมีส่วนร่วมของผู้ฟัง บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Slides สำหรับ .NET เพื่อปรับระยะห่างระหว่างบรรทัดอย่างราบรื่น
@@ -137,11 +132,3 @@ Aspose.Slides รองรับรูปแบบ PowerPoint ต่างๆ �
 ## ทรัพยากร
 - **เอกสารประกอบ**:สำรวจเอกสาร API โดยละเอียดได้ที่ [เอกสารอ้างอิง Aspose.Slides .NET](https://reference-aspose.com/slides/net/).
 - **ดาวน์โหลด**:เข้าถึงเวอร์ชันล่าสุดของ Aspose.Slides สำหรับ .NET จาก NuGet หรือ [การเปิดตัว Aspose](https://releases-aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

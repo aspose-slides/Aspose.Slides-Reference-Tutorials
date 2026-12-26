@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opsommingstekens in presentaties aanpassen met Aspose.Slides voor Python
 
 ## Invoering
@@ -208,11 +203,3 @@ A4: Controleer de instellingen van uw Python-omgeving, zorg dat alle afhankelijk
 
 **V5: Zijn er beperkingen bij het gebruik van Aspose.Slides tijdens een gratis proefperiode?**
 A5: De gratis proefperiode kan bepaalde functies beperken. Overweeg een tijdelijke licentie aan te schaffen voor volledige functionaliteit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

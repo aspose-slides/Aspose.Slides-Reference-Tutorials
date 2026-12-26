@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Terugdraai-animaties in presentaties onder de knie krijgen met Aspose.Slides
 
 ## Invoering
@@ -88,11 +82,3 @@ Ja, u kunt de functies verkennen door een gratis proefversie te verkrijgen van [
 Bezoek de [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) om hulp te zoeken en contact te maken met de gemeenschap.
 ### Kan ik een tijdelijke licentie voor Aspose.Slides voor .NET kopen?
 Ja, u kunt een tijdelijke licentie verkrijgen bij [hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay thế phông chữ dựa trên quy tắc trong Java PowerPoint
 
 ## Giới thiệu
@@ -85,11 +79,3 @@ Có, Aspose.Slides cho phép các nhà phát triển xác định các quy tắc
 Có, Aspose.Slides cung cấp hỗ trợ mạnh mẽ cho các ứng dụng Java, cho phép tích hợp và thao tác liền mạch các tệp PowerPoint.
 ### Tôi có thể tìm thêm tài nguyên và hỗ trợ cho Aspose.Slides ở đâu?
 Để biết thêm tài nguyên, tài liệu và hỗ trợ, hãy truy cập [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

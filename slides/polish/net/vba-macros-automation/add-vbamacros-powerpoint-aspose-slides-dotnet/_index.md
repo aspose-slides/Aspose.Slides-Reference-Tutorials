@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dodać makra VBA do programu PowerPoint za pomocą Aspose.Slides .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -170,11 +165,3 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak dodawać VBAMacr
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Ten przewodnik wyposaży Cię w wiedzę, jak skutecznie integrować makra VBA z prezentacjami PowerPoint przy użyciu Aspose.Slides dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

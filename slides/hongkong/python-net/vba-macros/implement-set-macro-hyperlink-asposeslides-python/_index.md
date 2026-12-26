@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Python 在 Aspose.Slides 中實現「設定巨集超連結點擊」：逐步指南
 
 ## 介紹
@@ -162,11 +157,3 @@ A5：Aspose.Slides 支援多種 PowerPoint 格式，但如果您使用的是舊�
 - **支持：** 如有疑問，請加入社群論壇 [Aspose 論壇](https://forum。aspose.com/c/slides/11).
 
 我們希望本指南能夠幫助您使演示更具互動性和效率。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

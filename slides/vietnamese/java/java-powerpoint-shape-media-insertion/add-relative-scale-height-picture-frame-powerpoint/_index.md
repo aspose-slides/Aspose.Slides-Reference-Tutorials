@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Khung Ảnh Chiều Cao Tỷ Lệ Tương Đối Trong PowerPoint
 
 ## Giới thiệu
@@ -76,11 +70,3 @@ Hoàn toàn có thể điều chỉnh các thông số vị trí và kích thư�
 Có, Aspose.Slides for Java hỗ trợ nhiều định dạng hình ảnh, bao gồm PNG, GIF, BMP, v.v.
 ### Có diễn đàn cộng đồng hoặc kênh hỗ trợ nào dành cho người dùng Aspose.Slides không?
 Có, bạn có thể truy cập diễn đàn Aspose.Slides để giải đáp mọi thắc mắc, thảo luận hoặc hỗ trợ liên quan đến thư viện.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحويل بدون خيارات XPS في شرائح Java
-
 
 ## مقدمة تحويل PowerPoint إلى XPS بدون خيارات XPS في Aspose.Slides لـ Java
 
@@ -101,11 +94,3 @@ finally
 ### كيف يمكنني التعامل مع الاستثناءات أثناء عملية التحويل؟
 
 يمكنك تنفيذ معالجة الاستثناءات للتعامل بسلاسة مع أي أخطاء قد تحدث أثناء عملية التحويل. كما هو موضح في الكود، `try` و `finally` يتم استخدام الكتل لضمان التخلص السليم من الموارد حتى في حالة حدوث استثناء.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

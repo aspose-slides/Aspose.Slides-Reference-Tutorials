@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dodać hiperłącza w programie PowerPoint za pomocą Aspose.Slides dla języka Python
 
 Tworzenie angażujących i interaktywnych prezentacji jest kluczowe w dzisiejszym cyfrowym krajobrazie, niezależnie od tego, czy jesteś profesjonalistą biznesowym, czy nauczycielem. Dodawanie hiperłączy znacznie zwiększa interaktywność. Dzięki Aspose.Slides for Python integrowanie hiperłączy ze slajdami programu PowerPoint jest proste. Ten samouczek przeprowadzi Cię przez proces dodawania hiperłączy do tekstu w programie PowerPoint przy użyciu Aspose.Slides: Python.

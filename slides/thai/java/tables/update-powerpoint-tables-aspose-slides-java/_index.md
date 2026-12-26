@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการโหลดและอัปเดตตาราง PowerPoint โดยใช้ Aspose.Slides ใน Java
 
 ## การแนะนำ
@@ -181,11 +176,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 - **ดาวน์โหลด Aspose.Slides**: รับเวอร์ชันล่าสุดได้จาก [ที่นี่](https://releases-aspose.com/slides/java/).
 - **การจัดซื้อและการออกใบอนุญาต**: สำหรับตัวเลือกการซื้อ โปรดไปที่ [การซื้อ Aspose](https://purchase.aspose.com/buy)รับสิทธิ์ทดลองใช้งานฟรีหรือใบอนุญาตชั่วคราวเพื่อเริ่มต้นใช้งาน
 - **สนับสนุน**: ต้องการความช่วยเหลือ? เข้าร่วมการสนทนาบน [ฟอรั่ม Aspose](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

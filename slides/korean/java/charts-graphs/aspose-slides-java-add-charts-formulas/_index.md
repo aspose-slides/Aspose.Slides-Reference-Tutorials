@@ -70,10 +70,6 @@ url: /ko/java/charts-graphs/aspose-slides-java-add-charts-formulas/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides Java 마스터하기: PowerPoint 프레젠테이션에 차트와 수식 추가
 
 ## 소개
@@ -300,16 +296,8 @@ A: 예, 차트 데이터 워크북을 직접 조작하고 수식을 재계산하
 **테스트 환경:** Aspose.Slides 25.4 (JDK 16)  
 **작성자:** Aspose  
 
-
 ## 관련 튜토리얼
 
 - [aspose slides maven 의존성: Aspose.Slides for Java를 사용하여 프레젠테이션에 차트 추가 및 구성](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Aspose.Slides를 사용한 Java 차트 생성 가이드](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
 - [Aspose.Slides를 사용한 Java PowerPoint 차트 만들기](/slides/java/charts-graphs/aspose-slides-java-chart-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial sull'incorporamento di fotogrammi video con Aspose.Slides per .NET
 
 ## Introduzione
@@ -83,11 +77,3 @@ Aspose.Slides viene aggiornato regolarmente per mantenere la compatibilità con 
 Sì, puoi incorporare più video aggiungendo fotogrammi video aggiuntivi a una diapositiva.
 ### Dove posso trovare supporto per le query relative ad Aspose.Slides?
 Visita il [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) per il supporto e le discussioni della comunità.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

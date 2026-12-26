@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ορίστε το PowerPoint ως Προτεινόμενο μόνο για ανάγνωση με το Aspose.Slides Java: Ασφαλίστε τις παρουσιάσεις σας εύκολα
 
 ## Εισαγωγή
@@ -153,11 +148,3 @@ try {
 - **Δωρεάν δοκιμή:** [Δοκιμάστε το Aspose.Slides δωρεάν](https://releases.aspose.com/slides/java/)
 - **Προσωρινή Άδεια:** [Αποκτήστε Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη:** [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

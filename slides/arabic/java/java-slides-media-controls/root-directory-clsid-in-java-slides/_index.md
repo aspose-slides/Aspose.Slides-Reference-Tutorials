@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معرف الدليل الجذر في شرائح Java
-
 
 ## مقدمة لتعيين ClsId للدليل الجذر في Aspose.Slides لـ Java
 
@@ -115,11 +108,3 @@ try {
 ### هل هناك أي قيود على CLSIDs التي يمكنني استخدامها؟
 
 عادةً ما يتم تحديد مُعرِّفات CLSID التي يمكنك استخدامها بناءً على التطبيقات المُثبَّتة على النظام. يُنصح باستخدام مُعرِّفات CLSID المُتوافقة مع التطبيقات الصالحة القادرة على التعامل مع الروابط التشعبية. يُرجى العلم أن استخدام مُعرِّف CLSID غير صالح قد يُؤدي إلى سلوك غير متوقع.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

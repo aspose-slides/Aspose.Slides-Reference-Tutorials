@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u schetsstijlen in PowerPoint kunt maken met Aspose.Slides voor Java
 
 ## Invoering
@@ -200,11 +195,3 @@ Gefeliciteerd! Je hebt geleerd hoe je schetsachtige vormen in PowerPoint kunt ma
 - **Documentatie**: Ontdek gedetailleerde gidsen op [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/).
 - **Download**: Download de nieuwste versie van [Aspose-releases](https://releases.aspose.com/slides/java/).
 - **Aankoop**: Koop een licentie voor commercieel gebruik.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

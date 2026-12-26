@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन में Aspose.Slides का उपयोग करके OLE डेटा को PDF में निर्यात करें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -165,11 +160,3 @@ OLE डेटा को PDF में निर्यात करने के 
 - **सहायता**: चर्चा में शामिल हों या मदद लें [एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
 
 आज ही पायथन में Aspose.Slides के साथ OLE डेटा को PDF में निर्यात करना शुरू करें और अपने दस्तावेज़ प्रबंधन प्रक्रियाओं को बढ़ाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

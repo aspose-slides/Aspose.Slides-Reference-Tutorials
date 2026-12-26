@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تعيين عرض الشريحة الرئيسية في PPTX باستخدام Aspose.Slides .NET: دليل شامل
 
 ## مقدمة
@@ -155,11 +150,3 @@ presentation.Save(outputDirectory + "/SetViewType_out.pptx", SaveFormat.Pptx);
 - **يدعم:** [منتدى أسبوزي](https://forum.aspose.com/c/slides/11)
 
 باتباع هذا الدليل، أنت الآن جاهز للاستفادة من قوة Aspose.Slides لـ .NET في مشاريعك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

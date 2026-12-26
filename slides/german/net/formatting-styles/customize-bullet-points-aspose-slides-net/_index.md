@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Passen Sie Aufzählungspunkte in Folien mit Aspose.Slides .NET an
 
 ## Einführung
@@ -208,11 +203,3 @@ Bereit zum Ausprobieren? Implementieren Sie diese Lösung in Ihrem nächsten Pro
 - **Dokumentation:** [Aspose.Slides .NET-Referenz](https://reference.aspose.com/slides/net/)
 - **Herunterladen:** [Aspose.Slides-Veröffentlichungen](https://releases.aspose.com/slides/net/)
 - **Kaufen:** [Aspose-Kaufseite](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

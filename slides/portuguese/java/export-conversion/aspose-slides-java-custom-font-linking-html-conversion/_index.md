@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando a vinculação de fontes personalizadas na conversão de HTML com Aspose.Slides Java
 
 ## Introdução
@@ -181,11 +176,3 @@ R5: Certifique-se de que o servidor que hospeda as fontes esteja em conformidade
 - **Apoiar**: Junte-se à discussão no Aspose's [fórum de suporte](https://forum.aspose.com/c/slides/11) para dúvidas ou assistência para solução de problemas.
 
 Ao implementar essas etapas, você poderá converter facilmente apresentações com links de fontes personalizados usando o Aspose.Slides Java, garantindo que seus arquivos tenham ótima aparência, não importa onde sejam visualizados.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

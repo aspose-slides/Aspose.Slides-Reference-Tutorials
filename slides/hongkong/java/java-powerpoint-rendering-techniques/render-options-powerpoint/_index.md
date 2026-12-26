@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint 中的渲染選項
 
 ## 介紹
@@ -83,11 +77,3 @@ if (pres != null) pres.dispose();
 當然！ Aspose.Slides 允許您在渲染投影片之前設定自訂背景。
 ### 有沒有辦法將投影片直接渲染為 PDF 文件？
 是的，Aspose.Slides 提供將 PowerPoint 簡報直接轉換為高保真 PDF 檔案的功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

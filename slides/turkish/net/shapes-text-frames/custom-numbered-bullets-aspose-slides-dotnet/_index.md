@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET'te Ustalaşma: PowerPoint'te Özel Numaralı Madde İşaretleri Ayarlama
 
 ## giriiş
@@ -146,11 +141,3 @@ Aspose.Slides .NET kullanarak PowerPoint'te özel numaralı madde işaretleri ay
 - [Ücretsiz Deneme İndir](https://releases.aspose.com/slides/net/)
 - [Geçici Lisans Başvurusu](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

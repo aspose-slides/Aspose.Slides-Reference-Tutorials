@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как обновить свойства презентации с помощью Aspose.Slides Java
 
 ## Введение
@@ -209,11 +204,3 @@ public class InitializeAsposeSlides {
 ## Заключение
 
 Следуя этому руководству, вы сможете эффективно обновлять свойства презентации с помощью Aspose.Slides Java. Независимо от того, управляете ли вы несколькими презентациями или обрабатываете большие пакеты, этот инструмент оптимизирует процесс, экономя время и обеспечивая согласованность ваших документов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides에서 특정 슬라이드를 PDF로 변환
-
 
 ## Java Slides에서 특정 슬라이드를 PDF로 변환하는 방법 소개
 
@@ -115,11 +108,3 @@ PDF로 저장하기 전에 프레젠테이션의 슬라이드 내용을 수정�
 ### Java용 Aspose.Slides에 대한 더 많은 예제와 문서는 어디에서 찾을 수 있나요?
 
 Aspose.Slides for Java 문서 페이지에서 포괄적인 문서와 코드 예제를 찾을 수 있습니다. [여기](https://reference.aspose.com/slides/java/)더 많은 기능과 사용 사례를 알아보려면 설명서를 살펴보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Přístup k metadatům PowerPointu pomocí Aspose.Slides pro .NET: Průvodce pro vývojáře
 
 ## Zavedení
@@ -159,11 +154,3 @@ V tomto tutoriálu jsme prozkoumali, jak přistupovat k vestavěným vlastnostem
 - **Podpora:** [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Neváhejte a prozkoumejte tyto zdroje a vylepšete si své schopnosti práce s prezentacemi pomocí Aspose.Slides pro .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

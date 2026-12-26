@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí tvorby slidů s Aspose.Slides pro Javu
 
 **Automatizace tvorby prezentací pomocí Aspose.Slides pro Javu**
@@ -231,11 +226,3 @@ Nyní jste zvládli základy vytváření a správy prezentací pomocí Aspose.S
 - „Aspose.Slides pro Javu“
 - "automatizace vytváření snímků"
 - "správa prezentací v Javě"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

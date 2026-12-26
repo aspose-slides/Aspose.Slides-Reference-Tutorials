@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konvertera PowerPoint PPT till TIFF med Notes med Aspose.Slides för .NET
 
 ## Introduktion
@@ -141,11 +136,3 @@ A: Ja, du kan justera notplacering och andra layoutalternativ med hjälp av `Not
 - **Supportforum:** [Aspose Community Support](https://forum.aspose.com/c/slides/11)
 
 Genom att följa den här guiden är du på god väg att effektivt hantera och distribuera presentationer med Aspose.Slides för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

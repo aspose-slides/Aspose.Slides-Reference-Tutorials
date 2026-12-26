@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Fejlécek és láblécek beállítása a Notes diákon az Aspose.Slides for .NET használatával
 ## Bevezetés
 Szükséged van arra, hogy a prezentáció összes diáján egységesen beállítsd a fejléceket, lábléceket, diaszámokat vagy a dátumot és az időt? Az Aspose.Slides for .NET segítségével ez a feladat zökkenőmentessé válik. Ez az oktatóanyag végigvezet a fő jegyzetek diafejlécének és láblécének C# használatával történő konfigurálásán. Akár üzleti jelentéseket, akár oktatási anyagokat készítesz, ezeknek a funkcióknak az elsajátítása jelentős időt takarít meg.
@@ -140,11 +135,3 @@ További olvasmányokért és eszközökért:
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
 
 Ezekkel az anyagokkal felkészült leszel arra, hogy mélyebben belemerülj az Aspose.Slides for .NET világába, és kiaknázd a benne rejlő összes lehetőséget a projektjeidben. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

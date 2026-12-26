@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET を使用して PowerPoint のライト リグのプロパティを取得する方法
 
 ## 導入
@@ -136,11 +131,3 @@ Aspose.Slides と大規模なプレゼンテーションを使用する場合:
 - [サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides をさらに深く理解し、PowerPoint プレゼンテーションの可能性を最大限に引き出しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

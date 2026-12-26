@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET için Aspose.Slides ile C#'ta Özel Geometri Oluşturma
 
 ## giriiş
@@ -102,11 +96,3 @@ Evet, keşfedebilirsiniz [ücretsiz deneme](https://releases.aspose.com/) özell
 Yardım isteyin ve toplulukla etkileşim kurun [Aspose.Slides forumu](https://forum.aspose.com/c/slides/11).
 ### 5. Aspose.Slides for .NET'i nereden satın alabilirim?
 .NET için Aspose.Slides'ı satın alabilirsiniz [Burada](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

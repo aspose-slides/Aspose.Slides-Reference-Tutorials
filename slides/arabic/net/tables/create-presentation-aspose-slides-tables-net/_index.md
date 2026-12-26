@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء عروض تقديمية في PowerPoint مع جداول باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -165,11 +160,3 @@ pres.Save("YOUR_DOCUMENT_DIRECTORY/TestTable_out.pptx");
 - **الدعم والمنتديات**: [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 ابدأ رحلتك لتبسيط إنشاء العرض التقديمي باستخدام Aspose.Slides لـ .NET اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

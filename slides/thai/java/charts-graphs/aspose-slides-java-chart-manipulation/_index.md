@@ -36,11 +36,6 @@ url: /th/java/charts-graphs/aspose-slides-java-chart-manipulation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java สร้างแผนภูมิ PowerPoint ด้วย Aspose.Slides
 
 ## บทนำ
@@ -229,11 +224,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 - [วิธีสร้างแผนภูมิคอลัมน์แบบกลุ่มใน Java ด้วย Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-clustered-column-charts/)
 - [วิธีเพิ่มและกำหนดค่าแผนภูมิในงานนำเสนอโดยใช้ Aspose.Slides สำหรับ Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [สร้าง PowerPoint แบบเคลื่อนไหวใน Java – ทำแอนิเมชันแผนภูมิ PowerPoint ด้วย Aspose.Slides](/slides/java/animations-transitions/animate-powerpoint-charts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

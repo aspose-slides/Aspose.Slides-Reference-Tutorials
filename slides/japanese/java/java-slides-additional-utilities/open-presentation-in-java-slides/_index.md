@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドでプレゼンテーションを開く
-
 
 ## Aspose.Slides for Java でプレゼンテーションを開く方法の紹介
 
@@ -120,11 +113,3 @@ Aspose.Slides for Java の技術サポート、バグレポート、および使
 ### Aspose.Slides for Java を使用して PowerPoint プレゼンテーションを他の形式に変換できますか?
 
 はい、Aspose.Slides for Java を使えば、PowerPoint プレゼンテーションを PDF、画像、HTML など、様々な形式に変換できます。ライブラリのドキュメントとサンプルを参照して、プログラムでこれらの変換を行う方法を学んでください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

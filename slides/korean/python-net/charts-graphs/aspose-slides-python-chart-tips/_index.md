@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 프레젠테이션 향상: 차트 생성 및 서식 지정 마스터하기
 
 오늘날 데이터 중심 세상에서 복잡한 정보를 효과적으로 전달하려면 프레젠테이션 차트와 같은 시각적 보조 도구를 사용해야 하는 경우가 많습니다. Python을 사용하여 프레젠테이션 기능을 자동화하거나 향상시키고자 하는 개발자라면 Aspose.Slides의 강력한 기능을 활용하는 것이 혁신적일 수 있습니다. 이 튜토리얼에서는 Python용 Aspose.Slides를 사용하여 차트를 추가하고 서식을 지정하는 방법을 안내합니다.

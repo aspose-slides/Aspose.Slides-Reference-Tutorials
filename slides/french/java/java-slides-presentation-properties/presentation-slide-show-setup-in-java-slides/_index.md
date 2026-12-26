@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configuration du diaporama de présentation dans Java Slides
-
 
 ## Introduction à la configuration des diaporamas de présentation dans Java Slides
 
@@ -154,11 +147,3 @@ Pour enregistrer la présentation configurée dans un fichier, utilisez le `pres
 ### Comment puis-je personnaliser davantage les paramètres du diaporama ?
 
 Vous pouvez explorer les paramètres de diaporama supplémentaires fournis par Aspose.Slides pour Java afin de personnaliser l'expérience selon vos besoins. Consultez la documentation à l'adresse [ici](https://reference.aspose.com/slides/java/) pour des informations détaillées sur les options et configurations disponibles.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

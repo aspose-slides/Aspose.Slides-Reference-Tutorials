@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 슬라이드의 모양 효과 및 조작
-
 
 ## 소개
 
@@ -71,11 +64,3 @@ Aspose.Slides for .NET을 사용하여 연결선 각도를 조정하여 프레�
 Aspose.Slides를 사용하여 프레젠테이션 슬라이드에서 연결선을 사용하여 도형을 연결하는 방법을 배우고 프레젠테이션 실력을 향상시켜 보세요. 지금 바로 시각적 스토리텔링을 한 단계 업그레이드하세요!
 ### [Aspose.Slides를 사용하여 프레젠테이션 슬라이드에서 연결 사이트를 사용하여 모양 연결](./connecting-shape-using-connection-site/)
 Aspose.Slides를 사용하여 프레젠테이션 슬라이드에서 연결 사이트를 사용하여 도형을 연결하는 방법을 배우고 프레젠테이션 실력을 향상시켜 보세요. 자세한 가이드와 코드 예제를 참고하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

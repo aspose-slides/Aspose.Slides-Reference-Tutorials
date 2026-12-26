@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ độ chính xác của nhãn dữ liệu trong biểu đồ PowerPoint với Aspose.Slides .NET
 
 ## Giới thiệu
@@ -162,11 +157,3 @@ Aspose cung cấp tích hợp cho các giải pháp lưu trữ đám mây mà b�
 - **Dùng thử miễn phí:** [Bắt đầu với bản dùng thử miễn phí](https://releases.aspose.com/slides/net/)
 - **Giấy phép tạm thời:** [Nộp đơn xin một](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ:** Đối với các câu hỏi, hãy truy cập [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

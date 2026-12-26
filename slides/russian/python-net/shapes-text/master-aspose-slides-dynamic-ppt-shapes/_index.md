@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастер Aspose.Slides для динамических фигур PowerPoint
 ## Создание и стилизация слайдов на Python: подробное руководство
 ### Введение
@@ -152,11 +147,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/shapes_line_format_out.pptx", slides.export.Sav
    - Да, используйте `FillType.GRADIENT` вместо `FILL_TYPE.SOLID`.
 3. **Что делать, если мои фигуры перекрываются?**
    - Отрегулируйте положение фигур или порядок наложения слоев с помощью свойства z-порядка.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

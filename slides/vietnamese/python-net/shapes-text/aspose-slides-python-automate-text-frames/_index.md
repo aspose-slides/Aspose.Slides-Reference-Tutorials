@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động hóa khung văn bản Slide trong Python: Làm chủ Aspose.Slides để tự động điều chỉnh và tùy chỉnh
 
 ## Giới thiệu
@@ -172,11 +167,3 @@ Chúng tôi đã khám phá cách Aspose.Slides for Python có thể tự độn
 - [Mua giấy phép](https://purchase.aspose.com/buy)
 - [Nhận bản dùng thử miễn phí](https://releases.aspose.com/slides/python-net/)
 - [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

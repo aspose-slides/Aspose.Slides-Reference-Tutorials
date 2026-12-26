@@ -7,12 +7,6 @@ weight: 28
 url: /net/shape-effects-and-manipulation-in-slides/adjusting-connector-line-angles/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adjust Connector Line Angles in PowerPoint with Aspose.Slides
 
 ## Introduction
@@ -95,11 +89,3 @@ The documentation is available [here](https://reference.aspose.com/slides/net/).
 You can get a temporary license [here](https://purchase.aspose.com/temporary-license/).
 ### Is there a support forum for Aspose.Slides?
 Yes, you can visit the support forum [here](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

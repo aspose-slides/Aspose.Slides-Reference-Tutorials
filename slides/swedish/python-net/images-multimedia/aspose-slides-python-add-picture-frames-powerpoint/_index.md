@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Lägg till och formatera bildramar i PowerPoint med hjälp av Aspose.Slides Python-biblioteket
 
 ## Introduktion
@@ -196,11 +191,3 @@ Grattis till att du bemästrar konsten att lägga till och formatera bildramar i
 - **Ladda ner**Hämta den senaste versionen från [Aspose-utgåvor](https://releases.aspose.com/slides/python-net/).
 - **Köpa**Överväg att köpa en licens för utökad användning på [Aspose-köp](https://purchase.aspose.com/buy).
 - **Gratis provperiod och tillfällig licens**Testa Aspose.Slides med deras kostnadsfria provperiod eller tillfälliga licens.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

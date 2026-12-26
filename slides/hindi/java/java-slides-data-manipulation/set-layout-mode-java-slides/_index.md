@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में लेआउट मोड सेट करें
-
 
 ## जावा स्लाइड्स में लेआउट मोड सेट करने का परिचय
 
@@ -103,11 +96,3 @@ Aspose.Slides for Java में चार्ट के लेआउट मो�
 ### मैं Aspose.Slides for Java के बारे में अधिक जानकारी कहां पा सकता हूं?
 
 आप Aspose.Slides for Java के बारे में अधिक जानकारी यहाँ पा सकते हैं [प्रलेखन](https://reference.aspose.com/slides/java/)इसमें जावा में स्लाइड और चार्ट के साथ प्रभावी ढंग से काम करने में आपकी मदद करने के लिए विस्तृत API संदर्भ और उदाहरण शामिल हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

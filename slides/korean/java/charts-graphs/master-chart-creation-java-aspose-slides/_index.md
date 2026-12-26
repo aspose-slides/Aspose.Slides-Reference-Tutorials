@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용하여 Java Slides에서 차트 생성 및 사용자 지정 마스터하기
 
 Aspose.Slides for Java를 사용하여 차트를 만들고 사용자 정의하는 방법을 익혀 데이터 시각화의 힘을 최대한 활용하세요. 이 포괄적인 튜토리얼은 PowerPoint 슬라이드에서 차트를 만들고, 구성하고, 저장하는 방법을 안내하여 데이터를 매력적이고 통찰력 있게 만들어 줍니다.
@@ -219,11 +214,3 @@ Java용 Aspose.Slides는 다양한 시나리오에서 사용할 수 있습니다
 
 ## 자원
 - [Aspose.Slides 문서](https://docs.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

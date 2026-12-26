@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java का उपयोग करके प्रेजेंटेशन गुण कैसे अपडेट करें
 
 ## परिचय
@@ -209,11 +204,3 @@ Aspose.Slides के साथ काम करते समय, इष्टत
 ## निष्कर्ष
 
 इस गाइड का पालन करके, आप Aspose.Slides Java का उपयोग करके प्रस्तुति गुणों को कुशलतापूर्वक अपडेट कर सकते हैं। चाहे आप कुछ प्रस्तुतियों का प्रबंधन कर रहे हों या बड़े बैचों को संभाल रहे हों, यह टूल प्रक्रिया को सुव्यवस्थित करता है, समय बचाता है और आपके दस्तावेज़ों में एकरूपता सुनिश्चित करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

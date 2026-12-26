@@ -7,15 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java diák mentési beállításai
-
-
 
 A dinamikus prezentációk világában a Java sokoldalú nyelvvé vált, amely számos eszközt és könyvtárat kínál a diavetítések fejlesztéséhez. A diák kezelése és testreszabása terén az Aspose.Slides for Java kiemelkedő megoldás. Ebben a cikkben az Aspose.Slides for Java használatával elérhető Java diák mentési lehetőségeinek izgalmas birodalmába mélyedünk el.
 
@@ -54,11 +46,3 @@ Tanuld meg, hogyan állíthatsz be előre definiált nézettípusokat Java diák
 Tanuld meg, hogyan menthetsz PowerPoint prezentációkat írásvédettként Java nyelven az Aspose.Slides segítségével. Védd a tartalmaidat lépésről lépésre szóló utasításokkal és kódpéldákkal.
 ### [Tulajdonságok mentése Java diákban](./save-properties-in-java-slides/)
 Optimalizáld PowerPoint prezentációidat az Aspose.Slides Java verziójával. Tanuld meg, hogyan állíts be tulajdonságokat, hogyan tiltsd le a titkosítást, hogyan adj hozzá jelszóvédelmet, és hogyan ments könnyedén.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

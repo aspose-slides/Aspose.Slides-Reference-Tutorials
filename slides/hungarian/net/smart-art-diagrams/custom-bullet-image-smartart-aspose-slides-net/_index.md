@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan implementáljunk egyéni felsorolásjelet a SmartArtban az Aspose.Slides for .NET használatával?
 
 ## Bevezetés
@@ -167,11 +162,3 @@ Az útmutató követésével sikeresen testre szabtad a SmartArt-csomópontodat 
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Használd ki az Aspose.Slides for .NET erejét, hogy kiemelkedő prezentációkat készíthess, és hatékonyan közvetíthesd az üzenetedet. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

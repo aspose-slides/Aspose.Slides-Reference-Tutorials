@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Lijnvormen maken en opmaken in Aspose.Slides .NET: een stapsgewijze handleiding
 
 In de digitale wereld van vandaag is het maken van visueel aantrekkelijke presentaties cruciaal. Of u nu een professional, docent of ontwerper bent, het genereren van dynamische dia's met aangepaste opmaak kan uw boodschap aanzienlijk versterken. Met Aspose.Slides voor .NET wordt het toevoegen en stylen van lijnvormen in uw presentaties moeiteloos. Deze handleiding begeleidt u bij elke stap, zodat u praktische ervaring opdoet met deze krachtige bibliotheek.
@@ -189,11 +184,3 @@ Volgende stappen kunnen bestaan uit het verkennen van meer geavanceerde functies
 
 3. **Hoe beheer ik efficiënt grote presentaties?**
    - Gebruik efficiënte datastructuren, batchverwerking en verwijder objecten na gebruik om de prestaties te optimaliseren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

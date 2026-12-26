@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u meervoudige opsommingstekens in PowerPoint maakt met Aspose.Slides voor .NET
 
 ## Invoering
@@ -197,11 +192,3 @@ Je hebt succesvol geleerd hoe je een PowerPoint-presentatie met opsommingstekens
 - **Ondersteuningsforum:** [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Klaar om je presentaties naar een hoger niveau te tillen? Duik in Aspose.Slides voor .NET en begin vandaag nog met creëren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

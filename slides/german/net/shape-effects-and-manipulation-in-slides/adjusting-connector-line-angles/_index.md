@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Passen Sie die Winkel der Verbindungslinien in PowerPoint mit Aspose.Slides an
 
 ## Einführung
@@ -95,11 +89,3 @@ Die Dokumentation ist verfügbar [Hier](https://reference.aspose.com/slides/net/
 Sie können eine vorübergehende Lizenz erhalten [Hier](https://purchase.aspose.com/temporary-license/).
 ### Gibt es ein Support-Forum für Aspose.Slides?
 Ja, Sie können das Support-Forum besuchen [Hier](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

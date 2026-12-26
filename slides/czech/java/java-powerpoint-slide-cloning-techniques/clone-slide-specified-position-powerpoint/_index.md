@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Klonování snímku na určené pozici v PowerPointu
 
 ## Zavedení
@@ -88,11 +82,3 @@ Dočasné povolení můžete získat od [Webové stránky Aspose](https://purcha
 Aspose.Slides nabízí robustní funkce, rozsáhlou dokumentaci a vynikající podporu, což z něj činí preferovanou volbu pro práci s PowerPointem.
 ### Kde najdu další návody na Aspose.Slides?
 Podívejte se na [dokumentace](https://reference.aspose.com/slides/java/) pro komplexní návody a příklady.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

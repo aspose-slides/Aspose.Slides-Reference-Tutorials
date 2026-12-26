@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anpassning av text och teckensnitt i Java PowerPoint
 
 ## Introduktion
@@ -110,11 +104,3 @@ Lär dig hur du programmatiskt lägger till en textruta i PowerPoint-bilder med 
 Lär dig hur du integrerar anpassade teckensnitt i PowerPoint-presentationer med Aspose.Slides för Java. Förbättra den visuella attraktionskraften utan ansträngning.
 ### [Skapa WordArt i PowerPoint med Java](./create-wordart-powerpoint-java/)
 Lär dig hur du skapar fängslande WordArt-bilder i PowerPoint-presentationer med Java och Aspose.Slides. Steg-för-steg-handledning för utvecklare.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

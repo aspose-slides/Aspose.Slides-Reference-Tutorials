@@ -7,14 +7,7 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sunumu XAML Formatına Aktar
-
 
 Yazılım geliştirme dünyasında, karmaşık görevleri basitleştirebilecek araçlara sahip olmak önemlidir. Aspose.Slides for .NET, PowerPoint sunumlarıyla programatik olarak çalışmanızı sağlayan bu araçlardan biridir. Bu adım adım eğitimde, Aspose.Slides for .NET kullanarak bir sunumun XAML formatına nasıl aktarılacağını inceleyeceğiz. 
 
@@ -121,11 +114,3 @@ Geçici bir lisans alabilirsiniz [Burada](https://purchase.aspose.com/temporary-
 Destek ve topluluk tartışmaları bulabilirsiniz [Burada](https://forum.aspose.com/).
 
 Daha fazla öğretici ve kaynak için şurayı ziyaret edin: [Aspose.Slides API belgeleri](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

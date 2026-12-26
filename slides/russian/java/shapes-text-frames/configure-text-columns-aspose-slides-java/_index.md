@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как настроить текстовые столбцы в Aspose.Slides для Java: пошаговое руководство
 
 ## Введение
@@ -217,11 +212,3 @@ try {
 - **Бесплатная пробная версия:** Начать с [Бесплатная пробная версия Aspose](https://releases.aspose.com/slides/java/) для тестирования функций.
 - **Временная лицензия:** Получите расширенные возможности тестирования через [временные лицензии](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать:** Свяжитесь с сообществом или службой поддержки Aspose по адресу [Форум Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como criar e personalizar tabelas no PowerPoint usando Aspose.Slides para Java
 
 No acelerado ambiente digital de hoje, criar apresentações dinâmicas rapidamente é crucial para profissionais de todos os setores. Adicionar tabelas pode melhorar significativamente a clareza dos dados em relatórios empresariais e apresentações educacionais. No entanto, inserir e formatar tabelas manualmente no PowerPoint pode ser demorado. Este tutorial utiliza o Aspose.Slides para Java para automatizar a criação e a personalização de tabelas em apresentações do PowerPoint, economizando tempo e esforço valiosos.
@@ -199,11 +194,3 @@ Experimente diferentes estilos e layouts de tabela, integre gráficos em suas ta
 - "Aspose.Slides para Java"
 - "Criar tabelas do PowerPoint"
 - "Personalize apresentações do PowerPoint programaticamente"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

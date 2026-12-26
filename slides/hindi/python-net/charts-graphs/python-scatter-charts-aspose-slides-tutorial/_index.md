@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन और Aspose.Slides का उपयोग करके PowerPoint में स्कैटर चार्ट कैसे बनाएं और अनुकूलित करें
 
 डेटा-संचालित अंतर्दृष्टि को प्रभावी ढंग से व्यक्त करने के लिए दृश्य रूप से आकर्षक प्रस्तुतियाँ बनाना महत्वपूर्ण है। डेटा विज़ुअलाइज़ेशन के उदय के साथ, पायथन के लिए Aspose.Slides जैसे टूल का उपयोग करके अपने प्रस्तुतियों में स्कैटर प्लॉट जैसे गतिशील चार्ट को एकीकृत करना पहले कभी इतना आसान नहीं रहा। यह ट्यूटोरियल आपको पायथन के साथ पावरपॉइंट प्रस्तुतियों में स्कैटर चार्ट बनाने और उन्हें अनुकूलित करने के बारे में मार्गदर्शन करेगा।
@@ -203,11 +198,3 @@ def create_and_add_scatter_chart():
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 इस ट्यूटोरियल का अनुसरण करके, आप Aspose.Slides का उपयोग करके Python के साथ गतिशील और आकर्षक प्रस्तुतिकरण बनाने की दिशा में आगे बढ़ रहे हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

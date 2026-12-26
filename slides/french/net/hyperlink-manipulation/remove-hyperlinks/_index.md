@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment supprimer les hyperliens des diapositives avec Aspose.Slides .NET
-
 
 Dans le monde des présentations professionnelles, il est essentiel de veiller à ce que vos diapositives soient nettes et ordonnées. Les hyperliens sont un élément courant qui encombre souvent les diapositives. Qu'il s'agisse de liens hypertexte vers des sites web, des documents ou d'autres diapositives de votre présentation, vous pouvez les supprimer pour un rendu plus clair et plus précis. Avec Aspose.Slides pour .NET, vous pouvez facilement y parvenir. Dans ce guide étape par étape, nous vous expliquerons comment supprimer les hyperliens des diapositives avec Aspose.Slides pour .NET.
 
@@ -92,11 +85,3 @@ Oui, Aspose.Slides pour .NET offre une large gamme de fonctionnalités, notammen
 
 ### Un support technique est-il disponible pour Aspose.Slides pour .NET ?
 Oui, vous pouvez demander une assistance technique et interagir avec la communauté Aspose sur le [Forum Aspose](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

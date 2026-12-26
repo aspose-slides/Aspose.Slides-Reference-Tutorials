@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konwertuj określone slajdy programu PowerPoint do formatu PDF za pomocą Aspose.Slides dla języka Python: przewodnik krok po kroku
 
 ## Wstęp

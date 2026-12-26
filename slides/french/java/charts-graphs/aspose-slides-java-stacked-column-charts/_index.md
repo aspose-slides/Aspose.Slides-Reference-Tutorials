@@ -51,11 +51,6 @@ url: /fr/java/charts-graphs/aspose-slides-java-stacked-column-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose Slides Maven Dependency: Diagramme à colonnes empilées en Java
 
 ## Introduction
@@ -354,17 +349,8 @@ En suivant ce guide, vous avez appris à **créer un diagramme à colonnes empil
 **Tested With:** Aspose.Slides 25.4 (jdk16 classifier)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Comment créer un diagramme à colonnes groupées en Java avec Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-clustered-column-charts/)
 - [Comment définir les formats numériques dans les points de données du diagramme avec Aspose.Slides pour Java](/slides/java/charts-graphs/set-number-format-chart-data-points-aspose-slides-java/)
 - [Comment ajouter et configurer des diagrammes dans les présentations avec Aspose.Slides pour Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

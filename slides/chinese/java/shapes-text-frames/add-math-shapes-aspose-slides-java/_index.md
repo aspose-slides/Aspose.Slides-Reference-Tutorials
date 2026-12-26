@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 增强演示文稿：使用 Aspose.Slides for Java 向幻灯片添加数学形状
 
 ## 介绍
@@ -199,11 +194,3 @@ private static void forEachMathElement(IMathElement root) {
 - **文档：** [Aspose.Slides for Java 文档](https://reference.aspose.com/slides/java/)
 - **下载：** [最新发布](https://releases.aspose.com/slides/java/)
 - **购买：** [购买 Aspose.Slides for Java](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

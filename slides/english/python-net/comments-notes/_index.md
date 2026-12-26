@@ -5,11 +5,6 @@ weight: 12
 url: "/python-net/comments-notes/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint Comments and Notes Tutorials for Aspose.Slides Python
 
 Our comments and notes tutorials show you how to implement collaborative features in PowerPoint documents using Aspose.Slides for Python. These step-by-step guides cover creating and formatting speaker notes, managing review comments, controlling visibility of notes and comments, and working with collaboration tools programmatically. Each tutorial includes practical Python code examples that demonstrate how to enhance your presentations with explanatory notes and feedback mechanisms to support team collaboration.
@@ -44,11 +39,3 @@ Learn how to efficiently manage comment hierarchies in PowerPoint presentations 
 - [Download Aspose.Slides for Python-net](https://releases.aspose.com/slides/python-net/)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

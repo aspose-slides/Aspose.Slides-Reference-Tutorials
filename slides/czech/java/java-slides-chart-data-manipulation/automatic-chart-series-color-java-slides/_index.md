@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatické vybarvení sérií grafů v Javě Slides
-
 
 ## Úvod do automatického vybarvování sérií grafů v Aspose.Slides pro Javu
 
@@ -198,11 +191,3 @@ Ano, graf, sérii a popisky můžete dále formátovat dle potřeby. Aspose.Slid
 ### Kde najdu více informací o práci s Aspose.Slides pro Javu?
 
 Pro více informací a podrobnou dokumentaci k Aspose.Slides pro Javu můžete navštívit referenční dokumentaci. [zde](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

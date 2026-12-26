@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java में स्लाइड आकार और स्केल फ़िट में महारत हासिल करना
 ## परिचय
 क्या आप प्रेजेंटेशन कंटेंट को खास स्लाइड आयामों में फिट करने में परेशानी महसूस कर रहे हैं? Aspose.Slides for Java के साथ, आप आसानी से स्लाइड आकार सेट कर सकते हैं और "स्केल फ़िट" सुविधा का उपयोग करके सुनिश्चित कर सकते हैं कि आपकी सामग्री पूरी तरह से फिट हो। यह व्यापक गाइड आपको दिखाएगा कि इन सेटिंग्स को अपनी प्रेजेंटेशन में प्रभावी ढंग से कैसे लागू किया जाए।
@@ -128,11 +123,3 @@ A5: हाँ, जब तक आपने अपनी परियोजना 
 - **खरीद विकल्प**: निर्बाध पहुंच के लिए लाइसेंस खरीदने पर विचार करें [Aspose खरीद](https://purchase.aspose.com/buy).
 - **निःशुल्क परीक्षण और लाइसेंसिंग**: निःशुल्क परीक्षण के साथ शुरू करें या अस्थायी लाइसेंस का अनुरोध करें [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/slides/java/) और [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/).
 - **समर्थन समुदाय**: चर्चा में शामिल हों और मदद मांगें [एस्पोज फोरम](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

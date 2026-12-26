@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python 的 PowerPoint 投影片管理教學課程
 
 透過我們詳細的 Aspose.Slides Python 教學掌握投影片操作。這些逐步指南示範如何建立新投影片、複製現有投影片、重新排列投影片、管理投影片佈局以及以程式設計方式組織 PowerPoint 簡報。每個教學都包含可用的 Python 程式碼範例、實作說明和最佳實踐，以協助您建立使用乾淨、可維護的程式碼有效管理簡報內容的應用程式。
@@ -65,11 +60,3 @@
 - [下載適用於 Python-net 的 Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint kördiagramok létrehozása az Aspose.Slides Pythonhoz segítségével
 
 **Kategória:** Táblázatok és grafikonok
@@ -211,11 +206,3 @@ Az útmutató követésével megtanultad, hogyan készíthetsz kördiagramot Pow
 - "Aspose.Slides Pythonhoz"
 - "PowerPoint kördiagram"
 - "Python PowerPoint diagramok"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

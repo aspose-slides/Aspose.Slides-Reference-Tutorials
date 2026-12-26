@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание и настройка презентаций с помощью Aspose.Slides для Java: руководство для начинающих
 
 ## Введение
@@ -207,12 +202,3 @@ A5: Используйте `setTransitionType` метод применения �
 - **Документация**: [Справочник по Aspose.Slides для Java](https://reference.aspose.com/slides/java/)
 - **Скачать**: [Последняя версия](https://releases.aspose.com/slides/java/)
 - **Информация о лицензии**: [Получить лицензию](https://purchase.aspose.com/purchase/slide)  
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

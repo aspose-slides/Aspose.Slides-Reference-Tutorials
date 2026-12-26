@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как извлечь видео из слайда с помощью Aspose.Slides для .NET
-
 
 Aspose.Slides for .NET — это мощная библиотека, которая позволяет работать с презентациями PowerPoint в среде .NET. Одной из полезных функций, которую она предоставляет, является возможность извлекать видео из слайдов. В этом пошаговом руководстве мы покажем вам, как извлечь видео из слайда PowerPoint с помощью Aspose.Slides for .NET.
 
@@ -118,11 +111,3 @@ Aspose.Slides для .NET — это библиотека, которая поз
 
 ### Где я могу получить поддержку по Aspose.Slides для .NET?
 Вы можете найти поддержку на [Форум Aspose.Slides](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

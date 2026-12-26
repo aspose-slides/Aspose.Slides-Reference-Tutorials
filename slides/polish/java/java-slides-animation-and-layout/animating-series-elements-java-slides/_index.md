@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animowanie elementów serii w slajdach Java
-
 
 ## Wprowadzenie do animowania elementów serii w slajdach Java
 
@@ -134,11 +127,3 @@ Tak, po zapisaniu prezentacji możesz ją otworzyć w aplikacji PowerPoint, aby 
 ### Czy w Aspose.Slides dla Java dostępne są bardziej zaawansowane opcje animacji?
 
 Tak, Aspose.Slides for Java oferuje szeroki zakres zaawansowanych opcji animacji, w tym ścieżki ruchu, synchronizację i interaktywne animacje. Możesz przejrzeć dokumentację i przykłady dostarczone przez Aspose.Slides, aby wdrożyć zaawansowane animacje w swoich prezentacjach.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

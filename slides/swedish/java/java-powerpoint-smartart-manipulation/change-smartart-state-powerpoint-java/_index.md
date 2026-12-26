@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ändra SmartArt-tillstånd i PowerPoint med Java
 
 ## Introduktion
@@ -70,11 +64,3 @@ Absolut! Aspose.Slides tillhandahåller API:er för att skapa anpassade SmartArt
 Ja, Aspose.Slides stöder ett brett utbud av filformat, inklusive PPTX, PPT, PDF och mer.
 ### Finns det ett communityforum där jag kan få hjälp med frågor relaterade till Aspose.Slides?
 Ja, du kan besöka Aspose.Slides-forumet på [här](https://forum.aspose.com/c/slides/11) för hjälp och diskussioner.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

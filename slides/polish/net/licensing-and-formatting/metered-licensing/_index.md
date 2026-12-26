@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wykorzystanie licencji licznikowej
-
 
 ## Wstęp
 
@@ -122,11 +115,3 @@ Aby zakupić licencję, odwiedź sklep Aspose pod adresem [ten link](https://pur
 
 ### Czy istnieje forum poświęcone pomocy technicznej i dyskusjom na temat Aspose.Slides?
 Tak, możesz znaleźć wsparcie i wziąć udział w dyskusjach na forum Aspose.Slides pod adresem [ten link](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

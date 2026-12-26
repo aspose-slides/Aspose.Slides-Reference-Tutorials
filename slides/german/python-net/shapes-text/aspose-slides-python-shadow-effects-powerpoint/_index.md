@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Fügen Sie Formen in PowerPoint mit Aspose.Slides Python Schatteneffekte hinzu
 ## Einführung
 Optimieren Sie Ihre PowerPoint-Präsentationen mit optisch ansprechenden Schatteneffekten für Formen mithilfe von Python und der leistungsstarken Aspose.Slides-Bibliothek. Dieses Tutorial führt Sie durch die programmgesteuerte Anwendung dynamischer Schatten und verbessert so Ästhetik und Interaktion.
@@ -109,11 +104,3 @@ Speichern Sie Ihre Präsentation in einer Datei im angegebenen Ausgabeverzeichni
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/text_ShadowEffects_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

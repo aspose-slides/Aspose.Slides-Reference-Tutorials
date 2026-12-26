@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe u individuele presentatieslides kunt converteren
-
 
 ## Introductie van Aspose.Slides voor .NET
 
@@ -149,11 +142,3 @@ Ja, u kunt gedetailleerde documentatie en codevoorbeelden vinden op de Aspose.Sl
 ### Kan ik dia-indelingen aanpassen met Aspose.Slides?
 
 Ja, u kunt de dia-indeling aanpassen, vormen, afbeeldingen toevoegen en animaties toepassen met Aspose.Slides voor .NET. Zo hebt u volledige controle over uw presentaties.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

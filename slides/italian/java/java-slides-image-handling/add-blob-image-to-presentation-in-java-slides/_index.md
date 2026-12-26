@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi immagine BLOB alla presentazione in Java Slides
-
 
 ## Introduzione all'aggiunta di un'immagine BLOB alla presentazione in Java Slides
 
@@ -141,11 +134,3 @@ Si consiglia di utilizzare formati immagine comuni come JPEG o PNG per le presen
 ### Aspose.Slides è adatto per attività di automazione avanzate di PowerPoint?
 
 Assolutamente sì! Aspose.Slides offre funzionalità avanzate per l'automazione di PowerPoint, tra cui la creazione, la modifica e l'estrazione di dati delle diapositive. È uno strumento potente per semplificare le attività relative a PowerPoint.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

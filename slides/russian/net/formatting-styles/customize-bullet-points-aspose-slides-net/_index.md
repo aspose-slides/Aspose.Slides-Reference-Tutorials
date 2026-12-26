@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Настройка маркированных списков в слайдах с помощью Aspose.Slides .NET
 
 ## Введение
@@ -208,11 +203,3 @@ if (bulletFormatEffective.Type != BulletType.None)
 - **Документация:** [Справочник Aspose.Slides .NET](https://reference.aspose.com/slides/net/)
 - **Скачать:** [Релизы Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Покупка:** [Страница покупки Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

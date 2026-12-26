@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 Java PowerPoint 中的 SmartArt 节点获取文本
 
 ## 介绍
@@ -74,11 +68,3 @@ Aspose.Slides for Java 是一个强大的 API，使开发人员能够使用 Java
 是的，您可以免费试用 Aspose.Slides for Java [这里](https://releases。aspose.com/).
 ### 在哪里可以找到对 Aspose.Slides for Java 的支持？
 如需技术援助和社区支持，请访问 [Aspose.Slides论坛](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

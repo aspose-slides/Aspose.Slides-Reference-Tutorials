@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επισήμανση κειμένου στο PowerPoint με Java
 
 ## Εισαγωγή
@@ -70,11 +64,3 @@ presentation.save(dataDir + "SomePresentation-out.pptx", SaveFormat.Pptx);
 Το Aspose.Slides για Java υποστηρίζει την αποθήκευση παρουσιάσεων σε διάφορες μορφές, όπως PPTX, PPT, PDF και άλλες.
 ### Είναι το Aspose.Slides για Java συμβατό με το Java SE Development Kit;
 Ναι, το Aspose.Slides για Java είναι συμβατό με το Java SE Development Kit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como alterar a cor da série de gráficos no PowerPoint usando Aspose.Slides .NET
 
 ## Introdução
@@ -165,11 +160,3 @@ As próximas etapas incluem explorar outras personalizações de gráficos, como
 - [Fórum de Suporte](https://forum.aspose.com/c/slides/11)
 
 Ao dominar o Aspose.Slides, você estará bem equipado para criar apresentações dinâmicas e visualmente atraentes, adaptadas às suas necessidades específicas. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

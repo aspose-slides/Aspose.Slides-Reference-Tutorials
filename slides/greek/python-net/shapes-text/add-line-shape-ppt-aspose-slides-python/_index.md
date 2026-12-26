@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να προσθέσετε ένα σχήμα γραμμής σε διαφάνειες PowerPoint χρησιμοποιώντας το Aspose.Slides για Python
 
 ### Εισαγωγή
@@ -149,11 +144,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/shapes_add_plain_line_out.pptx", slides.export.
 - **Φόρουμ Υποστήριξης**: https://forum.aspose.com/c/slides/11
 
 Αξιοποιώντας το Aspose.Slides για Python, μπορείτε να αυτοματοποιήσετε και να βελτιώσετε αποτελεσματικά τις παρουσιάσεις PowerPoint σας. Ξεκινήστε να ενσωματώνετε αυτές τις τεχνικές στη ροή εργασίας σας σήμερα κιόλας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Java 保護 PDF：存取權指南
 
 ## 介紹
@@ -164,11 +159,3 @@ try {
 - **免費試用和臨時許可證**： [嘗試 Aspose.Slides for Java](https://releases.aspose.com/slides/java/)
 
 立即開始使用 Aspose.Slides for Java 自信地保護您的 PDF 吧！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

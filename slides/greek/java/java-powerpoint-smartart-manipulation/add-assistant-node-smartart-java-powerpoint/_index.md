@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη κόμβου βοηθού στο SmartArt σε Java PowerPoint
 
 ## Εισαγωγή
@@ -78,11 +72,3 @@ pres.save(dataDir + "ChangeAssistantNode_out.pptx", SaveFormat.Pptx);
 Ναι, μπορείτε να προσαρμόσετε την εμφάνιση χρησιμοποιώντας διάφορες ιδιότητες και μεθόδους που παρέχονται από το Aspose.Slides.
 ### Υπάρχει κάποιο όριο στον αριθμό των κόμβων σε ένα SmartArt;
 Το SmartArt στο PowerPoint υποστηρίζει μεγάλο αριθμό κόμβων, αλλά συνιστάται να διατηρείται σε λογικά επίπεδα για καλύτερη αναγνωσιμότητα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

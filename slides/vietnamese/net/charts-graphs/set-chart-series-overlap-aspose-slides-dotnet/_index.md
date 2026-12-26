@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách điều chỉnh sự chồng chéo của chuỗi biểu đồ trong Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -175,11 +170,3 @@ Chúng tôi khuyến khích bạn thử triển khai các giải pháp này vào
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Hướng dẫn toàn diện này sẽ giúp bạn quản lý hiệu quả sự chồng chéo của chuỗi biểu đồ trong bài thuyết trình của mình bằng Aspose.Slides cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

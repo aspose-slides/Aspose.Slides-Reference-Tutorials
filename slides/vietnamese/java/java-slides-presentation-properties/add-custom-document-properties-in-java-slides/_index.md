@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Thuộc tính Tài liệu Tùy chỉnh trong Java Slides
-
 
 ## Giới thiệu về việc thêm thuộc tính tài liệu tùy chỉnh trong Java Slides
 
@@ -145,11 +138,3 @@ for (int i = 0; i < documentProperties.getCustomCount(); i++) {
 ```
 
 Mã này sẽ hiển thị tên và giá trị của tất cả các thuộc tính tùy chỉnh trong bản trình bày.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionando imagens aos slides do PowerPoint com Aspose.Slides
 
 O Aspose.Slides para .NET oferece recursos avançados para criar e modificar programaticamente apresentações do PowerPoint. Este exemplo demonstra como carregar uma imagem externa e adicioná-la a um slide de apresentação como uma moldura — um requisito comum ao gerar relatórios, criar modelos ou construir apresentações dinamicamente a partir de fontes de dados.
@@ -19,11 +13,6 @@ O código abaixo cuida de tudo, desde a criação de uma nova apresentação at�
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/add-stretch-offset-for-image-fill" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instruções de instalação
 
 1. Instale o Aspose.Slides para .NET usando um destes métodos:
@@ -41,11 +30,3 @@ O código abaixo cuida de tudo, desde a criação de uma nova apresentação at�
 
 - [Documentação do Aspose.Slides para .NET](https://docs.aspose.com/slides/net/)
 - [Referência da API do Aspose.Slides para .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

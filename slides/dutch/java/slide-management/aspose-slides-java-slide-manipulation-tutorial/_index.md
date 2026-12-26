@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides voor Java onder de knie krijgen: diamanipulatie implementeren
 
 ## Invoering
@@ -33,7 +28,6 @@ Voordat we in de code duiken, bespreken we wat u nodig hebt om uw omgeving in te
 ### Vereiste bibliotheken en versies
 - **Aspose.Slides voor Java**: Zorg ervoor dat u versie 25.4 of later hebt, compatibel met JDK16.
   
-
 ### Vereisten voor omgevingsinstellingen
 - Er moet een Java Development Kit (JDK) op uw computer geïnstalleerd zijn (bij voorkeur JDK16 om aan de vereisten van de bibliotheek te voldoen).
 - Een Integrated Development Environment (IDE) zoals IntelliJ IDEA of Eclipse kan nuttig zijn.
@@ -193,12 +187,3 @@ In deze tutorial hebben we de basisprincipes van het instellen van Aspose.Slides
 - [Download](https://releases.aspose.com/slides/java/)
 - [Aankooplicentie](https://purchase.aspose.com/buy)
 - [Gratis proefperiode](https://start.aspose.com/slides/java)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

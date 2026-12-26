@@ -5,11 +5,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python Geliştiricileri için Başlarken Eğitimleri
 
 Yolculuğunuza, kurulum, lisans yapılandırması ve Python'da ilk PowerPoint belgelerinizi oluşturma konusunda size yol gösteren bu temel Aspose.Slides eğitimleriyle başlayın. Başlangıç seviyesindekilere uygun kılavuzlarımız, geliştirme ortamınızı nasıl kuracağınızı, Aspose.Slides kitaplığını nasıl başlatacağınızı ve temel sunum işlemlerini nasıl gerçekleştireceğinizi gösterir. Temel bilgileri hızla öğrenmek ve Python uygulamalarınızda daha gelişmiş PowerPoint otomasyon görevlerine hazırlanmak için bu eğitimleri izleyin.
@@ -38,11 +33,3 @@ Python için Aspose.Slides kullanarak sunumların nasıl oluşturulacağını ve
 - [Python-net için Aspose.Slides'ı indirin](https://releases.aspose.com/slides/python-net/)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

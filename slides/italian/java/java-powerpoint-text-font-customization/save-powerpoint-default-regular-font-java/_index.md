@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salva PowerPoint con il carattere normale predefinito utilizzando Java
 
 ## Introduzione
@@ -77,11 +71,3 @@ Esplora la documentazione completa [Qui](https://reference.aspose.com/slides/jav
 Sì, puoi ottenere il supporto della comunità [Qui](https://forum.aspose.com/c/slides/11).
 ### Posso provare Aspose.Slides per Java gratuitamente?
 Sì, scarica una versione di prova gratuita [Qui](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

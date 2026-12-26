@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc xử lý mã thông báo ngắt quãng với Aspose.Slides Java
 
 ## Giới thiệu
@@ -168,11 +163,3 @@ Khám phá thêm bằng cách thử nghiệm các tình huống gián đoạn kh
 - **Mua:** [Mua Aspose.Slides](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí:** [Bắt đầu với Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Giấy phép tạm thời:** [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

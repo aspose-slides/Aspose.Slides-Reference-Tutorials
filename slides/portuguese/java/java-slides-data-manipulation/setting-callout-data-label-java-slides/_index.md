@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configurando Chamada para Rótulo de Dados em Slides Java
-
 
 ## Introdução à configuração de chamada para rótulo de dados no Aspose.Slides para Java
 
@@ -211,11 +204,3 @@ lbl.getDataLabelFormat().getLeaderLinesFormat().getFormat().getLine().getFillFor
 ```
 
 Estas são algumas opções comuns de personalização para rótulos de dados e chamadas no Aspose.Slides para Java. Você pode personalizar ainda mais a aparência de acordo com suas necessidades específicas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

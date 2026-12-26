@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides για .NET - Εκμάθηση εξαγωγής δεδομένων αντικειμένων OLE
 
 ## Εισαγωγή
@@ -89,11 +83,3 @@ using (FileStream fs = new FileStream(extractedPath, FileMode.Create))
 Ναι, μπορείτε να αποκτήσετε μια δωρεάν δοκιμαστική έκδοση [εδώ](https://releases.aspose.com/).
 ### Πώς μπορώ να λάβω υποστήριξη για ερωτήματα που σχετίζονται με το Aspose.Slides;
 Επισκεφθείτε το φόρουμ υποστήριξης του Aspose.Slides [εδώ](https://forum.aspose.com/c/slides/11) για βοήθεια.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

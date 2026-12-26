@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides 在 Java 中建立形狀縮圖：逐步指南
 
 建立 PowerPoint 投影片的視覺表示可以增強簡報的可存取性和可用性，尤其是當您需要縮圖或預覽時。本教學探討如何使用強大的 Aspose.Slides for Java 函式庫在 PowerPoint 投影片中產生形狀外觀的縮圖。
@@ -164,11 +159,3 @@ try {
 - [免費試用訊息](https://releases.aspose.com/slides/java/)
 - [臨時許可證詳情](https://purchase.aspose.com/temporary-license/)
 - [Aspose.Slides 支援論壇](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

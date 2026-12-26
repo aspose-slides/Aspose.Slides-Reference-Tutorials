@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET でプレゼンテーションのカスタムアニメーション効果をマスターする
 
 ## 導入
@@ -172,11 +167,3 @@ Aspose.Slides for .NET を使用する場合は、パフォーマンスを最適
 - [ダウンロード](https://releases.aspose.com/slides/net/)
 - [購入](https://purchase.aspose.com/buy)
 - [無料トライアル](https://purchase.aspose.com/trial)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagramadatok cellaképletei Java diákban
-
 
 ## Bevezetés a diagramadatok cellaképleteibe az Aspose.Slides Java-ban
 
@@ -130,11 +123,3 @@ Igen, az adatcellák képleteiben különféle típusú képleteket használhat,
 ### Hogyan tudom megváltoztatni a diagram típusát?
 
 A diagram típusát a következővel módosíthatja: `setChartType` módszer a `IChart` objektum és a kívánt `ChartType`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

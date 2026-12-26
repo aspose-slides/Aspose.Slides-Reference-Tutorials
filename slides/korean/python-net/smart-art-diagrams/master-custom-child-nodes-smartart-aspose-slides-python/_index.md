@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint에서 SmartArt 사용자 지정 자식 노드 마스터하기
 
 오늘날처럼 빠르게 변화하는 비즈니스 및 교육 환경에서 시각적으로 매력적이고 체계적인 그래픽을 제작하는 것은 효과적인 커뮤니케이션에 필수적입니다. 기업 전문가든 교육자든 파워포인트와 같은 도구를 능숙하게 다루는 것은 프레젠테이션 능력을 크게 향상시킬 수 있습니다. SmartArt 그래픽에서 자식 노드를 조작하는 것은 어렵고 시간이 많이 소요될 수 있습니다. 이 튜토리얼에서는 Python용 Aspose.Slides를 사용하여 이 과정을 간소화하고 SmartArt를 원활하게 사용자 지정할 수 있도록 안내합니다.
@@ -173,11 +168,3 @@ Aspose.Slides for Python을 사용하여 SmartArt 자식 노드를 효과적으�
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/slides/11)
 
 이 가이드를 통해 Python용 Aspose.Slides를 사용하여 PowerPoint에서 SmartArt를 조작하는 방법을 익힐 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

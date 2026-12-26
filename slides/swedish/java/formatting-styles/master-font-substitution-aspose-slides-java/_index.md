@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra teckensnittsersättning i Java-presentationer med Aspose.Slides
 
 ## Introduktion
@@ -180,11 +175,3 @@ A5: Den kostnadsfria provperioden kan innebära vissa begränsningar av funktion
 - **Gratis provperiod**: [Börja här](https://releases.aspose.com/slides/java/)
 - **Tillfällig licens**: [Begär en](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

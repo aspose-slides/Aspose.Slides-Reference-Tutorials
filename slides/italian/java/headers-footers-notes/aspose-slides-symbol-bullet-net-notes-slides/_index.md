@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come impostare gli stili dei punti elenco dei simboli nelle diapositive di .NET Notes utilizzando Aspose.Slides per Java
 
 ### Introduzione
@@ -164,11 +159,3 @@ In questa guida, hai imparato come impostare gli stili dei punti elenco dei simb
 - **Prova gratuita**: [Inizia la prova gratuita](https://releases.aspose.com/slides/java/)
 - **Licenza temporanea**: [Ottieni la licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto**: Interagisci con la comunità su [Supporto Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

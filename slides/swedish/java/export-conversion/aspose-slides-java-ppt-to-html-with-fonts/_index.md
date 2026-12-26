@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man konverterar PPT till HTML med inbäddade teckensnitt med hjälp av Aspose.Slides för Java
 
 ## Introduktion
@@ -182,11 +177,3 @@ Redo att testa det? Implementera den här lösningen i dina projekt idag!
 - **Ladda ner**Hämta den senaste versionen från [Aspose-utgåvor](https://releases.aspose.com/slides/java/).
 - **Köp och provspelning**Få tillgång till köpalternativ och starta en gratis provperiod på [Aspose-köp](https://purchase.aspose.com/buy) och [Gratis provperiod](https://releases.aspose.com/slides/java/).
 - **Supportforum**Gå med i Aspose-communityn för frågor och support.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

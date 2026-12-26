@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان استخدام Aspose.Slides في Java: ضبط الخطوط الافتراضية وتحويل العروض التقديمية
 
 ## مقدمة
@@ -206,11 +201,3 @@ try {
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
 
 ابدأ رحلتك مع Aspose.Slides for Java وقم بتحسين قدرات العرض التقديمي لديك اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

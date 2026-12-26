@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Drucken und Rendern in Folien
-
 
 ## Einführung:
 
@@ -49,11 +42,3 @@ Erfahren Sie, wie Sie Ihre Präsentationsfolien mit Aspose.Slides für .NET opti
 Erfahren Sie, wie Sie mit Aspose.Slides für .NET Folien aus PowerPoint-Präsentationen drucken. Unsere Schritt-für-Schritt-Anleitung umfasst Installation, Anpassung und Ausnahmebehandlung und ermöglicht so die nahtlose Automatisierung von PowerPoint-Aufgaben.
 ### [Unterstützung digitaler Signaturen in Aspose.Slides](./digital-signature-support/)
 Verbessern Sie die Sicherheit Ihrer Präsentationen mit digitalen Signaturen mithilfe von Aspose.Slides für .NET. Erfahren Sie Schritt für Schritt, wie Sie Signaturen in PowerPoint hinzufügen und überprüfen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides を使用して .NET プレゼンテーションで特定の図形を非表示にする方法
 
 ## 導入
@@ -163,11 +158,3 @@ pres.Save(YOUR_DOCUMENT_DIRECTORY + "Hiding_Shapes_out.pptx", SaveFormat.Pptx);
 - [無料トライアル](https://releases.aspose.com/slides/net/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

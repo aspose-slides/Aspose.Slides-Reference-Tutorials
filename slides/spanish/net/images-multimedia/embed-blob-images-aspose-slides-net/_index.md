@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Incrustar imágenes de blobs en PowerPoint con Aspose.Slides .NET
 
 ## Introducción
@@ -179,11 +174,3 @@ Ya dominas los conceptos básicos para agregar una imagen de blob a PowerPoint c
 - **Documentación**: [Documentación de Aspose.Slides .NET](https://reference.aspose.com/slides/net/)
 - **Descargar**: [Aspose.Slides para versiones .NET](https://releases.aspose.com/slides/net/)
 - **Compra**: [Comprar Aspose.Slides](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドのマルチカテゴリチャート
-
 
 ## Aspose.Slides を使用した Java スライドでのマルチカテゴリ チャートの紹介
 
@@ -165,11 +158,3 @@ pres.save(dataDir + "AsposeChart_out.pptx", SaveFormat.Pptx);
 ### グラフにタイトルを追加するにはどうすればよいですか?
 
 チャートにタイトルを追加するには、 `ch.getChartTitle().getTextFrame().setText("Chart Title");` 方法。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

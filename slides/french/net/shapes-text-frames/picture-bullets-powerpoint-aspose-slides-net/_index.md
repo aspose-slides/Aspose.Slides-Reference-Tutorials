@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment utiliser les puces d'images dans PowerPoint avec Aspose.Slides pour .NET
 
 ## Introduction
@@ -176,11 +171,3 @@ Vous avez appris à enrichir vos présentations PowerPoint avec Aspose.Slides po
 - [Forum d'assistance](https://forum.aspose.com/c/slides/11)
 
 Commencez à mettre en œuvre ces techniques et faites passer vos compétences en matière de présentation au niveau supérieur avec Aspose.Slides pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

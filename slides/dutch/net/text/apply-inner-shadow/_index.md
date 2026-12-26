@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint-presentaties maken met tekstvakken in Aspose.Slides voor .NET
 
 Aspose.Slides voor .NET is een krachtige API waarmee ontwikkelaars PowerPoint-presentaties kunnen maken, aanpassen en converteren zonder Microsoft PowerPoint. Dit voorbeeld laat zien hoe u een presentatie met een aangepast tekstvak maakt, opmaak toepast en deze opslaat als een PPTX-bestand.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/apply-inner-shadow" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installatie-instructies
 
 1. Installeren via NuGet Package Manager:
@@ -42,11 +31,3 @@ Aspose.Slides voor .NET is een krachtige API waarmee ontwikkelaars PowerPoint-pr
 
 - [Aspose.Slides voor .NET-documentatie](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides voor .NET API-referentie](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

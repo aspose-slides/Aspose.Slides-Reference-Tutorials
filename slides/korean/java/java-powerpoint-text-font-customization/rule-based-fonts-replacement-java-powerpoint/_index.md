@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint에서 규칙 기반 글꼴 교체
 
 ## 소개
@@ -85,11 +79,3 @@ Aspose.Slides는 PowerPoint 프레젠테이션의 글꼴을 프로그래밍 방�
 네, Aspose.Slides는 Java 애플리케이션에 대한 강력한 지원을 제공하여 PowerPoint 파일의 원활한 통합과 조작이 가능합니다.
 ### Aspose.Slides에 대한 추가 리소스와 지원은 어디에서 찾을 수 있나요?
 추가 리소스, 문서 및 지원을 보려면 다음을 방문하세요. [Aspose.Slides 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

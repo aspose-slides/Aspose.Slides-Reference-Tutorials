@@ -7,12 +7,6 @@ weight: 11
 url: /java/java-powerpoint-smartart-manipulation/add-custom-child-nodes-smartart-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Custom Child Nodes in SmartArt using Java
 
 ## Introduction
@@ -87,11 +81,3 @@ Absolutely! With Aspose.Slides for Java, you can programmatically customize the 
 Yes, you can find comprehensive documentation and access to community support forums on the Aspose website.
 ### Is there a trial version available for Aspose.Slides for Java?
 Yes, you can download a free trial version of Aspose.Slides for Java from the website to explore its features and capabilities before making a purchase [here](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

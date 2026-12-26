@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přeskočit odkazy JavaScript v exportech PowerPointu pomocí Aspose.Slides pro Python
 
 ## Zavedení
@@ -140,11 +135,3 @@ Jste připraveni to vyzkoušet? Implementujte toto řešení ve svém dalším p
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
 
 Vydejte se na cestu s Aspose.Slides a odemkněte plný potenciál svých PowerPointových prezentací!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

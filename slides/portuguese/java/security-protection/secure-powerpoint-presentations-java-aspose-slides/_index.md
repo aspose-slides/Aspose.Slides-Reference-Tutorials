@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Apresentações seguras do PowerPoint em Java: gerenciamento de diretórios e criptografia de senhas com Aspose.Slides
 
 ## Introdução
@@ -223,11 +218,3 @@ Pronto para experimentar? Garanta suas apresentações hoje mesmo!
 - [Versão de teste gratuita](https://releases.aspose.com/slides/java/)
 - [Solicitar uma Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

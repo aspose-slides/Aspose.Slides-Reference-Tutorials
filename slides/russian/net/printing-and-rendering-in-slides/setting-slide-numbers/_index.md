@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка номеров слайдов для презентаций с помощью Aspose.Slides
 
 ## Введение
@@ -71,11 +65,3 @@ Aspose.Slides для .NET позволяет вам контролировать
 Посетите [Форум Aspose.Slides](https://forum.aspose.com/c/slides/11) для получения поддержки на уровне сообщества или изучите варианты премиум-поддержки.
 ### Могу ли я попробовать Aspose.Slides перед покупкой?
 Да, вы можете загрузить бесплатную пробную версию с сайта [здесь](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

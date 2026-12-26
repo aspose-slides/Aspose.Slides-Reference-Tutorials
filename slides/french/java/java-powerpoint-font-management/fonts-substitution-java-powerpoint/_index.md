@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Substitution de polices dans PowerPoint Java
 
 ## Introduction
@@ -98,11 +92,3 @@ Aspose.Slides est optimisé pour les performances, garantissant des processus de
 
 ### Le support technique est-il disponible pour les utilisateurs d'Aspose.Slides ?
 Oui, Aspose offre un support technique complet aux utilisateurs d'Aspose.Slides via ses forums dédiés, fournissant une assistance et des conseils pour la mise en œuvre et le dépannage.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

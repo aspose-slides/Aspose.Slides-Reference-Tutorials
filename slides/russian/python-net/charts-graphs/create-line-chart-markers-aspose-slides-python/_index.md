@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создать линейную диаграмму с маркерами в PowerPoint с помощью Aspose.Slides для Python
 
 ## Введение
@@ -211,11 +206,3 @@ def create_line_chart_with_markers():
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Используя Aspose.Slides для Python, вы сможете с легкостью создавать убедительные и информативные презентации. Удачного вам построения диаграмм!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

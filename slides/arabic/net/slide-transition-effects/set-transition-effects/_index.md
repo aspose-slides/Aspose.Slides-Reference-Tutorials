@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية ضبط تأثيرات الانتقال على الشريحة في Aspose.Slides لـ .NET
-
 
 في عالم العروض التقديمية الديناميكية والجذابة، تلعب الانتقالات البصرية دورًا محوريًا. يوفر Aspose.Slides for .NET منصةً قويةً ومتعددة الاستخدامات لإنشاء عروض تقديمية بتأثيرات انتقالية مذهلة. في هذا الدليل المفصل، سنستكشف كيفية ضبط تأثيرات الانتقال على الشرائح باستخدام Aspose.Slides for .NET، لنحوّل عروضك التقديمية إلى روائع فنية آسرة.
 
@@ -124,11 +117,3 @@ Aspose.Slides for .NET هي مكتبة قوية تتيح للمطورين إنش
 ### 5. هل هناك نسخة تجريبية مجانية متاحة لـ Aspose.Slides لـ .NET؟
 
 نعم، يمكنك استكشاف Aspose.Slides لـ .NET عن طريق تنزيل نسخة تجريبية مجانية من [هنا](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

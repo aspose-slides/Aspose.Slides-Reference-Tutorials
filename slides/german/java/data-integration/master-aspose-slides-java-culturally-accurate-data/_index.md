@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java meistern: Bevorzugte Kulturen festlegen und Tabellenkalkulationsformeln für kulturelle Genauigkeit berechnen
 
 ## Einführung
@@ -184,11 +179,3 @@ A: Besuchen [Aspose-Dokumentation](https://reference.aspose.com/slides/java/) f�
 - **Herunterladen**: Holen Sie sich die neueste Version von [Aspose.Slides-Veröffentlichungen](https://releases.aspose.com/slides/java/).
 - **Kaufen**: Kaufen Sie eine Lizenz über [Aspose Kauf](https://purchase.aspose.com/buy).
 - **Kostenlose Testversion**: Versuchen Sie Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

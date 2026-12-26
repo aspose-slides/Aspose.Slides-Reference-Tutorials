@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # خيارات تحويل PDF مخصصة للعروض التقديمية
-
 
 في عالم إدارة المستندات ومعالجتها، يبرز Aspose.Slides for .NET كأداة فعّالة للتعامل مع العروض التقديمية. فهو يتيح لك تحويل العروض التقديمية إلى صيغ متنوعة، بما في ذلك PDF، مع مستوى عالٍ من التخصيص. في هذا البرنامج التعليمي المفصل، سنستكشف كيفية استخدام Aspose.Slides for .NET لإجراء تحويلات مخصصة لملفات PDF. هيا، هيا بنا نتعلم البرمجة!
 
@@ -102,11 +95,3 @@ using (Presentation pres = new Presentation(dataDir + "ConvertToPDF.pptx"))
 لأي استفسارات تقنية أو متعلقة بالاستخدام، يمكنك زيارة منتدى مجتمع Aspose للحصول على الدعم [هنا](https://forum.aspose.com/).
 
 الآن بعد أن أصبحت لديك المعرفة اللازمة لإجراء تحويلات PDF مخصصة، يمكنك المضي قدمًا وفتح إمكانيات جديدة في إدارة المستندات باستخدام Aspose.Slides لـ .NET! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

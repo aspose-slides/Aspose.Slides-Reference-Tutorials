@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 將文字分割為列
 
 ## 介紹
@@ -138,11 +133,3 @@ string[] columnsText = textFrame.SplitTextByColumns();
 - **支援論壇**： [Aspose 支援](https://forum.aspose.com/c/slides/11)
 
 探索這些資源以加深您對 Aspose.Slides for .NET 的理解和掌握。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Başka Bir Sunumun Sonunda Klon Slayt
 
 ## giriiş
@@ -89,11 +83,3 @@ Aspose.Slides for Java ticari bir üründür, ancak ücretsiz deneme sürümün�
 Hayır, kütüphaneyi indirdikten sonra kullanmak için internet bağlantısına ihtiyacınız yok.
 ### Sorun yaşarsam nereden destek alabilirim?
 Aspose topluluk forumlarından destek alabilirsiniz [Burada](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

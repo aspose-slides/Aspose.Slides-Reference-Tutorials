@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเพิ่มภาพเคลื่อนไหวใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Python
 
 ## การแนะนำ
@@ -186,11 +181,3 @@ def save_presentation(presentation):
    - เพิ่มประสิทธิภาพโดยประมวลผลส่วนที่เล็กกว่าทีละส่วนหรือปรับเนื้อหาสไลด์ตามต้องการ
 5. **ฉันจะทำให้งานซ้ำ ๆ เป็นแบบอัตโนมัติด้วย Aspose.Slides ได้อย่างไร**
    - ใช้สคริปต์ Python เพื่อทำให้งานทั่วไปเป็นแบบอัตโนมัติและปรับปรุงเวิร์กโฟลว์ของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

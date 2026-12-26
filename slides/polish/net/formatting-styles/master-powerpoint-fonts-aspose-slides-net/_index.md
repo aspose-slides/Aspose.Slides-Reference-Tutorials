@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie czcionek programu PowerPoint: kompleksowy przewodnik po modyfikowaniu akapitów za pomocą Aspose.Slides .NET
 
 ## Wstęp
@@ -171,11 +166,3 @@ A: Upewnij się, że wskazane czcionki są zainstalowane w systemie lub dostępn
 - **Wsparcie**: [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Mamy nadzieję, że ten samouczek był pomocny. Jeśli masz jakieś pytania lub potrzebujesz dalszej pomocy, skontaktuj się z nami za pośrednictwem forum wsparcia!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

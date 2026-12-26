@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Triển khai cấp phép theo mét trong Aspose.Slides cho Python: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -182,11 +177,3 @@ A5: Kiểm tra các khóa và đảm bảo chúng được nhập chính xác; h
 - **Dùng thử miễn phí:** Hãy thử nó từ [Trang phát hành](https://releases.aspose.com/slides/python-net/)
 - **Giấy phép tạm thời:** Nộp đơn tại [Trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ:** Tham gia thảo luận trên [Diễn đàn hỗ trợ của Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

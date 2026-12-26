@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie zarządzania nagłówkami i stopkami w programie PowerPoint za pomocą Aspose.Slides dla języka Python
 
 dzisiejszej erze cyfrowej tworzenie profesjonalnych prezentacji jest kluczowe. Niezależnie od tego, czy przygotowujesz prezentację biznesową, czy prowadzisz wykład edukacyjny, dopracowane slajdy z odpowiednimi nagłówkami i stopkami są niezbędne. Ten samouczek przeprowadzi Cię przez korzystanie z Aspose.Slides dla Pythona, aby skutecznie zarządzać nagłówkami i stopkami w slajdach notatek programu PowerPoint.
@@ -180,11 +175,3 @@ Spróbuj wdrożyć te techniki zarządzania nagłówkami i stopkami w swoim nast
 - **Dokumentacja:** [Aspose.Slides Dokumentacja API Pythona](https://reference.aspose.com/slides/python-net/)
 - **Pobierz bibliotekę:** [Pobieranie Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **Kup licencję:** [Kup Aspose.Slides](https://purchase.aspose.com/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดตำแหน่งรูปร่างและการจัดรูปแบบในสไลด์
-
 
 ## การแนะนำ
 
@@ -52,11 +45,3 @@
 เรียนรู้วิธีเพิ่มค่าออฟเซ็ตยืดด้านซ้ายสำหรับกรอบรูปใน PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET คำแนะนำทีละขั้นตอนพร้อมตัวอย่างโค้ดต้นฉบับที่สมบูรณ์
 ### [การแทนที่ชื่อภาพของ OLE Object Frame ในสไลด์การนำเสนอ](./substituting-picture-title-ole-object-frame/)
 เรียนรู้วิธีการแทนที่ชื่อภาพของเฟรมวัตถุ OLE ในสไลด์การนำเสนอโดยใช้ Aspose.Slides สำหรับ .NET คำแนะนำทีละขั้นตอนพร้อมโค้ดต้นฉบับที่สมบูรณ์
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

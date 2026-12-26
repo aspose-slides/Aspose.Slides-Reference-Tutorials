@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint에서 도형에 베벨 효과 적용
 
 ## 소개
@@ -100,11 +94,3 @@ Aspose.Slides for Java를 사용하면 사각형, 타원, 선, 사용자 정의 
 네, Aspose.Slides for Java를 사용하면 깊이, 조명, 카메라 효과 등 다양한 3D 효과를 적용할 수 있습니다.
 ### Java용 Aspose.Slides에 대한 지원은 어디에서 받을 수 있나요?
 Aspose 커뮤니티와 지원팀에서 지원을 받을 수 있습니다. [지원 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java で PowerPoint のフォントと画像の操作をマスターする
 
 今日のデジタル時代において、視覚的に魅力的なプレゼンテーションを作成することは、効果的なコミュニケーションにとって不可欠です。よくある課題の一つは、利用できないフォントの処理やスライドから画像を効率的に抽出することです。このチュートリアルでは、フォントの置換と画像抽出の方法を説明します。 **Aspose.Slides for Java**プレゼンテーションがプロフェッショナルで洗練されたものになることを保証します。
@@ -185,11 +180,3 @@ class PresentationSetup {
 - [ダウンロード](https://releases.aspose.com/slides/java/)
 - [購入](https://purchase.aspose.com/buy)
 - [無料トライアル](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

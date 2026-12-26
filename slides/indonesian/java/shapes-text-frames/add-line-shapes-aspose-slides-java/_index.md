@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menambahkan Bentuk Garis ke Slide PowerPoint Menggunakan Aspose.Slides untuk Java
 
 Selamat datang di panduan langkah demi langkah kami tentang cara menyempurnakan presentasi PowerPoint Anda dengan menambahkan bentuk garis menggunakan pustaka Aspose.Slides for Java yang canggih. Baik Anda mengotomatiskan pembuatan presentasi atau menyesuaikan slide secara terprogram, menguasai manipulasi elemen slide sangatlah penting. Dalam tutorial ini, kami akan menunjukkan kepada Anda cara menambahkan bentuk garis sederhana ke slide PowerPoint Anda dengan mudah.
@@ -179,11 +174,3 @@ Anda kini telah mempelajari cara menyempurnakan presentasi PowerPoint dengan men
 - **Uji Coba Gratis**: [Mulailah dengan Uji Coba Gratis](https://releases.aspose.com/slides/java/)
 - **Lisensi Sementara**: [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Forum Dukungan**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

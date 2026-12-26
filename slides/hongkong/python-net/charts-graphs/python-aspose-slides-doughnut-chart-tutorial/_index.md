@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides 在 Python 中建立甜甜圈圖：逐步指南
 
 在資料視覺化領域，有效地呈現資訊可以顯著影響理解和決策。無論您是在製作商業簡報還是分析複雜的資料集，圖表都是不可或缺的工具。在各種圖表類型中，環形圖提供了一種具有直覺中心孔的吸引人的方式來表示比例資料。本逐步指南將引導您使用 Aspose.Slides（一個功能強大的簡報處理庫）在 Python 中建立圓環圖。
@@ -179,11 +174,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/chart_add_doughnut_callout_out.pptx", slides.ex
 - [購買許可證](https://purchase.aspose.com/buy)
 - [免費試用和臨時許可證](https://releases.aspose.com/slides/python-net/)
 - [Aspose 社群論壇](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

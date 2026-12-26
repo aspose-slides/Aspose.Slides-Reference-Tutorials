@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使用してPowerPointでローカルフォントの高さの値を設定する
 
 ## 導入
@@ -73,11 +67,3 @@ Aspose.Slides for Java は、PowerPoint プレゼンテーションをプログ�
 サポートについては、 [Aspose.Slides フォーラム](https://forum。aspose.com/c/slides/11).
 ### Aspose.Slides for Java のライセンスはどこで購入できますか?
 ライセンスを購入することができます [ここ](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hapus Proteksi Penulisan di Java Slides
-
 
 ## Pengantar untuk Menghapus Proteksi Penulisan di Slide Java
 
@@ -116,11 +109,3 @@ Ya, menghapus proteksi penulisan secara terprogram harus dilakukan dengan hati-h
 ### Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Slides untuk Java?
 
 Anda dapat merujuk ke dokumentasi untuk Aspose.Slides untuk Java di [Di Sini](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

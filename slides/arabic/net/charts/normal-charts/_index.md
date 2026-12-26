@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مخططات عمودية مخصصة باستخدام Aspose.Slides
 
 يوفر Aspose.Slides for .NET إمكانيات فعّالة لإنشاء عروض PowerPoint التقديمية ومعالجتها برمجيًا. يوضح هذا المثال كيفية إنشاء مخطط عمودي بتنسيق احترافي مع نقاط بيانات مخصصة، وألوان سلاسل، وتسميات بيانات. باستخدام Aspose.Slides، يمكنك أتمتة إنشاء عروض تقديمية للأعمال تحتوي على تصورات بيانات دون الحاجة إلى تثبيت Microsoft PowerPoint على نظامك.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/charts/normal-charts" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## تعليمات التثبيت
 
 1. التثبيت عبر مدير حزمة NuGet:
@@ -49,11 +38,3 @@
 ## موارد
 - [توثيق Aspose.Slides لـ .NET](https://docs.aspose.com/slides/net/)
 - [مرجع Aspose.Slides لـ .NET API](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

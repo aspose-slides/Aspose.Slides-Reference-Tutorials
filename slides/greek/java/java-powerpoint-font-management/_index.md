@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχείριση γραμματοσειρών Java PowerPoint
 
 ## Εισαγωγή
@@ -80,11 +74,3 @@
 Μάθετε να μορφοποιείτε πλαίσια κειμένου σε παρουσιάσεις PowerPoint σε Java με το Aspose.Slides για Java. Βελτιώστε την οπτική εμφάνιση των διαφανειών σας χωρίς κόπο.
 ### [Αποτελεσματικά δεδομένα στυλ κειμένου σε Java PowerPoint](./effective-text-style-data-java-powerpoint/)
 Εξασκηθείτε στον χειρισμό στυλ κειμένου σε παρουσιάσεις PowerPoint σε Java με το Aspose.Slides για Java. Προσαρμόστε τη μορφοποίηση δυναμικά για δημιουργία περιεχομένου με αντίκτυπο.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

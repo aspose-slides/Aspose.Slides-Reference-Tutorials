@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyedi diák konvertálása Java diákban
-
 
 ## Bevezetés az egyes diák konvertálásához Java diákban
 
@@ -178,11 +171,3 @@ Igen, módosíthatod a kódot úgy, hogy több prezentációs fájlon keresztül
 ### Hogyan kezelhetem a diákon belüli alakzatok és szöveg további formázását?
 
 Meghosszabbíthatod a `CustomFormattingController` osztály az alakzatspecifikus formázás kezeléséhez a `writeShapeStart` és `writeShapeEnd` metódusok és egyéni formázási logika alkalmazása bennük.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

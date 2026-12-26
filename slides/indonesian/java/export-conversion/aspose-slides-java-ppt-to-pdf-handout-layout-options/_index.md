@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konversi PowerPoint ke PDF dengan Tata Letak Handout menggunakan Aspose.Slides Java
 
 ## Perkenalan
@@ -163,11 +158,3 @@ J: Pilihan tata letak memungkinkan konfigurasi seperti empat atau sembilan slide
 - **Forum Dukungan:** [Dukungan Komunitas Aspose](https://forum.aspose.com/c/slides/11)
 
 Tutorial ini membekali Anda dengan pengetahuan untuk mengimplementasikan fitur konversi presentasi yang canggih menggunakan Aspose.Slides untuk Java. Mulailah bereksperimen dan integrasikan kemampuan ini ke dalam proyek Anda hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

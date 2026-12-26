@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा के साथ पावरपॉइंट में बाहरी फ़ॉन्ट लोड करें
 
 ## परिचय
@@ -71,11 +65,3 @@ Aspose.Slides for Java वर्तमान में केवल ट्रू
 जब तक फ़ॉन्ट फ़ाइल ट्रूटाइप (.ttf) प्रारूप में है और उचित आकार सीमा के भीतर है, तब तक आप इसे सफलतापूर्वक लोड करने में सक्षम होंगे।
 ### क्या बाह्य फ़ॉन्ट लोड करने से विभिन्न PowerPoint संस्करणों के साथ प्रस्तुति की संगतता प्रभावित होती है?
 नहीं, प्रस्तुति विभिन्न पावरपॉइंट संस्करणों के साथ संगत रहती है, जब तक कि फ़ॉन्ट एम्बेडेड या बाह्य रूप से लोड किए गए हों।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

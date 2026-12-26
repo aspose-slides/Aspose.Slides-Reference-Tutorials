@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Festlegen eines Bilds als Folienhintergrund mit Aspose.Slides
-
 
 In der Welt der Präsentationsgestaltung und -automatisierung ist Aspose.Slides für .NET ein leistungsstarkes und vielseitiges Tool, mit dem Entwickler PowerPoint-Präsentationen mühelos bearbeiten können. Ob Sie individuelle Berichte erstellen, beeindruckende Präsentationen gestalten oder die Folienerstellung automatisieren – Aspose.Slides für .NET ist eine wertvolle Hilfe. In dieser Schritt-für-Schritt-Anleitung zeigen wir Ihnen, wie Sie mit dieser bemerkenswerten Bibliothek ein Bild als Folienhintergrund festlegen.
 
@@ -123,11 +116,3 @@ Aspose.Slides für .NET ist primär für Windows-Umgebungen konzipiert. Für mac
 ### 5. Bietet Aspose.Slides für .NET eine Testversion an?
 
 Ja, Sie können eine kostenlose Testversion von Aspose.Slides für .NET von der Website unter herunterladen. [dieser Link](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

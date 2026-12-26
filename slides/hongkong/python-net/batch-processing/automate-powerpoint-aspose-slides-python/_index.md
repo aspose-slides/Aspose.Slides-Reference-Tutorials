@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides Python 自動化 PowerPoint 簡報：批次指南
 
 ## 介紹
@@ -158,11 +153,3 @@ A5：需要有效的許可證才能解鎖全部功能；不過，有一個試用
 - **免費試用**：使用試用版免費試用功能 [Aspose 的發佈頁面](https://releases。aspose.com/slides/python-net/).
 - **臨時執照**：取得臨時執照 [這裡](https://purchase。aspose.com/temporary-license/).
 - **支援**：從 Aspose 支援論壇的社群獲取幫助 [Aspose 論壇](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

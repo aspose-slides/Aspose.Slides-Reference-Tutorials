@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان أتمتة PowerPoint باستخدام Aspose.Slides Java
 
 ## مقدمة
@@ -232,11 +227,3 @@ try {
 
 **س5:** هل من الممكن أتمتة انتقالات الشرائح باستخدام Aspose.Slides Java؟
 - **أ:** نعم، يمكنك تعيين انتقالات الشرائح وتشغيلها تلقائيًا برمجيًا باستخدام ميزات Aspose.Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

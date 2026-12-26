@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Quản lý Đầu trang và Chân trang trong PowerPoint với Aspose.Slides cho Python
 
 Trong thời đại kỹ thuật số ngày nay, việc tạo ra các bài thuyết trình chuyên nghiệp là rất quan trọng. Cho dù bạn đang chuẩn bị một bài thuyết trình kinh doanh hay trình bày một bài giảng giáo dục, các slide được trau chuốt với tiêu đề và chân trang phù hợp là điều cần thiết. Hướng dẫn này hướng dẫn bạn cách sử dụng Aspose.Slides for Python để quản lý tiêu đề và chân trang trong các slide ghi chú PowerPoint một cách hiệu quả.
@@ -180,11 +175,3 @@ Hãy thử áp dụng các kỹ thuật quản lý header và footer này vào d
 - **Tài liệu:** [Tài liệu tham khảo API Python Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - **Tải xuống thư viện:** [Tải xuống Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **Giấy phép mua hàng:** [Mua Aspose.Slides](https://purchase.aspose.com/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

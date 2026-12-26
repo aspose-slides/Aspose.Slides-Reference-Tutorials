@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Настройка макета области построения диаграммы в PowerPoint с помощью Aspose.Slides .NET
 
 ## Введение
@@ -150,11 +145,3 @@ presentation.Save(dataDir, Aspose.Slides.Export.SaveFormat.Pptx);
 - **Форум поддержки**: Взаимодействуйте с сообществом и получайте поддержку на [Форумы Aspose](https://forum.aspose.com/c/slides/11)
 
 С этим руководством вы теперь готовы улучшить свои презентации с помощью Aspose.Slides .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

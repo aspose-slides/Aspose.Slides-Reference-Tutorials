@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PPTX'i Aspose.Slides for .NET Kullanarak Harici Görüntülerle HTML'ye Nasıl Dönüştürebilirsiniz
 
 ## giriiş
@@ -163,11 +158,3 @@ A: Aspose.Slides büyük dosyaları etkili bir şekilde işler, ancak sisteminiz
 - **Destek Forumu:** [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Web platformlarındaki sunumların erişilebilirliğini ve kullanılabilirliğini artırmak için bu çözümü projelerinize uygulayın. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

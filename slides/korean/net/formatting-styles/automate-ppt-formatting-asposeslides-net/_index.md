@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용한 PowerPoint 서식 자동화: 포괄적인 가이드
 
 ## 소개
@@ -132,11 +127,3 @@ port.PortionFormat.FillFormat.SolidFillColor.Color = Color.Blue;
 ```csharp
 pres.Save(dataDir + "/pptxFont_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

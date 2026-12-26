@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Truy cập Sửa đổi Thuộc tính trong Java Slides
-
 
 ## Giới thiệu về Access Sửa đổi Thuộc tính trong Java Slides
 
@@ -125,11 +118,3 @@ Bạn có thể xử lý lỗi bằng cách sử dụng cơ chế xử lý ngo�
 ### Tôi có thể tìm thêm tài liệu và ví dụ ở đâu?
 
 Bạn có thể tìm thấy tài liệu toàn diện và ví dụ mã cho Aspose.Slides cho Java tại [đây](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

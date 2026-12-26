@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dostosować punkty wypunktowania w prezentacjach za pomocą Aspose.Slides dla Pythona
 
 ## Wstęp
@@ -208,11 +203,3 @@ A4: Sprawdź konfigurację środowiska Python, upewnij się, że wszystkie zale�
 
 **P5: Czy istnieją jakieś ograniczenia korzystania z Aspose.Slides w ramach bezpłatnej wersji próbnej?**
 A5: Bezpłatna wersja próbna może ograniczać niektóre funkcje. Warto rozważyć nabycie tymczasowej licencji, aby uzyskać pełną funkcjonalność.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

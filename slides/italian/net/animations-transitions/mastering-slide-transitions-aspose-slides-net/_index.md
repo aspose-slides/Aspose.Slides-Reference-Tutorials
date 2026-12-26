@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare le transizioni delle diapositive in PowerPoint con Aspose.Slides .NET
 
 ## Introduzione
@@ -158,11 +153,3 @@ Sperimenta diversi tipi di transizione ed esplora le funzionalità aggiuntive di
 - **Prova gratuita**: Testa le funzionalità di Aspose.Slides con un [prova gratuita](https://releases.aspose.com/slides/net/).
 - **Licenza temporanea**: Ottenere una licenza temporanea per test estesi presso [Licenza temporanea Aspose](https://purchase.aspose.com/temporary-license/).
 - **Supporto**: Ricevi aiuto dalla comunità su [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

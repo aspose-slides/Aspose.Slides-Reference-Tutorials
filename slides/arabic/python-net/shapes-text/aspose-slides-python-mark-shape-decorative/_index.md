@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية وضع علامة على الأشكال كزخرفية في Aspose.Slides لـ Python: دليل شامل
 
 في عالم العروض التقديمية سريع الخطى، يُعدّ التحكم في كل التفاصيل أمرًا بالغ الأهمية. سواء كنت تُحضّر شرائح لمؤتمر أو اجتماع فريق، يُمكن للمحتوى الجذاب بصريًا أن يُحدث فرقًا كبيرًا. من الميزات الفعّالة في تصميم العروض التقديمية، والتي غالبًا ما يتم تجاهلها، ميزة تمييز بعض الأشكال بأنها زخرفية. سيرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Slides لـ Python لإنشاء الأشكال وتمييزها بسلاسة، مما يُحسّن جماليات شرائحك دون المساس بوظائفها الأساسية.
@@ -138,11 +133,3 @@ pres.save('YOUR_OUTPUT_DIRECTORY/DecorativeDemo.pptx', slides.export.SaveFormat.
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 يهدف هذا البرنامج التعليمي إلى توفير فهم شامل لكيفية تمييز الأشكال كزخرفية باستخدام Aspose.Slides لبايثون. جرّبه وشاهد كيف يُحسّن تصميمات عروضك التقديمية!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

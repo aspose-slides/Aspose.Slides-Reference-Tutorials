@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulacja danymi w slajdach Java
-
 
 Czy jesteś gotowy, aby opanować sztukę manipulacji danymi w Java Slides? Nie szukaj dalej. W tym kompleksowym przewodniku przeprowadzimy Cię przez zawiłości korzystania z Aspose.Slides dla Java, aby tworzyć, modyfikować i ulepszać swoje prezentacje slajdów. Niezależnie od tego, czy jesteś doświadczonym programistą, czy dopiero zaczynasz swoją podróż do świata Java Slides, nasze samouczki wyposażą Cię w wiedzę i umiejętności, których potrzebujesz.
 
@@ -104,11 +97,3 @@ Dowiedz się, jak tworzyć dynamiczne wykresy kołowe z automatycznymi kolorami 
 Dowiedz się, jak skonfigurować wywołania dla etykiet danych w Aspose.Slides dla Java. Przewodnik krok po kroku z kodem źródłowym.
 ### [Ustawianie formatu daty dla osi kategorii w slajdach Java](./setting-date-format-category-axis-java-slides/)
 Dowiedz się, jak ustawić format daty dla osi kategorii na wykresie programu PowerPoint przy użyciu Aspose.Slides dla Java. Przewodnik krok po kroku z kodem źródłowym.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

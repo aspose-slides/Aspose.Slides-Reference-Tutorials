@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint 形状和媒体插入
-
 
 ## 介绍
 
@@ -61,11 +54,3 @@
 学习如何使用 Aspose.Slides for Java 将视频内容无缝集成到 PowerPoint 演示文稿中。您的幻灯片将融入多媒体元素，吸引观众。
 ### [在 PowerPoint 中从 Web 源添加视频帧](./add-video-frame-web-source-powerpoint/)
 了解如何使用 Aspose.Slides for Java 从 Web 资源添加视频帧来增强您的 PowerPoint 演示文稿。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

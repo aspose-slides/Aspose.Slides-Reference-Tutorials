@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างการนำเสนอแบบไดนามิกด้วย Aspose.Slides Zoom Frames
 
 ## การแนะนำ
@@ -97,11 +91,3 @@ pres.Save(resultPath, SaveFormat.Pptx);
 คุณสามารถขอรับใบอนุญาตชั่วคราวได้ [ที่นี่](https://purchase-aspose.com/temporary-license/).
 ### ถาม: ฉันสามารถซื้อ Aspose.Slides เวอร์ชันเต็มสำหรับ .NET ได้จากที่ไหน
 คุณสามารถซื้อเวอร์ชันเต็มได้ [ที่นี่](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

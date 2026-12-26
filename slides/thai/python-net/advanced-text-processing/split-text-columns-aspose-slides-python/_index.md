@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # แบ่งข้อความเป็นคอลัมน์โดยใช้ Aspose.Slides สำหรับ Python: คำแนะนำทีละขั้นตอน
 
 ยินดีต้อนรับสู่คู่มือฉบับสมบูรณ์นี้เกี่ยวกับการสร้างระบบอัตโนมัติให้กับกระบวนการแยกข้อความออกเป็นหลายคอลัมน์ในงานนำเสนอ PowerPoint โดยใช้ Aspose.Slides สำหรับ Python บทช่วยสอนนี้ได้รับการออกแบบมาสำหรับทั้งนักพัฒนาที่มีประสบการณ์และมือใหม่ โดยจะแนะนำคุณตลอดกระบวนการใช้ประโยชน์จาก Aspose.Slides เพื่อแปลงกรอบข้อความอย่างมีประสิทธิภาพ
@@ -140,11 +135,3 @@ for column in columns_text:
 - **ทดลองใช้งานฟรี:** เริ่มต้นด้วยการประเมินได้ที่ [ทดลองใช้ Aspose ฟรี](https://releases.aspose.com/slides/python-net/)
 - **ใบอนุญาตชั่วคราว:** ขอใบอนุญาตของคุณ [ที่นี่](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน:** เข้าร่วมการสนทนาของชุมชนบน [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

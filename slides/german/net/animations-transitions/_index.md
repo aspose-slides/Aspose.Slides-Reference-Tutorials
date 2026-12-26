@@ -5,11 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorials zu PowerPoint-Animationen und -Übergängen für Aspose.Slides .NET
 
 Unsere Animationstutorials zeigen Ihnen, wie Sie mit Aspose.Slides für .NET dynamische Präsentationen erstellen. Diese ausführlichen Anleitungen behandeln die Implementierung von Folienübergängen, das Anwenden von Ein- und Ausstiegseffekten, das Erstellen benutzerdefinierter Animationssequenzen sowie die programmgesteuerte Steuerung von Timing und Triggern. Jedes Tutorial enthält funktionierende C#-Codebeispiele für gängige Animationsszenarien und unterstützt Sie beim Erstellen von Anwendungen für ansprechende, interaktive PowerPoint-Präsentationen mit professionellen Bewegungseffekten.
@@ -71,11 +66,3 @@ Erfahren Sie, wie Sie mit Aspose.Slides für .NET dynamische Folienübergänge i
 - [Laden Sie Aspose.Slides für Net herunter](https://releases.aspose.com/slides/net/)
 - [Kostenloser Support](https://forum.aspose.com/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحسين شرائح PowerPoint باستخدام Aspose.Slides .NET: إضافة إطارات الصور وتنسيقها
 
 ## كيفية إضافة إطار صورة وتنسيقه في PowerPoint باستخدام Aspose.Slides لـ .NET
@@ -173,11 +168,3 @@ pres.Save(dataDir + "RectPicFrameFormat_out.pptx", SaveFormat.Pptx);
 - **نسخة تجريبية مجانية:** [البدء](https://releases.aspose.com/slides/net/)
 - **رخصة مؤقتة:** [التقدم بطلب للحصول على ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم:** [دعم مجتمع Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

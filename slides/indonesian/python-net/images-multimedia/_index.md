@@ -5,11 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gambar PowerPoint dan Tutorial Multimedia untuk Aspose.Slides Python
 
 Tutorial gambar dan multimedia kami menunjukkan cara menyempurnakan presentasi PowerPoint menggunakan Aspose.Slides dalam Python. Panduan langkah demi langkah ini mencakup penyisipan dan pemformatan gambar, penambahan konten audio dan video, pengelolaan kompresi media, dan pengendalian pengaturan pemutaran secara terprogram. Setiap tutorial mencakup contoh kode Python lengkap untuk skenario integrasi media umum, membantu Anda membuat presentasi menarik yang secara efektif menggabungkan elemen visual dengan konten multimedia yang kaya.
@@ -122,11 +117,3 @@ Pelajari cara memangkas dan menyematkan video ke dalam presentasi PowerPoint den
 - [Unduh Aspose.Slides untuk Python-net](https://releases.aspose.com/slides/python-net/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

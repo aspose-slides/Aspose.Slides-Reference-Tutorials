@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PPTX에서 주석 계층 구조 마스터하기
 
 ## 소개
@@ -233,11 +228,3 @@ Python용 Aspose.Slides를 워크플로에 통합하면 PowerPoint 프레젠테�
 - **임시 면허:** [임시 면허증을 받으세요](https://purchase.aspose.com/temporary-license/)
 
 이 가이드를 통해 Python용 Aspose.Slides를 사용하여 PowerPoint에서 댓글을 관리하는 방법을 익힐 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

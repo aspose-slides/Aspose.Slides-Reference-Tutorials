@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách xóa dữ liệu nhị phân nhúng khỏi tệp PPTX bằng Aspose.Slides .NET | Hướng dẫn từng bước
 ## Giới thiệu
 Bạn có muốn dọn dẹp bản trình bày PowerPoint bằng cách xóa dữ liệu nhị phân nhúng không cần thiết không? Cho dù mục tiêu của bạn là tối ưu hóa kích thước tệp hay chuẩn bị bản trình bày để phân phối, nhiệm vụ này có thể được sắp xếp hợp lý bằng các công cụ phù hợp. Trong hướng dẫn này, chúng tôi sẽ trình bày cách cải thiện quy trình làm việc của bạn bằng Aspose.Slides .NET—một thư viện mạnh mẽ được thiết kế để thao tác các tệp PowerPoint trong môi trường .NET.
@@ -167,11 +162,3 @@ A: Bản dùng thử miễn phí cung cấp chức năng hạn chế và có th�
 
 **H: Làm thế nào tôi có thể tích hợp Aspose.Slides với các hệ thống hoặc nền tảng khác?**
 A: Sử dụng API để kết nối với các dịch vụ web, cơ sở dữ liệu hoặc giải pháp lưu trữ đám mây để có quy trình xử lý tài liệu tự động.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

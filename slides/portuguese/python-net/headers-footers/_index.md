@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriais de Cabeçalhos e Rodapés do PowerPoint para Aspose.Slides Python
 
 Nossos tutoriais de cabeçalhos e rodapés mostram como implementar identidade visual e informações consistentes em todos os slides usando o Aspose.Slides em Python. Esses guias abrangentes demonstram como adicionar logotipos de empresas, números de página, informações de data/hora e metadados personalizados às apresentações programaticamente. Cada tutorial fornece exemplos práticos de código Python para cenários comuns de cabeçalhos e rodapés, ajudando você a criar aplicativos que produzem apresentações com identidade visual profissional e informações consistentes exibidas em todos os slides.
@@ -38,11 +33,3 @@ Aprenda a gerenciar cabeçalhos e rodapés com eficiência em apresentações do
 - [Baixe Aspose.Slides para Python-net](https://releases.aspose.com/slides/python-net/)
 - [Suporte gratuito](https://forum.aspose.com/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

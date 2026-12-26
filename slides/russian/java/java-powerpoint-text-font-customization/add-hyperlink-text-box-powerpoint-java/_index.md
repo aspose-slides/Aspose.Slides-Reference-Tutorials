@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить гиперссылку в текстовое поле в PowerPoint с помощью Java
 
 ## Введение
@@ -84,11 +78,3 @@ pptxPresentation.save(dataDir + "hLinkPPTX_out.pptx", SaveFormat.Pptx);
 Да, временные лицензии доступны для покупки. [здесь](https://purchase.aspose.com/temporary-license/).
 ### Совместим ли Aspose.Slides с другими библиотеками Java?
 Aspose.Slides хорошо интегрируется с различными библиотеками Java для комплексного управления PowerPoint.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando a criação de slides: adicione e personalize texto em slides .NET com Aspose.Slides
 
 ## Introdução
@@ -159,11 +154,3 @@ Explore mais experimentando diferentes elementos de slides, como imagens ou grá
 - **Documentação:** Explore guias detalhados em [Documentação Aspose](https://reference.aspose.com/slides/net/).
 - **Download:** Acesse a versão mais recente em [Página de Lançamentos](https://releases.aspose.com/slides/net/).
 - **Compra e teste:** Saiba mais sobre opções de licenciamento e testes gratuitos em [página de compra](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

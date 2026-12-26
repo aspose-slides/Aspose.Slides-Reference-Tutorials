@@ -35,11 +35,6 @@ url: /zh-hant/java/charts-graphs/add-pie-chart-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides Java 為簡報新增圓餅圖
 
 ## 介紹
@@ -238,11 +233,3 @@ A: 是的，`aspose-slides` Maven 套件內含完整的圖表引擎。
 - [如何在 Java 使用 Aspose.Slides 自訂圓餅圖顏色 – 完整指南](/slides/java/charts-graphs/aspose-slides-java-pie-charts-tutorial/)
 - [在 Java 使用 Aspose.Slides 建立「圓餅中的圓餅」圖表 – 全面指南](/slides/java/charts-graphs/create-pie-of-pie-chart-aspose-slides-java/)
 - [使用 Aspose.Slides for Java 為 PowerPoint 圖表加入動畫 – 步驟說明](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come aggiungere animazioni di volo in PowerPoint utilizzando Aspose.Slides per Python
 
 ## Introduzione
@@ -186,11 +181,3 @@ Pronti a iniziare ad animare? Provate a implementare queste tecniche nel vostro 
    - Ottimizza elaborando singolarmente sezioni più piccole o adattando il contenuto delle diapositive in base alle tue esigenze.
 5. **Come posso automatizzare le attività ripetitive con Aspose.Slides?**
    - Utilizza gli script Python per automatizzare le attività comuni e semplificare il flusso di lavoro.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

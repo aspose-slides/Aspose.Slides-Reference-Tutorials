@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So passen Sie die Legendenschriftart in .NET-Diagrammen mit Aspose.Slides an
 
 ## Einführung
@@ -177,11 +172,3 @@ Absolut! Die Bibliothek lässt sich auch nahtlos in Webanwendungen integrieren.
 - **Support-Forum**: [Aspose Community-Unterstützung](https://forum.aspose.com/c/slides/11)
 
 Begeben Sie sich noch heute auf die Reise, um ansprechendere Präsentationen zu erstellen, indem Sie Diagrammlegenden anpassen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

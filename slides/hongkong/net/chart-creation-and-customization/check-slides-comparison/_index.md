@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 比較簡報中的投影片
-
 
 ## 簡報中投影片比較介紹
 
@@ -151,11 +144,3 @@
 ### 是否有任何優化演示比較性能的最佳實踐？
 
 是的，實現高效的演算法和管理記憶體使用是優化演示比較性能的關鍵。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

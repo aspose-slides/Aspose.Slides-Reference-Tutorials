@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Мастерство соединения фигур с Aspose.Slides для .NET
 
 ## Введение
@@ -86,11 +80,3 @@ Aspose.Slides позволяет вам соединять две фигуры �
 Да, вы можете загрузить бесплатную пробную версию. [здесь](https://releases.aspose.com/).
 ### Где я могу получить поддержку по Aspose.Slides?
 Посетите [Форум Aspose.Slides](https://forum.aspose.com/c/slides/11) для поддержки сообщества и обсуждений.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

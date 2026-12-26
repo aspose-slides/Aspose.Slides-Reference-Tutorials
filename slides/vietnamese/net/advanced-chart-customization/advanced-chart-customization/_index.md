@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tùy chỉnh biểu đồ nâng cao trong Aspose.Slides
-
 
 Tạo biểu đồ hấp dẫn và nhiều thông tin là một phần thiết yếu của việc trình bày dữ liệu trong nhiều ứng dụng. Aspose.Slides for .NET cung cấp các công cụ mạnh mẽ để tùy chỉnh biểu đồ, cho phép bạn tinh chỉnh mọi khía cạnh của biểu đồ. Trong hướng dẫn này, chúng ta sẽ khám phá các kỹ thuật tùy chỉnh biểu đồ nâng cao bằng Aspose.Slides for .NET.
 
@@ -312,11 +305,3 @@ Có, Aspose.Slides for .NET cung cấp các tùy chọn để xuất bản trìn
 
 ### Tôi có thể tìm thêm hướng dẫn và ví dụ về Aspose.Slides cho .NET ở đâu?
 Bạn có thể tìm thấy rất nhiều hướng dẫn, ví dụ về mã và tài liệu trên Aspose.Slides [trang web](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

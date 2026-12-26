@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách lấy lại thuộc tính PowerPoint Light Rig bằng Aspose.Slides .NET
 
 ## Giới thiệu
@@ -136,11 +131,3 @@ Bạn đã sẵn sàng cải thiện bài thuyết trình của mình chưa? Hã
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 
 Khám phá sâu hơn về Aspose.Slides và khai thác toàn bộ tiềm năng của bài thuyết trình PowerPoint của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

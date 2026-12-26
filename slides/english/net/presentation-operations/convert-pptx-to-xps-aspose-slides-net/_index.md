@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convert PPTX to XPS with Aspose.Slides .NET: A Step-by-Step Guide
 
 ## Introduction
@@ -151,11 +146,3 @@ A: Yes, Aspose.Slides provides extensive options for customizing outputs, though
 - **Support:** [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Transform your document handling process today with Aspose.Slides for .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

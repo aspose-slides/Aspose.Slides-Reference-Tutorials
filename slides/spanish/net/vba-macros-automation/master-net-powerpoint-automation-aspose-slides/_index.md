@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando la manipulación de PowerPoint .NET con Aspose.Slides
 
 ## Introducción
@@ -202,11 +197,3 @@ R2: Sí, Aspose.Slides admite una amplia gama de formatos de archivo de PowerPoi
 
 **P3: ¿Cuáles son algunos casos de uso comunes de Aspose.Slides en .NET?**
 A3: Los casos de uso comunes incluyen la automatización de la generación de informes, la creación de plantillas de presentación, la actualización de diapositivas con datos de bases de datos y la mejora de presentaciones con SmartArt y otros elementos visuales.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

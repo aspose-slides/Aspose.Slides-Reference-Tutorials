@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como gerenciar fontes no PowerPoint usando Aspose.Slides para .NET
 ## Guia de formatação e estilos
 
@@ -157,11 +152,3 @@ Pronto para dar o próximo passo? Implemente essas técnicas em seus projetos e 
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
 
 Agora que você tem todas as ferramentas e conhecimento, comece a implementar o Aspose.Slides em seus aplicativos .NET para otimizar o gerenciamento de fontes em apresentações do PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

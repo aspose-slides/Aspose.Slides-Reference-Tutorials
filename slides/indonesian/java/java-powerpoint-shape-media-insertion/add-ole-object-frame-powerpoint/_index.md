@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Bingkai Objek OLE di PowerPoint
 
 ## Perkenalan
@@ -88,11 +82,3 @@ Tentu saja! Aspose.Slides menawarkan berbagai pilihan untuk menyesuaikan tampila
 Ya, Anda dapat mengunduh versi uji coba gratis dari [Di Sini](https://releases.aspose.com/).
 ### Di mana saya dapat menemukan dukungan untuk Aspose.Slides untuk Java?
 Anda dapat mencari dukungan dan bantuan dari forum Aspose.Slides [Di Sini](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

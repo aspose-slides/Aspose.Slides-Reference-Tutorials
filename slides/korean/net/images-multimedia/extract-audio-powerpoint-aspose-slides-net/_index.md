@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint 슬라이드 타임라인에서 오디오를 추출하는 방법
 ## 소개
 효율적으로 찾고 계신가요? **오디오 추출** PowerPoint 슬라이드 타임라인에서 오디오를 추출하는 방법은 무엇인가요? 멀티미디어 콘텐츠를 재활용하거나 슬라이드 프레젠테이션을 다른 애플리케이션에 통합하는 등 오디오 추출은 매우 유용합니다. 이 튜토리얼에서는 **.NET용 Aspose.Slides** 이 작업을 달성하려면.
@@ -128,11 +123,3 @@ A: 그 [Aspose 포럼](https://forum.aspose.com/c/slides/11) 문제 해결 및 �
 - **무료 체험**: 무료 체험판을 이용해 보세요. [Aspose 무료 체험판](https://releases.aspose.com/slides/net/).
 - **임시 면허**: 요청하세요 [Aspose 임시 면허](https://purchase.aspose.com/temporary-license/).
 - **지원하다**: 추가 지원이 필요하면 다음을 방문하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

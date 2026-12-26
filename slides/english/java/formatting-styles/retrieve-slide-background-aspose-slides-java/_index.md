@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Retrieve Slide Backgrounds in PowerPoint with Aspose.Slides for Java
 
 Welcome to this comprehensive guide on retrieving slide background values from PowerPoint presentations using Aspose.Slides for Java. Whether you're automating reports, creating dynamic presentations, or simply curious about managing PowerPoint files programmatically, this tutorial will help you master extracting essential slide information.
@@ -167,11 +162,3 @@ Explore further capabilities of Aspose.Slides by diving into its extensive [docu
 - [Support Forum](https://forum.aspose.com/c/slides/11)
 
 Embark on your journey to automate and enhance PowerPoint presentations with Aspose.Slides for Java today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

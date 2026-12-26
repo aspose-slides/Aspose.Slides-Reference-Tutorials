@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Taal instellen in PowerPoint-vormen met Aspose.Slides Python
 ## Invoering
 Bent u het zat om handmatig taalinstellingen voor tekst in PowerPoint-vormen aan te passen? Of u nu werkt aan internationale presentaties of consistente spellingscontrole in verschillende talen nodig hebt, automatisering van dit proces kan tijd besparen en de nauwkeurigheid verbeteren. Deze uitgebreide handleiding laat u zien hoe u de presentatietaal en vormtekst instelt met Aspose.Slides Python, een krachtige bibliotheek die het beheer van PowerPoint-bestanden programmatisch vereenvoudigt.
@@ -137,11 +132,3 @@ A5: Bezoek de [Aspose-documentatie](https://reference.aspose.com/slides/python-n
 - **Aankoop & gratis proefperiode:** Overweeg een abonnement voor volledige toegang of begin met een gratis proefperiode vanaf [Aspose Aankoop](https://purchase.aspose.com/buy).
 - **Tijdelijke licentie:** Verkrijg een tijdelijke licentie via [Aspose Tijdelijke Licentie](https://purchase.aspose.com/temporary-license/).
 - **Steun:** Neem deel aan discussies en zoek hulp op de [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

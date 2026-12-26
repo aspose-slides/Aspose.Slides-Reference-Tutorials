@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용하여 .NET에서 복합 모양 만들기
 ## 소개
 복잡한 프레젠테이션을 디자인하려면 여러 도형을 하나의 통일된 디자인으로 결합해야 하는 경우가 많습니다. Aspose.Slides for .NET을 사용하면 복합적인 사용자 지정 도형을 간편하게 만들 수 있습니다. 이 풍부한 기능의 라이브러리를 사용하면 다양한 도형 경로를 매끄럽게 병합할 수 있어 비즈니스 또는 학술 프레젠테이션을 위한 시선을 사로잡는 슬라이드를 제작하는 데 적합합니다.
@@ -131,11 +126,3 @@ Aspose.Slides를 콘텐츠 관리 플랫폼이나 자동화된 보고 도구와 
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/slides/11)
 
 즐거운 코딩 되세요! 여러분의 프레젠테이션이 여러분의 아이디어처럼 역동적이고 매력적이기를 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

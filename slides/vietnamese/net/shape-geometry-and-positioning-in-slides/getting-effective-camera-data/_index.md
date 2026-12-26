@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm chủ việc trích xuất dữ liệu máy ảnh hiệu quả với Aspose.Slides
 
 ## Giới thiệu
@@ -76,11 +70,3 @@ Ghé thăm [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11) đ
 Có thể xin được giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/).
 ### Tôi có thể mua Aspose.Slides cho .NET ở đâu?
 Để mua Aspose.Slides, hãy truy cập [trang mua hàng](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

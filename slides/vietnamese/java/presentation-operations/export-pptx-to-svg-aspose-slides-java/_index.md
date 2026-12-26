@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Xuất PowerPoint PPTX sang SVG tùy chỉnh bằng Aspose.Slides cho Java: Hướng dẫn từng bước
 
 Trong bối cảnh kỹ thuật số ngày nay, các bài thuyết trình thường yêu cầu các định dạng vượt ra ngoài định dạng truyền thống. Cho dù là để phát triển web hay trực quan hóa dữ liệu, xuất SVG tùy chỉnh có thể cải thiện đáng kể tính hấp dẫn và chức năng trực quan. Hướng dẫn này sẽ chỉ cho bạn cách xuất các slide PowerPoint dưới dạng tệp SVG với khả năng kiểm soát chính xác định dạng bằng Aspose.Slides for Java.
@@ -173,11 +168,3 @@ Xuất SVG tùy chỉnh phục vụ nhiều mục đích thực tế khác nhau:
 Khi làm việc với các bài thuyết trình PowerPoint phức tạp:
 - **Tối ưu hóa tài nguyên**: Quản lý tài nguyên hiệu quả để đảm bảo hiệu suất hoạt động trơn tru và tránh các vấn đề về bộ nhớ.
 - **Thực hành mã hóa hiệu quả**: Viết mã hiệu quả để giảm thiểu thời gian xử lý và sử dụng tài nguyên trong quá trình xuất SVG.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

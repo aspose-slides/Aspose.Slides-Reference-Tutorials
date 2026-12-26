@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη χρώματος σε σημεία δεδομένων σε διαφάνειες Java
-
 
 ## Εισαγωγή στην Προσθήκη Χρώματος σε Σημεία Δεδομένων σε Διαφάνειες Java
 
@@ -125,11 +118,3 @@ finally
 ### Πού μπορώ να βρω περισσότερα παραδείγματα και τεκμηρίωση;
 
 Μπορείτε να βρείτε περισσότερα παραδείγματα και λεπτομερή τεκμηρίωση σχετικά με τη χρήση του Aspose.Slides για Java στο [Τεκμηρίωση Aspose.Slides](https://reference.aspose.com/slides/java/) δικτυακός τόπος.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

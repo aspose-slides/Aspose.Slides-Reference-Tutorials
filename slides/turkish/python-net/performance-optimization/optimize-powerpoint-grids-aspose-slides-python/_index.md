@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python ile PowerPoint Izgaralarını Optimize Edin: Adım Adım Kılavuz
 ## giriiş
 PowerPoint slaytlarındaki varsayılan aralık kısıtlamalarından kurtulmak mı istiyorsunuz? En iyi ızgara özelliklerini elde etmek sunumlarınızı önemli ölçüde iyileştirebilir, onları daha etkili ve profesyonel hale getirebilir. Bu eğitim, Python için Aspose.Slides kullanarak slayt ızgara özelliklerini optimize etmenizde size rehberlik edecektir.
@@ -120,11 +115,3 @@ Denemeye hazır mısınız? Bu teknikleri uygulayın ve slaytlarınızdaki dön�
 - **Geçici Lisans**: [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 Aspose.Slides Python ile PowerPoint sunumlarındaki ustalığınızı geliştirmek için bu kaynaklardan yararlanın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

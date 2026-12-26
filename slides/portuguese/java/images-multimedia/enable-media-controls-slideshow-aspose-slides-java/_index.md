@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como habilitar controles de mídia no modo de apresentação de slides usando Aspose.Slides para Java: um guia completo
 
 ## Introdução
@@ -161,11 +156,3 @@ Como próximos passos, considere explorar recursos adicionais do Aspose.Slides p
 - **Apoiar:** [Fórum Aspose](https://forum.aspose.com/c/slides/11)
 
 Esperamos que este guia tenha sido útil. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

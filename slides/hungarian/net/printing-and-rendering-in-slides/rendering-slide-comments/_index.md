@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diakommentek renderelése az Aspose.Slides-ban
 
 ## Bevezetés
@@ -94,11 +88,3 @@ A: Tekintse meg a dokumentációt [itt](https://reference.aspose.com/slides/net/
 V: Ideiglenes jogosítványt szerezhet. [itt](https://purchase.aspose.com/temporary-license/).
 ### K: Hol kérhetek segítséget és támogatást az Aspose.Slides-hez?
 V: Látogassa meg a [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11) közösségi támogatásért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

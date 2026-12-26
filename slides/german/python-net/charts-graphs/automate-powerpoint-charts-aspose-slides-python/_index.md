@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisieren der PowerPoint-Diagrammbearbeitung mit Aspose.Slides in Python
 
 Nutzen Sie die Vorteile der automatisierten Diagrammverwaltung in Ihren PowerPoint-Präsentationen mit Aspose.Slides für Python. Ob Datenanalyst oder Entwickler – diese Anleitung zeigt Ihnen, wie Sie Diagramme in PPTX-Dateien effizient und nahtlos abrufen, bearbeiten und optimieren können.
@@ -188,11 +183,3 @@ A: Achten Sie auf häufige Fehler wie falsche Formindizes oder nicht übereinsti
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Nutzen Sie die Leistungsfähigkeit von Aspose.Slides für Python und revolutionieren Sie noch heute Ihre Möglichkeiten zur Diagrammbearbeitung!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET PowerPoint-Automatisierung meistern: Laden und Animieren mit Aspose.Slides
 
 ## Einführung
@@ -161,11 +156,3 @@ A5: Erkunden Sie die offiziellen [Aspose.Slides-Dokumentation](https://reference
 - **Unterstützung**: [Aspose-Forum für Folien](https://forum.aspose.com/c/slides/11)
 
 Viel Spaß beim Automatisieren! Entdecken Sie die Möglichkeiten mit Aspose.Slides und erwecken Sie Ihre Präsentationen programmgesteuert zum Leben.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

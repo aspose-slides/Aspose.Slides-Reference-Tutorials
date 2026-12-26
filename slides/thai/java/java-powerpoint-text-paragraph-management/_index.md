@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการข้อความและย่อหน้าของ Java PowerPoint
 
 ## การแนะนำ
@@ -63,11 +57,3 @@
 เรียนรู้วิธีตั้งค่าการย่อหน้าในสไลด์ PowerPoint ด้วยโปรแกรมโดยใช้ Aspose.Slides สำหรับ Java ปรับปรุงการจัดรูปแบบการนำเสนอของคุณได้อย่างง่ายดาย
 ### [การจัดตำแหน่งย่อหน้าใน PowerPoint โดยใช้ Java](./align-paragraphs-powerpoint-java/)
 เรียนรู้วิธีจัดแนวย่อหน้าในงานนำเสนอ PowerPoint โดยใช้ Aspose.Slides สำหรับ Java ปฏิบัติตามคำแนะนำทีละขั้นตอนของเราเพื่อการจัดรูปแบบที่แม่นยำ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

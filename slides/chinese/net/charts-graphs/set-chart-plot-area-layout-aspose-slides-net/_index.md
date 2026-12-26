@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides .NET 在 PowerPoint 中设置图表绘图区布局
 
 ## 介绍
@@ -150,11 +145,3 @@ presentation.Save(dataDir, Aspose.Slides.Export.SaveFormat.Pptx);
 - **支持论坛**：参与社区活动并获得支持 [Aspose 论坛](https://forum.aspose.com/c/slides/11)
 
 通过本教程，您现在可以使用 Aspose.Slides .NET 增强您的演示文稿。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

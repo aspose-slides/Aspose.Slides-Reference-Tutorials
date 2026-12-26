@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用して PowerPoint のプロパティにアクセスする方法
 
 ## 導入
@@ -174,11 +169,3 @@ Aspose.Slides を使用する場合は、パフォーマンスを最適化する
 - [サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 今すぐプレゼンテーション管理のニーズに合わせて Aspose.Slides Java のパワーを活用しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

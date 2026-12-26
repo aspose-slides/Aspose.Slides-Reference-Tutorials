@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa aktiediagram med Aspose.Slides i Python
 
 I dagens datadrivna värld är visualisering av finansiell information avgörande för att fatta välgrundade beslut. Oavsett om du presenterar investeringsmöjligheter eller analyserar marknadstrender, ger aktiediagram ett tydligt och koncist sätt att representera komplexa datamängder. Den här steg-för-steg-guiden hjälper dig att skapa ett aktiediagram med hjälp av det kraftfulla Aspose.Slides-biblioteket i Python.
@@ -162,11 +157,3 @@ Att skapa aktiediagram med Aspose.Slides för Python är ett enkelt men kraftful
 - [Köp en licens](https://purchase.aspose.com/buy)
 - [Gratis provperiod och tillfällig licens](https://releases.aspose.com/slides/python-net/)
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

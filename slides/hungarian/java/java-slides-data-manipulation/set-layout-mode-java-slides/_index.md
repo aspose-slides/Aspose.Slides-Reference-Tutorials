@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elrendezési mód beállítása Java diákban
-
 
 ## Bevezetés a Java diák elrendezési módjának beállításába
 
@@ -103,11 +96,3 @@ Igen, a dián belüli diagram pozícióját és méretét testreszabhatja a `set
 ### Hol találok további információt az Aspose.Slides for Java-ról?
 
 További információkat az Aspose.Slides Java-hoz való használatáról itt talál: [dokumentáció](https://reference.aspose.com/slides/java/)Részletes API-hivatkozásokat és példákat tartalmaz, amelyek segítenek a diákkal és diagramokkal való hatékony munkában Java nyelven.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

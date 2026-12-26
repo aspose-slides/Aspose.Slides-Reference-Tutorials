@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SmartArt'ta Belirli Bir Konumdaki Çocuk Düğümüne Erişim
 
 ## giriiş
@@ -106,11 +100,3 @@ Aspose.Slides, Liste, İşlem, Döngü, Hiyerarşi ve daha fazlası gibi çeşit
 Destek alabilirsiniz [Aspose topluluk forumu](https://forum.aspose.com/c/slides/11) veya kapsamlıya bakın [belgeleme](https://reference.aspose.com/slides/java/).
 ### Aspose.Slides for Java'nın tam lisansını satın alabilir miyim?
 Evet, tam lisansı şu adresten satın alabilirsiniz: [satın alma sayfası](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

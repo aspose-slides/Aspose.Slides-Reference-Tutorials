@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizando a formatação de quadros de texto do PowerPoint com Aspose.Slides
 
 ## Dominando a personalização de slides em Python: extraia dados eficazes de formato de quadro de texto
@@ -167,11 +162,3 @@ A biblioteca lida eficientemente com apresentações grandes, mas sempre teste c
 - **Acesso de teste gratuito**: [Comece seu teste gratuito](https://releases.aspose.com/slides/python-net/)
 - **Informações sobre licença temporária**: [Obtenha uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Fórum de Suporte**: [Comunidade de Suporte Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

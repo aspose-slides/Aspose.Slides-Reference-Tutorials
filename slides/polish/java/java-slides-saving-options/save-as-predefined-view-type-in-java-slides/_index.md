@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz jako wstępnie zdefiniowany typ widoku w slajdach Java
-
 
 ## Wprowadzenie do zapisywania jako wstępnie zdefiniowany typ widoku w slajdach Java
 
@@ -117,11 +110,3 @@ Tak, Aspose.Slides for Java jest dobrze przystosowany do zadań przetwarzania ws
 ### Gdzie mogę znaleźć więcej informacji i dokumentację dotyczącą Aspose.Slides dla Java?
 
 Aby uzyskać pełną dokumentację i odnośniki dotyczące Aspose.Slides dla Java, odwiedź witrynę dokumentacji: [Aspose.Slides dla dokumentacji Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

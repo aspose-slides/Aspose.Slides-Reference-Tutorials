@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पावरपॉइंट में आकृतियों पर बेवल प्रभाव लागू करें
 
 ## परिचय
@@ -100,11 +94,3 @@ Aspose.Slides एक निःशुल्क परीक्षण प्रद
 हां, Aspose.Slides for Java आपको गहराई, प्रकाश और कैमरा प्रभाव सहित विभिन्न 3D प्रभाव लागू करने की अनुमति देता है।
 ### मैं Aspose.Slides for Java के लिए समर्थन कहां से प्राप्त कर सकता हूं?
 आप Aspose समुदाय और सहायता टीम से सहायता प्राप्त कर सकते हैं [सहयता मंच](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

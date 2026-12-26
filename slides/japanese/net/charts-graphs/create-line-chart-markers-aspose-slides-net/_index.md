@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して C# でマーカー付き折れ線グラフを作成する方法
 
 ## 導入
@@ -165,11 +160,3 @@ pres.Save("DefaultMarkersInChart.pptx");
 - Aspose.Slides で利用できるさまざまなグラフ タイプを試してください。
 - 視覚的なインパクトを高めるためにグラフの外観をカスタマイズします。
 - より高度な機能については、Aspose.Slides の追加ドキュメントを参照してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

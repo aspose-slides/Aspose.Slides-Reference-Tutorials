@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint-text- och styckehantering
 
 ## Introduktion
@@ -63,11 +57,3 @@ Lär dig hur du lägger till styckepunkter i PowerPoint-bilder med Aspose.Slides
 Lär dig hur du programmatiskt ställer in styckeindrag i PowerPoint-bilder med Aspose.Slides för Java. Förbättra formateringen av din presentation utan ansträngning.
 ### [Justera stycken i PowerPoint med Java](./align-paragraphs-powerpoint-java/)
 Lär dig hur du justerar stycken i PowerPoint-presentationer med Aspose.Slides för Java. Följ vår steg-för-steg-guide för exakt formatering.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

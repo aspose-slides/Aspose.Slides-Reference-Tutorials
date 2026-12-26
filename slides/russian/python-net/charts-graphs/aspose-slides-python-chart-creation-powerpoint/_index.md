@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение создания диаграмм в PowerPoint с использованием Aspose.Slides для Python
 
 ## Введение
@@ -32,7 +27,6 @@
 ### Необходимые библиотеки
 - **Aspose.Slides для Python**: Для выполнения этого руководства вам понадобится версия 22.10 или более поздняя.
   
-
 ### Требования к настройке среды
 - Среда разработки Python (рекомендуется версия 3.7+).
 - Базовые знания программирования на Python.
@@ -112,11 +106,3 @@ cchart.chart_data.switch_row_column()
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/charts_switching_rows_and_columns_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

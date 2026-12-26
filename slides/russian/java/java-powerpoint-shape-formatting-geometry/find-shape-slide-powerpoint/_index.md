@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Найти форму на слайде
 
 ## Введение
@@ -92,11 +86,3 @@ Aspose.Slides для Java — это мощная библиотека, кото
 Да, вы можете получить бесплатную пробную версию от [Страница бесплатной пробной версии Aspose](https://releases.aspose.com/).
 ### Где я могу получить поддержку по Aspose.Slides?
 Вы можете найти поддержку на [Форум Aspose Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,29 +5,11 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 ## 介绍 
  
 PowerPoint 中的表格对于以清晰有序的方式呈现结构化数据至关重要。它们允许您以美观的格式显示统计数据、比较结果或详细要点等信息。PowerPoint 提供了丰富的表格设计工具，可让您自定义颜色、边框和样式，以匹配您的演示主题。无论您是构建商业报告、学术演示文稿还是项目时间表，掌握表格都能显著提升幻灯片的清晰度和影响力。  
 
 从插入简单的网格到设计复杂的数据表，PowerPoint 提供强大的功能来满足您的需求。您可以轻松添加标题、调整单元格间距、合并单元格以及应用格式以提高可读性。利用这些工具，您可以确保表格信息丰富且视觉吸引力十足，帮助您的受众轻松掌握关键见解。
-
-{{< tutorial-card link="./add-image-inside-table-cell/" title="使用 Aspose.Slides 将图像添加到 PowerPoint 中的表格单元格" imgSrc="./add-image-inside-table-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./merge-cell/" title="使用 Aspose.Slides 在 PowerPoint 中创建和格式化表格" imgSrc="./merge-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./standard-tables/" title="使用 Aspose.Slides 在 PowerPoint 中创建标准化表格" imgSrc="./standard-tables/images/thumb.png" >}}
-
-{{< tutorial-card link="./table-transparency/" title="使用 Aspose.Slides 在 PowerPoint 中设置表格透明度" imgSrc="./table-transparency/images/thumb.png" >}}
-
-{{< tutorial-card link="./table-with-cell-borders/" title="在 PowerPoint 演示文稿中创建无边框表格" imgSrc="./table-with-cell-borders/images/thumb.png" >}}
-
-{{< tutorial-card link="./vertically-align-text/" title="在 PowerPoint 演示文稿中创建包含垂直文本的表格" imgSrc="./vertically-align-text/images/thumb.png" >}}
 
 ## 更多教程
 
@@ -104,11 +86,3 @@ PowerPoint 中的表格对于以清晰有序的方式呈现结构化数据至关
 - [下载 Aspose.Slides for Net](https://releases.aspose.com/slides/net/)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

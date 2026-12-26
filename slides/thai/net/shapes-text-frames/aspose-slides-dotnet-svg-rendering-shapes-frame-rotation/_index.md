@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเรนเดอร์รูปร่างเป็น SVG ใน Aspose.Slides .NET: คำแนะนำเกี่ยวกับขนาดเฟรมและการหมุน
 
 ## การแนะนำ
@@ -160,11 +155,3 @@ Presentation presentation = new Presentation("path_to_presentation.pptx");
 - [เวอร์ชันทดลองใช้งานฟรี](https://releases.aspose.com/slides/net/)
 - [ใบสมัครใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

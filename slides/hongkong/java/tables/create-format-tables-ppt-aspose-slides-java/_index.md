@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Java 在 PowerPoint 中建立和格式化表格
 在 PowerPoint 簡報中建立表格是清晰有效地組織資料的基本技能。透過 Aspose.Slides for Java 的強大功能，您可以透過程式設計方式自動執行此過程，從而節省時間並確保簡報的一致性。本逐步指南將引導您使用 Aspose.Slides 建立表格、自訂其邊框並將其儲存為 PPTX 檔案。
 
@@ -167,11 +162,3 @@ pres.save("output.pptx", SaveFormat.Pptx);
 - **免費試用：** [Aspose 免費試用版下載](https://releases.aspose.com/slides/java/)
 - **臨時執照：** [申請臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援論壇：** [Aspose Slides 支持](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

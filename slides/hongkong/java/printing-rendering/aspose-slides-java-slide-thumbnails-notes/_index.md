@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides Java 建立附註解的投影片縮圖
 ## 列印和渲染
 ### 逐步指南
@@ -159,11 +154,3 @@ try {
 - [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 
 當您開始在 Java 專案中實施 Aspose.Slides 時，請隨意探索這些資源以獲取更詳細的資訊和支援。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

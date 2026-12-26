@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra hantering av sidhuvud och sidfot i PowerPoint med Aspose.Slides för Python
 
 dagens digitala tidsålder är det avgörande att skapa professionella presentationer. Oavsett om du förbereder en affärspresentation eller håller en pedagogisk föreläsning är det viktigt att ha snygga bilder med lämpliga sidhuvuden och sidfot. Den här handledningen guidar dig genom att använda Aspose.Slides för Python för att effektivt hantera sidhuvuden och sidfot i PowerPoint-anteckningsbilder.
@@ -180,11 +175,3 @@ Försök att implementera dessa tekniker för hantering av sidhuvud och sidfot i
 - **Dokumentation:** [Aspose.Slides Python API-referens](https://reference.aspose.com/slides/python-net/)
 - **Nedladdningsbibliotek:** [Nedladdningar av Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **Köplicens:** [Köp Aspose.Slides](https://purchase.aspose.com/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการ Java PowerPoint SmartArt
-
 
 ## การแนะนำ
 
@@ -79,11 +72,3 @@
 เรียนรู้วิธีการลบโหนดจาก SmartArt ในงานนำเสนอ PowerPoint โดยใช้ Aspose.Slides สำหรับ Java อย่างมีประสิทธิภาพและตามโปรแกรม
 ### [ลบโหนดที่ตำแหน่งเฉพาะใน SmartArt](./remove-node-specific-position-smartart-java/)
 เรียนรู้วิธีการลบโหนดที่ตำแหน่งเฉพาะภายใน SmartArt โดยใช้ Aspose.Slides สำหรับ Java ปรับปรุงการปรับแต่งการนำเสนอได้อย่างง่ายดาย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

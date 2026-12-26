@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับค่าและมาตราส่วนหน่วยจากแกนใน Java Slides
-
 
 ## บทนำเกี่ยวกับการรับค่าและมาตราส่วนหน่วยจากแกนในสไลด์ Java
 
@@ -130,11 +123,3 @@ Aspose.Slides สำหรับ Java ได้รับการอัปเด
 ### ฉันสามารถหาทรัพยากรและเอกสารเพิ่มเติมสำหรับ Aspose.Slides สำหรับ Java ได้จากที่ใด
 
 คุณสามารถค้นหาเอกสารประกอบที่ครอบคลุมและแหล่งข้อมูลเพิ่มเติมได้ที่ [เอกสาร Aspose.Slides สำหรับ Java](https://reference.aspose.com/slides/java/) เว็บไซต์.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

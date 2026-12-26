@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vložit obrázek do buňky tabulky pomocí Aspose.Slides pro .NET (tutoriál C#)
 
 ## Zavedení
@@ -187,11 +182,3 @@ Jste připraveni implementovat tyto techniky? Začněte stažením nejnovější
 - [Bezplatná zkušební verze](https://releases.aspose.com/slides/net/)
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

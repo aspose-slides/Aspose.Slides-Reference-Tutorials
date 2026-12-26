@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí zarovnání tvarů v PowerPointu s Aspose.Slides pro .NET
 
 ## Zavedení
@@ -190,11 +185,3 @@ Jste připraveni posunout své prezentační dovednosti na další úroveň? Imp
 - **Bezplatná zkušební verze**Začněte s bezplatnou zkušební verzí dostupnou na jejich [Místo vydání](https://releases.aspose.com/slides/net/)
 - **Dočasná licence**Požádejte o dočasnou licenci prostřednictvím [Stránka s licencí](https://purchase.aspose.com/temporary-license/)
 - **Podpora**Zapojte se do diskusí a vyhledejte pomoc na [Fórum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

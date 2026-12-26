@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides를 사용하여 프레젠테이션의 슬라이드 번호 설정
 
 ## 소개
@@ -71,11 +65,3 @@ Aspose.Slides for .NET을 사용하면 슬라이드 번호를 간편하게 설�
 방문하세요 [Aspose.Slides 포럼](https://forum.aspose.com/c/slides/11) 커뮤니티 기반 지원을 원하시거나 프리미엄 지원 옵션을 살펴보세요.
 ### 구매하기 전에 Aspose.Slides를 사용해 볼 수 있나요?
 네, 무료 평가판을 다운로드할 수 있습니다. [여기](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

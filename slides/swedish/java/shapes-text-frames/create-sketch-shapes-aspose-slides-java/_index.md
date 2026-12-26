@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar skissstilar i PowerPoint med hjälp av Aspose.Slides för Java
 
 ## Introduktion
@@ -200,11 +195,3 @@ Grattis! Du har lärt dig hur man skapar skissliknande former i PowerPoint med h
 - **Dokumentation**Utforska detaljerade guider på [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/).
 - **Ladda ner**Hämta den senaste versionen från [Aspose-utgåvor](https://releases.aspose.com/slides/java/).
 - **Köpa**Köp en licens för kommersiellt bruk.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

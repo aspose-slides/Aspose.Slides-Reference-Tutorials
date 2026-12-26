@@ -7,12 +7,6 @@ weight: 13
 url: /java/java-powerpoint-text-alignment-formatting/find-and-replace-text-powerpoint-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Find and Replace Text in PowerPoint using Java
 
 ## Introduction
@@ -83,11 +77,3 @@ Explore comprehensive documentation and examples at [Aspose.Slides Java Document
 Yes, Aspose.Slides supports various PowerPoint file formats, including PPT, PPTX, and others.
 ### Can I try Aspose.Slides for Java before purchasing?
 Yes, you can download a free trial from [here](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

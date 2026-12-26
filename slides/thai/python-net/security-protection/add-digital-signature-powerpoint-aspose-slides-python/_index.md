@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเพิ่มลายเซ็นดิจิทัลลงในงานนำเสนอ PowerPoint โดยใช้ Aspose.Slides สำหรับ Python
 
 ## การแนะนำ
@@ -175,11 +170,3 @@ class SecurePPTWithSignature(SecurePPTWithSignature):
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 การนำลายเซ็นดิจิทัลมาใช้งานกับ Aspose.Slides สำหรับ Python เป็นวิธีง่ายๆ ในการเพิ่มความปลอดภัยและความสมบูรณ์ของงานนำเสนอ PowerPoint ของคุณ สำรวจ บูรณาการ และรักษาความปลอดภัยเอกสารของคุณวันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

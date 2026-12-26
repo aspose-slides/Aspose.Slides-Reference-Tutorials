@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menghubungkan Video melalui Kontrol ActiveX di PowerPoint
 
 Menghubungkan Video melalui Kontrol ActiveX dalam Presentasi menggunakan Aspose.Slides untuk .NET
@@ -88,11 +82,3 @@ Ukuran video yang ditautkan dapat memengaruhi ukuran dan kinerja keseluruhan pre
 Dengan mengikuti langkah-langkah yang diuraikan dalam panduan ini, Anda dapat dengan mudah menautkan video melalui kontrol ActiveX dalam presentasi menggunakan Aspose.Slides for .NET. Fitur ini memungkinkan Anda membuat presentasi yang menarik dan interaktif yang menggabungkan konten multimedia dengan lancar.
 
 Untuk detail lebih lanjut dan opsi lanjutan, Anda dapat merujuk ke [Dokumentasi Aspose.Slides untuk .NET](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

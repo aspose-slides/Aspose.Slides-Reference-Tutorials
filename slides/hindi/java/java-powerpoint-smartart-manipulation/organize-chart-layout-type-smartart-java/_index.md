@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके स्मार्टआर्ट में चार्ट लेआउट प्रकार व्यवस्थित करें
 
 ## परिचय
@@ -63,11 +57,3 @@ presentation.save(dataDir + "OrganizeChartLayoutType_out.pptx", SaveFormat.Pptx)
 हां, आप खरीदारी का निर्णय लेने से पहले इसकी सुविधाओं का पता लगाने के लिए Aspose.Slides के निःशुल्क परीक्षण संस्करण का उपयोग कर सकते हैं।
 ### मैं Aspose.Slides-संबंधित प्रश्नों के लिए सहायता कहां से प्राप्त कर सकता हूं?
 Aspose.Slides से संबंधित किसी भी सहायता या प्रश्न के लिए, आप सहायता फ़ोरम पर जा सकते हैं [यहाँ](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

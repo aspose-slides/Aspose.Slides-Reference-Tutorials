@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Slides Java: Tạo bài thuyết trình PowerPoint động
 
 ## Giới thiệu
@@ -217,11 +212,3 @@ A: Có, Aspose.Slides là một thư viện độc lập không yêu cầu cài 
 
 **H: Làm sao để xử lý các bài thuyết trình lớn một cách hiệu quả?**
 A: Sử dụng các kỹ thuật quản lý bộ nhớ và tối ưu hóa nội dung slide để nâng cao hiệu suất.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Recuperar y mostrar colores duotono con Aspose.Slides para Python
 
 ## Introducción
@@ -150,11 +145,3 @@ Has aprendido a recuperar y mostrar colores duotono efectivos con Aspose.Slides 
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/slides/11)
 
 ¡Esperamos que este tutorial te haya sido útil! Intenta implementar la solución para ver cómo puede transformar tus presentaciones.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

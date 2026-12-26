@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lettertypefamilie beheren in Java PowerPoint
 
 ## Invoering
@@ -74,11 +68,3 @@ Ja, met Aspose.Slides kunt u aangepaste lettertypen in uw presentaties insluiten
 Ja, Aspose.Slides biedt API's waarmee u PowerPoint-presentaties volledig via code kunt maken, wijzigen en manipuleren.
 ### Is er een proefversie beschikbaar voor Aspose.Slides voor Java?
 Ja, u kunt een gratis proefversie van Aspose.Slides voor Java downloaden van [hier](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

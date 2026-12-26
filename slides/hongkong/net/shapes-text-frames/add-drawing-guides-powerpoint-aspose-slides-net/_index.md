@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 在 PowerPoint 中新增繪圖指南
 
 ## 介紹
@@ -158,11 +153,3 @@ pres.Save(outFilePath, SaveFormat.Pptx);
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/slides/11)
 
 透過遵循本指南，您將能夠掌握使用 Aspose.Slides for .NET 在 PowerPoint 中新增繪圖指南的技巧。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

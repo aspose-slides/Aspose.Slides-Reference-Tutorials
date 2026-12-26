@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Save a Presentation Without Generating a New Thumbnail Using Aspose.Slides for .NET
 
 ## Introduction
@@ -160,11 +155,3 @@ For further reading and support:
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 By exploring these resources, you can deepen your understanding and leverage Aspose.Slides to its full potential. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

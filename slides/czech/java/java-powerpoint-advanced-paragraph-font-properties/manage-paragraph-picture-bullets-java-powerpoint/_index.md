@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Správa odrážek obrázků odstavců v PowerPointu v Javě
 
 ## Zavedení
@@ -112,11 +106,3 @@ Aspose.Slides pro Javu vyžaduje pro plnou funkčnost licenci. Dočasnou licenci
 Ano, do jednoho automatického tvaru můžete přidat více odstavců s různými styly odrážek vytvořením a konfigurací každého odstavce zvlášť.
 ### Kde najdu další příklady a podporu?
 Další příklady najdete v [dokumentace](https://reference.aspose.com/slides/java/) a získejte podporu od komunity Aspose na [fóra](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

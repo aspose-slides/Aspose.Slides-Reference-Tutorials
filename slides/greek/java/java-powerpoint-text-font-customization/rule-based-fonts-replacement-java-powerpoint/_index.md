@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αντικατάσταση γραμματοσειρών βασισμένων σε κανόνες στο Java PowerPoint
 
 ## Εισαγωγή
@@ -85,11 +79,3 @@ try {
 Ναι, το Aspose.Slides προσφέρει ισχυρή υποστήριξη για εφαρμογές Java, επιτρέποντας την απρόσκοπτη ενσωμάτωση και χειρισμό αρχείων PowerPoint.
 ### Πού μπορώ να βρω περισσότερους πόρους και υποστήριξη για το Aspose.Slides;
 Για πρόσθετους πόρους, τεκμηρίωση και υποστήριξη, επισκεφθείτε τη διεύθυνση [Φόρουμ Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

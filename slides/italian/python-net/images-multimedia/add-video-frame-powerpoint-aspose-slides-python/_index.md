@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come aggiungere un fotogramma video in PowerPoint utilizzando Aspose.Slides per Python
 
 ## Introduzione
@@ -192,11 +187,3 @@ Fai il grande passo e inizia a implementare questi miglioramenti nella tua pross
 - [Versione di prova gratuita](https://releases.aspose.com/slides/python-net/)
 - [Domanda di licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Supporto alla comunità Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

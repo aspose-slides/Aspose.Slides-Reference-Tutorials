@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा के साथ PowerPoint में कस्टम फ़ॉन्ट का उपयोग करें
 
 ## परिचय
@@ -78,11 +72,3 @@ Aspose.Slides for Java का उपयोग करके अपने PowerPoi
 Aspose.Slides for Java कस्टम फ़ॉन्ट्स की एक विस्तृत श्रृंखला के उपयोग का समर्थन करता है, और लाइब्रेरी द्वारा कोई अंतर्निहित सीमा नहीं लगाई गई है।
 ### क्या मैं Java के लिए Aspose.Slides का उपयोग करके सीधे PowerPoint फ़ाइल में कस्टम फ़ॉन्ट एम्बेड कर सकता हूँ?
 हां, Java के लिए Aspose.Slides आपको निर्बाध वितरण के लिए प्रस्तुति फ़ाइल में ही कस्टम फ़ॉन्ट एम्बेड करने की अनुमति देता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

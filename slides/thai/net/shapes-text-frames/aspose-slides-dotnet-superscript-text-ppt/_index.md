@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเพิ่มข้อความยกกำลังใน PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -170,11 +165,3 @@ textFrame.Paragraphs.Add(superPar);
 - **ทดลองใช้งานฟรี**:ทดสอบคุณสมบัติฟรีโดยใช้เวอร์ชันทดลองใช้ที่มีให้บน [การเปิดตัว](https://releases-aspose.com/slides/net/).
 - **ใบอนุญาตชั่วคราว**:ขอการเข้าถึงชั่วคราวหากจำเป็นได้ที่ [ใบอนุญาตชั่วคราว Aspose](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน**:เข้าร่วมการสนทนาและขอความช่วยเหลือเกี่ยวกับ [ฟอรั่ม Aspose](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

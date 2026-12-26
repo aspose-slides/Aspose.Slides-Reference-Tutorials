@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přistupovat k komentářům k snímkům PowerPointu a spravovat je pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -161,11 +156,3 @@ Chcete-li pokračovat v prozkoumávání, zvažte integraci této funkce do vět
 - **Bezplatná zkušební verze**Začněte s bezplatnou zkušební verzí na [Stránka s vydáními](https://releases.aspose.com/slides/net/)
 - **Dočasná licence**Požádejte o dočasnou licenci od [Stránka s dočasnou licencí Aspose](https://purchase.aspose.com/temporary-license/)
 - **Podpora**Zapojte se do diskusí a vyhledejte pomoc na [Fórum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creazione di grafici radar in Java Slides
-
 
 ## Introduzione alla creazione di un grafico radar in Java Slides
 
@@ -276,11 +269,3 @@ Fare riferimento al "Passaggio 5" per personalizzare le etichette e la formattaz
 ### Come posso salvare il grafico in un formato di file diverso?
 
 È possibile modificare il formato di output modificando l'estensione del file in `outPath` variabile e utilizzando l'appropriato `SaveFormat`Ad esempio, per salvare come PDF, utilizzare `SaveFormat.Pdf`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

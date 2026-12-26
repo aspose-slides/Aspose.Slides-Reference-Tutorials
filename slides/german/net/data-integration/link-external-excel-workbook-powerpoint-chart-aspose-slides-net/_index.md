@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So verknüpfen Sie eine externe Excel-Arbeitsmappe mit einem PowerPoint-Diagramm mithilfe von Aspose.Slides .NET
 
 ## Einführung
@@ -173,11 +168,3 @@ A4: Häufige Probleme sind Dateipfadfehler oder nicht aktualisierte Daten. Über
 
 **F5: Wie gehe ich mit großen Excel-Dateien um, die viele Datensätze enthalten, die mit einer Präsentation verknüpft sind?**
 A5: Erwägen Sie zur Leistungsoptimierung, umfangreiche Datensätze in mehrere Arbeitsmappen aufzuteilen und nur die erforderlichen Blätter mit jedem Diagramm zu verknüpfen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

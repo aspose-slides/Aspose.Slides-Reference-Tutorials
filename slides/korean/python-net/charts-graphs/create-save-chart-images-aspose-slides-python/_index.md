@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python에서 Aspose.Slides를 사용하여 차트 이미지를 만들고 저장하는 방법: 단계별 가이드
 
 ## 소개
@@ -174,11 +169,3 @@ A5: Aspose.Slides는 PDF, XPS, 이미지 파일 등 다양한 형식으로 프�
 ## 자원
 - **선적 서류 비치**: [Python용 Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - **다운로드**: [릴리스 페이지](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

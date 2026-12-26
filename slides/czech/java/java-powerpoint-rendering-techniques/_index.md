@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Techniky vykreslování v PowerPointu v Javě
-
 
 ## Zavedení
 
@@ -46,11 +39,3 @@ Naučte se, jak vytvářet úžasné 3D prezentace v PowerPointu pomocí Aspose.
 Naučte se, jak snadno vykreslovat emoji v prezentacích v PowerPointu pomocí Aspose.Slides pro Javu. Zvyšte zapojení pomocí expresivních vizuálů.
 ### [Možnosti vykreslení v PowerPointu](./render-options-powerpoint/)
 Naučte se, jak manipulovat s možnostmi vykreslování v prezentacích v PowerPointu pomocí Aspose.Slides pro Javu. Přizpůsobte si snímky pro optimální vizuální efekt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

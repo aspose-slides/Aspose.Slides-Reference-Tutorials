@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj z niestandardowym rozmiarem w slajdach Java
-
 
 ## Wprowadzenie do konwersji z niestandardowym rozmiarem w slajdach Java
 
@@ -145,11 +138,3 @@ Oczywiście! Możesz ustawić niestandardowy rozmiar obrazu, używając `setImag
 ### Gdzie mogę znaleźć więcej informacji o Aspose.Slides dla Java?
 
 Aby uzyskać szczegółową dokumentację i dodatkowe informacje na temat Aspose.Slides dla Java, zapoznaj się z dokumentacją: [Aspose.Slides dla Java API Reference](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

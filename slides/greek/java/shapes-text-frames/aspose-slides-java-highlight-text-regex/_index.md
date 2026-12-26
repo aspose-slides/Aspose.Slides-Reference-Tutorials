@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με το Aspose.Slides Java: Επισήμανση κειμένου στο PowerPoint χρησιμοποιώντας Regex
 
 Καλώς ορίσατε σε αυτόν τον ολοκληρωμένο οδηγό σχετικά με τον τρόπο χειρισμού παρουσιάσεων PowerPoint χρησιμοποιώντας το Aspose.Slides Java επισημαίνοντας κείμενο με κανονικές εκφράσεις (regex). Αυτό το σεμινάριο θα σας καθοδηγήσει στη φόρτωση μιας παρουσίασης, στη μεταγλώττιση μοτίβων regex, στην εφαρμογή τους για την επισήμανση κειμένου μέσα στις διαφάνειές σας και στην αποθήκευση του ενημερωμένου αρχείου. Ακολουθώντας αυτόν τον αναλυτικό οδηγό, θα αποκτήσετε πολύτιμες πληροφορίες σχετικά με την αυτοματοποίηση τροποποιήσεων παρουσιάσεων.
@@ -182,11 +177,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
 
 Ελπίζουμε να βρήκατε αυτό το σεμινάριο χρήσιμο. Ξεκινήστε να πειραματίζεστε με το Aspose.Slides Java και ανακαλύψτε πώς μπορεί να μεταμορφώσει τη ροή εργασίας σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

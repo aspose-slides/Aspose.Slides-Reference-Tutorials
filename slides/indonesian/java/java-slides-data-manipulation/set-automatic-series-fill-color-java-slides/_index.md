@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Warna Isi Seri Otomatis di Java Slide
-
 
 ## Pengantar untuk Mengatur Warna Isi Seri Otomatis di Java Slides
 
@@ -134,11 +127,3 @@ Ya, Aspose.Slides untuk Java menawarkan berbagai fitur, termasuk manipulasi slid
 ### Di mana saya dapat menemukan lebih banyak sumber daya dan dokumentasi?
 
 Anda dapat mengakses dokumentasi lengkap untuk Aspose.Slides untuk Java di [Di Sini](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

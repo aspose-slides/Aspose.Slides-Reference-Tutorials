@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Άδειες χρήσης με μετρητή σε διαφάνειες Java
-
 
 ## Εισαγωγή στην Άδεια Χρήσης με Ογκομετρική Χρήση στο Aspose.Slides για Java
 
@@ -115,12 +108,3 @@ catch (Exception ex)
 ### Χρειάζομαι σύνδεση στο διαδίκτυο για άδειες χρήσης με ογκοχρέωση;
 
 Ναι, απαιτείται σύνδεση στο διαδίκτυο για τον ορισμό και την επικύρωση της αδειοδότησης με ογκοχρέωση.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

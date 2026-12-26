@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides .NET के साथ आसानी से दीर्घवृत्त आकार बनाएं
 
 ## परिचय
@@ -73,11 +67,3 @@ pres.Save(dataDir + "EllipseShp1_out.pptx", SaveFormat.Pptx);
 का पीछा करो [अस्थायी लाइसेंस लिंक](https://purchase.aspose.com/temporary-license/) परीक्षण प्रयोजनों के लिए अस्थायी लाइसेंस का अनुरोध करना।
 ### क्या आपको सहायता की आवश्यकता है या आपके पास विशिष्ट प्रश्न हैं?
 दौरा करना [Aspose.Slides समर्थन मंच](https://forum.aspose.com/c/slides/11) समुदाय और विशेषज्ञों से सहायता प्राप्त करना।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

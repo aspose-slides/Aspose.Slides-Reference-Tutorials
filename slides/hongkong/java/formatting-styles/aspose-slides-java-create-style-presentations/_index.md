@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 建立和設計簡報的逐步指南
 
 ## 介紹
@@ -228,11 +223,3 @@ public class SavePresentation {
 1. **自動產生報告**：自動建立和分發包含動態資料的報告。
 2. **教育工具**：開發用於教育目的的生成自訂簡報的應用程式。
 3. **行銷活動**：設計具有視覺吸引力的簡報來支援行銷工作。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

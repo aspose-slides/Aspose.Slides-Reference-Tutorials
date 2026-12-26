@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wstawiać pliki SVG do prezentacji programu PowerPoint za pomocą Aspose.Slides dla platformy .NET
 
 ## Wstęp
@@ -145,11 +140,3 @@ Poznaj Aspose.Slides bliżej, zagłębiając się w obszerną dokumentację i ek
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
 
 Eksperymentuj z tymi zasobami, aby w pełni wykorzystać możliwości narzędzia Aspose.Slides for .NET w swoich projektach.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके PowerPoint में पैराग्राफ संरेखित करें
 
 ## परिचय
@@ -80,11 +74,3 @@ pres.save(dataDir + "Centeralign_out.pptx", SaveFormat.Pptx);
 Aspose.Slides PowerPoint प्रारूपों की एक विस्तृत श्रृंखला का समर्थन करता है, जो विभिन्न संस्करणों में संगतता सुनिश्चित करता है।
 ### क्या मैं खरीदने से पहले Aspose.Slides आज़मा सकता हूँ?
 हां, आप यहां से निःशुल्क परीक्षण संस्करण डाउनलोड कर सकते हैं [यहाँ](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

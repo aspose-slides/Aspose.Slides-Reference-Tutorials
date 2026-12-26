@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 在 PowerPoint 中新增和驗證圖表
 
 ## 介紹
@@ -197,11 +192,3 @@ Install-Package Aspose.Slides
 - **免費試用**： [從免費試用開始](https://releases.aspose.com/slides/net/)
 - **臨時執照**： [取得臨時駕照](https://purchase.aspose.com/temporary-license/)
 - **支援論壇**： [Aspose.Slides 支持](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

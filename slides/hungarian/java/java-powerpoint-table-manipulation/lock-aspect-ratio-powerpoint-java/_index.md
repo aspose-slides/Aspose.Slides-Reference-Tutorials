@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képarány rögzítése PowerPointban Java használatával
 
 ## Bevezetés
@@ -69,11 +63,3 @@ Igen, az Aspose.Slides for Java-t úgy tervezték, hogy hatékonyan kezelje a v�
 Segítséget kérhetsz az Aspose.Slides közösségtől [itt](https://forum.aspose.com/c/slides/11).
 ### Hogyan próbálhatom ki az Aspose.Slides-t Java-ban vásárlás előtt?
 Ingyenes próbaverziót kaphatsz [itt](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

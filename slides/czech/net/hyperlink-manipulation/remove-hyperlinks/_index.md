@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak odstranit hypertextové odkazy ze snímků pomocí Aspose.Slides .NET
-
 
 Ve světě profesionálních prezentací je zásadní zajistit, aby vaše snímky vypadaly úhledně a přehledně. Jedním z běžných prvků, které snímky často zahlcují, jsou hypertextové odkazy. Ať už pracujete s hypertextovými odkazy na webové stránky, dokumenty nebo jiné snímky ve vaší prezentaci, můžete je chtít odstranit, abyste dosáhli čistšího a soustředěnějšího vzhledu. S Aspose.Slides pro .NET tohoto úkolu snadno zvládnete. V tomto podrobném návodu vás provedeme procesem odstraňování hypertextových odkazů ze snímků pomocí Aspose.Slides pro .NET.
 
@@ -92,11 +85,3 @@ Ano, Aspose.Slides pro .NET nabízí širokou škálu funkcí, včetně vytvář
 
 ### Je k dispozici technická podpora pro Aspose.Slides pro .NET?
 Ano, můžete vyhledat technickou podporu a komunikovat s komunitou Aspose na [Fórum Aspose](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

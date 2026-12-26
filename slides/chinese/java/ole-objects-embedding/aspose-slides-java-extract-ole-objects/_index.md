@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides Java：从演示文稿中提取 OLE 对象数据
 
 在当今的数字环境中，高效地管理演示文稿至关重要，尤其是在处理 PowerPoint 幻灯片中的嵌入对象（例如电子表格或文档）时。本教程将指导您使用 Aspose.Slides for Java 加载演示文稿文件、访问其内容以及无缝地从嵌入的 OLE（对象链接和嵌入）对象中提取数据。
@@ -173,11 +168,3 @@ try (FileOutputStream fstr = new FileOutputStream(extractedPath)) {
 - [免费试用和临时许可证](https://releases.aspose.com/slides/java/)
 
 本教程将向您讲解使用 Aspose.Slides for Java 管理演示文稿中的 OLE 对象的知识，简化您处理复杂文件类型的工作流程。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

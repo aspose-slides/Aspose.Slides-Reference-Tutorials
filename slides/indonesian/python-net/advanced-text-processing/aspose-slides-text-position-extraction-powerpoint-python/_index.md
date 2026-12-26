@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengekstrak Posisi Teks dari PowerPoint Menggunakan Aspose.Slides di Python
 
 ## Perkenalan
@@ -162,11 +157,3 @@ Siap untuk menyelami lebih dalam? Coba terapkan solusi ini dengan contoh file Po
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Dengan tutorial ini, Anda akan mampu menangani posisi teks dalam slide PowerPoint secara efisien. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Color automático de series de gráficos en diapositivas de Java
-
 
 ## Introducción al color automático de series de gráficos en Aspose.Slides para Java
 
@@ -198,11 +191,3 @@ Sí, puede formatear el gráfico, las series y las etiquetas según sea necesari
 ### ¿Dónde puedo encontrar más información sobre cómo trabajar con Aspose.Slides para Java?
 
 Para obtener más información y documentación detallada sobre Aspose.Slides para Java, puede visitar la documentación de referencia. [aquí](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

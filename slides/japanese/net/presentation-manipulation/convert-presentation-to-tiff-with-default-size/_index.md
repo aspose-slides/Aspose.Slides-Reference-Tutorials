@@ -7,14 +7,7 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # プレゼンテーションをデフォルトサイズでTIFFに変換する
-
 
 ## 導入
 
@@ -94,11 +87,3 @@ presentation.Save("output.tiff", SaveFormat.Tiff,options);
 ### Aspose.Slides for .NET の詳細情報はどこで入手できますか?
 
 詳細なドキュメントと例については、 [Aspose.Slides for .NET ドキュメント](https://reference。aspose.com/slides/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

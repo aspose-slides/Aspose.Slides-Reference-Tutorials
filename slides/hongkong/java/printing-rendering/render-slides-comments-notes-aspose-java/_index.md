@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides 在 Java 中渲染帶有註解和說明的幻燈片
 ## 介紹
 呈現帶有評論和註釋的幻燈片對於增強簡報效果至關重要。 Aspose.Slides for Java 可讓您視覺化所有簡報方面，確保不會忽略任何關鍵回饋或資訊。無論是準備報告還是審查團隊回饋，將評論和註釋直接整合到幻燈片渲染中都可以簡化您的流程。
@@ -132,11 +127,3 @@ public class Main {
 - **下載：** 取得最新版本 [Aspose.Slides下載](https://releases。aspose.com/slides/java/).
 - **購買和試用許可證：** 訪問 [Aspose 購買頁面](https://purchase.aspose.com/buy) 或開始免費試用 [Aspose 免費試用](https://releases。aspose.com/slides/java/).
 - **支援論壇：** 如有疑問，請查看 [Aspose 支援論壇](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

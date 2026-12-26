@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получите эффективные данные Shape Bevel в PowerPoint
 
 ## Введение
@@ -66,11 +60,3 @@ Aspose.Slides обеспечивает совместимость с разли�
 Безусловно, вы полностью контролируете свойства эффекта скоса и можете настраивать их в соответствии со своими требованиями.
 ### Где я могу найти дополнительные ресурсы и поддержку для Aspose.Slides?
 Вы можете посетить [Форум Aspose.Slides](https://forum.aspose.com/c/slides/11) для любых вопросов, поддержки или дополнительных ресурсов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

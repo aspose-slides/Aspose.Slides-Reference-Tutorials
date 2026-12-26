@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 차트 데이터 로드 및 표시: 포괄적인 가이드
 
 ## 소개
@@ -149,11 +144,3 @@ foreach (IChartDataPoint dataPoint in chart.ChartData.Series[0].DataPoints)
 - **지원 포럼**: [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이러한 단계와 리소스를 구현하면 Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션에서 차트를 조작하는 방법을 마스터하는 데 한 걸음 더 다가갈 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

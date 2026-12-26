@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta text från SmartArt-noden i Java PowerPoint
 
 ## Introduktion
@@ -74,11 +68,3 @@ Ja, Aspose.Slides för Java kan användas kommersiellt. Du kan köpa licenser. [
 Ja, du kan få en gratis provperiod av Aspose.Slides för Java [här](https://releases.aspose.com/).
 ### Var kan jag hitta support för Aspose.Slides för Java?
 För teknisk hjälp och stöd från communityt, besök [Aspose.Slides-forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

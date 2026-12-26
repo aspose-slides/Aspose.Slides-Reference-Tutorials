@@ -7,14 +7,7 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή παρουσίασης σε μορφή SWF
-
 
 Στη σημερινή ψηφιακή εποχή, οι παρουσιάσεις πολυμέσων αποτελούν ένα ισχυρό μέσο επικοινωνίας. Μερικές φορές, ίσως θελήσετε να μοιραστείτε τις παρουσιάσεις σας με πιο δυναμικό τρόπο, όπως μετατρέποντάς τες σε μορφή SWF (Shockwave Flash). Αυτός ο οδηγός θα σας καθοδηγήσει στη διαδικασία μετατροπής μιας παρουσίασης σε μορφή SWF χρησιμοποιώντας το Aspose.Slides για .NET.
 
@@ -119,12 +112,3 @@ presentation.Save(dataDir + "SaveNotes_out.swf", SaveFormat.Swf, swfOptions);
 
 ### Πού μπορώ να λάβω υποστήριξη για το Aspose.Slides για .NET;
 Αν έχετε οποιεσδήποτε ερωτήσεις ή χρειάζεστε βοήθεια, μπορείτε να επισκεφθείτε την [Aspose.Slides για φόρουμ .NET](https://forum.aspose.com/) για υποστήριξη και βοήθεια στην κοινότητα.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

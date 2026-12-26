@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertering till TIFF med Notes i Java Slides
-
 
 ## Introduktion till konvertering till TIFF med Notes i Java Slides
 
@@ -96,11 +89,3 @@ Ja, Aspose.Slides för Java kräver en giltig licens för kommersiellt bruk. Du 
 ### Var kan jag hitta mer dokumentation och exempel för Aspose.Slides för Java?
 
 Du kan utforska omfattande dokumentation och kodexempel på sidan Aspose.Slides för Java API-referenser. [här](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

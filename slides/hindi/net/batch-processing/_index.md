@@ -5,11 +5,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET के लिए PowerPoint बैच प्रोसेसिंग ट्यूटोरियल
 
 हमारे बैच प्रोसेसिंग ट्यूटोरियल आपको दिखाते हैं कि .NET में Aspose.Slides का उपयोग करके कई PowerPoint फ़ाइलों के साथ कुशलतापूर्वक कैसे काम किया जाए। ये व्यावहारिक गाइड बल्क फ़ाइल रूपांतरण, ऑटोमेशन वर्कफ़्लो को लागू करने और प्रेजेंटेशन हेरफेर के लिए शेड्यूल किए गए ऑपरेशन बनाने की तकनीकों को प्रदर्शित करते हैं। प्रत्येक ट्यूटोरियल में सामान्य बैच प्रोसेसिंग परिदृश्यों के लिए काम करने वाले C# कोड उदाहरण शामिल हैं, जो आपको मजबूत सिस्टम बनाने में मदद करते हैं जो न्यूनतम मैन्युअल हस्तक्षेप के साथ उच्च-मात्रा वाली प्रेजेंटेशन प्रोसेसिंग को संभाल सकते हैं।
@@ -29,11 +24,3 @@
 - [Aspose.Slides for Net डाउनलोड करें](https://releases.aspose.com/slides/net/)
 - [निःशुल्क सहायता](https://forum.aspose.com/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

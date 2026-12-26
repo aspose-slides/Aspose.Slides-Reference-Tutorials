@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobierz prostokątne współrzędne akapitu w slajdach Java
-
 
 ## Wprowadzenie do pobierania prostokątnych współrzędnych akapitu w Aspose.Slides dla Java
 
@@ -120,11 +113,3 @@ Więcej przykładów kodu i szczegółową dokumentację Aspose.Slides dla języ
 ### Czy potrzebuję licencji, aby używać Aspose.Slides dla Java?
 
 Tak, zazwyczaj potrzebujesz ważnej licencji, aby używać Aspose.Slides for Java w środowisku produkcyjnym. Licencję możesz uzyskać na stronie internetowej Aspose. Mogą jednak oferować wersję próbną do celów testowych i ewaluacyjnych.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

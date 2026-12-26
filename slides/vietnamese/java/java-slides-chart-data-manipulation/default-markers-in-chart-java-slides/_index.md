@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Các điểm đánh dấu mặc định trong biểu đồ trong Java Slides
-
 
 ## Giới thiệu về các điểm đánh dấu mặc định trong biểu đồ trong Java Slides
 
@@ -150,11 +143,3 @@ Bạn có thể tùy chỉnh các ký hiệu đánh dấu bằng cách thiết l
 ### Tôi có thể thêm nhãn vào điểm dữ liệu không?
 
 Có, bạn có thể thêm nhãn vào các điểm dữ liệu bằng cách sử dụng `IDataPoint.getLabel()` phương pháp và tùy chỉnh chúng khi cần thiết.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Výukové programy pro export a konverzi PowerPointu v Aspose.Slides .NET
 
 Naše návody na export a konverzi poskytují komplexní návod pro transformaci prezentací PowerPointu do různých výstupních formátů pomocí Aspose.Slides v .NET. Tyto podrobné návody pokrývají konverzi do formátů PDF, HTML, SVG, obrazových formátů, videa a dalších typů dokumentů s přesnou kontrolou nad nastavením výstupu. Každý návod obsahuje funkční příklady kódu C# pro běžné scénáře konverze, které vám pomohou vytvořit flexibilní funkci exportu, která zachová věrnost prezentace napříč různými distribučními formáty.
@@ -155,11 +150,3 @@ Naučte se, jak převádět prezentace v PowerPointu bohaté na emoji do vysoce 
 - [Stáhněte si Aspose.Slides pro internet](https://releases.aspose.com/slides/net/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

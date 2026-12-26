@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Анимация элементов категорий в слайдах Java
-
 
 ## Введение в анимацию элементов категорий в слайдах Java
 
@@ -73,7 +66,6 @@ presentation.save(dataDir + "AnimatingCategoriesElements_out.pptx", SaveFormat.P
 
 Наконец, сохраните измененную презентацию с анимированной диаграммой в новый файл. Заменить `"AnimatingCategoriesElements_out.pptx"` с желаемым именем выходного файла.
 
-
 ## Полный исходный код для анимирования элементов категорий в слайдах Java
 ```java
 // Путь к каталогу документов.
@@ -125,12 +117,3 @@ finally
 ### Как узнать больше об Aspose.Slides для Java?
 
 Для получения полной документации и дополнительных ресурсов посетите [Справочник API Aspose.Slides для Java](https://reference.aspose.com/slides/java/). Вы также можете скачать библиотеку с сайта [здесь](https://releases.aspose.com/slides/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

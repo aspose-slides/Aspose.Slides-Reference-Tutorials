@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir un numéro de puce personnalisé dans Java PowerPoint
 
 ## Introduction
@@ -90,11 +84,3 @@ Visite [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) pour une assi
 Oui, vous pouvez télécharger une version d'essai gratuite à partir de [ici](https://releases.aspose.com/).
 ### Où puis-je acheter Aspose.Slides ?
 Vous pouvez acheter Aspose.Slides auprès de [ici](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

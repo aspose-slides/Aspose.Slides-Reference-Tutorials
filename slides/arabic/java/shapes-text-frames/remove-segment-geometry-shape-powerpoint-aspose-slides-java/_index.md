@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إزالة جزء من الأشكال الهندسية في PowerPoint باستخدام Aspose.Slides لـ Java
 ## مقدمة
 إنشاء عروض تقديمية جذابة بصريًا أمرٌ أساسي، سواءً كنتَ تطرح فكرةً أو تُلقي محاضرة. ولكن ماذا يحدث عندما تحتاج الأشكال في شرائحك إلى تعديلات دقيقة؟ يُرشدك هذا البرنامج التعليمي إلى كيفية إزالة أجزاء مُحددة من الأشكال الهندسية باستخدام Aspose.Slides لجافا. تُوفر هذه الميزة، المثالية لمصممي العروض التقديمية ومطوري البرامج على حدٍ سواء، تحكمًا دقيقًا في معالجة الأشكال.
@@ -124,11 +119,3 @@ pres.save(resultPath, SaveFormat.Pptx);
 - **نسخة تجريبية مجانية**: [تنزيلات Aspose.Slides المجانية](https://releases.aspose.com/slides/java/)
 - **رخصة مؤقتة**: [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتديات أسبوزي](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

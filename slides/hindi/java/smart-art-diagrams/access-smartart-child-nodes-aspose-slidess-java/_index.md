@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java के साथ SmartArt चाइल्ड नोड्स तक पहुँचें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -176,11 +171,3 @@ A4: इसमें कोई अंतर्निहित सीमा नह
 ## संसाधन
 - **प्रलेखन**: [Aspose.Slides for Java संदर्भ](https://reference.aspose.com/slides/java/)
 - **डाउनलोड करना**: [नवीनतम रिलीज़](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

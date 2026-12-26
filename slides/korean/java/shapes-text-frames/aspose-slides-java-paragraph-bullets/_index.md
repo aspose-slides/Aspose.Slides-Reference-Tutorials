@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용하여 Java에서 단락 글머리 기호 마스터하기: 향상된 프레젠테이션을 위한 종합 가이드
 
 ## 소개
@@ -179,11 +174,3 @@ Aspose.Slides를 사용하여 Java에서 단락 글머리 기호를 구현하는
 - [무료 체험판 다운로드](https://releases.aspose.com/slides/java/)
 - [임시 면허 요청](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

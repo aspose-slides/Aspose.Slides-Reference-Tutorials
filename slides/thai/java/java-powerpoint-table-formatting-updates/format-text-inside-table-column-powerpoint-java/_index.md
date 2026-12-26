@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จัดรูปแบบข้อความภายในคอลัมน์ตารางใน PowerPoint โดยใช้ Java
 
 ## การแนะนำ
@@ -96,11 +90,3 @@ Aspose.Slides รองรับรูปแบบ PowerPoint หลากหล
 คุณสามารถดาวน์โหลดรุ่นทดลองใช้งานฟรีได้จาก [หน้าทดลองใช้งานฟรี Aspose](https://releases-aspose.com/).
 ### ฉันสามารถหาตัวอย่างและเอกสารเพิ่มเติมได้ที่ไหน
 ตรวจสอบออก [เอกสารประกอบ Aspose.Slides](https://reference.aspose.com/slides/java/) สำหรับตัวอย่างและคำแนะนำโดยละเอียด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

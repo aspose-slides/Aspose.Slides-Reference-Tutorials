@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебное пособие по Java Aspose.Slides: настройка, форматирование слайдов и управление документами
 ## Начало работы с Aspose.Slides для Java
 **Автоматизируйте создание презентаций PowerPoint на Java с помощью Aspose.Slides**
@@ -214,11 +209,3 @@ This is third line");
 ## Соображения производительности
 При работе с большими презентациями:
 - **Оптимизация использования памяти:** Используйте эффективные с точки зрения памяти структуры данных и методы для обработки больших наборов данных.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

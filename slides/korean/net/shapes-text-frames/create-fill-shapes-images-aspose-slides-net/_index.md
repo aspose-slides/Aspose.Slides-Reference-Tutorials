@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET에서 이미지로 모양을 만들고 채우는 방법
 
 ## 소개
@@ -174,11 +169,3 @@ A5: 모든 파일 경로가 유효한지, 디렉토리가 있는지, 쓰기 권�
 - **무료 체험:** [시작하기](https://releases.aspose.com/slides/net/)
 - **임시 면허:** [여기에서 얻으세요](https://purchase.aspose.com/temporary-license/)
 - **지원하다:** [Aspose 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

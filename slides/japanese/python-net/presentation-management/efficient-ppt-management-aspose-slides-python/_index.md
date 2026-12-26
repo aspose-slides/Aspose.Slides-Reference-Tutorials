@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 大規模な PowerPoint プレゼンテーションをマスターする: Aspose.Slides for Python
 
 ## 導入
@@ -160,11 +155,3 @@ A1: はい、適切な BLOB 管理オプションを設定すると、Aspose.Sli
 
 **Q2: これらの機能を使用するには有料ライセンスが必要ですか?**
 A2: 無料トライアルでは全機能がご利用いただけます。さらに長くご利用いただくには、ご購入をご検討ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

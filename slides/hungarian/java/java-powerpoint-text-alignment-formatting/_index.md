@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint szöveg igazítása és formázása
 
 ## Bevezetés
@@ -53,11 +47,3 @@ Tanuld meg, hogyan cserélhetsz hatékonyan szöveget PowerPoint-bemutatókban a
 Tanuld meg, hogyan lehet szöveget kinyerni a SmartArt csomópontokból Java PowerPoint prezentációkban az Aspose.Slides segítségével. Egyszerű, lépésről lépésre útmutató fejlesztőknek.
 ### [Szöveg kiemelése regex használatával Java PowerPointban](./highlight-text-using-regex-java-powerpoint/)
 Tanuld meg, hogyan emelhetsz ki szöveget PowerPointban reguláris kifejezések használatával az Aspose.Slides for Java segítségével. Dinamikusan gazdagíthatod prezentációidat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

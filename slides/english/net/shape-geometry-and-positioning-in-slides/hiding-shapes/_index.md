@@ -7,12 +7,6 @@ weight: 21
 url: /net/shape-geometry-and-positioning-in-slides/hiding-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hide Shapes in PowerPoint with Aspose.Slides .NET Tutorial
 
 ## Introduction
@@ -81,11 +75,3 @@ Explore the documentation [here](https://reference.aspose.com/slides/net/) for i
 Yes, you can obtain a temporary license [here](https://purchase.aspose.com/temporary-license/) for testing purposes.
 ### How can I get community support for Aspose.Slides?
 Join the Aspose.Slides community on the [forum](https://forum.aspose.com/c/slides/11) for discussions and assistance.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

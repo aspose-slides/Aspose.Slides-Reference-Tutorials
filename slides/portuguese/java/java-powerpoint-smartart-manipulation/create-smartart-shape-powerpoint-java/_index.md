@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crie uma forma SmartArt no PowerPoint usando Java
 
 ## Introdução
@@ -71,11 +65,3 @@ Sim, você pode visitar o fórum da comunidade Aspose.Slides [aqui](https://foru
 ### Posso testar o Aspose.Slides para Java antes de fazer uma compra?
 Com certeza! Você pode explorar os recursos do Aspose.Slides para Java baixando uma versão de teste gratuita em [aqui](https://releases.aspose.com/).
 Crie apresentações dinâmicas do PowerPoint usando Java com Aspose.Slides. Aprenda a adicionar formas SmartArt programaticamente para aprimorar os visuais.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando gráficos TreeMap no PowerPoint com Aspose.Slides para Java
 
 ## Introdução
@@ -194,11 +189,3 @@ Seguindo este tutorial, você aprendeu a criar e personalizar um gráfico TreeMa
 - [Fórum de Suporte](https://forum.aspose.com/c/slides/11)
 
 Com esses recursos, você estará bem equipado para continuar explorando os recursos do Aspose.Slides para aprimorar suas apresentações do PowerPoint.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

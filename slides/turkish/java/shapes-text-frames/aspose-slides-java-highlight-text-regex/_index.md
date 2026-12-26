@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java'da Ustalaşma: Regex Kullanarak PowerPoint'te Metni Vurgulama
 
 Aspose.Slides Java kullanarak metni düzenli ifadelerle (regex) vurgulayarak PowerPoint sunumlarını nasıl düzenleyeceğinize dair bu kapsamlı kılavuza hoş geldiniz. Bu eğitim, bir sunumu yükleme, regex desenlerini derleme, bunları slaytlarınızdaki metni vurgulamak için uygulama ve güncellenmiş dosyayı kaydetme konusunda size rehberlik edecektir. Bu adım adım kılavuzu izleyerek, sunum değişikliklerini otomatikleştirme konusunda değerli içgörüler elde edeceksiniz.
@@ -182,11 +177,3 @@ Daha fazla araştırma için Aspose.Slides Java'nın sunduğu slayt geçişleri 
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Bu öğreticiyi yararlı bulduğunuzu umuyoruz. Aspose.Slides Java ile denemeler yapmaya başlayın ve iş akışınızı nasıl dönüştürebileceğini keşfedin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

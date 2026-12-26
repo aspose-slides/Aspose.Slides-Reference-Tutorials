@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة أعمدة إلى إطارات النص في PowerPoint باستخدام Aspose.Slides لـ .NET
 ## مقدمة
 تنظيم المحتوى في أعمدة داخل شكل في PowerPoint يُحسّن عروضك التقديمية بشكل ملحوظ. سيرشدك هذا البرنامج التعليمي إلى كيفية إضافة أعمدة إلى إطارات النص باستخدام Aspose.Slides لـ .NET، مما يُحسّن المظهر الجمالي وكفاءة سير العمل.
@@ -130,11 +125,3 @@ pres.Save(outPptxFileName, Aspose.Slides.Export.SaveFormat.Pptx);
 - [شراء التراخيص](https://purchase.aspose.com/buy)
 - [نسخة تجريبية مجانية وترخيص مؤقت](https://releases.aspose.com/slides/net/)
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

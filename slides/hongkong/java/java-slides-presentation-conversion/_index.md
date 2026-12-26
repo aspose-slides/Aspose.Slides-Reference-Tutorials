@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 投影片簡報轉換
-
 
 您準備好深入 Java 投影片簡報轉換的世界了嗎？透過 Aspose.Slides for Java 的強大功能，您即將踏上一段旅程，讓您能夠毫不費力地轉換您的簡報。在本綜合指南中，我們將引導您完成基本步驟，並為您提供寶貴的見解，以掌握 Java 幻燈片簡報轉換的藝術。
 
@@ -95,11 +88,3 @@
 使用 Aspose.Slides 將 PowerPoint 簡報轉換為 Java 中的 SWF 格式。請按照我們的逐步指南和原始程式碼進行無縫轉換。
 ### [在 Java Slides 中將進度更新轉換為 PDF](./convert-pdf-progress-update-java-slides/)
 使用 Aspose.Slides for Java 將 PowerPoint 轉換為具有進度更新的 PDF。具有原始程式碼和進度追蹤的逐步指南，可實現無縫轉換。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

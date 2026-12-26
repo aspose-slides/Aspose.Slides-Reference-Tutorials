@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Slides لـ Java: أتمتة معالجة PowerPoint وتحرير SmartArt
 
 ## مقدمة
@@ -256,11 +251,3 @@ try {
 ## خاتمة
 
 باتباع هذا الدليل، يمكنك أتمتة معالجة PowerPoint بفعالية باستخدام Aspose.Slides لجافا. يشمل ذلك تحميل العروض التقديمية، والوصول إلى شرائح وأشكال محددة، ومعالجة عناصر SmartArt، واستخراج البيانات النصية. تُعد هذه الإمكانيات أساسية للمطورين الذين يتطلعون إلى تبسيط سير عملهم من خلال إدارة العروض التقديمية تلقائيًا.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

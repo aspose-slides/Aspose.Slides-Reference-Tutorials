@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать адаптивный HTML из презентации
-
 
 Создание адаптивного HTML из презентации с помощью Aspose.Slides для .NET — ценный навык для разработчиков, желающих преобразовать презентации PowerPoint в удобные для веб-пространства форматы. В этом руководстве мы проведем вас через процесс шаг за шагом, используя предоставленный исходный код.
 
@@ -88,11 +81,3 @@ presentation.Save(outPath + "ConvertPresentationToResponsiveHTML_out.html", Save
 Вы можете присоединиться к форуму сообщества Aspose для поддержки и обсуждений. [здесь](https://forum.aspose.com/).
 
 Теперь, когда у вас есть знания о том, как преобразовать презентации в адаптивный HTML, продолжайте и сделайте свой контент доступным для более широкой аудитории. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

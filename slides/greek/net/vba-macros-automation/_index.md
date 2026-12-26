@@ -5,11 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Μακροεντολές VBA του PowerPoint και σεμινάρια αυτοματισμού για το Aspose.Slides .NET
 
 Εξασκηθείτε στον αυτοματισμό παρουσιάσεων με τα εκπαιδευτικά μας σεμινάρια Aspose.Slides για χειρισμό VBA και μακροεντολών σε .NET. Αυτοί οι ολοκληρωμένοι οδηγοί δείχνουν πώς να εργάζεστε με υπάρχουσες μακροεντολές, να εφαρμόζετε αυτοματοποίηση παρουσιάσεων, να δημιουργείτε ακολουθίες σεναρίων και να ελέγχετε μέσω προγραμματισμού τη συμπεριφορά του PowerPoint. Κάθε εκπαιδευτικό σεμινάριο περιλαμβάνει λεπτομερή παραδείγματα κώδικα C# για συνηθισμένα σενάρια αυτοματισμού, βοηθώντας σας να δημιουργήσετε εφαρμογές που μπορούν να αξιοποιήσουν τον υπάρχοντα αυτοματισμό του PowerPoint, επεκτείνοντας παράλληλα τις δυνατότητες πέρα από τους εγγενείς περιορισμούς του PowerPoint.
@@ -50,11 +45,3 @@
 - [Λήψη Aspose.Slides για το Διαδίκτυο](https://releases.aspose.com/slides/net/)
 - [Δωρεάν Υποστήριξη](https://forum.aspose.com/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

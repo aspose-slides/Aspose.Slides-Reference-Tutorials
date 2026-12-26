@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách xoay văn bản trong PowerPoint bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -199,11 +194,3 @@ A5: Khám phá tài liệu toàn diện và diễn đàn cộng đồng để bi
 - **Ủng hộ**: [Diễn đàn hỗ trợ cộng đồng](https://forum.aspose.com/c/slides/11)
 
 Khám phá các tài nguyên này để hiểu sâu hơn và cải thiện bài thuyết trình của bạn bằng Aspose.Slides. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

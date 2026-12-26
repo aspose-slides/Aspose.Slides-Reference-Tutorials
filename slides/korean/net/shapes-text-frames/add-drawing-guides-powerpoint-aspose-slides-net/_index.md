@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint에 그리기 안내선을 추가하는 방법
 
 ## 소개
@@ -158,11 +153,3 @@ A: 네, PDF나 이미지 등 다양한 포맷을 변환 작업에 사용할 수 
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/slides/11)
 
 이 가이드를 따라 하면 Aspose.Slides for .NET을 사용하여 PowerPoint에 그리기 안내선을 추가하는 기술을 익히는 데 한 걸음 더 다가갈 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

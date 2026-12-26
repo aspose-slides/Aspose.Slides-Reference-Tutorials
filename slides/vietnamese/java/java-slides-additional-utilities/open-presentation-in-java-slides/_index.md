@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mở bài thuyết trình trong Java Slides
-
 
 ## Giới thiệu về Mở bài thuyết trình trong Aspose.Slides cho Java
 
@@ -120,11 +113,3 @@ Aspose.Slides for Java được thiết kế để hoạt động với nhiều 
 ### Tôi có thể chuyển đổi bài thuyết trình PowerPoint sang các định dạng khác bằng Aspose.Slides for Java không?
 
 Có, Aspose.Slides for Java cho phép bạn chuyển đổi các bài thuyết trình PowerPoint sang nhiều định dạng khác nhau, chẳng hạn như PDF, hình ảnh, HTML, v.v. Bạn có thể khám phá tài liệu và ví dụ của thư viện để tìm hiểu cách thực hiện các chuyển đổi này theo chương trình.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

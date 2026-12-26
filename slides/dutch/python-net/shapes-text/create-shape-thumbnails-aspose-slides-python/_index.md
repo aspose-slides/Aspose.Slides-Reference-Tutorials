@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maak vormminiaturen met Aspose.Slides voor Python
 
 ## Een vormminiatuur maken met Aspose.Slides voor Python
@@ -163,11 +158,3 @@ Klaar om je eigen vormminiaturen te maken? Probeer deze oplossing eens en zie ho
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Begin vandaag nog met Aspose.Slides voor Python en ontdek nieuwe manieren om PowerPoint-presentaties te beheren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

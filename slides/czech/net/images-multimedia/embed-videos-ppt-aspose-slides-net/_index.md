@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vkládat videa do prezentací v PowerPointu pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -184,11 +179,3 @@ A5: Navštivte [Dokumentace Aspose](https://reference.aspose.com/slides/net/) pr
 - **Podpora**Zapojte se do diskusí nebo se zeptejte na otázky [Fórum Aspose](https://forum.aspose.com/c/slides/11).
 
 Vydejte se na cestu k automatizaci a vylepšení prezentací v PowerPointu ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

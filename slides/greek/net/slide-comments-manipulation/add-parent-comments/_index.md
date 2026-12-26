@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη σχολίων γονέων σε διαφάνεια χρησιμοποιώντας το Aspose.Slides
-
 
 Θέλετε να βελτιώσετε τις παρουσιάσεις PowerPoint σας με διαδραστικές λειτουργίες; Το Aspose.Slides για .NET σάς επιτρέπει να ενσωματώνετε σχόλια και απαντήσεις, δημιουργώντας μια δυναμική και ελκυστική εμπειρία για το κοινό σας. Σε αυτό το βήμα προς βήμα σεμινάριο, θα σας δείξουμε πώς να προσθέσετε γονικά σχόλια σε διαφάνειες χρησιμοποιώντας το Aspose.Slides για .NET. Ας εμβαθύνουμε και ας εξερευνήσουμε αυτή τη συναρπαστική λειτουργία.
 
@@ -168,11 +161,3 @@ pres.Save(outPptxFile + "remove_comment.pptx", SaveFormat.Pptx);
 
 ### Υπάρχουν διαθέσιμες επιλογές αδειοδότησης για το Aspose.Slides για .NET;
 Ναι, μπορείτε να εξερευνήσετε επιλογές αδειοδότησης, συμπεριλαμβανομένων προσωρινών αδειών, στον ιστότοπο της Aspose [εδώ](https://purchase.aspose.com/buy) ή δοκιμάστε τη δωρεάν δοκιμή [εδώ](https://releases.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

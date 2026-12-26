@@ -76,11 +76,6 @@ url: /fr/java/charts-graphs/creating-pie-charts-java-presentations-aspose-slides
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer des graphiques circulaires dans les présentations Java à l'aide d'Aspose.Slides
 
 ## Introduction
@@ -257,12 +252,3 @@ R : Intégrez Aspose.Slides à une source de données (par ex., une requête S
 - [Comment ajouter et configurer des graphiques dans les présentations à l'aide d'Aspose.Slides pour Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Créer et personnaliser des graphiques dans les présentations Java à l'aide d'Aspose.Slides](/slides/java/charts-graphs/java-charts-aspose-slides-setup-chart-percentage-saving/)
 - [Comment créer et configurer des présentations avec Aspose.Slides Java : guide étape par étape](/slides/java/getting-started/create-configure-presentation-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

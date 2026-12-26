@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides Java 從 PowerPoint 投影片時間軸中擷取音訊：逐步指南
 
 ## 介紹
@@ -167,11 +162,3 @@ A5：考慮分解您的任務並分批處理幻燈片以更好地管理記憶體
 - **購買**：直接取得許可證 [Aspose 商店](https://purchase。aspose.com/buy).
 - **免費試用和臨時許可證**：開始嘗試使用其網站上提供的臨時許可證。
 - **支援論壇**：加入社區並獲得支持 [Aspose 論壇](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

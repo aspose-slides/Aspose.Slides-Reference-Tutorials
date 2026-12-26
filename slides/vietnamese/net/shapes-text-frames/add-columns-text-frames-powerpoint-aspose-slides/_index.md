@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thêm cột vào khung văn bản trong PowerPoint bằng Aspose.Slides cho .NET
 ## Giới thiệu
 Việc sắp xếp nội dung thành các cột trong một hình dạng trong PowerPoint có thể cải thiện đáng kể bài thuyết trình của bạn. Hướng dẫn này sẽ hướng dẫn bạn cách thêm các cột vào khung văn bản bằng Aspose.Slides cho .NET, cải thiện cả tính thẩm mỹ và hiệu quả của quy trình làm việc.
@@ -130,11 +125,3 @@ Hãy thử thực hiện các bước này và thử nghiệm với các cấu h
 - [Mua giấy phép](https://purchase.aspose.com/buy)
 - [Dùng thử miễn phí và Giấy phép tạm thời](https://releases.aspose.com/slides/net/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

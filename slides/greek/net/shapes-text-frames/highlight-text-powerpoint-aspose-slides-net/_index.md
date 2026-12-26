@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να επισημάνετε κείμενο στο PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -139,11 +134,3 @@ textFrame.HighlightText("title", new Color(173, 216, 230)); // Ανοιχτό μ
 - **Δωρεάν δοκιμή**Δοκιμάστε τις λειτουργίες κατεβάζοντάς τες από [ο ιστότοπος κυκλοφοριών](https://releases.aspose.com/slides/net/).
 - **Προσωρινή Άδεια**: Εξασφαλίστε μια προσωρινή άδεια [εδώ](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη**: Συμμετέχετε σε συζητήσεις σχετικά με [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

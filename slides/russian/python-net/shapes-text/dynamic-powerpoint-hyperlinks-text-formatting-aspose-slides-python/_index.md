@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как добавлять гиперссылки и форматировать текст в PowerPoint с помощью Aspose.Slides для Python
 
 ## Введение
@@ -216,11 +211,3 @@ def create_and_format_text():
    - Да, вы можете применять гиперссылки к различным текстовым элементам в PowerPoint с помощью Aspose.Slides.
 3. **Какие распространенные проблемы возникают при настройке Aspose.Slides для Python?**
    - Убедитесь, что у вас установлена правильная версия Python и что все зависимости установлены правильно.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

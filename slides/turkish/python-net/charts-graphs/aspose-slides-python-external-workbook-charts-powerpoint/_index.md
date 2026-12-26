@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python Nasıl Uygulanır: PowerPoint'te Harici Çalışma Kitabı Grafikleri Oluşturma
 
 ## giriiş
@@ -186,11 +181,3 @@ Bu çözümü kendiniz denemeye hazır mısınız? Kodlara dalın ve bugün etki
 
 5. **Tüm özelliklere erişim için geçici lisansı nasıl alabilirim?**
    - Ziyaret etmek [Aspose'nin geçici lisans sayfası](https://purchase.aspose.com/temporary-license/) Ürünün yeteneklerini değerlendirmek için ek süre sağlanması talebinde bulunmak.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

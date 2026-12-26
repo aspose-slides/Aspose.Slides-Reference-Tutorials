@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides .NET 從 PPTX 檔案中刪除嵌入的二進位資料 |逐步指南
 ## 介紹
 您是否希望透過刪除不必要的嵌入二進位資料來清理 PowerPoint 簡報？無論您的目標是優化文件大小還是準備分發的演示文稿，使用正確的工具都可以簡化此任務。在本指南中，我們將示範如何使用 Aspose.Slides .NET（一個專為在 .NET 環境中操作 PowerPoint 文件而設計的強大函式庫）來增強您的工作流程。
@@ -167,11 +162,3 @@ Presentation pres = new Presentation("path_to_your_presentation.pptx", loadOptio
 
 **Q：如何將 Aspose.Slides 與其他系統或平台整合？**
 答：使用其 API 連接 Web 服務、資料庫或雲端儲存解決方案，實現自動化文件處理工作流程。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

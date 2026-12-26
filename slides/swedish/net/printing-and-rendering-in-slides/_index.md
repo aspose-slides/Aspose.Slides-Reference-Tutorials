@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utskrift och rendering i bilder
-
 
 ## Introduktion:
 
@@ -49,11 +42,3 @@ Lär dig hur du förbättrar dina presentationsbilder med Aspose.Slides för .NE
 Lär dig hur du skriver ut specifika bilder från PowerPoint-presentationer med Aspose.Slides för .NET. Vår steg-för-steg-guide täcker installation, anpassning och hantering av undantag, vilket ger ett smidigt sätt att automatisera PowerPoint-uppgifter.
 ### [Stöd för digitala signaturer i Aspose.Slides](./digital-signature-support/)
 Förbättra presentationssäkerheten med digitala signaturer med Aspose.Slides för .NET. Lär dig att lägga till och verifiera signaturer i PowerPoint steg för steg.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

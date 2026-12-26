@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter des nœuds à une position spécifique dans SmartArt à l'aide de Java
 
 ## Introduction
@@ -78,11 +72,3 @@ Oui, vous pouvez personnaliser l’apparence des nœuds, y compris leur taille, 
 Oui, Aspose.Slides fournit des bibliothèques pour plusieurs langages de programmation, notamment .NET et Python.
 ### Existe-t-il une version d'essai disponible pour Aspose.Slides ?
 Oui, vous pouvez télécharger une version d'essai gratuite à partir de [ici](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

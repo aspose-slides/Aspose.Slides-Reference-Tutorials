@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF diák importálása PowerPointba Python és Aspose.Slides használatával
 
 ## Bevezetés
@@ -151,11 +146,3 @@ Fontold meg az Aspose.Slides további funkcióinak felfedezését, mint példáu
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
 
 Reméljük, hogy ez az útmutató hasznos volt. Ha további kérdései vannak, böngéssze át a forrásokat, vagy vegye fel a kapcsolatot az Aspose közösséggel a támogatói fórumukon. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

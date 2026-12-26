@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dodawać nowoczesne komentarze do slajdów za pomocą Aspose.Slides dla .NET
 
 ## Wstęp
@@ -164,11 +159,3 @@ Zachęcamy do wypróbowania tego rozwiązania w swoich projektach!
 - [Wsparcie i fora](https://forum.aspose.com/c/slides/11)
 
 Opanowując te techniki, możesz znacznie ulepszyć swoje prezentacje PowerPoint za pomocą Aspose.Slides dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

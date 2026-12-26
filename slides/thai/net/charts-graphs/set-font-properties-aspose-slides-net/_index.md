@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ปรับแต่งแบบอักษรในแผนภูมิ PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET
 
 ## วิธีการตั้งค่าคุณสมบัติแบบอักษรสำหรับข้อความแผนภูมิโดยใช้ Aspose.Slides .NET
@@ -189,11 +184,3 @@ A: ไม่มีข้อจำกัดโดยธรรมชาติจ�
 - **ทดลองใช้งานฟรี**: ทดลองใช้คุณสมบัติต่างๆ ด้วย [เวอร์ชันทดลองใช้งานฟรี](https://releases-aspose.com/slides/net/).
 - **ใบอนุญาตชั่วคราว**:รับเวลาเพิ่มเติมเพื่อสำรวจความสามารถผ่าน [การออกใบอนุญาตชั่วคราว](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน**:เข้าร่วมการสนทนาหรือถามคำถามบน [ฟอรั่ม Aspose](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

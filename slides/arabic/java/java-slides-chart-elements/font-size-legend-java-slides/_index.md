@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # أسطورة حجم الخط في شرائح Java
-
 
 ## مقدمة إلى أسطورة حجم الخط في شرائح Java
 
@@ -143,11 +136,3 @@ chart.getAxes().getVerticalAxis().setMaxValue(10);
 ### أين يمكنني العثور على مزيد من المعلومات والوثائق الخاصة بـ Aspose.Slides؟
 
 يمكنك العثور على وثائق شاملة ومراجع لواجهة برمجة التطبيقات (API) لـ Aspose.Slides لـ Java على موقع وثائق Aspose. تفضل بزيارة [هنا](https://reference.aspose.com/slides/java/) لمزيد من المعلومات التفصيلية حول استخدام المكتبة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

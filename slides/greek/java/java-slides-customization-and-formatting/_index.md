@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσαρμογή και μορφοποίηση διαφανειών Java
-
 
 Σε αυτό το άρθρο, θα εμβαθύνουμε στον κόσμο της προσαρμογής και της μορφοποίησης διαφανειών Java χρησιμοποιώντας το Aspose.Slides για Java. Είτε είστε έμπειρος προγραμματιστής είτε μόλις ξεκινάτε με παρουσιάσεις Java, η λίστα με τα εκπαιδευτικά μας σεμινάρια θα σας καθοδηγήσει στην πλήρη αξιοποίηση των δυνατοτήτων του Aspose.Slides. |
 
@@ -57,11 +50,3 @@
 Βελτιώστε τα γραφήματά σας με το Aspose.Slides για Java. Μάθετε πώς να ορίζετε τον άξονα θέσης σε διαφάνειες Java, να δημιουργείτε εκπληκτικές παρουσιάσεις και να προσαρμόζετε εύκολα τις διατάξεις γραφημάτων.
 ### [Ρύθμιση γωνίας περιστροφής σε διαφάνειες Java](./setting-rotation-angle-java-slides/)
 Βελτιστοποιήστε τις διαφάνειες Java με το Aspose.Slides για Java. Μάθετε πώς να ορίζετε γωνίες περιστροφής για στοιχεία κειμένου. Οδηγός βήμα προς βήμα με πηγαίο κώδικα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

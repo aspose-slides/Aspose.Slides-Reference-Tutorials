@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytvářejte a upravujte koláčové grafy v PowerPointu pomocí Aspose.Slides pro Javu
 
 ## Zavedení
@@ -189,11 +184,3 @@ A3: Optimalizujte zpracování dat a zvažte techniky správy paměti pro efekti
 
 **Q4: Je možné exportovat koláčové grafy do jiných formátů?**
 A4: Ano, Aspose.Slides podporuje export grafů do různých formátů obrázků a dokumentů pro širší kompatibilitu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

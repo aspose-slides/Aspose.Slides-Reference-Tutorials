@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用してプレゼンテーションのテキストとフォントの書式設定をマスターする
 
 今日のデジタル時代において、ビジネスミーティング、教育講演、あるいは個人的なプロジェクトなど、視覚的に魅力的なプレゼンテーションを作成することは非常に重要です。効果的なプレゼンテーションデザインは、多くの場合、長方形や円などの図形内にテキストをフォーマットする能力にかかっています。このチュートリアルでは、 **Aspose.Slides .NET 版** カスタムテキストとフォントスタイルを使用してスライドのレベルを上げます。
@@ -204,11 +199,3 @@ Aspose.Slides for .NET を使用する場合:
 - [ライセンスを購入する](https://purchase.aspose.com/buy)
 - [無料試用版](https://releases.aspose.com/slides/net/)
 - [臨時免許申請](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

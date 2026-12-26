@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python을 위한 PowerPoint 머리글 및 바닥글 튜토리얼
 
 머리글 및 바닥글 튜토리얼은 Python에서 Aspose.Slides를 사용하여 슬라이드 전반에 일관된 브랜딩과 정보를 구현하는 방법을 보여줍니다. 이 포괄적인 가이드는 회사 로고, 페이지 번호, 날짜/시간 정보 및 사용자 지정 메타데이터를 프레젠테이션에 프로그래밍 방식으로 추가하는 방법을 보여줍니다. 각 튜토리얼은 일반적인 머리글 및 바닥글 시나리오에 대한 Python 코드 예제를 제공하여 모든 슬라이드에 일관된 정보가 표시되는 전문적인 브랜드 프레젠테이션을 제작하는 애플리케이션을 구축하는 데 도움을 줍니다.
@@ -38,11 +33,3 @@ Aspose.Slides for Python을 사용하여 PowerPoint 프레젠테이션의 머리
 - [Python-net용 Aspose.Slides 다운로드](https://releases.aspose.com/slides/python-net/)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

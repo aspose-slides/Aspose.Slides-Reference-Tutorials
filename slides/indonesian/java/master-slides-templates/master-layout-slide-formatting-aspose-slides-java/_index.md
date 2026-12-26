@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pemformatan Tata Letak Slide di Aspose.Slides Java
 
 ## Perkenalan
@@ -144,11 +139,3 @@ A5: Kunjungi [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/jav
 - **Mendukung**: [Forum Komunitas](https://forum.aspose.com/c/slides/11)
 
 Jelajahi sumber daya ini untuk lebih meningkatkan keterampilan Aspose.Slides Anda dan memanfaatkan fitur-fiturnya yang hebat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

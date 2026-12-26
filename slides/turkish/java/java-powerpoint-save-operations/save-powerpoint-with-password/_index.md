@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'i Parolayla Kaydet
 
 ## giriiş
@@ -75,11 +69,3 @@ Evet, Aspose.Slides düzenleme ve görüntüleme izinleri için ayrı parolalar 
 Evet, Aspose'dan ücretsiz deneme sürümünü indirebilirsiniz [web sitesi](https://releases.aspose.com/).
 ### Aspose.Slides için teknik destek nasıl alabilirim?
 Topluluktan ve Aspose destek ekibinden teknik yardım almak için Aspose.Slides forumunu ziyaret edebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Masterformjustering i PowerPoint med hjälp av Aspose.Slides för Python
 
 ## Introduktion
@@ -236,11 +231,3 @@ A: Ja, du kan justera former vertikalt eller horisontellt, antingen individuellt
 
 **F3: Finns det en gratisversion tillgänglig?**
 A: Aspose.Slides erbjuder en gratis provlicens för att utforska dess funktioner. För långvarig användning rekommenderas det att köpa en licens.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

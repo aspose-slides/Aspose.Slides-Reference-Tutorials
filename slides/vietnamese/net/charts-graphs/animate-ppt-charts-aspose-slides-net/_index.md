@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoạt hình hóa biểu đồ PowerPoint bằng Aspose.Slides .NET: Hướng dẫn toàn diện
 
 Thổi hồn vào bài thuyết trình PowerPoint của bạn bằng cách tạo hiệu ứng động cho chuỗi biểu đồ bằng Aspose.Slides for .NET. Hướng dẫn từng bước này sẽ hướng dẫn bạn quy trình tải bài thuyết trình, truy cập các slide và áp dụng hiệu ứng động cho các điểm dữ liệu biểu đồ.
@@ -172,11 +167,3 @@ Có, nó hỗ trợ cả mục đích sử dụng cá nhân và thương mại. 
 - **Mua giấy phép**: [Mua giấy phép](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí**: [Hãy thử Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Giấy phép tạm thời**: [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Toegang tot en manipulatie van SmartArt in Python met Aspose.Slides
 
 ## Invoering
@@ -171,11 +166,3 @@ Als u de mogelijkheden verder wilt verkennen, kunt u aanvullende functionaliteit
 - **Ondersteuningsforum:** [Aspose Slides-ondersteuning](https://forum.aspose.com/c/slides/11)
 
 Ga aan de slag om Aspose.Slides voor Python onder de knie te krijgen en ontgrendel het volledige potentieel van presentatie-automatisering!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

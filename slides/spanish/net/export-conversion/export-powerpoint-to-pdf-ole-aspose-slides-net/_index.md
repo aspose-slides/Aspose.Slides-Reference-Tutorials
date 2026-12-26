@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo exportar presentaciones de PowerPoint a PDF con datos OLE integrados mediante Aspose.Slides para .NET
 
 ## Introducción
@@ -93,11 +88,3 @@ pdfOptions.EmbedFullFonts = true; // Asegura que las fuentes estén incrustadas 
 // Guarde la presentación como PDF con datos OLE.
 presentation.Save(outFilePath + "ExportedPresentation.pdf\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

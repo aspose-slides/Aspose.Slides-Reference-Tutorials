@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar fuentes incrustadas en PowerPoint usando Java
 
 ## Introducción
@@ -77,11 +71,3 @@ Sí, incrustar fuentes puede aumentar ligeramente el tamaño del archivo de la p
 Aspose.Slides para Java admite la incorporación de fuentes TrueType, lo que cubre una amplia gama de fuentes comúnmente utilizadas en presentaciones.
 ### ¿Puedo incrustar fuentes programáticamente usando Aspose.Slides para Java?
 Sí, como se demuestra en este tutorial, puedes incrustar fuentes mediante programación utilizando la API Aspose.Slides para Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

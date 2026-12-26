@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Textjustering och formatering i Java PowerPoint
 
 ## Introduktion
@@ -53,11 +47,3 @@ Lär dig hur du effektivt ersätter text i PowerPoint-presentationer med Aspose.
 Lär dig hur du extraherar text från SmartArt-noder i Java PowerPoint-presentationer med hjälp av Aspose.Slides. Enkel steg-för-steg-guide för utvecklare.
 ### [Markera text med hjälp av Regex i Java PowerPoint](./highlight-text-using-regex-java-powerpoint/)
 Lär dig hur du markerar text i PowerPoint med hjälp av regex-mönster med Aspose.Slides för Java. Förbättra dina presentationer dynamiskt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

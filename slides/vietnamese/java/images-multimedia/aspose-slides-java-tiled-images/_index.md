@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thêm hình ảnh dạng ô vuông vào slide bằng Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -186,11 +181,3 @@ A: Có, nó hỗ trợ nhiều định dạng khác nhau bao gồm PPTX, PDF, v.
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11) 
 
 Hãy dùng thử Aspose.Slides for Java ngay hôm nay và nâng cao khả năng thuyết trình của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

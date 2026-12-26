@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides for Java：在演示文稿中添加超链接
 
 欢迎阅读 Aspose.Slides for Java 的全面指南，了解如何在 PowerPoint 演示文稿中创建和格式化超链接。无论您是经验丰富的开发人员还是刚刚入门，本教程都将为您提供以编程方式增强幻灯片效果所需的一切。
@@ -210,11 +205,3 @@ Aspose.Slides for Java 可用于各种场景：
 
 **问：在哪里可以找到更多使用 Aspose.Slides for Java 的示例？**
 答：访问官方 [Aspose 文档](https://reference.aspose.com/slides/java/) 以获得全面的指南和代码示例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

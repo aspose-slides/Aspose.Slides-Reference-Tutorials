@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Xuất đối tượng OLE từ PowerPoint sang PDF bằng Aspose.Slides Java
 
 Trong thời đại kỹ thuật số ngày nay, việc quản lý và chuyển đổi tài liệu hiệu quả là điều cần thiết đối với các doanh nghiệp và chuyên gia. Hướng dẫn này trình bày cách bạn có thể tận dụng **Aspose.Slides cho Java** để xuất các đối tượng OLE (Liên kết và nhúng đối tượng) từ tệp PowerPoint (PPTX) sang tệp PDF trong khi vẫn bảo toàn dữ liệu nhúng.
@@ -161,11 +156,3 @@ Các bước tiếp theo có thể bao gồm tích hợp chức năng này vào 
 - **Mua giấy phép**: Khám phá các tùy chọn mua hàng tại [Mua Aspose](https://purchase.aspose.com/buy).
 - **Dùng thử miễn phí & Giấy phép tạm thời**: Bắt đầu bằng bản dùng thử miễn phí hoặc đăng ký giấy phép tạm thời qua [Liên kết giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
 - **Diễn đàn hỗ trợ**: Để biết thêm thông tin, hãy truy cập [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

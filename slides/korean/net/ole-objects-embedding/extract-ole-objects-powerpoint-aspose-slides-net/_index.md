@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint에서 OLE 개체를 추출하는 방법
 
 ## 소개
@@ -185,11 +180,3 @@ OLE 개체를 추출하는 몇 가지 실용적인 사용 사례는 다음과 �
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이 포괄적인 가이드를 따라 하면 이제 Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션에서 OLE 개체를 효율적으로 관리하고 추출할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

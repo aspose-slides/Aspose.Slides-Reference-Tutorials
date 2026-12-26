@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java を使用してプレゼンテーションを作成および構成する方法
 
 プログラムで動的なプレゼンテーションを作成すると、特にチャートなどのデータ視覚化を扱う際にワークフローを効率化できます。このチュートリアルでは、Aspose.Slides for Javaを使用してプレゼンテーションを作成および設定する方法を学び、視覚的に魅力的で情報豊富なプレゼンテーションの作成を自動化します。
@@ -194,11 +189,3 @@ A5: すべてのリソースが適切に破棄されていることを確認し�
 - **無料トライアル**： [無料トライアルから始める](https://releases.aspose.com/slides/java/)
 - **一時ライセンス**： [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [Aspose.Slides フォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

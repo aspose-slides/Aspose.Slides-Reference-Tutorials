@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET에서 변경 가능한 하이퍼링크 생성
-
 
 현대 소프트웨어 개발 환경에서는 인터랙티브 하이퍼링크가 포함된 역동적인 프레젠테이션을 만드는 것이 청중의 참여를 유도하는 데 매우 중요합니다. Aspose.Slides for .NET은 파워포인트 프레젠테이션을 조작하고 사용자 지정할 수 있는 강력한 도구로, 변경 가능한 하이퍼링크 생성 기능도 제공합니다. 이 단계별 가이드에서는 Aspose.Slides for .NET을 사용하여 변경 가능한 하이퍼링크를 만드는 과정을 안내합니다. 
 
@@ -104,11 +97,3 @@ Aspose.Slides for .NET을 사용하면 PowerPoint 프레젠테이션에 변경 �
 
 ### 5. Aspose.Slides for .NET은 대화형 e러닝 콘텐츠를 만드는 데 적합합니까?
 네, Aspose.Slides for .NET은 하이퍼링크, 퀴즈, 멀티미디어 요소 등을 포함한 대화형 e러닝 콘텐츠를 만드는 데 사용할 수 있는 다재다능한 도구입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

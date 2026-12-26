@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Accéder aux métadonnées de présentation sans mot de passe avec Aspose.Slides pour .NET
 
 ## Introduction
@@ -158,11 +153,3 @@ N'hésitez pas à essayer de mettre en œuvre cette approche dans votre prochain
 - **Essai gratuit**: [Obtenez votre essai gratuit](https://releases.aspose.com/slides/net/)
 - **Permis temporaire**: [Obtenir une licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance**: [Prise en charge des diapositives Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Determinare i formati dei file di presentazione utilizzando Aspose.Slides per Java
 
 ## Introduzione
@@ -162,11 +157,3 @@ Ora hai le conoscenze necessarie per determinare i formati dei file di presentaz
 - [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Con queste risorse, sarai pronto per esplorare ulteriormente Aspose.Slides e sfruttarne appieno il potenziale nei tuoi progetti Java. Buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

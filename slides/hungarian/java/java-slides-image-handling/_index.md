@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java diák képkezelése Aspose.Slides használatával Java-ban
-
 
 Készen állsz arra, hogy lenyűgöző képekkel gazdagítsd Java diáidat? Ebben a cikkben az Aspose.Slides Java-hoz készült képkezelés világába merülünk el, oktatóanyagok segítségével. Akár tapasztalt fejlesztő vagy, akár csak most kezded a fejlesztői utad, ez az átfogó útmutató lépésről lépésre végigvezet a folyamaton.
 
@@ -50,11 +43,3 @@ Tanuld meg, hogyan adhatsz hozzá SVG képeket Java diákhoz az Aspose.Slides fo
 Tanuld meg, hogyan adhatsz hozzá vektoralapú SVG képeket külső forrásokból Java diákhoz az Aspose.Slides segítségével. Készíts lenyűgöző prezentációkat kiváló minőségű vizuális elemekkel.
 ### [SVG képobjektum konvertálása alakzatok csoportjává Java diákban](./convert-svg-image-object-into-group-of-shapes-in-java-slides/)
 Tanuld meg, hogyan konvertálhatsz SVG képeket alakzatokká Java Slidesben az Aspose.Slides for Java használatával. Lépésről lépésre útmutató kódpéldákkal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

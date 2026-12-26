@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Audio in PowerPoint insluiten en bijsnijden met Aspose.Slides voor Python
 
 ## Invoering
@@ -149,11 +144,3 @@ De volgende stappen omvatten het verkennen van aanvullende functies van Aspose.S
   - Tijdelijke licentie: [Tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/)
 
 Begin vandaag nog met het maken van dynamische, multimediapresentaties met Aspose.Slides Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

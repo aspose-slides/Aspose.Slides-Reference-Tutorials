@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie tworzenia grafiki SmartArt i zmian układu za pomocą Aspose.Slides .NET
 
 Tworzenie atrakcyjnych wizualnie prezentacji jest kluczowe dla skutecznej komunikacji, niezależnie od tego, czy przedstawiasz pomysł biznesowy, czy prowadzisz seminarium techniczne. Jednym z potężnych sposobów na ulepszenie slajdów jest włączenie grafiki SmartArt — funkcji w programie PowerPoint, która umożliwia łatwe dodawanie profesjonalnie wyglądających diagramów. Co jednak, jeśli chcesz jeszcze bardziej dostosować te grafiki? Ten samouczek pokazuje, jak tworzyć i modyfikować układy SmartArt przy użyciu Aspose.Slides .NET, zaawansowanej biblioteki do programowego manipulowania plikami prezentacji.
@@ -149,11 +144,3 @@ Dlaczego nie spróbować wdrożyć tych technik w swojej następnej prezentacji?
 - „Zakup”: https://purchase.aspose.com/buy
 - **Bezpłatna wersja próbna**: https://releases.aspose.com/slides/net/
 - **Licencja tymczasowa**: https://purchase.aspose.com/temporary-license/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

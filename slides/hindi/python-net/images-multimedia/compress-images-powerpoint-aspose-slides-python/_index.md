@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python के साथ PowerPoint में छवियों को कैसे संपीड़ित करें
 ## छवियों को कुशलतापूर्वक संपीड़ित करके पावरपॉइंट प्रस्तुतियों को अनुकूलित करें
 ### परिचय
@@ -123,11 +118,3 @@ print("Compressed presentation size:", compressed_size)  # बाइट्स �
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 इन संसाधनों का लाभ उठाकर, आप अपनी समझ को और गहरा कर सकते हैं और PowerPoint प्रस्तुतियों को प्रबंधित करने के लिए Python के लिए Aspose.Slides का प्रभावी ढंग से उपयोग कर सकते हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

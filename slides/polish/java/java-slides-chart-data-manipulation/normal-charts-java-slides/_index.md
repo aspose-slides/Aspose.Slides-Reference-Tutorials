@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Normalne wykresy w slajdach Java
-
 
 ## Wprowadzenie do normalnych wykresów w slajdach Java
 
@@ -248,11 +241,3 @@ Możesz dodatkowo dostosować tytuł wykresu, modyfikując właściwości `chart
 ### Jak zapisać wykres w innym formacie pliku?
 
 Aby zapisać wykres w innym formacie pliku, zmień `SaveFormat` parametr w `pres.save()` metodę do żądanego formatu (np. PDF, PNG, JPEG).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

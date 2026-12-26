@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides .NET Eğitimi ile Sunum Satırlarını Biçimlendirme
 
 ## giriiş
@@ -83,11 +77,3 @@ Ziyaret edin [Aspose.Slides Forum](https://forum.aspose.com/c/slides/11) destek 
 Geçici lisansı şuradan alabilirsiniz: [Aspose.Slides Geçici Lisansı](https://purchase.aspose.com/temporary-license/).
 ### S5: Aspose.Slides for .NET'i nereden satın alabilirim?
 Ürünü şu adresten satın alabilirsiniz: [Aspose.Slides Satın Al](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

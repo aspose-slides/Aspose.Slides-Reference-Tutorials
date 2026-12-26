@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man lägger till felstaplar i .NET-diagram med hjälp av Aspose.Slides
 
 ## Introduktion
@@ -155,11 +150,3 @@ I den här handledningen utforskade vi hur man lägger till felstaplar i diagram
 - **Ladda ner:** Hämta den senaste versionen från [Aspose-utgåvor](https://releases.aspose.com/slides/net/)
 - **Köp eller gratis provperiod:** Börja med en gratis provperiod på [Aspose-köp](https://purchase.aspose.com/buy)
 - **Stöd:** Behöver du hjälp? Besök [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

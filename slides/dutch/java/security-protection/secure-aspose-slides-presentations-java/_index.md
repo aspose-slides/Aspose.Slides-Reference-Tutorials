@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u Aspose.Slides-presentaties kunt beveiligen met schrijfbeveiliging met behulp van Java
 
 Welkom bij deze uitgebreide handleiding over het beveiligen van je presentaties met de krachtige Aspose.Slides-bibliotheek in Java! Vandaag gaan we dieper in op het instellen van mappen, het instantiëren van presentatieobjecten, het toepassen van wachtwoorden voor schrijfbeveiliging en het veilig opslaan van je presentaties. Of je nu een ervaren ontwikkelaar bent of net begint, deze tutorial leert je essentiële vaardigheden om gevoelige informatie in je presentaties te beschermen.
@@ -170,11 +165,3 @@ A5: Zorg ervoor dat de directory bestaat en dat je schrijfrechten hebt. Controle
 - **Aankooplicentie**: [Koop Aspose.Slides](https://purchase.aspose.com/buy)
 - **Gratis proefperiode**: [Aspose.Slides gratis proefversies](https://releases.aspose.com/slides/java/)
 - **Tijdelijke licentie**: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

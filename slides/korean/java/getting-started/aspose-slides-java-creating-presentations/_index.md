@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java를 사용하여 프로그래밍 방식으로 PowerPoint 프레젠테이션 만들기
 
 ## 소개
@@ -182,11 +177,3 @@ Aspose.Slides를 사용할 때 성능을 최적화하려면 다음 사항을 고
 - **무료 체험:** 기능을 사용하여 실험해보세요 [무료 체험](https://releases.aspose.com/slides/java/).
 - **임시 면허:** 임시 면허 신청 [Aspose 임시 라이센스 페이지](https://purchase.aspose.com/temporary-license/).
 - **지원하다:** 토론에 참여하거나 도움을 요청하세요. [Aspose 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

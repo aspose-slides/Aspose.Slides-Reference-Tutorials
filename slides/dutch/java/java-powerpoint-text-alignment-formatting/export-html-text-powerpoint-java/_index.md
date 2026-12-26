@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML-tekst exporteren in PowerPoint met Java
 
 ## Invoering
@@ -86,11 +80,3 @@ Ja, u kunt dia's opgeven op basis van index of bereik voor exportbewerkingen.
 Ja, u hebt een geldige licentie nodig om Aspose.Slides in commerciële toepassingen te gebruiken.
 ### Waar kan ik meer voorbeelden en documentatie voor Aspose.Slides vinden?
 Bezoek de [Aspose.Slides voor Java-documentatie](https://reference.aspose.com/slides/java/) voor uitgebreide handleidingen en API-referenties.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

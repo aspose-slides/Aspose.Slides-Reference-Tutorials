@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat PowerPoint dengan Bagan Excel Eksternal Menggunakan Aspose.Slides untuk Python
 
 ## Cara Mengintegrasikan Bagan Excel ke dalam Presentasi PowerPoint Menggunakan Aspose.Slides untuk Python
@@ -160,11 +155,3 @@ Siap untuk melangkah lebih jauh? Cobalah menerapkan teknik ini dalam proyek Anda
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - [Unduh Aspose.Slides untuk Python](https://releases.aspose.com/slides/python-net/)
 - [Beli Lisensi](https://purchase.aspose.com/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

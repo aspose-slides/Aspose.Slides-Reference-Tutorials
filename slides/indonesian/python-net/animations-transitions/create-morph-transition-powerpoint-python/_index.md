@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat Transisi Morf di PowerPoint Menggunakan Aspose.Slides untuk Python
 ## Perkenalan
 Apakah Anda ingin menambahkan transisi dinamis ke presentasi PowerPoint Anda? Transisi "Morph", yang diperkenalkan oleh Microsoft, menganimasikan perubahan antar slide dengan lancar—sempurna untuk membuat presentasi yang menarik dan profesional. Tutorial ini akan memandu Anda menerapkan fitur ini menggunakan pustaka Aspose.Slides yang canggih dengan Python.
@@ -82,11 +77,3 @@ Simpan pekerjaan Anda:
     # Simpan presentasi ke direktori keluaran yang ditentukan.
 presentation.save("YOUR_OUTPUT_DIRECTORY/transition_SupportOfMorphTransition_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

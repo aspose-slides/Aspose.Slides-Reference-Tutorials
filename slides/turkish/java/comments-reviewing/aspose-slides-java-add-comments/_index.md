@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java Kullanarak Sunumlara Yorum Ekleme
 
 ## giriiş
@@ -255,11 +250,3 @@ try {
 ## Çözüm
 
 Aspose.Slides Java ile sunumlara yorum eklemek, işbirliği ve geri bildirim mekanizmalarını geliştirmenin güçlü bir yoludur. Bu kılavuzu izleyerek, artık sunum yorumlarını etkili bir şekilde yönetmek için gereken araçlara sahipsiniz. Sunum iş akışlarınızı daha da iyileştirmek için Aspose.Slides özelliklerini keşfetmeye devam edin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

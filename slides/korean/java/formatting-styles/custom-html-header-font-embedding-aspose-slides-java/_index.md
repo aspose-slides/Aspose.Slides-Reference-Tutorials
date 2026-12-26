@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용하여 Java로 사용자 정의 HTML 헤더 및 글꼴 임베딩
 
 ## 소개
@@ -184,11 +179,3 @@ Aspose.Slides의 기능을 더 자세히 알아보려면 포괄적인 설명서�
    - 네, Aspose는 .NET, C++, PHP, Python, Android, Node.js 등에 대한 라이브러리를 제공합니다.
 4. **변환 후 글꼴이 올바르게 표시되지 않으면 어떻게 해야 하나요?**
    - 글꼴 파일에 접근이 가능하고 올바르게 참조되는지 확인하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

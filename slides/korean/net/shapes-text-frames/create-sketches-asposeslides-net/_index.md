@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용하여 .NET에서 스케치 모양 만들기: 단계별 가이드
 
 ## 소개
@@ -195,11 +190,3 @@ Aspose.Slides가 제공하는 기능을 더 자세히 알아보려면, 광범위
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이러한 리소스를 활용하면 기술을 더욱 향상시키고 Aspose.Slides for .NET의 모든 잠재력을 탐색할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

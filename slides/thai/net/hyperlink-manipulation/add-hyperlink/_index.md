@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเพิ่มไฮเปอร์ลิงก์ไปยังสไลด์ใน .NET โดยใช้ Aspose.Slides
-
 
 ในโลกของการนำเสนอแบบดิจิทัล การโต้ตอบถือเป็นปัจจัยสำคัญ การเพิ่มไฮเปอร์ลิงก์ลงในสไลด์สามารถทำให้การนำเสนอของคุณน่าสนใจและให้ข้อมูลมากขึ้น Aspose.Slides สำหรับ .NET เป็นไลบรารีที่มีประสิทธิภาพที่ช่วยให้คุณสร้าง แก้ไข และจัดการการนำเสนอ PowerPoint ได้ด้วยโปรแกรม ในบทช่วยสอนนี้ เราจะแสดงวิธีการเพิ่มไฮเปอร์ลิงก์ลงในสไลด์ของคุณโดยใช้ Aspose.Slides สำหรับ .NET 
 
@@ -114,11 +107,3 @@ Aspose.Slides นำเสนอคุณลักษณะเชิงโต้
 ### 5. Aspose.Slides สามารถใช้งานกับภาษาการเขียนโปรแกรมอื่นได้หรือไม่
 
 ใช่ Aspose.Slides พร้อมใช้งานสำหรับภาษาการเขียนโปรแกรมต่างๆ รวมถึง Java และ Python
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

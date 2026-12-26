@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 在 PowerPoint 中旋转文本：综合指南
 ## 介绍
 想为您的 PowerPoint 演示文稿增添创意？旋转文本可以让您的幻灯片更具吸引力和视觉吸引力，尤其是在您需要在有限的空间内容纳更多信息或突出显示特定部分时。在本教程中，我们将指导您使用 Aspose.Slides for Java 在 PowerPoint 中旋转文本。
@@ -171,11 +166,3 @@ A5：应用程序可以在任何支持 Java 的平台上运行，包括 Windows�
 - **免费试用：** [立即试用](https://releases.aspose.com/slides/java/)
 - **临时执照：** [在此请求](https://purchase.aspose.com/temporary-license/)
 - **支持论坛：** [Aspose 社区支持](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

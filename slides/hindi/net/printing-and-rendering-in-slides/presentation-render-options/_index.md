@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides रेंडर विकल्प - अपनी प्रस्तुतियों को बेहतर बनाएँ
 
 शानदार प्रेजेंटेशन बनाने में अक्सर वांछित दृश्य प्रभाव प्राप्त करने के लिए रेंडरिंग विकल्पों को ठीक करना शामिल होता है। इस ट्यूटोरियल में, हम Aspose.Slides for .NET का उपयोग करके प्रेजेंटेशन स्लाइड के लिए रेंडर विकल्पों की दुनिया में उतरेंगे। विस्तृत चरणों और उदाहरणों के साथ अपनी प्रेजेंटेशन को अनुकूलित करने का तरीका जानने के लिए आगे बढ़ें।
@@ -78,11 +72,3 @@ A: सेट करें `DefaultRegularFont` अपने इच्छित �
 उत्तर: हां, फ़ॉन्ट फ़ाइल पथ निर्दिष्ट करें `AddFonts` विधि में `FontsLoader` कक्षा।
 ### प्रश्न: मैं सहायता कहां प्राप्त कर सकता हूं या समुदाय से कहां जुड़ सकता हूं?
 उत्तर: यहाँ जाएँ [Aspose.Slides फ़ोरम](https://forum.aspose.com/c/slides/11) समर्थन और सामुदायिक सहभागिता के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

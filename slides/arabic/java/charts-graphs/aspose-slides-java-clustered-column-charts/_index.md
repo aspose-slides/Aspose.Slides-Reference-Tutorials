@@ -48,10 +48,6 @@ url: /ar/java/charts-graphs/aspose-slides-java-clustered-column-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مخطط عمود مجمع في Java باستخدام Aspose.Slides
 
 ## مقدمة
@@ -246,11 +242,3 @@ presentation.save(outputPath, SaveFormat.Pptx);
 - [إنشاء مخطط PowerPoint Java – حفظ العروض التقديمية مع المخططات باستخدام Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
 - [اعتماد Maven لـ Aspose Slides: إضافة وتكوين المخططات في العروض التقديمية باستخدام Aspose.Slides لـ Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [إضافة حركة إلى مخطط PowerPoint باستخدام Aspose.Slides لـ Java – دليل خطوة بخطوة](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

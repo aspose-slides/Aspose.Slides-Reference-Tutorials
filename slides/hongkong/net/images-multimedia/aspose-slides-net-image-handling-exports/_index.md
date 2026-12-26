@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides .NET 掌握 PowerPoint 中的影像處理與匯出
 
 在當今數位時代，製作引人注目的簡報比以往任何時候都更加重要。無論您是建立自動報告產生工具的開發人員還是管理專業投影片的個人，高效處理 PowerPoint 文件中的影像都可以顯著增強您的工作流程。在本教程中，我們將探討如何利用 Aspose.Slides for .NET 輕鬆、精確地載入簡報和管理影像匯出。
@@ -208,11 +203,3 @@ using (Presentation presentation = new Presentation(pptxFile))
 
 4. **使用 Aspose.Slides 在 PowerPoint 中處理影像時有哪些常見問題？**
    - 常見問題包括處理空圖像集合、最佳化資源使用以及確保跨不同 .NET 版本的兼容性。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

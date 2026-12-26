@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint에서 사각형 모양을 만들고 서식을 지정하는 방법
 ## 소개
 PowerPoint 프레젠테이션에 사용자 지정 도형을 빠르게 추가해야 하는데 자동화 기능이 부족해서 어려움을 겪어 본 적이 있나요? 슬라이드마다 사각형을 직접 서식 지정하는 데 지치셨다면, 이 튜토리얼이 해결책이 될 것입니다. "Aspose.Slides for Python"을 활용하여 단 몇 줄의 코드만으로 사각형 도형을 추가하고 스타일을 지정하는 작업을 자동화해 보겠습니다. 이 가이드를 마치면 다음 기능을 완벽하게 익힐 수 있습니다.
@@ -90,11 +85,3 @@ with slides.Presentation() as pres:
    ```python
    pres.save("YOUR_OUTPUT_DIRECTORY/shapes_formatted_rectangle_out.pptx\
    ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

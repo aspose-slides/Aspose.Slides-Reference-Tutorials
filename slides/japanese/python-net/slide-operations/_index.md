@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python 向け PowerPoint スライド管理チュートリアル
 
 Aspose.Slides Pythonチュートリアルでスライド操作をマスターしましょう。これらのステップバイステップガイドでは、新しいスライドの作成、既存のスライドの複製、スライドの並べ替え、スライドレイアウトの管理、そしてPowerPointプレゼンテーションをプログラムで整理する方法を解説します。各チュートリアルには、動作するPythonコード例、実装ノート、そしてベストプラクティスが含まれており、クリーンでメンテナンスしやすいコードでプレゼンテーションコンテンツを効率的に管理するアプリケーションを構築するのに役立ちます。
@@ -65,11 +60,3 @@ Aspose.Slides for Python を使えば、PowerPoint プレゼンテーション�
 - [Python-net 用 Aspose.Slides をダウンロード](https://releases.aspose.com/slides/python-net/)
 - [無料サポート](https://forum.aspose.com/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

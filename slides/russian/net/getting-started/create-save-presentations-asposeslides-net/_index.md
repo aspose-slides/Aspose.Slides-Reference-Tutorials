@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создать и сохранить презентацию с помощью Aspose.Slides .NET
 
 ## Введение
@@ -148,11 +143,3 @@ A: Проверьте документацию и форумы сообщест�
 - **Приобрести лицензию:** Купить лицензию на использование в производстве через [Покупка Aspose](https://purchase.aspose.com/buy).
 - **Попробуйте бесплатную пробную версию:** Начните с бесплатной пробной версии, чтобы оценить возможности [Испытания Aspose](https://releases.aspose.com/slides/net/).
 - **Временная лицензия:** Запросите временную лицензию у [Временные лицензии Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

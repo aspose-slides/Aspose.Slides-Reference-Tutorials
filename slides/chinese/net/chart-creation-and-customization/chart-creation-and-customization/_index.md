@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Slides 中创建和自定义图表
-
 
 ## 介绍
 
@@ -118,11 +111,3 @@ Aspose.Slides for .NET 支持多种 .NET 版本，包括 .NET Framework 和 .NET
 
 ### 我可以购买 Aspose.Slides for .NET 的临时许可证吗？
 是的，您可以从 Aspose 网站获取临时许可证 [这里](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

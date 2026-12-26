@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Добавьте изображения в таблицы PowerPoint с помощью Aspose.Slides и Python
 ## Введение
 Улучшите свои презентации PowerPoint, интегрируя изображения в ячейки таблицы с помощью Aspose.Slides для Python. Этот урок проведет вас через добавление изображения в ячейку таблицы на слайде PowerPoint, что позволит вам создавать динамичные и визуально привлекательные слайды.
@@ -132,11 +127,3 @@ presentation.save('YOUR_OUTPUT_DIRECTORY/tables_add_image_to_cell_out.pptx', sli
 - **Бесплатная пробная версия**: [Начать бесплатную пробную версию](https://releases.aspose.com/slides/python-net/)
 - **Временная лицензия**: [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки**: [Поддержка сообщества Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

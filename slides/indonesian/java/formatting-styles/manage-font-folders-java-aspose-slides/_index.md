@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Manajemen Font di Java Menggunakan Aspose.Slides
 
 ## Perkenalan
@@ -183,11 +178,3 @@ A5: Tidak mengelola perjanjian lisensi untuk font; memastikan kepatuhan berdasar
 ## Sumber daya
 - **Dokumentasi**: [Referensi Java Aspose.Slides](https://reference.aspose.com/slides/java/)
 - **Unduh**: [Rilis Terbaru](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

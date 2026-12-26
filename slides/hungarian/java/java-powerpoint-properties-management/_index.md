@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint tulajdonságkezelés
-
 
 ## Bevezetés
 
@@ -46,11 +39,3 @@ Engedd szabadjára az Aspose.Slides for Java erejét. Sajátítsd el a prezentá
 Tanuld meg, hogyan módosíthatod a PowerPoint-bemutatók beépített tulajdonságait az Aspose.Slides for Java használatával. Javítsd a bemutatóidat programozott módon.
 ### [Prezentációs tulajdonságok frissítése új sablonnal](./update-presentation-properties-new-template/)
 Ismerd meg, hogyan frissítheted a prezentáció tulajdonságait az Aspose.Slides for Java használatával. Javítsd Java projektjeidet zökkenőmentes metaadat-módosítással.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

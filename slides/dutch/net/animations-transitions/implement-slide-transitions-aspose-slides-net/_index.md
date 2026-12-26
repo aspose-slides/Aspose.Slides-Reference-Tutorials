@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dia-overgangen implementeren in PowerPoint met Aspose.Slides voor .NET
 
 ## Invoering
@@ -146,11 +141,3 @@ Je beschikt nu over de vaardigheden om dia-overgangen te implementeren met Aspos
 - **Documentatie:** Toegang tot handleidingen en API-referenties op [Aspose-documentatie](https://reference.aspose.com/slides/net/).
 - **Downloaden:** Vind de nieuwste releases via [Aspose-downloads](https://releases.aspose.com/slides/net/).
 - **Aankoop en proefperiode:** Ontdek licentieopties op [Aspose Aankoop](https://purchase.aspose.com/buy) of start een gratis proefperiode op [Aspose gratis proefperiode](https://releases.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

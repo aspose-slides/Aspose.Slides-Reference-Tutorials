@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bemästra 3D-rotation i presentationer med Aspose.Slides för .NET
 
 ## Introduktion
@@ -68,11 +62,3 @@ Besök [Aspose.Slides-forum](https://forum.aspose.com/c/slides/11) för stöd oc
 Ja, du kan få ett tillfälligt körkort [här](https://purchase.aspose.com/temporary-license/).
 ### Var kan jag hitta detaljerad dokumentation för Aspose.Slides för .NET?
 Dokumentationen finns tillgänglig [här](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

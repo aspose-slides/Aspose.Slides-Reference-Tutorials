@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vorschau der Druckausgabe von Präsentationen in Aspose.Slides
 
 ## Einführung
@@ -79,11 +73,3 @@ Die Dokumentation ist verfügbar unter [Aspose.Slides .NET-Dokumentation](https:
 Besuchen [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/) um eine temporäre Lizenz zu Testzwecken zu erhalten.
 ### Benötigen Sie Unterstützung oder haben Sie weitere Fragen?
 Besuchen Sie die [Aspose.Slides Forum](https://forum.aspose.com/c/slides/11) um Hilfe zu erhalten und Kontakt zur Community aufzunehmen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

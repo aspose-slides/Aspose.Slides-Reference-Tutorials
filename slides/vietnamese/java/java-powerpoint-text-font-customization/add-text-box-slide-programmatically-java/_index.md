@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm hộp văn bản vào slide theo chương trình với Java
 
 ## Giới thiệu
@@ -75,11 +69,3 @@ Ghé thăm [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/
 Bạn có thể có được một [giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) từ Aspose.
 ### Aspose.Slides có hỗ trợ chuyển đổi bài thuyết trình sang các định dạng khác không?
 Có, nó hỗ trợ nhiều định dạng khác nhau bao gồm PDF và hình ảnh.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

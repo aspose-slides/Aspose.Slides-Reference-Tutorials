@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.Slides v Pythonu: Jak přidat odrážky obrázků do prezentací v PowerPointu
 
 ## Zavedení
@@ -184,11 +179,3 @@ Jste připraveni to vyzkoušet? Využijte tyto techniky ve svém dalším prezen
 - **Dočasná licence:** [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 
 S těmito zdroji a tímto průvodcem jste na dobré cestě k tvorbě dynamičtějších a vizuálně poutavějších prezentací!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Propriedades de fonte para gráficos em slides Java
-
 
 ## Introdução às propriedades de fonte para gráficos em slides Java
 
@@ -110,11 +103,3 @@ Sim, você pode alterar o estilo da fonte. Use `chart.getTextFormat().getPortion
 ### Como posso personalizar as propriedades da fonte para elementos específicos do gráfico?
 
 Para personalizar as propriedades da fonte para elementos específicos do gráfico, como rótulos de eixo ou texto de legenda, você pode acessar esses elementos e definir suas propriedades de fonte usando métodos semelhantes aos mostrados acima.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

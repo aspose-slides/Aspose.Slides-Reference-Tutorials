@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alakzatok összekapcsolása összekötőkkel a PowerPointban
 
 ## Bevezetés
@@ -90,11 +84,3 @@ Igen, több alakzatot is összekapcsolhatsz az Aspose.Slides for Java által biz
 Természetesen könnyedén hozzáadhatsz szöveget alakzatokhoz és összekötőkhöz programozottan az Aspose.Slides for Java használatával.
 ### Van közösségi fórum vagy támogatási csatorna az Aspose.Slides számára Java felhasználók számára?
 Igen, hasznos forrásokat találhatsz, kérdéseket tehetsz fel és kapcsolatba léphetsz más felhasználókkal az Aspose.Slides fórumon. [itt](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

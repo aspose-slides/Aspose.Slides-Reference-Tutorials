@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir la couleur de remplissage automatique des séries dans les diapositives Java
-
 
 ## Introduction à la définition automatique de la couleur de remplissage des séries dans les diapositives Java
 
@@ -134,11 +127,3 @@ Oui, Aspose.Slides pour Java offre une large gamme de fonctionnalités, notammen
 ### Où puis-je trouver plus de ressources et de documentation ?
 
 Vous pouvez accéder à la documentation complète d'Aspose.Slides pour Java à l'adresse [ici](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

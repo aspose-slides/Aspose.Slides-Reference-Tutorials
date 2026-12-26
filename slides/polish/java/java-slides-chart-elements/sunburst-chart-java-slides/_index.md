@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wykres słoneczny w slajdach Java
-
 
 ## Wprowadzenie do wykresu Sunburst w Java Slajdy z Aspose.Slides
 
@@ -176,11 +169,3 @@ Aby dodać podpowiedzi do wykresu słonecznego, możesz ustawić format etykiety
 ### Czy można tworzyć interaktywne wykresy Sunburst z hiperłączami?
 
 Tak, możesz tworzyć interaktywne wykresy Sunburst z hiperlinkami, dodając hiperlinki do określonych elementów wykresu lub segmentów. Zapoznaj się z dokumentacją Aspose.Slides, aby uzyskać szczegółowe informacje na temat dodawania hiperlinków.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

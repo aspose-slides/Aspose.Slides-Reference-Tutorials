@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用して PowerPoint スライドを複製する方法: 完全ガイド
 
 ## 導入
@@ -171,11 +166,3 @@ def insert_cloned_slide(コピー先, ソース, インデックス):
 - **サポート**： [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11) 
 
 このガイドに従うことで、プレゼンテーション管理タスクでAspose.Slides for Pythonのパワーを活用できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

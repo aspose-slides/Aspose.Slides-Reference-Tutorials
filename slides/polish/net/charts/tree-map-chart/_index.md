@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
- 
 # Utwórz wykres drzewa w programie PowerPoint za pomocą Aspose.Slides
   
 Tworzenie wykresu Treemap w programie PowerPoint może być bezproblemowe dzięki Aspose.Slides dla .NET. Ten potężny interfejs API umożliwia projektowanie oszałamiających prezentacji wizualnych przy użyciu kodu. W tym samouczku dowiesz się, jak utworzyć wykres Treemap z hierarchicznymi gałęziami, łodygami i liśćmi, aby skutecznie reprezentować dane. Niezależnie od tego, czy generujesz dynamiczne raporty, czy wizualizujesz złożone zestawy danych, Aspose.Slides sprawia, że jest to proste i wydajne. Postępuj zgodnie z poniższym przewodnikiem krok po kroku, aby wdrożyć to rozwiązanie w swojej aplikacji .NET.  
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/charts/tree-map-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Instrukcje instalacji:  
 Aby rozpocząć korzystanie z Aspose.Slides dla platformy .NET, wykonaj następujące kroki:  
@@ -46,11 +34,3 @@ Aby rozpocząć korzystanie z Aspose.Slides dla platformy .NET, wykonaj następu
 [Aspose.Slides dla .NET API referencja](https://reference.aspose.com/slides/net/)
 
 W celu uzyskania pomocy lub przesłania zapytania odwiedź stronę [Forum wsparcia Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

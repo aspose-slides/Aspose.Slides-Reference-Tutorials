@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte úžasné přechody v PowerPointu s Aspose.Slides
 
 ## Zavedení
@@ -81,11 +75,3 @@ A: Ano, máte přístup k bezplatné zkušební verzi [zde](https://releases.asp
 A: Vyhledejte pomoc a zapojte se do komunity na [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### Otázka: Mohu si zakoupit dočasnou licenci pro Aspose.Slides pro .NET?
 A: Jistě, můžete získat dočasnou licenci. [zde](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # احصل على بيانات فعالة لشكل الحواف في PowerPoint
 
 ## مقدمة
@@ -66,11 +60,3 @@ System.out.println("Height: " + threeDEffectiveData.getBevelTop().getHeight());
 بالتأكيد، لديك التحكم الكامل في خصائص تأثير الشطب ويمكنك تخصيصها وفقًا لمتطلباتك.
 ### أين يمكنني العثور على المزيد من الموارد والدعم لـ Aspose.Slides؟
 يمكنك زيارة [منتدى Aspose.Slides](https://forum.aspose.com/c/slides/11) لأي أسئلة أو دعم أو موارد إضافية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

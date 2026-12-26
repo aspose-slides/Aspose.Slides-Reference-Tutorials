@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Slides का उपयोग करके टेबल सेल के अंदर एक छवि कैसे डालें
 
 ## परिचय
@@ -175,11 +170,3 @@ A4: इसकी कोई विशिष्ट सीमा नहीं ह�
 
 **प्रश्न 5: यदि मुझे कोई समस्या आती है तो मैं सहायता कैसे प्राप्त कर सकता हूँ?**
 A5: विजिट करें [Aspose का समर्थन मंच](https://forum.aspose.com/) सहायता के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

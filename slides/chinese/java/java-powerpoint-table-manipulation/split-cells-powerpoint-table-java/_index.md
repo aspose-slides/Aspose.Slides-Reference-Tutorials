@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PowerPoint 表格中拆分单元格
 
 ## 介绍
@@ -103,11 +97,3 @@ try {
 您可以从 Aspose.Slides 论坛获得支持 [这里](https://forum。aspose.com/c/slides/11).
 ### 我可以获得 Aspose.Slides for Java 的临时许可证吗？
 是的，你可以从 [这里](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

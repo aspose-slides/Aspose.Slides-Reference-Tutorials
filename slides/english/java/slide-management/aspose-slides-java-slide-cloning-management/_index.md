@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Slide Cloning in Java with Aspose.Slides: A Comprehensive Guide for Efficient Presentation Management
 
 In the fast-paced business environment today, managing presentations efficiently is crucial. Whether you're creating a company-wide presentation or compiling data from various sources, seamlessly cloning slides between different presentations can save time and boost productivity. With Aspose.Slides for Java, you can manage your presentation files with precision and ease.
@@ -187,11 +182,3 @@ Ready to take the next step? Try implementing these solutions in your projects t
 - [Free Trial](https://releases.aspose.com/slides/java/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

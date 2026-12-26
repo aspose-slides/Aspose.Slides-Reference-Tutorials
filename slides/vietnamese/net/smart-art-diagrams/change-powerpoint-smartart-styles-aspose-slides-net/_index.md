@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thay đổi kiểu SmartArt của PowerPoint bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -180,11 +175,3 @@ A: Có, nó hỗ trợ nhiều định dạng khác nhau để chuyển đổi v
 - **Diễn đàn hỗ trợ:** [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
 
 Hãy bắt đầu nâng cao bài thuyết trình của bạn ngay hôm nay với Aspose.Slides cho .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

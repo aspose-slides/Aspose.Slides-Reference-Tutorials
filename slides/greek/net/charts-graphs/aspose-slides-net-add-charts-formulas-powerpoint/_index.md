@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με το Aspose.Slides .NET: Προσθήκη γραφημάτων και τύπων σε παρουσιάσεις PowerPoint
 
 ## Εισαγωγή
@@ -194,11 +189,3 @@ presentation.Save(outpptxFile, SaveFormat.Pptx);
   Ναι, το Aspose παρέχει παρόμοιες βιβλιοθήκες για Java, C++, Python και άλλα.
 - **Πού μπορώ να βρω περισσότερους πόρους σχετικά με τη χρήση του Aspose.Slides;**
   Επισκεφθείτε το [Τεκμηρίωση Aspose](https://docs.aspose.com/slides/net/) ή εγγραφείτε στα φόρουμ της κοινότητάς τους για υποστήριξη.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

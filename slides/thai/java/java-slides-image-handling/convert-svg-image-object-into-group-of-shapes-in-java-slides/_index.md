@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงวัตถุภาพ SVG ให้เป็นกลุ่มรูปร่างใน Java Slides
-
 
 ## บทนำการแปลงวัตถุภาพ SVG เป็นกลุ่มรูปร่างใน Java Slides
 
@@ -137,11 +130,3 @@ finally
 ### ฉันสามารถปรับแต่งลักษณะที่ปรากฏของรูปทรงที่แปลงแล้วได้หรือไม่
 
 แน่นอน! คุณสามารถปรับแต่งรูปลักษณ์ ขนาด และตำแหน่งของรูปร่างที่แปลงแล้วได้ตามความต้องการของคุณ Aspose.Slides มี API มากมายสำหรับการจัดการรูปร่าง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java के साथ Java दस्तावेज़ीकरण को स्वचालित करें और टेक्स्ट को प्रारूपित करें
 
 ## परिचय
@@ -210,11 +205,3 @@ Aspose.Slides की अन्य विशेषताओं का अन्�
 
 ## संसाधन
 - **दस्तावेज़ीकरण:** गहन मार्गदर्शिका का अन्वेषण करें
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

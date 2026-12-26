@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างภาพขนาดย่อของสไลด์พร้อมบันทึกย่อโดยใช้ Aspose.Slides Java
 ## การพิมพ์และการเรนเดอร์
 ### คู่มือทีละขั้นตอน
@@ -159,11 +154,3 @@ try {
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 โปรดอย่าลังเลที่จะสำรวจแหล่งข้อมูลเหล่านี้เพื่อดูข้อมูลโดยละเอียดเพิ่มเติมและการสนับสนุนเมื่อคุณเริ่มนำ Aspose.Slides ไปใช้ในโปรเจ็กต์ Java ของคุณ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

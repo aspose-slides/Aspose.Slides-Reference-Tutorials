@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie precyzji etykiet danych na wykresach programu PowerPoint za pomocą Aspose.Slides .NET
 
 ## Wstęp
@@ -162,11 +157,3 @@ Aspose oferuje integracje z rozwiązaniami do przechowywania danych w chmurze, k
 - **Bezpłatna wersja próbna:** [Rozpocznij bezpłatny okres próbny](https://releases.aspose.com/slides/net/)
 - **Licencja tymczasowa:** [Złóż wniosek o jeden](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie:** W przypadku pytań odwiedź stronę [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

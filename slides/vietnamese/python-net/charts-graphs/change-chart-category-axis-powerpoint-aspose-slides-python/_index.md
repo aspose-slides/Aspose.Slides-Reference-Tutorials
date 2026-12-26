@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thay đổi trục danh mục biểu đồ trong PowerPoint bằng Aspose.Slides cho Python: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -160,11 +155,3 @@ Hãy thử áp dụng những thay đổi này vào dự án PowerPoint tiếp t
 - **Mua giấy phép:** [Mua ngay](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí và Giấy phép tạm thời:** [Bắt đầu tại đây](https://releases.aspose.com/slides/python-net/) / [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ:** [Hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển đổi PowerPoint sang HTML bằng Aspose.Slides cho Python: Có hoặc không có hình ảnh nhúng
 
 ## Giới thiệu
@@ -190,11 +185,3 @@ A1: Có, Aspose.Slides for Python hỗ trợ chuyển đổi tệp PPTX sang HTM
 
 **Câu hỏi 2: Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả khi chuyển đổi?**
 A2: Tối ưu hóa hình ảnh trước khi chuyển đổi và sử dụng xử lý hàng loạt khi có thể.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

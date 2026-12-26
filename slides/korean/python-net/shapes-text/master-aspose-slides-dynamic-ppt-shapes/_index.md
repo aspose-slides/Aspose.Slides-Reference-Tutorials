@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 동적 PowerPoint 모양을 위한 Aspose.Slides 마스터하기
 ## Python으로 슬라이드 만들기 및 스타일 지정: 종합 가이드
 ### 소개
@@ -152,11 +147,3 @@ Aspose.Slides for Python을 사용하여 도형을 만들고 스타일링하는 
    - 네, 사용하세요 `FillType.GRADIENT` 대신에 `FILL_TYPE.SOLID`.
 3. **모양이 겹치면 어떻게 되나요?**
    - z-order 속성을 사용하여 모양 위치나 레이어 순서를 조정합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

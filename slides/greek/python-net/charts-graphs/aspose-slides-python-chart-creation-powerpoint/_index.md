@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κατανόηση της δημιουργίας γραφημάτων στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Python
 
 ## Εισαγωγή
@@ -32,7 +27,6 @@
 ### Απαιτούμενες βιβλιοθήκες
 - **Aspose.Slides για Python**Θα χρειαστείτε την έκδοση 22.10 ή νεότερη για να ακολουθήσετε αυτό το σεμινάριο.
   
-
 ### Απαιτήσεις Ρύθμισης Περιβάλλοντος
 - Ένα περιβάλλον ανάπτυξης Python (συνιστάται η έκδοση 3.7+).
 - Βασική κατανόηση προγραμματισμού Python.
@@ -112,11 +106,3 @@ cchart.chart_data.switch_row_column()
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/charts_switching_rows_and_columns_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 投影片中圖表的字型屬性
-
 
 ## Java 投影片中圖表字型屬性介紹
 
@@ -110,11 +103,3 @@ finally
 ### 如何自訂特定圖表元素的字體屬性？
 
 若要自訂特定圖表元素（例如軸標籤或圖例文字）的字體屬性，您可以存取這些元素並使用與上方類似的方法設定其字體屬性。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

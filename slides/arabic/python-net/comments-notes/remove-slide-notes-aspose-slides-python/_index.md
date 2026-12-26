@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إزالة ملاحظات الشريحة من PowerPoint بكفاءة باستخدام Aspose.Slides Python
 
 ## مقدمة
@@ -140,11 +135,3 @@ def remove_notes_from_specific_slide():
 - **منتدى الدعم:** [مجتمع دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 نأمل أن يكون هذا البرنامج التعليمي مفيدًا في توضيح كيفية استخدام Aspose.Slides مع بايثون لتلبية احتياجات عروضك التقديمية. ابدأ بالتطبيق اليوم واكتشف الإمكانيات الهائلة لهذه المكتبة القوية!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

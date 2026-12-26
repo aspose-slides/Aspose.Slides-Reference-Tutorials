@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Aspose.Slides für dynamische PowerPoint-Formen
 ## Folien in Python erstellen und gestalten: Ein umfassender Leitfaden
 ### Einführung
@@ -152,11 +147,3 @@ Wenn Sie die Erstellung und Gestaltung von Formen mit Aspose.Slides für Python 
    - Ja, verwenden `FillType.GRADIENT` anstelle `FILL_TYPE.SOLID`.
 3. **Was passiert, wenn sich meine Formen überlappen?**
    - Passen Sie die Formpositionen oder die Schichtreihenfolge mithilfe der Z-Reihenfolgeeigenschaft an.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

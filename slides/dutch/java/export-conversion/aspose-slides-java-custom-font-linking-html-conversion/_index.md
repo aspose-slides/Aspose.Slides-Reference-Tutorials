@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Het beheersen van aangepaste lettertypekoppeling in HTML-conversie met Aspose.Slides Java
 
 ## Invoering
@@ -181,11 +176,3 @@ A5: Zorg ervoor dat de server waarop de lettertypen worden gehost, voldoet aan h
 - **Steun**: Doe mee aan de discussie in Aspose's [ondersteuningsforum](https://forum.aspose.com/c/slides/11) voor vragen of hulp bij het oplossen van problemen.
 
 Wanneer u deze stappen implementeert, kunt u presentaties naadloos converteren met aangepaste lettertypekoppeling via Aspose.Slides Java. Zo ziet uw bestand er geweldig uit, ongeacht waar u het bekijkt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

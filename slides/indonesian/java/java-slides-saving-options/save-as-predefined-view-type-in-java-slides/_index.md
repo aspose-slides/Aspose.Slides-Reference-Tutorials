@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan sebagai Jenis Tampilan yang Telah Ditentukan di Java Slides
-
 
 ## Pengantar Menyimpan sebagai Jenis Tampilan yang Telah Ditentukan Sebelumnya di Java Slides
 
@@ -117,11 +110,3 @@ Ya, Aspose.Slides untuk Java sangat cocok untuk tugas pemrosesan batch. Anda dap
 ### Di mana saya dapat menemukan informasi dan dokumentasi lebih lanjut untuk Aspose.Slides untuk Java?
 
 Untuk dokumentasi dan referensi lengkap terkait Aspose.Slides untuk Java, silakan kunjungi situs web dokumentasi: [Dokumentasi Aspose.Slides untuk Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

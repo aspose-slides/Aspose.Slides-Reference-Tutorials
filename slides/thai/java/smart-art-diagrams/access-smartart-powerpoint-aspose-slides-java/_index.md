@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเข้าถึงและจัดการ SmartArt ใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Java
 
 ## การแนะนำ
@@ -180,11 +175,3 @@ try (com.aspose.slides.Presentation pres = new com.aspose.slides.Presentation(da
 - เอกสารประกอบ: [เอกสารอ้างอิง Java API ของ Aspose.Slides](https://reference.aspose.com/slides/java/)
 - ดาวน์โหลด: [ดาวน์โหลดเวอร์ชันล่าสุด](https://releases.aspose.com/slides/java/)
 - ซื้อ: [การขอใบอนุญาต](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

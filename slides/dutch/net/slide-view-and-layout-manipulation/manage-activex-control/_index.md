@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ActiveX-besturingselement beheren in PowerPoint
 
 ActiveX-besturingselementen zijn krachtige elementen die de functionaliteit en interactiviteit van uw PowerPoint-presentaties kunnen verbeteren. Met deze besturingselementen kunt u objecten zoals multimediaspelers, gegevensinvoerformulieren en meer rechtstreeks in uw dia's insluiten en bewerken. In dit artikel bespreken we hoe u ActiveX-besturingselementen in PowerPoint kunt beheren met Aspose.Slides voor .NET, een veelzijdige bibliotheek die naadloze integratie en bewerking van PowerPoint-bestanden in uw .NET-applicaties mogelijk maakt.
@@ -157,11 +151,3 @@ Absoluut, u kunt het uiterlijk van ActiveX-besturingselementen aanpassen met beh
 ### Kan ik een ActiveX-besturingselement uit een dia verwijderen?
 
 Ja, u kunt een ActiveX-besturingselement uit een dia verwijderen met behulp van de `Remove` methode van de `Shapes` verzameling. Geef de referentie door aan de `IOleObjectFrame` het weergeven van de controle als argument voor de `Remove` methode, en het besturingselement wordt van de dia verwijderd.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides ve Python Kullanarak PowerPoint Metnini HTML'ye Nasıl Aktarırsınız: Adım Adım Kılavuz
 
 ## giriiş
@@ -180,11 +175,3 @@ Daha derinlere dalmaya hazır mısınız? Bu çözümü bugün uygulayın ve ür
 - **Destek Forumu:** [Aspose Desteği](https://forum.aspose.com/c/slides/11)
 
 Bu kılavuz, projelerinizde Python için Aspose.Slides'ı kullanmanız için gereken bilgiyle sizi donatır. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

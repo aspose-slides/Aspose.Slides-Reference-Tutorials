@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bädda in Excel i PowerPoint med Aspose.Slides för .NET: En komplett guide till OLE-objektramar
 
 ## Introduktion
@@ -22,7 +17,6 @@ Att bädda in komplexa dokument som Excel-kalkylblad i PowerPoint-presentationer
 - Tekniker för att ersätta en standardikonbild med en anpassad.
 - Metoder för att ställa in bildtexter på OLE-objektikoner för att förbättra tydlighet och presentationskvalitet.
   
-
 Innan vi går in i koden, låt oss beskriva vad du behöver för att komma igång.
 
 ## Förkunskapskrav
@@ -211,11 +205,3 @@ Genom att följa den här handledningen har du lärt dig hur du lägger till och
    - Även om du kan interagera med det inbäddade dokumentet kräver redigering att du öppnar det ursprungliga filformatet.
 5. **Kan jag använda Aspose.Slides för .NET utan licens?**
    - Du kan prova det med begränsningar; att skaffa en licens tar bort vattenstämplar och låser upp full funktionalitet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java를 사용하여 프레젠테이션에서 이미지 액세스 및 저장
 
 오늘날의 디지털 세상에서 프레젠테이션 콘텐츠를 효과적으로 관리하는 것은 정보를 명확하고 효율적으로 전달하는 데 매우 중요합니다. 이 튜토리얼은 Aspose.Slides for Java를 사용하여 프레젠테이션의 이미지에 액세스하고, 저장하고, 최적화하는 방법에 대한 포괄적인 가이드를 제공합니다.
@@ -177,11 +172,3 @@ image.save(outputPath, ImageFormat.Jpeg, qualityLevel);
 - [무료 체험](https://releases.aspose.com/slides/java/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

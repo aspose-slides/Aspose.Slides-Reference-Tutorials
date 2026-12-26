@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Lenyűgöző dinamikus buborékdiagramok létrehozása PowerPointban az Aspose.Slides for Python használatával
 
 ## Bevezetés
@@ -171,11 +166,3 @@ Készen állsz a továbblépésre? Fedezz fel további diagramtípusokat, vagy s
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
 
 Ezzel az útmutatóval most már képes leszel lenyűgöző dinamikus buborékdiagramokat készíteni, amelyek fokozzák az adatprezentációidat. Jó diagramkészítést!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

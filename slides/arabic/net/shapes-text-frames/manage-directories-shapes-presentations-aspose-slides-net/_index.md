@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إدارة الدلائل بكفاءة وإضافة أشكال الصور في العروض التقديمية باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -174,11 +169,3 @@ using (Presentation pres = new Presentation()) {
 - **يدعم:** الوصول إلى دعم المجتمع على [منتدى أسبوزي](https://forum.aspose.com/c/slides/11)
 
 يهدف هذا البرنامج التعليمي إلى تزويدك بمهارات عملية لإدارة الأدلة وتحسين العروض التقديمية باستخدام Aspose.Slides لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc xử lý hình ảnh và lưu trình bày với Aspose.Slides Java
 
 ## Giới thiệu
@@ -213,11 +208,3 @@ Sẵn sàng áp dụng các kỹ năng mới của bạn vào thực tế? Hãy 
 - **Dùng thử miễn phí:** Hãy thử các tính năng với bản dùng thử miễn phí tại [Aspose phát hành](https://releases.aspose.com/slides/java/).
 - **Giấy phép tạm thời:** Nhận phiên bản thử nghiệm mở rộng từ [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
 - **Diễn đàn hỗ trợ:** Tham gia thảo luận trên Aspose [diễn đàn hỗ trợ](https://forum.aspose.com/) cho bất kỳ thắc mắc nào.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

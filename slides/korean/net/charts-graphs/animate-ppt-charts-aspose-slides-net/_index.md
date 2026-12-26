@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 PowerPoint 차트 애니메이션 만들기: 포괄적인 가이드
 
 Aspose.Slides for .NET을 사용하여 차트 시리즈에 효과적인 애니메이션을 적용하여 PowerPoint 프레젠테이션에 생동감을 더하세요. 이 단계별 튜토리얼은 프레젠테이션을 로드하고, 슬라이드에 접근하고, 차트 데이터 포인트에 동적 애니메이션을 적용하는 과정을 안내합니다.
@@ -172,11 +167,3 @@ Aspose는 다음을 제공합니다. [지원 포럼](https://forum.aspose.com/c/
 - **라이센스 구매**: [라이센스 구매](https://purchase.aspose.com/buy)
 - **무료 체험**: [Aspose.Slides를 사용해 보세요](https://releases.aspose.com/slides/net/)
 - **임시 면허**: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

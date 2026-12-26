@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создавать и настраивать точечные диаграммы в PowerPoint с помощью Python и Aspose.Slides
 
 Создание визуально привлекательных презентаций имеет решающее значение для эффективной передачи информации, основанной на данных. С ростом визуализации данных интеграция динамических диаграмм, таких как диаграммы рассеяния, в ваши презентации стала проще, чем когда-либо, с использованием таких инструментов, как Aspose.Slides для Python. Это руководство проведет вас через создание и настройку диаграмм рассеяния в презентациях PowerPoint с помощью Python.
@@ -203,11 +198,3 @@ def create_and_add_scatter_chart():
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Следуя этому руководству, вы будете на пути к созданию динамичных и визуально привлекательных презентаций с помощью Python, используя Aspose.Slides. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

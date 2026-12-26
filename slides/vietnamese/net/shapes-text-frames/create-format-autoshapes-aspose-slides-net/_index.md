@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo và định dạng AutoShape trong PowerPoint với Aspose.Slides cho .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -186,11 +181,3 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách tạo và định d
 - **Giấy phép tạm thời**: [Yêu cầu ở đây](https://purchase.aspose.com/temporary-license/)
 
 Bằng cách làm theo hướng dẫn này, bạn sẽ được trang bị đầy đủ để tạo và tùy chỉnh AutoShape trong bản trình bày PowerPoint bằng Aspose.Slides cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

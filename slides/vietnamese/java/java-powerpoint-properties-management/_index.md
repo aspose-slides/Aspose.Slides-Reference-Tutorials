@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý Thuộc tính Java PowerPoint
-
 
 ## Giới thiệu
 
@@ -46,11 +39,3 @@ Mở khóa sức mạnh của Aspose.Slides cho Java. Làm chủ quản lý bả
 Tìm hiểu cách sửa đổi các thuộc tính tích hợp trong bản trình bày PowerPoint bằng Aspose.Slides for Java. Cải thiện bản trình bày của bạn theo chương trình.
 ### [Cập nhật Thuộc tính Trình bày với Mẫu Mới](./update-presentation-properties-new-template/)
 Tìm hiểu cách cập nhật thuộc tính trình bày bằng Aspose.Slides for Java. Nâng cao các dự án Java của bạn với khả năng sửa đổi siêu dữ liệu liền mạch.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

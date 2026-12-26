@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по работе с фигурами и текстом PowerPoint для Aspose.Slides Python
 
 Наши учебники по фигурам и тексту предоставляют подробные инструкции по управлению визуальными элементами в презентациях PowerPoint с помощью Python. Следуйте этим практическим руководствам, чтобы узнать, как создавать, форматировать и размещать различные фигуры, добавлять и стилизовать текст внутри фигур, работать с текстовыми полями и внедрять расширенное форматирование текста. Эти учебники включают полные примеры кода Python для распространенных операций с фигурами и текстом, помогая вам создавать приложения, которые могут точно управлять содержимым презентации вплоть до отдельных визуальных элементов.
@@ -257,11 +252,3 @@
 - [Загрузить Aspose.Slides для Python-net](https://releases.aspose.com/slides/python-net/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

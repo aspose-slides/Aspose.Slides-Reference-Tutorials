@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Grafieken maken en aanpassen in .NET-presentaties met Aspose.Slides voor .NET
 
 ## Invoering
@@ -190,11 +185,3 @@ U hebt nu geleerd hoe u grafieken in .NET-presentaties kunt maken en aanpassen m
 - **Steun:** [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Met deze handleiding bent u goed voorbereid om Aspose.Slides te gebruiken voor het maken van professionele presentaties met dynamische grafieken in .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

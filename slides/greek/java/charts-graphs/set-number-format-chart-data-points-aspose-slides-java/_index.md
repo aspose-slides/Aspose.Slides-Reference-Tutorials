@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ορίσετε μορφές αριθμών σε σημεία δεδομένων γραφήματος χρησιμοποιώντας το Aspose.Slides για Java
 
 Δυσκολεύεστε με τη μορφοποίηση σημείων δεδομένων σε γραφήματα χρησιμοποιώντας Java; Είτε προετοιμάζετε παρουσιάσεις είτε χρειάζεστε ακριβείς μορφές αριθμών, αυτό το σεμινάριο θα σας καθοδηγήσει στη ρύθμιση και την προσαρμογή των σημείων δεδομένων του γραφήματος σας με το Aspose.Slides. 
@@ -215,11 +210,3 @@ public class DirectoryManagement {
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
 
 Ελπίζουμε ότι αυτός ο οδηγός ήταν χρήσιμος. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

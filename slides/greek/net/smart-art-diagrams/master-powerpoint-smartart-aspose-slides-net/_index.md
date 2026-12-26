@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αυτοματοποίηση τροποποίησης PowerPoint SmartArt με το Aspose.Slides .NET: Ένα ολοκληρωμένο σεμινάριο
 
 ## Εισαγωγή
@@ -194,11 +189,3 @@ pres.Save(outputDir + "ChangeAssitantNode_out.pptx", Aspose.Slides.Export.SaveFo
 - **Προσωρινή Άδεια**: [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 
 Ακολουθώντας αυτόν τον οδηγό, είστε πλήρως εξοπλισμένοι για να βελτιώσετε τις δυνατότητες διαχείρισης παρουσιάσεών σας με το Aspose.Slides .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

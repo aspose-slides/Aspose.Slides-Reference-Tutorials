@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение управления пользовательскими шрифтами с помощью Aspose.Slides Java
 
 ## Введение
@@ -157,11 +152,3 @@ public class ClearFontCache {
 - [Поддержка сообщества Aspose](https://forum.aspose.com/c/slides/11)
 
 Освоив эти приемы, вы будете хорошо подготовлены к созданию потрясающих презентаций с пользовательскими шрифтами с помощью Aspose.Slides для Java. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

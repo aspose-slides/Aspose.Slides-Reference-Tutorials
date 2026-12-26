@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Calculer les angles des lignes de connexion dans PowerPoint avec Aspose.Slides pour Python
 ## Introduction
 Avez-vous déjà été confronté au défi de déterminer avec précision les angles des lignes de connexion dans une présentation PowerPoint ? Que vous automatisiez la conception de diapositives ou créiez des présentations dynamiques, calculer ces angles avec précision peut s'avérer complexe sans les bons outils. **Aspose.Slides pour Python**—une bibliothèque robuste qui simplifie ce processus en toute simplicité.
@@ -155,11 +150,3 @@ En suivant ce tutoriel, vous avez appris à calculer efficacement les angles des
    - Ce tutoriel se concentre sur les lignes et les connecteurs ; d’autres formes peuvent nécessiter des approches différentes.
 4. **Comment puis-je intégrer cela avec d’autres systèmes ?**
    - Utilisez des bibliothèques Python comme `requests` ou `smtplib` pour partager des données calculées avec des applications externes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

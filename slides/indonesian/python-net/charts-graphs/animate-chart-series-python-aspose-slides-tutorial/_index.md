@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Animasikan Rangkaian Bagan PowerPoint Menggunakan Python
 
 ## Perkenalan
@@ -158,11 +153,3 @@ A5: Verifikasi indeks elemen dan jenis efek. Periksa pengaturan lingkungan Pytho
 - **Uji Coba Gratis:** Mulailah dengan uji coba gratis di [Unduhan Aspose](https://releases.aspose.com/slides/python-net/).
 - **Lisensi Sementara:** Ajukan permohonan lisensi sementara pada [halaman lisensi sementara](https://purchase.aspose.com/temporary-license/).
 - **Mendukung:** Dapatkan bantuan dari komunitas di [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

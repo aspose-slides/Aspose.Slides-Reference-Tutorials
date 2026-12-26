@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak nahradit písma v prezentacích PowerPointu pomocí Aspose.Slides v Javě
 
 ## Zavedení
@@ -169,11 +164,3 @@ Doporučujeme vám vyzkoušet implementaci tohoto řešení ve vašich projektec
 - **Podpora**https://forum.aspose.com/c/slides/11
 
 V případě jakýchkoli dotazů nebo potřeby pomoci se neváhejte obrátit na fórum Aspose!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

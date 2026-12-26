@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie i animowanie kształtów programu PowerPoint za pomocą Aspose.Slides dla platformy .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -34,7 +29,6 @@ Zanim zaczniesz, upewnij się, że spełniasz następujące wymagania:
 ### Wymagania dotyczące konfiguracji środowiska
 - Środowisko programistyczne z zainstalowanym środowiskiem .NET (np. Visual Studio).
   
-
 ### Wymagania wstępne dotyczące wiedzy
 - Podstawowa znajomość języka C# i znajomość programowania obiektowego.
 - Przydatna będzie pewna wiedza na temat pracy z prezentacjami w programie PowerPoint.
@@ -141,11 +135,3 @@ using (Presentation presentation = new Presentation())
     // Zapisz prezentację w określonej ścieżce w formacie PPTX
     presentation.Save(dataDir + "presentation-out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

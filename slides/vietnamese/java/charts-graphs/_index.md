@@ -7,11 +7,6 @@ url: /vi/java/charts-graphs/
 weight: 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn biểu đồ và đồ thị PowerPoint cho Aspose.Slides Java
 
 Trong hướng dẫn này, bạn sẽ **create dynamic chart java** các bài thuyết trình với Aspose.Slides. Cho dù bạn cần thêm một biểu đồ tròn đơn giản hay xây dựng các hình ảnh trực quan phức tạp dựa trên dữ liệu, các hướng dẫn này sẽ dẫn bạn qua từng bước. Khi kết thúc loạt bài, bạn sẽ thoải mái **add pie chart java** các ví dụ, tùy chỉnh kiểu dáng và kết nối biểu đồ với nguồn dữ liệu trực tiếp — tất cả từ mã Java.
@@ -152,11 +147,3 @@ A: Aspose.Slides hỗ trợ PPTX, PDF, XPS, HTML và các định dạng hình �
 **Cập nhật lần cuối:** 2026-02-09  
 **Kiểm tra với:** Aspose.Slides for Java 24.12  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

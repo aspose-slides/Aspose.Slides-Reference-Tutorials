@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - Tạo hình nhóm trong .NET
 
 ## Giới thiệu
@@ -106,12 +100,3 @@ Truy cập Aspose.Slides [diễn đàn](https://forum.aspose.com/c/slides/11) đ
 Bạn có thể nhận được giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/).
 ### Tôi có thể mua giấy phép đầy đủ cho Aspose.Slides ở đâu?
 Bạn có thể mua giấy phép từ [trang mua hàng](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint에서 깔때기형 차트를 만드는 방법
 
 ## 소개
@@ -161,11 +156,3 @@ A5: 견고하지만 일부 기능에는 전체 액세스를 위해 전체 라이
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/slides/11)
 
 이 튜토리얼에서는 Aspose.Slides for .NET을 사용하여 PowerPoint에서 인상적인 퍼널 차트를 만드는 데 필요한 도구와 지식을 제공합니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

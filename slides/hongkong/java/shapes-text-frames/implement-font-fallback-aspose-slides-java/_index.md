@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 在 Aspose.Slides Java 中實作字體回退
 ## 介紹
 確保您的簡報顯示正確的字體可能具有挑戰性，尤其是在處理多種語言和腳本時。 Aspose.Slides for Java 提供了強大的解決方案來無縫管理字體回退規則，幫助您在不同的系統和裝置上保持視覺完整性。
@@ -117,11 +112,3 @@ A5：對於商業應用程序，請從 [Aspose的購買頁面](https://purchase�
 - **下載**：從取得最新版本 [Aspose.Slides 發布](https://releases。aspose.com/slides/java/).
 - **購買和試用**：了解有關許可選項的更多信息 [Aspose 的購買頁面](https://purchase.aspose.com/buy) 並開始免費試用。
 - **支援**：如有疑問，請訪問 [Aspose 論壇](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

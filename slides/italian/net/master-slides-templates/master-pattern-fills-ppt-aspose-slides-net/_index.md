@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare i riempimenti a motivo in PowerPoint utilizzando Aspose.Slides .NET
 
 ## Introduzione
@@ -177,11 +172,3 @@ Per esplorare ulteriormente le potenzialità di Aspose.Slides, potresti provare 
 - **Forum di supporto**: [Forum Aspose - Diapositive](https://forum.aspose.com/c/slides/11)
 
 Intraprendi oggi stesso il tuo viaggio per creare presentazioni straordinarie con Aspose.Slides per .NET e dai libero sfogo alla tua creatività in modi che non avresti mai pensato possibili!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

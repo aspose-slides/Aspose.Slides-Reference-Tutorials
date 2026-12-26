@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagramme en boîte dans les diapositives Java
-
 
 ## Introduction aux graphiques en boîte dans Aspose.Slides pour Java
 
@@ -156,11 +149,3 @@ Oui, vous pouvez ajouter plusieurs séries de données au graphique en boîte en
 ### Que signifie QuartileMethodType.Exclusive ?
 
 Le `QuartileMethodType.Exclusive` Ce paramètre spécifie que les calculs de quartiles doivent être effectués selon la méthode exclusive. Vous pouvez choisir différentes méthodes de calcul de quartiles en fonction de vos données et de vos besoins.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

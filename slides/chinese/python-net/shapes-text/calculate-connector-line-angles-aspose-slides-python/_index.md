@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 计算 PowerPoint 中的连接线角度
 ## 介绍
 您是否曾面临过在 PowerPoint 演示文稿中确定连接线精确角度的挑战？无论您是自动化幻灯片设计还是创建动态演示文稿，如果没有合适的工具，准确计算这些角度都会令人望而生畏。输入 **Aspose.Slides for Python**—一个强大的库，可以轻松简化这一过程。
@@ -155,11 +150,3 @@ def connector_line_angle():
    - 本教程重点介绍线条和连接器；其他形状可能需要不同的方法。
 4. **我如何将其与其他系统集成？**
    - 使用 Python 库，例如 `requests` 或者 `smtplib` 与外部应用程序共享计算数据。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

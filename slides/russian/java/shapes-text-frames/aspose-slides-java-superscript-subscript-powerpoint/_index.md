@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение надстрочного и подстрочного текста в PowerPoint с использованием Aspose.Slides для Java
 
 ## Введение
@@ -219,12 +214,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 ## Дополнительные ресурсы
 - [Документация Aspose.Slides](https://docs.aspose.com/slides/java/)
 - [Руководство по настройке среды разработки Java](https://www.oracle.com/java/technologies/javase-jdk11-downloads.html)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

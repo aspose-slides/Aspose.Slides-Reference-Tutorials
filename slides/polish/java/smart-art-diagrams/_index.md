@@ -5,11 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samouczki dotyczące grafiki SmartArt i diagramów w programie PowerPoint dla Aspose.Slides Java
 
 Opanuj SmartArt i tworzenie diagramów dzięki naszym kompleksowym samouczkom Aspose.Slides dla programistów Java. Te przewodniki krok po kroku pokazują, jak tworzyć różne typy SmartArt, dostosowywać węzły i połączenia, wdrażać schematy organizacyjne i programować złożone hierarchie wizualne. Każdy samouczek zawiera praktyczne przykłady kodu Java do pracy z różnymi układami diagramów, pomagając Ci tworzyć prezentacje z przejrzystymi, profesjonalnymi relacjami wizualnymi i procesami, które zwiększają przejrzystość informacji.
@@ -83,11 +78,3 @@ Dowiedz się, jak ulepszyć swoje prezentacje za pomocą SmartArt, używając As
 - [Pobierz Aspose.Slides dla Java](https://releases.aspose.com/slides/java/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

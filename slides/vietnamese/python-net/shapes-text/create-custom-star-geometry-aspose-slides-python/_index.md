@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo hình học ngôi sao tùy chỉnh trong Python bằng Aspose.Slides cho bài thuyết trình
 
 ## Giới thiệu
@@ -203,11 +198,3 @@ Bây giờ bạn đã học cách tạo và tích hợp các hình ngôi sao tù
 - **Diễn đàn hỗ trợ:** [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Sẵn sàng thử tạo hình học tùy chỉnh trong bài thuyết trình của bạn chưa? Hãy bắt đầu ngay hôm nay với Aspose.Slides for Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí záložních fontů v prezentacích pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -204,11 +199,3 @@ Jste připraveni aplikovat, co jste se naučili? Ponořte se hlouběji experimen
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
 
 Začněte tyto techniky implementovat ještě dnes a vylepšete svou prezentaci s Aspose.Slides pro .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

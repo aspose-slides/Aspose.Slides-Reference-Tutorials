@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PowerPoint 中建立群組形狀
 
 ## 介紹
@@ -83,11 +77,3 @@ Aspose.Slides for Java 產生與各種版本相容的 PowerPoint 簡報，確保
 Aspose.Slides for Java 對於可以新增到群組形狀中的形狀數量沒有嚴格的限制。
 ### 我可以使用 Aspose.Slides for Java 將動畫套用到群組形狀嗎？
 是的，Aspose.Slides for Java 為將動畫應用於群組形狀提供了全面的支持，從而實現了動態演示。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

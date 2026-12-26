@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การใช้ Aspose.Slides ใน Java: สร้างและปรับปรุงการนำเสนอ PowerPoint
 
 ## การแนะนำ
@@ -177,11 +172,3 @@ presentation.save(outputPath, SaveFormat.Pptx);
 - สำรวจการทำงานอัตโนมัติของการสร้างสไลด์สำหรับรายงานหรือแดชบอร์ดที่เกิดขึ้นซ้ำ
 
 พร้อมที่จะยกระดับการนำเสนอของคุณหรือยัง?
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

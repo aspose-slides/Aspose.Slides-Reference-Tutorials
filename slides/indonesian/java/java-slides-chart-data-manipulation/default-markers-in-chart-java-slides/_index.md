@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Penanda Default dalam Bagan di Slide Java
-
 
 ## Pengenalan Penanda Default pada Bagan di Slide Java
 
@@ -150,11 +143,3 @@ Untuk mengubah warna grafik, Anda dapat menggunakan `IChartSeriesFormat` Dan `IS
 ### Bisakah saya menambahkan label ke titik data?
 
 Ya, Anda dapat menambahkan label ke titik data menggunakan `IDataPoint.getLabel()` metode dan menyesuaikannya sesuai kebutuhan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

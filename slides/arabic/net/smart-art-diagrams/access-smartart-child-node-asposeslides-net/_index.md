@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # الوصول إلى عُقد SmartArt الفرعية والتحكم بها في Aspose.Slides .NET | دليل ودروس تعليمية
 
 ## كيفية الوصول برمجيًا إلى عقدة فرعية محددة في SmartArt باستخدام Aspose.Slides .NET
@@ -167,11 +162,3 @@ A4: قم بتنفيذ كتل try-catch حول الكود الخاص بك لإد�
 - **منتدى الدعم:** [دعم شرائح Aspose](https://forum.aspose.com/c/slides/11)
 
 باتباع هذا الدليل، يمكنك الوصول بفعالية إلى عُقد SmartArt الفرعية في عروضك التقديمية والتحكم بها باستخدام Aspose.Slides .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

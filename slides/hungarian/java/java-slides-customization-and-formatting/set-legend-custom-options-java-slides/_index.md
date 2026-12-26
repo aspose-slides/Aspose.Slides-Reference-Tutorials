@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jelmagyarázat egyéni beállításainak megadása Java diákban
-
 
 ## Bevezetés a Java diák jelmagyarázat-egyéni beállításainak megadásához
 
@@ -139,11 +132,3 @@ A jelmagyarázat méretét a következővel módosíthatja: `setWidth` és `setH
 ## Testreszabhatom a jelmagyarázat egyéb attribútumait?
 
 Igen, testreszabhatja a jelmagyarázat különböző attribútumait, például a betűstílust, a szegélyt, a háttérszínt és egyebeket. A jelmagyarázatok testreszabásával kapcsolatos részletes információkért tekintse meg az Aspose.Slides dokumentációját.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

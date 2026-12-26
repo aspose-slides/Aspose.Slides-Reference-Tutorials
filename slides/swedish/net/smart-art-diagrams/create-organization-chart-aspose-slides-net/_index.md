@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa organisationsscheman med Aspose.Slides för .NET: En omfattande guide
 Att skapa ett organisationsschema kan vara besvärligt om det görs manuellt, särskilt för stora team eller komplexa strukturer. **Aspose.Slides för .NET**, kan du automatisera den här processen effektivt och noggrant. Den här guiden guidar dig genom hur du skapar ett grundläggande organisationsschema med Aspose.Slides för .NET.
 
@@ -135,11 +130,3 @@ För mer detaljerad information, utforska dessa resurser:
 - **Stöd:** [Aspose-forumet](https://forum.aspose.com/c/slides/11)
 
 Redo att testa det? Börja med att konfigurera din miljö och integrera Aspose.Slides i ditt nästa projekt för sömlöst skapande av organisationsscheman.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

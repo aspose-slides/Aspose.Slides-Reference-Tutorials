@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χειρισμός φόντου διαφανειών με χρήση του Aspose.Slides
-
 
 ## Εισαγωγή
 
@@ -45,11 +38,3 @@
 Μάθετε πώς να ορίζετε φόντα για διαφάνειες χρησιμοποιώντας το Aspose.Slides σε αυτόν τον οδηγό βήμα προς βήμα. Αναβαθμίστε τις παρουσιάσεις σας στο επόμενο επίπεδο με ελκυστικά γραφικά.
 ### [Αλλαγή κανονικού φόντου διαφάνειας](./change-slide-background-normal/)
 Μάθετε πώς να αλλάζετε το κανονικό φόντο της διαφάνειας για να αιχμαλωτίσετε το κοινό σας. Ακολουθήστε αυτόν τον ολοκληρωμένο οδηγό χρησιμοποιώντας το Aspose.Slides για .NET, ο οποίος περιλαμβάνει αναλυτικές οδηγίες και παραδείγματα κώδικα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

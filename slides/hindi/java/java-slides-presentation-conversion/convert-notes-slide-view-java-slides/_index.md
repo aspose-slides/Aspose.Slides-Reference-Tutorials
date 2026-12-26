@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # नोट्स स्लाइड दृश्य को जावा स्लाइड में बदलें
-
 
 ## Aspose.Slides का उपयोग करके जावा स्लाइड्स में नोट्स स्लाइड दृश्य परिवर्तित करने का परिचय
 
@@ -109,12 +102,3 @@ Aspose.Slides को विभिन्न PowerPoint प्रारूपो�
 ### मैं Aspose.Slides for Java के लिए और अधिक कोड उदाहरण और ट्यूटोरियल कहां पा सकता हूं?
 
 आप यहाँ कोड उदाहरणों और ट्यूटोरियल्स का खजाना पा सकते हैं [Aspose.Slides for Java दस्तावेज़](https://reference.aspose.com/slides/java/)इस शक्तिशाली लाइब्रेरी की क्षमताओं के बारे में अधिक जानने के लिए दस्तावेज़ देखें।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

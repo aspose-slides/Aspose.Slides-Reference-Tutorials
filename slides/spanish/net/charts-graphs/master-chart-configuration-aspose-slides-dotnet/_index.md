@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando la configuración de gráficos en .NET con Aspose.Slides
 
 ## Introducción
@@ -207,11 +202,3 @@ Con estos pasos, has aprendido a configurar gráficos eficazmente con Aspose.Sli
 - "Aspose.Slides para .NET"
 - Configuración de gráficos en .NET
 - Personalización de gráficos de Aspose.Slides
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

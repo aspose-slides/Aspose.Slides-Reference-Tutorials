@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser Aspose.Slides Java : ajouter et styliser des arrière-plans de diapositives avec des effets bichromes
 
 ## Introduction
@@ -204,11 +199,3 @@ public class GetEffectiveDuotoneColors {
 
 ## Conclusion
 En suivant ce guide, vous avez appris à améliorer vos présentations avec Aspose.Slides pour Java. Vous pouvez désormais ajouter des images personnalisées en arrière-plan et appliquer des effets de bichromie élégants pour créer des diapositives visuellement attrayantes. Testez différentes couleurs et images pour trouver la combinaison parfaite pour vos présentations.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

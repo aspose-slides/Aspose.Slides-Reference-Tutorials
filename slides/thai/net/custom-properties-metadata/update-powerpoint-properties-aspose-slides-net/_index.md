@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีอัปเดตคุณสมบัติของ PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -199,11 +194,3 @@ private static void UpdateByTemplate(string path, IDocumentProperties template) 
 - **ทดลองใช้งานฟรี:** ลองใช้งานด้วย [ทดลองใช้ Aspose ฟรี](https://releases.aspose.com/slides/net/)
 - **ใบอนุญาตชั่วคราว:** ขออันหนึ่งได้ที่ [ใบอนุญาตชั่วคราว Aspose](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มการสนับสนุน:** เข้าร่วมการสนทนาบน [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

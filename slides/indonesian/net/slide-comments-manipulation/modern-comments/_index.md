@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manajemen Komentar Modern menggunakan Aspose.Slides
-
 
 Aspose.Slides untuk .NET adalah pustaka canggih yang memungkinkan pengembang untuk bekerja dengan presentasi PowerPoint secara terprogram. Salah satu fitur yang ditawarkannya adalah manajemen komentar modern, yang memungkinkan Anda untuk menambahkan, memodifikasi, dan berinteraksi dengan komentar dalam presentasi Anda dengan mudah. Dalam panduan langkah demi langkah ini, kami akan memandu Anda melalui proses pengelolaan komentar modern menggunakan Aspose.Slides untuk .NET.
 
@@ -117,11 +110,3 @@ Anda dapat memperbarui atau menghapus komentar modern secara terprogram dengan m
 ### 5. Dapatkah saya mencoba Aspose.Slides untuk .NET sebelum membelinya?
 
 Tentu saja! Anda dapat mengakses versi uji coba gratis Aspose.Slides untuk .NET dari [tautan uji coba gratis](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

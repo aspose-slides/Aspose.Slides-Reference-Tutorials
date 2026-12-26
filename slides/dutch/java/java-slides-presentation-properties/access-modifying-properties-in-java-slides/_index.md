@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Toegang tot wijzigende eigenschappen in Java-dia's
-
 
 ## Inleiding tot het wijzigen van eigenschappen in Java Dia's
 
@@ -125,11 +118,3 @@ Je kunt fouten afhandelen met behulp van de uitzonderingsafhandelingsmechanismen
 ### Waar kan ik meer documentatie en voorbeelden vinden?
 
 Uitgebreide documentatie en codevoorbeelden voor Aspose.Slides voor Java vindt u op [hier](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

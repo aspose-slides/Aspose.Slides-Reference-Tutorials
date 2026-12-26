@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come rimuovere i collegamenti ipertestuali dalle diapositive con Aspose.Slides .NET
-
 
 Nel mondo delle presentazioni professionali, assicurarsi che le diapositive siano pulite e ordinate è essenziale. Un elemento comune che spesso crea confusione nelle diapositive sono i collegamenti ipertestuali. Che si tratti di collegamenti ipertestuali a siti web, documenti o altre diapositive all'interno della presentazione, è consigliabile rimuoverli per ottenere un aspetto più pulito e mirato. Con Aspose.Slides per .NET, è possibile ottenere facilmente questo risultato. In questa guida dettagliata, vi guideremo attraverso il processo di rimozione dei collegamenti ipertestuali dalle diapositive utilizzando Aspose.Slides per .NET.
 
@@ -92,11 +85,3 @@ Sì, Aspose.Slides per .NET offre un'ampia gamma di funzionalità, tra cui la cr
 
 ### È disponibile supporto tecnico per Aspose.Slides per .NET?
 Sì, puoi cercare supporto tecnico e interagire con la community Aspose su [Forum di Aspose](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

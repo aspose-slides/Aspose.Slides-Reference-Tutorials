@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java kullanarak PowerPoint'i Handout Düzeni ile PDF'ye dönüştürün
 
 ## giriiş
@@ -163,11 +158,3 @@ A: Düzen seçenekleri sayfa başına dört veya dokuz slayt gibi yapılandırma
 - **Destek Forumu:** [Aspose Topluluk Desteği](https://forum.aspose.com/c/slides/11)
 
 Bu eğitim, Aspose.Slides for Java kullanarak karmaşık sunum dönüştürme özelliklerini uygulamak için gereken bilgiyle sizi donatır. Bu yetenekleri bugünden itibaren denemeye ve projelerinize entegre etmeye başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

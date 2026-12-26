@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir en animation dans les diapositives Java
-
 
 # Introduction à la conversion en animation dans les diapositives Java avec Aspose.Slides pour Java
 
@@ -138,12 +131,3 @@ Oui, vous pouvez personnaliser le format de fichier des images exportées. Dans 
 ### Où puis-je trouver plus de ressources et de documentation pour Aspose.Slides pour Java ?
 
 Vous pouvez trouver une documentation et des ressources complètes pour Aspose.Slides pour Java sur le [Référence de l'API Aspose.Slides pour Java](https://reference.aspose.com/slides/java/) page.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

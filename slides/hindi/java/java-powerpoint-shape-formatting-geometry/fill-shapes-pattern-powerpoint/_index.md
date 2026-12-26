@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पावरपॉइंट में पैटर्न के साथ आकृतियाँ भरें
 
 ## परिचय
@@ -102,11 +96,3 @@ Aspose.Slides for Java एक शक्तिशाली API है जो ड�
 हां, Java के लिए Aspose.Slides आपको मौजूदा पावरपॉइंट प्रस्तुतियों को खोलने, संपादित करने और सहेजने की अनुमति देता है।
 ### मैं Aspose.Slides for Java के लिए समर्थन कहां से प्राप्त कर सकता हूं?
 आप यहाँ से सहायता प्राप्त कर सकते हैं [Aspose.Slides समर्थन मंच](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

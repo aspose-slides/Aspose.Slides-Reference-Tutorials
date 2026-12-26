@@ -7,12 +7,6 @@ weight: 25
 url: /net/shape-effects-and-manipulation-in-slides/changing-ole-object-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Changing OLE Object Data in Presentation with Aspose.Slides
 
 ## Introduction
@@ -96,11 +90,3 @@ You can download the library from the release page [here](https://releases.aspos
 Yes, you can access the free trial [here](https://releases.aspose.com/).
 ### Where can I get support for Aspose.Slides for .NET?
 For support and discussions, visit the [Aspose.Slides forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

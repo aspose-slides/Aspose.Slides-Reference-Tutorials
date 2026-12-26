@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elrendezési formátumok elérése Java diákban
-
 
 ## Bevezetés az Access elrendezési formátumaiba Java diákban
 
@@ -146,11 +139,3 @@ IShape shape = layoutSlide.getShapes().get_Item(0); // Az elrendezési dián tal
 ```
 
 Ezután használhatod a `IFillFormat` és `ILineFormat` az előző válaszokban bemutatott metódusok az alakzat kitöltési és vonalformátumainak módosításához.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

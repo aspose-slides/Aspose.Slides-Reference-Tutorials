@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργία και Προσαρμογή Παρουσιάσεων Χρησιμοποιώντας το Aspose.Slides για Java: Οδηγός για Αρχάριους
 
 ## Εισαγωγή
@@ -207,12 +202,3 @@ A5: Χρησιμοποιήστε το `setTransitionType` μέθοδος σε δ
 - **Απόδειξη με έγγραφα**: [Aspose.Slides για αναφορά σε Java](https://reference.aspose.com/slides/java/)
 - **Λήψη**: [Τελευταία έκδοση](https://releases.aspose.com/slides/java/)
 - **Πληροφορίες άδειας χρήσης**: [Αποκτήστε μια άδεια](https://purchase.aspose.com/purchase/slide)  
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

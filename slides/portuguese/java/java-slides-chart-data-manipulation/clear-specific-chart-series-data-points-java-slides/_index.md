@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Limpar pontos de dados de séries de gráficos específicos em slides Java
-
 
 ## Introdução a Pontos de Dados de Séries de Gráficos Específicos em Slides Java
 
@@ -129,11 +122,3 @@ Para adicionar novos pontos de dados a uma série de gráficos, você pode usar 
 ### Onde posso encontrar mais informações sobre o Aspose.Slides para Java?
 
 Você pode encontrar documentação e exemplos abrangentes em [Documentação do Aspose.Slides para Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

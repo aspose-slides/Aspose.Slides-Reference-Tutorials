@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jegyzetek dianézetének konvertálása PDF-be Java diákban
-
 
 ## Bevezetés a Jegyzetek dianézetének PDF-be konvertálásához Java Slides programban
 
@@ -114,11 +107,3 @@ Igen, az Aspose.Slides kereskedelmi célú felhasználásához érvényes licenc
 ### Hol találok további dokumentációt és példákat?
 
 Az Aspose.Slides Java-verziójához átfogó dokumentációt és példákat talál a következő címen: [itt](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

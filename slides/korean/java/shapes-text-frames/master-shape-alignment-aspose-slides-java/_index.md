@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션의 모양 정렬 마스터하기
 시각적으로 매력적인 프레젠테이션을 만드는 것은 효과적인 커뮤니케이션에 필수적입니다. 흔히 겪는 어려움 중 하나는 슬라이드가 전문적이고 체계적으로 보이도록 모양을 정확하게 정렬하는 것입니다. 이 튜토리얼에서는 Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션에서 모양을 효율적으로 만들고 정렬하는 방법을 안내합니다.
 
@@ -195,11 +190,3 @@ Aspose.Slides for Java를 사용하여 도형 정렬을 완벽하게 익히면 �
 - "파워포인트 모양 정렬"
 - "Aspose.Slides Java 튜토리얼"
 - "자바 프레젠테이션 라이브러리"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

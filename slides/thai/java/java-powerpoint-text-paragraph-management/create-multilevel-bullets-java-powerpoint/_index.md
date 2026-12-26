@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างจุดหัวข้อหลายระดับใน Java PowerPoint
 
 ## การแนะนำ
@@ -117,11 +111,3 @@ Aspose.Slides สร้างงานนำเสนอที่เข้าก
 ใช่ Aspose.Slides มี API สำหรับการสร้าง การปรับเปลี่ยน และการจัดการการนำเสนอ PowerPoint โดยอัตโนมัติ
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Slides สำหรับ Java ได้จากที่ไหน
 คุณสามารถรับการสนับสนุนจากชุมชน Aspose.Slides และผู้เชี่ยวชาญได้ที่ [ฟอรั่ม Aspose.Slides](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Biểu đồ dữ liệu ô công thức trong Java Slides
-
 
 ## Giới thiệu về công thức ô dữ liệu biểu đồ trong Aspose.Slides cho Java
 
@@ -130,11 +123,3 @@ Có, bạn có thể sử dụng nhiều loại công thức khác nhau, bao g�
 ### Làm thế nào để thay đổi loại biểu đồ?
 
 Bạn có thể thay đổi loại biểu đồ bằng cách sử dụng `setChartType` phương pháp trên `IChart` đối tượng và chỉ định mong muốn `ChartType`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

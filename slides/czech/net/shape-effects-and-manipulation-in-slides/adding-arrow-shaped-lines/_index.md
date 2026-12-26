@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání čar ve tvaru šipek do snímků prezentace pomocí Aspose.Slides
 
 ## Zavedení
@@ -87,11 +81,3 @@ Prozkoumejte dokumentaci [zde](https://reference.aspose.com/slides/net/) pro pod
 Ano, Aspose.Slides si můžete vyzkoušet zdarma. Stáhněte si ji. [zde](https://releases.aspose.com/).
 ### Jak mohu získat podporu pro Aspose.Slides?
 Navštivte komunitu [forum](https://forum.aspose.com/c/slides/11) pro jakoukoli pomoc nebo dotazy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

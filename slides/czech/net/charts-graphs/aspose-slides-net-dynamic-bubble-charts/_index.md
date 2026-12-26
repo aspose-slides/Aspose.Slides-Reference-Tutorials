@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dynamické bublinové grafy v .NET s Aspose.Slides: Kompletní průvodce
 
 ## Zavedení
@@ -150,11 +145,3 @@ Jste připraveni posunout své prezentační dovednosti na další úroveň? Imp
 - **Fórum podpory**: [Připojte se ke komunitě](https://forum.aspose.com/c/slides/11)
 
 Ponořte se do tvorby dynamických grafů s Aspose.Slides a odemkněte nové možnosti vizualizace dat ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

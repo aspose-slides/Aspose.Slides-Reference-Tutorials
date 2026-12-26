@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Grafik Aralığı Al
-
 
 ## Java Slaytlarında Grafik Alma Aralığına Giriş
 
@@ -106,12 +99,3 @@ Evet, Aspose.Slides for Java API'sini kullanarak renkleri, yazı tiplerini ve st
 ### Aspose.Slides for Java için daha fazla kaynak ve belgeyi nerede bulabilirim?
 
 Aspose.Slides for Java için kapsamlı dokümanları ve kaynakları şu sitede bulabilirsiniz: [Java Belgeleri için Aspose.Slides](https://reference.aspose.com/slides/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

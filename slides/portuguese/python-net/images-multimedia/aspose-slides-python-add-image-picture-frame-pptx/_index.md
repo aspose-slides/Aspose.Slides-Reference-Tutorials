@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como adicionar uma imagem como moldura no PowerPoint usando Aspose.Slides para Python
 
 ## Introdução
@@ -197,12 +192,3 @@ Para mais informações e exploração mais aprofundada das funcionalidades do A
 - **Comprar**: [Comprar uma licença](https://purchase.aspose.com/buy)
 - **Teste grátis**: [Obtenha um teste gratuito](https://releases.aspose.com/slides/python-net/)
 - **Licença Temporária**: [Solicitar licença temporária](https://purchase.aspose.com/temporary-license/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

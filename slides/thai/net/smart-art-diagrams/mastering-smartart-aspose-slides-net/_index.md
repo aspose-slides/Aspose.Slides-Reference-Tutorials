@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การสร้าง SmartArt และการเปลี่ยนแปลงเค้าโครงด้วย Aspose.Slides .NET
 
 การสร้างงานนำเสนอที่ดึงดูดสายตาถือเป็นสิ่งสำคัญสำหรับการสื่อสารที่มีประสิทธิภาพ ไม่ว่าคุณจะกำลังเสนอแนวคิดทางธุรกิจหรือนำเสนอสัมมนาทางเทคนิค วิธีที่มีประสิทธิภาพวิธีหนึ่งในการปรับปรุงสไลด์ของคุณคือการรวมกราฟิก SmartArt ซึ่งเป็นฟีเจอร์ใน PowerPoint ที่ช่วยให้คุณสามารถเพิ่มไดอะแกรมที่ดูเป็นมืออาชีพได้อย่างง่ายดาย อย่างไรก็ตาม จะเป็นอย่างไรหากคุณต้องการปรับแต่งกราฟิกเหล่านี้เพิ่มเติม บทช่วยสอนนี้จะอธิบายวิธีการสร้างและปรับเปลี่ยนเค้าโครง SmartArt โดยใช้ Aspose.Slides .NET ซึ่งเป็นไลบรารีขั้นสูงสำหรับการจัดการไฟล์งานนำเสนอด้วยโปรแกรม
@@ -149,11 +144,3 @@ smart.Layout = SmartArtLayoutType.BasicProcess;
 - "ซื้อ": https://purchase.aspose.com/buy
 - **ทดลองใช้งานฟรี**: https://releases.aspose.com/slides/net/
 - **ใบอนุญาตชั่วคราว**: https://purchase.aspose.com/ใบอนุญาตชั่วคราว/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

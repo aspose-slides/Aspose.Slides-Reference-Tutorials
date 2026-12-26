@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Пользовательский HTML-заголовок и встраивание шрифтов в Java с помощью Aspose.Slides
 
 ## Введение
@@ -184,11 +179,3 @@ public class CustomHeaderAndFontsController extends EmbedAllFontsHtmlController 
    - Да, Aspose предоставляет библиотеки для .NET, C++, PHP, Python, Android, Node.js и других.
 4. **Что делать, если мои шрифты отображаются неправильно после конвертации?**
    - Убедитесь, что файлы шрифтов доступны и на них правильно указаны ссылки.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

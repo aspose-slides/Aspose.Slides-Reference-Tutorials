@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Access and Manipulate SmartArt Child Nodes in Aspose.Slides .NET | Guide & Tutorial
 
 ## How to Programmatically Access a Specific SmartArt Child Node Using Aspose.Slides .NET
@@ -172,11 +167,3 @@ A5: Ensure that the index is within bounds by checking the size of the `ChildNod
 - **Support Forum:** [Aspose Slides Support](https://forum.aspose.com/c/slides/11)
 
 By following this guide, you can effectively access and manipulate SmartArt child nodes in your presentations using Aspose.Slides .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

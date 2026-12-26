@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Create SmartArt and Extract Thumbnails Using Aspose.Slides in Java
 
 Creating visually appealing presentations is crucial, whether you're preparing a business report or an educational slideshow. One way to enhance your presentations is by using SmartArt graphics to convey information effectively. This tutorial will guide you through creating a SmartArt shape in a presentation and extracting a thumbnail from its child note using Aspose.Slides for Java.
@@ -171,11 +166,3 @@ We encourage you to experiment with these capabilities and discover how they can
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Experiment with Aspose.Slides for Java and unlock the full potential of your presentations!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

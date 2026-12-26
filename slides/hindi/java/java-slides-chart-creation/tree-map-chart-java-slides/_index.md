@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में ट्री मैप चार्ट
-
 
 ## जावा स्लाइड्स में ट्री मैप चार्ट का परिचय
 
@@ -160,11 +153,3 @@ finally
 ### मैं ट्री मैप चार्ट के साथ प्रस्तुति को कैसे सहेजूँ?
 
 उपयोग `pres.save()` ट्री मैप चार्ट के साथ प्रस्तुति को वांछित प्रारूप (जैसे, PPTX) में सहेजने की विधि।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

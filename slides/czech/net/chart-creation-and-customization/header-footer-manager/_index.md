@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Správa záhlaví a zápatí v prezentaci
-
 
 # Vytváření dynamických záhlaví a zápatí v Aspose.Slides pro .NET
 
@@ -139,11 +132,3 @@ A4: Lze získat dočasné licence [zde](https://purchase.aspose.com/temporary-li
 
 ### Q5: Existuje komunita nebo fórum podpory pro Aspose.Slides pro .NET?
 A5: Ano, můžete navštívit fórum podpory Aspose.Slides pro .NET [zde](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

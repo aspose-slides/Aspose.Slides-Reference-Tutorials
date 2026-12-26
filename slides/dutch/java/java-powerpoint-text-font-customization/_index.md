@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint-tekst en lettertype aanpassen
 
 ## Invoering
@@ -110,11 +104,3 @@ Leer hoe je programmatisch een tekstvak toevoegt aan PowerPoint-dia's met Aspose
 Leer hoe u aangepaste lettertypen in PowerPoint-presentaties kunt integreren met Aspose.Slides voor Java. Verbeter moeiteloos de visuele aantrekkingskracht.
 ### [WordArt maken in PowerPoint met Java](./create-wordart-powerpoint-java/)
 Leer hoe je met Aspose.Slides boeiende WordArt in PowerPoint-presentaties maakt met Java. Stapsgewijze handleiding voor ontwikkelaars.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Porównanie slajdów głównych w Pythonie przy użyciu Aspose.Slides
 
 ## Wstęp
@@ -157,11 +152,3 @@ Gotowy do wdrożenia tego rozwiązania w swoich projektach? Wypróbuj je już dz
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Rozpocznij przygodę z porównywaniem slajdów już dziś i usprawnij zarządzanie programem PowerPoint, jak nigdy dotąd!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

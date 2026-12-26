@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convertire le immagini a colori in TIFF in bianco e nero utilizzando Aspose.Slides per .NET: una guida completa
 
 ## Introduzione
@@ -148,11 +143,3 @@ Pronti a mettere in pratica ciò che avete imparato? Iniziate a sperimentare div
 - **Forum di supporto:** [Supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Intraprendi il tuo viaggio con Aspose.Slides per .NET e scopri subito le potenti funzionalità di elaborazione delle immagini per le tue applicazioni!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

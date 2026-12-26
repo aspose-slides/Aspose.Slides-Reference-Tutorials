@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Klon Slide ke Presentasi Lain dengan Master
 
 ## Perkenalan
@@ -91,11 +85,3 @@ Aspose.Slides untuk Java menawarkan versi uji coba gratis. Untuk fungsionalitas 
 Anda dapat memperoleh lisensi sementara dari [Halaman pembelian Aspose](https://purchase.aspose.com/temporary-license/).
 ### Di mana saya dapat menemukan lebih banyak contoh dan dokumentasi?  
 Kunjungi [Dokumentasi Aspose.Slides untuk Java](https://reference.aspose.com/slides/java/) untuk contoh lebih lanjut dan informasi lebih rinci.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

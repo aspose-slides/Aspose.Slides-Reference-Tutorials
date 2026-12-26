@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как извлечь миниатюру слайда PowerPoint с помощью Java и Aspose.Slides
 
 ## Введение
@@ -168,11 +163,3 @@ A4: Aspose.Slides в основном работает с форматами с�
 
 **В5: Что делать, если я столкнулся с `MemoryLeakException` при обработке больших файлов?**
 A5: Убедитесь, что вы правильно распоряжаетесь всеми ресурсами, и рассмотрите возможность увеличения размера кучи, выделенной для вашей JVM.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

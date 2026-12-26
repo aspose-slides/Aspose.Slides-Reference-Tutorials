@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man lägger till kaklade bilder till bilder med hjälp av Aspose.Slides för Java
 
 ## Introduktion
@@ -186,11 +181,3 @@ A: Ja, den stöder olika format inklusive PPTX, PDF och mer.
 - **Stöd**: [Aspose-forum](https://forum.aspose.com/c/slides/11) 
 
 Testa Aspose.Slides för Java idag och höj dina presentationskunskaper!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

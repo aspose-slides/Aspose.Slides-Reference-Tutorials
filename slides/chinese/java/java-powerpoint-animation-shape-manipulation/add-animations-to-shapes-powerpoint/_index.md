@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PowerPoint 中向形状添加动画
 
 ## 介绍
@@ -116,11 +110,3 @@ Aspose.Slides 支持 Java SE 6 及以上版本。
 您可以通过对每个形状重复这些步骤并根据需要指定不同的效果来为多个形状添加不同的动画。
 ### 在哪里可以找到更多示例和文档？
 查看 [文档](https://reference.aspose.com/slides/java/) 和 [支持论坛](https://forum.aspose.com/c/slides/11) 获取更多示例和帮助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

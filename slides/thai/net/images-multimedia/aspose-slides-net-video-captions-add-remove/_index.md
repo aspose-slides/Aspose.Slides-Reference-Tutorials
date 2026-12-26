@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เพิ่มและลบคำบรรยายวิดีโอใน Aspose.Slides .NET: คู่มือฉบับสมบูรณ์
 
 ในยุคดิจิทัลทุกวันนี้ การดึงดูดความสนใจของผู้ฟังระหว่างการนำเสนอถือเป็นสิ่งสำคัญกว่าที่เคย การเพิ่มคำบรรยายลงในวิดีโอในสไลด์สามารถช่วยเพิ่มการมีส่วนร่วมและการเข้าถึงได้อย่างมาก ไม่ว่าคุณจะเป็นนักพัฒนาหรือผู้ออกแบบงานนำเสนอ การเรียนรู้การจัดการคำบรรยายวิดีโอด้วย Aspose.Slides สำหรับ .NET ถือเป็นสิ่งสำคัญ
@@ -192,11 +187,3 @@ A5: แม้ว่า Aspose.Slides จัดการไฟล์ขนาด�
 - **ซื้อใบอนุญาต**- [ซื้อเลย](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี**- [เริ่มทดลองใช้งานฟรี](https://releases.aspose.com/slides/net/)
 - **ใบอนุญาตชั่วคราว**- [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

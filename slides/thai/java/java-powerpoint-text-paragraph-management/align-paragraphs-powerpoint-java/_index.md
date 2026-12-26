@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดตำแหน่งย่อหน้าใน PowerPoint โดยใช้ Java
 
 ## การแนะนำ
@@ -80,11 +74,3 @@ pres.save(dataDir + "Centeralign_out.pptx", SaveFormat.Pptx);
 Aspose.Slides รองรับรูปแบบ PowerPoint หลากหลาย เพื่อให้แน่ใจว่าสามารถใช้งานร่วมกับเวอร์ชันต่าง ๆ ได้
 ### ฉันสามารถทดลองใช้ Aspose.Slides ก่อนซื้อได้หรือไม่?
 ใช่ คุณสามารถดาวน์โหลดเวอร์ชันทดลองใช้งานฟรีได้จาก [ที่นี่](https://releases-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

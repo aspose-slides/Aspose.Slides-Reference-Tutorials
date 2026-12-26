@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Operacje zapisywania w programie Java PowerPoint
-
 
 ## Wstęp
 
@@ -40,11 +33,3 @@ Dowiedz się, jak programowo zapisywać prezentacje PowerPoint do plików, używ
 Dowiedz się, jak zapisywać prezentacje PowerPoint do strumienia za pomocą Aspose.Slides dla Java. Postępuj zgodnie z naszym przewodnikiem krok po kroku, aby zapewnić bezproblemową integrację.
 ### [Zapisz PowerPoint za pomocą hasła](./save-powerpoint-with-password/)
 Dowiedz się, jak dodać ochronę hasłem do prezentacji PowerPoint za pomocą Aspose.Slides for Java. Zabezpieczaj slajdy z łatwością.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hiperhivatkozások hozzáadása PowerPointban az Aspose.Slides for Python használatával
 
 mai digitális világban elengedhetetlen a lebilincselő és interaktív prezentációk készítése, akár üzleti szakemberről, akár oktatóról van szó. A hiperhivatkozások hozzáadása jelentősen javítja az interaktivitást. Az Aspose.Slides Pythonhoz segítségével a hiperhivatkozások integrálása a PowerPoint-diákba egyszerű. Ez az oktatóanyag végigvezeti Önt azon, hogyan adhat hozzá hiperhivatkozásokat szöveghez a PowerPointban az Aspose.Slides: Python használatával.

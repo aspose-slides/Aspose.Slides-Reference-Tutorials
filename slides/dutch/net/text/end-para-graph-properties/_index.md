@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint-presentaties maken met opgemaakte tekst
 
 Aspose.Slides voor .NET is een krachtige API waarmee ontwikkelaars PowerPoint-presentaties kunnen maken, bewerken en converteren zonder Microsoft PowerPoint. Dit voorbeeld laat zien hoe u een eenvoudige presentatie maakt met een rechthoekige vorm met opgemaakte tekstalinea's.
@@ -19,11 +13,6 @@ De code creëert een nieuwe presentatie, voegt een rechthoekige vorm toe aan de 
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/end-para-graph-properties" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installatie-instructies
 
 1. Installeren via NuGet Package Manager:
@@ -53,11 +42,3 @@ De code creëert een nieuwe presentatie, voegt een rechthoekige vorm toe aan de 
 - [Aspose.Slides voor .NET-documentatie](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides voor .NET API-referentie](https://reference.aspose.com/slides/net/)
 - [Gratis proefversie downloaden](https://releases.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

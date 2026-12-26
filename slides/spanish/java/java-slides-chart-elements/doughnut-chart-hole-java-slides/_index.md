@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diapositivas del agujero del gráfico de anillos en Java
-
 
 ## Introducción al gráfico de anillos con un agujero en diapositivas de Java
 
@@ -102,11 +95,3 @@ Sí, puede agregar etiquetas a los segmentos del gráfico de anillos usando el `
 ### ¿Es posible agregar un título al gráfico?
 
 ¡Por supuesto! Puedes agregar un título al gráfico usando el `setTitle` método en el `IChart` objeto y proporcionar el texto del título deseado.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

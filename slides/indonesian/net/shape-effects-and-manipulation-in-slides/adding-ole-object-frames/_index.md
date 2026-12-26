@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Bingkai Objek OLE ke Presentasi dengan Aspose.Slides
 
 ## Perkenalan
@@ -92,11 +86,3 @@ A: Ya, Aspose.Slides mendukung format file PowerPoint terbaru, termasuk PPTX.
 A: Tentu saja, Anda dapat menyesuaikan ukuran, posisi, dan properti lainnya dari OLE Object Frame sesuai dengan preferensi Anda.
 ### T: Di mana saya dapat mencari bantuan jika saya menemui tantangan selama implementasi?
 A: Kunjungi [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) untuk dukungan dan panduan komunitas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

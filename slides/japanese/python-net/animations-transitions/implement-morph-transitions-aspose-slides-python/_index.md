@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用して PowerPoint プレゼンテーションにモーフトランジションを実装する
 
 ## 導入
@@ -166,11 +161,3 @@ A5: プレゼンテーションを定期的に保存し、メモリを効率的�
 - **サポートフォーラム**： [Aspose スライドのサポート](https://forum.aspose.com/c/slides/11)
 
 これらのリソースを活用することで、Aspose.Slides for Python の機能をフルに活用し、PowerPoint プレゼンテーションを次のレベルに引き上げることができます。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

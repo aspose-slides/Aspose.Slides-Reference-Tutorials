@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak extrahovat a ukládat písma z prezentací v PowerPointu pomocí Aspose.Slides v Pythonu
 
 ## Zavedení
@@ -163,11 +158,3 @@ Pro více informací a stažení nejnovější verze Aspose.Slides pro Python:
 - [Získejte podporu](https://forum.aspose.com/c/slides/11)
 
 S těmito zdroji jste dobře vybaveni k tomu, abyste se hlouběji ponořili do světa manipulace s PowerPointem pomocí Aspose.Slides pro Python. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

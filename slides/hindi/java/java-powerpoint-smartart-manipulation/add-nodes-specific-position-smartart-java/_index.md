@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके स्मार्टआर्ट में विशिष्ट स्थान पर नोड्स जोड़ें
 
 ## परिचय
@@ -78,11 +72,3 @@ Aspose.Slides विभिन्न PowerPoint प्रारूपों क�
 हां, Aspose.Slides .NET और पायथन सहित कई प्रोग्रामिंग भाषाओं के लिए लाइब्रेरी प्रदान करता है।
 ### क्या Aspose.Slides के लिए कोई परीक्षण संस्करण उपलब्ध है?
 हां, आप यहां से निःशुल्क परीक्षण संस्करण डाउनलोड कर सकते हैं [यहाँ](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

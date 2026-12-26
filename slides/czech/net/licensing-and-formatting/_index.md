@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Licencování a formátování
-
 
 ## Zavedení
 
@@ -39,11 +32,3 @@ Naučte se, jak efektivně používat měřené licencování s Aspose.Slides pr
 Naučte se, jak vylepšit vizuální prvky grafů pomocí Aspose.Slides pro .NET. Přidejte dynamické barvy k datovým bodům pro působivější prezentace.
 ### [Přidání vlastních chybových úseček do grafu](./add-custom-error/)
 Naučte se, jak přidat vlastní chybové úsečky do grafů pomocí Aspose.Slides pro .NET. Vytvářejte, upravujte a upravujte chybové úsečky pro přesnou vizualizaci dat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

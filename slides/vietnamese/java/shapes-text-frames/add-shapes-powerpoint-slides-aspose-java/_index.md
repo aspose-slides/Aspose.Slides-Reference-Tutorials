@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo và thêm hình dạng vào Slide bằng Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -30,7 +25,6 @@ Hãy cùng xem lại các điều kiện tiên quyết trước khi triển khai
 ### Thư viện và phụ thuộc bắt buộc
 - **Aspose.Slides cho Java** phiên bản thư viện 25.4 trở lên.
   
-
 ### Yêu cầu thiết lập môi trường
 - Đã cài đặt JDK 16 trên máy của bạn.
 
@@ -162,11 +156,3 @@ A5: Ghé thăm [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/j
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
 
 Bây giờ bạn đã có các công cụ và kiến thức, đã đến lúc tạo bài thuyết trình động với Aspose.Slides for Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

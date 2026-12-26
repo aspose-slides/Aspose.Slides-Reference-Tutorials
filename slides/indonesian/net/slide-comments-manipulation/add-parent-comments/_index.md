@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Komentar Induk ke Slide menggunakan Aspose.Slides
-
 
 Apakah Anda ingin menyempurnakan presentasi PowerPoint Anda dengan fitur-fitur interaktif? Aspose.Slides for .NET memungkinkan Anda untuk menyertakan komentar dan balasan, sehingga menciptakan pengalaman yang dinamis dan menarik bagi audiens Anda. Dalam tutorial langkah demi langkah ini, kami akan menunjukkan kepada Anda cara menambahkan komentar induk ke slide menggunakan Aspose.Slides for .NET. Mari selami dan jelajahi fitur menarik ini.
 
@@ -168,11 +161,3 @@ Aspose.Slides untuk .NET dirancang untuk bekerja dengan berbagai versi PowerPoin
 
 ### Apakah ada pilihan lisensi yang tersedia untuk Aspose.Slides for .NET?
 Ya, Anda dapat menjelajahi opsi lisensi, termasuk lisensi sementara, di situs web Aspose [Di Sini](https://purchase.aspose.com/buy) atau coba uji coba gratis [Di Sini](https://releases.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

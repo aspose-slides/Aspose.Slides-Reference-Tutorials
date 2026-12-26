@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将演示文稿中的媒体文件导出为 HTML
-
 
 在本教程中，我们将引导您使用 Aspose.Slides for .NET 将演示文稿中的媒体文件导出为 HTML。Aspose.Slides 是一个强大的 API，允许您以编程方式处理 PowerPoint 演示文稿。完成本指南后，您将能够轻松地将演示文稿转换为 HTML 格式。那么，让我们开始吧！
 
@@ -92,11 +85,3 @@ A4：您可以在 Aspose 论坛上寻求支持并提出问题 [这里](https://f
 A5：您可以从 [此链接](https://purchase。aspose.com/buy).
 
 完成本教程后，您将能够使用 Aspose.Slides for .NET 将 PowerPoint 演示文稿中的媒体文件导出为 HTML。尽情享受在线分享您的多媒体演示文稿吧！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

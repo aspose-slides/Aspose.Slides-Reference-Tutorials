@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển đổi bài thuyết trình của bạn: Chuyển đổi hình ảnh SVG thành nhóm hình dạng bằng Aspose.Slides .NET
 
 ## Giới thiệu
@@ -30,7 +25,6 @@ Hãy đảm bảo bạn đã chuẩn bị những điều sau trước khi bắt
 ### Thư viện và phụ thuộc bắt buộc
 - **Aspose.Slides cho .NET**: Thư viện này rất cần thiết để thao tác theo chương trình các tệp PowerPoint. Đảm bảo bạn có phiên bản 21.7 trở lên.
   
-
 ### Yêu cầu thiết lập môi trường
 - Môi trường phát triển hỗ trợ C# (ví dụ: Visual Studio).
 - Kiến thức cơ bản về lập trình .NET.
@@ -150,11 +144,3 @@ Bằng cách chuyển đổi hình ảnh SVG thành các nhóm hình dạng bằ
 - **Tải về**: Nhận phiên bản mới nhất từ [Aspose phát hành](https://releases.aspose.com/slides/net/).
 - **Mua và dùng thử miễn phí**Thăm nom [Trang mua hàng Aspose](https://purchase.aspose.com/buy) để biết thêm thông tin về việc xin giấy phép.
 - **Ủng hộ**: Tham gia thảo luận hoặc tìm kiếm sự trợ giúp tại [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

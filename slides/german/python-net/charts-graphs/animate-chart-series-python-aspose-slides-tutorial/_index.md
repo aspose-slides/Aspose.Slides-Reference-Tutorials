@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Animieren Sie PowerPoint-Diagrammreihen mit Python
 
 ## Einführung
@@ -158,11 +153,3 @@ A5: Überprüfen Sie die Elementindizes und Effekttypen. Überprüfen Sie die Ko
 - **Kostenlose Testversion:** Starten Sie mit einer kostenlosen Testversion unter [Aspose Downloads](https://releases.aspose.com/slides/python-net/).
 - **Temporäre Lizenz:** Beantragen Sie eine vorübergehende Lizenz auf ihrem [Seite mit temporärer Lizenz](https://purchase.aspose.com/temporary-license/).
 - **Unterstützung:** Holen Sie sich Hilfe von der Community auf der [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

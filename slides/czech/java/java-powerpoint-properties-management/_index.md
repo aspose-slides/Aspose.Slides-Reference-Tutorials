@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Správa vlastností Java PowerPointu
-
 
 ## Zavedení
 
@@ -46,11 +39,3 @@ Odemkněte sílu Aspose.Slides pro Javu. Zvládněte správu prezentací s tímt
 Naučte se, jak upravovat vestavěné vlastnosti v prezentacích PowerPointu pomocí Aspose.Slides pro Javu. Vylepšete své prezentace programově.
 ### [Aktualizovat vlastnosti prezentace s novou šablonou](./update-presentation-properties-new-template/)
 Naučte se, jak aktualizovat vlastnosti prezentace pomocí Aspose.Slides pro Javu. Vylepšete své projekty v Javě pomocí bezproblémové úpravy metadat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

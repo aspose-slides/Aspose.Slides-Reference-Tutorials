@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aprire PowerPoint in Java utilizzando Aspose.Slides: una guida completa
 
 ## Introduzione
@@ -164,11 +159,3 @@ Per i file di grandi dimensioni, si consiglia di elaborare le diapositive singol
 - **Supporto:** [Forum Aspose - Categoria Diapositive](https://forum.aspose.com/c/slides/11)
 
 Questa guida fornisce una guida completa all'utilizzo di Aspose.Slides Java per aprire e gestire le presentazioni PowerPoint. Grazie a queste conoscenze, sarai pronto a integrare in modo efficiente la gestione delle presentazioni nelle tue applicazioni Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

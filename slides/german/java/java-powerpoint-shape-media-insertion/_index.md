@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint-Form- und Medieneinfügung
-
 
 ## Einführung
 
@@ -61,11 +54,3 @@ Erfahren Sie, wie Sie mit Aspose.Slides für Java einen Streckungsversatz für d
 Erfahren Sie, wie Sie mit Aspose.Slides für Java Videoinhalte nahtlos in PowerPoint-Präsentationen integrieren. Ihre Folien mit Multimedia-Elementen begeistern Ihr Publikum.
 ### [Videoframe aus Webquelle in PowerPoint hinzufügen](./add-video-frame-web-source-powerpoint/)
 Erfahren Sie, wie Sie Ihre PowerPoint-Präsentationen verbessern können, indem Sie mit Aspose.Slides für Java Videoframes aus Webquellen hinzufügen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

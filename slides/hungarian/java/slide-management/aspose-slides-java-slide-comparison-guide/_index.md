@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diaösszehasonlítás elsajátítása Java-ban az Aspose.Slides segítségével
 
 ## Bevezetés
@@ -155,11 +150,3 @@ Vegye figyelembe a memóriakezelési gyakorlatokat és a hatékony ciklusstrukt�
 - **Ingyenes próbaverzió**: [Próbáld ki az Aspose.Slides-t ingyen](https://releases.aspose.com/slides/java/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

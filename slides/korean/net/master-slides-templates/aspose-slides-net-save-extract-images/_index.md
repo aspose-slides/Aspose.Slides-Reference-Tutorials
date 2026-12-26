@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 활용한 프레젠테이션 관리 마스터링: PowerPoint 파일에서 이미지 저장 및 추출
 
 ## 소개
@@ -168,11 +163,3 @@ Aspose.Slides를 사용할 때 성능을 최적화하려면 다음 사항을 고
 - **지원하다**: 추가 도움이 필요하면 다음을 통해 문의하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 지금 Aspose.Slides로 여정을 시작하고 프레젠테이션 관리 방식을 혁신해보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

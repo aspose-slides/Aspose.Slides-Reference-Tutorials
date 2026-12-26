@@ -7,12 +7,6 @@ weight: 14
 url: /java/java-powerpoint-smartart-manipulation/access-smartart-shape-powerpoint-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Access SmartArt Shape in PowerPoint using Java
 
 ## Introduction
@@ -92,11 +86,3 @@ Yes, you can buy a license [here](https://purchase.aspose.com/buy).
 Yes, you can get support from the Aspose community [here](https://forum.aspose.com/c/slides/11).
 ### How do I get a temporary license for Aspose.Slides for Java?  
 You can obtain a temporary license [here](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

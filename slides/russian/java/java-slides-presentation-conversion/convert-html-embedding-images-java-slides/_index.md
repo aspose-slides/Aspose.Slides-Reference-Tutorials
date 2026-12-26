@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование HTML-встраивание изображений в слайды Java
-
 
 ## Введение в преобразование HTML-встраивание изображений в слайды Java
 
@@ -133,12 +126,3 @@ try {
 ### Как обрабатывать ошибки во время конвертации?
 
 Вы можете заключить код преобразования в блок try-catch для обработки исключений, которые могут возникнуть в процессе преобразования.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

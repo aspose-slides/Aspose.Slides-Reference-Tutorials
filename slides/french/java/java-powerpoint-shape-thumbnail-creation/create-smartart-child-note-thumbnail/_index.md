@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer une miniature de note enfant SmartArt
 
 ## Introduction
@@ -78,11 +72,3 @@ Oui, Aspose.Slides est conçu pour gérer les tâches d’automatisation PowerPo
 Certainement ! Aspose.Slides offre un support complet pour la création et la manipulation de diagrammes SmartArt de complexité variable.
 ### Aspose.Slides offre-t-il un support technique aux développeurs ?
 Oui, Aspose.Slides fournit un support technique dédié aux développeurs via leur [forum](https://forum.aspose.com/c/slides/11) et d'autres chaînes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

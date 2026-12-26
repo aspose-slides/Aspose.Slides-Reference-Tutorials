@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การสร้างและตกแต่งงานนำเสนอด้วย Aspose.Slides Java
 
 การสร้างการนำเสนอแบบไดนามิกอาจเป็นงานที่น่ากังวล โดยเฉพาะอย่างยิ่งเมื่อต้องการทำให้กระบวนการนี้เป็นแบบอัตโนมัติภายในแอปพลิเคชัน Java ของคุณ โชคดีที่ **Aspose.Slides สำหรับ Java** นำเสนอโซลูชันที่มีประสิทธิภาพ ช่วยให้คุณสร้างและจัดการไฟล์ PowerPoint ได้ด้วยการเขียนโปรแกรม คู่มือที่ครอบคลุมนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Slides Java เพื่อสร้างงานนำเสนอได้อย่างง่ายดาย โดยเน้นที่การสร้างสไลด์และเพิ่มองค์ประกอบตกแต่ง
@@ -181,11 +176,3 @@ Aspose.Slides Java สามารถใช้งานได้ในสถา�
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
 
 ด้วยคู่มือนี้ คุณจะพร้อมแล้วที่จะใช้ประโยชน์จาก Aspose.Slides Java สำหรับความต้องการอัตโนมัติในการนำเสนอของคุณ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握使用 Aspose.Slides Java 建立簡報：新增形狀和管理目錄
 
 歡迎閱讀使用 Aspose.Slides for Java 的綜合指南！如果您在以程式設計方式建立簡報或有效管理目錄方面遇到困難，本教學將向您展示如何在投影片中新增橢圓等形狀，同時確保無縫處理目錄。在本指南結束時，您將掌握使用 Aspose.Slides Java 來增強簡報建立工作流程。
@@ -214,11 +209,3 @@ public class AddEllipseShape {
 在本教學中，您已經掌握瞭如何在目錄不存在時建立目錄，以及如何使用 Aspose.Slides for Java 將橢圓形新增至簡報投影片。這些技能可以顯著增強您自動化和管理簡報的方式。 
 
 下一步是什麼？嘗試將這些功能整合到更大的專案中或探索 Aspose.Slides for Java 的更多進階功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

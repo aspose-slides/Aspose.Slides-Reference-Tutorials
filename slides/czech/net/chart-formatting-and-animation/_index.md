@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formátování a animace grafů
-
 
 ## Zavedení
 
@@ -43,11 +36,3 @@ Naučte se, jak přidávat poutavé animace k prvkům kategorií grafů pomocí 
 Naučte se, jak animovat série grafů pomocí Aspose.Slides pro .NET. Vytvářejte dynamické prezentace s poutavými vizualizacemi dat.
 ### [Animace prvků série v grafu](./animating-series-elements/)
 Naučte se animovat série grafů pomocí Aspose.Slides pro .NET. Vytvářejte poutavé prezentace s dynamickými vizuály. Odborný průvodce s příklady kódu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

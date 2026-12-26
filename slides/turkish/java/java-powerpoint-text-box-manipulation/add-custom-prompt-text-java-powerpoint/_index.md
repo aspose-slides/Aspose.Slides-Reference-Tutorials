@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint'te Özel İstem Metni Ekleme
 
 ## giriiş
@@ -79,11 +73,3 @@ Ziyaret edin [Java belgeleri için Aspose.Slides](https://reference.aspose.com/s
 Bir tane alabilirsin [geçici lisans](https://purchase.aspose.com/temporary-license/) Aspose.Slides'ın tüm özelliklerini değerlendirmek için.
 ### Aspose.Slides for Java slaytlara özel animasyonlar eklemeyi destekliyor mu?
 Evet, Aspose.Slides slayt animasyonlarını programlı olarak yönetmek için API'ler sağlar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

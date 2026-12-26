@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Пользовательский угол поворота для текстовой рамки в Java PowerPoint
 
 ## Введение
@@ -72,11 +66,3 @@ Aspose.Slides для Java — это надежная библиотека, ко
 Да, Aspose.Slides разработан для удовлетворения требований корпоративного уровня по созданию и управлению презентациями PowerPoint.
 ### Как получить поддержку по Aspose.Slides для Java?
 Для технической поддержки и взаимодействия с сообществом посетите [Форум Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

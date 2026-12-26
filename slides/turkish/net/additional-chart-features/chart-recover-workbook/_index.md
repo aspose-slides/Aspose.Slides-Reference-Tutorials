@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides .NET'i Grafikten Çalışma Kitabını Kurtarmak İçin Nasıl Kullanabilirsiniz
-
 
 .NET'te PowerPoint sunumlarıyla çalışmak istiyorsanız, Aspose.Slides for .NET hedeflerinize ulaşmanıza yardımcı olabilecek güçlü bir kütüphanedir. Bu eğitimde, Aspose.Slides for .NET kullanarak bir PowerPoint sunumundaki bir grafikten bir çalışma kitabını kurtarma sürecinde size rehberlik edeceğiz. Bu güçlü özellik, sunumlarınızdaki grafiklerden veri çıkarmanız gerektiğinde faydalı olabilir. Süreci, takip etmesi kolay adımlara bölerek bu görevi nasıl başaracağınıza dair net bir anlayışa sahip olmanızı sağlayacağız.
 
@@ -109,11 +102,3 @@ Aspose.Slides for .NET için bir lisans satın almak üzere Aspose web sitesini 
 ### 5. SEO optimizasyonu için maksimum başlık uzunluğu nedir?
 
 SEO optimizasyonu için başlığınızı arama motoru sonuçlarında düzgün görüntülenmesini sağlamak amacıyla 60 karakterin altında tutmanız önerilir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

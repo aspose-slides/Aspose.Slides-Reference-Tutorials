@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java でプレゼンテーション作成をマスターする: 図形の追加とディレクトリの管理
 
 Aspose.Slides for Java の活用方法を網羅したガイドへようこそ！プログラムによるプレゼンテーションの作成やディレクトリの効率的な管理にお困りの方は、このチュートリアルで、ディレクトリをシームレスに処理しながら、スライドに楕円などの図形を追加する方法をご覧ください。このガイドを読み終える頃には、Aspose.Slides for Java の使い方をマスターし、プレゼンテーション作成ワークフローを強化できるようになります。
@@ -214,11 +209,3 @@ Aspose.Slides Java の使用を最適化することが重要です。
 このチュートリアルでは、Aspose.Slides for Java を使用して、ディレクトリが存在しない場合は作成する方法と、プレゼンテーションスライドに楕円を追加する方法を習得しました。これらのスキルは、プレゼンテーションの自動化と管理を大幅に向上させるのに役立ちます。 
 
 次のステップは？これらの機能をより大きなプロジェクトに統合してみるか、Aspose.Slides for Java のより高度な機能を調べてみましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

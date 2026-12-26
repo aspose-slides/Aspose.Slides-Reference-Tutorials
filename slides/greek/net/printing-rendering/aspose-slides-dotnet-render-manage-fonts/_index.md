@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να χρησιμοποιήσετε το Aspose.Slides για .NET για την απόδοση και τη διαχείριση διαφανειών PowerPoint
 
 ## Εισαγωγή
@@ -175,11 +170,3 @@ foreach (IFontData fontData in embeddedFonts)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
 
 Μη διστάσετε να πειραματιστείτε και να ενσωματώσετε αυτές τις λύσεις στα έργα σας. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

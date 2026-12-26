@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Felsorolásjelek formátumkinyerésének elsajátítása PowerPointban az Aspose.Slides segítségével Python fejlesztőknek
 
 ## Bevezetés
@@ -171,11 +166,3 @@ A4: Teljesen egyetértek. Az Aspose.Slides lehetővé teszi a felsorolásjelek s
 
 **5. kérdés: Van-e korlátja a módszerrel feldolgozható diák számára?**
 V5: A gyakorlati korlát a rendszermemóriától és a teljesítménytől függ, különösen a nagyon nagyméretű prezentációk esetében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

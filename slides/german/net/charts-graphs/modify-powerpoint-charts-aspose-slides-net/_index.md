@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So ändern Sie PowerPoint-Diagramme mit Aspose.Slides für .NET
 
 ## Einführung
@@ -169,11 +164,3 @@ A: Die Begrenzung hängt von den Ressourcen Ihres Systems ab. Größere Präsent
 - **Kostenlose Testversion:** [Testen Sie Aspose.Slides kostenlos](https://releases.aspose.com/slides/net/)
 - **Temporäre Lizenz:** [Holen Sie sich eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum:** [Aspose Community-Foren](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

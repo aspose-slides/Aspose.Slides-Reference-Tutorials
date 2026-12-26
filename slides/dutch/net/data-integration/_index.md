@@ -5,11 +5,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-zelfstudies voor gegevensintegratie voor Aspose.Slides .NET
 
 Onze tutorials over data-integratie laten zien hoe u datagestuurde presentaties maakt met Aspose.Slides in .NET. Deze gedetailleerde handleidingen laten zien hoe u verbinding maakt met verschillende gegevensbronnen, dynamische diagramgeneratie implementeert, datagebonden tabellen maakt en automatisch presentatiecontent vult. Elke tutorial bevat praktische C#-codevoorbeelden voor veelvoorkomende data-integratiescenario's, waarmee u applicaties kunt bouwen die bedrijfsgegevens met minimale handmatige inspanning kunnen omzetten in aantrekkelijke visuele presentaties.
@@ -35,11 +30,3 @@ Leer hoe u presentaties kunt verbeteren met Aspose.Slides .NET. Voeg hyperlinks 
 - [Download Aspose.Slides voor Net](https://releases.aspose.com/slides/net/)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

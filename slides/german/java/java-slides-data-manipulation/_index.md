@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java-Folien Datenmanipulation
-
 
 Sind Sie bereit, die Kunst der Java Slides-Datenmanipulation zu meistern? Dann sind Sie hier richtig. In diesem umfassenden Leitfaden führen wir Sie durch die Feinheiten der Verwendung von Aspose.Slides für Java zum Erstellen, Bearbeiten und Optimieren Ihrer Folienpräsentationen. Egal, ob Sie ein erfahrener Entwickler sind oder gerade erst in die Welt von Java Slides einsteigen – unsere Tutorials vermitteln Ihnen das nötige Wissen und die nötigen Fähigkeiten.
 
@@ -104,11 +97,3 @@ Erfahren Sie, wie Sie mit Aspose.Slides für Java dynamische Kreisdiagramme mit 
 Erfahren Sie, wie Sie Callouts für Datenbeschriftungen in Aspose.Slides für Java einrichten. Schritt-für-Schritt-Anleitung mit Quellcode.
 ### [Festlegen des Datumsformats für die Kategorieachse in Java-Folien](./setting-date-format-category-axis-java-slides/)
 Erfahren Sie, wie Sie mit Aspose.Slides für Java ein Datumsformat für die Kategorieachse in einem PowerPoint-Diagramm festlegen. Schritt-für-Schritt-Anleitung mit Quellcode.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

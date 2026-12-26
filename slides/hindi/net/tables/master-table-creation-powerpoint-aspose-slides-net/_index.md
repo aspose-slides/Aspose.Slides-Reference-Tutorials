@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides के साथ PowerPoint में तालिका निर्माण और अनुकूलन में महारत हासिल करें
 
 ## परिचय
@@ -204,11 +199,3 @@ Aspose.Slides के साथ काम करते समय, प्रदर
 ## संसाधन
 - [आधिकारिक Aspose.Slides दस्तावेज़ीकरण](https://reference.aspose.com/slides/net/)
 - [Aspose.Slides उत्पाद पृष्ठ](https://products.aspose.com/slides/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

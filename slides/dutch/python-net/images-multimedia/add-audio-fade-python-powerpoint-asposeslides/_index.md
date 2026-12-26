@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Verbeter PowerPoint-presentaties: voeg audio-in- en -uitfaden toe met Aspose.Slides voor Python
 
 ## Invoering
@@ -208,11 +203,3 @@ A5: Gebruik Aspose.Slides samen met bibliotheken zoals PyDub of moviepy voor ver
 - **Downloaden:** [Download Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **Aankoop:** [Koop een licentie](https://purchase.aspose.com/buy)
 - **Gratis proefperiode:** [Begin hier](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides .NET 擷取有效表值：開發人員綜合指南
 
 了解使用 Aspose.Slides .NET 擷取和操作 PowerPoint 簡報中的表格值的基本知識，並增強您的簡報管理技能。
@@ -182,11 +177,3 @@ A5：高效率的記憶體管理和資源使用至關重要。始終正確關閉
 - **文件:** [Aspose.Slides for .NET 參考](https://reference.aspose.com/slides/net/)
 - **下載：** [發佈 Aspose.Slides for .NET](https://releases.aspose.com/slides/net/)
 - **購買：** [購買 Aspose.Slides](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint diák létrehozása AutoShapes-szel az Aspose.Slides for Java használatával
 ## Bevezetés
 A dinamikus prezentációk programozott létrehozása időt takaríthat meg és növelheti a projektek közötti egységességet. Akár jelentések automatizálásáról, akár menet közbeni diavetítések létrehozásáról van szó, a Java nyelvű diák létrehozásának elsajátítása felbecsülhetetlen értékű. Ez az útmutató végigvezeti Önt könyvtárak létrehozásán, PowerPoint-bemutatók generálásán, automatikus alakzatok hozzáadásán, szöveg formázásán felsorolásjelekkel és a munka mentésén az Aspose.Slides for Java segítségével.
@@ -147,11 +142,3 @@ Részletesebb információkért és támogatásért:
 - **Ingyenes próbaverzió és ideiglenes licenc:** [Aspose letöltések](https://releases.aspose.com/slides/java/) & [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum:** [Tegyen fel kérdéseket az Aspose fórumon](https://forum.aspose.com/c/slides/11)
 Kísérletezz ezekkel a technikákkal, és fedezd fel, hogyan illeszkedhetnek a projektjeidbe. Jó programozást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

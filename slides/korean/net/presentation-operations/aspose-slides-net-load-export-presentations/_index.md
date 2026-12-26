@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET 마스터하기: 프레젠테이션의 효율적인 로딩 및 내보내기
 ## 소개
 프레젠테이션 파일 관리는 어려울 수 있습니다. 특히 서로 다른 시스템에서 글꼴 스타일이 일관되지 않은 경우 더욱 그렇습니다. 이 튜토리얼에서는 **.NET용 Aspose.Slides** 지정된 기본 글꼴로 프레젠테이션을 로드하고 다양한 형식으로 원활하게 내보낼 수 있습니다. 해외 사용자를 위한 슬라이드를 준비하거나 여러 플랫폼에서 일관성을 유지하든, 이러한 기능은 워크플로우를 향상시켜 줍니다.
@@ -154,11 +149,3 @@ Aspose.Slides for .NET을 프로젝트에 통합하면 사용자 지정 글꼴�
 - **지원 포럼**: [Aspose.Slides 커뮤니티 지원](https://forum.aspose.com/c/slides/11)
 
 지금 당장 Aspose.Slides for .NET을 사용하여 프레젠테이션 관리를 마스터하는 여정을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

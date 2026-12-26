@@ -7,12 +7,6 @@ weight: 22
 url: /java/java-powerpoint-smartart-manipulation/change-text-smartart-node-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Change Text on SmartArt Node using Java
 
 ## Introduction
@@ -68,11 +62,3 @@ Certainly, you can modify various properties like color, size, and shape using A
 Yes, Aspose.Slides supports a wide range of SmartArt layouts, allowing you to choose the one that best suits your presentation needs.
 ### Where can I find more resources and support for Aspose.Slides?
 You can visit the [Aspose.Slides documentation](https://reference.aspose.com/slides/java/) for detailed API references and tutorials. Additionally, you can seek help from the [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) or consider purchasing a [temporary license](https://purchase.aspose.com/temporary-license/) for professional support.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

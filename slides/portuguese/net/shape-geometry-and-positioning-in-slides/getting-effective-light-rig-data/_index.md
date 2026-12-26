@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dominando dados eficazes de equipamentos de iluminação com Aspose.Slides
 
 ## Introdução
@@ -72,11 +66,3 @@ A documentação está disponível [aqui](https://reference.aspose.com/slides/ne
 Visite o fórum de suporte [aqui](https://forum.aspose.com/c/slides/11).
 ### Posso comprar uma licença temporária para o Aspose.Slides para .NET?
 Sim, você pode obter uma licença temporária [aqui](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

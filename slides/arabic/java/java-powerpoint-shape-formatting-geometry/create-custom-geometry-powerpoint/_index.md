@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء هندسة مخصصة في PowerPoint
 
 ## مقدمة
@@ -114,11 +108,3 @@ Aspose.Slides for Java عبارة عن مكتبة قوية تتيح لمطوري
 لا يلزم إجراء أي إعداد خاص بخلاف تثبيت JDK وإدراج مكتبة Aspose.Slides في مشروعك.
 ### أين يمكنني الحصول على الدعم لـ Aspose.Slides؟
 يمكنك الحصول على الدعم من [منتدى دعم Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

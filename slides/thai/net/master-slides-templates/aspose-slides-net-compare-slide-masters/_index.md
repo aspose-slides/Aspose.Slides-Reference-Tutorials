@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเปรียบเทียบ Slide Masters โดยใช้ Aspose.Slides .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -165,11 +160,3 @@ for (int i = 0; i < presentation1.Masters.Count; i++)
 - [เวอร์ชันทดลองใช้งานฟรี](https://releases.aspose.com/slides/net/)
 - [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

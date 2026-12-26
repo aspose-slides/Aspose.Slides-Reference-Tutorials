@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Specifieke grafiekreeksgegevenspunten wissen met Aspose.Slides .NET
-
 
 Aspose.Slides voor .NET is een krachtige bibliotheek waarmee u programmatisch met PowerPoint-presentaties kunt werken. In deze tutorial begeleiden we u bij het wissen van specifieke datapunten in een grafiekreeks in een PowerPoint-presentatie met Aspose.Slides voor .NET. Aan het einde van deze tutorial kunt u eenvoudig datapunten in grafieken bewerken.
 
@@ -103,11 +96,3 @@ Ja, u kunt het uiterlijk van diagrammen aanpassen door hun eigenschappen, zoals 
 
 ### Bestaat er een community of ontwikkelaarscommunity voor Aspose.Slides voor .NET?
 Ja, u kunt lid worden van de Aspose-community op hun forum voor discussies, vragen en het delen van uw ervaringen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

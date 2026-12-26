@@ -7,14 +7,7 @@ weight: 12
 url: /java/image-handling/add-image-from-svg-object-from-external-resource-in-java-slides/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Image from SVG Object from External Resource in Java Slides
-
 
 ## Introduction to Add Image from SVG Object from External Resource in Java Slides
 
@@ -126,11 +119,3 @@ Yes, Aspose.Slides for Java is compatible with the latest Java versions. Make su
 ### Can I apply animations to SVG images added to slides?
 
 Yes, you can apply animations to SVG images in your slides using Aspose.Slides to create dynamic presentations.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

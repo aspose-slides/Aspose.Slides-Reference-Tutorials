@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint 차트 생성 자동화 - 단계별 가이드
 
 PowerPoint에서 차트 생성을 자동화하면 프레젠테이션의 시각적 효과를 크게 향상시키고 수동 데이터 시각화 작업에 소요되는 시간을 절약할 수 있습니다. 이 종합 가이드는 Aspose.Slides for Python을 사용하여 PowerPoint 프레젠테이션에서 차트를 만들고 사용자 지정하는 방법을 중점적으로 다루며, 워크플로우를 간소화하려는 개발자에게 이상적입니다.
@@ -185,11 +180,3 @@ Aspose.Slides for Python을 사용하여 PowerPoint 프레젠테이션을 초기
 - [Aspose.Slides 다운로드](https://releases.aspose.com/slides/python-net/)
 - [라이센스 구매](https://purchase.aspose.com/buy)
 - [무료 체험판](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

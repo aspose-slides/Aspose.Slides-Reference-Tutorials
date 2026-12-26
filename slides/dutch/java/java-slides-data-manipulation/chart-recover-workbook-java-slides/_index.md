@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafiekherstelwerkmap in Java-dia's
-
 
 ## Inleiding tot het werkboek Grafiekherstel in Java Dia's
 
@@ -117,11 +110,3 @@ Absoluut! Aspose.Slides voor Java is een krachtige bibliotheek voor het automati
 ### Hoe kan ik toegang krijgen tot verdere documentatie voor Aspose.Slides voor Java?
 
 Voor gedetailleerde documentatie en referenties over Aspose.Slides voor Java, bezoek de documentatiepagina op [hier](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

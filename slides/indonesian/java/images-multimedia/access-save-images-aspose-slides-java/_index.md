@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengakses dan Menyimpan Gambar dalam Presentasi Menggunakan Aspose.Slides Java
 
 Di dunia digital saat ini, mengelola konten presentasi secara efektif sangat penting untuk menyampaikan informasi dengan jelas dan efisien. Tutorial ini menyediakan panduan lengkap tentang penggunaan Aspose.Slides untuk Java guna mengakses, menyimpan, dan mengoptimalkan gambar dari presentasi.
@@ -177,11 +172,3 @@ Langkah selanjutnya dapat mencakup penjelajahan fitur-fitur Aspose.Slides yang l
 - [Uji Coba Gratis](https://releases.aspose.com/slides/java/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

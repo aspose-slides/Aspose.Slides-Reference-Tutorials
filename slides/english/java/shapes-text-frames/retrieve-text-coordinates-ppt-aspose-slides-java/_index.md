@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Retrieve Text Portion Coordinates in PowerPoint Slides Using Aspose.Slides for Java
 
 ## Introduction
@@ -151,11 +146,3 @@ Retrieving text portion coordinates with Aspose.Slides for Java enables automati
 - **Download:** Get the library from [Aspose.Slides Releases](https://releases.aspose.com/slides/java/)
 - **Purchase and Licensing:** Learn more about purchasing and licensing at [Aspose Purchase](https://purchase.aspose.com/buy)
 - **Free Trial:** Start a free trial with [Aspose Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा में Aspose.Slides का उपयोग करके एनिमेशन के साथ PPTX को HTML5 में बदलें
 
 ## परिचय
@@ -174,11 +169,3 @@ Aspose.Slides का उपयोग करते समय इष्टतम �
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides और Java के साथ अपनी यात्रा जारी रखते हुए इन संसाधनों का अन्वेषण करें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

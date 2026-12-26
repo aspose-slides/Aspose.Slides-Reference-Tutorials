@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастерство создания слайдов: добавление и настройка текста в слайдах .NET с помощью Aspose.Slides
 
 ## Введение
@@ -159,11 +154,3 @@ Aspose.Slides для .NET — это не просто добавление те
 - **Документация:** Изучите подробные руководства на сайте [Документация Aspose](https://reference.aspose.com/slides/net/).
 - **Скачать:** Доступ к последней версии с [Страница релизов](https://releases.aspose.com/slides/net/).
 - **Покупка и пробная версия:** Узнайте больше о вариантах лицензирования и бесплатных пробных версиях на сайте [страница покупки](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

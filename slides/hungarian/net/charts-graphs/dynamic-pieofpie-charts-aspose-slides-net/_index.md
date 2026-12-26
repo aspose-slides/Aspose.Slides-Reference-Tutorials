@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dinamikus PieOfPie diagramok létrehozása PowerPointban az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -190,11 +185,3 @@ Készen állsz fejleszteni prezentációs készségeidet? Vezesd be ezeket a meg
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
 
 Fedezd fel ezeket az anyagokat, hogy elmélyítsd az Aspose.Slides megértését és bővítsd a képességeidet. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

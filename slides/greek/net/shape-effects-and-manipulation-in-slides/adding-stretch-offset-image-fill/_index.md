@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη μετατόπισης τεντώματος για γέμισμα εικόνας σε παρουσιάσεις PowerPoint
 
 ## Εισαγωγή
@@ -79,11 +73,3 @@ pres.Save(dataDir + "AddStretchOffsetForImageFill_out.pptx", SaveFormat.Pptx);
 Ανατρέξτε στο [απόδειξη με έγγραφα](https://reference.aspose.com/slides/net/) για λεπτομερείς πληροφορίες.
 ### Μπορώ να αγοράσω το Aspose.Slides για .NET;
 Ναι, μπορείτε να αγοράσετε το προϊόν [εδώ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

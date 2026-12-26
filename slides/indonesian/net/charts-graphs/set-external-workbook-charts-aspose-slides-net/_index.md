@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menggunakan Aspose.Slides .NET untuk Menetapkan Buku Kerja Eksternal sebagai Sumber Data Bagan
 ## Perkenalan
 Membuat bagan yang menarik secara visual dalam presentasi sangat penting untuk mengomunikasikan wawasan berbasis data secara efektif. Mengelola data bagan secara terpisah dari file presentasi bisa jadi merepotkan. Dengan Aspose.Slides untuk .NET, Anda dapat menautkan buku kerja eksternal sebagai sumber data untuk bagan Anda, menyederhanakan alur kerja Anda dan menjaga data Anda tetap teratur. Tutorial ini akan memandu Anda dalam mengimplementasikan fitur "Tetapkan Data Bagan dari Buku Kerja Eksternal" menggunakan Aspose.Slides .NET.
@@ -143,11 +138,3 @@ Kami menganjurkan Anda untuk mencoba menerapkan teknik-teknik ini dalam proyek A
 - [Uji Coba Gratis untuk Evaluasi](https://releases.aspose.com/slides/net/)
 - [Minta Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

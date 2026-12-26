@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αντιγραφή διαφάνειας σε ακριβή θέση σε διαφορετική παρουσίαση
-
 
 ## Εισαγωγή στο Aspose.Slides για .NET
 
@@ -102,11 +95,3 @@ destinationPresentation.Save("modified.pptx", SaveFormat.Pptx);
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση και παραδείγματα για το Aspose.Slides;
 
 Μπορείτε να βρείτε ολοκληρωμένη τεκμηρίωση και παραδείγματα για το Aspose.Slides για .NET στην τεκμηρίωση: [Aspose.Slides για τεκμηρίωση .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

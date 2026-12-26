@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menjelajahi Properti Presentasi dengan Aspose.Slides
-
 
 Dalam dunia komunikasi digital yang terus berkembang, presentasi yang menarik adalah suatu keharusan. Apakah Anda seorang profesional berpengalaman atau baru memulai perjalanan Anda dalam presentasi slide Java, menguasai seni properti presentasi sangatlah penting. Untungnya, Aspose.Slides untuk Java menyediakan seperangkat alat dan fitur yang hebat untuk membuat presentasi Anda bersinar.
 
@@ -65,11 +58,3 @@ Pelajari cara memeriksa proteksi presentasi di slide Java menggunakan Aspose.Sli
 Optimalkan Java Slide Show Anda dengan Aspose.Slides. Buat presentasi yang menarik dengan pengaturan yang disesuaikan. Jelajahi panduan langkah demi langkah dan Tanya Jawab Umum.
 ### [Properti Rekomendasi Hanya Baca di Java Slides](./read-only-recommended-properties-in-java-slides/)
 Pelajari cara mengaktifkan properti Read-Only Recommended dalam presentasi PowerPoint Java menggunakan Aspose.Slides untuk Java. Ikuti panduan langkah demi langkah kami dengan contoh kode sumber untuk meningkatkan keamanan presentasi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

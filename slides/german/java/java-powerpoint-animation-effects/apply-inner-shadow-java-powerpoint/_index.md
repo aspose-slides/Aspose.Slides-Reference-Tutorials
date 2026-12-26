@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wenden Sie inneren Schatten in Java-PowerPoint-Präsentationen an
 
 ## Einführung
@@ -102,11 +96,3 @@ Sie können verschiedene Formen hinzufügen, indem Sie `addAutoShape` Methode un
 Ja, Sie können verschiedene Parameter des Schatteneffekts, wie Unschärferadius, Richtung, Entfernung und Farbe, an Ihre Bedürfnisse anpassen.
 ### Wo finde ich ausführlichere Dokumentation?
 Weitere Informationen finden Sie im [Aspose.Slides-Dokumentation](https://reference.aspose.com/slides/java/) für detaillierte Informationen und Beispiele.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

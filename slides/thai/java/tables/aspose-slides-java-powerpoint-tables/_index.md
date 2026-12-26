@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างและปรับแต่งตารางใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Java
 
 ในสภาพแวดล้อมดิจิทัลที่เปลี่ยนแปลงอย่างรวดเร็วในปัจจุบัน การสร้างงานนำเสนอแบบไดนามิกอย่างรวดเร็วถือเป็นสิ่งสำคัญสำหรับผู้เชี่ยวชาญในอุตสาหกรรมต่างๆ การเพิ่มตารางสามารถช่วยเพิ่มความชัดเจนของข้อมูลในรายงานธุรกิจและงานนำเสนอด้านการศึกษาได้อย่างมาก อย่างไรก็ตาม การแทรกและจัดรูปแบบตารางด้วยตนเองใน PowerPoint อาจใช้เวลานาน บทช่วยสอนนี้ใช้ประโยชน์จาก Aspose.Slides สำหรับ Java เพื่อสร้างและปรับแต่งตารางภายในงานนำเสนอ PowerPoint โดยอัตโนมัติ ช่วยให้คุณประหยัดเวลาและความพยายามอันมีค่า
@@ -199,11 +194,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/table.pptx", SaveFormat.Pptx);
 - "Aspose.Slides สำหรับ Java"
 - “สร้างตาราง PowerPoint”
 - “ปรับแต่งการนำเสนอ PowerPoint ด้วยโปรแกรม”
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

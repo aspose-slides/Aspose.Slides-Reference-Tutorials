@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्लाइड पर ग्रेडिएंट पृष्ठभूमि लागू करें
-
 
 प्रेजेंटेशन डिज़ाइन की दुनिया में, अपने दर्शकों को आकर्षित करने के लिए विज़ुअली शानदार स्लाइड बनाना ज़रूरी है। इसे हासिल करने का एक तरीका है अपनी स्लाइड्स पर ग्रेडिएंट बैकग्राउंड लगाना। Aspose.Slides for .NET इस काम को आसान बनाता है, जिससे आप पेशेवर प्रेजेंटेशन बना सकते हैं। इस चरण-दर-चरण गाइड में, हम आपको Aspose.Slides for .NET का उपयोग करके स्लाइड पर ग्रेडिएंट बैकग्राउंड लगाने की प्रक्रिया के बारे में बताएँगे।
 
@@ -107,12 +100,3 @@ pres.Save(dataDir + "ContentBG_Grad_out.pptx", SaveFormat.Pptx);
 
 ### प्रस्तुति डिज़ाइन के लिए Aspose.Slides for .NET अन्य कौन सी सुविधाएँ प्रदान करता है?
 Aspose.Slides for .NET कई प्रकार की सुविधाएँ प्रदान करता है, जिसमें स्लाइड निर्माण, संपादन और हेरफेर, चार्ट और तालिका प्रबंधन, और विभिन्न प्रारूपों में निर्यात करना शामिल है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

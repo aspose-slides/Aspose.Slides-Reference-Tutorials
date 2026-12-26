@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vonalak formázása a PowerPointban
 
 ## Bevezetés
@@ -95,11 +89,3 @@ Igen, az Aspose.Slides Java-ban számos alakzatot támogat, és a vonalak szüks
 Igen, ingyenes próbaverziót kaphatsz a következőtől: [itt](https://releases.aspose.com/).
 ### Hol találok részletesebb dokumentációt?
 Részletes dokumentáció elérhető a [dokumentációs oldal](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

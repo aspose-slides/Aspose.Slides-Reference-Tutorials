@@ -7,12 +7,6 @@ weight: 21
 url: /net/shape-effects-and-manipulation-in-slides/applying-animations-to-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Shape Animations Made Easy with Aspose.Slides
 
 ## Introduction
@@ -89,11 +83,3 @@ Explore the [documentation](https://reference.aspose.com/slides/net/) and seek a
 Yes, you can acquire a license [here](https://purchase.aspose.com/buy) to unlock the full potential of Aspose.Slides.
 ### Can I try Aspose.Slides before purchasing?
 Certainly! Utilize the [free trial](https://releases.aspose.com/) to experience the capabilities of Aspose.Slides before making a commitment.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

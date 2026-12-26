@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer valores de altura de fuente local en PowerPoint usando Java
 
 ## Introducción
@@ -73,11 +67,3 @@ Sí, puedes obtener una prueba gratuita [aquí](https://releases.aspose.com/).
 Para obtener ayuda, visite el sitio [Foro de Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### ¿Dónde puedo comprar una licencia de Aspose.Slides para Java?
 Puedes comprar una licencia [aquí](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

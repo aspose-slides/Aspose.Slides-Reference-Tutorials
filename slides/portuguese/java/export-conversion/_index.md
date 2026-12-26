@@ -5,11 +5,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriais de exportação e conversão de PowerPoint para Aspose.Slides Java
 
 Nossos tutoriais de exportação e conversão oferecem orientações abrangentes para transformar apresentações do PowerPoint em diversos formatos de saída usando o Aspose.Slides em Java. Estes guias passo a passo abordam a conversão para PDF, HTML, SVG, formatos de imagem, vídeo e outros tipos de documentos, com controle preciso sobre as configurações de saída. Cada tutorial inclui exemplos práticos de código Java para cenários comuns de conversão, ajudando você a criar uma funcionalidade de exportação flexível que mantém a fidelidade da apresentação em diferentes formatos de distribuição.
@@ -134,11 +129,3 @@ Aprenda a definir tamanhos de página PDF personalizados para apresentações us
 - [Baixe Aspose.Slides para Java](https://releases.aspose.com/slides/java/)
 - [Suporte gratuito](https://forum.aspose.com/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ใช้เอฟเฟกต์เงาภายนอกใน Java PowerPoint
 
 ## การแนะนำ
@@ -122,11 +116,3 @@ Aspose.Slides สำหรับ Java เป็นไลบรารีอัน
 คุณสามารถขอใบอนุญาตชั่วคราวได้จาก [เว็บไซต์อาโพส](https://purchase-aspose.com/temporary-license/).
 ### ฉันสามารถหาตัวอย่างและเอกสารประกอบเพิ่มเติมสำหรับ Aspose.Slides ได้จากที่ใด
 คุณสามารถค้นหาตัวอย่างเพิ่มเติมและเอกสารรายละเอียดได้ที่ [หน้าเอกสาร Aspose.Slides](https://reference-aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

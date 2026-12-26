@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Visibilità del piè di pagina principale in PowerPoint utilizzando Aspose.Slides per .NET
 
 ## Introduzione
@@ -186,11 +181,3 @@ Ti invitiamo a provare a implementare queste soluzioni nei tuoi progetti. Esplor
 - [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Con queste risorse, sarai pronto per iniziare a migliorare le tue presentazioni PowerPoint utilizzando Aspose.Slides per .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

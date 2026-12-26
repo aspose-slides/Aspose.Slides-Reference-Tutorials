@@ -49,10 +49,6 @@ url: /el/java/animations-transitions/mastering-pptx-transitions-java-aspose-slid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κατακτώντας τις τροποποιήσεις μεταβάσεων PPTX σε Java με Aspose.Slides
 
 Σε αυτόν τον οδηγό θα ανακαλύψετε **πώς να προσθέσετε την εξάρτηση Aspose Slides Maven** και στη συνέχεια να τη χρησιμοποιήσετε για **τροποποίηση των μεταβάσεων PPTX** προγραμματιστικά. Είτε χρειάζεστε να αλλάξετε το χρόνο των κινούμενων γραφικών, να εφαρμόσετε ένα ομοιόμορφο στυλ μετάβασης, είτε να αυτοματοποιήσετε τις παρουσιάσεις για pipelines CI/CD, τα παρακάτω βήματα σας δίνουν πλήρη έλεγχο σε κάθε εφέ διαφάνειας σε μια ροή εργασίας βασισμένη σε Java.
@@ -256,10 +252,3 @@ A: Ναι—ακολουθήστε βέλτιστες πρακτικές όπω�
 - [aspose slides maven dependency: Προσθήκη και Διαμόρφωση Διαγραμμάτων σε Παρουσιάσεις Χρησιμοποιώντας Aspose.Slides for Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Προηγμένες Κινήσεις Διαφάνειας Aspose Slides Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [Μετατροπή PPTX σε HTML5 με Κινήσεις Χρησιμοποιώντας Aspose.Slides σε Java](/slides/java/export-conversion/convert-pptx-to-html5-animations-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

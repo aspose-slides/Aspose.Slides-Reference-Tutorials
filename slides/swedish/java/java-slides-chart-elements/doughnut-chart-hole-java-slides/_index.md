@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hål i ringdiagram i Java-bilder
-
 
 ## Introduktion till ringdiagram med ett hål i Java-bilder
 
@@ -102,11 +95,3 @@ Ja, du kan lägga till etiketter i ringdiagramsegmenten med hjälp av `setDataPo
 ### Är det möjligt att lägga till en titel i diagrammet?
 
 Visst! Du kan lägga till en titel till diagrammet med hjälp av `setTitle` metod på `IChart` objektet och ange önskad titeltext.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

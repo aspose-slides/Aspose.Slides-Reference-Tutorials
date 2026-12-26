@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint에서 SmartArt 마스터하기
 ## 소개
 파워포인트는 비즈니스 커뮤니케이션에 필수적인 도구로, 아이디어를 시각적으로 표현할 수 있도록 도와줍니다. 하지만 매력적인 슬라이드를 만드는 데는 시간이 많이 걸릴 수 있습니다. **Python용 Aspose.Slides** SmartArt 도형을 사용하여 슬라이드를 만드는 과정을 자동화하고 향상시켜 이 과정을 간소화합니다.
@@ -181,11 +176,3 @@ A5: 생성 과정에서 예외를 포착하고 관리하려면 try-except 블록
 - **무료 체험**: [무료 체험판을 받아보세요](https://releases.aspose.com/slides/python-net/)
 - **임시 면허**: [임시 면허 취득](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा पावरपॉइंट मैनिपुलेशन में महारत हासिल करना: Aspose.Slides के साथ शेप बेवल डेटा निकालना
 
 ## परिचय
@@ -31,7 +26,6 @@
 इस सुविधा को क्रियान्वित करने के लिए आपको निम्न की आवश्यकता होगी:
 - **जावा के लिए Aspose.Slides**: एक शक्तिशाली लाइब्रेरी जिसे विशेष रूप से PowerPoint फ़ाइलों के प्रबंधन के लिए डिज़ाइन किया गया है। इस ट्यूटोरियल में इस्तेमाल किया गया संस्करण है `25.4` के साथ `jdk16` वर्गीकारक.
   
-
 ### पर्यावरण सेटअप आवश्यकताएँ
 
 सुनिश्चित करें कि आपकी मशीन पर निम्नलिखित सेटअप है:
@@ -190,11 +184,3 @@ Aspose.Slides का उपयोग करते समय प्रदर्�
 - **मुफ्त परीक्षण**: [निशुल्क आजमाइश शुरु करें](https://releases.aspose.com/slides/java/)
 - **अस्थायी लाइसेंस**: [यहां अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

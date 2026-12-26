@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่ามุมเส้นเชื่อมต่อใน PowerPoint
 
 ## การแนะนำ
@@ -88,11 +82,3 @@ Aspose.Slides พยายามอย่างเต็มที่เพื่
 แน่นอน! Aspose.Slides มีตัวเลือกมากมายในการปรับแต่งเส้นเชื่อมต่อ รวมถึงสไตล์ ความหนา และจุดสิ้นสุด ช่วยให้คุณสร้างการนำเสนอที่น่าสนใจทางสายตาได้
 ### ฉันสามารถค้นหาการสนับสนุนสำหรับแบบสอบถามที่เกี่ยวข้องกับ Aspose.Slides ได้ที่ไหน
 คุณสามารถเยี่ยมชม [ฟอรั่ม Aspose.Slides](https://forum.aspose.com/c/slides/11) เพื่อขอความช่วยเหลือเกี่ยวกับคำถามหรือปัญหาใดๆ ที่คุณพบในระหว่างกระบวนการพัฒนาของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

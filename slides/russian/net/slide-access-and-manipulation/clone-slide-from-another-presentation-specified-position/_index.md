@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Клонировать слайд из другой презентации в указанное место
-
 
 ## Введение в клонирование слайдов из разных презентаций в указанное положение
 
@@ -145,11 +138,3 @@ namespace SlideCloningDemo
 ### Где я могу найти более подробную информацию об Aspose.Slides для .NET?
 
 Вы можете обратиться к [документация](https://reference.aspose.com/slides/net/) для получения подробной информации, примеров и ссылок на API, связанных с Aspose.Slides для .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

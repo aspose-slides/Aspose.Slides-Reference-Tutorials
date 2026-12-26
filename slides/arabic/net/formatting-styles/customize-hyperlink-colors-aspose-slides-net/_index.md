@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Slides .NET: تخصيص ألوان الارتباطات التشعبية في PowerPoint
 
 ## مقدمة
@@ -193,11 +188,3 @@ shape2.TextFrame.Paragraphs[0].Portions[0].PortionFormat.HyperlinkClick = new Hy
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
 
 باتباع هذا الدليل الشامل، أصبحتَ الآن جاهزًا لتحسين عروض PowerPoint الخاصة بك بروابط تشعبية نابضة بالحياة باستخدام Aspose.Slides لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

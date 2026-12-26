@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ekstrak & Kelola Hyperlink di PowerPoint dengan Aspose.Slides untuk Python: Panduan Lengkap
 
 ## Perkenalan
@@ -168,11 +163,3 @@ Kami mendorong Anda untuk bereksperimen dengan teknik ini dalam proyek Anda!
 - **Uji Coba Gratis:** [Coba Aspose.Slides Gratis](https://releases.aspose.com/slides/python-net/)
 - **Lisensi Sementara:** [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Forum Dukungan:** [Komunitas Dukungan Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

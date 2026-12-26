@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So implementieren und rufen Sie Makro-Hyperlinks in Aspose.Slides für Java ab
 
 Im modernen Zeitalter digitaler Präsentationen können dynamische Elemente wie Makro-Hyperlinks Ihre Folien in interaktive Tools verwandeln. Diese umfassende Anleitung führt Sie durch die Implementierung und den Abruf von Makro-Hyperlink-Funktionen mit Aspose.Slides für Java – einer leistungsstarken Bibliothek, die Ihre Präsentationsmöglichkeiten erweitert.
@@ -170,11 +165,3 @@ In diesem Tutorial haben wir gezeigt, wie Sie Makro-Hyperlinks mit Aspose.Slides
 - **Kaufoptionen**: Entdecken Sie hier die Kaufoptionen: [Aspose Kauf](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion und temporäre Lizenz**: Starten Sie eine kostenlose Testversion oder erhalten Sie eine temporäre Lizenz unter: [Kostenlose Testversionen](https://releases.aspose.com/slides/java/) | [Temporäre Lizenzen](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: Treten Sie dem Community-Forum bei, um Unterstützung zu erhalten: [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

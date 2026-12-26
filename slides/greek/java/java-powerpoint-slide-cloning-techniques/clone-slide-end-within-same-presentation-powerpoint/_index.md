@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κλωνοποίηση διαφάνειας στο τέλος της ίδιας παρουσίασης
 
 ## Εισαγωγή
@@ -72,11 +66,3 @@ if (pres != null) pres.dispose();
 Μπορείτε να λάβετε υποστήριξη από το [Φόρουμ υποστήριξης Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### Μπορώ να χρησιμοποιήσω το Aspose.Slides για Java για να μετατρέψω παρουσιάσεις σε PDF;
 Ναι, το Aspose.Slides για Java υποστηρίζει τη μετατροπή παρουσιάσεων σε διάφορες μορφές, συμπεριλαμβανομένων των PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

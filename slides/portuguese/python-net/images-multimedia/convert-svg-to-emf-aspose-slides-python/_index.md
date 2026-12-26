@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como converter SVG para EMF usando Aspose.Slides para Python: um guia passo a passo
 
 ## Introdução
@@ -149,11 +144,3 @@ R: Sim, visite o [Fórum Aspose](https://forum.aspose.com/c/slides/11) para se c
 - **Apoiar:** [Suporte do Fórum Aspose](https://forum.aspose.com/c/slides/11)
 
 Este guia fornece todas as ferramentas e o conhecimento necessários para converter arquivos SVG para EMF com eficiência usando Aspose.Slides em Python. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automate Text Processing in Slides Using Aspose.Slides Java
 ## Introduction
 Are you tired of manually editing or extracting text from slides? Automating this process can save time and reduce errors. With **Aspose.Slides for Java**, you can effortlessly load presentations, process text portions within slides, and perform a range of manipulations programmatically. This tutorial guides you through using Aspose.Slides in Java to enhance your productivity.
@@ -130,11 +125,3 @@ A: Yes, manage memory efficiently and adjust JVM settings as needed.
 - **Temporary License**: [Get a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 Explore these resources to deepen your understanding and expand your skills with Aspose.Slides for Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

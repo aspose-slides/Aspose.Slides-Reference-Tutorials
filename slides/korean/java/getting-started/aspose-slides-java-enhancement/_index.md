@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용하여 Java 애플리케이션 향상: 프레젠테이션 만들기 및 사용자 지정
 ## 소개
 오늘날처럼 빠르게 변화하는 디지털 세상에서 효과적인 프레젠테이션은 아이디어를 명확하고 매력적으로 전달하는 데 필수적입니다. 프레젠테이션을 준비하는 비즈니스 전문가든, 인터랙티브 수업을 기획하는 교육자든, 역동적인 프레젠테이션을 만드는 것은 매우 중요합니다. **Java용 Aspose.Slides**개발자는 강력한 기능을 활용하여 Java 애플리케이션 내에서 직접 프레젠테이션 생성 및 조작을 자동화할 수 있습니다.
@@ -202,11 +197,3 @@ Aspose.Slides for Java는 다음과 같은 다양한 실제 애플리케이션�
 - 확대/축소 가능한 슬라이드를 활용한 대화형 교육 도구 개발.
 - 다양한 대상 고객에 맞춰 역동적인 영업 전략을 만듭니다.
 개발자는 이러한 기능을 익히면 애플리케이션의 프레젠테이션 기능을 크게 향상시킬 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

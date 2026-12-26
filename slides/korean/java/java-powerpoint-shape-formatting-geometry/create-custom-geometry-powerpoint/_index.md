@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint에서 사용자 지정 형상 만들기
 
 ## 소개
@@ -114,11 +108,3 @@ Aspose.Slides for Java는 무료 체험판을 제공합니다. 장기간 사용�
 JDK를 설치하고 프로젝트에 Aspose.Slides 라이브러리를 포함하는 것 외에는 특별한 설정이 필요하지 않습니다.
 ### Aspose.Slides에 대한 지원은 어디에서 받을 수 있나요?
 당신은에서 지원을 받을 수 있습니다 [Aspose.Slides 지원 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

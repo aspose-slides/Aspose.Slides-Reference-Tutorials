@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PowerPoint 中导出 HTML 文本
 
 ## 介绍
@@ -86,11 +80,3 @@ Aspose.Slides 支持从 Office 97 到 Office 365 的 PowerPoint 演示文稿。
 是的，您需要有效的许可证才能在商业应用程序中使用 Aspose.Slides。
 ### 在哪里可以找到 Aspose.Slides 的更多示例和文档？
 访问 [Aspose.Slides for Java 文档](https://reference.aspose.com/slides/java/) 以获得全面的指南和 API 参考。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

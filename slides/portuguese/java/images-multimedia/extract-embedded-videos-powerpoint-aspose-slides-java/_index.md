@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extraia vídeos incorporados de apresentações do PowerPoint usando Aspose.Slides para Java
 
 ## Introdução
@@ -173,11 +168,3 @@ Explore outros recursos do Aspose.Slides para automatizar ainda mais tarefas de 
 - [Fórum de Suporte](https://forum.aspose.com/c/slides/11)
 
 Este guia completo fornece o conhecimento necessário para gerenciar com eficiência conteúdo de vídeo incorporado em apresentações do PowerPoint usando o Aspose.Slides para Java. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man extraherar inbäddade videor från PowerPoint med hjälp av Aspose.Slides för .NET
 ## Introduktion
 Har du någonsin behövt extrahera videor som är inbäddade i en PowerPoint-presentation? Oavsett om det är för att återanvända innehåll eller arkivera, kan extrahering av dessa mediefiler spara tid och bevara värdefull information. I den här omfattande guiden utforskar vi hur man effektivt extraherar inbäddade videor från PowerPoint-presentationer med Aspose.Slides för .NET.
@@ -133,11 +128,3 @@ I den här handledningen har du lärt dig hur du extraherar inbäddade videor fr
 - [Gratis provperiod](https://releases.aspose.com/slides/net/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

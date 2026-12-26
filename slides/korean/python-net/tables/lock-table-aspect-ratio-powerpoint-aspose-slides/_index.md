@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint에서 표 종횡비를 고정하는 방법
 
 ## 소개
@@ -162,11 +157,3 @@ Aspose.Slides를 다른 Python 기반 자동화 도구와 통합하여 간소화
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 지금 당장 Python용 Aspose.Slides로 프레젠테이션을 더욱 풍부하게 만들어보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak efektivně upravovat tabulky v PowerPointu pomocí Aspose.Slides pro Javu
 
 ## Zavedení
@@ -180,11 +175,3 @@ A: Ano, můžete použít metody jako `getRows().addClone()` duplikovat existuj�
 - **Bezplatná zkušební verze:** Začněte s bezplatnou zkušební verzí stažením z [Aspose uvolňuje](https://releases.aspose.com/slides/java/).
 - **Dočasná licence:** Získejte dočasnou licenci pro plný přístup k funkcím prostřednictvím [stránka s dočasnou licencí](https://purchase.aspose.com/temporary-license/).
 - **Podpora:** Navštivte [Fórum Aspose](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

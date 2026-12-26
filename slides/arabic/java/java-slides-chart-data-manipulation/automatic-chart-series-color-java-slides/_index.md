@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تلوين سلسلة المخططات تلقائيًا في شرائح Java
-
 
 ## مقدمة إلى تلوين سلسلة المخططات تلقائيًا في Aspose.Slides لـ Java
 
@@ -198,11 +191,3 @@ series.getFormat().getFill().setFillType(FillType.NotDefined);
 ### أين يمكنني العثور على مزيد من المعلومات حول العمل مع Aspose.Slides لـ Java؟
 
 لمزيد من المعلومات والوثائق التفصيلية حول Aspose.Slides for Java، يمكنك زيارة وثائق المرجع [هنا](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

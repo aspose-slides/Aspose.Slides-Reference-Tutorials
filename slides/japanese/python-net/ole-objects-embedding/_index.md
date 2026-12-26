@@ -5,11 +5,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python 向け PowerPoint OLE オブジェクトと埋め込みコンテンツのチュートリアル
 
 OLEオブジェクトチュートリアルでは、Aspose.Slides for Pythonを使用してPowerPointプレゼンテーションに埋め込まれたコンテンツを操作する方法を説明します。これらの包括的なガイドでは、Excelスプレッドシート、Word文書、その他のファイル形式を埋め込みオブジェクトとして挿入する方法、リンクされたファイルの管理方法、プログラムによるオブジェクトの動作制御方法を網羅しています。各チュートリアルには、一般的な埋め込みシナリオに対応した実用的なPythonコード例が含まれており、複数のソースのコンテンツをシームレスに統合したリッチなプレゼンテーションの作成に役立ちます。
@@ -47,11 +42,3 @@ Aspose.SlidesとPythonを使って、PowerPointのテキストボックスのテ
 - [Python-net 用 Aspose.Slides をダウンロード](https://releases.aspose.com/slides/python-net/)
 - [無料サポート](https://forum.aspose.com/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنسيق أنماط الانضمام في PowerPoint
 
 ## مقدمة
@@ -120,11 +114,3 @@ Aspose.Slides for Java عبارة عن واجهة برمجة تطبيقات قو
 تشير أنماط وصل الخطوط إلى شكل الزوايا عند التقاء خطين. من بين الأنماط الشائعة: المائل، والمشطوف، والمستدير.
 ### أين يمكنني العثور على مزيد من الوثائق حول Aspose.Slides لـ Java؟
 يمكنك العثور على وثائق مفصلة [هنا](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

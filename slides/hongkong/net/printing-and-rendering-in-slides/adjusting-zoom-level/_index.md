@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides .NET 輕鬆調整縮放級別
 
 ## 介紹
@@ -68,11 +62,3 @@ presentation.Save(dataDir + "Zoom_out.pptx", SaveFormat.Pptx);
 如有任何疑問或問題，請造訪 Aspose.Slides 論壇 [這裡](https://forum.aspose.com/c/slides/11) 尋求社區和支持。
 ### 5. 如何購買 Aspose.Slides for .NET？
 購買 Aspose.Slides for .NET，請點擊 [這裡](https://purchase.aspose.com/buy) 探索許可證選項。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides: Cómo añadir vídeos incrustados en presentaciones .NET
 
 ## Introducción
@@ -83,11 +77,3 @@ Aspose.Slides admite una variedad de formatos de video, incluidos MP4, AVI y WMV
 La cantidad de videos incrustados generalmente está limitada por la capacidad de su software de presentación.
 ### ¿Cómo puedo buscar más ayuda o compartir mi experiencia?
 Visita el [Foro de Aspose.Slides](https://forum.aspose.com/c/slides/11) Para apoyo y debates de la comunidad.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

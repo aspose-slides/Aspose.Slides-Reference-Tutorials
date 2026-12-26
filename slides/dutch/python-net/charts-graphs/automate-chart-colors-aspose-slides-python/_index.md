@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatiseer PowerPoint-grafiekseriekleuren met Aspose.Slides voor Python
 
 ## Invoering
@@ -194,11 +189,3 @@ A4: Gebruik een lus om dynamisch series toe te voegen en kleuren toe te passen m
 
 **V5: Wat als mijn grafiekgegevens afkomstig zijn van een externe bron, zoals een database?**
 A5: Integreer Aspose.Slides met Python-databaseconnectoren (bijv. SQLAlchemy, PyODBC) om gegevens rechtstreeks in grafieken op te halen en in te voegen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

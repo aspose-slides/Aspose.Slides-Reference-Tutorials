@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Лицензирование и форматирование
-
 
 ## Введение
 
@@ -39,11 +32,3 @@
 Узнайте, как улучшить визуальные эффекты диаграмм с помощью Aspose.Slides для .NET. Добавьте динамические цвета к точкам данных для более эффектных презентаций.
 ### [Добавить пользовательские планки погрешностей на диаграмму](./add-custom-error/)
 Узнайте, как добавлять пользовательские планки погрешностей в диаграммы с помощью Aspose.Slides для .NET. Создавайте, стилизуйте и настраивайте планки погрешностей для точной визуализации данных.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

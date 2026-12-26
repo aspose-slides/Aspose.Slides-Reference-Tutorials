@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint에서 글꼴 바꾸기 자동화
 ## Python용 Aspose.Slides를 사용하여 PowerPoint 파일의 글꼴을 바꾸는 방법
 ### 소개
@@ -122,11 +117,3 @@ Aspose.Slides의 다른 기능도 실험해 보고 프레젠테이션 관리 기
 - [라이센스 구매](https://purchase.aspose.com/buy)
 - [무료 체험판 및 임시 라이센스](https://releases.aspose.com/slides/python-net/)
 다음 리소스를 탐색하여 Aspose.Slides for Python에 대한 이해와 역량을 심화하세요. 문제가 발생하면 [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11) 도움을 구하기 좋은 곳입니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

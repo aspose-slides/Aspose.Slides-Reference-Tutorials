@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعيين نوع تحويل الانتقال على الشريحة باستخدام Aspose.Slides
-
 
 في عالم العروض التقديمية الديناميكية، تُحدث الانتقالات الصحيحة فرقًا كبيرًا. يُمكّن Aspose.Slides for .NET المطورين من إنشاء عروض تقديمية رائعة على PowerPoint، ومن ميزاته الرائعة إمكانية ضبط تأثيرات الانتقال. في هذا الدليل المُفصّل، سنتناول كيفية ضبط نوع تحويل الانتقال على شريحة باستخدام Aspose.Slides for .NET. هذا لا يُضفي لمسة احترافية على عروضك التقديمية فحسب، بل يُحسّن أيضًا تجربة المستخدم بشكل عام.
 
@@ -109,13 +102,3 @@ Aspose.Slides for .NET هي مكتبة فعّالة للعمل مع عروض Pow
 ### 5. ما هي تأثيرات الانتقال الأخرى التي يمكنني تطبيقها باستخدام Aspose.Slides لـ .NET؟
 
 يوفر Aspose.Slides لـ .NET مجموعة متنوعة من تأثيرات الانتقال، بما في ذلك التلاشي، والدفع، والمسح، وغيرها. يمكنك استكشاف الوثائق على [صفحة توثيق Aspose.Slides لـ .NET](https://reference.aspose.com/slides/net/) للحصول على تفاصيل حول جميع أنواع الانتقال المتاحة.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

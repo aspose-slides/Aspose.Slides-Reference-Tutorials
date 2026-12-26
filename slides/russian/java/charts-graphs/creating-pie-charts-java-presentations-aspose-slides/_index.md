@@ -75,11 +75,6 @@ url: /ru/java/charts-graphs/creating-pie-charts-java-presentations-aspose-slides
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создавать круговые диаграммы в Java‑презентациях с использованием Aspose.Slides
 
 ## Введение
@@ -256,12 +251,3 @@ A: Интегрируйте Aspose.Slides с источником данных (
 - [Как добавить и настроить диаграммы в презентациях с использованием Aspose.Slides для Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Создание и настройка диаграмм в Java‑презентациях с использованием Aspose.Slides](/slides/java/charts-graphs/java-charts-aspose-slides-setup-chart-percentage-saving/)
 - [Как создавать и настраивать презентации с Aspose.Slides Java: пошаговое руководство](/slides/java/getting-started/create-configure-presentation-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κατανόηση της δημιουργίας SmartArt και των αλλαγών διάταξης με το Aspose.Slides .NET
 
 Η δημιουργία οπτικά ελκυστικών παρουσιάσεων είναι ζωτικής σημασίας για την αποτελεσματική επικοινωνία, είτε παρουσιάζετε μια επιχειρηματική ιδέα είτε παραδίδετε ένα τεχνικό σεμινάριο. Ένας ισχυρός τρόπος για να βελτιώσετε τις διαφάνειές σας είναι η ενσωμάτωση γραφικών SmartArt—μιας λειτουργίας στο PowerPoint που σας επιτρέπει να προσθέτετε διαγράμματα επαγγελματικής εμφάνισης χωρίς κόπο. Ωστόσο, τι γίνεται αν θέλετε να προσαρμόσετε περαιτέρω αυτά τα γραφικά; Αυτό το σεμινάριο εξερευνά πώς να δημιουργείτε και να τροποποιείτε διατάξεις SmartArt χρησιμοποιώντας το Aspose.Slides .NET, μια προηγμένη βιβλιοθήκη για τον χειρισμό αρχείων παρουσίασης μέσω προγραμματισμού.
@@ -149,11 +144,3 @@ smart.Layout = SmartArtLayoutType.BasicProcess;
 - "Αγορά": https://purchase.aspose.com/buy
 - **Δωρεάν δοκιμή**: https://releases.aspose.com/slides/net/
 - **Προσωρινή Άδεια**: https://purchase.aspose.com/temporary-license/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

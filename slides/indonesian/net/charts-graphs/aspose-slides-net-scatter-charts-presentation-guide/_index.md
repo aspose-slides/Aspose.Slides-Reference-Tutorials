@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menambahkan Bagan Sebar ke Presentasi Menggunakan Aspose.Slides .NET: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -190,11 +185,3 @@ Kode ini menyimpan berkas presentasi Anda ke lokasi yang ditentukan.
 
 ## Kesimpulan
 Anda kini telah berhasil menambahkan diagram sebar ke presentasi Anda menggunakan Aspose.Slides for .NET. Terus jelajahi fitur dan kustomisasi tambahan yang tersedia dalam pustaka untuk meningkatkan keterampilan visualisasi data Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 PowerPoint 애니메이션의 사운드를 제어하는 방법
 
 Aspose.Slides .NET을 사용하여 애니메이션 효과에서 사운드를 제어하는 방법에 대한 포괄적인 가이드에 오신 것을 환영합니다. 사운드가 겹치면서 애니메이션 효과가 떨어지는 문제로 어려움을 겪어 보셨다면, 이 튜토리얼이 도움이 될 것입니다! `StopPreviousSound` 속성을 사용하면 슬라이드 간에 원활한 오디오 전환이 보장됩니다.
@@ -158,11 +153,3 @@ pres.Save(outPath, SaveFormat.Pptx);
 - **무료 체험**: [체험판 다운로드](https://releases.aspose.com/slides/net/)
 - **임시 면허**: [임시 면허를 받으세요](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

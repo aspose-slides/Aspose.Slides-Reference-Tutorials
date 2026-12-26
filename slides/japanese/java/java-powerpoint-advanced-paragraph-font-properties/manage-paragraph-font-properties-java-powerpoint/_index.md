@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPointで段落フォントプロパティを管理する
 
 ## 導入
@@ -121,11 +115,3 @@ if (presentation != null) presentation.dispose();
 はい、Aspose.Slides for Java はテキストのグラデーション塗りつぶしをサポートしています。
 ### 変更を元に戻したい場合はどうすればいいですか?
 変更を加える前に、元のプレゼンテーションをリロードするか、バックアップを保存してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

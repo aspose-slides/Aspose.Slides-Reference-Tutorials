@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dölj information från diagram i Java-presentationer
-
 
 ## Introduktion till att dölja information från diagram i Java-presentationer
 
@@ -180,11 +173,3 @@ Ja, du kan ändra diagramtypen dynamiskt genom att skapa ett nytt diagram av ön
 ### Hur kan jag ändra diagrammets titel och axeletiketter programmatiskt?
 
 Du kan ange titel och etiketter för diagrammet och axlarna genom att öppna deras respektive egenskaper och ställa in önskad text och formatering.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

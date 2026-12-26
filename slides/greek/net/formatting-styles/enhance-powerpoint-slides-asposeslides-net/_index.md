@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Βελτιώστε τις διαφάνειες του PowerPoint με το Aspose.Slides .NET: Προσθήκη και μορφοποίηση πλαισίων εικόνων
 
 ## Πώς να προσθέσετε και να μορφοποιήσετε ένα πλαίσιο εικόνας στο PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET
@@ -173,11 +168,3 @@ pres.Save(dataDir + "RectPicFrameFormat_out.pptx", SaveFormat.Pptx);
 - **Δωρεάν δοκιμή:** [Ξεκινήστε](https://releases.aspose.com/slides/net/)
 - **Προσωρινή Άδεια:** [Αίτηση για προσωρινή άδεια](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ υποστήριξης:** [Υποστήριξη Κοινότητας Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

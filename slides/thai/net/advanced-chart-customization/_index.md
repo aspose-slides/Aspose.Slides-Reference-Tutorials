@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การปรับแต่งแผนภูมิขั้นสูง
-
 
 ## การแนะนำ
 
@@ -41,11 +34,3 @@
 เรียนรู้วิธีสร้างเส้นแนวโน้มแผนภูมิโดยใช้ Aspose.Slides สำหรับ .NET ปรับปรุงการแสดงภาพข้อมูลด้วยคำแนะนำทีละขั้นตอนและตัวอย่างโค้ด
 ### [แผนภูมิเอนทิตีและการจัดรูปแบบ](./chart-entities/)
 เรียนรู้การสร้างและจัดรูปแบบแผนภูมิแบบไดนามิกใน PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET คำแนะนำทีละขั้นตอนพร้อมโค้ดต้นฉบับ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

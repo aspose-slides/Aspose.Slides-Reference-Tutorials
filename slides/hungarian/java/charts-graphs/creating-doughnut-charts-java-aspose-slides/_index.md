@@ -65,11 +65,6 @@ url: /hu/java/charts-graphs/creating-doughnut-charts-java-aspose-slides/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan hozzunk létre gyűrűdiagramokat Java-ban az Aspose.Slides for Presentations használatával
 
 ## Bevezetés
@@ -234,11 +229,3 @@ Igen. Szerezzen adatokat egy adatbázisból vagy REST API-ból, frissítse a `Ch
 
 - [Hogyan adjunk diagramokat a PowerPoint-hoz az Aspose.Slides for Java használatával: Lépésről lépésre útmutató](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Hogyan hozzunk létre diagramot Java-ban az Aspose.Slides használatával: Átfogó útmutató](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

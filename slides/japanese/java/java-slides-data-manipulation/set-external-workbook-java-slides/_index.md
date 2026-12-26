@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドで外部ワークブックを設定する
-
 
 ## Javaスライドで外部ワークブックを設定する方法の紹介
 
@@ -127,11 +120,3 @@ Aspose.Slides for Javaは、最新のJavaバージョンとの互換性を確保
 ### 同じ外部ブックを参照する複数のグラフを追加できますか?
 
 はい、プレゼンテーションに複数のグラフを追加し、すべて同じ外部ブックを参照することができます。作成したいグラフごとに、このチュートリアルで説明されている手順を繰り返すだけです。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

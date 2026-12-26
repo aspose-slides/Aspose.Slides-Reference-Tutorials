@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να τροποποιήσετε αποτελεσματικά πίνακες PowerPoint χρησιμοποιώντας το Aspose.Slides για Java
 
 ## Εισαγωγή
@@ -180,11 +175,3 @@ Presentation presentation = new Presentation("YOUR_DOCUMENT_DIRECTORY/UpdateExis
 - **Δωρεάν δοκιμή:** Ξεκινήστε με μια δωρεάν δοκιμή κατεβάζοντάς την από [Απελευθερώσεις Aspose](https://releases.aspose.com/slides/java/).
 - **Προσωρινή Άδεια:** Αποκτήστε μια προσωρινή άδεια χρήσης για πλήρη πρόσβαση σε λειτουργίες μέσω [σελίδα προσωρινής άδειας](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη:** Επισκεφθείτε το [Φόρουμ Aspose](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

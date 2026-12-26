@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides für Python meistern: Textschriftarteigenschaften in PowerPoint-Präsentationen festlegen
 
 ## Einführung
@@ -184,11 +179,3 @@ Tauchen Sie ruhig tiefer ein, indem Sie komplexere Implementierungen ausprobiere
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Begeben Sie sich noch heute auf die Reise, um mit Aspose.Slides und Python beeindruckende Präsentationen zu erstellen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

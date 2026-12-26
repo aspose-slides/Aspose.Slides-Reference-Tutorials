@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PDF를 PowerPoint로 가져오는 방법
 
 Aspose.Slides for .NET을 사용하여 PDF 문서를 PowerPoint 프레젠테이션으로 원활하게 가져오는 방법에 대한 포괄적인 가이드에 오신 것을 환영합니다. 기존 문서에서 역동적인 프레젠테이션을 만들거나 워크플로우를 간소화하려는 경우, 이 튜토리얼은 여러분에게 꼭 필요한 자료가 될 것입니다.

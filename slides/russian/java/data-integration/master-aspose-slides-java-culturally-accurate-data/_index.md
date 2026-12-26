@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Slides Java: настройка предпочтительных культур и расчет формул электронных таблиц для обеспечения культурной точности
 
 ## Введение
@@ -184,11 +179,3 @@ A: Ограничьте сложность диаграммы и обеспеч�
 - **Скачать**: Получите последнюю версию с сайта [Релизы Aspose.Slides](https://releases.aspose.com/slides/java/).
 - **Покупка**: Купить лицензию через [Покупка Aspose](https://purchase.aspose.com/buy).
 - **Бесплатная пробная версия**: Попробуйте Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

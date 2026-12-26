@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man bäddar in videor i PowerPoint-presentationer med hjälp av Aspose.Slides för .NET
 
 ## Introduktion
@@ -184,11 +179,3 @@ A5: Besök [Aspose-dokumentation](https://reference.aspose.com/slides/net/) för
 - **Stöd**Delta i diskussioner eller ställ frågor om [Aspose-forumet](https://forum.aspose.com/c/slides/11).
 
 Ge dig ut på din resa för att automatisera och förbättra PowerPoint-presentationer idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập phạm vi dữ liệu trong Java Slides
-
 
 ## Giới thiệu về Set Data Range trong Java Slides
 
@@ -105,11 +98,3 @@ Bạn có thể truy cập các slide và hình dạng cụ thể trong bản tr
 ### Tôi có thể tìm thêm tài liệu và ví dụ về Aspose.Slides cho Java ở đâu?
 
 Bạn có thể tìm thấy tài liệu và ví dụ mở rộng về Aspose.Slides for Java trên trang web tài liệu Aspose: [Tài liệu tham khảo API Aspose.Slides cho Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

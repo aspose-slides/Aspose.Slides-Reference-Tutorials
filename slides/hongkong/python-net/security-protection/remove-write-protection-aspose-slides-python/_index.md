@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Python 中的 Aspose.Slides 刪除 PowerPoint 的寫入保護
 
 ## 介紹
@@ -147,11 +142,3 @@ presentation.save(output_directory + 'save_remove_write_protection_out.pptx', sl
 - **免費試用**：立即開始免費試用 [Aspose 免費試用](https://releases。aspose.com/slides/python-net/).
 - **臨時執照**：從 [Aspose臨時許可證](https://purchase。aspose.com/temporary-license/).
 - **支援**：獲取協助 [Aspose 論壇](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

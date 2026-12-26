@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint での埋め込みフォント圧縮
 
 ## 導入
@@ -72,11 +66,3 @@ JavaベースのPowerPointプレゼンテーションに埋め込みフォント
 もちろんです！Aspose.Slidesコミュニティから専用のサポートを受けることができます。 [フォーラム](https://forum.aspose.com/c/slides/11) または、優先的なサポートを受けるために一時ライセンスの取得を検討してください。
 ### Aspose.Slides for Java のライセンス版を購入するにはどうすればよいですか?
 Aspose.Slides for Javaのライセンス版は、提供されているウェブサイトから購入できます。 [購入リンク](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

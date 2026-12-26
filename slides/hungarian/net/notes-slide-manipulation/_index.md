@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jegyzetek diakezelése
 
 ## Bevezetés
@@ -47,11 +41,3 @@ Ismerje meg, hogyan szabhatja testre a fejlécet és a láblécet a jegyzetdiák
 Tanuld meg, hogyan távolíthatsz el jegyzeteket egy adott diáról PowerPoint-bemutatókban az Aspose.Slides for .NET segítségével. Kövesd lépésről lépésre szóló útmutatónkat a teljes forráskóddal együtt, hogy zökkenőmentesen, programozottan manipulálhasd a diákat.
 ### [Jegyzetek eltávolítása az összes diáról](./remove-notes-from-all-slides/)
 Tanuld meg, hogyan távolíthatsz el jegyzeteket a PowerPoint-bemutatóid összes diájáról az Aspose.Slides for .NET segítségével. Kövesd ezt a lépésről lépésre szóló útmutatót a teljes forráskódpéldákkal, hogy könnyedén elérd a célodat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

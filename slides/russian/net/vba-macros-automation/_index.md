@@ -5,11 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Макросы PowerPoint VBA и руководства по автоматизации для Aspose.Slides .NET
 
 Освойте автоматизацию презентаций с помощью наших учебных пособий Aspose.Slides по VBA и обработке макросов в .NET. Эти исчерпывающие руководства показывают, как работать с существующими макросами, внедрять автоматизацию презентаций, создавать последовательности сценариев и программно управлять поведением PowerPoint. Каждое учебное пособие включает подробные примеры кода C# для распространенных сценариев автоматизации, помогая вам создавать приложения, которые могут использовать существующую автоматизацию PowerPoint, расширяя возможности за пределы собственных ограничений PowerPoint.
@@ -50,11 +45,3 @@
 - [Загрузить Aspose.Slides для Net](https://releases.aspose.com/slides/net/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

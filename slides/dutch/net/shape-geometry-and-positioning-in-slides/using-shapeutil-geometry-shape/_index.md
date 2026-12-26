@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geometrische vormen beheersen met ShapeUtil - Aspose.Slides .NET
 
 ## Invoering
@@ -96,11 +90,3 @@ Ja, u kunt de gratis proefversie vinden [hier](https://releases.aspose.com/).
 Bezoek het community-ondersteuningsforum [hier](https://forum.aspose.com/c/slides/11).
 ### Kan ik een tijdelijke licentie voor Aspose.Slides voor .NET kopen?
 Ja, u kunt een tijdelijke licentie verkrijgen [hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ajustando formas no PowerPoint usando Aspose.Slides para Java
 ## Domine suas habilidades de personalização do PowerPoint!
 No cenário digital atual, criar apresentações impactantes em PowerPoint é crucial para profissionais e acadêmicos. Personalizar formas como retângulos e setas pode melhorar significativamente o apelo visual dos seus slides. No entanto, ajustar manualmente esses elementos pode ser tedioso. Este guia ensinará como ajustar facilmente retângulos e setas em apresentações de PowerPoint usando o Aspose.Slides para Java, simplificando o processo de personalização para resultados com aparência profissional.
@@ -160,11 +155,3 @@ Neste tutorial, você aprendeu a ajustar retângulos e setas no PowerPoint usand
 ### Próximos passos
 - Experimente outros tipos de formas e ajustes.
 - Integre os recursos do Aspose.Slides em projetos ou sistemas maiores.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

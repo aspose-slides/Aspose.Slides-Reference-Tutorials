@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Alakzatok kitöltése mintákkal az Aspose.Slides Pythonban
 
 Üdvözöljük a prezentációk formák mintákkal való kitöltésével történő javítását ismertető teljes útmutatónkban **Aspose.Slides Pythonhoz**Akár tapasztalt fejlesztő vagy, akár új vagy a prezentációautomatizálásban, ez az oktatóanyag végigvezet a folyamat minden lépésén. Fedezd fel, hogyan készíthetsz vizuálisan vonzó diákat könnyedén.
@@ -151,11 +146,3 @@ Arra biztatunk, hogy alkalmazd ezeket a készségeket a következő projektedben
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Böngészd át ezeket az anyagokat, hogy elmélyítsd az Aspose.Slides Python-alapú verziójának megértését, és ne habozz csatlakozni a közösségi fórumokhoz, ha további segítségre van szükséged. Élvezd a lenyűgöző prezentációk készítését!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

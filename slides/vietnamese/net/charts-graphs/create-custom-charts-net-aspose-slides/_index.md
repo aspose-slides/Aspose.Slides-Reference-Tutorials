@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo Biểu đồ Tùy chỉnh trong .NET Sử dụng Aspose.Slides
 ## Cách tạo và tùy chỉnh biểu đồ trong .NET bằng Aspose.Slides
 ### Giới thiệu
@@ -160,11 +155,3 @@ Bạn đã sẵn sàng thử chưa? Hãy bắt đầu xây dựng biểu đồ c
 ### Tài nguyên
 - [Tài liệu Slides Aspose](https://reference.aspose.com/slides/net/)
 - [Tải xuống Aspose.Slides](https://releases.aspose.com/slides/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

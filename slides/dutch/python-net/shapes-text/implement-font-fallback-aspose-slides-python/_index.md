@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u lettertype-fallback in presentaties implementeert met Aspose.Slides voor Python
 ## Invoering
 Bij het maken van presentaties is het cruciaal dat uw tekst correct wordt weergegeven in verschillende talen en tekensets. Dit kan een uitdaging zijn wanneer bepaalde lettertypen geen specifieke Unicode-reeksen ondersteunen. **Aspose.Slides voor Python**kunt u effectief regels voor lettertype-fallback beheren om de visuele integriteit van uw dia's te behouden, ongeacht de gebruikte tekens.
@@ -106,11 +101,3 @@ Klaar om het uit te proberen? Implementeer deze stappen in je volgende project e
 - [Gratis proefperiode](https://releases.aspose.com/slides/python-net/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

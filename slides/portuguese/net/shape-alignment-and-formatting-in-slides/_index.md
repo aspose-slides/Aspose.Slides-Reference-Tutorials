@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alinhamento e formatação de formas em slides
-
 
 ## Introdução
 
@@ -52,11 +45,3 @@ Aprenda a criar slides de apresentação cativantes com formas esboçadas usando
 Aprenda a adicionar deslocamento de alongamento à esquerda para uma moldura de imagem no PowerPoint usando o Aspose.Slides para .NET. Guia passo a passo com exemplo completo de código-fonte.
 ### [Substituindo o título da imagem do quadro do objeto OLE em slides de apresentação](./substituting-picture-title-ole-object-frame/)
 Aprenda a substituir títulos de imagens de quadros de objetos OLE em slides de apresentação usando o Aspose.Slides para .NET. Guia passo a passo com código-fonte completo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

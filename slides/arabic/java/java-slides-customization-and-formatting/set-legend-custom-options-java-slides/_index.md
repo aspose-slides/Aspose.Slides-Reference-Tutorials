@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين خيارات الأسطورة المخصصة في شرائح Java
-
 
 ## مقدمة لتعيين خيارات الأسطورة المخصصة في شرائح Java
 
@@ -139,11 +132,3 @@ finally
 ## هل يمكنني تخصيص سمات الأسطورة الأخرى؟
 
 نعم، يمكنك تخصيص سمات متنوعة للتوضيح، مثل نمط الخط، والحدود، ولون الخلفية، وغيرها. اطلع على وثائق Aspose.Slides لمزيد من المعلومات حول تخصيص التوضيحات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

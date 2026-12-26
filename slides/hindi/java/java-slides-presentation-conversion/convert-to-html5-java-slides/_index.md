@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स को HTML5 में बदलें
-
 
 ## Aspose.Slides का उपयोग करके जावा में PowerPoint प्रस्तुति को HTML5 में परिवर्तित करने का परिचय
 
@@ -113,11 +106,3 @@ try {
 ### क्या Aspose.Slides नवीनतम Java संस्करणों के साथ संगत है?
 
 Aspose.Slides को नवीनतम जावा संस्करणों का समर्थन करने के लिए नियमित रूप से अपडेट किया जाता है, इसलिए सुनिश्चित करें कि आप लाइब्रेरी के संगत संस्करण का उपयोग कर रहे हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

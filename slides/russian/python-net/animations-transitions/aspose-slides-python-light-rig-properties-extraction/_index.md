@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Извлечение и управление свойствами световой установки в PowerPoint с помощью Aspose.Slides для Python
 
 ## Введение
@@ -175,11 +170,3 @@
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Следуя этому руководству, вы будете хорошо подготовлены к использованию мощи Aspose.Slides для Python в своих проектах. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

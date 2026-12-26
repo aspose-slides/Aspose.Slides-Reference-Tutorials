@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # แปลง PowerPoint เป็นเอกสารประกอบการสอน PDF โดยใช้ Python และ Aspose.Slides
 
 ## การแนะนำ
@@ -180,11 +175,3 @@ def convert_to_handout():
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 ใช้พลังของ Aspose.Slides เพื่อให้การแชร์การนำเสนอของคุณราบรื่นและเป็นมืออาชีพ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ปรับเปลี่ยนรูปร่าง PowerPoint โดยใช้ Aspose.Slides สำหรับ Python: คู่มือที่ครอบคลุม
 
 ## การแนะนำ
@@ -141,11 +136,3 @@ pres.save('YOUR_OUTPUT_DIRECTORY/PresetGeometry_out.pptx', slides.export.SaveFor
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11)
 
 เริ่มต้นการเดินทางของคุณสู่การเชี่ยวชาญการนำเสนอ PowerPoint ด้วย Aspose.Slides และ Python วันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni cartelle di caratteri in PowerPoint utilizzando Java
 
 ## Introduzione
@@ -54,11 +48,3 @@ Sì, puoi ottenere licenze temporanee per scopi di valutazione da [Qui](https://
 Puoi visitare il forum Aspose.Slides [Qui](https://forum.aspose.com/c/slides/11) per cercare supporto dalla community o dal team di supporto di Aspose.
 ### Dove posso acquistare Aspose.Slides per Java?
 Puoi acquistare Aspose.Slides per Java dal sito web [Qui](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

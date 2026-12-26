@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides를 사용하여 PowerPoint에서 모양 조정
 ## PowerPoint 사용자 지정 기술을 완벽하게 익히세요!
 오늘날의 디지털 환경에서 전문가와 학자 모두에게 인상적인 파워포인트 프레젠테이션을 만드는 것은 매우 중요합니다. 사각형이나 화살표와 같은 도형을 사용자 지정하면 슬라이드의 시각적 매력을 크게 향상시킬 수 있습니다. 하지만 이러한 요소를 수동으로 조정하는 것은 번거로울 수 있습니다. 이 가이드에서는 Aspose.Slides for Java를 사용하여 파워포인트 프레젠테이션에서 사각형과 화살표 도형을 손쉽게 조정하는 방법을 안내합니다. 전문가 수준의 결과물을 위한 사용자 지정 프로세스를 간소화할 수 있습니다.
@@ -160,11 +155,3 @@ demo pres.save(outFilePath, SaveFormat.Pptx);
 ### 다음 단계
 - 다른 모양 유형과 조정을 실험해 보세요.
 - Aspose.Slides 기능을 대규모 프로젝트나 시스템에 통합합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint एक्सपोर्ट में जावास्क्रिप्ट लिंक को कैसे छोड़ें
 
 ## परिचय
@@ -140,11 +135,3 @@ Aspose.Slides के साथ प्रदर्शन को अनुकू�
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides के साथ अपनी यात्रा शुरू करें और अपने पावरपॉइंट प्रस्तुतियों की पूरी क्षमता को अनलॉक करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

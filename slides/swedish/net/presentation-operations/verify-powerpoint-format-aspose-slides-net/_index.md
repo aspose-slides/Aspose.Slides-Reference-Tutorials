@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man verifierar PowerPoint-format utan att ladda med Aspose.Slides för .NET
 
 ## Introduktion
@@ -167,11 +162,3 @@ Vi har utforskat hur man effektivt verifierar presentationsformat med Aspose.Sli
 - **Gratis provperiod**Börja med den kostnadsfria provperioden som finns tillgänglig på [Aspose-nedladdningar](https://releases.aspose.com/slides/net/).
 - **Tillfällig licens**Erhåll en tillfällig licens för utökad provning från [Aspose tillfällig licens](https://purchase.aspose.com/temporary-license/).
 - **Stöd**För eventuella frågor eller problem, besök [Aspose Supportforum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

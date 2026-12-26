@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการแยกพิกัดสี่เหลี่ยมจากข้อความใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Python
 
 ## การแนะนำ
@@ -179,11 +174,3 @@ def get_paragraph_coordinates(shape):
 - **ดาวน์โหลด**: รับเวอร์ชันล่าสุดได้จาก [การเปิดตัว Aspose](https://releases-aspose.com/slides/python-net/).
 - **สั่งซื้อและทดลองใช้ฟรี**:เข้าถึงทรัพยากรเพิ่มเติมผ่าน [การซื้อ Aspose](https://purchase.aspose.com/buy) หรือเริ่มต้นด้วยการทดลองใช้ฟรีได้ที่ [ดาวน์โหลด Aspose](https://releases-aspose.com/slides/python-net/).
 - **สนับสนุน**:เข้าร่วมชุมชนเพื่อรับการสนับสนุนบน [ฟอรั่ม Aspose](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

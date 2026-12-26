@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint prezentációk automatizálása Pythonnal: Alakzatok és animációk hozzáadása az Aspose.Slides for Python használatával
 
 ## Bevezetés
@@ -229,11 +224,3 @@ def save_interactive_presentation():
 Ebben az oktatóanyagban megtanultad, hogyan automatizálhatsz PowerPoint-bemutatókat az Aspose.Slides for Python használatával. Mostantól szöveges alakzatokat adhatsz hozzá, animációs effektusokat valósíthatsz meg, és interaktív elemeket hozhatsz létre egyéni útvonalanimációkkal. Ha jobban szeretnéd felfedezni ezeket a funkciókat, érdemes lehet kísérletezni különböző alakzattípusokkal és animációs effektusokkal.
 
 **Következő lépések**Próbáld ki ezeket a technikákat a saját projektjeidben, és oszd meg tapasztalataidat az alábbi kommentekben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

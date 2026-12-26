@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเรนเดอร์อิโมจิและอักขระพิเศษใน Aspose.Slides
 
 ## การแนะนำ
@@ -59,11 +53,3 @@ Aspose.Slides รองรับอีโมจิหลากหลายรู
 เข้าร่วมชุมชน Aspose.Slides [ฟอรั่ม](https://forum.aspose.com/c/slides/11) เพื่อขอความช่วยเหลือและการหารือ
 ### ฉันสามารถใช้ Aspose.Slides โดยไม่ต้องมีใบอนุญาตถาวรได้หรือไม่
 ใช่ครับ ขอใบอนุญาตชั่วคราวครับ [ที่นี่](https://purchase.aspose.com/temporary-license/) สำหรับการใช้งานในระยะสั้น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

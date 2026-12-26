@@ -5,11 +5,6 @@ weight: 16
 url: "/python-net/ole-objects-embedding/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint OLE Objects and Embedded Content Tutorials for Aspose.Slides Python
 
 Our OLE object tutorials demonstrate how to work with embedded content in PowerPoint presentations using Aspose.Slides for Python. These comprehensive guides cover inserting Excel spreadsheets, Word documents, and other file types as embedded objects, managing linked files, and controlling object behavior programmatically. Each tutorial includes practical Python code examples for common embedding scenarios, helping you build rich presentations that seamlessly integrate content from multiple sources.
@@ -47,11 +42,3 @@ Learn how to modify TextBox text, button captions, and images in PowerPoint usin
 - [Download Aspose.Slides for Python-net](https://releases.aspose.com/slides/python-net/)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python을 사용하여 PowerPoint에 비디오 트리밍 및 삽입: 완벽한 가이드
 
 ## 소개
@@ -158,11 +153,3 @@ with slides.Presentation() as pres:
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for Python을 사용하여 가능성을 탐색하고 프레젠테이션을 더욱 풍부하게 만들어 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

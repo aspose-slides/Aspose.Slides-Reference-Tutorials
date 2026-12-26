@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Định dạng bảng và văn bản chính trong PowerPoint với Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -240,11 +235,3 @@ Các bước tiếp theo bao gồm thử nghiệm nhiều cách bố trí bảng
 
 2. **Tôi có thể định dạng văn bản trong hình dạng không?**
    - Có, bạn có thể thêm và định dạng văn bản theo nhiều hình dạng khác nhau để nhấn mạnh những điểm quan trọng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

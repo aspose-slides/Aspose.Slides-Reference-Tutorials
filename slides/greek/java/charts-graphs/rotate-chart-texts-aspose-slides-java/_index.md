@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Περιστροφή κειμένων γραφημάτων σε Java με το Aspose.Slides: Ένας ολοκληρωμένος οδηγός
 
 ## Εισαγωγή
@@ -172,11 +167,3 @@ A5: Απόρριψη `Presentation` αντικείμενα σωστά και ν�
 - **Υποστήριξη**: [Φόρουμ Aspose για διαφάνειες](https://forum.aspose.com/c/slides/11)
 
 Είστε έτοιμοι να ξεκινήσετε να μεταμορφώνετε τις παρουσιάσεις σας; Βυθιστείτε στο Aspose.Slides και ξεκλειδώστε νέες δυνατότητες στην οπτικοποίηση δεδομένων!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

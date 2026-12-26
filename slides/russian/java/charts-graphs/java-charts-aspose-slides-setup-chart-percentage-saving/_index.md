@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание и настройка диаграмм в презентациях Java с помощью Aspose.Slides
 
 ## Введение
@@ -211,11 +206,3 @@ public void savePresentation(Presentation presentation, String outputPath) {
 - **Управление памятью**: Утилизировать `Presentation` объекты оперативно освобождают ресурсы.
 - **Оптимизировать загрузку диаграммы**: По возможности загружайте в память только необходимые элементы диаграммы.
 - **Пакетная обработка**: При обработке нескольких презентаций рассмотрите возможность обработки их пакетами, чтобы эффективно управлять потреблением ресурсов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

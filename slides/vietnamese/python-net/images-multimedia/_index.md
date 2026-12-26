@@ -5,11 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn về hình ảnh và đa phương tiện PowerPoint cho Aspose.Slides Python
 
 Hướng dẫn về hình ảnh và đa phương tiện của chúng tôi trình bày cách nâng cao bài thuyết trình PowerPoint bằng Aspose.Slides trong Python. Các hướng dẫn từng bước này bao gồm chèn và định dạng hình ảnh, thêm nội dung âm thanh và video, quản lý nén phương tiện và kiểm soát cài đặt phát lại theo chương trình. Mỗi hướng dẫn bao gồm các ví dụ mã Python hoàn chỉnh cho các tình huống tích hợp phương tiện phổ biến, giúp bạn xây dựng các bài thuyết trình hấp dẫn kết hợp hiệu quả các yếu tố trực quan với nội dung đa phương tiện phong phú.
@@ -122,11 +117,3 @@ Tìm hiểu cách cắt và nhúng video vào bài thuyết trình PowerPoint m�
 - [Tải xuống Aspose.Slides cho Python-net](https://releases.aspose.com/slides/python-net/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握演示文稿中的数学方程式：Aspose.Slides Java 使用完整指南
 
 ## 介绍
@@ -204,11 +199,3 @@ try {
 5. **处理大型演示文稿时如何优化性能？**
    
    有效管理资源并及时处理未使用的物品。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

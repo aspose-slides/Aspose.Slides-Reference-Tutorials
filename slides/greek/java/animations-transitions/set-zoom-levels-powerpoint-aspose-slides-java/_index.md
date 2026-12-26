@@ -67,10 +67,6 @@ url: /el/java/animations-transitions/set-zoom-levels-powerpoint-aspose-slides-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός μεγέθυνσης διαφάνειας PowerPoint με Aspose.Slides for Java – οδηγός
 
 ## Εισαγωγή
@@ -255,11 +251,3 @@ presentation.getViewProperties().getNotesViewProperties().setScale(100);
 - [Πώς να αλλάξετε την προβολή κύριου διαφάνειας (Slide Master) στο PowerPoint προγραμματιστικά χρησιμοποιώντας το Aspose.Slides for Java](/slides/java/animations-transitions/set-presentation-view-type-aspose-slides-java/)
 - [Δημιουργία μικρογραφιών σημειώσεων διαφάνειας PowerPoint χρησιμοποιώντας το Aspose.Slides for Java](/slides/java/headers-footers-notes/create-powerpoint-slide-notes-thumbnail-aspose-slides-java/)
 - [Πώς να μετατρέψετε μια διαφάνεια PowerPoint σε PDF με σημειώσεις χρησιμοποιώντας το Aspose.Slides for Java](/slides/java/presentation-operations/convert-powerpoint-slide-to-pdf-notes-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

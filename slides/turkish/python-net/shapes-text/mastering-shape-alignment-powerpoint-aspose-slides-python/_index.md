@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanarak PowerPoint'te Ana Şekil Hizalaması
 
 ## giriiş
@@ -236,11 +231,3 @@ C: Evet, şekilleri tek tek veya gruplar halinde dikey veya yatay olarak hizalay
 
 **S3: Ücretsiz bir sürümü mevcut mu?**
 A: Aspose.Slides, özelliklerini keşfetmek için ücretsiz deneme lisansı sunar. Uzun süreli kullanım için lisans satın alınması önerilir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

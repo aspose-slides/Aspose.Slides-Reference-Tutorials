@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Licensiering och formatering
-
 
 ## Introduktion
 
@@ -39,11 +32,3 @@ Lär dig hur du effektivt använder mätad licensering med Aspose.Slides för .N
 Lär dig hur du förbättrar diagramvisualitet med Aspose.Slides för .NET. Lägg till dynamiska färger till datapunkter för mer effektfulla presentationer.
 ### [Lägg till anpassade felstaplar i diagrammet](./add-custom-error/)
 Lär dig hur du lägger till anpassade felstaplar i diagram med Aspose.Slides för .NET. Skapa, formatera och anpassa felstaplar för korrekt datavisualisering.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

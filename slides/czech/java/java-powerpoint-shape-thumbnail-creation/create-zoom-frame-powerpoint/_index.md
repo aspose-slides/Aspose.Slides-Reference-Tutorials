@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte rámeček pro zvětšení v PowerPointu
 
 ## Zavedení
@@ -121,11 +115,3 @@ Ano, Aspose.Slides umožňuje přizpůsobit různé vlastnosti rámců Zoom, jak
 Rozhodně! Do Zoom Frames můžete přidat vlastní obrázky načtením obrazových souborů a jejich přidáním do prezentace.
 ### Kde najdu další příklady a dokumentaci?
 Komplexní dokumentaci a příklady naleznete na [Dokumentace k Aspose.Slides pro Javu](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

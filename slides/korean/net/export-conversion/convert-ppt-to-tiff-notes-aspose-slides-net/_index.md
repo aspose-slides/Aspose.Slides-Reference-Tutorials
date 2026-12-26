@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint PPT를 노트가 포함된 TIFF로 변환
 
 ## 소개
@@ -141,11 +136,3 @@ A: 예, 다음을 사용하여 노트 위치 및 기타 레이아웃 옵션을 �
 - **지원 포럼:** [Aspose 커뮤니티 지원](https://forum.aspose.com/c/slides/11)
 
 이 가이드를 따라 하면 Aspose.Slides for .NET을 사용하여 프레젠테이션을 효율적으로 관리하고 배포하는 데 큰 도움이 될 것입니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

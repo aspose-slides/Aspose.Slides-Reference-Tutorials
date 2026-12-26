@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menerapkan Transisi Slide di PowerPoint Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -146,11 +141,3 @@ Kini Anda memiliki keterampilan untuk menerapkan transisi slide menggunakan Aspo
 - **Dokumentasi:** Akses panduan dan referensi API di [Dokumentasi Aspose](https://reference.aspose.com/slides/net/).
 - **Unduhan:** Temukan rilis terbaru melalui [Unduhan Aspose](https://releases.aspose.com/slides/net/).
 - **Pembelian dan Uji Coba:** Jelajahi opsi lisensi di [Aspose Pembelian](https://purchase.aspose.com/buy) atau mulai uji coba gratis di [Uji Coba Gratis Aspose](https://releases.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

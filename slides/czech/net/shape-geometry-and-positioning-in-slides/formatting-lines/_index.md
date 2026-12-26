@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formátování prezentačních řádků pomocí Aspose.Slides .NET tutoriál
 
 ## Zavedení
@@ -83,11 +77,3 @@ Navštivte [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) za podpo
 Dočasné povolení můžete získat od [Dočasná licence Aspose.Slides](https://purchase.aspose.com/temporary-license/).
 ### Q5: Kde mohu zakoupit Aspose.Slides pro .NET?
 Produkt si můžete zakoupit od [Nákup Aspose.Slides](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

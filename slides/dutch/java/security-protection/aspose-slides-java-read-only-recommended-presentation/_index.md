@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Stel PowerPoint in op Alleen-lezen aanbevolen met Aspose.Slides Java: beveilig uw presentaties eenvoudig
 
 ## Invoering
@@ -153,11 +148,3 @@ Klaar om het uit te proberen? Implementeer deze oplossing in uw volgende present
 - **Gratis proefperiode:** [Probeer Aspose.Slides gratis](https://releases.aspose.com/slides/java/)
 - **Tijdelijke licentie:** [Een tijdelijke licentie verkrijgen](https://purchase.aspose.com/temporary-license/)
 - **Steun:** [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

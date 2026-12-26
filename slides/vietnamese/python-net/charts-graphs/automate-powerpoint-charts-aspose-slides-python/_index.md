@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động hóa thao tác biểu đồ PowerPoint với Aspose.Slides trong Python
 
 Mở khóa sức mạnh của quản lý biểu đồ tự động trong bài thuyết trình PowerPoint của bạn bằng cách tận dụng Aspose.Slides for Python. Cho dù bạn là nhà phân tích dữ liệu hay nhà phát triển, hướng dẫn này sẽ chỉ cho bạn cách truy cập, sửa đổi và cải thiện biểu đồ một cách hiệu quả trong các tệp PPTX.
@@ -188,11 +183,3 @@ A: Kiểm tra các lỗi thường gặp như chỉ số hình dạng không ch�
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
 
 Tận dụng sức mạnh của Aspose.Slides cho Python và cách mạng hóa khả năng thao tác biểu đồ của bạn ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создавать и управлять диаграммами в PowerPoint с помощью Aspose.Slides для Python
 
 Создание визуально привлекательных диаграмм в презентации PowerPoint может значительно улучшить представление данных, упрощая эффективную передачу сложной информации. С мощной библиотекой **Aspose.Slides для Python**, вы можете автоматизировать создание и обработку диаграмм непосредственно в скриптах Python. Это руководство проведет вас через создание кластеризованной столбчатой диаграммы, добавление точек данных серии и настройку таких свойств, как `invert_if_negative`.
@@ -168,11 +163,3 @@ A: Убедитесь, что все зависимости установлен
 - **Временная лицензия:** [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 
 С этими ресурсами и знаниями, полученными из этого руководства, вы хорошо подготовлены к созданию динамических презентаций с использованием Aspose.Slides для Python. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

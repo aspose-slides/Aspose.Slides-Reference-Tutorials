@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Aspose.Slides: dostęp do węzła SmartArt w .NET
 
 ## Wstęp
@@ -177,11 +172,3 @@ Nauczyłeś się, jak ładować i przechodzić prezentacje, uzyskiwać dostęp d
 - **Wsparcie**: [Forum Aspose dla slajdów](https://forum.aspose.com/c/slides/11)
 
 Skorzystaj z potencjału Aspose.Slides dla .NET i już dziś zwiększ możliwości automatyzacji prezentacji!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

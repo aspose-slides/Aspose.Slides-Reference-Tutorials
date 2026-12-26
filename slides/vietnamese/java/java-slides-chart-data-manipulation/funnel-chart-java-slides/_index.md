@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Biểu đồ phễu trong Java Slides
-
 
 ## Giới thiệu về cách tạo biểu đồ phễu trong Aspose.Slides cho Java
 
@@ -145,11 +138,3 @@ Bạn có thể điều chỉnh vị trí và kích thước của Biểu đồ 
 ### Tôi có thể xuất biểu đồ sang các định dạng khác như PDF hoặc hình ảnh không?
 
 Có, Aspose.Slides for Java cho phép bạn xuất bản trình bày với Funnel Chart sang nhiều định dạng khác nhau, bao gồm PDF, định dạng hình ảnh, v.v. Bạn có thể sử dụng `SaveFormat` tùy chọn để chỉ định định dạng đầu ra mong muốn khi lưu bản trình bày.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

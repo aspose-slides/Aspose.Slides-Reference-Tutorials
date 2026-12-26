@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Testreszabott PowerPoint-diagramok .NET-ben az Aspose.Slides használatával
 
 ## Bevezetés
@@ -226,11 +221,3 @@ Az útmutató követésével megtanultad, hogyan teheted még jobbá PowerPoint-
 
 5. **Milyen licencelési lehetőségek vannak az Aspose.Slides kereskedelmi projektekben való használatára?**
    - Ingyenes próbaverzióval vagy ideiglenes licenccel kezdhet, majd teljes licencet vásárolhat kereskedelmi használatra.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

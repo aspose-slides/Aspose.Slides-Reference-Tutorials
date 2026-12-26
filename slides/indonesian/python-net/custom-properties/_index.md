@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Properti Kustom PowerPoint untuk Aspose.Slides Python
 
 Tutorial properti kustom kami menyediakan panduan komprehensif untuk mengelola metadata presentasi menggunakan Aspose.Slides dalam Python. Panduan praktis ini menunjukkan cara menambahkan, mengedit, dan mengambil properti dokumen standar dan kustom, menerapkan sistem pelacakan dokumen, dan mengintegrasikan metadata dengan sistem eksternal. Setiap tutorial menyertakan contoh kode Python lengkap untuk skenario manajemen metadata umum, membantu Anda membangun aplikasi tangguh yang menyimpan informasi penting tentang file PowerPoint Anda sepanjang siklus hidupnya.
@@ -50,11 +45,3 @@ Pelajari cara mengelola dan menyesuaikan properti dokumen PowerPoint menggunakan
 - [Unduh Aspose.Slides untuk Python-net](https://releases.aspose.com/slides/python-net/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

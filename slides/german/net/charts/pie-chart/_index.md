@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen Sie mit Aspose.Slides ein Kreisdiagramm in PowerPoint
 
 Aspose.Slides für .NET ist eine leistungsstarke Bibliothek, mit der Entwickler PowerPoint-Präsentationen nahtlos erstellen, bearbeiten und bearbeiten können. In diesem Tutorial erfahren Sie, wie Sie mit Aspose.Slides für .NET ein individuelles Kreisdiagramm in PowerPoint erstellen. Die Anleitung deckt alles ab, von der Initialisierung der Präsentation über das Hinzufügen von Datenpunkten und das Formatieren von Beschriftungen bis hin zum Speichern der fertigen Präsentation. Mit dieser Schritt-für-Schritt-Anleitung erstellen Sie im Handumdrehen optisch ansprechende PowerPoint-Diagramme. Detaillierte Dokumentation finden Sie unter
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/charts/pie-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanweisungen
 Um mit Aspose.Slides für .NET zu beginnen, führen Sie die folgenden Schritte aus:
 
@@ -51,11 +40,3 @@ Um mit Aspose.Slides für .NET zu beginnen, führen Sie die folgenden Schritte a
 ## Ressourcen
 [Aspose.Slides Dokumentation](https://docs.aspose.com/slides/net/)
 [Aspose.Slides API-Referenz](https://reference.aspose.com/slides/net/).
- 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

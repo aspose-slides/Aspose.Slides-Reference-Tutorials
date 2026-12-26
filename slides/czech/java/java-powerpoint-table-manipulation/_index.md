@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulace s tabulkami v PowerPointu v Javě
 
 ## Zavedení
@@ -68,11 +62,3 @@ Naučte se, jak nastavit první řádek jako záhlaví v tabulkách PowerPointu 
 Naučte se, jak formátovat text v tabulkách PowerPointu pomocí Aspose.Slides pro Javu. Podrobný návod s příklady kódu pro vývojáře.
 ### [Vytváření standardních tabulek v PowerPointu pomocí Javy](./create-standard-tables-powerpoint-java/)
 Naučte se, jak vytvářet standardní tabulky v PowerPointu pomocí Javy pomocí Aspose.Slides. Pro bezproblémový zážitek postupujte podle našeho podrobného návodu krok za krokem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Встраивайте и обрезайте аудио в PowerPoint с помощью Aspose.Slides для Python
 
 ## Введение
@@ -149,11 +144,3 @@ current_pres = slides.Presentation()
   - Временная лицензия: [Страница временной лицензии](https://purchase.aspose.com/temporary-license/)
 
 Начните свой путь по созданию динамичных, насыщенных мультимедиа презентаций с помощью Aspose.Slides Python уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

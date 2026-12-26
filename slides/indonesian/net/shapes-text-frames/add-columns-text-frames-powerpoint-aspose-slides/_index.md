@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menambahkan Kolom ke Bingkai Teks di PowerPoint Menggunakan Aspose.Slides untuk .NET
 ## Perkenalan
 Menyusun konten ke dalam kolom-kolom dalam bentuk di PowerPoint dapat meningkatkan presentasi Anda secara signifikan. Tutorial ini akan memandu Anda menambahkan kolom ke bingkai teks menggunakan Aspose.Slides for .NET, yang akan meningkatkan estetika dan efisiensi alur kerja.
@@ -130,11 +125,3 @@ Cobalah menerapkan langkah-langkah ini dan bereksperimen dengan konfigurasi yang
 - [Beli Lisensi](https://purchase.aspose.com/buy)
 - [Uji Coba Gratis dan Lisensi Sementara](https://releases.aspose.com/slides/net/)
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

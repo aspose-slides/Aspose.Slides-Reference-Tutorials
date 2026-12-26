@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # แก้ไขวัตถุ OLE ใน PowerPoint โดยใช้ Aspose.Slides .NET: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -200,11 +195,3 @@ pres.Save(outputDir + "/OleEdit_out.pptx", Aspose.Slides.Export.SaveFormat.Pptx)
 - [เอกสารประกอบ Aspose](https://reference.aspose.com/slides/net/)
 - [ดาวน์โหลด Aspose.Slides .NET](https://downloads.aspose.com/slides/net)
 - [ฟอรั่มชุมชน](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

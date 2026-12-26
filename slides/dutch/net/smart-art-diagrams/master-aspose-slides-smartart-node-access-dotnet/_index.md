@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides onder de knie krijgen: SmartArt-knooppunttoegang in .NET
 
 ## Invoering
@@ -177,11 +172,3 @@ Je hebt geleerd hoe je presentaties kunt laden en doorlopen, SmartArt-knooppunte
 - **Steun**: [Aspose Forum voor Dia's](https://forum.aspose.com/c/slides/11)
 
 Omarm vandaag nog de kracht van Aspose.Slides voor .NET en verbeter uw mogelijkheden voor presentatie-automatisering!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

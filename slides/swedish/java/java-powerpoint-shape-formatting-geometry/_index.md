@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint Formformatering och geometri
 
 ## Introduktion
@@ -82,11 +76,3 @@ Lär dig hur du hämtar effektiv data för lätta rigg från PowerPoint-presenta
 Lär dig hur du hämtar data för effektiv avfasning av former i PowerPoint med Aspose.Slides för Java. Förbättra dina presentationer med fantastiska visuella effekter.
 ### [Dölj former i PowerPoint](./hide-shapes-powerpoint/)
 Lär dig hur du döljer former i PowerPoint med hjälp av Aspose.Slides för Java med vår detaljerade steg-för-steg-guide. Perfekt för Java-utvecklare på alla nivåer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

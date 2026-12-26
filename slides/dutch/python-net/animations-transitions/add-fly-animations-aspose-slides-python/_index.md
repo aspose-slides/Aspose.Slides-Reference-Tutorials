@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vlieganimaties toevoegen in PowerPoint met Aspose.Slides voor Python
 
 ## Invoering
@@ -186,11 +181,3 @@ Klaar om te beginnen met animeren? Probeer deze technieken eens in je volgende p
    - Optimaliseer door kleinere secties afzonderlijk te verwerken of pas de inhoud van de dia's indien nodig aan.
 5. **Hoe kan ik repetitieve taken automatiseren met Aspose.Slides?**
    - Gebruik Python-scripts om veelvoorkomende taken te automatiseren en uw workflow te stroomlijnen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

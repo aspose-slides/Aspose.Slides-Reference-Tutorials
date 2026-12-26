@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak otočit text v PowerPointu pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -199,11 +194,3 @@ A5: Prozkoumejte komplexní dokumentaci a komunitní fóra, kde najdete podrobn�
 - **Podpora**: [Fórum podpory komunity](https://forum.aspose.com/c/slides/11)
 
 Prozkoumejte tyto zdroje, abyste si prohloubili znalosti a vylepšili své prezentace pomocí Aspose.Slides. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

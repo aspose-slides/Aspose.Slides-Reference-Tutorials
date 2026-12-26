@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-grafieken onder de knie krijgen met Aspose.Slides .NET
 
 ## Invoering
@@ -276,11 +271,3 @@ class Program
 ## Conclusie
 
 Door deze uitgebreide gids te volgen, kunt u PowerPoint-grafieken maken en aanpassen met behulp van **Aspose.Slides voor .NET**In deze tutorial komt alles aan bod, van het instellen van uw omgeving tot het verbeteren van grafiekweergave en het opslaan van uw presentatie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

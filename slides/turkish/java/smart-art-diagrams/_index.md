@@ -5,11 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java için PowerPoint SmartArt ve Diyagram Eğitimleri
 
 Java geliştiricileri için kapsamlı Aspose.Slides eğitimlerimizle SmartArt ve diyagram oluşturma konusunda ustalaşın. Bu adım adım kılavuzlar, çeşitli SmartArt türlerinin nasıl oluşturulacağını, düğümlerin ve bağlantıların nasıl özelleştirileceğini, organizasyon şemalarının nasıl uygulanacağını ve karmaşık görsel hiyerarşilerin nasıl programlanacağını gösterir. Her eğitim, farklı diyagram düzenleriyle çalışmak için pratik Java kod örnekleri sunarak, bilgi netliğini artıran net, profesyonel görsel ilişkiler ve süreçlerle sunumlar oluşturmanıza yardımcı olur.
@@ -83,11 +78,3 @@ Java için Aspose.Slides'ı kullanarak sunumlarınızı SmartArt ile nasıl geli
 - [Java için Aspose.Slides'ı indirin](https://releases.aspose.com/slides/java/)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

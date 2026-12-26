@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χάρτης σε διαφάνειες Java
-
 
 ## Εισαγωγή στο διάγραμμα χαρτών σε διαφάνειες Java χρησιμοποιώντας το Aspose.Slides για Java
 
@@ -139,11 +132,3 @@ try {
 ### Πώς μπορώ να ενσωματώσω το Aspose.Slides για Java στο έργο μου;
 
 Κατεβάστε τη βιβλιοθήκη από [εδώ](https://releases.aspose.com/slides/java/) και προσθέστε το στη διαδρομή κλάσεων του έργου σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

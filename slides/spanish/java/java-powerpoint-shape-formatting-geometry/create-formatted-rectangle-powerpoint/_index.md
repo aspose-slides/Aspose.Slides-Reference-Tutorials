@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear un rectángulo formateado en PowerPoint
 
 ## Introducción
@@ -99,11 +93,3 @@ Puede descargar una versión de prueba gratuita de Aspose.Slides para Java desde
 Sí, desechar el `Presentation` El objeto ayuda a liberar recursos y evitar pérdidas de memoria.
 ### ¿Dónde puedo encontrar la documentación de Aspose.Slides para Java?
 La documentación está disponible [aquí](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

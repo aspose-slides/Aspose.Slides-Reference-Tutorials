@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládněte formátování tabulek v PowerPointu s Aspose.Slides v Javě: Komplexní průvodce
 
 Využijte sílu Aspose.Slides pro Javu k snadné extrakci a použití efektivních formátů tabulek ve vašich prezentacích v PowerPointu. Tato příručka poskytuje komplexní pokyny k načtení vlastností formátování, jako jsou formáty výplní, díky čemuž budou vaše prezentace vizuálně ohromující a profesionálně vybroušené.
@@ -174,11 +169,3 @@ Optimalizujte alokaci zdrojů, používejte selektivní zpracování snímků a 
 - **Stáhnout**: [Aspose.Slides pro verze Javy](https://releases.aspose.com/slides/java/)
 - **Nákup**: [Koupit Aspose.Slides](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze**: [Začněte s bezplatnou zkušební verzí](https://downloads.aspose.com/slides/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

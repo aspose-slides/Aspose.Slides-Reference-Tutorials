@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # برنامج تعليمي لإضافة إطارات الفيديو باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -75,11 +69,3 @@ pres.Save(dataDir + "VideoFrame_out.pptx", SaveFormat.Pptx);
 نعم، يمكنك استكشاف إمكانيات Aspose.Slides لـ .NET عن طريق تنزيل الإصدار التجريبي [هنا](https://releases.aspose.com/).
 ### س5: أين يمكنني العثور على الدعم لـ Aspose.Slides لـ .NET؟
 لأي استفسارات أو مساعدة، قم بزيارة [منتدى Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

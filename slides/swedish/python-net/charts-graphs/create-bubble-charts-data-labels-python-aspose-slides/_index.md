@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar bubbeldiagram med dataetiketter i Python med hjälp av Aspose.Slides
 ## Introduktion
 Datavisualisering är avgörande för att effektivt förmedla insikter och trender. Att lägga till dataetiketter manuellt kan vara besvärligt och felbenäget. Den här handledningen visar hur du automatiserar processen med Aspose.Slides för Python, vilket gör att du kan skapa bubbeldiagram med automatisk datamärkning från cellvärden i dina presentationer.
@@ -133,11 +128,3 @@ A: Ansök via [köpsida](https://purchase.aspose.com/temporary-license/).
 A: Den stöder olika diagram, inklusive bubbeldiagram, stapeldiagram, linjediagram med mera.
 **F5: Hur uppdaterar jag befintliga dataetiketter i ett diagram?**
 A: Ändra `value_from_cell` egenskapen för att peka på nya cellvärden som visas ovan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

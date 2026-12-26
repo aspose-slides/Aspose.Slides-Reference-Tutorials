@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用して PowerPoint でモーフトランジションを作成する方法
 ## 導入
 PowerPointプレゼンテーションにダイナミックなトランジションを追加したいとお考えですか？Microsoftが導入した「モーフ」トランジションは、スライド間の切り替えをシームレスにアニメーション化します。魅力的でプロフェッショナルなプレゼンテーションの作成に最適です。このチュートリアルでは、強力なAspose.SlidesライブラリとPythonを使用して、この機能を実装する方法を説明します。
@@ -82,11 +77,3 @@ presentation.slides[1].slide_show_transition.type = slides.slideshow.TransitionT
     # プレゼンテーションを指定された出力ディレクトリに保存します。
 presentation.save("YOUR_OUTPUT_DIRECTORY/transition_SupportOfMorphTransition_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

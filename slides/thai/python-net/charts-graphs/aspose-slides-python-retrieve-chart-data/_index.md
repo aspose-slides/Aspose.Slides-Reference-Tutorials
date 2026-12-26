@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ดึงข้อมูลแผนภูมิจาก PowerPoint โดยใช้ Aspose.Slides และ Python
 
 ## การแนะนำ
@@ -184,11 +179,3 @@ data += "คำถามที่พบบ่อยได้รับการ�
 คู่มือที่ครอบคลุมนี้ควรช่วยให้คุณใช้ประโยชน์จากความสามารถของ Aspose.Slides สำหรับ Python เพื่อจัดการและแยกข้อมูลแผนภูมิอย่างมีประสิทธิภาพ ขอให้สนุกกับการเขียนโค้ด!
 
 ข้อมูล += "เนื้อหาได้รับการเพิ่มประสิทธิภาพ"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

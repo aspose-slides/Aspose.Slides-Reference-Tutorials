@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Проверка макета диаграммы добавлена в слайды Java
-
 
 ## Введение в проверку макета диаграммы в Aspose.Slides для Java
 
@@ -105,12 +98,3 @@ finally
 ### Что делать, если я хочу изменить другие свойства диаграммы?
 
 Вы можете получить доступ к различным свойствам диаграммы и настроить их в соответствии с вашими требованиями. Изучите документацию Aspose.Slides для получения полной информации о манипуляции диаграммами.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

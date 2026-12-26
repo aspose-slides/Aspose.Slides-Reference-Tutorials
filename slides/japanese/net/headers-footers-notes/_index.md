@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET 向け PowerPoint ヘッダー、フッター、ノートのチュートリアル
 
 .NETのヘッダー、フッター、ノートに関する詳細なAspose.Slidesチュートリアルで、プレゼンテーションのメタデータをマスターしましょう。これらの実践的なガイドでは、ヘッダーとフッターの設定、スライド番号の管理、そして包括的なスピーカーノートのプログラムによる実装など、プロフェッショナルなプレゼンテーションを作成する方法を紹介します。各チュートリアルには、複数のスライドに一貫した補足コンテンツを実装する方法を示すC#のコード例が含まれており、聴衆と発表者の両方にとって必要なすべてのコンテキスト情報をプレゼンテーションに確実に含めることができます。
@@ -47,11 +42,3 @@ Aspose.Slides for .NET を使って、PowerPoint のすべてのスライドの�
 - [Aspose.Slides for Net をダウンロード](https://releases.aspose.com/slides/net/)
 - [無料サポート](https://forum.aspose.com/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

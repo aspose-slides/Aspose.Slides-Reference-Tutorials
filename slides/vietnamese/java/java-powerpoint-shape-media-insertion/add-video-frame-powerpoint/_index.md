@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm khung video vào PowerPoint
 
 ## Giới thiệu
@@ -68,11 +62,3 @@ Bạn có thể tùy chỉnh kích thước và tọa độ của khung video b�
 Có, bạn có thể cài đặt chế độ phát và âm lượng của khung hình video theo sở thích của mình.
 ### Tôi có thể tìm thêm hỗ trợ và tài nguyên cho Aspose.Slides ở đâu?
 Ghé thăm [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11) để được hỗ trợ, cung cấp tài liệu và hỗ trợ cộng đồng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

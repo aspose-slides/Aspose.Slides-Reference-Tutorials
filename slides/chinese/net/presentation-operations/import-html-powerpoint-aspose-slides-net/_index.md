@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 将 HTML 导入 PowerPoint：分步指南
 
 ## 介绍
@@ -167,11 +162,3 @@ A4：是的，您可以修改形状属性和文本框架设置来定制内容的
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/slides/11)
 
 利用 Aspose.Slides for .NET 的强大功能，您可以轻松专业地提升演示文稿的质量。祝您演示愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

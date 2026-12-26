@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αυτοματοποιήστε τις κινήσεις του PowerPoint με το Aspose.Slides για Python: Εύκολη φόρτωση και εξαγωγή
 
 ## Εισαγωγή
@@ -154,11 +149,3 @@ extract_animation_effects('YOUR_DOCUMENT_DIRECTORY/shapes_animation_example.pptx
 - **Απόδειξη με έγγραφα**Για λεπτομερείς αναφορές API, επισκεφθείτε την ιστοσελίδα [Τεκμηρίωση Aspose](https://reference.aspose.com/slides/python-net/).
 - **Λήψη**Αποκτήστε τη δωρεάν δοκιμαστική σας περίοδο στο [Κυκλοφορίες Aspose Slides Python Net](https://releases.aspose.com/slides/python-net/).
 - **Αγορά και Άδεια Χρήσης**Για να αγοράσετε ή να αποκτήσετε μια προσωρινή άδεια χρήσης, μεταβείτε στο [Κατάστημα Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

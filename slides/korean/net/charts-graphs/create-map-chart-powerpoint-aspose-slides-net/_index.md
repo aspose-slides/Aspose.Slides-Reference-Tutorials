@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 PowerPoint에서 대화형 지도 차트를 만드는 방법
 
 ## 소개
@@ -158,11 +153,3 @@ Aspose.Slides에서 복잡한 차트를 작업할 때:
 - **지원하다**: https://forum.aspose.com/c/slides/11
 
 지금 당장 Aspose.Slides for .NET을 사용하여 역동적이고 유익한 지도 차트를 만드는 여정을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

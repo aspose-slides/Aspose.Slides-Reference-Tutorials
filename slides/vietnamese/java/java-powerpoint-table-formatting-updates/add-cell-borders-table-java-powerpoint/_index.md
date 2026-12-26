@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm đường viền ô vào bảng trong Java PowerPoint
 
 ## Giới thiệu
@@ -104,11 +98,3 @@ Hoàn toàn được! Bạn có thể chèn hình ảnh vào các ô của bản
 Có, bạn có thể tự động hóa quy trình bằng cách lặp qua các slide và áp dụng logic tạo bảng cho từng slide.
 ### Aspose.Slides hỗ trợ những định dạng tệp nào?
 Aspose.Slides hỗ trợ nhiều định dạng khác nhau bao gồm PPT, PPTX, PDF, v.v.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

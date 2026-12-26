@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ใช้ ShapeUtil สำหรับรูปทรงเรขาคณิตใน PowerPoint
 
 ## การแนะนำ
@@ -83,11 +77,3 @@ Aspose.Slides นำเสนอเวอร์ชันทดลองใช้
 การ `ShapeUtil` คลาสใน Aspose.Slides ให้วิธีการยูทิลิตี้สำหรับการทำงานกับรูปร่าง เช่น การแปลงเส้นทางกราฟิกเป็นเส้นทางเรขาคณิต
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Slides ได้จากที่ไหน
 คุณสามารถรับการสนับสนุนได้จาก [ฟอรั่ม Aspose.Slides](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

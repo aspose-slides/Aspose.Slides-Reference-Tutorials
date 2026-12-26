@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir pasta de trabalho externa em slides Java
-
 
 ## Introdução ao Set External Workbook em Slides Java
 
@@ -127,11 +120,3 @@ O Aspose.Slides para Java é atualizado regularmente para garantir a compatibili
 ### Posso adicionar vários gráficos referenciando a mesma pasta de trabalho externa?
 
 Sim, você pode adicionar vários gráficos à sua apresentação, todos referenciando a mesma pasta de trabalho externa. Basta repetir os passos descritos neste tutorial para cada gráfico que desejar criar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

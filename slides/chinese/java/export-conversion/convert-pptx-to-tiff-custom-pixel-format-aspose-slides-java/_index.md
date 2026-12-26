@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Java 将 PPTX 转换为 TIFF：使用 Aspose.Slides 自定义像素格式
 
 ## 介绍
@@ -169,11 +164,3 @@ presentation.save("YOUR_DOCUMENT_DIRECTORY/Tiff_With_Notes_And_Comments_Out.tiff
    - 调整像素格式或分辨率设置 `TiffOptions` 以获得更小的文件大小。
 4. **如何处理转换过程中的异常？**
    - 实现 try-catch 块以有效地管理异常。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

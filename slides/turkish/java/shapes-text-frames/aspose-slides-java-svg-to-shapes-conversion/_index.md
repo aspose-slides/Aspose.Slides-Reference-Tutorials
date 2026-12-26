@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java'da SVG'yi Şekillere Dönüştürme: Eksiksiz Bir Kılavuz
 ## giriiş
 SVG resimlerini düzenlenebilir şekiller grubu olarak entegre ederek sunumlarınızı geliştirmeyi mi düşünüyorsunuz? Java için Aspose.Slides ile karmaşık SVG grafiklerini esnek şekil gruplarına kolayca dönüştürebilirsiniz. Bu kılavuz, Java tabanlı sunum uygulamalarında SVG resimlerini şekil koleksiyonlarına dönüştürme konusunda size yol gösterecektir.
@@ -146,11 +141,3 @@ Bu kılavuzu takip ederek, Aspose.Slides for Java kullanarak SVG resimlerini şe
 - **Ücretsiz Deneme:** [Ücretsiz Sürümü Deneyin](https://releases.aspose.com/slides/java/)
 - **Geçici Lisans:** [Geçici Lisans Talebinde Bulunun](https://purchase.aspose.com/temporary-license/)
 - **Destek:** [Aspose Forumları](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

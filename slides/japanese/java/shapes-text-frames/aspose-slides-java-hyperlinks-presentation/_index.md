@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java をマスターする: プレゼンテーションにハイパーリンクを追加する
 
 Aspose.Slides for Java を活用して PowerPoint プレゼンテーション内にハイパーリンクを作成し、書式設定する方法を網羅したガイドへようこそ。経験豊富な開発者の方でも、初心者の方でも、このチュートリアルを読めば、スライドをプログラム的に強化するために必要な知識がすべて身に付きます。
@@ -210,11 +205,3 @@ A: よくある問題としては、URL のフォーマットが正しくない�
 
 **Q: Aspose.Slides for Java の使用例をもっと知りたい場合は、どこに行けばよいですか?**
 A: 公式ウェブサイトをご覧ください [Aspose ドキュメント](https://reference.aspose.com/slides/java/) 包括的なガイドとコード サンプルについては、こちらをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

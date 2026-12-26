@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удалить слайд по ссылке
-
 
 Как опытный SEO-писатель, я здесь, чтобы предоставить вам полное руководство по использованию Aspose.Slides для .NET для удаления слайда из презентации PowerPoint. В этом пошаговом руководстве мы разобьем процесс на управляемые шаги, гарантируя, что вы сможете легко следовать им. Итак, начнем!
 
@@ -109,11 +102,3 @@ Aspose.Slides for .NET — это коммерческая библиотека,
 
 ### Можно ли отменить удаление слайда с помощью Aspose.Slides для .NET?
 После удаления слайда его нельзя легко отменить. Рекомендуется сохранять резервные копии презентаций перед внесением таких изменений.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

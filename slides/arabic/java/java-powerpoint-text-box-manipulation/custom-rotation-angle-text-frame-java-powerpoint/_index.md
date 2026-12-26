@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # زاوية دوران مخصصة لإطار النص في Java PowerPoint
 
 ## مقدمة
@@ -72,11 +66,3 @@ Aspose.Slides for Java عبارة عن مكتبة قوية تتيح لمطوري
 نعم، تم تصميم Aspose.Slides للتعامل مع متطلبات مستوى المؤسسة لإنشاء وإدارة عروض PowerPoint.
 ### كيف أحصل على الدعم لـ Aspose.Slides لـ Java؟
 للحصول على الدعم الفني والتفاعل المجتمعي، قم بزيارة [منتدى Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvořit a přidat tvar na snímek pomocí Aspose.Slides pro Javu
 
 ## Zavedení
@@ -30,7 +25,6 @@ Abyste mohli pokračovat v tomto tutoriálu, budete potřebovat:
 ### Požadované knihovny a závislosti
 - **Aspose.Slides pro Javu** knihovna verze 25.4 nebo novější.
   
-
 ### Požadavky na nastavení prostředí
 - JDK 16 nainstalovaný na vašem počítači.
 
@@ -162,11 +156,3 @@ A5: Navštivte [Dokumentace k Aspose.Slides](https://reference.aspose.com/slides
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/slides/11)
 
 Nyní, když máte nástroje a znalosti, je čas vytvořit dynamické prezentace s Aspose.Slides pro Javu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

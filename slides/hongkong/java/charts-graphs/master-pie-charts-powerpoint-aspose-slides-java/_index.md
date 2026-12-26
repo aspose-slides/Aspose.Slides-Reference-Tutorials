@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 在 PowerPoint 中建立和自訂圓餅圖
 
 ## 介紹
@@ -189,11 +184,3 @@ A3：最佳化資料處理並考慮記憶體管理技術以有效管理大型資
 
 **Q4：是否可以將圓餅圖匯出為其他格式？**
 A4：是的，Aspose.Slides 支援將圖表匯出為各種圖像和文件格式，以實現更廣泛的兼容性。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

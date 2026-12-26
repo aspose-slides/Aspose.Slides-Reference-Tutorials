@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytváření standardních tabulek v PowerPointu pomocí Javy
 
 ## Zavedení
@@ -109,11 +103,3 @@ Ano, můžete si stáhnout bezplatnou zkušební verzi z [webové stránky](http
 Licenci si můžete zakoupit od [Nákupní stránka Aspose](https://purchase.aspose.com/buy).
 ### Podporuje Aspose.Slides pro Javu všechny formáty PowerPointu?
 Ano, Aspose.Slides pro Javu podporuje všechny hlavní formáty PowerPointu, včetně PPT, PPTX, PPS a dalších.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

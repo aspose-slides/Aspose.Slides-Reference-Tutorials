@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PowerPoint 中設定字型屬性
 
 ## 介紹
@@ -89,11 +83,3 @@ pres.save(dataDir + "WelcomeFont_out.pptx", SaveFormat.Pptx);
 是的，您可以從下載免費試用版 [這裡](https://releases。aspose.com/).
 ### 在哪裡可以找到更多有關 Aspose.Slides for Java 的支援和資源？
 您可以造訪 Aspose.Slides 論壇 [這裡](https://forum.aspose.com/c/slides/11) 取得支援和文檔 [這裡](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

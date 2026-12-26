@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställa in lokala teckensnittshöjdsvärden i PowerPoint med Java
 
 ## Introduktion
@@ -73,11 +67,3 @@ Ja, du kan få en gratis provperiod [här](https://releases.aspose.com/).
 För support, besök [Aspose.Slides-forum](https://forum.aspose.com/c/slides/11).
 ### Var kan jag köpa en licens för Aspose.Slides för Java?
 Du kan köpa en licens [här](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo acceder a marcos de objetos OLE en diapositivas de una presentación con Aspose.Slides
-
 
 ## Introducción
 
@@ -107,11 +100,3 @@ Sí, puede administrar las interacciones y los comportamientos de los objetos OL
 En el mundo de las presentaciones, aprovechar el potencial de los marcos de objetos OLE puede llevar su contenido a nuevas cotas de interactividad y participación. Aspose.Slides para .NET simplifica el acceso y la manipulación de marcos de objetos OLE, lo que le permite integrar fácilmente contenido de otras aplicaciones y enriquecer sus presentaciones. Siguiendo la guía paso a paso y utilizando los ejemplos de código proporcionados, descubrirá un mundo de posibilidades para crear diapositivas dinámicas y atractivas.
 
 Descubra el potencial de los marcos de objetos OLE con Aspose.Slides y transforme sus presentaciones en experiencias interactivas que cautiven la atención de su audiencia.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides 확대/축소 프레임을 사용하여 역동적인 프레젠테이션 만들기
 
 ## 소개
@@ -97,11 +91,3 @@ Aspose.Slides for .NET을 사용하여 매력적인 확대/축소 프레임이 �
 임시면허를 취득할 수 있습니다 [여기](https://purchase.aspose.com/temporary-license/).
 ### 질문: Aspose.Slides for .NET의 정식 버전은 어디에서 구매할 수 있나요?
 전체 버전을 구매하실 수 있습니다 [여기](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

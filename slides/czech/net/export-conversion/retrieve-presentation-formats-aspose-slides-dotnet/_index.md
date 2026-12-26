@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak načíst formáty souborů prezentací pomocí Aspose.Slides pro .NET: Podrobný návod
 
 ## Zavedení
@@ -183,11 +178,3 @@ Nyní jste se naučili, jak používat Aspose.Slides pro .NET k načtení formá
 - **Podpora**: [Fórum Aspose - Prezentace](https://forum.aspose.com/c/slides/11) 
 
 Vydejte se na cestu s Aspose.Slides a odemkněte potenciál automatizované správy prezentací v .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial su intestazioni e piè di pagina di PowerPoint per Aspose.Slides Python
 
 nostri tutorial su intestazioni e piè di pagina mostrano come implementare un branding e informazioni coerenti in tutte le diapositive utilizzando Aspose.Slides in Python. Queste guide complete illustrano come aggiungere loghi aziendali, numeri di pagina, informazioni su data/ora e metadati personalizzati alle presentazioni tramite codice. Ogni tutorial fornisce esempi di codice Python funzionante per scenari comuni di intestazioni e piè di pagina, aiutandoti a creare applicazioni che producono presentazioni dal branding professionale con informazioni coerenti visualizzate in tutte le diapositive.
@@ -38,11 +33,3 @@ Scopri come gestire in modo efficiente intestazioni e piè di pagina nelle prese
 - [Scarica Aspose.Slides per Python-net](https://releases.aspose.com/slides/python-net/)
 - [Supporto gratuito](https://forum.aspose.com/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET का उपयोग करके PowerPoint लाइट रिग गुण कैसे प्राप्त करें
 
 ## परिचय
@@ -136,11 +131,3 @@ Aspose.Slides और बड़ी प्रस्तुतियों के �
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides में गहराई से गोता लगाएँ और अपने पावरपॉइंट प्रस्तुतियों की पूरी क्षमता को अनलॉक करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

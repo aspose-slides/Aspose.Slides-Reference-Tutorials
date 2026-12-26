@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Resaltar texto usando expresiones regulares en PowerPoint con Java
 
 ## Introducción
@@ -70,11 +64,3 @@ Puede explorar ejemplos detallados y documentación completa. [aquí](https://re
 Por supuesto, ofrece amplias funciones de manipulación de texto más allá del resaltado, incluido el estilo de fuente, la alineación y más.
 ### ¿Puedo probar Aspose.Slides para Java antes de comprarlo?
 Sí, puedes empezar con un [prueba gratuita](https://releases.aspose.com/) para evaluar sus capacidades.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,11 +58,6 @@ url: /sv/java/charts-graphs/aspose-slides-java-add-image-markers-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man använder Aspose Slides Maven‑beroende för Java: Lägg till bildmarkörer i diagram
 
 ## Introduktion
@@ -320,17 +315,8 @@ Genom att följa den här guiden vet du nu **hur man använder Aspose Slides Mav
 **Testad med:** Aspose.Slides för Java 25.4 (jdk16)  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Skapa diagram i Java med Aspose.Slides – Lägg till & validera diagram](/slides/java/charts-graphs/aspose-slides-java-create-validate-charts/)
 - [Skapa linjediagram med standardmarkörer med Aspose.Slides för Java](/slides/java/charts-graphs/create-line-charts-aspose-slides-java/)
 - [Förbättra PowerPoint‑diagram med anpassade linjer med Aspose.Slides Java](/slides/java/charts-graphs/customize-powerpoint-charts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

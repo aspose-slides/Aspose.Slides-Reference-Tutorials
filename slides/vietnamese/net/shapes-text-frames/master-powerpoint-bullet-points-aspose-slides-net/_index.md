@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ các điểm đầu dòng trong PowerPoint: Sử dụng Aspose.Slides .NET
 
 Chào mừng bạn đến với hướng dẫn toàn diện về cách tạo và tùy chỉnh các dấu đầu dòng trong PowerPoint bằng Aspose.Slides cho .NET. Cho dù bạn là nhà phát triển tự động hóa việc tạo bản trình bày hay thành thạo các tính năng nâng cao của PowerPoint, hướng dẫn này được thiết kế riêng cho bạn. Khám phá cách Aspose.Slides có thể biến đổi cách tiếp cận của bạn để xử lý các dấu đầu dòng trong slide.
@@ -193,12 +188,3 @@ Sẵn sàng để nâng cao kỹ năng của bạn? Hãy thử nghiệm với c�
    - Sử dụng `para.ParagraphFormat.Bullet.Char = Convert.ToChar(yourCharacterCode);` Ở đâu `yourCharacterCode` là mã Unicode của ký hiệu bạn mong muốn.
 3. **Nếu đường dẫn thư mục của tôi chứa khoảng trắng hoặc ký tự đặc biệt thì sao?**
    - Đặt đường dẫn của bạn trong dấu ngoặc kép, ví dụ: `outputDir + "\Your Path Here\"`
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

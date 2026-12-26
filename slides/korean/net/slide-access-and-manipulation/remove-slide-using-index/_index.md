@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 순차적 인덱스로 슬라이드 지우기
-
 
 ## 순차 인덱스로 슬라이드 지우기 소개
 
@@ -94,11 +87,3 @@ Aspose 웹사이트에서 Aspose.Slides for .NET 라이브러리를 다운로드
 ### Aspose.Slides for .NET에 대해 자세히 알아보려면 어떻게 해야 하나요?
 
 .NET용 Aspose.Slides에 대한 자세한 설명서와 API 참조를 다음에서 찾아볼 수 있습니다. [문서 페이지](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -63,11 +63,6 @@ url: /zh/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Java 将图表添加到 PowerPoint：一步一步指南
 
 ## 介绍
@@ -251,17 +246,8 @@ Aspose.Slides for Java 在自动化报告流水线中表现出色：
 **测试版本：** Aspose.Slides for Java 24.11  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [如何使用 Aspose.Slides for Java 在 PowerPoint 中旋转图表坐标轴标题：一步一步指南](/slides/java/charts-graphs/rotate-chart-axis-titles-aspose-slides-java/)
 - [使用 Aspose.Slides for Java 为 PowerPoint 动画图表 – 一步一步指南](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
 - [如何在 Java 中使用 Aspose.Slides 自定义饼图颜色 – 完整指南](/slides/java/charts-graphs/aspose-slides-java-pie-charts-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

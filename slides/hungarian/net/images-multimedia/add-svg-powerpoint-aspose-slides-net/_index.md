@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SVG képek hozzáadása PowerPointhoz az Aspose.Slides .NET használatával
 
 ## Bevezetés
@@ -184,11 +179,3 @@ A3: Természetesen, töltse be a meglévő prezentációt a következővel: `Pre
 
 **4. kérdés: Integrálhatom az Aspose.Slides-t más rendszerekkel vagy API-kkal?**
 A4: Igen, az Aspose.Slides integrálható webes alkalmazásokba vagy szolgáltatásokba a háttérrendszer logikájának részeként.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

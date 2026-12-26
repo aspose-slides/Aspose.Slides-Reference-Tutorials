@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java をマスターする: スライドと画像を効果的に管理するための総合ガイド
 
 ## 導入
@@ -187,11 +182,3 @@ Aspose.Slides Java を使ってスライドと画像を管理するための強�
    - はい、Aspose.Slides を使用して既存の PPTX ファイルを開き、編集し、保存できます。
 3. **大きな画像ファイルはどのように処理すればよいですか?**
    - 画像のサイズを変更して最適化し、パフォーマンスを向上させます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

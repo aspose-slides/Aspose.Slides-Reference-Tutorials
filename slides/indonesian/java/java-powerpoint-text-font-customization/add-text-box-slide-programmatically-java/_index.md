@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Kotak Teks pada Slide Secara Terprogram dengan Java
 
 ## Perkenalan
@@ -75,11 +69,3 @@ Kunjungi [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/) 
 Anda bisa mendapatkan [lisensi sementara](https://purchase.aspose.com/temporary-license/) dari Aspose.
 ### Apakah Aspose.Slides mendukung konversi presentasi ke format lain?
 Ya, ini mendukung berbagai format termasuk PDF dan gambar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

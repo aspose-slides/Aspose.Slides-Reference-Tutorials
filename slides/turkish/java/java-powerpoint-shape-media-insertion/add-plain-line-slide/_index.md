@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Slayda Düz Çizgi Ekle
 
 ## giriiş
@@ -70,11 +64,3 @@ Kesinlikle! Aspose.Slides dikdörtgenler, daireler, oklar ve daha fazlası dahil
 Evet, Aspose.Slides API'sini kullanarak slayda metin, resim ve diğer içerikleri ekleyebilirsiniz.
 ### Aspose.Slides için ücretsiz deneme sürümü mevcut mu?
 Evet, Aspose.Slides'ın ücretsiz deneme sürümünü şu adresten indirebilirsiniz: [Burada](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizujte extrakci dat z grafů PowerPointu pomocí Aspose.Slides v Pythonu
 
 ## Zavedení
@@ -176,11 +171,3 @@ A5: Zkontrolujte strukturu prezentace, ujistěte se, že jsou všechny závislos
 - **Bezplatná zkušební verze**Začněte s bezplatnou zkušební verzí a prozkoumejte možnosti.
 - **Dočasná licence**: Získejte dočasnou licenci pro odemknutí všech funkcí.
 - **Podpora**: Navštivte fóra komunity Aspose, kde najdete podporu a diskuze.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

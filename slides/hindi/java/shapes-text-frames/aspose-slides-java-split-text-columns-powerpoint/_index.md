@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.Slides का उपयोग करके PowerPoint में टेक्स्ट को कुशलतापूर्वक कॉलम में विभाजित करें
 
 ## परिचय
@@ -194,11 +189,3 @@ Aspose.Slides की अन्य विशेषताओं को जान�
 - **सहयता मंच:** [चर्चा में शामिल हों](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for Java के साथ प्रयोग करने और आगे की खोज करने के लिए स्वतंत्र महसूस करें, अपनी प्रस्तुतियों को उन तरीकों से बेहतर बनाएं जिनके बारे में आपने कभी सोचा भी नहीं होगा!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

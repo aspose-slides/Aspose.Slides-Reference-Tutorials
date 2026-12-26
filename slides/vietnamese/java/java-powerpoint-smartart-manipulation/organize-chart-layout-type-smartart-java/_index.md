@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tổ chức Kiểu Bố trí Biểu đồ trong SmartArt bằng Java
 
 ## Giới thiệu
@@ -63,11 +57,3 @@ Có, các nhà phát triển có thể tham khảo tài liệu chi tiết do Asp
 Có, bạn có thể truy cập phiên bản dùng thử miễn phí của Aspose.Slides để khám phá các tính năng của nó trước khi quyết định mua.
 ### Tôi có thể tìm kiếm sự hỗ trợ cho các câu hỏi liên quan đến Aspose.Slides ở đâu?
 Để được hỗ trợ hoặc thắc mắc về Aspose.Slides, bạn có thể truy cập diễn đàn hỗ trợ [đây](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

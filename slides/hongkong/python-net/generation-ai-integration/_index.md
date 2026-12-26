@@ -5,11 +5,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint AI 驅動的 Aspose.Slides Python 產生教學課程
 
 透過我們的 Python Aspose.Slides AI 整合教學探索尖端示範自動化。這些進階指南示範如何實現機器學習驅動的內容生成、智慧佈局優化、自動設計建議和內容摘要。每個教學都包含詳細的 Python 程式碼範例，展示如何將 Aspose.Slides 與現代 AI 服務和程式庫連接起來，幫助您建立利用人工智慧來提高內容品質和生產效率的下一代簡報工具。
@@ -26,11 +21,3 @@
 - [下載適用於 Python-net 的 Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

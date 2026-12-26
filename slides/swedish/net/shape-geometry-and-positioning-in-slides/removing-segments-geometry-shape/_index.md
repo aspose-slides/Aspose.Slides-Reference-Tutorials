@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort formsegment - Aspose.Slides .NET handledning
 
 ## Introduktion
@@ -76,11 +70,3 @@ Implementera korrekt felhantering med hjälp av try-catch-block.
 Nej, ändringarna är oåterkalleliga efter att de har sparats. Överväg att spara säkerhetskopior innan du ändrar dem.
 ### Var kan jag söka ytterligare stöd eller hjälp?
 Besök [Aspose.Slides-forum](https://forum.aspose.com/c/slides/11) för stöd och diskussioner i samhället.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

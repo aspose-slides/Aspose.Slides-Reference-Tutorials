@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear y personalizar SmartArt en PowerPoint con Aspose.Slides para Python
 
 ## Introducción
@@ -110,11 +105,3 @@ Por último, guarde su presentación en un directorio específico:
 ```python
 # Guarde la presentación con SmartArt\presentation.save("SU_DIRECTORIO_DE_SALIDA/smart_art_organization_chart_layout_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

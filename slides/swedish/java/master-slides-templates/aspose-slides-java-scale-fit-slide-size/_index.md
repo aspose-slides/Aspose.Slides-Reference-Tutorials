@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra bildstorlek och skalanpassning i Aspose.Slides för Java
 ## Introduktion
 Har du svårt att anpassa presentationsinnehållet till specifika bildstorlekar? Med Aspose.Slides för Java kan du enkelt ställa in bildstorlekar och använda funktionen "Skalanpassning" för att säkerställa att ditt innehåll passar perfekt. Den här omfattande guiden visar dig hur du implementerar dessa inställningar effektivt i dina presentationer.
@@ -128,11 +123,3 @@ A5: Ja, så länge du har konfigurerat ditt projekt korrekt med Aspose.Slides oc
 - **Köpalternativ**Överväg att köpa en licens för oavbruten åtkomst på [Aspose-köp](https://purchase.aspose.com/buy).
 - **Gratis provperiod och licensering**Börja med en gratis provperiod eller begär en tillfällig licens via [Aspose Gratis Provperiod](https://releases.aspose.com/slides/java/) och [Tillfällig licens](https://purchase.aspose.com/temporary-license/).
 - **Stödgemenskap**Delta i diskussioner och sök hjälp på [Aspose-forumet](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

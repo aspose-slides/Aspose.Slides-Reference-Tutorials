@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vormen en tekstkaders maken en aanpassen in .NET met Aspose.Slides
 
 ## Invoering
@@ -140,11 +135,3 @@ Als u de mogelijkheden van Aspose.Slides verder wilt verkennen, kunt u de uitgeb
    
 2. **Hoe kan ik de presentatie opslaan nadat ik wijzigingen heb aangebracht?**
    - Gebruik `presentatie.Save("bestandsnaam.pptx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst op SmartArt-knooppunt wijzigen met Java
 
 ## Invoering
@@ -68,11 +62,3 @@ U kunt diverse eigenschappen, zoals kleur, grootte en vorm, uiteraard wijzigen m
 Ja, Aspose.Slides ondersteunt een breed scala aan SmartArt-indelingen, zodat u de indeling kunt kiezen die het beste bij uw presentatiebehoeften past.
 ### Waar kan ik meer bronnen en ondersteuning voor Aspose.Slides vinden?
 kunt de [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/) voor gedetailleerde API-referenties en tutorials. Daarnaast kunt u hulp krijgen van de [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) of overweeg de aanschaf van een [tijdelijke licentie](https://purchase.aspose.com/temporary-license/) voor professionele ondersteuning.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

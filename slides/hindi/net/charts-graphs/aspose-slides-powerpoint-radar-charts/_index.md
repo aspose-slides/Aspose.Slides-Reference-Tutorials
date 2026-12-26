@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides के साथ गतिशील पावरपॉइंट रडार चार्ट बनाना
 
 ## परिचय
@@ -222,11 +217,3 @@ A5: द [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/
 - **सहायता**: [फोरम पर सहायता प्राप्त करें](https://forum.aspose.com/c/slides/11)
 
 आश्चर्यजनक रडार चार्ट और उससे भी आगे के साथ अपनी प्रस्तुतियों को उन्नत करने के लिए .NET के लिए Aspose.Slides का अन्वेषण करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

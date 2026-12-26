@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java를 사용하여 PowerPoint에서 원형 차트 만들기 및 사용자 지정
 
 ## 소개
@@ -189,11 +184,3 @@ A3: 데이터 처리를 최적화하고 메모리 관리 기술을 고려하여 
 
 **질문 4: 파이 차트를 다른 형식으로 내보낼 수 있나요?**
 A4: 네, Aspose.Slides는 더욱 광범위한 호환성을 위해 다양한 이미지 및 문서 형식으로 차트를 내보내는 기능을 지원합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

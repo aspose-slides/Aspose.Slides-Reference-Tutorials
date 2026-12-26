@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint 页眉和页脚教程（Aspose.Slides Python）
 
 我们的页眉和页脚教程将向您展示如何使用 Python 中的 Aspose.Slides 在幻灯片中实现一致的品牌和信息。这些全面的指南演示了如何以编程方式向演示文稿中添加公司徽标、页码、日期/时间信息和自定义元数据。每个教程都提供了常见页眉和页脚场景的 Python 代码示例，帮助您构建应用程序，制作专业的品牌演示文稿，并在所有幻灯片中显示一致的信息。
@@ -38,11 +33,3 @@
 - [下载适用于 Python-net 的 Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

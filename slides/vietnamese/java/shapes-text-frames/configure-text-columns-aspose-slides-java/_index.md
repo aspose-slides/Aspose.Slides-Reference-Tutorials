@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách cấu hình cột văn bản trong Aspose.Slides cho Java: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -217,11 +212,3 @@ Bây giờ bạn đã biết cách cấu hình các cột văn bản bằng Aspo
 - **Dùng thử miễn phí:** Bắt đầu với [Aspose dùng thử miễn phí](https://releases.aspose.com/slides/java/) để kiểm tra các tính năng.
 - **Giấy phép tạm thời:** Nhận khả năng thử nghiệm mở rộng thông qua [giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ:** Kết nối với cộng đồng hoặc hỗ trợ Aspose tại [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

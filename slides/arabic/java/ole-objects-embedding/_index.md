@@ -5,11 +5,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس تعليمية حول كائنات PowerPoint OLE والتضمين في Aspose.Slides Java
 
 أتقن مكونات العروض التقديمية المعقدة مع دروسنا التعليمية على Aspose.Slides لكائنات OLE والتضمين في Java. توضح هذه الأدلة التفصيلية كيفية إدراج الكائنات المضمنة واستخراجها ومعالجتها، وإدارة الملفات المرتبطة، والعمل مع العروض التقديمية المركبة برمجيًا. يتضمن كل درس أمثلة عملية لأكواد Java توضح كيفية إنشاء مستندات PowerPoint غنية بمحتوى مضمن من مصادر متنوعة، مما يعزز شرائحك بعناصر تفاعلية ووظائف تطبيقات خارجية.
@@ -44,11 +39,3 @@
 - [تنزيل Aspose.Slides لـ Java](https://releases.aspose.com/slides/java/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la manipulation des diapositives avec Aspose.Slides pour Java : ajout et modification de formes
 
 ## Introduction
@@ -193,11 +188,3 @@ Maîtriser Aspose.Slides pour Java vous permet d'automatiser efficacement la cr�
    - Utilisez des blocs try-catch autour de votre code pour gérer les exceptions avec élégance et fournir des mécanismes de secours.
 2. **Puis-je ajouter des formes personnalisées à l’aide d’Aspose.Slides pour Java ?**
    - Oui, vous pouvez créer des formes personnalisées en définissant leurs coordonnées et leurs propriétés.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

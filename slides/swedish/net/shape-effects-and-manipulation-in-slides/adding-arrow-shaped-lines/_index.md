@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägga till pilformade linjer till presentationsbilder med Aspose.Slides
 
 ## Introduktion
@@ -87,11 +81,3 @@ Utforska dokumentationen [här](https://reference.aspose.com/slides/net/) för d
 Ja, du kan prova Aspose.Slides gratis. Ladda ner det. [här](https://releases.aspose.com/).
 ### Hur kan jag få support för Aspose.Slides?
 Besök gemenskapen [forum](https://forum.aspose.com/c/slides/11) för eventuell hjälp eller frågor.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

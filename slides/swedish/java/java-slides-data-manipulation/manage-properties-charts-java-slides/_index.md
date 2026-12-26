@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hantera egenskapsdiagram i Java Slides
-
 
 ## Introduktion till hantering av egenskaper och diagram i Java Slides med hjälp av Aspose.Slides
 
@@ -206,11 +199,3 @@ För att ställa in en annan rotationsvinkel för X- och Y-axlarna, använd `cha
 ### Vilka andra 3D-egenskaper kan jag anpassa?
 
 Du kan utforska andra 3D-egenskaper i diagrammet, såsom djup, perspektiv och ljussättning, genom att läsa dokumentationen för Aspose.Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

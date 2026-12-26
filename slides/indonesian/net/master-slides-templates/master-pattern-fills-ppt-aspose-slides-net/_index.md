@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pengisian Pola di PowerPoint Menggunakan Aspose.Slides .NET
 
 ## Perkenalan
@@ -177,11 +172,3 @@ Untuk lebih mengeksplorasi kemampuan Aspose.Slides, pertimbangkan untuk berekspe
 - **Forum Dukungan**: [Forum Aspose - Slide](https://forum.aspose.com/c/slides/11)
 
 Mulailah perjalanan Anda untuk membuat presentasi yang menakjubkan dengan Aspose.Slides untuk .NET hari ini, dan biarkan kreativitas Anda mengalir dengan cara yang tidak pernah Anda duga sebelumnya!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

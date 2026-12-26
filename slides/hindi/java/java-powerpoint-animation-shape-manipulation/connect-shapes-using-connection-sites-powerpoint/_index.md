@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint में कनेक्शन साइट्स का उपयोग करके आकृतियाँ कनेक्ट करें
 
 ## परिचय
@@ -78,11 +72,3 @@ Aspose.Slides for Java एक व्यावसायिक लाइब्र�
 हां, परीक्षण और मूल्यांकन उद्देश्यों के लिए अस्थायी लाइसेंस उपलब्ध हैं। आप एक प्राप्त कर सकते हैं [यहाँ](https://purchase.aspose.com/temporary-license/).
 ### मैं Aspose.Slides for Java के लिए लाइसेंस कहां से खरीद सकता हूं?
 आप Aspose वेबसाइट से लाइसेंस खरीद सकते हैं [यहाँ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

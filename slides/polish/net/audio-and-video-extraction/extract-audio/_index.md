@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnij dźwięk ze slajdu
-
 
 W świecie prezentacji dodawanie dźwięku do slajdów może zwiększyć ogólny wpływ i zaangażowanie. Aspose.Slides for .NET zapewnia potężny zestaw narzędzi do pracy z prezentacjami, a w tym samouczku zbadamy, jak wyodrębnić dźwięk ze slajdu w przewodniku krok po kroku. Niezależnie od tego, czy jesteś programistą, który chce zautomatyzować ten proces, czy po prostu chcesz zrozumieć, jak to się robi, ten samouczek przeprowadzi Cię przez ten proces.
 
@@ -95,11 +88,3 @@ Tak, Aspose.Slides for .NET oferuje szeroki zakres funkcji do pracy z prezentacj
 
 ### 5. Gdzie mogę znaleźć dodatkową pomoc lub zadać pytania dotyczące Aspose.Slides dla .NET?
 Możesz odwiedzić [Aspose.Slides dla .NET Forum pomocy technicznej](https://forum.aspose.com/) aby uzyskać pomoc, zadać pytania lub podzielić się swoimi doświadczeniami ze społecznością Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

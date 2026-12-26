@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přístup k úpravě vlastností v Java Slides
-
 
 ## Úvod do úpravy vlastností Accessu v Javě (Slides)
 
@@ -125,11 +118,3 @@ Chyby můžete ošetřit pomocí mechanismů pro zpracování výjimek v Javě. 
 ### Kde najdu další dokumentaci a příklady?
 
 Komplexní dokumentaci a příklady kódu pro Aspose.Slides pro Javu naleznete na adrese [zde](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

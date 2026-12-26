@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare un grafico a ciambella in PowerPoint utilizzando Aspose.Slides per .NET
 Creare grafici visivamente accattivanti è essenziale per una presentazione efficace dei dati. I grafici ad anello sono perfetti per illustrare parti di un insieme, rendendoli ideali per la visualizzazione di dati basata su percentuali. Questo tutorial vi guiderà nella creazione di un grafico ad anello dinamico in PowerPoint utilizzando la potente libreria Aspose.Slides per .NET.
 
@@ -238,11 +233,3 @@ class ConfigureDataLabels
 
 ## Conclusione
 Seguendo questa guida, hai imparato a creare un grafico a ciambella dinamico in PowerPoint utilizzando Aspose.Slides per .NET. Questa potente libreria consente un'ampia personalizzazione, consentendoti di adattare i grafici alle tue esigenze di presentazione.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

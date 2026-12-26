@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용하여 .NET 프레젠테이션에서 원형 차트를 만들고 사용자 지정하는 방법
 
 ## 소개
@@ -241,11 +236,3 @@ public static void AddCustomLabelsToPieChart(IChart chart)
 Aspose.Slides for .NET의 기능을 더욱 자세히 알아보려면 다른 차트 유형을 만들거나 보다 복잡한 디자인 요소를 슬라이드에 통합하는 등의 추가 기능을 살펴보세요.
 
 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

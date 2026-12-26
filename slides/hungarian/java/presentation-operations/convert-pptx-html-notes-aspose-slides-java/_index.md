@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PPTX konvertálása HTML-be előadói jegyzetekkel az Aspose.Slides for Java használatával: Átfogó útmutató
 ## Bevezetés
 Alakítsa át PowerPoint prezentációit dinamikus, interaktív HTML oldalakká, miközben az előadói jegyzetek is megmaradnak az Aspose.Slides for Java segítségével. Ez az oktatóanyag végigvezeti Önt azon, hogyan konvertálhat egy .pptx fájlt HTML formátumba, amely minden diák alján informatív jegyzeteket tart fenn.
@@ -110,11 +105,3 @@ A5: Ellenőrizze a `HtmlOptions` beállításokat, és győződjön meg arról, 
 - **Támogatás:** [Aspose.Slides közösségi fórum](https://forum.aspose.com/c/slides/11)
 
 Ezzel az útmutatóval most már felkészülhetsz arra, hogy zökkenőmentesen konvertáld a prezentációidat, miközben minden fontos jegyzet érintetlen marad. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

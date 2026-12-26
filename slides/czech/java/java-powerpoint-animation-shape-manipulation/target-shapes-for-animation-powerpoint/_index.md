@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cílové tvary pro animaci v PowerPointu
 
 ## Zavedení
@@ -70,11 +64,3 @@ Podporu a pomoc můžete vyhledat na fóru komunity Aspose.Slides. [zde](https:/
 Dočasnou licenci můžete získat od [zde](https://purchase.aspose.com/temporary-license/).
 ### Kde mohu zakoupit Aspose.Slides pro Javu?
 Aspose.Slides pro Javu si můžete zakoupit na webových stránkách [zde](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

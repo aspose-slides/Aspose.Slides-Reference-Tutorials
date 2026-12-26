@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Administre eficientemente encabezados y pies de página de PowerPoint con Aspose.Slides .NET
 
 ## Introducción
@@ -185,11 +180,3 @@ Te animamos a que pruebes a implementar estas soluciones en tus proyectos y comp
 - [Descarga de prueba gratuita](https://releases.aspose.com/slides/net/)
 - [Solicitar Licencia Temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

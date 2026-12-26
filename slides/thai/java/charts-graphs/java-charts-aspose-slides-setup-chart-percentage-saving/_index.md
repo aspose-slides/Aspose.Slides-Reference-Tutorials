@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างและปรับแต่งแผนภูมิในงานนำเสนอ Java โดยใช้ Aspose.Slides
 
 ## การแนะนำ
@@ -211,11 +206,3 @@ public void savePresentation(Presentation presentation, String outputPath) {
 - **การจัดการหน่วยความจำ**: กำจัดทิ้ง `Presentation` วัตถุเพื่อปลดปล่อยทรัพยากรอย่างทันท่วงที
 - **เพิ่มประสิทธิภาพการโหลดแผนภูมิ**โหลดเฉพาะองค์ประกอบแผนภูมิที่จำเป็นลงในหน่วยความจำหากเป็นไปได้
 - **การประมวลผลแบบแบตช์**:เมื่อประมวลผลการนำเสนอหลายรายการ ควรพิจารณาจัดการเป็นชุดเพื่อจัดการการใช้ทรัพยากรอย่างมีประสิทธิภาพ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

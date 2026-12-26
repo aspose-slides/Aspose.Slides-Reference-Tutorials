@@ -66,10 +66,6 @@ url: /es/java/animations-transitions/set-zoom-levels-powerpoint-aspose-slides-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer zoom de diapositiva PowerPoint con Aspose.Slides para Java – guía
 
 ## Introducción
@@ -255,11 +251,3 @@ Explore estos recursos para profundizar su comprensión y mejorar sus presentaci
 - [Cómo cambiar la vista del patrón de diapositiva en PowerPoint programáticamente usando Aspose.Slides para Java](/slides/java/animations-transitions/set-presentation-view-type-aspose-slides-java/)
 - [Crear miniaturas de notas de diapositiva de PowerPoint usando Aspose.Slides para Java](/slides/java/headers-footers-notes/create-powerpoint-slide-notes-thumbnail-aspose-slides-java/)
 - [Cómo convertir una diapositiva de PowerPoint a PDF con notas usando Aspose.Slides para Java](/slides/java/presentation-operations/convert-powerpoint-slide-to-pdf-notes-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

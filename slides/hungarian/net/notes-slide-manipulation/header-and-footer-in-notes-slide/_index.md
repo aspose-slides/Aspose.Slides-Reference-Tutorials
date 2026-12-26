@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fejléc és lábléc kezelése a Jegyzetekben az Aspose.Slides .NET segítségével
-
 
 A mai digitális korban a lebilincselő és informatív prezentációk készítése létfontosságú készség. Ennek a folyamatnak a részeként gyakran szükség lehet fejlécek és láblécek hozzáadására a jegyzetdiákhoz, hogy további kontextust és információkat nyújtsunk. Az Aspose.Slides for .NET egy hatékony eszköz, amely lehetővé teszi a fejléc- és láblécbeállítások egyszerű kezelését a jegyzetdiákon. Ebben a lépésről lépésre bemutatott útmutatóban megvizsgáljuk, hogyan érhető el ez az Aspose.Slides for .NET használatával.
 
@@ -128,11 +121,3 @@ Természetesen az Aspose.Slides for .NET lehetővé teszi a PowerPoint-bemutató
 
 ### Elérhető technikai támogatás az Aspose.Slides for .NET felhasználók számára?
 Igen, támogatást és segítséget kaphatsz az Aspose közösségtől és szakértőitől a következő oldalon: [Aspose támogatói fórum](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

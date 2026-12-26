@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách Thêm Phân Đoạn Vào Hình Dạng Hình Học Trong Aspose.Slides Cho .NET: Hướng Dẫn Từng Bước
 
 ## Giới thiệu
@@ -153,11 +148,3 @@ A5: Ghé thăm [Trang phát hành của Aspose](https://releases.aspose.com/slid
 - **Dùng thử miễn phí**: Bắt đầu khám phá với bản dùng thử miễn phí trên [Trang phát hành của Aspose](https://releases.aspose.com/slides/net/).
 - **Giấy phép tạm thời**: Yêu cầu nó [đây](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**:Tham gia cộng đồng và tìm kiếm sự giúp đỡ tại [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

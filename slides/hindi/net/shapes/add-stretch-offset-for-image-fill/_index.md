@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides के साथ PowerPoint स्लाइड में छवियाँ जोड़ना
 
 Aspose.Slides for .NET, PowerPoint प्रस्तुतियों को प्रोग्रामेटिक रूप से बनाने और संशोधित करने के लिए शक्तिशाली क्षमताएँ प्रदान करता है। यह उदाहरण दर्शाता है कि बाहरी छवि को कैसे लोड किया जाए और इसे चित्र फ़्रेम के रूप में प्रस्तुति स्लाइड में कैसे जोड़ा जाए - रिपोर्ट तैयार करते समय, टेम्पलेट बनाते समय या डेटा स्रोतों से गतिशील रूप से प्रस्तुतियाँ बनाते समय एक सामान्य आवश्यकता।
@@ -19,11 +13,6 @@ Aspose.Slides for .NET, PowerPoint प्रस्तुतियों को �
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/add-stretch-offset-for-image-fill" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## स्थापना निर्देश
 
 1. इनमें से किसी एक विधि का उपयोग करके .NET के लिए Aspose.Slides स्थापित करें:
@@ -41,11 +30,3 @@ Aspose.Slides for .NET, PowerPoint प्रस्तुतियों को �
 
 - [.NET दस्तावेज़ीकरण के लिए Aspose.Slides](https://docs.aspose.com/slides/net/)
 - [.NET API संदर्भ के लिए Aspose.Slides](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

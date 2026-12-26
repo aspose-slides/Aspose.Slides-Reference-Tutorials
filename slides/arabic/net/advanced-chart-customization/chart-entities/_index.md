@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مخططات بيانية جميلة باستخدام Aspose.Slides لـ .NET
-
 
 في عالمنا اليوم الذي يعتمد على البيانات، يُعدّ التصور الفعّال للبيانات أمرًا أساسيًا لإيصال المعلومات إلى جمهورك. تُعدّ Aspose.Slides for .NET مكتبة فعّالة تُمكّنك من إنشاء عروض تقديمية وشرائح رائعة، بما في ذلك مخططات بيانية جذابة. في هذا البرنامج التعليمي، سنشرح لك عملية إنشاء مخططات بيانية رائعة باستخدام Aspose.Slides for .NET. سنُقسّم كل مثال إلى عدة خطوات لمساعدتك على فهم كيانات المخططات وتنسيقها وتطبيقها. هيا بنا نبدأ!
 
@@ -269,12 +262,3 @@ Aspose.Slides for .NET هي مكتبة فعّالة تُمكّن مطوري .NET
 ### 5. هل يوجد مجتمع أو منتدى دعم لـ Aspose.Slides لـ .NET؟
 
 نعم، يمكنك العثور على مجتمع Aspose.Slides ومنتدى الدعم [هنا](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

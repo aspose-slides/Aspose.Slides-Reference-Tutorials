@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint에서 슬라이드 전환을 구현하는 방법
 
 ## 소개
@@ -146,11 +141,3 @@ presentation.Save(outputDir + "/SampleTransition_out.pptx", SaveFormat.Pptx);
 - **선적 서류 비치:** 액세스 가이드 및 API 참조 [Aspose 문서](https://reference.aspose.com/slides/net/).
 - **다운로드:** 최신 릴리스를 찾아보세요 [Aspose 다운로드](https://releases.aspose.com/slides/net/).
 - **구매 및 체험:** 라이선스 옵션을 살펴보세요 [Aspose 구매](https://purchase.aspose.com/buy) 또는 무료 체험판을 시작하세요 [Aspose 무료 체험판](https://releases.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

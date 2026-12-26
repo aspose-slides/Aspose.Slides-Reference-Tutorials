@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 自動化 PowerPoint：使用 Aspose.Slides for Python 定位和操作投影片中的形狀
 
 ## 介紹
@@ -174,12 +169,3 @@ def find_shape_in_slide(presentation_path, slide_index=0):
 - [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 
 本教學課程旨在協助您開始使用 Python 自動化 PowerPoint 簡報。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

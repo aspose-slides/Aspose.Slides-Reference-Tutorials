@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เติมรูปทรงด้วยรูปแบบใน Aspose.Slides สำหรับ Python
 
 ยินดีต้อนรับสู่คู่มือฉบับสมบูรณ์ของเราเกี่ยวกับการปรับปรุงการนำเสนอโดยการเติมรูปทรงด้วยรูปแบบต่างๆ โดยใช้ **Aspose.Slides สำหรับ Python**ไม่ว่าคุณจะเป็นนักพัฒนาที่มีประสบการณ์หรือเพิ่งเริ่มใช้ระบบอัตโนมัติในการนำเสนอ บทช่วยสอนนี้จะแนะนำคุณตลอดทุกขั้นตอนของกระบวนการ ค้นพบวิธีสร้างสไลด์ที่ดึงดูดสายตาได้อย่างง่ายดาย
@@ -151,11 +146,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/shapes_filltype_pattern_out.pptx", slides.expor
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 สำรวจทรัพยากรเหล่านี้เพื่อทำความเข้าใจ Aspose.Slides สำหรับ Python ให้ลึกซึ้งยิ่งขึ้น และอย่าลังเลที่จะเข้าร่วมฟอรัมชุมชนหากคุณต้องการความช่วยเหลือเพิ่มเติม เพลิดเพลินไปกับการสร้างงานนำเสนอที่สวยงาม!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

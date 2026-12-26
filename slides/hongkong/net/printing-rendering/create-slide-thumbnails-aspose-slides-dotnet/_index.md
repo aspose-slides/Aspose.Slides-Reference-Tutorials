@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 輕鬆建立 PowerPoint 投影片縮圖
 
 ## 介紹
@@ -173,11 +168,3 @@ A5：是的，試用期結束後需要有效的許可證才能存取全部功能
 - **購買**：如有許可需求，請訪問 [Aspose 購買](https://purchase。aspose.com/buy).
 - **免費試用和臨時許可證**：探索試用選項 [Aspose 版本](https://releases.aspose.com/slides/net/) 並透過以下方式獲得臨時許可證 [臨時許可證頁面](https://purchase。aspose.com/temporary-license/).
 - **支援**：如有疑問，請訪問 [Aspose 論壇](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

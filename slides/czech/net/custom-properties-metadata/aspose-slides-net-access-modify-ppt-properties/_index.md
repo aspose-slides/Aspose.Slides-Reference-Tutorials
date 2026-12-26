@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Přístup a úprava vlastností PowerPointu pomocí Aspose.Slides .NET
 
 V dnešní digitální době je efektivní správa prezentačních dokumentů klíčová pro profesionály napříč odvětvími. Ať už jste vývojář automatizující pracovní postupy s dokumenty, nebo obchodní profesionál usilující o efektivitu, pochopení toho, jak přistupovat k vlastnostem dokumentů a jak je upravovat, může výrazně zvýšit produktivitu. Tato komplexní příručka vám ukáže, jak používat Aspose.Slides pro .NET k bezproblémové správě metadat prezentací.
@@ -230,11 +225,3 @@ Další kroky? Prozkoumejte rozsáhlou dokumentaci dostupnou na adrese [Dokument
 
 **Q4: Jak efektivně zvládám velké prezentace?**
 - Zpracovávejte dávkově a zajistěte řádné hospodaření s zdroji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

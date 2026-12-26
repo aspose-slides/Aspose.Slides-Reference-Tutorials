@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java PowerPoint 操作をマスターする: Aspose.Slides で図形のベベルデータを抽出する
 
 ## 導入
@@ -31,7 +26,6 @@ PowerPointプレゼンテーションでベベルプロパティなどの特定�
 この機能を実装するには、次のものが必要です。
 - **Aspose.Slides for Java**: PowerPointファイルの管理に特化した強力なライブラリです。このチュートリアルで使用しているバージョンは `25.4` と `jdk16` 分類器。
   
-
 ### 環境設定要件
 
 マシンに次の設定があることを確認してください。
@@ -190,11 +184,3 @@ A: 強力ではありますが、複雑なエフェクトやカスタムアニ�
 - **無料トライアル**： [無料トライアルを開始](https://releases.aspose.com/slides/java/)
 - **一時ライセンス**： [リクエストはこちら](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

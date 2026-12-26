@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como extrair e salvar fontes de apresentações do PowerPoint usando Aspose.Slides em Python
 
 ## Introdução
@@ -163,11 +158,3 @@ Para mais informações e para baixar a versão mais recente do Aspose.Slides pa
 - [Obtenha suporte](https://forum.aspose.com/c/slides/11)
 
 Com esses recursos, você estará bem equipado para se aprofundar no mundo da manipulação do PowerPoint usando o Aspose.Slides para Python. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

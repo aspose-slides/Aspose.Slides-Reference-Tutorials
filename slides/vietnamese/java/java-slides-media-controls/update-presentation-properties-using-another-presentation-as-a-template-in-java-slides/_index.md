@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cập nhật Thuộc tính Trình bày Sử dụng Bản trình bày Khác làm Mẫu trong Java Slides
-
 
 ## Giới thiệu về Cập nhật Thuộc tính Trình bày Sử dụng Trình bày Khác làm Mẫu trong Java Slides
 
@@ -130,11 +123,3 @@ Có, bạn có thể tùy chỉnh mã để cập nhật các thuộc tính cụ
 ### Có giới hạn nào về loại bài thuyết trình có thể cập nhật không?
 
 Không, bạn có thể cập nhật thuộc tính cho bản trình bày ở nhiều định dạng khác nhau, bao gồm PPTX, ODP và PPT.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

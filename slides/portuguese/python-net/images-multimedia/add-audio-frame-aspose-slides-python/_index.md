@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como adicionar um quadro de áudio no PowerPoint usando Aspose.Slides para Python
 
 ## Introdução
@@ -144,11 +139,3 @@ R5: Sim, acesse as propriedades da forma depois que ela for adicionada para modi
 - **Teste gratuito:** [Teste grátis do Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **Licença temporária:** [Obtenha uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar:** [Fórum Aspose para Slides](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

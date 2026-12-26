@@ -7,14 +7,7 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipolazione SmartArt di Java PowerPoint
-
 
 ## Introduzione
 
@@ -79,11 +72,3 @@ Impara a organizzare i tipi di layout dei grafici in SmartArt utilizzando Java c
 Scopri come rimuovere i nodi da SmartArt nelle presentazioni di PowerPoint utilizzando Aspose.Slides per Java in modo efficiente e a livello di programmazione.
 ### [Rimuovi nodo in posizione specifica in SmartArt](./remove-node-specific-position-smartart-java/)
 Scopri come rimuovere un nodo in una posizione specifica all'interno di SmartArt utilizzando Aspose.Slides per Java. Migliora la personalizzazione delle presentazioni senza sforzo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

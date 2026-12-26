@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengubah Bentuk PowerPoint ke SVG Menggunakan Aspose.Slides Java: Panduan Lengkap
 
 ## Perkenalan
@@ -212,11 +207,3 @@ A5: Manfaatkan forum Aspose untuk bantuan komunitas atau hubungi tim dukungan me
 - **Dokumentasi**:Jelajahi panduan terperinci dan referensi API di [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/).
 - **Unduh**:Dapatkan versi terbaru dari [Aspose.Slides untuk rilis Java](https://releases.aspose.com/slides/java/).
 - **Pembelian**: Pertimbangkan untuk membeli lisensi untuk akses penuh ke fitur di [Halaman Pembelian Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

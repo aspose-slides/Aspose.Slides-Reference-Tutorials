@@ -61,11 +61,6 @@ url: /th/java/animations-transitions/master-aspose-slides-java-slide-creation-an
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เชี่ยวชาญการสร้างสไลด์และการเคลื่อนไหวด้วย Aspose.Slides for Java
 
 ## บทนำ
@@ -216,12 +211,3 @@ A: มีรุ่นทดลองเต็มฟีเจอร์ให้�
 - [สร้าง PowerPoint แบบเคลื่อนไหวด้วย Java – ทำแอนิเมชันแผนภูมิ PowerPoint ด้วย Aspose.Slides](/slides/java/animations-transitions/animate-powerpoint-charts-aspose-slides-java/)
 - [สร้าง Powerpoint แบบไดนามิกด้วย Java – คู่มือประเภทแอนิเมชันของ Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [เชี่ยวชาญการสร้าง PowerPoint ด้วย Aspose.Slides for Java: คู่มือแบบขั้นตอน](/slides/java/getting-started/create-powerpoint-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

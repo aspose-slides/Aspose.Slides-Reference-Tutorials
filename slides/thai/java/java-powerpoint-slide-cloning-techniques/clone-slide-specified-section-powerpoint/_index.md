@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โคลนสไลด์ลงในส่วนที่ระบุใน PowerPoint
 
 ## การแนะนำ
@@ -84,11 +78,3 @@ if (presentation != null) presentation.dispose();
 เวอร์ชันทดลองใช้มีข้อจำกัดบางประการ หากต้องการฟีเจอร์ครบถ้วน โปรดพิจารณาซื้อ [ใบอนุญาตชั่วคราว](https://purchase-aspose.com/temporary-license/).
 ### ฉันสามารถหาเอกสารรายละเอียดเพิ่มเติมได้ที่ไหน
 เอกสารรายละเอียดสามารถดูได้ที่ [หน้าเอกสาร Aspose.Slides](https://reference-aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

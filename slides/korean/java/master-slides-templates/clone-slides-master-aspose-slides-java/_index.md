@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides를 사용하여 PowerPoint 슬라이드 복제 및 레이아웃 마스터하기
 
 ## 소개
@@ -32,7 +27,6 @@ Java를 사용하여 한 프레젠테이션의 PowerPoint 슬라이드와 마스
 ### 필수 라이브러리 및 버전
 - **Java용 Aspose.Slides** 버전 25.4 이상.
   
-
 ### 환경 설정 요구 사항
 - Maven이나 Gradle이 구성되어 있는지 확인하거나 JAR을 직접 다운로드할 준비를 하세요.
 
@@ -180,12 +174,3 @@ destPres.save(dataDir + "YOUR_OUTPUT_DIRECTORY/CloneToAnotherPresentationWithMas
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides를 사용하여 Java 애플리케이션에 대한 이해를 높이고 기능을 확장할 수 있는 다음 리소스를 살펴보세요. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

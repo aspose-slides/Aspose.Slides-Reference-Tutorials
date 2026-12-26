@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képkeretek hozzáadása oktatóanyag az Aspose.Slides .NET segítségével
 
 ## Bevezetés
@@ -72,11 +66,3 @@ Igen, kaphatsz egy [ingyenes próba](https://releases.aspose.com/) hogy felmérj
 Látogassa meg a [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11) hogy segítséget kérjen a közösségtől és az Aspose szakértőitől.
 ### Hol tudom megvásárolni az Aspose.Slides .NET-hez készült verzióját?
 Az Aspose.Slides .NET-hez verzióját a következő címről vásárolhatja meg: [vásárlási oldal](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

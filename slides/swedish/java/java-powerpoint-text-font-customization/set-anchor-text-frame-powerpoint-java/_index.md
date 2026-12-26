@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in ankare för textram i PowerPoint med Java
 
 ## Introduktion
@@ -79,11 +73,3 @@ Du kan få en tillfällig licens [här](https://purchase.aspose.com/temporary-li
 Ja, du kan ladda ner en gratis provperiod [här](https://releases.aspose.com/).
 ### Var kan jag få support för Aspose.Slides för Java?
 Du kan besöka supportforumet [här](https://forum.aspose.com/c/slides/11) för eventuella frågor eller hjälp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

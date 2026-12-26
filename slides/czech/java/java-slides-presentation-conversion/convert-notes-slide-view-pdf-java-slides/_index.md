@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod zobrazení snímků s poznámkami do PDF v aplikaci Java Slides
-
 
 ## Úvod do převodu zobrazení snímků s poznámkami do PDF v aplikaci Java Slides
 
@@ -114,11 +107,3 @@ Ano, Aspose.Slides vyžaduje platnou licenci pro komerční použití. Licenci m
 ### Kde najdu další dokumentaci a příklady?
 
 Komplexní dokumentaci a příklady pro Aspose.Slides pro Javu naleznete na adrese [zde](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint 슬라이드의 줄 간격 조절하기
 ## 소개
 줄 간격 조정을 마스터하여 PowerPoint 프레젠테이션의 가독성을 높여 보세요. 전문적인 슬라이드쇼를 제작하든 교육용 프레젠테이션을 제작하든, 적절한 텍스트 서식은 명확성과 청중의 참여도를 높이는 데 매우 중요합니다. 이 튜토리얼에서는 Aspose.Slides for .NET을 사용하여 줄 간격을 원활하게 조정하는 방법을 안내합니다.
@@ -137,11 +132,3 @@ Aspose.Slides는 PPT 및 PPTX를 포함한 다양한 PowerPoint 형식을 지원
 ## 자원
 - **선적 서류 비치**: 자세한 API 문서는 여기에서 확인하세요. [Aspose.Slides .NET 참조](https://reference.aspose.com/slides/net/).
 - **다운로드**: NuGet 또는 .NET용 Aspose.Slides의 최신 버전에 액세스하세요. [Aspose 릴리스](https://releases.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

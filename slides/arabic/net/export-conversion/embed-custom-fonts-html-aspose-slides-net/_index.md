@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تضمين الخطوط المخصصة في HTML باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -119,11 +114,3 @@ A5: يُضمّن Aspose.Slides حاليًا خطوطًا للعرض التقدي
 - **نسخة تجريبية مجانية**:ابدأ بالتجربة المجانية المتاحة على [صفحة إصدارات Aspose](https://releases.aspose.com/slides/net/).
 - **رخصة مؤقتة**:الحصول على ترخيص مؤقت للتقييم الموسع في [ترخيص Aspose](https://purchase.aspose.com/temporary-license/).
 - **يدعم**:انضم إلى المناقشات واطلب المساعدة في [منتدى أسبوزي](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

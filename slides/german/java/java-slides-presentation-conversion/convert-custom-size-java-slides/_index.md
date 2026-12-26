@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertieren mit benutzerdefinierter Größe in Java-Folien
-
 
 ## Einführung in die Konvertierung mit benutzerdefinierter Größe in Java-Folien
 
@@ -145,11 +138,3 @@ Absolut! Sie können eine benutzerdefinierte Bildgröße festlegen, indem Sie `s
 ### Wo finde ich weitere Informationen zu Aspose.Slides für Java?
 
 Ausführliche Dokumentation und weitere Informationen zu Aspose.Slides für Java finden Sie in der Dokumentation: [Aspose.Slides für Java API-Referenz](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

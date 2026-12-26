@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เปลี่ยนแบบอักษรอัตโนมัติใน PowerPoint ด้วย Aspose.Slides สำหรับ Python
 ## วิธีการแทนที่แบบอักษรในไฟล์ PowerPoint โดยใช้ Aspose.Slides สำหรับ Python
 ### การแนะนำ
@@ -122,11 +117,3 @@ presentation.save(YOUR_OUTPUT_DIRECTORY + "text_updated_font_out.pptx")
 - [ซื้อใบอนุญาต](https://purchase.aspose.com/buy)
 - [ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว](https://releases.aspose.com/slides/python-net/)
 สำรวจทรัพยากรเหล่านี้เพื่อเพิ่มความเข้าใจและความสามารถของคุณด้วย Aspose.Slides สำหรับ Python หากคุณพบปัญหา [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11) เป็นสถานที่ที่ดีเยี่ยมในการขอความช่วยเหลือ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

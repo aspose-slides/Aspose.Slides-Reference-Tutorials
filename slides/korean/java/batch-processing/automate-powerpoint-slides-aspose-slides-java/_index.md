@@ -70,11 +70,6 @@ url: /ko/java/batch-processing/automate-powerpoint-slides-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java를 사용한 마스터 PowerPoint 슬라이드 자동화
 
 ## 소개
@@ -296,12 +291,3 @@ A: 예, `Slide.getThumbnail()` 메서드를 사용하여 각 슬라이드를 PNG
 - [PowerPoint Java 일괄 처리 - Aspose.Slides 튜토리얼](/slides/java/batch-processing/)
 - [Java에서 프로그래밍 방식으로 프레젠테이션 만들기 - Aspose.Slides로 PowerPoint 전환 자동화](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
 - [Aspose.Slides for Java를 사용하여 PowerPoint에 차트 추가 방법: 단계별 가이드](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

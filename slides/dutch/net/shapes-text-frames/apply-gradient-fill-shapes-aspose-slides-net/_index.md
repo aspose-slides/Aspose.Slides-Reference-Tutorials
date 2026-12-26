@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Verloopvulling toepassen op vormen met Aspose.Slides voor .NET
 
 Het maken van visueel aantrekkelijke presentaties is cruciaal in het huidige digitale landschap. Of u nu dia's voorbereidt voor zakelijke vergaderingen of educatieve doeleinden, het toevoegen van kleurverlopen kan uw PowerPoint-vormen van gewoon naar buitengewoon verheffen. Deze uitgebreide handleiding begeleidt u bij het gebruik van Aspose.Slides voor .NET om een kleurverloop toe te passen op een ellipsvorm in een PowerPoint-presentatie.
@@ -156,11 +151,3 @@ Je hebt nu geleerd hoe je met Aspose.Slides voor .NET kleurverlopen kunt toepass
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Begin vandaag nog met het maken van verbluffende presentaties door gebruik te maken van de kracht van Aspose.Slides voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

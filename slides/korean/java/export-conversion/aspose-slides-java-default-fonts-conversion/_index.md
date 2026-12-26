@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java 마스터링: 기본 글꼴 설정 및 프레젠테이션 변환
 
 ## 소개
@@ -206,11 +201,3 @@ Aspose.Slides를 사용할 때 성능을 최적화하려면:
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for Java로 여정을 시작하고 오늘부터 프레젠테이션 역량을 강화하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

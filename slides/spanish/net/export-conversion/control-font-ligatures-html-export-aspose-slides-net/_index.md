@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo controlar las ligaduras de fuentes al exportar presentaciones a HTML con Aspose.Slides para .NET
 
 ## Introducción
@@ -177,11 +172,3 @@ R: Puede utilizar Aspose.Slides dentro de su código backend para procesar y exp
 - **Foro de soporte**: [Comunidad de soporte de Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 Siguiendo esta guía, estarás bien preparado para gestionar las ligaduras de fuentes en tus exportaciones de presentaciones con Aspose.Slides para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

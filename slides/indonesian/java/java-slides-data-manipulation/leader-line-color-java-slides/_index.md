@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Warna Garis Pemimpin di Slide Java
-
 
 ## Pengenalan Warna Garis Pemimpin di Aspose.Slides untuk Java
 
@@ -124,11 +117,3 @@ Anda bisa mendapatkan dukungan teknis untuk Aspose.Slides for Java dengan mengun
 ### Dapatkah saya menggunakan Aspose.Slides untuk Java dengan pustaka dan kerangka kerja Java lainnya?
 
 Ya, Anda dapat mengintegrasikan Aspose.Slides untuk Java dengan pustaka dan kerangka kerja Java lainnya sesuai kebutuhan untuk proyek Anda. Aspose.Slides menyediakan API untuk bekerja dengan berbagai fitur PowerPoint, sehingga memungkinkan untuk menggabungkannya dengan alat dan teknologi lain guna menciptakan aplikasi yang canggih.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

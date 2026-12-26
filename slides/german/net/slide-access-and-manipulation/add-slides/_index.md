@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Einfügen zusätzlicher Folien in die Präsentation
-
 
 ## Einführung zum Einfügen zusätzlicher Folien in eine Präsentation
 
@@ -115,11 +108,3 @@ Absolut. Sie können das Layout, das Design und die Formatierung der eingefügte
 ### Wo finde ich weitere Informationen zu Aspose.Slides für .NET?
 
 Ausführliche Dokumentation und Beispiele finden Sie im [Aspose.Slides für .NET-Dokumentation](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

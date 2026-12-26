@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση PowerPoint με την προεπιλεγμένη κανονική γραμματοσειρά χρησιμοποιώντας Java
 
 ## Εισαγωγή
@@ -77,11 +71,3 @@ try {
 Ναι, μπορείτε να λάβετε υποστήριξη από την κοινότητα [εδώ](https://forum.aspose.com/c/slides/11).
 ### Μπορώ να δοκιμάσω το Aspose.Slides για Java δωρεάν;
 Ναι, κατεβάστε μια δωρεάν δοκιμαστική έκδοση [εδώ](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

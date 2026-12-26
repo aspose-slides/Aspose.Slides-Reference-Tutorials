@@ -49,10 +49,6 @@ url: /tr/java/animations-transitions/mastering-pptx-transitions-java-aspose-slid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile Aspose.Slides'te PPTX Geçiş Değişikliklerinde Uzmanlaşma
 
 Bu rehberde **Aspose Slides Maven bağımlılığını nasıl ekleyeceğinizi** ve ardından **PPTX geçişlerini** programlı olarak nasıl değiştireceğinizi keşfedeceksiniz. Animasyon zamanlamasını değiştirmek, tek tip bir geçiş stili uygulamak veya CI/CD boru hatları için slayt destelerini otomatikleştirmek ister misiniz, aşağıdaki adımlar Java tabanlı bir iş akışında her slayt efektinin tam kontrolünü sağlar.
@@ -261,11 +257,3 @@ C: Evet—nesneleri zamanında dispose etmek ve değişiklikleri toplu olarak i�
 - [aspose slides maven bağımlılığı: Aspose.Slides for Java Kullanarak Sunumlarda Grafik ve Çizelgeler Ekleyin ve Yapılandırın](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Gelişmiş Slayt Animasyonları Aspose Slides Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [Aspose.Slides in Java Kullanarak Animasyonlu PPTX'i HTML5'e Dönüştürün](/slides/java/export-conversion/convert-pptx-to-html5-animations-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

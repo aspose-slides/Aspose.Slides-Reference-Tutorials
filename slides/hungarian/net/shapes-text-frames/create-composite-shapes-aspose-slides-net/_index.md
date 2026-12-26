@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Összetett alakzatok létrehozása .NET-ben az Aspose.Slides használatával
 ## Bevezetés
 Az összetett prezentációk tervezése gyakran több geometriai alakzat összefüggő tervekké való kombinálását igényli. Az Aspose.Slides for .NET segítségével az összetett egyéni alakzatok létrehozása egyszerűvé válik. Ez a funkciókban gazdag könyvtár lehetővé teszi a különböző geometriai útvonalak zökkenőmentes egyesítését, ami tökéletes a szemet gyönyörködtető diák készítéséhez üzleti vagy tudományos prezentációkhoz.
@@ -131,11 +126,3 @@ További információkért lásd:
 - **Támogatás**: [Aspose Fórumok](https://forum.aspose.com/c/slides/11)
 
 Jó kódolást, és kívánom, hogy a prezentációid is olyan dinamikusak és lebilincselőek legyenek, mint az ötleteid!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

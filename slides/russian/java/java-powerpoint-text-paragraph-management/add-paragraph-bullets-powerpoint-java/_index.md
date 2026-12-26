@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление маркеров абзацев в PowerPoint с помощью Java
 
 ## Введение
@@ -97,11 +91,3 @@ if (pres != null) {
 Да, Aspose.Slides поддерживает Java 11 и более поздние версии.
 ### Где я могу найти больше примеров и документации?
 Посещать [Aspose.Slides для документации Java](https://reference.aspose.com/slides/java/) для получения подробных руководств и примеров.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

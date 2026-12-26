@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python で PowerPoint のチャート系列の色を自動化する
 
 ## 導入
@@ -194,11 +189,3 @@ A4: ループを使用してシリーズを動的に追加し、ループ反復�
 
 **Q5: チャートのデータがデータベースなどの外部ソースから取得される場合はどうなりますか?**
 A5: Aspose.Slides を Python のデータベース コネクタ (SQLAlchemy、PyODBC など) と統合して、データを直接取得し、チャートに挿入します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

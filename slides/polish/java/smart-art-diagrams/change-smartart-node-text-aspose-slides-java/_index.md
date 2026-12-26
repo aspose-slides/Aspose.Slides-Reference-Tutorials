@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zmienić tekst w węźle SmartArt za pomocą Aspose.Slides dla Java
 
 Dowiedz się, jak bez wysiłku modyfikować tekst w określonym węźle grafiki SmartArt w prezentacji programu PowerPoint, korzystając z **Aspose.Slides dla Java**.
@@ -173,11 +168,3 @@ Gotowy, aby rozpocząć automatyzację edycji prezentacji? Wdróż to rozwiązan
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Wykorzystaj potencjał pakietu Aspose.Slides for Java i przenieś swoje umiejętności automatyzacji prezentacji w programie PowerPoint na nowy poziom!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

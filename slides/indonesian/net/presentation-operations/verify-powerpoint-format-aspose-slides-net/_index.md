@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memverifikasi Format PowerPoint Tanpa Memuat Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -167,11 +162,3 @@ Pertimbangkan untuk menjelajahi fitur Aspose.Slides lainnya seperti mengedit dan
 - **Uji Coba Gratis**: Mulailah dengan uji coba gratis yang tersedia di [Unduhan Aspose](https://releases.aspose.com/slides/net/).
 - **Lisensi Sementara**: Dapatkan lisensi sementara untuk pengujian yang diperpanjang dari [Aspose Lisensi Sementara](https://purchase.aspose.com/temporary-license/).
 - **Mendukung**:Untuk pertanyaan atau masalah apa pun, kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

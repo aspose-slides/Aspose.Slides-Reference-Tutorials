@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κατανόηση γραφημάτων πίτας σε Java με το Aspose.Slides
 
 ## Εισαγωγή
@@ -181,11 +176,3 @@ presentation.save(dataDir + "DisplayChartLabels_out.pptx", SaveFormat.Pptx);
 - **Αγορά**Αποκτήστε άδεια μέσω [Σελίδα Αγοράς Aspose](https://purchase.aspose.com/buy).
 - **Δωρεάν δοκιμή και προσωρινή άδεια χρήσης**Ξεκινήστε με μια δωρεάν δοκιμή ή ζητήστε μια προσωρινή άδεια χρήσης για εκτεταμένη χρήση.
 - **Υποστήριξη**Ζητήστε βοήθεια στα φόρουμ Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

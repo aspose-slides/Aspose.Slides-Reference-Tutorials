@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการดึงพิกัดส่วนข้อความโดยใช้ Aspose.Slides .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -170,11 +165,3 @@ A5: แม้ว่า Aspose.Slides จะแข็งแกร่ง แต่
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11)
 
 เริ่มนำโซลูชันเหล่านี้ไปใช้ในโครงการของคุณและสำรวจศักยภาพทั้งหมดของ Aspose.Slides สำหรับ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة تعبئة إزاحة التمدد للصور في PowerPoint باستخدام Aspose.Slides لـ Java
 
 ## مقدمة
@@ -173,11 +168,3 @@ try {
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/slides/11)
 
 باتباع هذا الدليل، ستتمكن من إنشاء عروض تقديمية فعّالة بتعبئة صور ديناميكية باستخدام Aspose.Slides لجافا. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

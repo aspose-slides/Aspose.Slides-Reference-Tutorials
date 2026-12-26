@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การจัดตำแหน่งข้อความใน PowerPoint โดยใช้ Aspose.Slides Python
 
 ## การแนะนำ
@@ -229,11 +224,3 @@ pres.save(output_path, slides.export.SaveFormat.PPTX)
 - **สนับสนุน:** [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11)
 
 หากทำตามคำแนะนำนี้ คุณก็จะสามารถเชี่ยวชาญการจัดตำแหน่งข้อความใน PowerPoint ด้วย Aspose.Slides ใน Python ได้แล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

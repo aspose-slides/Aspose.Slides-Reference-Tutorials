@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Incorpora Excel in PowerPoint utilizzando Aspose.Slides per .NET: una guida completa ai frame degli oggetti OLE
 
 ## Introduzione
@@ -22,7 +17,6 @@ Incorporare documenti complessi come fogli di calcolo Excel in presentazioni Pow
 - Tecniche per sostituire un'immagine icona predefinita con una personalizzata.
 - Metodi per impostare didascalie sulle icone degli oggetti OLE per migliorare la chiarezza e la qualità della presentazione.
   
-
 Prima di immergerci nel codice, vediamo nel dettaglio cosa occorre per iniziare.
 
 ## Prerequisiti
@@ -211,11 +205,3 @@ Seguendo questo tutorial, hai imparato come aggiungere e personalizzare cornici 
    - Sebbene sia possibile interagire con il documento incorporato, per modificarlo è necessario aprire il formato file originale.
 5. **Posso usare Aspose.Slides per .NET senza licenza?**
    - È possibile provarlo con alcune limitazioni: acquistando una licenza si rimuovono le filigrane e si sbloccano tutte le funzionalità.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jämförelse av huvudbilder i Python med Aspose.Slides
 
 ## Introduktion
@@ -157,11 +152,3 @@ Redo att implementera den här lösningen i dina projekt? Testa den idag!
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/slides/11)
 
 Ge dig ut på din resa mot jämförelse av masterbilder idag och effektivisera dina PowerPoint-hanteringsuppgifter som aldrig förr!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

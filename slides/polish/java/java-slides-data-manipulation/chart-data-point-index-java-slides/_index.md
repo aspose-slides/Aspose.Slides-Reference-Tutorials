@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wykres indeksu punktu danych w slajdach Java
-
 
 ## Wprowadzenie do wykresu indeksu punktów danych w Java Slajdy
 
@@ -106,11 +99,3 @@ Możesz eksportować prezentację PowerPoint z wykresami do różnych formatów,
 ### Gdzie mogę znaleźć więcej przykładów i dokumentacji Aspose.Slides dla Java?
 
 Kompleksowe przykłady i dokumentację Aspose.Slides dla języka Java można znaleźć na stronie dokumentacji Aspose [Tutaj](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

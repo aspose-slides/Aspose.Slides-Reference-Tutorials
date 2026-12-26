@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Эффективный импорт таблиц PDF в PowerPoint с помощью Aspose.Slides .NET
 
 ## Введение
@@ -159,11 +154,3 @@ pres.Save(resultPath, SaveFormat.Pptx);
 - [Форум поддержки](https://forum.aspose.com/c/slides/11)
 
 Начните автоматизировать преобразование PDF в PowerPoint уже сегодня и ощутите рост производительности на собственном опыте!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

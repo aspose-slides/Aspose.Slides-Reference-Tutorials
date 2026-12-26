@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して PowerPoint スライドをレンダリングおよび管理する方法
 
 ## 導入
@@ -175,11 +170,3 @@ Aspose.Slides についてさらに詳しく:
 - [サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 これらのソリューションを自由に試して、プロジェクトに取り入れてみてください。楽しいコーディングを！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

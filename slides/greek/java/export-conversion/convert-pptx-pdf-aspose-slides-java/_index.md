@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Μετατροπή PPTX σε PDF με το Aspose.Slides Java
 
 ## Πώς να αποδώσετε μια παρουσίαση PowerPoint σε PDF χρησιμοποιώντας το Aspose.Slides Java
@@ -148,11 +143,3 @@ A5: Ναι, το Aspose.Slides επιτρέπει την προσαρμογή τ
 - **Φόρουμ Υποστήριξης**: [Κοινότητα Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Ακολουθώντας αυτόν τον οδηγό, μπορείτε να ενσωματώσετε αποτελεσματικά το Aspose.Slides Java στα έργα σας για την απόδοση παρουσιάσεων PowerPoint ως PDF. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

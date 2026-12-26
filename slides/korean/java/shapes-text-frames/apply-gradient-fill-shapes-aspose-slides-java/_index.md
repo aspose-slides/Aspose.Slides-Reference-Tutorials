@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java를 사용하여 도형에 그라데이션 채우기를 적용하는 방법
 아이디어를 발표하든, 작품을 선보이든 시각적으로 매력적인 프레젠테이션을 만드는 것은 필수적입니다. 파워포인트 슬라이드를 더욱 돋보이게 하는 한 가지 방법은 도형에 그라데이션 채우기를 적용하는 것입니다. 이 튜토리얼에서는 Aspose.Slides for Java 라이브러리를 사용하여 파워포인트 프레젠테이션의 타원 도형에 멋진 그라데이션 채우기를 적용하는 방법을 자세히 알아보겠습니다.
 
@@ -168,11 +163,3 @@ A5: 다음을 통해 접근하세요. [Aspose 지원 포럼](https://forum.aspos
 - **선적 서류 비치:** Aspose.Slides 기능에 대해 자세히 알아보세요. [Aspose 문서](https://reference.aspose.com/slides/java/).
 - **다운로드:** 최신 버전을 받으세요 [출시](https://releases.aspose.com/slides/java/).
 - **라이센스 구매:** 상업적 사용을 위한 라이센스를 구매하세요 [Aspose 구매 페이지](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

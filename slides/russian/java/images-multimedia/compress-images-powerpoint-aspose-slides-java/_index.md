@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Сжатие изображений в PowerPoint с помощью Aspose.Slides для Java: пошаговое руководство
 
 ## Введение
@@ -197,11 +192,3 @@ Aspose.Slides предлагает универсальные возможнос
 - «Сжатие изображений в PowerPoint»
 - «Aspose.Slides для Java»
 - «Инструменты оптимизации PowerPoint»
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java Kullanarak PowerPoint Slayt Notları Küçük Resimleri Oluşturun
 
 Günümüzün hızlı dijital dünyasında, görsel olarak çekici ve bilgilendirici sunumlar oluşturmak hayati önem taşır. Sunum slaytlarını geliştirmenin sıklıkla göz ardı edilen ancak hayati bir yönü, slayt notlarının küçük resimler olarak etkili bir şekilde kullanılmasıdır. Bu eğitim, bir PowerPoint slaydıyla ilişkili notlardan küçük resim görüntüsü oluşturmak için Aspose.Slides for Java'yı nasıl kullanabileceğinizi araştırır.
@@ -158,11 +153,3 @@ A: Belirli sürüm gereksinimleri için Aspose.Slides belgelerinde uyumluluğu k
 - **Destek**: [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu kılavuzu takip ederek, Aspose.Slides for Java ile sunumlarınızı geliştirme yolunda iyi bir mesafe kat etmiş olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diagramsorozatok átfedésének elsajátítása PowerPointban az Aspose.Slides for Python segítségével
 
 **Bevezetés**
@@ -145,11 +140,3 @@ Készen állsz, hogy még jobbá tedd a prezentációidat? Próbáld ki még ma!
 - Ingyenes próbaverzió: [Aspose Slides kiadás letöltések](https://releases.aspose.com/slides/python-net/)
 - Ideiglenes jogosítvány: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - Támogatás: [Aspose Fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

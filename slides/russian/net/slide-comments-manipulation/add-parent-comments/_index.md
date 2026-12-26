@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить родительские комментарии к слайду с помощью Aspose.Slides
-
 
 Хотите улучшить презентации PowerPoint с помощью интерактивных функций? Aspose.Slides for .NET позволяет включать комментарии и ответы, создавая динамичный и увлекательный опыт для вашей аудитории. В этом пошаговом руководстве мы покажем вам, как добавлять родительские комментарии к слайдам с помощью Aspose.Slides for .NET. Давайте погрузимся и изучим эту захватывающую функцию.
 
@@ -168,11 +161,3 @@ Aspose.Slides для .NET разработан для работы с широк
 
 ### Существуют ли какие-либо варианты лицензирования Aspose.Slides для .NET?
 Да, вы можете изучить варианты лицензирования, включая временные лицензии, на веб-сайте Aspose. [здесь](https://purchase.aspose.com/buy) или попробуйте бесплатную пробную версию [здесь](https://releases.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

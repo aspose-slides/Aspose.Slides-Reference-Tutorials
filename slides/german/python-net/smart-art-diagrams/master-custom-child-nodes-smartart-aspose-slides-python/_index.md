@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschen benutzerdefinierter SmartArt-Unterknoten in PowerPoint mit Aspose.Slides für Python
 
 Im heutigen schnelllebigen Geschäfts- und Bildungsumfeld ist die Erstellung visuell ansprechender und gut strukturierter Grafiken für eine effektive Kommunikation unerlässlich. Ob im Unternehmen oder im Lehramt – die Beherrschung von Tools wie PowerPoint kann Ihre Präsentationsfähigkeiten deutlich verbessern. Die Bearbeitung von untergeordneten Knoten in SmartArt-Grafiken kann anspruchsvoll und zeitaufwändig sein. Dieses Tutorial führt Sie durch die Verwendung von Aspose.Slides für Python, um diesen Prozess zu vereinfachen und eine nahtlose Anpassung von SmartArt zu ermöglichen.
@@ -173,11 +168,3 @@ Bereit, noch einen Schritt weiterzugehen? Versuchen Sie, diese Techniken in Ihre
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Mit dieser Anleitung sind Sie auf dem besten Weg, die SmartArt-Manipulation in PowerPoint mit Aspose.Slides für Python zu meistern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение управления рукописным вводом при экспорте PDF с помощью Aspose.Slides для Python
 
 ## Введение
@@ -156,11 +151,3 @@ pres.save(output_directory / 'ROPInkDemo.pdf', slides.export.SaveFormat.PDF, pdf
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/slides/11)
 
 Поэкспериментируйте с этими функциями и изучите дополнительные возможности, предлагаемые Aspose.Slides для Python. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

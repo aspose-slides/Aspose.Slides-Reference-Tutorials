@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint レンダリングテクニック
-
 
 ## 導入
 
@@ -46,11 +39,3 @@ Aspose.Slides for Java を使用して、PowerPoint で魅力的な 3D レンダ
 Aspose.Slides for Java を使って、PowerPoint プレゼンテーションで絵文字を簡単にレンダリングする方法を学びましょう。表現力豊かなビジュアルでエンゲージメントを高めましょう。
 ### [PowerPointのレンダリングオプション](./render-options-powerpoint/)
 Aspose.Slides for Java を使用して、PowerPoint プレゼンテーションのレンダリング オプションを操作する方法を学びます。最適な視覚効果が得られるようにスライドをカスタマイズします。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

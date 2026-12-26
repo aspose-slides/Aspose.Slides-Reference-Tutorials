@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Open een met een wachtwoord beveiligde presentatie in Java Slides
-
 
 ## Inleiding tot open wachtwoordbeveiligde presentaties in Java Slides
 
@@ -121,11 +114,3 @@ Aspose.Slides biedt de mogelijkheid om het wachtwoord voor een presentatie in te
 ### Waar kan ik meer voorbeelden en documentatie vinden voor Aspose.Slides voor Java?
 
 Uitgebreide documentatie en aanvullende voorbeelden vindt u in de [Aspose.Slides voor Java-documentatie](https://reference.aspose.com/slides/java/) en op de [Aspose.Slides forum](https://forum.aspose.com/c/slides).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

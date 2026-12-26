@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como implementar e recuperar hiperlinks de macro no Aspose.Slides para Java
 
 Na era moderna das apresentações digitais, adicionar elementos dinâmicos, como hiperlinks de macro, pode transformar seus slides em ferramentas interativas. Este guia completo orientará você na implementação e recuperação da funcionalidade de hiperlinks de macro usando o Aspose.Slides para Java — uma biblioteca poderosa que enriquece seus recursos de apresentação.
@@ -170,11 +165,3 @@ Neste tutorial, exploramos como adicionar e recuperar hiperlinks de macro usando
 - **Opções de compra**: Explore as opções de compra aqui: [Aspose Compra](https://purchase.aspose.com/buy)
 - **Teste gratuito e licença temporária**: Inicie um teste gratuito ou obtenha uma licença temporária em: [Testes gratuitos](https://releases.aspose.com/slides/java/) | [Licenças Temporárias](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: Participe do fórum da comunidade para obter suporte: [Fórum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

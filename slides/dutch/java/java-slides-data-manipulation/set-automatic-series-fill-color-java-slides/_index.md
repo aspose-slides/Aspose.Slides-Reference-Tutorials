@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatische reeksvulkleur instellen in Java-dia's
-
 
 ## Inleiding tot het instellen van automatische reeksvulkleur in Java-dia's
 
@@ -134,11 +127,3 @@ Ja, Aspose.Slides voor Java biedt een breed scala aan functies, waaronder diaman
 ### Waar kan ik meer bronnen en documentatie vinden?
 
 U kunt uitgebreide documentatie voor Aspose.Slides voor Java vinden op [hier](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

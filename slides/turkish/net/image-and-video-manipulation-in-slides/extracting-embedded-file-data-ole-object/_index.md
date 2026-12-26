@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET - OLE Nesne Verilerini Çıkarma Eğitimi
 
 ## giriiş
@@ -89,11 +83,3 @@ Aspose.Slides belgelerini keşfedin [Burada](https://reference.aspose.com/slides
 Evet, ücretsiz deneme sürümünü alabilirsiniz [Burada](https://releases.aspose.com/).
 ### Aspose.Slides ile ilgili sorgular için nasıl destek alabilirim?
 Aspose.Slides destek forumunu ziyaret edin [Burada](https://forum.aspose.com/c/slides/11) yardım için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

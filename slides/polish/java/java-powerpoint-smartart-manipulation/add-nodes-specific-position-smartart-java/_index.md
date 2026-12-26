@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie węzłów w określonej pozycji w SmartArt za pomocą Java
 
 ## Wstęp
@@ -78,11 +72,3 @@ Tak, możesz dostosować wygląd węzłów, łącznie z ich rozmiarem, kolorem i
 Tak, Aspose.Slides udostępnia biblioteki dla wielu języków programowania, w tym .NET i Python.
 ### Czy jest dostępna wersja próbna Aspose.Slides?
 Tak, możesz pobrać bezpłatną wersję próbną ze strony [Tutaj](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

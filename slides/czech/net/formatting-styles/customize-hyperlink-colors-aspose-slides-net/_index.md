@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.Slides .NET: Úprava barev hypertextových odkazů v PowerPointu
 
 ## Zavedení
@@ -193,11 +188,3 @@ Prozkoumejte další funkce Aspose.Slides pro další přizpůsobení a automati
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
 
 Dodržováním tohoto komplexního průvodce jste nyní vybaveni k vylepšení svých prezentací v PowerPointu živými hypertextovými odkazy pomocí Aspose.Slides pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động hóa biểu đồ PowerPoint bằng Aspose.Slides .NET
 
 ## Giới thiệu
@@ -165,11 +160,3 @@ Bây giờ bạn đã có kiến thức để tự động hóa các thao tác b
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 
 Khám phá các tài nguyên này để hiểu sâu hơn và mở rộng việc sử dụng Aspose.Slides .NET của bạn. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

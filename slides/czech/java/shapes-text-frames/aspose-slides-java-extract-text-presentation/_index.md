@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extrakce textu z prezentací pomocí Aspose.Slides pro Javu: Komplexní průvodce
 
 ## Zavedení
@@ -197,11 +192,3 @@ A5: Tento režim určuje, zda si extrahovaný text zachovává své rozvržení 
 - **Stáhnout**: [Aspose.Slides pro verze Javy](https://releases.aspose.com/slides/java/)
 - **Zakoupit licenci**: [Koupit Aspose.Slides](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze**: [Zahájit bezplatnou zkušební verzi](https://start.aspose.com/trial)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

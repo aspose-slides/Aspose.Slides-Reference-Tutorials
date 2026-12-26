@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschen Sie die Schrift- und Bildbearbeitung in PowerPoint mit Aspose.Slides für Java
 
 Im digitalen Zeitalter ist die Erstellung visuell ansprechender Präsentationen entscheidend für eine effektive Kommunikation. Eine häufige Herausforderung ist der Umgang mit nicht verfügbaren Schriftarten oder das effiziente Extrahieren von Bildern aus Folien. Dieses Tutorial führt Sie durch den Schriftaustausch und die Bildextraktion mit **Aspose.Slides für Java**, um sicherzustellen, dass Ihre Präsentationen professionell und ausgefeilt sind.
@@ -185,11 +180,3 @@ In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.Slides für Java effiz
 - [Herunterladen](https://releases.aspose.com/slides/java/)
 - [Kaufen](https://purchase.aspose.com/buy)
 - [Kostenlose Testversion](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

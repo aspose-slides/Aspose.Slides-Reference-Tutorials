@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menanamkan Gambar Blob Besar dalam Presentasi dengan Aspose.Slides untuk Java
 
 ## Perkenalan
@@ -159,11 +154,3 @@ Dalam tutorial ini, Anda telah mempelajari cara menambahkan gambar blob besar ke
 - [Uji Coba Gratis](https://releases.aspose.com/slides/java/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

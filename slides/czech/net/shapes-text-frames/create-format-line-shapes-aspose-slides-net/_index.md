@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytváření a formátování čárových tvarů v .NET pomocí Aspose.Slides: Kompletní průvodce
 
 ## Zavedení
@@ -171,11 +166,3 @@ Další kroky by mohly zahrnovat prozkoumání dalších typů tvarů nebo integ
    Nainstalujte jej pomocí NuGetu, konzole Správce balíčků nebo rozhraní .NET CLI, jak je popsáno v části o nastavení.
 3. **Mohu používat Aspose.Slides s jinými programovacími jazyky?**
    Ano, Aspose nabízí podobné knihovny pro Javu, C++ a další.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

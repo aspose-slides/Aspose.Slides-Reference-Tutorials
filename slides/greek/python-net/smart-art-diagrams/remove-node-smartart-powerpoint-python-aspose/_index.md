@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να αφαιρέσετε έναν κόμβο από το SmartArt στο PowerPoint χρησιμοποιώντας Python και Aspose.Slides
 
 Στον σημερινό ταχύτατα εξελισσόμενο ψηφιακό κόσμο, η δημιουργία αποτελεσματικών παρουσιάσεων είναι απαραίτητη για την σαφή επικοινωνία. Η διατήρηση αυτών των παρουσιάσεων μπορεί να είναι δύσκολη, ειδικά όταν απαιτούνται ακριβείς προσαρμογές, όπως η αφαίρεση συγκεκριμένων κόμβων από γραφικά SmartArt. Αυτό το σεμινάριο σας καθοδηγεί στη χρήση του Aspose.Slides για Python για την αφαίρεση ενός συγκεκριμένου θυγατρικού κόμβου από ένα αντικείμενο SmartArt μέσα στις διαφάνειες του PowerPoint.
@@ -138,11 +133,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/smart_art_remove_node_pos_out.pptx", slides.exp
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Με αυτόν τον ολοκληρωμένο οδηγό, είστε πλήρως εξοπλισμένοι για να βελτιστοποιήσετε τις παρουσιάσεις PowerPoint σας χρησιμοποιώντας το Aspose.Slides για Python. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

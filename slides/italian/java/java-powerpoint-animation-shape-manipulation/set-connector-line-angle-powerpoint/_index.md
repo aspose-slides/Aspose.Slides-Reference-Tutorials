@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta l'angolo della linea di collegamento in PowerPoint
 
 ## Introduzione
@@ -88,11 +82,3 @@ Aspose.Slides si impegna a supportare la maggior parte delle funzionalità di Po
 Certamente! Aspose.Slides offre ampie opzioni per personalizzare le linee di collegamento, inclusi stili, spessori e punti finali, consentendo di creare presentazioni visivamente accattivanti.
 ### Dove posso trovare supporto per le query relative ad Aspose.Slides?
 Puoi visitare il [Forum di Aspose.Slides](https://forum.aspose.com/c/slides/11) per ricevere assistenza per qualsiasi domanda o problema riscontrato durante il processo di sviluppo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

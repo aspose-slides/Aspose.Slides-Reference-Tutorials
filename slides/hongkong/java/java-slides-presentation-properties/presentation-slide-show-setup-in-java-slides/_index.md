@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides 中的簡報幻燈片設置
-
 
 ## Java Slides 中簡報幻燈片放映設定簡介
 
@@ -154,11 +147,3 @@ try {
 ### 如何進一步自訂投影片放映設定？
 
 您可以探索 Aspose.Slides for Java 提供的其他幻燈片放映設置，以根據您的需求自訂幻燈片放映體驗。請參閱以下文檔 [這裡](https://reference.aspose.com/slides/java/) 有關可用選項和配置的詳細資訊。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

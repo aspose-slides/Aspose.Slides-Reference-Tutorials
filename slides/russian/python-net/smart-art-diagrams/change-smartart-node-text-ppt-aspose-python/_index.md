@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Изменение текста узла SmartArt в PowerPoint с помощью Python и Aspose.Slides
 
 ## Введение
@@ -133,11 +128,3 @@ A: Изучите дополнительные функции, такие как
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/slides/11)
 
 Внедрение этого решения не только улучшает ваши презентации PowerPoint, но и оптимизирует процесс обновления контента, экономя ваше время и усилия. Попробуйте сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

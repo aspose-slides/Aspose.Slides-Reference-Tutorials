@@ -75,11 +75,6 @@ url: /tr/java/charts-graphs/creating-pie-charts-java-presentations-aspose-slides
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Kullanarak Java Sunumlarında Pasta Grafikler Nasıl Oluşturulur
 
 ## Giriş
@@ -256,11 +251,3 @@ A: Aspose.Slides'ı bir veri kaynağı (ör. SQL sorgusu) ile entegre edin ve ç
 - [Aspose.Slides for Java Kullanarak Sunumlarda Grafik Ekleme ve Yapılandırma Nasıl Yapılır](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Aspose.Slides ile Java Sunumlarında Grafik Oluşturma ve Özelleştirme](/slides/java/charts-graphs/java-charts-aspose-slides-setup-chart-percentage-saving/)
 - [Aspose.Slides Java ile Sunum Oluşturma ve Yapılandırma: Adım Adım Kılavuz](/slides/java/getting-started/create-configure-presentation-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

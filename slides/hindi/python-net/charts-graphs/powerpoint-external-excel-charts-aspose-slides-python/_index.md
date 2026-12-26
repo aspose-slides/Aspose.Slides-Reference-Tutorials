@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके बाहरी एक्सेल चार्ट के साथ पावरपॉइंट बनाएं
 
 ## पायथन के लिए Aspose.Slides का उपयोग करके एक्सेल चार्ट को पावरपॉइंट प्रेजेंटेशन में कैसे एकीकृत करें
@@ -160,11 +155,3 @@ def create_presentation_with_external_chart():
 - [Aspose.Slides दस्तावेज़ीकरण](https://reference.aspose.com/slides/python-net/)
 - [पायथन के लिए Aspose.Slides डाउनलोड करें](https://releases.aspose.com/slides/python-net/)
 - [लाइसेंस खरीदें](https://purchase.aspose.com/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

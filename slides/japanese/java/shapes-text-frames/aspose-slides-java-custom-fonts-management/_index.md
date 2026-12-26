@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java でカスタムフォント管理をマスターする
 
 ## 導入
@@ -157,11 +152,3 @@ Aspose.Slides を使用する際のパフォーマンスを最適化するには
 - [Aspose コミュニティ サポート](https://forum.aspose.com/c/slides/11)
 
 これらのテクニックを習得すれば、Aspose.Slides for Java を使ってカスタムフォントを使った魅力的なプレゼンテーションを作成できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

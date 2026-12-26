@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides für Python meistern: Diagrammlayout hinzufügen und abrufen
 
 Visuelle Elemente spielen eine entscheidende Rolle, um Aufmerksamkeit zu wecken und Informationen in Präsentationen effektiv zu vermitteln. Mit Aspose.Slides für Python können Sie Ihren Folien programmgesteuert anspruchsvolle Diagramme hinzufügen und deren Layoutmaße nahtlos abrufen. Dieses Tutorial führt Sie durch das Hinzufügen und Verwalten von Diagrammlayouts mit Aspose.Slides und ermöglicht Ihnen so, mühelos ansprechende Präsentationen zu erstellen.
@@ -156,11 +151,3 @@ Sind Sie bereit, diese Lösung in Ihren Projekten zu implementieren? Entdecken S
 - [Kostenlose Testversion](https://releases.aspose.com/slides/python-net/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

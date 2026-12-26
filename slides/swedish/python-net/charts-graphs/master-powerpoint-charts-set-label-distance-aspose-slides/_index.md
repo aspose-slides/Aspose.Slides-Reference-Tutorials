@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra PowerPoint-diagram: Ställa in avstånd för kategoriaxeletiketter med Aspose.Slides för Python
 
 ## Introduktion
@@ -185,11 +180,3 @@ Nästa steg kan innefatta att utforska andra alternativ för anpassning av diagr
 - [Supportforum](https://forum.aspose.com/c/slides/11)
 
 Omfamna kraften i Aspose.Slides för att förbättra dina presentationer, och tveka inte att utforska ytterligare möjligheter med detta mångsidiga verktyg. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

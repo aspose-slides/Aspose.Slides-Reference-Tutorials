@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűtípus-tulajdonságok diagramokhoz Java diákban
-
 
 ## Bevezetés a Java diák diagramjainak betűtípus-tulajdonságaiba
 
@@ -110,11 +103,3 @@ Igen, megváltoztathatja a betűtípust. Használja `chart.getTextFormat().getPo
 ### Hogyan szabhatom testre a betűtípus tulajdonságait bizonyos diagramelemekhez?
 
 Adott diagramelemek, például tengelyfeliratok vagy jelmagyarázat szövegének betűtípus-tulajdonságainak testreszabásához a fent bemutatotthoz hasonló módszerekkel érheti el ezeket az elemeket, és állíthatja be betűtípus-tulajdonságaikat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเพิ่มช่องว่างในสไลด์ .NET ด้วย Aspose.Slides
 
 ## การแนะนำ
@@ -240,11 +235,3 @@ placeholderManager.AddTablePlaceholder(350, 350, 300, 200);
 // บันทึกการนำเสนอโดยเพิ่มช่องว่างในตาราง
 pres.Save(outFilePath, SaveFormat.Pptx);
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

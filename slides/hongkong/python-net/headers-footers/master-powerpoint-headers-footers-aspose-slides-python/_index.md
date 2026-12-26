@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 掌握 PowerPoint 中的頁首和頁尾管理
 
 在當今數位時代，製作專業的簡報至關重要。無論您是在準備商業宣傳還是進行教育講座，帶有適當頁眉和頁腳的精美幻燈片都是必不可少的。本教學將引導您使用 Aspose.Slides for Python 有效管理 PowerPoint 註解投影片中的頁首和頁尾。
@@ -180,11 +175,3 @@ def manage_individual_notes_slide_header_footer():
 - **文件:** [Aspose.Slides Python API參考](https://reference.aspose.com/slides/python-net/)
 - **下載庫：** [Aspose.Slides下載](https://releases.aspose.com/slides/python-net/)
 - **購買許可證：** [購買 Aspose.Slides](https://purchase.aspose.com/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisieren Sie Kopf- und Fußzeilenaktualisierungen in Präsentationen mit Aspose.Slides für Python
 
 ## Einführung
@@ -157,11 +152,3 @@ In dieser Anleitung haben Sie gelernt, wie Sie die Aktualisierung von Kopf- und 
 - **Kostenlose Testversion und temporäre Lizenz:** [Holen Sie sich Ihre kostenlose Testversion oder temporäre Lizenz](https://releases.aspose.com/slides/python-net/)
 
 Entdecken Sie diese Ressourcen, um Ihr Verständnis und Ihre Anwendung von Aspose.Slides für Python zu vertiefen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

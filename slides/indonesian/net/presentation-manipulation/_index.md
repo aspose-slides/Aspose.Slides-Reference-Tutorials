@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulasi Presentasi
 
 Dalam ranah pemrosesan PowerPoint, Aspose.Slides untuk .NET muncul sebagai alat yang ampuh untuk manipulasi presentasi. Kumpulan tutorial ini menyediakan panduan komprehensif tentang cara memanfaatkan kemampuan Aspose.Slides untuk memanipulasi dan menyempurnakan presentasi secara terprogram. Dari membuat, memodifikasi, dan mengatur slide hingga mengelola teks, gambar, dan elemen multimedia, tutorial ini menawarkan perjalanan langkah demi langkah ke dunia pembuatan dan penyesuaian presentasi yang dinamis. Baik Anda mengotomatiskan tugas presentasi, membuat laporan, atau membuat tayangan slide interaktif, tutorial ini memberdayakan pengembang dengan pengetahuan untuk menggunakan Aspose.Slides secara efektif.
@@ -59,11 +53,3 @@ Pelajari cara mengekspor presentasi PowerPoint ke HTML dengan file CSS menggunak
 Pelajari cara melakukan konversi SVG untuk presentasi menggunakan Aspose.Slides for .NET. Panduan lengkap ini mencakup petunjuk langkah demi langkah, contoh kode sumber, dan berbagai opsi konversi SVG.
 ### [Memformat SVG dalam Presentasi](./formatting-svgs-in-presentations/)
 Optimalkan presentasi Anda dengan SVG yang memukau menggunakan Aspose.Slides untuk .NET. Pelajari langkah demi langkah cara memformat SVG untuk visual yang memukau. Tingkatkan presentasi Anda hari ini! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

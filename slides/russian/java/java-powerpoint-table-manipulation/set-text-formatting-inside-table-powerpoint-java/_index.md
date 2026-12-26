@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить форматирование текста внутри таблицы в PowerPoint с помощью Java
 
 ## Введение
@@ -88,11 +82,3 @@ presentation.save(dataDir + "result.pptx", SaveFormat.Pptx);
 Реализуйте методы обработки ошибок, такие как блоки try-catch, для эффективного управления исключениями во время манипуляции презентацией.
 ### Где я могу найти дополнительные ресурсы и поддержку по Aspose.Slides для Java?
 Посетите [Aspose.Slides для документации Java](https://reference.aspose.com/slides/java/) и [форум поддержки](https://forum.aspose.com/c/slides/11) для получения подробных руководств, примеров и помощи сообществу.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

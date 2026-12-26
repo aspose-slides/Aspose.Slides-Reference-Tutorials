@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides'ı kullanarak Sunum Slaytlarına Ok Şekilli Çizgiler Ekleme
 
 ## giriiş
@@ -87,11 +81,3 @@ Belgeleri keşfedin [Burada](https://reference.aspose.com/slides/net/) Ayrıntı
 Evet, Aspose.Slides'ı ücretsiz denemeyle deneyimleyebilirsiniz. İndirin [Burada](https://releases.aspose.com/).
 ### Aspose.Slides için nasıl destek alabilirim?
 Topluluğu ziyaret edin [forum](https://forum.aspose.com/c/slides/11) Herhangi bir yardım veya sorunuz için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

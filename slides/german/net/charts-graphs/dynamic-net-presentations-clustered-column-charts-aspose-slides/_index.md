@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen Sie dynamische Präsentationen mit gruppierten Säulendiagrammen in .NET mit Aspose.Slides
 
 ## Einführung
@@ -192,11 +187,3 @@ So verbessern Sie Ihre Fähigkeiten weiter:
    - Verwenden Sie den NuGet-Paket-Manager oder die .NET-CLI, um das Paket zu Ihrem Projekt hinzuzufügen, wie im Installationsabschnitt beschrieben.
 3. **Kann ich Aspose.Slides für kommerzielle Anwendungen verwenden?**
    - Ja, Sie können eine Lizenz für die kommerzielle Nutzung erwerben von [Asposes Kaufseite](https://purchase.aspose.com/slide).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

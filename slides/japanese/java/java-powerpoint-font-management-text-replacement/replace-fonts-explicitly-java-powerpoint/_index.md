@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPointでフォントを明示的に置き換える
 
 ## 導入
@@ -94,11 +88,3 @@ Aspose.Slides for Javaは商用ライブラリですが、無料の試用版を�
 いいえ、Aspose.Slides ライブラリをダウンロードしてプロジェクトに含めると、オフラインで使用できます。
 ### Aspose.Slides で問題が発生した場合、どこでサポートを受けることができますか?
 サポートを受けるには [Aspose.Slides サポートフォーラム](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

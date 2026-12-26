@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Dağınık Grafik
-
 
 ## Java için Aspose.Slides'da Dağınık Grafiklere Giriş
 
@@ -180,11 +173,3 @@ series.getMarker().setSymbol(MarkerStyleType.Circle);
 Aspose.Slides for Java belgelerinde daha fazla özelleştirme seçeneğini keşfetmekten çekinmeyin.
 
 Değiştirmeyi unutmayın `"Your Document Directory"` Sunumu kaydetmek istediğiniz gerçek yol ile.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

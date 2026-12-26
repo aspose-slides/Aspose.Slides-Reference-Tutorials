@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides में महारत हासिल करना: स्मार्टआर्ट से टेक्स्ट निकालना
 
 PowerPoint प्रस्तुतियों में SmartArt ग्राफ़िक्स से टेक्स्ट को सहजता से निकालने के लिए Aspose.Slides for Python की शक्ति को अनलॉक करें। यह व्यापक मार्गदर्शिका आपको इस कार्यक्षमता को प्रभावी ढंग से लागू करने में मार्गदर्शन करेगी, जिससे यह सुनिश्चित होगा कि आपकी परियोजनाएँ कुशल और पेशेवर हैं।
@@ -146,11 +141,3 @@ Aspose.Slides का उपयोग करते समय प्रदर्�
    - दौरा करना [Aspose दस्तावेज़ीकरण](https://reference.aspose.com/slides/python-net/) विस्तृत मार्गदर्शन और उदाहरण के लिए.
 
 आज ही Python के लिए Aspose.Slides के साथ अपनी यात्रा शुरू करें और PowerPoint प्रस्तुतियों को प्रोग्रामेटिक रूप से प्रबंधित करने के तरीके को बदलें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

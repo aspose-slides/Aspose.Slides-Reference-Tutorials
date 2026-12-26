@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มหัวข้อย่อยในย่อหน้าใน PowerPoint โดยใช้ Java
 
 ## การแนะนำ
@@ -97,11 +91,3 @@ if (pres != null) {
 ใช่ Aspose.Slides รองรับ Java 11 และเวอร์ชันที่สูงกว่า
 ### ฉันสามารถหาตัวอย่างและเอกสารเพิ่มเติมได้ที่ไหน
 เยี่ยม [เอกสาร Aspose.Slides สำหรับ Java](https://reference.aspose.com/slides/java/) สำหรับคำแนะนำและตัวอย่างที่ครอบคลุม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

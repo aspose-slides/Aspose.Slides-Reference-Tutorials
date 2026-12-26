@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Acessar nó filho em posição específica no SmartArt
 
 ## Introdução
@@ -106,11 +100,3 @@ Aspose.Slides suporta vários layouts SmartArt, como Lista, Processo, Ciclo, Hie
 Você pode obter suporte do [Fórum da comunidade Aspose](https://forum.aspose.com/c/slides/11) ou referir-se à extensa [documentação](https://reference.aspose.com/slides/java/).
 ### Posso comprar uma licença completa do Aspose.Slides para Java?
 Sim, você pode comprar uma licença completa da [página de compra](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

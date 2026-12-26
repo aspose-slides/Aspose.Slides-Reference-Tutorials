@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
- 
 # Membuat Bagan Peta Pohon di PowerPoint menggunakan Aspose.Slides
   
 Membuat bagan Treemap di PowerPoint dapat dilakukan dengan mudah menggunakan Aspose.Slides untuk .NET. API yang canggih ini memungkinkan Anda untuk mendesain presentasi visual yang memukau menggunakan kode. Dalam tutorial ini, Anda akan mempelajari cara membuat bagan Treemap dengan cabang, batang, dan daun hierarkis untuk merepresentasikan data secara efektif. Baik Anda membuat laporan dinamis atau memvisualisasikan kumpulan data yang kompleks, Aspose.Slides membuatnya sederhana dan efisien. Ikuti panduan langkah demi langkah di bawah ini untuk menerapkan solusi ini di aplikasi .NET Anda.  
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/charts/tree-map-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Petunjuk Instalasi:  
 Untuk memulai Aspose.Slides untuk .NET, ikuti langkah-langkah berikut:  
@@ -46,11 +34,3 @@ Untuk memulai Aspose.Slides untuk .NET, ikuti langkah-langkah berikut:
 [Referensi API Aspose.Slides untuk .NET](https://reference.aspose.com/slides/net/)
 
 Untuk dukungan dan pertanyaan, kunjungi [Forum Dukungan Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

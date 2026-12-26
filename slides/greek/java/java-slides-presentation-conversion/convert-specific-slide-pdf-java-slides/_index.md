@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή συγκεκριμένης διαφάνειας σε PDF σε διαφάνειες Java
-
 
 ## Εισαγωγή στη μετατροπή συγκεκριμένης διαφάνειας σε PDF σε διαφάνειες Java
 
@@ -115,11 +108,3 @@ finally
 ### Πού μπορώ να βρω περισσότερα παραδείγματα και τεκμηρίωση για το Aspose.Slides για Java;
 
 Μπορείτε να βρείτε ολοκληρωμένη τεκμηρίωση και παραδείγματα κώδικα στη σελίδα τεκμηρίωσης του Aspose.Slides για Java. [εδώ](https://reference.aspose.com/slides/java/)Εξερευνήστε την τεκμηρίωση για να ανακαλύψετε περισσότερες δυνατότητες και περιπτώσεις χρήσης.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

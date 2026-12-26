@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Java 高效修改 PowerPoint 表格
 
 ## 介绍
@@ -180,11 +175,3 @@ A：使用提供的方法 `CellFormat` 类除了设置文本之外，还可以�
 - **免费试用：** 从下载开始免费试用 [Aspose 发布](https://releases。aspose.com/slides/java/).
 - **临时执照：** 获取临时许可证，以便通过以下方式完全访问功能 [临时执照页面](https://purchase。aspose.com/temporary-license/).
 - **支持：** 访问 [Aspose 论坛](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε και να μορφοποιήσετε ένα ορθογώνιο σχήμα στο PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET
 ## Εισαγωγή
 Η δημιουργία οπτικά ελκυστικών παρουσιάσεων μπορεί να ενισχύσει σημαντικά τον αντίκτυπο του μηνύματός σας, είτε κάνετε μια επιχειρηματική παρουσίαση είτε παρουσιάζετε σύνθετα δεδομένα. Ένας τρόπος για να κάνετε τις διαφάνειές σας να ξεχωρίζουν είναι ενσωματώνοντας προσαρμοσμένα σχήματα με ακριβή μορφοποίηση, όπως ορθογώνια που τραβούν την προσοχή με το χρώμα και το στυλ των περιγραμμάτων τους.
@@ -131,11 +126,3 @@ pres.Save(dataDir + "/RectShp2_out.pptx", Aspose.Slides.Export.SaveFormat.Pptx);
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Ξεκινήστε το ταξίδι σας για την αυτοματοποίηση της δημιουργίας και της μορφοποίησης του PowerPoint με το Aspose.Slides για .NET σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

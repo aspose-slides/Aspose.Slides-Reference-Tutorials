@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเพิ่มแผนภูมิลงในสไลด์โดยใช้ Aspose.Slides สำหรับ Python: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -214,11 +209,3 @@ Aspose.Slides พร้อมใช้งานสำหรับแพลตฟ
 - **เอกสารประกอบ**- [เอกสารประกอบ Aspose](https://reference.aspose.com/slides/python-net/)
 - **ดาวน์โหลด**- [การเปิดตัว Aspose](https://releases.aspose.com/slides/python-net/)
 - **ซื้อ**- [การซื้อ Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

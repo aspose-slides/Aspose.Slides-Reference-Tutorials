@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Colore della linea guida nelle diapositive Java
-
 
 ## Introduzione al colore della linea guida in Aspose.Slides per Java
 
@@ -124,11 +117,3 @@ Puoi ottenere supporto tecnico per Aspose.Slides per Java visitando il forum di 
 ### Posso utilizzare Aspose.Slides per Java con altre librerie e framework Java?
 
 Sì, puoi integrare Aspose.Slides per Java con altre librerie e framework Java in base alle esigenze del tuo progetto. Aspose.Slides fornisce API per lavorare con diverse funzionalità di PowerPoint, consentendo di combinarlo con altri strumenti e tecnologie per creare applicazioni potenti.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

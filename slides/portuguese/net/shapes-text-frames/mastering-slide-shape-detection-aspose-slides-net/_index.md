@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando a detecção de formas de slides: encontrando formas por texto alternativo usando Aspose.Slides para .NET
 
 ## Introdução
@@ -164,11 +159,3 @@ R: Considere usar APIs ou middleware que possam interagir com o Aspose.Slides pa
 - [Teste gratuito e licença temporária](https://releases.aspose.com/slides/net/)
 
 Ao dominar essas habilidades, você poderá aprimorar significativamente suas capacidades de gerenciamento de documentos usando o Aspose.Slides para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides में महारत हासिल करना: PowerPoint ActiveX नियंत्रणों को संशोधित करना
 
 आज के गतिशील डिजिटल परिदृश्य में, आकर्षक सामग्री बनाने के लिए Microsoft PowerPoint प्रस्तुतियों को अनुकूलित करना आवश्यक है। चाहे आप इंटरैक्टिव प्रशिक्षण मॉड्यूल विकसित कर रहे हों या उपयोगकर्ता इनपुट क्षमताओं के साथ व्यावसायिक प्रस्तुतियों को बढ़ा रहे हों, PowerPoint ActiveX नियंत्रणों को संशोधित करने से आपकी प्रस्तुति की कार्यक्षमता में उल्लेखनीय वृद्धि हो सकती है। यह ट्यूटोरियल टेक्स्टबॉक्स टेक्स्ट और बटन कैप्शन बदलने, छवियों को प्रतिस्थापित करने, स्लाइड से ActiveX नियंत्रणों को हटाने या हटाने के लिए पायथन के लिए Aspose.Slides का उपयोग करने का पता लगाता है।
@@ -191,11 +186,3 @@ def move_active_x_controls_and_save():
 - "पायथन के लिए Aspose.Slides"
 - "पावरपॉइंट में टेक्स्टबॉक्स टेक्स्ट बदलें"
 - "एक्टिवएक्स नियंत्रणों में छवियों को प्रतिस्थापित करें"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een aangepaste datumnotatie instellen op de categorie-as in Aspose.Slides Java | Handleiding voor datavisualisatie
 
 In de huidige datagedreven wereld is het duidelijk presenteren van informatie cruciaal voor effectieve besluitvorming. Bij het maken van grafieken met Aspose.Slides voor Java kan het aanpassen van de datumnotatie op de categorie-as zowel de begrijpelijkheid als de presentatiekwaliteit aanzienlijk verbeteren. Deze handleiding begeleidt u bij het instellen van een aangepaste datumnotatie in Aspose.Slides om de visuele aantrekkingskracht van uw dia's en de helderheid van de gegevens te verbeteren.
@@ -187,11 +182,3 @@ Het aanpassen van datumnotaties kan vooral nuttig zijn in scenario's zoals:
 - **Projecttijdlijnen:** Specifieke tijdsbestekken of mijlpalen benadrukken.
 
 Als u deze handleiding volgt, kunt u uw presentaties verbeteren met nauwkeurige en visueel aantrekkelijke datumnotaties met behulp van Aspose.Slides voor Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

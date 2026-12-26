@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wykres lejkowy w slajdach Java
-
 
 ## Wprowadzenie do tworzenia wykresu lejkowego w Aspose.Slides dla Java
 
@@ -145,11 +138,3 @@ Możesz dostosować położenie i rozmiar wykresu lejkowego, modyfikując wspó�
 ### Czy mogę wyeksportować wykres do innych formatów, np. PDF lub obrazu?
 
 Tak, Aspose.Slides dla Java pozwala eksportować prezentację z wykresem lejkowym do różnych formatów, w tym PDF, formatów obrazów i innych. Możesz użyć `SaveFormat` opcje umożliwiające określenie pożądanego formatu wyjściowego podczas zapisywania prezentacji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET を使用して PowerPoint から生のテキストを抽出する方法 - 包括的なガイド
 
 ### 導入
@@ -150,11 +145,3 @@ Aspose.Slides for .NET を使用して、PowerPoint ファイルから生のテ�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 この包括的なガイドは、Aspose.Slides を使用してテキスト抽出を .NET アプリケーションにシームレスに統合するのに役立ちます。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

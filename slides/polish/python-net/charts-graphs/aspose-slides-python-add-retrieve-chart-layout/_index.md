@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Aspose.Slides dla Pythona: dodawanie i pobieranie układu wykresu
 
 Elementy wizualne odgrywają kluczową rolę w przyciąganiu uwagi i skutecznym przekazywaniu informacji w prezentacjach. Dzięki Aspose.Slides for Python możesz programowo dodawać zaawansowane wykresy do slajdów i bezproblemowo pobierać ich wymiary układu. Ten samouczek przeprowadzi Cię przez proces dodawania i zarządzania układami wykresów za pomocą Aspose.Slides, umożliwiając bezproblemowe tworzenie angażujących prezentacji.
@@ -156,11 +151,3 @@ Gotowy, aby wypróbować wdrożenie tego rozwiązania w swoich projektach? Zanur
 - [Bezpłatna wersja próbna](https://releases.aspose.com/slides/python-net/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustawianie właściwości czcionki tekstu w programie PowerPoint za pomocą języka Java
 
 ## Wstęp
@@ -93,11 +87,3 @@ Tak, możesz używać Aspose.Slides do pracy z szablonami programu PowerPoint.
 Tak, Aspose.Slides pozwala eksportować prezentacje do różnych formatów, w tym PDF.
 ### Gdzie mogę znaleźć więcej pomocy i wsparcia dla Aspose.Slides?
 Odwiedzać [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) w celu uzyskania wsparcia i wskazówek ze strony społeczności.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

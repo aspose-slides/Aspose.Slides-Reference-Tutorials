@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Clonare forme in PowerPoint
 
 ## Introduzione
@@ -65,11 +59,3 @@ Certamente, una volta clonate e aggiunte le forme a una diapositiva, puoi modifi
 Sì, puoi clonare diapositive, testo, immagini e altri elementi all'interno di una presentazione PowerPoint utilizzando Aspose.Slides per Java.
 ### Esiste una versione di prova disponibile per Aspose.Slides per Java?
 Sì, puoi scaricare una versione di prova gratuita di Aspose.Slides per Java da [sito web](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

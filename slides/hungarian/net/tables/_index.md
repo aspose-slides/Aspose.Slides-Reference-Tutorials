@@ -5,29 +5,11 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 ## Bevezetés 
  
 PowerPointban található táblázatok elengedhetetlenek a strukturált adatok világos és szervezett bemutatásához. Lehetővé teszik az olyan információk, mint a statisztikák, összehasonlítások vagy részletes pontok vizuálisan vonzó formátumban történő megjelenítését. A PowerPoint sokoldalú táblázattervező eszközöket kínál, amelyekkel testreszabhatja a színeket, szegélyeket és stílusokat a prezentáció témájához igazítva. Akár üzleti jelentéseket, tudományos prezentációkat vagy projektütemterveket készít, a táblázatok elsajátítása jelentősen javíthatja a diák érthetőségét és hatását.  
 
 Az egyszerű rács beszúrásától az összetett adattáblázatok tervezéséig a PowerPoint hatékony funkciókat kínál az Ön igényeinek kielégítésére. Könnyedén adhat hozzá fejléceket, állíthatja be a cellaközöket, egyesítheti a cellákat, és formázást alkalmazhat a jobb olvashatóság érdekében. Ezen eszközök kihasználásával biztosíthatja, hogy táblázatai informatívak és vizuálisan lebilincselőek legyenek, segítve közönségét a kulcsfontosságú információk könnyed megértésében.
-
-{{< tutorial-card link="./add-image-inside-table-cell/" title="Képek hozzáadása táblázatcellákhoz PowerPointban az Aspose.Slides segítségével" imgSrc="./add-image-inside-table-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./merge-cell/" title="Táblázatok létrehozása és formázása PowerPointban az Aspose.Slides segítségével" imgSrc="./merge-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./standard-tables/" title="Szabványosított táblázatok létrehozása PowerPointban az Aspose.Slides segítségével" imgSrc="./standard-tables/images/thumb.png" >}}
-
-{{< tutorial-card link="./table-transparency/" title="Táblázat átlátszóságának beállítása PowerPointban az Aspose.Slides segítségével" imgSrc="./table-transparency/images/thumb.png" >}}
-
-{{< tutorial-card link="./table-with-cell-borders/" title="Szegély nélküli táblázatok létrehozása PowerPoint-bemutatókban" imgSrc="./table-with-cell-borders/images/thumb.png" >}}
-
-{{< tutorial-card link="./vertically-align-text/" title="Függőleges szöveggel ellátott táblázatok létrehozása PowerPoint-bemutatókban" imgSrc="./vertically-align-text/images/thumb.png" >}}
 
 ## További oktatóanyagok
 
@@ -104,11 +86,3 @@ Tanuld meg, hogyan sajátíthatod el a szövegformázást PowerPoint-táblázato
 - [Aspose.Slides letöltése netre](https://releases.aspose.com/slides/net/)
 - [Ingyenes támogatás](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

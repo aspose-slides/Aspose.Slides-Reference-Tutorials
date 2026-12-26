@@ -116,10 +116,6 @@ url: /hu/java/charts-graphs/create-powerpoint-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre csoportos oszlopdiagramot a PowerPointban az Aspose.Slides for Java segítségével
 
 Csoportos oszlopdiagram létrehozása egy PowerPoint fájlban korábban fáradságos XML manipulációt vagy teljes Office telepítést igényelt. Az **Aspose.Slides for Java** segítségével programozottan generálhatja a diagramot, módosíthatja az adatokat, és másodpercek alatt exportálhatja a megjelenítést. Ez az útmutató végigvezeti Önt egy prezentáció felépítésén, egy csoportos oszlopdiagram beszúrásán, és az alapul szolgáló adat‑tartomány kiolvasásán, hogy később ellenőrizhesse vagy naplózhassa azt. További információkért látogassa meg az [Aspose weboldalát](https://releases.aspose.com/slides/java/).
@@ -294,10 +290,3 @@ Boldog diagramkészítést az Aspose.Slides for Java-val!
 - [PowerPoint manipuláció mestersége Aspose.Slides Java-val: Átfogó útmutató a prezentáció műveletekhez](/slides/java/presentation-operations/aspose-slides-java-manipulate-pptx-presentations/)
 - [PowerPoint dia automatizálás mestersége Aspose.Slides Java-val: Átfogó útmutató kötegelt feldolgozáshoz](/slides/java/batch-processing/automate-powerpoint-slides-aspose-slides-java/)
 - [Sunburst diagramok létrehozása Java-ban az Aspose.Slides használatával: Átfogó útmutató](/slides/java/charts-graphs/create-sunburst-charts-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Možnosti vykreslování Aspose.Slides – Posuňte své prezentace na vyšší úroveň
 
 Vytváření úžasných prezentací často zahrnuje jemné doladění možností vykreslování pro dosažení požadovaného vizuálního efektu. V tomto tutoriálu se ponoříme do světa možností vykreslování snímků prezentací pomocí Aspose.Slides pro .NET. Sledujte nás a objevte, jak optimalizovat své prezentace pomocí podrobných kroků a příkladů.
@@ -78,11 +72,3 @@ A: Ano, projděte si dokumentaci k Aspose.Slides, kde najdete úplný seznam mo�
 A: Ano, zadejte cestu k souboru písma pomocí `AddFonts` metoda v `FontsLoader` třída.
 ### Otázka: Kde mohu vyhledat pomoc nebo se spojit s komunitou?
 A: Navštivte [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) za podporu a zapojení komunity.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

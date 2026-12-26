@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo habilitar controles multimedia en modo presentación con Aspose.Slides para Java: una guía completa
 
 ## Introducción
@@ -161,11 +156,3 @@ Como próximos pasos, considere explorar funciones adicionales de Aspose.Slides 
 - **Apoyo:** [Foro de Aspose](https://forum.aspose.com/c/slides/11)
 
 Esperamos que esta guía te haya sido útil. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

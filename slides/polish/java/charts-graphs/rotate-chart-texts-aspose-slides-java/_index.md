@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Obracanie tekstów wykresów w Javie za pomocą Aspose.Slides: kompleksowy przewodnik
 
 ## Wstęp
@@ -172,11 +167,3 @@ A5: Pozbądź się `Presentation` obiekty i przetwarza dane w mniejszych blokach
 - **Wsparcie**: [Forum Aspose dla slajdów](https://forum.aspose.com/c/slides/11)
 
 Gotowy, aby zacząć transformować swoje prezentacje? Zanurz się w Aspose.Slides i odkryj nowe możliwości w wizualizacji danych!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

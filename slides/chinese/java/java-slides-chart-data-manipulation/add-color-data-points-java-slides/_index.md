@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 幻灯片中为数据点添加颜色
-
 
 ## Java 幻灯片中为数据点添加颜色的介绍
 
@@ -125,11 +118,3 @@ finally
 ### 在哪里可以找到更多示例和文档？
 
 您可以在以下位置找到有关使用 Aspose.Slides for Java 的更多示例和详细文档 [Aspose.Slides 文档](https://reference.aspose.com/slides/java/) 网站。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

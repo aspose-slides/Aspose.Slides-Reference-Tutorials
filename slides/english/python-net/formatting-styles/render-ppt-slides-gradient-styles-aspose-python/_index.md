@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Render PowerPoint Slides with Gradient Styles Using Aspose.Slides in Python
 
 Creating visually appealing presentations is crucial, whether you're a business professional or an educator. One effective way to enhance your slides is by incorporating gradient styles—a feature that can add depth and dimension to your visuals. This step-by-step guide will show you how to render PowerPoint slides with gradient styles using Aspose.Slides for Python.
@@ -158,11 +153,3 @@ In this tutorial, you've learned how to render PowerPoint slides with gradient s
 - **Support**: Visit the [Aspose Forum](https://forum.aspose.com/c/slides/11) for support and community discussions.
 
 Start implementing these techniques in your projects today, and give your presentations that extra edge!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

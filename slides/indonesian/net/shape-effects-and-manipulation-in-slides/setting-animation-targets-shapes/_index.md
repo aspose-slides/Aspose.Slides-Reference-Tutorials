@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai Target Animasi dengan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -70,11 +64,3 @@ Tidak, Aspose.Slides memungkinkan Anda untuk menganimasikan bentuk dalam jumlah 
 Ya, Aspose.Slides menyediakan opsi untuk menyesuaikan durasi dan waktu setiap animasi.
 ### Di mana saya dapat menemukan lebih banyak contoh dan dokumentasi untuk Aspose.Slides?
 Jelajahi [Dokumentasi Aspose.Slides untuk .NET](https://reference.aspose.com/slides/net/) untuk informasi dan contoh terperinci.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

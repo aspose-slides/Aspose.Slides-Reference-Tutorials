@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε και να αποθηκεύσετε μια παρουσίαση χρησιμοποιώντας το Aspose.Slides .NET
 
 ## Εισαγωγή
@@ -148,11 +143,3 @@ pres.Save("YOUR_DOCUMENT_DIRECTORY\\OrganizationChart.pptx", SaveFormat.Pptx);
 - **Αγοράστε μια άδεια χρήσης:** Αγοράστε μια άδεια χρήσης για χρήση παραγωγής μέσω [Αγορά Aspose](https://purchase.aspose.com/buy).
 - **Δοκιμάστε μια δωρεάν δοκιμή:** Ξεκινήστε με μια δωρεάν δοκιμή για να αξιολογήσετε τις λειτουργίες στο [Δοκιμές Άσπο](https://releases.aspose.com/slides/net/).
 - **Προσωρινή Άδεια:** Αίτηση για προσωρινή άδεια από [Προσωρινές Άδειες Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

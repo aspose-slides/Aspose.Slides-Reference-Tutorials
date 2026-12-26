@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formen in PowerPoint ausblenden
 
 ## Einführung
@@ -89,11 +83,3 @@ Aspose.Slides ist für verschiedene Programmiersprachen verfügbar, darunter .NE
 Ja, Sie können eine kostenlose Testversion herunterladen von [Hier](https://releases.aspose.com/).
 ### Wo erhalte ich Support für Aspose.Slides?
 Unterstützung erhalten Sie von der [Aspose.Slides-Supportforum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

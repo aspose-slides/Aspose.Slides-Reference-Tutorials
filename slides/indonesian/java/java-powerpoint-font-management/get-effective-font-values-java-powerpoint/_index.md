@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mendapatkan Nilai Font yang Efektif di Java PowerPoint
 
 ## Perkenalan
@@ -70,11 +64,3 @@ Anda dapat menerapkan mekanisme penanganan kesalahan, seperti blok try-catch, un
 Ya, Aspose.Slides memungkinkan Anda mengakses nilai font dari presentasi yang dilindungi kata sandi, asalkan Anda memberikan kredensial yang benar.
 ### Apakah ada batasan pada properti font yang dapat diambil?
 Aspose.Slides menawarkan kemampuan ekstensif untuk pengambilan properti font, yang mencakup sebagian besar aspek pemformatan umum. Namun, fitur font tingkat lanjut atau khusus tertentu mungkin tidak dapat diakses melalui metode ini.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

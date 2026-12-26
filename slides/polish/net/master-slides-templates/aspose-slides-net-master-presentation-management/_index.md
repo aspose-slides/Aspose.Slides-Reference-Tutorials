@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kompleksowy przewodnik po zarządzaniu prezentacjami za pomocą Aspose.Slides .NET: ładowanie i zapisywanie slajdów
 
 ## Wstęp
@@ -149,11 +144,3 @@ Tak, możesz łatwo i programowo manipulować tekstem, obrazami, kształtami i i
 - **Bezpłatna wersja próbna**: https://releases.aspose.com/slides/net/
 - **Licencja tymczasowa**: https://purchase.aspose.com/temporary-license/
 - **Forum wsparcia**: https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

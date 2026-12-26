@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizar formas de PowerPoint con Aspose.Slides para .NET: una guía completa
 
 ## Introducción
@@ -126,11 +121,3 @@ foreach (var adj in shape.Adjustments)
 {
     // Ejemplo: Console.WriteLine("\ El tipo para el punto {0} es \"{1}\"\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

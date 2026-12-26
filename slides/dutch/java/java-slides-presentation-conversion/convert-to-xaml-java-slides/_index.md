@@ -7,14 +7,7 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converteren naar XAML in Java Dia's
-
 
 ## Inleiding Converteren naar XAML in Java Dia's
 
@@ -169,11 +162,3 @@ Om verborgen dia's te exporteren tijdens de conversie, stelt u de `setExportHidd
 ### Worden er nog andere uitvoerformaten ondersteund door Aspose.Slides?
 
 Ja, Aspose.Slides ondersteunt een breed scala aan uitvoerformaten, waaronder PDF, HTML, afbeeldingen en meer. U kunt deze opties bekijken in de API-documentatie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

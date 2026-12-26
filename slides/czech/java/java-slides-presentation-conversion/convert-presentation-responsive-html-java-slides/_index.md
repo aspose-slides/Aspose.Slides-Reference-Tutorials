@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod prezentace do responzivního HTML v Javě Slides
-
 
 ## Úvod do převodu prezentací do responzivního HTML v aplikaci Java Slides
 
@@ -116,11 +109,3 @@ Rozhodně! Aspose.Slides nabízí výkonné funkce pro dávkové zpracování, d
 ### Mohu převádět prezentace i do jiných formátů?
 
 Ano, Aspose.Slides podporuje širokou škálu výstupních formátů, včetně PDF, obrázků a dalších. Další možnosti konverze naleznete v dokumentaci.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

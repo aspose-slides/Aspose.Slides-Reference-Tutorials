@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Aspose.Slides cho Java: Tự động hóa thao tác PowerPoint và chỉnh sửa SmartArt
 
 ## Giới thiệu
@@ -256,11 +251,3 @@ Mã này trích xuất văn bản từ mỗi hình dạng trong SmartArt.
 ## Phần kết luận
 
 Bằng cách làm theo hướng dẫn này, bạn có thể tự động hóa thao tác PowerPoint hiệu quả bằng Aspose.Slides for Java. Điều này bao gồm tải bản trình bày, truy cập các slide và hình dạng cụ thể, thao tác các thành phần SmartArt và trích xuất dữ liệu văn bản. Các khả năng này rất cần thiết cho các nhà phát triển muốn hợp lý hóa quy trình làm việc của họ với quản lý bản trình bày tự động.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

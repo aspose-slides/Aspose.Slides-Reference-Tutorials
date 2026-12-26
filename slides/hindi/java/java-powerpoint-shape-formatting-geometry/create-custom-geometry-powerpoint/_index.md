@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पावरपॉइंट में कस्टम ज्यामिति बनाएं
 
 ## परिचय
@@ -114,11 +108,3 @@ Aspose.Slides for Java निःशुल्क परीक्षण प्र�
 JDK स्थापित करने और अपने प्रोजेक्ट में Aspose.Slides लाइब्रेरी को शामिल करने के अलावा किसी विशेष सेटअप की आवश्यकता नहीं है।
 ### मुझे Aspose.Slides के लिए समर्थन कहां मिल सकता है?
 आप यहाँ से सहायता प्राप्त कर सकते हैं [Aspose.Slides समर्थन मंच](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

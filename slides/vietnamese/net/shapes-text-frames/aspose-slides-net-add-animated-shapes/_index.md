@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Thêm hình dạng động vào bài thuyết trình bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -223,11 +218,3 @@ Bây giờ, bạn đã được trang bị kiến thức để tạo thư mục,
 
 5. **Tôi có thể tìm thêm tài nguyên hoặc hỗ trợ cho Aspose.Slides ở đâu?**
    - Ghé thăm [Diễn đàn cộng đồng Aspose](https://forum.aspose.com/c/slides/11) để đặt câu hỏi và chia sẻ kinh nghiệm với người dùng khác.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

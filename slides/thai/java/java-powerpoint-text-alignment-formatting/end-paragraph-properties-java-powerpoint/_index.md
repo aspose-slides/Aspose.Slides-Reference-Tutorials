@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คุณสมบัติย่อหน้าสิ้นสุดใน Java PowerPoint
 
 ## การแนะนำ
@@ -93,11 +87,3 @@ if (pres != null) {
 ใช่ คุณสามารถเพิ่มแอนิเมชันและการเปลี่ยนผ่านให้กับสไลด์ได้ผ่านทาง Aspose.Slides API
 ### ฉันสามารถขอความช่วยเหลือได้ที่ไหนหากพบปัญหาหรือมีคำถาม?
 คุณสามารถเยี่ยมชม [ฟอรั่ม Aspose.Slides](https://forum.aspose.com/c/slides/11) สำหรับการสนับสนุนและการหารือของชุมชน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

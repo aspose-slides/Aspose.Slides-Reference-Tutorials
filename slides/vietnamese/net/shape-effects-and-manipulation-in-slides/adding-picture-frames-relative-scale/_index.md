@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn thêm khung ảnh bằng Aspose.Slides .NET
 
 ## Giới thiệu
@@ -72,11 +66,3 @@ Vâng, bạn có thể nhận được một [dùng thử miễn phí](https://r
 Ghé thăm [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11) để tìm kiếm sự hỗ trợ từ cộng đồng và các chuyên gia của Aspose.
 ### Tôi có thể mua Aspose.Slides cho .NET ở đâu?
 Bạn có thể mua Aspose.Slides cho .NET từ [trang mua hàng](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides Python 從 PowerPoint 中有效刪除投影片註釋
 
 ## 介紹
@@ -140,11 +135,3 @@ def remove_notes_from_specific_slide():
 - **支援論壇：** [Aspose 支持社區](https://forum.aspose.com/c/slides/11)
 
 我們希望本教學能幫助您了解如何使用 Aspose.Slides 和 Python 來滿足您的簡報需求。立即開始實作並探索這個強大函式庫的豐富功能！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

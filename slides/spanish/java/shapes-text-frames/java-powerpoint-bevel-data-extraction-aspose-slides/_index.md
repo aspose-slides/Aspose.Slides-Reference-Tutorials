@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando la manipulación de PowerPoint en Java: Extraer datos de bisel con Aspose.Slides
 
 ## Introducción
@@ -31,7 +26,6 @@ Ahora, pasemos a los requisitos previos necesarios antes de sumergirnos en los d
 Para implementar esta función, necesitarás:
 - **Aspose.Slides para Java**Una potente biblioteca diseñada específicamente para gestionar archivos de PowerPoint. La versión utilizada en este tutorial es `25.4` con un `jdk16` clasificador.
   
-
 ### Requisitos de configuración del entorno
 
 Asegúrese de tener la siguiente configuración en su máquina:
@@ -190,11 +184,3 @@ R: Aunque son potentes, es posible que algunos efectos complejos o animaciones p
 - **Prueba gratuita**: [Comience una prueba gratuita](https://releases.aspose.com/slides/java/)
 - **Licencia temporal**: [Solicitar aquí](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

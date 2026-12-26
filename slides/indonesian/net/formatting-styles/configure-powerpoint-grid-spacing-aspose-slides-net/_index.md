@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengotomatiskan Konfigurasi Spasi Grid PowerPoint Menggunakan Aspose.Slides .NET
 
 ## Perkenalan
@@ -166,11 +161,3 @@ Untuk bacaan dan alat lebih lanjut:
 - **Forum Dukungan:** Akses bantuan dan solusi komunitas.
 
 Tutorial ini bertujuan untuk membuat pengalaman Anda dalam mengonfigurasi presentasi PowerPoint semulus mungkin. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint에서 조명 리그 속성 추출 및 조작
 
 ## 소개
@@ -175,11 +170,3 @@ Aspose.Slides의 기능을 더욱 자세히 알아보려면 슬라이드 전환�
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이 튜토리얼을 따라 하면 Aspose.Slides for Python의 강력한 기능을 프로젝트에 활용할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

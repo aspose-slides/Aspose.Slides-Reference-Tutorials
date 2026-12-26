@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Настройка шрифтов в таблицах данных диаграмм с использованием Aspose.Slides для Python
 
 ## Введение
@@ -182,11 +177,3 @@ with slides.Presentation() as pres:
 - **Бесплатная пробная версия:** [Бесплатные пробные версии Aspose](https://releases.aspose.com/slides/python-net/)
 - **Временная лицензия:** [Временная лицензия Aspose](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать:** [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

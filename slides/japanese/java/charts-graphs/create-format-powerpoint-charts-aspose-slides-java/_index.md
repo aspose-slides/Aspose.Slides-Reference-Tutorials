@@ -46,10 +46,6 @@ url: /ja/java/charts-graphs/create-format-powerpoint-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PPTにクラスター化された縦棒グラフをAspose.Slides Javaで追加する
 
 ## はじめに
@@ -267,11 +263,3 @@ A: 作業を複数の `Presentation` インスタンスに分割し、チャー�
 - [Aspose.Slides for Java を使用して PowerPoint にチャートを追加する方法：ステップバイステップガイド](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [PowerPoint チャート Java の作成 – Aspose.Slides を使用してチャート付きプレゼンテーションを保存](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
 - [Aspose.Slides for Java を使用して PowerPoint チャートにアニメーションを追加する方法 – ステップバイステップガイド](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

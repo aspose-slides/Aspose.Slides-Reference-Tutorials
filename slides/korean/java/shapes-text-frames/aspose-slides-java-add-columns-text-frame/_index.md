@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java를 사용하여 텍스트 프레임에 열을 추가하는 방법: 단계별 가이드
 
 역동적인 프레젠테이션 환경에서는 효율성과 맞춤 설정 기능을 강화하는 것이 매우 중요합니다. PowerPoint에서 텍스트 레이아웃을 조정하면 프레젠테이션의 효과를 크게 향상시킬 수 있습니다. 이 가이드에서는 **Java용 Aspose.Slides** 프레젠테이션 개체를 삭제하여 적절한 리소스 관리를 보장하면서 프레젠테이션 슬라이드 내의 텍스트 프레임에 열을 추가합니다.
@@ -176,11 +171,3 @@ Aspose.Slides를 통합하면 데이터베이스나 웹 애플리케이션 등 �
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/slides/11)
 
 이 가이드를 통해 Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션을 더욱 향상할 준비가 완료되었습니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

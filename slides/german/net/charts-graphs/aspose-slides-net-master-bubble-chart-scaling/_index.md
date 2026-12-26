@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschen der Skalierung von Blasendiagrammen in Aspose.Slides für .NET
 
 ## Einführung
@@ -163,11 +158,3 @@ Weitere Informationen und Ressourcen:
 - **Kaufen Sie eine Lizenz:** [Jetzt kaufen](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion und temporäre Lizenz:** [Erste Schritte](https://releases.aspose.com/slides/net/) und [Temporäre Lizenzierung](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum:** [Aspose Community-Unterstützung](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

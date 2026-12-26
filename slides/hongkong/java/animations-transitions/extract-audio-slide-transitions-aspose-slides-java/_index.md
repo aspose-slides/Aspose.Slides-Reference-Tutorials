@@ -36,11 +36,6 @@ url: /zh-hant/java/animations-transitions/extract-audio-slide-transitions-aspose
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 從過渡效果中提取 PowerPoint 音訊（使用 Aspose Slides）
 
 如果您需要從投影片過渡效果中**提取 PowerPoint 音訊**檔案，您來對地方了。在本教學中，我們將逐步說明如何使用 Aspose Slides for Java 取得附加於過渡效果的聲音。完成後，您將能以程式方式取得這些音訊位元組，並在任何 Java 應用程式中重新使用。
@@ -204,12 +199,3 @@ A: 確認 PPTX 檔案未損毀、過渡效果確實包含音訊，且使用正�
 - [使用 Aspose.Slides for Java 從 PowerPoint 超連結提取音訊：完整指南](/slides/java/images-multimedia/extract-audio-powerpoint-hyperlinks-asposeslides-java/)
 - [使用 Aspose.Slides Java 從 PowerPoint 時間軸提取音訊：逐步指南](/slides/java/images-multimedia/extract-audio-powerpoint-timelines-aspose-slides-java/)
 - [新增投影片過渡效果 – Aspose.Slides for Java 教學](/slides/java/animations-transitions/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

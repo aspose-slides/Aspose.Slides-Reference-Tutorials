@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java를 사용하여 PowerPoint에서 트리맵 차트 마스터하기
 
 ## 소개
@@ -194,11 +189,3 @@ TreeMap 차트는 다재다능하여 다양한 시나리오에서 사용할 수 
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이러한 리소스를 활용하면 PowerPoint 프레젠테이션을 향상시키기 위한 Aspose.Slides 기능을 계속 탐색할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

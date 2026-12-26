@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создавайте потрясающие градиенты в PowerPoint с помощью Aspose.Slides
 
 ## Введение
@@ -81,11 +75,3 @@ A: Да, вы можете получить доступ к бесплатной
 A: Обратитесь за помощью и взаимодействуйте с сообществом по [Форум Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### В: Могу ли я приобрести временную лицензию на Aspose.Slides для .NET?
 A: Конечно, вы можете получить временную лицензию. [здесь](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

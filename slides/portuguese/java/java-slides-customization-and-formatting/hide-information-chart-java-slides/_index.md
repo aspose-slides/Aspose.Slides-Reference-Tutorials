@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ocultar informações do gráfico em slides Java
-
 
 ## Introdução a Ocultar Informações de Gráficos em Slides Java
 
@@ -180,11 +173,3 @@ Sim, você pode alterar o tipo de gráfico dinamicamente criando um novo gráfic
 ### Como posso alterar o título e os rótulos dos eixos do gráfico programaticamente?
 
 Você pode definir o título e os rótulos do gráfico e dos eixos acessando suas respectivas propriedades e definindo o texto e a formatação desejados.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

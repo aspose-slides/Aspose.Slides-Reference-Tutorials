@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přístup k komentářům ke snímkům pomocí Aspose.Slides
-
 
 Ve světě dynamických a interaktivních prezentací může být správa komentářů ve vašich snímcích klíčovou součástí procesu spolupráce. Aspose.Slides pro .NET poskytuje robustní a všestranné řešení pro přístup a manipulaci s komentáři ke snímkům, což vylepšuje váš pracovní postup prezentace. V tomto podrobném návodu se ponoříme do procesu přístupu k komentářům ke snímkům pomocí Aspose.Slides pro .NET.
 
@@ -120,11 +113,3 @@ Dokumentaci si můžete prohlédnout na adrese [reference.aspose.com/slides/net/
 
 ### Mohu si zakoupit licenci pro Aspose.Slides pro .NET?
 Ano, licenci pro Aspose.Slides pro .NET si můžete zakoupit od [tento odkaz](https://purchase.aspose.com/buy) abyste ve svých projektech využili plný potenciál knihovny.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

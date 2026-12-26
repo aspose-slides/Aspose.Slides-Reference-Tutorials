@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # อัปเดตคุณสมบัติการนำเสนอใน Java Slides
-
 
 ## บทนำเกี่ยวกับการอัปเดตคุณสมบัติการนำเสนอใน Java Slides
 
@@ -120,11 +113,3 @@ Aspose.Slides สำหรับ Java ช่วยให้คุณสามา
 ### ฉันสามารถเข้าถึงเอกสารสำหรับ Aspose.Slides สำหรับ Java ได้อย่างไร
 
 คุณสามารถเข้าถึงเอกสารสำหรับ Aspose.Slides สำหรับ Java ได้โดยไปที่ลิงก์ต่อไปนี้: [เอกสาร Aspose.Slides สำหรับ Java](https://reference-aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här lägger du till kolumner i textramar med Aspose.Slides för Java: En steg-för-steg-guide
 
 presentationernas dynamiska värld är det avgörande att förbättra effektiviteten och anpassningen. Att justera textlayouter i PowerPoint kan avsevärt förbättra din presentations effektivitet. Den här guiden guidar dig genom hur du använder **Aspose.Slides för Java** att lägga till kolumner i en textram i en presentationsbild samtidigt som korrekt resurshantering säkerställs genom att kassera presentationsobjektet.
@@ -176,11 +171,3 @@ Redo att implementera? Kasta dig in, experimentera och se hur förbättrad textl
 - **Stöd**: [Aspose-forum](https://forum.aspose.com/c/slides/11)
 
 Med den här guiden är du redo att förbättra dina PowerPoint-presentationer med Aspose.Slides för Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

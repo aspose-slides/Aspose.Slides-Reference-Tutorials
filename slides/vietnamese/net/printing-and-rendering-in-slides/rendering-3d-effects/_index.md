@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm chủ hiệu ứng 3D - Hướng dẫn Aspose.Slides
 
 ## Giới thiệu
@@ -85,11 +79,3 @@ Khám phá tài liệu Aspose.Slides [đây](https://reference.aspose.com/slides
 Có, bạn có thể tải xuống phiên bản dùng thử miễn phí của Aspose.Slides [đây](https://releases.aspose.com/).
 ### Tôi có thể nhận được hỗ trợ như thế nào nếu gặp vấn đề?
 Truy cập diễn đàn Aspose.Slides [đây](https://forum.aspose.com/c/slides/11) để được cộng đồng hỗ trợ và giúp đỡ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 슬라이드에서 회전 각도 설정
-
 
 ## Java Slides에서 회전 각도 설정 소개
 
@@ -108,11 +101,3 @@ Aspose.Slides for Java는 글꼴 스타일, 색상, 정렬 등 차트 제목에 
 ### 차트 축 제목의 텍스트 회전을 애니메이션으로 표현할 수 있나요?
 
 네, Aspose.Slides for Java를 사용하여 차트 축 제목을 포함한 텍스트 요소에 애니메이션 효과를 추가할 수 있습니다. 프레젠테이션에 애니메이션을 추가하는 방법에 대한 자세한 내용은 해당 설명서를 참조하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

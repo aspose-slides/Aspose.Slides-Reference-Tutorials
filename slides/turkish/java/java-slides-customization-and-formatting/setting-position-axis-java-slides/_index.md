@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Konum Eksenini Ayarlama
-
 
 ## Java için Aspose.Slides'ta Konum Eksenini Ayarlamaya Giriş
 
@@ -108,11 +101,3 @@ if (pres != null) pres.dispose();
 ```
 
 Bu eğitim için bu kadar. Java için Aspose.Slides'ı kullanarak bir grafikte konum eksenini nasıl ayarlayacağınızı öğrendiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

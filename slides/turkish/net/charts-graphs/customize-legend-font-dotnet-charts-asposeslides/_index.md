@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Kullanarak .NET Grafiklerinde Efsane Yazı Tipini Nasıl Özelleştirirsiniz
 
 ## giriiş
@@ -177,11 +172,3 @@ Kesinlikle! Kütüphane web uygulamalarına da sorunsuz bir şekilde entegre olu
 - **Destek Forumu**: [Aspose Topluluk Desteği](https://forum.aspose.com/c/slides/11)
 
 Daha ilgi çekici sunumlar oluşturmak için bugün grafik açıklamalarını özelleştirerek yolculuğunuza başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

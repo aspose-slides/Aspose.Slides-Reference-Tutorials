@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come gestire i font non supportati durante il salvataggio delle presentazioni in formato PDF con Aspose.Slides .NET
 ## Introduzione
 Nel panorama digitale odierno, le presentazioni sono fondamentali per comunicare efficacemente le idee. Tuttavia, una sfida comune si verifica quando si esportano presentazioni in formato PDF a causa di stili di carattere non supportati. Questi problemi possono portare a incongruenze di formattazione che influiscono sulla leggibilità del contenuto. Questo tutorial illustra come risolvere questo problema utilizzando Aspose.Slides .NET. `PdfOptions.RasterizeUnsupportedFontStyles` proprietà, assicurando che tutti i font non supportati vengano rasterizzati come bitmap nel PDF risultante.
@@ -120,11 +115,3 @@ Pronti a implementare questa soluzione? Provatela nei vostri progetti oggi stess
 - **Prova gratuita**: [Prova la versione di valutazione gratuita](https://releases.aspose.com/slides/net/)
 - **Licenza temporanea**: [Richiedi licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

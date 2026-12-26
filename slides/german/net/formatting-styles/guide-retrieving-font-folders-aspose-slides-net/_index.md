@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So rufen Sie Schriftartenordner in Aspose.Slides für .NET ab: Eine vollständige Anleitung
 
 ## Einführung
@@ -155,11 +150,3 @@ Warum versuchen Sie nicht, diese Lösungen in Ihrem nächsten Präsentationsproj
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Mit dieser Anleitung sind Sie nun in der Lage, Schriftartenverzeichnisse mit Aspose.Slides für .NET effektiv zu verwalten. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

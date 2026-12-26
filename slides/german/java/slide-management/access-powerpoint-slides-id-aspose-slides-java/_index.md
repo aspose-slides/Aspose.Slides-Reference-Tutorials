@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zugriff auf PowerPoint-Folien per ID mit Aspose.Slides Java: Ein umfassender Leitfaden
 
 ### Einführung
@@ -144,11 +139,3 @@ Weitere Informationen und Ressourcen:
 - **Support-Forum**: [Aspose Slides-Unterstützung](https://forum.aspose.com/c/slides/11)
 
 Nutzen Sie die Leistungsfähigkeit von Aspose.Slides für Java und optimieren Sie noch heute Ihre Präsentationsverwaltungsaufgaben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

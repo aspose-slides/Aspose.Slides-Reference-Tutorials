@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak utworzyć wykres histogramu w programie PowerPoint za pomocą Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -177,11 +172,3 @@ Gotowy na udoskonalenie swoich umiejętności prezentacyjnych? Spróbuj wdroży�
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
 
 tym samouczku przedstawiono ustrukturyzowane podejście do tworzenia wykresów histogramowych w programie PowerPoint przy użyciu pakietu Aspose.Slides dla języka Python. Dzięki niemu uzyskasz narzędzia niezbędne do tworzenia atrakcyjnych prezentacji opartych na danych.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # スライド内の図形を見つける
 
 ## 導入
@@ -92,11 +86,3 @@ Aspose.Slides for Java は、開発者がプログラムによって PowerPoint 
 はい、無料トライアルをご利用いただけます [Asposeの無料トライアルページ](https://releases。aspose.com/).
 ### Aspose.Slides のサポートはどこで受けられますか?
 サポートについては、 [Aspose スライドフォーラム](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

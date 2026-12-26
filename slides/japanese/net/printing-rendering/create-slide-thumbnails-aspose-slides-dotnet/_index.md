@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET で PowerPoint スライドのサムネイルを簡単に作成
 
 ## 導入
@@ -173,11 +168,3 @@ A5: はい、試用期間を超えて全機能にアクセスするには有効�
 - **購入**ライセンスが必要な場合は、 [Aspose 購入](https://purchase。aspose.com/buy).
 - **無料トライアルと一時ライセンス**トライアルオプションをご覧ください [Aspose リリース](https://releases.aspose.com/slides/net/) 一時ライセンスを取得するには [一時ライセンスページ](https://purchase。aspose.com/temporary-license/).
 - **サポート**ご質問は、 [Asposeフォーラム](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

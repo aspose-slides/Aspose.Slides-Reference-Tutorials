@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial para añadir marcos de fotos con Aspose.Slides .NET
 
 ## Introducción
@@ -72,11 +66,3 @@ Sí, puedes conseguir uno [prueba gratuita](https://releases.aspose.com/) para e
 Visita el [Foro de Aspose.Slides](https://forum.aspose.com/c/slides/11) buscar ayuda de la comunidad y de los expertos de Aspose.
 ### ¿Dónde puedo comprar Aspose.Slides para .NET?
 Puede comprar Aspose.Slides para .NET en [página de compra](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

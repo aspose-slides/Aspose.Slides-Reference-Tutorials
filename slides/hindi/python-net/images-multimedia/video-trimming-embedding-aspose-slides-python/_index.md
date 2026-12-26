@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python का उपयोग करके PowerPoint में वीडियो ट्रिम और एम्बेड करें: एक संपूर्ण गाइड
 
 ## परिचय
@@ -158,11 +153,3 @@ with slides.Presentation() as pres:
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for Python के साथ गोता लगाएँ, संभावनाओं का पता लगाएँ और अपनी प्रस्तुतियों को बेहतर बनाएँ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

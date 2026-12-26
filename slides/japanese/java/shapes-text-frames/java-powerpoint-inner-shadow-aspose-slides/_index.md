@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java PowerPoint をマスターする: Aspose.Slides でテキストに内側の影を適用する
 
 ## 導入
@@ -192,11 +187,3 @@ A: をご覧ください [Aspose.Slides ドキュメント](https://reference.as
 - **ドキュメント**詳細なガイダンスについては、 [Aspose.Slides ドキュメント](https://reference。aspose.com/slides/java/).
 - **ダウンロード**最新バージョンを入手する [リリース](https://releases。aspose.com/slides/java/).
 - **購入**直接ライセンスを取得する [Aspose 購入ページ](https://www。aspose.com/purchase/default.aspx).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

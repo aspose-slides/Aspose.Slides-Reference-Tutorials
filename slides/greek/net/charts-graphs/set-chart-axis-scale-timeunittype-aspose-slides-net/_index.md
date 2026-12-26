@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ορίσετε την κλίμακα άξονα γραφήματος χρησιμοποιώντας το TimeUnitType στο Aspose.Slides .NET για οπτικοποίηση δεδομένων βάσει χρόνου
 
 ## Εισαγωγή
@@ -154,11 +149,3 @@ xAxis.MajorUnitScale = TimeUnitType.Days;
 - **Δωρεάν δοκιμή:** [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/) 
 
 Τώρα που έχετε μια στέρεη κατανόηση του ορισμού κλιμάκων αξόνων γραφήματος χρησιμοποιώντας το TimeUnitType στο Aspose.Slides για .NET, προχωρήστε και εφαρμόστε αυτές τις γνώσεις στα έργα σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

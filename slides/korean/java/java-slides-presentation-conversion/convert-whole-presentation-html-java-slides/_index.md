@@ -7,14 +7,7 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides에서 전체 프레젠테이션을 HTML로 변환
-
 
 ## Java Slides에서 전체 프레젠테이션을 HTML로 변환하는 방법 소개
 
@@ -125,11 +118,3 @@ finally
 ### 전체 프레젠테이션 대신 특정 슬라이드만 변환할 수 있나요?
 
 네, 프레젠테이션을 저장하기 전에 코드에서 특정 슬라이드를 선택하여 변환할 수 있습니다. 이렇게 하면 어떤 슬라이드를 HTML로 변환할지 제어할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

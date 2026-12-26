@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Slides Kullanarak PPT'yi PPTX'e Nasıl Dönüştürebilirsiniz: Geliştiricinin Kılavuzu
 
 ## giriiş
@@ -191,11 +186,3 @@ Bu kılavuzda özetlendiği gibi geliştirme ortamınızı kurarak başlayın ve
 - **Ücretsiz Deneme:** Kütüphanenin özelliklerini değerlendirmek için ücretsiz denemeye başlayın [Aspose Slaytları Ücretsiz Deneme](https://releases.aspose.com/slides/java/).
 - **Geçici Lisans:** Geçici bir lisans alın [Aspose Geçici Lisans](https://purchase.aspose.com/temporary-license/).
 - **Destek:** Topluluğa katılın ve sorularınızı sorun [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

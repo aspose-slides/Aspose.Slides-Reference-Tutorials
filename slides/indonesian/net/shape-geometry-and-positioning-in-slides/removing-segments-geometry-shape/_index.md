@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hapus Segmen Bentuk - Tutorial Aspose.Slides .NET
 
 ## Perkenalan
@@ -76,11 +70,3 @@ Terapkan penanganan kesalahan yang tepat menggunakan blok try-catch.
 Tidak, perubahan tidak dapat dikembalikan setelah disimpan. Sebaiknya simpan cadangan sebelum modifikasi.
 ### Di mana saya dapat mencari dukungan atau bantuan tambahan?
 Kunjungi [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) untuk dukungan dan diskusi komunitas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

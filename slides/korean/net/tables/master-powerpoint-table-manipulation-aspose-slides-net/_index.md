@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint 테이블 조작 자동화
 ## 소개
 PowerPoint 프레젠테이션의 표를 수동으로 업데이트하는 것은 어려울 수 있으며, 특히 데이터 세트가 큰 경우에는 더욱 그렇습니다. **.NET용 Aspose.Slides** 이러한 작업을 자동화하여 시간을 절약하고 오류를 줄이는 강력한 솔루션을 제공합니다.
@@ -139,11 +134,3 @@ presentation.Save("YOUR_OUTPUT_DIRECTORY" + "/UpdateTable_out.pptx", SaveFormat.
 - [무료 체험판](https://releases.aspose.com/slides/net/)
 - [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

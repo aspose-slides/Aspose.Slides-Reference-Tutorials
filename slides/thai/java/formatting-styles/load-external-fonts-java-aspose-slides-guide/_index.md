@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีโหลดฟอนต์ภายนอกใน Java โดยใช้ Aspose.Slides: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -177,11 +172,3 @@ public class FileHandling {
 
 ## บทสรุป
 ตอนนี้คุณได้เรียนรู้วิธีการโหลดแบบอักษรภายนอกลงใน Aspose.Slides สำหรับ Java เพื่อเพิ่มความสวยงามให้กับงานนำเสนอของคุณแล้ว โดยทำตามขั้นตอนเหล่านี้ คุณสามารถผสานแบบอักษรที่กำหนดเองได้อย่างราบรื่น และเพิ่มสัมผัสแห่งความเป็นมืออาชีพให้กับเอกสารของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Klon Slide dalam Presentasi yang Sama
-
 
 ## Pengantar Aspose.Slides untuk .NET
 
@@ -113,11 +106,3 @@ Ya, Anda dapat mengkloning slide antar presentasi yang berbeda menggunakan tekni
 ### Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Slides untuk .NET?
 
 Untuk dokumentasi dan contoh yang lebih rinci, Anda dapat mengunjungi [Dokumentasi Aspose.Slides untuk .NET](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

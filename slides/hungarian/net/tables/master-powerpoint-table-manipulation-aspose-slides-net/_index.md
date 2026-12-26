@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-táblázatok manipulálásának automatizálása az Aspose.Slides for .NET segítségével
 ## Bevezetés
 A PowerPoint-bemutatókban a táblázatok manuális frissítése kihívást jelenthet, különösen nagy adathalmazok esetén. **Aspose.Slides .NET-hez** hatékony megoldást kínál ezen feladatok automatizálására, időt takarítva meg és csökkentve a hibákat.
@@ -139,11 +134,3 @@ Készen állsz a megvalósításra? Próbáld ki a megoldást, és nézd meg, ho
 - [Ingyenes próbaverzió](https://releases.aspose.com/slides/net/)
 - [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

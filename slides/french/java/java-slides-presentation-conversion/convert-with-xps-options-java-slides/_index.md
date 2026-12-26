@@ -7,14 +7,7 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversion avec les options XPS dans les diapositives Java
-
 
 ## Introduction à la conversion avec les options XPS dans les diapositives Java
 
@@ -122,12 +115,3 @@ Absolument ! Aspose.Slides pour Java prend en charge un large éventail de form
 ### Comment gérer les exceptions lors de l'utilisation d'Aspose.Slides pour Java ?
 
 Pour gérer les exceptions, vous pouvez utiliser des blocs try-catch autour de votre code lorsque vous travaillez avec Aspose.Slides. Consultez la documentation pour obtenir des instructions spécifiques sur la gestion des exceptions.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

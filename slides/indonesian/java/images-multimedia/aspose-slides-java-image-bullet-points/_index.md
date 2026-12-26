@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menambahkan Poin-Poin Gambar di Aspose.Slides untuk Java: Panduan Lengkap
 
 ## Perkenalan
@@ -221,11 +216,3 @@ Gunakan secara teratur `System.gc()` setelah memproses presentasi besar untuk me
 - **Dokumentasi:** [Referensi Aspose.Slides untuk Java](https://reference.aspose.com/slides/java/)
 - **Unduh:** [Rilis Terbaru](https://releases.aspose.com/slides/java/)
 - **Pembelian:** Beli lisensi penuh [Di Sini](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

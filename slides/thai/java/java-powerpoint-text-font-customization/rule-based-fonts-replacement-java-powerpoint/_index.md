@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแทนที่แบบอักษรตามกฎใน Java PowerPoint
 
 ## การแนะนำ
@@ -85,11 +79,3 @@ Aspose.Slides นำเสนอ API สำหรับการจัดกา�
 ใช่ Aspose.Slides รองรับแอปพลิเคชัน Java อย่างแข็งแกร่ง ช่วยให้สามารถบูรณาการและจัดการไฟล์ PowerPoint ได้อย่างราบรื่น
 ### ฉันสามารถหาทรัพยากรและการสนับสนุนเพิ่มเติมสำหรับ Aspose.Slides ได้จากที่ใด
 สำหรับทรัพยากร เอกสารประกอบ และการสนับสนุนเพิ่มเติม โปรดไปที่ [ฟอรั่ม Aspose.Slides](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

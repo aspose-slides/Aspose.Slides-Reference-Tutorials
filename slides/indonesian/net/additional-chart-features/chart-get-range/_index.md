@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mendapatkan Rentang Data Bagan di Aspose.Slides untuk .NET
-
 
 Apakah Anda ingin mengekstrak rentang data dari bagan dalam presentasi PowerPoint Anda menggunakan Aspose.Slides for .NET? Anda telah datang ke tempat yang tepat. Dalam panduan langkah demi langkah ini, kami akan memandu Anda melalui proses memperoleh rentang data bagan dari presentasi Anda. Aspose.Slides for .NET adalah pustaka canggih yang memungkinkan Anda bekerja dengan dokumen PowerPoint secara terprogram, dan memperoleh rentang data bagan hanyalah salah satu dari banyak tugas yang dapat Anda selesaikan.
 
@@ -101,11 +94,3 @@ Anda dapat meminta lisensi sementara dari [Di Sini](https://purchase.aspose.com/
 
 ### Pilihan dukungan seperti apa yang tersedia bagi pengguna Aspose.Slides bagi pengguna .NET?
 Anda bisa mendapatkan dukungan dan bantuan dari komunitas Aspose di [forum dukungan](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

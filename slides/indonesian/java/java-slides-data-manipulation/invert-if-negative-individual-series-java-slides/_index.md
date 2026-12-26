@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membalikkan Jika Negatif untuk Seri Individual di Slide Java
-
 
 ## Pengantar Pembalikan Jika Negatif untuk Seri Individual di Slide Java
 
@@ -139,11 +132,3 @@ Ya, Anda dapat menyesuaikan tampilan titik data yang dibalik. Aspose.Slides untu
 ### Di mana saya dapat mengakses dokumentasi Aspose.Slides untuk Java?
 
 Anda dapat mengakses dokumentasi untuk Aspose.Slides untuk Java di [Di Sini](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

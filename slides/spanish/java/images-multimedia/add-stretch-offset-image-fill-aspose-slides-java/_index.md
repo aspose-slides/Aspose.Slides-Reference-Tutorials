@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo agregar relleno de imagen con desplazamiento de estiramiento en PowerPoint con Aspose.Slides para Java
 
 ## Introducción
@@ -173,11 +168,3 @@ Para explorar más a fondo, considere experimentar con otras funciones de Aspose
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/slides/11)
 
 Siguiendo esta guía, podrás crear presentaciones potentes con rellenos de imagen dinámicos usando Aspose.Slides para Java. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

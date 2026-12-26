@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatyzacja konfiguracji odstępu siatki programu PowerPoint za pomocą Aspose.Slides .NET
 
 ## Wstęp
@@ -166,11 +161,3 @@ Dalsze informacje i narzędzia:
 - **Forum wsparcia:** Uzyskaj dostęp do pomocy i rozwiązań społeczności.
 
 Ten samouczek ma na celu uczynienie Twojego doświadczenia z konfiguracją prezentacji PowerPoint tak płynnym, jak to możliwe. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

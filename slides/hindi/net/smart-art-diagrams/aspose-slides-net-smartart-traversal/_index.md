@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET में महारत हासिल करना: पावरपॉइंट प्रेजेंटेशन में स्मार्टआर्ट को लोड करना और ट्रैवर्स करना
 
 ## परिचय
@@ -159,11 +154,3 @@ Aspose.Slides for .NET कई वास्तविक-विश्व अनु
 - [निःशुल्क परीक्षण संस्करण](https://releases.aspose.com/slides/net/)
 - [अस्थायी लाइसेंस आवेदन](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

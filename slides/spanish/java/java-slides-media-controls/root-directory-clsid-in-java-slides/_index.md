@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diapositivas del directorio raíz ClsId en Java
-
 
 ## Introducción a la configuración del ClsId del directorio raíz en Aspose.Slides para Java
 
@@ -115,11 +108,3 @@ No, el ClsId del directorio raíz se suele configurar a nivel de presentación y
 ### ¿Existe alguna limitación en los CLSID que puedo utilizar?
 
 Los CLSID que puede usar suelen estar determinados por las aplicaciones instaladas en el sistema. Debe usar CLSID que correspondan a aplicaciones válidas capaces de gestionar hipervínculos. Tenga en cuenta que usar un CLSID no válido puede provocar un comportamiento inesperado.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

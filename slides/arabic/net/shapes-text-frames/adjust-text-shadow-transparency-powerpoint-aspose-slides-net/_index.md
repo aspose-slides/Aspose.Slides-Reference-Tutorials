@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية ضبط شفافية ظل النص في PowerPoint باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -36,7 +31,6 @@
 - بيئة تطوير تدعم C#، مثل Visual Studio.
 - .NET Core أو .NET Framework، اعتمادًا على احتياجات مشروعك.
   
-
 ### متطلبات المعرفة
 - فهم أساسي لبرمجة C# ومبادئ البرمجة الكائنية التوجه.
 - تعتبر الخبرة في العمل مع ملفات PowerPoint برمجيًا مفيدة ولكنها ليست إلزامية.
@@ -83,11 +77,3 @@ Install-Package Aspose.Slides
 ```csharp
 string dataDir = Path.Combine("YOUR_DOCUMENT_DIRECTORY\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 슬라이드의 도형 정렬 및 서식
-
 
 ## 소개
 
@@ -52,11 +45,3 @@ Aspose.Slides for .NET을 사용하여 스케치된 도형으로 매력적인 �
 Aspose.Slides for .NET을 사용하여 PowerPoint에서 그림 프레임의 왼쪽에 스트레치 오프셋을 추가하는 방법을 알아보세요. 전체 소스 코드 예제가 포함된 단계별 가이드입니다.
 ### [프레젠테이션 슬라이드에서 OLE 개체 프레임의 그림 제목 대체](./substituting-picture-title-ole-object-frame/)
 Aspose.Slides for .NET을 사용하여 프레젠테이션 슬라이드의 OLE 개체 프레임의 그림 제목을 바꾸는 방법을 알아보세요. 전체 소스 코드가 포함된 단계별 가이드입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

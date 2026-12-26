@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 取得 PowerPoint 中的字型資料夾
 
 ## 介紹
@@ -54,11 +48,3 @@ String[] fontFolders = FontsLoader.getFontFolders();
 您可以造訪 Aspose.Slides 論壇 [這裡](https://forum.aspose.com/c/slides/11) 尋求社區或 Aspose 支援團隊的支持。
 ### 我可以在哪裡購買 Aspose.Slides for Java？
 您可以從網站購買 Aspose.Slides for Java [這裡](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

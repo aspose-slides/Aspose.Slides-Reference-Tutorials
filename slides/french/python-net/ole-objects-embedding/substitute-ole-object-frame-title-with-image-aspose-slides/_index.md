@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment remplacer le titre d'un cadre d'objet OLE par une image dans PowerPoint avec Aspose.Slides pour Python
 
 Vous souhaitez améliorer vos présentations PowerPoint en intégrant du contenu dynamique ? Avec Aspose.Slides pour Python, remplacez facilement le titre d'un cadre d'objet OLE par une image. Ce tutoriel vous guidera à travers cette fonctionnalité et vous montrera comment elle peut transformer vos présentations.
@@ -157,11 +152,3 @@ R : Les essais gratuits peuvent être soumis à des restrictions d'utilisation.
 - **Essai gratuit**: [Démarrer l'essai gratuit](https://releases.aspose.com/slides/python-net/)
 - **Permis temporaire**: [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

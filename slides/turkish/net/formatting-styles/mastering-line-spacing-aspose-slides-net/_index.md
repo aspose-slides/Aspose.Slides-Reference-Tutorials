@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET ile PowerPoint Slaytlarında Satır Aralığını Ustalaştırma
 ## giriiş
 Satır aralığı ayarlamalarında ustalaşarak PowerPoint sunumlarınızın okunabilirliğini artırın. İster profesyonel bir slayt gösterisi ister eğitim amaçlı bir sunum hazırlayın, düzgün metin biçimlendirmesi netliği ve izleyici katılımını iyileştirmenin anahtarıdır. Bu eğitim, satır aralığını sorunsuz bir şekilde ayarlamak için Aspose.Slides for .NET'i kullanmanızda size rehberlik eder.
@@ -137,11 +132,3 @@ Resmi ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/slides/net/) 
 ## Kaynaklar
 - **Belgeleme**: Ayrıntılı API belgelerini şu adreste inceleyin: [Aspose.Slides .NET Referansı](https://reference.aspose.com/slides/net/).
 - **İndirmek**: NuGet'ten Aspose.Slides for .NET'in en son sürümüne erişin veya [Aspose Sürümleri](https://releases.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

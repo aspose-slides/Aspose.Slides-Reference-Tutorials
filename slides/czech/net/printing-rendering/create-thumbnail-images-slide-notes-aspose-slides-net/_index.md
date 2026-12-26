@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Generování náhledů z poznámek ke snímkům pomocí Aspose.Slides pro .NET
 ## Zavedení
 Vytváření vizuálního obsahu z prezentací je nezbytné, pokud potřebujete podrobné informace, jako jsou poznámky ke snímkům ve formě miniatur. Tato komplexní příručka vám ukáže, jak generovat miniatury poznámek ke snímkům pomocí Aspose.Slides pro .NET, což je výkonná knihovna, která zjednodušuje správu prezentací.
@@ -118,11 +113,3 @@ Chcete-li si i nadále zlepšovat dovednosti, ponořte se do [Dokumentace Aspose
 - [Stáhnout zkušební verzi zdarma](https://releases.aspose.com/slides/net/)
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

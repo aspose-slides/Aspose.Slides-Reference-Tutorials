@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java를 사용하여 PowerPoint 프레젠테이션에서 차트 데이터를 추출하는 방법
 
 **Aspose.Slides Java를 사용하여 PowerPoint 프레젠테이션에서 직접 차트 데이터를 추출하는 방법을 익혀 데이터 분석과 보고를 강화하세요.**
@@ -203,11 +198,3 @@ Aspose.Slides 작업 시 성능을 최적화하려면:
 - [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 
 Aspose.Slides Java를 사용하여 데이터 추출의 세계에 뛰어들어 PowerPoint 프레젠테이션과의 상호 작용 방식을 혁신해 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

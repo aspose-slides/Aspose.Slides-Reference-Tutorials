@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εκπαιδευτικά σεμινάρια διαχείρισης πινάκων PowerPoint με το Aspose.Slides για Python
 
 Ανακαλύψτε πώς να χειρίζεστε αποτελεσματικά πίνακες στο PowerPoint με τα ολοκληρωμένα σεμινάρια Python για το Aspose.Slides. Αυτοί οι αναλυτικοί οδηγοί σάς διδάσκουν πώς να δημιουργείτε πίνακες, να προσθέτετε και να μορφοποιείτε γραμμές και στήλες, να προσαρμόζετε την εμφάνιση των κελιών, να συγχωνεύετε κελιά και να συμπληρώνετε πίνακες με δεδομένα. Κάθε σεμινάριο παρέχει πρακτικά παραδείγματα κώδικα Python για συνήθεις εργασίες χειρισμού πινάκων, βοηθώντας σας να δημιουργήσετε πιο αποτελεσματικές εφαρμογές που μπορούν να επεξεργάζονται και να παρουσιάζουν δεδομένα σε μορφή πίνακα αποτελεσματικά σε παρουσιάσεις PowerPoint.
@@ -80,11 +75,3 @@
 - [Λήψη Aspose.Slides για Python-net](https://releases.aspose.com/slides/python-net/)
 - [Δωρεάν Υποστήριξη](https://forum.aspose.com/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

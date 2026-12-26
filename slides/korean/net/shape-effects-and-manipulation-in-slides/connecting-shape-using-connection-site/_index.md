@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET을 활용한 모양 연결 마스터리
 
 ## 소개
@@ -86,11 +80,3 @@ try-catch 블록을 사용하여 예외를 처리할 수 있습니다. [선적 �
 네, 무료 체험판을 다운로드할 수 있습니다. [여기](https://releases.aspose.com/).
 ### Aspose.Slides에 대한 지원은 어디에서 받을 수 있나요?
 방문하세요 [Aspose.Slides 포럼](https://forum.aspose.com/c/slides/11) 지역사회의 지원과 토론을 위해.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

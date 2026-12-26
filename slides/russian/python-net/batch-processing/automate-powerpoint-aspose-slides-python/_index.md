@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Автоматизация презентаций PowerPoint с помощью Aspose.Slides Python: руководство по пакетной обработке
 
 ## Введение
@@ -158,11 +153,3 @@ A5: Для разблокировки полной функциональнос�
 - **Бесплатная пробная версия**: Попробуйте функции бесплатно, используя пробную версию на [Страница релиза Aspose](https://releases.aspose.com/slides/python-net/).
 - **Временная лицензия**: Получить временную лицензию [здесь](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать**: Получите помощь от сообщества на форуме поддержки Aspose по адресу [Форум Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

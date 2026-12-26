@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение заполнения фигур с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -157,11 +152,3 @@ tPresentation.Save(dataDir + "/RectShpSolid_out.pptx", SaveFormat.Pptx);
 - **Поддерживать**: [Форум слайдов Aspose](https://forum.aspose.com/c/slides/11)
 
 С этим руководством вы будете хорошо подготовлены к улучшению своих презентаций с помощью Aspose.Slides для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

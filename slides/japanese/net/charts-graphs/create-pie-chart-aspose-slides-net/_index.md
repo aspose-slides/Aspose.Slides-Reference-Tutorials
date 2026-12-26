@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して円グラフを作成し、プレゼンテーションに追加する方法
 ## 導入
 説得力のあるプレゼンテーションを作成するには、テキストだけでは不十分な場合が多くあります。グラフなどの視覚的な要素は、データストーリーテリングの効果を大幅に高めることができます。PowerPointプレゼンテーションにプログラムで動的な円グラフを追加したい場合は、 **Aspose.Slides .NET 版** は、この作業をシームレスかつ効率的に行うための強力なツールです。このチュートリアルでは、プレゼンテーションスライドに円グラフを追加し、外部データソースを設定する手順を説明します。
@@ -130,11 +125,3 @@ Aspose.Slides を統合することで、さまざまなドメインにわたっ
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/slides/11)
 今すぐ Aspose.Slides をプロジェクトに統合して、PowerPoint プレゼンテーションを強化および自動化しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

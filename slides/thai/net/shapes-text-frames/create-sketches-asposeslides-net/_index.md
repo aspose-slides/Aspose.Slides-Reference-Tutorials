@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างรูปร่างที่ร่างไว้ใน .NET ด้วย Aspose.Slides: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -195,11 +190,3 @@ Aspose.Slides .NET นำเสนอโซลูชันที่หลาก�
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
 
 การใช้ประโยชน์จากทรัพยากรเหล่านี้จะช่วยให้คุณพัฒนาทักษะและสำรวจศักยภาพทั้งหมดของ Aspose.Slides สำหรับ .NET ได้อย่างเต็มประสิทธิภาพ เขียนโค้ดอย่างมีความสุข!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

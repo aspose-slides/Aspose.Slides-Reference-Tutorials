@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Potężne animacje wykresów z Aspose.Slides dla .NET
-
 
 W świecie prezentacji animacje mogą ożywić Twoją treść, zwłaszcza w przypadku wykresów. Aspose.Slides dla .NET oferuje szereg potężnych funkcji, które pozwalają tworzyć oszałamiające animacje dla Twoich wykresów. W tym przewodniku krok po kroku przeprowadzimy Cię przez proces animowania elementów kategorii na wykresie przy użyciu Aspose.Slides dla .NET.
 
@@ -131,12 +124,3 @@ Możesz uzyskać tymczasową licencję na Aspose.Slides dla .NET [Tutaj](https:/
 
 ### 5. Czy istnieje forum społecznościowe poświęcone obsłudze Aspose.Slides dla platformy .NET?
 Tak, możesz znaleźć wspierające forum społeczności dla Aspose.Slides dla .NET [Tutaj](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

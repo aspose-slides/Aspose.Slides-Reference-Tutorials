@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Truy cập và xác định bố cục SmartArt trong PowerPoint bằng Aspose.Slides Python
 
 ## Giới thiệu
@@ -140,12 +135,3 @@ Hãy thử triển khai giải pháp này vào dự án của bạn để tận 
 - **Dùng thử miễn phí**: [Hãy thử Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **Giấy phép tạm thời**: [Nhận giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

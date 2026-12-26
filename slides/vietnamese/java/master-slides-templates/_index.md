@@ -5,11 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn về PowerPoint Master Slides và Templates cho Aspose.Slides Java
 
 Các hướng dẫn về slide và mẫu chính của chúng tôi cung cấp hướng dẫn chuyên sâu để tạo các thiết kế trình bày nhất quán bằng Aspose.Slides trong Java. Các hướng dẫn từng bước này trình bày cách tạo và sửa đổi slide chính, triển khai bố cục tùy chỉnh, thiết kế các mẫu có thể tái sử dụng và duy trì tính nhất quán về định dạng trên các bài thuyết trình. Mỗi hướng dẫn bao gồm các ví dụ mã Java chi tiết để tạo bản trình bày dựa trên mẫu, giúp bạn xây dựng các ứng dụng tạo ra các slide được thiết kế chuyên nghiệp với thương hiệu và bố cục nhất quán.
@@ -44,11 +39,3 @@ Tìm hiểu cách đặt màu nền slide chính trong bản trình bày PowerPo
 - [Tải xuống Aspose.Slides cho Java](https://releases.aspose.com/slides/java/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

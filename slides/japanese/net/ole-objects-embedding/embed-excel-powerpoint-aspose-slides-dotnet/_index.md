@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して Excel を PowerPoint に埋め込む: OLE オブジェクト フレームの完全ガイド
 
 ## 導入
@@ -22,7 +17,6 @@ Excelスプレッドシートのような複雑なドキュメントをPowerPoin
 - デフォルトのアイコン画像をカスタムのアイコン画像に置き換えるテクニック。
 - OLE オブジェクト アイコンにキャプションを設定して、明瞭性とプレゼンテーションの品質を向上させる方法。
   
-
 コードに進む前に、開始するために必要なものを概説しましょう。
 
 ## 前提条件
@@ -211,11 +205,3 @@ OLE オブジェクト フレームを組み込むと、さまざまなシナリ
    - 埋め込まれたドキュメントを操作することはできますが、編集するには元のファイル形式を開く必要があります。
 5. **ライセンスなしで Aspose.Slides for .NET を使用できますか?**
    - 制限付きで試すことができます。ライセンスを取得すると、透かしが削除され、すべての機能が使用できるようになります。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

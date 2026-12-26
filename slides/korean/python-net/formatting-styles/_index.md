@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python을 위한 PowerPoint 서식 및 스타일 지정 튜토리얼
 
 Aspose.Slides Python 서식 튜토리얼을 통해 전문적인 스타일의 파워포인트 프레젠테이션을 만드는 방법을 알아보세요. 이 상세한 가이드는 프레젠테이션 테마 적용 및 관리, 슬라이드 마스터 활용, 일관된 서식 적용, 색 구성표 사용자 지정, 텍스트 및 개체 스타일 제어 방법을 보여줍니다. 각 튜토리얼에는 콘텐츠 가독성과 시각적 효과를 향상하는 일관된 스타일을 적용하여 시각적으로 매력적인 프레젠테이션을 만드는 방법을 보여주는 Python 코드 예제가 포함되어 있습니다.
@@ -107,11 +102,3 @@ Python에서 Aspose.Slides 라이브러리를 사용하여 PowerPoint 슬라이�
 - [Python-net용 Aspose.Slides 다운로드](https://releases.aspose.com/slides/python-net/)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

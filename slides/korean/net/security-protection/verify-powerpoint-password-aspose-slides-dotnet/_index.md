@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션 비밀번호를 확인하는 방법
 
 ## 소개
@@ -164,11 +159,3 @@ A: 공식을 방문하세요 [Aspose 문서](https://reference.aspose.com/slides
 - **지원 포럼**: [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET의 잠재력을 프로젝트에서 활용하려면 다음 단계를 구현해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Szövegkeret-manipuláció elsajátítása PowerPointban az Aspose.Slides for .NET segítségével
 ## Bevezetés
 Szembesült már azzal a kihívással, hogy programozottan kell szövegkereteket állítania egy PowerPoint-bemutatón belül? Akár a jelentéskészítés automatizálásáról, akár a sablonok testreszabásáról van szó, a prezentációk manipulálása időt takaríthat meg és növelheti a hatékonyságot. Ez az oktatóanyag végigvezeti Önt a használatán. **Aspose.Slides .NET-hez** PowerPoint fájl betöltéséhez és a szövegkeret tulajdonságainak zökkenőmentes beállításához.
@@ -120,11 +115,3 @@ Tudásod további bővítéséhez tekintsd át a hivatalos dokumentációt, és 
 - **Ingyenes próbaverzió**: [Ingyenes próbaverzió indítása](https://releases.aspose.com/slides/net/)
 - **Ideiglenes engedély**: [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Közösségi Fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Presentasi Dinamis dengan Bingkai Zoom Aspose.Slides
 
 ## Perkenalan
@@ -97,11 +91,3 @@ Kunjungi [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) untuk dukun
 Anda dapat memperoleh lisensi sementara [Di Sini](https://purchase.aspose.com/temporary-license/).
 ### T: Di mana saya dapat membeli versi lengkap Aspose.Slides untuk .NET?
 Anda dapat membeli versi lengkapnya [Di Sini](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Licenze a consumo in Java Slides
-
 
 ## Introduzione alle licenze a consumo in Aspose.Slides per Java
 
@@ -115,12 +108,3 @@ Se superi il limite misurato, potrebbe essere necessario aggiornare la licenza o
 ### Ho bisogno di una connessione Internet per le licenze a consumo?
 
 Sì, per impostare e convalidare le licenze a consumo è necessaria una connessione Internet.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

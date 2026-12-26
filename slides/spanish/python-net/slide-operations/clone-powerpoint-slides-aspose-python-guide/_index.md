@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo clonar diapositivas de PowerPoint con Aspose.Slides para Python: una guía completa
 
 ## Introducción
@@ -171,11 +166,3 @@ Considere explorar más funciones de Aspose.Slides, como crear diapositivas desd
 - **Apoyo**: [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11) 
 
 Siguiendo esta guía, estarás bien preparado para aprovechar al máximo el potencial de Aspose.Slides para Python en tus tareas de gestión de presentaciones. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

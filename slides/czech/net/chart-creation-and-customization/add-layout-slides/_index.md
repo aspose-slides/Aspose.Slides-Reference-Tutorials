@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání snímků rozvržení do prezentace
-
 
 V dnešní digitální době je vytvoření působivé prezentace nezbytnou dovedností. Dobře strukturovaná a vizuálně přitažlivá prezentace dokáže efektivně sdělit vaše sdělení. Aspose.Slides pro .NET je výkonný nástroj, který vám pomůže vytvořit ohromující prezentace během chvilky. V tomto podrobném návodu prozkoumáme, jak pomocí Aspose.Slides pro .NET přidat do prezentace snímky s rozvržením. Rozdělíme proces do snadno sledovatelných kroků, abychom zajistili, že dané koncepty důkladně pochopíte. Pojďme na to!
 
@@ -112,11 +105,3 @@ Dočasné povolení můžete získat na adrese [tento odkaz](https://purchase.as
 
 ### Kde mohu získat podporu nebo pomoc s Aspose.Slides pro .NET?
 Pokud máte jakékoli dotazy nebo potřebujete pomoc, můžete navštívit fórum Aspose.Slides pro .NET na adrese [Fórum komunity Aspose](https://forum.aspose.com/)Komunita je aktivní a ochotná řešit dotazy uživatelů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

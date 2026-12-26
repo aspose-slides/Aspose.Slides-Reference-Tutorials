@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thêm hiệu ứng hoạt hình 'Bay' vào đoạn văn bằng Aspose.Slides .NET
 ## Giới thiệu
 Tạo các bài thuyết trình hấp dẫn là điều quan trọng cho dù bạn đang trình bày một ý tưởng hay đang phát biểu quan trọng. Một cách để thu hút khán giả của bạn là sử dụng các hình ảnh động, chẳng hạn như hiệu ứng "Fly" trong PowerPoint. Hướng dẫn này hướng dẫn bạn cách thêm hình ảnh động này vào các đoạn văn cụ thể trong slide của bạn bằng Aspose.Slides cho .NET.
@@ -126,11 +121,3 @@ Sẵn sàng để tìm hiểu sâu hơn? Hãy thử triển khai giải pháp n�
 - **Diễn đàn hỗ trợ**: [Đặt câu hỏi](https://forum.aspose.com/c/slides/11)
 
 Khám phá các tài nguyên này để hiểu sâu hơn và tối đa hóa tiềm năng của Aspose.Slides trong các dự án của bạn. Chúc bạn hoạt hình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

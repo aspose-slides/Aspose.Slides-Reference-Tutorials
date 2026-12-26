@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animációk hozzáadása alakzatokhoz a PowerPointban
 
 ## Bevezetés
@@ -116,11 +110,3 @@ Az Aspose.Slides támogatja a Java SE 6-os és újabb verzióit.
 Különböző animációkat adhatsz több alakzathoz is, ha minden alakzathoz megismétled a lépéseket, és szükség szerint különböző effektusokat adsz meg.
 ### Hol találok további példákat és dokumentációt?
 Nézd meg a [dokumentáció](https://reference.aspose.com/slides/java/) és [támogató fórum](https://forum.aspose.com/c/slides/11) további példákért és segítségért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

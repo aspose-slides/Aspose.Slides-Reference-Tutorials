@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint táblázatfrissítések automatizálása Aspose.Slides és Python használatával
 
 ## Bevezetés
@@ -134,11 +129,3 @@ Készen állsz a PowerPoint-frissítések automatizálására? Hajtsd végre eze
 - **Ingyenes próbaverzió**: [Próbacsomag](https://releases.aspose.com/slides/python-net/)
 - **Ideiglenes engedély**: [Jelentkezzen itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: [Aspose támogatás](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

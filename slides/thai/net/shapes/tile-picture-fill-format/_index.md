@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสร้างพื้นหลังภาพแบบกระเบื้องใน PowerPoint ด้วย Aspose.Slides
 
 Aspose.Slides สำหรับ .NET มอบความสามารถอันทรงพลังสำหรับการสร้างและจัดการการนำเสนอ PowerPoint ด้วยโปรแกรม ตัวอย่างนี้แสดงวิธีการสร้างการนำเสนอที่มีรูปสี่เหลี่ยมผืนผ้าซึ่งเต็มไปด้วยรูปแบบภาพแบบเรียงต่อกัน โค้ดแสดงวิธีการโหลดรูปภาพ เพิ่มรูปภาพลงในสไลด์เป็นพื้นหลังของสี่เหลี่ยมผืนผ้า และใช้คุณสมบัติการเรียงต่อกันต่างๆ เช่น ออฟเซ็ต มาตราส่วน การจัดตำแหน่ง และตัวเลือกการพลิก เทคนิคนี้มีประโยชน์สำหรับการสร้างพื้นหลัง ลายน้ำ หรือองค์ประกอบตกแต่งแบบกำหนดเองในการนำเสนอของคุณพร้อมการควบคุมลักษณะการเรียงต่อกันอย่างแม่นยำ
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/tile-picture-fill-format" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## คำแนะนำในการติดตั้ง
 
 1. ติดตั้ง Aspose.Slides สำหรับ .NET โดยใช้ตัวจัดการแพ็กเกจ NuGet:
@@ -44,11 +33,3 @@ Aspose.Slides สำหรับ .NET มอบความสามารถอ
 ## แหล่งข้อมูลเอกสาร
 - [เอกสาร Aspose.Slides สำหรับ .NET](https://docs.aspose.com/slides/net/)
 - [เอกสารอ้างอิง Aspose.Slides สำหรับ API ของ .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

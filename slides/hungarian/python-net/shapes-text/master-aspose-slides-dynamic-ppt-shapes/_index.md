@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides mesterképzés dinamikus PowerPoint alakzatokhoz
 ## Diák létrehozása és formázása Pythonban: Átfogó útmutató
 ### Bevezetés
@@ -152,11 +147,3 @@ Az Aspose.Slides for Python segítségével az alakzatok létrehozásának és f
    - Igen, használom `FillType.GRADIENT` helyett `FILL_TYPE.SOLID`.
 3. **Mi van, ha az alakzataim átfedik egymást?**
    - A z-order tulajdonsággal módosíthatja az alakzatok pozícióját vagy a rétegek sorrendjét.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Padronanza della connessione delle forme con Aspose.Slides per .NET
 
 ## Introduzione
@@ -86,11 +80,3 @@ Aspose.Slides consente di collegare due forme con un singolo connettore. Per col
 Sì, puoi scaricare una versione di prova gratuita [Qui](https://releases.aspose.com/).
 ### Dove posso ottenere supporto per Aspose.Slides?
 Visita il [Forum di Aspose.Slides](https://forum.aspose.com/c/slides/11) per il supporto e le discussioni della comunità.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

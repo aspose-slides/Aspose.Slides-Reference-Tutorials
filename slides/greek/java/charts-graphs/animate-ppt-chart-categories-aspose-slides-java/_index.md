@@ -62,11 +62,6 @@ url: /el/java/charts-graphs/animate-ppt-chart-categories-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε κίνηση σε γράφημα στο PowerPoint χρησιμοποιώντας το Aspose.Slides for Java
 
 ## Εισαγωγή
@@ -252,12 +247,3 @@ presentation.save(outputDir + "/AnimatingCategoriesElements_out.pptx", SaveForma
 - [Πώς να Προσθέσετε Γραφήματα στο PowerPoint Χρησιμοποιώντας το Aspose.Slides for Java: Οδηγός Βήμα‑Βήμα](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Πώς να Δημιουργήσετε και να Διαμορφώσετε Γραφήματα PowerPoint Χρησιμοποιώντας το Aspose.Slides for Java: Πλήρης Οδηγός](/slides/java/charts-graphs/create-format-powerpoint-charts-aspose-slides-java/)
 - [Δημιουργία Δυναμικού PowerPoint Java – Οδηγός Τύπων Κίνησης Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

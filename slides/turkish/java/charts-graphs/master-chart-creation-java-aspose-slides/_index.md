@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides ile Java Slaytlarında Grafik Oluşturma ve Özelleştirmede Ustalaşma
 
 Java için Aspose.Slides'ı kullanarak grafik oluşturma ve özelleştirme konusunda uzmanlaşarak veri görselleştirmenin gücünü açığa çıkarın. Bu kapsamlı eğitim, verilerinizi ilgi çekici ve içgörülü hale getirmek için PowerPoint slaytlarında grafik oluşturma, yapılandırma ve kaydetme konusunda size rehberlik eder.
@@ -219,11 +214,3 @@ Sunumlarınızı yükseltmeye hazır mısınız? Bu çözümleri bugün uygulama
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://docs.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

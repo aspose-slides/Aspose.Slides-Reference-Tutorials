@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile Slayta Programatik Olarak Metin Kutusu Ekleme
 
 ## giriiş
@@ -75,11 +69,3 @@ Ziyaret edin [Aspose.Slides belgeleri](https://reference.aspose.com/slides/java/
 Bir tane edinebilirsiniz [geçici lisans](https://purchase.aspose.com/temporary-license/) Aspose'dan.
 ### Aspose.Slides sunumların diğer formatlara dönüştürülmesini destekliyor mu?
 Evet, PDF ve resimler dahil olmak üzere çeşitli formatları destekler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

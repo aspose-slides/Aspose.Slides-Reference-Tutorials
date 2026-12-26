@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة إطار كائن OLE في PowerPoint
 
 ## مقدمة
@@ -88,11 +82,3 @@ pres.save(outPath + "OleEmbed_out.pptx", SaveFormat.Pptx);
 نعم، يمكنك تنزيل نسخة تجريبية مجانية من [هنا](https://releases.aspose.com/).
 ### أين يمكنني العثور على الدعم لـ Aspose.Slides لـ Java؟
 يمكنك طلب الدعم والمساعدة من منتدى Aspose.Slides [هنا](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

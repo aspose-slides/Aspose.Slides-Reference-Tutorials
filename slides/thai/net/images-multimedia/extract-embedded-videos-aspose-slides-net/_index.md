@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการแยกวิดีโอที่ฝังไว้จาก PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET
 ## การแนะนำ
 คุณเคยจำเป็นต้องแยกวิดีโอที่ฝังอยู่ในงานนำเสนอ PowerPoint หรือไม่ ไม่ว่าจะเพื่อนำเนื้อหาไปใช้ใหม่หรือเก็บถาวร การแยกไฟล์สื่อเหล่านี้จะช่วยประหยัดเวลาและรักษาข้อมูลที่มีค่าไว้ได้ ในคู่มือที่ครอบคลุมนี้ เราจะมาสำรวจวิธีการแยกวิดีโอที่ฝังอยู่ในงานนำเสนอ PowerPoint อย่างมีประสิทธิภาพโดยใช้ Aspose.Slides สำหรับ .NET
@@ -133,11 +128,3 @@ if (shape is VideoFrame vf) {
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/slides/net/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

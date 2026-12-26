@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer un graphique à secteurs dans PowerPoint avec Aspose.Slides pour .NET
 
 ## Introduction
@@ -164,11 +159,3 @@ Pour une exploration plus approfondie :
 - **Forum d'assistance**: [Assistance Aspose](https://forum.aspose.com/c/slides/11)
 
 Nous espérons que ce tutoriel vous aidera à améliorer vos présentations avec Aspose.Slides. Essayez ces fonctionnalités et explorez les possibilités !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

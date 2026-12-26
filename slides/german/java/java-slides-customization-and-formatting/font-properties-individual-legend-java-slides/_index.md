@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schrifteigenschaften für einzelne Legenden in Java-Folien
-
 
 ## Einführung in die Schrifteigenschaften für einzelne Legenden in Java-Folien
 
@@ -121,11 +114,3 @@ Denken Sie daran, das Präsentationsobjekt zu entsorgen, wenn Sie mit der Freiga
 ```java
 if (pres != null) pres.dispose();
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

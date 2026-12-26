@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare i layout delle diapositive con Aspose.Slides .NET: una guida completa per gli sviluppatori
 
 ## Introduzione
@@ -232,11 +227,3 @@ R2: Problemi comuni includono tipi di layout mancanti nelle diapositive master e
 
 **D3: Come posso gestire i diversi layout delle diapositive per le varie sezioni di una presentazione?**
 A3: Utilizza Aspose.Slides per selezionare e applicare a livello di programmazione i tipi di layout appropriati in base ai requisiti della sezione, assicurando una formattazione coerente in tutta la presentazione.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in layoutläge i Java-presentationer
-
 
 ## Introduktion till att ställa in layoutläge i Java-presentationer
 
@@ -103,11 +96,3 @@ Ja, du kan anpassa diagrammets position och storlek i bilden med hjälp av `setX
 ### Var kan jag hitta mer information om Aspose.Slides för Java?
 
 Du hittar mer information om Aspose.Slides för Java i [dokumentation](https://reference.aspose.com/slides/java/)Den innehåller detaljerade API-referenser och exempel som hjälper dig att arbeta effektivt med bilder och diagram i Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

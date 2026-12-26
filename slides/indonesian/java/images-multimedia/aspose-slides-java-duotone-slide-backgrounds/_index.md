@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Aspose.Slides Java: Menambahkan dan Menata Latar Belakang Slide dengan Efek Duotone
 
 ## Perkenalan
@@ -204,11 +199,3 @@ public class GetEffectiveDuotoneColors {
 
 ## Kesimpulan
 Dengan mengikuti panduan ini, Anda telah mempelajari cara menyempurnakan presentasi Anda menggunakan Aspose.Slides untuk Java. Kini Anda dapat menambahkan gambar khusus sebagai latar belakang slide dan menerapkan efek duotone yang bergaya untuk menciptakan slide yang menarik secara visual. Bereksperimenlah dengan berbagai warna dan gambar untuk menemukan kombinasi yang sempurna untuk presentasi Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

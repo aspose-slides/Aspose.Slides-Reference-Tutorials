@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ändern Sie die Größe von PowerPoint-Folien auf A4 mit Aspose.Slides in Python: Ein umfassender Leitfaden
 
 ## Einführung
@@ -192,11 +187,3 @@ In dieser Anleitung haben Sie gelernt, wie Sie PowerPoint-Folien mit Aspose.Slid
 ## Ressourcen
 - **Dokumentation**: Entdecken Sie detaillierte Anleitungen unter [Aspose-Dokumentation](https://reference.aspose.com/slides/python-net/)
 - **Laden Sie Aspose.Slides herunter**: Holen Sie sich die neueste Version von [Asposes Website](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 投影片中的圖表資料儲存格公式
-
 
 ## Aspose.Slides for Java 中的圖表資料單元格公式簡介
 
@@ -130,11 +123,3 @@ finally
 ### 如何更改圖表類型？
 
 您可以使用 `setChartType` 方法 `IChart` 對象並指定所需的 `ChartType`。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

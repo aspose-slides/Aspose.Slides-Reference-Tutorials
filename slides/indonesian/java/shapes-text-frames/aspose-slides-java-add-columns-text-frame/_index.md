@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menambahkan Kolom di Bingkai Teks Menggunakan Aspose.Slides untuk Java: Panduan Langkah demi Langkah
 
 Dalam dunia presentasi yang dinamis, meningkatkan efisiensi dan kustomisasi sangatlah penting. Menyesuaikan tata letak teks di PowerPoint dapat meningkatkan efektivitas presentasi Anda secara signifikan. Panduan ini akan memandu Anda dalam menggunakan **Aspose.Slides untuk Java** untuk menambahkan kolom ke bingkai teks dalam slide presentasi sambil memastikan manajemen sumber daya yang tepat dengan membuang objek presentasi.
@@ -176,11 +171,3 @@ Siap untuk menerapkannya? Terjunlah, bereksperimen, dan lihat bagaimana tata let
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Dengan panduan ini, Anda siap untuk menyempurnakan presentasi PowerPoint Anda menggunakan Aspose.Slides untuk Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

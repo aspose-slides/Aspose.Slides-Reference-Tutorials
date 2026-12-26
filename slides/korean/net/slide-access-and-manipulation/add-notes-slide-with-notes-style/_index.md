@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET을 사용하여 세련된 노트 서식 추가
-
 
 프레젠테이션에서는 전달하는 콘텐츠뿐만 아니라 그것을 어떻게 표현하는지가 중요합니다. 세련된 노트 서식은 프레젠테이션의 효과를 크게 높일 수 있습니다. Aspose.Slides for .NET을 사용하면 글머리 기호와 기호가 포함된 세련된 노트를 추가하여 PowerPoint 프레젠테이션을 쉽게 개선할 수 있습니다. 이 단계별 가이드에서는 PowerPoint 슬라이드에 세련된 노트 서식을 추가하는 과정을 안내합니다.
 
@@ -117,11 +110,3 @@ Aspose.Slides for .NET은 상용 라이브러리이므로 전체 사용을 위�
 
 ### Aspose.Slides for .NET에 대한 커뮤니티 포럼이나 지원이 있나요?
 예, Aspose.Slides for .NET 커뮤니티 포럼에서 도움을 요청하고 토론에 참여할 수 있습니다. [여기](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

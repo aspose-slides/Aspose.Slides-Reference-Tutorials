@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe Aspose.Slides voor .NET te gebruiken om PowerPoint-dia's te renderen en beheren
 
 ## Invoering
@@ -175,11 +170,3 @@ Ontdek meer over Aspose.Slides:
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Experimenteer gerust en integreer deze oplossingen in uw projecten. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

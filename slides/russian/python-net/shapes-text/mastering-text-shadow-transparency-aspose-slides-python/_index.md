@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Настройте прозрачность тени текста в PowerPoint с помощью Aspose.Slides для Python
 
 ## Введение
@@ -150,11 +145,3 @@ pres.save('YOUR_OUTPUT_DIRECTORY/text_transparency_out.pptx', slides.export.Save
 - **Временная лицензия**: Купить можно здесь: [Временная лицензия Aspose](https://purchase.aspose.com/temporary-license/)
 
 Это руководство позволяет вам эффективно улучшить ваши презентации PowerPoint с помощью Aspose.Slides для Python. Наслаждайтесь созданием потрясающих визуальных эффектов с легкостью!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างภาพขนาดย่อของขอบเขตรูปร่าง
 
 ## การแนะนำ
@@ -65,11 +59,3 @@ Aspose.Slides สำหรับ Java รองรับรูปแบบไฟ
 ใช่ Aspose.Slides สำหรับ Java มีฟังก์ชันมากมายสำหรับการทำงานกับการนำเสนอ PowerPoint รวมถึงการจัดการสไลด์ การแยกข้อความ และการสร้างแผนภูมิ
 ### มีเวอร์ชันทดลองใช้สำหรับ Aspose.Slides สำหรับ Java หรือไม่
 ใช่ คุณสามารถดาวน์โหลดเวอร์ชันทดลองใช้งานฟรีได้จาก [ที่นี่](https://releases-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

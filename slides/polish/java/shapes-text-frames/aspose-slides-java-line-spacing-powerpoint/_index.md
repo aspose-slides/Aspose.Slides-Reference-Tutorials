@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie odstępu między wierszami w prezentacjach PowerPoint przy użyciu Aspose.Slides Java
 
 ## Wstęp
@@ -142,11 +137,3 @@ A5: Monitoruj wykorzystanie pamięci, optymalizuj liczbę slajdów ładowanych j
 - **Pobierać**:Pobierz najnowsze wersje bibliotek z [Wydania Aspose.Slides](https://releases.aspose.com/slides/java/).
 - **Zakup**:Dowiedz się więcej o opcjach zakupu na [Kup Aspose.Slides](https://purchase.aspose.com/buy).
 - **Bezpłatna wersja próbna i licencja tymczasowa**:Można testować funkcje za pomocą licencji tymczasowej, odwiedzając [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Create Custom Charts in .NET Using Aspose.Slides
 ## How to Create and Customize Charts in .NET Using Aspose.Slides
 ### Introduction
@@ -165,11 +160,3 @@ Ready to try it out? Start building impactful charts today!
 ### Resources
 - [Aspose Slides Documentation](https://reference.aspose.com/slides/net/)
 - [Download Aspose.Slides](https://releases.aspose.com/slides/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

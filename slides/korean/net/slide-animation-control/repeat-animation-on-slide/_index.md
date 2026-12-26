@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides .NET을 활용한 PowerPoint 애니메이션 마스터링
 
 ## 소개
@@ -74,11 +68,3 @@ Aspose.Slides는 다양한 PowerPoint 버전에 대한 지원을 제공하여 �
 방문하다 [여기](https://purchase.aspose.com/temporary-license/) 임시 면허 취득에 대한 정보.
 ### 도움이 필요하거나 궁금한 점이 있으신가요?
 Aspose.Slides 커뮤니티에 참여하세요. [지원 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

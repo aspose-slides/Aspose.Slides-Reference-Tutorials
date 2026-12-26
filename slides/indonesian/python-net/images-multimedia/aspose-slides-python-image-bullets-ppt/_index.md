@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Aspose.Slides Python: Cara Menambahkan Poin Gambar di PowerPoint PPT
 
 ## Perkenalan
@@ -184,11 +179,3 @@ Siap untuk mencobanya? Terapkan teknik ini dalam proyek presentasi Anda berikutn
 - **Lisensi Sementara:** [Minta Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 
 Dengan sumber daya dan panduan ini, Anda sudah berada di jalur yang tepat untuk membuat presentasi yang lebih dinamis dan menarik secara visual!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

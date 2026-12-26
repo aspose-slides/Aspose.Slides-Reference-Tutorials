@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí grafů v PowerPointu s Aspose.Slides .NET
 
 ## Zavedení
@@ -276,11 +271,3 @@ class Program
 ## Závěr
 
 Dodržováním tohoto komplexního průvodce zvládnete vytváření a úpravu grafů v PowerPointu pomocí **Aspose.Slides pro .NET**Tento tutoriál zahrnoval vše od nastavení prostředí až po vylepšení vizuální podoby grafů a uložení prezentace.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

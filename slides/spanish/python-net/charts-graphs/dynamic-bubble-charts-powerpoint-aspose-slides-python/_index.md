@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cree gráficos de burbujas dinámicos y espectaculares en PowerPoint con Aspose.Slides para Python
 
 ## Introducción
@@ -171,11 +166,3 @@ En este tutorial, explicamos cómo crear y escalar gráficos de burbujas dinámi
 - [Foro de soporte](https://forum.aspose.com/c/slides/11)
 
 Con esta guía, ya está preparado para crear atractivos gráficos de burbujas dinámicos que mejorarán sus presentaciones de datos. ¡Que disfrute creando gráficos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

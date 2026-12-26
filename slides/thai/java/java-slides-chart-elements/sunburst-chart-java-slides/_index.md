@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แผนภูมิ Sunburst ใน Java Slides
-
 
 ## การแนะนำแผนภูมิ Sunburst ใน Java สไลด์ด้วย Aspose.Slides
 
@@ -176,11 +169,3 @@ finally
 ### เป็นไปได้ไหมที่จะสร้างแผนภูมิ Sunburst แบบโต้ตอบพร้อมไฮเปอร์ลิงก์?
 
 ใช่ คุณสามารถสร้างแผนภูมิ Sunburst แบบโต้ตอบที่มีไฮเปอร์ลิงก์ได้โดยการเพิ่มไฮเปอร์ลิงก์ไปยังองค์ประกอบหรือกลุ่มแผนภูมิเฉพาะ โปรดอ่านเอกสาร Aspose.Slides เพื่อดูรายละเอียดเกี่ยวกับการเพิ่มไฮเปอร์ลิงก์
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

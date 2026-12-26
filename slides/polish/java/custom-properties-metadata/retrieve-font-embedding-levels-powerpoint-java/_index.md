@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanuj poziomy osadzania czcionek w programie PowerPoint za pomocą języka Java
 ## Wstęp
 Zapewnienie prawidłowego wyświetlania czcionek na różnych urządzeniach i platformach podczas udostępniania prezentacji PowerPoint może być trudne. Ten przewodnik pokazuje, jak pobrać poziomy osadzania czcionek w pliku PowerPoint przy użyciu Aspose.Slides for Java, potężnej biblioteki przeznaczonej do przetwarzania dokumentów.
@@ -133,11 +128,3 @@ Podczas pracy z Aspose.Slides dla Java należy wziąć pod uwagę poniższe wska
 ## Wniosek
 W tym samouczku dowiedziałeś się, jak pobrać poziom osadzenia czcionki w programie PowerPoint za pomocą Aspose.Slides dla Java, a także innych funkcji zarządzania czcionkami. Rozumiejąc te techniki, możesz zapewnić spójny wygląd prezentacji na różnych platformach i zgodność z wymogami licencyjnymi.
 Jeśli chcesz dowiedzieć się więcej, rozważ zapoznanie się z bardziej zaawansowanymi funkcjami Aspose.Slides lub poeksperymentuj z integracją tej funkcjonalności z większymi procesami przetwarzania dokumentów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

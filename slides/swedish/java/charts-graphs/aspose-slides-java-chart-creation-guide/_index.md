@@ -44,11 +44,6 @@ url: /sv/java/charts-graphs/aspose-slides-java-chart-creation-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa grupperat stapeldiagram i Java med Aspose.Slides
 
 ## Hur man skapar diagram i Java: Introduktion
@@ -257,12 +252,3 @@ A: Ladda presentationen igen med `new Presentation("file.pptx")`, ändra diagram
 - [Hur man skapar staplat stapeldiagram i Java med Aspose.Slides – En omfattande guide](/slides/java/charts-graphs/aspose-slides-java-stacked-column-charts/)
 - [Hur man skapar diagram i Java med Aspose.Slides – Mästarens guide till diagramskapande och validering](/slides/java/charts-graphs/aspose-slides-chart-creation-validation-java/)
 - [Skapa & formatera diagram i Java med Aspose.Slides: En omfattande guide](/slides/java/charts-graphs/create-format-charts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

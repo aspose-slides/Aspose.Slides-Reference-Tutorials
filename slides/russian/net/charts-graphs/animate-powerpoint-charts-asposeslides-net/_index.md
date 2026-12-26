@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастер анимации диаграмм PowerPoint с Aspose.Slides для .NET: руководство разработчика
 ## Введение
 Создание динамичных и визуально привлекательных презентаций имеет решающее значение, особенно при программной анимации диаграмм в файлах PowerPoint. **Aspose.Slides для .NET**, вы можете легко интегрировать анимацию в категории диаграмм непосредственно из ваших приложений .NET. Это руководство проведет вас через использование Aspose.Slides для загрузки, управления, анимации и сохранения презентаций PowerPoint с акцентом на анимацию диаграмм.
@@ -161,11 +156,3 @@ presentation.Save(dataDir + "/AnimatingCategoriesElements_out.pptx", SaveFormat.
 - **Скачать Aspose.Slides**: Получите последнюю версию с сайта [Релизы Aspose](https://releases.aspose.com/slides/net/).
 - **Купить лицензию**: Для коммерческого использования посетите [Покупка Aspose](https://purchase.aspose.com/buy).
 - **Бесплатная пробная версия**: Начните с бесплатной пробной версии на [Бесплатные пробные версии Aspose](https://releases.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

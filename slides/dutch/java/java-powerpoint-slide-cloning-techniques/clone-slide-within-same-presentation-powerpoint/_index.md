@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dia klonen binnen dezelfde presentatie
 
 ## Invoering
@@ -75,11 +69,3 @@ Ja, u kunt een gratis proefversie van Aspose.Slides voor Java krijgen door naar 
 De documentatie voor Aspose.Slides voor Java is beschikbaar op de [Aspose-website](https://reference.aspose.com/slides/java/).
 ### Hoe kan ik Aspose.Slides voor Java kopen?
 U kunt Aspose.Slides voor Java kopen door naar de website te gaan [aankooppagina](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

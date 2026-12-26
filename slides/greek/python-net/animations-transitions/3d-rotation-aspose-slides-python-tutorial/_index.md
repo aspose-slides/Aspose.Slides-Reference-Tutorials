@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Υλοποίηση περιστροφής 3D στο PowerPoint με το Aspose.Slides για Python
 
 ## Εισαγωγή
@@ -191,11 +186,3 @@ pres.save("shapes_apply_3d_rotation_to_line_out.pptx", slides.export.SaveFormat.
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
 
 Ξεκινήστε το ταξίδι σας για να δημιουργήσετε οπτικά εκπληκτικές παρουσιάσεις με το Aspose.Slides Python σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

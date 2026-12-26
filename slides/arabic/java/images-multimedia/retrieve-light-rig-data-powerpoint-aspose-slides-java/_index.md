@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استرداد بيانات Light Rig من شريحة PowerPoint باستخدام Aspose.Slides لـ Java
 
 ## مقدمة
@@ -154,11 +149,3 @@ public class GetLightRigEffectiveDataExample {
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 استكشف هذه الموارد لتعميق فهمك لـ Aspose.Slides لجافا. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

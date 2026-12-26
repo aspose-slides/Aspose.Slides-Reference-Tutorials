@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python के साथ स्लाइड क्लोनिंग और अनुकूलन में महारत हासिल करें
 
 Aspose.Slides for Python का उपयोग करके स्लाइड आकार सेट करने और स्लाइड क्लोन करने के बारे में निर्णायक गाइड में आपका स्वागत है! यदि आपको कभी भी प्रेजेंटेशन स्लाइड्स को डुप्लिकेट करते समय लगातार स्लाइड आयाम बनाए रखने में परेशानी हुई है, तो यह ट्यूटोरियल आपको दिखाएगा कि कैसे। Aspose.Slides का लाभ उठाकर, आप यह सुनिश्चित कर सकते हैं कि आपकी क्लोन की गई स्लाइड्स आकार के मामले में स्रोत से पूरी तरह मेल खाती हैं, जिससे किसी भी PowerPoint ऑटोमेशन कार्य में एक सहज अनुभव मिलता है।
@@ -185,11 +180,3 @@ A5: कई लाइब्रेरी एक साथ मिलकर अच�
 - **मुफ्त परीक्षण:** [निःशुल्क परीक्षण शुरू करें](https://releases.aspose.com/slides/python-net/)
 - **अस्थायी लाइसेंस:** [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच:** [Aspose समर्थन](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

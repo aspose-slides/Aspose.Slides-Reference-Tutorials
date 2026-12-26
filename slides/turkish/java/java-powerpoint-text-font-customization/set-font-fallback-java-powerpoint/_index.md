@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint'te Font Geri Dönüşünü Ayarlama
 
 ## giriiş
@@ -61,11 +55,3 @@ Evet, Aspose.Slides for Java, IntelliJ IDEA ve Eclipse gibi popüler Java IDE'le
 Evet, Aspose ürünleri için geçici lisanslar şu adresten alınabilir: [Burada](https://purchase.aspose.com/temporary-license/).
 ### Aspose.Slides for Java desteğini nerede bulabilirim?
 Java için Aspose.Slides ile ilgili destek için şu adresi ziyaret edin: [Aspose forumu](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 创建引人入胜的演示文稿
 
 在当今的数字世界中，制作具有视觉吸引力和互动性的演示文稿对于有效吸引观众至关重要。本指南将指导您如何使用 **Aspose.Slides for Java** 在您的演示项目中添加动画和形状，使其更具活力和吸引力。
@@ -229,11 +224,3 @@ try {
 - “Aspose.Slides for Java”
 - “Java 演示文稿”
 - “动态幻灯片”
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

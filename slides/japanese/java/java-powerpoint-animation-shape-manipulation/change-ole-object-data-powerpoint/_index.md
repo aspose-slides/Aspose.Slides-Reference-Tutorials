@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPointでOLEオブジェクトデータを変更する
 
 ## 導入
@@ -108,11 +102,3 @@ OLE (オブジェクトのリンクと埋め込み) オブジェクトを使用�
 はい、 [無料トライアル](https://releases.aspose.com/) Aspose.Slides の機能をテストします。
 ### Aspose.Slides のドキュメントはどこにありますか?
 詳細なドキュメントは [Aspose.Slides ドキュメントページ](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

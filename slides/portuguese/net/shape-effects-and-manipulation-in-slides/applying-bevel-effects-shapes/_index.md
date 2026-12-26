@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dominando efeitos de chanfro no Aspose.Slides - Tutorial passo a passo
 
 ## Introdução
@@ -83,11 +77,3 @@ Sim, o Aspose.Slides é atualizado regularmente para garantir compatibilidade co
 Embora não seja comum, você pode experimentar empilhar várias formas ou manipular as propriedades de chanfro para obter um efeito semelhante.
 ### 5. Existem outros efeitos 3D disponíveis no Aspose.Slides?
 Com certeza! O Aspose.Slides oferece uma variedade de efeitos 3D para adicionar profundidade e realismo aos elementos da sua apresentação.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

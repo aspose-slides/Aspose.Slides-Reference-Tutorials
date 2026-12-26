@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में टेक्स्ट बॉक्स में कॉलम कैसे जोड़ें
 
 ## परिचय
@@ -166,11 +161,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/text_add_text_frame_out.pptx", slides.e
 - सहायता: [एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
 
 इस समाधान को लागू करके देखें कि यह आपके पावरपॉइंट प्रस्तुतियों को किस प्रकार रूपांतरित कर सकता है!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

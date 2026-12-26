@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 마스터 프레젠테이션 변환 및 PowerPoint 처리
-
 
 Aspose.Slides for .NET은 PowerPoint 처리의 다양한 측면에 대한 포괄적인 튜토리얼을 제공합니다. 이러한 튜토리얼 중 하나는 프레젠테이션 변환에 중점을 두고, 프레젠테이션을 다양한 형식으로 원활하게 변환하는 방법을 안내합니다. 이 튜토리얼은 개발자에게 프레젠테이션 변환을 효율적이고 효과적으로 처리하는 데 필요한 지식을 제공하여 다양한 결과물을 생성할 수 있는 역량을 강화합니다.
 
@@ -27,7 +20,6 @@ Aspose.Slides for .NET을 사용하여 효과적인 프레젠테이션 내보내
 
 ## 파워포인트 처리: 
 다양한 고급 기술을 다루는 Aspose.Slides for .NET 튜토리얼을 통해 PowerPoint 처리 능력을 향상시켜 보세요. PowerPoint 파일을 프로그래밍 방식으로 조작하고, 반복적인 작업을 자동화하고, 프레젠테이션 워크플로의 효율성을 높이는 방법을 알아보세요. 데이터 추출부터 동적 콘텐츠 생성까지, 이 튜토리얼을 통해 PowerPoint 처리의 잠재력을 극대화할 수 있습니다.
-
 
 ## 프레젠테이션 변환 튜토리얼
 ### [노트를 사용하여 프레젠테이션을 TIFF 형식으로 변환](./converting-presentations-to-tiff-format-with-notes/)
@@ -70,11 +62,3 @@ Aspose.Slides for .NET을 사용하여 프레젠테이션을 XAML 형식으로 �
 Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션을 SWF 형식으로 변환하는 방법을 알아보세요. 동적 콘텐츠를 손쉽게 제작해 보세요!
 ### [진행 상황 업데이트를 통해 프레젠테이션을 PDF로 변환](./convert-presentation-to-pdf-with-progress-update/)
 Aspose.Slides for .NET을 사용하여 프레젠테이션을 진행 상황 업데이트와 함께 PDF로 변환하는 방법을 알아보세요. 소스 코드가 포함된 단계별 가이드입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Táblázatok létrehozása PowerPointban az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -171,11 +166,3 @@ Gratulálunk! Most már tudja, hogyan hozhat létre és szabhat testre tábláza
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
 
 Kezdje el az Aspose.Slides for .NET elsajátításának útját, és emelje prezentációit a következő szintre!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

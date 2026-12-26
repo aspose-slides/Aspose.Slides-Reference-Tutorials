@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando Aspose.Slides Java: Cómo añadir líneas con forma de flecha a las diapositivas de PowerPoint
 
 ## Introducción
@@ -175,12 +170,3 @@ A5: Descargue la última versión de [Lanzamientos de Aspose.Slides para Java](h
 - **Descargar:** [Últimos lanzamientos](https://releases.aspose.com/slides/java/)
 - **Compra:** [Comprar Aspose.Slides](https://purchase.aspose.com/buy)
 - **Prueba gratuita:** [Prueba gratuita de Aspose](
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # معالجة الجدول الرئيسي في ملفات PowerPoint PPTX باستخدام Aspose.Slides لـ Java
 أطلق العنان لإمكانيات عروضك التقديمية بإتقان التعامل مع الجداول في ملفات PowerPoint (PPTX) باستخدام Aspose.Slides لجافا. سيرشدك هذا الدليل المفصل إلى كيفية إنشاء الجداول والوصول إليها وتعديلها داخل مستند PPTX.
 
@@ -175,11 +170,3 @@ if (shp instanceof ITable) {
 - **يدعم:** https://forum.aspose.com/c/slides/11
 
 ابدأ رحلتك مع Aspose.Slides for Java اليوم وقم بتغيير طريقة تعاملك مع ملفات العرض التقديمي في مشاريعك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFコンテンツをプレゼンテーションにインポートする
-
 
 ## 導入
 様々なソースのコンテンツをプレゼンテーションに組み込むことで、スライドの視覚的側面と情報的側面を向上させることができます。Aspose.Slides for .NETは、PDFコンテンツをプレゼンテーションにインポートするための堅牢なソリューションを提供し、外部情報を活用してスライドの魅力を高めることができます。この包括的なガイドでは、Aspose.Slides for .NETを使用してPDFコンテンツをインポートするプロセスを詳しく説明します。詳細な手順とソースコード例を参考にすれば、PDFコンテンツをプレゼンテーションにシームレスに統合できます。
@@ -75,11 +68,3 @@ Aspose.Slides は主にプレゼンテーション関連の機能に重点を置
 
 ## 結論
 Aspose.Slides for .NET を使用してPDFコンテンツをプレゼンテーションに統合することは、外部情報を活用してスライドを強化する強力な方法です。ステップバイステップのガイドに従い、提供されているソースコードサンプルを活用することで、PDFコンテンツをシームレスにインポートし、様々な情報源を組み合わせたプレゼンテーションを作成できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

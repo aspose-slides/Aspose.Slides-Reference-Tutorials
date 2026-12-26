@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como personalizar marcadores em apresentações usando Aspose.Slides para Python
 
 ## Introdução
@@ -208,11 +203,3 @@ R4: Verifique a configuração do seu ambiente Python, certifique-se de que toda
 
 **P5: Há alguma limitação ao usar o Aspose.Slides em um teste gratuito?**
 R5: O teste gratuito pode limitar certos recursos; considere obter uma licença temporária para funcionalidade completa.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

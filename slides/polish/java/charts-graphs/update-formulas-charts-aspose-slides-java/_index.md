@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak aktualizować formuły na wykresach za pomocą Aspose.Slides dla Java
 
 ## Wstęp
@@ -179,11 +174,3 @@ A: Przeglądaj niestandardowe serie danych, modyfikuj styl i integruj animacje, 
 - **Bezpłatna wersja próbna**: [Aspose.Slides Bezpłatna wersja próbna](https://releases.aspose.com/slides/java/)
 - **Licencja tymczasowa**: [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Fora Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

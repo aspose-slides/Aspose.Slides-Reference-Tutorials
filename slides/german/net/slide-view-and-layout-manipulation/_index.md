@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Folienansicht und Layoutbearbeitung
-
 
 ## Einführung
 
@@ -37,11 +30,3 @@ Erfahren Sie, wie Sie Präsentationen im normalen Ansichtszustand mit Aspose.Sli
 Erfahren Sie, wie Sie mit Aspose.Slides für .NET Videos mit PowerPoint-Folien verknüpfen. Diese Schritt-für-Schritt-Anleitung enthält Quellcode und Tipps zum Erstellen interaktiver und ansprechender Präsentationen mit verknüpften Videos.
 ### [Verwalten von ActiveX-Steuerelementen in Präsentationen](./manage-activex-control/)
 Erfahren Sie, wie Sie PowerPoint-Präsentationen mit ActiveX-Steuerelementen mithilfe von Aspose.Slides für .NET optimieren. Unsere Schritt-für-Schritt-Anleitung behandelt Einfügen, Bearbeiten, Anpassen, Ereignisbehandlung und mehr.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

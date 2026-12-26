@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hantera stycketeckensnittsegenskaper i Java PowerPoint
 
 ## Introduktion
@@ -121,11 +115,3 @@ Ja, varje del av ett stycke kan ha sina egna teckensnittsegenskaper.
 Ja, Aspose.Slides för Java stöder gradientfyllning för text.
 ### Vad händer om jag vill ångra ändringarna?
 Läs in den ursprungliga presentationen igen eller spara en säkerhetskopia innan du gör ändringar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

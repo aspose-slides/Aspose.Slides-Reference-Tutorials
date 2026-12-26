@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanılarak Bir Tablo Hücresine Resim Nasıl Eklenir (C# Eğitimi)
 
 ## giriiş
@@ -187,11 +182,3 @@ Bu teknikleri uygulamaya hazır mısınız? Aspose.Slides for .NET'in en son sü
 - [Ücretsiz Deneme Sürümü](https://releases.aspose.com/slides/net/)
 - [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

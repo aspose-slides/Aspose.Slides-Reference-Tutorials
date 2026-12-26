@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tùy chỉnh màu biểu đồ Sunburst trong .NET bằng Aspose.Slides
 
 ## Giới thiệu
@@ -183,11 +178,3 @@ A: Có, Aspose.Slides là ứng dụng đa nền tảng và có thể sử dụn
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
 
 Bằng cách tận dụng Aspose.Slides cho .NET, bạn có thể mở khóa những tiềm năng mới trong việc trình bày và trực quan hóa dữ liệu. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

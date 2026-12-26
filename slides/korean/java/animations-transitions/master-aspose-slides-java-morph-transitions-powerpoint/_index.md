@@ -69,10 +69,6 @@ url: /ko/java/animations-transitions/master-aspose-slides-java-morph-transitions
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for Java를 사용하여 모프 전환 추가하는 방법
 
 ## 소개
@@ -269,10 +265,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 - [Aspose.Slides for Java를 사용하여 PowerPoint 전환 만들기 | 단계별 가이드](/slides/java/animations-transitions/master-slide-transitions-powerpoint-aspose-slides-java/)
 - [동적 PowerPoint Java 만들기 – Aspose.Slides 애니메이션 유형 가이드](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [Java에서 프로그래밍 방식으로 프레젠테이션 만들기 - Aspose.Slides로 PowerPoint 전환 자동화](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

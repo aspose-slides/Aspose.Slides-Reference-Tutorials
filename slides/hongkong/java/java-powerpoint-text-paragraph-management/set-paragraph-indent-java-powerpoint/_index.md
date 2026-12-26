@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java PowerPoint 中設定段落縮排
 
 ## 介紹
@@ -93,11 +87,3 @@ Aspose.Slides for Java 是一個功能強大的函式庫，可以透過程式處
 是的，你可以從 [這裡](https://releases。aspose.com/).
 ### 在哪裡可以獲得 Aspose.Slides for Java 的支援？
 您可以從社區論壇獲得支持 [這裡](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mejore sus presentaciones de PowerPoint: añada audio con fundido de entrada y salida usando Aspose.Slides para Python
 
 ## Introducción
@@ -208,11 +203,3 @@ A5: Utilice Aspose.Slides junto con bibliotecas como PyDub o moviepy para una me
 - **Descargar:** [Obtener Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **Compra:** [Comprar una licencia](https://purchase.aspose.com/buy)
 - **Prueba gratuita:** [Empieza aquí](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

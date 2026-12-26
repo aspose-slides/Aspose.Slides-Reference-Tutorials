@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint diák eltávolításának automatizálása az Aspose.Slides segítségével Pythonban
 
 ## Bevezetés
@@ -136,11 +131,3 @@ Mostanra már alaposan el kell ismerned, hogyan távolíthatsz el diákat az ind
 - Ingyenes próbaverzió: [Kezdje itt](https://releases.aspose.com/slides/python-net/)
 - Ideiglenes engedély: [Szerezd meg a jogosítványodat](https://purchase.aspose.com/temporary-license/)
 - Támogatási fórum: [Aspose Közösség](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

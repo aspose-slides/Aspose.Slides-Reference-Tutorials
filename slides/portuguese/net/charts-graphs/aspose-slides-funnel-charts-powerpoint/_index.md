@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como criar gráficos de funil no PowerPoint usando Aspose.Slides para .NET
 
 ## Introdução
@@ -161,11 +156,3 @@ R5: Embora robustos, alguns recursos podem exigir uma licença completa para ace
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/slides/11)
 
 Este tutorial fornece as ferramentas e o conhecimento necessários para começar a criar gráficos de funil impactantes no PowerPoint usando o Aspose.Slides para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

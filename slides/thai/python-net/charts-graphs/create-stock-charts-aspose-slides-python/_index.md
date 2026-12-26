@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างแผนภูมิหุ้นด้วย Aspose.Slides ใน Python
 
 ในโลกปัจจุบันที่ข้อมูลถูกขับเคลื่อน การสร้างภาพข้อมูลทางการเงินถือเป็นสิ่งสำคัญสำหรับการตัดสินใจอย่างรอบรู้ ไม่ว่าคุณจะนำเสนอโอกาสในการลงทุนหรือวิเคราะห์แนวโน้มตลาด แผนภูมิหุ้นก็เป็นวิธีแสดงชุดข้อมูลที่ซับซ้อนได้อย่างชัดเจนและกระชับ คู่มือทีละขั้นตอนนี้จะช่วยให้คุณสร้างแผนภูมิหุ้นโดยใช้ไลบรารี Aspose.Slides อันทรงพลังใน Python
@@ -162,11 +157,3 @@ pres.save("charts_stock_chart_out.pptx", slides.export.SaveFormat.PPTX)
 - [ซื้อใบอนุญาต](https://purchase.aspose.com/buy)
 - [ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว](https://releases.aspose.com/slides/python-net/)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 一意の識別子でスライドにアクセスする
-
 
 ## Aspose.Slides for .NET の紹介
 
@@ -120,11 +113,3 @@ Aspose.Slides は、スライドインデックスとスライドIDの両方を�
 ### より詳細なドキュメントやリソースはどこで見つかりますか?
 
 Aspose.Slides for .NETに関する包括的なドキュメント、コードサンプル、チュートリアルなどは、 [ドキュメント](https://reference。aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

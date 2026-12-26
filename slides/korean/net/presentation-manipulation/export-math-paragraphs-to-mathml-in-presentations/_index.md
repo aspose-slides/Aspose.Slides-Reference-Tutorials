@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 프레젠테이션에서 수학 문단을 MathML로 내보내기
-
 
 현대 프레젠테이션에서 수학적 내용은 복잡한 아이디어와 데이터를 전달하는 데 중요한 역할을 하는 경우가 많습니다. Aspose.Slides for .NET을 사용하고 있다면, 행운이 따를 것입니다! 이 튜토리얼은 수학 문단을 MathML로 내보내는 과정을 안내하여 수학적 내용을 프레젠테이션에 원활하게 통합할 수 있도록 도와줍니다. 자, 이제 MathML과 Aspose.Slides의 세계로 뛰어들어 볼까요?
 
@@ -81,12 +74,3 @@ using (Presentation pres = new Presentation())
 네, Aspose.Slides for .NET을 사용하면 MathML 콘텐츠를 기존 프레젠테이션에 쉽게 통합할 수 있습니다.
 
 Aspose.Slides for .NET을 사용하여 수학 문단을 MathML로 내보내는 방법을 배웠으니, 이제 수학적 내용을 담은 역동적이고 매력적인 프레젠테이션을 만들 준비가 되었습니다. 즐거운 프레젠테이션 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

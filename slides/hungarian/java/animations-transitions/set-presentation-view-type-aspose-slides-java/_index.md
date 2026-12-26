@@ -15,11 +15,6 @@ url: /hu/java/animations-transitions/set-presentation-view-type-aspose-slides-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan változtassuk meg a dia mester nézetet a PowerPoint programban programozottan az Aspose.Slides for Java segítségével
 
 ## Bevezetés
@@ -208,11 +203,3 @@ A: Ellenőrizze, hogy a nézettípus állandója megegyezik a kívánt móddal, 
 **Utolsó frissítés:** 2026-04-12  
 **Tesztelve:** Aspose.Slides 25.4 for Java  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

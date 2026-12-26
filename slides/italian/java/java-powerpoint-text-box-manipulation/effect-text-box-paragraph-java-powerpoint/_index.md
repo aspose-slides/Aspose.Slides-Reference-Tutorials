@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Paragrafo con casella di testo effetto in Java PowerPoint
 
 ## Introduzione
@@ -68,11 +62,3 @@ Sì, puoi scaricare una versione di prova gratuita da [Qui](https://releases.asp
 Puoi ottenere una licenza temporanea da [Qui](https://purchase.aspose.com/temporary-license/).
 ### Aspose.Slides per Java supporta formati di file PowerPoint diversi da .pptx?
 Sì, supporta vari formati PowerPoint, tra cui .ppt, .pptx, .pptm, ecc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides .NET 掌握 PowerPoint 圖表
 
 ## 介紹
@@ -276,11 +271,3 @@ class Program
 ## 結論
 
 透過遵循本綜合指南，您可以掌握使用以下工具建立和自訂 PowerPoint 圖表 **Aspose.Slides for .NET**。本教學涵蓋了從設定環境到增強圖表視覺效果和保存簡報的所有內容。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

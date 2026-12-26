@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تضمين صور Blob في PowerPoint باستخدام Aspose.Slides .NET
 
 ## مقدمة
@@ -179,11 +174,3 @@ pres.Save(Path.Combine(dataDir, "presentationWithLargeImage.pptx"), SaveFormat.P
 - **التوثيق**: [توثيق Aspose.Slides .NET](https://reference.aspose.com/slides/net/)
 - **تحميل**: [Aspose.Slides لإصدارات .NET](https://releases.aspose.com/slides/net/)
 - **شراء**: [شراء Aspose.Slides](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

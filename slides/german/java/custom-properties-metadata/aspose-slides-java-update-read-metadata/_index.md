@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master-Präsentationsmetadaten mit Aspose.Slides Java
 
 ## Einführung
@@ -166,11 +161,3 @@ A5: Ja, es werden verschiedene Formate unterstützt, darunter PDFs und Bilder. I
 - **Kaufen**: [Aspose.Slides kaufen](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion**: [Beginnen Sie mit einer kostenlosen Testversion](https://releases.aspose.com/slides/java/)
 - **Temporäre Lizenz**: [Holen Sie sich eine temporäre Lizenz](https://secure.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

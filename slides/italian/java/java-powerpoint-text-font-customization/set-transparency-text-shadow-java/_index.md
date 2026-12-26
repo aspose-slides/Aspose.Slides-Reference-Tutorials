@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta la trasparenza del testo in ombra usando Java
 
 ## Introduzione
@@ -78,11 +72,3 @@ Sì, puoi ottenere una versione di prova gratuita da [Qui](https://releases.aspo
 La documentazione per Aspose.Slides per Java può essere trovata [Qui](https://reference.aspose.com/slides/java/).
 ### Come posso ottenere supporto per Aspose.Slides per Java?
 Per supporto e interazione con la community, visita il forum Aspose.Slides [Qui](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

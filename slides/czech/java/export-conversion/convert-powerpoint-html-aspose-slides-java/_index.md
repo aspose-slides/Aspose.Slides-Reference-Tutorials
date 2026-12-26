@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Převod prezentací PowerPointu do HTML pomocí Aspose.Slides pro Javu
 
 **Zvládnutí konverze prezentací: Převod PowerPointu do HTML pomocí Aspose.Slides pro Javu**
@@ -182,11 +177,3 @@ Jste připraveni zlepšit přístupnost vašich prezentací? Pusťte se do toho 
 - **Dokumentace:** Prozkoumejte podrobné průvodce a reference API na [Dokumentace k Aspose Slides](https://reference.aspose.com/slides/java/).
 - **Stáhnout:** Získejte nejnovější knihovnu Aspose.Slides z [zde](https://releases.aspose.com/slides/java/).
 - **Nákup:** Máte zájem o plnou licenci? Navštivte [Nákup Aspose](https://purchase.aspose.com/slides) pro více informací.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

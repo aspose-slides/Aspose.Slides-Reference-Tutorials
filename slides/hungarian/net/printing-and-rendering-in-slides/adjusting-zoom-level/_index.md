@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A nagyítási szintek egyszerű beállítása az Aspose.Slides .NET segítségével
 
 ## Bevezetés
@@ -68,11 +62,3 @@ Látogassa meg a dokumentációt [itt](https://reference.aspose.com/slides/net/)
 Bármilyen kérdés vagy probléma esetén látogassa meg az Aspose.Slides fórumot [itt](https://forum.aspose.com/c/slides/11) közösséget és támogatást keresni.
 ### 5. Hogyan vásárolhatom meg az Aspose.Slides .NET-hez készült verzióját?
 Az Aspose.Slides .NET-hez való megvásárlásához kattintson ide [itt](https://purchase.aspose.com/buy) hogy felmérje a licencelési lehetőségeket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

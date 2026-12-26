@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Φόρτωση εξωτερικών γραμματοσειρών σε παρουσιάσεις Python με το Aspose.Slides
 
 Η προσαρμογή των γραμματοσειρών μπορεί να βελτιώσει σημαντικά την οπτική επίδραση των παρουσιάσεών σας. Αυτός ο ολοκληρωμένος οδηγός θα σας διδάξει πώς να φορτώνετε εξωτερικές γραμματοσειρές χρησιμοποιώντας το Aspose.Slides για Python, διασφαλίζοντας ότι οι διαφάνειές σας είναι επαγγελματικές και μοναδικές.
@@ -141,11 +136,3 @@ slides.FontsLoader.load_external_font(font_data)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
 
 Ακολουθώντας αυτόν τον οδηγό, είστε έτοιμοι να βελτιώσετε τις παρουσιάσεις σας με προσαρμοσμένες γραμματοσειρές, αξιοποιώντας πλήρως τις δυνατότητες του Aspose.Slides για Python. Δοκιμάστε το και δείτε πώς μεταμορφώνει τα έργα σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

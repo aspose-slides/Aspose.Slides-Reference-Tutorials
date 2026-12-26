@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak skonfigurować kolumny tekstowe w Aspose.Slides dla Java: przewodnik krok po kroku
 
 ## Wstęp
@@ -217,11 +212,3 @@ Teraz, gdy nauczyłeś się konfigurować kolumny tekstowe za pomocą Aspose.Sli
 - **Bezpłatna wersja próbna:** Zacznij od [Wypróbuj bezpłatnie](https://releases.aspose.com/slides/java/) aby przetestować funkcje.
 - **Licencja tymczasowa:** Uzyskaj rozszerzone możliwości testowania za pośrednictwem [licencje tymczasowe](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie:** Połącz się ze społecznością lub pomocą techniczną Aspose pod adresem [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen einer Gruppenform in PowerPoint
 
 ## Einführung
@@ -83,11 +77,3 @@ Natürlich können Sie mit Aspose.Slides für Java Bilder zusammen mit anderen F
 Aspose.Slides für Java legt keine strengen Beschränkungen hinsichtlich der Anzahl der Formen fest, die einer Gruppenform hinzugefügt werden können.
 ### Kann ich mit Aspose.Slides für Java Animationen auf Gruppenformen anwenden?
 Ja, Aspose.Slides für Java bietet umfassende Unterstützung für das Anwenden von Animationen auf Gruppenformen und ermöglicht so dynamische Präsentationen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo agregar columnas a marcos de texto en PowerPoint con Aspose.Slides para .NET
 ## Introducción
 Organizar el contenido en columnas dentro de una forma en PowerPoint puede mejorar significativamente sus presentaciones. Este tutorial le guiará en el proceso de agregar columnas a marcos de texto con Aspose.Slides para .NET, mejorando tanto la estética como la eficiencia del flujo de trabajo.
@@ -130,11 +125,3 @@ Pruebe estos pasos y experimente con diferentes configuraciones. No olvide consu
 - [Comprar licencias](https://purchase.aspose.com/buy)
 - [Prueba gratuita y licencia temporal](https://releases.aspose.com/slides/net/)
 - [Foro de soporte](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

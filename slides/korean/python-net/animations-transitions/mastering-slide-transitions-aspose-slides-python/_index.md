@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 슬라이드 전환 유형 마스터하기
 
 Aspose.Slides for Python을 사용하여 파워포인트 프레젠테이션을 더욱 멋지게 만드는 종합 가이드에 오신 것을 환영합니다! 이 튜토리얼에서는 슬라이드를 더욱 역동적이고 매력적으로 만드는 데 적합한 다양한 슬라이드 전환 효과를 적용하는 방법을 안내합니다.
@@ -86,11 +81,3 @@ def apply_circle_transition():
         # 프레젠테이션을 저장하세요
         pres.save("YOUR_OUTPUT_DIRECTORY/transition_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

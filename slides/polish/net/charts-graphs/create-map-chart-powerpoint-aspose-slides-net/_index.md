@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak utworzyć interaktywny wykres mapy w programie PowerPoint przy użyciu Aspose.Slides .NET
 
 ## Wstęp
@@ -158,11 +153,3 @@ Gotowy, aby przenieść swoje prezentacje na wyższy poziom? Zacznij wdrażać w
 - **Wsparcie**: https://forum.aspose.com/c/slides/11
 
 Rozpocznij przygodę z tworzeniem dynamicznych i informacyjnych wykresów mapowych z Aspose.Slides dla platformy .NET już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

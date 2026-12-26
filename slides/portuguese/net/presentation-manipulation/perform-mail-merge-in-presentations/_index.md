@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Executar mala direta em apresentações
 
 ## Introdução
@@ -158,11 +152,3 @@ Para obter suporte e assistência, você pode visitar o [Fórum Aspose.Slides](h
 Com certeza! Você pode aproveitar uma avaliação gratuita do Aspose.Slides para .NET em [aqui](https://releases.aspose.com/).
 ## Conclusão
 Neste tutorial, exploramos os recursos interessantes do Aspose.Slides para .NET para realizar mala direta em apresentações. Seguindo o guia passo a passo, você poderá criar apresentações dinâmicas e personalizadas sem esforço. Aprimore sua experiência de desenvolvimento .NET com o Aspose.Slides para gerar apresentações de forma integrada.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přidat hypertextové odkazy a formátovat text v PowerPointu pomocí Aspose.Slides pro Python
 
 ## Zavedení
@@ -216,11 +211,3 @@ Jste připraveni posunout svou prezentační hru na další úroveň? Zkuste tat
    - Ano, pomocí Aspose.Slides můžete v PowerPointu použít hypertextové odkazy na různé textové prvky.
 3. **Jaké jsou některé běžné problémy při nastavování Aspose.Slides pro Python?**
    - Ujistěte se, že máte správnou verzi Pythonu a že jsou všechny závislosti správně nainstalovány.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

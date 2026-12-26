@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 在 Aspose.Slides for .NET 中嵌入自訂 HTML 標題和字體
 
 ## 介紹
@@ -162,11 +157,3 @@ public class CustomHeaderAndFontsController : EmbedAllFontsHtmlController
 - [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 
 踏上使用 Aspose.Slides 增強文件簡報的旅程，並完全控制內容線上顯示的方式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

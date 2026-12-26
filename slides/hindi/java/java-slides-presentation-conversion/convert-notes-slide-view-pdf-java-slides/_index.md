@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में नोट्स स्लाइड दृश्य को पीडीएफ में बदलें
-
 
 ## जावा स्लाइड्स में नोट्स स्लाइड दृश्य को पीडीएफ में बदलने का परिचय
 
@@ -114,11 +107,3 @@ options.setNotesPosition(NotesPositions.RightFull);
 ### मैं अधिक दस्तावेज और उदाहरण कहां पा सकता हूं?
 
 आप Aspose.Slides for Java के लिए विस्तृत दस्तावेज़ और उदाहरण यहां पा सकते हैं [यहाँ](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เอฟเฟกต์การเปลี่ยนภาพสไลด์
-
 
 ## การแนะนำ:
 
@@ -45,11 +38,3 @@
 เรียนรู้วิธีตั้งค่าประเภทการเปลี่ยนภาพบนสไลด์โดยใช้ Aspose.Slides สำหรับ .NET คำแนะนำทีละขั้นตอนพร้อมตัวอย่างโค้ด ปรับปรุงการนำเสนอของคุณตอนนี้! 
 ### [การเปลี่ยนสไลด์แบบง่าย](./simple-slide-transitions/)
 เรียนรู้วิธีการปรับปรุงการนำเสนอ PowerPoint ของคุณด้วยการเปลี่ยนสไลด์ง่ายๆ โดยใช้ Aspose.Slides สำหรับ .NET คำแนะนำทีละขั้นตอนพร้อมโค้ดต้นฉบับ ดึงดูดผู้ชมด้วยภาพที่สวยงาม!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

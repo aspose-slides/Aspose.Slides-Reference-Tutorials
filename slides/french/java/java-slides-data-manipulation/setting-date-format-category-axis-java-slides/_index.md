@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définition du format de date pour l'axe des catégories dans les diapositives Java
-
 
 ## Introduction à la définition du format de date pour l'axe des catégories dans les diapositives Java
 
@@ -147,11 +140,3 @@ Oui, vous pouvez définir différents formats de date pour les axes de catégori
 ### Comment ajouter plus de points de données au graphique ?
 
 Pour ajouter plus de points de données au graphique, utilisez le `getDataPoints().addDataPointForLineSeries` méthode sur la série de données et fournir les valeurs des données.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

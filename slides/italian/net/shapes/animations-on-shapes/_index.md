@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creazione di effetti di testo animati in PowerPoint con Aspose.Slides
 
 Aspose.Slides per .NET offre potenti funzionalità per la creazione di effetti di testo animati nelle presentazioni di PowerPoint a livello di codice. Questo esempio illustra come creare una casella di testo con effetti di animazione, incluso un percorso di movimento personalizzato attivato dal clic di un pulsante. Il codice crea una presentazione con una forma rettangolare contenente testo, applica un'animazione PathFootball e aggiunge un percorso di movimento personalizzato definito dall'utente che può essere attivato in modo interattivo.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/animations-on-shapes" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Istruzioni per l'installazione
 
 1. Installa Aspose.Slides per .NET utilizzando uno dei seguenti metodi:
@@ -53,11 +42,3 @@ Aspose.Slides per .NET offre potenti funzionalità per la creazione di effetti d
 
 - [Documentazione di Aspose.Slides per .NET](https://docs.aspose.com/slides/net/)
 - [Riferimento API Aspose.Slides per .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

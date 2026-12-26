@@ -5,29 +5,11 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 ## Introduzione 
  
 Le tabelle in PowerPoint sono essenziali per presentare dati strutturati in modo chiaro e organizzato. Consentono di visualizzare informazioni come statistiche, confronti o dettagli in un formato visivamente accattivante. PowerPoint offre strumenti versatili per la progettazione di tabelle che consentono di personalizzare colori, bordi e stili in base al tema della presentazione. Che si tratti di creare report aziendali, presentazioni accademiche o cronologie di progetti, padroneggiare le tabelle può migliorare significativamente la chiarezza e l'impatto delle diapositive.  
 
 Dall'inserimento di una semplice griglia alla progettazione di tabelle di dati complesse, PowerPoint offre potenti funzionalità per soddisfare le tue esigenze. Puoi facilmente aggiungere intestazioni, regolare la spaziatura delle celle, unire celle e applicare la formattazione per una migliore leggibilità. Sfruttando questi strumenti, puoi garantire che le tue tabelle siano sia informative che visivamente accattivanti, aiutando il tuo pubblico a cogliere facilmente i concetti chiave.
-
-{{< tutorial-card link="./add-image-inside-table-cell/" title="Aggiungere immagini alle celle di tabella in PowerPoint con Aspose.Slides" imgSrc="./add-image-inside-table-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./merge-cell/" title="Crea e formatta tabelle in PowerPoint con Aspose.Slides" imgSrc="./merge-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./standard-tables/" title="Crea tabelle standardizzate in PowerPoint con Aspose.Slides" imgSrc="./standard-tables/images/thumb.png" >}}
-
-{{< tutorial-card link="./table-transparency/" title="Imposta la trasparenza della tabella in PowerPoint con Aspose.Slides" imgSrc="./table-transparency/images/thumb.png" >}}
-
-{{< tutorial-card link="./table-with-cell-borders/" title="Creazione di tabelle senza bordi nelle presentazioni di PowerPoint" imgSrc="./table-with-cell-borders/images/thumb.png" >}}
-
-{{< tutorial-card link="./vertically-align-text/" title="Creazione di tabelle con testo verticale nelle presentazioni di PowerPoint" imgSrc="./vertically-align-text/images/thumb.png" >}}
 
 ## Altri tutorial
 
@@ -104,11 +86,3 @@ Scopri come padroneggiare la formattazione del testo nelle tabelle di PowerPoint
 - [Scarica Aspose.Slides per Net](https://releases.aspose.com/slides/net/)
 - [Supporto gratuito](https://forum.aspose.com/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

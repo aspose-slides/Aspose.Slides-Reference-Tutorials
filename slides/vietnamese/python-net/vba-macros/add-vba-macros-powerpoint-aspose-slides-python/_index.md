@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thêm Macro VBA vào PowerPoint bằng Aspose.Slides & Python
 
 ## Giới thiệu
@@ -200,11 +195,3 @@ Sẵn sàng để tiến xa hơn? Hãy thử áp dụng các kỹ thuật này v
 - **Mua**: Khám phá các tùy chọn cấp phép trên [Trang mua hàng Aspose](https://purchase.aspose.com/buy).
 - **Dùng thử miễn phí**: Dùng thử các tính năng miễn phí tại [Bản dùng thử miễn phí của Aspose](https://releases.aspose.com/slides/python-net/).
 - **Giấy phép tạm thời**: Nộp đơn xin cấp giấy phép tạm thời trên trang web Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

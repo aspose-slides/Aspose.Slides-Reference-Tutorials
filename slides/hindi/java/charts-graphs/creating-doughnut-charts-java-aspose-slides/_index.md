@@ -65,11 +65,6 @@ url: /hi/java/charts-graphs/creating-doughnut-charts-java-aspose-slides/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा में Aspose.Slides का उपयोग करके डोनट चार्ट कैसे बनाएं
 
 ## परिचय
@@ -233,12 +228,3 @@ A: हाँ। डेटाबेस या REST API से डेटा प्
 ## संबंधित ट्यूटोरियल
 - [जावा के लिए Aspose.Slides का उपयोग करके PowerPoint में चार्ट कैसे जोड़ें: चरण‑दर‑चरण गाइड](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [जावा में Aspose.Slides के साथ चार्ट कैसे बनाएं: एक व्यापक गाइड](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

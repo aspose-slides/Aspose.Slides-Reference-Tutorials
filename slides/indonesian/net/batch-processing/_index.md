@@ -5,11 +5,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Pemrosesan Batch PowerPoint untuk Aspose.Slides .NET
 
 Tutorial pemrosesan batch kami menunjukkan kepada Anda cara bekerja secara efisien dengan beberapa file PowerPoint menggunakan Aspose.Slides dalam .NET. Panduan praktis ini menunjukkan teknik untuk konversi file massal, penerapan alur kerja otomatisasi, dan pembuatan operasi terjadwal untuk manipulasi presentasi. Setiap tutorial mencakup contoh kode C# yang berfungsi untuk skenario pemrosesan batch umum, membantu Anda membangun sistem tangguh yang dapat menangani pemrosesan presentasi bervolume tinggi dengan intervensi manual minimal.
@@ -29,11 +24,3 @@ Pelajari cara mengotomatiskan presentasi PowerPoint dengan .NET dan Aspose.Slide
 - [Unduh Aspose.Slides untuk Net](https://releases.aspose.com/slides/net/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

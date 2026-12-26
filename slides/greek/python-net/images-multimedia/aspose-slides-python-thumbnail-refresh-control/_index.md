@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τον έλεγχο ανανέωσης μικρογραφιών με το Aspose.Slides Python
 
 ## Εισαγωγή
@@ -156,11 +151,3 @@ def refresh_thumbnail_presentation():
 - **Υποστήριξη**Για περαιτέρω βοήθεια, επικοινωνήστε με την ομάδα υποστήριξης στο φόρουμ τους.
 
 Βουτήξτε στο Aspose.Slides και ανακαλύψτε τις ισχυρές δυνατότητές του για να βελτιώσετε τη ροή εργασίας διαχείρισης παρουσιάσεων!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

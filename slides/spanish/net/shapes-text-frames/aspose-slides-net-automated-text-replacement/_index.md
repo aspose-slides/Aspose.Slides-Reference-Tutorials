@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizar el reemplazo de texto en diapositivas de PowerPoint con Aspose.Slides para .NET
 
 ## Introducción
@@ -185,11 +180,3 @@ Para mayor exploración y funciones avanzadas:
 - [Foro de soporte de la comunidad](https://forum.aspose.com/c/slides/11)
 
 ¡Adopte el poder de la automatización con Aspose.Slides para .NET y transforme su forma de gestionar sus presentaciones hoy mismo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

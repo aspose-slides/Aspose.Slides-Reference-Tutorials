@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Merender Emoji dan Karakter Khusus di Aspose.Slides
 
 ## Perkenalan
@@ -59,11 +53,3 @@ Ya, jelajahi uji coba gratis [Di Sini](https://releases.aspose.com/) untuk meras
 Bergabunglah dengan komunitas Aspose.Slides [forum](https://forum.aspose.com/c/slides/11) untuk bantuan dan diskusi.
 ### Bisakah saya menggunakan Aspose.Slides tanpa lisensi permanen?
 Ya, dapatkan lisensi sementara [Di Sini](https://purchase.aspose.com/temporary-license/) untuk penggunaan jangka pendek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

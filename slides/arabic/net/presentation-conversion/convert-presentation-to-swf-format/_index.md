@@ -7,14 +7,7 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل العرض التقديمي إلى تنسيق SWF
-
 
 في عصرنا الرقمي، تُعدّ العروض التقديمية متعددة الوسائط وسيلة تواصل فعّالة. قد ترغب أحيانًا في مشاركة عروضك التقديمية بطريقة أكثر ديناميكية، مثل تحويلها إلى صيغة SWF (Shockwave Flash). سيرشدك هذا الدليل خلال عملية تحويل عرض تقديمي إلى صيغة SWF باستخدام Aspose.Slides لـ .NET.
 
@@ -119,12 +112,3 @@ SWF (Shockwave Flash) هو تنسيق الوسائط المتعددة المست
 
 ### أين يمكنني الحصول على الدعم لـ Aspose.Slides لـ .NET؟
 إذا كان لديك أي أسئلة أو تحتاج إلى مساعدة، يمكنك زيارة [منتدى Aspose.Slides لـ .NET](https://forum.aspose.com/) للحصول على الدعم والمساعدة المجتمعية.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

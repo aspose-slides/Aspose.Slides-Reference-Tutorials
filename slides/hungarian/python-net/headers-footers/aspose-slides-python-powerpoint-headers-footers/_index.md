@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint fejlécek és láblécek kezelése az Aspose.Slides segítségével Pythonban
 
 ## Bevezetés
@@ -181,11 +176,3 @@ A5: Python szkriptek használata prezentációk programozott módosításához, 
 - **Támogatási fórum**: [Aspose közösségi támogatás](https://forum.aspose.com/c/slides/11)
 
 Ezt az útmutatót követve hatékonyan kezelheted a prezentációs elemeket az Aspose.Slides for Python segítségével, és könnyedén készíthetsz professzionális diákat. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

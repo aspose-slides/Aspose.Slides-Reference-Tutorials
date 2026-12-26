@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formeln in Java-Folien berechnen
-
 
 ## Einführung in die Berechnung von Formeln in Java-Folien mit Aspose.Slides
 
@@ -122,12 +115,3 @@ Sie können Werte für Diagrammdatenzellen mithilfe der `setValue` Methode der `
 ### Wie berechne ich Formeln in einer Arbeitsmappe?
 
 Sie können Formeln in einer Arbeitsmappe berechnen, indem Sie `calculateFormulas` Methode der `IChartDataWorkbook` in Aspose.Slides.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

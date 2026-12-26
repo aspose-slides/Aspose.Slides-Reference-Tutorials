@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Slides ile Sunum Oluşturma ve Şekillendirmeye Yönelik Adım Adım Kılavuz
 
 ## giriiş
@@ -228,11 +223,3 @@ public class SavePresentation {
 1. **Otomatik Rapor Oluşturma**: Dinamik verilerle raporları otomatik olarak oluşturun ve dağıtın.
 2. **Eğitim Araçları**:Eğitim amaçlı özel sunumlar üreten uygulamalar geliştirin.
 3. **Pazarlama Kampanyaları**:Pazarlama çabalarını desteklemek için görsel olarak çekici sunumlar tasarlayın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

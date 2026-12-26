@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formgeometrie und Positionierung in Folien mit Aspose.Slides
-
 
 ## Einführung
 
@@ -59,11 +52,3 @@ Erfahren Sie, wie Sie mit Aspose.Slides Licht-Rig-Daten effizient in Präsentati
 Erfahren Sie, wie Sie Ihre Präsentationsfolien mit Aspose.Slides mit effektiven Abschrägungsdaten optimieren. Eine umfassende Anleitung mit Schritt-für-Schritt-Anleitung und Beispielcode.
 ### [Formen in Präsentationsfolien mit Aspose.Slides ausblenden](./hiding-shapes/)
 Erfahren Sie, wie Sie mit Aspose.Slides für .NET Formen in Präsentationsfolien ausblenden. Schritt-für-Schritt-Anleitung mit Quellcode, FAQs und Best Practices für dynamische Präsentationen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

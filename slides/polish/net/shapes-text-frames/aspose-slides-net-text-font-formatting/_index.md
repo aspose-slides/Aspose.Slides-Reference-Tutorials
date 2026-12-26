@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanuj formatowanie tekstu i czcionek w prezentacjach przy użyciu Aspose.Slides dla .NET
 
 dzisiejszej erze cyfrowej tworzenie atrakcyjnych wizualnie prezentacji jest kluczowe — czy to na spotkania biznesowe, wykłady edukacyjne, czy projekty osobiste. Skuteczne projektowanie prezentacji często opiera się na umiejętności formatowania tekstu w kształtach, takich jak prostokąty lub okręgi. Ten samouczek przeprowadzi Cię przez korzystanie z **Aspose.Slides dla .NET** aby uatrakcyjnić swoje slajdy dzięki niestandardowemu tekstowi i stylom czcionek.
@@ -204,11 +199,3 @@ Możesz eksperymentować dalej, eksperymentując z dodatkowymi funkcjami, takimi
 - [Kup licencję](https://purchase.aspose.com/buy)
 - [Bezpłatna wersja próbna](https://releases.aspose.com/slides/net/)
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

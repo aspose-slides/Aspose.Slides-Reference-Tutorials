@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء المخططات البيانية وتخصيصها باستخدام Aspose.Slides .NET: عرض النسب المئوية كعناوين
 
 ## مقدمة
@@ -191,11 +186,3 @@ presentation.Save(outputDir + "/DisplayPercentageAsLabels_out.pptx", SaveFormat.
 
 **س3: هل من الممكن تصدير المخططات التي تم إنشاؤها باستخدام Aspose.Slides إلى تنسيقات أخرى؟**
 ج٣: بالتأكيد! يمكنك تصدير العروض التقديمية التي تحتوي على مخططاتك المُخصصة إلى صيغ مُختلفة، مثل ملفات PDF والصور، باستخدام إمكانيات المكتبة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

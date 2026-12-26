@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Festlegen lokaler Schrifthöhenwerte in PowerPoint mit Java
 
 ## Einführung
@@ -73,11 +67,3 @@ Ja, Sie können eine kostenlose Testversion erhalten [Hier](https://releases.asp
 Für Unterstützung besuchen Sie die [Aspose.Slides-Forum](https://forum.aspose.com/c/slides/11).
 ### Wo kann ich eine Lizenz für Aspose.Slides für Java erwerben?
 Sie können eine Lizenz erwerben [Hier](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

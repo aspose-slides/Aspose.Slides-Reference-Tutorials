@@ -66,10 +66,6 @@ url: /id/java/animations-transitions/set-zoom-levels-powerpoint-aspose-slides-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atur zoom slide PowerPoint dengan Aspose.Slides untuk Java – panduan
 
 ## Pendahuluan
@@ -253,11 +249,3 @@ Jelajahi sumber daya ini untuk memperdalam pemahaman Anda dan meningkatkan prese
 - [Cara Mengubah Tampilan Slide Master di PowerPoint Secara Programatis Menggunakan Aspose.Slides untuk Java](/slides/java/animations-transitions/set-presentation-view-type-aspose-slides-java/)
 - [Buat Thumbnail Catatan Slide PowerPoint Menggunakan Aspose.Slides untuk Java](/slides/java/headers-footers-notes/create-powerpoint-slide-notes-thumbnail-aspose-slides-java/)
 - [Cara Mengonversi Slide PowerPoint ke PDF dengan Catatan Menggunakan Aspose.Slides untuk Java](/slides/java/presentation-operations/convert-powerpoint-slide-to-pdf-notes-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

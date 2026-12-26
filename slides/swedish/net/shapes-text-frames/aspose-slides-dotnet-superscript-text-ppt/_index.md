@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man lägger till upphöjd text i PowerPoint med hjälp av Aspose.Slides för .NET
 
 ## Introduktion
@@ -170,11 +165,3 @@ Ja, du kan också implementera nedsänkt text, fetstil eller kursiv stil och mer
 - **Gratis provperiod**Testa funktioner gratis med hjälp av testversionen som finns tillgänglig på [Utgåvor](https://releases.aspose.com/slides/net/).
 - **Tillfällig licens**Begär tillfällig åtkomst om det behövs på [Aspose tillfällig licens](https://purchase.aspose.com/temporary-license/).
 - **Stöd**Delta i diskussioner och sök hjälp med [Aspose-forumet](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

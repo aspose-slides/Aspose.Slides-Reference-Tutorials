@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # نسخ الشريحة إلى موقع دقيق في عرض تقديمي مختلف
-
 
 ## مقدمة إلى Aspose.Slides لـ .NET
 
@@ -102,11 +95,3 @@ destinationPresentation.Save("modified.pptx", SaveFormat.Pptx);
 ### أين يمكنني العثور على مزيد من الوثائق والأمثلة لـ Aspose.Slides؟
 
 يمكنك العثور على وثائق وأمثلة شاملة لـ Aspose.Slides لـ .NET في الوثائق: [توثيق Aspose.Slides لـ .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

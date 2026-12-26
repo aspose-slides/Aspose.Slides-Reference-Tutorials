@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการคุณสมบัติแผนภูมิใน Java Slides
-
 
 ## การแนะนำการจัดการคุณสมบัติและแผนภูมิใน Java Slides โดยใช้ Aspose.Slides
 
@@ -206,11 +199,3 @@ presentation.save(dataDir + "Rotation3D_out.pptx", SaveFormat.Pptx);
 ### ฉันสามารถปรับแต่งคุณสมบัติ 3D อะไรได้อีกบ้าง
 
 คุณสามารถสำรวจคุณสมบัติ 3 มิติอื่นๆ ของแผนภูมิ เช่น ความลึก มุมมอง และแสง โดยอ้างอิงจากเอกสาร Aspose.Slides
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

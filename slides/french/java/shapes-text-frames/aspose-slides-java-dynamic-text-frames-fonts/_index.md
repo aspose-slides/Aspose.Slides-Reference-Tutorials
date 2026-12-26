@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides pour Java : maîtriser les cadres de texte dynamiques et les styles de police
 
 Dans le paysage numérique actuel, créer des présentations percutantes est essentiel pour une communication efficace, qu'il s'agisse d'un pitch commercial ou d'une conférence universitaire. Automatiser et personnaliser ces tâches avec Java peut accroître votre productivité. **Aspose.Slides pour Java**— une bibliothèque robuste permettant aux développeurs de créer, modifier et enregistrer facilement des présentations. Ce tutoriel vous guidera dans la création de cadres de texte dynamiques et la personnalisation des polices de vos présentations avec Aspose.Slides pour Java.
@@ -236,11 +231,3 @@ public class Feature6 {
 ### Conclusion
 
 En maîtrisant Aspose.Slides pour Java, vous pouvez considérablement améliorer votre processus de création de présentations. Automatiser la personnalisation des blocs de texte permet non seulement de gagner du temps, mais aussi d'assurer la cohérence entre les différentes diapositives et projets. Grâce aux compétences acquises grâce à ce tutoriel, vous serez parfaitement équipé pour répondre facilement à un large éventail de besoins en matière de présentation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

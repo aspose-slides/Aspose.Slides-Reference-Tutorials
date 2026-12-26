@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создавать и настраивать диаграммы в презентациях .NET с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -190,11 +185,3 @@ Aspose.Slides легко интегрируется с другими систе
 - **Поддерживать:** [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 С этим руководством вы хорошо подготовлены к использованию Aspose.Slides для создания профессиональных презентаций с динамическими диаграммами в .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

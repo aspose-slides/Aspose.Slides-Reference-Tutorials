@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Aspose.Slides dla dynamicznych kształtów PowerPoint
 ## Tworzenie i stylizowanie slajdów w Pythonie: kompleksowy przewodnik
 ### Wstęp
@@ -152,11 +147,3 @@ Opanowanie tworzenia i stylizacji kształtów za pomocą Aspose.Slides for Pytho
    - Tak, użyj `FillType.GRADIENT` zamiast `FILL_TYPE.SOLID`.
 3. **Co się stanie, jeśli moje kształty się nałożą?**
    - Dostosuj położenie kształtów i kolejność warstw za pomocą właściwości z-order.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

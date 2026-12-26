@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET で隠しスライドを含む PowerPoint を PDF に変換する
 
 ## 導入
@@ -153,11 +148,3 @@ PdfOptions をカスタマイズし、Aspose.Slides が提供する他の機能�
 - [サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 今すぐこのソリューションを実装して、プレゼンテーション管理プロセスを合理化してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat Thumbnail Slide PowerPoint Menggunakan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -145,11 +140,3 @@ Untuk eksplorasi dan dukungan lebih lanjut:
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
 
 Manfaatkan kekuatan Aspose.Slides untuk Python untuk membuka potensi baru dalam proyek presentasi Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

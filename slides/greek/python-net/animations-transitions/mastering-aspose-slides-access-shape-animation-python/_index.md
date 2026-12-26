@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πρόσβαση σε εφέ κίνησης σχήματος σε Python με το Aspose.Slides
 
 ## Εισαγωγή
@@ -155,11 +150,3 @@ master_shape_effects = slide.layout_slide.master_slide.timeline.main_sequence.ge
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
 
 Ακολουθώντας αυτό το σεμινάριο, θα πρέπει πλέον να έχετε μια σταθερή βάση για την εργασία με κινούμενα σχέδια παρουσίασης χρησιμοποιώντας το Aspose.Slides για Python. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

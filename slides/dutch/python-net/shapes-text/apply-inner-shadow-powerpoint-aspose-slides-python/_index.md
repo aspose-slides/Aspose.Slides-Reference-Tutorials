@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Innerlijke schaduw toepassen in PowerPoint met Aspose.Slides voor Python
 
 ## Invoering
@@ -186,11 +181,3 @@ A5: Gebruik `pres.save()` methode met het juiste bestandspad en de juiste indeli
 - **Aankoop**: [Koop Aspose.Slides](https://purchase.aspose.com/buy)
 - **Gratis proefperiode**: [Aspose gratis proefversies](https://releases.aspose.com/slides/python-net/)
 - **Tijdelijke licentie**: [Een tijdelijke licentie verkrijgen](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

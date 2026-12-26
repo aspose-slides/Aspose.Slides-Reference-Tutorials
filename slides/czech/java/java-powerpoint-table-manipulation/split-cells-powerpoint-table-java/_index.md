@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozdělení buněk v tabulce PowerPointu pomocí Javy
 
 ## Zavedení
@@ -103,11 +97,3 @@ Ano, můžete získat bezplatnou zkušební verzi od [zde](https://releases.aspo
 Podporu můžete získat na fóru Aspose.Slides. [zde](https://forum.aspose.com/c/slides/11).
 ### Mohu získat dočasnou licenci pro Aspose.Slides pro Javu?
 Ano, můžete získat dočasnou licenci od [zde](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Rijen en kolommen in diagrammen omwisselen met Aspose.Slides voor .NET
 
 ## Invoering
@@ -183,11 +178,3 @@ A5: U kunt hulp zoeken via de [Aspose Ondersteuningsforum](https://forum.aspose.
 - **Aankoop- en proeflicenties:** Informatie beschikbaar op [Aspose Aankoop](https://purchase.aspose.com/buy) En [Gratis proefperiodes](https://releases.aspose.com/slides/net/).
 
 Deze uitgebreide handleiding helpt u bij het effectief wisselen van rijen en kolommen in diagrammen met behulp van Aspose.Slides voor .NET, waardoor de mogelijkheden voor uw gegevenspresentatie worden verbeterd.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

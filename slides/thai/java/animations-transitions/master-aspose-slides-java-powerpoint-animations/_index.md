@@ -64,11 +64,6 @@ url: /th/java/animations-transitions/master-aspose-slides-java-powerpoint-animat
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีทำให้ PowerPoint เคลื่อนไหวด้วย Aspose.Slides ใน Java – โหลดและทำให้การนำเสนอเคลื่อนไหวได้อย่างง่ายดาย
 
 ## บทนำ
@@ -322,17 +317,8 @@ try {
 **ทดสอบกับ:** Aspose.Slides for Java 25.4 (jdk16)  
 **ผู้เขียน:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [aspose slides maven - สร้างการเคลื่อนไหวสไลด์ขั้นสูงใน Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [สร้าง Powerpoint แบบไดนามิกใน Java – คู่มือประเภทการเคลื่อนไหวของ Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [เชี่ยวชาญ Aspose.Slides Java สำหรับการนำเสนอ PowerPoint แบบไดนามิก: คู่มือฉบับสมบูรณ์](/slides/java/data-integration/aspose-slides-java-dynamic-presentations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

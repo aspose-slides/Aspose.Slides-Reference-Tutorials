@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PowerPoint 中對形狀套用斜面效果
 
 ## 介紹
@@ -100,11 +94,3 @@ Aspose.Slides 提供免費試用版，您可以從 [這裡](https://releases.asp
 是的，Aspose.Slides for Java 可讓您套用各種 3D 效果，包括深度、燈光和相機效果。
 ### 在哪裡可以獲得 Aspose.Slides for Java 的支援？
 您可以從 Aspose 社群和支援團隊獲得支持 [支援論壇](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

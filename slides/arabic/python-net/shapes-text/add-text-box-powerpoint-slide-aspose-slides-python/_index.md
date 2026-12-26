@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة مربع نص إلى شرائح PowerPoint باستخدام Aspose.Slides في Python
 
 ## مقدمة
@@ -178,11 +173,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/text_TextBox_out.pptx")
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 استكشف هذه الموارد لتعميق فهمك وتطوير مهاراتك مع Aspose.Slides لبايثون. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

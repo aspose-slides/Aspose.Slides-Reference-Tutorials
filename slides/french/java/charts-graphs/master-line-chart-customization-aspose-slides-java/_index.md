@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la personnalisation des graphiques en courbes en Java avec Aspose.Slides
 
 ## Introduction
@@ -291,11 +286,3 @@ Ce code enregistre votre présentation personnalisée sous forme de fichier PPTX
 ## Conclusion
 
 En suivant ce guide, vous pourrez utiliser efficacement Aspose.Slides pour Java pour créer et personnaliser des graphiques en courbes dans vos présentations. Testez différents éléments et styles de graphiques pour améliorer l'attrait visuel de vos données.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

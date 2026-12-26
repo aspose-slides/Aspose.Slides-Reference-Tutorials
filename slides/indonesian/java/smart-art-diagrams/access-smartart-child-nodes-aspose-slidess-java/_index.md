@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengakses Node Anak SmartArt dengan Aspose.Slides untuk Java: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -176,11 +171,3 @@ A5: Ya, aplikasi ini mendukung beragam format PowerPoint dari berbagai versi, me
 ## Sumber daya
 - **Dokumentasi**: [Referensi Aspose.Slides untuk Java](https://reference.aspose.com/slides/java/)
 - **Unduh**: [Rilis Terbaru](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

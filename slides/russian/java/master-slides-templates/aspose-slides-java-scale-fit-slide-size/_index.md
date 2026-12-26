@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение размера слайда и масштабирования в Aspose.Slides для Java
 ## Введение
 Испытываете трудности с подгонкой содержимого презентации под определенные размеры слайда? С Aspose.Slides для Java вы можете легко задать размеры слайдов и использовать функцию «Подгонка масштаба», чтобы обеспечить идеальную подгонку содержимого. Это всеобъемлющее руководство покажет вам, как эффективно реализовать эти настройки в ваших презентациях.
@@ -128,11 +123,3 @@ A5: Да, если вы правильно настроили свой прое�
 - **Варианты покупки**: Рассмотрите возможность приобретения лицензии для бесперебойного доступа на [Покупка Aspose](https://purchase.aspose.com/buy).
 - **Бесплатная пробная версия и лицензирование**: Начните с бесплатной пробной версии или запросите временную лицензию через [Бесплатная пробная версия Aspose](https://releases.aspose.com/slides/java/) и [Временная лицензия](https://purchase.aspose.com/temporary-license/).
 - **Поддержка сообщества**: Присоединяйтесь к обсуждениям и обращайтесь за помощью на [Форум Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

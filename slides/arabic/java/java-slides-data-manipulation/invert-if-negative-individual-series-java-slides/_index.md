@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عكس إذا كان سلبيًا لسلسلة فردية في شرائح Java
-
 
 ## مقدمة لعكس إذا كانت سلبية لسلاسل فردية في شرائح Java
 
@@ -139,11 +132,3 @@ finally
 ### أين يمكنني الوصول إلى وثائق Aspose.Slides لـ Java؟
 
 يمكنك الوصول إلى وثائق Aspose.Slides لـ Java على [هنا](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

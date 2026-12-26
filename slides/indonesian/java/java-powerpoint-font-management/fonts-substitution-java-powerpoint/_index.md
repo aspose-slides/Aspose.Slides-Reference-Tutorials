@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Substitusi Font di Java PowerPoint
 
 ## Perkenalan
@@ -98,11 +92,3 @@ Aspose.Slides dioptimalkan untuk kinerja, memastikan proses penggantian font yan
 
 ### Apakah dukungan teknis tersedia untuk pengguna Aspose.Slides?
 Ya, Aspose menawarkan dukungan teknis yang komprehensif untuk pengguna Aspose.Slides melalui forum khusus, menyediakan bantuan dan panduan untuk implementasi dan pemecahan masalah.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

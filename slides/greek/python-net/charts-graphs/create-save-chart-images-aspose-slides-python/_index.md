@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε και να αποθηκεύσετε εικόνες γραφημάτων χρησιμοποιώντας το Aspose.Slides σε Python: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -174,11 +169,3 @@ A5: Το Aspose.Slides υποστηρίζει την εξαγωγή παρουσ
 ## Πόροι
 - **Απόδειξη με έγγραφα**: [Aspose.Slides για Python](https://reference.aspose.com/slides/python-net/)
 - **Λήψη**: [Σελίδα κυκλοφοριών](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

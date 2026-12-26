@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Výukové programy pro práci s tvary a textem v PowerPointu pro Aspose.Slides v Javě
 
 Naše tutoriály o tvarech a manipulaci s textem poskytují podrobné pokyny pro vytváření a úpravu prvků prezentace v Javě. Postupujte podle těchto praktických návodů a naučte se, jak přidávat různé tvary, vytvářet a formátovat textové rámečky, aplikovat textové efekty a implementovat dynamický textový obsah. Tyto tutoriály obsahují kompletní příklady kódu Java pro běžné operace s tvary a textem, které vám pomohou vytvářet aplikace, které dokáží přesně ovládat obsah PowerPointu pomocí profesionální typografie a designových prvků.
@@ -269,11 +264,3 @@ Naučte se, jak otáčet text v PowerPointových slidech pomocí Aspose.Slides p
 - [Stáhněte si Aspose.Slides pro Javu](https://releases.aspose.com/slides/java/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การสร้างและปรับแต่งงานนำเสนอด้วย Aspose.Slides Java
 
 ## การแนะนำ
@@ -203,11 +198,3 @@ pres.save(YOUR_OUTPUT_DIRECTORY + "/Bavel_out.pptx", SaveFormat.Pptx);
 - ตรวจสอบการใช้หน่วยความจำระหว่างการจัดการการนำเสนอ
 
 ด้วยการใช้การเพิ่มประสิทธิภาพเหล่านี้ คุณสามารถเพิ่มทั้งความเร็วและประสิทธิภาพให้กับแอปพลิเคชันการนำเสนอที่ใช้ Java ได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment gérer les polices intégrées dans PowerPoint avec Aspose.Slides pour Python
 
 ## Introduction
@@ -169,11 +164,3 @@ Nous vous encourageons à mettre en œuvre ces techniques dans vos projets et à
 - **Essai gratuit :** [Téléchargements Aspose.Slides Python .NET](https://releases.aspose.com/slides/python-net/)
 - **Licence temporaire :** [Obtenir une licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien:** [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

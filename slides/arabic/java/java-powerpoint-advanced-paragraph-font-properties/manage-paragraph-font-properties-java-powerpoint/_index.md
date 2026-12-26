@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدارة خصائص خط الفقرة في Java PowerPoint
 
 ## مقدمة
@@ -121,11 +115,3 @@ if (presentation != null) presentation.dispose();
 نعم، يدعم Aspose.Slides for Java التعبئة المتدرجة للنص.
 ### ماذا لو أردت التراجع عن التغييرات؟
 قم بإعادة تحميل العرض التقديمي الأصلي أو احتفظ بنسخة احتياطية قبل إجراء التغييرات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

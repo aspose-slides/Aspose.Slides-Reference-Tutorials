@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحسين عروض PowerPoint التقديمية: ضغط الخطوط المضمنة باستخدام Aspose.Slides لـ .NET
 ## دليل تحسين الأداء
 **عنوان URL**:تحسين-بوربوينت-aspose-slides-net
@@ -145,11 +140,3 @@ Console.WriteLine("Result file size = {0:N0} bytes", fi.Length);
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 جرّب Aspose.Slides لـ .NET لتبسيط سير عمل عروضك التقديمية. شاركنا قصص نجاحك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

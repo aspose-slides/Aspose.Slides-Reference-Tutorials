@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa gradientfyllda ellipsformer i PowerPoint med Aspose.Slides
 
 Det här exemplet visar hur man programmatiskt skapar en PowerPoint-presentation som innehåller en ellipsform med en anpassad gradientfyllningseffekt. Koden skapar en ny presentation, lägger till en ellips på den första bilden och tillämpar en linjär gradientfyllning med röda och lila färgstopp. Aspose.Slides för .NET tillhandahåller ett omfattande API för att skapa och manipulera PowerPoint-presentationer med exakt kontroll över former, formatering och effekter.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/fill-shapes-gradient" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanvisningar
 
 1. Installera Aspose.Slides för .NET med någon av dessa metoder:
@@ -39,11 +28,3 @@ Det här exemplet visar hur man programmatiskt skapar en PowerPoint-presentation
 
 - [Aspose.Slides för .NET-dokumentation](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides för .NET API-referens](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

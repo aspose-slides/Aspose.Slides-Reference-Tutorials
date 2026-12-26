@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ekspor PowerPoint ke HTML Responsif Menggunakan Aspose.Slides untuk .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -141,11 +136,3 @@ A: Periksa dokumentasi atau forum seperti [Forum Dukungan Aspose](https://forum.
 - **Pembelian**:Pilihan lisensi ditemukan di [Aspose Pembelian](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis**: Mulailah dengan uji coba gratis dari [Unduhan Aspose](https://releases.aspose.com/slides/net/)
 - **Lisensi Sementara**: Minta lisensi sementara untuk akses fitur lengkap di [Aspose Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

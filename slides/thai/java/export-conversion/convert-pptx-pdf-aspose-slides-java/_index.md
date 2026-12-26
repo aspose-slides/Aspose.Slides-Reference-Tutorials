@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # แปลง PPTX เป็น PDF ด้วย Aspose.Slides Java
 
 ## วิธีการเรนเดอร์งานนำเสนอ PowerPoint เป็น PDF โดยใช้ Aspose.Slides Java
@@ -148,11 +143,3 @@ A5: ใช่ Aspose.Slides อนุญาตให้ปรับแต่ง�
 - **ฟอรั่มสนับสนุน**- [ชุมชนสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 หากทำตามคำแนะนำนี้ คุณจะสามารถผสาน Aspose.Slides Java เข้ากับโปรเจ็กต์ของคุณสำหรับการเรนเดอร์งานนำเสนอ PowerPoint เป็น PDF ได้อย่างมีประสิทธิภาพ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

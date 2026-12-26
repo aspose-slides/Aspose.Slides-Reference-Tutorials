@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Điều khiển phương tiện trình chiếu trong Java Slides
-
 
 ## Giới thiệu về Slide Show Media Controls trong Java Slides
 
@@ -116,11 +109,3 @@ Có, bạn có thể thiết lập `Looping` thuộc tính cho một khung video
 ### Có cách nào để thêm phụ đề hoặc chú thích vào video trong Java Slides không?
 
 Có, bạn có thể thêm phụ đề hoặc chú thích vào video trong Java Slides bằng cách thêm khung văn bản hoặc hình dạng vào slide chứa video. Sau đó, bạn có thể đồng bộ hóa văn bản với phát lại video bằng cách sử dụng cài đặt thời gian.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ustaw układ obszaru wykresu w programie PowerPoint za pomocą Aspose.Slides .NET
 
 ## Wstęp
@@ -150,11 +145,3 @@ Aby lepiej poznać możliwości Aspose.Slides, rozważ eksperymentowanie z dodat
 - **Forum wsparcia**:Włącz się w społeczność i uzyskaj wsparcie pod adresem [Fora Aspose](https://forum.aspose.com/c/slides/11)
 
 Dzięki temu samouczkowi jesteś teraz wyposażony, aby ulepszyć swoje prezentacje za pomocą Aspose.Slides .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

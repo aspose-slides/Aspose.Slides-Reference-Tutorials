@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 访问和修改演示文稿文档属性
 
 欢迎阅读本指南，了解如何使用 Aspose.Slides for Java 有效地管理演示文稿中的文档属性。本教程面向经验丰富的开发人员和初学者，旨在帮助您掌握在项目中运用 Aspose.Slides 所需的技能。
@@ -179,11 +174,3 @@ documentProperties.setLinksUpToDate（true）；
 - **支持：** [Aspose 论坛](https://forum.aspose.com/c/slides/11)
 
 有了本指南，您就能使用 Aspose.Slides for Java 轻松处理演示文稿中的文档属性。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

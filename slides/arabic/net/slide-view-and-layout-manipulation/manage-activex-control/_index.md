@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدارة عنصر تحكم ActiveX في PowerPoint
 
 عناصر تحكم ActiveX عناصر فعّالة تُحسّن وظائف وتفاعلية عروض PowerPoint التقديمية. تتيح لك هذه العناصر تضمين عناصر مثل مشغلات الوسائط المتعددة، ونماذج إدخال البيانات، وغيرها، والتحكم بها مباشرةً داخل شرائحك. في هذه المقالة، سنستكشف كيفية إدارة عناصر تحكم ActiveX في PowerPoint باستخدام Aspose.Slides for .NET، وهي مكتبة متعددة الاستخدامات تُمكّن من دمج ملفات PowerPoint والتحكم بها بسلاسة في تطبيقات .NET.
@@ -157,11 +151,3 @@ presentation.Save("modified.pptx", SaveFormat.Pptx);
 ### هل يمكنني إزالة عنصر تحكم ActiveX من شريحة؟
 
 نعم، يمكنك إزالة عنصر تحكم ActiveX من الشريحة باستخدام `Remove` طريقة `Shapes` المجموعة. مرر المرجع إلى `IOleObjectFrame` تمثيل عنصر التحكم كحجة لـ `Remove` الطريقة، وسيتم إزالة عنصر التحكم من الشريحة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

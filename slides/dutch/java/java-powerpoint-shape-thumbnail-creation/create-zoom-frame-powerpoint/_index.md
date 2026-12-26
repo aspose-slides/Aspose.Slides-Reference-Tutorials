@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zoomframe maken in PowerPoint
 
 ## Invoering
@@ -121,11 +115,3 @@ Ja, met Aspose.Slides kunt u verschillende eigenschappen van Zoom Frames aanpass
 Absoluut! Je kunt aangepaste afbeeldingen toevoegen aan Zoom Frames door afbeeldingsbestanden te lezen en toe te voegen aan de presentatie.
 ### Waar kan ik meer voorbeelden en documentatie vinden?
 Uitgebreide documentatie en voorbeelden vindt u op de [Aspose.Slides voor Java-documentatiepagina](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

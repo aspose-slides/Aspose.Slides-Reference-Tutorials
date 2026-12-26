@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kartendiagramm in Java-Folien
-
 
 ## Einführung in Kartendiagramme in Java-Folien mit Aspose.Slides für Java
 
@@ -139,11 +132,3 @@ Ja, Sie können beliebig viele Datenpunkte und Kategorien hinzufügen. Verwenden
 ### Wie integriere ich Aspose.Slides für Java in mein Projekt?
 
 Laden Sie die Bibliothek herunter von [Hier](https://releases.aspose.com/slides/java/) und fügen Sie es dem Klassenpfad Ihres Projekts hinzu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

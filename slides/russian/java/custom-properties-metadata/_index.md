@@ -5,11 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по пользовательским свойствам и метаданным PowerPoint для Aspose.Slides Java
 
 Наши руководства по пользовательским свойствам демонстрируют, как управлять метаданными документа с помощью Aspose.Slides в Java. Эти практические руководства покажут вам, как читать и записывать встроенные свойства документа, создавать пользовательские поля метаданных, внедрять системы категоризации и использовать метаданные для управления документами. Каждое руководство включает рабочие примеры кода Java для распространенных сценариев метаданных, помогая вам создавать приложения, которые поддерживают полную информацию о представлении для лучшей организации и поиска.
@@ -53,11 +48,3 @@
 - [Загрузить Aspose.Slides для Java](https://releases.aspose.com/slides/java/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

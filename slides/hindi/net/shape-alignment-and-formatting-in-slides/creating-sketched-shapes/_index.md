@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides के साथ आश्चर्यजनक स्केच्ड आकृतियाँ बनाएँ
 
 ## परिचय
@@ -82,11 +76,3 @@ pres.Save(outPptxFile, SaveFormat.Pptx);
 .NET के लिए Aspose.Slides खरीदने के लिए, यहां जाएं [खरीद पृष्ठ](https://purchase.aspose.com/buy).
 ### 5. क्या आप अस्थायी लाइसेंस प्रदान करते हैं?
 हां, अस्थायी लाइसेंस उपलब्ध हैं [यहाँ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

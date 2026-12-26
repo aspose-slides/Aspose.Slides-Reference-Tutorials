@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint에서 표 셀 내부에 이미지 추가
 
 ## 소개
@@ -112,11 +106,3 @@ Aspose.Slides는 JPEG, PNG, BMP 등 다양한 이미지 형식을 지원합니�
 참조할 수 있습니다 [선적 서류 비치](https://reference.aspose.com/slides/java/) 더 자세한 정보와 예를 보려면 클릭하세요.
 ### Java용 Aspose.Slides를 어떻게 구매할 수 있나요?
 에서 구매하실 수 있습니다 [Aspose 웹사이트](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

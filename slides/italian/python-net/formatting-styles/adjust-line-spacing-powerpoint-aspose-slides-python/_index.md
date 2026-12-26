@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Regolazione della spaziatura delle linee nelle diapositive di PowerPoint con Aspose.Slides per Python
 
 ## Introduzione
@@ -196,11 +191,3 @@ Questo tutorial ti ha fornito le competenze per regolare l'interlinea nelle diap
 - **Prova gratuita:** [Inizia con una prova gratuita](https://releases.aspose.com/slides/python-net/)
 - **Licenza temporanea:** [Richiedi una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto:** [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man använder Aspose.Slides .NET för att ställa in en extern arbetsbok som en diagramdatakälla
 ## Introduktion
 Att skapa visuellt tilltalande diagram i presentationer är avgörande för att effektivt kommunicera datadrivna insikter. Att hantera diagramdata separat från presentationsfiler kan vara besvärligt. Med Aspose.Slides för .NET kan du länka en extern arbetsbok som datakälla för dina diagram, vilket effektiviserar ditt arbetsflöde och håller dina data organiserade. Den här handledningen guidar dig genom att implementera funktionen "Ange diagramdata från extern arbetsbok" med Aspose.Slides .NET.
@@ -143,11 +138,3 @@ Vi uppmuntrar dig att prova att implementera dessa tekniker i dina projekt. För
 - [Gratis provperiod för utvärdering](https://releases.aspose.com/slides/net/)
 - [Begär tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

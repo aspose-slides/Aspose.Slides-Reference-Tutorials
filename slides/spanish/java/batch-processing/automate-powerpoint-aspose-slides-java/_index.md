@@ -72,11 +72,6 @@ url: /es/java/batch-processing/automate-powerpoint-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Eliminar recorte de imagen de PowerPoint con Aspose.Slides para Java – Guía completa para procesamiento por lotes
 
 ## Introducción
@@ -355,12 +350,3 @@ IShape shape = slide.getShapes().get_Item(0);
 - [Ajustar formas en PowerPoint usando Aspose.Slides para Java: Guía completa](/slides/java/shapes-text-frames/adjust-shapes-ppt-aspose-slides-java/)
 - [Procesar por lotes PowerPoint Java - Tutoriales para Aspose.Slides](/slides/java/batch-processing/)
 - [Automatizar clonación de formas en PowerPoint con Aspose.Slides Java: Guía completa](/slides/java/shapes-text-frames/automate-shape-cloning-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

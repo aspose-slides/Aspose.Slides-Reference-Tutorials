@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.Slides v Javě: Pokročilé techniky prezentací a správy textu
 
 ## Zavedení
@@ -233,11 +228,3 @@ Uložením prezentace zajistíte, že všechny změny budou zachovány pro budou
    ```
 
 **Parametry a účel metody:** Ten/Ta/To `SaveFormat` Výčet určuje formát, ve kterém se má prezentace uložit, například PPTX nebo PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

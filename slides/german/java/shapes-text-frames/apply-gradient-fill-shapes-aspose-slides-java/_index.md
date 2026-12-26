@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So wenden Sie mit Aspose.Slides Java eine Verlaufsfüllung auf Formen an
 Visuell ansprechende Präsentationen sind unerlässlich, egal ob Sie eine Idee vorstellen oder Ihre Arbeit präsentieren. Eine Möglichkeit, Ihre PowerPoint-Folien zu optimieren, ist die Anwendung von Verlaufsfüllungen auf Formen. In diesem Tutorial erfahren Sie, wie Sie mit der Java-Bibliothek Aspose.Slides eine beeindruckende Verlaufsfüllung auf eine Ellipsenform in einer PowerPoint-Präsentation anwenden.
 
@@ -168,11 +163,3 @@ A5: Erreichen Sie uns durch die [Aspose Support Forum](https://forum.aspose.com/
 - **Dokumentation:** Erfahren Sie mehr über die Funktionen von Aspose.Slides unter [Aspose-Dokumentation](https://reference.aspose.com/slides/java/).
 - **Herunterladen:** Holen Sie sich die neueste Version von [Veröffentlichungen](https://releases.aspose.com/slides/java/).
 - **Kaufen Sie eine Lizenz:** Kaufen Sie eine Lizenz für die kommerzielle Nutzung auf [Asposes Einkaufsseite](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

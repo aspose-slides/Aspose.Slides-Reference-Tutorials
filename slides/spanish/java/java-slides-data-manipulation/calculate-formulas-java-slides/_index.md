@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Calcular fórmulas en diapositivas de Java
-
 
 ## Introducción al cálculo de fórmulas en Java (diapositivas con Aspose.Slides)
 
@@ -122,12 +115,3 @@ Puede establecer valores para las celdas de datos del gráfico utilizando el `se
 ### ¿Cómo calculo fórmulas en un libro de trabajo?
 
 Puede calcular fórmulas en un libro de trabajo utilizando la `calculateFormulas` método de `IChartDataWorkbook` en Aspose.Slides.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

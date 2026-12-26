@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โคลนสไลด์ภายในงานนำเสนอเดียวกัน
-
 
 ## บทนำสู่ Aspose.Slides สำหรับ .NET
 
@@ -113,11 +106,3 @@ presentation.Save("ModifiedPresentation.pptx", SaveFormat.Pptx);
 ### ฉันสามารถหาข้อมูลเพิ่มเติมเกี่ยวกับ Aspose.Slides สำหรับ .NET ได้จากที่ใด
 
 สำหรับเอกสารและตัวอย่างโดยละเอียดเพิ่มเติม คุณสามารถเยี่ยมชมได้ที่ [เอกสาร Aspose.Slides สำหรับ .NET](https://reference-aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

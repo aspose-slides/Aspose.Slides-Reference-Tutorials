@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inner Shadow toepassen in Java PowerPoint-presentaties
 
 ## Invoering
@@ -102,11 +96,3 @@ U kunt verschillende vormen toevoegen met behulp van de `addAutoShape` methode e
 Ja, u kunt verschillende parameters van het schaduweffect, zoals de vervagingsradius, richting, afstand en kleur, naar wens aanpassen.
 ### Waar kan ik meer gedetailleerde documentatie vinden?
 U kunt verwijzen naar de [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/) voor gedetailleerde informatie en voorbeelden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

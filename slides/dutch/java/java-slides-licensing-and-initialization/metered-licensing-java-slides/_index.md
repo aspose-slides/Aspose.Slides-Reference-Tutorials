@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Metered Licensing in Java-dia's
-
 
 ## Inleiding tot gemeterde licenties in Aspose. Dia's voor Java
 
@@ -115,12 +108,3 @@ Als u uw gemeten limiet overschrijdt, moet u mogelijk uw licentie upgraden of co
 ### Heb ik een internetverbinding nodig voor licenties voor meters?
 
 Ja, voor het instellen en valideren van meterlicenties is een internetverbinding vereist.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

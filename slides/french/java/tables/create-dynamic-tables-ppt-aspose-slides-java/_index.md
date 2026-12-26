@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser les tableaux dynamiques dans PowerPoint avec Aspose.Slides pour Java : guide étape par étape
 
 Dans un monde où les données sont omniprésentes, créer des présentations visuellement percutantes peut considérablement améliorer la qualité de vos messages. Qu'il s'agisse de présenter des rapports commerciaux ou des mises à jour de projets, organiser l'information dans des tableaux dynamiques garantit clarté et efficacité de la communication. Ce guide étape par étape vous guidera dans l'utilisation d'Aspose.Slides pour Java pour créer et mettre en forme facilement des tableaux dans vos diapositives PowerPoint.
@@ -222,11 +217,3 @@ Dans ce tutoriel, vous avez appris à créer et mettre en forme des tableaux dan
 ## Ressources
 - [Documentation Aspose.Slides pour Java](https://reference.aspose.com/slides/java/)
 - [Télécharger Aspose.Slides pour les versions Java](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

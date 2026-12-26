@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crear y guardar presentaciones de PowerPoint con Aspose.Slides en Python
 
 ## Dominando Aspose.Slides para Python: Crea y guarda presentaciones de PowerPoint directamente en una secuencia
@@ -162,11 +157,3 @@ Ya dominas la creación y el guardado de archivos de PowerPoint directamente en 
 - **Descargar**: [Obtener Aspose.Slides para Python](https://releases.aspose.com/slides/python-net/)
 - **Compra y prueba gratuita**: [Adquiera su licencia](https://purchase.aspose.com/buy) y empezar con un [prueba gratuita](https://releases.aspose.com/slides/python-net/).
 - **Apoyo**:Para obtener más ayuda, únase a la [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

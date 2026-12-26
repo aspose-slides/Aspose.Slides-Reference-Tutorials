@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Controleer de verborgen eigenschap van SmartArt met behulp van Java
 
 ## Invoering
@@ -84,11 +78,3 @@ Absoluut! Aspose.Slides voor Java biedt uitgebreide mogelijkheden voor het aanpa
 Ja, Aspose.Slides voor Java ondersteunt een breed scala aan PowerPoint-bestandsindelingen, waaronder PPT, PPTX, POT, POTX, PPS en meer.
 ### Is er een community of forum waar ik hulp kan krijgen met Aspose.Slides voor Java?
 Ja, u kunt het Aspose.Slides-forum (https://forum.aspose.com/c/slides/11) bezoeken om vragen te stellen, ideeën te delen en ondersteuning te krijgen van de community.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

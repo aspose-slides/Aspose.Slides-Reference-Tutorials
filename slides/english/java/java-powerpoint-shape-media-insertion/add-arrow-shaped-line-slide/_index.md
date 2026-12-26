@@ -7,12 +7,6 @@ weight: 11
 url: /java/java-powerpoint-shape-media-insertion/add-arrow-shaped-line-slide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Arrow Shaped Line to Slide
 
 ## Introduction
@@ -82,11 +76,3 @@ Aspose.Slides supports various PowerPoint formats, ensuring compatibility across
 Yes, you can add text to the line by creating a TextFrame and setting its properties accordingly.
 ### Where can I find more resources and support for Aspose.Slides?
 Visit the [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) for support and explore the [documentation](https://reference.aspose.com/slides/java/) for detailed information.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

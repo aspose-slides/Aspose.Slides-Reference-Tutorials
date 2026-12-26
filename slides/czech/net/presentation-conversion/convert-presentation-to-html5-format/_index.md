@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod prezentace do formátu HTML5
 
 ## Převod prezentace do formátu HTML5 pomocí Aspose.Slides pro .NET
@@ -89,11 +83,3 @@ Ano, Aspose.Slides pro .NET podporuje převod prezentací s animacemi a přechod
 ### Je k dispozici zkušební verze Aspose.Slides?
 
 Ano, můžete získat bezplatnou zkušební verzi Aspose.Slides pro .NET z [stránka ke stažení](https://releases.aspose.com/slides/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

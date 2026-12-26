@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládněte Aspose.Slides: Animace prezentací v PowerPointu v Pythonu
 
 ## Zavedení
@@ -173,11 +168,3 @@ Nyní jste vybaveni znalostmi pro efektivní využití Aspose.Slides pro Python.
 ### Další kroky
 - Experimentujte s přidáváním animací a efektů do snímků.
 - Prozkoumejte další možnosti Aspose.Slides pro vylepšení vašich prezentací.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

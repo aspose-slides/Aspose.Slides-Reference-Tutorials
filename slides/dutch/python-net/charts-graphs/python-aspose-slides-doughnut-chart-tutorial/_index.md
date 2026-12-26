@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe maak je donutdiagrammen in Python met Aspose.Slides: een stapsgewijze handleiding
 
 Op het gebied van datavisualisatie kan het effectief presenteren van informatie een aanzienlijke impact hebben op het begrip en de besluitvorming. Of u nu een zakelijke presentatie maakt of complexe datasets analyseert, diagrammen zijn essentiële hulpmiddelen. Van de verschillende diagramtypen bieden ringdiagrammen een aantrekkelijke manier om proportionele gegevens weer te geven met een intuïtief middengat. Deze stapsgewijze handleiding begeleidt u bij het maken van een ringdiagram in Python met behulp van Aspose.Slides, een krachtige bibliotheek voor het bewerken van presentaties.
@@ -179,11 +174,3 @@ Door deze handleiding te volgen, hebt u geleerd hoe u dynamische ringdiagrammen 
 - [Koop een licentie](https://purchase.aspose.com/buy)
 - [Gratis proefversie en tijdelijke licentie](https://releases.aspose.com/slides/python-net/)
 - [Aspose Community Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

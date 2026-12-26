@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wykres mapy w slajdach Java
-
 
 ## Wprowadzenie do Map Chart w Java Slajdy używające Aspose.Slides dla Java
 
@@ -139,11 +132,3 @@ Tak, możesz dodać tyle punktów danych i kategorii, ile potrzebujesz. Po prost
 ### Jak zintegrować Aspose.Slides for Java z moim projektem?
 
 Pobierz bibliotekę z [Tutaj](https://releases.aspose.com/slides/java/) i dodaj go do ścieżki klas swojego projektu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

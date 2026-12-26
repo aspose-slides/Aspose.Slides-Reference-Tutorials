@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorials zur PowerPoint-Folienverwaltung für Aspose.Slides Python
 
 Meistern Sie die Folienbearbeitung mit unseren ausführlichen Aspose.Slides Python-Tutorials. Diese Schritt-für-Schritt-Anleitungen zeigen Ihnen, wie Sie neue Folien erstellen, vorhandene duplizieren, Folien neu anordnen, Folienlayouts verwalten und Ihre PowerPoint-Präsentationen programmatisch organisieren. Jedes Tutorial enthält funktionierende Python-Codebeispiele, Implementierungshinweise und Best Practices, die Ihnen beim Erstellen von Anwendungen helfen, die Präsentationsinhalte effizient mit sauberem, wartungsfreundlichem Code verwalten.
@@ -65,11 +60,3 @@ Automatisieren Sie das Folienklonen in Ihren PowerPoint-Präsentationen mit Aspo
 - [Laden Sie Aspose.Slides für Python-net herunter](https://releases.aspose.com/slides/python-net/)
 - [Kostenloser Support](https://forum.aspose.com/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

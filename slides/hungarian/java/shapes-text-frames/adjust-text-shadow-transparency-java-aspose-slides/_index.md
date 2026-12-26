@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan állítsuk be a szövegárnyék átlátszóságát PowerPointban az Aspose.Slides for Java használatával
 
 ## Bevezetés
@@ -156,11 +151,3 @@ V5: Feltétlenül, amennyiben hozzáférsz az Aspose.Slides könyvtárához a fe
 - **Ingyenes próbaverzió**: [Aspose.Slides ingyenes letöltés](https://releases.aspose.com/slides/java/)
 - **Ideiglenes engedély**: [Ideiglenes jogosítvány beszerzése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

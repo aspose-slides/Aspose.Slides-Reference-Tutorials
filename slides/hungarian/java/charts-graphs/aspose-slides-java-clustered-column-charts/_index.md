@@ -50,10 +50,6 @@ url: /hu/java/charts-graphs/aspose-slides-java-clustered-column-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre csoportosított oszlopdiagramot Java-ban az Aspose.Slides segítségével
 
 ## Bevezetés
@@ -248,10 +244,3 @@ A: Látogassa meg a hivatalos dokumentációt és a minta tárolót: [Aspose.Sli
 - [PowerPoint diagram létrehozása Java – Prezentációk mentése diagramokkal az Aspose.Slides használatával](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
 - [aspose slides maven függőség: Diagramok hozzáadása és konfigurálása prezentációkban az Aspose.Slides for Java használatával](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Animáció hozzáadása PowerPoint diagramhoz az Aspose.Slides for Java használatával – Lépésről‑lépésre útmutató](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

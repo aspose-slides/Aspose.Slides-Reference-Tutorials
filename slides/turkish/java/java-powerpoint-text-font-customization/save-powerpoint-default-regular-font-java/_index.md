@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak PowerPoint'i Varsayılan Normal Yazı Tipiyle Kaydet
 
 ## giriiş
@@ -77,11 +71,3 @@ Kapsamlı belgeleri keşfedin [Burada](https://reference.aspose.com/slides/java/
 Evet, topluluk desteği alabilirsiniz [Burada](https://forum.aspose.com/c/slides/11).
 ### Aspose.Slides for Java'yı ücretsiz deneyebilir miyim?
 Evet, ücretsiz deneme sürümünü indirin [Burada](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

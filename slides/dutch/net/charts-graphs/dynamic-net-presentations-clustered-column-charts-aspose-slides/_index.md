@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maak dynamische presentaties met geclusterde kolomdiagrammen in .NET met Aspose.Slides
 
 ## Invoering
@@ -192,11 +187,3 @@ Om uw vaardigheden te blijven verbeteren:
    - Gebruik NuGet Package Manager of de .NET CLI om het pakket aan uw project toe te voegen, zoals beschreven in het installatiegedeelte.
 3. **Kan ik Aspose.Slides gebruiken voor commerciële toepassingen?**
    - Ja, u kunt een licentie voor commercieel gebruik kopen bij [Aspose's aankooppagina](https://purchase.aspose.com/slide).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용하여 .NET 차트의 채우기 색상 반전: 개발자 가이드
 ## 소개
 시각적으로 매력적인 프레젠테이션을 만들려면 데이터 인사이트를 효과적으로 전달하는 차트를 추가해야 하는 경우가 많습니다. Aspose.Slides for .NET을 사용하여 프레젠테이션을 개발하는 경우, 이 가이드에서는 기본 차트를 만들고 데이터세트에서 음수 값을 강조하는 강력한 도구인 반전 채우기 색상 기능을 구현하는 방법을 보여줍니다. 이 튜토리얼은 Aspose.Slides의 강력한 기능을 활용하여 프레젠테이션을 개선하려는 개발자를 위해 설계되었습니다.
@@ -141,11 +136,3 @@ pres.Save("YOUR_DOCUMENT_DIRECTORY/SetInvertFillColorChart_out.pptx", SaveFormat
 - **구입**: 라이센스를 직접 구매하세요 [Aspose 구매 페이지](https://purchase.aspose.com/buy).
 - **무료 체험판 및 임시 라이센스**: 다음을 통해 기능을 테스트합니다. [체험판 페이지](https://releases.aspose.com/slides/net/) 또는 임시 면허를 받으세요 [라이센스 페이지](https://purchase.aspose.com/temporary-license/).
 - **지원하다**: 도움이 필요하면 다음을 방문하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/slides).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

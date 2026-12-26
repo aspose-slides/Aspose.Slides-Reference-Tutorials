@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用して Excel ファイルを PowerPoint スライドに埋め込む
 
 今日のデータ中心の世界では、スプレッドシートをプレゼンテーションに効果的に統合することが不可欠です。このガイドでは、強力なAspose.Slides for Javaライブラリを使用して、Microsoft ExcelファイルをObject Linking and Embedding（OLE）オブジェクトとして埋め込む方法を説明します。
@@ -191,11 +186,3 @@ oof.setSubstitutePictureTitle("Caption example");
 - **無料トライアル**Aspose.Slides を無料トライアルで試してみましょう
 - **一時ライセンス**ここで一時ライセンスを取得します: [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポート**コミュニティに参加して助けを求める [Asposeフォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo chuỗi biểu đồ PowerPoint hoạt hình bằng Python
 
 ## Giới thiệu
@@ -158,11 +153,3 @@ A5: Xác minh chỉ số phần tử và loại hiệu ứng. Kiểm tra thiết
 - **Dùng thử miễn phí:** Bắt đầu với bản dùng thử miễn phí tại [Tải xuống Aspose](https://releases.aspose.com/slides/python-net/).
 - **Giấy phép tạm thời:** Nộp đơn xin giấy phép tạm thời cho họ [trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ:** Nhận trợ giúp từ cộng đồng trên [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

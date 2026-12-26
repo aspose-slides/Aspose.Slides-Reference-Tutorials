@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Creare miniature di forme in PowerPoint utilizzando Aspose.Slides per .NET
 
 ## Introduzione
@@ -147,11 +142,3 @@ A: Ottimizzare le dimensioni delle immagini e rilasciare prontamente le risorse 
 - **Supporto**: [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Esplora queste risorse per approfondire la tua comprensione e le tue capacità con Aspose.Slides. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

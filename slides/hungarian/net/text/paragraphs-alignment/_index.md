@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg középre igazítása PowerPoint diákban az Aspose.Slides for .NET segítségével
 
 Ez az oktatóanyag bemutatja, hogyan lehet programozottan középre igazítani a szöveget PowerPoint-bemutatók diáin az Aspose.Slides for .NET használatával. A példa bemutatja, hogyan tölthető be egy meglévő bemutató, hogyan férhet hozzá a szövegkeretekhez az alakzatokon belül, hogyan módosíthatja a szöveg tartalmát, és hogyan alkalmazhat középre igazítást a bekezdésekre. Ez hasznos lehet következetesen formázott bemutatók létrehozásához, vagy a szövegigazítás folyamatának automatizálásához több dián keresztül.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/paragraphs-alignment" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások
 
 1. Telepítés a NuGet csomagkezelőn keresztül:
@@ -48,11 +37,3 @@ Ez az oktatóanyag bemutatja, hogyan lehet programozottan középre igazítani a
 
 - [Aspose.Slides .NET dokumentációhoz](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides .NET API-referencia](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

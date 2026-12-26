@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 경계 모양 썸네일 만들기
 
 ## 소개
@@ -65,11 +59,3 @@ Aspose.Slides for Java는 PPT, PPTX, PPS, PPSX 등 다양한 PowerPoint 파일 �
 네, Aspose.Slides for Java는 슬라이드 조작, 텍스트 추출, 차트 생성 등 PowerPoint 프레젠테이션 작업에 필요한 광범위한 기능을 제공합니다.
 ### Java용 Aspose.Slides의 평가판이 있나요?
 네, 무료 평가판을 다운로드할 수 있습니다. [여기](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

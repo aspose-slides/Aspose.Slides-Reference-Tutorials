@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creazione di forme ellittiche con riempimento sfumato in PowerPoint con Aspose.Slides
 
 Questo esempio illustra come creare a livello di codice una presentazione PowerPoint contenente una forma ellittica con un effetto di riempimento sfumato personalizzato. Il codice crea una nuova presentazione, aggiunge un'ellisse alla prima diapositiva e applica un riempimento sfumato lineare con interruzioni di colore rosso e viola. Aspose.Slides per .NET fornisce un'API completa per la creazione e la manipolazione di presentazioni PowerPoint con un controllo preciso su forme, formattazione ed effetti.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/fill-shapes-gradient" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Istruzioni per l'installazione
 
 1. Installa Aspose.Slides per .NET utilizzando uno di questi metodi:
@@ -39,11 +28,3 @@ Questo esempio illustra come creare a livello di codice una presentazione PowerP
 
 - [Documentazione di Aspose.Slides per .NET](https://docs.aspose.com/slides/net/)
 - [Riferimento API Aspose.Slides per .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

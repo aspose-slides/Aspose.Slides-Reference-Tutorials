@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hinzufügen stilvoller Notizenformatierung mit Aspose.Slides für .NET
-
 
 In der Welt der Präsentationen kommt es nicht nur auf die Inhalte an, sondern auch auf die Art und Weise, wie Sie diese präsentieren. Eine ansprechende Notizenformatierung kann die Wirkung Ihrer Präsentation deutlich verbessern. Mit Aspose.Slides für .NET können Sie Ihre PowerPoint-Präsentationen ganz einfach durch stilvolle Notizen mit Aufzählungszeichen und Symbolen optimieren. In dieser Schritt-für-Schritt-Anleitung führen wir Sie durch die stilvolle Formatierung Ihrer PowerPoint-Folien.
 
@@ -117,11 +110,3 @@ Ja, Sie können eine temporäre Lizenz für Test- und Evaluierungszwecke erhalte
 
 ### Gibt es ein Community-Forum oder Support für Aspose.Slides für .NET?
 Ja, Sie können Hilfe suchen und an Diskussionen im Aspose.Slides für .NET-Community-Forum teilnehmen. [Hier](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

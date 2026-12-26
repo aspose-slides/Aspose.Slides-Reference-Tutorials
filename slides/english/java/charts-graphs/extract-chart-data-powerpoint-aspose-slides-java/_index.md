@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Extract Chart Data from PowerPoint Presentations Using Aspose.Slides Java
 
 **Master the extraction of chart data directly from PowerPoint presentations with Aspose.Slides Java for enhanced data analysis and reporting.**
@@ -208,11 +203,3 @@ Ready to take your skills further? Try implementing this solution in your projec
 - [Temporary License Application](https://purchase.aspose.com/temporary-license/)
 
 Dive into the world of data extraction with Aspose.Slides Java and transform how you interact with your PowerPoint presentations.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

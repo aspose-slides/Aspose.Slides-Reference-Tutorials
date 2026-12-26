@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sınırlar Şekil Küçük Resmini Oluştur
 
 ## giriiş
@@ -65,11 +59,3 @@ Evet, ihtiyaçlarınıza göre küçük resim görsellerinin boyut ve kalite gib
 Evet, Aspose.Slides for Java, slayt düzenleme, metin çıkarma ve grafik oluşturma dahil olmak üzere PowerPoint sunumlarıyla çalışmak için kapsamlı işlevler sağlar.
 ### Aspose.Slides for Java için deneme sürümü mevcut mu?
 Evet, ücretsiz deneme sürümünü şu adresten indirebilirsiniz: [Burada](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

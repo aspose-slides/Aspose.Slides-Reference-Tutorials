@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení formátování textu uvnitř tabulky v PowerPointu pomocí Javy
 
 ## Zavedení
@@ -88,11 +82,3 @@ Ano, v prezentacích PowerPointu můžete dynamicky vytvářet a formátovat tab
 Implementujte techniky ošetřování chyb, jako jsou bloky try-catch, pro efektivní správu výjimek během manipulace s prezentací.
 ### Kde najdu další zdroje a podporu pro Aspose.Slides pro Javu?
 Navštivte [Dokumentace k Aspose.Slides pro Javu](https://reference.aspose.com/slides/java/) a [fórum podpory](https://forum.aspose.com/c/slides/11) pro komplexní průvodce, příklady a pomoc komunity.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

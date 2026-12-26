@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment identifier les cellules fusionnées dans les tableaux PowerPoint avec Aspose.Slides Java
 
 ## Introduction
@@ -196,11 +191,3 @@ Concentrez-vous sur une gestion efficace de la mémoire et rationalisez votre lo
 - **Essai gratuit**: Commencez par un essai gratuit pour évaluer les fonctionnalités sur [Essai gratuit d'Aspose](https://releases.aspose.com/slides/java/).
 - **Permis temporaire**:Demandez une licence temporaire pour une évaluation prolongée auprès de [Licence temporaire Aspose](https://purchase.aspose.com/temporary-license/).
 - **Soutien**:Rejoignez les discussions de la communauté ou demandez de l'aide sur le [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

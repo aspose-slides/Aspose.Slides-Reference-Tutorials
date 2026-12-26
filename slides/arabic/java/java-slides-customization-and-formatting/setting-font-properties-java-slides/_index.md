@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ضبط خصائص الخط في شرائح Java
-
 
 ## مقدمة لتعيين خصائص الخط في شرائح Java
 
@@ -145,11 +138,3 @@ for (ISlide slide : pres.getSlides()) {
     // يمكنك الوصول إلى خصائص خطوط عناصر النص وتخصيصها هنا
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

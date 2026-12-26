@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET を使用して内側の影付きテキストを含む PowerPoint スライドを作成する方法
 ## 導入
 視覚的に魅力的なプレゼンテーションを作成することは不可欠です。特にスライドを目立たせたい場合はなおさらです。インナーシャドウなどの洗練されたテキスト効果を追加すると、スライドの視覚的な魅力が大幅に向上します。このチュートリアルでは、Aspose.Slides for .NET を使用してPowerPointスライドを作成し、テキストに印象的なインナーシャドウ効果を適用する方法を説明します。
@@ -152,11 +147,3 @@ A4: もちろんです。スライド作成のスクリプトを作成し、動�
 
 **Q5: 拡張機能のライセンスを購入するにはどうすればよいですか?**
 A5: 訪問 [購入ページ](https://purchase.aspose.com/buy) ニーズに合ったライセンス オプションを検討してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

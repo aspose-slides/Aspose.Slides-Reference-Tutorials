@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Java 在 PowerPoint 中建立草圖樣式
 
 ## 介紹
@@ -200,11 +195,3 @@ slide.getImage(4/3f, 4/3f).save(outPngFile, ImageFormat.Png);
 - **文件**：查看詳細指南 [Aspose.Slides文檔](https://reference。aspose.com/slides/java/).
 - **下載**：從取得最新版本 [Aspose 版本](https://releases。aspose.com/slides/java/).
 - **購買**：購買商業用途許可證。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

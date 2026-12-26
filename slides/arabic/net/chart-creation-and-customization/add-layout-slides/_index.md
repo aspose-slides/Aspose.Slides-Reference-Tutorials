@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة شرائح التخطيط إلى العرض التقديمي
-
 
 في عصرنا الرقمي، يُعدّ إعداد عرض تقديمي مؤثر مهارة أساسية. فالعرض التقديمي المُهيكل والجذاب بصريًا قادر على إيصال رسالتك بفعالية. يُعدّ Aspose.Slides for .NET أداة فعّالة تُساعدك على إنشاء عروض تقديمية مذهلة في وقت قياسي. في هذا الدليل المُفصّل، سنستكشف كيفية استخدام Aspose.Slides for .NET لإضافة شرائح تخطيط إلى عرضك التقديمي. سنُقسّم العملية إلى خطوات سهلة، لضمان استيعابك التام للمفاهيم. هيا بنا نبدأ!
 
@@ -112,11 +105,3 @@ Aspose.Slides for .NET هي مكتبة .NET تُمكّن المطورين من �
 
 ### أين يمكنني الحصول على الدعم أو طلب المساعدة مع Aspose.Slides لـ .NET؟
 إذا كان لديك أي أسئلة أو تحتاج إلى مساعدة، يمكنك زيارة منتدى Aspose.Slides لـ .NET على [منتدى مجتمع Aspose](https://forum.aspose.com/). المجتمع نشط ومفيد في معالجة استفسارات المستخدمين.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

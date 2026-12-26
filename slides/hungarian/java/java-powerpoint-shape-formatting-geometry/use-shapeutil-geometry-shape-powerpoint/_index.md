@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A ShapeUtil használata geometriai alakzatokhoz PowerPointban
 
 ## Bevezetés
@@ -83,11 +77,3 @@ Az Aspose.Slides ingyenes próbaverziót kínál, amelyet innen tölthet le: [it
 A `ShapeUtil` Az Aspose.Slides osztálya hasznos metódusokat biztosít alakzatokkal való munkához, például grafikus útvonalak geometriai útvonalakká konvertálásához.
 ### Hol kaphatok támogatást az Aspose.Slides-hez?
 Támogatást kaphatsz a [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

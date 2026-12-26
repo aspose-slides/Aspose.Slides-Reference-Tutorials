@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java를 사용하여 PowerPoint 프레젠테이션의 줄 간격 마스터하기
 
 ## 소개
@@ -142,11 +137,3 @@ A5: 메모리 사용량을 모니터링하고, 한 번에 로드되는 슬라이
 - **다운로드**: 최신 라이브러리 버전을 받으세요 [Aspose.Slides 릴리스](https://releases.aspose.com/slides/java/).
 - **구입**: 구매 옵션에 대해 자세히 알아보세요. [Aspose.Slides 구매](https://purchase.aspose.com/buy).
 - **무료 체험판 및 임시 라이센스**: 임시 라이선스를 방문하여 기능을 테스트하세요. [임시 면허](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

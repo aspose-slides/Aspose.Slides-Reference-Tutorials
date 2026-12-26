@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak upravit objekty OLE v PowerPointu pomocí Aspose.Slides a Javy
 
 ## Zavedení
@@ -176,11 +171,3 @@ Jako další krok zvažte experimentování s různými typy vložených objekt�
    - Ověřte, zda jsou všechny datové proudy správně uzavřeny a zda jsou data správně zapsána do objektu OLE.
 4. **Existují nějaká omezení velikosti souborů, které mohu touto metodou upravit?**
    - I když neexistuje žádné striktní omezení, ujistěte se, že váš systém má dostatek paměti pro operace s velkými soubory.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

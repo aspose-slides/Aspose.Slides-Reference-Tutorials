@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή με προσαρμοσμένο μέγεθος σε διαφάνειες Java
-
 
 ## Εισαγωγή στη μετατροπή με προσαρμοσμένο μέγεθος σε διαφάνειες Java
 
@@ -145,11 +138,3 @@ finally
 ### Πού μπορώ να βρω περισσότερες πληροφορίες σχετικά με το Aspose.Slides για Java;
 
 Για λεπτομερή τεκμηρίωση και πρόσθετες πληροφορίες σχετικά με το Aspose.Slides για Java, επισκεφθείτε την τεκμηρίωση: [Aspose.Slides για αναφορά API Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

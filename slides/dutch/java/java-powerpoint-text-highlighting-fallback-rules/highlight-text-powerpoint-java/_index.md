@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst markeren in PowerPoint met Java
 
 ## Invoering
@@ -70,11 +64,3 @@ U kunt een tijdelijke licentie verkrijgen [hier](https://purchase.aspose.com/tem
 Aspose.Slides voor Java ondersteunt het opslaan van presentaties in verschillende formaten, waaronder PPTX, PPT, PDF en meer.
 ### Is Aspose.Slides voor Java compatibel met Java SE Development Kit?
 Ja, Aspose.Slides voor Java is compatibel met de Java SE Development Kit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

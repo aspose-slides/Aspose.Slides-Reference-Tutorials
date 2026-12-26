@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera presentationer till HTML med bevarande av originalteckensnitt i Java Slides
-
 
 ## Introduktion till att konvertera presentationer till HTML med bevarande av originalteckensnitt i Java Slides
 
@@ -119,11 +112,3 @@ Det här kodexemplet är utformat för PPTX-filer. Om du behöver konvertera äl
 ### Hur kan jag ytterligare anpassa HTML-utdata?
 
 Du kan utforska `HtmlOptions` klassen för att anpassa olika aspekter av HTML-utdata, såsom bildstorlek, bildkvalitet med mera.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

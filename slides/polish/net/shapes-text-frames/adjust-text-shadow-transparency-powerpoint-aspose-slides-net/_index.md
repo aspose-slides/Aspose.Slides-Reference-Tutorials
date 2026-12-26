@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dostosować przezroczystość cienia tekstu w programie PowerPoint za pomocą Aspose.Slides dla platformy .NET
 
 ## Wstęp
@@ -36,7 +31,6 @@ Zanim zaczniesz kodować, sprawdź następujące rzeczy:
 - Środowisko programistyczne obsługujące język C#, takie jak Visual Studio.
 - .NET Core lub .NET Framework, w zależności od potrzeb projektu.
   
-
 ### Wymagania wstępne dotyczące wiedzy
 - Podstawowa znajomość programowania w języku C# i zasad programowania obiektowego.
 - Doświadczenie w programowaniu plików PowerPoint jest korzystne, ale nieobowiązkowe.
@@ -83,11 +77,3 @@ Załaduj plik programu PowerPoint za pomocą Aspose.Slides dla .NET.
 ```csharp
 string dataDir = Path.Combine("YOUR_DOCUMENT_DIRECTORY\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

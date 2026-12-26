@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides에서 Notes 슬라이드 뷰 변환
-
 
 ## Aspose.Slides를 사용하여 Java 슬라이드에서 노트 슬라이드 뷰를 변환하는 방법 소개
 
@@ -109,12 +102,3 @@ Aspose.Slides는 최신 버전을 포함한 다양한 PowerPoint 형식과 호�
 ### Java용 Aspose.Slides에 대한 더 많은 코드 예제와 튜토리얼은 어디에서 찾을 수 있나요?
 
 다양한 코드 예제와 튜토리얼을 다음에서 찾을 수 있습니다. [Java용 Aspose.Slides 문서](https://reference.aspose.com/slides/java/)이 강력한 라이브러리의 기능에 대해 자세히 알아보려면 설명서를 살펴보세요.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

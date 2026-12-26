@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание миниатюрных изображений из заметок к слайдам с помощью Aspose.Slides для .NET
 ## Введение
 Создание визуального контента из презентаций необходимо, когда вам нужна подробная информация, например, заметки к слайдам в форме миниатюр. Это всеобъемлющее руководство покажет, как создавать миниатюрные изображения заметок к слайдам с помощью Aspose.Slides для .NET, мощной библиотеки, которая упрощает задачи управления презентациями.
@@ -118,11 +113,3 @@ The `GetImage` Метод позволяет сделать визуальный
 - [Бесплатная пробная загрузка](https://releases.aspose.com/slides/net/)
 - [Заявление на временную лицензию](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

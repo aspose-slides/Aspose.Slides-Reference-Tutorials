@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagrammdatenzellenformeln in Java-Folien
-
 
 ## Einführung in Diagrammdatenzellenformeln in Aspose.Slides für Java
 
@@ -130,11 +123,3 @@ Ja, Sie können in Datenzellenformeln verschiedene Arten von Formeln verwenden, 
 ### Wie ändere ich den Diagrammtyp?
 
 Sie können den Diagrammtyp ändern, indem Sie das `setChartType` Methode auf der `IChart` Objekt und Angabe der gewünschten `ChartType`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

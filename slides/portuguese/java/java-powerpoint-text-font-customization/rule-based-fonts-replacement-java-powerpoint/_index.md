@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Substituição de fontes baseada em regras no Java PowerPoint
 
 ## Introdução
@@ -85,11 +79,3 @@ Sim, o Aspose.Slides permite que os desenvolvedores definam regras personalizada
 Sim, o Aspose.Slides oferece suporte robusto para aplicativos Java, permitindo integração e manipulação perfeitas de arquivos do PowerPoint.
 ### Onde posso encontrar mais recursos e suporte para o Aspose.Slides?
 Para obter recursos adicionais, documentação e suporte, visite o [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

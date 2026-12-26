@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Penanda Gambar Kustom dalam Bagan Garis PowerPoint dengan Aspose.Slides
 
 Aspose.Slides untuk .NET menyediakan kemampuan komprehensif untuk membuat presentasi PowerPoint yang kaya fitur secara terprogram. Contoh ini menunjukkan cara membuat diagram garis dengan penanda gambar kustom, yang memungkinkan Anda untuk menyempurnakan visualisasi data dengan gambar bermerek atau bermakna, bukan penanda standar. Pustaka ini menawarkan kontrol penuh atas elemen diagram, yang memungkinkan pengembang untuk membuat presentasi profesional dengan upaya minimal.
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/charts/chart-marker-options-on-data-point" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Petunjuk Instalasi
 
@@ -44,11 +32,3 @@ PM> Install-Package Aspose.Slides.NET
 ## Sumber Daya Tambahan
 - [Dokumentasi Aspose.Slides untuk .NET](https://docs.aspose.com/slides/net/)
 - [Referensi API Aspose.Slides untuk .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างและจัดรูปแบบรูปทรงใน Java โดยใช้ Aspose.Slides
 
 **เชี่ยวชาญการนำเสนออัตโนมัติด้วย Aspose.Slides สำหรับ Java: สร้างไดเร็กทอรีอย่างมีประสิทธิภาพ สร้างอินสแตนซ์ของการนำเสนอ และเพิ่มรูปทรงวงรีที่จัดรูปแบบอย่างมืออาชีพ**
@@ -213,11 +208,3 @@ Aspose.Slides สามารถรวมเข้ากับสถานกา
 - "Aspose.Slides สำหรับ Java"
 - “สร้างไดเรกทอรีใน Java”
 - “จัดรูปแบบรูปร่างด้วย Aspose.Slides”
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

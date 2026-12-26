@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เปรียบเทียบสไลด์ภายในงานนำเสนอ
-
 
 ## บทนำการเปรียบเทียบสไลด์ภายในงานนำเสนอ
 
@@ -151,11 +144,3 @@
 ### มีแนวทางปฏิบัติที่ดีที่สุดสำหรับการเพิ่มประสิทธิภาพการเปรียบเทียบการนำเสนอหรือไม่
 
 ใช่ การใช้อัลกอริทึมที่มีประสิทธิภาพและการจัดการการใช้หน่วยความจำเป็นสิ่งสำคัญในการเพิ่มประสิทธิภาพการเปรียบเทียบการนำเสนอ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

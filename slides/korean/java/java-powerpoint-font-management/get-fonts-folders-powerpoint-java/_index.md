@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PowerPoint에서 글꼴 폴더 가져오기
 
 ## 소개
@@ -54,11 +48,3 @@ Java를 사용하여 PowerPoint 프레젠테이션에서 글꼴 폴더를 추출
 Aspose.Slides 포럼을 방문할 수 있습니다. [여기](https://forum.aspose.com/c/slides/11) 커뮤니티나 Aspose 지원팀에 지원을 요청하세요.
 ### Java용 Aspose.Slides를 어디서 구매할 수 있나요?
 Aspose.Slides for Java는 웹사이트에서 구매할 수 있습니다. [여기](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides .NET 在 PowerPoint 中按字母制作动画文本
 
 ## 介绍
@@ -156,11 +151,3 @@ effect.DelayBetweenTextParts = -1.5f; // 即时过渡
 - **免费试用**：免费试用测试功能 [Aspose 免费试用](https://releases。aspose.com/slides/net/).
 - **临时执照**：在此申请： [Aspose临时许可证](https://purchase。aspose.com/temporary-license/).
 - **支持**：需要帮助？请联系 [Aspose 支持论坛](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

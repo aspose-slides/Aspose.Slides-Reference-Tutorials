@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python için Aspose.Slides Kullanılarak 3B Şekillerden Eğim Etkisi Özellikleri Nasıl Alınır
 
 ## giriiş
@@ -158,11 +153,3 @@ Bu eğitim, Python için Aspose.Slides kullanarak PowerPoint'te 3B şekillerdeki
 - **Ücretsiz Deneme**: [Aspose.Slides'ı Ücretsiz Deneyin](https://releases.aspose.com/slides/python-net/)
 - **Geçici Lisans**: [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu**: [Aspose Desteği](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

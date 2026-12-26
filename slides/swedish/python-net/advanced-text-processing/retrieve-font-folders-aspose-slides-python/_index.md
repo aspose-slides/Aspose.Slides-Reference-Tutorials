@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man hämtar teckensnittsmappar i Python med hjälp av Aspose.Slides: En omfattande guide
 
 ## Introduktion
@@ -144,11 +139,3 @@ den här handledningen har vi gått igenom hur man hämtar teckensnittsmappar me
 - **Stöd**: [Gå med i Aspose-forumet](https://forum.aspose.com/c/slides/11)
 
 Genom att följa den här guiden är du väl rustad för att hantera typsnittskataloger effektivt med Aspose.Slides för Python. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

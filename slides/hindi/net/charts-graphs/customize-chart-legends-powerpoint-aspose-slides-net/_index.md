@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके PowerPoint चार्ट में कस्टम लेजेंड विकल्प कैसे सेट करें
 
 ## परिचय
@@ -178,11 +173,3 @@ Aspose.Slides के साथ काम करते समय प्रदर�
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET की सुविधाओं का लाभ उठाकर, आप अपने PowerPoint प्रस्तुतियों को गतिशील और सूचनात्मक डिस्प्ले में बदल सकते हैं। आज ही प्रयोग करना शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

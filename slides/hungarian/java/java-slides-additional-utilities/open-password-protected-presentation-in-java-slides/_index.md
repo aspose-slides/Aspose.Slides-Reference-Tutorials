@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jelszóval védett prezentáció megnyitása Java Slides-ben
-
 
 ## Bevezetés a jelszóval védett prezentációk megnyitásához Java Slides-ben
 
@@ -121,11 +114,3 @@ Az Aspose.Slides lehetővé teszi a prezentációk jelszavának beállítását 
 ### Hol találok további példákat és dokumentációt az Aspose.Slides for Java-hoz?
 
 Átfogó dokumentációt és további példákat talál a [Aspose.Slides Java dokumentációhoz](https://reference.aspose.com/slides/java/) és a [Aspose.Slides fórum](https://forum.aspose.com/c/slides).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

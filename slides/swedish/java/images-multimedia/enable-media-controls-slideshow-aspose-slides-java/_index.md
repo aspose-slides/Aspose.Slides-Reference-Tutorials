@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här aktiverar du mediekontroller i bildspelsläge med Aspose.Slides för Java: En komplett guide
 
 ## Introduktion
@@ -161,11 +156,3 @@ Som nästa steg, överväg att utforska ytterligare funktioner i Aspose.Slides f
 - **Stöd:** [Aspose-forumet](https://forum.aspose.com/c/slides/11)
 
 Vi hoppas att den här guiden har varit till hjälp. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

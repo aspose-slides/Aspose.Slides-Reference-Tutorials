@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cellen samenvoegen in een PowerPoint-tabel met Aspose.Slides .NET
 
 ## Invoering
@@ -183,11 +178,3 @@ A5: Gebruik `CellFormat` Eigenschappen om vulkleuren, randen en tekstuitlijning 
 - **Gratis proefperiode:** [Begin met een gratis proefperiode](https://releases.aspose.com/slides/net/)
 - **Tijdelijke licentie:** [Hier aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Steun:** [Aspose Community Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

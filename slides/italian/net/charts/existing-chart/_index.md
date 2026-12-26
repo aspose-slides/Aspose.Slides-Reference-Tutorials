@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modifica dei grafici in PowerPoint con Aspose.Slides
 
 Aspose.Slides per .NET fornisce potenti API per creare e modificare le presentazioni di PowerPoint a livello di codice. Questo esempio illustra come utilizzare i grafici nelle presentazioni esistenti aggiornando i dati dei grafici, aggiungendo nuove serie e modificando i tipi di grafico, il tutto senza richiedere l'installazione di Microsoft PowerPoint.
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/charts/existing-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Istruzioni per l'installazione
 
@@ -45,11 +33,3 @@ Aspose.Slides per .NET fornisce potenti API per creare e modificare le presentaz
 
 - [Documentazione di Aspose.Slides per .NET](https://docs.aspose.com/slides/net/)
 - [Riferimento API Aspose.Slides per .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

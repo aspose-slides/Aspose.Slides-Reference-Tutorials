@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Format Bingkai Teks Efektif Data dalam PowerPoint Java
 
 ## Perkenalan
@@ -80,11 +74,3 @@ Memang, Aspose.Slides untuk Java mendukung ekspor presentasi ke format populer s
 Ya, Anda dapat menerapkan animasi ke bingkai teks dan elemen lain dalam presentasi PowerPoint Anda menggunakan Aspose.Slides untuk Java.
 ### Apakah dukungan teknis tersedia untuk Aspose.Slides untuk Java?
 Ya, dukungan teknis untuk Aspose.Slides untuk Java tersedia melalui [forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

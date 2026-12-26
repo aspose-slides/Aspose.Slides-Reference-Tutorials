@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握数据可视化：使用 Aspose.Slides .NET 创建带有误差线的气泡图
 
 ## 介绍
@@ -216,11 +211,3 @@ finally
 通过本指南，您学习了如何使用 Aspose.Slides 和 C# 在 PowerPoint 中创建并自定义带有误差线的气泡图。这项技能将提升您有效呈现数据的能力，使您的演示文稿更具信息量和吸引力。您可以尝试使用 Aspose.Slides 库提供的不同图表类型和自定义选项，进一步探索。
 
 编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

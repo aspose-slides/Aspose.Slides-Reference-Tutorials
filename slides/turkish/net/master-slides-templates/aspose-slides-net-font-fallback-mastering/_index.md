@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak Sunumlarda Font Geri Dönüşünü Ustalaştırma
 
 ## giriiş
@@ -204,11 +199,3 @@ Artık Aspose.Slides for .NET kullanarak sunumlarda font yedeklerini nasıl yön
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu teknikleri bugün uygulamaya başlayın ve Aspose.Slides for .NET ile sunum becerilerinizi bir üst seviyeye taşıyın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

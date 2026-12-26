@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 従量制ライセンスの使用
-
 
 ## 導入
 
@@ -122,11 +115,3 @@ Aspose.Slidesのドキュメントは以下からアクセスできます。 [�
 
 ### Aspose.Slides のサポートとディスカッションのためのフォーラムはありますか?
 はい、Aspose.Slidesフォーラムでサポートを見つけたり、ディスカッションに参加したりできます。 [このリンク](https://forum。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

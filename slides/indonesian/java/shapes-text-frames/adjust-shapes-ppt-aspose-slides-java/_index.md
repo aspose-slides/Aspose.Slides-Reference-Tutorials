@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menyesuaikan Bentuk di PowerPoint Menggunakan Aspose.Slides untuk Java
 ## Kuasai Keterampilan Kustomisasi PowerPoint Anda!
 Dalam lanskap digital saat ini, membuat presentasi PowerPoint yang berdampak sangat penting bagi para profesional dan akademisi. Menyesuaikan bentuk seperti persegi panjang dan panah dapat meningkatkan daya tarik visual slide Anda secara signifikan. Namun, menyesuaikan elemen-elemen ini secara manual dapat menjadi hal yang membosankan. Panduan ini akan mengajarkan Anda cara menyesuaikan bentuk persegi panjang dan panah dengan mudah dalam presentasi PowerPoint menggunakan Aspose.Slides untuk Java, yang menyederhanakan proses penyesuaian untuk hasil yang tampak profesional.
@@ -160,11 +155,3 @@ Dalam tutorial ini, Anda telah mempelajari cara menyesuaikan bentuk persegi panj
 ### Langkah Berikutnya
 - Bereksperimen dengan jenis bentuk dan penyesuaian lainnya.
 - Integrasikan fitur Aspose.Slides ke dalam proyek atau sistem yang lebih besar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

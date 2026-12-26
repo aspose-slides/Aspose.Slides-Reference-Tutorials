@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samengevoegde cellen in PowerPoint-tabellen identificeren met Aspose.Slides Java
 
 ## Invoering
@@ -196,11 +191,3 @@ Concentreer u op efficiënt geheugenbeheer en stroomlijn uw codelogica om de ver
 - **Gratis proefperiode**: Begin met een gratis proefperiode om de functies te evalueren [Aspose gratis proefperiode](https://releases.aspose.com/slides/java/).
 - **Tijdelijke licentie**: Vraag een tijdelijke licentie aan voor uitgebreide evaluatie van [Aspose Tijdelijke Licentie](https://purchase.aspose.com/temporary-license/).
 - **Steun**: Doe mee aan de discussies in de community of zoek hulp op de [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

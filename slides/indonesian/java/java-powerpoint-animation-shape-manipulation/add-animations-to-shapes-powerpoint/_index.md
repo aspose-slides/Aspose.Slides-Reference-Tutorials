@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Animasi ke Bentuk di PowerPoint
 
 ## Perkenalan
@@ -116,11 +110,3 @@ Aspose.Slides mendukung Java SE 6 dan di atasnya.
 Anda dapat menambahkan animasi berbeda ke beberapa bentuk dengan mengulangi langkah-langkah untuk setiap bentuk dan menentukan efek berbeda sesuai kebutuhan.
 ### Di mana saya dapat menemukan lebih banyak contoh dan dokumentasi?
 Lihat di sini [dokumentasi](https://reference.aspose.com/slides/java/) Dan [forum dukungan](https://forum.aspose.com/c/slides/11) untuk contoh dan bantuan lebih lanjut.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

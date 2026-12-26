@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides के साथ पावरपॉइंट स्लाइड लेआउट में महारत हासिल करें
 आज के पेशेवर परिदृश्य में गतिशील और आकर्षक पावरपॉइंट प्रेजेंटेशन बनाना बहुत ज़रूरी है, जहाँ प्रभावी संचार आपके संदेश को बना या बिगाड़ सकता है। अलग-अलग स्लाइड लेआउट का रणनीतिक रूप से उपयोग करके, आप अपनी स्लाइड को काफ़ी हद तक बेहतर बना सकते हैं। अगर आप Aspose.Slides for Python का उपयोग करके अपने पावरपॉइंट प्रेजेंटेशन में कस्टमाइज़्ड लेआउट स्लाइड जोड़ना चाहते हैं, तो यह ट्यूटोरियल सिर्फ़ आपके लिए ही बनाया गया है। आइए जानें कि आप आसानी और लचीलेपन के साथ स्लाइड निर्माण को कैसे सरल बना सकते हैं।
 
@@ -144,11 +139,3 @@ Aspose.Slides कार्यक्षमताओं में गहराई 
 - **मुफ्त परीक्षण**: [निशुल्क आजमाइश शुरु करें](https://releases.aspose.com/slides/python-net/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 बेझिझक इन संसाधनों का अन्वेषण करें और अपने प्रस्तुति कौशल को अगले स्तर तक ले जाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

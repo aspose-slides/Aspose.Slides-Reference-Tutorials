@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint 中的渲染选项
 
 ## 介绍
@@ -83,11 +77,3 @@ if (pres != null) pres.dispose();
 当然！Aspose.Slides 允许您在渲染幻灯片之前设置自定义背景。
 ### 有没有办法将幻灯片直接渲染为 PDF 文档？
 是的，Aspose.Slides 提供将 PowerPoint 演示文稿直接转换为高保真 PDF 文件的功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

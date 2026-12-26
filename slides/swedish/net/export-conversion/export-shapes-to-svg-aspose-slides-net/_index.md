@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exportera PowerPoint-former till SVG med Aspose.Slides .NET: En komplett guide
 
 ## Introduktion
@@ -161,11 +156,3 @@ Implementera den här lösningen i dina projekt idag för att förbättra hur du
 - **Köp och licensiering**Besök [Aspose-köp](https://purchase.aspose.com/buy) för licensalternativ.
 - **Gratis provperiod**Börja med en gratis provperiod för att testa Aspose.Slides [här](https://releases.aspose.com/slides/net/).
 - **Stöd**Gå med i gemenskapen eller ställ frågor på [Aspose Supportforum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

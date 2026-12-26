@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Emojis in PowerPoint rendern
 
 ## Einführung
@@ -60,11 +54,3 @@ Ja, Sie können die Größe, Position und andere Eigenschaften der gerenderten E
 Ja, Aspose.Slides für Java ist mit allen Versionen von PowerPoint kompatibel und gewährleistet eine nahtlose Darstellung von Emojis auf verschiedenen Plattformen.
 ### Gibt es eine Testversion für Aspose.Slides für Java?
 Ja, Sie können eine kostenlose Testversion von Aspose.Slides für Java von der [Webseite](https://releases.aspose.com/) um die Funktionen vor dem Kauf zu erkunden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

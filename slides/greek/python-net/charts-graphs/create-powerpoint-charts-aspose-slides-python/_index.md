@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε και να χειριστείτε γραφήματα στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Python
 
 Η δημιουργία οπτικά ελκυστικών γραφημάτων σε μια παρουσίαση PowerPoint μπορεί να βελτιώσει σημαντικά την παρουσίαση δεδομένων, διευκολύνοντας την αποτελεσματική μεταφορά σύνθετων πληροφοριών. Με την ισχυρή βιβλιοθήκη **Aspose.Slides για Python**, μπορείτε να αυτοματοποιήσετε τη δημιουργία και τον χειρισμό γραφημάτων απευθείας μέσα στα σενάρια Python σας. Αυτό το σεμινάριο σας καθοδηγεί στη δημιουργία ενός γραφήματος ομαδοποιημένων στηλών, στην προσθήκη σημείων δεδομένων σειράς και στην προσαρμογή ιδιοτήτων όπως `invert_if_negative`.
@@ -168,11 +163,3 @@ series.data_points[2].invert_if_negative = True
 - **Προσωρινή Άδεια:** [Λήψη προσωρινής άδειας](https://purchase.aspose.com/temporary-license/)
 
 Με αυτούς τους πόρους και τις γνώσεις που αποκτήσατε από αυτό το σεμινάριο, είστε άρτια εξοπλισμένοι για να ξεκινήσετε να δημιουργείτε δυναμικές παρουσιάσεις χρησιμοποιώντας το Aspose.Slides για Python. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

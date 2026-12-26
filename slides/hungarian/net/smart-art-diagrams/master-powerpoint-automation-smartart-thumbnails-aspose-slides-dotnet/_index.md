@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint SmartArt bélyegképek létrehozásának automatizálása az Aspose.Slides for .NET segítségével
 
 ## Bevezetés
@@ -162,11 +157,3 @@ Készen állsz arra, hogy a PowerPoint automatizálási készségeidet a követk
 - **Támogatási fórum**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Kezdje el PowerPoint-bemutatóinak automatizálását még ma, és szabadítsa fel az Aspose.Slides for .NET teljes potenciálját!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

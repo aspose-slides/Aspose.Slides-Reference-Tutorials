@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geavanceerde alinea- en lettertype-eigenschappen in Java PowerPoint
 
 ## Invoering
@@ -43,11 +37,3 @@ Leer hoe je aangepaste afbeeldingen met opsommingstekens toevoegt aan PowerPoint
 Leer hoe je een rechthoek in PowerPoint maakt met Aspose.Slides voor Java met deze gedetailleerde, stapsgewijze tutorial. Perfect voor Java-ontwikkelaars.
 ### [Renderen met fallback-lettertype in Java PowerPoint](./render-with-fallback-font-java-powerpoint/)
 Leer hoe je tekst kunt weergeven met fallback-lettertypen in Java PowerPoint-presentaties met Aspose.Slides. Volg deze stapsgewijze handleiding voor een naadloze implementatie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

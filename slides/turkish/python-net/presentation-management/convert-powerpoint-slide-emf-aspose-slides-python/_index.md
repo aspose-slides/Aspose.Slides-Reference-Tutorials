@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanarak PowerPoint Slaytlarını EMF Formatına Dönüştürme
 
 ## giriiş
@@ -138,11 +133,3 @@ Daha detaylı bilgi için:
 - **Ücretsiz Deneme ve Lisans**: [Geçici Lisans Edinimi](https://purchase.aspose.com/temporary-license/)
 
 Aspose.Slides for Python ile yolculuğunuza başlayın ve bugün belge dönüştürmede yeni potansiyellerin kilidini açın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

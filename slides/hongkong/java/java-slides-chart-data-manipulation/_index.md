@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java投影片圖表資料操作
 
 您準備好將基於 Java 的幻燈片簡報提升到一個新的水平嗎？使用 Aspose.Slides for Java，您可以毫不費力地操作圖表數據，創建視覺上令人驚嘆且富有洞察力的演示文稿，吸引觀眾。在本文中，我們將探討 Aspose.Slides 如何幫助 Java 開發人員製作出栩栩如生的資料驅動圖。
@@ -62,11 +56,3 @@ Aspose.Slides for Java 可讓您建立互動式視覺效果，以使用者友善
 透過逐步 Aspose.Slides 教程學習如何在 Java Slides 中創建令人驚嘆的組織結構圖。輕鬆自訂和視覺化您的組織結構。
 ### [Java 投影片中的圓餅圖](./pie-chart-java-slides/)
 了解如何使用 Aspose.Slides for Java 在 PowerPoint 簡報中建立令人驚嘆的圓餅圖。為 Java 開發人員提供帶有原始程式碼的分步指南。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alakgeometria és pozicionálás diákon az Aspose.Slides használatával
-
 
 ## Bevezetés
 
@@ -59,11 +52,3 @@ Tanuld meg, hogyan integrálhatsz hatékonyan könnyűszerkezetes eszközöket a
 Tanuld meg, hogyan teheted hatékonyabbá prezentációs diáidat hatékony fazettaadatokkal az Aspose.Slides segítségével. Átfogó útmutató lépésről lépésre utasításokkal és mintakóddal.
 ### [Alakzatok elrejtése a prezentációs diákon az Aspose.Slides segítségével](./hiding-shapes/)
 Tanuld meg, hogyan rejthetsz el alakzatokat a prezentációs diákon az Aspose.Slides for .NET használatával. Lépésről lépésre útmutató forráskóddal, GYIK-kel és a dinamikus prezentációkhoz kapcsolódó ajánlott gyakorlatokkal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

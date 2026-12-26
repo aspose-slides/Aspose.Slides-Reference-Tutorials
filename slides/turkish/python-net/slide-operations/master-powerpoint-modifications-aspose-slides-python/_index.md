@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python'da Aspose.Slides ile PowerPoint Slayt Değişikliklerini Otomatikleştirin
 
 ## giriiş
@@ -163,11 +158,3 @@ Sunumları birleştirme veya slaytları farklı formatlara dönüştürme gibi d
 - [Ücretsiz Deneme Bilgileri](https://releases.aspose.com/slides/python-net/)
 - [Geçici Lisans Ayrıntıları](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

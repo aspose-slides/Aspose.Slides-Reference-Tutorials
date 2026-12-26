@@ -50,10 +50,6 @@ url: /zh-hant/java/animations-transitions/advanced-slide-animations-aspose-slide
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Slides Maven：掌握 Java 中的進階投影片動畫
 
 在當今快速變化的簡報世界，學習使用 Aspose Slides Maven **如何添加動畫** 能讓您在不與底層 API 纏鬥的情況下，打造引人注目的投影片效果。無論您是製作教育講座、產品示範，或是高風險的投資者簡報，適當的動畫都能讓觀眾保持專注並提升訊息記憶。本指南將帶您使用 **Aspose.Slides** for Java 搭配 **Maven**，快速且可靠地建立、客製化與儲存進階投影片動畫。
@@ -330,10 +326,3 @@ A: The examples target Aspose.Slides 25.4 (jdk16) but earlier 24.x versions al
 - [使用 Aspose.Slides for Java 為 PowerPoint 圖表添加動畫 – 步驟指南](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
 - [在 PowerPoint 中添加飛行動畫 – Aspose Slides Java](/slides/java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-java/)
 - [建立動態 PowerPoint Java – Aspose.Slides 動畫類型指南](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

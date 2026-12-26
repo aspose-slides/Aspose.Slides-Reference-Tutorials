@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menggunakan Aspose.Slides untuk .NET: Nilai Sel Excel sebagai Label Bagan PPT
 
 ## Perkenalan
@@ -150,11 +145,3 @@ Sebagai langkah berikutnya, pertimbangkan untuk menjelajahi jenis bagan dan fung
 - [Uji Coba Gratis dan Lisensi Sementara](https://releases.aspose.com/slides/net/)
 
 Siap membawa presentasi Anda ke tingkat berikutnya? Pelajari Aspose.Slides untuk .NET hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

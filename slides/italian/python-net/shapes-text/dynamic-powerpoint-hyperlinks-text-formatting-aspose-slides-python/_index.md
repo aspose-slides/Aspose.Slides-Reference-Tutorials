@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come aggiungere collegamenti ipertestuali e formattare il testo in PowerPoint utilizzando Aspose.Slides per Python
 
 ## Introduzione
@@ -216,11 +211,3 @@ Pronti a portare le vostre presentazioni a un livello superiore? Provate a imple
    - Sì, è possibile applicare collegamenti ipertestuali a vari elementi di testo in PowerPoint utilizzando Aspose.Slides.
 3. **Quali sono alcuni problemi comuni durante la configurazione di Aspose.Slides per Python?**
    - Assicurati di avere la versione corretta di Python e che tutte le dipendenze siano installate correttamente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

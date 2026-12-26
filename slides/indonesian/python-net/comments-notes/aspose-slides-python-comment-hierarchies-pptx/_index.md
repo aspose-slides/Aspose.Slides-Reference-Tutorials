@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Hirarki Komentar di PPTX dengan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -233,11 +228,3 @@ Dengan mengintegrasikan Aspose.Slides for Python ke dalam alur kerja Anda, Anda 
 - **Lisensi Sementara:** [Dapatkan Lisensi Sementara Anda](https://purchase.aspose.com/temporary-license/)
 
 Dengan panduan ini, Anda akan menguasai manajemen komentar di PowerPoint menggunakan Aspose.Slides untuk Python. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

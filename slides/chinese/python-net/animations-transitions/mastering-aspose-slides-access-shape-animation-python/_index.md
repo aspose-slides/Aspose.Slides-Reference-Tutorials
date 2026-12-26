@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 在 Python 中访问形状动画效果
 
 ## 介绍
@@ -155,11 +150,3 @@ Aspose.Slides for Python 开辟了无数的可能性：
 - [支持论坛](https://forum.aspose.com/c/slides/11)
 
 通过学习本教程，您现在应该已经掌握了使用 Aspose.Slides for Python 制作演示动画的坚实基础。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

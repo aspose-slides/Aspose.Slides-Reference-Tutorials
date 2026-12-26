@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crea gráficos de acciones con Aspose.Slides en Python
 
 En el mundo actual, dominado por los datos, visualizar la información financiera es crucial para tomar decisiones informadas. Ya sea que presente oportunidades de inversión o analice las tendencias del mercado, los gráficos de acciones ofrecen una forma clara y concisa de representar conjuntos de datos complejos. Esta guía paso a paso le ayudará a crear un gráfico de acciones con la potente biblioteca Aspose.Slides en Python.
@@ -162,11 +157,3 @@ Crear gráficos de acciones con Aspose.Slides para Python es una forma sencilla 
 - [Comprar una licencia](https://purchase.aspose.com/buy)
 - [Prueba gratuita y licencia temporal](https://releases.aspose.com/slides/python-net/)
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

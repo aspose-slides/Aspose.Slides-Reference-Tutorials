@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides لـ Java: إتقان التعامل مع جداول PPTX والنصوص في عروض PowerPoint التقديمية
 
 قم بأتمتة مهام PowerPoint الخاصة بك بسهولة باستخدام **Aspose.Slides لـ Java** للتعامل مع الجداول والنصوص داخل ملفات PPTX. يرشدك هذا البرنامج التعليمي خلال تهيئة العروض التقديمية، والوصول إلى الشرائح، وإضافة الجداول وتخصيصها، ومعالجة نصوص الخلايا، واستنساخ الصفوف والأعمدة، وحفظ التغييرات بكفاءة.
@@ -216,11 +211,3 @@ table.get_Item(1, 0).getTextFrame().setText("الصف 1 الخلية 2");
 - "Aspose.Slides لـ Java"
 - "التلاعب بجدول PPTX"
 - "أتمتة PowerPoint باستخدام Java"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

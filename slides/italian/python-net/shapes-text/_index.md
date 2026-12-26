@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial di manipolazione di testo e forme di PowerPoint per Aspose.Slides Python
 
 I nostri tutorial su forme e testo offrono una guida dettagliata per la manipolazione degli elementi visivi nelle presentazioni PowerPoint con Python. Segui queste guide pratiche per imparare a creare, formattare e posizionare diverse forme, aggiungere e formattare il testo all'interno delle forme, utilizzare le caselle di testo e implementare formattazioni avanzate del testo. Questi tutorial includono esempi completi di codice Python per le operazioni più comuni su forme e testo, aiutandoti a creare applicazioni in grado di controllare con precisione il contenuto delle presentazioni, fino al singolo elemento visivo.
@@ -257,11 +252,3 @@ Scopri come automatizzare le impostazioni della lingua per il testo nelle forme 
 - [Scarica Aspose.Slides per Python-net](https://releases.aspose.com/slides/python-net/)
 - [Supporto gratuito](https://forum.aspose.com/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides में आकृतियों को सजावटी के रूप में कैसे चिह्नित करें: एक व्यापक गाइड
 
 प्रस्तुतियों की तेज़-रफ़्तार दुनिया में, हर विवरण पर नियंत्रण रखना महत्वपूर्ण है। चाहे आप किसी कॉन्फ़्रेंस या टीम मीटिंग के लिए स्लाइड तैयार कर रहे हों, दिखने में आकर्षक सामग्री बहुत फ़र्क डाल सकती है। प्रेजेंटेशन डिज़ाइन में एक अक्सर अनदेखा किया जाने वाला लेकिन शक्तिशाली फ़ीचर कुछ आकृतियों को सजावटी के रूप में चिह्नित करना है। यह ट्यूटोरियल आपको Aspose.Slides for Python का उपयोग करके आकृतियों को सहजता से बनाने और उन्हें सजावटी के रूप में चिह्नित करने के बारे में मार्गदर्शन करेगा, जिससे उनकी मुख्य कार्यक्षमता में बदलाव किए बिना आपकी स्लाइड की सुंदरता में वृद्धि होगी।
@@ -138,11 +133,3 @@ pres.save('YOUR_OUTPUT_DIRECTORY/DecorativeDemo.pptx', slides.export.SaveFormat.
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 इस ट्यूटोरियल का उद्देश्य पायथन के लिए Aspose.Slides का उपयोग करके सजावटी के रूप में आकृतियों को चिह्नित करने की व्यापक समझ प्रदान करना है। इसे आज़माएँ और देखें कि यह आपके प्रेजेंटेशन डिज़ाइन को कैसे बेहतर बना सकता है!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

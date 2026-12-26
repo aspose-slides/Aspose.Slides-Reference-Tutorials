@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides에서 슬라이드 주석 렌더링
 
 ## 소개
@@ -94,11 +88,3 @@ A: 문서를 탐색하세요 [여기](https://reference.aspose.com/slides/net/).
 A: 임시면허를 받을 수 있습니다 [여기](https://purchase.aspose.com/temporary-license/).
 ### 질문: Aspose.Slides에 대한 도움과 지원은 어디에서 받을 수 있나요?
 A: 방문하세요 [Aspose.Slides 포럼](https://forum.aspose.com/c/slides/11) 지역사회 지원을 위해.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

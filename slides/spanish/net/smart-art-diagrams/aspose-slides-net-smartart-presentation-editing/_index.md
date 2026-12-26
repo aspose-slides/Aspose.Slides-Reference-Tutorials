@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando Aspose.Slides .NET: Manipulando SmartArt en presentaciones de PowerPoint
 
 ## Introducción
@@ -173,11 +168,3 @@ Aprendió a manipular SmartArt en presentaciones de PowerPoint con Aspose.Slides
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 ¡Comience a implementar estas potentes funciones hoy mismo para transformar su forma de manejar sus presentaciones de PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

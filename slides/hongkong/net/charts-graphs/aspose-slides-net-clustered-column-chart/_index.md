@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides .NET 建立和驗證簇狀長條圖
 
 在動態的資料呈現世界中，圖表是有效傳達複雜訊息的不可或缺的工具。本教程將指導您使用 **Aspose.Slides for .NET**。
@@ -143,11 +138,3 @@ A5：瀏覽 Aspose.Slides 文件以了解其他配置。
 - **支援論壇**： [Aspose Slides 支持](https://forum.aspose.com/c/slides/11)
 
 透過掌握這些技巧，您可以創建視覺上令人驚嘆且功能強大的圖表來增強您的簡報效果。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

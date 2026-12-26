@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Créez des formes d'étoiles personnalisées dans PowerPoint à l'aide d'Aspose.Slides pour Java
 ## Introduction
 Créer des présentations PowerPoint visuellement attrayantes nécessite souvent des formes personnalisées qui captent l'attention et transmettent efficacement votre message. Si vous souhaitez intégrer des tracés en étoile originaux à vos diapositives avec Java, ce tutoriel vous guidera pas à pas grâce à la puissante bibliothèque Aspose.Slides.
@@ -164,11 +159,3 @@ A3 : Parcourez les diapositives en utilisant `pres.getSlides()` et appliquez la
 
 **Q4 : Comment puis-je changer la couleur de la forme de l'étoile ?**
 A4 : utilisez les paramètres de format de remplissage d'Aspose.Slides pour personnaliser les couleurs et les styles après avoir créé la forme.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

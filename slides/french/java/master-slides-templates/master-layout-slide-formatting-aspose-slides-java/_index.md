@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la mise en page et le formatage des diapositives dans Aspose.Slides Java
 
 ## Introduction
@@ -144,11 +139,3 @@ A5 : Visite [Documentation Aspose.Slides](https://reference.aspose.com/slides/ja
 - **Soutien**: [Forum communautaire](https://forum.aspose.com/c/slides/11)
 
 Explorez ces ressources pour améliorer davantage vos compétences avec Aspose.Slides et tirer le meilleur parti de ses puissantes fonctionnalités !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

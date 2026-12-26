@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET を使用してプレゼンテーションのスライドを複製する: 包括的なガイド
 
 ## 導入
@@ -164,11 +159,3 @@ A: .NET アプリケーションでリソースを管理し、効率的なデー
 - **サポートフォーラム**コミュニティに参加したり、サポートを求めたりしてください [Asposeのフォーラム](https://forum。aspose.com/c/slides/11).
 
 このチュートリアルがお役に立てば幸いです。コーディングを楽しみ、Aspose.Slides をプレゼンテーションに活用してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установка пользовательских параметров легенды в слайдах Java
-
 
 ## Введение в настройку пользовательских параметров легенды в слайдах Java
 
@@ -139,11 +132,3 @@ finally
 ## Могу ли я настроить другие атрибуты легенды?
 
 Да, вы можете настроить различные атрибуты легенды, такие как стиль шрифта, граница, цвет фона и т. д. Изучите документацию Aspose.Slides для получения подробной информации о дальнейшей настройке легенд.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

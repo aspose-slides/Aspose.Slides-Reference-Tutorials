@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Stapsgewijze handleiding voor het maken en stylen van presentaties met Aspose.Slides voor Java
 
 ## Invoering
@@ -228,11 +223,3 @@ Hier zijn enkele praktijkscenario's waarin Aspose.Slides voor Java bijzonder nut
 1. **Geautomatiseerde rapportgeneratie**: Maak en distribueer automatisch rapporten met dynamische gegevens.
 2. **Educatieve hulpmiddelen**:Ontwikkel applicaties die aangepaste presentaties genereren voor educatieve doeleinden.
 3. **Marketingcampagnes**: Ontwerp visueel aantrekkelijke presentaties ter ondersteuning van marketinginspanningen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

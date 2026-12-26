@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استنساخ الشريحة في نهاية عرض تقديمي آخر
 
 ## مقدمة
@@ -89,11 +83,3 @@ Aspose.Slides for Java هو منتج تجاري، ولكن يمكنك تنزيل
 لا، بمجرد تنزيل المكتبة، لن تحتاج إلى اتصال بالإنترنت لاستخدامها.
 ### أين يمكنني الحصول على الدعم إذا واجهت مشاكل؟
 يمكنك الحصول على الدعم من منتديات مجتمع Aspose [هنا](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

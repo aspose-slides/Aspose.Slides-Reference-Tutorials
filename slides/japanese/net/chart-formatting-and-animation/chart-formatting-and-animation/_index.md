@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides でのグラフの書式設定とアニメーション
-
 
 ダイナミックなグラフやアニメーションを使った魅力的なプレゼンテーションを作成すれば、メッセージのインパクトを大幅に高めることができます。Aspose.Slides for .NET を使えば、まさにそれが実現できます。このチュートリアルでは、Aspose.Slides for .NET を使ってグラフにアニメーションを追加し、書式を設定する手順を解説します。各手順を分かりやすいセクションに分割することで、概念をしっかりと理解できるようになります。
 
@@ -179,13 +172,3 @@ Aspose.Slides for .NETは以下からダウンロードできます。 [https://
 ### 5. Aspose.Slides for .NET に関するサポートや質問はどこで受けられますか?
 
 サポートや質問については、Aspose.Slidesフォーラムをご覧ください。 [https://forum.aspose.com/](https://forum。aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

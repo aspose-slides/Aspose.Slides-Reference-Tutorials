@@ -5,11 +5,6 @@ weight: 4
 url: "/python-net/shapes-text/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint Shapes and Text Manipulation Tutorials for Aspose.Slides Python
 
 Our shapes and text tutorials provide detailed guidance for manipulating visual elements in PowerPoint presentations with Python. Follow these practical guides to learn how to create, format, and position various shapes, add and style text within shapes, work with text boxes, and implement advanced text formatting. These tutorials include complete Python code examples for common shape and text operations, helping you build applications that can precisely control presentation content down to individual visual elements.
@@ -257,11 +252,3 @@ Learn how to automate language settings for text within PowerPoint shapes using 
 - [Download Aspose.Slides for Python-net](https://releases.aspose.com/slides/python-net/)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Organizační schéma v Javě Slides
-
 
 ## Úvod do vytváření organizačního diagramu v Java Slides pomocí Aspose.Slides
 
@@ -111,11 +104,3 @@ Prezentaci obsahující organizační schéma můžete exportovat do různých f
 ### Je možné vytvořit složité organizační struktury s více úrovněmi?
 
 Ano, Aspose.Slides umožňuje vytvářet složité organizační struktury s více úrovněmi přidáváním a uspořádáním tvarů v rámci organizačního diagramu. Mezi tvary můžete definovat hierarchické vztahy, které reprezentují požadovanou strukturu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thêm siêu liên kết và định dạng văn bản trong PowerPoint bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -216,11 +211,3 @@ Bạn đã sẵn sàng đưa trò chơi thuyết trình của mình lên một t
    - Có, bạn có thể áp dụng siêu liên kết vào nhiều thành phần văn bản khác nhau trong PowerPoint bằng Aspose.Slides.
 3. **Một số vấn đề thường gặp khi thiết lập Aspose.Slides cho Python là gì?**
    - Đảm bảo bạn có phiên bản Python phù hợp và tất cả các phần phụ thuộc đều được cài đặt đúng cách.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

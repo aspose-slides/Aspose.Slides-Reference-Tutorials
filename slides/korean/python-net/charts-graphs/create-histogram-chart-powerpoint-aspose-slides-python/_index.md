@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint에서 히스토그램 차트를 만드는 방법
 
 ## 소개
@@ -177,11 +172,3 @@ Aspose.Slides를 사용할 때 최적의 성능을 얻으려면:
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이 튜토리얼에서는 Python용 Aspose.Slides를 사용하여 PowerPoint에서 히스토그램 차트를 만드는 체계적인 방법을 제공하며, 매력적인 데이터 기반 프레젠테이션을 만드는 데 필요한 도구를 제공합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

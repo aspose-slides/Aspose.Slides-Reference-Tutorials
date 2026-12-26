@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Load and Update PowerPoint Tables Using Aspose.Slides in Java
 
 ## Introduction
@@ -186,11 +181,3 @@ Ready to start? Implement these solutions in your projects and see the differenc
 - **Download Aspose.Slides**: Get the latest version from [here](https://releases.aspose.com/slides/java/).
 - **Purchase & Licensing**: For purchase options, visit [Aspose Purchase](https://purchase.aspose.com/buy). Obtain a free trial or temporary license to get started.
 - **Support**: Need help? Join discussions on the [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

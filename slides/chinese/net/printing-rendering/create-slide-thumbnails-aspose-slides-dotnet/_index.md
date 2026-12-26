@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 轻松创建 PowerPoint 幻灯片缩略图
 
 ## 介绍
@@ -173,11 +168,3 @@ A5：是的，试用期结束后需要有效的许可证才能访问全部功能
 - **购买**：如有许可需求，请访问 [Aspose 购买](https://purchase。aspose.com/buy).
 - **免费试用和临时许可证**：探索试用选项 [Aspose 版本](https://releases.aspose.com/slides/net/) 并通过以下方式获得临时许可证 [临时许可证页面](https://purchase。aspose.com/temporary-license/).
 - **支持**：如有疑问，请访问 [Aspose 论坛](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

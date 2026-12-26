@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulace s hypertextovými odkazy
-
 
 ## Zavedení:
 
@@ -35,11 +28,3 @@ Naučte se, jak přidávat hypertextové odkazy do snímků v PowerPointu pomoc�
 Naučte se, jak efektivně spravovat hypertextové odkazy v prezentacích pomocí Aspose.Slides pro .NET. Automatizujte úkoly, vytvářejte interaktivní nabídky a zvyšte zapojení uživatelů.
 ### [Vytvoření proměnlivého hypertextového odkazu](./mutable-hyperlink/)
 Naučte se vytvářet proměnlivé hypertextové odkazy pomocí Aspose.Slides pro .NET. Podrobný návod se zdrojovým kódem pro dynamické prezentace.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

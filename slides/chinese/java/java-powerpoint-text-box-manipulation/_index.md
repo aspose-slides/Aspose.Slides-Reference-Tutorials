@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint 文本框操作
 
 ## 介绍
@@ -60,11 +54,3 @@
 学习如何使用 Aspose.Slides for Java 在 Java PowerPoint 中应用项目符号填充格式。掌握项目符号样式，提升您的演示文稿质量。
 ### [Java PowerPoint 中的效果文本框段落](./effect-text-box-paragraph-java-powerpoint/)
 了解如何使用 Aspose.Slides 通过动态文本效果增强 Java 中的 PowerPoint 演示文稿，实现无缝集成和定制。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

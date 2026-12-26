@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создать и добавить фигуру на слайд с помощью Aspose.Slides для Java
 
 ## Введение
@@ -30,7 +25,6 @@
 ### Необходимые библиотеки и зависимости
 - **Aspose.Slides для Java** Библиотека версии 25.4 или более поздней.
   
-
 ### Требования к настройке среды
 - На вашем компьютере установлен JDK 16.
 
@@ -162,11 +156,3 @@ A5: Посетите [Документация Aspose.Slides](https://reference.
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/slides/11)
 
 Теперь, когда у вас есть инструменты и знания, пришло время создавать динамичные презентации с помощью Aspose.Slides для Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

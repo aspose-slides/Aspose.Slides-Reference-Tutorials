@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET के साथ PowerPoint स्लाइड आकृतियों के थंबनेल उत्पन्न करें
 
 ## परिचय
@@ -148,11 +143,3 @@ Aspose.Slides की अन्य विशेषताओं का अन्�
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 अपने प्रोजेक्ट में Aspose.Slides for .NET को लागू करने से कई संभावनाएं खुलती हैं। इसे आजमाएं और आज ही अपने एप्लिकेशन को बेहतर बनाना शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

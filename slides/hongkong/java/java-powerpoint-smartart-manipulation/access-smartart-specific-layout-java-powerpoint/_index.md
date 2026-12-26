@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java PowerPoint 中存取具有特定佈局的 SmartArt
 
 ## 介紹
@@ -102,11 +96,3 @@ Aspose.Slides 提供免費試用，但要使用全部功能，您需要購買授
 您可以從 [Aspose.Slides論壇](https://forum.aspose.com/c/slides/11) 社區和開發人員可以為您提供幫助。
 ### 是否可以使用 Aspose.Slides for Java 自動在 PowerPoint 中建立 SmartArt？
 當然，Aspose.Slides for Java 提供了全面的工具來以程式設計方式建立和操作 SmartArt。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

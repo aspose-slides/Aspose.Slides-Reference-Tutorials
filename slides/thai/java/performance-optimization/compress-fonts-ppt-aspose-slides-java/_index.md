@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บีบอัดฟอนต์ PowerPoint โดยใช้ Aspose.Slides Java เพื่อให้ไฟล์มีขนาดเล็กลง
 
 ## การแนะนำ
@@ -167,11 +162,3 @@ pres.save(outPath, SaveFormat.Pptx);
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 พร้อมที่จะนำโซลูชันนี้ไปใช้กับงานนำเสนอของคุณเองหรือยัง ลองศึกษา Aspose.Slides สำหรับ Java และสำรวจศักยภาพทั้งหมดของการบีบอัดฟอนต์อัตโนมัติ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

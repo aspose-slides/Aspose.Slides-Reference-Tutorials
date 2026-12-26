@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python에서 Aspose.Slides를 사용하여 PowerPoint 슬라이드 제거 자동화
 
 ## 소개
@@ -136,11 +131,3 @@ Aspose.Slides를 사용하는 동안 성능을 최적화하려면:
 - 무료 체험: [여기서 시작하세요](https://releases.aspose.com/slides/python-net/)
 - 임시 면허: [면허증을 받으세요](https://purchase.aspose.com/temporary-license/)
 - 지원 포럼: [Aspose 커뮤니티](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

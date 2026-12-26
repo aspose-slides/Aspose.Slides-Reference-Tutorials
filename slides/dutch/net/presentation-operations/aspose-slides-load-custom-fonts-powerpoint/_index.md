@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een PowerPoint-presentatie laden met aangepaste lettertype-instellingen met Aspose.Slides voor .NET
 
 ## Invoering
@@ -172,11 +167,3 @@ Door deze handleiding te volgen, hebt u geleerd hoe u PowerPoint-presentaties ku
 - **Gratis proefperiode**: [30 dagen gratis proefperiode](https://releases.aspose.com/slides/net/)
 - **Tijdelijke licentie**: [Hier aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

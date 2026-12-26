@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดตำแหน่งและการจัดกลุ่มรูปร่างในงานนำเสนอ PowerPoint
 
 Aspose.Slides สำหรับ .NET มอบความสามารถอันทรงพลังสำหรับการสร้างและจัดการการนำเสนอ PowerPoint ด้วยโปรแกรม ตัวอย่างนี้แสดงวิธีการจัดตำแหน่งรูปร่างภายในสไลด์และการทำงานกับรูปร่างที่จัดกลุ่มในการนำเสนอ PowerPoint คุณจะได้เรียนรู้วิธีการจัดตำแหน่งรูปสี่เหลี่ยมผืนผ้าในพิกัดที่กำหนด การจัดตำแหน่งรูปสี่เหลี่ยมผืนผ้าให้สัมพันธ์กับสไลด์หรือระหว่างกัน และการจัดตำแหน่งรูปร่างภายในกลุ่มอย่างเลือกสรร
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/shapes-alignment" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## คำแนะนำในการติดตั้ง
 
 1. ติดตั้ง Aspose.Slides สำหรับ .NET โดยใช้หนึ่งในวิธีต่อไปนี้:
@@ -54,11 +43,3 @@ Aspose.Slides สำหรับ .NET มอบความสามารถอ
 
 - [เอกสาร Aspose.Slides สำหรับ .NET](https://docs.aspose.com/slides/net/)
 - [เอกสารอ้างอิง Aspose.Slides สำหรับ API ของ .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Преобразование FODP в PPTX и наоборот с помощью Aspose.Slides для Java: полное руководство
 
 ## Введение
@@ -30,7 +25,6 @@
 ### Необходимые библиотеки
 - **Aspose.Slides для Java** Для выполнения этих преобразований необходима версия 25.4 или более поздняя.
   
-
 ### Требования к настройке среды
 - На вашем компьютере должен быть установлен Java Development Kit (JDK) версии 16 или выше.
 
@@ -172,11 +166,3 @@ finally {
 - [Бесплатная пробная версия](https://releases.aspose.com/slides/java/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

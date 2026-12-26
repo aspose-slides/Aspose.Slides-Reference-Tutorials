@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการรักษาความปลอดภัยไฟล์ PDF ด้วย Aspose.Slides สำหรับ Java: คำแนะนำเกี่ยวกับสิทธิ์การเข้าถึง
 
 ## การแนะนำ
@@ -164,11 +159,3 @@ try {
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว**- [ทดลองใช้ Aspose.Slides สำหรับ Java](https://releases.aspose.com/slides/java/)
 
 เริ่มรักษาความปลอดภัยไฟล์ PDF ของคุณด้วยความมั่นใจโดยใช้ Aspose.Slides สำหรับ Java วันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

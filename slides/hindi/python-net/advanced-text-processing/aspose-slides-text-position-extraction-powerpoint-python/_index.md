@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन में Aspose.Slides का उपयोग करके PowerPoint से टेक्स्ट की स्थिति निकालें
 
 ## परिचय
@@ -162,11 +157,3 @@ for paragraph in text_frame.paragraphs:
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 इस ट्यूटोरियल के साथ, आप पावरपॉइंट स्लाइड्स में टेक्स्ट की स्थिति को कुशलतापूर्वक संभालने में सक्षम होंगे। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

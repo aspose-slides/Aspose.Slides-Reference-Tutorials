@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان تحويل PowerPoint إلى PDF باستخدام Aspose.Slides للغة Python
 
 في العصر الرقمي، يُعد تحويل عروض مايكروسوفت باوربوينت التقديمية إلى صيغة متاحة للجميع، مثل صيغة المستندات المحمولة (PDF)، أمرًا بالغ الأهمية لمشاركة المعلومات بكفاءة. سيرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Slides للغة بايثون لتحويل ملفات .pptx إلى ملفات PDF متوافقة، وتحديدًا، ضمان التوافق مع معايير مثل PDF/A-1a وPDF/A-1b وPDF/UA. تُعد هذه المعايير أساسية لأغراض الأرشفة وإمكانية الوصول.
@@ -191,11 +186,3 @@ presentation.save(output_path_ua, slides.export.SaveFormat.PDF, class_pdf_option
 - نسخة تجريبية مجانية: [تجارب مجانية لـ Aspose Slides](https://releases.aspose.com/slides/python-net/)
 - رخصة مؤقتة: [الحصول على ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - يدعم: [منتدى Aspose للشرائح](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

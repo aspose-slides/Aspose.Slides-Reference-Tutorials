@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la gestion des en-têtes et des pieds de page dans les présentations Python avec Aspose.Slides
 
 ## Introduction
@@ -180,11 +175,3 @@ Testez d'autres fonctionnalités d'Aspose.Slides pour personnaliser davantage vo
 ## Section FAQ (H2)
 1. **Comment définir un texte de pied de page personnalisé ?**
    - Utilisez le `set_footer_and_child_footers_text` méthode avec le texte souhaité comme paramètre.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

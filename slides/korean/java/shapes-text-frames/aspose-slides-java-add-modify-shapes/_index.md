@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides를 사용한 슬라이드 조작 마스터링: 도형 추가 및 수정
 
 ## 소개
@@ -193,11 +188,3 @@ Aspose.Slides for Java를 마스터하면 슬라이드 생성, 도형 추가 및
    - 예외를 우아하게 관리하고 대체 메커니즘을 제공하려면 코드 주변에 try-catch 블록을 사용하세요.
 2. **Java용 Aspose.Slides를 사용하여 사용자 정의 모양을 추가할 수 있나요?**
    - 네, 좌표와 속성을 정의하여 사용자 정의 모양을 만들 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando la manipulación de tablas en PowerPoint con Aspose.Slides para Java
 
 ## Introducción
@@ -249,11 +244,3 @@ Dominar la manipulación de tablas en PowerPoint puede ser beneficioso para:
 - **Presentaciones de análisis de datos**:Muestre conjuntos de datos complejos de manera eficiente.
 
 Al automatizar estas tareas, ahorrará tiempo y garantizará la coherencia en todas sus presentaciones.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

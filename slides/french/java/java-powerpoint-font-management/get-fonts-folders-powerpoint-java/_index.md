@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenir des dossiers de polices dans PowerPoint à l'aide de Java
 
 ## Introduction
@@ -54,11 +48,3 @@ Oui, vous pouvez obtenir des licences temporaires à des fins d'évaluation aupr
 Vous pouvez visiter le forum Aspose.Slides [ici](https://forum.aspose.com/c/slides/11) pour rechercher le soutien de la communauté ou de l'équipe de support Aspose.
 ### Où puis-je acheter Aspose.Slides pour Java ?
 Vous pouvez acheter Aspose.Slides pour Java sur le site Web [ici](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

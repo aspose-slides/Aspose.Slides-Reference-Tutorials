@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides Java：使用正規表示式在 PowerPoint 中反白顯示文本
 
 歡迎閱讀本綜合指南，了解如何使用 Aspose.Slides Java 透過使用正規表示式 (regex) 來突出顯示文字來操作 PowerPoint 簡報。本教學將引導您載入簡報、編譯正規表示式模式、套用它們來突出顯示投影片中的文字以及儲存更新的檔案。透過遵循本逐步指南，您將獲得有關自動簡報修改的寶貴見解。
@@ -182,11 +177,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/slides/11)
 
 我們希望您發現本教學很有幫助。開始嘗試使用 Aspose.Slides Java 並了解它如何改變您的工作流程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

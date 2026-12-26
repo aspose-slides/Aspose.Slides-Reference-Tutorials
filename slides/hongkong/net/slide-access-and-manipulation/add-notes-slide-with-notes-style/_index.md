@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides for .NET 新增時尚的筆記格式
-
 
 在演示的世界中，不僅要考慮您傳遞的內容，還要考慮您如何呈現它。時尚的筆記格式可以對簡報的影響產生重大影響。使用 Aspose.Slides for .NET，您可以輕鬆新增帶有項目符號和符號的時尚註釋來增強您的 PowerPoint 簡報。在本逐步指南中，我們將引導您完成在 PowerPoint 投影片中新增時尚註釋格式的過程。
 
@@ -117,11 +110,3 @@ Aspose.Slides for .NET 是一個商業庫，需要許可證才能完全使用。
 
 ### 是否有針對 Aspose.Slides for .NET 的社群論壇或支援？
 是的，您可以在 Aspose.Slides for .NET 社群論壇上尋求協助並參與討論 [這裡](https://forum。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

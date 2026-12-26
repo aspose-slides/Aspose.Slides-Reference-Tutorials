@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So rufen Sie Folienhintergründe in PowerPoint mit Aspose.Slides für Java ab
 
 Willkommen zu dieser umfassenden Anleitung zum Abrufen von Folienhintergrundwerten aus PowerPoint-Präsentationen mit Aspose.Slides für Java. Egal, ob Sie Berichte automatisieren, dynamische Präsentationen erstellen oder einfach nur wissen möchten, wie Sie PowerPoint-Dateien programmgesteuert verwalten – dieses Tutorial hilft Ihnen, wichtige Folieninformationen zu extrahieren.
@@ -162,11 +157,3 @@ Entdecken Sie weitere Funktionen von Aspose.Slides, indem Sie in die umfangreich
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
 
 Begeben Sie sich noch heute auf die Reise zur Automatisierung und Verbesserung von PowerPoint-Präsentationen mit Aspose.Slides für Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

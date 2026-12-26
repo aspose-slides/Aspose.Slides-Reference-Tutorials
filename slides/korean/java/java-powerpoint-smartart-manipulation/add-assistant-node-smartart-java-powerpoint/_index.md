@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint에서 SmartArt에 보조 노드 추가
 
 ## 소개
@@ -78,11 +72,3 @@ Aspose.Slides는 97-2003부터 최신 버전까지의 PowerPoint 버전을 지�
 네, Aspose.Slides가 제공하는 다양한 속성과 메서드를 사용하여 모양을 사용자 지정할 수 있습니다.
 ### SmartArt의 노드 수에 제한이 있나요?
 PowerPoint의 SmartArt는 많은 수의 노드를 지원하지만 가독성을 높이려면 적당한 수를 유지하는 것이 좋습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل إلى PDF باستخدام الشرائح المخفية في Java Slides
-
 
 ## مقدمة لتحويل عرض PowerPoint إلى PDF مع شرائح مخفية باستخدام Aspose.Slides لـ Java
 
@@ -123,11 +116,3 @@ slide.setHidden(false);
 ### كيف يمكنني تنزيل Aspose.Slides لـ Java؟
 
 يمكنك تنزيل Aspose.Slides لجافا من موقع Aspose الإلكتروني. تفضل بزيارة [صفحة تنزيل Aspose.Slides لـ Java](https://releases.aspose.com/slides/java/) للحصول على الإصدار الأحدث.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

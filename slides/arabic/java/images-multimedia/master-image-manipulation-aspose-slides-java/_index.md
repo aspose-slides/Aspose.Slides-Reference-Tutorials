@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان معالجة الصور وحفظ العروض التقديمية باستخدام Aspose.Slides Java
 
 ## مقدمة
@@ -213,11 +208,3 @@ presentation.save(outputDir + "/Adding Picture Frame with Relative Scale_out.ppt
 - **نسخة تجريبية مجانية:** جرب الميزات من خلال النسخة التجريبية المجانية في [إصدارات Aspose](https://releases.aspose.com/slides/java/).
 - **رخصة مؤقتة:** احصل على نسخة اختبار موسعة من [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/).
 - **منتدى الدعم:** انضم إلى المناقشة على Aspose's [منتدى الدعم](https://forum.aspose.com/) لأي استفسار.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

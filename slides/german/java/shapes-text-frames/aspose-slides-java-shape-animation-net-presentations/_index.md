@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides für Java meistern: Formen in .NET-Präsentationen erstellen und animieren
 
 Willkommen zu diesem umfassenden Leitfaden, in dem wir die leistungsstarken Funktionen von Aspose.Slides für Java näher erläutern und uns auf die Erstellung und Animation von Formen in Ihren Präsentationen konzentrieren. Ob Sie eine Geschäftspräsentation vorbereiten oder eine Bildungs-Diashow gestalten – die Beherrschung dieser Funktionen kann Ihre Ergebnisse deutlich verbessern.
@@ -188,11 +183,3 @@ A5: Treten Sie der [Aspose-Forum](https://forum.aspose.com/c/slides/11) für Com
 - **Kostenlose Testversion:** [Jetzt starten](https://releases.aspose.com/slides/java/)
 - **Temporäre Lizenz:** [Hier bewerben](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung:** [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

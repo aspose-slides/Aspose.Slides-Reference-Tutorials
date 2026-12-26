@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatiseer het maken van PowerPoint-presentaties met Aspose.Slides voor .NET
 
 ## Invoering
@@ -191,11 +186,3 @@ De volgende stappen zijn het experimenteren met verschillende sjablonen en datas
    - Een bibliotheek waarmee ontwikkelaars programmatisch met PowerPoint-presentaties kunnen werken zonder dat Microsoft Office geïnstalleerd hoeft te worden.
 2. **Hoe verkrijg ik een licentie voor Aspose.Slides?**
    - Bezoek [aankoop aspose.com](https://purchase.aspose.com/buy) voor meer informatie over het aanschaffen of aanvragen van een proeflicentie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

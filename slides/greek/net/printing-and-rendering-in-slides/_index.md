@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκτύπωση και απόδοση σε διαφάνειες
-
 
 ## Εισαγωγή:
 
@@ -49,11 +42,3 @@
 Μάθετε πώς να εκτυπώνετε συγκεκριμένες διαφάνειες από παρουσιάσεις PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET. Ο αναλυτικός οδηγός μας καλύπτει την εγκατάσταση, την προσαρμογή και τον χειρισμό εξαιρέσεων, παρέχοντας έναν απρόσκοπτο τρόπο αυτοματοποίησης εργασιών PowerPoint.
 ### [Υποστήριξη ψηφιακών υπογραφών στο Aspose.Slides](./digital-signature-support/)
 Βελτιώστε την ασφάλεια των παρουσιάσεων με ψηφιακές υπογραφές χρησιμοποιώντας το Aspose.Slides για .NET. Μάθετε πώς να προσθέτετε και να επαληθεύετε υπογραφές στο PowerPoint βήμα προς βήμα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

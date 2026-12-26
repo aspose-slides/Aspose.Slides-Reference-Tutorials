@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีตั้งค่าหน่วยแกนของแผนภูมิใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Python
 
 ## การแนะนำ
@@ -142,11 +137,3 @@ import aspose.slides as slides
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 การใช้ประโยชน์จาก Aspose.Slides สำหรับ Python ช่วยให้คุณสามารถปรับปรุงการนำเสนอ PowerPoint ของคุณด้วยหน่วยแกนแผนภูมิที่กำหนดเองได้ ทำให้มั่นใจได้ว่าข้อมูลของคุณจะเข้าถึงได้และเป็นมืออาชีพ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

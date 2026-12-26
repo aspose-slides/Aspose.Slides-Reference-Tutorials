@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PowerPoint 中设置文本字体属性
 
 ## 介绍
@@ -93,11 +87,3 @@ if (presentation != null) {
 是的，Aspose.Slides 允许将演示文稿导出为各种格式，包括 PDF。
 ### 在哪里可以找到有关 Aspose.Slides 的更多帮助和支持？
 访问 [Aspose.Slides 论坛](https://forum.aspose.com/c/slides/11) 寻求社区支持和指导。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

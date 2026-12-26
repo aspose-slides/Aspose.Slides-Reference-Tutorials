@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anpassad rotationsvinkel för textram i Java PowerPoint
 
 ## Introduktion
@@ -72,11 +66,3 @@ Detaljerad dokumentation för Aspose.Slides för Java finns tillgänglig [här](
 Ja, Aspose.Slides är utformat för att hantera krav på företagsnivå för att skapa och hantera PowerPoint-presentationer.
 ### Hur får jag stöd för Aspose.Slides för Java?
 För teknisk support och interaktion med communityn, besök [Aspose.Slides-forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

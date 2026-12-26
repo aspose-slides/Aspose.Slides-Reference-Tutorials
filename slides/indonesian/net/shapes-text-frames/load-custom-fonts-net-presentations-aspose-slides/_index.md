@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memuat dan Menggunakan Font Kustom dalam Presentasi .NET dengan Aspose.Slides
 
 ## Perkenalan
@@ -178,11 +173,3 @@ A: Optimalkan dengan mengurangi jumlah font yang dimuat dan menghapus font yang 
 - **Uji Coba Gratis:** [Uji Coba Gratis Aspose](https://releases.aspose.com/slides/net/)
 - **Lisensi Sementara:** [Minta Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung:** [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

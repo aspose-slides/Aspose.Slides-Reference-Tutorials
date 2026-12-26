@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη πλαισίων αντικειμένων OLE σε παρουσίαση με το Aspose.Slides
 
 ## Εισαγωγή
@@ -92,11 +86,3 @@ pres.Save(dataDir + "OleEmbed_out.pptx", SaveFormat.Pptx);
 Α: Απολύτως, μπορείτε να προσαρμόσετε το μέγεθος, τη θέση και άλλες ιδιότητες του OLE Object Frame σύμφωνα με τις προτιμήσεις σας.
 ### Ε: Πού μπορώ να ζητήσω βοήθεια εάν αντιμετωπίσω δυσκολίες κατά την υλοποίηση;
 Α: Επισκεφθείτε το [Φόρουμ Aspose.Slides](https://forum.aspose.com/c/slides/11) για υποστήριξη και καθοδήγηση από την κοινότητα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

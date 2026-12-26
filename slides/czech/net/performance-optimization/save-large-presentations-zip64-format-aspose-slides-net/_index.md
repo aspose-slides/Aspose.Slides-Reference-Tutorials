@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak ukládat velké prezentace ve formátu ZIP64 pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -169,11 +164,3 @@ Prozkoumejte pokročilejší funkce nebo integrujte Aspose.Slides do větších 
 - **Bezplatná zkušební verze**: [Bezplatná zkušební verze Aspose](https://releases.aspose.com/slides/net/)
 - **Dočasná licence**: [Získat dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 진행 상황 업데이트를 통해 프레젠테이션을 PDF로 변환
-
 
 오늘날 디지털 시대에 프레젠테이션을 PDF로 변환하는 것은 특히 비즈니스 및 교육 분야에서 일반적인 요구 사항입니다. Aspose.Slides for .NET은 이 작업을 손쉽게 수행할 수 있는 강력한 솔루션을 제공합니다. 이 단계별 튜토리얼에서는 프레젠테이션을 PDF로 변환하는 과정을 안내하고 변환 진행 상황을 추적합니다.
 
@@ -93,11 +86,3 @@ A: 네, 무료 체험판을 이용하실 수 있습니다. [https://releases.asp
 
 ### 질문: Aspose.Slides for .NET에 대한 지원은 어디에서 받을 수 있나요?
 A: 지원 및 커뮤니티 토론은 다음에서 찾을 수 있습니다. [https://forum.aspose.com/](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

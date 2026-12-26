@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo personalizar viñetas en presentaciones con Aspose.Slides para Python
 
 ## Introducción
@@ -208,11 +203,3 @@ A4: Verifique la configuración de su entorno Python, asegúrese de que todas la
 
 **P5: ¿Existen limitaciones al utilizar Aspose.Slides en una prueba gratuita?**
 A5: La prueba gratuita puede limitar ciertas funciones; considere obtener una licencia temporal para obtener la funcionalidad completa.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

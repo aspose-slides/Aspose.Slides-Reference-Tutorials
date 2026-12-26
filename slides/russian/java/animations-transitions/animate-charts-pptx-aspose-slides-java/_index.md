@@ -73,10 +73,6 @@ url: /ru/java/animations-transitions/animate-charts-pptx-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление анимации к диаграмме PowerPoint с использованием Aspose.Slides для Java
 
 ## Введение
@@ -312,10 +308,3 @@ A: Установите свойство `Timing` у возвращаемого 
 - [Как добавить диаграмму в PowerPoint с помощью Aspose.Slides для Java: пошаговое руководство](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Создание динамического PowerPoint Java – руководство по типам анимации Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [Как конвертировать PowerPoint в GIF с помощью Aspose.Slides для Java: пошаговое руководство](/slides/java/export-conversion/convert-powerpoint-gif-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

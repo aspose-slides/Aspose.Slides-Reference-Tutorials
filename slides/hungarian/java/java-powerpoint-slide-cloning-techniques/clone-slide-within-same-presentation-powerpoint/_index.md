@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dia klónozása ugyanazon a prezentáción belül
 
 ## Bevezetés
@@ -75,11 +69,3 @@ Igen, hozzáférhetsz az Aspose.Slides ingyenes próbaverziójához Java-ban, ha
 Az Aspose.Slides Java-hoz készült dokumentációja elérhető a következő címen: [Aspose weboldal](https://reference.aspose.com/slides/java/).
 ### Hogyan vásárolhatom meg az Aspose.Slides-t Java-hoz?
 Az Aspose.Slides Java-verzióját a következő címen vásárolhatja meg: [vásárlási oldal](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

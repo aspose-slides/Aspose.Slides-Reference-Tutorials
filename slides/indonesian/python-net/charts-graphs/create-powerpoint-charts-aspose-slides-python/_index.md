@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat dan Memanipulasi Bagan di PowerPoint Menggunakan Aspose.Slides untuk Python
 
 Membuat diagram yang menarik secara visual dalam presentasi PowerPoint dapat meningkatkan penyajian data secara signifikan, sehingga memudahkan penyampaian informasi yang kompleks secara efektif. Dengan pustaka yang canggih **Aspose.Slides untuk Python**, Anda dapat mengotomatiskan pembuatan dan manipulasi bagan langsung dalam skrip Python Anda. Tutorial ini memandu Anda dalam membuat bagan kolom berkelompok, menambahkan titik data seri, dan menyesuaikan properti seperti `invert_if_negative`.
@@ -168,11 +163,3 @@ A: Kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11) untuk 
 - **Lisensi Sementara:** [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 
 Dengan sumber daya ini dan pengetahuan yang diperoleh dari tutorial ini, Anda siap untuk mulai membuat presentasi dinamis menggunakan Aspose.Slides untuk Python. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

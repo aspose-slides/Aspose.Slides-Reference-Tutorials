@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET Kullanarak PowerPoint Grafiklerini Otomatikleştirin
 
 ## giriiş
@@ -165,11 +160,3 @@ Daha fazla araştırma için yeni grafikler ekleme veya diğer slayt öğelerini
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Anlayışınızı derinleştirmek ve Aspose.Slides .NET kullanımınızı genişletmek için bu kaynakları keşfedin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

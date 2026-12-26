@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان تحويل PowerPoint باستخدام Aspose.Slides لـ Python: دليل شامل
 
 ## مقدمة
@@ -205,11 +200,3 @@ def export_slides_to_images():
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 نأمل أن يساعدك هذا الدليل في إتقان تحويل العرض التقديمي وتصديره باستخدام Aspose.Slides لـ Python.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

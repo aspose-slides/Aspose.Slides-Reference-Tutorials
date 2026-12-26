@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Digitális aláírás hozzáadása PowerPoint prezentációkhoz az Aspose.Slides for Python használatával
 
 ## Bevezetés
@@ -175,11 +170,3 @@ Készen állsz kipróbálni? Csapj bele, és kezdd el prezentációid biztonság
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Az Aspose.Slides for Python segítségével digitális aláírások implementálása egyszerű módja annak, hogy növelje PowerPoint-bemutatói biztonságát és integritását. Fedezze fel, integrálja és biztosítsa dokumentumait még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint VBA 巨集管理教學課程（適用於 Aspose.Slides Python）
 
 透過我們為 Python 開發人員提供的詳細 Aspose.Slides 教學掌握 VBA 巨集處理。這些全面的指南示範如何以程式設計方式擷取、儲存、修改和管理 PowerPoint 簡報中的 VBA 專案和巨集。每個教學課程都包含常見巨集管理場景的 Python 程式碼範例，可協助您建立能夠有效處理包含自動化程式碼的簡報同時保持適當安全控制的應用程式。
@@ -35,11 +30,3 @@
 - [下載適用於 Python-net 的 Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

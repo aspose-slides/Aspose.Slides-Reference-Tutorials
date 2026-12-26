@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So legen Sie den Master-Folienhintergrund in PowerPoint mit Aspose.Slides für .NET fest: Eine umfassende Anleitung
 
 ## Einführung
@@ -136,11 +131,3 @@ Sie beherrschen nun die Gestaltung des Masterfolienhintergrunds mit Aspose.Slide
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Nachdem Sie nun über dieses Wissen verfügen, können Sie diese Techniken bei Ihrem nächsten Präsentationsprojekt anwenden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

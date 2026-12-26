@@ -77,10 +77,6 @@ url: /zh/java/animations-transitions/aspose-slides-java-dynamic-slide-transition
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中使用 Aspose.Slides 设置过渡效果
 
 ## 介绍
@@ -302,11 +298,3 @@ A: 请查看官方 [Aspose.Slides for Java 文档](https://docs.aspose.com/slide
 - [java PowerPoint 库：使用 Aspose.Slides 的幻灯片过渡](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
 - [高级幻灯片动画 Aspose Slides Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [如何使用 Aspose.Slides for Java 在 PowerPoint 幻灯片中设置过渡](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

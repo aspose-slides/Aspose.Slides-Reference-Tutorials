@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Μορφοποίηση παραγράφων σε διαφάνειες χρησιμοποιώντας το Aspose.Slides για Python
 
 ## Εισαγωγή
@@ -163,11 +158,3 @@ if __name__ == "__main__":
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη Aspose](https://forum.aspose.com/c/slides/11)
 
 Αξιοποιώντας το Aspose.Slides για Python, μπορείτε να βελτιώσετε τις παρουσιάσεις σας με δυναμική και οπτικά ελκυστική μορφοποίηση κειμένου. Δοκιμάστε να εφαρμόσετε αυτές τις λειτουργίες σήμερα για να αναβαθμίσετε τις δημιουργίες διαφανειών σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

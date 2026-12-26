@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo aplicar el formato de relleno de viñetas de forma eficaz en PowerPoint con Java
 
 ## Introducción
@@ -98,11 +92,3 @@ Puede explorar documentación detallada y ejemplos. [aquí](https://reference.as
 Sí, Aspose.Slides para Java ofrece API para integraciones basadas en la nube.
 ### ¿Puedo probar Aspose.Slides para Java antes de comprarlo?
 Sí, puedes empezar con un [prueba gratuita](https://releases.aspose.com/) para evaluar sus características.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Adicionar gráficos de dispersão a apresentações usando Aspose.Slides .NET: um guia passo a passo
 
 ## Introdução
@@ -190,11 +185,3 @@ Este código salva seu arquivo de apresentação em um local especificado.
 
 ## Conclusão
 Agora você adicionou gráficos de dispersão às suas apresentações com sucesso usando o Aspose.Slides para .NET. Continue explorando os recursos e personalizações adicionais disponíveis na biblioteca para aprimorar suas habilidades de visualização de dados.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

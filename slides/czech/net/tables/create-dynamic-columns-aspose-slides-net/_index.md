@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvořit dynamické sloupce v textu PowerPointu pomocí Aspose.Slides pro .NET
 
 **Zavedení**
@@ -165,11 +160,3 @@ Naučili jste se, jak dynamicky přidávat a konfigurovat sloupce v textu PowerP
 - **Bezplatná zkušební verze:** [Začít](https://releases.aspose.com/slides/net/)
 - **Dočasná licence:** [Žádost zde](https://purchase.aspose.com/temporary-license/)
 - **Podpora:** [Fórum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

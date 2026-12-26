@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarına Özel Hata Ekleme
-
 
 ## Aspose.Slides Kullanarak Java Slaytlarına Özel Hata Çubukları Eklemeye Giriş
 
@@ -158,11 +151,3 @@ Yukarıdaki kodda gösterildiği gibi, veri noktaları arasında döngü oluştu
 ### Belirli veri noktaları için hata çubuklarını gizlemek mümkün müdür?
 
 Evet, tek tek veri noktaları için hata çubuklarının görünürlüğünü, `setVisible` mülkiyeti `IErrorBarsFormat` nesne.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

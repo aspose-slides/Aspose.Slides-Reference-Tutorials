@@ -38,11 +38,6 @@ url: /it/java/charts-graphs/add-pie-chart-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come aggiungere un grafico a torta a una presentazione usando Aspose.Slides Java
 
 ## Introduzione
@@ -241,12 +236,3 @@ Abbiamo illustrato come **aspose slides maven** ti consenta di **add chart to sl
 - [Come personalizzare i colori del grafico a torta in Java con Aspose.Slides – Guida completa](/slides/java/charts-graphs/aspose-slides-java-pie-charts-tutorial/)
 - [Creare un grafico a torta di torta in Java con Aspose.Slides: Guida completa](/slides/java/charts-graphs/create-pie-of-pie-chart-aspose-slides-java/)
 - [Animare i grafici PowerPoint usando Aspose.Slides per Java – Guida passo‑per‑passo](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

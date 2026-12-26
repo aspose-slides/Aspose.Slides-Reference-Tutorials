@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vormgeometrie en positionering in dia's met Aspose.Slides
-
 
 ## Invoering
 
@@ -59,11 +52,3 @@ Leer hoe je light rig-data efficiënt kunt integreren in presentatieslides met A
 Leer hoe u uw presentatieslides kunt verbeteren met effectieve afschuiningsgegevens met Aspose.Slides. Een uitgebreide handleiding met stapsgewijze instructies en voorbeeldcode.
 ### [Vormen verbergen in presentatieslides met Aspose.Slides](./hiding-shapes/)
 Leer hoe u vormen in presentatieslides kunt verbergen met Aspose.Slides voor .NET. Stapsgewijze handleiding met broncode, veelgestelde vragen en aanbevolen procedures voor dynamische presentaties.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

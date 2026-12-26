@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में SVG ऑब्जेक्ट से छवि जोड़ें
-
 
 ## जावा स्लाइड्स में SVG ऑब्जेक्ट से छवि जोड़ने का परिचय
 
@@ -128,11 +121,3 @@ Aspose.Slides for Java SVG इमेज की एक विस्तृत श�
 ### क्या मैं स्लाइड में जोड़ने के बाद SVG छवि के स्वरूप को अनुकूलित कर सकता हूँ, जैसे रंग या शैली?
 
 हां, आप Aspose.Slides for Java के विस्तृत API का उपयोग करके SVG छवि के स्वरूप को अनुकूलित कर सकते हैं। आप आवश्यकतानुसार रंग बदल सकते हैं, शैलियाँ लागू कर सकते हैं और अन्य समायोजन कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Truy cập Slide theo Mã định danh duy nhất
-
 
 ## Giới thiệu về Aspose.Slides cho .NET
 
@@ -120,11 +113,3 @@ Hoàn toàn đúng. Cho dù bạn đang làm việc trên một bản trình bà
 ### Tôi có thể tìm tài liệu và nguồn thông tin chi tiết hơn ở đâu?
 
 Bạn có thể tìm thấy tài liệu toàn diện, mẫu mã, hướng dẫn và nhiều thông tin khác về Aspose.Slides cho .NET trong [tài liệu](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

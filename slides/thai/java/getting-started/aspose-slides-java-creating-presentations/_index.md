@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การสร้างงานนำเสนอ PowerPoint ด้วยโปรแกรม Aspose.Slides สำหรับ Java
 
 ## การแนะนำ
@@ -182,11 +177,3 @@ Aspose.Slides สำหรับ Java สามารถใช้ได้ใน
 - **ทดลองใช้งานฟรี:** ทดลองใช้คุณสมบัติต่างๆ ด้วย [ทดลองใช้งานฟรี](https://releases-aspose.com/slides/java/).
 - **ใบอนุญาตชั่วคราว:** การขอใบอนุญาตชั่วคราว [หน้าใบอนุญาตชั่วคราว Aspose](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน:** เข้าร่วมการสนทนาหรือขอความช่วยเหลือใน [ฟอรั่ม Aspose](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

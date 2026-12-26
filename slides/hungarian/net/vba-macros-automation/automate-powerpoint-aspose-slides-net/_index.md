@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint automatizálása az Aspose.Slides .NET segítségével
 
 Sajátítsd el a hatékony PowerPoint diakezelést a .NET hatékony Aspose.Slides könyvtárával. Ez az oktatóanyag végigvezet a feladatok automatizálásán, például a meglévő prezentációk megnyitásán a diák számának lekérése érdekében, és újak létrehozásán a nulláról.
@@ -168,11 +163,3 @@ Ebben az oktatóanyagban megtanultad, hogyan automatizálhatod a PowerPoint prez
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Kezdje el a PowerPoint automatizálás elsajátításának útját az Aspose.Slides for .NET segítségével, és növelje termelékenységét még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

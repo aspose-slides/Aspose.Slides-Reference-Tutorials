@@ -70,11 +70,6 @@ url: /hi/java/charts-graphs/aspose-slides-java-pie-chart-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Excel को PowerPoint में जोड़ें: Aspose.Slides for Java का उपयोग करके पाई चार्ट के साथ डायनेमिक प्रस्तुति
 
 आज के डेटा‑ड्रिवेन माहौल में, **Excel को PowerPoint में जोड़ें** को जल्दी और भरोसेमंद तरीके से करें ताकि आपका दर्शक संख्याओं को दृश्य रूप में देख सके। यह ट्यूटोरियल आपको Excel से PowerPoint जनरेट करने, Java के साथ पाई चार्ट बनाने, और चार्ट डेटा रेंज को कॉन्फ़िगर करने की प्रक्रिया दिखाता है — सभी Aspose.Slides for Java के साथ। अंत तक आपके पास एक तैयार‑प्रेजेंटेशन होगा जो सीधे Excel वर्कबुक से लाइव डेटा खींचता है।
@@ -302,17 +297,8 @@ A: हाँ – सीरीज़ प्राप्त करने के �
 **परीक्षित संस्करण:** Aspose.Slides 25.4 for Java (JDK 16) & Aspose.Cells 25.4  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.Slides for Java का उपयोग करके PowerPoint चार्ट डेटा रेंज को अपडेट कैसे करें](/slides/java/charts-graphs/aspose-slides-java-modify-chart-data-range/)
 - [Aspose.Slides for Java के साथ PowerPoint में पाई चार्ट कैसे जोड़ें](/slides/java/charts-graphs/aspose-slides-java-create-pie-chart/)
 - [Aspose.Slides for Java का उपयोग करके PowerPoint में चार्ट जोड़ने की स्टेप‑बाय‑स्टेप गाइड](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

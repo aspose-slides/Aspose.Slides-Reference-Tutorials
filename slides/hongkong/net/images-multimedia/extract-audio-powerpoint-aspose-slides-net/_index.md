@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 從 PowerPoint 幻燈片時間軸中提取音頻
 ## 介紹
 您是否希望有效率地 **提取音訊** 從 PowerPoint 投影片的時間軸？無論是重新利用多媒體內容還是將幻燈片簡報整合到其他應用程式中，提取音訊都非常有用。本教程將指導您使用 **Aspose.Slides for .NET** 來完成這個任務。
@@ -128,11 +123,3 @@ File.WriteAllBytes(outMediaPath, audio);
 - **免費試用**：立即開始免費試用 [Aspose 免費試用](https://releases。aspose.com/slides/net/).
 - **臨時執照**：請求 [Aspose臨時許可證](https://purchase。aspose.com/temporary-license/).
 - **支援**：如需進一步幫助，請訪問 [Aspose 支援論壇](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

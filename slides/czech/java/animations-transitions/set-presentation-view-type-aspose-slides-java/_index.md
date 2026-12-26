@@ -15,11 +15,6 @@ url: /cs/java/animations-transitions/set-presentation-view-type-aspose-slides-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak programově změnit zobrazení hlavního snímku v PowerPointu pomocí Aspose.Slides pro Java
 
 ## Úvod
@@ -208,11 +203,3 @@ A: Ověřte, že konstantu typu zobrazení odpovídá požadovanému režimu a �
 **Last Updated:** 2026-04-12  
 **Tested With:** Aspose.Slides 25.4 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

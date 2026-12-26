@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Определение форматов файлов презентаций с помощью Aspose.Slides для Java
 
 ## Введение
@@ -162,11 +157,3 @@ Aspose.Slides может определять различные форматы 
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 С этими ресурсами вы хорошо подготовлены к дальнейшему изучению Aspose.Slides и использованию всего его потенциала в ваших проектах Java. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

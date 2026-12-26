@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 차트에 백분율 레이블을 표시하는 방법
 
 ## 소개
@@ -135,11 +130,3 @@ def save_presentation(presentation, output_directory):
     # 수정된 프레젠테이션을 저장하세요
     presentation.save(f"{output_directory}/charts_display_percentage_as_labels_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

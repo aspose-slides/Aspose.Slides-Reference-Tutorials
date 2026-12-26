@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser Aspose.Slides Java : créer et améliorer des présentations PowerPoint
 
 ## Introduction
@@ -177,11 +172,3 @@ Tout au long de ce tutoriel, vous avez appris à créer des présentations Power
 - Découvrez l’automatisation de la création de diapositives pour des rapports récurrents ou des tableaux de bord.
 
 Prêt à faire passer votre présentation au niveau supérieur ?
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

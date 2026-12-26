@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj obraz z obiektu SVG w slajdach Java
-
 
 ## Wprowadzenie do dodawania obrazu z obiektu SVG w slajdach Java
 
@@ -128,11 +121,3 @@ Aspose.Slides for Java może obsługiwać szeroki zakres obrazów SVG. Jednak ba
 ### Czy mogę dostosować wygląd obrazu SVG, na przykład kolory i style, po dodaniu go do slajdu?
 
 Tak, możesz dostosować wygląd obrazu SVG za pomocą rozbudowanego API Aspose.Slides for Java. Możesz zmieniać kolory, stosować style i dokonywać innych zmian w razie potrzeby.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

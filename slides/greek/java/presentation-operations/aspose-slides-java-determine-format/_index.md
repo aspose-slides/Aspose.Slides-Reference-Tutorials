@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Προσδιορισμός μορφών αρχείων παρουσίασης χρησιμοποιώντας το Aspose.Slides για Java
 
 ## Εισαγωγή
@@ -162,11 +157,3 @@ PresentationFactory.getInstance();
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Με αυτούς τους πόρους, είστε άρτια εξοπλισμένοι για να εξερευνήσετε περαιτέρω το Aspose.Slides και να αξιοποιήσετε πλήρως τις δυνατότητές του στα έργα Java σας. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

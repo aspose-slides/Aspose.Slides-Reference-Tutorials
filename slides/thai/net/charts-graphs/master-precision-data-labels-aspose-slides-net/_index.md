@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้ความแม่นยำของป้ายชื่อข้อมูลในแผนภูมิ PowerPoint ด้วย Aspose.Slides .NET
 
 ## การแนะนำ
@@ -162,11 +157,3 @@ Aspose นำเสนอการบูรณาการสำหรับโ�
 - **ทดลองใช้งานฟรี:** [เริ่มต้นด้วยการทดลองใช้ฟรี](https://releases.aspose.com/slides/net/)
 - **ใบอนุญาตชั่วคราว:** [สมัครหนึ่ง](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน:** หากมีคำถาม โปรดเยี่ยมชม [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

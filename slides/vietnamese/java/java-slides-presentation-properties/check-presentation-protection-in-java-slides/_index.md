@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kiểm tra bảo vệ bản trình bày trong Java Slides
-
 
 ## Giới thiệu về Kiểm tra Bảo vệ Trình bày trong Java Slides
 
@@ -121,11 +114,3 @@ Nếu bạn quên mật khẩu bảo vệ cho bài thuyết trình, không có c
 ### Aspose.Slides for Java có tương thích với các định dạng tệp PowerPoint mới nhất không?
 
 Có, Aspose.Slides for Java hỗ trợ các định dạng tệp PowerPoint mới nhất, bao gồm tệp .pptx.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Überprüfen Sie PowerPoint-Passwörter mit Aspose.Slides für Java
 
 ## Einführung
@@ -182,11 +177,3 @@ Bereit zur Implementierung? Tauchen Sie ein in den Code und sehen Sie ihn in Akt
 - **Unterstützung:** [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Da Sie nun über das Wissen und die Ressourcen verfügen, versuchen Sie, diese Lösung in Ihren Java-Projekten zu implementieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

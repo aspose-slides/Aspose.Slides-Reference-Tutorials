@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में टेक्स्ट पर इनर शैडो इफ़ेक्ट कैसे लागू करें
 
 ## परिचय
@@ -143,11 +138,3 @@ Aspose.Slides क्या प्रदान करता है, इसके 
 - **मुफ्त परीक्षण**: यहां से डाउनलोड करके निःशुल्क परीक्षण का प्रयास करें [एस्पोज रिलीज](https://releases.aspose.com/slides/python-net/)
 
 अब जब आप इस ज्ञान से लैस हैं, तो आगे बढ़ें और आश्चर्यजनक पावरपॉइंट प्रस्तुतियाँ बनाने के लिए पायथन के लिए Aspose.Slides के साथ प्रयोग करना शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

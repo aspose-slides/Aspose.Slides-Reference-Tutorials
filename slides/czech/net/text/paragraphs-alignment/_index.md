@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Centrování textu v PowerPointových slidech pomocí Aspose.Slides pro .NET
 
 Tento tutoriál ukazuje, jak programově zarovnat text na střed v prezentacích PowerPointu pomocí Aspose.Slides pro .NET. Příklad ukazuje, jak načíst existující prezentaci, přistupovat k textovým rámečkům v rámci tvarů, upravovat textový obsah a aplikovat zarovnání na střed na odstavce. To je užitečné pro vytváření konzistentně formátovaných prezentací nebo pro automatizaci procesu zarovnání textu napříč více snímky.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/paragraphs-alignment" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci
 
 1. Instalace přes Správce balíčků NuGet:
@@ -48,11 +37,3 @@ Tento tutoriál ukazuje, jak programově zarovnat text na střed v prezentacích
 
 - [Dokumentace k Aspose.Slides pro .NET](https://docs.aspose.com/slides/net/)
 - [Referenční příručka k Aspose.Slides pro .NET API](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

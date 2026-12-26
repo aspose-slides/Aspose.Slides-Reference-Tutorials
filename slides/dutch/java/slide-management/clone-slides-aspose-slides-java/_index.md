@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dia's klonen in Java-presentaties met Aspose.Slides voor Java
 
 ## Invoering
@@ -167,11 +162,3 @@ A: Ja, u kunt door de bronslides heen bladeren en indien nodig klonen aan uw bes
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Ga vandaag nog aan de slag met Aspose.Slides voor Java en verbeter uw presentatiebeheer!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

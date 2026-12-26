@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 高级图表定制
-
 
 ## 介绍
 
@@ -41,11 +34,3 @@
 了解如何使用 Aspose.Slides for .NET 创建图表趋势线。通过分步指导和代码示例增强数据可视化。
 ### [图表实体和格式](./chart-entities/)
 学习如何使用 Aspose.Slides for .NET 在 PowerPoint 中创建和格式化动态图表。包含源代码的分步指南。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

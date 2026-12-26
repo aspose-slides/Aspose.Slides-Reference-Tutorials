@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eigenschaften des Absatzendes in Java PowerPoint
 
 ## Einführung
@@ -93,11 +87,3 @@ Absolut, Aspose.Slides bietet APIs zum Hinzufügen und Bearbeiten von Diagrammen
 Ja, Sie können Folien über die Aspose.Slides-API Animationen und Übergänge hinzufügen.
 ### Wo finde ich Unterstützung, wenn ich auf Probleme stoße oder Fragen habe?
 Besuchen Sie die [Aspose.Slides-Forum](https://forum.aspose.com/c/slides/11) für Support und Community-Diskussionen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

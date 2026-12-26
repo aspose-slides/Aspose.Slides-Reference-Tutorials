@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Manipulasi PowerPoint .NET dengan Aspose.Slides
 
 ## Perkenalan
@@ -202,11 +197,3 @@ A2: Ya, Aspose.Slides mendukung berbagai format file PowerPoint, termasuk PPT da
 
 **Q3: Apa saja beberapa kasus penggunaan umum untuk Aspose.Slides di .NET?**
 A3: Kasus penggunaan umum meliputi otomatisasi pembuatan laporan, pembuatan templat presentasi, memperbarui slide dengan data dari basis data, dan menyempurnakan presentasi dengan SmartArt dan elemen visual lainnya.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

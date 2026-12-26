@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort oanvänd layoutmall i Java-presentationer
-
 
 ## Introduktion till att ta bort oanvänd layoutmall i Java-presentationer
 
@@ -131,11 +124,3 @@ Nej, att ta bort oanvända layoutmallar påverkar inte formateringen av dina bil
 ### Var kan jag komma åt källkoden som används i den här artikeln?
 
 Du hittar källkoden som används i den här artikeln i kodavsnitten som anges i varje steg. Kopiera och klistra bara in koden i ditt Java-projekt för att implementera borttagning av oanvända layoutmallar i dina presentationer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

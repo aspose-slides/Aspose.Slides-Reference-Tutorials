@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Kesalahan Kustom di Slide Java
-
 
 ## Pengantar Menambahkan Bar Kesalahan Kustom di Slide Java menggunakan Aspose.Slides
 
@@ -158,11 +151,3 @@ Anda dapat melakukan pengulangan melalui titik-titik data dan menetapkan nilai b
 ### Apakah mungkin untuk menyembunyikan bilah kesalahan untuk titik data tertentu?
 
 Ya, Anda dapat mengontrol visibilitas bilah kesalahan untuk titik data individual dengan mengatur `setVisible` milik `IErrorBarsFormat` obyek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

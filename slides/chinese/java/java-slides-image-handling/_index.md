@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides For Java 进行 Java Slides 图像处理
-
 
 准备好用精美的图片来美化你的 Java 幻灯片了吗？本文将深入探讨如何使用 Aspose.Slides for Java 教程进行图像处理。无论你是经验丰富的开发人员，还是刚刚入门，这份全面的指南都将一步步指导你完成整个过程。
 
@@ -50,11 +43,3 @@
 学习如何使用 Aspose.Slides 将外部资源中的矢量 SVG 图像添加到 Java 幻灯片中。创建具有高质量视觉效果的精彩演示文稿。
 ### [在 Java Slides 中将 SVG 图像对象转换为形状组](./convert-svg-image-object-into-group-of-shapes-in-java-slides/)
 学习如何使用 Aspose.Slides for Java 将 SVG 图像转换为 Java Slides 中的一组形状。分步指南，包含代码示例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

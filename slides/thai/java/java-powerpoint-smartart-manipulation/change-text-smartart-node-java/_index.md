@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเปลี่ยนข้อความบน SmartArt Node โดยใช้ Java
 
 ## การแนะนำ
@@ -68,11 +62,3 @@ presentation.save(dataDir + "ChangeText_On_SmartArt_Node_out.pptx", SaveFormat.P
 ใช่ Aspose.Slides รองรับเค้าโครง SmartArt ที่หลากหลาย ช่วยให้คุณสามารถเลือกเค้าโครงที่เหมาะกับความต้องการในการนำเสนอของคุณได้
 ### ฉันสามารถหาทรัพยากรและการสนับสนุนเพิ่มเติมสำหรับ Aspose.Slides ได้จากที่ใด
 คุณสามารถเยี่ยมชม [เอกสารประกอบ Aspose.Slides](https://reference.aspose.com/slides/java/) สำหรับข้อมูลอ้างอิงและบทช่วยสอน API โดยละเอียด นอกจากนี้ คุณยังสามารถขอความช่วยเหลือจาก [ฟอรั่ม Aspose.Slides](https://forum.aspose.com/c/slides/11) หรือพิจารณาซื้อ [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/) เพื่อการสนับสนุนอย่างมืออาชีพ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

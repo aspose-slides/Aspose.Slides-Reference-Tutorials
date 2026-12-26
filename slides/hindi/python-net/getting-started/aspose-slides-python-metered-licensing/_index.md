@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides में मीटर्ड लाइसेंसिंग को लागू करना: एक व्यापक गाइड
 
 ## परिचय
@@ -182,11 +177,3 @@ A5: कुंजियों को सत्यापित करें और
 - **मुफ्त परीक्षण:** इसे आज़मा कर देखें [विज्ञप्ति पृष्ठ](https://releases.aspose.com/slides/python-net/)
 - **अस्थायी लाइसेंस:** यहां आवेदन करें [Aspose का अस्थायी लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच:** चर्चा में शामिल हों [Aspose का समर्थन फ़ोरम](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

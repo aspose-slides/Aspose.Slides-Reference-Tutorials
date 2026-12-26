@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как сохранить презентацию PowerPoint без гиперссылок JavaScript с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -146,11 +141,3 @@ pres.Save(resultPath, SaveFormat.Pptx, new PptxOptions()
 - [Форум поддержки](https://forum.aspose.com/c/slides/11)
 
 Внедряя это решение, вы повышаете безопасность своих презентаций PowerPoint, используя мощные функции Aspose.Slides для .NET. Попробуйте сегодня и узнайте больше о том, что может предложить Aspose.Slides!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

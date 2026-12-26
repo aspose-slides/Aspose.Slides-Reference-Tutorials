@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládněte úpravu písma v grafech PowerPointu pomocí Aspose.Slides pro .NET
 
 ## Jak nastavit vlastnosti písma pro texty grafů pomocí Aspose.Slides .NET
@@ -189,11 +184,3 @@ A: Aspose.Slides nemá žádná inherentní omezení, ale u velmi velkých soubo
 - **Bezplatná zkušební verze**Vyzkoušejte funkce s [Bezplatná zkušební verze](https://releases.aspose.com/slides/net/).
 - **Dočasná licence**Získejte více času na prozkoumání možností prostřednictvím [Dočasné licence](https://purchase.aspose.com/temporary-license/).
 - **Podpora**Zapojte se do diskusí nebo se zeptejte na otázky [Fórum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

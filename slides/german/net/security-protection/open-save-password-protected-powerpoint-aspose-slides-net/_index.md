@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So öffnen und speichern Sie passwortgeschützte PowerPoints mit Aspose.Slides .NET
 
 ## Einführung
@@ -167,11 +162,3 @@ Zu den nächsten Schritten gehört das Erkunden zusätzlicher Funktionen von Asp
 - **Herunterladen**: Zugriff auf Veröffentlichungen über [Aspose-Veröffentlichungen](https://releases.aspose.com/slides/net/).
 - **Kaufen**: Erwägen Sie den Kauf einer Volllizenz, wenn Sie erweiterte Funktionen und Support benötigen.
 - **Kostenlose Testversion**: Beginnen Sie mit einer kostenlosen Testversion, um die Funktionen von Aspose.Slides zu erkunden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

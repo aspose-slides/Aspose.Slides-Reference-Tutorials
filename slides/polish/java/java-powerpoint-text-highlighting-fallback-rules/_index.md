@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Podświetlanie tekstu w programie Java PowerPoint i reguły awaryjne
-
 
 ## Wstęp
 
@@ -34,11 +27,3 @@ Dzięki tym samouczkom będziesz dobrze wyposażony, aby ulepszyć swoje prezent
 Dowiedz się, jak wyróżniać tekst w programie PowerPoint za pomocą Aspose.Slides dla Java. Automatyzuj i ulepszaj prezentacje bez wysiłku dzięki naszemu szczegółowemu przewodnikowi.
 ### [Kolekcja reguł powrotu w programie Java PowerPoint](./fallback-rules-collection-java-powerpoint/)
 Dowiedz się, jak zarządzać regułami zapasowymi czcionek w prezentacjach PowerPoint przy użyciu Aspose.Slides dla Java. Zwiększ kompatybilność między urządzeniami bez wysiłku.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

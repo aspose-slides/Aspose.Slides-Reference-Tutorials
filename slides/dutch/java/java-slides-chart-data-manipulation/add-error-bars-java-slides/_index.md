@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Foutbalken toevoegen in Java-dia's
-
 
 ## Inleiding tot het toevoegen van foutbalken in Java-dia's met Aspose.Slides
 
@@ -136,11 +129,3 @@ U kunt de positie en afmetingen van de grafiek bepalen door de parameters in de 
 ### Waar kan ik meer informatie vinden over Aspose.Slides voor Java?
 
 U kunt verwijzen naar de [Aspose.Slides voor Java-documentatie](https://reference.aspose.com/slides/java/) voor gedetailleerde informatie over het gebruik van de bibliotheek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML szöveg importálása PowerPointban Java használatával
 
 ## Bevezetés
@@ -76,11 +70,3 @@ Az Aspose.Slides automatikusan kezeli a legtöbb HTML formázást, beleértve a 
 Igen, az Aspose.Slides API-kat biztosít a PowerPoint fájlok hatékony kötegelt feldolgozásához Java-ban.
 ### Hol találok további példákat és támogatást az Aspose.Slides-hez?
 Látogassa meg a [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/) és [támogató fórum](https://forum.aspose.com/c/slides/11) részletes példákért és segítségért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

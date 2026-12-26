@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Добавление анимированных фигур в презентации с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -223,11 +218,3 @@ using (Presentation pres = new Presentation())
 
 5. **Где я могу найти дополнительные ресурсы или поддержку для Aspose.Slides?**
    - Посетите [Форум сообщества Aspose](https://forum.aspose.com/c/slides/11) задавать вопросы и делиться опытом с другими пользователями.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

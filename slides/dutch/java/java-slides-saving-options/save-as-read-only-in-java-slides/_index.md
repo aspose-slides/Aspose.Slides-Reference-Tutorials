@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opslaan als alleen-lezen in Java-dia's
-
 
 ## Inleiding tot opslaan als alleen-lezen in Java-dia's met Aspose.Slides voor Java
 
@@ -135,11 +128,3 @@ Als u het wachtwoord voor schrijfbeveiliging vergeet, is er geen ingebouwde mani
 ### Kan ik het alleen-lezen wachtwoord wijzigen nadat ik het heb ingesteld?
 
 Ja, u kunt het alleen-lezen wachtwoord wijzigen nadat u het hebt ingesteld. Gebruik de `setReadProtection(String newPassword)` methode met het nieuwe wachtwoord om het wachtwoord voor alleen-lezenbeveiliging bij te werken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

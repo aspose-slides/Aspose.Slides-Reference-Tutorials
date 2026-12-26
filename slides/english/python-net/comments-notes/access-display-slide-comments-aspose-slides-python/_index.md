@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Access and Display Slide Comments with Aspose.Slides in Python
 
 ## Introduction
@@ -181,11 +176,3 @@ Try implementing the code from this tutorial to enhance your presentations with 
 - **Free Trial**: [Start Your Free Trial](https://releases.aspose.com/slides/python-net/)
 - **Temporary License**: [Obtain Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support Forum**: [Aspose Slides Support](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

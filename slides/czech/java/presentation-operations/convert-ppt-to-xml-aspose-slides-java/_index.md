@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Převod PowerPointu do XML pomocí Aspose.Slides pro Javu
 
 ## Zavedení
@@ -161,11 +156,3 @@ Chcete-li pokračovat v prozkoumávání funkcí Aspose.Slides, zvažte hlubší
 - [Bezplatná zkušební verze a dočasná licence](https://releases.aspose.com/slides/java/)
 
 Prozkoumejte tyto zdroje, abyste si dále prohloubili znalosti o možnostech Aspose.Slides a odemkli plný potenciál manipulace s prezentačními soubory v Javě.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

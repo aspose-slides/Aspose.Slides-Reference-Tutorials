@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zugriff auf und Identifizierung von SmartArt-Layouts in PowerPoint mit Aspose.Slides Python
 
 ## Einführung
@@ -140,12 +135,3 @@ Versuchen Sie, diese Lösung in Ihren Projekten zu implementieren, um die Vortei
 - **Kostenlose Testversion**: [Probieren Sie Aspose.Slides aus](https://releases.aspose.com/slides/python-net/)
 - **Temporäre Lizenz**: [Beantragung einer temporären Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

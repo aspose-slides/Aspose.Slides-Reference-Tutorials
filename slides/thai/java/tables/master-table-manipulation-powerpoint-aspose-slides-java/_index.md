@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การจัดการตารางใน PowerPoint ด้วย Aspose.Slides สำหรับ Java
 
 ## การแนะนำ
@@ -249,11 +244,3 @@ public class SavePresentationToFile {
 - **การนำเสนอการวิเคราะห์ข้อมูล**:แสดงชุดข้อมูลที่ซับซ้อนอย่างมีประสิทธิภาพ
 
 การทำให้งานเหล่านี้เป็นอัตโนมัติจะช่วยให้คุณประหยัดเวลาและมั่นใจได้ถึงความสม่ำเสมอตลอดการนำเสนอของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ändra storlek på PowerPoint-bilder till A4 med hjälp av Aspose.Slides i Python: En omfattande guide
 
 ## Introduktion
@@ -192,11 +187,3 @@ Genom att följa den här guiden har du lärt dig hur du ändrar storlek på Pow
 ## Resurser
 - **Dokumentation**Utforska detaljerade guider på [Aspose-dokumentation](https://reference.aspose.com/slides/python-net/)
 - **Ladda ner Aspose.Slides**Hämta den senaste versionen från [Asposes webbplats](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

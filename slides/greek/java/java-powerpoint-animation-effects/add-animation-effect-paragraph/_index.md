@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη εφέ κίνησης σε παράγραφο με το Aspose.Slides για Java
 
 ## Εισαγωγή
@@ -89,11 +83,3 @@ if (presentation != null) presentation.dispose();
 Ναι, το Aspose.Slides έχει σχεδιαστεί για να λειτουργεί με παρουσιάσεις που έχουν δημιουργηθεί σε διάφορες εκδόσεις του PowerPoint.
 ### Πού μπορώ να βρω βοήθεια αν αντιμετωπίσω προβλήματα;
 Μπορείτε να επισκεφθείτε το [φόρουμ υποστήριξης](https://forum.aspose.com/c/slides/11) για βοήθεια από την κοινότητα και την ομάδα υποστήριξης του Aspose.Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

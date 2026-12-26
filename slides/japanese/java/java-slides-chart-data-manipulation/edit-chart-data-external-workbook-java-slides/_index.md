@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドで外部ワークブックのグラフデータを編集する
-
 
 ## Javaスライドで外部ワークブックのグラフデータを編集する方法の紹介
 
@@ -111,11 +104,3 @@ Aspose.Slides for Java を使用して、PowerPoint プレゼンテーション�
 ### 複数のプレゼンテーションに対してこのプロセスを自動化するにはどうすればよいですか?
 
 ループを作成して複数のプレゼンテーションを処理し、各プレゼンテーションを読み込み、必要な変更を加えて、変更したプレゼンテーションを 1 つずつ保存することができます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

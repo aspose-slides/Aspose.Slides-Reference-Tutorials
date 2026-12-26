@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Notizen-Folienmanipulation mit Aspose.Slides
-
 
 Im heutigen digitalen Zeitalter ist die Erstellung ansprechender Präsentationen eine unverzichtbare Fähigkeit. Aspose.Slides für .NET ist ein leistungsstarkes Tool, mit dem Sie Ihre Präsentationsfolien mühelos bearbeiten und anpassen können. In dieser Schritt-für-Schritt-Anleitung führen wir Sie durch einige grundlegende Aufgaben mit Aspose.Slides für .NET. Wir zeigen Ihnen, wie Sie Kopf- und Fußzeilen in Notizenfolien verwalten, Notizen auf bestimmten Folien entfernen und Notizen von allen Folien entfernen.
 
@@ -173,12 +166,3 @@ Ja, Sie können eine temporäre Lizenz zu Testzwecken erhalten von [dieser Link]
 ### Kann ich mit Aspose.Slides für .NET andere Aspekte von PowerPoint-Präsentationen bearbeiten?
 
 Ja, Aspose.Slides für .NET bietet eine breite Palette an Funktionen zur Bearbeitung von PowerPoint-Präsentationen, darunter Folien, Formen, Text und mehr. Weitere Informationen finden Sie in der Dokumentation.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

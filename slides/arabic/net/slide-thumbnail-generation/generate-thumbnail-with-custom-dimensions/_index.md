@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء صورة مصغرة في الشرائح باستخدام الأبعاد المخصصة
-
 
 إنشاء صور مصغرة مخصصة لعروض PowerPoint التقديمية يُعدّ ميزة قيّمة، سواءً كنت تُنشئ تطبيقًا تفاعليًا، أو تُحسّن تجربة المستخدم، أو تُحسّن المحتوى لمنصات مُختلفة. في هذا البرنامج التعليمي، سنرشدك خلال عملية إنشاء صور مصغرة مخصصة من عروض PowerPoint التقديمية باستخدام مكتبة Aspose.Slides for .NET. تُتيح لك هذه المكتبة الفعّالة معالجة ملفات PowerPoint وتحويلها وتحسينها برمجيًا في تطبيقات .NET.
 
@@ -123,11 +116,3 @@ Aspose.Slides لـ .NET هي مكتبة تجارية. يمكنك العثور ع
 
 ### هل يتوفر الدعم الفني لـ Aspose.Slides لـ .NET؟
 نعم يمكنك الوصول إلى الدعم الفني والمنتديات المجتمعية [هنا](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

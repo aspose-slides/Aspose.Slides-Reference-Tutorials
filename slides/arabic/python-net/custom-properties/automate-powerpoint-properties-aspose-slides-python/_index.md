@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # أتمتة خصائص PowerPoint باستخدام Aspose.Slides في Python: دليل لإدارة الخصائص المخصصة
 
 ## مقدمة
@@ -139,11 +134,3 @@ info.write_binded_presentation(document_path)
 - **التوثيق**:استكشف الأدلة الشاملة ومراجع واجهة برمجة التطبيقات في [وثائق Aspose](https://reference.aspose.com/slides/python-net/).
 - **تحميل**:احصل على أحدث إصدار من Aspose.Slides من [صفحة التحميل](https://releases.aspose.com/slides/python-net/).
 - **شراء**:فكر في شراء ترخيص للميزات الكاملة على [صفحة الشراء](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

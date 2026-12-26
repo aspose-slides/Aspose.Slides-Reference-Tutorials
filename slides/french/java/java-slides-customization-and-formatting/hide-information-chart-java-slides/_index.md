@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Masquer les informations du graphique dans les diapositives Java
-
 
 ## Introduction à la fonctionnalité Masquer les informations d'un graphique dans les diapositives Java
 
@@ -180,11 +173,3 @@ Oui, vous pouvez modifier le type de graphique de manière dynamique en créant 
 ### Comment puis-je modifier le titre du graphique et les étiquettes des axes par programmation ?
 
 Vous pouvez définir le titre et les étiquettes du graphique et des axes en accédant à leurs propriétés respectives et en définissant le texte et la mise en forme souhaités.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

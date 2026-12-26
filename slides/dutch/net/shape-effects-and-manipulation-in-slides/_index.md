@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vormeffecten en manipulatie in dia's
-
 
 ## Invoering
 
@@ -71,11 +64,3 @@ Leer hoe u uw presentatieslides kunt verbeteren door de hoeken van verbindingsli
 Verbeter je presentatievaardigheden door te leren hoe je vormen met elkaar verbindt met behulp van connectoren in presentatieslides met Aspose.Slides. Til je visuele verhaal vandaag nog naar een hoger niveau!
 ### [Vorm verbinden met behulp van verbindingsplaats in presentatieslides met Aspose.Slides](./connecting-shape-using-connection-site/)
 Verbeter je presentatievaardigheden door te leren hoe je vormen verbindt met behulp van verbindingspunten in presentatieslides met Aspose.Slides. Volg onze gedetailleerde handleiding en codevoorbeelden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

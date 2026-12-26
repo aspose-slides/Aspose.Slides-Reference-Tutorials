@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como recuperar IDs de formas exclusivas no .NET usando Aspose.Slides: um guia passo a passo
 
 ## Introdução
@@ -171,11 +166,3 @@ Para mais informações e ferramentas, visite os seguintes recursos:
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
 
 Ao implementar este guia, você estará preparado para lidar com a identificação de formas em aplicativos .NET com Aspose.Slides. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

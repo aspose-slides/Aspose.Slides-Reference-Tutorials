@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إدارة الجداول الرئيسية في عروض Java التقديمية باستخدام Aspose.Slides لـ Java
 ## كيفية إنشاء الجداول ومعالجتها في العروض التقديمية باستخدام Aspose.Slides لـ Java
 في عالمنا الرقمي المتسارع، أصبح إنشاء عروض تقديمية ديناميكية أكثر أهمية من أي وقت مضى. مع Aspose.Slides لجافا، يمكنك إنشاء الجداول وتعديلها بسلاسة داخل شرائح PowerPoint باستخدام بضعة أسطر من التعليمات البرمجية. سيرشدك هذا البرنامج التعليمي خلال عملية إعداد Aspose.Slides لجافا وتطبيق ميزات متنوعة لتحسين عروضك التقديمية.
@@ -214,11 +209,3 @@ try {
 
 ### خاتمة
 لقد تعلمتَ الآن كيفية إعداد Aspose.Slides لجافا، وإنشاء الجداول ومعالجتها ضمن شريحة PowerPoint، وتخصيص نص الخلية، ومحاذاة النص عموديًا، وحفظ عرضك التقديمي. بإتقان هذه المهارات، يمكنك تحسين عروضك التقديمية بجداول ديناميكية غنية بالبيانات بسهولة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

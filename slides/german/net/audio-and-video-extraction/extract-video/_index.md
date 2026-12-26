@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So extrahieren Sie Videos aus Folien mit Aspose.Slides für .NET
-
 
 Aspose.Slides für .NET ist eine leistungsstarke Bibliothek, die Ihnen die Arbeit mit PowerPoint-Präsentationen in einer .NET-Umgebung ermöglicht. Eine der nützlichen Funktionen ist die Möglichkeit, Videos aus Folien zu extrahieren. In dieser Schritt-für-Schritt-Anleitung zeigen wir Ihnen, wie Sie mit Aspose.Slides für .NET ein Video aus einer PowerPoint-Folie extrahieren.
 
@@ -118,11 +111,3 @@ Sie können eine temporäre Lizenz anfordern bei [dieser Link](https://purchase.
 
 ### Wo erhalte ich Support für Aspose.Slides für .NET?
 Unterstützung finden Sie auf der [Aspose.Slides-Forum](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

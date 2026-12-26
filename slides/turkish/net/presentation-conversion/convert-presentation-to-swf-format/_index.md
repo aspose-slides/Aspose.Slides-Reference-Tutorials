@@ -7,14 +7,7 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sunumu SWF Formatına Dönüştür
-
 
 Günümüzün dijital çağında, multimedya sunumları güçlü bir iletişim aracıdır. Bazen sunumlarınızı daha dinamik bir şekilde paylaşmak isteyebilirsiniz, örneğin bunları SWF (Shockwave Flash) formatına dönüştürmek gibi. Bu kılavuz, Aspose.Slides for .NET kullanarak bir sunumu SWF formatına dönüştürme sürecinde size yol gösterecektir.
 
@@ -119,12 +112,3 @@ Evet, Aspose.Slides'ı etkili bir şekilde kullanabilmek için C# programlama ko
 
 ### Aspose.Slides for .NET için desteği nereden alabilirim?
 Herhangi bir sorunuz varsa veya yardıma ihtiyacınız varsa, şu adresi ziyaret edebilirsiniz: [Aspose.Slides for .NET forumu](https://forum.aspose.com/) destek ve toplum yardımı için.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

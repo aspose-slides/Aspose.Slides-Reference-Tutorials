@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí klonování snímků v PowerPointu (PPTX) s Aspose.Slides a Pythonem
 
 ## Zavedení
@@ -153,11 +148,3 @@ Jste připraveni udělat další krok? Zkuste tyto techniky implementovat do sv�
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Vydejte se na cestu s Aspose.Slides pro Python a transformujte způsob, jakým pracujete s prezentacemi v PowerPointu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

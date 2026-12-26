@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Безопасные презентации PowerPoint на Java: управление каталогами и шифрование паролей с помощью Aspose.Slides
 
 ## Введение
@@ -223,11 +218,3 @@ pres.save(outputPath, SaveFormat.Pptx); // Сохраняет как файл PP
 - [Бесплатная пробная версия](https://releases.aspose.com/slides/java/)
 - [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

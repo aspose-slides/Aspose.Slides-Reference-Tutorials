@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-tabellen maken en aanpassen met Aspose.Slides voor .NET
 
 ## Invoering
@@ -127,11 +122,3 @@ Sla ten slotte je presentatie op als bestand op schijf. Zo blijven alle wijzigin
 // Sla de presentatie op met de opgegeven bestandsnaam en het opgegeven formaat.
 pres.Save("StandardTables_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

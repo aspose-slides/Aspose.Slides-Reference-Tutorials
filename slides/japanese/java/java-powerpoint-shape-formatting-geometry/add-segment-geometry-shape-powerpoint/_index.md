@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint でジオメトリ図形にセグメントを追加する
 
 ## 導入
@@ -86,11 +80,3 @@ Aspose.Slides for Javaは有料ライブラリですが、 [無料トライア�
 長方形、楕円、線、カスタム幾何学図形など、さまざまな図形を追加できます。
 ### Aspose.Slides for Java のサポートを受けるにはどうすればよいですか?
 サポートを受けるには [Aspose.Slides フォーラム](https://forum.aspose.com/c/slides/11) 質問したり、コミュニティや開発者からサポートを受けたりできる場所です。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

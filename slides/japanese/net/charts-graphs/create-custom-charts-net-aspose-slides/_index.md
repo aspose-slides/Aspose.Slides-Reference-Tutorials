@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides を使用して .NET でカスタム チャートを作成する
 ## Aspose.Slides を使用して .NET でグラフを作成およびカスタマイズする方法
 ### 導入
@@ -160,11 +155,3 @@ Aspose.Slidesのさらなる機能については、以下をご覧ください�
 ### リソース
 - [Aspose スライドのドキュメント](https://reference.aspose.com/slides/net/)
 - [Aspose.Slides をダウンロード](https://releases.aspose.com/slides/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

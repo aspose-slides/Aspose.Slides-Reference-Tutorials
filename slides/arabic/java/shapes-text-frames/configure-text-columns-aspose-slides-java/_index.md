@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تكوين أعمدة النص في Aspose.Slides لـ Java: دليل خطوة بخطوة
 
 ## مقدمة
@@ -217,11 +212,3 @@ try {
 - **نسخة تجريبية مجانية:** ابدأ بـ [تجربة مجانية لبرنامج Aspose](https://releases.aspose.com/slides/java/) لاختبار الميزات.
 - **رخصة مؤقتة:** احصل على إمكانيات اختبار موسعة عبر [تراخيص مؤقتة](https://purchase.aspose.com/temporary-license/).
 - **يدعم:** تواصل مع المجتمع أو دعم Aspose على [منتدى Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

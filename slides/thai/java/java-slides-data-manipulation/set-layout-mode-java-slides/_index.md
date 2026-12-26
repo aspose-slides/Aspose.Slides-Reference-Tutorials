@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าโหมดเค้าโครงใน Java Slides
-
 
 ## บทนำสู่การตั้งค่าโหมดเค้าโครงใน Java Slides
 
@@ -103,11 +96,3 @@ finally
 ### ฉันสามารถหาข้อมูลเพิ่มเติมเกี่ยวกับ Aspose.Slides สำหรับ Java ได้ที่ไหน
 
 คุณสามารถค้นหาข้อมูลเพิ่มเติมเกี่ยวกับ Aspose.Slides สำหรับ Java ได้ใน [เอกสารประกอบ](https://reference.aspose.com/slides/java/)มีข้อมูลอ้างอิงและตัวอย่าง API โดยละเอียดเพื่อช่วยให้คุณทำงานกับสไลด์และแผนภูมิได้อย่างมีประสิทธิภาพใน Java
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

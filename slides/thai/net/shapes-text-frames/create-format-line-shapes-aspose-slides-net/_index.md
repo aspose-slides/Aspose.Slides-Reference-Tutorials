@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างและจัดรูปแบบรูปร่างเส้นใน .NET ด้วย Aspose.Slides: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -171,11 +166,3 @@ using (Presentation pres = new Presentation())
    ติดตั้งผ่าน NuGet, Package Manager Console หรือ .NET CLI ตามที่อธิบายไว้ในส่วนการตั้งค่า
 3. **ฉันสามารถใช้ Aspose.Slides กับภาษาการเขียนโปรแกรมอื่นได้หรือไม่**
    ใช่ Aspose เสนอไลบรารีคล้ายๆ กันสำหรับ Java, C++ และอื่นๆ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

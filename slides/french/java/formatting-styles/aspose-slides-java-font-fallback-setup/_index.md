@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la fonction de repli des polices dans Aspose.Slides Java : guide étape par étape
 
 Vous avez du mal à garantir que vos présentations affichent les polices appropriées, notamment avec des jeux de caractères variés ? Avec Aspose.Slides pour Java, vous pouvez implémenter des règles de remplacement de polices personnalisées, adaptées à des plages Unicode spécifiques, garantissant ainsi un rendu de texte fluide. Dans ce guide complet, nous découvrirons comment configurer et utiliser ces puissantes fonctionnalités dans Aspose.Slides pour Java.
@@ -170,11 +165,3 @@ R : Oui, vous pouvez appliquer des règles par script ou par programmation à l
 - **Télécharger**: Obtenez la dernière version à partir de [Versions d'Aspose.Slides pour Java](https://releases.aspose.com/slides/java/).
 - **Achat et essai**Apprenez comment acquérir une licence ou un essai sur [achat.aspose.com/buy](https://purchase.aspose.com/buy) et [lien de licence temporaire](https://purchase.aspose.com/temporary-license/).
 - **Soutien**:Rejoignez les discussions de la communauté sur [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

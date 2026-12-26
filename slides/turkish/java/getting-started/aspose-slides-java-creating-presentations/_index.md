@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java ile Programatik Olarak PowerPoint Sunumları Oluşturma
 
 ## giriiş
@@ -182,11 +177,3 @@ Daha fazla araştırma için multimedya ekleme veya slayt düzenlerini özelleş
 - **Ücretsiz Deneme:** Özellikleri kullanarak denemeler yapın [ücretsiz deneme](https://releases.aspose.com/slides/java/).
 - **Geçici Lisans:** Geçici lisans için başvuruda bulunun [Aspose Geçici Lisans sayfası](https://purchase.aspose.com/temporary-license/).
 - **Destek:** Tartışmaya katılın veya yardım isteyin [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

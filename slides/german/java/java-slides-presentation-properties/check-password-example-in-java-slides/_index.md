@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beispiel zum Überprüfen des Kennworts in Java-Folien
-
 
 ## Einführung in das Überprüfen von Passwörtern – Beispiel in Java-Folien
 
@@ -107,11 +100,3 @@ presentationInfo.removePassword("current_password");
 ### Wo finde ich weitere Dokumentation zu Aspose.Slides für Java?
 
 Eine umfassende Dokumentation zu Aspose.Slides für Java finden Sie auf der Aspose-Website [Hier](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

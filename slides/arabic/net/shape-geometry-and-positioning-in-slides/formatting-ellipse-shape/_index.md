@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دورة تدريبية حول تنسيق الأشكال البيضاوية باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -89,11 +83,3 @@ pres.Save(dataDir + "EllipseShp2_out.pptx", SaveFormat.Pptx);
 اطلب المساعدة من المجتمع في [منتدى Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### هل هناك خيار الشراء المباشر لـ Aspose.Slides لـ .NET؟
 نعم يمكنك شراء المكتبة مباشرة [هنا](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان تسلسلات التعليقات في PPTX باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -233,11 +228,3 @@ pres.save("output/comments_remove_comment_out.pptx", slides.export.SaveFormat.PP
 - **رخصة مؤقتة:** [احصل على رخصتك المؤقتة](https://purchase.aspose.com/temporary-license/)
 
 مع هذا الدليل، أنت على الطريق الصحيح لإتقان إدارة التعليقات في PowerPoint باستخدام Aspose.Slides لـ Python. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

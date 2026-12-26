@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gérez efficacement les répertoires et ajoutez des formes d'image dans vos présentations avec Aspose.Slides pour .NET
 
 ## Introduction
@@ -174,11 +169,3 @@ Prêt à améliorer vos applications ? Essayez ces solutions dès aujourd'hui 
 - **Soutien:** Accédez au support communautaire sur le [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Ce tutoriel vise à vous donner les compétences pratiques pour gérer des répertoires et améliorer vos présentations avec Aspose.Slides pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

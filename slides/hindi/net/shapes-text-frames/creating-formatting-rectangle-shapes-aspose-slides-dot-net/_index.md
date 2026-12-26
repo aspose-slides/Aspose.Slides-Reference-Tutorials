@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके PowerPoint में आयत आकार कैसे बनाएं और प्रारूपित करें
 ## परिचय
 दिखने में आकर्षक प्रस्तुतियाँ बनाना आपके संदेश के प्रभाव को काफी हद तक बढ़ा सकता है, चाहे आप कोई व्यावसायिक पिच दे रहे हों या जटिल डेटा प्रस्तुत कर रहे हों। अपनी स्लाइड्स को अलग दिखाने का एक तरीका सटीक फ़ॉर्मेटिंग के साथ कस्टम आकृतियों को शामिल करना है - जैसे आयताकार जो अपने रंग और बॉर्डर स्टाइलिंग से ध्यान आकर्षित करते हैं।
@@ -131,11 +126,3 @@ Aspose.Slides का उपयोग करते समय इष्टतम �
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 आज ही Aspose.Slides for .NET के साथ पावरपॉइंट निर्माण और प्रारूपण को स्वचालित करने की अपनी यात्रा शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

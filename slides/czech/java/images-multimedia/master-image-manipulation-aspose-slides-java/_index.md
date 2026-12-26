@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí manipulace s obrázky a ukládání prezentací pomocí Aspose.Slides v Javě
 
 ## Zavedení
@@ -213,11 +208,3 @@ Pro další zkoumání:
 - **Bezplatná zkušební verze:** Vyzkoušejte si funkce s bezplatnou zkušební verzí na [Aspose Releases](https://releases.aspose.com/slides/java/).
 - **Dočasná licence:** Získejte rozšířenou testovací verzi z [Dočasná licence](https://purchase.aspose.com/temporary-license/).
 - **Fórum podpory:** Zapojte se do diskuse na Aspose's [fórum podpory](https://forum.aspose.com/) pro jakékoli dotazy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

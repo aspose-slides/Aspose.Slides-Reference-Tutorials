@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Slides για Python: Τροποποίηση στοιχείων ελέγχου ActiveX του PowerPoint
 
 Στο σημερινό δυναμικό ψηφιακό τοπίο, η προσαρμογή των παρουσιάσεων του Microsoft PowerPoint είναι απαραίτητη για τη δημιουργία ελκυστικού περιεχομένου. Είτε αναπτύσσετε διαδραστικές εκπαιδευτικές ενότητες είτε βελτιώνετε επαγγελματικές παρουσιάσεις με δυνατότητες εισαγωγής δεδομένων από τον χρήστη, η τροποποίηση των στοιχείων ελέγχου ActiveX του PowerPoint μπορεί να ενισχύσει σημαντικά τη λειτουργικότητα της παρουσίασής σας. Αυτό το σεμινάριο εξερευνά τη χρήση του Aspose.Slides για Python για την αλλαγή κειμένου και λεζάντων κουμπιών σε TextBox, την αντικατάσταση εικόνων, την αλλαγή θέσης ή την αφαίρεση στοιχείων ελέγχου ActiveX από διαφάνειες.
@@ -191,11 +186,3 @@ def move_active_x_controls_and_save():
 - "Aspose.Slides για Python"
 - "Αλλαγή κειμένου πλαισίου κειμένου στο PowerPoint"
 - "Αντικατάσταση εικόνων σε στοιχεία ελέγχου ActiveX"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

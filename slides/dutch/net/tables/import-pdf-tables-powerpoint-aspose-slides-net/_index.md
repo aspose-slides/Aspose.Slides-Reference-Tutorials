@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Importeer PDF-tabellen efficiënt in PowerPoint met Aspose.Slides .NET
 
 ## Invoering
@@ -159,11 +154,3 @@ Je beheerst nu het importeren van PDF's met tabellen in PowerPoint met Aspose.Sl
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Begin vandaag nog met het automatiseren van uw PDF-naar-PowerPoint-conversie en ervaar zelf de productiviteitsverbetering!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

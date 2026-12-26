@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان عرض الأشكال ثلاثية الأبعاد في PowerPoint باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -171,11 +166,3 @@ def render_3d_shape():
 - [معلومات عن الإصدار التجريبي المجاني والترخيص](https://releases.aspose.com/slides/python-net/)
 
 نأمل أن يساعدك هذا الدليل على الاستفادة من قوة الأشكال ثلاثية الأبعاد في عروضك التقديمية. عرض تقديمي سعيد!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

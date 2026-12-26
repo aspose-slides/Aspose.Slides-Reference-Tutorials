@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Eenvoudige dia-overgangen implementeren in PowerPoint met Aspose.Slides voor Python
 
 ## Invoering
@@ -140,11 +135,3 @@ Gebruik try-except-blokken in uw code om mogelijke fouten op te sporen en op een
 - **Ondersteuningsforum**: [Aspose Community Support](https://forum.aspose.com/c/slides/11)
 
 Deze uitgebreide gids biedt je alles wat je nodig hebt om aan de slag te gaan met Aspose.Slides voor Python en opvallende presentaties te maken. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

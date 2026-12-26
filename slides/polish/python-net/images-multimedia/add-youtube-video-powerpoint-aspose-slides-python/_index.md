@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Osadzanie filmów z YouTube w programie PowerPoint przy użyciu Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -174,11 +169,3 @@ Poznaj dodatkowe funkcje Aspose.Slides, aby jeszcze bardziej dostosować i zauto
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
 
 Dzięki temu kompleksowemu przewodnikowi jesteś teraz wyposażony w Aspose.Slides for Python, aby dodać dynamiczną zawartość wideo do prezentacji PowerPoint. Miłej prezentacji!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

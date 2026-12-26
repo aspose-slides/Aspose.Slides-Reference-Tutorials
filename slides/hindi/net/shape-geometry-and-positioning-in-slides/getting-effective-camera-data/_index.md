@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides के साथ प्रभावी कैमरा डेटा निष्कर्षण में महारत हासिल करें
 
 ## परिचय
@@ -76,11 +70,3 @@ Console.WriteLine("Zoom: " + threeDEffectiveData.Camera.Zoom);
 अस्थायी लाइसेंस प्राप्त किया जा सकता है [यहाँ](https://purchase.aspose.com/temporary-license/).
 ### मैं .NET के लिए Aspose.Slides कहां से खरीद सकता हूं?
 Aspose.Slides खरीदने के लिए, यहां जाएं [खरीद पृष्ठ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

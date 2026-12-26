@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan adhatunk hozzá megjegyzéseket prezentációkhoz az Aspose.Slides Java használatával
 
 ## Bevezetés
@@ -255,11 +250,3 @@ try {
 ## Következtetés
 
 Az Aspose.Slides Java segítségével prezentációkhoz fűzött megjegyzések hozzáadása hatékony módja az együttműködés és a visszajelzési mechanizmusok javításának. Az útmutató követésével most már rendelkezel a prezentációkhoz fűzött megjegyzések hatékony kezeléséhez szükséges eszközökkel. Folytasd az Aspose.Slides funkcióinak felfedezését a prezentációs munkafolyamatok további fejlesztése érdekében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

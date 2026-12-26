@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการลบหมายเหตุจากสไลด์เฉพาะโดยใช้ Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -138,11 +133,3 @@ A: Aspose.Slides ไม่มีฟังก์ชันการดูตัว
 - **สนับสนุน:** [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11)
 
 เริ่มต้นการเดินทางของคุณด้วย Aspose.Slides สำหรับ .NET วันนี้และเปลี่ยนแปลงวิธีการจัดการการนำเสนอ PowerPoint ของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

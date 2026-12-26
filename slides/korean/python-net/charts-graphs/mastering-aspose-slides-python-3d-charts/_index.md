@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python에서 Aspose.Slides 마스터하기: 동적 프레젠테이션을 위한 3D 차트 만들기 및 사용자 지정
 
 ## 소개
@@ -206,11 +201,3 @@ Aspose.Slides를 사용할 때 최적의 성능을 보장하려면:
 ## FAQ 섹션
 1. **Python에 Aspose.Slides를 어떻게 설치하나요?**
    - 사용 `pip install aspose.slides` 환경에 추가하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

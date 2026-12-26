@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 在 PowerPoint 中新增上標和下標
 
 ## 介紹
@@ -189,11 +184,3 @@ Aspose.Slides 可用於各種實際場景：
 - **支援**：加入社群論壇，獲取更多支持與討論 [Aspose 論壇](https://forum。aspose.com/c/slides/11).
 
 透過本指南，您現在就可以建立有效利用上標和下標文字格式的動態簡報。祝您演講愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Verbeter PowerPoint-dia's met Aspose.Slides .NET: fotolijsten toevoegen en opmaken
 
 ## Een fotolijst toevoegen en opmaken in PowerPoint met Aspose.Slides voor .NET
@@ -173,11 +168,3 @@ Voor verdere informatie en ondersteuning:
 - **Gratis proefperiode:** [Aan de slag](https://releases.aspose.com/slides/net/)
 - **Tijdelijke licentie:** [Vraag een tijdelijke vergunning aan](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum:** [Aspose Community Support](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

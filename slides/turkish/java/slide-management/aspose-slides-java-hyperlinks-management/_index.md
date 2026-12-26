@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides ile Java Sunumlarında Etkin Hyperlink Yönetimi
 
 ## giriiş
@@ -130,11 +125,3 @@ A: Gerektiğinde köprü metni verilerini çıkarmak için tüm şekiller ve met
 - **Ücretsiz Deneme:** https://releases.aspose.com/slides/java/
 - **Geçici Lisans:** https://purchase.aspose.com/geçici-lisans/
 - **Destek:** https://forum.aspose.com/c/slaytlar/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

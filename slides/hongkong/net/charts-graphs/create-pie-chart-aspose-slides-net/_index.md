@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 建立圓餅圖並將其新增至簡報中
 ## 介紹
 創建引人注目的簡報通常不僅僅涉及文字；圖表等視覺元素可以顯著增強資料敘述的影響力。如果您希望以程式設計方式將動態圓餅圖新增至 PowerPoint 簡報中， **Aspose.Slides for .NET** 是一個強大的工具，可以使這項任務無縫且有效率。本教學將引導您為簡報投影片新增圓餅圖並使用外部資料來源對其進行設定。
@@ -130,11 +125,3 @@ license.SetLicense("path/to/your/license.lic");
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
 - [支援論壇](https://forum.aspose.com/c/slides/11)
 立即開始將 Aspose.Slides 整合到您的專案中，以增強和自動化您的 PowerPoint 簡報！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

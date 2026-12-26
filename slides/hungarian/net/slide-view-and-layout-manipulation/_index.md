@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dianézet és elrendezéskezelés
-
 
 ## Bevezetés
 
@@ -37,11 +30,3 @@ Tanuld meg, hogyan kezelhetsz prezentációkat normál nézetben az Aspose.Slide
 Ismerd meg, hogyan csatolhatsz videókat PowerPoint diákhoz az Aspose.Slides for .NET segítségével. Ez a lépésről lépésre szóló útmutató forráskódot és tippeket tartalmaz interaktív és lebilincselő prezentációk létrehozásához csatolt videókkal.
 ### [ActiveX-vezérlő kezelése prezentációban](./manage-activex-control/)
 Ismerje meg, hogyan teheti teljessé PowerPoint-bemutatóit ActiveX-vezérlőkkel az Aspose.Slides for .NET segítségével. Lépésről lépésre útmutatónk bemutatja a beszúrást, a manipulációt, a testreszabást, az eseménykezelést és egyebeket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

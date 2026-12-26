@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie niestandardowych kształtów gwiazd w programie PowerPoint przy użyciu Aspose.Slides dla języka Java
 ## Wstęp
 Tworzenie atrakcyjnych wizualnie prezentacji PowerPoint często obejmuje niestandardowe kształty, które przyciągają uwagę i skutecznie przekazują Twoją wiadomość. Jeśli chcesz włączyć unikalne ścieżki w kształcie gwiazdy do swoich slajdów za pomocą Java, ten samouczek przeprowadzi Cię przez ten proces za pomocą potężnej biblioteki Aspose.Slides.
@@ -164,11 +159,3 @@ A3: Przeglądaj slajdy za pomocą pętli `pres.getSlides()` i zastosuj tę samą
 
 **P4: Jak mogę zmienić kolor kształtu gwiazdy?**
 A4: Użyj ustawień formatu wypełnienia Aspose.Slides, aby dostosować kolory i style po utworzeniu kształtu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

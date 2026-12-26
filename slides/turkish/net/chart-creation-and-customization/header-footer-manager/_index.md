@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Slaytlarda Üst Bilgi ve Alt Bilgiyi Yönetin
-
 
 # Aspose.Slides for .NET'te Dinamik Başlıklar ve Altbilgiler Oluşturma
 
@@ -139,11 +132,3 @@ A4: Geçici lisanslar alınabilir [Burada](https://purchase.aspose.com/temporary
 
 ### S5: Aspose.Slides for .NET için bir topluluk veya destek forumu var mı?
 A5: Evet, Aspose.Slides for .NET destek forumunu ziyaret edebilirsiniz [Burada](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

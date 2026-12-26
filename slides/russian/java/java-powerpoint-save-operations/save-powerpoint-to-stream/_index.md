@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить PowerPoint в потоке
 
 ## Введение
@@ -73,11 +67,3 @@ if (presentation != null) presentation.dispose();
 Да, вы можете загрузить бесплатную пробную версию с сайта [веб-сайт](https://releases.aspose.com/).
 ### Где я могу найти поддержку Aspose.Slides для Java?
 Для получения технической помощи и поддержки сообщества посетите [Форум Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

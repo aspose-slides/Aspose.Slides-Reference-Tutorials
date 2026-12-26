@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lettertypemappen in PowerPoint verkrijgen met behulp van Java
 
 ## Invoering
@@ -54,11 +48,3 @@ Ja, u kunt tijdelijke licenties voor evaluatiedoeleinden verkrijgen bij [hier](h
 U kunt het Aspose.Slides forum bezoeken [hier](https://forum.aspose.com/c/slides/11) om ondersteuning te zoeken bij de community of het Aspose-ondersteuningsteam.
 ### Waar kan ik Aspose.Slides voor Java kopen?
 U kunt Aspose.Slides voor Java kopen op de website [hier](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

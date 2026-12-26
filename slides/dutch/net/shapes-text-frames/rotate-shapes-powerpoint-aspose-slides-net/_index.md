@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vormen roteren in PowerPoint met Aspose.Slides voor .NET: een complete handleiding
 
 ## Invoering
@@ -161,11 +156,3 @@ Vervolgens kunt u dieper ingaan op de uitgebreide functies van Aspose.Slides of 
 - [Gratis proefversie downloaden](https://releases.aspose.com/slides/net/)
 - [Tijdelijke licentieverwerving](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

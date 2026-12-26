@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การใช้ Aspose.Slides ใน Java: การเพิ่มเส้นรูปลูกศรลงในสไลด์ PowerPoint
 
 ## การแนะนำ
@@ -175,12 +170,3 @@ A5: ดาวน์โหลดเวอร์ชันล่าสุดได�
 - **ดาวน์โหลด:** [ข่าวล่าสุด](https://releases.aspose.com/slides/java/)
 - **ซื้อ:** [ซื้อ Aspose.Slides](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี:** [ทดลองใช้ Aspose ฟรี](
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

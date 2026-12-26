@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python 向け PowerPoint の書式設定とスタイル設定チュートリアル
 
 Aspose.Slides Python 書式設定チュートリアルで、プロフェッショナルなスタイルの PowerPoint プレゼンテーションを作成する方法を学びましょう。これらの詳細なガイドでは、プレゼンテーションテーマの適用と管理、スライドマスターの操作、一貫した書式設定の実装、配色のカスタマイズ、テキストとオブジェクトのスタイルの制御方法を説明します。各チュートリアルには、コンテンツの読みやすさと視覚的なインパクトを高める一貫したスタイルで、視覚的に魅力的なプレゼンテーションを作成する方法を示す、実際に動作する Python コード例が含まれています。
@@ -107,11 +102,3 @@ PythonのAspose.Slidesライブラリを使って、PowerPointスライドに青
 - [Python-net 用 Aspose.Slides をダウンロード](https://releases.aspose.com/slides/python-net/)
 - [無料サポート](https://forum.aspose.com/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

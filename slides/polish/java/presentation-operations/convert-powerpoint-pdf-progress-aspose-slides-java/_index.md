@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samouczek: Konwersja programu PowerPoint do formatu PDF z aktualizacjami postępu przy użyciu Aspose.Slides dla języka Java
 
 ## Wstęp
@@ -174,11 +169,3 @@ W kolejnym kroku zapoznaj się z dodatkowymi funkcjami Aspose.Slides lub zintegr
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Dzięki tym zasobom będziesz w pełni przygotowany, aby zagłębić się w środowisko Aspose.Slides for Java i odkryć jego pełen potencjał!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

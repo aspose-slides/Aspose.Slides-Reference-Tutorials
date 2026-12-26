@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Анимация и манипуляция фигурами в Java PowerPoint
-
 
 ## Введение
 
@@ -98,11 +91,3 @@
 Узнайте, как вставлять видеокадры в PowerPoint с помощью Aspose.Slides для Java с помощью этого пошагового руководства. Улучшайте свои презентации легко.
 ### [Извлечение встроенных данных файла из объекта OLE в PowerPoint](./extract-embedded-file-data-ole-object-powerpoint/)
 Узнайте, как извлекать встроенные данные файлов из презентаций PowerPoint с помощью Aspose.Slides для Java, расширяя возможности управления документами.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

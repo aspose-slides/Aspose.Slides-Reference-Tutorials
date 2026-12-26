@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Niestandardowe znaczniki obrazów na wykresach liniowych programu PowerPoint z Aspose.Slides
 
 Aspose.Slides for .NET zapewnia kompleksowe możliwości tworzenia bogatych w funkcje prezentacji PowerPoint programowo. Ten przykład pokazuje, jak utworzyć wykres liniowy z niestandardowymi znacznikami obrazu, co pozwala na ulepszenie wizualizacji danych za pomocą markowych lub znaczących obrazów zamiast standardowych znaczników. Biblioteka oferuje pełną kontrolę nad elementami wykresu, umożliwiając programistom tworzenie profesjonalnych prezentacji przy minimalnym wysiłku.
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/charts/chart-marker-options-on-data-point" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Instrukcje instalacji
 
@@ -44,11 +32,3 @@ PM> Install-Package Aspose.Slides.NET
 ## Dodatkowe zasoby
 - [Dokumentacja Aspose.Slides dla .NET](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides dla .NET API Reference](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

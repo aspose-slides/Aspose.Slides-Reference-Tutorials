@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มโหนดผู้ช่วยให้กับ SmartArt ใน Java PowerPoint
 
 ## การแนะนำ
@@ -78,11 +72,3 @@ Aspose.Slides รองรับ PowerPoint เวอร์ชันตั้ง
 ใช่ คุณสามารถปรับแต่งลักษณะที่ปรากฏได้โดยใช้คุณสมบัติและวิธีการต่างๆ ที่ Aspose.Slides จัดทำไว้
 ### มีการจำกัดจำนวนโหนดใน SmartArt หรือไม่
 SmartArt ใน PowerPoint รองรับโหนดจำนวนมาก แต่ขอแนะนำให้ตั้งค่าให้เหมาะสมเพื่อให้สามารถอ่านได้ดีขึ้น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

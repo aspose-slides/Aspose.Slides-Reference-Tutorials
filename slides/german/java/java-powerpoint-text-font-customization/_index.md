@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint Text- und Schriftartanpassung
 
 ## Einführung
@@ -110,11 +104,3 @@ Erfahren Sie, wie Sie mit Aspose.Slides für Java programmgesteuert Textfelder z
 Erfahren Sie, wie Sie mit Aspose.Slides für Java benutzerdefinierte Schriftarten in PowerPoint-Präsentationen integrieren. Verbessern Sie mühelos die visuelle Attraktivität.
 ### [Erstellen Sie WordArt in PowerPoint mit Java](./create-wordart-powerpoint-java/)
 Erfahren Sie, wie Sie mit Aspose.Slides mit Java ansprechende WordArt-Elemente in PowerPoint-Präsentationen erstellen. Schritt-für-Schritt-Anleitung für Entwickler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

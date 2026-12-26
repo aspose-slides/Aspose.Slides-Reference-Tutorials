@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การปรับแต่งแผนภูมิหลักใน Aspose.Slides .NET: การซ่อนและปรับปรุงองค์ประกอบแผนภูมิ
 
 ## การแนะนำ
@@ -177,11 +172,3 @@ series.Format.Line.DashStyle = LineDashStyle.Solid;
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
 
 คู่มือนี้จะช่วยให้คุณปรับแต่งแผนภูมิในงานนำเสนอของคุณโดยใช้ Aspose.Slides สำหรับ .NET ได้อย่างครอบคลุม ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

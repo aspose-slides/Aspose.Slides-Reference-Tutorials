@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มเฟรมวิดีโอใน PowerPoint
 
 ## การแนะนำ
@@ -68,11 +62,3 @@ Aspose.Slides รองรับรูปแบบวิดีโอต่าง
 ใช่ คุณสามารถตั้งค่าโหมดการเล่นและระดับเสียงของเฟรมวิดีโอได้ตามที่คุณต้องการ
 ### ฉันสามารถหาการสนับสนุนและทรัพยากรเพิ่มเติมสำหรับ Aspose.Slides ได้จากที่ใด
 เยี่ยมชม [ฟอรั่ม Aspose.Slides](https://forum.aspose.com/c/slides/11) สำหรับความช่วยเหลือ เอกสาร และการสนับสนุนจากชุมชน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

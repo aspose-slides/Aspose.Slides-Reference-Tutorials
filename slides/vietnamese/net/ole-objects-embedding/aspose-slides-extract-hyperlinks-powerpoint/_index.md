@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc trích xuất siêu liên kết trong PowerPoint bằng cách sử dụng Aspose.Slides cho .NET
 
 Khám phá các kỹ thuật để trích xuất liền mạch cả URL hiển thị (giả) và siêu liên kết thực được nhúng trong các slide PowerPoint bằng Aspose.Slides cho .NET. Hướng dẫn này là hướng dẫn xác định của bạn để thành thạo việc trích xuất siêu liên kết, nâng cao tự động hóa tài liệu và cải thiện độ chính xác của dữ liệu.
@@ -169,11 +164,3 @@ Bạn đã học cách thiết lập Aspose.Slides, trích xuất siêu liên k�
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 
 Hướng dẫn này cung cấp phương pháp tiếp cận có cấu trúc để thành thạo việc trích xuất siêu liên kết trong tệp PowerPoint bằng Aspose.Slides cho .NET, cho phép bạn xử lý các tác vụ tự động hóa tài liệu phức tạp một cách hiệu quả.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

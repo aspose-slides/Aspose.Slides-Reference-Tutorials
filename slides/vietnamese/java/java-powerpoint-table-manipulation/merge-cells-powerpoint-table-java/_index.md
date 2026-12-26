@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gộp các ô trong bảng PowerPoint bằng Java
 
 ## Giới thiệu
@@ -100,11 +94,3 @@ Có, bạn có thể dùng thử miễn phí Aspose.Slides cho Java từ [đây]
 Bạn có thể tìm thấy tài liệu [đây](https://reference.aspose.com/slides/java/).
 ### Tôi có thể nhận được hỗ trợ cho Aspose.Slides cho Java như thế nào?
 Bạn có thể nhận được sự hỗ trợ từ diễn đàn cộng đồng Aspose.Slides [đây](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

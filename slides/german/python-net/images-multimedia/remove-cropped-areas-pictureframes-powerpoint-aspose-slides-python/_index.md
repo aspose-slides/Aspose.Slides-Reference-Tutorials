@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So entfernen Sie zugeschnittene Bereiche aus Bilderrahmen in PowerPoint mit Aspose.Slides für Python
 
 Kämpfen Sie mit unerwünschten abgeschnittenen Bereichen in PowerPoint-Bildern? Dieses Tutorial führt Sie durch das Entfernen dieser Bereiche mithilfe der Aspose.Slides-Bibliothek für Python. Mit dieser Schritt-für-Schritt-Anleitung verbessern Sie Ihre Möglichkeiten zur effektiven Bildbearbeitung in PowerPoint-Folien.
@@ -111,11 +106,3 @@ A5: Verwenden Sie die Debugging-Tools von Python und lesen Sie die Aspose-Dokume
 - [Kostenlose Testlizenz](https://releases.aspose.com/slides/python-net/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

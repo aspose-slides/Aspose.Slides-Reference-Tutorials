@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET を使用してプレゼンテーションから MathML をエクスポートする方法: ステップバイステップガイド
 
 ## 導入
@@ -173,11 +168,3 @@ IO 例外を回避するために、パスとファイルの権限が正しく�
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/slides/11)
 
 このガイドの目的は、Aspose.Slides for .NET を使用して数式をシームレスにエクスポートし、プロジェクトの機能と範囲を強化するために必要なスキルを習得できるようにすることです。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

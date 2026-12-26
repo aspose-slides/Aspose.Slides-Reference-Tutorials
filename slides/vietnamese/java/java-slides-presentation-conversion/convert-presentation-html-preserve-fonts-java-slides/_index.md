@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi bài thuyết trình sang HTML bằng cách giữ nguyên phông chữ gốc trong Java Slides
-
 
 ## Giới thiệu về Chuyển đổi Bài thuyết trình sang HTML với việc Giữ nguyên Phông chữ Gốc trong Java Slides
 
@@ -119,11 +112,3 @@ Ví dụ mã này được thiết kế cho các tệp PPTX. Nếu bạn cần c
 ### Tôi có thể tùy chỉnh thêm đầu ra HTML như thế nào?
 
 Bạn có thể khám phá `HtmlOptions` lớp để tùy chỉnh nhiều khía cạnh khác nhau của đầu ra HTML, chẳng hạn như kích thước slide, chất lượng hình ảnh, v.v.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

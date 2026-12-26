@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # แปลง PPT เป็น HTML/PDF ด้วยแบบอักษรที่กำหนดเองโดยใช้ Aspose.Slides สำหรับ Java
 
 ยินดีต้อนรับสู่คู่มือที่ครอบคลุมนี้เกี่ยวกับการใช้ประโยชน์จาก Aspose.Slides สำหรับ Java เพื่อแปลงงานนำเสนอ PowerPoint เป็นรูปแบบ HTML และ PDF พร้อมระบุแบบอักษรปกติเริ่มต้น ไม่ว่าคุณจะต้องการการจัดวางตัวอักษรที่สม่ำเสมอในทุกแพลตฟอร์มหรือต้องการปรับปรุงเวิร์กโฟลว์การจัดการเอกสารของคุณ บทช่วยสอนนี้จะช่วยให้คุณใช้พลังของ Aspose.Slides ได้อย่างไม่ยุ่งยาก
@@ -146,11 +141,3 @@ pres.save(outPath + "Presentation-out-ArialBlack.pdf", SaveFormat.Pdf, pdfOpts);
 - **ดาวน์โหลด:** เข้าถึงห้องสมุดได้จาก [การเปิดตัว Aspose.Slides](https://releases-aspose.com/slides/java/).
 - **การซื้อและใบอนุญาตทดลองใช้งาน:** เยี่ยม [หน้าสั่งซื้อ Aspose](https://purchase.aspose.com/buy) สำหรับรายละเอียดเพิ่มเติม
 - **สนับสนุน:** เข้าถึงผ่าน [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11) หากคุณต้องการความช่วยเหลือ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

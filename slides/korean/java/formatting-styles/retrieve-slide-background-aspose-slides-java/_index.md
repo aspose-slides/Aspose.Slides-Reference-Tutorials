@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java를 사용하여 PowerPoint에서 슬라이드 배경을 검색하는 방법
 
 Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션에서 슬라이드 배경 값을 가져오는 방법에 대한 포괄적인 가이드에 오신 것을 환영합니다. 보고서 자동화, 동적 프레젠테이션 제작, 또는 PowerPoint 파일을 프로그래밍 방식으로 관리하는 방법에 관심이 있는 분이라면 이 튜토리얼을 통해 필수 슬라이드 정보 추출 방법을 익힐 수 있습니다.
@@ -162,11 +157,3 @@ Aspose.Slides의 광범위한 기능을 탐색하여 추가 기능을 살펴보�
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
 
 지금 당장 Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션을 자동화하고 향상시키는 여정을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

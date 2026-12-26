@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με την εφεδρική γραμματοσειρά στο Aspose.Slides Java: Οδηγός βήμα προς βήμα
 
 Δυσκολεύεστε να διασφαλίσετε ότι οι παρουσιάσεις σας εμφανίζουν τις σωστές γραμματοσειρές, ειδικά όταν πρόκειται για διαφορετικά σύνολα χαρακτήρων; Με το Aspose.Slides για Java, μπορείτε να εφαρμόσετε προσαρμοσμένους κανόνες εφεδρικής γραμματοσειράς προσαρμοσμένους για συγκεκριμένα εύρη Unicode, διασφαλίζοντας την απρόσκοπτη απόδοση κειμένου. Σε αυτόν τον ολοκληρωμένο οδηγό, θα εξερευνήσουμε πώς να ρυθμίσετε και να χρησιμοποιήσετε αυτές τις ισχυρές λειτουργίες του Aspose.Slides για Java.
@@ -170,11 +165,3 @@ IFontFallBackRule secondRule = new FontFallBackRule(0x3040, 0x309F, "MS Mincho, 
 - **Λήψη**: Αποκτήστε την τελευταία έκδοση από [Aspose.Slides για εκδόσεις Java](https://releases.aspose.com/slides/java/).
 - **Αγορά και δοκιμή**Μάθετε πώς να αποκτήσετε άδεια ή δοκιμαστική έκδοση στο [purchase.aspose.com/buy](https://purchase.aspose.com/buy) και [σύνδεσμος προσωρινής άδειας χρήσης](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη**: Συμμετέχετε στις συζητήσεις της κοινότητας στο [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

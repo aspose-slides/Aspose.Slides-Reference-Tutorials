@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hyperlinks toevoegen aan vormen in PowerPoint met Aspose.Slides voor Java
 
 ## Invoering
@@ -205,11 +200,3 @@ Je hebt geleerd hoe je hyperlinks aan vormen in PowerPoint kunt toevoegen met As
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 We hopen dat deze tutorial nuttig is geweest. Veel plezier met coderen en presenteren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

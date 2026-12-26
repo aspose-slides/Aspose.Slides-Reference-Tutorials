@@ -70,10 +70,6 @@ url: /sv/java/animations-transitions/aspose-slides-java-enhance-presentations/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man ritar ram runt text och skapar tabeller i PowerPoint med Aspose.Slides för Java
 
 ## Introduktion
@@ -316,10 +312,3 @@ A: API:et strömmar data och frigör resurser när `pres.dispose()` anropas, vil
 - [Aspose.Slides för Java&#58; Mästra PPTX‑tabell‑ och textmanipulation i PowerPoint‑presentationer](/slides/java/tables/aspose-slides-java-pptx-table-text-manipulation-guide/)
 - [Hur man skapar dynamiska textram i PowerPoint med Aspose.Slides för Java](/slides/java/shapes-text-frames/dynamic-text-frames-powerpoint-aspose-slides-java/)
 - [Lägg till kolumner i textram med Aspose.Slides för Java](/slides/java/java-powerpoint-text-box-manipulation/add-columns-in-text-frame/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

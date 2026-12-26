@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando la creación y modificación de SmartArt en Java con Aspose.Slides
 
 ## Introducción
@@ -168,11 +163,3 @@ Ya dominas los conceptos básicos para crear, modificar y guardar SmartArt en pr
 - [Foro de soporte](https://forum.aspose.com/c/slides/11)
 
 ¡Comience a implementar estos pasos hoy mismo para darle vida a sus presentaciones con gráficos SmartArt visualmente atractivos usando Aspose.Slides para Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

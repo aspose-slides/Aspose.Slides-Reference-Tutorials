@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PowerPoint 中從 Web 來源新增視訊幀
 
 ## 介紹
@@ -92,11 +86,3 @@ pres.save("YOUR_DIRECTORY/AddVideoFrameFromWebSource_out.pptx", SaveFormat.Pptx)
 Aspose.Slides 支援多種 PowerPoint 版本，確保跨不同平台的兼容性。
 ### 在哪裡可以找到有關 Aspose.Slides 的更多資源和支援？
 您可以訪問 [Aspose.Slides論壇](https://forum.aspose.com/c/slides/11) 尋求協助、文件和社群支援。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

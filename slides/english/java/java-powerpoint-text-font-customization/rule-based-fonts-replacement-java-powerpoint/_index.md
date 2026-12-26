@@ -7,12 +7,6 @@ weight: 11
 url: /java/java-powerpoint-text-font-customization/rule-based-fonts-replacement-java-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rule Based Fonts Replacement in Java PowerPoint
 
 ## Introduction
@@ -85,11 +79,3 @@ Yes, Aspose.Slides allows developers to define custom font substitution rules ba
 Yes, Aspose.Slides offers robust support for Java applications, enabling seamless integration and manipulation of PowerPoint files.
 ### Where can I find more resources and support for Aspose.Slides?
 For additional resources, documentation, and support, visit the [Aspose.Slides forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

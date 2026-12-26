@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPointで図形を単色で塗りつぶす
 
 ## 導入
@@ -93,11 +87,3 @@ Aspose.Slides for Javaは、JavaでPowerPointプレゼンテーションを操�
 はい、無料トライアルは以下からダウンロードできます。 [Aspose ウェブサイト](https://releases。aspose.com/).
 ### さらに詳しいドキュメントやサポートはどこで入手できますか?
 詳細な資料は、 [Aspose ウェブサイト](https://reference.aspose.com/slides/java/)、サポートを求めることができます [Asposeフォーラム](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสร้างคอลัมน์ข้อความใน PowerPoint ด้วย Aspose.Slides สำหรับ .NET
 
 Aspose.Slides สำหรับ .NET มอบความสามารถอันทรงพลังสำหรับการสร้างและจัดการการนำเสนอ PowerPoint ด้วยโปรแกรม ตัวอย่างนี้สาธิตวิธีการทำงานกับคอลัมน์ข้อความในการนำเสนอของคุณ ช่วยให้คุณสร้างสไลด์ที่ดูเป็นมืออาชีพด้วยข้อความที่ไหลผ่านคอลัมน์ต่างๆ คอลัมน์ข้อความมีประโยชน์โดยเฉพาะสำหรับการสร้างเค้าโครงสไตล์จดหมายข่าว สไลด์เปรียบเทียบ หรือเนื้อหาใดๆ ที่ได้ประโยชน์จากการจัดเรียงแบบคอลัมน์
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/add-columns-in-text-frame" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## คำแนะนำในการติดตั้ง
 
 1. ติดตั้งผ่านตัวจัดการแพ็กเกจ NuGet:
@@ -42,11 +31,3 @@ Aspose.Slides สำหรับ .NET มอบความสามารถอ
 
 - [เอกสาร Aspose.Slides สำหรับ .NET](https://docs.aspose.com/slides/net/)
 - [เอกสารอ้างอิง Aspose.Slides สำหรับ API ของ .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

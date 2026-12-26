@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 从 PowerPoint 中提取 VBA 宏
 
 ## 介绍
@@ -165,11 +160,3 @@ for module in pres.vba_project.modules:
 - **购买许可证**： [购买 Aspose.Slides](https://purchase.aspose.com/buy)
 - **免费试用**： [试用版下载](https://releases.aspose.com/slides/python-net/)
 - **临时执照**： [获取临时许可证](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-tulajdonságok automatizálása az Aspose.Slides segítségével Pythonban: Útmutató az egyéni tulajdonságok kezeléséhez
 
 ## Bevezetés
@@ -139,11 +134,3 @@ Készen állsz arra, hogy átvedd az irányítást a prezentációd szerkesztés
 - **Dokumentáció**: Tekintse meg az átfogó útmutatókat és API-referenciákat a következő címen: [Aspose dokumentáció](https://reference.aspose.com/slides/python-net/).
 - **Letöltés**Szerezd meg az Aspose.Slides legújabb verzióját a következő helyről: [letöltési oldal](https://releases.aspose.com/slides/python-net/).
 - **Vásárlás**: Fontolja meg a licenc megvásárlását a teljes funkcionalitás eléréséhez a következő oldalon: [vásárlási oldal](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

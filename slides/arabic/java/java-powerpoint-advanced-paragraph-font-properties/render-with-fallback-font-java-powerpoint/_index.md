@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # العرض باستخدام الخط البديل في Java PowerPoint
 
 ## مقدمة
@@ -96,11 +90,3 @@ Aspose.Slides for Java هي مكتبة تسمح للمطورين بإنشاء و
 نعم، يمكنك إضافة قواعد احتياطية متعددة للتعامل مع نطاقات وخطوط Unicode المختلفة.
 ### أين يمكنني الحصول على الدعم لـ Aspose.Slides؟
 يمكنك الحصول على الدعم من [منتدى دعم Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

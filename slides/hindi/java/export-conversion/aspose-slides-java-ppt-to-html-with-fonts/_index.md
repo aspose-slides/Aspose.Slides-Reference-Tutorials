@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Slides का उपयोग करके एम्बेडेड फ़ॉन्ट्स के साथ PPT को HTML में कैसे परिवर्तित करें
 
 ## परिचय
@@ -182,11 +177,3 @@ pres.save(outputDir, SaveFormat.Html, htmlOptionsEmbed);
 - **डाउनलोड करना**: नवीनतम संस्करण प्राप्त करें [एस्पोज रिलीज](https://releases.aspose.com/slides/java/).
 - **खरीद और परीक्षण**: खरीद विकल्पों तक पहुंचें और नि:शुल्क परीक्षण शुरू करें [Aspose खरीद](https://purchase.aspose.com/buy) और [मुफ्त परीक्षण](https://releases.aspose.com/slides/java/).
 - **सहयता मंच**: प्रश्नों और समर्थन के लिए Aspose समुदाय में शामिल हों।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

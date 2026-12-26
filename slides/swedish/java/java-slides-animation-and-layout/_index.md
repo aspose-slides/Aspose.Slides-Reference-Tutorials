@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java-presentationer och layout
-
 
 Vill du ge dina presentationer liv och skapa fängslande bilder med Java? Aspose.Slides för Java är din lösning. I den här omfattande guiden utforskar vi hur du bemästrar animering och layout av Java-bilder, så att dina presentationer sticker ut från mängden.
 
@@ -50,11 +43,3 @@ Optimera dina Java-presentationer med Aspose.Slides för Java. Lär dig hur du a
 Optimera dina presentationer med serieanimationer i Aspose.Slides för Java. Följ vår steg-för-steg-guide med källkodsexempel för att skapa engagerande PowerPoint-animationer.
 ### [Animera serieelement i Java-bilder](./animating-series-elements-java-slides/)
 Lär dig hur du animerar serieelement i PowerPoint-bilder med Aspose.Slides för Java. Följ den här omfattande steg-för-steg-guiden med källkod för att förbättra dina presentationer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

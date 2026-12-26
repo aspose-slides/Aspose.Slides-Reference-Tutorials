@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με την κλωνοποίηση και την προσαρμογή διαφανειών με το Aspose.Slides Python
 
 Καλώς ορίσατε στον οριστικό οδηγό για τον ορισμό μεγέθους διαφάνειας και την κλωνοποίηση διαφανειών χρησιμοποιώντας το Aspose.Slides για Python! Αν ποτέ δυσκολευτήκατε να διατηρήσετε σταθερές διαστάσεις διαφανειών κατά την αντιγραφή διαφανειών παρουσίασης, αυτό το σεμινάριο θα σας δείξει πώς. Αξιοποιώντας το Aspose.Slides, μπορείτε να διασφαλίσετε ότι οι κλωνοποιημένες διαφάνειές σας ταιριάζουν απόλυτα με την πηγή όσον αφορά το μέγεθος, παρέχοντας μια απρόσκοπτη εμπειρία σε οποιαδήποτε εργασία αυτοματοποίησης του PowerPoint.
@@ -185,11 +180,3 @@ A5: Πολλές βιβλιοθήκες λειτουργούν καλά σε σ�
 - **Δωρεάν δοκιμή:** [Ξεκινήστε μια δωρεάν δοκιμή](https://releases.aspose.com/slides/python-net/)
 - **Προσωρινή Άδεια:** [Αποκτήστε Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ υποστήριξης:** [Υποστήριξη Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

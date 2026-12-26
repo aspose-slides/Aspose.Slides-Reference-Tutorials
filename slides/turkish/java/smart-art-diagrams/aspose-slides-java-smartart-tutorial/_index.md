@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java'da Ustalaşma: SmartArt Oluşturma ve Özelleştirme
 
 SmartArt grafiklerini kusursuz bir şekilde entegre ederek ilgi çekici sunumlar oluşturmak için Aspose.Slides Java'nın gücünden yararlanın. Aspose.Slides for Java kullanarak SmartArt ile bir sunumu yüklemek, hazırlamak, eklemek, özelleştirmek ve kaydetmek için bu kapsamlı öğreticiyi izleyin.
@@ -219,11 +214,3 @@ A: Makinenizde Java Development Kit (JDK) yüklü olması gerekir. Kullandığı
 
 **S: Bu kılavuzu ticari projelerimde kullanabilir miyim?**
 C: Evet, ancak Aspose'un kütüphanesini kullanarak uygulama dağıtmayı veya satmayı planlıyorsanız, Aspose'un lisanslama koşullarına uyduğunuzdan emin olun.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

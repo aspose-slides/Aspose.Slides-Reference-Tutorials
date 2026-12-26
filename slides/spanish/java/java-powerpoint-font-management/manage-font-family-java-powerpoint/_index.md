@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Administrar la familia de fuentes en PowerPoint con Java
 
 ## Introducción
@@ -74,11 +68,3 @@ Sí, Aspose.Slides le permite incorporar fuentes personalizadas en sus presentac
 Sí, Aspose.Slides proporciona API para crear, modificar y manipular presentaciones de PowerPoint completamente a través del código.
 ### ¿Hay una versión de prueba disponible de Aspose.Slides para Java?
 Sí, puedes descargar una versión de prueba gratuita de Aspose.Slides para Java desde [aquí](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

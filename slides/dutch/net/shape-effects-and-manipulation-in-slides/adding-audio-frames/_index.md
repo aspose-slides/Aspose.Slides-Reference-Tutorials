@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Audioframes toevoegen aan presentatieslides met Aspose.Slides
 
 ## Invoering
@@ -71,11 +65,3 @@ Ja, u kunt de functies van Aspose.Slides voor .NET verkennen met de [gratis proe
 Bezoek de [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) om hulp te zoeken en contact te maken met de gemeenschap.
 ### Hoe kan ik Aspose.Slides voor .NET kopen?
 U kunt de bibliotheek aanschaffen bij de [Aspose-winkel](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

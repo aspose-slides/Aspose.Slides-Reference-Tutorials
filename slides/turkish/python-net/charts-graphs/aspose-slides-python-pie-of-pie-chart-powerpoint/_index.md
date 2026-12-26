@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanarak PowerPoint'te Pasta Grafiği Nasıl Oluşturulur
 
 Pie of Pie grafiği gibi görsel olarak çekici grafikler oluşturmak, karmaşık bilgileri daha sindirilebilir hale getirerek PowerPoint sunumlarınızı önemli ölçüde geliştirebilir. Bu eğitim, Python için Aspose.Slides kullanarak Pie of Pie grafiği oluşturmanız konusunda size rehberlik eder.
@@ -152,11 +147,3 @@ A: Evet, veri kümeleriniz arasında dolaşın ve `add_chart` Tek bir sunum bağ
 - **İndirmek**: En son sürümü şu adresten edinin: [Sürümler](https://releases.aspose.com/slides/python-net/).
 - **Satın al ve Ücretsiz Deneme**: Lisans seçeneklerine şu adresten erişin: [Aspose Satın Alma](https://purchase.aspose.com/buy) veya bir deneyin [Ücretsiz Deneme](https://releases.aspose.com/slides/python-net/).
 - **Destek**: Tartışmaya katılın [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

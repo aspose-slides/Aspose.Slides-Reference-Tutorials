@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การสร้างและการวางตำแหน่งแผนภูมิใน PowerPoint ด้วย Aspose.Slides สำหรับ Python
 
 ## การแนะนำ
@@ -163,11 +158,3 @@ pres.save(
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว**:ทดสอบคุณสมบัติโดยไม่มีข้อจำกัดโดยรับสิทธิ์ทดลองใช้งานฟรีหรือใบอนุญาตชั่วคราวจาก [ทดลองใช้ Aspose ฟรี](https://releases.aspose.com/slides/python-net/) หรือ [ใบอนุญาตชั่วคราว](https://purchase-aspose.com/temporary-license/).
 
 ขอให้สนุกกับการทำแผนภูมิ! หากคุณมีคำถาม โปรดไปที่ [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11) เพื่อขอความช่วยเหลือ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

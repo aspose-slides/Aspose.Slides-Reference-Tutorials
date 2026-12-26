@@ -7,14 +7,7 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 幻灯片中转换为 SWF
-
 
 ## 使用 Aspose.Slides 在 Java 中将 PowerPoint 演示文稿转换为 SWF 的简介
 
@@ -132,11 +125,3 @@ SWF 文件中默认的注释位置为“无”。您可以根据需要将其更�
 ### 如何处理转换过程中的错误？
 
 您可以使用 try-catch 代码块来处理转换过程中可能出现的异常。请务必查看 Aspose.Slides 文档，了解具体的错误处理建议。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

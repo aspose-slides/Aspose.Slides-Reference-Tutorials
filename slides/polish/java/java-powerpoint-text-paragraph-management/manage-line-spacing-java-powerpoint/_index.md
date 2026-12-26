@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zarządzanie odstępem między wierszami w programie Java PowerPoint
 
 ## Wstęp
@@ -70,11 +64,3 @@ Możesz zapoznać się ze szczegółową dokumentacją [Tutaj](https://reference
 Tak, możesz pobrać bezpłatną wersję próbną ze strony [Tutaj](https://releases.aspose.com/).
 ### Jak mogę uzyskać pomoc techniczną dotyczącą Aspose.Slides?
 Aby uzyskać pomoc techniczną, odwiedź witrynę Aspose.Slides [forum wsparcia](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

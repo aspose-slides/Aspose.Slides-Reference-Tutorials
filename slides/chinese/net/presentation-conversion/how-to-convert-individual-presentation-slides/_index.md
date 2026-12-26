@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何转换单个演示文稿幻灯片
-
 
 ## Aspose.Slides for .NET 简介
 
@@ -149,11 +142,3 @@ Aspose.Slides for .NET 提供了丰富的附加功能，例如在演示文稿中
 ### 我可以使用 Aspose.Slides 自定义幻灯片布局吗？
 
 是的，您可以使用 Aspose.Slides for .NET 自定义幻灯片布局、添加形状、图像和应用动画，从而完全控制您的演示文稿。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

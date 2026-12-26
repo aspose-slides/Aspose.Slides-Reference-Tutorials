@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi diapositive di layout alla presentazione
-
 
 Nell'era digitale odierna, realizzare una presentazione d'impatto è un'abilità essenziale. Una presentazione ben strutturata e visivamente accattivante può trasmettere il tuo messaggio in modo efficace. Aspose.Slides per .NET è uno strumento potente che può aiutarti a creare presentazioni straordinarie in pochissimo tempo. In questa guida passo passo, esploreremo come utilizzare Aspose.Slides per .NET per aggiungere diapositive di layout alla tua presentazione. Suddivideremo il processo in passaggi facili da seguire, assicurandoti di comprendere appieno i concetti. Iniziamo!
 
@@ -112,11 +105,3 @@ Sì, puoi accedere a una prova gratuita di Aspose.Slides per .NET [Qui](https://
 
 ### Dove posso ottenere supporto o chiedere aiuto per Aspose.Slides per .NET?
 Se hai domande o hai bisogno di assistenza, puoi visitare il forum Aspose.Slides per .NET all'indirizzo [Forum della comunità Aspose](https://forum.aspose.com/)La comunità è attiva e disponibile nel rispondere alle domande degli utenti.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

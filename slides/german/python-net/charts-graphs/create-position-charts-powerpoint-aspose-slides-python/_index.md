@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen und Positionieren von Diagrammen in PowerPoint mit Aspose.Slides für Python
 
 ## Einführung
@@ -163,11 +158,3 @@ Bereit, Ihre Fähigkeiten in die Tat umzusetzen? Versuchen Sie, diese Techniken 
 - **Kostenlose Testversion und temporäre Lizenz**: Testen Sie die Funktionen ohne Einschränkungen, indem Sie eine kostenlose Testversion oder eine temporäre Lizenz erwerben von [Kostenlose Aspose-Testversionen](https://releases.aspose.com/slides/python-net/) oder [Temporäre Lizenzen](https://purchase.aspose.com/temporary-license/).
 
 Viel Spaß beim Charting! Bei Fragen besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/slides/11) um Hilfe.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

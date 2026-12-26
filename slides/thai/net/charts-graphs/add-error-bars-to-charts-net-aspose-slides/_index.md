@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเพิ่มแถบข้อผิดพลาดลงในแผนภูมิ .NET โดยใช้ Aspose.Slides
 
 ## การแนะนำ
@@ -155,11 +150,3 @@ presentation.Save(dataDir + "ErrorBars_out.pptx");
 - **ดาวน์โหลด:** รับเวอร์ชันล่าสุดได้จาก [การเปิดตัว Aspose](https://releases.aspose.com/slides/net/)
 - **ซื้อหรือทดลองใช้ฟรี:** เริ่มต้นด้วยการทดลองใช้ฟรีที่ [การซื้อ Aspose](https://purchase.aspose.com/buy)
 - **สนับสนุน:** ต้องการความช่วยเหลือ? เยี่ยมชม [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

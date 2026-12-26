@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides का उपयोग करके स्लाइड टिप्पणियों तक पहुंचें
-
 
 गतिशील और इंटरैक्टिव प्रस्तुतियों की दुनिया में, आपकी स्लाइड्स के भीतर टिप्पणियों का प्रबंधन सहयोग प्रक्रिया का एक महत्वपूर्ण हिस्सा हो सकता है। Aspose.Slides for .NET स्लाइड टिप्पणियों तक पहुँचने और उनमें हेरफेर करने के लिए एक मजबूत और बहुमुखी समाधान प्रदान करता है, जो आपके प्रस्तुति वर्कफ़्लो को बढ़ाता है। इस चरण-दर-चरण मार्गदर्शिका में, हम Aspose.Slides for .NET का उपयोग करके स्लाइड टिप्पणियों तक पहुँचने की प्रक्रिया में गहराई से जाएँगे।
 
@@ -120,11 +113,3 @@ Aspose.Slides for .NET एक शक्तिशाली लाइब्रे�
 
 ### क्या मैं .NET के लिए Aspose.Slides का लाइसेंस खरीद सकता हूँ?
 हां, आप .NET के लिए Aspose.Slides का लाइसेंस यहां से खरीद सकते हैं [इस लिंक](https://purchase.aspose.com/buy) अपनी परियोजनाओं में लाइब्रेरी की पूरी क्षमता को अनलॉक करने के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

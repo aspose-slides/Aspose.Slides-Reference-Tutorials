@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Hyperlink ke Slide di .NET menggunakan Aspose.Slides
-
 
 Dalam dunia presentasi digital, interaktivitas adalah kuncinya. Menambahkan hyperlink ke slide Anda dapat membuat presentasi Anda lebih menarik dan informatif. Aspose.Slides for .NET adalah pustaka canggih yang memungkinkan Anda membuat, memodifikasi, dan memanipulasi presentasi PowerPoint secara terprogram. Dalam tutorial ini, kami akan menunjukkan kepada Anda cara menambahkan hyperlink ke slide Anda menggunakan Aspose.Slides for .NET. 
 
@@ -114,11 +107,3 @@ Aspose.Slides menawarkan berbagai fitur interaktif, termasuk tombol tindakan, el
 ### 5. Apakah Aspose.Slides tersedia untuk bahasa pemrograman lain?
 
 Ya, Aspose.Slides tersedia untuk berbagai bahasa pemrograman, termasuk Java dan Python.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

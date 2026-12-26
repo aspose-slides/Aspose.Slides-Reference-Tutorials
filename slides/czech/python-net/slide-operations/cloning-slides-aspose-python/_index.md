@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak klonovat snímky napříč sekcemi pomocí Aspose.Slides pro Python: Komplexní průvodce
 
 ## Zavedení
@@ -156,11 +151,3 @@ A5: Podporuje více formátů včetně PPTX, PDF a obrazových formátů, jako j
 - [Bezplatná zkušební verze a dočasná licence](https://releases.aspose.com/slides/python-net/)
 
 Pro další pomoc navštivte [Fórum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

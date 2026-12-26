@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Khóa Tỷ lệ khung hình trong PowerPoint bằng Java
 
 ## Giới thiệu
@@ -69,11 +63,3 @@ Có, Aspose.Slides for Java được thiết kế để xử lý hiệu quả c�
 Bạn có thể tìm kiếm sự hỗ trợ từ cộng đồng Aspose.Slides [đây](https://forum.aspose.com/c/slides/11).
 ### Tôi có thể dùng thử Aspose.Slides for Java như thế nào trước khi mua?
 Bạn có thể nhận được phiên bản dùng thử miễn phí [đây](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

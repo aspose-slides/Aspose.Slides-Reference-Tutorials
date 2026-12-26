@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การใช้งานใบอนุญาตแบบมิเตอร์
-
 
 ## การแนะนำ
 
@@ -122,11 +115,3 @@ Aspose.Slides สำหรับ .NET เป็นไลบรารีอัน
 
 ### มีฟอรัมสำหรับการสนับสนุนและการสนทนาเกี่ยวกับ Aspose.Slides หรือไม่
 ใช่ คุณสามารถค้นหาการสนับสนุนและร่วมสนทนาบนฟอรัม Aspose.Slides ได้ที่ [ลิงค์นี้](https://forum-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

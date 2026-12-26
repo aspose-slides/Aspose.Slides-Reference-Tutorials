@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java Slides 中从工作簿设置图表数据
-
 
 ## Java 幻灯片中从工作簿设置图表数据的介绍
 
@@ -150,11 +143,3 @@ Aspose.Slides for Java 支持多种图表类型，包括条形图、折线图、
 ### 在哪里可以找到更多使用 Aspose.Slides for Java 的示例和资源？
 
 您可以在 [Aspose 网站](https://www.aspose.com/)。此外，Aspose.Slides for Java 文档提供了有关使用该库的全面指导。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

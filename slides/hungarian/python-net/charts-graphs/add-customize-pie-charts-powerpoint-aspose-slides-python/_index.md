@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan adhatunk hozzá és testreszabhatunk kördiagramokat PowerPointban az Aspose.Slides for Python használatával
 
 ## Bevezetés
@@ -207,11 +202,3 @@ Ennek további fejlesztéséhez érdemes lehet dinamikus adatforrásokat integr�
 - "Aspose.Slides Pythonhoz"
 - "PowerPoint kördiagram"
 - "PowerPoint diagramok automatizálása Pythonnal"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

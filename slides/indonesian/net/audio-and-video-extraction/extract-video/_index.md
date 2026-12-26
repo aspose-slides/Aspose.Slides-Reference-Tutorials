@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengekstrak Video dari Slide Menggunakan Aspose.Slides untuk .NET
-
 
 Aspose.Slides for .NET adalah pustaka canggih yang memungkinkan Anda bekerja dengan presentasi PowerPoint dalam lingkungan .NET. Salah satu fitur bermanfaat yang disediakannya adalah kemampuan untuk mengekstrak video dari slide. Dalam panduan langkah demi langkah ini, kami akan menunjukkan kepada Anda cara mengekstrak video dari slide PowerPoint menggunakan Aspose.Slides for .NET.
 
@@ -118,11 +111,3 @@ Anda dapat meminta lisensi sementara dari [tautan ini](https://purchase.aspose.c
 
 ### Di mana saya bisa mendapatkan dukungan untuk Aspose.Slides untuk .NET?
 Anda dapat menemukan dukungan di [Forum Aspose.Slides](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

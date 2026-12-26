@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hiệu ứng chuyển tiếp slide trong Aspose.Slides
 
 # Hiệu ứng chuyển tiếp slide trong Aspose.Slides
@@ -126,11 +120,3 @@ Bạn có thắc mắc hoặc cần hỗ trợ? Truy cập diễn đàn Aspose.S
 
 ### Có bản dùng thử miễn phí Aspose.Slides cho .NET không?
    Có, bạn có thể dùng thử Aspose.Slides cho .NET bằng cách tải xuống bản dùng thử miễn phí từ liên kết này: [Dùng thử miễn phí](https://releases.aspose.com/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

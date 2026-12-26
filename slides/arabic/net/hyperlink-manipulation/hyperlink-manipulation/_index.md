@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة الارتباطات التشعبية في Aspose.Slides
-
 
 الروابط التشعبية عناصر أساسية في العروض التقديمية، إذ تُتيح طريقةً سهلةً للتنقل بين الشرائح أو الوصول إلى الموارد الخارجية. يُقدّم Aspose.Slides for .NET ميزاتٍ فعّالة لإضافة الروابط التشعبية وإزالتها من شرائح العرض التقديمي. في هذا البرنامج التعليمي، سنرشدك خلال عملية معالجة الروابط التشعبية باستخدام Aspose.Slides for .NET. سنتناول إضافة الروابط التشعبية إلى الشريحة وإزالتها. هيا بنا!
 
@@ -129,11 +122,3 @@ presentation.Save(dataDir + "RemovedHyperlink_out.pptx", SaveFormat.Pptx);
 
 ### كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.Slides؟
 إذا كنت بحاجة إلى ترخيص مؤقت لـ Aspose.Slides، فيمكنك الحصول على واحد [هنا](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

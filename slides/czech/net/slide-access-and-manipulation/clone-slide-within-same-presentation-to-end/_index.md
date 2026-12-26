@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Duplikovat snímek na konec existující prezentace
-
 
 ## Úvod do Aspose.Slides pro .NET
 
@@ -104,11 +97,3 @@ Ano, Aspose.Slides podporuje různé formáty PowerPointu, včetně PPT, PPTX, P
 ### Mohu upravit obsah snímku pomocí Aspose.Slides?
 
 Rozhodně! Aspose.Slides umožňuje nejen duplikovat snímky, ale také programově manipulovat s jejich obsahem, jako je text, obrázky, tvary a animace.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-bemutató létrehozása és mentése adatfolyamként az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -188,11 +183,3 @@ További információkért és támogatásért tekintse meg ezeket a forrásokat
 - **Ingyenes próbaverzió**: [Ismerkedés az Aspose.Slides-szel](https://releases.aspose.com/slides/net/)
 - **Ideiglenes engedély**: [Kérelem itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: [Kérdések feltevése](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

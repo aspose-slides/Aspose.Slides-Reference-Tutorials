@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra Aspose.Slides för Java: Ställa in och hämta bildnummer
 
 ## Introduktion
@@ -163,11 +158,3 @@ Redo att ta dina färdigheter i presentationshantering till nästa nivå? Börja
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Genom att följa den här guiden kommer du att vara väl rustad för att hantera bildnumrering i dina Java-applikationer med Aspose.Slides. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

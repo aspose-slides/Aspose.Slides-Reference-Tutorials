@@ -43,11 +43,6 @@ url: /zh/java/charts-graphs/aspose-slides-java-chart-creation-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 在 Java 中使用 Aspose.Slides 创建簇状柱形图
 
 ## 如何在 Java 中创建图表：简介
@@ -256,12 +251,3 @@ A: 使用 `new Presentation("file.pptx")` 重新加载演示文稿，修改图�
 - [如何在 Java 中使用 Aspose.Slides 创建堆叠柱形图 – 综合指南](/slides/java/charts-graphs/aspose-slides-java-stacked-column-charts/)
 - [如何在 Java 中使用 Aspose.Slides 创建图表 – 掌握图表创建与验证](/slides/java/charts-graphs/aspose-slides-chart-creation-validation-java/)
 - [使用 Aspose.Slides 在 Java 中创建与格式化图表：综合指南](/slides/java/charts-graphs/create-format-charts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

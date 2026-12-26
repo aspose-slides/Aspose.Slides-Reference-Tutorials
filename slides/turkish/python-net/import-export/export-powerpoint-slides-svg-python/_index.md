@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python Kullanarak PowerPoint Slaytlarını SVG'ye Nasıl Aktarırım
 ## giriiş
 PowerPoint slaytlarını programatik olarak yüksek kaliteli SVG dosyalarına dönüştürmek mi istiyorsunuz? Otomatik raporlama araçları geliştiren bir geliştirici olun veya sunumlar için ölçeklenebilir vektör grafiklerine ihtiyacınız olsun, Python için Aspose.Slides sizin ideal çözümünüzdür. Bu kapsamlı kılavuz, Python'da PowerPoint dosyalarını işlemek için güçlü bir kütüphane olan Aspose.Slides'ı kullanarak sunum slaytlarını SVG'ye nasıl aktaracağınızı gösterecektir.
@@ -130,11 +125,3 @@ Becerilerinizi daha da ileri götürmeye hazır mısınız? Ek belgelere göz at
 - [Ücretsiz Deneme](https://releases.aspose.com/slides/python-net/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

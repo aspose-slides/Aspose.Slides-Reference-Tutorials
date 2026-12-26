@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить ширину и высоту области построения диаграммы в слайдах Java
-
 
 ## Введение
 
@@ -117,12 +110,3 @@ finally
 ### Как я могу узнать больше об Aspose.Slides для Java?
 
 Подробную документацию и примеры можно найти на странице документации Aspose.Slides для Java. [здесь](https://reference.aspose.com/slides/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

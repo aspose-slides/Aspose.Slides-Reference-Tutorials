@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dia's verwijderen met Aspose.Slides voor Python: een uitgebreide handleiding
 
 Welkom bij onze gedetailleerde gids over **Aspose.Slides gebruiken voor Python** Om dia's programmatisch uit een presentatie te verwijderen via referentie. Of u nu het beheer van PowerPoint-dia's automatiseert of integreert met andere systemen, deze functie is onmisbaar.
@@ -152,11 +147,3 @@ In deze tutorial heb je geleerd hoe je een dia uit een PowerPoint-presentatie ve
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 We hopen dat deze handleiding nuttig is geweest voor het onder de knie krijgen van het verwijderen van slides met Aspose.Slides voor Python. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

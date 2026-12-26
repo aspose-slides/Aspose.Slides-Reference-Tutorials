@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Доступ к SmartArt в PowerPoint с помощью Java
 
 ## Введение
@@ -92,11 +86,3 @@ Aspose.Slides для Java — платная библиотека, но вы м�
 Aspose.Slides поддерживает все типы макетов SmartArt, доступные в PowerPoint, включая организационные диаграммы, списки, циклы и многое другое.
 ### Где я могу получить поддержку по Aspose.Slides для Java?
 Для получения поддержки посетите [Форум Aspose.Slides](https://forum.aspose.com/c/slides/11), где вы можете задать вопросы и получить помощь от сообщества и разработчиков Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αποτελεσματική επαλήθευση μορφής PowerPoint με το Aspose.Slides για Java
 
 ## Εισαγωγή
@@ -168,11 +163,3 @@ int loadFormat = PresentationFactory.getInstance().getPresentationInfo(filePath)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
 
 Με αυτόν τον ολοκληρωμένο οδηγό, είστε πλέον εξοπλισμένοι για να χειρίζεστε μορφές παρουσίασης πιο αποτελεσματικά στα έργα Java σας χρησιμοποιώντας το Aspose.Slides!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

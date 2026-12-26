@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # จัดการไดเรกทอรีอย่างมีประสิทธิภาพและเพิ่มรูปร่างรูปภาพในงานนำเสนอโดยใช้ Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -174,11 +169,3 @@ using (Presentation pres = new Presentation()) {
 - **สนับสนุน:** เข้าถึงการสนับสนุนชุมชนบน [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11)
 
 บทช่วยสอนนี้มุ่งหวังที่จะเสริมทักษะเชิงปฏิบัติสำหรับการจัดการไดเรกทอรีและปรับปรุงการนำเสนอโดยใช้ Aspose.Slides สำหรับ .NET ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint alakzatok elsajátítása Java-ban az Aspose.Slides segítségével: alakzatok létrehozása és összekapcsolása dinamikus prezentációkhoz
 
 **Engedd szabadjára a dinamikus prezentációk erejét: Az alakzatok létrehozásának és kapcsolatainak elsajátítása az Aspose.Slides Java-val**
@@ -184,11 +179,3 @@ Most már elsajátítottad az alakzatok létrehozásának és összekapcsolásá
 - [Ingyenes próbaverzió](https://releases.aspose.com/slides/java/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

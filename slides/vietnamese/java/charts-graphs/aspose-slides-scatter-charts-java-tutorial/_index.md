@@ -44,11 +44,6 @@ url: /vi/java/charts-graphs/aspose-slides-scatter-charts-java-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tùy chỉnh biểu đồ Scatter Aspose trong Java
 
 Trong hướng dẫn này, bạn sẽ khám phá **cách tùy chỉnh biểu đồ** — cụ thể là biểu đồ scatter — bằng cách sử dụng thư viện mạnh mẽ Aspose.Slides for Java. Chúng tôi sẽ hướng dẫn qua việc thiết lập dự án, tạo biểu đồ scatter, điều chỉnh loại series và marker, và cuối cùng lưu bản trình chiếu. Khi hoàn thành, bạn sẽ có thể tạo các biểu đồ scatter chuyên nghiệp một cách lập trình và tùy chỉnh mọi chi tiết hình ảnh để phù hợp với thương hiệu hoặc nhu cầu báo cáo của bạn.
@@ -228,17 +223,8 @@ A: Aspose.Slides supports animation effects. Use `chart.getTimeline().getMainSeq
 **Kiểm tra với:** Aspose.Slides for Java 25.4 (jdk16 classifier)  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Tạo và tùy chỉnh biểu đồ PowerPoint trong Java bằng Aspose.Slides](/slides/java/charts-graphs/java-aspose-slides-powerpoint-charts-automation/)
 - [Cách tạo biểu đồ Bubble trong PowerPoint bằng Aspose.Slides cho Java (Hướng dẫn)](/slides/java/charts-graphs/create-bubble-charts-powerpoint-aspose-slides-java/)
 - [Tạo và tùy chỉnh biểu đồ với đường xu hướng trong Aspose.Slides cho Java](/slides/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

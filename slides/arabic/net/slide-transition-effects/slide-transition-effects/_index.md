@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تأثيرات انتقال الشرائح في Aspose.Slides
 
 # تأثيرات انتقال الشرائح في Aspose.Slides
@@ -126,11 +120,3 @@ presentation.Save("SampleTransition_out.pptx", SaveFormat.Pptx);
 
 ### هل هناك نسخة تجريبية مجانية متاحة لـ Aspose.Slides لـ .NET؟
    نعم، يمكنك تجربة Aspose.Slides لـ .NET عن طريق تنزيل نسخة تجريبية مجانية من هذا الرابط: [نسخة تجريبية مجانية](https://releases.aspose.com/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la gestione di intestazioni e piè di pagina nelle presentazioni Python con Aspose.Slides
 
 ## Introduzione
@@ -180,11 +175,3 @@ Sperimenta altre funzionalità di Aspose.Slides per personalizzare ulteriormente
 ## Sezione FAQ (H2)
 1. **Come posso impostare un testo personalizzato per il piè di pagina?**
    - Utilizzare il `set_footer_and_child_footers_text` metodo con il testo desiderato come parametro.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

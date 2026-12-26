@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用して外部 Excel グラフを含む PowerPoint を作成する
 
 ## Aspose.Slides for Python を使用して Excel のグラフを PowerPoint プレゼンテーションに統合する方法
@@ -160,11 +155,3 @@ Aspose.Slides for Pythonをワークフローに統合することで、ダイ�
 - [Aspose.Slides ドキュメント](https://reference.aspose.com/slides/python-net/)
 - [Aspose.Slides for Python をダウンロード](https://releases.aspose.com/slides/python-net/)
 - [ライセンスを購入する](https://purchase.aspose.com/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java Kullanarak PowerPoint'ten Yazı Tiplerini Çıkarma: Adım Adım Kılavuz
 
 Günümüzün dijital çağında, sunum stillerini etkili bir şekilde yönetmek profesyonel başarı için hayati önem taşır. İster rapor oluşturmayı otomatikleştirin ister tasarım tutarlılığını sağlayın, PowerPoint dosyalarından yazı tiplerini çıkarmak esastır. Bu kapsamlı kılavuz, PowerPoint sunumlarını işlemek için tasarlanmış sağlam bir kitaplık olan Java için Aspose.Slides'ı kullanma konusunda size yol gösterir.
@@ -184,11 +179,3 @@ A: Bertaraf etmek `Presentation` Kaynak tüketimini etkili bir şekilde yönetme
 - **Destek Forumu:** Topluluktan yardım alın [Aspose Forumları](https://forum.aspose.com/c/slides/11)
 
 Bu kılavuzu takip ederek, Java ve Aspose.Slides ile PowerPoint dosyalarını programatik olarak kullanma becerilerinizi geliştireceksiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET - 擷取 OLE 物件資料教學
 
 ## 介紹
@@ -89,11 +83,3 @@ using (FileStream fs = new FileStream(extractedPath, FileMode.Create))
 是的，您可以獲得免費試用版 [這裡](https://releases。aspose.com/).
 ### 如何獲得與 Aspose.Slides 相關的查詢支援？
 請造訪 Aspose.Slides 支援論壇 [這裡](https://forum.aspose.com/c/slides/11) 尋求幫助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabel klonen in PowerPoint met Java
 
 ## Invoering
@@ -127,11 +121,3 @@ Ja, u kunt een gratis proefversie downloaden van de [downloadpagina](https://rel
 Ja, u heeft een licentie nodig voor productiegebruik. U kunt een tijdelijke licentie verkrijgen. [hier](https://purchase.aspose.com/temporary-license/).
 ### Waar kan ik ondersteuning krijgen voor Aspose.Slides?
 U kunt ondersteuning krijgen van Aspose.Slides [ondersteuningsforum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

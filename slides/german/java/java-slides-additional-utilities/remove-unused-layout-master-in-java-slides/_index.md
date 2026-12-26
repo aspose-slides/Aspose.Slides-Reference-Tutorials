@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Entfernen Sie nicht verwendete Layout-Master in Java-Folien
-
 
 ## Einführung zum Entfernen nicht verwendeter Layoutmaster in Java-Folien
 
@@ -131,11 +124,3 @@ Nein, das Entfernen nicht verwendeter Layoutmaster hat keinen Einfluss auf die F
 ### Wo kann ich auf den in diesem Artikel verwendeten Quellcode zugreifen?
 
 Den in diesem Artikel verwendeten Quellcode finden Sie in den Codeausschnitten, die in jedem Schritt bereitgestellt werden. Kopieren Sie den Code einfach und fügen Sie ihn in Ihr Java-Projekt ein, um die Entfernung nicht verwendeter Layoutmaster in Ihren Präsentationen zu implementieren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

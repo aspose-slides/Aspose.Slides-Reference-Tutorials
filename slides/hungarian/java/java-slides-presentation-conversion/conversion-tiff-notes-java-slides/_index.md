@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TIFF formátumra konvertálás jegyzetekkel Java Slides-ben
-
 
 ## Bevezetés a TIFF formátumra konvertálásba a Java Slides jegyzetekkel
 
@@ -96,11 +89,3 @@ Igen, az Aspose.Slides Java-hoz való kereskedelmi célú felhasználásához é
 ### Hol találok további dokumentációt és példákat az Aspose.Slides for Java-hoz?
 
 Átfogó dokumentációt és kódpéldákat az Aspose.Slides Java API-referenciák oldalán találsz. [itt](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

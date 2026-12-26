@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε μια μετάβαση μεταμόρφωσης στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Python
 ## Εισαγωγή
 Θέλετε να προσθέσετε δυναμικές μεταβάσεις στις παρουσιάσεις PowerPoint σας; Η μετάβαση "Morph", που εισήχθη από τη Microsoft, ζωντανεύει απρόσκοπτα τις αλλαγές μεταξύ των διαφανειών—ιδανική για τη δημιουργία ελκυστικών και επαγγελματικών παρουσιάσεων. Αυτό το σεμινάριο θα σας καθοδηγήσει στην εφαρμογή αυτής της λειτουργίας χρησιμοποιώντας την ισχυρή βιβλιοθήκη Aspose.Slides με Python.
@@ -82,11 +77,3 @@ presentation.slides[1].slide_show_transition.type = slides.slideshow.TransitionT
     # Αποθηκεύστε την παρουσίαση στον καθορισμένο κατάλογο εξόδου.
 presentation.save("YOUR_OUTPUT_DIRECTORY/transition_SupportOfMorphTransition_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

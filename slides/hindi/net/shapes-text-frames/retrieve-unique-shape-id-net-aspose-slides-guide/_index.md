@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides का उपयोग करके .NET में अद्वितीय आकार आईडी कैसे प्राप्त करें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -171,11 +166,3 @@ long officeInteropShapeId = shape.OfficeInteropShapeId;
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 इस गाइड को लागू करके, अब आप Aspose.Slides के साथ .NET अनुप्रयोगों में आकृति पहचान को संभालने के लिए सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export matematických odstavců do MathML v prezentacích
-
 
 Ve světě moderních prezentací hraje matematický obsah často klíčovou roli při sdělování složitých myšlenek a dat. Pokud pracujete s Aspose.Slides pro .NET, máte štěstí! Tento tutoriál vás provede procesem exportu matematických odstavců do MathML, což vám umožní bezproblémově integrovat matematický obsah do vašich prezentací. Pojďme se tedy ponořit do světa MathML a Aspose.Slides.
 
@@ -81,12 +74,3 @@ Ne, nemusíte být expert. Aspose.Slides pro .NET zjednodušuje proces a syntaxi
 Ano, obsah MathML můžete snadno integrovat do svých stávajících prezentací pomocí Aspose.Slides pro .NET.
 
 Nyní, když jste se naučili, jak exportovat matematické odstavce do MathML pomocí Aspose.Slides pro .NET, jste připraveni vytvářet dynamické a poutavé prezentace s matematickým obsahem. Přejeme vám příjemné prezentování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

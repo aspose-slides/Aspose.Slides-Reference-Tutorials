@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # برنامج Aspose.Slides التعليمي بلغة جافا: الإعداد، وتنسيق الشرائح، وإدارة المستندات
 ## البدء باستخدام Aspose.Slides لـ Java
 **أتمتة إنشاء عرض تقديمي لبرنامج PowerPoint في Java باستخدام Aspose.Slides**
@@ -214,11 +209,3 @@ This is third line");
 ## اعتبارات الأداء
 عند العمل مع العروض التقديمية الكبيرة:
 - **تحسين استخدام الذاكرة:** استخدم هياكل البيانات والتقنيات التي تستهلك الذاكرة بكفاءة للتعامل مع مجموعات البيانات الكبيرة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

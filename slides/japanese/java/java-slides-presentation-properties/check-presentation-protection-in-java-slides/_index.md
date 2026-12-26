@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドのプレゼンテーション保護を確認する
-
 
 ## Javaスライドでのプレゼンテーション保護のチェックの概要
 
@@ -121,11 +114,3 @@ Aspose.Slides for Java は、Aspose Web サイトからダウンロードする�
 ### Aspose.Slides for Java は最新の PowerPoint ファイル形式と互換性がありますか?
 
 はい、Aspose.Slides for Java は、.pptx ファイルを含む最新の PowerPoint ファイル形式をサポートしています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

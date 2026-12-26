@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # मूल फ़ॉन्ट को संरक्षित करना - प्रस्तुति को HTML में परिवर्तित करें
-
 
 इस व्यापक गाइड में, हम आपको Aspose.Slides for .NET का उपयोग करके HTML में प्रस्तुति को परिवर्तित करते समय मूल फ़ॉन्ट को संरक्षित करने की प्रक्रिया से अवगत कराएँगे। हम आपको आवश्यक C# स्रोत कोड प्रदान करेंगे और प्रत्येक चरण को विस्तार से समझाएँगे। इस ट्यूटोरियल के अंत तक, आप यह सुनिश्चित करने में सक्षम होंगे कि आपके परिवर्तित HTML दस्तावेज़ में फ़ॉन्ट मूल प्रस्तुति के प्रति वफादार बने रहें।
 
@@ -106,12 +99,3 @@ pres.Save("output.html", SaveFormat.Html, htmlOptionsEmbed);
 ### प्रश्न 5: मैं अतिरिक्त संसाधन और सहायता कहां से प्राप्त कर सकता हूं?
 
 आप Aspose वेबसाइट पर अधिक दस्तावेज़, ट्यूटोरियल और सहायता पा सकते हैं। [.NET दस्तावेज़ीकरण के लिए Aspose.Slides](https://reference.aspose.com/slides/net/) विस्तृत जानकारी के लिए.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

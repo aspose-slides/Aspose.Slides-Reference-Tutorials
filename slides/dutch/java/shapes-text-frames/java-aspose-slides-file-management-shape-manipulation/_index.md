@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beheers bestandsbeheer en vormmanipulatie in Java met Aspose.Slides
 
 ## Invoering
@@ -212,11 +207,3 @@ Gebruik `File.exists()` om te controleren of een directory bestaat, gebruik dan 
 
 **V3: Wat gebeurt er als ik vergeet een presentatieobject in Aspose.Slides te verwijderen?**
 Als u vergeet de gegevens te verwijderen, kunnen er geheugenlekken ontstaan en kan er inefficiënt gebruik van bronnen plaatsvinden, wat van invloed is op de prestaties van de applicatie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

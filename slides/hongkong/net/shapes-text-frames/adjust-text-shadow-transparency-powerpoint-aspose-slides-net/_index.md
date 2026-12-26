@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 調整 PowerPoint 中的文字陰影透明度
 
 ## 介紹
@@ -36,7 +31,6 @@
 - 支援 C# 的開發環境，例如 Visual Studio。
 - .NET Core 或 .NET Framework，取決於您的專案需求。
   
-
 ### 知識前提
 - 對 C# 程式設計和物件導向原理有基本的了解。
 - 具有以程式設計方式處理 PowerPoint 文件的經驗是有益的，但不是強制性的。
@@ -83,11 +77,3 @@ Install-Package Aspose.Slides
 ```csharp
 string dataDir = Path.Combine("YOUR_DOCUMENT_DIRECTORY\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

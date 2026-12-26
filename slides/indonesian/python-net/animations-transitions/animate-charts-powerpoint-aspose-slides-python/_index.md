@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menganimasikan Bagan di PowerPoint Menggunakan Aspose.Slides untuk Python
 
 Selamat datang di panduan lengkap tentang menambahkan animasi dinamis ke elemen bagan dalam presentasi PowerPoint dengan **Aspose.Slides untuk Python**Apakah Anda seorang analis data, profesional bisnis, atau pendidik, menguasai teknik ini dapat mengubah slide statis Anda menjadi alat bercerita yang menarik.
@@ -192,11 +187,3 @@ A5: Uji coba gratis tersedia, tetapi penggunaan jangka panjang mungkin memerluka
 - **Forum Dukungan**:Untuk bantuan, kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11).
 
 Dengan mengikuti panduan lengkap ini, Anda kini siap membuat presentasi PowerPoint animasi yang memukau dengan Aspose.Slides for Python. Selamat membuat animasi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

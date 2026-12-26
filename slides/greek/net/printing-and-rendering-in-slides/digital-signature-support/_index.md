@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη ψηφιακών υπογραφών στο PowerPoint με το Aspose.Slides
 
 ## Εισαγωγή
@@ -70,11 +64,3 @@ using (Presentation pres = new Presentation())
 Η τεκμηρίωση είναι διαθέσιμη [εδώ](https://reference.aspose.com/slides/net/).
 ### Χρειάζεστε υποστήριξη ή έχετε επιπλέον ερωτήσεις;
 Επισκεφθείτε το [Φόρουμ Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

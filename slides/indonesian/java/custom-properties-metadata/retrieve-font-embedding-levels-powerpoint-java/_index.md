@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Level Penanaman Font Master di PowerPoint Menggunakan Java
 ## Perkenalan
 Memastikan font Anda ditampilkan dengan benar di berbagai perangkat dan platform saat berbagi presentasi PowerPoint dapat menjadi tantangan. Panduan ini menunjukkan cara mengambil level penyisipan font dari file PowerPoint menggunakan Aspose.Slides untuk Java, pustaka canggih yang dirancang untuk pemrosesan dokumen.
@@ -133,11 +128,3 @@ Saat bekerja dengan Aspose.Slides untuk Java, pertimbangkan kiat berikut untuk m
 ## Kesimpulan
 Dalam tutorial ini, Anda telah mempelajari cara mengambil level penyisipan font di PowerPoint menggunakan Aspose.Slides untuk Java, di antara fitur manajemen font lainnya. Dengan memahami teknik ini, Anda dapat memastikan presentasi Anda terlihat konsisten di berbagai platform dan mematuhi persyaratan lisensi.
 Untuk penjelajahan lebih jauh, pertimbangkan untuk mendalami fitur-fitur Aspose.Slides yang lebih canggih atau bereksperimen dengan mengintegrasikan fungsi ini ke dalam alur kerja pemrosesan dokumen yang lebih besar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

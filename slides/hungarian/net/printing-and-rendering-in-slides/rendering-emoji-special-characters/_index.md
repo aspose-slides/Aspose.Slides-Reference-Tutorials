@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Emojik és speciális karakterek renderelése az Aspose.Slides-ban
 
 ## Bevezetés
@@ -59,11 +53,3 @@ Igen, próbálja ki az ingyenes próbaverziót [itt](https://releases.aspose.com
 Csatlakozz az Aspose.Slides közösséghez [fórum](https://forum.aspose.com/c/slides/11) segítségért és megbeszélésekért.
 ### Használhatom az Aspose.Slides-t állandó licenc nélkül?
 Igen, kérek ideiglenes jogosítványt [itt](https://purchase.aspose.com/temporary-license/) rövid távú használatra.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Карта-схема в слайдах Java
-
 
 ## Введение в Map Chart в Java Slides с использованием Aspose.Slides для Java
 
@@ -139,11 +132,3 @@ try {
 ### Как интегрировать Aspose.Slides для Java в мой проект?
 
 Загрузите библиотеку с сайта [здесь](https://releases.aspose.com/slides/java/) и добавьте его в classpath вашего проекта.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

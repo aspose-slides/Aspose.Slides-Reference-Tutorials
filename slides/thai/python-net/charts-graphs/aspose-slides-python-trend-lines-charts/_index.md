@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การใช้ Aspose.Slides สำหรับ Python: การเพิ่มเส้นแนวโน้มลงในแผนภูมิในงานนำเสนอ
 
 ## การแนะนำ
@@ -246,11 +241,3 @@ save_presentation_with_trend_lines()
 ### บทสรุป
 
 เมื่อทำตามคำแนะนำนี้ คุณจะได้เรียนรู้วิธีใช้ Aspose.Slides สำหรับ Python เพื่อสร้างและปรับแต่งเส้นแนวโน้มในแผนภูมิภายในงานนำเสนอ เทคนิคเหล่านี้สามารถปรับปรุงความน่าสนใจทางภาพและความลึกเชิงวิเคราะห์ของสไลด์ที่ขับเคลื่อนด้วยข้อมูลของคุณได้อย่างมาก
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

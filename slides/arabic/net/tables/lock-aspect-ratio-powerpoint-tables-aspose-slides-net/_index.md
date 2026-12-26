@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # قفل نسبة العرض إلى الارتفاع في جداول PowerPoint باستخدام Aspose.Slides لـ .NET: دليل شامل
 ## مقدمة
 في عالم العروض التقديمية المتغير اليوم، يُعد الحفاظ على تناسق التصميم أمرًا بالغ الأهمية لتقديم شرائح احترافية. ومن التحديات الشائعة التي يواجهها المطورون عند العمل مع PowerPoint باستخدام C# ضبط أشكال الجداول مع الحفاظ على نسبة العرض إلى الارتفاع. يوضح هذا الدليل كيفية تثبيت أو إلغاء تثبيت نسبة العرض إلى الارتفاع لشكل الجدول في عرض تقديمي على PowerPoint باستخدام Aspose.Slides .NET، مما يضمن ظهور جداولك بشكل مثالي في كل مرة.
@@ -108,11 +103,3 @@ A1: استخدم طرق التثبيت المقدمة عبر .NET CLI أو Packa
 - **رخصة مؤقتة**: [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم**: [دعم Aspose](https://forum.aspose.com/c/slides/11)
 ابدأ رحلتك لإنشاء عروض تقديمية احترافية مع Aspose.Slides واستكشف جميع ميزاته القوية!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

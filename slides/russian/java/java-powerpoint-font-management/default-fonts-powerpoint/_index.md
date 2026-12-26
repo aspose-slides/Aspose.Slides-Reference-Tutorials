@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Шрифты по умолчанию в PowerPoint с Aspose.Slides для Java
 
 ## Введение
@@ -79,11 +73,3 @@ Aspose.Slides для Java поддерживает широкий спектр �
 Да, вы можете изучить Aspose.Slides для Java с помощью бесплатной пробной версии, доступной по адресу [releases.aspose.com](https://releases.aspose.com/).
 ### Где я могу получить временную лицензию для Aspose.Slides для Java?
 Вы можете получить временную лицензию на Aspose.Slides для Java по адресу [страница покупки](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

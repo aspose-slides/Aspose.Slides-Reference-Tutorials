@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thêm và định dạng nhiều đoạn văn trong PowerPoint bằng Aspose.Slides cho Python
 
 Việc tạo các bài thuyết trình PowerPoint động và hấp dẫn về mặt hình ảnh có thể được cải thiện đáng kể bằng cách lập trình thêm và định dạng văn bản. Hướng dẫn này hướng dẫn bạn sử dụng Aspose.Slides for Python để thêm nhiều đoạn văn có định dạng tùy chỉnh vào slide của bạn, hợp lý hóa việc tạo bài thuyết trình hoặc tích hợp ứng dụng.
@@ -177,11 +172,3 @@ A5: Sử dụng các kỹ thuật quản lý tài nguyên như loại bỏ các 
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Slides](https://docs.aspose.com/slides/python/)
 - **Ví dụ GitHub**: Khám phá các ví dụ mã trên kho lưu trữ GitHub của Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

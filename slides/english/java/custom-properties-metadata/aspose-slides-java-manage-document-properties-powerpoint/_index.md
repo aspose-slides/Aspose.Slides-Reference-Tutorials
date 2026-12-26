@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Manage Custom Document Properties in PowerPoint with Aspose.Slides for Java
 ## Introduction
 Enhance your PowerPoint presentations by adding, accessing, and removing custom document properties using Aspose.Slides for Java. This tutorial will guide you through the seamless process of managing presentation metadata to tailor content to specific business needs.
@@ -149,11 +144,3 @@ Next steps? Experiment with integrating these techniques into your projects or e
 - **Free Trial:** [Aspose.Slides Free Trial](https://releases.aspose.com/slides/java/)
 - **Temporary License:** [Request Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support:** [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

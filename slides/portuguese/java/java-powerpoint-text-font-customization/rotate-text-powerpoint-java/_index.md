@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Girar texto no PowerPoint usando Java
 
 ## Introdução
@@ -83,11 +77,3 @@ Você pode baixar uma versão de avaliação gratuita do Aspose.Slides em [aqui]
 Para documentação detalhada, visite [Documentação do Aspose.Slides para Java](https://reference.aspose.com/slides/java/). Você também pode obter suporte da comunidade em [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### Como obtenho uma licença temporária para o Aspose.Slides?
 Você pode obter uma licença temporária em [aqui](https://purchase.aspose.com/temporary-license/) para avaliar o Aspose.Slides sem limitações.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

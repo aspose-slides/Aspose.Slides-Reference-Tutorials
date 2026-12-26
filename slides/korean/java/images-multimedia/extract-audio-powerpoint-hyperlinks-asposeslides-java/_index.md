@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java를 사용하여 PowerPoint 하이퍼링크에서 오디오를 추출하는 방법
 
 ## 소개
@@ -164,11 +159,3 @@ Aspose.Slides를 사용하는 동안 최적의 성능을 보장하려면:
 - **지원 포럼:** [Aspose 지원 커뮤니티](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for Java를 사용하여 여정을 시작하고 PowerPoint 프레젠테이션을 프로그래밍 방식으로 처리하는 모든 잠재력을 활용하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

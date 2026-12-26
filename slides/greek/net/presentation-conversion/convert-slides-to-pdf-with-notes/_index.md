@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή διαφανειών σε PDF με σημειώσεις
-
 
 # Γράψτε έναν οδηγό βήμα προς βήμα για τη μετατροπή διαφανειών σε PDF με σημειώσεις χρησιμοποιώντας το Aspose.Slides για .NET
 
@@ -106,11 +99,3 @@ auxPresentation.Save(outPath + "PDFnotes_out.pdf", SaveFormat.Pdf, pdfOptions);
 Ναι, μπορείτε να αγοράσετε μια προσωρινή άδεια χρήσης στο [https://purchase.aspose.com/temporary-license/](https://purchase.aspose.com/temporary-license/).
 
 Συμπερασματικά, χρησιμοποιώντας το Aspose.Slides για .NET, μπορείτε εύκολα να μετατρέψετε διαφάνειες PowerPoint σε μορφή PDF χωρίς σημειώσεις. Είναι ένα πολύτιμο εργαλείο για επαγγελματίες που χρειάζονται να μοιράζονται παρουσιάσεις με συναδέλφους και πελάτες, διασφαλίζοντας παράλληλα ότι δεν θα χαθεί σημαντικό περιεχόμενο.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

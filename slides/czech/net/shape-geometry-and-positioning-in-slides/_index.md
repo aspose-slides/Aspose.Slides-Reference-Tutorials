@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geometrie tvarů a jejich umístění ve slidech pomocí Aspose.Slides
-
 
 ## Zavedení
 
@@ -59,11 +52,3 @@ Naučte se, jak efektivně integrovat data o světelných zařízeních do preze
 Naučte se, jak vylepšit snímky prezentace efektivními daty zkosení pomocí Aspose.Slides. Komplexní průvodce s podrobnými pokyny a ukázkovým kódem.
 ### [Skrytí tvarů ve slidech prezentace pomocí Aspose.Slides](./hiding-shapes/)
 Naučte se, jak skrýt tvary ve slidech prezentace pomocí Aspose.Slides pro .NET. Podrobný návod se zdrojovým kódem, nejčastějšími dotazy a osvědčenými postupy pro dynamické prezentace.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

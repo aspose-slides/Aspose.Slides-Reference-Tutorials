@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání sloupců do textového rámečku pomocí Aspose.Slides pro Javu
 
 ## Zavedení
@@ -89,11 +83,3 @@ Ano, můžete si stáhnout bezplatnou zkušební verzi [zde](https://releases.as
 Podrobná dokumentace je k dispozici [zde](https://reference.aspose.com/slides/java/).
 ### Jak mohu získat technickou podporu pro Aspose.Slides pro Javu?
 Můžete požádat o podporu komunity [zde](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

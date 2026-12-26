@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bädda in VBA-makron i PowerPoint med hjälp av Aspose.Slides för Java
 
 dagens snabba affärsmiljö kan automatisering av repetitiva uppgifter avsevärt öka produktiviteten och spara tid. Ett effektivt sätt att uppnå detta är att bädda in Visual Basic for Applications (VBA)-makron i dina PowerPoint-bilder med hjälp av Aspose.Slides för Java. Den här handledningen guidar dig genom processen att skapa ett presentationsobjekt, lägga till VBA-projekt, konfigurera dem med nödvändiga referenser och spara din slutliga makroaktiverade presentation i PPTM-format.
@@ -108,11 +103,3 @@ import com.aspose.slides.*;
 VbaReferenceOleTypeLib stdoleReference = new VbaReferenceOleTypeLib(
         "stdole\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

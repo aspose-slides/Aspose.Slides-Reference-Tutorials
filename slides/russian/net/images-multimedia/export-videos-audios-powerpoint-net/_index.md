@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Экспорт видео и аудио из презентаций PowerPoint с помощью Aspose.Slides .NET
 
 ## Введение
@@ -192,11 +187,3 @@ using (Presentation pres = new Presentation(hugePresentationWithAudiosAndVideosF
    - Надежный API с подробной документацией.
 2. **Могу ли я извлекать другие типы медиа из презентаций?**
    - В настоящее время этот урок фокусируется на видео и аудио. Однако Aspose.Slides поддерживает извлечение различных типов медиа.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint에서 하이퍼링크 추출 마스터하기
 
 Aspose.Slides for .NET을 사용하여 PowerPoint 슬라이드에 포함된 표시(가짜) URL과 실제 하이퍼링크를 모두 완벽하게 추출하는 기술을 알아보세요. 이 튜토리얼은 하이퍼링크 추출을 완벽하게 익히고, 문서 자동화를 강화하고, 데이터 정확도를 향상시키는 데 필요한 모든 것을 안내합니다.
@@ -169,11 +164,3 @@ Aspose.Slides를 설정하고, PowerPoint 슬라이드에서 가짜 및 실제 �
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이 튜토리얼에서는 Aspose.Slides for .NET을 사용하여 PowerPoint 파일에서 하이퍼링크 추출을 마스터하는 체계적인 접근 방식을 제공하여 복잡한 문서 자동화 작업을 효율적으로 처리할 수 있도록 지원합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

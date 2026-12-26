@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 許可證和格式
-
 
 ## 介紹
 
@@ -39,11 +32,3 @@
 了解如何使用 Aspose.Slides for .NET 來增強圖表視覺效果。為數據點添加動態顏色，以獲得更具影響力的演示。
 ### [在圖表中新增自訂誤差線](./add-custom-error/)
 了解如何使用 Aspose.Slides for .NET 在圖表中新增自訂誤差線。建立、設計和自訂誤差線，以實現準確的資料視覺化。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

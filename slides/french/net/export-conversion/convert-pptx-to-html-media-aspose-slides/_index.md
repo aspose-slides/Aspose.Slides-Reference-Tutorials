@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convertir un fichier PPTX en HTML avec des médias à l'aide d'Aspose.Slides pour .NET
 
 ## Introduction
@@ -170,11 +165,3 @@ Prêt à essayer ? Commencez par appliquer ces techniques à un projet et déco
 - [Forum d'assistance](https://forum.aspose.com/c/slides/11)
 
 Bonne conversion et n'hésitez pas à explorer les vastes capacités d'Aspose.Slides pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

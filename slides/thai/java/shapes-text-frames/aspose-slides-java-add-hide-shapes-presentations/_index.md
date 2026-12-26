@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเรียนรู้ Aspose.Slides ใน Java: การเพิ่มและซ่อนรูปร่างในงานนำเสนอ
 
 ต้องการปรับปรุงการนำเสนอ PowerPoint ของคุณโดยการเพิ่มรูปทรงแบบไดนามิกหรือควบคุมการมองเห็นด้วยโปรแกรมหรือไม่ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Slides สำหรับ Java ซึ่งเป็นไลบรารีที่มีประสิทธิภาพซึ่งออกแบบมาเพื่อสร้างและจัดการไฟล์ PowerPoint ได้อย่างง่ายดาย ไม่ว่าคุณจะกำลังสร้างสไลด์อัตโนมัติหรือปรับแต่งการมองเห็นเนื้อหา การเชี่ยวชาญทักษะเหล่านี้สามารถปรับปรุงเวิร์กโฟลว์ของคุณได้อย่างมาก
@@ -189,11 +184,3 @@ for (int i = 0; i < iCount; i++) {
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11)
 
 เริ่มต้นการเดินทางของคุณเพื่อเชี่ยวชาญ Aspose.Slides สำหรับ Java วันนี้ และเปลี่ยนแปลงวิธีการจัดการเนื้อหาการนำเสนอของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser les graphiques à bulles Java avec Aspose.Slides : votre guide complet
 
 ## Introduction
@@ -163,11 +158,3 @@ R : Assurez la compatibilité entre la version d'Aspose.Slides et le JDK. Une c
 - **Essai gratuit :** [Commencez votre essai gratuit](https://releases.aspose.com/slides/java/)
 - **Licence temporaire :** [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien:** [Forum Aspose pour les diapositives](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

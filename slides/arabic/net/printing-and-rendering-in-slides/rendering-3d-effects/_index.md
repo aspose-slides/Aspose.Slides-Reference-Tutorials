@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان تأثيرات ثلاثية الأبعاد - برنامج Aspose.Slides التعليمي
 
 ## مقدمة
@@ -85,11 +79,3 @@ pres.Slides[0].GetThumbnail(2, 2).Save(outPngFile, ImageFormat.Png);
 نعم، يمكنك تنزيل نسخة تجريبية مجانية من Aspose.Slides [هنا](https://releases.aspose.com/).
 ### كيف يمكنني الحصول على الدعم إذا واجهت مشاكل؟
 قم بزيارة منتدى Aspose.Slides [هنا](https://forum.aspose.com/c/slides/11) للحصول على الدعم والمساعدة المجتمعية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

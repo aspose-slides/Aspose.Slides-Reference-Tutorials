@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Converteer kleurenafbeeldingen naar zwart-wit TIFF met Aspose.Slides voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -148,11 +143,3 @@ Klaar om wat je hebt geleerd in de praktijk te brengen? Experimenteer met versch
 - **Ondersteuningsforum:** [Aspose-ondersteuning](https://forum.aspose.com/c/slides/11)
 
 Ga op reis met Aspose.Slides voor .NET en ontgrendel vandaag nog krachtige beeldverwerkingsmogelijkheden voor uw toepassingen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

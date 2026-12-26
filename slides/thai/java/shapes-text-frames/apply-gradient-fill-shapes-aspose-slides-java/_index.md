@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการใช้การเติมแบบไล่ระดับกับรูปร่างโดยใช้ Aspose.Slides ใน Java
 การสร้างงานนำเสนอที่ดึงดูดสายตาถือเป็นสิ่งสำคัญ ไม่ว่าคุณจะกำลังเสนอแนวคิดหรือจัดแสดงผลงานของคุณ วิธีหนึ่งในการปรับปรุงสไลด์ PowerPoint ของคุณคือการใช้การเติมแบบไล่ระดับกับรูปร่าง ในบทช่วยสอนนี้ เราจะเจาะลึกถึงวิธีการใช้ไลบรารี Aspose.Slides สำหรับ Java เพื่อใช้การเติมแบบไล่ระดับที่สวยงามกับรูปร่างวงรีในงานนำเสนอ PowerPoint
 
@@ -168,11 +163,3 @@ A5: เข้าถึงผ่าน [ฟอรั่มสนับสนุ�
 - **เอกสารประกอบ:** เรียนรู้เพิ่มเติมเกี่ยวกับคุณลักษณะ Aspose.Slides ได้ที่ [เอกสารประกอบ Aspose](https://reference-aspose.com/slides/java/).
 - **ดาวน์โหลด:** รับเวอร์ชันล่าสุดได้จาก [การเปิดตัว](https://releases-aspose.com/slides/java/).
 - **ซื้อใบอนุญาต:** ซื้อใบอนุญาตใช้งานเชิงพาณิชย์บน [หน้าจัดซื้อของ Aspose](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

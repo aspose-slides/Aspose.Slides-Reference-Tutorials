@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pembuatan Bagan Slide Java
-
 
 Apakah Anda siap untuk memanfaatkan kekuatan grafik dinamis dalam slide Java Anda? Dengan Aspose.Slides untuk Java, Anda dapat membuat grafik yang menarik dengan mudah. Panduan lengkap ini akan memandu Anda melalui langkah-langkah penting, mulai dari instalasi hingga penyempurnaan grafik.
 
@@ -43,11 +36,3 @@ Pelajari cara membuat Scatter Charts di Java menggunakan Aspose.Slides. Panduan 
 Pelajari cara menyesuaikan grafik di Java Slides menggunakan Aspose.Slides untuk Java. Jelajahi opsi grafik kedua dan tingkatkan presentasi Anda.
 ### [Bagan Peta Pohon dalam Slide Java](./tree-map-chart-java-slides/)
 Buat Diagram Peta Pohon di Slide Java menggunakan Aspose.Slides untuk Java. Panduan langkah demi langkah dengan kode sumber untuk memvisualisasikan data hierarkis.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

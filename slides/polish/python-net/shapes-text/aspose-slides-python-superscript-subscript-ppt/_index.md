@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dodać indeks górny i dolny w programie PowerPoint za pomocą Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -189,11 +184,3 @@ W kolejnym kroku rozważ zapoznanie się z innymi funkcjami pakietu Aspose.Slide
 - **Wsparcie**:Dołącz do forum społeczności, aby uzyskać dodatkowe wsparcie i wziąć udział w dyskusjach pod adresem [Forum Aspose](https://forum.aspose.com/c/slides/11).
 
 Dzięki temu przewodnikowi jesteś teraz wyposażony w narzędzia do tworzenia dynamicznych prezentacji, które skutecznie wykorzystują formatowanie tekstu w indeksie górnym i dolnym. Miłej prezentacji!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra diagramskapande och formelberäkning i PowerPoint med Aspose.Slides för Python
 
 Att skapa dynamiska diagram och utföra formelberäkningar i en PowerPoint-presentation kan avsevärt förbättra den visuella attraktionskraften och de datadrivna insikterna i dina bilder. **Aspose.Slides för Python**, kan du automatisera dessa uppgifter effektivt, vilket gör det till ett ovärderligt verktyg för utvecklare som vill generera professionella presentationer programmatiskt. Den här handledningen guidar dig genom att skapa klustrade stapeldiagram och beräkna formler i arbetsböcker med diagramdata med Aspose.Slides för Python.
@@ -209,11 +204,3 @@ Genom att följa den här guiden kan du effektivt använda Aspose.Slides för Py
 - **Primärt sökord**Aspose.Slides för Python
 - **Sekundärt sökord 1**Skapa PowerPoint-diagram
 - **Sekundärt sökord 2**Formelberäkningar i PowerPoint
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

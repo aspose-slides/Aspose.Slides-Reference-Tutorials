@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 ODP 格式轉換為 PPTX 格式
-
 
 在當今數位時代，文件格式轉換已成為常見的需要。隨著企業和個人追求相容性和靈活性，不同文件格式之間的轉換能力變得非常寶貴。如果您希望使用 .NET 將文件從 ODP（開放文件簡報）格式轉換為 PPTX（PowerPoint 簡報）格式，那麼您來對地方了。在本逐步教程中，我們將探討如何使用 Aspose.Slides for .NET 完成此任務。
 
@@ -91,11 +84,3 @@ Aspose.Slides for .NET 是專為 .NET 應用程式設計的。其他程式語言
 ### 5. 我可以取得 Aspose.Slides for .NET 的臨時授權嗎？
 
 是的，您可以獲得臨時許可證以用於測試和評估目的。查找更多信息 [這裡](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

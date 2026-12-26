@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการมุมมองสไลด์และเค้าโครง
-
 
 ## การแนะนำ
 
@@ -37,11 +30,3 @@
 เรียนรู้วิธีเชื่อมโยงวิดีโอกับสไลด์ PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET คำแนะนำทีละขั้นตอนนี้ประกอบด้วยโค้ดต้นฉบับและเคล็ดลับในการสร้างงานนำเสนอแบบโต้ตอบและน่าสนใจด้วยวิดีโอที่เชื่อมโยง
 ### [การจัดการ ActiveX Control ในการนำเสนอ](./manage-activex-control/)
 เรียนรู้วิธีการปรับปรุงการนำเสนอ PowerPoint ด้วยตัวควบคุม ActiveX โดยใช้ Aspose.Slides สำหรับ .NET คำแนะนำทีละขั้นตอนของเราครอบคลุมถึงการแทรก การจัดการ การปรับแต่ง การจัดการเหตุการณ์ และอื่นๆ อีกมากมาย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 向 Java 幻灯片添加占位符：开发人员综合指南
 
 ## 介绍
@@ -187,11 +182,3 @@ A5：通过清理未使用的对象并有效管理内存进行优化。定期使
 ## 资源
 - **文档**： [Aspose.Slides Java 文档](https://reference.aspose.com/slides/java/)
 - **下载**： [获取 Aspose.Slides for Java](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

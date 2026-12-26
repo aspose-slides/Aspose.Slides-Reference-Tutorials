@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python でスライドの背景をマスターする
 Aspose.Slides for Pythonを使ってスライドの背景値にアクセスし、操作する方法を学び、PowerPointプレゼンテーションの可能性を最大限に引き出しましょう。この包括的なチュートリアルでは、この機能を効果的に実装するために必要な各ステップをガイドし、プレゼンテーションを際立たせます。
 
@@ -150,11 +145,3 @@ Aspose.Slides for Python を使用してスライドの背景値にアクセス�
 - [無料トライアル](https://releases.aspose.com/slides/python-net/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

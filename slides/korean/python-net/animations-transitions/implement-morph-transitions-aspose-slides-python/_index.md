@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint 프레젠테이션에서 모프 전환 구현
 
 ## 소개
@@ -166,11 +161,3 @@ A5: 프레젠테이션을 정기적으로 저장하고, 메모리를 효율적�
 - **지원 포럼**: [Aspose 슬라이드 지원](https://forum.aspose.com/c/slides/11)
 
 이 자료들을 활용하면 Aspose.Slides for Python의 모든 기능을 활용하고 PowerPoint 프레젠테이션의 수준을 한 단계 높일 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

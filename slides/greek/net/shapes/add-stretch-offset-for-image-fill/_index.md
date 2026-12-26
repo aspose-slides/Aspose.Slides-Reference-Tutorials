@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη εικόνων σε διαφάνειες PowerPoint με το Aspose.Slides
 
 Το Aspose.Slides για .NET παρέχει ισχυρές δυνατότητες για τη δημιουργία και τροποποίηση παρουσιάσεων PowerPoint μέσω προγραμματισμού. Αυτό το παράδειγμα δείχνει πώς να φορτώσετε μια εξωτερική εικόνα και να την προσθέσετε σε μια διαφάνεια παρουσίασης ως πλαίσιο εικόνας - μια συνηθισμένη απαίτηση κατά τη δημιουργία αναφορών, τη δημιουργία προτύπων ή τη δυναμική δημιουργία παρουσιάσεων από πηγές δεδομένων.
@@ -19,11 +13,6 @@
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/add-stretch-offset-for-image-fill" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Οδηγίες εγκατάστασης
 
 1. Εγκαταστήστε το Aspose.Slides για .NET χρησιμοποιώντας μία από τις ακόλουθες μεθόδους:
@@ -41,11 +30,3 @@
 
 - [Aspose.Slides για τεκμηρίωση .NET](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides για αναφορά API .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

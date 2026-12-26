@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides でデフォルトのプリンターを使用してプレゼンテーションを印刷する
 
 ## 導入
@@ -59,11 +53,3 @@ Aspose.Slides for .NET の直感的な API のおかげで、プレゼンテー�
 はい、臨時免許証を取得できます [ここ](https://purchase.aspose.com/temporary-license/) テストと評価のため。
 ### Aspose.Slides コミュニティにサポートを求めたり、参加したりするにはどうすればいいですか?
 訪問 [Aspose.Slides フォーラム](https://forum.aspose.com/c/slides/11) 質問したり、洞察を共有したり、他の開発者とつながったりすることができます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

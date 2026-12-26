@@ -5,29 +5,11 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 ## Perkenalan 
  
 Tabel dalam PowerPoint sangat penting untuk menyajikan data terstruktur dengan cara yang jelas dan teratur. Tabel memungkinkan Anda menampilkan informasi seperti statistik, perbandingan, atau poin terperinci dalam format yang menarik secara visual. PowerPoint menyediakan alat desain tabel serbaguna yang memungkinkan Anda menyesuaikan warna, batas, dan gaya agar sesuai dengan tema presentasi Anda. Baik Anda membuat laporan bisnis, presentasi akademis, atau jadwal proyek, menguasai tabel dapat meningkatkan kejelasan dan dampak slide Anda secara signifikan.  
 
 Dari menyisipkan kisi sederhana hingga mendesain tabel data yang kompleks, PowerPoint menawarkan fitur-fitur canggih untuk memenuhi kebutuhan Anda. Anda dapat dengan mudah menambahkan tajuk, menyesuaikan jarak sel, menggabungkan sel, dan menerapkan pemformatan untuk meningkatkan keterbacaan. Dengan memanfaatkan alat-alat ini, Anda dapat memastikan tabel Anda informatif dan menarik secara visual, membantu audiens Anda memahami wawasan utama dengan mudah.
-
-{{< tutorial-card link="./add-image-inside-table-cell/" title="Menambahkan Gambar ke Sel Tabel di PowerPoint dengan Aspose.Slides" imgSrc="./add-image-inside-table-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./merge-cell/" title="Membuat dan Memformat Tabel di PowerPoint dengan Aspose.Slides" imgSrc="./merge-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./standard-tables/" title="Membuat Tabel Standar di PowerPoint dengan Aspose.Slides" imgSrc="./standard-tables/images/thumb.png" >}}
-
-{{< tutorial-card link="./table-transparency/" title="Mengatur Transparansi Tabel di PowerPoint dengan Aspose.Slides" imgSrc="./table-transparency/images/thumb.png" >}}
-
-{{< tutorial-card link="./table-with-cell-borders/" title="Membuat Tabel Tanpa Batas dalam Presentasi PowerPoint" imgSrc="./table-with-cell-borders/images/thumb.png" >}}
-
-{{< tutorial-card link="./vertically-align-text/" title="Membuat Tabel dengan Teks Vertikal dalam Presentasi PowerPoint" imgSrc="./vertically-align-text/images/thumb.png" >}}
 
 ## Tutorial Lainnya
 
@@ -104,11 +86,3 @@ Pelajari cara menguasai format teks dalam tabel PowerPoint menggunakan Aspose.Sl
 - [Unduh Aspose.Slides untuk Net](https://releases.aspose.com/slides/net/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

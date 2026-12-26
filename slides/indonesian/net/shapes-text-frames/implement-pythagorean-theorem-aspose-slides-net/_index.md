@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menerapkan Teorema Pythagoras di PowerPoint Menggunakan Aspose.Slides .NET
 
 ## Perkenalan
@@ -180,11 +175,3 @@ A5: Kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11) untuk
 - **Beli Lisensi**Mengunjungi [Halaman Pembelian](https://purchase.aspose.com/buy) untuk informasi lebih lanjut tentang perizinan.
 - **Uji Coba Gratis**:Mulailah menjelajah dengan [Uji Coba Gratis Aspose](https://releases.aspose.com/slides/net/).
 - **Lisensi Sementara**: Dapatkan lisensi sementara dari [Halaman Lisensi Sementara](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

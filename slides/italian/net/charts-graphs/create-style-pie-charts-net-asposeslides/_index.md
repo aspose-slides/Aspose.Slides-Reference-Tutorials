@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare e personalizzare grafici a torta nelle presentazioni .NET utilizzando Aspose.Slides
 
 ## Introduzione
@@ -241,11 +236,3 @@ Ora hai imparato a creare e personalizzare grafici a torta nelle presentazioni .
 Per esplorare ulteriormente le funzionalità di Aspose.Slides per .NET, valuta la possibilità di approfondire funzionalità aggiuntive, come la creazione di altri tipi di grafici o l'integrazione di elementi di progettazione più complessi nelle diapositive.
 
 Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

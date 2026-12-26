@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 在 PowerPoint 中建立自訂星形
 ## 介紹
 建立具有視覺吸引力的 PowerPoint 簡報通常涉及自訂形狀，以吸引註意力並有效傳達您的訊息。如果您希望使用 Java 將獨特的星形路徑合併到投影片中，本教學將引導您使用強大的 Aspose.Slides 函式庫完成整個過程。
@@ -164,11 +159,3 @@ A3：使用 `pres.getSlides()` 並對每張需要星形的幻燈片套用相同�
 
 **Q4：如何改變星形的顏色？**
 A4：建立形狀後，使用 Aspose.Slides 的填滿格式設定自訂顏色和樣式。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

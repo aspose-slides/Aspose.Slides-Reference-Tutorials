@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sima vonal hozzáadása diához
 
 ## Bevezetés
@@ -70,11 +64,3 @@ Abszolút! Az Aspose.Slides széles választékban kínál alakzatokat, beleért
 Igen, az Aspose.Slides API segítségével szöveget, képeket és egyéb tartalmat adhatsz a diához.
 ### Van ingyenes próbaverzió az Aspose.Slides-hoz?
 Igen, letöltheted az Aspose.Slides ingyenes próbaverzióját innen: [itt](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

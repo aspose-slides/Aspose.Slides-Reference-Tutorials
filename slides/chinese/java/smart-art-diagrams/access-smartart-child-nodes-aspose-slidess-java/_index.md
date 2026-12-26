@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 访问 SmartArt 子节点：分步指南
 
 ## 介绍
@@ -176,11 +171,3 @@ A5：是的，它支持不同版本的多种 PowerPoint 格式，确保向后兼
 ## 资源
 - **文档**： [Aspose.Slides for Java 参考](https://reference.aspose.com/slides/java/)
 - **下载**： [最新发布](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

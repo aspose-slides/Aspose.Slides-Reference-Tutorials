@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cellák felosztása PowerPoint táblázatban Java használatával
 
 ## Bevezetés
@@ -103,11 +97,3 @@ Igen, ingyenes próbaverziót kaphatsz a következőtől: [itt](https://releases
 Segítséget kérhetsz az Aspose.Slides fórumon [itt](https://forum.aspose.com/c/slides/11).
 ### Szerezhetek ideiglenes licencet az Aspose.Slides for Java-hoz?
 Igen, ideiglenes jogosítványt kaphatsz [itt](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

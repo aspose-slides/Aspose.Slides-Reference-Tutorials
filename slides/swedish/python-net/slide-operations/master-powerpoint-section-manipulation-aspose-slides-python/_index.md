@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Effektiv PowerPoint-sektionshantering med Aspose.Slides i Python
 
 Upptäck hur du enkelt hanterar avsnitt i PowerPoint-presentationer med Aspose.Slides för Python. Den här detaljerade guiden beskriver hur du laddar, ändrar ordning, tar bort, lägger till, byter namn på avsnitt och sparar din presentation effektivt.
@@ -156,11 +151,3 @@ A5: Säkerställ att avsnittsindex refereras korrekt. Felsök genom att skriva u
 - **Stöd**: [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Med den här guiden är du väl rustad för att hantera PowerPoint-sektioner med Aspose.Slides i Python. Försök att implementera dessa lösningar i dina projekt idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

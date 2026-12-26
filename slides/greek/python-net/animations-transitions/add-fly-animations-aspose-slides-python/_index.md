@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να προσθέσετε κινούμενα σχέδια μύγας στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Python
 
 ## Εισαγωγή
@@ -186,11 +181,3 @@ def save_presentation(presentation):
    - Βελτιστοποιήστε επεξεργάζοντας μικρότερες ενότητες ξεχωριστά ή προσαρμόστε το περιεχόμενο της διαφάνειας όπως απαιτείται.
 5. **Πώς μπορώ να αυτοματοποιήσω επαναλαμβανόμενες εργασίες με το Aspose.Slides;**
    - Χρησιμοποιήστε σενάρια Python για να αυτοματοποιήσετε συνήθεις εργασίες και να βελτιστοποιήσετε τη ροή εργασίας σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

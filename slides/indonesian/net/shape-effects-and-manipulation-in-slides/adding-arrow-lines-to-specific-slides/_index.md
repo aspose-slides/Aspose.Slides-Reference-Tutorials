@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Garis Berbentuk Panah ke Slide Tertentu dengan Aspose.Slides
 
 ## Perkenalan
@@ -84,11 +78,3 @@ A: Kunjungi [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) untuk du
 A: Anda bisa mendapatkan lisensi sementara [Di Sini](https://purchase.aspose.com/temporary-license/).
 ### T: Di mana saya dapat membeli Aspose.Slides untuk .NET?
 A: Anda dapat membeli Aspose.Slides [Di Sini](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

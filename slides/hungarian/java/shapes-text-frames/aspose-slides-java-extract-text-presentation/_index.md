@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Szöveg kinyerése prezentációkból az Aspose.Slides for Java használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -197,11 +192,3 @@ A5: Ez a mód határozza meg, hogy a kivont szöveg megőrzi-e az elrendezését
 - **Letöltés**: [Aspose.Slides Java kiadásokhoz](https://releases.aspose.com/slides/java/)
 - **Licenc vásárlása**: [Vásárolja meg az Aspose.Slides-t](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió**: [Ingyenes próbaverzió indítása](https://start.aspose.com/trial)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

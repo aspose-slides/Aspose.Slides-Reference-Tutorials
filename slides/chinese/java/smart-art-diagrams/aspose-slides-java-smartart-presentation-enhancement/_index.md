@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 通过 SmartArt 增强您的 Java 演示文稿
 
 ## 介绍
@@ -191,11 +186,3 @@ A5：及时释放对象，避免保留不必要的引用。此外，在开发过
 - **免费试用：** [开始免费试用](https://releases.aspose.com/slides/java/)
 - **临时执照：** [获取临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持：** [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

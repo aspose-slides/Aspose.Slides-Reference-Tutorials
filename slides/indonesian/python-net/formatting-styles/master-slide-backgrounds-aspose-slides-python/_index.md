@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Latar Belakang Slide dengan Aspose.Slides untuk Python
 Manfaatkan potensi presentasi PowerPoint dengan mempelajari cara mengakses dan memanipulasi nilai latar belakang slide menggunakan Aspose.Slides untuk Python. Tutorial komprehensif ini memandu Anda melalui setiap langkah yang diperlukan untuk menerapkan fitur ini secara efektif, memastikan presentasi Anda menonjol.
 
@@ -150,11 +145,3 @@ Anda kini telah menguasai cara mengakses dan memanipulasi nilai latar belakang s
 - [Uji Coba Gratis](https://releases.aspose.com/slides/python-net/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

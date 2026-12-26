@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách lấy lại định dạng tệp trình bày bằng Aspose.Slides cho .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -183,11 +178,3 @@ Bây giờ bạn đã học cách sử dụng Aspose.Slides cho .NET để lấy
 - **Ủng hộ**: [Diễn đàn Aspose - Slides](https://forum.aspose.com/c/slides/11) 
 
 Hãy bắt đầu hành trình cùng Aspose.Slides và khám phá tiềm năng quản lý bài thuyết trình tự động trong .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

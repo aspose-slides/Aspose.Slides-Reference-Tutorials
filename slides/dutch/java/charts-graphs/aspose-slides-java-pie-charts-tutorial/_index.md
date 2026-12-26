@@ -49,11 +49,6 @@ url: /nl/java/charts-graphs/aspose-slides-java-pie-charts-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cirkeldiagrammen maken met Aspose.Slides voor Java: Een volledige tutorial
 
 ## Introductie
@@ -282,17 +277,8 @@ A: Absoluut — Aspose.Slides voor Java is platform‑onafhankelijk en werkt
 **Getest met:** Aspose.Slides voor Java 25.4 (JDK 16)  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Hoe cirkeldiagrammen te maken in Java‑presentaties met Aspose.Slides: Een uitgebreide gids](/slides/java/charts-graphs/creating-pie-charts-java-presentations-aspose-slides/)
 - [Beheers cirkeldiagrammen in Java met Aspose.Slides: Een uitgebreide gids](/slides/java/charts-graphs/master-pie-charts-aspose-slides-java/)
 - [Diagramteksten roteren in Java met Aspose.Slides: Een uitgebreide gids](/slides/java/charts-graphs/rotate-chart-texts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

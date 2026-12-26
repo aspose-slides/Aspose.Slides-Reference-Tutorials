@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides.NET ile İlgi Çekici Sunumlar Oluşturma: Eksiksiz Bir Kılavuz
 
 ## giriiş
@@ -211,11 +206,3 @@ Etkileyici slayt gösterileri oluşturmaya hazır mısınız? Bu teknikleri bug�
 - **Destek:** Tartışmalara katılın ve yardım alın [Aspose Forum](https://forum.aspose.com/c/slides/11).
 
 Aspose.Slides for .NET kullanarak dinamik sunumlar oluşturma yolculuğunuza çıkın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

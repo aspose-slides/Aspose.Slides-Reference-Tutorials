@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Анимация и эффекты Java PowerPoint
 
 ## Введение
@@ -43,11 +37,3 @@
 Узнайте, как применять эффекты внутренней тени к фигурам в презентациях Java PowerPoint с помощью Aspose.Slides. Улучшите свои слайды с помощью этого пошагового руководства.
 ### [Применение внешней тени в PowerPoint с помощью Java](./apply-outer-shadow-powerpoint-java/)
 Узнайте, как применить эффект внешней тени в PowerPoint с помощью Java с Aspose.Slides. Улучшите свои презентации глубиной и визуальной привлекательностью.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

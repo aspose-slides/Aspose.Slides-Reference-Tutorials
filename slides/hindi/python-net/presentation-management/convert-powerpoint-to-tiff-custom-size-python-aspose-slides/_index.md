@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके कस्टम आयामों के साथ पावरपॉइंट प्रस्तुतियों को TIFF में परिवर्तित करें
 
 PowerPoint प्रस्तुतियों को उच्च-रिज़ॉल्यूशन TIFF छवियों में परिवर्तित करना साझा करने, संग्रहीत करने और मुद्रण उद्देश्यों के लिए आवश्यक है। यह ट्यूटोरियल आपको कस्टम आयामों के साथ अपनी प्रस्तुतियों को TIFF प्रारूप में बदलने के लिए Aspose.Slides for Python का उपयोग करने के बारे में मार्गदर्शन करता है। आप सीखेंगे कि छवि गुणवत्ता को कैसे प्रबंधित करें, लेआउट नोट्स और टिप्पणियाँ शामिल करें, और रूपांतरण प्रदर्शन को अनुकूलित करें।
@@ -105,11 +100,3 @@ tiff_options = slides.export.TiffOptions()
         # आउटपुट निर्देशिका और फ़ाइल नाम निर्दिष्ट करें
         pres.save("YOUR_OUTPUT_DIRECTORY/convert_to_tiff_custom_size_out.tiff\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

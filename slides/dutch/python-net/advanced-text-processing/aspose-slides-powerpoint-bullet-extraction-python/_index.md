@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Het extraheren van opsommingstekens in PowerPoint met Aspose.Slides voor Python-ontwikkelaars
 
 ## Invoering
@@ -171,11 +166,3 @@ A4: Absoluut. Met Aspose.Slides kun je opsommingstekenstijlen naar wens instelle
 
 **V5: Is er een limiet aan het aantal dia's dat ik met deze methode kan verwerken?**
 A5: De praktische limiet hangt af van het systeemgeheugen en de prestaties, vooral bij zeer grote presentaties.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides ile .NET'te Çizgi Şekilleri Oluşturma ve Biçimlendirme: Eksiksiz Bir Kılavuz
 
 ## giriiş
@@ -171,11 +166,3 @@ Sonraki adımlar diğer şekil tiplerini keşfetmeyi veya sunum oluşturmayı me
    Kurulum bölümünde anlatıldığı gibi NuGet, Paket Yöneticisi Konsolu veya .NET CLI aracılığıyla yükleyin.
 3. **Aspose.Slides'ı diğer programlama dilleriyle kullanabilir miyim?**
    Evet, Aspose Java, C++ ve daha fazlası için benzer kütüphaneler sunuyor.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

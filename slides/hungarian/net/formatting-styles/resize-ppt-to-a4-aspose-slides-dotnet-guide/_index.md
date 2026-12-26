@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint átméretezése A4-es méretűre az Aspose.Slides for .NET használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -183,11 +178,3 @@ Ebben az útmutatóban megtanultad, hogyan méretezhetsz át egy PowerPoint prez
 
 5. **Hogyan tudom ezt más rendszerekkel integrálni?**
    - Használja a .NET interoperabilitási funkcióit vagy a REST API-kat a külső szolgáltatásokhoz való csatlakozáshoz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

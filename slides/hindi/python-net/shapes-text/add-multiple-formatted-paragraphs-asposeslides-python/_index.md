@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में एकाधिक पैराग्राफ कैसे जोड़ें और प्रारूपित करें
 
 गतिशील और आकर्षक पावरपॉइंट प्रेजेंटेशन बनाना प्रोग्रामेटिक रूप से टेक्स्ट जोड़कर और उसे फ़ॉर्मेट करके काफी हद तक बेहतर बनाया जा सकता है। यह ट्यूटोरियल आपको अपनी स्लाइड्स में कस्टम फ़ॉर्मेटिंग के साथ कई पैराग्राफ जोड़ने, प्रेजेंटेशन निर्माण या एप्लिकेशन एकीकरण को सुव्यवस्थित करने के लिए Aspose.Slides for Python का उपयोग करने के बारे में मार्गदर्शन करता है।
@@ -177,11 +172,3 @@ A5: संसाधन प्रबंधन तकनीकों का उप
 ## संसाधन
 - **प्रलेखन**: [Aspose.Slides दस्तावेज़ीकरण](https://docs.aspose.com/slides/python/)
 - **GitHub उदाहरण**: Aspose के GitHub रिपॉजिटरी पर कोड उदाहरण देखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

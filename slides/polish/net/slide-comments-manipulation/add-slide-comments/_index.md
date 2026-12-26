@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj komentarze do slajdu
-
 
 W świecie zarządzania prezentacjami możliwość dodawania komentarzy do slajdów może być przełomem. Komentarze nie tylko usprawniają współpracę, ale także pomagają w zrozumieniu i rewizji zawartości slajdów. Dzięki Aspose.Slides for .NET, potężnej i wszechstronnej bibliotece, możesz bez wysiłku włączać komentarze do slajdów prezentacji. W tym przewodniku krok po kroku przeprowadzimy Cię przez proces dodawania komentarzy do slajdów przy użyciu Aspose.Slides for .NET. Niezależnie od tego, czy jesteś doświadczonym programistą, czy nowicjuszem w świecie programowania .NET, ten samouczek dostarczy Ci wszystkich potrzebnych spostrzeżeń.
 
@@ -112,11 +105,3 @@ Aby zintegrować Aspose.Slides for .NET z aplikacją .NET, należy zapoznać si�
 ### 5. Czy mogę wypróbować Aspose.Slides dla platformy .NET przed zakupem?
 
 Tak, możesz zapoznać się z Aspose.Slides dla .NET, korzystając z bezpłatnej wersji próbnej. Odwiedź [Strona bezpłatnej wersji próbnej Aspose.Slides](https://releases.aspose.com/) aby zacząć.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

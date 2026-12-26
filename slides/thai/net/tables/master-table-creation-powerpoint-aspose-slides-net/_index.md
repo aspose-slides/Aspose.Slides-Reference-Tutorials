@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เชี่ยวชาญการสร้างและปรับแต่งตารางใน PowerPoint ด้วย Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -204,11 +199,3 @@ presentation.Save("MergeCells_out.pptx", SaveFormat.Pptx);
 ## ทรัพยากร
 - [เอกสารประกอบ Aspose.Slides อย่างเป็นทางการ](https://reference.aspose.com/slides/net/)
 - [หน้าผลิตภัณฑ์ Aspose.Slides](https://products.aspose.com/slides/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

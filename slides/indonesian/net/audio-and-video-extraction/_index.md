@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstraksi Audio dan Video
-
 
 ## Perkenalan:
 
@@ -39,11 +32,3 @@ Pelajari cara mengekstrak audio dari hyperlink menggunakan Aspose.Slides for .NE
 Pelajari cara mengekstrak audio dari timeline PowerPoint menggunakan Aspose.Slides for .NET. Panduan langkah demi langkah dengan contoh kode.
 ### [Ekstrak Video dari Slide](./extract-video/)
 Kuasai ekstraksi video dari slide PowerPoint menggunakan Aspose.Slides for .NET. Ikuti panduan kami dengan contoh kode.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

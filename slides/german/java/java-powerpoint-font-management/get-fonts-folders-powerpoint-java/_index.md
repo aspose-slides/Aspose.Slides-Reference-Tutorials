@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schriftartenordner in PowerPoint mit Java abrufen
 
 ## Einführung
@@ -54,11 +48,3 @@ Ja, Sie können temporäre Lizenzen für Evaluierungszwecke erhalten von [Hier](
 Sie können das Aspose.Slides-Forum besuchen [Hier](https://forum.aspose.com/c/slides/11) um Unterstützung von der Community oder dem Aspose-Supportteam zu erhalten.
 ### Wo kann ich Aspose.Slides für Java kaufen?
 Sie können Aspose.Slides für Java von der Website kaufen [Hier](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

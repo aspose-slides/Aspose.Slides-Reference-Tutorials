@@ -7,14 +7,7 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulação SmartArt do PowerPoint em Java
-
 
 ## Introdução
 
@@ -79,11 +72,3 @@ Domine os tipos de layout de organograma no SmartArt usando Java com Aspose.Slid
 Aprenda como remover nós do SmartArt em apresentações do PowerPoint usando o Aspose.Slides para Java de forma eficiente e programática.
 ### [Remover nó em posição específica no SmartArt](./remove-node-specific-position-smartart-java/)
 Aprenda a remover um nó em uma posição específica no SmartArt usando o Aspose.Slides para Java. Aprimore a personalização da apresentação sem esforço.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

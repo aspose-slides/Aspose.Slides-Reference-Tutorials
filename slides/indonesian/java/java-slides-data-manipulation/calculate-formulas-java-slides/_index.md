@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menghitung Rumus dalam Slide Java
-
 
 ## Pengenalan Perhitungan Rumus di Java Slides menggunakan Aspose.Slides
 
@@ -122,12 +115,3 @@ Anda dapat mengatur nilai untuk sel data grafik menggunakan `setValue` metode `I
 ### Bagaimana cara menghitung rumus dalam buku kerja?
 
 Anda dapat menghitung rumus dalam buku kerja menggunakan `calculateFormulas` metode `IChartDataWorkbook` dalam Aspose.Slides.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

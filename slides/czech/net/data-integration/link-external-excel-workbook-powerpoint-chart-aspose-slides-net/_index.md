@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak propojit externí sešit aplikace Excel s grafem aplikace PowerPoint pomocí Aspose.Slides .NET
 
 ## Zavedení
@@ -173,11 +168,3 @@ A4: Mezi běžné problémy patří chyby v cestě k souborům nebo neaktualizac
 
 **Q5: Jak mám zpracovat velké soubory aplikace Excel s mnoha datovými sadami propojenými s prezentací?**
 A5: Pro optimalizaci výkonu zvažte rozdělení rozsáhlých datových sad do více sešitů a propojení pouze nezbytných listů s každým grafem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

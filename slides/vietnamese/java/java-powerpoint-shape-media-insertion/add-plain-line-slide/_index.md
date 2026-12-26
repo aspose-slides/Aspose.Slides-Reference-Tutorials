@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm dòng đơn giản vào slide
 
 ## Giới thiệu
@@ -70,11 +64,3 @@ Chắc chắn rồi! Aspose.Slides cung cấp nhiều loại hình dạng, bao g
 Có, bạn có thể thêm văn bản, hình ảnh và nội dung khác vào slide bằng API Aspose.Slides.
 ### Có bản dùng thử miễn phí Aspose.Slides không?
 Có, bạn có thể tải xuống bản dùng thử miễn phí của Aspose.Slides từ [đây](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET का उपयोग करके PowerPoint चार्ट को स्वचालित करें
 
 ## परिचय
@@ -165,11 +160,3 @@ Aspose.Slides का उपयोग करते समय इष्टतम �
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
 
 अपनी समझ को गहरा करने और Aspose.Slides .NET के अपने उपयोग को बढ़ाने के लिए इन संसाधनों का अन्वेषण करें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie tworzenia slajdów za pomocą Aspose.Slides dla Java
 
 **Zautomatyzuj tworzenie prezentacji za pomocą Aspose.Slides dla Java**
@@ -231,11 +226,3 @@ Opanowałeś już podstawy tworzenia i zarządzania prezentacjami za pomocą Asp
 - „Aspose.Slides dla Java”
 - „automatyzacja tworzenia slajdów”
 - „zarządzanie prezentacjami w Javie”
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

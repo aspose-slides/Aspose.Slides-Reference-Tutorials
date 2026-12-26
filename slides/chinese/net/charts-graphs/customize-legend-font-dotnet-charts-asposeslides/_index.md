@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides 自定义 .NET 图表中的图例字体
 
 ## 介绍
@@ -177,11 +172,3 @@ Aspose.Slides 支持多种图表，包括条形图、折线图、饼图等。更
 - **支持论坛**： [Aspose 社区支持](https://forum.aspose.com/c/slides/11)
 
 立即开始您的旅程，通过自定义图表图例来创建更具吸引力的演示文稿！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

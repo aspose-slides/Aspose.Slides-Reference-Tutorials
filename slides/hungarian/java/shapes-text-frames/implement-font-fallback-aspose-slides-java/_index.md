@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Betűtípus-tartalék implementálása Aspose.Slides Java-ban
 ## Bevezetés
 prezentáció megfelelő betűtípusok megjelenítésének biztosítása, különösen több nyelv és szkript használata esetén, kihívást jelenthet. Az Aspose.Slides for Java robusztus megoldásokat kínál a betűtípus-tartalékszabályok zökkenőmentes kezelésére, segítve a vizuális integritás megőrzését a különböző rendszereken és eszközökön.
@@ -117,11 +112,3 @@ V5: Kereskedelmi alkalmazásokhoz vásároljon licencet a következő címről: 
 - **Letöltés**: Szerezd meg a legújabb verziót innen: [Aspose.Slides kiadások](https://releases.aspose.com/slides/java/).
 - **Vásárlás és próba**További információ a licencelési lehetőségekről: [Aspose vásárlási oldala](https://purchase.aspose.com/buy) és kezdj egy ingyenes próbaverzióval.
 - **Támogatás**Kérdések esetén látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

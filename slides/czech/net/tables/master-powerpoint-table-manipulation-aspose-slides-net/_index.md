@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizujte manipulaci s tabulkami v PowerPointu pomocí Aspose.Slides pro .NET
 ## Zavedení
 Ruční aktualizace tabulek v prezentacích PowerPointu může být náročná, zejména u velkých datových sad. **Aspose.Slides pro .NET** nabízí výkonné řešení pro automatizaci těchto úkolů, čímž šetří čas a snižuje počet chyb.
@@ -139,11 +134,3 @@ Zde je několik běžných otázek, které byste mohli mít:
 - [Bezplatná zkušební verze](https://releases.aspose.com/slides/net/)
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

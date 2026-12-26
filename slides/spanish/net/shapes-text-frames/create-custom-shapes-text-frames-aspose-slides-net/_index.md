@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear y personalizar formas y marcos de texto en .NET con Aspose.Slides
 
 ## Introducción
@@ -140,11 +135,3 @@ Para explorar más a fondo las capacidades de Aspose.Slides, considere profundiz
    
 2. **¿Cómo guardo la presentación después de realizar cambios?**
    - Utilice `presentation.Save("filename.pptx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

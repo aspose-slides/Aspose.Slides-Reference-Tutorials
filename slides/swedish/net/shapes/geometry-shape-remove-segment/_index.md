@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ändra geometriska banor i PowerPoint-former med Aspose.Slides
 
 Aspose.Slides för .NET erbjuder kraftfulla funktioner för att programmatiskt modifiera PowerPoint-presentationer, inklusive avancerad formmanipulation. Det här exemplet visar hur man skapar anpassade former genom att modifiera geometrin för en befintlig form – specifikt genom att ta bort ett segment från en hjärtform för att skapa en unik variant.
@@ -19,11 +13,6 @@ Geometribanan definierar konturen av en form genom en serie punkter och segment.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/geometry-shape-remove-segment" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanvisningar
 
 1. Installera via NuGet-pakethanteraren:
@@ -52,11 +41,3 @@ Geometribanan definierar konturen av en form genom en serie punkter och segment.
 ## Dokumentationsresurser
 - [Aspose.Slides för .NET-dokumentation](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides för .NET API-referens](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

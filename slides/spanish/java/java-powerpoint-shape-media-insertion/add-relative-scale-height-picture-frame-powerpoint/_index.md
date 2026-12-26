@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar marco de imagen con altura y escala relativa en PowerPoint
 
 ## Introducción
@@ -76,11 +70,3 @@ Por supuesto, puedes ajustar los parámetros de posición y tamaño en el `addPi
 Sí, Aspose.Slides para Java admite varios formatos de imagen, incluidos PNG, GIF, BMP y más.
 ### ¿Hay un foro comunitario o un canal de soporte disponible para los usuarios de Aspose.Slides?
 Sí, puede visitar el foro de Aspose.Slides para cualquier pregunta, debate o asistencia con respecto a la biblioteca.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

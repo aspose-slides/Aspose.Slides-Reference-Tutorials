@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulación de diapositivas de notas
 
 ## Introducción
@@ -47,11 +41,3 @@ Aprenda a personalizar el encabezado y el pie de página en las diapositivas de 
 Aprenda a eliminar notas de una diapositiva específica en presentaciones de PowerPoint con Aspose.Slides para .NET. Siga nuestra guía paso a paso con el código fuente completo para manipular sus diapositivas programáticamente sin problemas.
 ### [Eliminar notas de todas las diapositivas](./remove-notes-from-all-slides/)
 Aprenda a eliminar notas de todas las diapositivas de sus presentaciones de PowerPoint con Aspose.Slides para .NET. Siga esta guía paso a paso con ejemplos completos de código fuente para lograrlo fácilmente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

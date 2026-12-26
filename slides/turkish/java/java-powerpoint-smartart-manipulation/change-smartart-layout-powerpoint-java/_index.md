@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te SmartArt Düzenini Java ile Değiştirme
 
 ## giriiş
@@ -68,11 +62,3 @@ Evet, Aspose.Slides .NET, Python ve JavaScript dahil olmak üzere birden fazla p
 Elbette, SmartArt grafiklerini program aracılığıyla oluşturabilir veya mevcut olanları gereksinimlerinize uyacak şekilde değiştirebilirsiniz.
 ### Aspose.Slides ile ilgili yardım alabileceğim bir topluluk forumu var mı?
 Evet, Aspose.Slides forumunu ziyaret edebilirsiniz [Burada](https://forum.aspose.com/c/slides/11) Soru sormak ve toplulukla etkileşim kurmak.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

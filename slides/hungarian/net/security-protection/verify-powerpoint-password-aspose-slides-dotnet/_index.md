@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint prezentációk jelszavainak ellenőrzése az Aspose.Slides for .NET segítségével
 
 ## Bevezetés
@@ -164,11 +159,3 @@ A: Látogassa meg a hivatalos [Aspose dokumentáció](https://reference.aspose.c
 - **Támogatási fórum**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Próbáld meg megvalósítani ezeket a lépéseket, hogy kiaknázd az Aspose.Slides for .NET lehetőségeit a projektjeidben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

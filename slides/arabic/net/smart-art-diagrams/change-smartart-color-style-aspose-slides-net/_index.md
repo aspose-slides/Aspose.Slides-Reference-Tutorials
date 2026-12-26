@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تغيير نمط لون شكل SmartArt باستخدام Aspose.Slides .NET
 
 ## مقدمة
@@ -170,11 +165,3 @@ presentation.Save(dataDir + "/ChangeSmartArtColorStyle_out.pptx", SaveFormat.Ppt
 - **منتدى الدعم:** [دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 ابدأ بتعزيز عروض PowerPoint الخاصة بك باستخدام Aspose.Slides اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

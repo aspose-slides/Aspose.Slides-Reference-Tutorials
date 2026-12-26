@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengedit Objek OLE di PowerPoint Menggunakan Aspose.Slides .NET: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -200,11 +195,3 @@ Langkah selanjutnya dapat mencakup penjelajahan fitur Aspose.Slides yang lebih c
 - [Dokumentasi Aspose](https://reference.aspose.com/slides/net/)
 - [Unduh Aspose.Slides .NET](https://downloads.aspose.com/slides/net)
 - [Forum Komunitas](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

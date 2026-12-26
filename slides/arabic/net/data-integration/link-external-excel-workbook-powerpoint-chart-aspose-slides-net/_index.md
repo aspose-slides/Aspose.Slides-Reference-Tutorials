@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية ربط مصنف Excel خارجي بمخطط PowerPoint باستخدام Aspose.Slides .NET
 
 ## مقدمة
@@ -173,11 +168,3 @@ pres.Save(dataDir + "/Presentation_with_externalWbPath.pptx", SaveFormat.Pptx);
 
 **س5: كيف أتعامل مع ملفات Excel كبيرة الحجم تحتوي على العديد من مجموعات البيانات المرتبطة بعرض تقديمي؟**
 A5: لتحسين الأداء، ضع في اعتبارك تقسيم مجموعات البيانات الشاملة إلى مصنفات متعددة وربط الأوراق الضرورية فقط بكل مخطط.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

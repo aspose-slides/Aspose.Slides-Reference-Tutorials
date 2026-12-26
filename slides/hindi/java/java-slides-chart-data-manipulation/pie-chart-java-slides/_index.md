@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में पाई चार्ट
-
 
 ## Aspose.Slides का उपयोग करके जावा स्लाइड्स में पाई चार्ट बनाने का परिचय
 
@@ -291,11 +284,3 @@ presentation.save(dataDir + "PieChart_out.pptx", SaveFormat.Pptx);
 ### मैं Java के लिए Aspose.Slides के साथ काम करने के लिए अधिक जानकारी और उदाहरण कैसे पा सकता हूं?
 
 अधिक जानकारी, विस्तृत दस्तावेज़ीकरण और अतिरिक्त उदाहरणों के लिए, आप यहां जा सकते हैं [Aspose.Slides for Java दस्तावेज़](https://reference.aspose.com/slides/java/)यह आपको पुस्तकालय का प्रभावी ढंग से उपयोग करने में मदद करने के लिए व्यापक संसाधन प्रदान करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

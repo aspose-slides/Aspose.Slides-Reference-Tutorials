@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como verificar o formato do PowerPoint sem carregá-lo usando o Aspose.Slides para .NET
 
 ## Introdução
@@ -167,11 +162,3 @@ Considere explorar outros recursos do Aspose.Slides, como edição e conversão 
 - **Teste grátis**: Comece com o teste gratuito disponível em [Downloads do Aspose](https://releases.aspose.com/slides/net/).
 - **Licença Temporária**: Obtenha uma licença temporária para testes prolongados de [Licença Temporária Aspose](https://purchase.aspose.com/temporary-license/).
 - **Apoiar**:Para quaisquer dúvidas ou problemas, visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

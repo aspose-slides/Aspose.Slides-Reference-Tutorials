@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java का उपयोग करके पूर्ण-आकार के स्लाइड थंबनेल बनाएं: एक संपूर्ण गाइड
 
 ## परिचय
@@ -184,11 +179,3 @@ Aspose.Slides का उपयोग करते समय प्रदर्�
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 आज ही Aspose.Slides for Java की पूर्ण क्षमताओं का अन्वेषण करना शुरू करें और अपनी प्रस्तुति प्रबंधन को अगले स्तर तक ले जाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ url: /tr/java/animations-transitions/mastering-3d-camera-retrieval-powerpoint-as
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te Aspose.Slides Java kullanarak görüş alanını ayarlama ve 3D kamerayı manipüle etme
 
 ## Giriş
@@ -203,11 +199,3 @@ C: Lisanslı bir sürüm kullanın, kütüphaneyi güncel tutun, `Presentation` 
 - [PowerPoint Slaytlarında Geçişleri Ayarlama – Aspose.Slides for Java](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
 - [PowerPoint'te Slayt Yakınlaştırma – Aspose.Slides for Java – Rehber](/slides/java/animations-transitions/set-zoom-levels-powerpoint-aspose-slides-java/)
 - [PowerPoint Sunum Görünüm Tipini Programatik Olarak Değiştirme – Aspose.Slides for Java](/slides/java/animations-transitions/set-presentation-view-type-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

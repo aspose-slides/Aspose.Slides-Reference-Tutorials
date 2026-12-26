@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा के साथ पावरपॉइंट में टेक्स्ट हाइलाइट करें
 
 ## परिचय
@@ -70,11 +64,3 @@ Aspose.Slides for Java एक जावा एपीआई है जो डे�
 Aspose.Slides for Java, PPTX, PPT, PDF, आदि सहित विभिन्न प्रारूपों में प्रस्तुतियों को सहेजने का समर्थन करता है।
 ### क्या Aspose.Slides for Java, Java SE Development Kit के साथ संगत है?
 हां, Aspose.Slides for Java, Java SE डेवलपमेंट किट के साथ संगत है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

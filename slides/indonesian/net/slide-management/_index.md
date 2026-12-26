@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Manajemen Slide PowerPoint untuk Aspose.Slides .NET
 
 Kuasai manipulasi slide dengan tutorial Aspose.Slides .NET kami yang terperinci. Panduan langkah demi langkah ini menunjukkan cara membuat slide baru, menyalin slide antar presentasi, mengelola tata letak slide dan slide master, serta mengatur presentasi PowerPoint Anda secara terprogram. Setiap tutorial mencakup contoh kode C# yang berfungsi, catatan implementasi, dan praktik terbaik untuk membantu Anda membangun aplikasi yang mengelola presentasi multi-slide secara efisien dengan kode yang bersih dan mudah dipelihara.
@@ -74,11 +69,3 @@ Pelajari cara menghapus slide dari presentasi PowerPoint secara terprogram mengg
 - [Unduh Aspose.Slides untuk Net](https://releases.aspose.com/slides/net/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

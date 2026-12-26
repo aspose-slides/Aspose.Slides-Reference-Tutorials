@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 更新 Java 幻灯片中的演示文稿属性
-
 
 ## Java 幻灯片中更新演示属性的介绍
 
@@ -120,11 +113,3 @@ Aspose.Slides for Java 允许您修改各种文档属性，包括但不限于作
 ### 如何访问 Aspose.Slides for Java 的文档？
 
 您可以通过以下链接访问 Aspose.Slides for Java 的文档： [Aspose.Slides for Java 文档](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

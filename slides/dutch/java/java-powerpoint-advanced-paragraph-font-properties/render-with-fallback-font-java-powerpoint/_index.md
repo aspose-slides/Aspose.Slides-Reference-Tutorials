@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderen met fallback-lettertype in Java PowerPoint
 
 ## Invoering
@@ -96,11 +90,3 @@ Terugvallettertypen zijn alternatieve lettertypen die worden gebruikt wanneer he
 Ja, u kunt meerdere fallback-regels toevoegen om verschillende Unicode-bereiken en lettertypen te verwerken.
 ### Waar kan ik ondersteuning krijgen voor Aspose.Slides?
 U kunt ondersteuning krijgen van de [Aspose.Slides ondersteuningsforum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

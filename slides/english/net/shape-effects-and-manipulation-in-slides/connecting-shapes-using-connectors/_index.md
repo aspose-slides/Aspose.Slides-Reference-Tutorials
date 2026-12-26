@@ -7,12 +7,6 @@ weight: 29
 url: /net/shape-effects-and-manipulation-in-slides/connecting-shapes-using-connectors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - Connect Shapes Seamlessly in .NET
 
 ## Introduction
@@ -85,11 +79,3 @@ Aspose.Slides for .NET supports connecting various shapes, including basic shape
 Explore the Aspose.Slides documentation for methods to customize connector appearance, such as line style and color.
 ### Is there a community forum for Aspose.Slides support?
 Yes, you can find assistance and share your experiences in the [Aspose.Slides forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

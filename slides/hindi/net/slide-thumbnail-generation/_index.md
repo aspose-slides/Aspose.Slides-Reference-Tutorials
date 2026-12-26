@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्लाइड थंबनेल जनरेशन
-
 
 ## परिचय:
 
@@ -45,11 +38,3 @@ Aspose.Slides for .NET का उपयोग करके PowerPoint स्ल�
 Aspose.Slides for .NET का उपयोग करके स्लाइड से थंबनेल बनाएं जिसमें नोट्स शामिल हों। नोट्स निकालने, थंबनेल बनाने और अपने PowerPoint मैनिपुलेशन को बेहतर बनाने का चरण दर चरण तरीका जानें। 
 ### [कस्टम आयामों के साथ थंबनेल उत्पन्न करें](./generate-thumbnail-with-custom-dimensions/)
 .NET के लिए Aspose.Slides का उपयोग करके स्लाइड में कस्टम-साइज़ थंबनेल बनाने का तरीका जानें। सोर्स कोड के साथ चरण-दर-चरण मार्गदर्शिका। आकर्षक दृश्यों के साथ अपनी प्रस्तुतियों को बेहतर बनाएँ। 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

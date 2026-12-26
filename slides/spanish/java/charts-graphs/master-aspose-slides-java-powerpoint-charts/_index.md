@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando Aspose.Slides Java: Crea y mejora presentaciones de PowerPoint
 
 ## Introducción
@@ -177,11 +172,3 @@ En este tutorial, aprendiste a crear presentaciones de PowerPoint con Java usand
 - Explore la automatización de la creación de diapositivas para informes o paneles recurrentes.
 
 ¿Estás listo para llevar tus presentaciones al siguiente nivel?
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

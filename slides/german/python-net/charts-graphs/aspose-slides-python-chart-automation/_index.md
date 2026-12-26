@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisieren Sie die Diagrammerstellung mit Aspose.Slides in Python: Eine vollständige Anleitung
 
 ## So erstellen und validieren Sie ein Diagrammlayout mit Aspose.Slides für Python
@@ -157,11 +152,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Slides für Python ein 
 - **Unterstützung**: [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Entdecken Sie noch heute Aspose.Slides für Python und bringen Sie Ihre Präsentationsfähigkeiten auf die nächste Stufe!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

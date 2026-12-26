@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bagan Kotak dalam Slide Java
-
 
 ## Pengenalan Bagan Kotak di Aspose.Slides untuk Java
 
@@ -156,11 +149,3 @@ Ya, Anda dapat menambahkan beberapa seri data ke Bagan Kotak dengan membuat tamb
 ### Apa arti QuartileMethodType.Exclusive?
 
 Itu `QuartileMethodType.Exclusive` Pengaturan menentukan bahwa perhitungan kuartil harus dilakukan menggunakan metode eksklusif. Anda dapat memilih metode perhitungan kuartil yang berbeda tergantung pada data dan kebutuhan Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

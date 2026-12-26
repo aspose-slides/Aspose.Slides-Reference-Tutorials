@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργία και μορφοποίηση πινάκων στο PowerPoint χρησιμοποιώντας το Aspose.Slides Java: Ένας ολοκληρωμένος οδηγός
 
 ## Εισαγωγή
@@ -187,11 +182,3 @@ presentation.save("YOUR_DOCUMENT_DIRECTORY/MergeCells_out.pptx", SaveFormat.Pptx
 - **Υποστήριξη**: [Φόρουμ Κοινότητας Aspose](https://forum.aspose.com/c/slides/11)
 
 Ελπίζουμε ότι αυτό το σεμινάριο ήταν χρήσιμο. Καλή κωδικοποίηση και απολαύστε τη βελτίωση των παρουσιάσεών σας στο PowerPoint με το Aspose.Slides για Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

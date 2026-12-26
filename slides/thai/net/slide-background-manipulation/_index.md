@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการพื้นหลังสไลด์โดยใช้ Aspose.Slides
-
 
 ## การแนะนำ
 
@@ -45,11 +38,3 @@
 เรียนรู้วิธีการตั้งค่าพื้นหลังสไลด์อย่างเชี่ยวชาญโดยใช้ Aspose.Slides ในคู่มือทีละขั้นตอนนี้ ยกระดับการนำเสนอของคุณไปสู่อีกระดับด้วยภาพที่น่าสนใจ
 ### [เปลี่ยนพื้นหลังสไลด์ปกติ](./change-slide-background-normal/)
 เรียนรู้วิธีเปลี่ยนพื้นหลังสไลด์ปกติเพื่อดึงดูดผู้ชม ปฏิบัติตามคำแนะนำที่ครอบคลุมนี้โดยใช้ Aspose.Slides สำหรับ .NET พร้อมด้วยคำแนะนำทีละขั้นตอนและตัวอย่างโค้ด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

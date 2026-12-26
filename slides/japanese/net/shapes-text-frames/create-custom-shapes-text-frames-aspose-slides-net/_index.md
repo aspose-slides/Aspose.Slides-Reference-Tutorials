@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides を使用して .NET で図形とテキスト フレームを作成し、カスタマイズする方法
 
 ## 導入
@@ -140,11 +135,3 @@ Aspose.Slides の機能をさらに詳しく調べるには、包括的なドキ
    
 2. **変更を加えた後にプレゼンテーションを保存するにはどうすればよいですか?**
    - `presentation.Save("filename.pptx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

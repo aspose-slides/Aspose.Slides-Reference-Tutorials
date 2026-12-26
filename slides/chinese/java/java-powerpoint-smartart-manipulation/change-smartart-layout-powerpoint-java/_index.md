@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 更改 PowerPoint 中的 SmartArt 布局
 
 ## 介绍
@@ -68,11 +62,3 @@ Aspose.Slides 支持在各种版本的 PowerPoint 中创建的 PowerPoint 演示
 当然，您可以以编程方式创建 SmartArt 图形或修改现有图形以满足您的要求。
 ### 是否有一个社区论坛可以让我寻求有关 Aspose.Slides 的帮助？
 是的，您可以访问 Aspose.Slides 论坛 [这里](https://forum.aspose.com/c/slides/11) 提出问题并与社区互动。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

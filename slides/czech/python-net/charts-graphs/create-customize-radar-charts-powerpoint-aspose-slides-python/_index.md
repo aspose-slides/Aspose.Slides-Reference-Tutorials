@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytvářejte a upravujte radarové grafy v PowerPointu pomocí Aspose.Slides pro Python
 
 ## Zavedení
@@ -248,11 +243,3 @@ with Presentation() as pres:
 ### Závěr
 
 Dodržováním tohoto průvodce jste se naučili, jak vytvářet, konfigurovat a upravovat radarové grafy v PowerPointu pomocí Aspose.Slides pro Python. Tyto dovednosti vám pomohou efektivněji prezentovat složitá data a učinit vaše prezentace poutavějšími a informativnějšími. Další možnosti přizpůsobení naleznete na [Dokumentace k Aspose.Slides](https://docs.aspose.com/slides/python/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

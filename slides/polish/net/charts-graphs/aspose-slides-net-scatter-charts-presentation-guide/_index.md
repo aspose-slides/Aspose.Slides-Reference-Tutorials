@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dodawanie wykresów punktowych do prezentacji przy użyciu Aspose.Slides .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -190,11 +185,3 @@ Ten kod zapisuje plik prezentacji w określonej lokalizacji.
 
 ## Wniosek
 Udało Ci się dodać wykresy punktowe do prezentacji przy użyciu Aspose.Slides dla .NET. Kontynuuj eksplorację dodatkowych funkcji i dostosowań dostępnych w bibliotece, aby udoskonalić swoje umiejętności wizualizacji danych.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OLE objektumok beágyazása útmutató az Aspose.Slides for .NET segítségével
 
 ## Bevezetés
@@ -91,11 +85,3 @@ legújabb verziótól kezdve az Aspose.Slides az OLE objektumok beágyazására 
 Természetesen. Teljes programozott kontrollal rendelkezik az OLE objektumok felett, lehetővé téve a tulajdonságaik és a megjelenésük szükség szerinti módosítását.
 ### Vannak-e korlátozások a beágyazott OLE objektumok méretére vonatkozóan?
 Bár vannak méretkorlátozások, ezek általában nagylelkűek. Az optimális teljesítmény biztosítása érdekében ajánlott az adott felhasználási esetre tesztelni.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

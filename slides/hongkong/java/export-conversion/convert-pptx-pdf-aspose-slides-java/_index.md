@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides Java 將 PPTX 轉換為 PDF
 
 ## 如何使用 Aspose.Slides Java 將 PowerPoint 簡報渲染為 PDF
@@ -148,11 +143,3 @@ A5：是的，Aspose.Slides 允許自訂產生的 PDF 的外觀和安全功能�
 - **支援論壇**： [Aspose 支持社區](https://forum.aspose.com/c/slides/11)
 
 透過遵循本指南，您可以有效地將 Aspose.Slides Java 整合到您的專案中，以將 PowerPoint 簡報呈現為 PDF。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

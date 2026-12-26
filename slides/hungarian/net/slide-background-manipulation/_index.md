@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dia hátterének manipulálása az Aspose.Slides használatával
-
 
 ## Bevezetés
 
@@ -45,11 +38,3 @@ Tanuld meg, hogyan állíthatsz be képet dia hátterének az Aspose.Slides for 
 Tanuld meg, hogyan állíthatod be a diák hátterét az Aspose.Slides segítségével ebben a lépésről lépésre szóló útmutatóban. Emeld prezentációidat a következő szintre lebilincselő vizuális elemekkel.
 ### [Normál dia hátterének módosítása](./change-slide-background-normal/)
 Tanuld meg, hogyan módosíthatod a normál dia hátterét, hogy lekösd a közönséged figyelmét. Kövesd ezt az átfogó útmutatót az Aspose.Slides for .NET használatához, lépésről lépésre bemutatott utasításokkal és kódpéldákkal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diagramok létrehozása és testreszabása az Aspose.Slides .NET segítségével: Százalékok megjelenítése címkékként
 
 ## Bevezetés
@@ -191,11 +186,3 @@ A2: Igen, integrálható ASP.NET alkalmazásokba. Az optimális teljesítmény �
 
 **3. kérdés: Lehetséges az Aspose.Slides segítségével létrehozott diagramokat más formátumokba exportálni?**
 V3: Természetesen! A testreszabott diagramokat tartalmazó prezentációkat különféle formátumokba, például PDF-be és képfájlokba exportálhatja a könyvtár képességeinek használatával.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

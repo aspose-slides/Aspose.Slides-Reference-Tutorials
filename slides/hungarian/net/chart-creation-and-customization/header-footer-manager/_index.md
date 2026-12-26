@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fejléc és lábléc kezelése a diákban
-
 
 # Dinamikus fejlécek és láblécek létrehozása az Aspose.Slides for .NET programban
 
@@ -139,11 +132,3 @@ A4: Ideiglenes engedélyek szerezhetők be [itt](https://purchase.aspose.com/tem
 
 ### 5. kérdés: Van közösségi vagy támogatói fórum az Aspose.Slides for .NET-hez?
 V5: Igen, meglátogathatja az Aspose.Slides for .NET támogatási fórumot. [itt](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

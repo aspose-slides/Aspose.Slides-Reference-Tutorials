@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bemästra formjustering med Aspose.Slides för .NET
 
 ## Introduktion
@@ -90,11 +84,3 @@ Absolut! Aspose.Slides erbjuder metoder för att fördela former jämnt, både h
 Aspose.Slides för .NET är främst utformat för Windows-applikationer, men Aspose tillhandahåller även bibliotek för Java och andra plattformar.
 ### Hur kan jag få ytterligare hjälp eller stöd?
 Besök [Aspose.Slides-forumet](https://forum.aspose.com/c/slides/11) för stöd och diskussioner i samhället.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

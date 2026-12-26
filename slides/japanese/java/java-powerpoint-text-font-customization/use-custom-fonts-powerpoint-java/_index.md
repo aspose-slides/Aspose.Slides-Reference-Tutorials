@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでPowerPointのカスタムフォントを使用する
 
 ## 導入
@@ -78,11 +72,3 @@ Aspose.Slides for Java を使用してPowerPointプレゼンテーションに�
 Aspose.Slides for Java は、幅広いカスタム フォントの使用をサポートしており、ライブラリによって課される固有の制限はありません。
 ### Aspose.Slides for Java を使用して、カスタム フォントを PowerPoint ファイルに直接埋め込むことはできますか?
 はい、Aspose.Slides for Java を使用すると、プレゼンテーション ファイル自体にカスタム フォントを埋め込んでシームレスに配布できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

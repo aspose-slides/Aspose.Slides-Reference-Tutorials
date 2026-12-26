@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δείκτης Σημείων Δεδομένων Γραφήματος σε Διαφάνειες Java
-
 
 ## Εισαγωγή στον Δείκτη Σημείων Δεδομένων Γραφήματος σε Διαφάνειες Java
 
@@ -106,11 +99,3 @@ try {
 ### Πού μπορώ να βρω περισσότερα παραδείγματα και τεκμηρίωση για το Aspose.Slides για Java;
 
 Μπορείτε να βρείτε αναλυτικά παραδείγματα και τεκμηρίωση για το Aspose.Slides για Java στον ιστότοπο τεκμηρίωσης του Aspose. [εδώ](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

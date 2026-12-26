@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αυτοματοποίηση αντικατάστασης γραμματοσειράς στο PowerPoint με το Aspose.Slides για Python
 ## Πώς να αντικαταστήσετε γραμματοσειρές σε αρχεία PowerPoint χρησιμοποιώντας το Aspose.Slides για Python
 ### Εισαγωγή
@@ -122,11 +117,3 @@ presentation.save(YOUR_OUTPUT_DIRECTORY + "text_updated_font_out.pptx")
 - [Αγοράστε μια άδεια χρήσης](https://purchase.aspose.com/buy)
 - [Δωρεάν δοκιμή και προσωρινή άδεια χρήσης](https://releases.aspose.com/slides/python-net/)
 Εξερευνήστε αυτούς τους πόρους για να εμβαθύνετε την κατανόηση και τις δυνατότητές σας με το Aspose.Slides για Python. Εάν αντιμετωπίσετε προβλήματα, το [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11) είναι ένα εξαιρετικό μέρος για να αναζητήσετε βοήθεια. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

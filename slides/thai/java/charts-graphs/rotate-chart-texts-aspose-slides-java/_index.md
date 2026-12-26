@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # หมุนข้อความแผนภูมิใน Java ด้วย Aspose.Slides: คู่มือที่ครอบคลุม
 
 ## การแนะนำ
@@ -172,11 +167,3 @@ A5: กำจัด `Presentation` วัตถุอย่างเหมาะ
 - **สนับสนุน**- [ฟอรั่ม Aspose สำหรับสไลด์](https://forum.aspose.com/c/slides/11)
 
 พร้อมที่จะเริ่มเปลี่ยนแปลงการนำเสนอของคุณหรือยัง ลองใช้ Aspose.Slides และปลดล็อกความเป็นไปได้ใหม่ๆ ในการสร้างภาพข้อมูล!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

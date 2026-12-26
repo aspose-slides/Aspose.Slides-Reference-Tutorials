@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Thêm hiệu ứng đổ bóng vào hình dạng trong PowerPoint bằng Aspose.Slides Python
 ## Giới thiệu
 Cải thiện bài thuyết trình PowerPoint của bạn bằng cách thêm hiệu ứng đổ bóng hấp dẫn vào hình dạng bằng Python và thư viện Aspose.Slides mạnh mẽ. Hướng dẫn này sẽ hướng dẫn bạn cách áp dụng đổ bóng động theo chương trình, cải thiện cả tính thẩm mỹ và sự tương tác.
@@ -109,11 +104,3 @@ Lưu bài thuyết trình của bạn vào một tệp trong thư mục đầu r
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/text_ShadowEffects_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

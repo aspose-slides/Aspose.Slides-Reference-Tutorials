@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides Java：有效管理幻灯片和图像的综合指南
 
 ## 介绍
@@ -187,11 +182,3 @@ try {
    - 是的，您可以使用 Aspose.Slides 打开、编辑和保存现有的 PPTX 文件。
 3. **如何处理大型图像文件？**
    - 通过调整图像大小来优化图像，以提高性能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

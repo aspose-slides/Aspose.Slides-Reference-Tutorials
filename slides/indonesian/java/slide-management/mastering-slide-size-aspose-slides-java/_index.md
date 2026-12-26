@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mencocokkan dan Mengkloning Ukuran Slide Menggunakan Aspose.Slides untuk Java
 
 ## Perkenalan
@@ -183,11 +178,3 @@ A5: Ya, Aspose.Slides mendukung berbagai format termasuk PDF, ODP, dan lainnya. 
 - **Uji Coba Gratis**: [Coba Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Lisensi Sementara**: [Dapatkan Akses Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Slides के साथ C# में कस्टम ज्यामिति बनाना
 
 ## परिचय
@@ -102,11 +96,3 @@ private static GeometryPath CreateStarGeometry(float outerRadius, float innerRad
 सहायता प्राप्त करें और समुदाय के साथ जुड़ें [Aspose.Slides फ़ोरम](https://forum.aspose.com/c/slides/11).
 ### 5. मैं .NET के लिए Aspose.Slides कहां से खरीद सकता हूं?
 आप .NET के लिए Aspose.Slides खरीद सकते हैं [यहाँ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

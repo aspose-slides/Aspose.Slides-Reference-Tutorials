@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Präsentationen verbessern – Rechteckige Formen mit Aspose.Slides formatieren
 
 ## Einführung
@@ -84,11 +78,3 @@ Für Unterstützung und Diskussionen besuchen Sie die [Aspose.Slides-Forum](http
 Ja, Sie können auf die kostenlose Testversion zugreifen [Hier](https://releases.aspose.com/).
 ### F5: Wo kann ich Aspose.Slides für .NET kaufen?
 Sie können Aspose.Slides für .NET kaufen [Hier](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

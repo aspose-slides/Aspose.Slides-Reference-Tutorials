@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη εικόνας Blob σε παρουσίαση σε διαφάνειες Java
-
 
 ## Εισαγωγή στην Προσθήκη Εικόνας Blob σε Παρουσίαση σε Διαφάνειες Java
 
@@ -141,11 +134,3 @@ pres.save(dataDir + "presentationWithBlobImage.pptx", SaveFormat.Pptx);
 ### Είναι το Aspose.Slides κατάλληλο για προηγμένες εργασίες αυτοματοποίησης του PowerPoint;
 
 Απολύτως! Το Aspose.Slides προσφέρει προηγμένες δυνατότητες αυτοματοποίησης του PowerPoint, όπως δημιουργία, τροποποίηση και εξαγωγή δεδομένων διαφανειών. Είναι ένα ισχυρό εργαλείο για τη βελτιστοποίηση των εργασιών σας που σχετίζονται με το PowerPoint.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

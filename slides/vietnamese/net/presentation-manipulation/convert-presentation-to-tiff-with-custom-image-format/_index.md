@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi bản trình bày sang TIFF với định dạng hình ảnh tùy chỉnh
-
 
 ## Chuyển đổi bản trình bày sang TIFF với định dạng hình ảnh tùy chỉnh bằng Aspose.Slides cho .NET
 
@@ -100,11 +93,3 @@ Trong quá trình chuyển đổi, điều quan trọng là phải xử lý các
 ### Aspose.Slides cho .NET có hỗ trợ các định dạng đầu ra khác ngoài TIFF không?
 
 Có, ngoài TIFF, Aspose.Slides for .NET còn hỗ trợ nhiều định dạng đầu ra để chuyển đổi bản trình bày, bao gồm PDF, JPEG, PNG, GIF, v.v. Điều này giúp bạn linh hoạt lựa chọn định dạng phù hợp nhất cho trường hợp sử dụng cụ thể của mình.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

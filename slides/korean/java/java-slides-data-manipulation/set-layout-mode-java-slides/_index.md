@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides에서 레이아웃 모드 설정
-
 
 ## Java Slides에서 레이아웃 모드 설정 소개
 
@@ -103,11 +96,3 @@ Java용 Aspose.Slides에서 차트의 레이아웃 모드를 변경하려면 다
 ### Java용 Aspose.Slides에 대한 자세한 정보는 어디에서 찾을 수 있나요?
 
 Java용 Aspose.Slides에 대한 자세한 내용은 다음에서 찾을 수 있습니다. [선적 서류 비치](https://reference.aspose.com/slides/java/)Java에서 슬라이드와 차트를 효과적으로 사용하는 데 도움이 되는 자세한 API 참조와 예제가 포함되어 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

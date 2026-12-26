@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint에서 하이퍼링크 제거
 ## 소개
 복잡한 파워포인트 프레젠테이션을 탐색하는 것은, 특히 불필요한 하이퍼링크를 제거해야 할 때 더욱 어려울 수 있습니다. 이 튜토리얼에서는 "Aspose.Slides for Python"을 사용하여 프레젠테이션에서 모든 하이퍼링크를 효율적으로 제거하는 방법을 안내합니다.
@@ -105,11 +100,3 @@ A5: 그 [Aspose 커뮤니티 포럼](https://forum.aspose.com/c/slides/11) 동�
 - **무료 체험**: 체험판에 접속하려면 다음을 사용하세요. [Aspose 무료 체험 링크](https://releases.aspose.com/slides/python-net/)
 - **임시 면허**: 신청하세요 [Aspose 임시 라이센스 페이지](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: 다음을 통해 연락하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

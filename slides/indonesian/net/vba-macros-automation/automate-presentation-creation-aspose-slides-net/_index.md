@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Otomatiskan Pembuatan Presentasi PowerPoint Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -191,11 +186,3 @@ Langkah selanjutnya termasuk bereksperimen dengan berbagai templat dan kumpulan 
    - Pustaka yang memungkinkan pengembang bekerja dengan presentasi PowerPoint secara terprogram tanpa perlu menginstal Microsoft Office.
 2. **Bagaimana cara memperoleh lisensi untuk Aspose.Slides?**
    - Mengunjungi [beli aspose.com](https://purchase.aspose.com/buy) untuk mendapatkan informasi lebih lanjut tentang pembelian atau permintaan lisensi uji coba.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

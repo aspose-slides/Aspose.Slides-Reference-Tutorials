@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment ouvrir efficacement de grandes présentations PowerPoint avec Aspose.Slides pour .NET : solution pour les utilisateurs à faible mémoire
 ## Introduction
 L'ouverture de présentations PowerPoint extrêmement volumineuses peut s'avérer complexe en raison de la consommation élevée de mémoire, qui peut entraîner des ralentissements ou des plantages du système. Ce tutoriel montre comment gérer efficacement des présentations volumineuses avec Aspose.Slides pour .NET en exploitant des configurations spécifiques qui minimisent l'utilisation de la mémoire.
@@ -128,11 +123,3 @@ A5. Oui, vous pouvez trouver de l'aide via les forums communautaires d'Aspose ou
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Une gestion efficace de la mémoire pour les présentations volumineuses peut améliorer considérablement les performances de votre application, notamment dans les environnements gourmands en ressources. Avec Aspose.Slides pour .NET, vous disposez d'un outil puissant pour y parvenir !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

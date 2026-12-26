@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 设置幻灯片大小
 
 您是否想使用 Python 以编程方式自定义 PowerPoint 演示文稿的幻灯片大小？本指南将指导您使用 Aspose.Slides for Python 在 PowerPoint 文件中设置幻灯片大小。通过学习本教程，您将能够根据自己的需求精确定制演示文稿布局。
@@ -141,11 +136,3 @@ output_path = '您的输出目录/layout_slide_size_scale_out.pptx'
 - [免费试用和临时许可证](https://releases.aspose.com/slides/python-net/)
 
 探索这些资源，使用 Aspose.Slides for Python 进一步增强您的演示自动化技能！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides for Java 中的投影片大小與比例適配
 ## 介紹
 是否難以將簡報內容放入特定的投影片尺寸內？使用 Aspose.Slides for Java，您可以輕鬆設定投影片大小並使用「Scale Fit」功能確保您的內容完美適合。本綜合指南將向您展示如何在簡報中有效地實現這些設定。
@@ -128,11 +123,3 @@ A5：是的，只要您使用 Aspose.Slides 及其相依性正確配置了您的
 - **購買選項**：考慮購買不間斷存取許可證 [Aspose 購買](https://purchase。aspose.com/buy).
 - **免費試用和授權**：開始免費試用或透過以下方式申請臨時許可證 [Aspose 免費試用](https://releases.aspose.com/slides/java/) 和 [臨時執照](https://purchase。aspose.com/temporary-license/).
 - **支持社區**：加入討論並尋求協助 [Aspose 論壇](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

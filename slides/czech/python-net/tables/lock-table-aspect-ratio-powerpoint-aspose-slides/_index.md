@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak uzamknout poměr stran tabulky v PowerPointu pomocí Aspose.Slides pro Python
 
 ## Zavedení
@@ -162,11 +157,3 @@ V tomto tutoriálu jste se naučili, jak uzamknout poměry stran tabulek v preze
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Začněte vylepšovat své prezentace s Aspose.Slides pro Python ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

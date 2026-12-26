@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java का उपयोग करके PowerPoint प्रस्तुतियों में लाइन स्पेसिंग में महारत हासिल करना
 
 ## परिचय
@@ -142,11 +137,3 @@ A5: मेमोरी उपयोग पर नज़र रखें, एक 
 - **डाउनलोड करना**: नवीनतम लाइब्रेरी संस्करण प्राप्त करें [Aspose.Slides रिलीज़](https://releases.aspose.com/slides/java/).
 - **खरीदना**: खरीद विकल्पों के बारे में अधिक जानें [Aspose.Slides खरीदें](https://purchase.aspose.com/buy).
 - **निःशुल्क परीक्षण और अस्थायी लाइसेंस**: पर जाकर अस्थायी लाइसेंस के साथ सुविधाओं का परीक्षण करें [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

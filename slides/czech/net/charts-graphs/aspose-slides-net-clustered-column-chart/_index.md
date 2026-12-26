@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytváření a ověřování seskupených sloupcových grafů pomocí Aspose.Slides .NET
 
 V dynamickém světě prezentace dat jsou grafy nepostradatelnými nástroji, které efektivně zprostředkovávají složité informace. Tento tutoriál vás provede vytvořením a ověřením klastrovaného sloupcového grafu pomocí... **Aspose.Slides pro .NET**.
@@ -143,11 +138,3 @@ A5: Prostudujte si dokumentaci k Aspose.Slides a seznamte se s dalšími konfigu
 - **Fórum podpory**: [Podpora Aspose Slides](https://forum.aspose.com/c/slides/11)
 
 Zvládnutím těchto technik můžete vytvářet vizuálně úchvatné a funkční grafy, které vylepší vaše prezentace. Hodně štěstí při programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Toegang tot PowerPoint-dia's via ID met Aspose.Slides Java: een uitgebreide handleiding
 
 ### Invoering
@@ -144,11 +139,3 @@ Voor meer informatie en bronnen:
 - **Ondersteuningsforum**: [Aspose Slides-ondersteuning](https://forum.aspose.com/c/slides/11)
 
 Omarm de kracht van Aspose.Slides voor Java en stroomlijn uw presentatiebeheertaken vandaag nog!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

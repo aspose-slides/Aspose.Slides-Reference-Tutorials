@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como adicionar uma assinatura digital a apresentações do PowerPoint usando Java e Aspose.Slides
 
 Na era digital atual, garantir a autenticidade e a integridade dos seus documentos é crucial. Seja para apresentar informações confidenciais ou colaborar com outras equipes, adicionar uma assinatura digital às suas apresentações do PowerPoint pode fornecer uma camada extra de segurança. Este tutorial guiará você pelo uso do Aspose.Slides para Java para implementar assinaturas digitais em seus arquivos do PowerPoint.
@@ -169,11 +164,3 @@ Agora você aprendeu a adicionar uma assinatura digital a apresentações do Pow
 - **Apoiar**:Para qualquer dúvida, visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11).
 
 Adote o manuseio seguro de documentos com o Aspose.Slides e eleve o nível da sua apresentação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

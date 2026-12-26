@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 和 Python 创建 PowerPoint 表格
 
 以编程方式在 PowerPoint 演示文稿中创建表格可以节省您的时间并确保跨文档的一致性。无论您是生成报告、创建培训材料还是开发自动化演示工具，使用 Aspose.Slides for Python 都可以简化此过程，因为它可以将表格创建无缝集成到您的代码库中。本分步指南将引导您完成使用 Aspose.Slides 和 Python 在第一张幻灯片上创建 PowerPoint 表格的步骤。
@@ -111,11 +106,3 @@ for row in table.rows:
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/tables_create_table_out.ppt\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

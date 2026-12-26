@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengontrol Suara dalam Animasi PowerPoint dengan Aspose.Slides .NET
 
 Selamat datang di panduan lengkap tentang cara mengendalikan suara dalam efek animasi menggunakan Aspose.Slides .NET. Jika Anda pernah mengalami kesulitan dengan suara yang tumpang tindih sehingga membuat animasi Anda kurang efektif, tutorial ini cocok untuk Anda! Kita akan membahas bagaimana `StopPreviousSound` properti dapat memastikan transisi audio yang lancar antar slide.
@@ -158,11 +153,3 @@ Jangan ragu untuk menerapkan solusi ini dalam proyek Anda, dan bagikan masukan a
 - **Uji Coba Gratis**: [Unduh Versi Uji Coba](https://releases.aspose.com/slides/net/)
 - **Lisensi Sementara**: [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

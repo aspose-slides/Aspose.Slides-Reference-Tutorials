@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gerenciar ligaduras em apresentações Java com Aspose.Slides
 
 Bem-vindo ao nosso guia completo sobre como gerenciar ligaduras em apresentações Java usando **Aspose.Slides**Seja você um desenvolvedor experiente ou iniciante, este tutorial o guiará pela inicialização e personalização de apresentações com configurações de ligadura. Descubra como aproveitar esses recursos para aprimorar seus resultados de apresentação.
@@ -178,12 +173,3 @@ Seguindo este guia, você aprendeu a gerenciar ligaduras em apresentações Java
 - **Fórum de suporte:** [Suporte à Comunidade Aspose](https://forum.aspose.com/c/slides/11)
 
 Agora que você domina o gerenciamento de ligaduras em suas apresentações, por que não testar essas habilidades? Explore mais o que o Aspose.Slides tem a oferecer e aprimore suas apresentações!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

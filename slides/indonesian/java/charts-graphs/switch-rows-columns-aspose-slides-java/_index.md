@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengganti Baris dan Kolom dalam Bagan Menggunakan Aspose.Slides untuk Java
 
 ## Perkenalan
@@ -170,11 +165,3 @@ Jelajahi lebih banyak fitur Aspose.Slides, seperti menambahkan animasi atau meny
 - Uji Coba Gratis: [Coba Aspose.Slides untuk Java](https://releases.aspose.com/slides/java/)
 - Lisensi Sementara: [Minta Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - Mendukung: [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Blob kép hozzáadása prezentációhoz Java diákban
-
 
 ## Bevezetés a Blob-képek prezentációhoz való hozzáadásába Java diákban
 
@@ -141,11 +134,3 @@ A hozzáadott Blob kép pozícióját és méretét a paraméterek módosítás�
 ### Alkalmas az Aspose.Slides haladó PowerPoint automatizálási feladatokhoz?
 
 Abszolút! Az Aspose.Slides fejlett PowerPoint automatizálási lehetőségeket kínál, beleértve a diák létrehozását, módosítását és az adatkinyerést. Ez egy hatékony eszköz a PowerPointtal kapcsolatos feladatok egyszerűsítéséhez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

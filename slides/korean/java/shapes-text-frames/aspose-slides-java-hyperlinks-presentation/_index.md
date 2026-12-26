@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides 마스터하기: 프레젠테이션에 하이퍼링크 추가
 
 Aspose.Slides for Java를 활용하여 PowerPoint 프레젠테이션에 하이퍼링크를 만들고 서식을 지정하는 방법에 대한 종합 가이드에 오신 것을 환영합니다. 숙련된 개발자든 초보자든, 이 튜토리얼을 통해 슬라이드를 프로그래밍 방식으로 개선하는 데 필요한 모든 것을 갖추게 될 것입니다.
@@ -210,11 +205,3 @@ A: 사용 `PortionFormat` 테마 설정을 재정의하는 특정 색상을 설�
 
 **질문: Java에서 Aspose.Slides를 사용하는 더 많은 예제는 어디에서 볼 수 있나요?**
 A: 공식을 방문하세요 [Aspose 문서](https://reference.aspose.com/slides/java/) 포괄적인 가이드와 코드 샘플을 확인하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

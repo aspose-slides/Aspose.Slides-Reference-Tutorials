@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # プレゼンテーション操作
 
 PowerPoint処理の分野において、Aspose.Slides for .NETはプレゼンテーション操作のための強力なツールとして注目を集めています。このチュートリアル集は、Aspose.Slidesの機能を活用してプログラム的にプレゼンテーションを操作・強化するための包括的なガイダンスを提供します。スライドの作成、変更、配置から、テキスト、画像、マルチメディア要素の管理まで、これらのチュートリアルは、動的なプレゼンテーションの生成とカスタマイズの世界へのステップバイステップのガイドを提供します。プレゼンテーションタスクの自動化、レポートの生成、インタラクティブなスライドショーの作成など、どのような場合でも、これらのチュートリアルは開発者にAspose.Slidesを効果的に使いこなすための知識を提供します。
@@ -59,11 +53,3 @@ Aspose.Slides for .NET を使用して、PowerPoint プレゼンテーション�
 Aspose.Slides for .NET を使用してプレゼンテーションのSVG変換を行う方法を学びましょう。この包括的なガイドでは、ステップバイステップの手順、ソースコードの例、そして様々なSVG変換オプションを網羅しています。
 ### [プレゼンテーションでのSVGのフォーマット](./formatting-svgs-in-presentations/)
 Aspose.Slides for .NET を使って、魅力的なSVGでプレゼンテーションを最適化しましょう。インパクトのあるビジュアルを実現するためにSVGをフォーマットする方法をステップバイステップで学びましょう。今すぐプレゼンテーションのレベルアップを目指しましょう！ 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

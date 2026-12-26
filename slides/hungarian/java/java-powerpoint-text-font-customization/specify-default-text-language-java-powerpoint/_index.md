@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alapértelmezett szövegnyelv megadása Java PowerPointban
 
 ## Bevezetés
@@ -74,11 +68,3 @@ Abszolút. Az Aspose.Slides Java-hoz készült változatát a skálázhatóság 
 Igen, az Aspose.Slides for Java olyan API-kat biztosít, amelyek támogatják a népszerű felhőplatformokkal való integrációt.
 ### Kiértékelhetem az Aspose.Slides for Java-t vásárlás előtt?
 Igen, letöltheti az Aspose.Slides ingyenes próbaverzióját Java-hoz innen: [itt](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

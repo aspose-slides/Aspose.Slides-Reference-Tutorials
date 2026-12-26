@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Pembuatan dan Manipulasi Rangkaian Bagan Utama dengan Aspose.Slides .NET untuk Visualisasi Data yang Efektif
 
 ## Perkenalan
@@ -152,11 +147,3 @@ Siap membawa presentasi Anda ke tingkat berikutnya? Cobalah terapkan solusi ini 
 - **Uji Coba Gratis**: Mulailah dengan uji coba [Di Sini](https://releases.aspose.com/slides/net/)
 - **Lisensi Sementara**:Dapatkan satu dari [Aspose Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Forum Dukungan**: Bergabunglah dalam diskusi di [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

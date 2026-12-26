@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak převést poznámky z PowerPointu do PDF pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -160,11 +155,3 @@ Dalšími kroky by mohlo být prozkoumání dalších funkcí Aspose.Slides nebo
 - **Bezplatná zkušební verze**: [Bezplatná zkušební verze Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Dočasná licence**: [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

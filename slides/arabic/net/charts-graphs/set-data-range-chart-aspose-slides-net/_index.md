@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تعيين نطاق البيانات في مخطط باستخدام Aspose.Slides .NET
 
 ## مقدمة
@@ -141,11 +136,3 @@ presentation.Save(dataDir + "/SetDataRange_out.pptx", SaveFormat.Pptx);
 - **منتدى الدعم:** [دعم Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 ابدأ رحلتك مع Aspose.Slides وأحدث ثورة في طريقة إدارة عروض PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

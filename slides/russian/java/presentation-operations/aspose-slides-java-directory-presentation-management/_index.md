@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение управления каталогами и презентациями с помощью Aspose.Slides Java
 
 Добро пожаловать в комплексное руководство по использованию возможностей Aspose.Slides для Java для эффективного управления каталогами и создания динамических презентаций. Это руководство идеально подходит, если вы хотите интегрировать расширенные возможности презентаций в свои приложения Java.
@@ -175,11 +170,3 @@ Aspose.Slides для Java можно использовать в различн�
 - **Загрузить Aspose.Slides:** [Последние релизы](https://releases.aspose.com/slides/java/)
 - **Лицензия на покупку:** [Купить сейчас](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия и временная лицензия:** [Начать бесплатную пробную версию](https://releases.aspose.com/slides/java/) | [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

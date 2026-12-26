@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Přístup k PowerPointovým snímkům pomocí ID pomocí Aspose.Slides v Javě: Komplexní průvodce
 
 ### Zavedení
@@ -144,11 +139,3 @@ Pro více informací a zdrojů:
 - **Fórum podpory**: [Podpora Aspose Slides](https://forum.aspose.com/c/slides/11)
 
 Využijte sílu Aspose.Slides pro Javu a zefektivnite správu svých prezentací ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

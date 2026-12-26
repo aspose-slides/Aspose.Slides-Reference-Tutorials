@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando quadros de texto no PowerPoint com Aspose.Slides .NET
 
 ## Criando e configurando quadros de texto no PowerPoint usando Aspose.Slides .NET
@@ -150,11 +145,3 @@ R: Siga as práticas recomendadas, como descartar objetos não utilizados e otim
 - **Fórum de Suporte**: [Suporte Aspose](https://forum.aspose.com/c/slides/11)
 
 Embarque hoje mesmo em sua jornada para criar apresentações de PowerPoint aprimoradas e automatizadas com o Aspose.Slides para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

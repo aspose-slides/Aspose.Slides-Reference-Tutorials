@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Posisi Sumbu di Slide Java
-
 
 ## Pengantar Pengaturan Posisi Sumbu di Aspose.Slides untuk Java
 
@@ -108,11 +101,3 @@ if (pres != null) pres.dispose();
 ```
 
 Sekian tutorial kali ini. Anda telah mempelajari cara mengatur sumbu posisi dalam diagram menggunakan Aspose.Slides untuk Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

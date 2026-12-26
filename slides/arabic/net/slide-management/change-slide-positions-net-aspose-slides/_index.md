@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تغيير مواضع الشرائح في .NET باستخدام Aspose.Slides لبرنامج PowerPoint
 
 ## مقدمة
@@ -139,11 +134,3 @@ A4: استخدم كتل try-catch لإدارة الأخطاء المحتملة �
 - **نسخة تجريبية مجانية:** [ابدأ مع النسخة التجريبية المجانية من Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **رخصة مؤقتة:** [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم:** [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

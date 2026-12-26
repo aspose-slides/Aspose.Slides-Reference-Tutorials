@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo & Lưu PowerPoint với Aspose.Slides trong Python
 
 ## Làm chủ Aspose.Slides cho Python: Tạo và lưu bản trình bày PowerPoint trực tiếp vào luồng
@@ -162,11 +157,3 @@ Chúng tôi khuyến khích bạn thử phương pháp triển khai được th�
 - **Tải về**: [Nhận Aspose.Slides cho Python](https://releases.aspose.com/slides/python-net/)
 - **Mua & Dùng thử miễn phí**: [Có được giấy phép của bạn](https://purchase.aspose.com/buy) và bắt đầu với một [dùng thử miễn phí](https://releases.aspose.com/slides/python-net/).
 - **Ủng hộ**: Để được hỗ trợ thêm, hãy tham gia [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

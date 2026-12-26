@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Acessando quadros de objetos OLE em slides de apresentação com Aspose.Slides
-
 
 ## Introdução
 
@@ -107,11 +100,3 @@ Sim, você pode gerenciar interações e comportamentos de objetos OLE em seus s
 No mundo das apresentações, a capacidade de aproveitar o poder dos quadros de objetos OLE pode elevar seu conteúdo a novos patamares de interatividade e engajamento. O Aspose.Slides para .NET simplifica o processo de acesso e manipulação de quadros de objetos OLE, permitindo que você integre perfeitamente conteúdo de outros aplicativos e enriqueça suas apresentações. Seguindo o guia passo a passo e utilizando os exemplos de código fornecidos, você descobrirá um mundo de possibilidades para slides dinâmicos e envolventes.
 
 Libere o potencial dos quadros de objetos OLE com o Aspose.Slides e transforme suas apresentações em experiências interativas que cativam a atenção do seu público.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

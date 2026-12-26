@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides voor Python onder de knie krijgen: uw presentatieslides maken en aanpassen
 
 ## Invoering
@@ -183,11 +178,3 @@ A: Absoluut. Aspose.Slides kan naadloos worden geïntegreerd met data-analyse- o
 - **Download**: [Aspose Slides-releases](https://releases.aspose.com/slides/python-net/)
 - **Aankoop**: [Koop Aspose-licentie](https://purchase.aspose.com/buy)
 - **Gratis proefperiode**: [Start uw gratis proefperiode](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

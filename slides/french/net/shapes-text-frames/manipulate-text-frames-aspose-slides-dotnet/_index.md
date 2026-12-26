@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la manipulation des blocs de texte dans PowerPoint avec Aspose.Slides pour .NET
 ## Introduction
 Avez-vous déjà dû ajuster les blocs de texte d'une présentation PowerPoint par programmation ? Qu'il s'agisse d'automatiser la génération de rapports ou de personnaliser des modèles, la manipulation des présentations peut vous faire gagner du temps et améliorer votre efficacité. Ce tutoriel vous guidera dans son utilisation. **Aspose.Slides pour .NET** pour charger un fichier PowerPoint et ajuster les propriétés du cadre de texte de manière transparente.
@@ -120,11 +115,3 @@ Envisagez de plonger plus profondément dans Aspose.Slides pour découvrir des f
 - **Essai gratuit**: [Démarrer l'essai gratuit](https://releases.aspose.com/slides/net/)
 - **Permis temporaire**: [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum communautaire Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

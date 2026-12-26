@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động hóa tài liệu Java và định dạng văn bản với Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -210,11 +205,3 @@ Khám phá các tính năng khác của Aspose.Slides hoặc tích hợp vào c�
 
 ## Tài nguyên
 - **Tài liệu:** Khám phá hướng dẫn chuyên sâu
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

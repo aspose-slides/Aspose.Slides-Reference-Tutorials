@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java PowerPoint 中设置文本框的自动调整
 
 ## 介绍
@@ -94,11 +88,3 @@ Aspose.Slides for Java 是一个强大的 Java API，允许开发人员创建、
 您可以找到 Aspose.Slides for Java 的详细文档 [这里](https://reference。aspose.com/slides/java/).
 ### 如何获得 Aspose.Slides for Java 的支持？
 您可以从以下位置获得 Aspose.Slides for Java 的社区和专业支持 [这里](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

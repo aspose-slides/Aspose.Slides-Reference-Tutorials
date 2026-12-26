@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างตาราง PowerPoint ด้วย Aspose.Slides และ Python
 
 การสร้างตารางในงานนำเสนอ PowerPoint ด้วยโปรแกรมสามารถช่วยประหยัดเวลาและรับรองความสอดคล้องกันในเอกสารต่างๆ ไม่ว่าคุณจะกำลังสร้างรายงาน สร้างสื่อการฝึกอบรม หรือพัฒนาเครื่องมือสำหรับการนำเสนออัตโนมัติ การใช้ Aspose.Slides สำหรับ Python จะทำให้กระบวนการนี้ง่ายขึ้นด้วยการผสานรวมการสร้างตารางเข้ากับฐานโค้ดของคุณได้อย่างราบรื่น คำแนะนำทีละขั้นตอนนี้จะแนะนำคุณเกี่ยวกับขั้นตอนต่างๆ ในการสร้างตาราง PowerPoint ในสไลด์แรกโดยใช้ Aspose.Slides และ Python
@@ -111,11 +106,3 @@ for row in table.rows:
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/tables_create_table_out.ppt\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

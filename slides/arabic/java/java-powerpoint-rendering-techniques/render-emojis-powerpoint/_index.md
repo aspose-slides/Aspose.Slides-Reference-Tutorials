@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عرض الرموز التعبيرية في PowerPoint
 
 ## مقدمة
@@ -60,11 +54,3 @@ pres.save(dataDir + "output.pdf", SaveFormat.Pdf);
 نعم، يعد Aspose.Slides for Java متوافقًا مع جميع إصدارات PowerPoint، مما يضمن عرضًا سلسًا للرموز التعبيرية عبر منصات مختلفة.
 ### هل هناك نسخة تجريبية متاحة لـ Aspose.Slides لـ Java؟
 نعم، يمكنك تنزيل نسخة تجريبية مجانية من Aspose.Slides for Java من [موقع إلكتروني](https://releases.aspose.com/) لاستكشاف مميزاته قبل الشراء.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

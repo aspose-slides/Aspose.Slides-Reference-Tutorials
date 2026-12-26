@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 在 .NET 中將 PowerPoint 轉換為 PDF 並進行進度更新
 
 ## 介紹
@@ -145,11 +140,3 @@ namespace ConversionFeature
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/slides/11)
 
 立即開始使用 Aspose.Slides 掌握簡報轉換的旅程，並增強您的應用程式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

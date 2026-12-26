@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تنفيذ تنسيق النص داخل صف جدول PowerPoint باستخدام Aspose.Slides Python
 
 ## مقدمة
@@ -180,11 +175,3 @@ table.save(output_presentation, slides.export.SaveFormat.PPTX)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 انتقل بهذه الموارد إلى المستوى التالي وابدأ في إنشاء عروض تقديمية مذهلة بكل سهولة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

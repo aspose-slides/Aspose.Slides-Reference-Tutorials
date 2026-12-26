@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converti in HTML5 in Java Slides
-
 
 ## Introduzione alla conversione di presentazioni PowerPoint in HTML5 in Java utilizzando Aspose.Slides
 
@@ -113,11 +106,3 @@ Sì, puoi convertire altri formati PowerPoint in HTML5 utilizzando Aspose.Slides
 ### Aspose.Slides è compatibile con le ultime versioni di Java?
 
 Aspose.Slides viene aggiornato regolarmente per supportare le ultime versioni di Java, quindi assicurati di utilizzare una versione compatibile della libreria.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

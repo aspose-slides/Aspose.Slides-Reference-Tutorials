@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Knooppunten op specifieke posities toevoegen in SmartArt met behulp van Java
 
 ## Invoering
@@ -78,11 +72,3 @@ Ja, u kunt het uiterlijk van knooppunten aanpassen, waaronder de grootte, kleur 
 Ja, Aspose.Slides biedt bibliotheken voor meerdere programmeertalen, waaronder .NET en Python.
 ### Is er een proefversie beschikbaar voor Aspose.Slides?
 Ja, u kunt een gratis proefversie downloaden van [hier](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

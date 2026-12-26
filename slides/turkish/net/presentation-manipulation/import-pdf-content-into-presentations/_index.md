@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF İçeriğini Sunumlara Aktar
-
 
 ## giriiş
 Sunumlarınıza çeşitli kaynaklardan içerik eklemek, slaytlarınızın görsel ve bilgilendirici yönlerini yükseltebilir. Aspose.Slides for .NET, PDF içeriğini sunumlara aktarmak için sağlam bir çözüm sunar ve slaytlarınızı harici bilgilerle zenginleştirmenize olanak tanır. Bu kapsamlı kılavuzda, Aspose.Slides for .NET kullanarak PDF içeriğini içe aktarma sürecini adım adım anlatacağız. Ayrıntılı adım adım talimatlar ve kaynak kodu örnekleriyle PDF içeriğini sunumlarınıza sorunsuz bir şekilde entegre edebileceksiniz.
@@ -75,11 +68,3 @@ Kesinlikle. Aspose.Slides, içerik içe aktarma, animasyonlar ve slayt geçişle
 
 ## Çözüm
 PDF içeriğini Aspose.Slides for .NET kullanarak sunumlara entegre etmek, slaytlarınızı harici bilgilerle zenginleştirmenin güçlü bir yoludur. Adım adım kılavuzu izleyerek ve sağlanan kaynak kodu örneklerini kullanarak, PDF içeriğini sorunsuz bir şekilde içe aktarabilir ve çeşitli bilgi kaynaklarını birleştiren sunumlar oluşturabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертируйте презентации в HTML со встроенными шрифтами
-
 
 В сегодняшнюю цифровую эпоху обмен презентациями и документами в Интернете стал обычной практикой. Однако часто возникает одна проблема — обеспечение корректного отображения шрифтов при конвертации презентаций в HTML. Это пошаговое руководство проведет вас через процесс использования Aspose.Slides для .NET для конвертации презентаций в HTML со встроенными шрифтами, гарантируя, что ваши документы будут выглядеть именно так, как вы задумали.
 
@@ -128,12 +121,3 @@ pres.Save("pres.html", SaveFormat.Html, htmlOptionsEmbed);
 ### 5. Где я могу найти дополнительные ресурсы и поддержку для Aspose.Slides для .NET?
 
 Вы можете получить доступ к множеству ресурсов, включая документацию, на сайте [Справочник API Aspose.Slides для .NET](https://reference.aspose.com/slides/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

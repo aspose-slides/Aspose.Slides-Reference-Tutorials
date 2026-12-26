@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diaanimáció vezérlése
-
 
 ## Bevezetés:
 
@@ -44,11 +37,3 @@ Ismerje meg, hogyan vezérelheti az animációs típusokat PowerPoint diákon az
 Tanuld meg, hogyan ismételhetsz animációkat egy dián az Aspose.Slides for .NET segítségével. Ez a lépésről lépésre szóló útmutató forráskódot és világos utasításokat tartalmaz a magával ragadó animációk PowerPoint-bemutatókhoz programozott módon történő hozzáadásához.
 ### [Visszatekerési animáció a dián](./rewind-animation-on-slide/)
 Tanuld meg, hogyan tekerhetsz vissza animációkat PowerPoint diákon az Aspose.Slides for .NET segítségével. Kövesd ezt a lépésről lépésre szóló útmutatót a teljes forráskódpéldákkal, hogy dinamikusan javítsd prezentációidat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

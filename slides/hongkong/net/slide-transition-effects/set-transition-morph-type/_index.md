@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Slides 在投影片上設定過渡變形類型
-
 
 在動態演示的世界中，正確的過渡可以產生巨大的變化。 Aspose.Slides for .NET 讓開發人員能夠建立令人驚嘆的 PowerPoint 簡報，其令人興奮的功能之一是能夠設定過渡效果。在本逐步指南中，我們將深入研究如何使用 Aspose.Slides for .NET 在投影片上設定過渡變形類型。這不僅為您的簡報增添了專業感，而且還增強了整體用戶體驗。
 
@@ -109,13 +102,3 @@ Aspose.Slides for .NET 是一個功能強大的程式庫，用於在 .NET 應用
 ### 5. 使用 Aspose.Slides for .NET 還可以應用哪些其他過渡效果？
 
 Aspose.Slides for .NET 提供多種過渡效果，包括淡入淡出、推入、擦除等。您可以瀏覽 [Aspose.Slides for .NET 文件頁面](https://reference.aspose.com/slides/net/) 有關所有可用過渡類型的詳細資訊。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

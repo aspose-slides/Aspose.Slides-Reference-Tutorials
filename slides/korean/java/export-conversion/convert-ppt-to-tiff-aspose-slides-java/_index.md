@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션을 TIFF로 변환
 
 ## 소개
@@ -137,11 +132,3 @@ PPTX를 TIFF로 변환하는 것이 유익한 실제 시나리오는 다음과 �
 - **구입**: 모든 기능에 액세스하려면 라이선스 구매를 고려하세요. [아스포제](https://purchase.aspose.com/buy).
 - **무료 체험판 및 임시 라이센스**: 무료 체험판을 시작하거나 제공된 링크를 통해 임시 라이선스를 신청하세요.
 - **지원하다**: 토론에 참여하고 질문을 하세요. [Aspose 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

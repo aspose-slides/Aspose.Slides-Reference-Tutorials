@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Clone Slides in .NET Using Aspose.Slides: A Step-by-Step Guide
 
 ## Introduction
@@ -177,11 +172,3 @@ A: Beyond cloning, use Aspose.Slides to merge presentations, convert formats, or
 - **Support Forum**: [Aspose Forums](https://forum.aspose.com/c/slides/11)
 
 Explore these resources to enhance your understanding and capabilities with Aspose.Slides for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

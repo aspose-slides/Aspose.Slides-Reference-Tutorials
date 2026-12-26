@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 掌握 PowerPoint 中的音訊淡入淡出持續時間
 
 ## 介紹
@@ -178,11 +173,3 @@ pres.save(outPath, com.aspose.slides.SaveFormat.Pptx);
 - [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 
 透過利用 Aspose.Slides for Java，您可以創建具有專業級音訊轉換的動態且引人入勝的簡報。深入了解圖書館的功能，充分發揮其潛力。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

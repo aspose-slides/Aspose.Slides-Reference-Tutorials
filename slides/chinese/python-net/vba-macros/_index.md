@@ -5,11 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint VBA 宏管理教程（适用于 Aspose.Slides Python）
 
 通过我们为 Python 开发人员提供的详细 Aspose.Slides 教程，掌握 VBA 宏处理。这些全面的指南演示了如何以编程方式提取、保存、修改和管理 PowerPoint 演示文稿中的 VBA 项目和宏。每个教程都包含常见宏管理场景的 Python 代码示例，帮助您构建能够有效处理包含自动化代码的演示文稿的应用程序，同时保持适当的安全控制。
@@ -35,11 +30,3 @@
 - [下载适用于 Python-net 的 Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

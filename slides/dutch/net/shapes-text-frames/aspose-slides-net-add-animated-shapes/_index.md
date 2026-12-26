@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Geanimeerde vormen toevoegen aan presentaties met Aspose.Slides voor .NET
 
 ## Invoering
@@ -223,11 +218,3 @@ U zou nu over de kennis moeten beschikken om mappen aan te maken, vormen met ani
 
 5. **Waar kan ik meer bronnen of ondersteuning voor Aspose.Slides vinden?**
    - Bezoek de [Aspose communityforum](https://forum.aspose.com/c/slides/11) om vragen te stellen en ervaringen te delen met andere gebruikers.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

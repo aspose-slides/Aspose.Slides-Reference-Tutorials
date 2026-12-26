@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เรียนรู้การสร้างเอฟเฟกต์ After-Animation ใน PowerPoint ด้วย Aspose.Slides
 
 ## การแนะนำ
@@ -95,11 +89,3 @@ pres.Save(outPath, SaveFormat.Pptx);
 Aspose.Slides รองรับรูปแบบต่างๆ เช่น PPTX, PPT, PDF และอื่นๆ อีกมากมาย โปรดดูเอกสารประกอบเพื่อดูรายการทั้งหมด
 ### ฉันจะได้รับการสนับสนุนหรือถามคำถามที่เกี่ยวข้องกับ Aspose.Slides ได้จากที่ไหน
 เยี่ยมชม [ฟอรั่ม Aspose.Slides](https://forum.aspose.com/c/slides/11) สำหรับการสนับสนุนและการโต้ตอบกับชุมชน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

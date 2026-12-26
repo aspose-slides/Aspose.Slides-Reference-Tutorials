@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση ιδιοτήτων σε διαφάνειες Java
-
 
 ## Εισαγωγή στην αποθήκευση ιδιοτήτων σε διαφάνειες Java
 
@@ -178,11 +171,3 @@ finally {
 ### Πώς μπορώ να μάθω περισσότερα για το Aspose.Slides για Java και τις δυνατότητές του;
 
 Μπορείτε να εξερευνήσετε την τεκμηρίωση του Aspose.Slides για Java στη διεύθυνση [εδώ](https://docs.aspose.com/slides/java/) για λεπτομερείς πληροφορίες, εκπαιδευτικά βίντεο και παραδείγματα σχετικά με τη χρήση της βιβλιοθήκης.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

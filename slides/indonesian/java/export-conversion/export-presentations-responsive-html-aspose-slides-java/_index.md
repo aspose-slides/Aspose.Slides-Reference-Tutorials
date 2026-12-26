@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ekspor Presentasi PowerPoint ke HTML Responsif Menggunakan Aspose.Slides untuk Java
 
 ## Perkenalan
@@ -176,11 +171,3 @@ Untuk lebih meningkatkan implementasi Anda, jelajahi opsi penyesuaian tambahan y
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Dengan panduan lengkap ini, Anda siap untuk mulai mengekspor presentasi Anda ke dalam format HTML yang responsif. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

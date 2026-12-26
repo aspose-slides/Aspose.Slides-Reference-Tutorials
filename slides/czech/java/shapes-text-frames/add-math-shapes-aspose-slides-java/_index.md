@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vylepšení prezentací: Přidávání matematických tvarů do snímků pomocí Aspose.Slides pro Javu
 
 ## Zavedení
@@ -199,11 +194,3 @@ Ano, Aspose.Slides podporuje různé formáty včetně PDF a obrazových soubor�
 - **Dokumentace:** [Dokumentace k Aspose.Slides pro Javu](https://reference.aspose.com/slides/java/)
 - **Stáhnout:** [Nejnovější vydání](https://releases.aspose.com/slides/java/)
 - **Nákup:** [Koupit Aspose.Slides pro Javu](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

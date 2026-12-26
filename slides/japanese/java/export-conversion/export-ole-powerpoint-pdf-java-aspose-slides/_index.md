@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java を使用して PowerPoint から OLE オブジェクトを PDF にエクスポートする
 
 今日のデジタル時代において、文書を効率的に管理・変換することは、企業や専門家にとって不可欠です。このチュートリアルでは、 **Aspose.Slides for Java** 埋め込まれたデータを保持しながら、OLE (オブジェクトのリンクと埋め込み) オブジェクトを PowerPoint (PPTX) ファイルから PDF にエクスポートします。
@@ -161,11 +156,3 @@ Aspose.Slides for Java を使用して、PPTX プレゼンテーションから 
 - **ライセンスを購入**購入オプションを見る [Aspose 購入](https://purchase。aspose.com/buy).
 - **無料トライアルと一時ライセンス**無料トライアルから始めるか、一時ライセンスを申請してください。 [一時ライセンスリンク](https://purchase。aspose.com/temporary-license/).
 - **サポートフォーラム**詳しいお問い合わせは、 [Aspose サポートフォーラム](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастер нормального состояния просмотра в презентациях с использованием Aspose.Slides для Python
 ## Введение
 Эффективное управление представлениями имеет решающее значение для повышения вовлеченности пользователей и оптимизации рабочих процессов. В этом руководстве будет показано, как настроить обычные параметры представления с помощью Aspose.Slides для Python, что упрощает настройку горизонтальных и вертикальных состояний полос, настройку свойств верхнего восстановления и управление видимостью значка контура.
@@ -119,11 +114,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/presentation_normal_view_state.pptx", slides.ex
 - **Бесплатная пробная версия**: [Начать бесплатную пробную версию](https://releases.aspose.com/slides/python-net/)
 - **Временная лицензия**: [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

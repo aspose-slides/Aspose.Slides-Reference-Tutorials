@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPointで内側の影効果のあるテキストを作成する
 
 Aspose.Slides for .NET は、PowerPoint プレゼンテーションをプログラムで作成および変更するための強力な機能を提供します。この例では、内側の影効果を持つテキストを作成し、スライドにプロフェッショナルなワードアート風のスタイルを実現する方法を紹介します。内側の影効果はテキストに奥行きと立体感を与え、目立たせることでプレゼンテーションの視覚的な魅力を高めます。
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/apply-outer-shadow" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## インストール手順
 
 1. NuGet パッケージ マネージャー経由で Aspose.Slides をインストールします。
@@ -44,11 +33,3 @@ Aspose.Slides for .NET は、PowerPoint プレゼンテーションをプログ�
 3. API ドキュメントを参照してください:
    - [Aspose.Slides for .NET ドキュメント](https://docs.aspose.com/slides/net/)
    - [Aspose.Slides for .NET API リファレンス](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

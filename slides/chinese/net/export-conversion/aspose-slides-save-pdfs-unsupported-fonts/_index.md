@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides .NET 将演示文稿保存为 PDF 时如何处理不受支持的字体
 ## 介绍
 在当今的数字时代，演示文稿对于有效沟通至关重要。然而，将演示文稿导出为 PDF 格式时，由于字体样式不受支持，经常会出现一个问题。这些问题会导致格式不一致，影响内容的可读性。本教程演示了如何使用 Aspose.Slides .NET 解决此问题，方法是利用 `PdfOptions.RasterizeUnsupportedFontStyles` 属性，确保任何不受支持的字体在生成的 PDF 中被栅格化为位图。
@@ -120,11 +115,3 @@ Aspose.Slides for .NET 功能多样，可集成到各种系统中。以下是一
 - **免费试用**： [试用免费评估版](https://releases.aspose.com/slides/net/)
 - **临时执照**： [申请临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持**： [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

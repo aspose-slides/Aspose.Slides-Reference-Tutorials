@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulasi Data Grafik Slide Java
 
 Apakah Anda siap untuk membawa presentasi slide berbasis Java Anda ke tingkat berikutnya? Dengan Aspose.Slides untuk Java, Anda dapat dengan mudah memanipulasi data bagan, menciptakan presentasi yang memukau dan berwawasan luas yang memikat audiens Anda. Dalam artikel ini, kita akan membahas bagaimana Aspose.Slides memberdayakan pengembang Java untuk membuat bagan berbasis data menjadi lebih hidup.
@@ -62,11 +56,3 @@ Buat Bagan Normal di Slide Java dengan Aspose.Slides untuk Java. Panduan langkah
 Pelajari cara membuat bagan organisasi yang menakjubkan di Java Slides dengan tutorial Aspose.Slides langkah demi langkah. Sesuaikan dan visualisasikan struktur organisasi Anda dengan mudah.
 ### [Diagram Lingkaran dalam Slide Java](./pie-chart-java-slides/)
 Pelajari cara membuat Diagram Lingkaran yang menakjubkan dalam presentasi PowerPoint menggunakan Aspose.Slides untuk Java. Panduan langkah demi langkah dengan kode sumber untuk pengembang Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

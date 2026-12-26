@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使って SVG 画像を PowerPoint の図形に変換する方法
 
 ## 導入
@@ -188,11 +183,3 @@ A5: スライドを選択的に処理し、Python のガベージ コレクシ�
 - **無料トライアル**無料トライアルを開始するには [無料トライアルページ](https://releases。aspose.com/slides/python-net/).
 - **一時ライセンス**延長時間を申請するには [一時ライセンスページ](https://purchase。aspose.com/temporary-license/).
 - **サポート**ディスカッションに参加してサポートを受ける [Asposeフォーラム](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

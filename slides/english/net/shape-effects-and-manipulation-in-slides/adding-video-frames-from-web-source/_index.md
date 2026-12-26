@@ -7,12 +7,6 @@ weight: 20
 url: /net/shape-effects-and-manipulation-in-slides/adding-video-frames-from-web-source/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Embedding Video Frames Tutorial with Aspose.Slides for .NET
 
 ## Introduction
@@ -83,11 +77,3 @@ Aspose.Slides is regularly updated to maintain compatibility with the latest .NE
 Yes, you can embed multiple videos by adding additional video frames to a slide.
 ### Where can I find support for Aspose.Slides-related queries?
 Visit the [Aspose.Slides Forum](https://forum.aspose.com/c/slides/11) for community support and discussions.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

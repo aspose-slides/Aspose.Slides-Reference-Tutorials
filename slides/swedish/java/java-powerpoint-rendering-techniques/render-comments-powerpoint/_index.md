@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendera kommentarer i PowerPoint
 
 ## Introduktion
@@ -80,11 +74,3 @@ Ja, förutom PNG kan du rendera kommentarer till andra bildformat som stöds av 
 Ja, med Aspose.Slides kan du rendera kommentarer till bilder utan att öppna PowerPoint-programmet.
 ### Finns det något sätt att lägga till kommentarer direkt i ett PDF-dokument?
 Ja, Aspose.Slides erbjuder funktioner för att rendera kommentarer direkt till PDF-dokument, vilket möjliggör sömlös integration i ditt dokumentarbetsflöde.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

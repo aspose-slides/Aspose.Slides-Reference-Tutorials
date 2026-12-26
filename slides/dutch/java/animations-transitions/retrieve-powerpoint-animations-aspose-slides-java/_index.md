@@ -69,10 +69,6 @@ url: /nl/java/animations-transitions/retrieve-powerpoint-animations-aspose-slide
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint-animatie-effecten extraheren met Aspose.Slides Java
 
 ## Inleiding
@@ -270,11 +266,3 @@ A: Controleer de bibliotheekversies, zorg dat het pad naar de presentatie correc
 - [Maak dynamische PowerPoint Java – Aspose.Slides Animatietypen Gids](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [Animatie toevoegen aan PowerPoint‑grafiek met Aspose.Slides voor Java – Een stapsgewijze gids](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
 - [Beheers PowerPoint‑automatisering met Aspose.Slides Java: Een stapsgewijze gids](/slides/java/getting-started/mastering-presentation-loading-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

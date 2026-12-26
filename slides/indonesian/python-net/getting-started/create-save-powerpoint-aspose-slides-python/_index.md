@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat & Menyimpan PowerPoint dengan Aspose.Slides di Python
 
 ## Menguasai Aspose.Slides untuk Python: Membuat & Menyimpan Presentasi PowerPoint Langsung ke Stream
@@ -162,11 +157,3 @@ Kami mendorong Anda untuk mencoba implementasi yang dibahas dalam panduan ini da
 - **Unduh**: [Dapatkan Aspose.Slides untuk Python](https://releases.aspose.com/slides/python-net/)
 - **Pembelian & Uji Coba Gratis**: [Dapatkan Lisensi Anda](https://purchase.aspose.com/buy) dan mulai dengan [uji coba gratis](https://releases.aspose.com/slides/python-net/).
 - **Mendukung**:Untuk bantuan lebih lanjut, bergabunglah dengan [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

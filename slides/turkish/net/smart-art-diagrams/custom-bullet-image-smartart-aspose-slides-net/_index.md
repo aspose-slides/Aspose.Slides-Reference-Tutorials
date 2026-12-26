@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanılarak SmartArt'ta Özel Bir Madde İşareti Resmi Nasıl Uygulanır
 
 ## giriiş
@@ -167,11 +162,3 @@ Bu kılavuzu izleyerek, Aspose.Slides for .NET kullanarak özel bir madde işare
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Mesajınızı etkili bir şekilde iletmek ve öne çıkan sunumlar oluşturmak için Aspose.Slides for .NET'in gücünü kucaklayın. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

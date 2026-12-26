@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # أتمتة عروض PowerPoint باستخدام Python: إضافة الأشكال والرسوم المتحركة باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -229,11 +224,3 @@ def save_interactive_presentation():
 في هذا البرنامج التعليمي، تعلمت كيفية أتمتة عروض PowerPoint التقديمية باستخدام Aspose.Slides لـ Python. يمكنك الآن إضافة أشكال مع نص، وتطبيق تأثيرات الرسوم المتحركة، وإنشاء عناصر تفاعلية باستخدام مسارات متحركة مخصصة. لاستكشاف هذه الميزات بشكل أكبر، جرب أنواعًا مختلفة من الأشكال وتأثيرات الرسوم المتحركة.
 
 **الخطوات التالية**:حاول تطبيق هذه التقنيات على مشاريعك الخاصة وشارك تجاربك في التعليقات أدناه!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

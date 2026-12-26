@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thuộc tính phông chữ cho từng chú giải trong Java Slides
-
 
 ## Giới thiệu về Thuộc tính Phông chữ cho Chú giải Riêng lẻ trong Java Slides
 
@@ -121,11 +114,3 @@ Hãy nhớ loại bỏ đối tượng trình bày khi bạn hoàn tất việc 
 ```java
 if (pres != null) pres.dispose();
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

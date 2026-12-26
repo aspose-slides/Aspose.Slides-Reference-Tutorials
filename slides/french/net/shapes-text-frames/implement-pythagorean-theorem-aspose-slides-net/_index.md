@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment implémenter le théorème de Pythagore dans PowerPoint avec Aspose.Slides .NET
 
 ## Introduction
@@ -180,11 +175,3 @@ A5 : Visite [Forum d'assistance d'Aspose](https://forum.aspose.com/c/slides/11) 
 - **Acheter une licence**Visite [Page d'achat](https://purchase.aspose.com/buy) pour plus d'informations sur les licences.
 - **Essai gratuit**: Commencez à explorer avec [Essai gratuit d'Aspose](https://releases.aspose.com/slides/net/).
 - **Permis temporaire**:Obtenir un permis temporaire auprès de [Page de licence temporaire](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

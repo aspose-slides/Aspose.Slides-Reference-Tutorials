@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak odstranit nepoužité hlavní a rozvržené snímky v PowerPointu pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -177,11 +172,3 @@ Zvažte prozkoumání dalších funkcí v knihovně Aspose.Slides, které vám j
 - **Fórum podpory:** [Připojte se ke komunitě](https://forum.aspose.com/c/slides/11)
 
 Jste připraveni optimalizovat své prezentace v PowerPointu? Začněte s implementací těchto řešení s Aspose.Slides pro .NET ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

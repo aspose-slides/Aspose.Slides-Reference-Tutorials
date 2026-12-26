@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Полное руководство: Реализация проверок защиты от записи презентаций с использованием Aspose.Slides Java
 
 ## Введение
@@ -171,12 +166,3 @@ if (presentationInfo.isPasswordProtected()) {
    Вы можете добавить его как зависимость Maven или Gradle или загрузить JAR-файлы непосредственно со страницы релизов.
 3. **Можно ли проверить защиту паролем отдельно для действий открытия и сохранения?**  
    Да, используйте `IPresentationInfo` для открытых паролей и `IProtectionManager` для управления защитой от записи, связанной с сохранением.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

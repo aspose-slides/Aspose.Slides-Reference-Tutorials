@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint에 슬라이드 주석을 추가하는 방법
 
 ## 소개
@@ -181,11 +176,3 @@ PowerPoint 프레젠테이션에 주석을 추가하는 실제 사용 사례는 
 - **구매 옵션**: [Aspose.Slides 구매](https://purchase.aspose.com/buy)
 - **무료 체험판 및 임시 라이센스**: [무료로 체험해보세요](https://releases.aspose.com/slides/net/), [임시 면허를 받으세요](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼**: [Aspose 지원 포럼]에서 커뮤니티에 참여하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

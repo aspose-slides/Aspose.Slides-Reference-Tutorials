@@ -5,11 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по анимации и переходам PowerPoint для Aspose.Slides Python
 
 Научитесь создавать динамические презентации с нашими руководствами по анимации Aspose.Slides для разработчиков Python. Эти подробные руководства проведут вас через добавление переходов между слайдами, реализацию анимации элементов, настройку времени и эффектов и создание интерактивных последовательностей программным способом. Каждое руководство включает практические примеры кода Python, которые демонстрируют, как создавать увлекательные презентации с профессиональными анимационными эффектами, которые улучшают доставку контента и вовлечение аудитории.
@@ -92,11 +87,3 @@
 - [Загрузить Aspose.Slides для Python-net](https://releases.aspose.com/slides/python-net/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

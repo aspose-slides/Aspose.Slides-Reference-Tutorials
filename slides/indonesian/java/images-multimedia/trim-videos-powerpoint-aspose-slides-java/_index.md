@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Memangkas dan Menambahkan Video di PowerPoint Menggunakan Aspose.Slides untuk Java
 
 Di era digital saat ini, membuat presentasi yang menarik sangat penting untuk menarik perhatian audiens Anda. Salah satu cara efektif untuk melakukannya adalah dengan menambahkan elemen multimedia seperti video. Namun, mengintegrasikan konten video ke dalam presentasi dapat menjadi tantangan, terutama saat berhadapan dengan persyaratan khusus seperti pemangkasan waktu mulai dan berakhir. Tutorial ini akan memandu Anda melalui proses penggunaan Aspose.Slides for Java untuk menambahkan dan memangkas video dengan mudah di presentasi PowerPoint Anda.
@@ -191,11 +186,3 @@ Siap untuk meningkatkan keterampilan presentasi Anda ke tingkat berikutnya? Coba
 - [Akses Uji Coba Gratis](https://releases.aspose.com/slides/java/)
 - [Permintaan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

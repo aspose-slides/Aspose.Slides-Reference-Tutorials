@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo dominar la extracción de hipervínculos en PowerPoint con Aspose.Slides para .NET
 
 Descubra las técnicas para extraer fácilmente tanto URL visibles (falsas) como hipervínculos reales incrustados en diapositivas de PowerPoint con Aspose.Slides para .NET. Este tutorial es su guía definitiva para dominar la extracción de hipervínculos, optimizar la automatización de documentos y optimizar la precisión de los datos.
@@ -169,11 +164,3 @@ Aprendió a configurar Aspose.Slides, a extraer hipervínculos falsos y reales d
 - [Foro de soporte](https://forum.aspose.com/c/slides/11)
 
 Este tutorial proporciona un enfoque estructurado para dominar la extracción de hipervínculos en archivos de PowerPoint utilizando Aspose.Slides para .NET, lo que le permite manejar tareas complejas de automatización de documentos de manera eficiente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

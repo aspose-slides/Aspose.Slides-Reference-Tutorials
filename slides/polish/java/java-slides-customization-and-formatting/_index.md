@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dostosowywanie i formatowanie slajdów Java
-
 
 W tym artykule zagłębimy się w świat dostosowywania i formatowania slajdów Java przy użyciu Aspose.Slides dla Java. Niezależnie od tego, czy jesteś doświadczonym programistą, czy dopiero zaczynasz przygodę z prezentacjami Java, nasza lista samouczków będzie Twoim przewodnikiem po wykorzystaniu pełnego potencjału Aspose.Slides. |
 
@@ -57,11 +50,3 @@ Dowiedz się, jak ustawiać właściwości czcionki w slajdach Java przy użyciu
 Ulepsz swoje wykresy dzięki Aspose.Slides dla Java. Dowiedz się, jak ustawić oś położenia w slajdach Java, tworzyć oszałamiające prezentacje i łatwo dostosowywać układy wykresów.
 ### [Ustawianie kąta obrotu w slajdach Java](./setting-rotation-angle-java-slides/)
 Zoptymalizuj swoje slajdy Java za pomocą Aspose.Slides for Java. Naucz się ustawiać kąty obrotu dla elementów tekstowych. Przewodnik krok po kroku z kodem źródłowym.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

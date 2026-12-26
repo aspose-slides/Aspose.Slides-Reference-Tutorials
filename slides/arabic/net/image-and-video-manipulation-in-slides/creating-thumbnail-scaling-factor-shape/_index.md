@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء صورة مصغرة مع عامل القياس للشكل في Aspose.Slides
 
 ## مقدمة
@@ -63,11 +57,3 @@ bitmap.Save(dataDir + "Scaling Factor Thumbnail_out.png", ImageFormat.Png);
 لأي استفسارات أو مساعدة، لا تتردد في زيارة منتدى دعم Aspose.Slides [هنا](https://forum.aspose.com/c/slides/11).
 ### س5: هل يمكنني شراء Aspose.Slides لـ .NET؟
 بالتأكيد! لشراء Aspose.Slides لـ .NET، يُرجى زيارة صفحة الشراء [هنا](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

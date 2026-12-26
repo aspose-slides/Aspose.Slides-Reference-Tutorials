@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從所有投影片中刪除註釋
-
 
 如果您是使用 PowerPoint 簡報的 .NET 開發人員，您可能會遇到需要從簡報的所有投影片中刪除註解的情況。當您想要清理幻燈片並刪除任何不適合觀眾的附加資訊時，這會很有用。在本逐步指南中，我們將引導您完成使用 Aspose.Slides for .NET 有效率地完成此任務的流程。
 
@@ -105,11 +98,3 @@ Aspose.Slides for .NET 不是一個免費函式庫。您可以在以下位置找
 ### 5. Aspose.Slides for .NET 是否支援最新的 PowerPoint 格式？
 
 是的，Aspose.Slides for .NET 支援多種 PowerPoint 格式，包括最新版本。您可以參考文件以了解詳細資訊。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

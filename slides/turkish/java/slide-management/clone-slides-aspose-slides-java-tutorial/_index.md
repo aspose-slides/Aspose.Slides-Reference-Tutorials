@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aynı Sunum İçindeki Bir Slaytı Aspose.Slides for Java Kullanarak Nasıl Klonlarsınız
 
 Aynı sunum içinde slaytları klonlamak, özellikle büyük veya karmaşık sunumlar üzerinde çalışırken size zaman ve emek kazandırabilir. Bu eğitimde, PowerPoint dosyalarınızı programatik olarak yönetmenin etkili bir yolu olan Aspose.Slides for Java kullanarak bir slaydı klonlama konusunda size rehberlik edeceğiz.
@@ -182,11 +177,3 @@ A: Klonlama genellikle basittir, ancak Java ortamınızın tüm bağımlılıkla
 - [Ücretsiz Deneme](https://releases.aspose.com/slides/java/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ url: /ko/java/animations-transitions/aspose-slides-java-animation-comparison-gui
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 동적 PowerPoint Java 생성 – Aspose.Slides 애니메이션 유형 가이드
 
 ## 소개
@@ -280,11 +276,3 @@ A: `EffectType` 인스턴스를 재사용하고, 프레젠테이션을 즉시 �
 - [Fly 애니메이션 추가 PowerPoint Aspose Slides Java](/slides/java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-java/)
 - [Powerpoint 애니메이션 마스터 Aspose Slides Java](/slides/java/animations-transitions/master-powerpoint-animations-aspose-slides-java/)
 - [Powerpoint 애니메이션 가져오기 Aspose Slides Java](/slides/java/animations-transitions/retrieve-powerpoint-animations-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

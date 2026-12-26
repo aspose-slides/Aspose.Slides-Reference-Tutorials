@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक ही प्रस्तुति के भीतर स्लाइड क्लोन करें
-
 
 ## .NET के लिए Aspose.Slides का परिचय
 
@@ -113,11 +106,3 @@ presentation.Save("ModifiedPresentation.pptx", SaveFormat.Pptx);
 ### मैं Aspose.Slides for .NET के बारे में अधिक जानकारी कहां पा सकता हूं?
 
 अधिक विस्तृत दस्तावेज़ीकरण और उदाहरणों के लिए, आप यहां जा सकते हैं [.NET दस्तावेज़ीकरण के लिए Aspose.Slides](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

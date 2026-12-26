@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment enregistrer une présentation au format HTML avec des polices personnalisées à l'aide d'Aspose.Slides .NET
 
 ## Introduction
@@ -154,11 +149,3 @@ Prêt à l'essayer ? Explorez les ressources ci-dessous et commencez dès aujou
 - [Forum d'assistance](https://forum.aspose.com/c/slides/11)
 
 Lancez-vous dès aujourd'hui dans votre voyage avec Aspose.Slides pour .NET et transformez votre façon de gérer les conversions de présentations en toute confiance !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java'da Aspose.Slides Kullanarak PowerPoint Tabloları Nasıl Yüklenir ve Güncellenir
 
 ## giriiş
@@ -181,11 +176,3 @@ Başlamaya hazır mısınız? Bu çözümleri projelerinize uygulayın ve yaratt
 - **Aspose.Slides'ı indirin**: En son sürümü şu adresten edinin: [Burada](https://releases.aspose.com/slides/java/).
 - **Satın Alma ve Lisanslama**: Satın alma seçenekleri için şu adresi ziyaret edin: [Aspose Satın Alma](https://purchase.aspose.com/buy)Başlamak için ücretsiz deneme veya geçici lisans edinin.
 - **Destek**: Yardıma mı ihtiyacınız var? Tartışmalara katılın [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание радиарных диаграмм в Java с использованием Aspose.Slides
 
 ## Введение
@@ -199,11 +194,3 @@ for (int j = 0; j < radarChart.getChartData().getSeries().size(); j++) {
 ## Заключение
 
 Следуя этому руководству, вы узнали, как создавать и настраивать диаграммы Radar в Java с помощью Aspose.Slides. Эта мощная библиотека обеспечивает обширную настройку и интеграцию в ваши приложения, что делает ее отличным выбором для разработчиков, желающих улучшить свои возможности презентации.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

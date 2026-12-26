@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengambil Koordinat Bagian Teks dalam Slide PowerPoint Menggunakan Aspose.Slides untuk Java
 
 ## Perkenalan
@@ -146,11 +141,3 @@ Mengambil koordinat bagian teks dengan Aspose.Slides untuk Java memungkinkan oto
 - **Unduh:** Dapatkan perpustakaan dari [Rilis Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Pembelian dan Lisensi:** Pelajari lebih lanjut tentang pembelian dan lisensi di [Aspose Pembelian](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis:** Mulai uji coba gratis dengan [Aspose Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

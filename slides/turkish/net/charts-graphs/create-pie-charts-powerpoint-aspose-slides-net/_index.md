@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak PowerPoint'te Pasta Grafiği Nasıl Oluşturulur
 
 ## giriiş
@@ -164,11 +159,3 @@ Daha detaylı bilgi için:
 - **Destek Forumu**: [Aspose Desteği](https://forum.aspose.com/c/slides/11)
 
 Bu eğitimin Aspose.Slides ile sunumlarınızı geliştirmenize yardımcı olmasını umuyoruz. Bu özellikleri uygulamaya çalışın ve olasılıkları keşfedin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

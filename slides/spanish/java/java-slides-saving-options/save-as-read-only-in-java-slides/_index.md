@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar como solo lectura en diapositivas de Java
-
 
 ## Introducción a la función Guardar como solo lectura en diapositivas de Java con Aspose.Slides para Java
 
@@ -135,11 +128,3 @@ Si olvida la contraseña de protección contra escritura, no hay una forma integ
 ### ¿Puedo cambiar la contraseña de solo lectura después de configurarla?
 
 Sí, puedes cambiar la contraseña de solo lectura después de configurarla. Usa el `setReadProtection(String newPassword)` Método con la nueva contraseña para actualizar la contraseña de protección de solo lectura.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

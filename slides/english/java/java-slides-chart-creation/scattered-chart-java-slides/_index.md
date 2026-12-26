@@ -7,14 +7,7 @@ weight: 11
 url: /java/chart-creation/scattered-chart-java-slides/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Scattered Chart in Java Slides
-
 
 ## Introduction to Scattered Chart in Aspose.Slides for Java
 
@@ -180,11 +173,3 @@ series.getMarker().setSymbol(MarkerStyleType.Circle);
 Feel free to explore more customization options in the Aspose.Slides for Java documentation.
 
 Remember to replace `"Your Document Directory"` with the actual path where you want to save the presentation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

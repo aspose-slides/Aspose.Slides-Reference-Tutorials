@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 고급 차트 사용자 정의
-
 
 ## 소개
 
@@ -41,11 +34,3 @@ Aspose.Slides for .NET을 사용하여 데이터 시각화를 개선하는 방�
 Aspose.Slides for .NET을 사용하여 차트 추세선을 만드는 방법을 알아보세요. 단계별 안내와 코드 예제를 통해 데이터 시각화를 더욱 효과적으로 구현해 보세요.
 ### [차트 엔터티 및 서식](./chart-entities/)
 Aspose.Slides for .NET을 사용하여 PowerPoint에서 동적 차트를 만들고 서식을 지정하는 방법을 알아보세요. 소스 코드가 포함된 단계별 가이드입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

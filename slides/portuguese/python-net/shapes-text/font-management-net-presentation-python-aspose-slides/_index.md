@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gerenciamento de fontes em apresentações .NET usando Python e Aspose.Slides
 ## Introdução
 Deseja dominar o gerenciamento de fontes em suas apresentações do PowerPoint em .NET usando Python? Seja criando uma apresentação do zero ou aprimorando uma já existente, o gerenciamento eficaz de fontes pode transformar a forma como seu conteúdo é percebido. Este tutorial orienta você no gerenciamento de fontes em apresentações .NET com o Aspose.Slides para Python — uma biblioteca poderosa que simplifica a manipulação de arquivos do PowerPoint.
@@ -142,11 +137,3 @@ Agora você domina o gerenciamento de fontes em apresentações .NET usando o As
 - **Documentação**: [Referência Python do Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - **Download**: [Lançamentos do Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **Comprar**: [Compre Aspose.Slides](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

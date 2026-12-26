@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar línea simple a la diapositiva
 
 ## Introducción
@@ -70,11 +64,3 @@ Sí, Aspose.Slides admite varios formatos de PowerPoint, incluidos PPT, PPTX y o
 Sí, puedes agregar texto, imágenes y otro contenido a la diapositiva usando la API Aspose.Slides.
 ### ¿Hay una prueba gratuita disponible para Aspose.Slides?
 Sí, puedes descargar una versión de prueba gratuita de Aspose.Slides desde [aquí](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

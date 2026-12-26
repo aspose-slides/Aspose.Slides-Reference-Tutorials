@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Einbetten und Trimmen von Audio in .NET-Präsentationen mit Aspose.Slides
 
 ## Einführung
@@ -170,11 +165,3 @@ Das Aspose Community-Forum ist eine hervorragende Ressource. Besuchen Sie das [S
 - **Kostenlose Testversion**: [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 
 Dieser umfassende Leitfaden ermöglicht Ihnen die Integration von Audio in Ihre .NET-Anwendungen mithilfe von Aspose.Slides. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

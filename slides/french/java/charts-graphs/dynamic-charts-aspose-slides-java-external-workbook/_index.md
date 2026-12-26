@@ -67,11 +67,6 @@ url: /fr/java/charts-graphs/dynamic-charts-aspose-slides-java-external-workbook/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer un graphique dans des présentations Java avec Aspose.Slides : liaison à des classeurs externes
 
 ## Introduction
@@ -235,12 +230,3 @@ R5 : Absolument. L’API fonctionne en mode head‑less, vous permettant de g�
 - [Comment créer un graphique en Java avec Aspose.Slides : guide complet](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
 - [Comment ajouter des graphiques à PowerPoint avec Aspose.Slides pour Java : guide étape par étape](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Animer des graphiques PowerPoint avec Aspose.Slides pour Java – guide étape par étape](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

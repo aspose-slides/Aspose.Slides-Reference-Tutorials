@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 PowerPoint 표의 셀을 병합하는 방법
 
 ## 소개
@@ -183,11 +178,3 @@ A5: 사용 `CellFormat` 개인화된 디자인을 위해 채우기 색상, 테�
 - **무료 체험:** [무료 체험판으로 시작하세요](https://releases.aspose.com/slides/net/)
 - **임시 면허:** [여기에서 요청하세요](https://purchase.aspose.com/temporary-license/)
 - **지원하다:** [Aspose 커뮤니티 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So entfernen Sie einen Knoten aus SmartArt in PowerPoint mit Python und Aspose.Slides
 
 In der heutigen schnelllebigen digitalen Welt ist die Erstellung effektiver Präsentationen für eine klare Kommunikation unerlässlich. Die Pflege dieser Präsentationen kann eine Herausforderung sein, insbesondere wenn präzise Anpassungen wie das Entfernen bestimmter Knoten aus SmartArt-Grafiken erforderlich sind. Dieses Tutorial führt Sie durch die Verwendung von Aspose.Slides für Python zum Entfernen eines bestimmten untergeordneten Knotens aus einem SmartArt-Objekt in Ihren PowerPoint-Folien.
@@ -138,11 +133,3 @@ Für weitere Informationen:
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Mit diesem umfassenden Leitfaden sind Sie bestens gerüstet, um Ihre PowerPoint-Präsentationen mit Aspose.Slides für Python zu optimieren. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

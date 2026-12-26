@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Datenbereich in Java-Folien festlegen
-
 
 ## Einführung in das Festlegen eines Datenbereichs in Java-Folien
 
@@ -105,11 +98,3 @@ Mithilfe der Aspose.Slides für Java-API können Sie auf bestimmte Folien und Fo
 ### Wo finde ich weitere Dokumentation und Beispiele für Aspose.Slides für Java?
 
 Ausführliche Dokumentation und Beispiele für Aspose.Slides für Java finden Sie auf der Aspose-Dokumentationswebsite: [Aspose.Slides für Java-API-Referenzen](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

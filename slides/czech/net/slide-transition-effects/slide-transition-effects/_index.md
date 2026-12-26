@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Efekty přechodů mezi snímky v Aspose.Slides
 
 # Efekty přechodů mezi snímky v Aspose.Slides
@@ -126,11 +120,3 @@ Máte dotazy nebo potřebujete podporu? Navštivte fórum Aspose.Slides: [Podpor
 
 ### Je k dispozici bezplatná zkušební verze Aspose.Slides pro .NET?
    Ano, Aspose.Slides pro .NET si můžete vyzkoušet stažením bezplatné zkušební verze z tohoto odkazu: [Bezplatná zkušební verze](https://releases.aspose.com/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

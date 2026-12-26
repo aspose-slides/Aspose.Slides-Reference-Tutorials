@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET का उपयोग करके PowerPoint चार्ट लेबल को अनुकूलित करें: एक व्यापक गाइड
 
 ## परिचय
@@ -170,11 +165,3 @@ Aspose.Slides .NET संभावनाओं की एक विस्तृ�
 - **सहायता**अतिरिक्त सहायता के लिए, चर्चा में शामिल हों [एस्पोज फोरम](https://forum.aspose.com/c/slides/11).
 
 आज ही गतिशील और आकर्षक प्रस्तुतियाँ बनाने की अपनी यात्रा शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

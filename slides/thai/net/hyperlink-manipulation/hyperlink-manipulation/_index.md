@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการไฮเปอร์ลิงก์ใน Aspose.Slides
-
 
 ไฮเปอร์ลิงก์เป็นองค์ประกอบสำคัญในงานนำเสนอ เนื่องจากช่วยให้สามารถนำทางระหว่างสไลด์หรือเข้าถึงแหล่งข้อมูลภายนอกได้อย่างสะดวก Aspose.Slides สำหรับ .NET นำเสนอฟีเจอร์อันทรงพลังสำหรับการเพิ่มและลบไฮเปอร์ลิงก์ในสไลด์งานนำเสนอของคุณ ในบทช่วยสอนนี้ เราจะแนะนำคุณเกี่ยวกับกระบวนการจัดการไฮเปอร์ลิงก์โดยใช้ Aspose.Slides สำหรับ .NET เราจะครอบคลุมถึงการเพิ่มไฮเปอร์ลิงก์ในสไลด์และการลบไฮเปอร์ลิงก์ออกจากสไลด์ มาเริ่มกันเลย!
 
@@ -129,11 +122,3 @@ Aspose.Slides สำหรับ .NET นำเสนอฟีเจอร์ม
 
 ### ฉันจะขอใบอนุญาตชั่วคราวสำหรับ Aspose.Slides ได้อย่างไร
 หากคุณต้องการใบอนุญาตชั่วคราวสำหรับ Aspose.Slides คุณสามารถรับได้ [ที่นี่](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

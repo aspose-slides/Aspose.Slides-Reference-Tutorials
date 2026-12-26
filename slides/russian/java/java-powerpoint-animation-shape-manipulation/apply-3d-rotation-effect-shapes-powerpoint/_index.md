@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Применение эффекта 3D-вращения к фигурам в PowerPoint
 
 ## Введение
@@ -92,11 +86,3 @@ Aspose.Slides для Java — это мощный API для программн�
 Вы можете посетить [форум поддержки](https://forum.aspose.com/c/slides/11) за помощь и обсуждение любых вопросов.
 ### Могу ли я использовать Aspose.Slides для Java в коммерческих проектах?
 Да, но вам нужно купить лицензию. Вы можете купить ее на [страница покупки](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

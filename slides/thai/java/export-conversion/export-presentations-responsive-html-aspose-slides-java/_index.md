@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การส่งออกงานนำเสนอ PowerPoint เป็น HTML ที่ตอบสนองได้โดยใช้ Aspose.Slides สำหรับ Java
 
 ## การแนะนำ
@@ -176,11 +171,3 @@ public class ExportToHTMLWithResponsiveLayout {
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 ด้วยคู่มือที่ครอบคลุมนี้ คุณจะพร้อมสำหรับการส่งออกงานนำเสนอของคุณเป็นรูปแบบ HTML ที่ตอบสนองได้ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

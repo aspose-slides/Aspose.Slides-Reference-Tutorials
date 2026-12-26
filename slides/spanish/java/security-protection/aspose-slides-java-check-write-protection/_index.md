@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guía completa: Implementación de comprobaciones de protección contra escritura en presentaciones mediante Aspose.Slides Java
 
 ## Introducción
@@ -171,12 +166,3 @@ Ya aprendiste a comprobar la protección contra escritura de una presentación c
    Puede agregarlo como una dependencia de Maven o Gradle, o descargar los archivos JAR directamente desde su página de lanzamientos.
 3. **¿Puedo comprobar la protección de contraseña en las acciones de abrir y guardar por separado?**  
    Sí, usar `IPresentationInfo` para contraseñas abiertas y `IProtectionManager` para administrar la protección contra escritura relacionada con el guardado.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

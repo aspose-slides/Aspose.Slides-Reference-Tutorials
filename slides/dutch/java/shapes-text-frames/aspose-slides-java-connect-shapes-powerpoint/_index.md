@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java onder de knie krijgen: vormen verbinden in PowerPoint
 
 **Invoering**
@@ -156,11 +151,3 @@ A5: Zorg ervoor dat het bestandspad correct is en controleer of er tijdens de op
 - **Gratis proefperiode**: Begin met een gratis proefperiode bij [Aspose-downloads](https://releases.aspose.com/slides/java/).
 - **Tijdelijke licentie**: Vraag het aan via [deze link](https://purchase.aspose.com/temporary-license/).
 - **Steun**: Krijg hulp van de community op [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

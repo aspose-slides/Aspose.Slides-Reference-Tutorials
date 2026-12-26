@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Truy cập và thao tác Slide
 
 ## Giới thiệu:
@@ -52,11 +46,3 @@ Tìm hiểu cách điều chỉnh vị trí slide trong bài thuyết trình b�
 Tìm hiểu cách xóa slide PowerPoint từng bước bằng Aspose.Slides cho .NET. Hướng dẫn của chúng tôi cung cấp hướng dẫn rõ ràng và mã nguồn đầy đủ để giúp bạn xóa slide theo chỉ mục tuần tự.
 ### [Xóa Slide qua Tham chiếu](./remove-slide-using-reference/)
 Tìm hiểu cách xóa slide theo chương trình trong bản trình bày PowerPoint bằng Aspose.Slides cho .NET. Đơn giản hóa thao tác trình bày với hướng dẫn từng bước này.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

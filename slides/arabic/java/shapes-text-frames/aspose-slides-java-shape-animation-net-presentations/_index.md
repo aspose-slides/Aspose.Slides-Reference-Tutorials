@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Slides لـ Java: إنشاء الأشكال وتحريكها في عروض .NET التقديمية
 
 أهلاً بكم في هذا الدليل الشامل، حيث نتعمق في الميزات القوية لبرنامج Aspose.Slides لجافا، مع التركيز على إنشاء الأشكال وتحريكها في عروضكم التقديمية. سواء كنتم تُعدّون عرضاً تقديمياً تجارياً أو تُصمّمون عرض شرائح تعليمياً، فإن إتقان هذه الوظائف يُحسّن إنتاجيتكم بشكل ملحوظ.
@@ -188,11 +183,3 @@ A3: تتوفر التنزيلات المباشرة إذا كنت تفضل ذلك
 - **نسخة تجريبية مجانية:** [ابدأ الآن](https://releases.aspose.com/slides/java/)
 - **رخصة مؤقتة:** [تقدم هنا](https://purchase.aspose.com/temporary-license/)
 - **يدعم:** [منتدى أسبوزي](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

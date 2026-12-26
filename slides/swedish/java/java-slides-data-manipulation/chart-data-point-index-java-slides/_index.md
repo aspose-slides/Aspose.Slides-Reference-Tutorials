@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagramdatapunktindex i Java-bilder
-
 
 ## Introduktion till diagramdatapunktindex i Java-presentationer
 
@@ -106,11 +99,3 @@ Du kan exportera en PowerPoint-presentation med diagram till olika format, till 
 ### Var kan jag hitta fler exempel och dokumentation för Aspose.Slides för Java?
 
 Du hittar omfattande exempel och dokumentation för Aspose.Slides för Java på Asposes dokumentationswebbplats. [här](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

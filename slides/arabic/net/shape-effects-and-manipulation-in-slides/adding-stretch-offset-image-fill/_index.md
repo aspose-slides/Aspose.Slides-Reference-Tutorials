@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة إزاحة التمدد لملء الصور في عروض PowerPoint التقديمية
 
 ## مقدمة
@@ -79,11 +73,3 @@ pres.Save(dataDir + "AddStretchOffsetForImageFill_out.pptx", SaveFormat.Pptx);
 راجع إلى [التوثيق](https://reference.aspose.com/slides/net/) لمزيد من المعلومات التفصيلية.
 ### هل يمكنني شراء Aspose.Slides لـ .NET؟
 نعم يمكنك شراء المنتج [هنا](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

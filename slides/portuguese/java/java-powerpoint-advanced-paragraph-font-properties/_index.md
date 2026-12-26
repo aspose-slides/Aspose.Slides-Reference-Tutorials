@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Propriedades avançadas de parágrafo e fonte do PowerPoint em Java
 
 ## Introdução
@@ -43,11 +37,3 @@ Aprenda a adicionar marcadores de imagem personalizados aos slides do PowerPoint
 Aprenda como obter o retângulo de porção no PowerPoint usando o Aspose.Slides para Java com este tutorial detalhado e passo a passo. Perfeito para desenvolvedores Java.
 ### [Renderizar com fonte fallback no Java PowerPoint](./render-with-fallback-font-java-powerpoint/)
 Aprenda a renderizar texto com fontes alternativas em apresentações do PowerPoint em Java usando o Aspose.Slides. Siga este guia passo a passo para uma implementação perfeita.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -67,11 +67,6 @@ url: /ko/java/charts-graphs/aspose-slides-java-chart-creation-dotnet/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET에서 Aspose.Slides for Java를 사용하여 차트 만들기
 
 ## 소개
@@ -362,17 +357,8 @@ A: 아니요, Aspose.Slides for Java .NET 래퍼가 타입 변환을 자동으�
 **테스트 환경:** Aspose.Slides for Java 25.4  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.Slides를 사용하여 .NET 프레젠테이션에 차트 삽입 및 효과적인 데이터 시각화 방법](/slides/net/charts-graphs/embed-charts-net-presentations-aspose-slides/)
 - [Aspose.Slides for .NET을 사용하여 차트 데이터 소스 유형 가져오기 - 차트 및 그래프](/slides/net/charts-graphs/retrieve-chart-data-source-aspose-slides-dotnet/)
 - [Aspose.Slides .NET으로 차트 시리즈 생성 및 조작 마스터 - 효과적인 데이터 시각화](/slides/net/charts-graphs/create-manipulate-chart-series-aspose-slides-net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Cột vào Hộp Văn bản với Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -90,11 +84,3 @@ Bạn có thể xin giấy phép tạm thời [đây](https://purchase.aspose.co
 Không, Aspose.Slides không yêu cầu phải cài đặt Microsoft Office trên máy.
 ### Tôi có thể tìm thêm tài liệu về Aspose.Slides cho Java ở đâu?
 Tài liệu chi tiết có sẵn [đây](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

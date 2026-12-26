@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mở khóa PPT được bảo vệ bằng mật khẩu với Aspose.Slides trong Python: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -145,11 +140,3 @@ Khám phá thêm nhiều tính năng của Aspose.Slides bằng cách tìm hiể
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Hướng dẫn toàn diện này cung cấp mọi thứ bạn cần để tận dụng Aspose.Slides for Python một cách hiệu quả, giúp việc xử lý các bài thuyết trình được bảo vệ bằng mật khẩu trở nên dễ dàng hơn bao giờ hết.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

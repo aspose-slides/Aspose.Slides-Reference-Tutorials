@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint에서 단락 들여쓰기 설정
 
 ## 소개
@@ -93,11 +87,3 @@ Java용 Aspose.Slides는 PowerPoint 프레젠테이션을 프로그래밍 방식
 네, 무료 체험판을 받으실 수 있습니다. [여기](https://releases.aspose.com/).
 ### Java용 Aspose.Slides에 대한 지원은 어디에서 받을 수 있나요?
 커뮤니티 포럼에서 지원을 받을 수 있습니다. [여기](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

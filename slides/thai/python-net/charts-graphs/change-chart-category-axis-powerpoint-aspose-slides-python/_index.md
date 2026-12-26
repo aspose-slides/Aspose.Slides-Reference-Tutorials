@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเปลี่ยนแกนหมวดหมู่แผนภูมิใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Python: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -160,11 +155,3 @@ presentation.save(out_dir + "charts_change_chart_category_axis_out.pptx", slides
 - **ซื้อใบอนุญาต:** [ซื้อเลย](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว:** [เริ่มต้นที่นี่](https:-/releases.aspose.com/slides/python-net/) / [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มการสนับสนุน:** [การสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

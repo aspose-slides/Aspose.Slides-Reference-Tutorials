@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestione di testo e paragrafi in Java PowerPoint
 
 ## Introduzione
@@ -63,11 +57,3 @@ Scopri come aggiungere elenchi puntati ai paragrafi nelle diapositive di PowerPo
 Scopri come impostare i rientri dei paragrafi nelle diapositive di PowerPoint tramite codice utilizzando Aspose.Slides per Java. Migliora la formattazione delle tue presentazioni senza sforzo.
 ### [Allineare i paragrafi in PowerPoint utilizzando Java](./align-paragraphs-powerpoint-java/)
 Scopri come allineare i paragrafi nelle presentazioni di PowerPoint utilizzando Aspose.Slides per Java. Segui la nostra guida passo passo per una formattazione precisa.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

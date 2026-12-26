@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دليل خطوة بخطوة لإنشاء العروض التقديمية وتصميمها باستخدام Aspose.Slides لـ Java
 
 ## مقدمة
@@ -228,11 +223,3 @@ public class SavePresentation {
 1. **إنشاء التقارير تلقائيًا**:إنشاء التقارير وتوزيعها تلقائيًا باستخدام البيانات الديناميكية.
 2. **الأدوات التعليمية**:تطوير التطبيقات التي تولد عروض تقديمية مخصصة للأغراض التعليمية.
 3. **الحملات التسويقية**:تصميم عروض تقديمية جذابة بصريًا لدعم جهود التسويق.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

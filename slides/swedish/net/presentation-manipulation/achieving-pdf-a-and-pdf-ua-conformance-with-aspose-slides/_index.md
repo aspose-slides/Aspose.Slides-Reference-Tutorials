@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uppnå PDF/A- och PDF/UA-kompatibilitet med Aspose.Slides
-
 
 ## Introduktion
 
@@ -135,11 +128,3 @@ För att säkerställa tillgänglighet i PDF/UA-dokument kan du använda Aspose.
 ### Är PDF/UA-kompatibilitet nödvändigt för alla dokument?
 
 PDF/UA-efterlevnad är särskilt viktig för dokument som är avsedda att vara tillgängliga för användare med funktionsnedsättningar. Nödvändigheten av PDF/UA-efterlevnad beror dock på de specifika kraven hos din målgrupp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

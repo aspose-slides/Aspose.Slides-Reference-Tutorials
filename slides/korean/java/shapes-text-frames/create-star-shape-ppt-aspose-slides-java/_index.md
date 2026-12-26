@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides를 사용하여 PowerPoint에서 사용자 지정 별 모양 만들기
 ## 소개
 시각적으로 매력적인 파워포인트 프레젠테이션을 만들려면 시선을 사로잡고 메시지를 효과적으로 전달하는 사용자 지정 도형을 사용하는 경우가 많습니다. Java를 사용하여 슬라이드에 독특한 별 모양의 경로를 추가하고 싶다면, 이 튜토리얼에서 강력한 Aspose.Slides 라이브러리를 활용하여 그 과정을 안내해 드립니다.
@@ -164,11 +159,3 @@ A3: 슬라이드를 반복합니다. `pres.getSlides()` 별 모양이 필요한 
 
 **Q4: 별 모양의 색상을 어떻게 바꿀 수 있나요?**
 A4: 모양을 만든 후 Aspose.Slides의 채우기 형식 설정을 사용하여 색상과 스타일을 사용자 정의합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ελέγξτε την προστασία PPT με το Aspose.Slides για .NET: Ένας πλήρης οδηγός
 
 Κατά την ασφάλεια των παρουσιάσεων, η επαλήθευση της προστασίας τους είναι ζωτικής σημασίας. Είτε χειρίζεστε ευαίσθητα επαγγελματικά δεδομένα είτε προσωπικά έργα, η γνώση του τρόπου ελέγχου της προστασίας αρχείων PowerPoint μπορεί να είναι ζωτικής σημασίας. Αυτός ο οδηγός εξερευνά τη χρήση της βιβλιοθήκης Aspose.Slides για .NET για την επαλήθευση της προστασίας παρουσιάσεων με `IPresentationInfo` και περισσότερα.
@@ -160,11 +155,3 @@ if (presentationInfo.IsPasswordProtected)
 - **Υποστήριξη**: [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Η εφαρμογή αυτών των λειτουργιών ενισχύει την ασφάλεια της εφαρμογής σας και σας παρέχει ηρεμία κατά τη διαχείριση ευαίσθητων αρχείων PowerPoint.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PythonでAspose.Slidesを使用してPowerPointドキュメントのプロパティにアクセスして表示する方法
 
 ## 導入
@@ -163,11 +158,3 @@ Aspose.Slides を使用する場合は、次のヒントを考慮してくださ
 - **無料トライアル**無料トライアルで始めましょう [Asposeのリリースページ](https://releases.aspose.com/slides/python-net/)
 - **一時ライセンス**一時ライセンスを取得する [ここ](https://purchase.aspose.com/temporary-license/)
 - **サポート**ヘルプが必要な場合は、 [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

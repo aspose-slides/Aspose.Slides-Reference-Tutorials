@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Set Headers and Footers in Notes Slides Using Aspose.Slides for .NET
 ## Introduction
 Do you need to set headers, footers, slide numbers, or date and time consistently across all slides in a presentation? With Aspose.Slides for .NET, this task becomes seamless. This tutorial guides you through configuring your master notes slide header and footer using C#. Whether preparing business reports or educational materials, mastering these features saves significant time.
@@ -145,11 +140,3 @@ For further reading and tools:
 - [Support Forum](https://forum.aspose.com/c/slides/11)
 
 With these resources, you're well-equipped to dive deeper into Aspose.Slides for .NET and unleash its full potential in your projects. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een presentatie opslaan zonder een nieuwe miniatuur te genereren met Aspose.Slides voor .NET
 
 ## Invoering
@@ -155,11 +150,3 @@ Voor meer informatie en ondersteuning:
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Door deze bronnen te verkennen, kunt u uw begrip verdiepen en Aspose.Slides optimaal benutten. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

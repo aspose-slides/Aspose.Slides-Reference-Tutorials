@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python 마스터하기: PowerPoint PPT에 이미지 글머리 기호를 추가하는 방법
 
 ## 소개
@@ -184,11 +179,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/modified_slide.pptx", slides.export.Sav
 - **임시 면허:** [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 
 이러한 자료와 가이드를 활용하면 더욱 역동적이고 시각적으로 매력적인 프레젠테이션을 만드는 데 큰 도움이 될 것입니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Importez efficacement des tableaux PDF dans PowerPoint à l'aide d'Aspose.Slides .NET
 
 ## Introduction
@@ -159,11 +154,3 @@ Vous maîtrisez désormais l'importation de PDF avec tableaux dans PowerPoint gr
 - [Forum d'assistance](https://forum.aspose.com/c/slides/11)
 
 Commencez à automatiser vos conversions PDF en PowerPoint dès aujourd'hui et découvrez l'augmentation de votre productivité par vous-même !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

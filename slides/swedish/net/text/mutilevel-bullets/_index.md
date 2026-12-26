@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa flernivåpunkter i PowerPoint med Aspose.Slides
 
 Aspose.Slides för .NET tillhandahåller ett kraftfullt API för att skapa och manipulera PowerPoint-presentationer programmatiskt. Det här exemplet visar hur man skapar en presentation med punktlistor i flera nivåer, hur man lägger till en automatisk form med en textram och formaterar stycken med olika punktformat och indenteringsnivåer. Du kan enkelt skapa hierarkiskt innehåll med anpassade punktsymboler för varje indenteringsnivå, perfekt för att skapa strukturerade och professionella presentationer utan att Microsoft PowerPoint behöver installeras.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/mutilevel-bullets" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanvisningar
 
 1. Installera via NuGet-pakethanteraren:
@@ -47,11 +36,3 @@ Aspose.Slides för .NET tillhandahåller ett kraftfullt API för att skapa och m
 
 - [Aspose.Slides för .NET-dokumentation](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides för .NET API-referens](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

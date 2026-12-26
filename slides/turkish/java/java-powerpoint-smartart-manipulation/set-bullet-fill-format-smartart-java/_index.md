@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak SmartArt'ta Madde İşareti Doldurma Biçimini Ayarlama
 
 ## giriiş
@@ -79,11 +73,3 @@ Aspose.Slides, düzen, stil, içerik ve daha fazlası dahil olmak üzere SmartAr
 Evet, Aspose.Slides'ın özelliklerini ücretsiz denemeyle keşfedebilirsiniz. Bunu şuradan indirin: [web sitesi](https://releases.aspose.com/slides/java/) ve keşfetmeye başlayın.
 ### Aspose.Slides for Java desteğini nerede bulabilirim?
 Herhangi bir soru veya yardım için Aspose.Slides forumunu ziyaret edebilirsiniz. [bu bağlantı](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

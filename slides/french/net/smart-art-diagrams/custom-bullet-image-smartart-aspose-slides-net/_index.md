@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment implémenter une image de puce personnalisée dans SmartArt avec Aspose.Slides pour .NET
 
 ## Introduction
@@ -167,11 +162,3 @@ En suivant ce guide, vous avez réussi à personnaliser un nœud SmartArt avec u
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
 
 Exploitez la puissance d'Aspose.Slides pour .NET pour créer des présentations percutantes et communiquer efficacement votre message. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

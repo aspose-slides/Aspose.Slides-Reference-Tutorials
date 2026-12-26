@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eingebettete Schriftarten in Java PowerPoint verwalten
 
 ## Einführung
@@ -112,11 +106,3 @@ Aspose.Slides für Java ist mit JDK 8 und späteren Versionen kompatibel.
 Durch die Verwaltung eingebetteter Schriftarten wird sichergestellt, dass Ihre Präsentationen auf verschiedenen Geräten und Plattformen einheitlich aussehen. Außerdem trägt die Entfernung unnötiger Schriftarten zur Reduzierung der Dateigröße bei.
 ### Wo erhalte ich Support für Aspose.Slides für Java?
 Unterstützung erhalten Sie von der [Aspose.Slides-Supportforum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

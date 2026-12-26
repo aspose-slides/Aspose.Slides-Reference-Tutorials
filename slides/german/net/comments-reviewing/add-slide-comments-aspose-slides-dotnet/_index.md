@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So fügen Sie Folienkommentare in PowerPoint mit Aspose.Slides für .NET hinzu
 
 ## Einführung
@@ -181,11 +176,3 @@ Entdecken Sie weitere Ressourcen, um Ihre Kenntnisse von Aspose.Slides für .NET
 - **Kaufoptionen**: [Aspose.Slides kaufen](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion und temporäre Lizenz**: [Kostenlos testen](https://releases.aspose.com/slides/net/), [Holen Sie sich eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum**: Treten Sie in den [Aspose-Supportforen] mit der Community in Kontakt
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

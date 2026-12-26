@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment enregistrer de grandes présentations PowerPoint en Python avec Aspose.Slides en mode ZIP64
 
 ## Introduction
@@ -160,11 +155,3 @@ Prêt à l'essayer ? Implémentez la solution dans votre prochain projet et pro
 - **Soutien:** Rejoignez la discussion et demandez de l'aide sur le [Forum Aspose](https://forum.aspose.com/c/slides/11).
 
 Adoptez dès aujourd’hui la puissance d’Aspose.Slides dans vos projets Python et transformez votre façon de gérer les présentations PowerPoint !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

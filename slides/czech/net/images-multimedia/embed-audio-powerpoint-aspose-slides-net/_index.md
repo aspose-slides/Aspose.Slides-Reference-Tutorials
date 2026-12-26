@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vložit zvuk do slidů PowerPointu pomocí Aspose.Slides .NET: Kompletní průvodce
 
 ## Zavedení
@@ -176,11 +171,3 @@ Chcete-li si své dovednosti dále rozšířit, experimentujte s dalšími multi
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
 
 Dodržováním tohoto komplexního průvodce jste nyní vybaveni k využití Aspose.Slides pro .NET ve svých projektech a k vytváření pohlcujících prezentací v PowerPointu. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

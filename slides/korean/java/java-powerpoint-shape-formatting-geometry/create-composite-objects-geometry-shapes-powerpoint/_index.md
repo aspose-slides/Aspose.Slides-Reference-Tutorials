@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 기하 도형에서 복합 객체 만들기
 
 ## 소개
@@ -103,11 +97,3 @@ Maven을 사용하여 설치하거나 JAR 파일을 다운로드할 수 있습�
 네, 무료 평가판을 다운로드할 수 있습니다. [여기](https://releases.aspose.com/).
 ### 더 많은 문서와 지원은 어디에서 찾을 수 있나요?
 확인해 보세요 [선적 서류 비치](https://reference.aspose.com/slides/java/) 그리고 [지원 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

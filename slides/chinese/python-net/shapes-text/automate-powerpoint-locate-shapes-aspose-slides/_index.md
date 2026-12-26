@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 自动化 PowerPoint：使用 Aspose.Slides for Python 定位和操作幻灯片中的形状
 
 ## 介绍
@@ -174,12 +169,3 @@ def find_shape_in_slide(presentation_path, slide_index=0):
 - [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 
 本教程旨在帮助您使用 Python 实现 PowerPoint 演示文稿的自动化。祝您编程愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides Java 掌握 PowerPoint 演示文稿中的行距
 
 ## 介绍
@@ -142,11 +137,3 @@ A5：监控内存使用情况，优化一次加载的幻灯片数量，并确保
 - **下载**：从获取最新的库版本 [Aspose.Slides 发布](https://releases。aspose.com/slides/java/).
 - **购买**：了解更多购买选项 [购买 Aspose.Slides](https://purchase。aspose.com/buy).
 - **免费试用和临时许可证**：通过访问以下网址使用临时许可证测试功能 [临时执照](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

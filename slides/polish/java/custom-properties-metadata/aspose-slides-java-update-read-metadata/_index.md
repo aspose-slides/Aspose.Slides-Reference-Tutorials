@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanuj metadane prezentacji za pomocą Aspose.Slides Java
 
 ## Wstęp
@@ -166,11 +161,3 @@ A5: Tak, obsługuje wiele formatów, w tym pliki PDF i obrazy. Sprawdź dokument
 - **Zakup**: [Kup Aspose.Slides](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna**: [Zacznij od bezpłatnego okresu próbnego](https://releases.aspose.com/slides/java/)
 - **Licencja tymczasowa**: [Uzyskaj tymczasową licencję](https://secure.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

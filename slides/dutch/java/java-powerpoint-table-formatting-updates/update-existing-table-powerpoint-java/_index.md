@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bestaande tabel in PowerPoint bijwerken met Java
 
 ## Invoering
@@ -100,11 +94,3 @@ Ja, met Aspose.Slides kunt u rijen en kolommen toevoegen of verwijderen met behu
 Ja, Aspose.Slides ondersteunt meerdere programmeertalen, waaronder .NET, Python en C++.
 ### Hoe krijg ik een tijdelijke licentie voor Aspose.Slides?
 U kunt een tijdelijke vergunning verkrijgen bij de [Aspose-aankooppagina](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

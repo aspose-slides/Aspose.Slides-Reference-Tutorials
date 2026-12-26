@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opciones de renderizado en PowerPoint
 
 ## Introducción
@@ -83,11 +77,3 @@ Sí, puedes controlar cómo se manejan las animaciones durante el proceso de ren
 ¡Por supuesto! Aspose.Slides te permite configurar fondos personalizados para las diapositivas antes de renderizarlas.
 ### ¿Hay alguna forma de convertir diapositivas directamente a un documento PDF?
 Sí, Aspose.Slides proporciona una funcionalidad para convertir directamente presentaciones de PowerPoint a archivos PDF con alta fidelidad.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

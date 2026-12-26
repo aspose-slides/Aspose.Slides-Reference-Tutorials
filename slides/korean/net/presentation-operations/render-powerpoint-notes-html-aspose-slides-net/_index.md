@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 PowerPoint 프레젠테이션 노트를 HTML로 변환
 ## 소개
 Aspose.Slides .NET을 사용하면 PowerPoint 프레젠테이션과 첨부된 노트를 쉽게 공유할 수 있는 HTML 형식으로 변환하는 것이 간단합니다. 이 포괄적인 가이드는 프레젠테이션 슬라이드와 노트를 렌더링하고 .pptx 파일을 HTML 문서로 쉽게 변환하는 방법을 안내합니다.
@@ -117,11 +112,3 @@ Aspose.Slides를 사용할 때 애플리케이션을 최적화하면 성능이 �
 - **무료 체험**: [시작하기](https://releases.aspose.com/slides/net/)
 - **임시 면허**: [여기에서 요청하세요](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼**: [Aspose 커뮤니티 도움말](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

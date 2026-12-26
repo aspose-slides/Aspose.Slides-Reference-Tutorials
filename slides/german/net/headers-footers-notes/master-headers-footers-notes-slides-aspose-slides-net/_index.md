@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So legen Sie Kopf- und Fußzeilen in Notizenfolien mit Aspose.Slides für .NET fest
 ## Einführung
 Müssen Sie Kopf- und Fußzeilen, Foliennummern oder Datum und Uhrzeit für alle Folien einer Präsentation einheitlich festlegen? Mit Aspose.Slides für .NET wird diese Aufgabe zum Kinderspiel. Dieses Tutorial führt Sie durch die Konfiguration der Kopf- und Fußzeilen Ihrer Master-Notizenfolien mit C#. Ob bei der Erstellung von Geschäftsberichten oder Schulungsmaterialien – die Beherrschung dieser Funktionen spart Ihnen viel Zeit.
@@ -140,11 +135,3 @@ Weitere Informationen und Tools:
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
 
 Mit diesen Ressourcen sind Sie bestens gerüstet, um tiefer in Aspose.Slides für .NET einzutauchen und das volle Potenzial in Ihren Projekten auszuschöpfen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

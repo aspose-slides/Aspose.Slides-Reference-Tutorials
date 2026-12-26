@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में चार्ट के लिए फ़ॉन्ट गुण
-
 
 ## जावा स्लाइड्स में चार्ट के लिए फ़ॉन्ट गुणों का परिचय
 
@@ -110,11 +103,3 @@ finally
 ### मैं विशिष्ट चार्ट तत्वों के लिए फ़ॉन्ट गुण कैसे अनुकूलित करूं?
 
 विशिष्ट चार्ट तत्वों, जैसे अक्ष लेबल या लेजेंड टेक्स्ट, के लिए फ़ॉन्ट गुणों को अनुकूलित करने के लिए, आप उन तत्वों तक पहुँच सकते हैं और ऊपर दिखाए गए समान तरीकों का उपयोग करके उनके फ़ॉन्ट गुणों को सेट कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

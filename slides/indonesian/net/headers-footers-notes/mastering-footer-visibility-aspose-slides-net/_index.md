@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Visibilitas Footer Utama di PowerPoint Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -186,11 +181,3 @@ Kami menganjurkan Anda untuk mencoba menerapkan solusi ini dalam proyek Anda sen
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Dengan sumber daya ini, Anda siap untuk mulai menyempurnakan presentasi PowerPoint Anda menggunakan Aspose.Slides for .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

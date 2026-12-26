@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να μετατρέψετε PPTX σε PDF χρησιμοποιώντας το Aspose.Slides για .NET: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -153,11 +148,3 @@ loadedPresentation.Save("YOUR_OUTPUT_DIRECTORY/saved_output.pdf", SaveFormat.Pdf
 - [Δωρεάν δοκιμή και προσωρινές άδειες χρήσης](https://releases.aspose.com/slides/net/)
 
 Ακολουθώντας αυτόν τον οδηγό, είστε πλήρως εξοπλισμένοι για να ξεκινήσετε τη μετατροπή παρουσιάσεων χρησιμοποιώντας το Aspose.Slides για .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

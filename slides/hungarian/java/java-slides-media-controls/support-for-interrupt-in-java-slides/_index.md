@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Interrupt támogatás Java Slides-ben
 
 # Bevezetés az Interrupt támogatásába Java diákban az Aspose.Slides for Java segítségével
@@ -141,11 +135,3 @@ A megszakításkezelés különösen hasznos olyan helyzetekben, amikor nagymér
 ### Hol találok további forrásokat és dokumentációt az Aspose.Slides for Java-hoz?
 
 Átfogó dokumentációt, oktatóanyagokat és példákat talál az Aspose.Slides for Java alkalmazáshoz a következő címen: [Aspose weboldal](https://reference.aspose.com/slides/java/)Ezenkívül az Aspose ügyfélszolgálatához is fordulhat segítségért az Ön konkrét felhasználási esetével kapcsolatban.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

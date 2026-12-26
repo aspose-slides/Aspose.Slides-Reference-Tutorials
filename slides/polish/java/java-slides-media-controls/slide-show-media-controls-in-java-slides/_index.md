@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kontrolki multimediów pokazu slajdów w Java Slides
-
 
 ## Wprowadzenie do kontrolek multimediów pokazu slajdów w Java Slides
 
@@ -116,11 +109,3 @@ Aby automatycznie odtwarzać wideo po pojawieniu się slajdu, możesz ustawić `
 ### Czy istnieje sposób na dodanie napisów do filmów w Java Slides?
 
 Tak, możesz dodać napisy lub podpisy do filmów w Java Slides, dodając ramki tekstowe lub kształty do slajdu zawierającego film. Następnie możesz zsynchronizować tekst z odtwarzaniem filmu za pomocą ustawień czasu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

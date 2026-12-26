@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diagramadatok kinyerése PowerPointból az Aspose.Slides és a Python használatával
 
 ## Bevezetés
@@ -184,11 +179,3 @@ data += "GYIK frissítve."
 Ez az átfogó útmutató segít kihasználni az Aspose.Slides Pythonhoz készült verziójának erejét a diagramadatok hatékony kezeléséhez és kinyeréséhez. Jó kódolást!
 
 data += "Tartalomra optimalizált."
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

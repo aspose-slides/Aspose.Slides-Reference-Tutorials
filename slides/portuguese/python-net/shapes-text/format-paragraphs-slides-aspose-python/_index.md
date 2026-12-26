@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Formatar parágrafos em slides usando Aspose.Slides para Python
 
 ## Introdução
@@ -163,11 +158,3 @@ Como próximos passos, considere explorar outros recursos oferecidos pelo Aspose
 - **Fórum de Suporte**: [Suporte Aspose](https://forum.aspose.com/c/slides/11)
 
 Ao utilizar o Aspose.Slides para Python, você pode aprimorar suas apresentações com formatação de texto dinâmica e visualmente atraente. Experimente implementar esses recursos hoje mesmo para levar suas criações de slides a um novo patamar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 OLE 개체 프레임 계산 및 삭제
 
 현대 디지털 환경에서 효과적인 프레젠테이션 관리는 매우 중요합니다. 이 튜토리얼에서는 **Python용 Aspose.Slides** PowerPoint 프레젠테이션에서 OLE(개체 연결 및 포함) 프레임을 계산하고 삭제하여 콘텐츠 품질과 파일 성능을 모두 최적화합니다.
@@ -149,11 +144,3 @@ Python용 Aspose.Slides를 활용하면 프레젠테이션 관리 워크플로�
 - [Python용 Aspose.Slides 다운로드](https://releases.aspose.com/slides/python-net/)
 - [라이센스 구매](https://purchase.aspose.com/buy)
 - [무료 체험판 및 임시 라이센스](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

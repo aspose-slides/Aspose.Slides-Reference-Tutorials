@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java का उपयोग करके नोट्स के साथ स्लाइड थंबनेल बनाएं
 ## मुद्रण और रेंडरिंग
 ### चरण-दर-चरण मार्गदर्शिका
@@ -159,11 +154,3 @@ Aspose.Slides का उपयोग करते समय प्रदर्�
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 अपने जावा प्रोजेक्ट में Aspose.Slides को लागू करना शुरू करते समय अधिक विस्तृत जानकारी और सहायता के लिए इन संसाधनों का पता लगाने के लिए स्वतंत्र महसूस करें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

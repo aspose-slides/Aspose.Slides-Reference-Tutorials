@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้าง SmartArt ใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Python
 ## การแนะนำ
 เพิ่มประสิทธิภาพให้กับงานนำเสนอ PowerPoint ของคุณด้วยการเพิ่มกราฟิก SmartArt ที่น่าสนใจโดยใช้ Aspose.Slides สำหรับ Python คู่มือฉบับสมบูรณ์นี้จะแนะนำคุณเกี่ยวกับการสร้างและปรับแต่งรูปทรง SmartArt ซึ่งเหมาะสำหรับงานนำเสนอทางธุรกิจหรือการศึกษา
@@ -110,11 +105,3 @@ def create_smart_art_shape():
 - **ทดลองใช้งานฟรี**:ลองความสามารถต่างๆ พร้อมทดลองใช้งานฟรีได้ที่ [การเปิดตัว Aspose](https://releases-aspose.com/slides/python-net/).
 - **ใบอนุญาตชั่วคราว**:ยื่นขอใบอนุญาตชั่วคราวได้ทาง [ซื้อ Aspose](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน**:เข้าร่วมการสนทนาและขอความช่วยเหลือเกี่ยวกับ [ฟอรั่ม Aspose](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

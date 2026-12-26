@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ các hình dạng PowerPoint bằng Java với Aspose.Slides: Tạo và kết nối các hình dạng cho các bài thuyết trình động
 
 **Mở khóa sức mạnh của các bài thuyết trình động: Làm chủ việc tạo hình dạng và kết nối với Aspose.Slides cho Java**
@@ -184,11 +179,3 @@ Bây giờ bạn đã nắm vững những điều cơ bản về việc tạo v
 - [Dùng thử miễn phí](https://releases.aspose.com/slides/java/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

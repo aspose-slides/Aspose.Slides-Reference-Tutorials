@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Slide Presentasi dengan Aspose.Slides untuk .NET
 
 ## Membuat dan Mengonfigurasi Slide Presentasi dengan Aspose.Slides untuk .NET
@@ -185,11 +180,3 @@ Apa selanjutnya? Coba perluas fungsi ini dengan menambahkan tata letak slide yan
 - **[Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)**
 
 Manfaatkan kekuatan Aspose.Slides untuk .NET dan ubah cara Anda membuat presentasi hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

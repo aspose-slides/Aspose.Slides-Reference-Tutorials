@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint में अंतर्निहित गुणों तक पहुँचें
 
 ## परिचय
@@ -109,11 +103,3 @@ Aspose.Slides PowerPoint संस्करणों की एक विस्�
 हां, आप यहां पर व्यापक दस्तावेज पा सकते हैं और सहायता मंचों तक पहुंच सकते हैं। [Aspose वेबसाइट](https://reference.aspose.com/slides/java/).
 ### क्या Java के लिए Aspose.Slides का कोई परीक्षण संस्करण उपलब्ध है?
 हां, आप यहां से निःशुल्क परीक्षण संस्करण डाउनलोड कर सकते हैं [यहाँ](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

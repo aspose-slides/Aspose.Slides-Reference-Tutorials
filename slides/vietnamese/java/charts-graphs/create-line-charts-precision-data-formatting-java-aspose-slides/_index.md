@@ -60,11 +60,6 @@ url: /vi/java/charts-graphs/create-line-charts-precision-data-formatting-java-as
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách Định Dạng Nhãn Dữ Liệu Biểu Đồ cho Biểu Đồ Đường Chính Xác trong Java
 
 ## Giới thiệu
@@ -238,12 +233,3 @@ Bây giờ bạn đã có một **ví dụ biểu đồ đường Java** hoàn c
 - [Tạo biểu đồ đường với các điểm đánh dấu mặc định bằng Aspose.Slides cho Java](/slides/java/charts-graphs/create-line-charts-aspose-slides-java/)
 - [Tạo & Định dạng biểu đồ trong Java bằng Aspose.Slides: Hướng dẫn toàn diện](/slides/java/charts-graphs/create-format-charts-aspose-slides-java/)
 - [Cách thêm và cấu hình biểu đồ trong bản trình bày bằng Aspose.Slides cho Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

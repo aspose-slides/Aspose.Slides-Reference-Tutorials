@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تعيين ارتفاعات الخطوط المحلية في العروض التقديمية باستخدام Aspose.Slides لـ Python
 
 في عالمنا اليوم الذي يعتمد على العروض التقديمية، يُعدّ تخصيص الشرائح أمرًا بالغ الأهمية. سواء كنت تُقدّم عرضًا تقديميًا للمستثمرين أو تُقدّمه في مؤتمرات، فإن طريقة عرضك لا تقل أهمية عن موضوعك. وهنا يأتي دور... **Aspose.Slides لـ Python** يأتي دورنا، موفرين أدوات لإنشاء عروض تقديمية مبهرة بصريًا بسهولة. يرشدك هذا البرنامج التعليمي إلى كيفية ضبط ارتفاعات الخطوط المحلية ضمن إطارات النص باستخدام Aspose.Slides، وهي ميزة تضمن إبراز رسائلك الرئيسية.
@@ -139,11 +134,3 @@ A5: استخدم الحلقات للتكرار عبر مجموعات الشرا�
 - **شراء**:لشراء ترخيص، توجه إلى [صفحة شراء Aspose](https://purchase.aspose.com/buy).
 - **نسخة تجريبية مجانية**:ابدأ بفترة تجريبية مجانية في [تجارب مجانية لـ Aspose](https://releases.aspose.com/slides/python-net/).
 - **يدعم**:للاستفسارات أو الدعم، قم بزيارة [منتدى أسبوزي](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn thêm khung video bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -75,11 +69,3 @@ Chắc chắn rồi! Bạn có toàn quyền kiểm soát các tùy chọn phát
 Có, bạn có thể khám phá các khả năng của Aspose.Slides cho .NET bằng cách tải xuống phiên bản dùng thử [đây](https://releases.aspose.com/).
 ### Câu hỏi 5: Tôi có thể tìm thấy hỗ trợ cho Aspose.Slides cho .NET ở đâu?
 Đối với bất kỳ thắc mắc hoặc hỗ trợ nào, hãy truy cập [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

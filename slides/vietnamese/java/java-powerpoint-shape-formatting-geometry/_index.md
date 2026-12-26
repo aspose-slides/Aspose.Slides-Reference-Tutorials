@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định dạng hình dạng và hình học Java PowerPoint
 
 ## Giới thiệu
@@ -82,11 +76,3 @@ Tìm hiểu cách thu thập dữ liệu hiệu quả từ bản trình bày Pow
 Tìm hiểu cách lấy dữ liệu hiệu quả về hình dạng vát trong PowerPoint bằng Aspose.Slides for Java. Nâng cao bài thuyết trình của bạn bằng các hiệu ứng hình ảnh tuyệt đẹp.
 ### [Ẩn hình dạng trong PowerPoint](./hide-shapes-powerpoint/)
 Tìm hiểu cách ẩn hình dạng trong PowerPoint bằng Aspose.Slides for Java với hướng dẫn từng bước chi tiết của chúng tôi. Hoàn hảo cho các nhà phát triển Java ở mọi cấp độ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

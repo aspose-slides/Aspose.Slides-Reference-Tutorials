@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tùy chọn đánh dấu biểu đồ trên điểm dữ liệu trong Java Slides
-
 
 ## Giới thiệu về Tùy chọn đánh dấu biểu đồ trên Điểm dữ liệu trong Java Slides
 
@@ -162,11 +155,3 @@ Có, bạn có thể tùy chỉnh nhiều khía cạnh khác nhau của biểu �
 ### Tôi có thể truy cập tài liệu và tải xuống Aspose.Slides for Java ở đâu?
 
 Bạn có thể tìm thấy tài liệu tại [đây](https://reference.aspose.com/slides/java/) và tải xuống thư viện tại [đây](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

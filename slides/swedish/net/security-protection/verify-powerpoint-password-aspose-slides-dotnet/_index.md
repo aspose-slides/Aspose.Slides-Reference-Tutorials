@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man verifierar lösenord för PowerPoint-presentationer med Aspose.Slides för .NET
 
 ## Introduktion
@@ -164,11 +159,3 @@ A: Besök den officiella [Aspose-dokumentation](https://reference.aspose.com/sli
 - **Supportforum**: [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Försök att implementera dessa steg för att frigöra potentialen hos Aspose.Slides för .NET i dina projekt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

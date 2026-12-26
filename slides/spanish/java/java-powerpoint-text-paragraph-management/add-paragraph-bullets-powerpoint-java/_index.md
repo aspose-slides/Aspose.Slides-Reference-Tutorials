@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar viñetas de párrafo en PowerPoint usando Java
 
 ## Introducción
@@ -97,11 +91,3 @@ Sí, puedes aplicar estilos de viñetas únicos a diferentes diapositivas median
 Sí, Aspose.Slides es compatible con Java 11 y versiones superiores.
 ### ¿Dónde puedo encontrar más ejemplos y documentación?
 Visita [Documentación de Aspose.Slides para Java](https://reference.aspose.com/slides/java/) para guías completas y ejemplos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

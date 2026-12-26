@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-automatisering onder de knie krijgen in C#: een ellipsvorm toevoegen met Aspose.Slides .NET
 
 ## Invoering
@@ -163,11 +158,3 @@ Ontdek vervolgens de meer geavanceerde functies van Aspose.Slides door de uitgeb
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Ontdek deze bronnen om je kennis en vaardigheden met Aspose.Slides voor .NET te vergroten. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

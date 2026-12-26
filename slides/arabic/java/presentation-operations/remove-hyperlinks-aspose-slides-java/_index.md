@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إزالة الارتباطات التشعبية من عرض تقديمي في PowerPoint باستخدام Aspose.Slides Java
 
 ## مقدمة
@@ -169,11 +164,3 @@ A1: قم بتغليف الكود الخاص بك في كتل try-catch لإدا�
 - **منتدى الدعم:** انضم إلى المناقشات واحصل على المساعدة على [منتديات أسبوزي](https://forum.aspose.com/c/slides/11).
 
 استخدام Aspose.Slides لإدارة ملفات PowerPoint يُحسّن بشكل ملحوظ من قدراتك على التعامل مع المستندات. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

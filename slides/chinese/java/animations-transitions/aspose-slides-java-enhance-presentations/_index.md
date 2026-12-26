@@ -66,10 +66,6 @@ url: /zh/java/animations-transitions/aspose-slides-java-enhance-presentations/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 PowerPoint 中使用 Aspose.Slides for Java 绘制文本框架并创建表格
 
 ## 简介
@@ -312,10 +308,3 @@ A: API 会在调用 `pres.dispose()` 时流式传输数据并释放资源，这�
 - [Aspose.Slides for Java：PowerPoint 演示文稿中 PPTX 表格与文本操作精通](/slides/java/tables/aspose-slides-java-pptx-table-text-manipulation-guide/)
 - [如何使用 Aspose.Slides for Java 在 PowerPoint 中创建动态文本框](/slides/java/shapes-text-frames/dynamic-text-frames-powerpoint-aspose-slides-java/)
 - [使用 Aspose.Slides for Java 在文本框中添加列](/slides/java/java-powerpoint-text-box-manipulation/add-columns-in-text-frame/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

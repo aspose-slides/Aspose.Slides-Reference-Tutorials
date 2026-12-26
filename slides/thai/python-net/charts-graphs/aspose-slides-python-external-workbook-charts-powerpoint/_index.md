@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการใช้ Aspose.Slides ใน Python: สร้างแผนภูมิเวิร์กบุ๊กภายนอกใน PowerPoint
 
 ## การแนะนำ
@@ -186,11 +181,3 @@ def create_presentation_with_external_chart():
 
 5. **ฉันจะขอใบอนุญาตชั่วคราวเพื่อเข้าถึงคุณสมบัติเต็มรูปแบบได้อย่างไร**
    - เยี่ยม [หน้าใบอนุญาตชั่วคราวของ Aspose](https://purchase.aspose.com/temporary-license/) เพื่อขอหนึ่งรายการโดยให้เวลาเพิ่มเติมเพื่อประเมินความสามารถของผลิตภัณฑ์
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

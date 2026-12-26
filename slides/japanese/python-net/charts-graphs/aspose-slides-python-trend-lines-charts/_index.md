@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python をマスターする: プレゼンテーションのチャートにトレンドラインを追加する
 
 ## 導入
@@ -246,11 +241,3 @@ save_presentation_with_trend_lines()
 ### 結論
 
 このガイドでは、Aspose.Slides for Python を使用して、プレゼンテーション内のチャートにトレンドラインを作成およびカスタマイズする方法を学習しました。これらのテクニックは、データドリブンなスライドの視覚的な魅力と分析の深みを大幅に向上させます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere un collegamento ipertestuale alla casella di testo in PowerPoint utilizzando Java
 
 ## Introduzione
@@ -84,11 +78,3 @@ Puoi ottenere supporto dalla community Aspose [Qui](https://forum.aspose.com/c/s
 Sì, le licenze temporanee sono disponibili per l'acquisto [Qui](https://purchase.aspose.com/temporary-license/).
 ### Aspose.Slides è compatibile con altre librerie Java?
 Aspose.Slides si integra bene con varie librerie Java per una manipolazione completa di PowerPoint.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

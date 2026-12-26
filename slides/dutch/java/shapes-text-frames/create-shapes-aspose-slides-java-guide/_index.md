@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vormen maken met Aspose.Slides voor Java: een complete gids voor aangepast presentatieontwerp
 
 ## Invoering
@@ -194,11 +189,3 @@ Aangepaste vormen in presentaties kunnen verschillende doeleinden dienen:
 1. **Educatieve inhoud**: Verrijk leermateriaal met diagrammen en stroomdiagrammen.
 2. **Bedrijfsrapporten**: Maak boeiende dia's met unieke grafieken en datavisualisaties.
 3. **Creatief verhalen vertellen**: Gebruik aangepaste vormen om verhalen of concepten dynamisch te illustreren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

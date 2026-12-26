@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obter coordenadas retangulares de parágrafo em slides Java
-
 
 ## Introdução à recuperação de coordenadas retangulares de um parágrafo no Aspose.Slides para Java
 
@@ -120,11 +113,3 @@ Você pode encontrar mais exemplos de código e documentação detalhada para As
 ### Preciso de uma licença para usar o Aspose.Slides para Java?
 
 Sim, normalmente você precisa de uma licença válida para usar o Aspose.Slides para Java em um ambiente de produção. Você pode obter uma licença no site da Aspose. No entanto, eles podem oferecer uma versão de teste para fins de teste e avaliação.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

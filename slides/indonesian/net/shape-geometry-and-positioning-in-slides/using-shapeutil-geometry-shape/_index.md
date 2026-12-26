@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai Bentuk Geometri dengan ShapeUtil - Aspose.Slides .NET
 
 ## Perkenalan
@@ -96,11 +90,3 @@ Ya, Anda dapat menemukan uji coba gratis [Di Sini](https://releases.aspose.com/)
 Kunjungi forum dukungan komunitas [Di Sini](https://forum.aspose.com/c/slides/11).
 ### Bisakah saya membeli lisensi sementara untuk Aspose.Slides for .NET?
 Ya, Anda bisa mendapatkan lisensi sementara [Di Sini](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

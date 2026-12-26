@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java を使用して特定のコンプライアンスに準拠しながら PowerPoint を PDF に変換する方法
 
 今日のデジタル環境において、PowerPointプレゼンテーション（PPTX）をユニバーサルアクセス可能なPDF形式に変換することは不可欠です。コンプライアンスやプラットフォーム間の互換性を確保したい場合でも、このガイドでは、Aspose.Slides for Javaを使用してPPTXファイルを準拠したPDFに変換する方法を説明します。
@@ -171,11 +166,3 @@ Aspose.Slides for Java を使用して、PowerPoint プレゼンテーション�
 - **無料トライアル**https://releases.aspose.com/slides/java/
 - **一時ライセンス**https://purchase.aspose.com/temporary-license/
 - **サポート**https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

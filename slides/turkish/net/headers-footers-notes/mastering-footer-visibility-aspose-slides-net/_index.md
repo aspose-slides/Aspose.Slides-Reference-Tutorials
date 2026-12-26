@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak PowerPoint'te Ana Altbilgi Görünürlüğü
 
 ## giriiş
@@ -186,11 +181,3 @@ Bu çözümleri kendi projelerinizde uygulamaya çalışmanızı öneririz. Aspo
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu kaynaklarla, Aspose.Slides for .NET kullanarak PowerPoint sunumlarınızı geliştirmeye başlamak için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

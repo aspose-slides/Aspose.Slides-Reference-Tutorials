@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animationsziele mit Aspose.Slides für .NET meistern
 
 ## Einführung
@@ -70,11 +64,3 @@ Nein, mit Aspose.Slides können Sie eine praktisch unbegrenzte Anzahl von Formen
 Ja, Aspose.Slides bietet Optionen zum Anpassen der Dauer und des Zeitpunkts jeder Animation.
 ### Wo finde ich weitere Beispiele und Dokumentation für Aspose.Slides?
 Entdecken Sie die [Aspose.Slides für .NET-Dokumentation](https://reference.aspose.com/slides/net/) für detaillierte Informationen und Beispiele.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

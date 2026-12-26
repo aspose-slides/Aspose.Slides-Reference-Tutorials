@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη κόμβων στο SmartArt σε Java PowerPoint
 
 ## Εισαγωγή
@@ -79,11 +73,3 @@ pres.save(dataDir + "AddSmartArtNode_out.pptx", SaveFormat.Pptx);
 Ναι, το Aspose.Slides για Java προσφέρει μια ολοκληρωμένη σουίτα λειτουργιών για χειρισμό PowerPoint, όπως δημιουργία διαφανειών, κινούμενα σχέδια και διαχείριση σχημάτων.
 ### Πού μπορώ να αναζητήσω βοήθεια ή υποστήριξη για το Aspose.Slides για Java;
 Μπορείτε να επισκεφθείτε το [Φόρουμ Aspose.Slides](https://forum.aspose.com/c/slides/11) για υποστήριξη από την κοινότητα ή εξερευνήστε την τεκμηρίωση για λεπτομερή καθοδήγηση.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

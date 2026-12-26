@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 访问 PowerPoint 中的 SmartArt 形状
 
 ## 介绍
@@ -92,11 +86,3 @@ finally {
 是的，您可以从 Aspose 社区获得支持 [这里](https://forum。aspose.com/c/slides/11).
 ### 如何获得 Aspose.Slides for Java 的临时许可证？  
 您可以获得临时驾照 [这里](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

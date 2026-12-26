@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ruotare il testo in PowerPoint utilizzando Java
 
 ## Introduzione
@@ -83,11 +77,3 @@ Puoi scaricare una versione di prova gratuita di Aspose.Slides da [Qui](https://
 Per la documentazione dettagliata, visitare [Documentazione di Aspose.Slides per Java](https://reference.aspose.com/slides/java/)Puoi anche ottenere supporto dalla comunità su [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### Come posso ottenere una licenza temporanea per Aspose.Slides?
 È possibile ottenere una licenza temporanea da [Qui](https://purchase.aspose.com/temporary-license/) per valutare Aspose.Slides senza limitazioni.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เครื่องหมายเริ่มต้นในแผนภูมิใน Java Slides
-
 
 ## การแนะนำการใช้เครื่องหมายเริ่มต้นในแผนภูมิใน Java Slides
 
@@ -150,11 +143,3 @@ pres.save(dataDir + "DefaultMarkersInChart.pptx", SaveFormat.Pptx);
 ### ฉันสามารถเพิ่มป้ายกำกับลงในจุดข้อมูลได้หรือไม่
 
 ใช่ คุณสามารถเพิ่มป้ายกำกับลงในจุดข้อมูลโดยใช้ `IDataPoint.getLabel()` วิธีการและปรับแต่งตามความจำเป็น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

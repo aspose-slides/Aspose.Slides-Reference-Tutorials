@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Slides में परिवर्तनीय हाइपरलिंक निर्माण
-
 
 आधुनिक सॉफ़्टवेयर विकास की दुनिया में, अपने दर्शकों को आकर्षित करने के लिए इंटरैक्टिव हाइपरलिंक के साथ गतिशील प्रस्तुतियाँ बनाना महत्वपूर्ण है। Aspose.Slides for .NET एक शक्तिशाली उपकरण है जो आपको PowerPoint प्रस्तुतियों में हेरफेर करने और उन्हें अनुकूलित करने की अनुमति देता है, जिसमें परिवर्तनशील हाइपरलिंक का निर्माण भी शामिल है। इस चरण-दर-चरण मार्गदर्शिका में, हम आपको Aspose.Slides for .NET का उपयोग करके परिवर्तनशील हाइपरलिंक बनाने की प्रक्रिया से अवगत कराएँगे। 
 
@@ -104,11 +97,3 @@ Aspose.Slides for .NET .NET फ्रेमवर्क के कई संस�
 
 ### 5. क्या Aspose.Slides for .NET इंटरैक्टिव ई-लर्निंग सामग्री बनाने के लिए उपयुक्त है?
 हां, Aspose.Slides for .NET एक बहुमुखी उपकरण है जिसका उपयोग हाइपरलिंक्स, क्विज़ और मल्टीमीडिया तत्वों सहित इंटरैक्टिव ई-लर्निंग सामग्री बनाने के लिए किया जा सकता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

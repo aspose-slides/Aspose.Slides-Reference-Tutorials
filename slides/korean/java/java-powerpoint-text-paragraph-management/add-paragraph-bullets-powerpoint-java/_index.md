@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PowerPoint에 단락 글머리 기호 추가
 
 ## 소개
@@ -97,11 +91,3 @@ if (pres != null) {
 네, Aspose.Slides는 Java 11 이상 버전을 지원합니다.
 ### 더 많은 예와 문서는 어디에서 찾을 수 있나요?
 방문하다 [Java용 Aspose.Slides 문서](https://reference.aspose.com/slides/java/) 포괄적인 가이드와 예시를 확인하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

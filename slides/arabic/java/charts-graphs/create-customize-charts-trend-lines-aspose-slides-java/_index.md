@@ -92,10 +92,6 @@ url: /ar/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مخطط عمودي مجمع وإضافة خطوط الاتجاه باستخدام Aspose.Slides for Java
 
 غالبًا ما يبدأ إنشاء عروض تقديمية جذابة برؤية واضحة لبياناتك. في هذا الدليل ستقوم **بإنشاء مخطط عمودي مجمع**، ثم تُثريه بمجموعة متنوعة من خطوط الاتجاه—الأسية، الخطية، اللوغاريتمية، المتوسط المتحرك، متعددة الحدود، والقوة—باستخدام واجهة برمجة التطبيقات القوية Aspose.Slides for Java.
@@ -272,11 +268,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 - [اعتماد Maven لـ Aspose Slides: إضافة وتكوين المخططات في العروض التقديمية باستخدام Aspose.Slides for Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [إضافة حركة إلى مخطط PowerPoint باستخدام Aspose.Slides for Java – دليل خطوة بخطوة](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
 - [إنشاء مخطط PowerPoint Java – حفظ العروض التقديمية مع المخططات باستخدام Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

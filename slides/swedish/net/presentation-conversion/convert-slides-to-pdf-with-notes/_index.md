@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera bilder till PDF med anteckningar
-
 
 # Skriv en steg-för-steg-handledning för att konvertera bilder till PDF med anteckningar med Aspose.Slides för .NET
 
@@ -106,11 +99,3 @@ Du kan hitta stöd och diskussioner i gemenskapen på [https://forum.aspose.com/
 Ja, du kan köpa en tillfällig licens på [https://purchase.aspose.com/temporary-license/](https://purchase.aspose.com/temporary-license/).
 
 Sammanfattningsvis kan du med Aspose.Slides för .NET enkelt konvertera PowerPoint-bilder till PDF-format med anteckningarna intakta. Det är ett värdefullt verktyg för yrkesverksamma som behöver dela presentationer med kollegor och kunder samtidigt som de säkerställer att viktig kontext inte går förlorad.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

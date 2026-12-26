@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convierte presentaciones de PowerPoint con emojis a PDF con Aspose.Slides para Python
 
 ## Introducción
@@ -147,11 +142,3 @@ En este tutorial, aprendiste a convertir presentaciones de PowerPoint con emojis
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 Explora estos recursos para obtener información más detallada y soporte. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

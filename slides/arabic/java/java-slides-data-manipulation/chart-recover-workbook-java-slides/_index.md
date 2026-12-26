@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استعادة مصنف الرسم البياني في شرائح Java
-
 
 ## مقدمة إلى Chart Recover Workbook في Java Slides
 
@@ -117,11 +110,3 @@ finally
 ### كيف يمكنني الوصول إلى مزيد من الوثائق الخاصة بـ Aspose.Slides لـ Java؟
 
 للحصول على وثائق ومراجع مفصلة حول Aspose.Slides لـ Java، تفضل بزيارة صفحة الوثائق على [هنا](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

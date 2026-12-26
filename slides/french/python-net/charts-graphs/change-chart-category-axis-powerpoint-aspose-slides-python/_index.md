@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment modifier l'axe des catégories d'un graphique dans PowerPoint avec Aspose.Slides pour Python : guide étape par étape
 
 ## Introduction
@@ -160,11 +155,3 @@ Essayez d’implémenter ces changements sur votre prochain projet PowerPoint et
 - **Acheter une licence :** [Acheter maintenant](https://purchase.aspose.com/buy)
 - **Essai gratuit et licence temporaire :** [Commencez ici](https://releases.aspose.com/slides/python-net/) / [Permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance :** [Assistance Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

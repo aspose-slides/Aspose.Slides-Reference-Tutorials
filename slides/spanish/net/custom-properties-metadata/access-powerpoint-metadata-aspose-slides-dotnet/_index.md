@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Acceder a metadatos de PowerPoint con Aspose.Slides para .NET: Guía para desarrolladores
 
 ## Introducción
@@ -159,11 +154,3 @@ En este tutorial, exploramos cómo acceder a las propiedades integradas de una p
 - **Apoyo:** [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 ¡Siéntete libre de explorar estos recursos y mejorar tus capacidades de manejo de presentaciones con Aspose.Slides para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

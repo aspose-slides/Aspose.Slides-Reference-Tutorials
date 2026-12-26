@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání vložených písem do PowerPointu pomocí Javy
 
 ## Zavedení
@@ -77,11 +71,3 @@ Ano, vkládání písem může mírně zvětšit velikost souboru prezentace, al
 Aspose.Slides pro Javu podporuje vkládání písem TrueType, což zahrnuje širokou škálu písem běžně používaných v prezentacích.
 ### Mohu programově vkládat písma pomocí Aspose.Slides pro Javu?
 Ano, jak je ukázáno v tomto tutoriálu, můžete vkládat písma programově pomocí rozhraní Aspose.Slides pro Java API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

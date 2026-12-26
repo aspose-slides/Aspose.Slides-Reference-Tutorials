@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání segmentu do geometrického tvaru v PowerPointu
 
 ## Zavedení
@@ -86,11 +80,3 @@ Aspose.Slides pro Javu je placená knihovna, ale můžete si ji stáhnout [bezpl
 Můžete přidat různé tvary včetně obdélníků, elips, čar a vlastních geometrických tvarů.
 ### Jak mohu získat podporu pro Aspose.Slides pro Javu?
 Podporu můžete získat od [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) kde můžete klást otázky a získat pomoc od komunity a vývojářů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

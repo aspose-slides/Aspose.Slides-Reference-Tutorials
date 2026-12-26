@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تخصيص ألوان مخطط Sunburst في .NET باستخدام Aspose.Slides
 
 ## مقدمة
@@ -183,11 +178,3 @@ public class AddColorToDataPointsFeature
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/slides/11)
 
 باستخدام Aspose.Slides لـ .NET، يمكنك إطلاق العنان لإمكانات جديدة في عرض البيانات وتصورها. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

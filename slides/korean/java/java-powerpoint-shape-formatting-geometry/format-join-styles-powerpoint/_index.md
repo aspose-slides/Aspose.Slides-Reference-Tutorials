@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint에서 조인 스타일 서식 지정
 
 ## 소개
@@ -120,11 +114,3 @@ Java용 Aspose.Slides는 PowerPoint 프레젠테이션을 프로그래밍 방식
 선 연결 스타일은 두 선이 만나는 모서리 모양을 나타냅니다. 일반적인 스타일로는 마이터, 베벨, 라운드 등이 있습니다.
 ### Java용 Aspose.Slides에 대한 추가 문서는 어디에서 찾을 수 있나요?
 자세한 문서를 찾을 수 있습니다 [여기](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

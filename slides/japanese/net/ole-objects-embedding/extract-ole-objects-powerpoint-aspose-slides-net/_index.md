@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して PowerPoint から OLE オブジェクトを抽出する方法
 
 ## 導入
@@ -185,11 +180,3 @@ Aspose.Slides for .NET を使用して、PowerPoint プレゼンテーション�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 この包括的なガイドに従うことで、Aspose.Slides for .NET を使用して PowerPoint プレゼンテーションから OLE オブジェクトを効率的に管理および抽出できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

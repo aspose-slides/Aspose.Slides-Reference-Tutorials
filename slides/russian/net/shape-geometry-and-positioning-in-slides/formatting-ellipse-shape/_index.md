@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Учебник по форматированию эллиптических фигур с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -89,11 +83,3 @@ Aspose.Slides обеспечивает совместимость с разли�
 Обратитесь за помощью к сообществу [Форум Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### Существует ли возможность прямой покупки Aspose.Slides для .NET?
 Да, вы можете приобрести библиотеку напрямую. [здесь](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

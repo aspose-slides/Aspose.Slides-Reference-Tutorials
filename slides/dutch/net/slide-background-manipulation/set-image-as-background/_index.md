@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeelding instellen als dia-achtergrond met Aspose.Slides
-
 
 In de wereld van presentatieontwerp en -automatisering is Aspose.Slides voor .NET een krachtige en veelzijdige tool waarmee ontwikkelaars eenvoudig PowerPoint-presentaties kunnen bewerken. Of u nu aangepaste rapporten maakt, verbluffende presentaties creëert of de diageneratie automatiseert, Aspose.Slides voor .NET is een waardevolle toevoeging. In deze stapsgewijze handleiding laten we u zien hoe u een afbeelding als dia-achtergrond instelt met behulp van deze fantastische bibliotheek.
 
@@ -123,11 +116,3 @@ Aspose.Slides voor .NET is primair ontworpen voor Windows-omgevingen. Voor macOS
 ### 5. Biedt Aspose.Slides voor .NET een proefversie aan?
 
 Ja, u kunt een gratis proefversie van Aspose.Slides voor .NET downloaden van de website op [deze link](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

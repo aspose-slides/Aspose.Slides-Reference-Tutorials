@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usuwanie segmentów kształtu - samouczek Aspose.Slides .NET
 
 ## Wstęp
@@ -76,11 +70,3 @@ Wdrożenie prawidłowej obsługi błędów przy użyciu bloków try-catch.
 Nie, zmiany są nieodwracalne po zapisaniu. Rozważ zapisanie kopii zapasowych przed modyfikacją.
 ### Gdzie mogę szukać dodatkowego wsparcia i pomocy?
 Odwiedź [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) w celu uzyskania wsparcia społeczności i dyskusji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

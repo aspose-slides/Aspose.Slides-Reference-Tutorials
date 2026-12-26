@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementatie van CAD-meterfuncties in Aspose.Slides Java voor effectief gegevensbeheer
 
 ## Invoering
@@ -206,11 +201,3 @@ Volgende stappen zijn onder meer het verkennen van geavanceerdere functionalitei
 - **Steun**: Voor vragen kunt u terecht op de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Met deze gids bent u goed toegerust om de kracht van Aspose.Slides Java en de bijbehorende meetfuncties te benutten. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

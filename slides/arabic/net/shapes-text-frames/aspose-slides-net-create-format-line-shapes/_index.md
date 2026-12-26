@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء أشكال الخطوط وتنسيقها في Aspose.Slides .NET: دليل خطوة بخطوة
 
 في عالمنا الرقمي اليوم، يُعدّ إنشاء عروض تقديمية جذابة بصريًا أمرًا بالغ الأهمية. سواء كنتَ محترفًا في مجال الأعمال أو مُعلّمًا أو مُصمّمًا، فإن إنشاء شرائح ديناميكية بتنسيق مُخصّص يُحسّن رسالتك بشكل كبير. مع Aspose.Slides لـ .NET، أصبح إضافة أشكال الخطوط وتصميمها في عروضك التقديمية أمرًا في غاية السهولة. سيُرشدك هذا الدليل خطوة بخطوة لضمان اكتساب خبرة عملية في استخدام هذه المكتبة الفعّالة.
@@ -189,11 +184,3 @@ pres.Save(outputDir + \"LineShape2_out.pptx\", SaveFormat.Pptx);
 
 3. **كيف يمكنني إدارة العروض التقديمية الكبيرة بكفاءة؟**
    - استخدم هياكل البيانات الفعالة، والمعالجة الدفعية، والتخلص من الكائنات بعد الاستخدام لتحسين الأداء.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

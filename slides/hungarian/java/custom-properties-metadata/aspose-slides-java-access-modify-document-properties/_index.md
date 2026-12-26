@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Prezentációs dokumentum tulajdonságainak elérése és módosítása az Aspose.Slides for Java segítségével
 
 Üdvözlünk ebben a részletes útmutatóban, amely bemutatja az Aspose.Slides Java-alapú használatának módját a dokumentumok tulajdonságainak hatékony kezelésére prezentációkban. Ez az oktatóanyag tapasztalt fejlesztők és kezdők számára egyaránt készült, és felkészíti Önt az Aspose.Slides projektekben való használatára.
@@ -179,11 +174,3 @@ Fontolja meg az Aspose.Slides fejlettebb funkcióinak felfedezését, vagy integ
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/slides/11)
 
 Ezzel az útmutatóval felkészülhetsz a dokumentumok tulajdonságainak kezelésére a prezentációkban az Aspose.Slides for Java használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

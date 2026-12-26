@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء SVG باستخدام معرفات الأشكال المخصصة في العروض التقديمية
-
 
 هل ترغب في الاستفادة من إمكانيات Aspose.Slides لـ .NET لإنشاء ملفات SVG بمعرفات أشكال مخصصة؟ أنت في المكان المناسب! في هذا البرنامج التعليمي المفصل، سنرشدك خلال العملية باستخدام مقتطف الكود المصدري التالي. في النهاية، ستكون جاهزًا تمامًا لإنشاء ملفات SVG بمعرفات أشكال مخصصة في عروضك التقديمية.
 
@@ -86,12 +79,3 @@ using (FileStream stream = new FileStream(dataDir + "pptxFileName.svg", FileMode
    لمزيد من الوثائق، قم بزيارة [مرجع Aspose.Slides لـ .NET API](https://reference.aspose.com/slides/net/).
 
 الآن، انطلق واستكشف إمكانيات إنشاء SVG اللامحدودة مع Aspose.Slides لـ .NET. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python ile PowerPoint'te Tablo Oluşturmayı Otomatikleştirin
 
 PowerPoint'te yapılandırılmış tablolar oluşturmak veri sunumunun netliğini ve etkisini artırabilir. "Python için Aspose.Slides" ile bu süreci Python kullanarak programatik olarak otomatikleştirebilirsiniz. Bu kılavuz, Aspose.Slides'ı kurmanıza, sıfırdan bir tablo oluşturmanıza ve belirli biçimlendirme seçenekleriyle özelleştirmenize yardımcı olacaktır.
@@ -170,11 +165,3 @@ A4: Tüm dosya yollarının doğru olduğundan ve gerekli yazma izinlerine sahip
 
 **S5: Aspose.Slides diğer Python kütüphaneleriyle aynı anda çalışabilir mi?**
 C5: Evet, bağımlılıklar düzgün bir şekilde yönetildiği sürece diğer kütüphanelerle entegre edilebilir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

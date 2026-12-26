@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके PowerPoint में मास्टर स्लाइड पृष्ठभूमि कैसे सेट करें: एक व्यापक गाइड
 
 ## परिचय
@@ -136,11 +131,3 @@ Aspose.Slides के अपने उपयोग को अनुकूलि�
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 अब जब आप इस ज्ञान से लैस हैं, तो आगे बढ़ें और इन तकनीकों को अपनी अगली प्रस्तुति परियोजना में लागू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

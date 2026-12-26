@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용한 프레젠테이션 관리에 대한 포괄적인 가이드: 슬라이드 로드 및 저장
 
 ## 소개
@@ -149,11 +144,3 @@ Aspose.Slides는 PPT, PPTX, PDF 등을 지원합니다. [선적 서류 비치](h
 - **무료 체험**: https://releases.aspose.com/slides/net/
 - **임시 면허**: https://purchase.aspose.com/temporary-license/
 - **지원 포럼**: https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

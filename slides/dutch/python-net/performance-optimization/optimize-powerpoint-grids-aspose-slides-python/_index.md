@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Optimaliseer PowerPoint-rasters met Aspose.Slides Python: een stapsgewijze handleiding
 ## Invoering
 Wilt u de beperkingen van de standaardruimte in PowerPoint-dia's doorbreken? Optimale rastereigenschappen kunnen uw presentaties aanzienlijk verbeteren, waardoor ze effectiever en professioneler worden. Deze tutorial begeleidt u bij het optimaliseren van de rastereigenschappen van dia's met Aspose.Slides voor Python.
@@ -120,11 +115,3 @@ Klaar om het uit te proberen? Pas deze technieken toe en zie de transformatie in
 - **Tijdelijke licentie**: [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 Maak gebruik van deze bronnen om uw vaardigheden in PowerPoint-presentaties met Aspose.Slides Python te verbeteren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

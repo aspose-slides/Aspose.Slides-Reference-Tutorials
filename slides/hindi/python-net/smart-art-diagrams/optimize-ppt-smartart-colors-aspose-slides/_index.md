@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint SmartArt रंग कैसे बदलें
 
 ## परिचय
@@ -160,11 +155,3 @@ presentation.save(output_directory + "smart_art_change_color_style_out.pptx", sl
 - **मुफ्त परीक्षण:** उपलब्ध निःशुल्क परीक्षण का उपयोग करके बिना किसी सीमा के Aspose.Slides को आज़माएं [यहाँ](https://releases.aspose.com/slides/python-net/).
 - **अस्थायी लाइसेंस:** अस्थायी लाइसेंस के साथ सम्पूर्ण सुविधाओं का मूल्यांकन करने के लिए यहां जाएं [यह पृष्ठ](https://purchase.aspose.com/temporary-license/).
 - **सहायता:** मदद चाहिए? चर्चा में शामिल हों [Aspose फ़ोरम](https://forum.aspose.com/c/slides/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

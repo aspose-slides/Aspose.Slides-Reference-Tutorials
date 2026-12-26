@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Presentatie Diavoorstelling Instellen in Java Slides
-
 
 ## Inleiding tot het instellen van presentatiediavoorstellingen in Java Slides
 
@@ -154,11 +147,3 @@ Om de geconfigureerde presentatie in een bestand op te slaan, gebruikt u de `pre
 ### Hoe kan ik de instellingen voor de diavoorstelling verder aanpassen?
 
 U kunt de aanvullende instellingen voor diavoorstellingen van Aspose.Slides voor Java verkennen om de diavoorstelling aan uw wensen aan te passen. Raadpleeg de documentatie op [hier](https://reference.aspose.com/slides/java/) voor gedetailleerde informatie over beschikbare opties en configuraties.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

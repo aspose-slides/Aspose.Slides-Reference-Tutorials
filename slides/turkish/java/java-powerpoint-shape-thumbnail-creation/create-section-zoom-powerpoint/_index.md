@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te Bölüm Yakınlaştırma Oluştur
-
 
 ## giriiş
 Bu eğitimde, Aspose.Slides for Java kullanarak PowerPoint sunumlarında bölüm yakınlaştırmaları oluşturmayı inceleyeceğiz. Bölüm yakınlaştırmaları, sunumunuzun farklı bölümlerinde sorunsuz bir şekilde gezinmenizi sağlayan, hem organizasyonu hem de genel kullanıcı deneyimini geliştiren güçlü bir özelliktir. Karmaşık sunumları kolayca sindirilebilir bölümlere ayırarak mesajınızı etkili bir şekilde iletebilir ve izleyicilerinizin ilgisini çekebilirsiniz.
@@ -80,11 +73,3 @@ Java için Aspose.Slides, PPTX, PPT ve daha fazlası dahil olmak üzere çeşitl
 Evet, bu eğitimde özetlenen benzer adımları izleyerek Aspose.Slides for Java'yı kullanarak mevcut sunumlara bölüm yakınlaştırmaları ekleyebilirsiniz.
 ### Aspose.Slides for Java ile ilgili ek destek veya yardımı nerede bulabilirim?
 Ek destek veya yardım için Aspose.Slides for Java forumunu ziyaret edebilirsiniz [Burada](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

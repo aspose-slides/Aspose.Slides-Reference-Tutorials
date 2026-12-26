@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo exportar una presentación a PDF en formato de folleto con Aspose.Slides .NET
 
 ## Introducción
@@ -166,12 +161,3 @@ A5: Sí, puede personalizar su salida PDF con marcas de agua utilizando opciones
 - **Foro de soporte**: [Comunidad de soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 Esta guía completa te ayudará a implementar Aspose.Slides: Exportar PPT a PDF en C# de forma eficaz. ¡Pruébalo y descubre la diferencia!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

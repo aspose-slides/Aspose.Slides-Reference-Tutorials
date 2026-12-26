@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wyodrębnić dane wykresu z prezentacji PowerPoint za pomocą Aspose.Slides Java
 
 **Opanuj sztukę wyodrębniania danych wykresów bezpośrednio z prezentacji PowerPoint dzięki Aspose.Slides Java, aby uzyskać ulepszoną analizę danych i raportowanie.**
@@ -203,11 +198,3 @@ Gotowy, aby rozwinąć swoje umiejętności? Spróbuj wdrożyć to rozwiązanie 
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 
 Zanurz się w świecie ekstrakcji danych dzięki Aspose.Slides Java i zmień sposób interakcji z prezentacjami PowerPoint.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vinculación de gráficos de PowerPoint a Excel con Aspose.Slides para Python
 
 ## Introducción
@@ -169,11 +164,3 @@ Siguiendo este tutorial, aprendiste a configurar un libro de trabajo externo par
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 Al aprovechar la potencia de Aspose.Slides para Python, puede optimizar su flujo de trabajo y crear presentaciones basadas en datos que destaquen. ¡Pruebe a implementar esta solución en su próximo proyecto y vea cómo transforma sus capacidades de presentación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

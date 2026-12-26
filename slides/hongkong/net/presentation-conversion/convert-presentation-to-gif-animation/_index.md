@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將簡報轉換為 GIF 動畫
-
 
 在當今數位時代，視覺內容在交流中發揮著至關重要的作用。有時，您可能需要將簡報轉換為 GIF 動畫，以使其更具吸引力和可共享性。幸運的是，在 Aspose.Slides for .NET 的幫助下，這項任務變得簡單。在本教學中，我們將引導您使用以下原始程式碼將簡報轉換為 GIF 動畫的過程。
 
@@ -88,11 +81,3 @@ presentation.Save(outPath, SaveFormat.Gif, new GifOptions
 
 ### Q5：我可以在哪裡存取本教學的源代碼？
 您可以在文件中找到有關 Aspose.Slides 的源代碼和更多教程 [這裡](https://reference。aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

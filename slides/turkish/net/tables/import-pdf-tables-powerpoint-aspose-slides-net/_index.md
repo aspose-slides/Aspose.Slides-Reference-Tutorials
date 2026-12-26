@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET Kullanarak PDF Tablolarını PowerPoint'e Verimli Şekilde Aktarın
 
 ## giriiş
@@ -159,11 +154,3 @@ Artık Aspose.Slides for .NET kullanarak tablolar içeren PDF'leri PowerPoint'e 
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 PDF'nizi PowerPoint'e dönüştürme işlemlerinizi bugün otomatikleştirmeye başlayın ve üretkenliğinizdeki artışı ilk elden deneyimleyin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

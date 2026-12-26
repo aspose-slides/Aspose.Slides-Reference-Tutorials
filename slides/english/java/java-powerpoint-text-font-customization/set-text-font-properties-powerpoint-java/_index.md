@@ -7,12 +7,6 @@ weight: 18
 url: /java/java-powerpoint-text-font-customization/set-text-font-properties-powerpoint-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Text Font Properties in PowerPoint with Java
 
 ## Introduction
@@ -93,11 +87,3 @@ Yes, you can use Aspose.Slides to work with PowerPoint templates.
 Yes, Aspose.Slides allows exporting presentations to various formats including PDF.
 ### Where can I find more help and support for Aspose.Slides?
 Visit [Aspose.Slides Forum](https://forum.aspose.com/c/slides/11) for community support and guidance.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Osadzanie czcionek w prezentacjach PowerPoint za pomocą Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -146,11 +141,3 @@ A5: Funkcja osadzania czcionek jest specyficzna dla Aspose.Slides, jednak podobn
 - **Forum wsparcia**: [Wsparcie społeczności Aspose](https://forum.aspose.com/c/slides/11)
 
 Wykorzystując te zasoby, możesz zwiększyć swoje umiejętności i wykorzystać Aspose.Slides dla Pythona w pełni. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

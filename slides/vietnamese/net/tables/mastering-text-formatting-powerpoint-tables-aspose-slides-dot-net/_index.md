@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ định dạng văn bản trong bảng PowerPoint với Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -167,11 +162,3 @@ Khám phá thêm nhiều tính năng của Aspose.Slides bằng cách tìm hiể
 - **Giấy phép tạm thời**: [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Hãy thực hiện bước đầu tiên hướng tới thiết kế bài thuyết trình chuyên nghiệp với Aspose.Slides và nâng tầm các slide PowerPoint của bạn lên một tầm cao mới!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

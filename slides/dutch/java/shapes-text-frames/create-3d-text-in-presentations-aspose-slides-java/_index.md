@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 3D-tekst maken in PowerPoint-presentaties met Aspose.Slides voor Java
 
 ## Invoering
@@ -209,11 +204,3 @@ Ontdek extra functies in de [Aspose.Slides-documentatie](https://reference.aspos
 - "Aspose.Slides voor Java"
 - "3D-tekst in PowerPoint-presentaties"
 - "Java PowerPoint-bibliotheek"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie zarządzania plikami programu PowerPoint za pomocą Aspose.Slides .NET: łatwe wykrywanie formatów i dodawanie slajdów
 
 ## Wstęp
@@ -198,11 +193,3 @@ Gotowy, aby przenieść zarządzanie PowerPoint na wyższy poziom? Zacznij wdra�
 - **Wsparcie:** [https://forum.aspose.com/c/slides/11](https://forum.aspose.com/c/slides/11)
 
 Dzięki temu kompleksowemu przewodnikowi jesteś dobrze wyposażony, aby wykorzystać Aspose.Slides dla .NET w swoich projektach. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

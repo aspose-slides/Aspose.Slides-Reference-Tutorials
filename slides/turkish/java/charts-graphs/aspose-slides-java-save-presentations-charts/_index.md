@@ -57,11 +57,6 @@ url: /tr/java/charts-graphs/aspose-slides-java-save-presentations-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint Grafik Oluşturma Java: Aspose.Slides Kullanarak Grafiklerle Sunumları Kaydet
 
 ## Giriş
@@ -182,11 +177,3 @@ Aspose.Slides kullanarak **create PowerPoint chart java** projeleri için eksiks
 - [Aspose.Slides for Java ile PowerPoint grafiği nasıl oluşturulur](/slides/java/charts-graphs/aspose-slides-java-add-charts-formulas/)
 - [Aspose.Slides – Grafik Ekleme ve Doğrulama ile Java’da Grafik Oluşturma](/slides/java/charts-graphs/aspose-slides-java-create-validate-charts/)
 - [Aspose.Slides ile Java Sunumlarında Dinamik Grafikler Oluşturma: Harici Çalışma Kitaplarına Bağlantı](/slides/java/charts-graphs/dynamic-charts-aspose-slides-java-external-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

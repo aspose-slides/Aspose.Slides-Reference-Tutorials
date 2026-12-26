@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odwróć, jeśli ujemne dla poszczególnych serii w slajdach Java
-
 
 ## Wprowadzenie do funkcji Invert If Negative dla poszczególnych serii w slajdach Java
 
@@ -139,11 +132,3 @@ Tak, możesz dostosować wygląd odwróconych punktów danych. Aspose.Slides for
 ### Gdzie mogę uzyskać dostęp do dokumentacji Aspose.Slides dla Java?
 
 Dokumentację Aspose.Slides dla języka Java można uzyskać pod adresem [Tutaj](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatiseer de opmaak van PowerPoint-tekstkaders met Aspose.Slides
 
 ## Het aanpassen van dia's in Python onder de knie krijgen: effectieve gegevens over de opmaak van tekstkaders extraheren
@@ -167,11 +162,3 @@ De bibliotheek kan grote presentaties efficiënt verwerken, maar test altijd eer
 - **Gratis proeftoegang**: [Start uw gratis proefperiode](https://releases.aspose.com/slides/python-net/)
 - **Tijdelijke licentie-info**: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum**: [Aspose Ondersteuningscommunity](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

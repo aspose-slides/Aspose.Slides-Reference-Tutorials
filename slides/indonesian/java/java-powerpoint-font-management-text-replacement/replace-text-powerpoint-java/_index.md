@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengganti Teks di PowerPoint menggunakan Java
 
 ## Perkenalan
@@ -88,11 +82,3 @@ Unduh file JAR dari [halaman unduhan](https://releases.aspose.com/slides/java/) 
 Ya, Aspose.Slides untuk Java dirancang untuk menangani presentasi yang besar dan kompleks secara efisien.
 ### Di mana saya dapat menemukan lebih banyak contoh dan dokumentasi?
 Anda dapat menemukan dokumentasi dan contoh terperinci di [Halaman dokumentasi Aspose.Slides untuk Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

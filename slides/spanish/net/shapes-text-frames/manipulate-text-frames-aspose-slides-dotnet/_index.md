@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando la manipulación de marcos de texto en PowerPoint con Aspose.Slides para .NET
 ## Introducción
 ¿Alguna vez te has enfrentado al reto de ajustar marcos de texto en una presentación de PowerPoint mediante programación? Ya sea automatizando la generación de informes o personalizando plantillas, manipular presentaciones puede ahorrar tiempo y mejorar la eficiencia. Este tutorial te guiará en el uso de... **Aspose.Slides para .NET** para cargar un archivo de PowerPoint y ajustar las propiedades del marco de texto sin problemas.
@@ -120,11 +115,3 @@ Considere profundizar en Aspose.Slides para descubrir funcionalidades más avanz
 - **Prueba gratuita**: [Comience una prueba gratuita](https://releases.aspose.com/slides/net/)
 - **Licencia temporal**: [Obtener licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**: [Foro de la comunidad de Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

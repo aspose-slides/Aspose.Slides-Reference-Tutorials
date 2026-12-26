@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanuj dostosowywanie wykresów programu PowerPoint za pomocą Aspose.Slides dla języka Python: przewodnik krok po kroku
 
 ## Wstęp
@@ -178,11 +173,3 @@ Masz teraz solidne podstawy do tworzenia, dostosowywania i zapisywania wykresów
    - Używać `pip install aspose.slides` aby dodać go do swojego środowiska.
 2. **Czy mogę używać tej biblioteki z innymi typami wykresów?**
    - Tak, Aspose.Slides obsługuje różne typy wykresów. Więcej szczegółów znajdziesz w dokumentacji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

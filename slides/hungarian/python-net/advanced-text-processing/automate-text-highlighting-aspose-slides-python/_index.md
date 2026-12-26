@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Szövegkiemelés automatizálása PowerPointban az Aspose.Slides segítségével: Python útmutató
 
 ## Bevezetés
@@ -157,11 +152,3 @@ A: Győződjön meg arról, hogy a keresési beállítások helyesen vannak beá
 - **Ingyenes próbaverzió**: [Ingyenes próbaverzió igénylése](https://releases.aspose.com/slides/python-net/)
 - **Ideiglenes engedély**: [Ideiglenes jogosítvány beszerzése](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: [Aspose Slides támogatás](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

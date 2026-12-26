@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint에 위 첨자 및 아래 첨자를 추가하는 방법
 
 ## 소개
@@ -189,11 +184,3 @@ Aspose.Slides는 다양한 실제 시나리오에서 활용될 수 있습니다.
 - **지원하다**: 추가 지원 및 토론을 위해 커뮤니티 포럼에 가입하세요. [Aspose 포럼](https://forum.aspose.com/c/slides/11).
 
 이 가이드를 통해 이제 위첨자 및 아래첨자 텍스트 서식을 효과적으로 활용하는 역동적인 프레젠테이션을 만들 수 있습니다. 즐거운 프레젠테이션 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

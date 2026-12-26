@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Slides का उपयोग करके PowerPoint प्रस्तुतियों से VBA मैक्रोज़ कैसे निकालें
 
 ## परिचय
@@ -157,11 +152,3 @@ A5: हाँ, लेकिन आपको उचित लाइसेंस �
 - **डाउनलोड करना**: नवीनतम संस्करण प्राप्त करें [एस्पोज रिलीज](https://releases.aspose.com/slides/java/).
 - **खरीद और लाइसेंसिंग**: विकल्पों को खरीदने और लाइसेंस प्राप्त करने के बारे में अधिक जानें [Aspose खरीद](https://purchase.aspose.com/buy) और [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/).
 - **समुदाय का समर्थन**: इस पर चर्चा में शामिल हों [Aspose फ़ोरम](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

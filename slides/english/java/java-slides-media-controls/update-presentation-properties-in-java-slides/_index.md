@@ -7,14 +7,7 @@ weight: 13
 url: /java/media-controls/update-presentation-properties-in-java-slides/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Update Presentation Properties in Java Slides
-
 
 ## Introduction to Update Presentation Properties in Java Slides
 
@@ -120,11 +113,3 @@ Yes, Aspose.Slides for Java can be used for both personal and commercial project
 ### How can I access the documentation for Aspose.Slides for Java?
 
 You can access the documentation for Aspose.Slides for Java by visiting the following link: [Aspose.Slides for Java Documentation](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอนการจัดรูปแบบและสไตล์ PowerPoint สำหรับ Aspose.Slides .NET
 
 เรียนรู้วิธีสร้างงานนำเสนอ PowerPoint ที่มีรูปแบบมืออาชีพด้วยบทช่วยสอนการจัดรูปแบบ Aspose.Slides .NET ของเรา คำแนะนำที่ครอบคลุมเหล่านี้จะสาธิตวิธีการใช้และจัดการธีมงานนำเสนอ การทำงานกับรูปแบบสี การนำรูปแบบที่สม่ำเสมอมาใช้ และการควบคุมองค์ประกอบเค้าโครงด้วยโปรแกรม บทช่วยสอนแต่ละบทประกอบด้วยตัวอย่างโค้ด C# ในทางปฏิบัติที่แสดงให้เห็นวิธีการสร้างสไลด์ที่ดึงดูดสายตาด้วยการจัดรูปแบบที่สม่ำเสมอ ซึ่งช่วยเสริมการนำเสนอข้อมูลและรักษาเอกลักษณ์ของแบรนด์
@@ -77,11 +72,3 @@
 - [ดาวน์โหลด Aspose.Slides สำหรับ Net](https://releases.aspose.com/slides/net/)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

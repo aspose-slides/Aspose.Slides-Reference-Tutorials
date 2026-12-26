@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การแยกไฮเปอร์ลิงก์ใน PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET
 
 ค้นพบเทคนิคในการแยก URL ที่แสดง (ปลอม) และไฮเปอร์ลิงก์จริงที่ฝังอยู่ในสไลด์ PowerPoint ได้อย่างราบรื่นโดยใช้ Aspose.Slides สำหรับ .NET บทช่วยสอนนี้เป็นคู่มือฉบับสมบูรณ์สำหรับการเชี่ยวชาญการแยกไฮเปอร์ลิงก์ การปรับปรุงการทำงานอัตโนมัติของเอกสาร และปรับปรุงความถูกต้องของข้อมูล
@@ -169,11 +164,3 @@ string realHyperlink = portion.PortionFormat.AsIHyperlinkContainer.HyperlinkClic
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
 
 บทช่วยสอนนี้แนะนำแนวทางที่มีโครงสร้างเพื่อให้เชี่ยวชาญการแยกไฮเปอร์ลิงก์ในไฟล์ PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET ช่วยให้คุณสามารถจัดการงานอัตโนมัติเอกสารที่ซับซ้อนได้อย่างมีประสิทธิภาพ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

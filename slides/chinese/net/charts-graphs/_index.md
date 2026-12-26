@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET 的 PowerPoint 图表和图形教程
 
 学习如何使用我们的 Aspose.Slides .NET 图表教程创建引人注目的数据可视化效果。这些详细的指南演示了如何创建各种图表类型、自定义图表元素、格式化可视化组件以及连接到动态数据源。每个教程都包含可运行的 C# 代码示例，展示如何实现专业外观的图表，有效地可视化您的数据，从而增强基于 PowerPoint 的 .NET 应用程序的分析能力。
@@ -266,11 +261,3 @@ Aspose.Slides Net 代码教程
 - [下载 Aspose.Slides for Net](https://releases.aspose.com/slides/net/)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

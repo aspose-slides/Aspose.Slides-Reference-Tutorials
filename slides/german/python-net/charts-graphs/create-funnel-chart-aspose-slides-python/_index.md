@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen Sie Trichterdiagramme in PowerPoint mit Aspose.Slides für Python
 
 ## Einführung
@@ -179,11 +174,3 @@ Herzlichen Glückwunsch zum Erstellen eines Trichterdiagramms mit Aspose.Slides 
 - **Lizenz erwerben**: [Jetzt kaufen](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion**: [Starten Sie mit einer kostenlosen Testversion](https://releases.aspose.com/slides/python-net/)
 - **Temporäre Lizenz**: [Beantragen Sie vorübergehenden Zugriff](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

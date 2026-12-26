@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie formatowania układu slajdów w Aspose.Slides Java
 
 ## Wstęp
@@ -144,11 +139,3 @@ A5: Wizyta [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java
 - **Wsparcie**: [Forum społeczności](https://forum.aspose.com/c/slides/11)
 
 Zapoznaj się z tymi zasobami, aby jeszcze bardziej rozwinąć swoje umiejętności korzystania z Aspose.Slides i w pełni wykorzystać jego zaawansowane funkcje!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

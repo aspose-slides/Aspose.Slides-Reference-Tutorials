@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So wenden Sie mit Aspose.Slides für Python eine Verlaufsfüllung auf Formen in PowerPoint an
 
 ## Einführung
@@ -179,11 +174,3 @@ Versuchen Sie, diese Techniken in Ihren Projekten zu implementieren!
 - [Kostenloser Testdownload](https://releases.aspose.com/slides/python-net/)
 - [Informationen zur temporären Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sửa đổi Thuộc tính tích hợp trong PowerPoint
 
 ## Giới thiệu
@@ -73,11 +67,3 @@ Hoàn toàn có thể! Bạn có thể tạo tập lệnh hoặc ứng dụng đ
 Mặc dù Aspose.Slides cung cấp nhiều chức năng mở rộng, một số tính năng nâng cao có thể có hạn chế tùy thuộc vào định dạng và phiên bản PowerPoint.
 ### Có hỗ trợ kỹ thuật cho Aspose.Slides không?
 Có, bạn có thể tìm kiếm sự hỗ trợ và tham gia thảo luận về [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

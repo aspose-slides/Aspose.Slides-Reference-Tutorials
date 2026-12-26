@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ersätt teckensnitt explicit i Java PowerPoint
 
 ## Introduktion
@@ -94,11 +88,3 @@ Aspose.Slides för Java är ett kommersiellt bibliotek, men du kan ladda ner en 
 Nej, när du har laddat ner och inkluderat Aspose.Slides-biblioteket i ditt projekt kan du använda det offline.
 ### Var kan jag få support om jag stöter på problem med Aspose.Slides?
 Du kan få stöd från [Aspose.Slides supportforum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

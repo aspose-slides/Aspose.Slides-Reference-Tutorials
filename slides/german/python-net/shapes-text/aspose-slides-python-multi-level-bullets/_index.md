@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen Sie mehrstufige Aufzählungspunkte in Präsentationen mit Aspose.Slides für Python
 
 ## Einführung
@@ -194,11 +189,3 @@ Sie haben gelernt, wie Sie mit Aspose.Slides für Python mehrstufige Aufzählung
 ## Ressourcen
 
 - **Dokumentation**Entdecken Sie detaillierte Anleitungen und API-Referenzen unter [Aspose-Dokumentation](https://reference.aspose.com/slides/python-net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

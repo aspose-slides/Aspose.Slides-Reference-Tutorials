@@ -5,11 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python을 위한 PowerPoint 이미지 및 멀티미디어 튜토리얼
 
 이미지 및 멀티미디어 튜토리얼은 Python에서 Aspose.Slides를 사용하여 PowerPoint 프레젠테이션을 개선하는 방법을 보여줍니다. 이 단계별 가이드는 그림 삽입 및 서식 지정, 오디오 및 비디오 콘텐츠 추가, 미디어 압축 관리, 재생 설정 프로그래밍 방식 제어 등을 다룹니다. 각 튜토리얼에는 일반적인 미디어 통합 시나리오에 대한 완전한 Python 코드 예제가 포함되어 있어 시각적 요소와 풍부한 멀티미디어 콘텐츠를 효과적으로 결합한 매력적인 프레젠테이션을 제작하는 데 도움을 줍니다.
@@ -122,11 +117,3 @@ Aspose.Slides for Python을 사용하여 PowerPoint 프레젠테이션의 사진
 - [Python-net용 Aspose.Slides 다운로드](https://releases.aspose.com/slides/python-net/)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

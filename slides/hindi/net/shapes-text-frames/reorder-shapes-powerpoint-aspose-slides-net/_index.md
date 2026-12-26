@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके PowerPoint में आकृतियों को पुनः क्रमित करें
 ## परिचय
 Aspose.Slides for .NET का उपयोग करके आकृतियों को गतिशील रूप से पुनःक्रमित करके अपने पावरपॉइंट प्रस्तुतियों को बेहतर बनाएं, जो कि प्रस्तुति फ़ाइलों को प्रोग्रामेटिक रूप से प्रबंधित करने के लिए एक शक्तिशाली लाइब्रेरी है।
@@ -123,11 +118,3 @@ presentation1.Save(outputDir + "Reshape_out.pptx");
 - **मुफ्त परीक्षण:** [Aspose.Slides आज़माएँ](https://releases.aspose.com/slides/net/)
 - **अस्थायी लाइसेंस:** [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता:** [एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

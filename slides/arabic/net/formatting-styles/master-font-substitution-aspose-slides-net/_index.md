@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان استبدال الخطوط في العروض التقديمية باستخدام Aspose.Slides .NET
 
 ## مقدمة
@@ -155,11 +150,3 @@ foreach (var fontSubstitution in pres.FontsManager.GetSubstitutions())
 - **يدعم:** [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 ابدأ رحلتك لإتقان Aspose.Slides اليوم وأحدث ثورة في طريقة تعاملك مع العروض التقديمية عبر منصات مختلفة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

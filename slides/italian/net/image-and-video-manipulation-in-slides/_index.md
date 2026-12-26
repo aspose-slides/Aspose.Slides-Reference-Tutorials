@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipolazione di immagini e video nelle diapositive
-
 
 ## Introduzione alla manipolazione di immagini e video in Aspose.Slides
 
@@ -34,7 +27,6 @@ In questo tutorial approfondiremo le complessità della manipolazione di immagin
 - Animazione e transizioni: immergiti nel mondo delle animazioni e delle transizioni e scopri come immagini e video possono essere utilizzati per creare sequenze visive accattivanti.
 
 Al termine di questo tutorial, avrai solide basi nell'utilizzo di Aspose.Slides per manipolare immagini e video nelle tue presentazioni, aumentando l'attrattiva visiva e il coinvolgimento dei tuoi contenuti. Che tu sia uno sviluppatore che desidera migliorare le tue presentazioni aziendali o un docente alla ricerca di modi innovativi per trasmettere concetti, questo tutorial è la tua porta d'accesso per sfruttare il potenziale della multimedialità nelle diapositive.
-
 
 ## Tutorial sulla manipolazione di immagini e video nelle diapositive
 ### [Creazione di miniature con limiti per la forma in Aspose.Slides](./creating-thumbnail-bounds-shape/)
@@ -61,11 +53,3 @@ Scopri come migliorare le diapositive delle tue presentazioni aggiungendo fotogr
 Scopri come estrarre dati di file incorporati da oggetti OLE nelle presentazioni di PowerPoint utilizzando Aspose.Slides per .NET. Segui questa guida passo passo con codice sorgente per recuperare ed elaborare senza problemi i dati incorporati.
 ### [Riempimento di forme con gradiente nelle diapositive di una presentazione utilizzando Aspose.Slides](./filling-shapes-gradient/)
 Scopri come migliorare le diapositive delle tue presentazioni con sfumature accattivanti utilizzando Aspose.Slides per .NET. Segui questa guida passo passo con codice sorgente completo per riempire le forme con sfumature, da quelle lineari a quelle radiali, aggiungendo profondità e dimensione.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

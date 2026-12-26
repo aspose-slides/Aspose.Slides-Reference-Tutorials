@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kuasai Aspose.Slides .NET: Akses dan Manipulasi Slide Presentasi Secara Efisien
 
 ## Perkenalan
@@ -171,11 +166,3 @@ Untuk eksplorasi lebih lanjut dan dokumentasi terperinci, kunjungi berikut ini:
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
 
 Dengan panduan ini, Anda akan diperlengkapi dengan baik untuk memanfaatkan kemampuan Aspose.Slides untuk .NET dan mengubah cara Anda bekerja dengan file presentasi di aplikasi Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

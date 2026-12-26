@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatikus sorozatkitöltő szín elsajátítása .NET diagramokban az Aspose.Slides segítségével
 
 ## Bevezetés
@@ -108,11 +103,3 @@ Mentse el a prezentációt az új diagrambeállítással:
 ```csharp
 // Mentés PPTX formátumban\presentation.Save(dataDir + "AutoFillSeries_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

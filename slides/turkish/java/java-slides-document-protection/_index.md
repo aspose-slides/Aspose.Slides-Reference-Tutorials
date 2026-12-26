@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java için Aspose.Slides Kullanarak Belge Koruması
 
 Sürekli gelişen dijital belgeler dünyasında, içeriğinizin güvenliğini ve bütünlüğünü sağlamak çok önemlidir. Java Slides belgeleri de bu kuralın bir istisnası değildir ve Aspose.Slides for Java tam da bu noktada imdadınıza yetişir. Bu kapsamlı kılavuzda, Aspose.Slides for Java kullanarak belge koruması için temel eğitimlerde size yol göstereceğiz.
@@ -42,11 +36,3 @@ Bu makalede, belge korumasının önemini ele aldık, çözüm olarak Java için
 ## Java Slaytları Belge Koruma Eğitimleri
 ### [Java Slaytlarında Yazma Korumasını Kaldır](./remove-write-protection-in-java-slides/)
 Java Slaytları sunumlarındaki yazma korumasının Aspose.Slides for Java'yı kullanarak nasıl kaldırılacağını öğrenin. Kaynak kodu dahil adım adım kılavuz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

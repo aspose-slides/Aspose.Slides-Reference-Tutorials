@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định dạng SVG trong bài thuyết trình
-
 
 Bạn đang muốn cải thiện bài thuyết trình của mình bằng các hình dạng SVG bắt mắt? Aspose.Slides for .NET có thể là công cụ tối ưu giúp bạn đạt được điều này. Trong hướng dẫn toàn diện này, chúng tôi sẽ hướng dẫn bạn quy trình định dạng hình dạng SVG trong bài thuyết trình bằng Aspose.Slides for .NET. Làm theo mã nguồn được cung cấp và biến bài thuyết trình của bạn thành những kiệt tác hấp dẫn về mặt hình ảnh.
 
@@ -123,12 +116,3 @@ Bạn có thể truy cập diễn đàn cộng đồng Aspose (liên kết đư�
 Để tạo ra các bài thuyết trình hấp dẫn về mặt thị giác, hãy tập trung vào tính nhất quán trong thiết kế, sử dụng đồ họa chất lượng cao và giữ cho nội dung của bạn ngắn gọn và hấp dẫn. Thử nghiệm với các tùy chọn định dạng khác nhau, như được trình bày trong hướng dẫn này.
 
 Bây giờ, hãy áp dụng những kỹ thuật này để tạo ra những bài thuyết trình ấn tượng thu hút khán giả!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

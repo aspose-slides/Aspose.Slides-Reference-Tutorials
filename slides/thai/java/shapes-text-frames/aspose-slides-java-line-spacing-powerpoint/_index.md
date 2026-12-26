@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้ระยะห่างระหว่างบรรทัดในงานนำเสนอ PowerPoint โดยใช้ Aspose.Slides Java
 
 ## การแนะนำ
@@ -142,11 +137,3 @@ A5: ตรวจสอบการใช้หน่วยความจำ ป
 - **ดาวน์โหลด**:รับเวอร์ชันไลบรารี่ล่าสุดได้จาก [การเปิดตัว Aspose.Slides](https://releases-aspose.com/slides/java/).
 - **ซื้อ**:เรียนรู้เพิ่มเติมเกี่ยวกับตัวเลือกการซื้อได้ที่ [ซื้อ Aspose.Slides](https://purchase-aspose.com/buy).
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว**:ทดสอบคุณสมบัติด้วยใบอนุญาตชั่วคราวโดยเข้าไปที่ [ใบอนุญาตชั่วคราว](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

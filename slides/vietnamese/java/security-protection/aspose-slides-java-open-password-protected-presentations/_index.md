@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách mở bài thuyết trình được bảo vệ bằng mật khẩu trong Java với Aspose.Slides
 
 ## Giới thiệu
@@ -159,11 +154,3 @@ Sẵn sàng để tìm hiểu sâu hơn? Triển khai giải pháp này vào d�
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Chúng tôi hy vọng hướng dẫn này hữu ích. Để biết thêm mẹo và thủ thuật sử dụng Aspose.Slides, hãy theo dõi blog của chúng tôi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

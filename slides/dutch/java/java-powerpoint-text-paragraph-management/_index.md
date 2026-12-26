@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint-tekst- en alineabeheer
 
 ## Invoering
@@ -63,11 +57,3 @@ Leer hoe je alinea's met opsommingstekens toevoegt aan PowerPoint-dia's met Aspo
 Leer hoe u alinea-inspringingen in PowerPoint-dia's programmatisch kunt instellen met Aspose.Slides voor Java. Verbeter de opmaak van uw presentatie moeiteloos.
 ### [Alinea's uitlijnen in PowerPoint met behulp van Java](./align-paragraphs-powerpoint-java/)
 Leer hoe je alinea's in PowerPoint-presentaties uitlijnt met Aspose.Slides voor Java. Volg onze stapsgewijze handleiding voor nauwkeurige opmaak.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

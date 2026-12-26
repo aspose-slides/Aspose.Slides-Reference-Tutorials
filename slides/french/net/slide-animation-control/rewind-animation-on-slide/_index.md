@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maîtriser les animations de rembobinage dans les présentations avec Aspose.Slides
 
 ## Introduction
@@ -88,11 +82,3 @@ Oui, vous pouvez explorer les fonctionnalités en obtenant un essai gratuit aupr
 Visitez le [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) pour rechercher de l’aide et s’engager auprès de la communauté.
 ### Puis-je acheter une licence temporaire pour Aspose.Slides pour .NET ?
 Oui, vous pouvez acquérir une licence temporaire auprès de [ici](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

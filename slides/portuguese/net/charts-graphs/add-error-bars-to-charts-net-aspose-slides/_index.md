@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como adicionar barras de erro a gráficos .NET usando Aspose.Slides
 
 ## Introdução
@@ -155,11 +150,3 @@ Neste tutorial, exploramos como adicionar barras de erro a gráficos em aplicati
 - **Download:** Obtenha a versão mais recente em [Lançamentos Aspose](https://releases.aspose.com/slides/net/)
 - **Compra ou teste gratuito:** Comece com um teste gratuito em [Aspose Compra](https://purchase.aspose.com/buy)
 - **Apoiar:** Precisa de ajuda? Visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

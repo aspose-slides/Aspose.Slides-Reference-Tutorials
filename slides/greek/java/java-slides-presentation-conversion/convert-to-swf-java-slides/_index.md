@@ -7,14 +7,7 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή σε SWF σε Java Slides
-
 
 ## Εισαγωγή στη μετατροπή παρουσίασης PowerPoint σε SWF σε Java χρησιμοποιώντας το Aspose.Slides
 
@@ -132,11 +125,3 @@ finally
 ### Πώς μπορώ να χειριστώ σφάλματα κατά τη μετατροπή;
 
 Μπορείτε να χρησιμοποιήσετε μπλοκ try-catch για να χειριστείτε εξαιρέσεις που ενδέχεται να προκύψουν κατά τη διαδικασία μετατροπής. Βεβαιωθείτε ότι έχετε ελέγξει την τεκμηρίωση Aspose.Slides για συγκεκριμένες συστάσεις χειρισμού σφαλμάτων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

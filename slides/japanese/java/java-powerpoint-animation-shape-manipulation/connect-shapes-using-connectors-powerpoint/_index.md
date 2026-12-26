@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint でコネクタを使用して図形を接続する
 
 ## 導入
@@ -90,11 +84,3 @@ Aspose.Slides for Java は、PPTX、PPT、ODP など、さまざまな PowerPoin
 はい、Aspose.Slides for Java を使用すると、プログラムによって図形やコネクタにテキストを簡単に追加できます。
 ### Aspose.Slides for Java ユーザー向けのコミュニティ フォーラムまたはサポート チャネルはありますか?
 はい、Aspose.Slides フォーラムでは役立つリソースを見つけたり、質問したり、他のユーザーと交流したりできます。 [ここ](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come recuperare i dati della cartella di lavoro dai grafici utilizzando Aspose.Slides in Python
 
 ## Introduzione
@@ -133,11 +128,3 @@ Ora hai imparato come recuperare i dati di una cartella di lavoro da una cache d
 - **Prova gratuita:** [Download di prova](https://releases.aspose.com/slides/python-net/)
 - **Licenza temporanea:** [Acquisire la licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto:** [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

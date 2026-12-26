@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 将特定幻灯片转换为 PDF：分步指南
 
 ## 介绍
@@ -149,11 +144,3 @@ A5：是的，您可以通过 `Save` 方法。
 - **支持论坛**： [Aspose 支持](https://forum.aspose.com/c/slides/11)
 
 踏上 Aspose.Slides .NET 之旅，改变您在应用程序中处理演示文稿的方式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

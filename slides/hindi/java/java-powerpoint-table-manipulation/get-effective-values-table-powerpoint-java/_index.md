@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा के साथ पावरपॉइंट में तालिका के प्रभावी मान प्राप्त करें
 
 ## परिचय
@@ -69,11 +63,3 @@ try {
 समुदाय सहायता फ़ोरम पर जाएँ [यहाँ](https://forum.aspose.com/c/slides/11) सहायता के लिए.
 ### क्या मैं Aspose.Slides for Java के लिए अस्थायी लाइसेंस खरीद सकता हूँ?
 हां, आप एक अस्थायी लाइसेंस खरीद सकते हैं [यहाँ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

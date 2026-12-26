@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie przesunięcia rozciągania w lewo w programie PowerPoint za pomocą Aspose.Slide
 
 ## Wstęp
@@ -93,11 +87,3 @@ A: Aplikacja Aspose.Slides jest regularnie aktualizowana w celu zapewnienia zgod
 A: Odkryj [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/) aby uzyskać szczegółowe przykłady i wskazówki.
 ### P: Czy mogę zastosować wiele przesunięć rozciągania do jednego kształtu?
 O: Tak, można łączyć wiele przesunięć rozciągania w celu uzyskania złożonych i niestandardowych efektów wizualnych.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

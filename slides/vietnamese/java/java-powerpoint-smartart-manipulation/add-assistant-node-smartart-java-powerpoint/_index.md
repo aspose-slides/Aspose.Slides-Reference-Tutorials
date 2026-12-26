@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm nút trợ lý vào SmartArt trong Java PowerPoint
 
 ## Giới thiệu
@@ -78,11 +72,3 @@ Aspose.Slides hỗ trợ các phiên bản PowerPoint từ 97-2003 cho đến ph
 Có, bạn có thể tùy chỉnh giao diện bằng nhiều thuộc tính và phương pháp khác nhau do Aspose.Slides cung cấp.
 ### Có giới hạn nào về số lượng nút trong SmartArt không?
 SmartArt trong PowerPoint hỗ trợ số lượng lớn các nút, nhưng bạn nên giữ ở mức hợp lý để dễ đọc hơn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

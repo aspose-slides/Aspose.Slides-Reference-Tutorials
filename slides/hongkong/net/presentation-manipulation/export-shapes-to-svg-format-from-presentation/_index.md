@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將簡報中的形狀匯出為 SVG 格式
-
 
 在當今的數位世界中，簡報在有效傳達訊息方面發揮著至關重要的作用。但是，有時我們需要將簡報中的特定形狀匯出為不同的格式以滿足各種目的。其中一種格式是 SVG（可縮放向量圖形），以其可擴展性和適應性而聞名。在本教程中，我們將指導您使用 Aspose.Slides for .NET 將簡報中的形狀匯出為 SVG 格式的過程。
 
@@ -91,11 +84,3 @@ using (Stream stream = new FileStream(outSvgFileName, FileMode.Create, FileAcces
 現在您已經了解如何將形狀匯出為 SVG 格式，您可以增強簡報並使其更適用於不同的用途。編碼愉快！
 
 如需更多詳細資訊和進階功能，請參閱 [Aspose.Slides for .NET API 參考](https://reference。aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

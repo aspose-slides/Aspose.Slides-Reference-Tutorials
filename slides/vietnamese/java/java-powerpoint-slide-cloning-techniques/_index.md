@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kỹ thuật sao chép slide PowerPoint Java
 
 ##  Giới thiệu
@@ -57,11 +51,3 @@ Tìm hiểu cách sao chép slide giữa các bài thuyết trình trong Java b�
 Sao chép các slide trong cùng một bài thuyết trình bằng Aspose.Slides for Java với hướng dẫn của chúng tôi. Hoàn hảo cho các nhà phát triển muốn hợp lý hóa thao tác PowerPoint.
 ### [Sao chép Slide để kết thúc trong cùng một bài thuyết trình](./clone-slide-end-within-same-presentation-powerpoint/)
 Tìm hiểu cách sao chép một slide vào cuối bài thuyết trình bằng Aspose.Slides for Java với hướng dẫn từng bước này. Hoàn hảo cho các nhà phát triển Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

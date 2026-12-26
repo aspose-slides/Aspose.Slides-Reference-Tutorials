@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 모든 슬라이드에서 메모를 제거하는 방법
 
 ## 소개
@@ -173,11 +168,3 @@ presentation.Save(outputDirectory + "RemoveNotesFromAllSlides_out.pptx", SaveFor
 - **구입**: 상업용 라이센스를 받으려면 다음을 방문하세요. [Aspose 구매 페이지](https://purchase.aspose.com/buy).
 - **무료 체험**: 기능을 평가하기 위한 시도로 시작하세요 [Aspose Slides 릴리스](https://releases.aspose.com/slides/net/).
 - **임시 면허**: 무료 임시 라이센스를 받으세요 [Aspose 임시 라이센스 페이지](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

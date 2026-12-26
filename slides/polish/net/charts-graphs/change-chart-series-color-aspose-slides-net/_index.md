@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zmienić kolor serii wykresów w programie PowerPoint za pomocą Aspose.Slides .NET
 
 ## Wstęp
@@ -165,11 +160,3 @@ Kolejne kroki obejmują zapoznanie się z innymi możliwościami dostosowywania 
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
 
 Dzięki opanowaniu Aspose.Slides jesteś dobrze wyposażony, aby tworzyć dynamiczne i wizualnie atrakcyjne prezentacje dostosowane do Twoich konkretnych potrzeb. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ quản lý tệp PowerPoint với Aspose.Slides .NET: Phát hiện định dạng và thêm slide dễ dàng
 
 ## Giới thiệu
@@ -198,11 +193,3 @@ Bạn đã sẵn sàng đưa việc quản lý PowerPoint của mình lên một
 - **Ủng hộ:** [https://forum.aspose.com/c/slides/11](https://forum.aspose.com/c/slides/11)
 
 Với hướng dẫn toàn diện này, bạn sẽ được trang bị đầy đủ để tận dụng Aspose.Slides cho .NET trong các dự án của mình. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

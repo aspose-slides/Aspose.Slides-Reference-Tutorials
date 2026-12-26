@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizujte prezentace v PowerPointu pomocí Aspose.Slides v Pythonu
 
 ## Zavedení
@@ -180,11 +175,3 @@ Využijte mechanismy Pythonu pro zpracování výjimek (bloky try-except) k efek
 - [Bezplatná zkušební licence](https://releases.aspose.com/slides/python-net/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงงานนำเสนอเป็นรูปแบบ SWF
-
 
 ในยุคดิจิทัลทุกวันนี้ การนำเสนอแบบมัลติมีเดียถือเป็นช่องทางการสื่อสารที่ทรงพลัง บางครั้งคุณอาจต้องการแบ่งปันการนำเสนอของคุณในรูปแบบที่ไดนามิกมากขึ้น เช่น การแปลงเป็นรูปแบบ SWF (Shockwave Flash) คู่มือนี้จะแนะนำคุณเกี่ยวกับขั้นตอนการแปลงการนำเสนอเป็นรูปแบบ SWF โดยใช้ Aspose.Slides สำหรับ .NET
 
@@ -119,12 +112,3 @@ Aspose.Slides สำหรับ .NET นำเสนอรุ่นทดลอ
 
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Slides สำหรับ .NET ได้จากที่ไหน
 หากคุณมีคำถามหรือต้องการความช่วยเหลือ คุณสามารถเยี่ยมชมได้ที่ [ฟอรั่ม Aspose.Slides สำหรับ .NET](https://forum.aspose.com/) สำหรับการสนับสนุนและช่วยเหลือชุมชน
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

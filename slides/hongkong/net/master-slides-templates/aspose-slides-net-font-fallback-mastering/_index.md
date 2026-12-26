@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 掌握簡報中的字型回退
 
 ## 介紹
@@ -204,11 +199,3 @@ using (Presentation pres = new Presentation(dataDir + "input.pptx"))
 - [支援論壇](https://forum.aspose.com/c/slides/11)
 
 立即開始實作這些技術並使用 Aspose.Slides for .NET 提升您的示範遊戲！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

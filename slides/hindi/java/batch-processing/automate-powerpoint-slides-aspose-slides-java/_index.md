@@ -71,11 +71,6 @@ url: /hi/java/batch-processing/automate-powerpoint-slides-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint स्लाइड ऑटोमेशन में महारत Aspose.Slides Java के साथ
 
 ## परिचय
@@ -306,12 +301,3 @@ A: हाँ, प्रत्येक स्लाइड को PNG, JPEG, य�
 - [बैच प्रोसेस PowerPoint Java - Aspose.Slides के ट्यूटोरियल](/slides/java/batch-processing/)
 - [Java में प्रोग्रामेटिकली प्रस्तुति बनाएं - Aspose.Slides के साथ PowerPoint ट्रांज़िशन ऑटोमेट करें](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
 - [Aspose.Slides for Java का उपयोग करके PowerPoint में चार्ट कैसे जोड़ें: चरण-दर-चरण गाइड](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

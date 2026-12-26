@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animasi dan Efek PowerPoint Java
 
 ## Perkenalan
@@ -43,11 +37,3 @@ Pelajari cara mudah menerapkan efek bayangan luar dalam presentasi PowerPoint Ja
 Pelajari cara menerapkan efek bayangan bagian dalam ke bentuk dalam presentasi PowerPoint Java menggunakan Aspose.Slides. Sempurnakan slide Anda dengan panduan langkah demi langkah ini.
 ### [Menerapkan Bayangan Luar di PowerPoint dengan Java](./apply-outer-shadow-powerpoint-java/)
 Pelajari cara menerapkan efek bayangan luar di PowerPoint menggunakan Java dengan Aspose.Slides. Sempurnakan presentasi Anda dengan kedalaman dan daya tarik visual.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

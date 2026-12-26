@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u de eenheden van een grafiekas in PowerPoint instelt met Aspose.Slides voor Python
 
 ## Invoering
@@ -142,11 +137,3 @@ Experimenteer met verschillende grafiektypen en -configuraties om uw presentatie
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Met Aspose.Slides voor Python kunt u uw PowerPoint-presentaties verbeteren met aangepaste grafiekaseenheden, waardoor uw gegevens zowel toegankelijk als professioneel overkomen. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementierung einer gebührenpflichtigen Lizenzierung in Aspose.Slides für .NET: Ein Entwicklerhandbuch
 
 ## Einführung
@@ -169,11 +164,3 @@ Warum nicht in Ihrem nächsten Projekt eine mengengesteuerte Lizenzierung implem
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
 
 Mit dieser umfassenden Anleitung sind Sie nun in der Lage, die mengengesteuerte Lizenzierung in Aspose.Slides für .NET zu implementieren. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

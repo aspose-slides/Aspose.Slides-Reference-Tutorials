@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java ve Aspose.Slides Kullanarak PowerPoint'te Video Altyazıları Nasıl Eklenir ve Kaldırılır
 
 ## giriiş
@@ -191,11 +186,3 @@ Becerilerinizi daha da ileriye taşımaya hazır mısınız? Bu teknikleri bugü
 
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://docs.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

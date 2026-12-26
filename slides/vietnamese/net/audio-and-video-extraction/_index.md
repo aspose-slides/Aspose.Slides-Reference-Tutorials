@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất âm thanh và video
-
 
 ## Giới thiệu:
 
@@ -39,11 +32,3 @@ Tìm hiểu cách trích xuất âm thanh từ siêu liên kết bằng Aspose.S
 Tìm hiểu cách trích xuất âm thanh từ dòng thời gian PowerPoint bằng Aspose.Slides cho .NET. Hướng dẫn từng bước với các ví dụ về mã.
 ### [Trích xuất Video từ Slide](./extract-video/)
 Làm chủ việc trích xuất video từ các slide PowerPoint bằng Aspose.Slides cho .NET. Làm theo hướng dẫn của chúng tôi với các ví dụ về mã.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

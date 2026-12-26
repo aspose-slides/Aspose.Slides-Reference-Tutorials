@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET Kullanarak PowerPoint'te Desen Dolgularını Ustalaştırma
 
 ## giriiş
@@ -177,11 +172,3 @@ Aspose.Slides'ın yeteneklerini daha fazla keşfetmek için animasyonlar veya ge
 - **Destek Forumu**: [Aspose Forumları - Slaytlar](https://forum.aspose.com/c/slides/11)
 
 Bugün Aspose.Slides for .NET ile çarpıcı sunumlar oluşturma yolculuğunuza başlayın ve yaratıcılığınızın hiç mümkün olmadığını düşündüğünüz şekillerde akmasına izin verin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

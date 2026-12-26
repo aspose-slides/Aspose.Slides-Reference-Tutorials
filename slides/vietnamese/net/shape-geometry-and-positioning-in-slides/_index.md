@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hình dạng hình học và vị trí trong Slides sử dụng Aspose.Slides
-
 
 ## Giới thiệu
 
@@ -59,11 +52,3 @@ Tìm hiểu cách tích hợp hiệu quả dữ liệu light rig vào slide thuy
 Tìm hiểu cách cải thiện slide thuyết trình của bạn bằng dữ liệu vát hiệu quả bằng Aspose.Slides. Hướng dẫn toàn diện với hướng dẫn từng bước và mã mẫu.
 ### [Ẩn hình dạng trong slide thuyết trình với Aspose.Slides](./hiding-shapes/)
 Tìm hiểu cách ẩn hình dạng trong slide thuyết trình bằng Aspose.Slides cho .NET. Hướng dẫn từng bước với mã nguồn, câu hỏi thường gặp và các biện pháp thực hành tốt nhất cho các bài thuyết trình động.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

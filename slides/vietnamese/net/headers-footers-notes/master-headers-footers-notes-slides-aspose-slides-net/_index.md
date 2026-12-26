@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thiết lập tiêu đề và chân trang trong slide ghi chú bằng Aspose.Slides cho .NET
 ## Giới thiệu
 Bạn có cần thiết lập tiêu đề, chân trang, số trang hoặc ngày giờ nhất quán trên tất cả các trang trong bài thuyết trình không? Với Aspose.Slides for .NET, nhiệm vụ này trở nên liền mạch. Hướng dẫn này hướng dẫn bạn cách cấu hình tiêu đề và chân trang của trang ghi chú chính bằng C#. Cho dù là chuẩn bị báo cáo kinh doanh hay tài liệu giáo dục, việc thành thạo các tính năng này sẽ giúp tiết kiệm đáng kể thời gian.
@@ -140,11 +135,3 @@ Khám phá thêm nhiều tính năng khác do Aspose.Slides cung cấp, chẳng 
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 
 Với những tài nguyên này, bạn sẽ được trang bị đầy đủ để tìm hiểu sâu hơn về Aspose.Slides cho .NET và phát huy hết tiềm năng của nó trong các dự án của bạn. Chúc bạn viết code vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

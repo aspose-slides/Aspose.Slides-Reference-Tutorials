@@ -5,11 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Výukové programy pro správu maker VBA v PowerPointu pro Aspose.Slides v Pythonu
 
 Zvládněte práci s makry VBA s našimi podrobnými tutoriály Aspose.Slides pro vývojáře v Pythonu. Tyto komplexní průvodce ukazují, jak programově extrahovat, uchovávat, upravovat a spravovat projekty a makra VBA v prezentacích PowerPointu. Každý tutoriál obsahuje funkční příklady kódu Pythonu pro běžné scénáře správy maker, které vám pomohou vytvářet aplikace, které dokáží efektivně zpracovávat prezentace obsahující automatizační kód a zároveň zachovat odpovídající bezpečnostní kontroly.
@@ -35,11 +30,3 @@ Naučte se, jak odstranit makra VBA z prezentací v PowerPointu pomocí Aspose.S
 - [Stáhnout Aspose.Slides pro Python-net](https://releases.aspose.com/slides/python-net/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

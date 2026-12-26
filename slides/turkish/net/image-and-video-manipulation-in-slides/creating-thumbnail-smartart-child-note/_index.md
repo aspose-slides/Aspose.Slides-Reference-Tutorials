@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides'ta SmartArt Alt Notu için Küçük Resim Oluşturma
 
 ## giriiş
@@ -70,11 +64,3 @@ A: Evet, geçici bir lisans alabilirsiniz. [Burada](https://purchase.aspose.com/
 A: Ziyaret edin [Aspose.Slides forumu](https://forum.aspose.com/c/slides/11) Toplulukla etkileşim kurmak, sorular sormak ve çözümler bulmak.
 ### S: Aspose.Slides for .NET'i satın alabilir miyim?
 A: Elbette! Satın alma seçeneklerini keşfedin [Burada](https://purchase.aspose.com/buy) Projelerinizde Aspose.Slides'ın tüm potansiyelini ortaya çıkarın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

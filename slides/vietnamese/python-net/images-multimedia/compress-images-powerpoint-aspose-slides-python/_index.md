@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách nén hình ảnh trong PowerPoint bằng Aspose.Slides Python
 ## Tối ưu hóa bài thuyết trình PowerPoint bằng cách nén hình ảnh hiệu quả
 ### Giới thiệu
@@ -123,11 +118,3 @@ Khám phá thêm nhiều tính năng của Aspose.Slides để cải thiện hơ
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Bằng cách tận dụng các tài nguyên này, bạn có thể hiểu sâu hơn và sử dụng hiệu quả Aspose.Slides for Python để quản lý các bài thuyết trình PowerPoint. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

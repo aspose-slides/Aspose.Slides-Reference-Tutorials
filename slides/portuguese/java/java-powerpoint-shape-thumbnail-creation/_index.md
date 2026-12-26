@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criação de formas e miniaturas em PowerPoint em Java
 
 ## Introdução
@@ -60,11 +54,3 @@ Aprenda a criar miniaturas de notas filhas SmartArt em Java com Aspose.Slides, a
  Aprenda a criar um Zoom de Resumo no PowerPoint usando o Aspose.Slides para Java com este tutorial passo a passo abrangente.
 ### [Criar quadro de zoom no PowerPoint](./create-zoom-frame-powerpoint/)
 Aprenda a criar quadros de zoom envolventes no PowerPoint usando o Aspose.Slides para Java. Siga nosso guia para adicionar elementos interativos às suas apresentações.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

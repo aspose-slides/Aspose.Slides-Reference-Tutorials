@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa miniatyrbilder i full storlek med Aspose.Slides för Java: En komplett guide
 
 ## Introduktion
@@ -184,11 +179,3 @@ Redo att implementera dessa lösningar? Börja skapa fantastiska presentationsmi
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Börja utforska alla funktioner i Aspose.Slides för Java idag och ta din presentationshantering till nästa nivå!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

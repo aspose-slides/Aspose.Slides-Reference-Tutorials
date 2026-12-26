@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir les options personnalisées de légende dans les diapositives Java
-
 
 ## Introduction aux options personnalisées de définition de légende dans les diapositives Java
 
@@ -139,11 +132,3 @@ Vous pouvez ajuster la taille de la légende en utilisant le `setWidth` et `setH
 ## Puis-je personnaliser d’autres attributs de légende ?
 
 Oui, vous pouvez personnaliser divers attributs de la légende, tels que le style de police, la bordure, la couleur d'arrière-plan, etc. Consultez la documentation d'Aspose.Slides pour plus d'informations sur la personnalisation des légendes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

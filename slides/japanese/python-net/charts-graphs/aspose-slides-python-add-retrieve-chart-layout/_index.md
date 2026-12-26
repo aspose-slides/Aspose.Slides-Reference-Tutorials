@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python をマスターする: チャートレイアウトの追加と取得
 
 プレゼンテーションにおいて、ビジュアルは注目を集め、情報を効果的に伝える上で重要な役割を果たします。Aspose.Slides for Python を使えば、プログラムから洗練されたグラフをスライドに追加し、レイアウトのサイズをシームレスに取得できます。このチュートリアルでは、Aspose.Slides を使ってグラフレイアウトを追加および管理する方法を解説し、魅力的なプレゼンテーションを簡単に作成できるようにします。
@@ -156,11 +151,3 @@ Aspose.Slides for Python を使用して、スライドに集合縦棒グラフ�
 - [無料トライアル](https://releases.aspose.com/slides/python-net/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

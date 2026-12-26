@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε σχηματικά σχήματα στο PowerPoint χρησιμοποιώντας Python και Aspose.Slides
 
 ## Εισαγωγή
@@ -156,11 +151,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/shapes_sketch_format_out.pptx",
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
 
 Εξερευνήστε αυτούς τους πόρους για να εμβαθύνετε την κατανόηση και τις δυνατότητές σας με το Aspose.Slides για Python.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

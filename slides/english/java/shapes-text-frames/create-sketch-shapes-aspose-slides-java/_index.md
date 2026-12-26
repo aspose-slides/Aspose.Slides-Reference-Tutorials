@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Create Sketch Styles in PowerPoint Using Aspose.Slides for Java
 
 ## Introduction
@@ -205,11 +200,3 @@ Congratulations! You've learned how to create sketch-style shapes in PowerPoint 
 - **Documentation**: Explore detailed guides at [Aspose.Slides Documentation](https://reference.aspose.com/slides/java/).
 - **Download**: Get the latest version from [Aspose Releases](https://releases.aspose.com/slides/java/).
 - **Purchase**: Buy a license for commercial use.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

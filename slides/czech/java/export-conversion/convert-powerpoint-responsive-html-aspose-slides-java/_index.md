@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Převod prezentací v PowerPointu do responzivního HTML pomocí Aspose.Slides pro Javu
 
 ## Zavedení
@@ -162,11 +157,3 @@ A: Rozhodně! Responzivní HTML obsah můžete stylovat pomocí CSS dle potřeby
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/slides/11)
 
 Vydejte se na cestu tvorby dynamických a responzivních webových prezentací ještě dnes s Aspose.Slides pro Javu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

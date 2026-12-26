@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zamień czcionki jawnie w programie Java PowerPoint
 
 ## Wstęp
@@ -94,11 +88,3 @@ Aspose.Slides dla Java to biblioteka komercyjna, ale możesz pobrać bezpłatną
 Nie. Po pobraniu i dołączeniu biblioteki Aspose.Slides do projektu możesz z niej korzystać w trybie offline.
 ### Gdzie mogę uzyskać pomoc, jeśli napotkam problemy z Aspose.Slides?
 Możesz uzyskać wsparcie od [Forum wsparcia Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

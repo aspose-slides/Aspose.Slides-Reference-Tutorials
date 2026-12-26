@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा पावरपॉइंट स्लाइड क्लोनिंग तकनीक
 
 ##  परिचय
@@ -57,11 +51,3 @@ Aspose.Slides का उपयोग करके जावा में प्�
 हमारी गाइड के साथ Aspose.Slides for Java का उपयोग करके उसी प्रेजेंटेशन में स्लाइड्स क्लोन करें। PowerPoint में हेरफेर को सरल बनाने की चाह रखने वाले डेवलपर्स के लिए यह बिल्कुल सही है।
 ### [एक ही प्रस्तुति के अंत में स्लाइड को क्लोन करें](./clone-slide-end-within-same-presentation-powerpoint/)
 इस चरण-दर-चरण मार्गदर्शिका के साथ Aspose.Slides for Java का उपयोग करके प्रस्तुति के अंत में स्लाइड को क्लोन करना सीखें। Java डेवलपर्स के लिए बिल्कुल सही।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

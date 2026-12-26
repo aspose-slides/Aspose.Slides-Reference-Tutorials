@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides .NET 在 PowerPoint 投影片中嵌入音訊：完整指南
 
 ## 介紹
@@ -176,11 +171,3 @@ audioFrame.Volume = AudioVolumeMode.Low;
 - [支援論壇](https://forum.aspose.com/c/slides/11)
 
 透過遵循這份全面的指南，您現在可以在專案中利用 Aspose.Slides for .NET 並建立身臨其境的 PowerPoint 簡報。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

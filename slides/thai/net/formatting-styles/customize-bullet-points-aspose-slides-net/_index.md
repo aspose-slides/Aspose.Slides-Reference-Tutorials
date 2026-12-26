@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ปรับแต่งจุดหัวข้อในสไลด์ด้วย Aspose.Slides .NET
 
 ## การแนะนำ
@@ -208,11 +203,3 @@ if (bulletFormatEffective.Type != BulletType.None)
 - **เอกสารประกอบ:** [เอกสารอ้างอิง Aspose.Slides .NET](https://reference.aspose.com/slides/net/)
 - **ดาวน์โหลด:** [การเปิดตัว Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **ซื้อ:** [หน้าสั่งซื้อ Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

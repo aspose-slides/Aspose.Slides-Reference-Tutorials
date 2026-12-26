@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Notlar Slayt Manipülasyonu
 
 ## giriiş
@@ -47,11 +41,3 @@ Aspose.Slides for .NET kullanarak not slaytlarındaki üstbilgi ve altbilgiyi na
 Aspose.Slides for .NET kullanarak PowerPoint sunumlarındaki belirli bir slayttan notları nasıl kaldıracağınızı öğrenin. Slaytlarınızı programatik olarak sorunsuz bir şekilde düzenlemek için eksiksiz kaynak koduyla adım adım kılavuzumuzu izleyin.
 ### [Tüm Slaytlardan Notları Kaldır](./remove-notes-from-all-slides/)
 Aspose.Slides for .NET kullanarak PowerPoint sunumlarınızdaki tüm slaytlardan notları nasıl kaldıracağınızı öğrenin. Hedefinize kolayca ulaşmak için eksiksiz kaynak kodu örnekleriyle bu adım adım kılavuzu izleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

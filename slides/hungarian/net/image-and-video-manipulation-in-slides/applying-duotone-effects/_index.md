@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kéttónusú effektek elsajátítása az Aspose.Slides for .NET programban
 
 ## Bevezetés
@@ -89,11 +83,3 @@ Igen, az Aspose.Slides rendszeresen frissül, hogy biztosítsa a kompatibilitás
 Teljesen biztos. Az Aspose.Slides dokumentációjában további testreszabási lehetőségeket találsz.
 ### Van elérhető próbaverzió az Aspose.Slides-hoz?
 Igen, letölthet egy ingyenes próbaverziót [itt](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

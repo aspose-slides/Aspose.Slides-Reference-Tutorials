@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 投影片中的組織結構圖
-
 
 ## 使用 Aspose.Slides 在 Java Slides 中建立組織結構圖的簡介
 
@@ -111,11 +104,3 @@ finally
 ### 是否可以建立具有多個層次的複雜組織結構？
 
 是的，Aspose.Slides 允許您透過在組織結構圖中新增和排列形狀來建立具有多個層級的複雜組織結構。您可以定義形狀之間的層次關係來表示所需的結構。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

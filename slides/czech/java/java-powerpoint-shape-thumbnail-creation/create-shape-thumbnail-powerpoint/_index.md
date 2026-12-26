@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření miniatury tvaru v PowerPointu
 
 ## Zavedení
@@ -68,11 +62,3 @@ Ano, Aspose.Slides nabízí komerční licence pro firmy a organizace. Licenci s
 Rozhodně! Zkušební verzi Aspose.Slides si můžete stáhnout zdarma z [zde](https://releases.aspose.com/) aby zhodnotili jeho vlastnosti a možnosti.
 ### Kde najdu podporu pro Aspose.Slides?
 Pokud máte jakékoli dotazy nebo potřebujete pomoc s Aspose.Slides, můžete navštívit [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) pro podporu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

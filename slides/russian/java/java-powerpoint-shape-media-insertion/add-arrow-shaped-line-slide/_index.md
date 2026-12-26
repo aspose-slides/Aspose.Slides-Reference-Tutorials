@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить линию в форме стрелки к слайду
 
 ## Введение
@@ -82,11 +76,3 @@ Aspose.Slides поддерживает различные форматы PowerPo
 Да, вы можете добавить текст в строку, создав TextFrame и настроив его свойства соответствующим образом.
 ### Где я могу найти дополнительные ресурсы и поддержку для Aspose.Slides?
 Посетите [Форум Aspose.Slides](https://forum.aspose.com/c/slides/11) для поддержки и изучения [документация](https://reference.aspose.com/slides/java/) для получения подробной информации.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

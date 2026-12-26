@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ล็อคอัตราส่วนภาพใน PowerPoint โดยใช้ Java
 
 ## การแนะนำ
@@ -69,11 +63,3 @@ pres.save(dataDir + "pres-out.pptx", SaveFormat.Pptx);
 คุณสามารถขอความช่วยเหลือจากชุมชน Aspose.Slides ได้ [ที่นี่](https://forum-aspose.com/c/slides/11).
 ### ฉันจะทดลองใช้ Aspose.Slides สำหรับ Java ก่อนซื้อได้อย่างไร
 คุณสามารถรับเวอร์ชันทดลองใช้งานฟรีได้ [ที่นี่](https://releases-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

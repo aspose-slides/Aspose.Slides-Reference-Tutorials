@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi una linea a forma di freccia in PowerPoint
 
 ## Introduzione
@@ -84,11 +78,3 @@ Sì, Aspose.Slides per Java fornisce un ampio supporto per l'aggiunta di varie f
 Documentazione: [Documentazione di Aspose.Slides per Java](https://reference.aspose.com/slides/java/)
 Scaricamento: [Scarica Aspose.Slides per Java](https://releases.aspose.com/slides/java/)
 Supporto: [Forum di supporto di Aspose.Slides per Java](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

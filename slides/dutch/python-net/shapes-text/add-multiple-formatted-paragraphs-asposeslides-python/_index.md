@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Meerdere alinea's toevoegen en opmaken in PowerPoint met Aspose.Slides voor Python
 
 Het creëren van dynamische en visueel aantrekkelijke PowerPoint-presentaties kan aanzienlijk worden verbeterd door programmatisch tekst toe te voegen en op te maken. Deze tutorial begeleidt je bij het gebruik van Aspose.Slides voor Python om meerdere alinea's met aangepaste opmaak aan je dia's toe te voegen, waardoor het maken van presentaties of de integratie met applicaties wordt gestroomlijnd.
@@ -177,11 +172,3 @@ A5: Gebruik technieken voor resourcebeheer, zoals het afvoeren van objecten wann
 ## Bronnen
 - **Documentatie**: [Aspose.Slides-documentatie](https://docs.aspose.com/slides/python/)
 - **GitHub-voorbeelden**: Ontdek codevoorbeelden in de GitHub-repository van Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して PowerPoint プレゼンテーションの作成を自動化する
 
 ## 導入
@@ -191,11 +186,3 @@ Aspose.Slides for .NET を使用して、差し込み印刷による PowerPoint 
    - Microsoft Office をインストールしなくても、開発者がプログラムで PowerPoint プレゼンテーションを操作できるようにするライブラリ。
 2. **Aspose.Slides のライセンスを取得するにはどうすればよいですか?**
    - 訪問 [aspose.comで購入](https://purchase.aspose.com/buy) 試用ライセンスの購入またはリクエストに関する詳細情報を取得します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

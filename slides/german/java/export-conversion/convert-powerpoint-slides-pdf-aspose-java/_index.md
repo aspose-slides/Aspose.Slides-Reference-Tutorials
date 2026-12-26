@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So konvertieren Sie bestimmte PowerPoint-Folien mit Aspose.Slides für Java in PDF
 ## Einführung
 Möchten Sie nur bestimmte Folien aus einer PowerPoint-Präsentation im PDF-Format teilen? Ob für maßgeschneiderte Berichte, selektiven Informationsaustausch oder effizientes Dokumentgrößenmanagement – die Konvertierung ausgewählter Folien in ein PDF ist unerlässlich. In diesem Tutorial zeigen wir Ihnen, wie Sie dies mit Aspose.Slides für Java erreichen – einer leistungsstarken Bibliothek für die programmgesteuerte Bearbeitung von PowerPoint-Dateien.
@@ -132,11 +127,3 @@ Um Ihre Fähigkeiten weiter zu verbessern, erkunden Sie andere Funktionen von As
 - **Kostenlose Testversion**: Entdecken Sie die Funktionen mit einer kostenlosen Testversion [Hier](https://releases.aspose.com/slides/java/).
 - **Temporäre Lizenz**: Erhalten Sie eine temporäre Lizenz über [Aspose Temporäre Lizenz](https://purchase.aspose.com/temporary-license/).
 - **Unterstützung**: Engagieren Sie sich mit der Community auf [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java ile PPTX Grafikleri ve Lider Çizgilerinde Ustalaşma
 
 ## giriiş
@@ -201,11 +196,3 @@ Aspose.Slides for Java kullanarak sunumlar oluşturmayı, grafiklere erişmeyi, 
 - **Belgeler:** [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/)
 - **İndirmek:** [Son Sürümler](https://releases.aspose.com/slides/java/)
 - **Satın almak:** [Şimdi al](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

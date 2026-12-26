@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint mit Aspose.Slides für .NET in PDF exportieren: Ein umfassender Compliance-Leitfaden
 
 ## Einführung
@@ -168,11 +163,3 @@ Stellen Sie sicher, dass die Pfade während der Entwicklung absolut sind, und pr
 - **Support-Forum:** [Aspose-Unterstützung](https://forum.aspose.com/c/slides/11)
 
 Sind Sie bereit, Ihre Dokumentenverarbeitung auf die nächste Stufe zu heben? Testen Sie die Implementierung dieser Lösung noch heute und überzeugen Sie sich selbst, wie sie die Compliance-Funktionen Ihres Projekts verbessern kann.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

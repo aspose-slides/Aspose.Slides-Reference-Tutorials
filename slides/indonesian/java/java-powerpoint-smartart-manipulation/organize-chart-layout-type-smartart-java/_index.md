@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Jenis Tata Letak Bagan di SmartArt menggunakan Java
 
 ## Perkenalan
@@ -63,11 +57,3 @@ Ya, pengembang dapat merujuk ke dokumentasi terperinci yang disediakan oleh Aspo
 Ya, Anda dapat mengakses versi uji coba gratis Aspose.Slides untuk menjelajahi fitur-fiturnya sebelum membuat keputusan pembelian.
 ### Di mana saya dapat mencari dukungan untuk pertanyaan terkait Aspose.Slides?
 Untuk bantuan atau pertanyaan apa pun mengenai Aspose.Slides, Anda dapat mengunjungi forum dukungan [Di Sini](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

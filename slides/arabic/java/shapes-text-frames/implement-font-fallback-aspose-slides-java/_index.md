@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تنفيذ خط بديل في Aspose.Slides Java
 ## مقدمة
 قد يكون من الصعب ضمان عرض عرضك التقديمي للخطوط الصحيحة، خاصةً عند التعامل مع لغات ونصوص متعددة. يوفر Aspose.Slides لـ Java حلولاً فعّالة لإدارة قواعد الخطوط البديلة بسلاسة، مما يساعدك على الحفاظ على سلامة العرض التقديمي عبر مختلف الأنظمة والأجهزة.
@@ -117,11 +112,3 @@ A4: تقتصر قواعد الرجوع إلى الخطوط على الخطوط �
 - **تحميل**:احصل على أحدث إصدار من [إصدارات Aspose.Slides](https://releases.aspose.com/slides/java/).
 - **الشراء والتجربة**:تعرف على المزيد حول خيارات الترخيص على [صفحة شراء Aspose](https://purchase.aspose.com/buy) وابدأ بفترة تجريبية مجانية.
 - **يدعم**:للاستفسارات، قم بزيارة [منتدى أسبوزي](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # अनुक्रमिक सूचकांक द्वारा स्लाइड तक पहुंचें
-
 
 ## अनुक्रमिक सूचकांक द्वारा स्लाइड तक पहुंच का परिचय
 
@@ -94,11 +87,3 @@ Aspose.Slides for .NET में कई तरह की कार्यक्�
 ### मैं Aspose.Slides का उपयोग करके PowerPoint स्वचालन के बारे में अधिक कैसे जान सकता हूँ?
 
 Aspose.Slides का उपयोग करके PowerPoint स्वचालन के बारे में अधिक जानने के लिए, आप उनके पर उपलब्ध विस्तृत दस्तावेज़ और कोड नमूने देख सकते हैं [प्रलेखन](https://reference.aspose.com/slides/net/) पृष्ठ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

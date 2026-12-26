@@ -5,11 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samouczki dotyczące drukowania i renderowania w programie PowerPoint dla Aspose.Slides Java
 
 Nasze samouczki dotyczące drukowania i renderowania zapewniają kompleksowe wskazówki dotyczące konwersji zawartości programu PowerPoint do różnych formatów wyjściowych przy użyciu Aspose.Slides w Javie. Te praktyczne przewodniki pokazują, jak renderować slajdy jako obrazy, generować wydruki wysokiej jakości, tworzyć miniatury i kontrolować rozdzielczość renderowania oraz ustawienia jakości. Każdy samouczek zawiera kompletne przykłady kodu Java dla typowych scenariuszy renderowania, pomagając w budowaniu solidnych aplikacji, które mogą wiernie odtwarzać wizualizacje prezentacji na różnych nośnikach wyjściowych.
@@ -35,11 +30,3 @@ Dowiedz się, jak renderować slajdy z komentarzami i notatkami za pomocą Aspos
 - [Pobierz Aspose.Slides dla Java](https://releases.aspose.com/slides/java/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

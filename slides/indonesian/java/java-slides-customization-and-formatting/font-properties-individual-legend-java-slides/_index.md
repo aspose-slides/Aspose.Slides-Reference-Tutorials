@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Properti Font untuk Legenda Individual di Java Slides
-
 
 ## Pengenalan Properti Font untuk Legenda Individual di Slide Java
 
@@ -121,11 +114,3 @@ Ingatlah untuk membuang objek presentasi saat Anda selesai melepaskan sumber day
 ```java
 if (pres != null) pres.dispose();
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET Kullanarak PowerPoint'te Ana Görüntü İşleme ve Dışa Aktarma
 
 Günümüzün dijital çağında, ilgi çekici sunumlar hazırlamak her zamankinden daha önemlidir. İster otomatik rapor oluşturma araçları oluşturan bir geliştirici olun, ister profesyonel slayt gösterileri yöneten bir birey olun, PowerPoint dosyalarındaki görsellerin etkili bir şekilde işlenmesi iş akışınızı önemli ölçüde iyileştirebilir. Bu eğitimde, sunumları yüklemek ve görsel dışa aktarımlarını kolaylıkla ve hassas bir şekilde yönetmek için Aspose.Slides for .NET'i nasıl kullanacağınızı keşfedeceğiz.
@@ -208,11 +203,3 @@ Sunum becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Bu çözüm
 
 4. **Aspose.Slides kullanarak PowerPoint'te görsellerle çalışırken karşılaşılan yaygın sorunlar nelerdir?**
    - Yaygın sorunlar arasında null resim koleksiyonlarının işlenmesi, kaynak kullanımının optimize edilmesi ve farklı .NET sürümleri arasında uyumluluğun sağlanması yer alır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

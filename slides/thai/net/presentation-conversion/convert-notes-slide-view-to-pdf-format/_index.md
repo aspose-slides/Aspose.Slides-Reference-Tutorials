@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงมุมมองสไลด์บันทึกเป็นรูปแบบ PDF
-
 
 ในคู่มือฉบับสมบูรณ์นี้ เราจะแนะนำคุณเกี่ยวกับขั้นตอนการแปลง Notes Slide View เป็นรูปแบบ PDF โดยใช้ Aspose.Slides สำหรับ .NET คุณจะพบคำแนะนำโดยละเอียดและตัวอย่างโค้ดที่ช่วยให้คุณทำงานนี้ได้อย่างง่ายดาย
 
@@ -86,11 +79,3 @@ presentation.Save(dataDir + "Pdf_Notes_out.pdf", SaveFormat.Pdf, pdfOptions);
 คุณสามารถสำรวจบทช่วยสอนและตัวอย่างเพิ่มเติมได้ที่ [เอกสารประกอบ API ของ Aspose.Slides สำหรับ .NET](https://reference-aspose.com/slides/net/).
 
 ตอนนี้คุณได้แปลง Notes Slide View เป็นรูปแบบ PDF สำเร็จแล้ว คุณสามารถสำรวจคุณลักษณะและความสามารถเพิ่มเติมของ Aspose.Slides สำหรับ .NET เพื่อปรับปรุงงานอัตโนมัติของ PowerPoint ของคุณ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

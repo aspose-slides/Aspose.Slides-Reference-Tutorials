@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εξάγετε διαφάνειες PowerPoint σε SVG χρησιμοποιώντας Python
 ## Εισαγωγή
 Θέλετε να μετατρέψετε διαφάνειες PowerPoint σε αρχεία SVG υψηλής ποιότητας μέσω προγραμματισμού; Είτε είστε προγραμματιστής που δημιουργεί αυτοματοποιημένα εργαλεία αναφοράς είτε χρειάζεστε κλιμακούμενα διανυσματικά γραφικά για παρουσιάσεις, το Aspose.Slides για Python είναι η ιδανική λύση για εσάς. Αυτός ο ολοκληρωμένος οδηγός θα σας δείξει πώς να εξάγετε διαφάνειες παρουσίασης σε SVG χρησιμοποιώντας το Aspose.Slides, μια ισχυρή βιβλιοθήκη για τη διαχείριση αρχείων PowerPoint σε Python.
@@ -130,11 +125,3 @@ with slides.Presentation(os.path.join(document_directory, 'welcome-to-powerpoint
 - [Δωρεάν δοκιμή](https://releases.aspose.com/slides/python-net/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

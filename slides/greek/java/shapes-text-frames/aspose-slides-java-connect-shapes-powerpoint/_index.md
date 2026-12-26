@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με το Aspose.Slides Java: Σύνδεση σχημάτων στο PowerPoint
 
 **Εισαγωγή**
@@ -156,11 +151,3 @@ A5: Βεβαιωθείτε ότι η διαδρομή αρχείου είναι 
 - **Δωρεάν δοκιμή**Ξεκινήστε με μια δωρεάν δοκιμή στο [Λήψεις Aspose](https://releases.aspose.com/slides/java/).
 - **Προσωρινή Άδεια**: Υποβάλετε αίτηση μέσω [αυτός ο σύνδεσμος](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη**Λάβετε βοήθεια από την κοινότητα στο [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

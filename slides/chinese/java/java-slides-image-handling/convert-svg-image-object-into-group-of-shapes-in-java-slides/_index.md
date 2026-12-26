@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java Slides 中将 SVG 图像对象转换为形状组
-
 
 ## Java 幻灯片中将 SVG 图像对象转换为形状组的介绍
 
@@ -137,11 +130,3 @@ finally
 ### 我可以自定义转换后的形状的外观吗？
 
 当然！您可以根据需要自定义转换后形状的外观、大小和位置。Aspose.Slides 提供了丰富的形状操作 API。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

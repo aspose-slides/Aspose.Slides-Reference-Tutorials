@@ -5,11 +5,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samouczki dotyczące obiektów OLE i osadzania w programie PowerPoint dla Aspose.Slides Java
 
 Opanuj złożone komponenty prezentacji dzięki naszym samouczkom Aspose.Slides dotyczącym obiektów OLE i osadzania w Javie. Te szczegółowe przewodniki pokazują, jak wstawiać, wyodrębniać i manipulować osadzonymi obiektami, zarządzać połączonymi plikami i programowo pracować ze złożonymi prezentacjami. Każdy samouczek zawiera działające przykłady kodu Java, które pokazują, jak implementować bogate dokumenty PowerPoint zawierające osadzoną zawartość z różnych źródeł, wzbogacając slajdy o interaktywne elementy i zewnętrzne funkcje aplikacji.
@@ -44,11 +39,3 @@ Dowiedz się, jak dostosować prezentacje PowerPoint, ustawiając niestandardowy
 - [Pobierz Aspose.Slides dla Java](https://releases.aspose.com/slides/java/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

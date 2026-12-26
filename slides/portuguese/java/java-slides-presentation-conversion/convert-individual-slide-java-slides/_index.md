@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter slides individuais em slides Java
-
 
 ## Introdução à conversão de slides individuais em slides Java
 
@@ -178,11 +171,3 @@ Sim, você pode modificar o código para percorrer vários arquivos de apresenta
 ### Como lidar com formatação adicional para formas e texto em slides?
 
 Você pode estender o `CustomFormattingController` classe para lidar com formatação específica de forma, implementando o `writeShapeStart` e `writeShapeEnd` métodos e aplicando lógica de formatação personalizada dentro deles.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

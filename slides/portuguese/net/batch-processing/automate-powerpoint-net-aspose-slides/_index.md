@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando a automação do PowerPoint .NET: Carregar e animar com Aspose.Slides
 
 ## Introdução
@@ -161,11 +156,3 @@ A5: Explore o oficial [Documentação do Aspose.Slides](https://reference.aspose
 - **Apoiar**: [Fórum Aspose para Slides](https://forum.aspose.com/c/slides/11)
 
 Boa automação! Explore as possibilidades com o Aspose.Slides e dê vida às suas apresentações programaticamente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

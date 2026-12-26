@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for Java を使用してテキスト フレームに列を追加する
 
 ## 導入
@@ -89,11 +83,3 @@ pres.save(outPptxFileName, SaveFormat.Pptx);
 詳細なドキュメントが利用可能です [ここ](https://reference。aspose.com/slides/java/).
 ### Aspose.Slides for Java のテクニカル サポートを受けるにはどうすればよいですか?
 コミュニティからのサポートを求めることができます [ここ](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

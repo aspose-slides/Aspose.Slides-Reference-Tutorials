@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisation de la manipulation des graphiques PowerPoint avec Aspose.Slides en Python
 
 Exploitez toute la puissance de la gestion automatisée des graphiques dans vos présentations PowerPoint grâce à Aspose.Slides pour Python. Que vous soyez analyste de données ou développeur, ce guide vous montrera comment accéder, modifier et améliorer efficacement et en toute fluidité les graphiques de vos fichiers PPTX.
@@ -188,11 +183,3 @@ A : Vérifiez les pièges courants tels que les indices de forme incorrects ou 
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Adoptez la puissance d'Aspose.Slides pour Python et révolutionnez vos capacités de manipulation de graphiques dès aujourd'hui !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

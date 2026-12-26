@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用して PowerPoint でグラフの軸単位を設定する方法
 
 ## 導入
@@ -142,11 +137,3 @@ Aspose.Slides を使用してグラフの軸の表示単位を設定すると、
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for Python を活用することで、カスタム グラフ軸単位を追加して PowerPoint プレゼンテーションを強化し、データのアクセシビリティとプロフェッショナルな表現を両立できます。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

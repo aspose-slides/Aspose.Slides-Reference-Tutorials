@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Java 和 Aspose.Slides 向 PowerPoint 演示文稿添加数字签名
 
 在当今的数字时代，确保文档的真实性和完整性至关重要。无论您是演示敏感信息还是进行团队协作，在 PowerPoint 演示文稿中添加数字签名都能提供额外的安全保障。本教程将指导您使用 Aspose.Slides for Java 在 PowerPoint 文件中实现数字签名。
@@ -169,11 +164,3 @@ PowerPoint演示文稿中的数字签名可应用于各种场景：
 - **支持**如有任何疑问，请访问 [Aspose 支持论坛](https://forum。aspose.com/c/slides/11).
 
 使用 Aspose.Slides 进行安全文档处理并提升您的演示水平！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

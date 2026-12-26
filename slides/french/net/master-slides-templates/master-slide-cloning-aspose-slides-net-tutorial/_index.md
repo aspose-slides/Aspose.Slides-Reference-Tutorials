@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment cloner des diapositives dans .NET avec Aspose.Slides : guide complet
 
 ## Introduction
@@ -169,11 +164,3 @@ A : Modularisez votre code, utilisez des opérations asynchrones lorsque cela es
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 En utilisant Aspose.Slides pour .NET, vous pouvez considérablement améliorer vos capacités de présentation et optimiser vos flux de travail. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

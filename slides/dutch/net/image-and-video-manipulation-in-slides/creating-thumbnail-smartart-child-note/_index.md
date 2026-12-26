@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Miniatuur maken voor SmartArt-kindnotitie in Aspose.Slides
 
 ## Invoering
@@ -70,11 +64,3 @@ A: Ja, u kunt een tijdelijke licentie verkrijgen bij [hier](https://purchase.asp
 A: Bezoek de [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) om contact te maken met de community, vragen te stellen en oplossingen te vinden.
 ### V: Kan ik Aspose.Slides voor .NET kopen?
 A: Zeker! Bekijk de aankoopopties. [hier](https://purchase.aspose.com/buy) om het volledige potentieel van Aspose.Slides in uw projecten te benutten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

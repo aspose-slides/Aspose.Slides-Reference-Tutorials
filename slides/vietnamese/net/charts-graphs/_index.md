@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn về biểu đồ và đồ thị PowerPoint cho Aspose.Slides .NET
 
 Tìm hiểu cách tạo hình ảnh dữ liệu hấp dẫn với hướng dẫn biểu đồ Aspose.Slides .NET của chúng tôi. Những hướng dẫn chi tiết này trình bày cách tạo nhiều loại biểu đồ, tùy chỉnh các thành phần biểu đồ, định dạng các thành phần trực quan và kết nối với các nguồn dữ liệu động. Mỗi hướng dẫn bao gồm các ví dụ mã C# hoạt động cho thấy cách triển khai các biểu đồ trông chuyên nghiệp giúp trực quan hóa dữ liệu của bạn một cách hiệu quả, nâng cao khả năng phân tích của các ứng dụng .NET dựa trên PowerPoint của bạn.
@@ -266,11 +261,3 @@ Tìm hiểu cách chuyển đổi hàng và cột trong biểu đồ bằng Aspo
 - [Tải xuống Aspose.Slides cho Net](https://releases.aspose.com/slides/net/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

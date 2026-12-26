@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Учебник по добавлению видеокадров с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -75,11 +69,3 @@ Aspose.Slides для .NET поддерживает различные видео
 Да, вы можете изучить возможности Aspose.Slides для .NET, загрузив пробную версию. [здесь](https://releases.aspose.com/).
 ### В5: Где я могу найти поддержку Aspose.Slides для .NET?
 По любым вопросам или для получения помощи посетите [Форум Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

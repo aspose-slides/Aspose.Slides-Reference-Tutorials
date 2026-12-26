@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beágyazott videokeret hozzáadása a PowerPointban
 
 ## Bevezetés
@@ -101,11 +95,3 @@ Az Aspose.Slides számos videoformátumot támogat, beleértve az MP4, AVI és W
 Igen, érvényes licencre van szüksége az Aspose.Slides használatához. Ideiglenes licencet szerezhet be értékeléshez.
 ### Testreszabhatom a videókeret méretét és pozícióját?
 Igen, testreszabhatja a méretet és a pozíciót a megfelelő paraméterek beállításával a videoképkocka hozzáadásakor.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser Aspose.Slides pour Python : ajouter et récupérer la mise en page d'un graphique
 
 Les éléments visuels jouent un rôle crucial pour capter l'attention et transmettre efficacement l'information dans les présentations. Avec Aspose.Slides pour Python, vous pouvez programmer l'ajout de graphiques sophistiqués à vos diapositives et récupérer facilement leurs dimensions de mise en page. Ce tutoriel vous guide dans l'ajout et la gestion de mises en page de graphiques avec Aspose.Slides, vous permettant ainsi de créer facilement des présentations attrayantes.
@@ -156,11 +151,3 @@ Prêt à essayer cette solution dans vos projets ? Explorez les ressources ci-d
 - [Essai gratuit](https://releases.aspose.com/slides/python-net/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

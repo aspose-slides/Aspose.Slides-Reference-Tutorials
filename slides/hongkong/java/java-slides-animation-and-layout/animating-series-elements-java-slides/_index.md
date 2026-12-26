@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 投影片中的動畫影集元素
-
 
 ## Java Slides 中的動畫影集元素簡介
 
@@ -134,11 +127,3 @@ finally
 ### Aspose.Slides for Java 中是否有更多進階動畫選項？
 
 是的，Aspose.Slides for Java 提供了廣泛的進階動畫選項，包括運動路徑、時間和互動式動畫。您可以探索 Aspose.Slides 提供的文件和範例，以在簡報中實現進階動畫。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Aspose.Slides .NET: Membangun Presentasi dengan Fungsi Direktori dan Hyperlink
 
 ## Perkenalan
@@ -175,11 +170,3 @@ Kami mendorong Anda untuk mempelajari lebih dalam dokumentasi Aspose.Slides dan 
 ## Bagian FAQ
 **1. Bagaimana cara menginstal Aspose.Slides untuk .NET?**
    - Anda dapat menginstalnya melalui .NET CLI, Konsol Manajer Paket, atau UI Manajer Paket NuGet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usuń notatki ze wszystkich slajdów
-
 
 Jeśli jesteś programistą .NET pracującym z prezentacjami PowerPoint, możesz napotkać potrzebę usunięcia notatek ze wszystkich slajdów w prezentacji. Może to być przydatne, gdy chcesz oczyścić slajdy i wyeliminować wszelkie dodatkowe informacje, które nie są przeznaczone dla odbiorców. W tym przewodniku krok po kroku przeprowadzimy Cię przez proces korzystania z Aspose.Slides dla .NET, aby wydajnie wykonać to zadanie.
 
@@ -105,11 +98,3 @@ Możesz poprosić o tymczasową licencję do celów testowych i rozwojowych [Tut
 ### 5. Czy Aspose.Slides dla .NET obsługuje najnowsze formaty PowerPoint?
 
 Tak, Aspose.Slides dla .NET obsługuje szeroki zakres formatów PowerPoint, w tym najnowsze wersje. Szczegóły można znaleźć w dokumentacji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

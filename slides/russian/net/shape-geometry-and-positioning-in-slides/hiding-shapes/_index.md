@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Скрытие фигур в PowerPoint с помощью Aspose.Slides .NET Tutorial
 
 ## Введение
@@ -81,11 +75,3 @@ pres.Save(dataDir + "Hiding_Shapes_out.pptx", SaveFormat.Pptx);
 Да, вы можете получить временную лицензию. [здесь](https://purchase.aspose.com/temporary-license/) для целей тестирования.
 ### Как я могу получить поддержку сообщества для Aspose.Slides?
 Присоединяйтесь к сообществу Aspose.Slides на [форум](https://forum.aspose.com/c/slides/11) для обсуждения и помощи.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak získat rozsah dat grafu v Aspose.Slides pro .NET
-
 
 Hledáte způsob, jak extrahovat rozsah dat z grafu ve vaší prezentaci v PowerPointu pomocí Aspose.Slides pro .NET? Jste na správném místě. V tomto podrobném návodu vás provedeme procesem získání rozsahu dat grafu z vaší prezentace. Aspose.Slides pro .NET je výkonná knihovna, která vám umožňuje programově pracovat s dokumenty PowerPointu a získání rozsahu dat grafu je jen jedním z mnoha úkolů, které vám může pomoci splnit.
 
@@ -101,11 +94,3 @@ O dočasnou licenci můžete požádat od [zde](https://purchase.aspose.com/temp
 
 ### Jaké možnosti podpory jsou k dispozici pro uživatele Aspose.Slides pro .NET?
 Podporu a pomoc od komunity Aspose můžete získat na jejich [fórum podpory](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

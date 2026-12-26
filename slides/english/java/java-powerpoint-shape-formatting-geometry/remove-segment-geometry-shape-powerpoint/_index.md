@@ -7,12 +7,6 @@ weight: 22
 url: /java/java-powerpoint-shape-formatting-geometry/remove-segment-geometry-shape-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remove Segment from Geometry Shape in PowerPoint
 
 ## Introduction
@@ -79,11 +73,3 @@ Yes, you can download a free trial from [here](https://releases.aspose.com/).
 Yes, you need a license for full functionality. You can purchase one [here](https://purchase.aspose.com/buy) or get a temporary license [here](https://purchase.aspose.com/temporary-license/).
 ### Where can I find more documentation on Aspose.Slides for Java?
 Comprehensive documentation is available [here](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

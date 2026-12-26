@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة تأثير "الطيران" المتحرك إلى الفقرات باستخدام Aspose.Slides .NET
 ## مقدمة
 إنشاء عروض تقديمية جذابة أمرٌ بالغ الأهمية، سواءً كنتَ تُقدّم فكرةً أو تُلقي خطابًا رئيسيًا. إحدى طرق جذب انتباه جمهورك هي استخدام الرسوم المتحركة الديناميكية، مثل تأثير "Fly" في PowerPoint. يُرشدك هذا البرنامج التعليمي إلى كيفية إضافة هذه الرسوم المتحركة إلى فقرات مُحددة ضمن شرائحك باستخدام Aspose.Slides لـ .NET.
@@ -126,11 +121,3 @@ presentation.Save(outputPath, SaveFormat.Pptx);
 - **منتدى الدعم**: [اطرح الأسئلة](https://forum.aspose.com/c/slides/11)
 
 استكشف هذه الموارد لتعميق فهمك والاستفادة القصوى من Aspose.Slides في مشاريعك. نتمنى لك تجربة رسوم متحركة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

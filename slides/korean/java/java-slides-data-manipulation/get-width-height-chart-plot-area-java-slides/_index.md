@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 슬라이드의 차트 플롯 영역에서 너비와 높이 가져오기
-
 
 ## 소개
 
@@ -117,12 +110,3 @@ finally
 ### Java용 Aspose.Slides에 대해 자세히 알아보려면 어떻게 해야 하나요?
 
 Aspose.Slides for Java 문서 페이지에서 광범위한 문서와 예제를 찾을 수 있습니다. [여기](https://reference.aspose.com/slides/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

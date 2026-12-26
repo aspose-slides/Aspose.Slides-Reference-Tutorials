@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktualisieren der Präsentationseigenschaften in Java-Folien
-
 
 ## Einführung in das Aktualisieren von Präsentationseigenschaften in Java-Folien
 
@@ -120,11 +113,3 @@ Ja, Aspose.Slides für Java kann sowohl für private als auch für kommerzielle 
 ### Wie kann ich auf die Dokumentation für Aspose.Slides für Java zugreifen?
 
 Sie können auf die Dokumentation für Aspose.Slides für Java zugreifen, indem Sie den folgenden Link besuchen: [Aspose.Slides für Java-Dokumentation](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

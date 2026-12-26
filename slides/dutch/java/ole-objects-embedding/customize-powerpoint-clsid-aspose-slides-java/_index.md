@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een aangepaste CLSID instellen in PowerPoint met Aspose.Slides voor Java
 
 ## Invoering
@@ -148,11 +143,3 @@ A: Controleer het bestandspad en de machtigingen wanneer u bestanden opslaat en 
 - **Gratis proefperiode**: [Aan de slag](https://releases.aspose.com/slides/java/)
 - **Tijdelijke licentie**: [Hier aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

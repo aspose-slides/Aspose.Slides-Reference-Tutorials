@@ -7,14 +7,7 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında SWF'ye Dönüştürme
-
 
 ## Aspose.Slides kullanarak Java'da PowerPoint Sunumunu SWF'ye Dönüştürmeye Giriş
 
@@ -132,11 +125,3 @@ Evet, Aspose.Slides PDF, HTML, resimler ve daha fazlası dahil olmak üzere çe�
 ### Dönüştürme sırasında oluşan hataları nasıl düzeltebilirim?
 
 Dönüştürme işlemi sırasında oluşabilecek istisnaları işlemek için try-catch bloklarını kullanabilirsiniz. Belirli hata işleme önerileri için Aspose.Slides belgelerini kontrol ettiğinizden emin olun.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

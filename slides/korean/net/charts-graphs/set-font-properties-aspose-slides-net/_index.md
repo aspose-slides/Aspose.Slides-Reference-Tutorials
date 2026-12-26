@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint 차트의 글꼴 사용자 지정 마스터하기
 
 ## Aspose.Slides .NET을 사용하여 차트 텍스트의 글꼴 속성을 설정하는 방법
@@ -189,11 +184,3 @@ A: 개별 셀에 접근 `ChartDataTable` 선택한 부분에 서식을 적용합
 - **무료 체험**: 다음 기능을 사용해 보세요. [무료 체험판](https://releases.aspose.com/slides/net/).
 - **임시 면허**: 기능을 탐색할 수 있는 시간을 더 확보하세요 [임시 라이센스](https://purchase.aspose.com/temporary-license/).
 - **지원하다**: 토론에 참여하거나 질문을 하세요. [Aspose 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

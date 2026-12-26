@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تكرار الشريحة في نهاية العرض التقديمي المنفصل
-
 
 ## مقدمة إلى Aspose.Slides لـ .NET
 
@@ -111,11 +104,3 @@ Aspose.Slides for .NET هي مكتبة تُمكّن مطوري .NET من إنش�
 ### هل يعمل Aspose.Slides for .NET مع الشرائح فقط؟
 
 لا، يوفر Aspose.Slides لـ .NET إمكانيات واسعة تتجاوز الشرائح. يمكنك العمل مع الأشكال والرسوم البيانية والرسوم المتحركة، وحتى استخراج النصوص والصور من العروض التقديمية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -63,11 +63,6 @@ url: /id/java/charts-graphs/aspose-slides-java-create-validate-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara menambahkan diagram kolom berkelompok di Java dengan Aspose.Slides
 
 Di dunia yang didorong data saat ini, memvisualisasikan informasi melalui diagram sangat penting untuk mengubah angka mentah menjadi wawasan yang jelas. Jika Anda perlu **menambahkan diagram kolom berkelompok** ke dalam deck PowerPoint secara programatis, Aspose.Slides for Java menyediakan API yang bersih dan sepenuhnya dikelola yang memungkinkan Anda membuat, mengonfigurasi, dan memvalidasi diagram tanpa pernah membuka PowerPoint. Baik Anda membangun mesin pelaporan, aplikasi edukasi, atau dasbor waktu nyata, tutorial ini memandu Anda melalui setiap langkah—dari penyiapan pustaka hingga menyimpan presentasi akhir.
@@ -252,17 +247,8 @@ A: Versi Java bersifat lintas‑platform dan berjalan di Windows, Linux, dan mac
 **Diuji Dengan:** Aspose.Slides for Java 25.4  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Cara Membuat Diagram di Java dengan Aspose.Slides: Panduan Komprehensif](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
 - [Buat dan Validasi Tata Letak Diagram di PowerPoint Menggunakan Aspose.Slides untuk Java | Panduan Dioptimalkan SEO](/slides/java/charts-graphs/create-validate-chart-layouts-aspose-slides-java/)
 - [Cara Menambahkan dan Mengonfigurasi Diagram dalam Presentasi Menggunakan Aspose.Slides untuk Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

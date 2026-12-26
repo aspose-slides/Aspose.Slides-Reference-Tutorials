@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengubah Ukuran PowerPoint ke A4 Menggunakan Aspose.Slides untuk .NET: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -183,11 +178,3 @@ Dalam panduan ini, Anda telah mempelajari cara mengubah ukuran presentasi PowerP
 
 5. **Bagaimana cara mengintegrasikan ini dengan sistem lain?**
    - Gunakan fitur interoperabilitas .NET atau REST API untuk terhubung dengan layanan eksternal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

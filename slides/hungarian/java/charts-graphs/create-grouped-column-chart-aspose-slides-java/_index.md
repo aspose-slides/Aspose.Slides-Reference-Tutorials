@@ -51,10 +51,6 @@ url: /hu/java/charts-graphs/create-grouped-column-chart-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk hozzá csoportosított oszlopdiagramot a PowerPoint-hoz az Aspose.Slides for Java segítségével
 
 ## Bevezetés
@@ -233,11 +229,3 @@ A5: A könyvtár több mint **50 diagramtípust** támogat, és folyamatosan új
 - [Diagramkészítési útmutató Java-ban az Aspose.Slides használatával](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
 - [Hogyan adjunk hozzá diagramot a PowerPoint-hoz az Aspose.Slides for Java használatával: Lépésről‑lépésre útmutató](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Animáció hozzáadása PowerPoint diagramhoz az Aspose.Slides for Java‑val – Lépésről‑lépésre útmutató](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

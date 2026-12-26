@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET Kullanarak Harici Bir Excel Çalışma Kitabını Bir PowerPoint Grafiğine Nasıl Bağlarsınız?
 
 ## giriiş
@@ -173,11 +168,3 @@ A4: Yaygın sorunlar arasında dosya yolu hataları veya verilerin güncellenmem
 
 **S5: Bir sunuma bağlı birçok veri kümesi içeren büyük Excel dosyalarını nasıl işlerim?**
 C5: Performansı iyileştirmek için kapsamlı veri kümelerini birden fazla çalışma kitabına bölmeyi ve her grafiğe yalnızca gerekli sayfaları bağlamayı düşünün.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

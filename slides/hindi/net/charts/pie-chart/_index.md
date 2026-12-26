@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides का उपयोग करके PowerPoint में पाई चार्ट बनाएं
 
 Aspose.Slides for .NET एक शक्तिशाली लाइब्रेरी है जो डेवलपर्स को PowerPoint प्रस्तुतियों को सहजता से बनाने, संपादित करने और हेरफेर करने में सक्षम बनाती है। इस ट्यूटोरियल में, आप सीखेंगे कि Aspose.Slides for .NET का उपयोग करके PowerPoint में एक अनुकूलित पाई चार्ट कैसे बनाया जाए। गाइड में प्रेजेंटेशन को आरंभ करने से लेकर डेटा पॉइंट जोड़ने, लेबल को फ़ॉर्मेट करने और अंतिम प्रेजेंटेशन को सहेजने तक सब कुछ शामिल है। इस चरण-दर-चरण गाइड का पालन करके, आप कुछ ही समय में आकर्षक दिखने वाले PowerPoint चार्ट बनाने में सक्षम होंगे। विस्तृत दस्तावेज़ीकरण के लिए,
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/charts/pie-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## स्थापना निर्देश
 .NET के लिए Aspose.Slides के साथ आरंभ करने के लिए, इन चरणों का पालन करें:
 
@@ -51,11 +40,3 @@ Aspose.Slides for .NET एक शक्तिशाली लाइब्रे�
 ## संसाधन
 [Aspose.Slides दस्तावेज़ीकरण](https://docs.aspose.com/slides/net/)
 [Aspose.Slides API संदर्भ](https://reference.aspose.com/slides/net/).
- 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

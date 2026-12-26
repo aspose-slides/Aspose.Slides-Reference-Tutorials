@@ -66,11 +66,6 @@ url: /tr/java/animations-transitions/master-aspose-slides-java-powerpoint-animat
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java'da Aspose.Slides ile PowerPoint Nasıl Canlandırılır – Sunumları Kolayca Yükleyin ve Canlandırın
 
 ## Giriş
@@ -326,17 +321,8 @@ A: İstenen `IEffect`'i alın ve değerin saniye olduğu `effect.setDuration(2.5
 **Test Edilen Versiyon:** Aspose.Slides for Java 25.4 (jdk16)  
 **Yazar:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [aspose slides maven - Java'da Gelişmiş Slayt Animasyonlarını Öğrenin](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [Java'da Dinamik PowerPoint Oluşturun – Aspose.Slides Animasyon Türleri Rehberi](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [Dinamik PowerPoint Sunumları için Aspose.Slides Java'ı Öğrenin: Kapsamlı Bir Rehber](/slides/java/data-integration/aspose-slides-java-dynamic-presentations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

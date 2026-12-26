@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java: Formátování buněk hlavní tabulky v PowerPointu
 
 ## Jak nastavit výšku písma, zarovnání textu a svislý typ buněk tabulky pomocí Aspose.Slides pro Javu
@@ -213,11 +208,3 @@ Jste připraveni tyto techniky uvést do praxe? Začněte tím, že je aplikujet
 
 1. **Jak změním velikost písma pro veškerý text v buňce tabulky?**
    - Použití `PortionFormat.setFontHeight()` pro nastavení požadované výšky písma ve všech buňkách.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

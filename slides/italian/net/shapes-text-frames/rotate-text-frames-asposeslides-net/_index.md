@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ruotare le cornici di testo in PowerPoint con Aspose.Slides .NET
 
 ## Introduzione
@@ -154,11 +149,3 @@ Seguendo questa guida, hai imparato come ruotare efficacemente il testo in Power
 - **Prova gratuita:** [Inizia con la prova gratuita di Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Licenza temporanea:** [Richiedi una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto:** [Forum Aspose per le diapositive](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

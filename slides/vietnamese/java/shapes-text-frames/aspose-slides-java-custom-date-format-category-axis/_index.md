@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thiết lập định dạng ngày tùy chỉnh trên trục danh mục trong Aspose.Slides Java | Hướng dẫn trực quan hóa dữ liệu
 
 Trong thế giới dữ liệu ngày nay, việc trình bày thông tin rõ ràng là rất quan trọng để đưa ra quyết định có tác động. Khi tạo biểu đồ bằng Aspose.Slides cho Java, việc tùy chỉnh định dạng ngày trên trục danh mục có thể cải thiện đáng kể cả khả năng hiểu và chất lượng trình bày. Hướng dẫn này sẽ hướng dẫn bạn cách thiết lập định dạng ngày tùy chỉnh trong Aspose.Slides để tăng cường sức hấp dẫn trực quan và độ rõ ràng của dữ liệu cho slide của bạn.
@@ -187,11 +182,3 @@ Việc tùy chỉnh định dạng ngày tháng có thể đặc biệt hữu í
 - **Tiến độ dự án:** Làm nổi bật các khung thời gian hoặc cột mốc cụ thể.
 
 Bằng cách làm theo hướng dẫn này, bạn sẽ có thể cải thiện bài thuyết trình của mình với các định dạng ngày tháng chính xác và hấp dẫn về mặt hình ảnh bằng Aspose.Slides for Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prezentációvédelem ellenőrzése Java Slides-ben
-
 
 ## Bevezetés a prezentáció védelmének ellenőrzésébe Java Slides-ben
 
@@ -121,11 +114,3 @@ Ha elfelejti egy prezentáció védelmi jelszavát, nincs beépített mód a vis
 ### Kompatibilis az Aspose.Slides for Java a legújabb PowerPoint fájlformátumokkal?
 
 Igen, az Aspose.Slides for Java támogatja a legújabb PowerPoint fájlformátumokat, beleértve a .pptx fájlokat is.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como criar e personalizar gráficos de pizza no PowerPoint usando Aspose.Slides para .NET
 
 ## Introdução
@@ -192,11 +187,3 @@ Agora você domina os fundamentos da criação e configuração de gráficos de 
    - Usar `IsColorVaried` no `ParentSeriesGroup` para permitir cores variadas nas fatias.
 3. **E se minha apresentação ficar lenta ao lidar com muitos gráficos?**
    - Otimize reduzindo a complexidade dos dados e reutilizando objetos do gráfico sempre que possível.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

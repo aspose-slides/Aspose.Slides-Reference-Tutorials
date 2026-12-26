@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Presentation Management: Bemutatók betöltése és konvertálása Aspose.Slides for Java segítségével
 
 ## Bevezetés
@@ -156,11 +151,3 @@ Tudásod további bővítéséhez tekintsd meg a hivatalos [Aspose.Slides dokume
 - **Támogatási fórum**: [Kérdések feltevése](https://forum.aspose.com/c/slides/11)
 
 Ragadd magadhoz az Aspose.Slides for Java erejét, és tárj fel új lehetőségeket a prezentációkezelésben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

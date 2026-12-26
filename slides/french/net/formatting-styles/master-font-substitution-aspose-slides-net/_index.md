@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la substitution de polices dans les présentations avec Aspose.Slides .NET
 
 ## Introduction
@@ -155,11 +150,3 @@ Visitez le [Documentation Aspose](https://reference.aspose.com/slides/net/) pour
 - **Soutien:** [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
 
 Lancez-vous dès aujourd'hui dans votre parcours vers la maîtrise d'Aspose.Slides et révolutionnez votre façon de gérer les présentations sur différentes plateformes !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

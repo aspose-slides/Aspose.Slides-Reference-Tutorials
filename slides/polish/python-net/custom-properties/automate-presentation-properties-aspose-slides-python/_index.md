@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatyzacja właściwości prezentacji za pomocą Aspose.Slides w Pythonie
 
 ## Wstęp
@@ -156,11 +151,3 @@ O: Choć nie zostało to tutaj omówione, moduły Pythona obsługujące wątki i
 - **Forum wsparcia**: [Wsparcie społeczności Aspose](https://forum.aspose.com/c/slides/11)
 
 Postępując zgodnie z tym kompleksowym przewodnikiem, możesz skutecznie zarządzać i automatyzować aktualizację właściwości prezentacji przy użyciu Aspose.Slides dla Pythona. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

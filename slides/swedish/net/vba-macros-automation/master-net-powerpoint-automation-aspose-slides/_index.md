@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra .NET PowerPoint-manipulation med Aspose.Slides
 
 ## Introduktion
@@ -202,11 +197,3 @@ A2: Ja, Aspose.Slides stöder en mängd olika PowerPoint-filformat, inklusive PP
 
 **F3: Vilka är några vanliga användningsområden för Aspose.Slides i .NET?**
 A3: Vanliga användningsområden inkluderar automatisering av rapportgenerering, skapande av presentationsmallar, uppdatering av bilder med data från databaser och förbättring av presentationer med SmartArt och andra visuella element.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

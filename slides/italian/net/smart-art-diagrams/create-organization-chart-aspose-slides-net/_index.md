@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Creare organigrammi utilizzando Aspose.Slides per .NET: una guida completa
 Creare un organigramma può essere macchinoso se fatto manualmente, soprattutto per team di grandi dimensioni o strutture complesse. Con **Aspose.Slides per .NET**, è possibile automatizzare questo processo in modo efficiente e preciso. Questa guida illustra la creazione di un organigramma di base utilizzando Aspose.Slides per .NET.
 
@@ -135,11 +130,3 @@ Per informazioni più dettagliate, esplora queste risorse:
 - **Supporto:** [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Pronti a provarlo? Iniziate configurando il vostro ambiente e integrando Aspose.Slides nel vostro prossimo progetto per una creazione di organigrammi fluida e intuitiva.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

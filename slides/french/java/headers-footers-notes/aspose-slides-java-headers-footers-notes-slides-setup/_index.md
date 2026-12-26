@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment configurer les en-têtes et pieds de page des diapositives de notes en Java avec Aspose.Slides
 
 Bienvenue dans ce guide complet sur la configuration des en-têtes et pieds de page pour les diapositives de notes avec Aspose.Slides pour Java. Que vous prépariez des présentations pour votre équipe ou vos clients, des informations d'en-tête et de pied de page cohérentes sur toutes les diapositives peuvent considérablement améliorer le professionnalisme de vos documents.
@@ -177,11 +172,3 @@ A : Optimisez les performances en chargeant uniquement les diapositives nécess
 - **Télécharger**: [Aspose.Slides pour les versions Java](https://releases.aspose.com/slides/java/)
 - **Achat**: [Acheter Aspose.Slides](https://purchase.aspose.com/buy)
 - **Essai gratuit**: [Essayez Aspose.Slides gratuitement](https://releases.aspose.com/slides/java/download)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

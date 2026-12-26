@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thư mục gốc ClsId trong Java Slides
-
 
 ## Giới thiệu về Thiết lập Root Directory ClsId trong Aspose.Slides cho Java
 
@@ -115,11 +108,3 @@ Không, Root Directory ClsId thường được đặt ở cấp độ trình b�
 ### Có bất kỳ hạn chế nào đối với CLSID mà tôi có thể sử dụng không?
 
 CLSID bạn có thể sử dụng thường được xác định bởi các ứng dụng được cài đặt trên hệ thống. Bạn nên sử dụng CLSID tương ứng với các ứng dụng hợp lệ có khả năng xử lý siêu liên kết. Lưu ý rằng việc sử dụng CLSID không hợp lệ có thể dẫn đến hành vi không mong muốn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

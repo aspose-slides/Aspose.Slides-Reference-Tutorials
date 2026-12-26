@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí vyplňování tvarů pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -157,11 +152,3 @@ Nyní jste zvládli vyplňování tvarů plnými barvami pomocí Aspose.Slides p
 - **Podpora**: [Fórum Aspose Slides](https://forum.aspose.com/c/slides/11)
 
 S touto příručkou budete dobře vybaveni k vylepšení svých prezentací pomocí Aspose.Slides pro .NET. Přeji vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

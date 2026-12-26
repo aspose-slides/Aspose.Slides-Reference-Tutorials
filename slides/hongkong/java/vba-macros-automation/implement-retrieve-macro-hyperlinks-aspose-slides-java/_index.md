@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 Aspose.Slides for Java 中實現和檢索宏超鏈接
 
 在現代數位簡報時代，加入巨集超連結等動態元素可以將投影片轉變為互動式工具。本綜合指南將引導您使用 Aspose.Slides for Java（一個可豐富您的示範功能的強大函式庫）實作和擷取巨集超連結功能。
@@ -170,11 +165,3 @@ System.out.println("Shape action type is " + actionType);
 - **購買選項**：在此探索購買選項： [Aspose 購買](https://purchase.aspose.com/buy)
 - **免費試用和臨時許可證**：開始免費試用或取得臨時許可證： [免費試用](https://releases.aspose.com/slides/java/) | [臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援**：加入社群論壇以獲得支援： [Aspose 論壇](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

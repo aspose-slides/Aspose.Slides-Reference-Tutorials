@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ノートスライドの操作
 
 ## 導入
@@ -47,11 +41,3 @@ Aspose.Slides for .NET を使用して、ノートスライドのヘッダーと
 Aspose.Slides for .NET を使用して、PowerPoint プレゼンテーションの特定のスライドからメモを削除する方法を学びましょう。完全なソースコード付きのステップバイステップガイドに従って、プログラムからシームレスにスライドを操作しましょう。
 ### [すべてのスライドからメモを削除する](./remove-notes-from-all-slides/)
 Aspose.Slides for .NET を使用して、PowerPoint プレゼンテーションのすべてのスライドからメモを削除する方法を学びましょう。このステップバイステップのガイドと完全なソースコード例に従って、簡単に目標を達成しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

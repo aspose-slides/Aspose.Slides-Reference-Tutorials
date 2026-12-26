@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir diapositivas a PDF con notas en Java Slides
-
 
 ## Introducción a la conversión de diapositivas a PDF con notas en Java
 
@@ -132,11 +125,3 @@ Sí, Aspose.Slides para Java es una biblioteca comercial, por lo que podría nec
 ### ¿Dónde puedo encontrar más documentación de Aspose.Slides para Java?
 
 Puede encontrar documentación detallada de Aspose.Slides para Java en el sitio: [Referencia de la API de Aspose.Slides para Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

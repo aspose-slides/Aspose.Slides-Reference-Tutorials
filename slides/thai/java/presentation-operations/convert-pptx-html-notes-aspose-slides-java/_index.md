@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # แปลง PPTX เป็น HTML ด้วย Speaker Notes โดยใช้ Aspose.Slides สำหรับ Java: คู่มือฉบับสมบูรณ์
 ## การแนะนำ
 เปลี่ยนงานนำเสนอ PowerPoint ของคุณให้เป็นหน้า HTML แบบโต้ตอบแบบไดนามิกพร้อมทั้งรักษาบันทึกของผู้บรรยายให้คงเดิมโดยใช้ Aspose.Slides สำหรับ Java บทช่วยสอนนี้จะแนะนำคุณตลอดกระบวนการแปลงไฟล์ .pptx เป็นรูปแบบ HTML ที่เก็บคำอธิบายประกอบข้อมูลไว้ที่ด้านล่างของแต่ละสไลด์
@@ -110,11 +105,3 @@ A5: ตรวจสอบของคุณ `HtmlOptions` การตั้ง�
 - **สนับสนุน:** [ฟอรัมชุมชน Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 ด้วยคู่มือนี้ คุณจะพร้อมที่จะแปลงงานนำเสนอของคุณได้อย่างราบรื่นโดยยังคงบันทึกที่สำคัญทั้งหมดไว้ได้ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

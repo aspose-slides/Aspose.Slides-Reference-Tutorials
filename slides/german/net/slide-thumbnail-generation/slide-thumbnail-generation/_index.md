@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen von Folienminiaturansichten in Aspose.Slides
-
 
 Wenn Sie mit Aspose.Slides Folienvorschaubilder in Ihren .NET-Anwendungen generieren möchten, sind Sie hier richtig. Das Erstellen von Folienvorschaubildern kann in verschiedenen Szenarien hilfreich sein, beispielsweise beim Erstellen benutzerdefinierter PowerPoint-Viewer oder beim Generieren von Bildvorschauen von Präsentationen. In dieser umfassenden Anleitung führen wir Sie Schritt für Schritt durch den Prozess. Wir behandeln die Voraussetzungen, den Import von Namespaces und unterteilen jedes Beispiel in mehrere Schritte, um Ihnen die nahtlose Implementierung der Folienvorschau zu erleichtern.
 
@@ -119,11 +112,3 @@ A: Ja, Sie können die Abmessungen anpassen, indem Sie die Parameter im `GetThum
 A: Ja, Aspose.Slides ist eine robuste Lösung für private und kommerzielle Anwendungen. Lizenzdetails finden Sie auf der Aspose-Website.
 
 Für weitere Unterstützung oder Fragen besuchen Sie bitte die [Aspose.Slides Support-Forum](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

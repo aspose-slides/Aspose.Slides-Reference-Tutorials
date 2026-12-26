@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động xử lý văn bản trong Slides bằng Aspose.Slides Java
 ## Giới thiệu
 Bạn có mệt mỏi khi phải chỉnh sửa hoặc trích xuất văn bản thủ công từ các slide không? Tự động hóa quy trình này có thể tiết kiệm thời gian và giảm lỗi. Với **Aspose.Slides cho Java**, bạn có thể dễ dàng tải các bài thuyết trình, xử lý các phần văn bản trong slide và thực hiện một loạt các thao tác theo chương trình. Hướng dẫn này hướng dẫn bạn cách sử dụng Aspose.Slides trong Java để nâng cao năng suất của bạn.
@@ -125,11 +120,3 @@ A: Có, quản lý bộ nhớ hiệu quả và điều chỉnh cài đặt JVM k
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
 Khám phá các tài nguyên này để hiểu sâu hơn và mở rộng kỹ năng của bạn với Aspose.Slides for Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

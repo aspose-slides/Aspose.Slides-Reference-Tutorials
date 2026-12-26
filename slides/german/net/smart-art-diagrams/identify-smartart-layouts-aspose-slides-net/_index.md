@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So identifizieren und greifen Sie mit Aspose.Slides für .NET auf SmartArt-Layouts in PowerPoint zu
 
 ## Einführung
@@ -176,11 +171,3 @@ Um die Funktionen von Aspose.Slides weiter zu erkunden, sollten Sie in die umfan
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
 
 Entdecken Sie diese Ressourcen, um Ihr Verständnis zu vertiefen und die Implementierung von Aspose.Slides für .NET in Ihren Projekten zu verbessern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

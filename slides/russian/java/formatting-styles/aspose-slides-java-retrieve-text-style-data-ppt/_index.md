@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как извлечь эффективные данные о стиле текста из слайдов PowerPoint с помощью Aspose.Slides Java
 
 ## Введение
@@ -186,11 +181,3 @@ for (int i = 0; i <= 8; i++) {
 - [Лицензия на покупку](https://purchase.aspose.com/buy)
 - [Бесплатная пробная версия и временные лицензии](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

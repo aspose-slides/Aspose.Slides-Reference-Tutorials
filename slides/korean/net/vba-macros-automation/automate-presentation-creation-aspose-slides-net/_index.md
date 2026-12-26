@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션 생성 자동화
 
 ## 소개
@@ -191,11 +186,3 @@ static void FillPlanFact(Presentation pres, DataRow row, DataTable planFactTable
    - 개발자가 Microsoft Office를 설치하지 않고도 PowerPoint 프레젠테이션을 프로그래밍 방식으로 작업할 수 있도록 해주는 라이브러리입니다.
 2. **Aspose.Slides 라이선스는 어떻게 얻을 수 있나요?**
    - 방문하다 [aspose.com에서 구매하세요](https://purchase.aspose.com/buy) 평가판 라이센스 구매 또는 요청에 대한 자세한 정보를 얻으세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

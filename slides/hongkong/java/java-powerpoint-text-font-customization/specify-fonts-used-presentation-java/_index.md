@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 指定簡報中使用的字體
 
 ## 介紹
@@ -79,11 +73,3 @@ try {
 Aspose.Slides 對自訂字體的數量沒有嚴格的限制；但是，請考慮效能影響。
 ### 我可以在運行時動態載入字體而不將它們嵌入到我的應用程式中嗎？
 是的，您可以按照本教程所示從外部來源或記憶體載入字體。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

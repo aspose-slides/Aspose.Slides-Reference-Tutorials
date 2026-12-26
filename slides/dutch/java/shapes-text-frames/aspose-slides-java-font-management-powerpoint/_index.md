@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beheers lettertypebeheer in PowerPoint met Aspose.Slides Java
 
 ## Invoering
@@ -181,11 +176,3 @@ A5: Ja, zoek hulp bij de [Aspose Forums](https://forum.aspose.com/c/slides/11).
 - **Steun:** [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Begin vandaag nog met het maken van dynamische en visueel aantrekkelijke PowerPoint-presentaties met Aspose.Slides Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

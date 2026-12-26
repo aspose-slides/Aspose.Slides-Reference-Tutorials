@@ -5,11 +5,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn xuất và chuyển đổi PowerPoint cho Aspose.Slides .NET
 
 Hướng dẫn xuất và chuyển đổi của chúng tôi cung cấp hướng dẫn toàn diện để chuyển đổi các bài thuyết trình PowerPoint thành nhiều định dạng đầu ra khác nhau bằng Aspose.Slides trong .NET. Các hướng dẫn từng bước này bao gồm chuyển đổi sang PDF, HTML, SVG, định dạng hình ảnh, video và các loại tài liệu khác với khả năng kiểm soát chính xác các thiết lập đầu ra. Mỗi hướng dẫn bao gồm các ví dụ mã C# đang hoạt động cho các tình huống chuyển đổi phổ biến, giúp bạn xây dựng chức năng xuất linh hoạt duy trì độ trung thực của bài thuyết trình trên các định dạng phân phối khác nhau.
@@ -155,11 +150,3 @@ Tìm hiểu cách chuyển đổi các bài thuyết trình PowerPoint giàu bi�
 - [Tải xuống Aspose.Slides cho Net](https://releases.aspose.com/slides/net/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

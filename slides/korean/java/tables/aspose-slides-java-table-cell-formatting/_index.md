@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java: PowerPoint에서 마스터 테이블 셀 서식 지정
 
 ## Aspose.Slides for Java를 사용하여 테이블 셀의 글꼴 높이, 텍스트 정렬 및 세로 글꼴을 설정하는 방법
@@ -213,11 +208,3 @@ Aspose.Slides를 사용할 때:
 
 1. **표 셀의 모든 텍스트의 글꼴 크기를 변경하려면 어떻게 해야 하나요?**
    - 사용 `PortionFormat.setFontHeight()` 모든 셀에 걸쳐 원하는 글꼴 높이를 설정합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

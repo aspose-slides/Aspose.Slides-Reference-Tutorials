@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fyll former med övertoning i PowerPoint
 
 ## Introduktion
@@ -114,11 +108,3 @@ Du kan använda Aspose.Slides med en [gratis provperiod](https://releases.aspose
 För support, besök [Aspose.Slides-forum](https://forum.aspose.com/c/slides/11).
 ### Var kan jag ladda ner den senaste versionen av Aspose.Slides för Java?
 Du kan ladda ner den senaste versionen från [Nedladdningssida för Aspose.Slides](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

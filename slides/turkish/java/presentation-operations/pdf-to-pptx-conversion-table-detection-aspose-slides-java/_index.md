@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Slides'ı Kullanarak Tablo Algılama ile Zahmetsiz PDF'den PPTX'e Dönüştürme
 
 ## giriiş
@@ -185,11 +180,3 @@ Kesinlikle! Java için Aspose.Slides, kullanıcılar tarafından yüklenen dosya
 - **Destek Forumu**: [Aspose Desteği](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for Java ile PDF dönüştürmelerinde ustalaşma yolculuğunuza başlayın ve PowerPoint sunumlarınızda belgelerinizin tüm potansiyelini ortaya çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

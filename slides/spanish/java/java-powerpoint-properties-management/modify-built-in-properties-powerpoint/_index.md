@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modificar propiedades integradas en PowerPoint
 
 ## Introducción
@@ -73,11 +67,3 @@ Aspose.Slides admite varios formatos de PowerPoint, incluidos PPT, PPTX, PPS y o
 Si bien Aspose.Slides ofrece una amplia funcionalidad, algunas funciones avanzadas pueden tener limitaciones según el formato y la versión de PowerPoint.
 ### ¿Hay soporte técnico disponible para Aspose.Slides?
 Sí, usted puede buscar ayuda y participar en discusiones sobre el tema. [Foro de Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

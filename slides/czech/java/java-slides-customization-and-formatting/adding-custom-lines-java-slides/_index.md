@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidávání vlastních řádků do snímků v Javě
-
 
 ## Úvod do přidávání vlastních řádků v Javě Slides
 
@@ -116,11 +109,3 @@ shape.getLineFormat().setWidth(2); // Nastavit tloušťku čáry na 2 body
 ### Je možné do snímku přidat více řádků?
 
 Ano, na snímek můžete přidat více řádků opakováním kroků uvedených v tomto tutoriálu. Každý řádek lze upravit samostatně.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

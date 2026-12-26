@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Effektive Daten zur Formabschrägung in PowerPoint abrufen
 
 ## Einführung
@@ -66,11 +60,3 @@ Aspose.Slides gewährleistet die Kompatibilität mit verschiedenen Versionen von
 Natürlich haben Sie die volle Kontrolle über die Eigenschaften des Abschrägungseffekts und können diese Ihren Anforderungen entsprechend anpassen.
 ### Wo finde ich weitere Ressourcen und Support für Aspose.Slides?
 Besuchen Sie die [Aspose.Slides-Forum](https://forum.aspose.com/c/slides/11) für Fragen, Unterstützung oder zusätzliche Ressourcen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

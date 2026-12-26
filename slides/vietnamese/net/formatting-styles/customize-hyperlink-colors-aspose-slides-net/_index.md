@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Slides .NET: Tùy chỉnh màu siêu liên kết trong PowerPoint
 
 ## Giới thiệu
@@ -193,11 +188,3 @@ Khám phá các tính năng khác của Aspose.Slides để tùy chỉnh và t�
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 
 Bằng cách làm theo hướng dẫn toàn diện này, giờ đây bạn đã có thể nâng cao bài thuyết trình PowerPoint của mình bằng các siêu liên kết sống động bằng Aspose.Slides for .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

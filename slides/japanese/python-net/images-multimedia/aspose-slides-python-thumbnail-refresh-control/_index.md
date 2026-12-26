@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python でサムネイル更新コントロールをマスターする
 
 ## 導入
@@ -156,11 +151,3 @@ A: をご覧ください [Aspose サポートフォーラム](https://forum.aspo
 - **サポート**さらにサポートが必要な場合は、フォーラムのサポート チームにお問い合わせください。
 
 Aspose.Slides を詳しく調べて、プレゼンテーション管理ワークフローを強化する強力な機能をご確認ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

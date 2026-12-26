@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pembuatan Presentasi dengan Aspose.Slides Java: Menambahkan Bentuk dan Mengelola Direktori
 
 Selamat datang di panduan lengkap tentang penggunaan Aspose.Slides untuk Java! Jika Anda kesulitan membuat presentasi secara terprogram atau mengelola direktori secara efisien, tutorial ini akan menunjukkan cara menambahkan bentuk seperti elips ke slide sambil memastikan direktori ditangani dengan lancar. Di akhir panduan ini, Anda akan menguasai penggunaan Aspose.Slides Java untuk menyempurnakan alur kerja pembuatan presentasi Anda.
@@ -214,11 +209,3 @@ Mengoptimalkan penggunaan Java Aspose.Slides adalah kuncinya:
 Dalam tutorial ini, Anda telah menguasai cara membuat direktori jika direktori tersebut tidak ada dan menambahkan bentuk elips ke slide presentasi Anda menggunakan Aspose.Slides untuk Java. Keterampilan ini dapat meningkatkan cara Anda mengotomatiskan dan mengelola presentasi secara signifikan. 
 
 Langkah selanjutnya? Cobalah mengintegrasikan fitur-fitur ini ke dalam proyek yang lebih besar atau jelajahi kemampuan Aspose.Slides for Java yang lebih canggih.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

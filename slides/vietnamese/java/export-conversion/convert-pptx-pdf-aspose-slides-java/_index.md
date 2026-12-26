@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển đổi PPTX sang PDF bằng Aspose.Slides Java
 
 ## Cách kết xuất bản trình bày PowerPoint thành PDF bằng Aspose.Slides Java
@@ -148,11 +143,3 @@ A5: Có, Aspose.Slides cho phép tùy chỉnh giao diện và tính năng bảo 
 - **Diễn đàn hỗ trợ**: [Cộng đồng hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Bằng cách làm theo hướng dẫn này, bạn có thể tích hợp hiệu quả Aspose.Slides Java vào các dự án của mình để hiển thị các bài thuyết trình PowerPoint dưới dạng PDF. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

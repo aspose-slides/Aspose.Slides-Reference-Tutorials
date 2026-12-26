@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างแผนภูมิฮิสโทแกรมใน PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET
 ## การแนะนำ
 การสร้างการแสดงข้อมูลในรูปแบบภาพนั้นมีความสำคัญในงานนำเสนอ และฮิสโทแกรมเป็นเครื่องมือที่ยอดเยี่ยมสำหรับการแสดงการแจกแจงความถี่ การสร้างแผนภูมิเหล่านี้ด้วยตนเองใน PowerPoint อาจใช้เวลานาน บทช่วยสอนนี้ช่วยเพิ่มประสิทธิภาพ **Aspose.Slides สำหรับ .NET**ไลบรารีอันทรงพลังที่ช่วยสร้างแผนภูมิฮิสโทแกรมในงานนำเสนอ PowerPoint โดยอัตโนมัติ ด้วยการผสานรวม Aspose.Slides เข้ากับเวิร์กโฟลว์ของคุณ คุณจะประหยัดเวลาและปรับปรุงคุณภาพงานนำเสนอของคุณ
@@ -129,11 +124,3 @@ Aspose นำเสนอการทดลองใช้ฟรี ใบอน
 - **ทดลองใช้งานฟรี**:เริ่มต้นด้วยการทดลองใช้ฟรีผ่านทาง [หน้าวางจำหน่าย](https://releases.aspose.com/slides/net/)
 - **ใบอนุญาตชั่วคราว**:รับใบอนุญาตชั่วคราวเพื่อการประเมินผลขยายเวลาผ่านทางนี้ [ลิงค์](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มสนับสนุน**:มีส่วนร่วมกับนักพัฒนาคนอื่น ๆ บน [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

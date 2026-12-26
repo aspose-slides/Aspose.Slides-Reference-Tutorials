@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare i nodi figlio personalizzati SmartArt in PowerPoint utilizzando Aspose.Slides per Python
 
 Negli odierni ambienti aziendali e formativi frenetici, creare grafici visivamente accattivanti e ben strutturati è essenziale per una comunicazione efficace. Che siate professionisti aziendali o docenti, padroneggiare strumenti come PowerPoint può migliorare significativamente le vostre capacità di presentazione. Manipolare i nodi figlio all'interno di elementi grafici SmartArt può essere impegnativo e richiedere molto tempo. Questo tutorial vi guiderà nell'utilizzo di Aspose.Slides per Python per semplificare questo processo, consentendo una personalizzazione impeccabile di SmartArt.
@@ -173,11 +168,3 @@ Pronti a fare un ulteriore passo avanti? Provate a implementare queste tecniche 
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Con questa guida, sarai sulla buona strada per padroneggiare la manipolazione di SmartArt in PowerPoint usando Aspose.Slides per Python. Buon divertimento!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงงานนำเสนอเป็น TIFF ด้วยรูปแบบภาพที่กำหนดเอง
-
 
 ## แปลงงานนำเสนอเป็น TIFF ด้วยรูปแบบภาพที่กำหนดเองโดยใช้ Aspose.Slides สำหรับ .NET
 
@@ -100,11 +93,3 @@ Aspose.Slides สำหรับ .NET เป็นไลบรารีที่
 ### Aspose.Slides สำหรับ .NET รองรับรูปแบบเอาต์พุตอื่นนอกเหนือจาก TIFF หรือไม่
 
 ใช่ นอกจาก TIFF แล้ว Aspose.Slides สำหรับ .NET ยังรองรับรูปแบบเอาต์พุตต่างๆ สำหรับการแปลงงานนำเสนอ ได้แก่ PDF, JPEG, PNG, GIF และอื่นๆ อีกมากมาย ทำให้คุณเลือกรูปแบบที่เหมาะสมที่สุดสำหรับกรณีการใช้งานเฉพาะของคุณได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

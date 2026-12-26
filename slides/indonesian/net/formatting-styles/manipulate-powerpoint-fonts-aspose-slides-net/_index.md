@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memanipulasi Properti Font PowerPoint Menggunakan Aspose.Slides .NET
 
 ## Perkenalan
@@ -163,11 +158,3 @@ Bereksperimenlah dengan berbagai gaya dan warna font untuk melihat mana yang pal
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
 
 Manfaatkan kekuatan Aspose.Slides untuk .NET untuk membawa keterampilan presentasi Anda ke tingkat berikutnya!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

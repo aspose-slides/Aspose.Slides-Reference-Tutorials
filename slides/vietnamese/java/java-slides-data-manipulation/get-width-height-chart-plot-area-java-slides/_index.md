@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy chiều rộng và chiều cao từ vùng vẽ biểu đồ trong Java Slides
-
 
 ## Giới thiệu
 
@@ -117,12 +110,3 @@ Có, Aspose.Slides for Java là một thư viện mạnh mẽ để tự động
 ### Tôi có thể tìm hiểu thêm về Aspose.Slides cho Java bằng cách nào?
 
 Bạn có thể tìm thấy tài liệu và ví dụ mở rộng trên trang tài liệu Aspose.Slides for Java [đây](https://reference.aspose.com/slides/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

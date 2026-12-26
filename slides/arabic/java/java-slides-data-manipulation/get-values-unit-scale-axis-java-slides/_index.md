@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على القيم ومقياس الوحدة من المحور في شرائح Java
-
 
 ## مقدمة للحصول على القيم ومقياس الوحدة من المحور في شرائح Java
 
@@ -130,11 +123,3 @@ finally
 ### أين يمكنني العثور على المزيد من الموارد والوثائق الخاصة بـ Aspose.Slides for Java؟
 
 يمكنك العثور على وثائق شاملة وموارد إضافية على [توثيق Aspose.Slides لـ Java](https://reference.aspose.com/slides/java/) موقع إلكتروني.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengatur Buku Kerja Eksternal untuk Bagan di Aspose.Slides .NET: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -183,11 +178,3 @@ Ya, dengan mengambil ulang dan mengatur buku kerja eksternal secara berkala, bag
 - **Mendukung**: [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Dengan sumber daya ini, Anda akan siap memanfaatkan potensi penuh Aspose.Slides dalam proyek .NET Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

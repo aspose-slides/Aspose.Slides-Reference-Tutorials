@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να προσαρμόσετε την επικάλυψη σειρών γραφημάτων στο Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -175,11 +170,3 @@ presentation.Save(dataDir + "SetChartSeriesOverlap.pptx", SaveFormat.Pptx);
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Αυτός ο ολοκληρωμένος οδηγός θα σας βοηθήσει να διαχειριστείτε αποτελεσματικά την επικάλυψη σειρών γραφημάτων στις παρουσιάσεις σας χρησιμοποιώντας το Aspose.Slides για .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

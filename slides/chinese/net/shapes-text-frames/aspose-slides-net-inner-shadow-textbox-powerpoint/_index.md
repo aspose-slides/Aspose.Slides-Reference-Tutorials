@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 添加带有内阴影的文本框
 
 ## 介绍
@@ -174,11 +169,3 @@ class Program
 - **支持论坛**： [Aspose Slides 支持](https://forum.aspose.com/c/slides/11)
 
 按照本指南操作，您将能够使用 Aspose.Slides for .NET 创建具有增强视觉效果的精彩演示文稿。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

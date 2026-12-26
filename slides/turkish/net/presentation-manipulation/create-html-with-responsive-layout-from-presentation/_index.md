@@ -7,17 +7,9 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sunumdan Duyarlı Düzen ile HTML Oluşturun
 
-
 Günümüzün dijital çağında, duyarlı web içeriği oluşturmak web geliştiricileri ve tasarımcıları için önemli bir beceridir. Neyse ki, .NET için Aspose.Slides gibi araçlar sunumlardan duyarlı düzenlerle HTML oluşturmayı kolaylaştırır. Bu adım adım eğitimde, sağlanan kaynak kodunu kullanarak bunu başarma sürecinde size rehberlik edeceğiz.
-
 
 ## 1. Giriş
 Multimedya açısından zengin sunumların çağında, bunları çevrimiçi paylaşım için duyarlı HTML'ye dönüştürebilmek çok önemlidir. Aspose.Slides for .NET, geliştiricilerin bu süreci otomatikleştirmesini, zamandan tasarruf etmesini ve cihazlar arasında sorunsuz bir kullanıcı deneyimi sağlamasını sağlayan güçlü bir araçtır.
@@ -80,11 +72,3 @@ Temel programlama bilgisi yardımcı olsa da, Aspose.Slides for .NET projelerini
 Evet, geçici bir lisans alabilirsiniz [Burada](https://purchase.aspose.com/temporary-license/).
 
 Artık sunumlardan duyarlı HTML oluşturmaya yönelik kapsamlı bir kılavuza sahip olduğunuza göre, web içeriğinizin erişilebilirliğini ve çekiciliğini artırma yolunda iyi bir yol kat ettiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

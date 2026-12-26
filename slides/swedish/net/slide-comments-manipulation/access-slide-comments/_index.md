@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Åtkomst till bildkommentarer med Aspose.Slides
-
 
 en värld av dynamiska och interaktiva presentationer kan hanteringen av kommentarer i dina bilder vara en avgörande del av samarbetsprocessen. Aspose.Slides för .NET erbjuder en robust och mångsidig lösning för att komma åt och manipulera bildkommentarer, vilket förbättrar ditt presentationsarbetsflöde. I den här steg-för-steg-guiden kommer vi att fördjupa oss i processen för att komma åt bildkommentarer med Aspose.Slides för .NET.
 
@@ -120,11 +113,3 @@ Du kan komma åt dokumentationen på [reference.aspose.com/slides/net/](https://
 
 ### Kan jag köpa en licens för Aspose.Slides för .NET?
 Ja, du kan köpa en licens för Aspose.Slides för .NET från [den här länken](https://purchase.aspose.com/buy) för att frigöra bibliotekets fulla potential i dina projekt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

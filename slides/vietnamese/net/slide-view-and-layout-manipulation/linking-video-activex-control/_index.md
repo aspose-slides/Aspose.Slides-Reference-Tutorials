@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Liên kết Video thông qua ActiveX Control trong PowerPoint
 
 Liên kết Video thông qua ActiveX Control trong Bài thuyết trình bằng Aspose.Slides cho .NET
@@ -88,11 +82,3 @@ Kích thước của video được liên kết có thể ảnh hưởng đến 
 Bằng cách làm theo các bước được nêu trong hướng dẫn này, bạn có thể dễ dàng liên kết video qua điều khiển ActiveX trong bài thuyết trình bằng Aspose.Slides for .NET. Tính năng này cho phép bạn tạo các bài thuyết trình hấp dẫn và tương tác kết hợp nội dung đa phương tiện một cách liền mạch.
 
 Để biết thêm chi tiết và các tùy chọn nâng cao, bạn có thể tham khảo [Aspose.Slides cho tài liệu .NET](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

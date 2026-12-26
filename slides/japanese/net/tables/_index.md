@@ -5,29 +5,11 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 ## 導入 
  
 PowerPointの表は、構造化されたデータを明確かつ整理された方法で提示するために不可欠です。統計、比較、詳細なポイントなどの情報を、視覚的に魅力的な形式で提示できます。PowerPointには、プレゼンテーションのテーマに合わせて色、枠線、スタイルをカスタマイズできる多機能な表デザインツールが用意されています。ビジネスレポート、学術プレゼンテーション、プロジェクトのタイムラインなど、どのようなものを作成する場合でも、表をマスターすることで、スライドの明瞭性とインパクトを大幅に向上させることができます。  
 
 シンプルなグリッドの挿入から複雑なデータテーブルのデザインまで、PowerPointはあらゆるニーズに応える強力な機能を備えています。ヘッダーの追加、セル間隔の調整、セルの結合、そして読みやすさを向上させるための書式設定など、簡単に操作できます。これらのツールを活用することで、情報量と視覚効果の両方を兼ね備えた表を作成し、視聴者が重要なポイントをスムーズに理解できるようにすることができます。
-
-{{< tutorial-card link="./add-image-inside-table-cell/" title="Aspose.Slides を使用して PowerPoint の表のセルに画像を追加する" imgSrc="./add-image-inside-table-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./merge-cell/" title="Aspose.Slides を使用して PowerPoint で表を作成し、書式設定する" imgSrc="./merge-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./standard-tables/" title="Aspose.Slides を使用して PowerPoint で標準化された表を作成する" imgSrc="./standard-tables/images/thumb.png" >}}
-
-{{< tutorial-card link="./table-transparency/" title="Aspose.Slides を使用して PowerPoint で表の透明度を設定する" imgSrc="./table-transparency/images/thumb.png" >}}
-
-{{< tutorial-card link="./table-with-cell-borders/" title="PowerPointプレゼンテーションで境界線のない表を作成する" imgSrc="./table-with-cell-borders/images/thumb.png" >}}
-
-{{< tutorial-card link="./vertically-align-text/" title="PowerPoint プレゼンテーションで縦書きテキストの表を作成する" imgSrc="./vertically-align-text/images/thumb.png" >}}
 
 ## その他のチュートリアル
 
@@ -104,11 +86,3 @@ Aspose.Slides for .NET を使用して、PowerPoint の表のテキスト書式�
 - [Aspose.Slides for Net をダウンロード](https://releases.aspose.com/slides/net/)
 - [無料サポート](https://forum.aspose.com/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

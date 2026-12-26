@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как добавлять диаграммы на слайды с помощью Aspose.Slides для Python: пошаговое руководство
 
 ## Введение
@@ -214,11 +209,3 @@ Aspose.Slides доступен для нескольких платформ, в�
 - **Документация**: [Документация Aspose](https://reference.aspose.com/slides/python-net/)
 - **Скачать**: [Релизы Aspose](https://releases.aspose.com/slides/python-net/)
 - **Покупка**: [Покупка Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

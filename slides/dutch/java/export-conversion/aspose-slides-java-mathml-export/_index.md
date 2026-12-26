@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u wiskundige uitdrukkingen als MathML kunt maken en exporteren met Aspose.Slides voor Java
 
 ## Invoering
@@ -210,11 +205,3 @@ Zorg ervoor dat alle afhankelijkheden correct zijn ingesteld en controleer de be
 - [Gratis proefversie](https://releases.aspose.com/slides/java/)
 - [Tijdelijke licentie verkrijgen](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

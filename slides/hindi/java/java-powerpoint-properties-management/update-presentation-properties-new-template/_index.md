@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # नए टेम्पलेट के साथ प्रस्तुति गुण अपडेट करें
 
 ## परिचय
@@ -83,11 +77,3 @@ updateByTemplate(dataDir + "doc3.ppt", template);
 निस्संदेह, Aspose.Slides प्रस्तुति गुणों के लिए व्यापक अनुकूलन विकल्प प्रदान करता है, जिससे आप उन्हें अपनी विशिष्ट आवश्यकताओं के अनुरूप बना सकते हैं।
 ### मैं Aspose.Slides के लिए अतिरिक्त सहायता और संसाधन कहां पा सकता हूं?
 आप Aspose.Slides दस्तावेज़ देख सकते हैं, सामुदायिक फ़ोरम में शामिल हो सकते हैं, या किसी सहायता या पूछताछ के लिए Aspose समर्थन तक पहुँच सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

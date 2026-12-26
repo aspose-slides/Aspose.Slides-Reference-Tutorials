@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuka Presentasi yang Dilindungi Kata Sandi di Java dengan Aspose.Slides
 
 ## Perkenalan
@@ -159,11 +154,3 @@ Siap untuk menyelami lebih dalam? Terapkan solusi ini dalam proyek Anda hari ini
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Kami harap tutorial ini bermanfaat. Untuk tips dan trik lebih lanjut tentang penggunaan Aspose.Slides, teruslah pantau blog kami!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

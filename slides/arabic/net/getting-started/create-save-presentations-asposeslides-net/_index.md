@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء عرض تقديمي وحفظه باستخدام Aspose.Slides .NET
 
 ## مقدمة
@@ -148,11 +143,3 @@ pres.Save("YOUR_DOCUMENT_DIRECTORY\\OrganizationChart.pptx", SaveFormat.Pptx);
 - **شراء ترخيص:** شراء ترخيص للاستخدام الإنتاجي عبر [شراء Aspose](https://purchase.aspose.com/buy).
 - **جرب النسخة التجريبية المجانية:** ابدأ بفترة تجريبية مجانية لتقييم الميزات في [تجارب أسبوزي](https://releases.aspose.com/slides/net/).
 - **رخصة مؤقتة:** طلب ترخيص مؤقت من [تراخيص Aspose المؤقتة](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

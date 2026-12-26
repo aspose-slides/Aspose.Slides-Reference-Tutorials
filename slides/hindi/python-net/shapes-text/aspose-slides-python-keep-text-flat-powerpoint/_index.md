@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन में Aspose.Slides में महारत हासिल करना: पावरपॉइंट आकृतियों और टेक्स्ट के लिए 'टेक्स्ट को सपाट रखें' प्रॉपर्टी को कैसे संशोधित करें
 
 ## परिचय
@@ -179,11 +174,3 @@ pres.dispose()
 - **सहयता मंच:** [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 इस ट्यूटोरियल में PowerPoint में टेक्स्ट प्रॉपर्टीज़ को मैनेज करने के लिए Aspose.Slides Python को लागू करने के लिए एक व्यापक गाइड दी गई है। कोडिंग का आनंद लें, और आपकी प्रस्तुतियाँ और भी प्रभावशाली हों!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

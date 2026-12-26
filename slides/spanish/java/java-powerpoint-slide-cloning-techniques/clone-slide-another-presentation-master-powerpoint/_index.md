@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Clonar diapositiva a otra presentación con Master
 
 ## Introducción
@@ -91,11 +85,3 @@ Aspose.Slides para Java ofrece una versión de prueba gratuita. Para disfrutar d
 Puede obtener una licencia temporal en la [Página de compra de Aspose](https://purchase.aspose.com/temporary-license/).
 ### ¿Dónde puedo encontrar más ejemplos y documentación?  
 Visita el [Documentación de Aspose.Slides para Java](https://reference.aspose.com/slides/java/) para más ejemplos e información detallada.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

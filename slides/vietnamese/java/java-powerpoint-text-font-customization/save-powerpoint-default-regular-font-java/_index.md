@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu PowerPoint với Phông chữ Thường mặc định bằng Java
 
 ## Giới thiệu
@@ -77,11 +71,3 @@ Khám phá tài liệu toàn diện [đây](https://reference.aspose.com/slides/
 Có, bạn có thể nhận được sự hỗ trợ của cộng đồng [đây](https://forum.aspose.com/c/slides/11).
 ### Tôi có thể dùng thử Aspose.Slides cho Java miễn phí không?
 Có, hãy tải xuống phiên bản dùng thử miễn phí [đây](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare i grafici a torta in Java con Aspose.Slides
 
 ## Introduzione
@@ -181,11 +176,3 @@ Ora hai imparato a creare e personalizzare grafici a torta utilizzando Aspose.Sl
 - **Acquistare**: Acquisire una licenza tramite [Pagina di acquisto Aspose](https://purchase.aspose.com/buy).
 - **Prova gratuita e licenza temporanea**: Inizia con una prova gratuita o richiedi una licenza temporanea per un utilizzo prolungato.
 - **Supporto**:Cerca aiuto nei forum di Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

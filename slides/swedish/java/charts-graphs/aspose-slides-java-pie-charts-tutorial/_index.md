@@ -47,11 +47,6 @@ url: /sv/java/charts-graphs/aspose-slides-java-pie-charts-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa pajdiagram med Aspose.Slides för Java: En komplett handledning
 
 ## Introduktion
@@ -280,17 +275,8 @@ A: Absolut—Aspose.Slides för Java är plattformsoberoende och fungerar på al
 **Testad med:** Aspose.Slides for Java 25.4 (JDK 16)  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Hur man skapar pajdiagram i Java‑presentationer med Aspose.Slides: En omfattande guide](/slides/java/charts-graphs/creating-pie-charts-java-presentations-aspose-slides/)
 - [Mästra pajdiagram i Java med Aspose.Slides: En omfattande guide](/slides/java/charts-graphs/master-pie-charts-aspose-slides-java/)
 - [Rotera diagramtexter i Java med Aspose.Slides: En omfattande guide](/slides/java/charts-graphs/rotate-chart-texts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

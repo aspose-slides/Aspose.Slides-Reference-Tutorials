@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ฝัง VBA Macro ใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Java
 
 ในสภาพแวดล้อมทางธุรกิจที่เปลี่ยนแปลงอย่างรวดเร็วในปัจจุบัน การทำให้การทำงานซ้ำๆ กันเป็นอัตโนมัติสามารถเพิ่มประสิทธิภาพการทำงานและประหยัดเวลาได้อย่างมาก วิธีหนึ่งที่มีประสิทธิภาพในการบรรลุเป้าหมายนี้คือการฝังแมโคร Visual Basic for Applications (VBA) ลงในสไลด์ PowerPoint ของคุณโดยใช้ Aspose.Slides สำหรับ Java บทช่วยสอนนี้จะแนะนำคุณตลอดขั้นตอนการสร้างอ็อบเจ็กต์การนำเสนอ การเพิ่มโปรเจ็กต์ VBA การกำหนดค่าด้วยการอ้างอิงที่จำเป็น และการบันทึกการนำเสนอที่เปิดใช้งานแมโครขั้นสุดท้ายของคุณในรูปแบบ PPTM
@@ -108,11 +103,3 @@ import com.aspose.slides.*;
 VbaReferenceOleTypeLib stdoleReference = new VbaReferenceOleTypeLib(
         "stdole\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvářet a upravovat grafy v prezentacích .NET pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -190,11 +185,3 @@ Nyní jste se naučili, jak vytvářet a upravovat grafy v prezentacích .NET po
 - **Podpora:** [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 touto příručkou jste dobře připraveni začít používat Aspose.Slides k vytváření profesionálních prezentací s dynamickými grafy v .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

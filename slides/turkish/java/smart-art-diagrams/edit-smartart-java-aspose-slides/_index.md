@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Kullanarak Java'da SmartArt Düzenleme: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -215,11 +210,3 @@ Artık Aspose.Slides for Java kullanarak SmartArt ile sunumları yükleme, gezin
 - **İndirmek:** [Java için Aspose.Slides'ı edinin](https://releases.aspose.com/slides/java/)
 - **Satın almak:** [Aspose.Slides'ı satın al](https://purchase.aspose.com/buy)
 - **Lisans Edinimi:** [Aspose Lisans Seçenekleri](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

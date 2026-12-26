@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Teks Superskrip & Subskrip di PowerPoint Menggunakan Aspose.Slides untuk Java
 
 ## Perkenalan
@@ -219,12 +214,3 @@ Siap membawa presentasi Anda ke tingkat berikutnya? Mulailah menerapkan teknik-t
 ## Sumber Daya Tambahan
 - [Dokumentasi Aspose.Slides](https://docs.aspose.com/slides/java/)
 - [Panduan Pengaturan Lingkungan Pengembangan Java](https://www.oracle.com/java/technologies/javase-jdk11-downloads.html)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creazione di collegamenti ipertestuali modificabili in Aspose.Slides per .NET
-
 
 Nel mondo dello sviluppo software moderno, creare presentazioni dinamiche con collegamenti ipertestuali interattivi è fondamentale per coinvolgere il pubblico. Aspose.Slides per .NET è un potente strumento che consente di manipolare e personalizzare le presentazioni PowerPoint, inclusa la creazione di collegamenti ipertestuali modificabili. In questa guida passo passo, vi guideremo attraverso il processo di creazione di collegamenti ipertestuali modificabili utilizzando Aspose.Slides per .NET. 
 
@@ -104,11 +97,3 @@ Assolutamente sì. Aspose.Slides per .NET offre ampie opzioni per personalizzare
 
 ### 5. Aspose.Slides per .NET è adatto alla creazione di contenuti e-learning interattivi?
 Sì, Aspose.Slides per .NET è uno strumento versatile che può essere utilizzato per creare contenuti di e-learning interattivi, tra cui collegamenti ipertestuali, quiz ed elementi multimediali.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

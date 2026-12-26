@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Notlarla Slaytları PDF'ye Dönüştürme
-
 
 ## Java'da Notlarla Slaytları PDF'ye Dönüştürmeye Giriş
 
@@ -132,11 +125,3 @@ Elbette! Sunumunuzdaki slaytlar arasında geçiş yapabilir ve bunları yeni sun
 ### Aspose.Slides for Java için daha fazla dokümanı nerede bulabilirim?
 
 Aspose.Slides for Java için detaylı dokümanları şu sitede bulabilirsiniz: [Java API Referansı için Aspose.Slides](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 활용한 PowerPoint 차트 사용자 지정 마스터하기: 단계별 가이드
 
 ## 소개
@@ -178,11 +173,3 @@ def save_presentation():
    - 사용 `pip install aspose.slides` 환경에 추가하세요.
 2. **이 라이브러리를 다른 차트 유형과도 함께 사용할 수 있나요?**
    - 네, Aspose.Slides는 다양한 차트 유형을 지원합니다. 자세한 내용은 설명서를 참조하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

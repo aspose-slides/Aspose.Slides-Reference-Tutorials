@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการสไลด์โน้ตโดยใช้ Aspose.Slides
-
 
 ในยุคดิจิทัลทุกวันนี้ การสร้างงานนำเสนอที่น่าสนใจถือเป็นทักษะที่จำเป็น Aspose.Slides สำหรับ .NET เป็นเครื่องมืออันทรงพลังที่ช่วยให้คุณสามารถจัดการและปรับแต่งสไลด์การนำเสนอได้อย่างง่ายดาย ในคู่มือทีละขั้นตอนนี้ เราจะแนะนำคุณเกี่ยวกับงานสำคัญบางอย่างที่ใช้ Aspose.Slides สำหรับ .NET เราจะครอบคลุมถึงวิธีจัดการส่วนหัวและส่วนท้ายในสไลด์โน้ต การลบโน้ตในสไลด์เฉพาะ และการลบโน้ตจากสไลด์ทั้งหมด
 
@@ -173,12 +166,3 @@ Aspose.Slides สำหรับ .NET ช่วยให้คุณสามา
 ### ฉันสามารถจัดการด้านอื่นๆ ของการนำเสนอ PowerPoint ด้วย Aspose.Slides สำหรับ .NET ได้หรือไม่
 
 ใช่ Aspose.Slides สำหรับ .NET นำเสนอฟีเจอร์ต่างๆ มากมายสำหรับการจัดการงานนำเสนอ PowerPoint รวมถึงสไลด์ รูปร่าง ข้อความ และอื่นๆ อีกมากมาย อ่านรายละเอียดเพิ่มเติมในเอกสารประกอบ
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

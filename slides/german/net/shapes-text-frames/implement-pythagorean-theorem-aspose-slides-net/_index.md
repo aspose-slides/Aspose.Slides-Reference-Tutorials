@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So implementieren Sie den Satz des Pythagoras in PowerPoint mit Aspose.Slides .NET
 
 ## Einführung
@@ -180,11 +175,3 @@ A5: Besuch [Asposes Support-Forum](https://forum.aspose.com/c/slides/11) für Un
 - **Erwerben Sie eine Lizenz**Besuchen [Kaufseite](https://purchase.aspose.com/buy) für weitere Informationen zur Lizenzierung.
 - **Kostenlose Testversion**: Entdecken Sie mit [Kostenlose Testversion von Aspose](https://releases.aspose.com/slides/net/).
 - **Temporäre Lizenz**: Erhalten Sie eine temporäre Lizenz von [Seite „Temporäre Lizenz“](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

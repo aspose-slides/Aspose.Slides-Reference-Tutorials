@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าตัวเลือกกำหนดเองของตำนานใน Java Slides
-
 
 ## การแนะนำการตั้งค่าตัวเลือกกำหนดเองของตำนานใน Java Slides
 
@@ -139,11 +132,3 @@ finally
 ## ฉันสามารถปรับแต่งคุณลักษณะตำนานอื่น ๆ ได้หรือไม่
 
 ใช่ คุณสามารถปรับแต่งคุณลักษณะต่างๆ ของคำอธิบายได้ เช่น แบบอักษร ขอบ สีพื้นหลัง และอื่นๆ อีกมากมาย อ่านเอกสาร Aspose.Slides เพื่อดูข้อมูลโดยละเอียดเกี่ยวกับการปรับแต่งคำอธิบายเพิ่มเติม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

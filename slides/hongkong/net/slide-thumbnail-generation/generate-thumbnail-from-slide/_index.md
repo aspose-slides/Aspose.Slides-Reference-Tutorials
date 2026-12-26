@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides for .NET 產生投影片縮圖
-
 
 在數位簡報的世界中，創建有吸引力且資訊豐富的幻燈片縮圖是吸引觀眾注意力的重要部分。 Aspose.Slides for .NET 是一個功能強大的函式庫，可讓您從 .NET 應用程式中的投影片產生縮圖。在本逐步指南中，我們將向您展示如何使用 Aspose.Slides for .NET 來實現這一點。
 
@@ -114,12 +107,3 @@ Aspose.Slides for .NET 簡化了在 .NET 應用程式中產生投影片縮圖的
 
 ### 如果我遇到問題或有疑問，如何獲得 Aspose.Slides for .NET 的支援？
 您可以在 Aspose 社群支援論壇尋求協助並參與討論 [這裡](https://forum。aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

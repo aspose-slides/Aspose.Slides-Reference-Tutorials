@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odemykání nových možností s Aspose.Slides pro tutoriály v Javě
 
 Jste připraveni posunout své prezentace v Javě na další úroveň? Aspose.Slides pro Javu nabízí spoustu dalších nástrojů a funkcí, které dokáží proměnit vaše snímky v poutavá mistrovská díla. V tomto článku prozkoumáme rozmanitou škálu nástrojů a technik, které Aspose.Slides pro Javu nabízí, a které vám umožní vytvářet prezentace, jež zanechají trvalý dojem.
@@ -56,11 +50,3 @@ Naučte se, jak otevírat prezentace v PowerPointu v Javě pomocí Aspose.Slides
 Naučte se, jak zabezpečit dokumenty PDF s přístupovými oprávněními v Java Slides pomocí Aspose.Slides. Tento podrobný návod se zabývá ochranou heslem a dalšími informacemi.
 ### [Ověření prezentace bez načítání v Java Slides](./verify-presentation-without-loading-in-java-slides/)
 Naučte se, jak ověřovat prezentace bez jejich načítání v Java Slides pomocí Aspose.Slides pro Javu. Zajistěte integritu souborů efektivně s tímto podrobným návodem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

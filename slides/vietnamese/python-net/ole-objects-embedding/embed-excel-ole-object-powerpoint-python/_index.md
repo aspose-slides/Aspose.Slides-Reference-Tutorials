@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Nhúng Excel dưới dạng Đối tượng OLE trong PowerPoint bằng Python
 
 ## Giới thiệu
@@ -162,11 +157,3 @@ A5: Cập nhật tệp Excel nguồn và chạy lại tập lệnh nhúng để 
 - **Tải về**: [Tải xuống Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **Mua giấy phép**: [Mua Aspose.Slides](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí**: [Nhận bản dùng thử miễn phí](https://releases.aspose.com/slides/python-net/#downloads)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用してテキストフレームに列を追加する方法: ステップバイステップガイド
 
 プレゼンテーションというダイナミックな世界では、効率性とカスタマイズ性を高めることが不可欠です。PowerPointのテキストレイアウトを調整することで、プレゼンテーションの効果を大幅に高めることができます。このガイドでは、PowerPointの使い方を詳しく説明します。 **Aspose.Slides for Java** プレゼンテーション オブジェクトを破棄することで適切なリソース管理を確保しながら、プレゼンテーション スライド内のテキスト フレームに列を追加します。
@@ -176,11 +171,3 @@ Aspose.Slides を統合すると、データベースや Web アプリケーシ�
 - **サポート**： [Aspose フォーラム](https://forum.aspose.com/c/slides/11)
 
 このガイドを読めば、Aspose.Slides for Java を使用して PowerPoint プレゼンテーションを強化する準備が整います。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

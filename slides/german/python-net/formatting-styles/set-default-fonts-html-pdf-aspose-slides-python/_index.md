@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Festlegen von Standardschriftarten in HTML- und PDF-Exporten mit Aspose.Slides Python
 
 ## Einführung
@@ -175,11 +170,3 @@ A: Aspose.Slides unterstützt verschiedene Formate, darunter PPT, PPS und ODP, u
 - **Kostenlose Testversion**: [Jetzt kostenlos testen](https://releases.aspose.com/slides/python-net/)
 - **Temporäre Lizenz**: [Beantragen Sie eine vorübergehende Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

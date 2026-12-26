@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como converter PowerPoint para PDF com conformidade específica usando Aspose.Slides Java
 
 No cenário digital atual, converter apresentações do PowerPoint (PPTX) para formatos PDF universalmente acessíveis é essencial. Seja para garantir a conformidade ou a compatibilidade entre plataformas, este guia mostrará como usar o Aspose.Slides para Java para converter arquivos PPTX em PDFs compatíveis.
@@ -171,11 +166,3 @@ Agora você aprendeu a converter apresentações do PowerPoint em PDFs com níve
 - **Teste grátis**: https://releases.aspose.com/slides/java/
 - **Licença Temporária**: https://purchase.aspose.com/temporary-license/
 - **Apoiar**: https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

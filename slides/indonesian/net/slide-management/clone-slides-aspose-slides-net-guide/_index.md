@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengkloning Slide di PowerPoint Menggunakan Aspose.Slides .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -164,11 +159,3 @@ Jelajahi fungsionalitas lebih lanjut di Aspose.Slides untuk meningkatkan keteram
 - **Forum Dukungan:** [Komunitas Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Panduan komprehensif ini membekali Anda dengan pengetahuan dan alat untuk mengkloning slide secara efektif dalam presentasi menggunakan Aspose.Slides for .NET, meningkatkan produktivitas dan kualitas presentasi Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ url: /ko/java/charts-graphs/create-format-powerpoint-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides Java를 사용하여 PPT에 클러스터드 컬럼 차트 추가
 
 ## 소개
@@ -267,11 +263,3 @@ A: 작업을 여러 `Presentation` 인스턴스로 분할하고 차트 템플릿
 - [Aspose.Slides for Java를 사용해 PowerPoint에 차트 추가: 단계별 가이드](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Java로 PowerPoint 차트 만들기 – Aspose.Slides로 차트가 포함된 프레젠테이션 저장](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
 - [Aspose.Slides for Java를 사용해 PowerPoint 차트에 애니메이션 추가 – 단계별 가이드](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

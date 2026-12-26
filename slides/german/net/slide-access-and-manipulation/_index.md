@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zugriff auf und Manipulation von Folien
 
 ## Einführung:
@@ -52,11 +46,3 @@ Erfahren Sie, wie Sie Folienpositionen in Präsentationen mit Aspose.Slides für
 Erfahren Sie Schritt für Schritt, wie Sie PowerPoint-Folien mit Aspose.Slides für .NET löschen. Unser Leitfaden enthält klare Anweisungen und vollständigen Quellcode, mit dem Sie Folien programmgesteuert anhand ihres sequentiellen Indexes entfernen können.
 ### [Folie über Referenz löschen](./remove-slide-using-reference/)
 Erfahren Sie, wie Sie Folien in PowerPoint-Präsentationen mit Aspose.Slides für .NET programmgesteuert löschen. Vereinfachen Sie die Präsentationsbearbeitung mit dieser Schritt-für-Schritt-Anleitung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

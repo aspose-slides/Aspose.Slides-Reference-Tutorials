@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides를 사용하여 PowerPoint에 VBA 매크로 포함
 
 오늘날처럼 빠르게 변화하는 비즈니스 환경에서 반복적인 작업을 자동화하면 생산성을 크게 향상시키고 시간을 절약할 수 있습니다. 이를 위한 효과적인 방법 중 하나는 Aspose.Slides for Java를 사용하여 PowerPoint 슬라이드에 Visual Basic for Applications(VBA) 매크로를 포함하는 것입니다. 이 튜토리얼에서는 프레젠테이션 개체 생성, VBA 프로젝트 추가, 필요한 참조 설정, 그리고 매크로가 적용된 최종 프레젠테이션을 PPTM 형식으로 저장하는 과정을 안내합니다.
@@ -108,11 +103,3 @@ import com.aspose.slides.*;
 VbaReferenceOleTypeLib stdoleReference = new VbaReferenceOleTypeLib(
         "stdole\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

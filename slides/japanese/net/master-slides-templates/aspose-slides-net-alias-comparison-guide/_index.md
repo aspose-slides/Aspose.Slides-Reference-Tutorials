@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET でのエイリアス比較をマスターする: 総合ガイド
 
 ## 導入
@@ -140,11 +135,3 @@ Console.WriteLine(type == EffectType.FloatUp);   // 期待値: true
 - **一時ライセンス:** [リクエストはこちら](https://purchase.aspose.com/temporary-license/)
 
 今すぐ Aspose.Slides for .NET を使い始め、アニメーション スキルを次のレベルに引き上げましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidávání stylového formátování poznámek pomocí Aspose.Slides pro .NET
-
 
 Ve světě prezentací nejde jen o obsah, který prezentujete, ale také o to, jak ho prezentujete. Stylové formátování poznámek může výrazně ovlivnit dopad vaší prezentace. S Aspose.Slides pro .NET můžete snadno vylepšit své prezentace v PowerPointu přidáním stylových poznámek s odrážkami a symboly. V tomto podrobném návodu vás provedeme procesem přidání stylového formátování poznámek do vašich snímků v PowerPointu.
 
@@ -117,11 +110,3 @@ Ano, můžete získat dočasnou licenci pro účely testování a hodnocení od 
 
 ### Existuje nějaké komunitní fórum nebo podpora pro Aspose.Slides pro .NET?
 Ano, můžete vyhledat pomoc a účastnit se diskusí na fóru komunity Aspose.Slides pro .NET. [zde](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

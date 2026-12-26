@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा में PPTX को TIFF में बदलें: Aspose.Slides के साथ कस्टम पिक्सेल प्रारूप
 
 ## परिचय
@@ -169,11 +164,3 @@ presentation.save("YOUR_DOCUMENT_DIRECTORY/Tiff_With_Notes_And_Comments_Out.tiff
    - पिक्सेल प्रारूप या रिज़ॉल्यूशन सेटिंग समायोजित करें `TiffOptions` छोटे फ़ाइल आकार के लिए.
 4. **मैं रूपांतरण के दौरान अपवादों को कैसे संभालूँ?**
    - अपवादों को प्रभावी ढंग से प्रबंधित करने के लिए try-catch ब्लॉकों को कार्यान्वित करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

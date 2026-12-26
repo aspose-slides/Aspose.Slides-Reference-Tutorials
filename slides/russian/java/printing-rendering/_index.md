@@ -5,11 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по печати и рендерингу PowerPoint для Aspose.Slides Java
 
 Наши руководства по печати и рендерингу предоставляют исчерпывающее руководство по преобразованию контента PowerPoint в различные форматы вывода с помощью Aspose.Slides в Java. Эти практические руководства демонстрируют, как рендерить слайды как изображения, генерировать высококачественные распечатки, создавать эскизы и управлять разрешением и параметрами качества рендеринга. Каждое руководство включает полные примеры кода Java для распространенных сценариев рендеринга, помогая вам создавать надежные приложения, которые могут точно воспроизводить визуальные эффекты презентации на различных выходных носителях.
@@ -35,11 +30,3 @@
 - [Загрузить Aspose.Slides для Java](https://releases.aspose.com/slides/java/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

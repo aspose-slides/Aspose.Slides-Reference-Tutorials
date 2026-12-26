@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elementy wykresu slajdów Java
-
 
 Czy jesteś gotowy, aby przenieść swoje umiejętności prezentacyjne na wyższy poziom? Zanurz się w świecie dynamicznych wykresów w slajdach Java, używając Aspose.Slides for Java. W tym kompleksowym przewodniku przeprowadzimy Cię przez wszystko, co musisz wiedzieć, aby opanować elementy wykresu i sprawić, aby Twoje prezentacje naprawdę się wyróżniały.
 
@@ -66,11 +59,3 @@ Poznaj Aspose.Slides dla Java dzięki samouczkom krok po kroku. Twórz oszałami
 Twórz oszałamiające wykresy map w prezentacjach PowerPoint za pomocą Aspose.Slides dla Java. Przewodnik krok po kroku i kod źródłowy dla programistów Java.
 ### [Wykres słoneczny w slajdach Java](./sunburst-chart-java-slides/)
 Twórz oszałamiające wykresy Sunburst w slajdach Java z Aspose.Slides. Naucz się krok po kroku tworzenia wykresów i manipulowania danymi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

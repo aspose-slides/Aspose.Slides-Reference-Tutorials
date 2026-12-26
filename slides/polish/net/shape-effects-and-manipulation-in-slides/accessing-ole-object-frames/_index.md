@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dostęp do ramek obiektów OLE w slajdach prezentacji za pomocą Aspose.Slides
-
 
 ## Wstęp
 
@@ -107,11 +100,3 @@ Tak, możesz zarządzać interakcjami i zachowaniami obiektów OLE w slajdach pr
 W świecie prezentacji możliwość wykorzystania mocy ramek obiektów OLE może wynieść Twoją treść na nowe wyżyny interaktywności i zaangażowania. Aspose.Slides for .NET upraszcza proces uzyskiwania dostępu do ramek obiektów OLE i manipulowania nimi, umożliwiając bezproblemową integrację treści z innych aplikacji i wzbogacanie prezentacji. Postępując zgodnie z przewodnikiem krok po kroku i wykorzystując podane przykłady kodu, odblokujesz świat możliwości dynamicznych i wciągających slajdów.
 
 Odkryj potencjał ramek obiektów OLE dzięki Aspose.Slides i zmień swoje prezentacje w interaktywne doświadczenia, które przyciągną uwagę odbiorców.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

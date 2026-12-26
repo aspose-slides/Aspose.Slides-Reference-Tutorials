@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java を使用した PowerPoint のフォント管理の習得
 
 一貫性のあるプロフェッショナルなプレゼンテーションを作成する場合、フォントを効果的に管理することは非常に重要です。特に、様々なプラットフォームやデバイスでドキュメントの統一感を保ちたい場合はなおさらです。このチュートリアルでは、Aspose.Slides for Java を使用してPowerPointプレゼンテーションにフォントを読み込み、表示し、埋め込む方法を包括的に解説します。
@@ -180,11 +175,3 @@ Aspose.Slides for Java を使用してフォントを埋め込む実用的なア
    - ファイルサイズが大きくなる可能性がありますので、必要な文字とフォントのみを埋め込んでください。
 5. **複数のプレゼンテーションにわたってフォント管理を自動化することは可能ですか?**
    - はい、このコードをバッチ処理スクリプトまたはアプリケーションに統合することで可能です。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

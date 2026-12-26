@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 .NET 프레젠테이션에서 차트를 만들고 사용자 지정하는 방법
 
 ## 소개
@@ -190,11 +185,3 @@ Aspose.Slides를 사용하여 .NET 프레젠테이션에서 차트를 만들고 
 - **지원하다:** [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이 가이드를 통해 Aspose.Slides를 활용하여 .NET 환경에서 동적 차트를 활용한 전문적인 프레젠테이션을 제작할 수 있는 준비를 마쳤습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

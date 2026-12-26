@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides के साथ PowerPoint प्रेजेंटेशन पासवर्ड को कैसे सत्यापित करें
 
 ## परिचय
@@ -164,11 +159,3 @@ Aspose.Slides for .NET का उपयोग पासवर्ड जाँच
 - **सहयता मंच**: [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 अपनी परियोजनाओं में Aspose.Slides for .NET की क्षमता को अनलॉक करने के लिए इन चरणों को लागू करने का प्रयास करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

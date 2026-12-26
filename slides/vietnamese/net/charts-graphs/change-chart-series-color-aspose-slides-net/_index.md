@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thay đổi màu chuỗi biểu đồ trong PowerPoint bằng Aspose.Slides .NET
 
 ## Giới thiệu
@@ -165,11 +160,3 @@ Các bước tiếp theo bao gồm khám phá các tùy chỉnh biểu đồ kh�
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 
 Bằng cách thành thạo Aspose.Slides, bạn sẽ được trang bị đầy đủ để tạo các bài thuyết trình năng động và hấp dẫn về mặt hình ảnh, phù hợp với nhu cầu cụ thể của bạn. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te Dikdörtgen Şekilleri Oluşturma ve Döndürme
 
 Aspose.Slides for .NET, geliştiricilerin Microsoft PowerPoint kurulumu gerektirmeden PowerPoint sunumları oluşturmasına, değiştirmesine ve dönüştürmesine olanak tanıyan güçlü bir API'dir. Bu örnek, döndürülmüş dikdörtgen şekilli bir sunumun nasıl oluşturulacağını gösterir ve kitaplığın şekil düzenleme yeteneklerini sergiler.
@@ -19,11 +13,6 @@ Aspose.Slides ile slaytlarınıza programatik olarak çeşitli şekiller ekleyeb
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/rotating-shapes" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Kurulum Talimatları
 
 1. NuGet Paket Yöneticisi aracılığıyla kurulum:
@@ -45,11 +34,3 @@ Aspose.Slides ile slaytlarınıza programatik olarak çeşitli şekiller ekleyeb
 
 - [Aspose.Slides .NET Belgeleri için](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides for .NET API Referansı](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

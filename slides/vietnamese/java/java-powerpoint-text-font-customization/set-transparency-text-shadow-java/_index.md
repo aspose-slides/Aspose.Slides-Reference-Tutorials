@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập độ trong suốt của văn bản trong bóng đổ bằng Java
 
 ## Giới thiệu
@@ -78,11 +72,3 @@ Có, bạn có thể tải phiên bản dùng thử miễn phí từ [đây](htt
 Tài liệu về Aspose.Slides cho Java có thể được tìm thấy [đây](https://reference.aspose.com/slides/java/).
 ### Tôi có thể nhận được hỗ trợ cho Aspose.Slides cho Java như thế nào?
 Để được hỗ trợ và tương tác cộng đồng, hãy truy cập diễn đàn Aspose.Slides [đây](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

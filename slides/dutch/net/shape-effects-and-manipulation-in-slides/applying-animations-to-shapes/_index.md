@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vormanimaties eenvoudig gemaakt met Aspose.Slides
 
 ## Invoering
@@ -89,11 +83,3 @@ Ontdek de [documentatie](https://reference.aspose.com/slides/net/) en zoek hulp 
 Ja, u kunt een licentie aanschaffen [hier](https://purchase.aspose.com/buy) om het volledige potentieel van Aspose.Slides te benutten.
 ### Kan ik Aspose.Slides uitproberen voordat ik het koop?
 Zeker! Gebruik de [gratis proefperiode](https://releases.aspose.com/) om de mogelijkheden van Aspose.Slides te ervaren voordat u zich ergens toe verbindt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

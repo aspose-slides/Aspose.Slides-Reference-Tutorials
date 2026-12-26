@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ambil Semua Slide dalam Presentasi
-
 
 ## Pengantar Aspose.Slides untuk .NET
 
@@ -147,11 +140,3 @@ Tentu saja. Anda dapat menambahkan teks, gambar, bentuk, bagan, dan lainnya ke s
 ### Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Slides untuk .NET?
 
 Untuk informasi lebih rinci, referensi API, dan contoh kode, Anda dapat mengunjungi [Dokumentasi Aspose.Slides untuk .NET](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

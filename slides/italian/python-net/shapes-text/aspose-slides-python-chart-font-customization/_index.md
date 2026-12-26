@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Personalizzazione dei caratteri nelle tabelle dei dati dei grafici utilizzando Aspose.Slides per Python
 
 ## Introduzione
@@ -182,11 +177,3 @@ Seguendo questo tutorial, hai imparato a personalizzare le proprietà dei font p
 - **Prova gratuita:** [Prove gratuite di Aspose](https://releases.aspose.com/slides/python-net/)
 - **Licenza temporanea:** [Licenza temporanea Aspose](https://purchase.aspose.com/temporary-license/)
 - **Supporto:** [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة مربع نص PowerPoint في Java
 
 ## مقدمة
@@ -60,11 +54,3 @@
 تعلّم كيفية تطبيق تنسيقات تعبئة النقاط في جافا باوربوينت باستخدام Aspose.Slides لجافا. أتقن أنماط النقاط وحسّن عروضك التقديمية.
 ### [فقرة مربع نص التأثير في جافا باوربوينت](./effect-text-box-paragraph-java-powerpoint/)
 تعرف على كيفية تحسين عروض PowerPoint في Java باستخدام تأثيرات النص الديناميكية باستخدام Aspose.Slides للتكامل والتخصيص السلس.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

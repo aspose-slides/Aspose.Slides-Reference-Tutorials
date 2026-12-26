@@ -7,12 +7,6 @@ weight: 12
 url: /java/java-powerpoint-smartart-manipulation/set-fill-format-smartart-shape-node-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Fill Format for SmartArt Shape Node in Java
 
 ## Introduction
@@ -73,11 +67,3 @@ You can find extensive support resources, including forums and documentation, on
 Absolutely! Aspose.Slides for Java provides a wide range of customization options to tailor the appearance of SmartArt shapes according to your preferences.
 ### Is Aspose.Slides for Java suitable for both beginners and experienced developers?
 Yes, Aspose.Slides for Java caters to developers of all skill levels, offering intuitive APIs and comprehensive documentation to facilitate easy integration and usage.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides 마스터하기: 슬라이드쇼 설정 및 템플릿을 효율적으로 관리하세요
 
 ## 소개
@@ -193,11 +188,3 @@ Aspose.Slides를 사용할 때 최적의 성능을 위해 다음 팁을 고려�
 
 ## 결론
 이 튜토리얼에서는 Aspose.Slides for Java를 사용하여 슬라이드쇼 설정을 효과적으로 관리하는 방법을 알아보았습니다. 타이밍 및 펜 색상 구성부터 슬라이드 복제 및 특정 표시 범위 설정까지, 이러한 기술을 통해 개발자는 프레젠테이션 품질과 자동화를 향상시킬 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

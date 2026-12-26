@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Trích xuất văn bản từ bài thuyết trình bằng Aspose.Slides cho Java: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -197,11 +192,3 @@ A5: Chế độ này xác định xem văn bản được trích xuất có duy 
 - **Tải về**: [Bản phát hành Aspose.Slides cho Java](https://releases.aspose.com/slides/java/)
 - **Mua giấy phép**: [Mua Aspose.Slides](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí**: [Bắt đầu dùng thử miễn phí](https://start.aspose.com/trial)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

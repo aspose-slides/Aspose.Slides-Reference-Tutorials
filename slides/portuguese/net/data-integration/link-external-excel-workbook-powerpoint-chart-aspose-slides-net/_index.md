@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como vincular uma pasta de trabalho externa do Excel a um gráfico do PowerPoint usando Aspose.Slides .NET
 
 ## Introdução
@@ -173,11 +168,3 @@ R4: Problemas comuns incluem erros de caminho de arquivo ou dados não atualizad
 
 **P5: Como lidar com arquivos grandes do Excel com muitos conjuntos de dados vinculados a uma apresentação?**
 R5: Para otimizar o desempenho, considere dividir conjuntos de dados extensos em várias pastas de trabalho e vincule apenas as planilhas necessárias a cada gráfico.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

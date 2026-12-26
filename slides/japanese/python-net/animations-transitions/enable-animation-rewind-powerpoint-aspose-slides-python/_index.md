@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使って PowerPoint でアニメーションの巻き戻しを有効にする方法
 
 ## Aspose.Slides for Python をマスターする: PowerPoint スライドでアニメーションの巻き戻しを有効にする
@@ -112,11 +107,3 @@ effect.timing.rewind = True
 ```python
 # 変更したプレゼンテーションを保存します\presentation.save(YOUR_OUTPUT_DIRECTORY + "AnimationRewind-out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thêm siêu liên kết vào văn bản trong .NET Slides bằng Aspose.Slides để tăng cường tính tương tác
 
 ## Giới thiệu
@@ -153,11 +148,3 @@ A: Kiểm tra URL và đảm bảo nó được định dạng đúng. Kiểm tr
 - **Ủng hộ:** [Tham gia Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
 
 Hướng dẫn toàn diện này đảm bảo bạn được trang bị đầy đủ để thêm siêu liên kết hiệu quả, giúp bài thuyết trình của bạn năng động và nhiều tài nguyên hơn. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

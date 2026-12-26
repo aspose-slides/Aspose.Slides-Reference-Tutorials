@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisieren Sie den Textaustausch in PowerPoint-Folien mit Aspose.Slides für .NET
 
 ## Einführung
@@ -185,11 +180,3 @@ Für weitere Erkundungen und erweiterte Funktionen:
 - [Community-Support-Forum](https://forum.aspose.com/c/slides/11)
 
 Nutzen Sie die Leistungsfähigkeit der Automatisierung mit Aspose.Slides für .NET und verändern Sie noch heute die Art und Weise, wie Sie Ihre Präsentationen verwalten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

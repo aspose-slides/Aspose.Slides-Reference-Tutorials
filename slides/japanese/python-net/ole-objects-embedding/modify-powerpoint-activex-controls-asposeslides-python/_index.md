@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python をマスターする: PowerPoint ActiveX コントロールの変更
 
 今日のダイナミックなデジタル環境において、Microsoft PowerPointプレゼンテーションのカスタマイズは、魅力的なコンテンツを作成する上で不可欠です。インタラクティブなトレーニングモジュールを開発する場合でも、ユーザー入力機能を備えたビジネスプレゼンテーションを強化する場合でも、PowerPointのActiveXコントロールを変更することで、プレゼンテーションの機能を大幅に向上させることができます。このチュートリアルでは、Aspose.Slides for Pythonを使用して、テキストボックスのテキストやボタンのキャプションを変更したり、画像を置き換えたり、スライドからActiveXコントロールの位置を変更したり、削除したりする方法について説明します。
@@ -191,11 +186,3 @@ def move_active_x_controls_and_save():
 - 「Python 用 Aspose.Slides」
 - 「PowerPoint のテキスト ボックスのテキストを変更する」
 - 「ActiveX コントロール内の画像を置き換える」
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

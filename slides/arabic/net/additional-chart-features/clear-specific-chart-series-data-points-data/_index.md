@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مسح نقاط بيانات سلسلة مخططات محددة باستخدام Aspose.Slides .NET
-
 
 Aspose.Slides for .NET هي مكتبة فعّالة تُمكّنك من العمل مع عروض PowerPoint التقديمية برمجيًا. في هذا البرنامج التعليمي، سنرشدك خلال عملية مسح نقاط بيانات سلسلة مخططات مُحددة في عرض تقديمي باستخدام Aspose.Slides for .NET. بنهاية هذا البرنامج التعليمي، ستتمكن من التعامل مع نقاط بيانات المخططات بسهولة.
 
@@ -103,11 +96,3 @@ pres.Save(dataDir + "ClearSpecificChartSeriesDataPointsData.pptx", SaveFormat.Pp
 
 ### هل يوجد مجتمع أو مجتمع مطورين لـ Aspose.Slides لـ .NET؟
 نعم، يمكنك الانضمام إلى مجتمع Aspose على المنتدى الخاص بهم للمناقشات والأسئلة ومشاركة تجاربك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

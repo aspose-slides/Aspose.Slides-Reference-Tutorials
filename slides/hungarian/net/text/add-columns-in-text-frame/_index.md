@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveges oszlopok létrehozása PowerPointban az Aspose.Slides for .NET segítségével
 
 Az Aspose.Slides for .NET hatékony funkciókat kínál PowerPoint-bemutatók programozott létrehozásához és kezeléséhez. Ez a példa bemutatja, hogyan dolgozhat szövegoszlopokkal a prezentációiban, lehetővé téve professzionális megjelenésű diák létrehozását több oszlopban folyó szöveggel. A szövegoszlopok különösen hasznosak hírlevél stílusú elrendezések, összehasonlító diák vagy bármilyen olyan tartalom létrehozásához, amely előnyös az oszlopos elrendezésből.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/add-columns-in-text-frame" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások
 
 1. Telepítés a NuGet csomagkezelőn keresztül:
@@ -42,11 +31,3 @@ Az Aspose.Slides for .NET hatékony funkciókat kínál PowerPoint-bemutatók pr
 
 - [Aspose.Slides .NET dokumentációhoz](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides .NET API-referencia](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Slayt Animasyon Kontrolü
-
 
 ## Giriiş:
 
@@ -44,11 +37,3 @@ Aspose.Slides for .NET kullanarak PowerPoint slaytlarındaki animasyon türlerin
 Aspose.Slides for .NET kullanarak bir slayttaki animasyonları nasıl tekrarlayacağınızı öğrenin. Bu adım adım kılavuz, PowerPoint sunumlarına programatik olarak ilgi çekici animasyonlar eklemek için kaynak kodu ve net talimatlar sağlar.
 ### [Slaytta Geri Sarma Animasyonu](./rewind-animation-on-slide/)
 Aspose.Slides for .NET kullanarak PowerPoint slaytlarındaki animasyonları nasıl geri saracağınızı öğrenin. Sunumlarınızı dinamik olarak geliştirmek için eksiksiz kaynak kodu örnekleriyle bu adım adım kılavuzu izleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

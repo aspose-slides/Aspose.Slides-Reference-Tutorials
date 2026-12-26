@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 PowerPoint를 PDF로 변환하는 방법: 완전한 가이드
 
 ## 소개
@@ -175,11 +170,3 @@ Aspose.Slides를 통합하면 CRM 도구나 콘텐츠 관리 플랫폼 등 다�
 - **무료 체험:** [Aspose.Slides를 사용해 보세요](https://releases.aspose.com/slides/net/)
 - **임시 면허:** [여기에서 요청하세요](https://purchase.aspose.com/temporary-license/)
 - **지원 및 포럼:** [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

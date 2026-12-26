@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides ile PowerPoint'te Gradient Dolu Elips Şekilleri Oluşturma
 
 Bu örnek, özel bir degrade dolgu efektine sahip bir elips şekli içeren bir PowerPoint sunumunun programatik olarak nasıl oluşturulacağını gösterir. Kod yeni bir sunum oluşturur, ilk slayda bir elips ekler ve kırmızı ve mor renk duraklarıyla doğrusal bir degrade dolgu uygular. .NET için Aspose.Slides, şekiller, biçimlendirme ve efektler üzerinde hassas kontrolle PowerPoint sunumları oluşturmak ve düzenlemek için kapsamlı bir API sağlar.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/fill-shapes-gradient" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Kurulum Talimatları
 
 1. Aşağıdaki yöntemlerden birini kullanarak Aspose.Slides for .NET'i yükleyin:
@@ -39,11 +28,3 @@ Bu örnek, özel bir degrade dolgu efektine sahip bir elips şekli içeren bir P
 
 - [Aspose.Slides .NET Belgeleri için](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides for .NET API Referansı](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

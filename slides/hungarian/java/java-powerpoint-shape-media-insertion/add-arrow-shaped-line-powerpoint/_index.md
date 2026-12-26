@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nyíl alakú vonal hozzáadása a PowerPointban
 
 ## Bevezetés
@@ -84,11 +78,3 @@ A dokumentációt a következő linkeken keresztül tekintheti meg, töltheti le
 Dokumentáció: [Aspose.Slides Java dokumentációhoz](https://reference.aspose.com/slides/java/)
 Letöltés: [Aspose.Slides Java-hoz letöltés](https://releases.aspose.com/slides/java/)
 Támogatás: [Aspose.Slides Java-hoz Támogatási Fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

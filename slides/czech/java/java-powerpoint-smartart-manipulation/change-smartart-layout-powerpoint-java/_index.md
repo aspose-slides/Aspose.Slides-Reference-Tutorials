@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Změna rozvržení SmartArt v PowerPointu pomocí Javy
 
 ## Zavedení
@@ -68,11 +62,3 @@ Ano, Aspose.Slides je k dispozici pro více programovacích jazyků, včetně .N
 Grafiku SmartArt si samozřejmě můžete vytvářet programově nebo upravovat stávající grafiku tak, aby splňovala vaše požadavky.
 ### Existuje nějaké komunitní fórum, kde můžu vyhledat pomoc ohledně Aspose.Slides?
 Ano, můžete navštívit fórum Aspose.Slides [zde](https://forum.aspose.com/c/slides/11) klást otázky a komunikovat s komunitou.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diapositivas sobre compatibilidad con interrupciones en Java
 
 # Introducción a la compatibilidad con interrupciones en diapositivas de Java con Aspose.Slides para Java
@@ -141,11 +135,3 @@ La gestión de interrupciones es especialmente útil en situaciones donde se nec
 ### ¿Dónde puedo acceder a más recursos y documentación para Aspose.Slides para Java?
 
 Puede encontrar documentación completa, tutoriales y ejemplos de Aspose.Slides para Java en [Sitio web de Aspose](https://reference.aspose.com/slides/java/)Además, puede comunicarse con el equipo de soporte de Aspose para obtener ayuda con su caso de uso específico.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

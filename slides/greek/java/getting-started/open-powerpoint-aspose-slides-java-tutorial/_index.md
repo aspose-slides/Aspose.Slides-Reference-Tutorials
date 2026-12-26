@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Άνοιγμα PowerPoint σε Java χρησιμοποιώντας το Aspose.Slides: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -164,11 +159,3 @@ license.setLicense("path/to/your/license.lic");
 - **Υποστήριξη:** [Φόρουμ Aspose - Κατηγορία Διαφανειών](https://forum.aspose.com/c/slides/11)
 
 Αυτός ο οδηγός παρέχει μια ολοκληρωμένη επεξήγηση για τη χρήση του Aspose.Slides Java για το άνοιγμα και την εργασία με παρουσιάσεις PowerPoint. Με αυτές τις γνώσεις, είστε άρτια εξοπλισμένοι για να ενσωματώσετε αποτελεσματικά τη διαχείριση παρουσιάσεων στις εφαρμογές Java σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando Aspose.Slides para Java: Crea fondos degradados impactantes en diapositivas de PowerPoint
 
 ## Introducción
@@ -176,11 +171,3 @@ Visita [Documentación de Aspose.Slides](https://reference.aspose.com/slides/jav
 - **Licencia temporal:** https://purchase.aspose.com/licencia-temporal/
 
 Esperamos que este tutorial te ayude a crear presentaciones más atractivas y profesionales. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

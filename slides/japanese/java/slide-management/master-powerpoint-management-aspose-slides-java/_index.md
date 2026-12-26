@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java で PowerPoint のヘッダーとフッターの管理をマスターする
 
 ## 導入
@@ -212,11 +207,3 @@ A: はい、使用してください `setFooterAndChildFootersVisibility(true)` 
 - [ドキュメント](https://reference.aspose.com/slides/java/)
 - [Aspose.Slides for Javaをダウンロード](https://releases.aspose.com/slides/java/)
 - [ライセンスを購入](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

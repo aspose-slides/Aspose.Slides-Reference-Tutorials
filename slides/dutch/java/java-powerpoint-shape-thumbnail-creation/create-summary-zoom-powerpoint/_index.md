@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samenvatting maken Zoom in PowerPoint
 
 ## Invoering
@@ -115,11 +109,3 @@ Ja, u kunt een gratis proefversie van Aspose.Slides voor Java downloaden van de 
 U kunt een tijdelijke vergunning verkrijgen bij de [Aspose-aankooppagina](https://purchase.aspose.com/temporary-license/).
 ### Waar kan ik meer voorbeelden en ondersteuning voor Aspose.Slides voor Java vinden?
 U kunt meer voorbeelden vinden en ondersteuning zoeken op de [Aspose.Slides ondersteuningsforum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

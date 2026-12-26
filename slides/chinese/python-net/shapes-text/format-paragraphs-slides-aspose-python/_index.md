@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 设置幻灯片段落格式
 
 ## 介绍
@@ -163,11 +158,3 @@ if __name__ == "__main__":
 - **支持论坛**： [Aspose 支持](https://forum.aspose.com/c/slides/11)
 
 利用 Aspose.Slides for Python，您可以使用动态且视觉上引人入胜的文本格式来增强您的演示文稿。立即尝试实现这些功能，将您的幻灯片创作提升到一个新的水平！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

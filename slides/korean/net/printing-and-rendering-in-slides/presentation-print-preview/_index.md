@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides에서 프레젠테이션의 인쇄 출력 미리 보기
 
 ## 소개
@@ -79,11 +73,3 @@ pres.Print(printerSettings);
 방문하다 [임시 면허](https://purchase.aspose.com/temporary-license/) 테스트 목적으로 임시 면허를 취득합니다.
 ### 지원이 필요하거나 궁금한 점이 있으신가요?
 방문하세요 [Aspose.Slides 포럼](https://forum.aspose.com/c/slides/11) 도움을 받고 지역 사회와 소통하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

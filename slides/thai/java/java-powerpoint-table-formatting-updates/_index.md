@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดรูปแบบและการอัปเดตตาราง Java PowerPoint
-
 
 ## การแนะนำ
 
@@ -44,11 +37,3 @@
 เรียนรู้วิธีจัดรูปแบบข้อความภายในแถวตารางใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Java ปรับปรุงการนำเสนอของคุณด้วยคู่มือทีละขั้นตอนของเรา
 ### [อัปเดตตารางที่มีอยู่ใน PowerPoint โดยใช้ Java](./update-existing-table-powerpoint-java/)
 เรียนรู้วิธีอัปเดตตารางที่มีอยู่ใน PowerPoint โดยใช้ Java กับ Aspose.Slides มีคำแนะนำทีละขั้นตอน คำแนะนำโดยละเอียด และคำถามที่พบบ่อยรวมอยู่ด้วย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

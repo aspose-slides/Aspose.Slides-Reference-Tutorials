@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-készítés automatizálása az Aspose.Slides .NET segítségével
 
 ## Bevezetés
@@ -174,11 +169,3 @@ Kísérletezz különböző formákkal és effektusokkal, vagy fedezd fel az Asp
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Kezdje el a PowerPoint automatizálás elsajátításának útját még ma az Aspose.Slides .NET segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

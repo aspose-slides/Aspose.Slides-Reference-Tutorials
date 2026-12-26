@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering PowerPoint Bullet Points: Using Aspose.Slides .NET
 
 Welcome to the comprehensive guide on creating and customizing bullet points in PowerPoint using Aspose.Slides for .NET. Whether you're a developer automating presentation creation or mastering PowerPoint's advanced features, this tutorial is tailored for you. Discover how Aspose.Slides can transform your approach to handling bullet points in slides.
@@ -198,12 +193,3 @@ Ready to advance your skills? Experiment with different bullet styles and integr
    - Use `para.ParagraphFormat.Bullet.Char = Convert.ToChar(yourCharacterCode);` where `yourCharacterCode` is your desired symbol's Unicode code.
 3. **What if my directory path contains spaces or special characters?**
    - Enclose your path in quotes, e.g., `outputDir + "\Your Path Here\"`
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

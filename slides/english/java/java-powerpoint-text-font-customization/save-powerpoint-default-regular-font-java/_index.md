@@ -7,12 +7,6 @@ weight: 12
 url: /java/java-powerpoint-text-font-customization/save-powerpoint-default-regular-font-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save PowerPoint with Default Regular Font using Java
 
 ## Introduction
@@ -77,11 +71,3 @@ Explore the comprehensive documentation [here](https://reference.aspose.com/slid
 Yes, you can get community support [here](https://forum.aspose.com/c/slides/11).
 ### Can I try Aspose.Slides for Java for free?
 Yes, download a free trial version [here](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

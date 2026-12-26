@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Komprimieren Sie PowerPoint-Schriftarten mit Aspose.Slides Java für kleinere Dateigrößen
 
 ## Einführung
@@ -167,11 +162,3 @@ In dieser Anleitung haben Sie gelernt, wie Sie eingebettete Schriftarten in Powe
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Sind Sie bereit, diese Lösung in Ihren eigenen Präsentationen zu implementieren? Tauchen Sie ein in Aspose.Slides für Java und entdecken Sie das volle Potenzial der automatischen Schriftkomprimierung!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

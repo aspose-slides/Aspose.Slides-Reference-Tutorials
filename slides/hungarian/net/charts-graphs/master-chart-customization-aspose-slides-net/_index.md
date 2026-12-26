@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Fődiagram testreszabása az Aspose.Slides .NET-ben: Diagramelemek elrejtése és javítása
 
 ## Bevezetés
@@ -177,11 +172,3 @@ Készen állsz arra, hogy prezentációs készségeidet a következő szintre em
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
 
 Ez az útmutató átfogó megközelítést kínál a diagramok testreszabásához a prezentációidban az Aspose.Slides for .NET használatával. Jó programozást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

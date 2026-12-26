@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Presentasi Dinamis dengan Aspose.Slides .NET: Mengotomatiskan Pembuatan Slide
 ## Perkenalan
 Kesulitan membuat beberapa slide PowerPoint secara manual? **Aspose.Slides untuk .NET** menawarkan solusi hebat untuk mengotomatiskan tugas ini secara efisien. Tutorial ini akan memandu Anda dalam menyiapkan Aspose.Slides di lingkungan .NET Anda dan menambahkan slide secara dinamis menggunakan C#. Baik Anda seorang pengembang berpengalaman atau baru mengenal .NET, keterampilan ini dapat meningkatkan produktivitas Anda secara signifikan.
@@ -165,11 +160,3 @@ Sebagai langkah selanjutnya, pertimbangkan untuk menjelajahi fitur Aspose.Slides
 - **Pembelian**: [Beli Aspose.Slides](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis**: [Coba Aspose.Slides Gratis](https://releases.aspose.com/slides/net/)
 - **Lisensi Sementara**: [Minta Lisensi Sementara](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

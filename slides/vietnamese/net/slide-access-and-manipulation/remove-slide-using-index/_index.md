@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa Slide theo Chỉ mục tuần tự
-
 
 ## Giới thiệu về Xóa Slide theo Chỉ mục Tuần tự
 
@@ -94,11 +87,3 @@ Hoàn toàn có thể xóa slide dựa trên các điều kiện như nội dung
 ### Làm thế nào để tôi tìm hiểu thêm về Aspose.Slides cho .NET?
 
 Bạn có thể khám phá tài liệu chi tiết và tham chiếu API cho Aspose.Slides cho .NET trên [trang tài liệu](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

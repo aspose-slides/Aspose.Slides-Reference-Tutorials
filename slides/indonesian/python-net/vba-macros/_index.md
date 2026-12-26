@@ -5,11 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Manajemen Makro PowerPoint VBA untuk Aspose.Slides Python
 
 Kuasai penanganan makro VBA dengan tutorial Aspose.Slides terperinci kami untuk pengembang Python. Panduan komprehensif ini menunjukkan cara mengekstrak, menyimpan, memodifikasi, dan mengelola proyek dan makro VBA dalam presentasi PowerPoint secara terprogram. Setiap tutorial menyertakan contoh kode Python yang berfungsi untuk skenario manajemen makro umum, membantu Anda membangun aplikasi yang dapat menangani presentasi yang berisi kode otomatisasi secara efektif sambil mempertahankan kontrol keamanan yang sesuai.
@@ -35,11 +30,3 @@ Pelajari cara menghapus makro VBA dari presentasi PowerPoint menggunakan Aspose.
 - [Unduh Aspose.Slides untuk Python-net](https://releases.aspose.com/slides/python-net/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

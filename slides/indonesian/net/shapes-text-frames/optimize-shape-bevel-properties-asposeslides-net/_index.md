@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengambil dan Mengoptimalkan Properti Shape Bevel Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -150,11 +145,3 @@ Jelajahi fitur-fitur tambahan Aspose.Slides untuk menyesuaikan presentasi Anda l
 - **Mendukung:** [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Kami harap tutorial ini membantu Anda menggunakan Aspose.Slides for .NET secara efektif dalam proyek Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

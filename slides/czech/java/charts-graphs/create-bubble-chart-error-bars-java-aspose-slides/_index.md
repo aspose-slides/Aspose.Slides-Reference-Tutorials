@@ -50,11 +50,6 @@ url: /cs/java/charts-graphs/create-bubble-chart-error-bars-java-aspose-slides/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak inicializovat prezentaci Aspose Slides a vytvořit bublinový graf s vlastními chybovými pruhy v Javě
 
 ## Úvod
@@ -319,12 +314,3 @@ V tomto tutoriálu jste se naučili, jak **initialize presentation aspose slides
 - [Jak vytvořit bublinové grafy v PowerPointu pomocí Aspose.Slides pro Java (Tutoriál)](/slides/java/charts-graphs/create-bubble-charts-powerpoint-aspose-slides-java/)
 - [Vytvořit graf v Javě s Aspose.Slides – Přidat a ověřit grafy](/slides/java/charts-graphs/aspose-slides-java-create-validate-charts/)
 - [Jak vytvořit graf v Javě s Aspose.Slides: Kompletní průvodce](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

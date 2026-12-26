@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw niestandardową liczbę punktów w programie Java PowerPoint
 
 ## Wstęp
@@ -90,11 +84,3 @@ Odwiedzać [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) w celu uz
 Tak, możesz pobrać bezpłatną wersję próbną z [Tutaj](https://releases.aspose.com/).
 ### Gdzie mogę kupić Aspose.Slides?
 Możesz zakupić Aspose.Slides od [Tutaj](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

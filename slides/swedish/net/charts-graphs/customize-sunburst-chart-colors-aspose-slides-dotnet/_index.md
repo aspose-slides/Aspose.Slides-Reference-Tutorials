@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Anpassa Sunburst-diagramfärger i .NET med hjälp av Aspose.Slides
 
 ## Introduktion
@@ -183,11 +178,3 @@ A: Ja, Aspose.Slides är plattformsoberoende och kan användas med .NET Core ell
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/slides/11)
 
 Genom att använda Aspose.Slides för .NET kan du låsa upp nya potentialer inom datapresentation och visualisering. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تغيير بيانات كائن OLE في PowerPoint
 
 ## مقدمة
@@ -108,11 +102,3 @@ if (ole != null) {
 نعم يمكنك الحصول على [نسخة تجريبية مجانية](https://releases.aspose.com/) لاختبار ميزات Aspose.Slides.
 ### أين يمكنني العثور على الوثائق الخاصة بـ Aspose.Slides؟
 يمكنك العثور على وثائق مفصلة على [صفحة توثيق Aspose.Slides](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

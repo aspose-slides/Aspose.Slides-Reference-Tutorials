@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získejte šířku a výšku z oblasti grafu v Java Slides
-
 
 ## Zavedení
 
@@ -117,12 +110,3 @@ Ano, Aspose.Slides pro Javu je výkonná knihovna pro automatizaci úloh PowerPo
 ### Jak se mohu dozvědět více o Aspose.Slides pro Javu?
 
 Rozsáhlou dokumentaci a příklady naleznete na stránce s dokumentací k Aspose.Slides pro Javu. [zde](https://reference.aspose.com/slides/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

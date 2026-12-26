@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 掌握 PowerPoint 中的段落字体属性
 
 使用 Python 动态自定义段落字体，增强您的 PowerPoint 演示文稿。本教程将指导您利用强大的 Aspose.Slides 库管理 PowerPoint 幻灯片中的段落字体属性，让您轻松创建视觉上引人入胜且专业风格的演示文稿。
@@ -190,11 +185,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/text_manage_paragraph_font_properties_o
 - **支持论坛**： [Aspose 支持](https://forum.aspose.com/c/slides/11)
 
 现在您已经完成本教程，开始尝试使用 Aspose.Slides 让您的演示内容栩栩如生！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

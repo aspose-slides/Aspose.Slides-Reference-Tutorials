@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samouczek dodawania klatek wideo za pomocą Aspose.Slides dla .NET
 
 ## Wstęp
@@ -75,11 +69,3 @@ Oczywiście! Masz pełną kontrolę nad opcjami odtwarzania, takimi jak tryb odt
 Tak, możesz zapoznać się z możliwościami Aspose.Slides dla .NET, pobierając wersję próbną [Tutaj](https://releases.aspose.com/).
 ### P5: Gdzie mogę znaleźć pomoc techniczną dotyczącą Aspose.Slides dla platformy .NET?
 W przypadku pytań lub potrzeby pomocy odwiedź stronę [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

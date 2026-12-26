@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके PowerPoint में स्लाइड ट्रांज़िशन कैसे लागू करें
 
 ## परिचय
@@ -146,11 +141,3 @@ presentation.Save(outputDir + "/SampleTransition_out.pptx", SaveFormat.Pptx);
 - **दस्तावेज़ीकरण:** गाइड और API संदर्भों तक पहुंचें [Aspose दस्तावेज़ीकरण](https://reference.aspose.com/slides/net/).
 - **डाउनलोड:** नवीनतम रिलीज़ यहां से पाएं [Aspose डाउनलोड](https://releases.aspose.com/slides/net/).
 - **खरीद और परीक्षण:** लाइसेंसिंग विकल्पों का अन्वेषण करें [Aspose खरीद](https://purchase.aspose.com/buy) या यहां से निःशुल्क परीक्षण शुरू करें [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

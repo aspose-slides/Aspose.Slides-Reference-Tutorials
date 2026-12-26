@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatische Serienfüllfarbe in Java-Folien festlegen
-
 
 ## Einführung zum Festlegen der automatischen Serienfüllfarbe in Java-Folien
 
@@ -134,11 +127,3 @@ Ja, Aspose.Slides für Java bietet eine breite Palette an Funktionen, darunter F
 ### Wo finde ich weitere Ressourcen und Dokumentation?
 
 Sie können auf die umfassende Dokumentation für Aspose.Slides für Java zugreifen unter [Hier](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε SmartArt και να εξαγάγετε μικρογραφίες χρησιμοποιώντας το Aspose.Slides σε Java
 
 Η δημιουργία οπτικά ελκυστικών παρουσιάσεων είναι ζωτικής σημασίας, είτε προετοιμάζετε μια επιχειρηματική αναφορά είτε μια εκπαιδευτική παρουσίαση. Ένας τρόπος για να βελτιώσετε τις παρουσιάσεις σας είναι να χρησιμοποιήσετε γραφικά SmartArt για την αποτελεσματική μεταφορά πληροφοριών. Αυτό το σεμινάριο θα σας καθοδηγήσει στη δημιουργία ενός σχήματος SmartArt σε μια παρουσίαση και στην εξαγωγή μιας μικρογραφίας από τη δευτερεύουσα σημείωσή του χρησιμοποιώντας το Aspose.Slides για Java.
@@ -166,11 +161,3 @@ public class FeatureSmartArtThumbnail {
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Πειραματιστείτε με το Aspose.Slides για Java και ξεκλειδώστε όλες τις δυνατότητες των παρουσιάσεών σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

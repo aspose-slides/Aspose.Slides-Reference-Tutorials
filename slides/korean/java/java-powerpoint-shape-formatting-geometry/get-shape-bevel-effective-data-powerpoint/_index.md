@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint에서 셰이프 베벨 효과 데이터 가져오기
 
 ## 소개
@@ -66,11 +60,3 @@ Aspose.Slides는 다양한 버전의 PowerPoint와의 호환성을 보장하므�
 물론입니다. 베벨 효과 속성을 완벽하게 제어할 수 있으며 요구 사항에 맞게 사용자 정의할 수 있습니다.
 ### Aspose.Slides에 대한 추가 리소스와 지원은 어디에서 찾을 수 있나요?
 방문할 수 있습니다 [Aspose.Slides 포럼](https://forum.aspose.com/c/slides/11) 질문, 지원 또는 추가 리소스가 있으면 문의하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

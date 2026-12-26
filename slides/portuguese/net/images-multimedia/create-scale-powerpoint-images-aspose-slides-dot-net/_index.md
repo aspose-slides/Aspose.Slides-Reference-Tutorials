@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como criar e dimensionar imagens do PowerPoint usando Aspose.Slides .NET
 
 **Introdução**
@@ -31,7 +26,6 @@ Antes de começar, certifique-se de que tudo está configurado corretamente:
 ### Bibliotecas e versões necessárias
 - **Aspose.Slides para .NET**: A biblioteca principal para manipulação de arquivos do PowerPoint. Certifique-se de que a versão 22.10 ou posterior esteja instalada.
   
-
 ### Requisitos de configuração do ambiente
 - **Ambiente de Desenvolvimento**: Use um ambiente de desenvolvimento .NET como o Visual Studio (2019 ou posterior).
 
@@ -167,11 +161,3 @@ Explicamos como criar e dimensionar imagens de slides com o Aspose.Slides .NET, 
 - [Versão de teste gratuita](https://releases.aspose.com/slides/net/)
 - [Pedido de Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

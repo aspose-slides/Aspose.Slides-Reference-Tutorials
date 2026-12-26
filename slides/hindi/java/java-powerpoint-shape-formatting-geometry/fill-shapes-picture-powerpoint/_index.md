@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पावरपॉइंट में चित्र से आकृतियाँ भरें
 
 ## परिचय
@@ -88,11 +82,3 @@ Aspose.Slides for Java, PowerPoint 97 और इसके बाद के स�
 Aspose.Slides for Java कई प्रकार के छवि प्रारूपों का समर्थन करता है, जिनमें JPEG, PNG, GIF, BMP, और TIFF आदि शामिल हैं।
 ### क्या मैं भरी हुई आकृतियों पर प्रभाव लागू कर सकता हूँ?
 हां, Java के लिए Aspose.Slides भरे हुए आकृतियों पर छाया, प्रतिबिंब और 3D घुमाव जैसे विभिन्न प्रभाव लागू करने के लिए व्यापक API प्रदान करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

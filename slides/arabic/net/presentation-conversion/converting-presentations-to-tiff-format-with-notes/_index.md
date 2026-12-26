@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل العروض التقديمية إلى تنسيق TIFF باستخدام Notes
-
 
 في عالم العروض التقديمية الرقمية، تُعدّ إمكانية تحويلها إلى صيغ مختلفة مفيدة للغاية. ومن هذه الصيغ TIFF، وهو اختصار لعبارة "تنسيق ملف الصور المُعلَّمة". تشتهر ملفات TIFF بجودة صورها العالية وتوافقها مع مختلف التطبيقات. في هذا البرنامج التعليمي المُفصَّل، سنشرح لك كيفية تحويل العروض التقديمية إلى صيغة TIFF، مع الملاحظات، باستخدام واجهة برمجة تطبيقات Aspose.Slides لـ .NET.
 
@@ -86,11 +79,3 @@ pres.Save(destFileName, SaveFormat.TiffNotes);
  نعم، يدعم Aspose.Slides for .NET تنسيقات إخراج متنوعة، بما في ذلك PDF والصور وغيرها. راجع الوثائق لمزيد من التفاصيل.
 
 الآن بعد أن أصبحت لديك المعرفة اللازمة لتحويل العروض التقديمية إلى تنسيق TIFF مع الملاحظات باستخدام Aspose.Slides لـ .NET، يمكنك المضي قدمًا واستكشاف إمكانيات واجهة برمجة التطبيقات القوية هذه في مشاريعك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

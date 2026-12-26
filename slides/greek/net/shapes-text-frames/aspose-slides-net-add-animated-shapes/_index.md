@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Προσθήκη κινούμενων σχημάτων σε παρουσιάσεις χρησιμοποιώντας το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -223,11 +218,3 @@ using (Presentation pres = new Presentation())
 
 5. **Πού μπορώ να βρω περισσότερους πόρους ή υποστήριξη για το Aspose.Slides;**
    - Επισκεφθείτε το [Φόρουμ κοινότητας Aspose](https://forum.aspose.com/c/slides/11) να κάνουν ερωτήσεις και να μοιράζονται εμπειρίες με άλλους χρήστες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

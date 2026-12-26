@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدام الخطوط المخصصة في PowerPoint مع Java
 
 ## مقدمة
@@ -78,11 +72,3 @@ FontsLoader.clearCache();
 يدعم Aspose.Slides for Java استخدام مجموعة واسعة من الخطوط المخصصة، ولا يوجد حد متأصل مفروض بواسطة المكتبة.
 ### هل يمكنني تضمين الخطوط المخصصة مباشرة في ملف PowerPoint باستخدام Aspose.Slides لـ Java؟
 نعم، يسمح لك Aspose.Slides for Java بتضمين خطوط مخصصة في ملف العرض التقديمي نفسه لضمان توزيع سلس.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

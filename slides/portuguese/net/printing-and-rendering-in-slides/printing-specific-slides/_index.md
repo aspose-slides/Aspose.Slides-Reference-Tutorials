@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imprimir slides de apresentação com Aspose.Slides no .NET
 
 ## Introdução
@@ -67,11 +61,3 @@ A: Visite o Aspose.Slides [fórum de suporte](https://forum.aspose.com/c/slides/
 R: Com certeza! Você pode baixar uma versão de teste gratuita [aqui](https://releases.aspose.com/).
 ### P: Como faço para adquirir o Aspose.Slides para .NET?
 A: Você pode comprar a biblioteca [aqui](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

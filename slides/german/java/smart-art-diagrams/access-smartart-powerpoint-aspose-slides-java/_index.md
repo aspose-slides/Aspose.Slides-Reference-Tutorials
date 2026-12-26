@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zugriff auf und Bearbeitung von SmartArt in PowerPoint mit Aspose.Slides für Java
 
 ## Einführung
@@ -180,11 +175,3 @@ Um Ihr Verständnis zu vertiefen, erkunden Sie weitere Funktionen von Aspose.Sli
 - Dokumentation: [Aspose.Slides Java API-Referenz](https://reference.aspose.com/slides/java/)
 - Herunterladen: [Downloads der neuesten Versionen](https://releases.aspose.com/slides/java/)
 - Kaufen: [Erwerben Sie eine Lizenz](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

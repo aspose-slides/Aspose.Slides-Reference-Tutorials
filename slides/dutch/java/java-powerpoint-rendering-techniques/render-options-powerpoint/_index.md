@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderopties in PowerPoint
 
 ## Invoering
@@ -83,11 +77,3 @@ Ja, u kunt bepalen hoe animaties worden verwerkt tijdens het renderproces. U kun
 Zeker! Met Aspose.Slides kunt u aangepaste achtergronden voor dia's instellen voordat u ze weergeeft.
 ### Is er een manier om dia's rechtstreeks in een PDF-document weer te geven?
 Ja, Aspose.Slides biedt functionaliteit om PowerPoint-presentaties rechtstreeks te converteren naar PDF-bestanden met hoge kwaliteit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -71,11 +71,6 @@ url: /zh-hant/java/charts-graphs/create-sunburst-charts-powerpoint-aspose-slides
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 PowerPoint 中使用 Aspose (Java) 添加 Sunburst 圖表
 
 ## 介紹
@@ -284,17 +279,8 @@ pres.save(dataDir + "/AddColorToDataPoints.pptx", SaveFormat.Pptx);
 **測試版本：** Aspose.Slides for Java 24.12  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [如何使用 Aspose.Slides for Java 在 PowerPoint 中添加圖表：逐步指南](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [使用 Aspose.Slides for Java 為 PowerPoint 圖表添加動畫 – 逐步指南](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
 - [在 Java 中使用 Aspose.Slides 建立圖表 – 添加與驗證圖表](/slides/java/charts-graphs/aspose-slides-java-create-validate-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

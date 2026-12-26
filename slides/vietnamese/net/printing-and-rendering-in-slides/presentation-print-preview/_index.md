@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xem trước bản in đầu ra của bài thuyết trình trong Aspose.Slides
 
 ## Giới thiệu
@@ -79,11 +73,3 @@ Tài liệu có sẵn tại [Tài liệu Aspose.Slides .NET](https://reference.a
 Thăm nom [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) để xin giấy phép tạm thời phục vụ mục đích thử nghiệm.
 ### Bạn cần hỗ trợ hoặc có thêm câu hỏi?
 Ghé thăm [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11) để được hỗ trợ và kết nối với cộng đồng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

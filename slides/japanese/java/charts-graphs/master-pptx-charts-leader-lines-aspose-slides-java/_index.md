@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java で PPTX チャートと引き出し線をマスターする
 
 ## 導入
@@ -201,11 +196,3 @@ Aspose.Slides for Javaを使用して、プレゼンテーションの設定、�
 - **ドキュメント:** [Aspose.Slides ドキュメント](https://reference.aspose.com/slides/java/)
 - **ダウンロード：** [最新リリース](https://releases.aspose.com/slides/java/)
 - **購入：** [今すぐ購入](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как получить доступ к фигурам SmartArt и управлять ими в презентации с помощью Aspose.Slides для Java
 ## Введение
 Хотите ли вы программно управлять и получать доступ к фигурам SmartArt в презентациях PowerPoint с помощью Java? С правильными инструментами вы можете легко идентифицировать и взаимодействовать с этими графическими элементами, улучшая как функциональность, так и эстетическую привлекательность ваших слайдов. Это руководство покажет, как использовать Aspose.Slides для Java для эффективного выполнения этой задачи.
@@ -140,11 +135,3 @@ pres.save(dataDir + "/ModifiedPresentation.pptx", com.aspose.slides.SaveFormat.P
 - **Бесплатная пробная версия:** https://releases.aspose.com/slides/java/
 - **Временная лицензия:** https://purchase.aspose.com/temporary-license/
 - **Поддерживать:** https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

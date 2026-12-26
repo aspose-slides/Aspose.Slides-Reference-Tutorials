@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java를 사용하여 Java 문서 자동화 및 텍스트 서식 지정
 
 ## 소개
@@ -210,11 +205,3 @@ Aspose.Slides의 다른 기능을 살펴보거나 대규모 프로젝트에 통�
 
 ## 자원
 - **선적 서류 비치:** 심층 가이드 탐색
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

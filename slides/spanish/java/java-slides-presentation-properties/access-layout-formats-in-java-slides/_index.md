@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatos de diseño de acceso en diapositivas de Java
-
 
 ## Introducción a los formatos de diseño de Access en diapositivas de Java
 
@@ -146,11 +139,3 @@ IShape shape = layoutSlide.getShapes().get_Item(0); // Acceda a la primera forma
 ```
 
 Luego puedes utilizar el `IFillFormat` y `ILineFormat` métodos como los que se muestran en las respuestas anteriores para modificar los formatos de relleno y línea de la forma.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

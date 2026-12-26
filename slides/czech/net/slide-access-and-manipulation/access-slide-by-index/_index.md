@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přístup ke snímku pomocí sekvenčního indexu
-
 
 ## Úvod do přístupu k snímkům pomocí sekvenčního indexu
 
@@ -94,11 +87,3 @@ Aspose.Slides pro .NET nabízí širokou škálu funkcí, včetně vytváření 
 ### Jak se mohu dozvědět více o automatizaci PowerPointu pomocí Aspose.Slides?
 
 Chcete-li se dozvědět více o automatizaci PowerPointu pomocí Aspose.Slides, můžete si prohlédnout podrobnou dokumentaci a ukázky kódu dostupné na jejich webových stránkách. [dokumentace](https://reference.aspose.com/slides/net/) strana.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra bildövergångstyper med Aspose.Slides för Python
 
 Välkommen till den här omfattande guiden om hur du förbättrar dina PowerPoint-presentationer med Aspose.Slides för Python! Den här handledningen guidar dig genom hur du använder olika bildövergångar, perfekt för att göra dina bilder mer dynamiska och engagerande.
@@ -86,11 +81,3 @@ def apply_circle_transition():
         # Spara presentationen
         pres.save("YOUR_OUTPUT_DIRECTORY/transition_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

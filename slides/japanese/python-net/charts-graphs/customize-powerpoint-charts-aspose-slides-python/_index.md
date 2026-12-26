@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python で PowerPoint のグラフをカスタマイズ: 凡例と軸のカスタマイズ
 
 ## 導入
@@ -212,11 +207,3 @@ Aspose.Slides for Pythonを使えば、PowerPointのグラフの凡例や軸の�
 - **無料トライアル**： [Aspose.Slides の無料トライアルをお試しください](https://releases.aspose.com/slides/python-net/)
 - **一時ライセンス**： [一時ライセンスを申請する](https://purchase.aspose.com/temporary-license/)
 - **サポートフォーラム**： [Aspose コミュニティ サポート](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างภาพขนาดย่อใน Java ด้วย Aspose.Slides: คำแนะนำทีละขั้นตอน
 
 การสร้างภาพแทนของสไลด์ PowerPoint สามารถเพิ่มการเข้าถึงและการใช้งานของงานนำเสนอของคุณได้ โดยเฉพาะอย่างยิ่งเมื่อคุณต้องการภาพขนาดย่อหรือภาพตัวอย่าง บทช่วยสอนนี้จะอธิบายวิธีการสร้างภาพขนาดย่อของรูปร่างที่ปรากฏภายในสไลด์ PowerPoint โดยใช้ไลบรารี Aspose.Slides สำหรับ Java ที่มีประสิทธิภาพ
@@ -164,11 +159,3 @@ try {
 - [ข้อมูลทดลองใช้งานฟรี](https://releases.aspose.com/slides/java/)
 - [รายละเอียดใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน Aspose.Slides](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

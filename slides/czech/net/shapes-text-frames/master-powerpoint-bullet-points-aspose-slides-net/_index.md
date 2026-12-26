@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí odrážek v PowerPointu: Používání Aspose.Slides .NET
 
 Vítejte v komplexním průvodci vytvářením a úpravou odrážek v PowerPointu pomocí Aspose.Slides pro .NET. Ať už jste vývojář automatizující tvorbu prezentací, nebo zvládáte pokročilé funkce PowerPointu, tento tutoriál je přizpůsoben právě vám. Zjistěte, jak Aspose.Slides může změnit váš přístup k práci s odrážkami ve slidech.
@@ -193,12 +188,3 @@ Jste připraveni zdokonalit své dovednosti? Experimentujte s různými styly od
    - Použití `para.ParagraphFormat.Bullet.Char = Convert.ToChar(yourCharacterCode);` kde `yourCharacterCode` je kód Unicode požadovaného symbolu.
 3. **Co když moje cesta k adresáři obsahuje mezery nebo speciální znaky?**
    - Uzavřete cestu do uvozovek, např. `outputDir + "\Your Path Here\"`
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

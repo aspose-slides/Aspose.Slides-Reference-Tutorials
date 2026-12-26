@@ -7,17 +7,9 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz HTML z układem responsywnym z prezentacji
 
-
 W dzisiejszej erze cyfrowej tworzenie responsywnej zawartości internetowej jest kluczową umiejętnością dla programistów i projektantów stron internetowych. Na szczęście narzędzia takie jak Aspose.Slides dla .NET ułatwiają generowanie HTML z responsywnymi układami z prezentacji. W tym samouczku krok po kroku przeprowadzimy Cię przez proces osiągnięcia tego przy użyciu dostarczonego kodu źródłowego.
-
 
 ## 1. Wprowadzenie
 W dobie prezentacji bogatych w multimedia, niezbędna jest możliwość ich konwersji do responsywnego HTML do udostępniania online. Aspose.Slides dla .NET to potężne narzędzie, które umożliwia programistom automatyzację tego procesu, oszczędzając czas i zapewniając bezproblemowe działanie na różnych urządzeniach.
@@ -80,11 +72,3 @@ Podczas gdy podstawowa wiedza programistyczna jest pomocna, Aspose.Slides dla .N
 Tak, możesz uzyskać tymczasową licencję [Tutaj](https://purchase.aspose.com/temporary-license/).
 
 Teraz, gdy masz kompleksowy przewodnik po tworzeniu responsywnego HTML z prezentacji, jesteś na dobrej drodze do zwiększenia dostępności i atrakcyjności treści internetowych. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

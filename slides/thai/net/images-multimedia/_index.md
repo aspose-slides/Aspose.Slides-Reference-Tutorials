@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # รูปภาพ PowerPoint และบทช่วยสอนมัลติมีเดียสำหรับ Aspose.Slides .NET
 
 บทช่วยสอนเกี่ยวกับรูปภาพและมัลติมีเดียของเราจะแสดงให้คุณเห็นถึงวิธีการปรับปรุงการนำเสนอ PowerPoint ด้วยสื่อที่หลากหลายโดยใช้ Aspose.Slides ใน .NET คำแนะนำที่เป็นประโยชน์เหล่านี้จะแนะนำการแทรกและการจัดรูปแบบรูปภาพ การเพิ่มคลิปเสียงและวิดีโอ การสร้างอัลบั้มรูปภาพ และการจัดการการตั้งค่าการเล่นสื่อ บทช่วยสอนแต่ละบทประกอบด้วยตัวอย่างโค้ด C# โดยละเอียดสำหรับสถานการณ์มัลติมีเดียทั่วไป ช่วยให้คุณสร้างแอปพลิเคชันการนำเสนอที่น่าสนใจยิ่งขึ้นซึ่งรวมสไลด์กับองค์ประกอบภาพและเสียงได้อย่างมีประสิทธิภาพ
@@ -131,11 +126,3 @@
 - [ดาวน์โหลด Aspose.Slides สำหรับ Net](https://releases.aspose.com/slides/net/)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

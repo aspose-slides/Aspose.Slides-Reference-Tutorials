@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra PowerPoint-hantering av sidhuvud och sidfot med Aspose.Slides för Java
 
 ## Introduktion
@@ -212,11 +207,3 @@ A: Ja, använd `setFooterAndChildFootersVisibility(true)` för konsekventa synli
 - [Dokumentation](https://reference.aspose.com/slides/java/)
 - [Ladda ner Aspose.Slides för Java](https://releases.aspose.com/slides/java/)
 - [Köplicens](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

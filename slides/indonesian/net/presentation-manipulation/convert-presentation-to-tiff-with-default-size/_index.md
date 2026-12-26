@@ -7,14 +7,7 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi Presentasi ke TIFF dengan Ukuran Default
-
 
 ## Perkenalan
 
@@ -94,11 +87,3 @@ Tentu saja! Aspose.Slides untuk .NET menyediakan berbagai pilihan untuk menyesua
 ### Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Slides untuk .NET?
 
 Untuk dokumentasi dan contoh yang lengkap, kunjungi [Dokumentasi Aspose.Slides untuk .NET](https://reference.aspose.com/slides/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

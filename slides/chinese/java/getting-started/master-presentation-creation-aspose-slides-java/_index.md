@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握使用 Aspose.Slides Java 创建和装饰演示文稿
 
 创建动态演示文稿可能是一项艰巨的任务，尤其是在 Java 应用程序中实现自动化时。幸运的是， **Aspose.Slides for Java** 提供高效的解决方案，让您能够以编程方式创建和操作 PowerPoint 文件。本指南将指导您使用 Aspose.Slides Java 轻松制作演示文稿，重点讲解如何创建幻灯片并添加装饰元素。
@@ -181,11 +176,3 @@ Aspose.Slides Java 可用于各种场景：
 - [支持论坛](https://forum.aspose.com/c/slides/11)
 
 有了本指南，您就可以充分运用 Aspose.Slides Java 来满足您的演示自动化需求。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

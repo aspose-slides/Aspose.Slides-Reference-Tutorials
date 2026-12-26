@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين ملاءمة إطار النص تلقائيًا في Java PowerPoint
 
 ## مقدمة
@@ -94,11 +88,3 @@ Aspose.Slides for Java عبارة عن واجهة برمجة تطبيقات Java
 يمكنك العثور على وثائق مفصلة لـ Aspose.Slides لـ Java [هنا](https://reference.aspose.com/slides/java/).
 ### كيف يمكنني الحصول على الدعم لـ Aspose.Slides لـ Java؟
 يمكنك الحصول على دعم المجتمع والدعم المهني لـ Aspose.Slides for Java من [هنا](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

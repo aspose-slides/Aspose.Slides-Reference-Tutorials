@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 활용한 PowerPoint 슬라이드 레이아웃 마스터하기
 오늘날과 같은 전문 분야에서는 효과적인 커뮤니케이션이 메시지의 성패를 좌우하는 만큼 역동적이고 시각적으로 매력적인 파워포인트 프레젠테이션을 만드는 것이 매우 중요합니다. 다양한 슬라이드 레이아웃을 전략적으로 활용하면 슬라이드의 완성도를 크게 높일 수 있습니다. Aspose.Slides for Python을 사용하여 파워포인트 프레젠테이션에 사용자 지정 레이아웃 슬라이드를 추가하고 싶으시다면, 이 튜토리얼이 바로 여러분을 위한 것입니다. 쉽고 유연하게 슬라이드를 제작하는 방법을 자세히 살펴보겠습니다.
 
@@ -144,11 +139,3 @@ Aspose.Slides 기능을 더 자세히 알아보려면 다음 리소스를 살펴
 - **무료 체험**: [무료 체험판 시작하기](https://releases.aspose.com/slides/python-net/)
 - **임시 면허**: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 이러한 자료를 탐색하여 프레젠테이션 기술을 한 단계 높여보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как добавлять и форматировать несколько абзацев в PowerPoint с помощью Aspose.Slides для Python
 
 Создание динамичных и визуально привлекательных презентаций PowerPoint может быть значительно улучшено путем программного добавления и форматирования текста. Это руководство проведет вас через использование Aspose.Slides для Python для добавления нескольких абзацев с пользовательским форматированием к вашим слайдам, оптимизируя создание презентаций или интеграцию приложений.
@@ -177,11 +172,3 @@ A5: Используйте методы управления ресурсами,
 ## Ресурсы
 - **Документация**: [Документация Aspose.Slides](https://docs.aspose.com/slides/python/)
 - **Примеры GitHub**: Изучите примеры кода в репозитории Aspose GitHub.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

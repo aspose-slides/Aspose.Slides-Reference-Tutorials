@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Accesso e manipolazione dei nodi figlio SmartArt in Aspose.Slides .NET | Guida e tutorial
 
 ## Come accedere a livello di programmazione a un nodo figlio SmartArt specifico utilizzando Aspose.Slides .NET
@@ -167,11 +162,3 @@ A5: Assicurarsi che l'indice sia entro i limiti controllando la dimensione dell'
 - **Forum di supporto:** [Supporto per Aspose Slides](https://forum.aspose.com/c/slides/11)
 
 Seguendo questa guida, potrai accedere e manipolare efficacemente i nodi figlio SmartArt nelle tue presentazioni utilizzando Aspose.Slides .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

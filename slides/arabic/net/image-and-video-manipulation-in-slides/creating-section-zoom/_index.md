@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قسم التكبير في Aspose.Slides - ارتقِ بعروضك التقديمية
 
 ## مقدمة
@@ -78,11 +72,3 @@ pres.Save(resultPath, SaveFormat.Pptx);
 نعم، يمكنك استكشاف ميزات Aspose.Slides باستخدام [نسخة تجريبية مجانية](https://releases.aspose.com/).
 ### أين يمكنني الحصول على الدعم للاستعلامات المتعلقة بـ Aspose.Slides؟
 لأي دعم أو استفسارات، قم بزيارة [منتدى Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

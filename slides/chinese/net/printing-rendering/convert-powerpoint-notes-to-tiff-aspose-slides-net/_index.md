@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 将 PowerPoint 笔记转换为 TIFF
 
 ## 介绍
@@ -160,11 +155,3 @@ presentation.Save(outputDir + "/Notes_In_Tiff_out.tiff", SaveFormat.Tiff);
 - **支持论坛**： [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 
 有了这份全面的指南，您就可以开始使用 Aspose.Slides for .NET 将 PowerPoint 笔记转换为 TIFF 图像了。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

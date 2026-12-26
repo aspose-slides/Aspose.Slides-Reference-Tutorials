@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Licencjonowanie i formatowanie
-
 
 ## Wstęp
 
@@ -39,11 +32,3 @@ Dowiedz się, jak efektywnie korzystać z licencjonowania licznikowego z Aspose.
 Dowiedz się, jak ulepszyć wizualizacje wykresów za pomocą Aspose.Slides dla .NET. Dodaj dynamiczne kolory do punktów danych, aby prezentacje były bardziej efektowne.
 ### [Dodaj niestandardowe paski błędów do wykresu](./add-custom-error/)
 Dowiedz się, jak dodawać niestandardowe paski błędów do wykresów za pomocą Aspose.Slides dla .NET. Twórz, stylizuj i dostosowuj paski błędów w celu dokładnej wizualizacji danych.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java でテキスト列を構成する方法: ステップバイステップガイド
 
 ## 導入
@@ -217,11 +212,3 @@ Aspose.Slides for Java を使ってテキスト列を設定する方法を学習
 - **無料トライアル:** まずは [Aspose無料トライアル](https://releases.aspose.com/slides/java/) 機能をテストします。
 - **一時ライセンス:** 拡張テスト機能を利用するには [一時ライセンス](https://purchase。aspose.com/temporary-license/).
 - **サポート：** コミュニティまたはAsposeサポートにご連絡ください [Asposeフォーラム](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

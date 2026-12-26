@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحويل شرائح PowerPoint محددة إلى PDF باستخدام Aspose.Slides لـ Python: دليل خطوة بخطوة
 
 ## مقدمة

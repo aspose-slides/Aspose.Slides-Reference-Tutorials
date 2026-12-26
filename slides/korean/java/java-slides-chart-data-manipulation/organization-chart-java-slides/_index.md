@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 슬라이드로 만든 조직도
-
 
 ## Aspose.Slides를 사용하여 Java Slides에서 조직도 만들기 소개
 
@@ -111,11 +104,3 @@ Aspose.Slides를 사용하여 조직도가 포함된 프레젠테이션을 다�
 ### 여러 단계로 구성된 복잡한 조직 구조를 만드는 것이 가능할까요?
 
 네, Aspose.Slides를 사용하면 조직도 내에 도형을 추가하고 배열하여 여러 단계의 복잡한 조직 구조를 만들 수 있습니다. 도형 간의 계층 관계를 정의하여 원하는 구조를 표현할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

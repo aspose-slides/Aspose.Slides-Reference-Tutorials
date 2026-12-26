@@ -7,14 +7,7 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converteren met Note naar TIFF in Java Slides
-
 
 ## Inleiding tot het converteren met Note naar TIFF in Java-dia's
 
@@ -119,11 +112,3 @@ Ja, Aspose.Slides voor Java is een robuuste en betrouwbare bibliotheek die door 
 ### Zijn er licentievoorwaarden voor het gebruik van Aspose.Slides voor Java in mijn project?
 
 Ja, Aspose.Slides voor Java vereist een geldige licentie voor commercieel gebruik. U vindt licentiedetails op de Aspose-website.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

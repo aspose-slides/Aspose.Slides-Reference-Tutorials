@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides 在 Java 中建立和存取 SmartArt
 
 ## 介紹
@@ -205,11 +200,3 @@ public class CreateAndAccessSmartArt {
    - 它是一個用於管理 Java 中演示文件的強大的庫。
 2. **如何安裝 Aspose.Slides？**
    - 請按照上面所述的使用 Maven、Gradle 或直接下載的設定步驟進行操作。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

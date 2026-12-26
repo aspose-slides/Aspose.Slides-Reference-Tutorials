@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So legen Sie mit Aspose.Slides für Java ein Bild als Hintergrund in PowerPoint fest
 
 ## Einführung
@@ -161,11 +156,3 @@ A: Besuchen [Asposes temporäre Lizenzseite](https://purchase.aspose.com/tempora
 - **Unterstützung:** [Treten Sie dem Community-Forum bei, um Hilfe zu erhalten](https://forum.aspose.com/c/slides/11)
 
 Mit dieser Anleitung sind Sie nun in der Lage, Ihre PowerPoint-Präsentationen mit Aspose.Slides für Java zu verbessern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

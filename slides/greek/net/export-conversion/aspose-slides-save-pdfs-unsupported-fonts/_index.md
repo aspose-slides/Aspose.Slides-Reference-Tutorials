@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να χειρίζεστε μη υποστηριζόμενες γραμματοσειρές κατά την αποθήκευση παρουσιάσεων ως PDF με το Aspose.Slides .NET
 ## Εισαγωγή
 Στο σημερινό ψηφιακό τοπίο, οι παρουσιάσεις είναι ζωτικής σημασίας για την αποτελεσματική επικοινωνία ιδεών. Ωστόσο, προκύπτει μια συνηθισμένη πρόκληση κατά την εξαγωγή παρουσιάσεων σε μορφή PDF λόγω μη υποστηριζόμενων στυλ γραμματοσειράς. Αυτά τα προβλήματα μπορούν να οδηγήσουν σε ασυνέπειες μορφοποίησης που επηρεάζουν την αναγνωσιμότητα του περιεχομένου. Αυτό το σεμινάριο δείχνει πώς να αντιμετωπίσετε αυτό το πρόβλημα χρησιμοποιώντας το Aspose.Slides .NET χρησιμοποιώντας το `PdfOptions.RasterizeUnsupportedFontStyles` ιδιότητα, διασφαλίζοντας ότι τυχόν μη υποστηριζόμενες γραμματοσειρές θα ραστεροποιηθούν ως bitmap στο PDF που προκύπτει.
@@ -120,11 +115,3 @@ pres.Save(outFilePath, SaveFormat.Pdf, pdfOptions);
 - **Δωρεάν δοκιμή**: [Δοκιμάστε τη δωρεάν έκδοση αξιολόγησης](https://releases.aspose.com/slides/net/)
 - **Προσωρινή Άδεια**: [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

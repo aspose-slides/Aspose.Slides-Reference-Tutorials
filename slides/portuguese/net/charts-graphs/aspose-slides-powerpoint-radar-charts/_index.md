@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Criando gráficos de radar dinâmicos do PowerPoint com Aspose.Slides para .NET
 
 ## Introdução
@@ -222,11 +217,3 @@ A5: O [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11) está dis
 - **Apoiar**: [Obtenha ajuda no fórum](https://forum.aspose.com/c/slides/11)
 
 Explore o Aspose.Slides para .NET para elevar suas apresentações com gráficos de radar impressionantes e muito mais!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

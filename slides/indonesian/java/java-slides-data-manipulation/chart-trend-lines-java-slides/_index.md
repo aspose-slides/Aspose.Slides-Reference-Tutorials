@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Garis Tren Grafik di Slide Java
-
 
 ## Pengenalan Garis Tren Grafik di Java Slides: Panduan Langkah demi Langkah
 
@@ -198,11 +191,3 @@ Ya, Anda dapat menyesuaikan tampilan persamaan garis tren menggunakan `setDispla
 ### Bagaimana saya dapat mengakses lebih banyak sumber daya dan contoh untuk Aspose.Slides untuk Java?
 
 Anda dapat mengakses sumber daya tambahan, dokumentasi, dan contoh untuk Aspose.Slides untuk Java di [Situs web Aspose](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

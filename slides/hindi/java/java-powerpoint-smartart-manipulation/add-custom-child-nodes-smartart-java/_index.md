@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके स्मार्टआर्ट में कस्टम चाइल्ड नोड्स जोड़ें
 
 ## परिचय
@@ -87,11 +81,3 @@ Aspose.Slides for Java को PowerPoint के विभिन्न संस�
 हां, आप Aspose वेबसाइट पर व्यापक दस्तावेज पा सकते हैं और सामुदायिक सहायता फ़ोरम तक पहुंच सकते हैं।
 ### क्या Java के लिए Aspose.Slides का कोई परीक्षण संस्करण उपलब्ध है?
 हां, आप खरीदारी करने से पहले इसकी विशेषताओं और क्षमताओं का पता लगाने के लिए वेबसाइट से Aspose.Slides for Java का निःशुल्क परीक्षण संस्करण डाउनलोड कर सकते हैं [यहाँ](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा का उपयोग करके पावरपॉइंट प्रस्तुतियों में टेक्स्ट बॉक्स पहचान को स्वचालित करें
 
 ## परिचय
@@ -154,11 +149,3 @@ for (IShape shape : pres.getSlides().get_Item(0).getShapes()) {
 - [निःशुल्क परीक्षण लाइसेंस](https://releases.aspose.com/slides/java/)
 - [अस्थायी लाइसेंस आवेदन](https://purchase.aspose.com/temporary-license/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

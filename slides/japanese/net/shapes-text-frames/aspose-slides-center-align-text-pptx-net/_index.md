@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して PPTX のテキストを中央揃えにする: 開発者ガイド
 
 ## 導入
@@ -186,11 +181,3 @@ Aspose.Slides for .NET を使用して、PowerPoint で段落テキストを効�
 - **サポートフォーラム**： [Aspose コミュニティ サポート](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET を使用してスライド プレゼンテーションをマスターする旅に乗り出し、生産性が飛躍的に向上するのを実感してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

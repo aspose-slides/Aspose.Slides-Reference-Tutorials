@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man konverterar PowerPoint-presentationer till PDF-filer med teckensnitt som inte stöds med hjälp av Aspose.Slides för Python
 
 ## Introduktion
@@ -170,11 +165,3 @@ Nästa steg kan inkludera att utforska mer avancerade funktioner i Aspose.Slides
    - Ja, Aspose.Slides stöder olika exportformat som PPTX, XLSX och mer.
 4. **Vad händer om min presentation innehåller bilder eller multimediafiler?**
    - Aspose.Slides hanterar effektivt inbäddade medier i presentationer under konvertering.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

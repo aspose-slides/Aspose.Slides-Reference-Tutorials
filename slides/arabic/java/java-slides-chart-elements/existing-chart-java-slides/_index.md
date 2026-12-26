@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مخطط موجود في شرائح Java
-
 
 ## مقدمة إلى المخططات الموجودة في شرائح Java باستخدام Aspose.Slides لـ Java
 
@@ -192,11 +185,3 @@ pres.save(dataDir + "AsposeChartModified_out.pptx", SaveFormat.Pptx);
 ### هل هناك طريقة لإزالة سلسلة من الرسم البياني؟
 
 نعم، يمكنك إزالة سلسلة من الرسم البياني باستخدام `chart.getChartData().getSeries().removeAt(index)` الطريقة، حيث `index` هو فهرس السلسلة التي تريد إزالتها.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

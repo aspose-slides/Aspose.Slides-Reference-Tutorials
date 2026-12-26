@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání barvy k datovým bodům v Javě Slides
-
 
 ## Úvod do přidávání barev k datovým bodům v Javě Slides
 
@@ -125,11 +118,3 @@ Ano, můžete si přizpůsobit různé aspekty grafu, včetně písem, popisků,
 ### Kde najdu další příklady a dokumentaci?
 
 Další příklady a podrobnou dokumentaci k používání Aspose.Slides pro Javu naleznete na [Dokumentace k Aspose.Slides](https://reference.aspose.com/slides/java/) webové stránky.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

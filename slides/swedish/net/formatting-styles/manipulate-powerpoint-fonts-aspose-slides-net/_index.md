@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man manipulerar PowerPoint-teckensnittsegenskaper med Aspose.Slides .NET
 
 ## Introduktion
@@ -163,11 +158,3 @@ Experimentera med olika typsnitt och färger för att se vad som fungerar bäst 
 - [Supportforum](https://forum.aspose.com/c/slides/11)
 
 Omfamna kraften i Aspose.Slides för .NET för att ta dina presentationsfärdigheter till nästa nivå!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

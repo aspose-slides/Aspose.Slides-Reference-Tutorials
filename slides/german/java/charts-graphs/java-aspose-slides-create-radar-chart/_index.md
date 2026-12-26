@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen Sie Radardiagramme in Java mit Aspose.Slides
 
 ## Einführung
@@ -199,11 +194,3 @@ for (int j = 0; j < radarChart.getChartData().getSeries().size(); j++) {
 ## Abschluss
 
 In dieser Anleitung haben Sie gelernt, wie Sie Radardiagramme in Java mit Aspose.Slides erstellen und anpassen. Diese leistungsstarke Bibliothek ermöglicht umfassende Anpassungen und die Integration in Ihre Anwendungen und ist daher eine hervorragende Wahl für Entwickler, die ihre Präsentationsmöglichkeiten verbessern möchten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

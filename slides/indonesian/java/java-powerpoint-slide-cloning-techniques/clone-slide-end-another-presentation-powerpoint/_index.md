@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Klon Slide di Akhir Presentasi Lain
 
 ## Perkenalan
@@ -89,11 +83,3 @@ Aspose.Slides untuk Java adalah produk komersial, tetapi Anda dapat mengunduh uj
 Tidak, setelah Anda mengunduh perpustakaan, Anda tidak memerlukan koneksi internet untuk menggunakannya.
 ### Di mana saya bisa mendapatkan dukungan jika saya mengalami masalah?
 Anda bisa mendapatkan dukungan dari forum komunitas Aspose [Di Sini](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

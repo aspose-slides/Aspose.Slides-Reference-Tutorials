@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint에서 애니메이션 되감기 효과 마스터하기
 
 프레젠테이션 세계에서 청중의 참여를 유도하는 것은 매우 중요합니다. 매력적인 애니메이션은 평범한 슬라이드를 몰입감 넘치는 경험으로 바꿔줍니다. 하지만 애니메이션은 끝나면 흔적도 없이 사라지는 경우가 많습니다. Aspose.Slides for .NET을 사용하면 애니메이션 되감기 기능을 통해 청중이 동적인 콘텐츠를 매끄럽게 검토할 수 있도록 애니메이션을 더욱 강화할 수 있습니다. 이 튜토리얼에서는 Aspose.Slides for .NET을 사용하여 애니메이션 되감기 효과를 관리하는 방법을 안내합니다.
@@ -181,11 +176,3 @@ A5: 네, Aspose.Slides는 전환, 애니메이션, 효과 등 다양한 PowerPoi
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
 
 다음 프레젠테이션 프로젝트에 이러한 솔루션을 구현해 보세요. 그러면 청중이 그 어느 때보다 더 생생하게 콘텐츠에 참여하는 모습을 보실 수 있을 겁니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

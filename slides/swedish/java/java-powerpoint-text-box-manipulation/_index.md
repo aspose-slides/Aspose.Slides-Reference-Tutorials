@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulering av textrutor i Java PowerPoint
 
 ## Introduktion
@@ -60,11 +54,3 @@ Lär dig hur du anpassar rotationsvinklar för textramar i Java PowerPoint med h
 Lär dig hur du använder punktformat i Java PowerPoint med Aspose.Slides för Java. Bemästra punktformat och förbättra dina presentationer.
 ### [Effekttextruteparagraf i Java PowerPoint](./effect-text-box-paragraph-java-powerpoint/)
 Lär dig hur du förbättrar PowerPoint-presentationer i Java med dynamiska texteffekter med Aspose.Slides för sömlös integration och anpassning.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

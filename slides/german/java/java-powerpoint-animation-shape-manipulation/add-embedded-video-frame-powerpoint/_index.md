@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eingebetteter Videorahmen in PowerPoint hinzufügen
 
 ## Einführung
@@ -101,11 +95,3 @@ Aspose.Slides unterstützt verschiedene Videoformate, darunter MP4, AVI und WMV.
 Ja, Sie benötigen eine gültige Lizenz, um Aspose.Slides nutzen zu können. Sie können eine temporäre Lizenz zur Evaluierung erhalten.
 ### Kann ich die Größe und Position des Videorahmens anpassen?
 Ja, Sie können die Größe und Position anpassen, indem Sie beim Hinzufügen des Videorahmens die entsprechenden Parameter festlegen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

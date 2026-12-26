@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين أذونات الوصول إلى PDF في Java Slides
-
 
 ## مقدمة لتعيين أذونات الوصول إلى PDF في Java Slides
 
@@ -112,11 +105,3 @@ finally
 ### أين يمكنني العثور على المزيد من الموارد والوثائق الخاصة بـ Aspose.Slides for Java؟
 
 يمكنك الوصول إلى الوثائق الشاملة لـ Aspose.Slides for Java على [هنا](https://reference.aspose.com/slides/java/)بالإضافة إلى ذلك، يمكنك تنزيل المكتبة من [هنا](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

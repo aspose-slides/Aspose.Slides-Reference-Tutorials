@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ tự động hóa PowerPoint với Aspose.Slides Java
 
 ## Giới thiệu
@@ -232,11 +227,3 @@ Hãy thử áp dụng các kỹ thuật này vào một dự án thực tế ho�
 
 **Câu hỏi 5:** Có thể tự động hóa hiệu ứng chuyển tiếp slide bằng Aspose.Slides Java không?
 - **MỘT:** Có, bạn có thể thiết lập và tự động hóa các hiệu ứng chuyển tiếp slide theo chương trình bằng các tính năng của Aspose.Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

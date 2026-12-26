@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการทำเครื่องหมายรูปทรงเป็นการตกแต่งใน Aspose.Slides สำหรับ Python: คู่มือที่ครอบคลุม
 
 ในโลกของการนำเสนอที่เปลี่ยนแปลงอย่างรวดเร็ว การควบคุมทุกรายละเอียดถือเป็นสิ่งสำคัญ ไม่ว่าคุณจะเตรียมสไลด์สำหรับการประชุมหรือการประชุมทีม เนื้อหาที่ดึงดูดสายตาสามารถสร้างความแตกต่างได้อย่างมาก คุณลักษณะที่มักถูกมองข้ามแต่ทรงพลังอย่างหนึ่งในการออกแบบการนำเสนอคือการทำเครื่องหมายรูปร่างบางรูปเพื่อใช้ตกแต่ง บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Slides สำหรับ Python เพื่อสร้างและทำเครื่องหมายรูปร่างเพื่อใช้ตกแต่งได้อย่างราบรื่น ช่วยเพิ่มความสวยงามให้กับสไลด์ของคุณโดยไม่เปลี่ยนแปลงฟังก์ชันหลัก
@@ -138,11 +133,3 @@ pres.save('YOUR_OUTPUT_DIRECTORY/DecorativeDemo.pptx', slides.export.SaveFormat.
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 บทช่วยสอนนี้มีวัตถุประสงค์เพื่อให้เข้าใจอย่างครอบคลุมเกี่ยวกับการทำเครื่องหมายรูปร่างเป็นการตกแต่งโดยใช้ Aspose.Slides สำหรับ Python ลองใช้ดูและดูว่าจะช่วยปรับปรุงการออกแบบงานนำเสนอของคุณได้อย่างไร!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

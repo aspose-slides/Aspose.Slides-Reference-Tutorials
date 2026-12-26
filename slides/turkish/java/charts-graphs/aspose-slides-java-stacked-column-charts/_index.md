@@ -50,11 +50,6 @@ url: /tr/java/charts-graphs/aspose-slides-java-stacked-column-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose Slides Maven Bağımlılığı: Java'da Yığılmış Sütun Grafiği
 
 ## Giriş
@@ -353,17 +348,8 @@ Bu kılavuzu izleyerek **Aspose Slides Maven bağımlılığı** kullanarak Java
 **Test Edilen:** Aspose.Slides 25.4 (jdk16 classifier)  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Java'da Aspose.Slides ile kümelenmiş sütun grafiği oluşturma](/slides/java/charts-graphs/aspose-slides-java-clustered-column-charts/)
 - [Aspose.Slides for Java kullanarak Grafik Veri Noktalarında Sayı Formatlarını Ayarlama](/slides/java/charts-graphs/set-number-format-chart-data-points-aspose-slides-java/)
 - [Aspose.Slides for Java kullanarak Sunumlara Grafik Ekleme ve Yapılandırma](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

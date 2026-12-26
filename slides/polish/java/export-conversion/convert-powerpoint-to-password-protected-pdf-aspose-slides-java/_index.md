@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konwertuj PowerPoint do pliku PDF chronionego hasłem za pomocą Aspose.Slides Java: kompleksowy przewodnik
 
 ## Wstęp
@@ -123,11 +118,3 @@ Poznaj dalsze funkcjonalności Aspose.Slides dla Java, takie jak manipulacje sla
 - [Bezpłatna wersja próbna](https://releases.aspose.com/slides/java/)
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

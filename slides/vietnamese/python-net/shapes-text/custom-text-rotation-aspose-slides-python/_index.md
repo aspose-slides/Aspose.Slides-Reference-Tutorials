@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách xoay khung văn bản trong PowerPoint bằng Aspose.Slides cho Python: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -202,11 +197,3 @@ Khám phá các thao tác biểu đồ nâng cao hơn hoặc các chức năng k
 - [Phiên bản dùng thử miễn phí](https://releases.aspose.com/slides/python-net/)
 - [Đơn xin cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

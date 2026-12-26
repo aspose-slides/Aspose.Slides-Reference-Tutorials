@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te Şekilleri Düz Renkle Doldurma
 
 ## giriiş
@@ -93,11 +87,3 @@ Evet, Aspose.Slides for Java mevcut PowerPoint sunumlarını açmanıza, düzenl
 Evet, ücretsiz deneme sürümünü şu adresten indirebilirsiniz: [Aspose web sitesi](https://releases.aspose.com/).
 ### Daha fazla doküman ve desteği nerede bulabilirim?
 Ayrıntılı dokümantasyon şu adreste mevcuttur: [Aspose web sitesi](https://reference.aspose.com/slides/java/)ve destek alabilirsiniz [Aspose forumları](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

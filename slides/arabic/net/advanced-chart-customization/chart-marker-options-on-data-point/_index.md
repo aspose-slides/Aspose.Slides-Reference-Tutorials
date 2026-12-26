@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدام خيارات علامة الرسم البياني على نقطة البيانات في Aspose.Slides .NET
-
 
 عند العمل مع العروض التقديمية وتصور البيانات، يوفر Aspose.Slides for .NET مجموعة واسعة من الميزات الفعّالة لإنشاء المخططات وتخصيصها ومعالجتها. في هذا البرنامج التعليمي، سنستكشف كيفية استخدام خيارات تحديد المخططات على نقاط البيانات لتحسين عروضك التقديمية. سيرشدك هذا الدليل خطوة بخطوة خلال العملية، بدءًا من المتطلبات الأساسية واستيراد مساحات الأسماء، وصولًا إلى تقسيم كل مثال إلى خطوات متعددة.
 
@@ -156,11 +149,3 @@ pres.Save(dataDir + "AsposeScatterChart.pptx", SaveFormat.Pptx);
 
 ### هل هناك نسخة تجريبية من Aspose.Slides لـ .NET متاحة؟
 نعم، يمكنك تجربة Aspose.Slides لـ .NET عن طريق تنزيل نسخة تجريبية مجانية من [هنا](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

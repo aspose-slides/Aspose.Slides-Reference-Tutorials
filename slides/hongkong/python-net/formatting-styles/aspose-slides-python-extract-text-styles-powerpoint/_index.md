@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 從 PowerPoint 擷取文字樣式
 
 ## 介紹
@@ -159,11 +154,3 @@ for i in range(9):
 - [支援論壇](https://forum.aspose.com/c/slides/11)
 
 探索這些資源以加深您的理解並最大限度地發揮 Aspose.slides for Python 在您的專案中的潛力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,11 +51,6 @@ url: /hi/java/charts-graphs/aspose-slides-java-pie-charts-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java के साथ पाई चार्ट बनाना: एक पूर्ण ट्यूटोरियल
 
 ## परिचय
@@ -284,17 +279,8 @@ A: बिल्कुल—Aspose.Slides for Java प्लेटफ़ॉर्
 **परीक्षण किया गया:** Aspose.Slides for Java 25.4 (JDK 16)  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Java प्रस्तुतियों में Aspose.Slides का उपयोग करके पाई चार्ट कैसे बनाएं: एक व्यापक गाइड](/slides/java/charts-graphs/creating-pie-charts-java-presentations-aspose-slides/)
 - [Aspose.Slides का उपयोग करके Java में पाई चार्ट में महारत: एक व्यापक गाइड](/slides/java/charts-graphs/master-pie-charts-aspose-slides-java/)
 - [Aspose.Slides के साथ Java में चार्ट टेक्स्ट को घुमाएँ: एक व्यापक गाइड](/slides/java/charts-graphs/rotate-chart-texts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

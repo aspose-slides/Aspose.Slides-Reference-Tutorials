@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使用してPowerPointにHTMLテキストをインポートする
 
 ## 導入
@@ -76,11 +70,3 @@ Aspose.Slides は、テキスト スタイルや基本レイアウトを含む�
 はい、Aspose.Slides は、Java で PowerPoint ファイルを効率的にバッチ処理するための API を提供します。
 ### Aspose.Slides のその他の例やサポートはどこで見つかりますか?
 訪問 [Aspose.Slides ドキュメント](https://reference.aspose.com/slides/java/) そして [サポートフォーラム](https://forum.aspose.com/c/slides/11) 詳細な例とサポートについては、こちらをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

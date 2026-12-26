@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Het maken en aanpassen van grafieken in PowerPoint onder de knie krijgen met Aspose.Slides Java
 ## Invoering
 Het maken van visueel aantrekkelijke grafieken is essentieel voor impactvolle datapresentaties. Handmatig maken kan echter tijdrovend en foutgevoelig zijn. Met Aspose.Slides voor Java automatiseert u de aanpassing van grafieken efficiënt in uw PowerPoint-dia's. Deze handleiding begeleidt u bij het maken, aanpassen en verbeteren van geclusterde kolomdiagrammen met Aspose.Slides.
@@ -175,11 +170,3 @@ Klaar om het uit te proberen? Begin vandaag nog met de implementatie van deze op
 - [Koop een licentie](https://purchase.aspose.com/buy)
 - [Gratis proefversie](https://releases.aspose.com/slides/java/)
 - [Aanvraag tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

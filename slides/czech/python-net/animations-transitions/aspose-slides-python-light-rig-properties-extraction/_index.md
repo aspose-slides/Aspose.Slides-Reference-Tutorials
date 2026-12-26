@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extrakce a manipulace s vlastnostmi světelné soupravy v PowerPointu pomocí Aspose.Slides pro Python
 
 ## Zavedení
@@ -175,11 +170,3 @@ Jste připraveni jednat? Zkuste toto řešení implementovat ve svém dalším p
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Dodržováním tohoto tutoriálu budete dobře vybaveni k využití síly Aspose.Slides pro Python ve svých projektech. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

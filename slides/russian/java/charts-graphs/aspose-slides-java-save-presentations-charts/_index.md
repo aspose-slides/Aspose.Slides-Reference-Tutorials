@@ -57,11 +57,6 @@ url: /ru/java/charts-graphs/aspose-slides-java-save-presentations-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание диаграмм PowerPoint на Java: Сохранение презентаций с диаграммами с помощью Aspose.Slides
 
 ## Введение
@@ -182,12 +177,3 @@ A: Aspose предлагает лицензии **per‑core** или **per‑se
 - [Как создать диаграмму PowerPoint с Aspose.Slides for Java](/slides/java/charts-graphs/aspose-slides-java-add-charts-formulas/)
 - [Создание диаграммы в Java с Aspose.Slides – добавление и проверка диаграмм](/slides/java/charts-graphs/aspose-slides-java-create-validate-charts/)
 - [Создание динамических диаграмм в Java‑презентациях: привязка к внешним рабочим книгам с Aspose.Slides](/slides/java/charts-graphs/dynamic-charts-aspose-slides-java-external-workbook/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

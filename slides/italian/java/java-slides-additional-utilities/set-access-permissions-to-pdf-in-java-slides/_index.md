@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta le autorizzazioni di accesso al PDF in Java Slides
-
 
 ## Introduzione all'impostazione delle autorizzazioni di accesso ai PDF in Java Slides
 
@@ -112,11 +105,3 @@ Aspose.Slides per Java offre diverse funzionalità di sicurezza, tra cui crittog
 ### Dove posso trovare ulteriori risorse e documentazione per Aspose.Slides per Java?
 
 È possibile accedere alla documentazione completa per Aspose.Slides per Java su [Qui](https://reference.aspose.com/slides/java/)Inoltre, puoi scaricare la libreria da [Qui](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

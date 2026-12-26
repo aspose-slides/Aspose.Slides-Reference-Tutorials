@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengotomatiskan Ekstraksi Data Bagan PowerPoint dengan Aspose.Slides di Python
 
 ## Perkenalan
@@ -176,11 +171,3 @@ A5: Periksa struktur presentasi Anda, pastikan semua dependensi terinstal dengan
 - **Uji Coba Gratis**: Mulailah dengan uji coba gratis untuk menjelajahi kemampuannya.
 - **Lisensi Sementara**: Dapatkan lisensi sementara untuk membuka semua fitur.
 - **Mendukung**Kunjungi forum komunitas Aspose untuk dukungan dan diskusi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

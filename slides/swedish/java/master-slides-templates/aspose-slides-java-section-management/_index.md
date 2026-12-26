@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra Aspose.Slides för Java: Effektiv hantering av presentationsavsnitt
 ## Introduktion
 Att hantera PowerPoint-presentationsavsnitt kan vara tidskrävande. Att automatisera denna process med Aspose.Slides för Java sparar tid och minskar fel. Den här handledningen guidar dig genom att hantera presentationsavsnitt sömlöst och förbättrar effektiviteten i ditt arbetsflöde.
@@ -173,11 +168,3 @@ Att förstå dessa funktioner öppnar upp för olika praktiska tillämpningar:
 2. **Utbildningsmaterial:** Omorganisera innehållet för tydlighet och logiskt flöde i undervisningsmaterialet.
 3. **Marknadsföringskampanjer:** Förfina kampanjpresentationer genom att omstrukturera bilderna för att få effekt.
 4. **Evenemangsplanering:** Hantera stora presentationer genom att segmentera dem i väldefinierade avsnitt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

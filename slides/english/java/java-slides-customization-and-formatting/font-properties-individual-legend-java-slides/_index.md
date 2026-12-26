@@ -7,14 +7,7 @@ weight: 12
 url: /java/customization-and-formatting/font-properties-individual-legend-java-slides/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Font Properties for Individual Legend in Java Slides
-
 
 ## Introduction to Font Properties for Individual Legend in Java Slides
 
@@ -121,11 +114,3 @@ Remember to dispose of the presentation object when you're done to release resou
 ```java
 if (pres != null) pres.dispose();
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

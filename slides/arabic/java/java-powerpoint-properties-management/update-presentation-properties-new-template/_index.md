@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديث خصائص العرض التقديمي باستخدام قالب جديد
 
 ## مقدمة
@@ -83,11 +77,3 @@ updateByTemplate(dataDir + "doc3.ppt", template);
 من المؤكد أن Aspose.Slides يوفر خيارات تخصيص واسعة لخصائص العرض التقديمي، مما يسمح لك بتخصيصها وفقًا لمتطلباتك المحددة.
 ### أين يمكنني العثور على الدعم والموارد الإضافية لـ Aspose.Slides؟
 يمكنك استكشاف وثائق Aspose.Slides، أو الانضمام إلى منتديات المجتمع، أو التواصل مع دعم Aspose للحصول على أي مساعدة أو استفسارات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

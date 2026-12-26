@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บทช่วยสอนการฝังเฟรมวิดีโอด้วย Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -83,11 +77,3 @@ Aspose.Slides ได้รับการอัปเดตเป็นประ
 ใช่ คุณสามารถฝังวิดีโอหลายรายการได้โดยการเพิ่มเฟรมวิดีโอเพิ่มเติมลงในสไลด์
 ### ฉันสามารถค้นหาการสนับสนุนสำหรับแบบสอบถามที่เกี่ยวข้องกับ Aspose.Slides ได้ที่ไหน
 เยี่ยมชม [ฟอรั่ม Aspose.Slides](https://forum.aspose.com/c/slides/11) สำหรับการสนับสนุนและการหารือของชุมชน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

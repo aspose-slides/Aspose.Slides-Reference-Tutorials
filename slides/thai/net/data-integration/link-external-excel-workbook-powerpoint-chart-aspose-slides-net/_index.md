@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีเชื่อมโยงเวิร์กบุ๊ก Excel ภายนอกกับแผนภูมิ PowerPoint โดยใช้ Aspose.Slides .NET
 
 ## การแนะนำ
@@ -173,11 +168,3 @@ A4: ปัญหาทั่วไป ได้แก่ ข้อผิดพ�
 
 **คำถามที่ 5: ฉันจะจัดการไฟล์ Excel ขนาดใหญ่ที่มีชุดข้อมูลจำนวนมากเชื่อมโยงกับการนำเสนอได้อย่างไร**
 A5: เพื่อเพิ่มประสิทธิภาพการทำงาน ควรพิจารณาแยกชุดข้อมูลจำนวนมากออกเป็นเวิร์กบุ๊กหลาย ๆ ชุดและเชื่อมโยงแผ่นงานที่จำเป็นกับแต่ละแผนภูมิเท่านั้น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

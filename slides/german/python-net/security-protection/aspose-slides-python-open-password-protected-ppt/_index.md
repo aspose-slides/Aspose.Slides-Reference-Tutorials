@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Entsperren Sie passwortgeschützte PPTs mit Aspose.Slides in Python: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -145,11 +140,3 @@ Entdecken Sie weitere Funktionen von Aspose.Slides, indem Sie in die umfangreich
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Dieser umfassende Leitfaden bietet alles, was Sie brauchen, um Aspose.Slides für Python effektiv zu nutzen, und macht die Handhabung passwortgeschützter Präsentationen einfacher als je zuvor.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

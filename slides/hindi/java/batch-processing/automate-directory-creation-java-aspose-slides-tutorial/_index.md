@@ -61,11 +61,6 @@ url: /hi/java/batch-processing/automate-directory-creation-java-aspose-slides-tu
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा में Aspose.Slides का उपयोग करके डायरेक्टरी निर्माण को स्वचालित करें: एक पूर्ण गाइड
 
 ## परिचय
@@ -251,12 +246,3 @@ A: API रेफ़रेंसेज़, कोड सैंपल और स�
 - [Java: Create Directory & Add Rectangle Shape Using Aspose.Slides | Comprehensive Guide](/slides/java/shapes-text-frames/java-create-directory-add-rectangle-aspose-slides/)
 - [Automate PowerPoint Presentations Using Aspose.Slides for Java: A Comprehensive Guide to Batch Processing](/slides/java/batch-processing/automate-powerpoint-aspose-slides-java/)
 - [Automate PowerPoint Tasks with Aspose.Slides for Java: A Complete Guide to Batch Processing PPTX Files](/slides/java/batch-processing/aspose-slides-java-automation-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

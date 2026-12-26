@@ -61,11 +61,6 @@ url: /ar/java/batch-processing/aspose-slides-java-automation-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # أتمتة مهام PowerPoint باستخدام Aspose.Slides للغة Java: دليل كامل لمعالجة ملفات PPTX على دفعات
 
 ## المقدمة
@@ -261,17 +256,8 @@ format.getFillFormat().getSolidFillColor().setColor(Color.RED); // Set text colo
 **تم الاختبار مع:** Aspose.Slides للغة Java 25.4  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [أتمتة استبدال النص في PowerPoint باستخدام Aspose.Slides للغة Java | درس](/slides/java/shapes-text-frames/aspose-slides-java-text-replacement-powerpoint/)
 - [أتمتة حفظ العروض في Java باستخدام Aspose.Slides: دليل خطوة بخطوة](/slides/java/presentation-operations/automate-presentation-saving-aspose-slides-java/)
 - [تحسين ملفات PPTX باستخدام Aspose.Slides للغة Java: دليل كامل لتحسين الأداء](/slides/java/performance-optimization/aspose-slides-java-pptx-optimization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

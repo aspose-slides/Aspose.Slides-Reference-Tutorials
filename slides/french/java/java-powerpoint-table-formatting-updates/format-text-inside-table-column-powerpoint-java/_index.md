@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formater le texte dans une colonne de tableau dans PowerPoint à l'aide de Java
 
 ## Introduction
@@ -96,11 +90,3 @@ Absolument ! Aspose.Slides offre de nombreuses options de mise en forme, notamm
 Vous pouvez télécharger une version d'essai gratuite à partir du [Page d'essai gratuite d'Aspose](https://releases.aspose.com/).
 ### Où puis-je trouver plus d'exemples et de documentation ?
 Découvrez le [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/) pour des exemples détaillés et des guides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So passen Sie die Überlappung von Diagrammreihen in Aspose.Slides für .NET an
 
 ## Einführung
@@ -175,11 +170,3 @@ Wir ermutigen Sie, diese Lösungen in Ihren Projekten zu implementieren!
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Dieser umfassende Leitfaden soll Ihnen helfen, die Überlappung von Diagrammreihen in Ihren Präsentationen mit Aspose.Slides für .NET effektiv zu verwalten. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

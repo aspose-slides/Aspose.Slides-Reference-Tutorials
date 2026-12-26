@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Méretezési tényező bélyegképének létrehozása
 
 ## Bevezetés
@@ -74,11 +68,3 @@ Az Aspose.Slides Java-alapú verziójához támogatást találsz a következő c
 Az Aspose.Slides for Java programot a következő címen vásárolhatja meg: [vásárlási oldal](https://purchase.aspose.com/buy).
 ### Szükségem van ideiglenes licencre az Aspose.Slides Java-ban való használatához?
 Igen, ideiglenes jogosítványt szerezhet be a [ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

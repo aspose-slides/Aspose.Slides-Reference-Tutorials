@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvořit gradientní pozadí v PowerPointu pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -145,11 +140,3 @@ Jste připraveni jít ještě dál? Prozkoumejte další funkce a možnosti při
 - **Nákup a bezplatná zkušební verze:** [Kupte si nebo vyzkoušejte Aspose.Slides zdarma](https://purchase.aspose.com/buy)
 - **Dočasná licence:** [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora:** [Fórum Aspose pro prezentace](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

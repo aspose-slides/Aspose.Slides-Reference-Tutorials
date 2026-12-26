@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PowerPoint 中使用纯色填充形状
 
 ## 介绍
@@ -93,11 +87,3 @@ Aspose.Slides for Java 是一个功能强大的 Java PowerPoint 演示文稿处�
 是的，您可以从 [Aspose 网站](https://releases。aspose.com/).
 ### 在哪里可以找到更多文档和支持？
 详细文档可在 [Aspose 网站](https://reference.aspose.com/slides/java/)，你可以在 [Aspose 论坛](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

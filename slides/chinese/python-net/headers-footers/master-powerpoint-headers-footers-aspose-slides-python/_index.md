@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 掌握 PowerPoint 中的页眉和页脚管理
 
 在当今的数字时代，制作专业的演示文稿至关重要。无论您是在准备商业推介还是进行教育讲座，精心制作的幻灯片以及合适的页眉和页脚都至关重要。本教程将指导您使用 Aspose.Slides for Python 高效地管理 PowerPoint 笔记幻灯片中的页眉和页脚。
@@ -180,11 +175,3 @@ def manage_individual_notes_slide_header_footer():
 - **文档：** [Aspose.Slides Python API参考](https://reference.aspose.com/slides/python-net/)
 - **下载库：** [Aspose.Slides下载](https://releases.aspose.com/slides/python-net/)
 - **购买许可证：** [购买 Aspose.Slides](https://purchase.aspose.com/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

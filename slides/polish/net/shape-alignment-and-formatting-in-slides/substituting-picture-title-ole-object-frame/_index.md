@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przewodnik po osadzaniu obiektów OLE z Aspose.Slides dla .NET
 
 ## Wstęp
@@ -91,11 +85,3 @@ najnowszej wersji Aspose.Slides skupia się na osadzaniu i wyświetlaniu obiekt�
 Oczywiście. Masz pełną kontrolę programową nad obiektami OLE, co pozwala Ci modyfikować ich właściwości i wygląd według potrzeb.
 ### Czy istnieją jakieś ograniczenia rozmiaru osadzonych obiektów OLE?
 Chociaż istnieją ograniczenia rozmiaru, są one na ogół hojne. Zaleca się przetestowanie z konkretnym przypadkiem użycia, aby zapewnić optymalną wydajność.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

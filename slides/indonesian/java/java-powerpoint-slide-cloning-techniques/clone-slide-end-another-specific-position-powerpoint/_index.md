@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Klon Slide di Akhir Presentasi Lain pada Posisi Tertentu
 
 ## Perkenalan
@@ -83,11 +77,3 @@ Ya, Aspose.Slides untuk Java mendukung pengklonan slide antar presentasi dengan 
 Untuk presentasi besar, pastikan manajemen memori yang efisien dengan membuang presentasi secara benar dan pertimbangkan untuk menggunakan fitur-fitur canggih Aspose untuk menangani file besar.
 ### Bisakah saya menyesuaikan slide yang dikloning?
 Tentu saja. Setelah kloning, Anda dapat memanipulasi slide menggunakan API Aspose.Slides for Java yang lengkap untuk memenuhi kebutuhan Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

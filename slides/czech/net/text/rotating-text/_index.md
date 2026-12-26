@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytváření svislého textu v PowerPointu pomocí Aspose.Slides
 
 Aspose.Slides pro .NET poskytuje výkonné funkce pro programovou tvorbu a manipulaci s prezentacemi v PowerPointu. Tento příklad ukazuje, jak vytvořit prezentaci obsahující obdélníkový tvar se svisle otočeným textem. Text je orientován pod úhlem 270 stupňů, takže se čte zdola nahoru. Tato technika je užitečná pro vytváření bočních popisků, jedinečných rozvržení textu nebo specializovaných designových prvků ve vašich prezentacích.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/rotating-text" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci
 
 1. Instalace Aspose.Slides pro .NET
@@ -53,11 +42,3 @@ Aspose.Slides pro .NET poskytuje výkonné funkce pro programovou tvorbu a manip
 Více informací naleznete v následujících zdrojích:
 - [Dokumentace k Aspose.Slides pro .NET](https://docs.aspose.com/slides/net/)
 - [Referenční příručka k Aspose.Slides pro .NET API](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

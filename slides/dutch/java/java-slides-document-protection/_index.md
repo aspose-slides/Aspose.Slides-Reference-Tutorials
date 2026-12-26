@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documentbeveiliging met Aspose.Slides voor Java
 
 In de voortdurend veranderende wereld van digitale documenten is het waarborgen van de veiligheid en integriteit van uw content van het grootste belang. Java Slides-documenten vormen hierop geen uitzondering, en dat is waar Aspose.Slides voor Java te hulp schiet. In deze uitgebreide handleiding nemen we u mee door de essentiële tutorials voor documentbeveiliging met Aspose.Slides voor Java.
@@ -42,11 +36,3 @@ In dit artikel hebben we ons verdiept in het belang van documentbeveiliging, Asp
 ## Java Slides Documentbeveiliging Tutorials
 ### [Schrijfbeveiliging verwijderen in Java Slides](./remove-write-protection-in-java-slides/)
 Leer hoe u schrijfbeveiliging in Java Slides-presentaties verwijdert met Aspose.Slides voor Java. Stapsgewijze handleiding met broncode inbegrepen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

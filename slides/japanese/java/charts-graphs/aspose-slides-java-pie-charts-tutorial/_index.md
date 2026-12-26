@@ -46,11 +46,6 @@ url: /ja/java/charts-graphs/aspose-slides-java-pie-charts-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用した円グラフの作成: 完全チュートリアル
 
 ## はじめに
@@ -279,17 +274,8 @@ A: 絶対に可能です。Aspose.Slides for Java はプラットフォームに
 **テスト環境:** Aspose.Slides for Java 25.4 (JDK 16)  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.Slides を使用した Java プレゼンテーションで円グラフを作成する方法: 包括的ガイド](/slides/java/charts-graphs/creating-pie-charts-java-presentations-aspose-slides/)
 - [Aspose.Slides を使用した Java の円グラフマスター: 包括的ガイド](/slides/java/charts-graphs/master-pie-charts-aspose-slides-java/)
 - [Aspose.Slides を使用した Java のチャートテキスト回転: 包括的ガイド](/slides/java/charts-graphs/rotate-chart-texts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

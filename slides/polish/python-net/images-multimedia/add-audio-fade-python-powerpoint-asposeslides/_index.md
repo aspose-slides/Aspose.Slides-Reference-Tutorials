@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ulepsz prezentacje PowerPoint: dodaj wyciszenie dźwięku za pomocą Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -208,11 +203,3 @@ A5: Używaj Aspose.Slides wraz z bibliotekami takimi jak PyDub lub moviepy w cel
 - **Pobierać:** [Pobierz Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **Zakup:** [Kup licencję](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna:** [Zacznij tutaj](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

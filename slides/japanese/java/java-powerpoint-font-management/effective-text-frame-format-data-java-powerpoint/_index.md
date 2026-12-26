@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint で効果的なテキストフレーム形式のデータ
 
 ## 導入
@@ -80,11 +74,3 @@ Java PowerPointプレゼンテーションにおけるテキストフレーム�
 はい、Aspose.Slides for Java を使用して、PowerPoint プレゼンテーション内のテキスト フレームやその他の要素にアニメーションを適用できます。
 ### Aspose.Slides for Java のテクニカル サポートは受けられますか?
 はい、Aspose.Slides for Javaのテクニカルサポートは、 [フォーラム](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

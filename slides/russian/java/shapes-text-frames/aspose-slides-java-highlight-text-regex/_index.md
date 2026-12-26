@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Slides Java: выделение текста в PowerPoint с помощью регулярных выражений
 
 Добро пожаловать в это всеобъемлющее руководство по управлению презентациями PowerPoint с помощью Aspose.Slides Java путем выделения текста с помощью регулярных выражений (regex). Это руководство проведет вас через загрузку презентации, компиляцию шаблонов регулярных выражений, их применение для выделения текста на слайдах и сохранение обновленного файла. Следуя этому пошаговому руководству, вы получите ценные знания об автоматизации изменений презентаций.
@@ -182,11 +177,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/slides/11)
 
 Надеемся, этот урок оказался для вас полезным. Начните экспериментировать с Aspose.Slides Java и узнайте, как он может преобразовать ваш рабочий процесс!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

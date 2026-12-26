@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Indexképek generálása diajegyzetekből az Aspose.Slides for .NET használatával
 ## Bevezetés
 A vizuális tartalom létrehozása prezentációkból elengedhetetlen, ha részletes információkra, például diajegyzetekre van szükség bélyegképek formájában. Ez az átfogó útmutató bemutatja, hogyan hozhat létre diajegyzetek bélyegképeit az Aspose.Slides for .NET segítségével, amely egy hatékony könyvtár, és leegyszerűsíti a prezentációk kezelési feladatait.
@@ -118,11 +113,3 @@ A készségeid folyamatos fejlesztéséhez mélyedj el a [Aspose dokumentáció]
 - [Ingyenes próbaverzió letöltése](https://releases.aspose.com/slides/net/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

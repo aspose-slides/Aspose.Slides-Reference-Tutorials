@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용하여 PowerPoint 프레젠테이션에서 Java로 잉크 모양 사용자 지정을 자동화하는 방법
 
 ## 소개
@@ -191,11 +186,3 @@ Java용 Aspose.Slides를 사용할 때 다음과 같은 성능 팁을 고려하�
 - **라이센스 구매**: [지금 구매하세요](https://purchase.aspose.com/buy)
 - **무료 체험**: [무료 체험판을 시작하세요](https://startasposetrial.com/)
 - **임시 면허**: [임시 면허 신청](https://purchase.aspose.com/temporary-license/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

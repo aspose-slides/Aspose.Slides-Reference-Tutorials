@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Sunumu Parola Korumalı PDF'ye Dönüştürme
-
 
 ## Java Slaytlarında Sunumu Parola Korumalı PDF'ye Dönüştürmeye Giriş
 
@@ -81,7 +74,6 @@ if (presentation != null) presentation.dispose();
 ```
 
 Tebrikler! Aspose.Slides for Java kullanarak bir sunuyu başarıyla parola korumalı bir PDF'ye dönüştürdünüz.
-
 
 ## Java Slaytlarında Sunumu Parola Korumalı PDF'ye Dönüştürmek İçin Tam Kaynak Kodu
 
@@ -154,11 +146,3 @@ Evet, birden fazla sunumu parola korumalı PDF'lere dönüştürme sürecini, su
 ### Aspose.Slides for Java ticari kullanıma uygun mudur?
 
 Evet, Aspose.Slides for Java ticari kullanıma uygundur. Java uygulamalarında PowerPoint sunumlarıyla çalışmak için bir dizi özellik sunar ve endüstride yaygın olarak kullanılır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

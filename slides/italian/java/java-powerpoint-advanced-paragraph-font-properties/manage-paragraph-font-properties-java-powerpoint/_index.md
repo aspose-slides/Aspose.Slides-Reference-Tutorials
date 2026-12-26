@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestire le proprietà dei caratteri di paragrafo in Java PowerPoint
 
 ## Introduzione
@@ -121,11 +115,3 @@ Sì, ogni parte di un paragrafo può avere le sue proprietà di font.
 Sì, Aspose.Slides per Java supporta il riempimento sfumato del testo.
 ### Cosa succede se voglio annullare le modifiche?
 Ricarica la presentazione originale o esegui un backup prima di apportare modifiche.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

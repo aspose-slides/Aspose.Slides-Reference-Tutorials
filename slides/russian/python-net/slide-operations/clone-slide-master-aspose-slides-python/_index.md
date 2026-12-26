@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как клонировать слайд с помощью мастер-слайда с помощью Aspose.Slides для Python
 
 ## Введение
@@ -162,11 +157,3 @@ dest_pres.save("YOUR_OUTPUT_DIRECTORY/crud_clone_with_master_out.pptx")
 - **Бесплатная пробная версия**: Начните с бесплатной пробной версии, чтобы протестировать функции [Загрузки Aspose](https://releases.aspose.com/slides/python-net/).
 - **Временная лицензия**: Подать заявку на временную лицензию [здесь](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать**: Присоединяйтесь к форуму сообщества для вопросов и обсуждений по адресу [Форум Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

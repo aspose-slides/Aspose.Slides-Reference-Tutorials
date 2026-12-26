@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen und Anpassen von TreeMap-Diagrammen mit Aspose.Slides für Python
 
 ## Einführung
@@ -179,11 +174,3 @@ A5: Absolut! Verwenden Sie Schleifen, um mehrere Diagramme basierend auf dynamis
 ## Ressourcen
 - **Dokumentation:** Besuchen Sie die [Aspose.Slides Dokumentation](https://docs.aspose.com/slides/python/) für detaillierte Informationen zu allen Funktionen.
 - **Community-Forum:** Nehmen Sie an Diskussionen teil oder stellen Sie Fragen im [Aspose Community Forum](https://forum.aspose.com/c/slides/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

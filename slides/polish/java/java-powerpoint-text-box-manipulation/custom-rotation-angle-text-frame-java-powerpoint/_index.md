@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Niestandardowy kąt obrotu dla ramki tekstowej w programie Java PowerPoint
 
 ## Wstęp
@@ -72,11 +66,3 @@ Dostępna jest szczegółowa dokumentacja Aspose.Slides dla języka Java [Tutaj]
 Tak, Aspose.Slides jest rozwiązaniem zaprojektowanym tak, aby spełniać wymagania przedsiębiorstw w zakresie tworzenia i zarządzania prezentacjami PowerPoint.
 ### Jak uzyskać pomoc techniczną dotyczącą Aspose.Slides dla Java?
 Aby uzyskać pomoc techniczną i nawiązać kontakt ze społecznością, odwiedź stronę [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

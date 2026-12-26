@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment appliquer un dégradé de remplissage aux formes avec Aspose.Slides Java
 Créer des présentations visuellement attrayantes est essentiel, que vous présentiez une idée ou un travail. Pour sublimer vos diapositives PowerPoint, appliquez des dégradés aux formes. Dans ce tutoriel, nous allons découvrir comment utiliser la bibliothèque Aspose.Slides pour Java pour appliquer un dégradé saisissant à une ellipse dans une présentation PowerPoint.
 
@@ -168,11 +163,3 @@ A5 : Contactez-nous via le [Forum d'assistance Aspose](https://forum.aspose.com/
 - **Documentation:** En savoir plus sur les fonctionnalités d'Aspose.Slides sur [Documentation Aspose](https://reference.aspose.com/slides/java/).
 - **Télécharger:** Obtenez la dernière version à partir de [Communiqués](https://releases.aspose.com/slides/java/).
 - **Acheter une licence :** Achetez une licence pour une utilisation commerciale sur [Page d'achat d'Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

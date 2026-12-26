@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドの組織図
-
 
 ## Aspose.Slides を使用して Java スライドで組織図を作成する方法の紹介
 
@@ -111,11 +104,3 @@ Aspose.Slidesを使用すると、組織図を含むプレゼンテーション�
 ### 複数レベルにわたる複雑な組織構造を作成することは可能ですか?
 
 はい、Aspose.Slides では、組織図内に図形を追加して配置することで、複数階層の複雑な組織構造を作成できます。図形間の階層関係を定義して、希望する構造を表現できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

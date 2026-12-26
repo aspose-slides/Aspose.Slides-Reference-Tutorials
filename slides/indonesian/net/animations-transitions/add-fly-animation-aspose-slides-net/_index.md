@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menambahkan Efek Animasi 'Terbang' ke Paragraf Menggunakan Aspose.Slides .NET
 ## Perkenalan
 Membuat presentasi yang menarik sangat penting, baik saat Anda menyampaikan ide atau pidato utama. Salah satu cara untuk memikat audiens adalah dengan menggunakan animasi dinamis, seperti efek "Terbang" di PowerPoint. Tutorial ini memandu Anda menambahkan animasi ini ke paragraf tertentu dalam slide Anda menggunakan Aspose.Slides for .NET.
@@ -126,11 +121,3 @@ Untuk mengeksplorasi fitur Aspose.Slides lebih lanjut, pertimbangkan sumber daya
 - **Forum Dukungan**: [Ajukan Pertanyaan](https://forum.aspose.com/c/slides/11)
 
 Jelajahi sumber daya ini untuk memperdalam pemahaman Anda dan memaksimalkan potensi Aspose.Slides dalam proyek Anda. Selamat menganimasikan!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเรียนรู้ Aspose.Slides สำหรับ Java: การใช้งานการจัดการสไลด์
 
 ## การแนะนำ
@@ -33,7 +28,6 @@
 ### ไลบรารีและเวอร์ชันที่จำเป็น
 - **Aspose.Slides สำหรับ Java**: ให้แน่ใจว่าคุณมีเวอร์ชัน 25.4 ขึ้นไป และเข้ากันได้กับ JDK16
   
-
 ### ข้อกำหนดการตั้งค่าสภาพแวดล้อม
 - คุณควรติดตั้ง Java Development Kit (JDK) ไว้ในเครื่องของคุณ (ควรเป็น JDK16 เพื่อให้ตรงตามข้อกำหนดของไลบรารี)
 - Integrated Development Environment (IDE) เช่น IntelliJ IDEA หรือ Eclipse อาจเป็นประโยชน์ได้
@@ -193,12 +187,3 @@ Aspose.Slides สามารถใช้งานได้ในสถานก
 - [ดาวน์โหลด](https://releases.aspose.com/slides/java/)
 - [ซื้อใบอนุญาต](https://purchase.aspose.com/buy)
 - [ทดลองใช้งานฟรี](https://start.aspose.com/slides/java)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

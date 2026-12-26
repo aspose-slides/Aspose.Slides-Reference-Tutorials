@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulacja hiperłączami
-
 
 ## Wstęp:
 
@@ -35,11 +28,3 @@ Dowiedz się, jak dodawać hiperłącza do slajdów w programie PowerPoint za po
 Dowiedz się, jak skutecznie zarządzać hiperlinkami w prezentacjach, korzystając z Aspose.Slides dla .NET. Automatyzuj zadania, twórz interaktywne menu i zwiększaj zaangażowanie użytkowników.
 ### [Tworzenie zmiennych hiperłączy](./mutable-hyperlink/)
 Naucz się tworzyć zmienne hiperłącza za pomocą Aspose.Slides dla .NET. Przewodnik krok po kroku z kodem źródłowym dla dynamicznych prezentacji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

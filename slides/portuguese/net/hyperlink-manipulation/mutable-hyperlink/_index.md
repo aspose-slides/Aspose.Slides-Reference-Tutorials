@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criação de hiperlinks mutáveis no Aspose.Slides para .NET
-
 
 No mundo do desenvolvimento de software moderno, criar apresentações dinâmicas com hiperlinks interativos é crucial para engajar seu público. O Aspose.Slides para .NET é uma ferramenta poderosa que permite manipular e personalizar apresentações do PowerPoint, incluindo a criação de hiperlinks mutáveis. Neste guia passo a passo, mostraremos o processo de criação de hiperlinks mutáveis usando o Aspose.Slides para .NET. 
 
@@ -104,11 +97,3 @@ Com certeza. O Aspose.Slides para .NET oferece diversas opções para personaliz
 
 ### 5. O Aspose.Slides para .NET é adequado para criar conteúdo interativo de e-learning?
 Sim, o Aspose.Slides para .NET é uma ferramenta versátil que pode ser usada para criar conteúdo de e-learning interativo, incluindo hiperlinks, questionários e elementos multimídia.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

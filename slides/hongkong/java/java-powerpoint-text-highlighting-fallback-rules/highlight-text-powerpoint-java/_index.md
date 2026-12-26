@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PowerPoint 中反白顯示文本
 
 ## 介紹
@@ -70,11 +64,3 @@ Aspose.Slides for Java 是一個 Java API，它使開發人員能夠建立、修
 Aspose.Slides for Java 支援以各種格式儲存簡報，包括 PPTX、PPT、PDF 等。
 ### Aspose.Slides for Java 是否與 Java SE 開發工具包相容？
 是的，Aspose.Slides for Java 與 Java SE 開發工具包相容。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint PPT konvertálása TIFF formátumba jegyzetekkel az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -141,11 +136,3 @@ V: Igen, a hangjegyek elhelyezését és egyéb elrendezési beállításait a k
 - **Támogatási fórum:** [Aspose közösségi támogatás](https://forum.aspose.com/c/slides/11)
 
 Ezt az útmutatót követve jó úton haladsz a prezentációk hatékony kezeléséhez és terjesztéséhez az Aspose.Slides for .NET segítségével. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

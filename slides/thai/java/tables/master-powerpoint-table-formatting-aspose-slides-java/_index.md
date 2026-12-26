@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การจัดรูปแบบตาราง PowerPoint ด้วย Aspose.Slides Java: คู่มือฉบับสมบูรณ์
 
 ใช้ประโยชน์จากความสามารถของ Aspose.Slides สำหรับ Java เพื่อแยกและใช้รูปแบบตารางที่มีประสิทธิภาพในงานนำเสนอ PowerPoint ของคุณได้อย่างง่ายดาย คู่มือนี้ให้คำแนะนำที่ครอบคลุมเกี่ยวกับการดึงคุณสมบัติการจัดรูปแบบ เช่น รูปแบบการเติม เพื่อให้การนำเสนอของคุณสวยงามและเป็นมืออาชีพ
@@ -174,11 +169,3 @@ Aspose.Slides รองรับโครงสร้างตารางแบ
 - **ดาวน์โหลด**- [Aspose.Slides สำหรับการเปิดตัว Java](https://releases.aspose.com/slides/java/)
 - **ซื้อ**- [ซื้อ Aspose.Slides](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี**- [เริ่มต้นด้วยการทดลองใช้ฟรี](https://downloads.aspose.com/slides/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides में आकृति के लिए सीमा के साथ थंबनेल बनाना
 
 ## परिचय
@@ -68,11 +62,3 @@ Aspose.Slides for .NET, PowerPoint प्रस्तुतियों के �
 दौरा करना [Aspose.Slides फ़ोरम](https://forum.aspose.com/c/slides/11) समुदाय से जुड़ने और अनुभवी डेवलपर्स से सहायता लेने के लिए।
 ### क्या मैं Aspose.Slides के लिए अस्थायी लाइसेंस प्राप्त कर सकता हूँ?
 हां, आप अस्थायी लाइसेंस प्राप्त कर सकते हैं [यहाँ](https://purchase.aspose.com/temporary-license/) अल्पकालिक परियोजना आवश्यकताओं के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

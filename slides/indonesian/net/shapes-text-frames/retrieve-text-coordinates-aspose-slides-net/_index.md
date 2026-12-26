@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengambil Koordinat Bagian Teks Menggunakan Aspose.Slides .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -170,11 +165,3 @@ A5: Walaupun Aspose.Slides kuat, file yang sangat besar mungkin memerlukan tekni
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Mulailah menerapkan solusi ini dalam proyek Anda dan jelajahi potensi penuh Aspose.Slides untuk .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

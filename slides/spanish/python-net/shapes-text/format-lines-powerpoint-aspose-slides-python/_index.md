@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando el formato de línea en PowerPoint con Aspose.Slides para Python: una guía completa
 
 ## Introducción
@@ -209,11 +204,3 @@ Ya aprendiste a dar formato a las líneas de las diapositivas con Aspose.Slides 
 - **Comprar una licencia**:Para obtener todas las funciones, considere comprar una licencia a través de [Compra de Aspose](https://purchase.aspose.com/buy).
 - **Prueba gratuita**:Evaluar con licencia temporal disponible en [Licencia temporal](https://purchase.aspose.com/temporary-license/).
 - **Apoyo**:Acceda a la ayuda y el soporte de la comunidad a través de [Foro de Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

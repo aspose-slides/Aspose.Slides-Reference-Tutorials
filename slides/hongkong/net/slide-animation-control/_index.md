@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 幻燈片動畫控制
-
 
 ## 介紹：
 
@@ -44,11 +37,3 @@
 了解如何使用 Aspose.Slides for .NET 在投影片上重複動畫。本逐步指南提供了原始程式碼和清晰的說明，以程式設計方式為 PowerPoint 簡報添加迷人的動畫。
 ### [幻燈片上的倒帶動畫](./rewind-animation-on-slide/)
 了解如何使用 Aspose.Slides for .NET 在 PowerPoint 投影片上倒帶動畫。請按照本逐步指南和完整的原始程式碼範例來動態增強您的簡報。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tùy chỉnh màu điểm dữ liệu biểu đồ trong PowerPoint với Aspose.Slides
 
 Aspose.Slides for .NET cung cấp các khả năng mạnh mẽ để tạo và thao tác các bài thuyết trình PowerPoint theo chương trình. Ví dụ này minh họa cách tạo bài thuyết trình bằng biểu đồ, sửa đổi màu của điểm dữ liệu và lưu kết quả dưới dạng tệp PowerPoint. Bằng cách tùy chỉnh từng điểm dữ liệu, bạn có thể làm nổi bật thông tin cụ thể trong biểu đồ của mình để tạo các bài thuyết trình có tác động hơn.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/charts/change-color-of-categories" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Hướng dẫn cài đặt
 
 1. Cài đặt Aspose.Slides cho .NET bằng một trong các phương pháp sau:
@@ -54,11 +43,3 @@ Aspose.Slides for .NET cung cấp các khả năng mạnh mẽ để tạo và t
 
 - [Aspose.Slides cho Tài liệu .NET](https://docs.aspose.com/slides/net/)
 - [Tài liệu tham khảo API Aspose.Slides cho .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

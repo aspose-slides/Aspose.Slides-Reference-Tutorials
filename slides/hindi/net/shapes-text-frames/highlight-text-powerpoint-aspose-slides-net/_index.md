@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके PowerPoint में टेक्स्ट को हाइलाइट कैसे करें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -139,11 +134,3 @@ textFrame.HighlightText("title", new Color(173, 216, 230)); // हल्का �
 - **मुफ्त परीक्षण**: यहां से डाउनलोड करके सुविधाओं को आज़माएं [रिलीज साइट](https://releases.aspose.com/slides/net/).
 - **अस्थायी लाइसेंस**: एक अस्थायी लाइसेंस प्राप्त करें [यहाँ](https://purchase.aspose.com/temporary-license/).
 - **सहायता**: पर चर्चा में शामिल हों [Aspose फ़ोरम](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

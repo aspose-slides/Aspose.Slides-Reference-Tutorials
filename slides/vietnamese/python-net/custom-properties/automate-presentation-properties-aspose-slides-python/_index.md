@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động hóa các thuộc tính trình bày với Aspose.Slides trong Python
 
 ## Giới thiệu
@@ -156,11 +151,3 @@ A: Mặc dù không được đề cập ở đây, các mô-đun xử lý đa l
 - **Diễn đàn hỗ trợ**: [Hỗ trợ cộng đồng Aspose](https://forum.aspose.com/c/slides/11)
 
 Bằng cách làm theo hướng dẫn toàn diện này, bạn có thể quản lý và tự động hóa việc cập nhật các thuộc tính trình bày một cách hiệu quả bằng Aspose.Slides for Python. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में गुणों को संशोधित करने तक पहुँच
-
 
 ## जावा स्लाइड्स में एक्सेस संशोधित गुण का परिचय
 
@@ -125,11 +118,3 @@ Aspose.Slides for Java एक व्यावसायिक लाइब्र�
 ### मैं अधिक दस्तावेज और उदाहरण कहां पा सकता हूं?
 
 आप Aspose.Slides for Java के लिए विस्तृत दस्तावेज़ और कोड उदाहरण यहां पा सकते हैं [यहाँ](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

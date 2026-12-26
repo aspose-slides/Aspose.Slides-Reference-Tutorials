@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создавайте и настраивайте круговые диаграммы в PowerPoint с помощью Aspose.Slides для Java
 
 ## Введение
@@ -189,11 +184,3 @@ A3: Оптимизируйте обработку данных и рассмот
 
 **В4: Можно ли экспортировать круговые диаграммы в другие форматы?**
 О4: Да, Aspose.Slides поддерживает экспорт диаграмм в различные форматы изображений и документов для более широкой совместимости.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mért licencelés Java Slides-ben
-
 
 ## Bevezetés a mért licencelésbe az Aspose.Slides Java-ban
 
@@ -115,12 +108,3 @@ Ha túllépi a mért limitet, lehet, hogy frissítenie kell a licencét, vagy se
 ### Szükségem van internetkapcsolatra a mért licenceléshez?
 
 Igen, internetkapcsolat szükséges a mért licencek beállításához és érvényesítéséhez.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

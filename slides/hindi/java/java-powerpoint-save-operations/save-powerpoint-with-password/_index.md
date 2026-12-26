@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पासवर्ड के साथ पावरपॉइंट सहेजें
 
 ## परिचय
@@ -75,11 +69,3 @@ Aspose.Slides विभिन्न PowerPoint प्रारूपों क�
 हां, आप Aspose से एक निःशुल्क परीक्षण डाउनलोड कर सकते हैं [वेबसाइट](https://releases.aspose.com/).
 ### मैं Aspose.Slides के लिए तकनीकी सहायता कैसे प्राप्त कर सकता हूं?
 आप समुदाय और Aspose समर्थन कर्मचारियों से तकनीकी सहायता के लिए Aspose.Slides फोरम पर जा सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

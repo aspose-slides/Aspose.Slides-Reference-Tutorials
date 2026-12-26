@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Propojení tvarů pomocí webů připojení v PowerPointu
 
 ## Zavedení
@@ -78,11 +72,3 @@ Ano, podporu můžete získat na komunitních fórech Aspose. [zde](https://foru
 Ano, dočasné licence jsou k dispozici pro účely testování a hodnocení. Můžete si jednu pořídit. [zde](https://purchase.aspose.com/temporary-license/).
 ### Kde si mohu zakoupit licenci pro Aspose.Slides pro Javu?
 Licenci si můžete zakoupit na webových stránkách Aspose [zde](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

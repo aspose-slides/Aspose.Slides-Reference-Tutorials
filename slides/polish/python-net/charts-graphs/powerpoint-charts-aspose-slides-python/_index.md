@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zautomatyzuj tworzenie wykresów PowerPoint za pomocą Aspose.Slides dla Pythona — przewodnik krok po kroku
 
 Automatyzacja tworzenia wykresów w programie PowerPoint może znacznie zwiększyć wizualny wpływ prezentacji, oszczędzając jednocześnie czas na ręcznych zadaniach wizualizacji danych. Ten kompleksowy przewodnik koncentruje się na używaniu Aspose.Slides dla Pythona do tworzenia i dostosowywania wykresów w prezentacjach PowerPoint, co jest idealne dla programistów, którzy chcą usprawnić swój przepływ pracy.
@@ -185,11 +180,3 @@ Nauczyłeś się, jak inicjować prezentację PowerPoint, dodawać i formatować
 - [Pobierz Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - [Kup licencję](https://purchase.aspose.com/buy)
 - [Bezpłatna wersja próbna](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

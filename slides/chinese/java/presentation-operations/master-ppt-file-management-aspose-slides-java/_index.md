@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 掌握 PPT 文件管理
 
 在当今的数字时代，演示文稿对于专业和学术交流都至关重要。高效管理这些文件至关重要，尤其要确保其安全性和最佳性能。“Aspose.Slides for Java”是一款功能强大的工具，可让您轻松创建、操作和保护演示文稿文件。
@@ -187,11 +182,3 @@ class Feature4 {
 - [Aspose.Slides文档](https://docs.aspose.com/slides/java/)
 - [社区论坛](https://forum.aspose.com/c/slides/)
 - [API 参考](https://apireference.aspose.com/slides/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

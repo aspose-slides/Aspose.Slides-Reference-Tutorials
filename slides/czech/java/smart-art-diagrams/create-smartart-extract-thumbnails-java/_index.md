@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvořit SmartArt a extrahovat miniatury pomocí Aspose.Slides v Javě
 
 Vytváření vizuálně poutavých prezentací je klíčové, ať už připravujete obchodní zprávu nebo vzdělávací prezentaci. Jedním ze způsobů, jak vylepšit své prezentace, je použití obrázků SmartArt k efektivnímu sdělení informací. Tento tutoriál vás provede vytvořením tvaru SmartArt v prezentaci a extrakcí miniatury z jeho podřízené poznámky pomocí Aspose.Slides pro Javu.
@@ -166,11 +161,3 @@ Doporučujeme vám experimentovat s těmito možnostmi a objevit, jak mohou nejl
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Experimentujte s Aspose.Slides pro Javu a odemkněte plný potenciál svých prezentací!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

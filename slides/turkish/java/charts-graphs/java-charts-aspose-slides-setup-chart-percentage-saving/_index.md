@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Kullanarak Java Sunularında Grafikler Oluşturun ve Özelleştirin
 
 ## giriiş
@@ -211,11 +206,3 @@ public void savePresentation(Presentation presentation, String outputPath) {
 - **Bellek Yönetimi**: Bertaraf etmek `Presentation` Kaynakları serbest bırakmak için nesneleri derhal serbest bırakın.
 - **Grafik Yüklemesini Optimize Et**: Mümkünse yalnızca gerekli grafik öğelerini belleğe yükleyin.
 - **Toplu İşleme**: Birden fazla sunumu işlerken, kaynak tüketimini etkili bir şekilde yönetmek için bunları gruplar halinde ele almayı düşünün.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

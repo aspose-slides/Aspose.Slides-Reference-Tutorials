@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bezproblemowa konwersja PDF do PPTX z wykrywaniem tabeli przy użyciu Aspose.Slides dla Java
 
 ## Wstęp
@@ -185,11 +180,3 @@ Oczywiście! Aspose.Slides for Java można używać po stronie serwera do przetw
 - **Forum wsparcia**: [Wsparcie Aspose](https://forum.aspose.com/c/slides/11)
 
 Rozpocznij przygodę ze sztuką konwersji plików PDF dzięki Aspose.Slides for Java i odkryj pełny potencjał swoich dokumentów w prezentacjach PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

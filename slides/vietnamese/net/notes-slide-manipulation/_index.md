@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ghi chú Thao tác Slide
 
 ## Giới thiệu
@@ -47,11 +41,3 @@ Tìm hiểu cách tùy chỉnh tiêu đề và chân trang trong slide ghi chú 
 Tìm hiểu cách xóa ghi chú khỏi một slide cụ thể trong bản trình bày PowerPoint bằng Aspose.Slides for .NET. Làm theo hướng dẫn từng bước của chúng tôi với mã nguồn đầy đủ để thao tác dễ dàng các slide của bạn theo chương trình.
 ### [Xóa Ghi chú khỏi Tất cả các Trang chiếu](./remove-notes-from-all-slides/)
 Tìm hiểu cách xóa ghi chú khỏi tất cả các slide trong bài thuyết trình PowerPoint của bạn bằng Aspose.Slides for .NET. Thực hiện theo hướng dẫn từng bước này với các ví dụ về mã nguồn đầy đủ để dễ dàng đạt được mục tiêu của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

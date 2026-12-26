@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mendapatkan Rentang Grafik di Slide Java
-
 
 ## Pengenalan Chart Get Range di Java Slides
 
@@ -106,12 +99,3 @@ Ya, Anda dapat menyesuaikan tampilan grafik, seperti mengubah warna, font, dan g
 ### Di mana saya dapat menemukan lebih banyak sumber daya dan dokumentasi untuk Aspose.Slides untuk Java?
 
 Anda dapat menemukan dokumentasi dan sumber daya lengkap untuk Aspose.Slides untuk Java di situs: [Dokumentasi Aspose.Slides untuk Java](https://reference.aspose.com/slides/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

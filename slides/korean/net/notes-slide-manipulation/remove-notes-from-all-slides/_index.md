@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 모든 슬라이드에서 메모 제거
-
 
 PowerPoint 프레젠테이션을 사용하는 .NET 개발자라면 프레젠테이션의 모든 슬라이드에서 노트를 제거해야 할 때가 있을 수 있습니다. 이는 슬라이드를 정리하고 청중에게 불필요한 추가 정보를 제거할 때 유용합니다. 이 단계별 가이드에서는 Aspose.Slides for .NET을 사용하여 이 작업을 효율적으로 수행하는 방법을 안내합니다.
 
@@ -105,11 +98,3 @@ Aspose.Slides for .NET은 무료 라이브러리가 아닙니다. 가격 및 라
 ### 5. Aspose.Slides for .NET은 최신 PowerPoint 형식을 지원합니까?
 
 네, Aspose.Slides for .NET은 최신 버전을 포함한 다양한 PowerPoint 형식을 지원합니다. 자세한 내용은 설명서를 참조하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

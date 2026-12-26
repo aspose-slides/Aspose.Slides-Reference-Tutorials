@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Clonazione di forme in PowerPoint con Aspose.Slides per .NET: guida per sviluppatori
 
 ## Introduzione
@@ -193,11 +188,3 @@ Per ulteriori letture e risorse:
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Ora che hai acquisito queste conoscenze, inizia subito a clonare le forme nelle tue presentazioni PowerPoint come un professionista!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

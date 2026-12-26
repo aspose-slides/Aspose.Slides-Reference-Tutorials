@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเพิ่มรูปร่างวงรีลงในสไลด์ PowerPoint โดยใช้ Aspose.Slides ใน Python
 
 ## การแนะนำ
@@ -136,11 +131,3 @@ def add_ellipse_to_slide():
 - **ฟอรั่มสนับสนุน**- [เข้าร่วมชุมชน](https://forum.aspose.com/c/slides/11)
 
 เริ่มปรับปรุงการนำเสนอของคุณตั้งแต่วันนี้ด้วยการนำ Aspose.Slides มาใช้ในเวิร์กโฟลว์ของคุณ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

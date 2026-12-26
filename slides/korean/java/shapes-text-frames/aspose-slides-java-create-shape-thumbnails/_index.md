@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용하여 Java로 모양 썸네일을 만드는 방법: 단계별 가이드
 
 PowerPoint 슬라이드를 시각적으로 표현하면 프레젠테이션의 접근성과 사용성을 향상시킬 수 있으며, 특히 썸네일이나 미리보기가 필요할 때 더욱 그렇습니다. 이 튜토리얼에서는 강력한 Aspose.Slides for Java 라이브러리를 사용하여 PowerPoint 슬라이드 내 도형의 모양을 썸네일 이미지로 생성하는 방법을 살펴봅니다.
@@ -164,11 +159,3 @@ Aspose.Slides를 사용할 때 최적의 성능을 위해 다음 사항을 고�
 - [무료 체험 정보](https://releases.aspose.com/slides/java/)
 - [임시 면허 세부 정보](https://purchase.aspose.com/temporary-license/)
 - [Aspose.Slides 지원 포럼](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε και να αποκτήσετε πρόσβαση στο SmartArt σε Java χρησιμοποιώντας το Aspose.Slides
 
 ## Εισαγωγή
@@ -205,11 +200,3 @@ public class CreateAndAccessSmartArt {
    - Είναι μια ισχυρή βιβλιοθήκη για τη διαχείριση αρχείων παρουσιάσεων σε Java.
 2. **Πώς μπορώ να εγκαταστήσω το Aspose.Slides;**
    - Ακολουθήστε τα βήματα εγκατάστασης χρησιμοποιώντας Maven, Gradle ή απευθείας λήψη όπως περιγράφεται παραπάνω.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

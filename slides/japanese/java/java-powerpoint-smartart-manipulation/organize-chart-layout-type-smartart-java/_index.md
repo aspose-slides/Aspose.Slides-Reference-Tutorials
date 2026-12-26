@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaを使用してSmartArtのグラフレイアウトタイプを整理する
 
 ## 導入
@@ -63,11 +57,3 @@ Javaを使ってSmartArtのグラフレイアウトの種類を整理すれば�
 はい、購入を決定する前に、Aspose.Slides の無料試用版にアクセスして機能を調べることができます。
 ### Aspose.Slides 関連のクエリのサポートはどこで受けられますか?
 Aspose.Slidesに関するご質問やサポートについては、サポートフォーラムをご覧ください。 [ここ](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

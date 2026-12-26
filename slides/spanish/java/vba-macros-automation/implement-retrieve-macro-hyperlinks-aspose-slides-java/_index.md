@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo implementar y recuperar hipervínculos de macros en Aspose.Slides para Java
 
 En la era moderna de las presentaciones digitales, añadir elementos dinámicos como hipervínculos de macros puede transformar tus diapositivas en herramientas interactivas. Esta guía completa te guiará en la implementación y recuperación de la funcionalidad de hipervínculos de macros con Aspose.Slides para Java, una potente biblioteca que enriquece tus presentaciones.
@@ -170,11 +165,3 @@ En este tutorial, exploramos cómo agregar y recuperar hipervínculos de macros 
 - **Opciones de compra**:Explora las opciones de compra aquí: [Compra de Aspose](https://purchase.aspose.com/buy)
 - **Prueba gratuita y licencia temporal**: Comience una prueba gratuita u obtenga una licencia temporal en: [Pruebas gratuitas](https://releases.aspose.com/slides/java/) | [Licencias temporales](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**Únase al foro de la comunidad para obtener ayuda: [Foro de Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

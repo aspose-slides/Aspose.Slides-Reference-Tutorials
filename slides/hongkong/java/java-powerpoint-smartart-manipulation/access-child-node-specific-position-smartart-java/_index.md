@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 存取 SmartArt 中特定位置的子節點
 
 ## 介紹
@@ -106,11 +100,3 @@ Aspose.Slides 支援各種 SmartArt 佈局，例如清單、流程、循環、�
 您可以從 [Aspose 社群論壇](https://forum.aspose.com/c/slides/11) 或參考廣泛的 [文件](https://reference。aspose.com/slides/java/).
 ### 我可以購買 Aspose.Slides for Java 的完整授權嗎？
 是的，您可以從 [購買頁面](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

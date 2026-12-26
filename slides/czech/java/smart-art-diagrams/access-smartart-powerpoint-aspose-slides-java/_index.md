@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Přístup k objektům SmartArt a manipulace s nimi v PowerPointu pomocí Aspose.Slides pro Javu
 
 ## Zavedení
@@ -180,11 +175,3 @@ Pro hlubší pochopení si můžete prohlédnout další funkce Aspose.Slides p�
 - Dokumentace: [Referenční příručka k rozhraní Aspose.Slides pro Java API](https://reference.aspose.com/slides/java/)
 - Stáhnout: [Nejnovější verze ke stažení](https://releases.aspose.com/slides/java/)
 - Nákup: [Získejte licenci](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

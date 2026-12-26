@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como implementar texto de rodapé em apresentações usando Aspose.Slides para Java
 
 No competitivo ambiente de negócios atual, criar apresentações profissionais é crucial. Um rodapé personalizado pode aprimorar sua apresentação, fornecendo informações de contato ou notas da sessão. Se você usa Java para automatizar esse processo com o Aspose.Slides, configurar rodapés nunca foi tão fácil. Este tutorial guiará você pela implementação da funcionalidade "Definir Texto do Rodapé" no Aspose.Slides para Java.
@@ -184,11 +179,3 @@ A5: Explore o abrangente [Documentação do Aspose.Slides](https://reference.asp
 - **Fórum de Suporte**: [Suporte à Comunidade Aspose](https://forum.aspose.com/c/slides/11)
 
 Agora que você já tem esse conhecimento, por que não começar a configurar os rodapés da sua apresentação hoje mesmo? Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

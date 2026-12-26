@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Modyfikowanie kształtów programu PowerPoint za pomocą Aspose.Slides dla języka Python: kompleksowy przewodnik
 
 ## Wstęp
@@ -141,11 +136,3 @@ Eksperymentuj dalej, eksperymentując z różnymi kształtami i dostosowaniami l
 - **Wsparcie**: [Fora Aspose](https://forum.aspose.com/c/slides/11)
 
 Rozpocznij przygodę ze sztuką prowadzenia prezentacji w programie PowerPoint za pomocą Aspose.Slides i języka Python już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

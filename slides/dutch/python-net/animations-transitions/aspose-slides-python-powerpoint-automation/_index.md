@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatiseer PowerPoint-animaties met Aspose.Slides voor Python: eenvoudig laden en extraheren
 
 ## Invoering
@@ -154,11 +149,3 @@ Overweeg om deze functionaliteit verder te integreren met andere tools of API's 
 - **Documentatie**: Voor gedetailleerde API-referenties, bezoek [Aspose-documentatie](https://reference.aspose.com/slides/python-net/).
 - **Download**: Ontvang uw gratis proefperiode op [Releases Aspose Slides Python Net](https://releases.aspose.com/slides/python-net/).
 - **Aankoop en licenties**: Om een tijdelijke licentie te kopen of te verkrijgen, navigeert u naar de [Aspose Winkel](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

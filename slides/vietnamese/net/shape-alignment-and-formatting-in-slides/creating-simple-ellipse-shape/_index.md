@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hình elip dễ dàng với Aspose.Slides .NET
 
 ## Giới thiệu
@@ -73,11 +67,3 @@ Ghé thăm [tài liệu](https://reference.aspose.com/slides/net/) để có hư
 Theo dõi [liên kết giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) để yêu cầu cấp giấy phép tạm thời cho mục đích thử nghiệm.
 ### Bạn cần trợ giúp hoặc có câu hỏi cụ thể?
 Ghé thăm [Diễn đàn hỗ trợ Aspose.Slides](https://forum.aspose.com/c/slides/11) để nhận được sự giúp đỡ từ cộng đồng và các chuyên gia.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

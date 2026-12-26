@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách lấy thư mục phông chữ trong Aspose.Slides cho .NET: Hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -155,11 +150,3 @@ Tại sao không thử áp dụng những giải pháp này vào dự án thuy�
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Bằng cách làm theo hướng dẫn này, giờ đây bạn đã có thể quản lý thư mục phông chữ bằng Aspose.Slides cho .NET một cách hiệu quả. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

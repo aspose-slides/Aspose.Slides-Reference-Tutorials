@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides का उपयोग करके .NET में स्लाइड्स को क्लोन कैसे करें: एक संपूर्ण गाइड
 
 ## परिचय
@@ -169,11 +164,3 @@ using (Presentation srcPres = new Presentation(dataDir + "/CloneAtEndOfAnotherSp
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
 
 .NET के लिए Aspose.Slides का लाभ उठाकर, आप अपनी प्रस्तुति क्षमताओं को महत्वपूर्ण रूप से बढ़ा सकते हैं और वर्कफ़्लो को सुव्यवस्थित कर सकते हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Přizpůsobení odrážek v slidech pomocí Aspose.Slides .NET
 
 ## Zavedení
@@ -208,11 +203,3 @@ Jste připraveni to vyzkoušet? Implementujte toto řešení ve svém dalším p
 - **Dokumentace:** [Referenční příručka k Aspose.Slides .NET](https://reference.aspose.com/slides/net/)
 - **Stáhnout:** [Vydání Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Nákup:** [Nákupní stránka Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

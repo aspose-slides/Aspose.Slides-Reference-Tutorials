@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw opcje niestandardowe legendy w slajdach Java
-
 
 ## Wprowadzenie do ustawiania niestandardowych opcji legendy w slajdach Java
 
@@ -139,11 +132,3 @@ Możesz dostosować rozmiar legendy za pomocą `setWidth` I `setHeight` metody o
 ## Czy mogę dostosować inne atrybuty legendy?
 
 Tak, możesz dostosować różne atrybuty legendy, takie jak styl czcionki, obramowanie, kolor tła i inne. Zapoznaj się z dokumentacją Aspose.Slides, aby uzyskać szczegółowe informacje na temat dalszego dostosowywania legend.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

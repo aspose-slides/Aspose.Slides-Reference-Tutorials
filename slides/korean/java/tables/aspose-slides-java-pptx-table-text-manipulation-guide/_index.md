@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides: PowerPoint 프레젠테이션에서 PPTX 테이블 및 텍스트 조작 마스터하기
 
 다음을 사용하여 PowerPoint 작업을 손쉽게 자동화하세요. **Java용 Aspose.Slides** PPTX 파일 내에서 표와 텍스트를 조작하는 방법을 알려드립니다. 이 튜토리얼에서는 프레젠테이션 초기화, 슬라이드 접근, 표 추가 및 사용자 지정, 셀 텍스트 조작, 행과 열 복제, 그리고 변경 사항을 효율적으로 저장하는 방법을 안내합니다.
@@ -216,11 +211,3 @@ Java용 Aspose.Slides는 다양한 실제 응용 프로그램을 제공합니다
 - "자바용 Aspose.Slides"
 - "PPTX 테이블 조작"
 - "Java를 이용한 PowerPoint 자동화"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

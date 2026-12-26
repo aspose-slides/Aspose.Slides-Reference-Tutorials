@@ -52,11 +52,6 @@ url: /ar/java/animations-transitions/master-slide-transitions-aspose-slides-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # انتقالات الشرائح الرئيسية في Java باستخدام Aspose.Slides
 
 **الفئة**: الرسوم المتحركة والانتقالات  
@@ -178,12 +173,3 @@ presentation.save(outputDir + "/SetTransitionEffects_out.pptx");
 - [إنشاء Powerpoint ديناميكي Java – دليل أنواع الرسوم المتحركة Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [aspose slides maven - إتقان الرسوم المتحركة المتقدمة للشرائح في Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [إنشاء عرض تقديمي برمجيًا في Java - أتمتة انتقالات PowerPoint باستخدام Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

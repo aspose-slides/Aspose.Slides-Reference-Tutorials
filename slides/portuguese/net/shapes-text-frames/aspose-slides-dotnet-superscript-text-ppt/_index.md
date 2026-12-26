@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como adicionar texto sobrescrito no PowerPoint usando Aspose.Slides para .NET
 
 ## Introdução
@@ -170,11 +165,3 @@ Sim, você também pode implementar texto subscrito, estilos em negrito ou itál
 - **Teste grátis**: Teste os recursos gratuitamente usando a versão de teste disponível em [Lançamentos](https://releases.aspose.com/slides/net/).
 - **Licença Temporária**: Solicite acesso temporário se necessário em [Licença Temporária Aspose](https://purchase.aspose.com/temporary-license/).
 - **Apoiar**: Participe de discussões e busque ajuda no [Fórum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

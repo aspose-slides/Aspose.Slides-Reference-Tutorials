@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python ile PowerPoint Not Slaytlarını Özelleştirin
 
 ## giriiş
@@ -193,11 +188,3 @@ Sunumlarınızı bir üst seviyeye taşımaya hazır mısınız? Bu çözümleri
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for Python ile daha profesyonel ve özelleştirilmiş sunumlar oluşturma yolculuğunuza çıkın. Mutlu kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

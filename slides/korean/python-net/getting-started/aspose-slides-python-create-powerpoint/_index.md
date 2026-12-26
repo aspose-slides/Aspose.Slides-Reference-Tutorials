@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint 프레젠테이션을 만들고 저장하는 방법
 
 오늘날처럼 빠르게 변화하는 비즈니스 환경에서 전문적인 프레젠테이션을 빠르게 만드는 것은 매우 중요합니다. 프레젠테이션을 준비하든 보고서를 작성하든, 이 과정을 자동화하면 시간을 절약하고 일관성을 유지할 수 있습니다. 이 튜토리얼에서는 "Aspose.Slides for Python"을 사용하여 타원 모양의 파워포인트 프레젠테이션을 만들고 손쉽게 저장하는 방법을 안내합니다.
@@ -147,11 +142,3 @@ Aspose.Slides는 다양한 시나리오에서 사용할 수 있습니다.
 - [라이센스 구매](https://purchase.aspose.com/buy)
 - [무료 체험판 및 임시 라이센스](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

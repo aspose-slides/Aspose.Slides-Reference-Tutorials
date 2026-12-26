@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeeldingen toevoegen in tabelcellen in Java PowerPoint
 
 ## Invoering
@@ -112,11 +106,3 @@ Aspose.Slides ondersteunt verschillende afbeeldingsformaten, waaronder JPEG, PNG
 U kunt verwijzen naar de [documentatie](https://reference.aspose.com/slides/java/) voor meer gedetailleerde informatie en voorbeelden.
 ### Hoe kan ik Aspose.Slides voor Java kopen?
 Je kunt het kopen bij de [Aspose-website](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

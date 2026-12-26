@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java: تنسيق خلايا الجدول الرئيسي في PowerPoint
 
 ## كيفية ضبط ارتفاع الخط ومحاذاة النص والنوع الرأسي لخلايا الجدول باستخدام Aspose.Slides لـ Java
@@ -213,11 +208,3 @@ someTable.setTextFormat(textFrameFormat); // تطبيق هذا التنسيق د
 
 1. **كيف يمكنني تغيير حجم الخط لجميع النصوص في خلية الجدول؟**
    - يستخدم `PortionFormat.setFontHeight()` لتعيين ارتفاع الخط المطلوب عبر جميع الخلايا.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

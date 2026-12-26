@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak označit tvary jako dekorativní v Aspose.Slides pro Python: Komplexní průvodce
 
 uspěchaném světě prezentací je klíčové mít kontrolu nad každým detailem. Ať už připravujete snímky pro konferenci nebo týmovou schůzku, vizuálně atraktivní obsah může mít zásadní význam. Jednou často přehlíženou, ale účinnou funkcí v designu prezentací je označení určitých tvarů jako dekorativních. Tento tutoriál vás provede používáním Aspose.Slides pro Python k bezproblémovému vytváření a označování tvarů jako dekorativních, čímž vylepšíte estetiku snímků, aniž byste změnili jejich základní funkčnost.
@@ -138,11 +133,3 @@ Naučili jste se, jak používat Aspose.Slides pro Python k přidávání a ozna
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Tento tutoriál si kladl za cíl poskytnout komplexní pochopení označování tvarů jako dekorativních pomocí Aspose.Slides pro Python. Vyzkoušejte si to a uvidíte, jak to může vylepšit vaše prezentační návrhy!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

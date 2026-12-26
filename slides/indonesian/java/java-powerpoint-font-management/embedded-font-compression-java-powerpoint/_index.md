@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kompresi Font Tertanam di PowerPoint Java
 
 ## Perkenalan
@@ -72,11 +66,3 @@ Ya, Anda dapat mengakses uji coba gratis Aspose.Slides dari situs web yang dised
 Tentu saja! Anda dapat mencari dukungan dari komunitas Aspose.Slides melalui situs web khusus [forum](https://forum.aspose.com/c/slides/11) atau pertimbangkan untuk memperoleh lisensi sementara untuk bantuan prioritas.
 ### Bagaimana cara membeli versi berlisensi Aspose.Slides untuk Java?
 Anda dapat membeli versi berlisensi Aspose.Slides untuk Java dari situs web menggunakan tautan yang disediakan [tautan pembelian](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

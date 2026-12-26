@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak modyfikować oś kategorii wykresu w programie PowerPoint za pomocą Aspose.Slides .NET
 
 ## Wstęp
@@ -111,11 +106,3 @@ Na koniec zapisz prezentację ze zmodyfikowanym wykresem w nowym pliku.
     // Zapisz zaktualizowaną prezentację
     presentation.Save(dataDir + "/ChangeChartCategoryAxis_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

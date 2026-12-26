@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando la gestión de encabezados y pies de página en PowerPoint con Aspose.Slides para Python
 
 En la era digital actual, crear presentaciones profesionales es crucial. Ya sea que esté preparando una presentación comercial o impartiendo una conferencia educativa, es esencial contar con diapositivas impecables con encabezados y pies de página adecuados. Este tutorial le guiará en el uso de Aspose.Slides para Python para administrar encabezados y pies de página en diapositivas de notas de PowerPoint de forma eficiente.
@@ -180,11 +175,3 @@ Intenta implementar estas técnicas de gestión de encabezados y pies de página
 - **Documentación:** [Referencia de la API de Python de Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - **Descargar biblioteca:** [Descargas de Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **Licencia de compra:** [Comprar Aspose.Slides](https://purchase.aspose.com/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak manipulować właściwościami czcionek programu PowerPoint za pomocą Aspose.Slides .NET
 
 ## Wstęp
@@ -163,11 +158,3 @@ Eksperymentuj z różnymi stylami czcionek i kolorami, aby znaleźć rozwiązani
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
 
 Wykorzystaj potencjał Aspose.Slides dla platformy .NET i przenieś swoje umiejętności prezentacyjne na wyższy poziom!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

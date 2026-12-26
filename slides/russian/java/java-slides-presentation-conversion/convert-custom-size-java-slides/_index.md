@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертировать с пользовательским размером в Java Slides
-
 
 ## Введение в преобразование с использованием нестандартного размера в Java Slides
 
@@ -145,11 +138,3 @@ finally
 ### Где я могу найти более подробную информацию об Aspose.Slides для Java?
 
 Подробную документацию и дополнительную информацию об Aspose.Slides для Java можно найти в документации: [Справочник API Aspose.Slides для Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

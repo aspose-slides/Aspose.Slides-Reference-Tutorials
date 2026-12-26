@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 以编程方式创建 PowerPoint 演示文稿
 
 ## 介绍
@@ -182,11 +177,3 @@ Aspose.Slides for Java 可以应用于多种场景：
 - **免费试用：** 使用以下功能进行实验 [免费试用](https://releases。aspose.com/slides/java/).
 - **临时执照：** 申请临时驾照 [Aspose 临时许可证页面](https://purchase。aspose.com/temporary-license/).
 - **支持：** 加入讨论或寻求帮助 [Aspose 论坛](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

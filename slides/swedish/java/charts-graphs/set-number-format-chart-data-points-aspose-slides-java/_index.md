@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här ställer du in talformat i diagramdatapunkter med Aspose.Slides för Java
 
 Har du svårt att formatera datapunkter i diagram med Java? Oavsett om du förbereder presentationer eller behöver exakta talformat, kommer den här handledningen att guida dig genom att konfigurera och anpassa dina diagramdatapunkter med Aspose.Slides. 
@@ -215,11 +210,3 @@ Redo att dyka djupare? Kolla in fler resurser:
 - [Supportforum](https://forum.aspose.com/c/slides/11)
 
 Vi hoppas att den här guiden har varit till hjälp. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zidentyfikować połączone komórki w tabelach programu PowerPoint za pomocą Aspose.Slides Java
 
 ## Wstęp
@@ -196,11 +191,3 @@ Skoncentruj się na efektywnym zarządzaniu pamięcią i uprość logikę kodu, 
 - **Bezpłatna wersja próbna**:Rozpocznij od bezpłatnego okresu próbnego, aby ocenić funkcje w [Aspose Bezpłatna wersja próbna](https://releases.aspose.com/slides/java/).
 - **Licencja tymczasowa**:Poproś o tymczasową licencję na rozszerzoną ocenę od [Licencja tymczasowa Aspose](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie**:Dołącz do dyskusji społeczności lub poszukaj pomocy na [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

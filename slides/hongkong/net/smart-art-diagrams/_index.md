@@ -5,11 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint SmartArt 和圖表教學（適用於 Aspose.Slides .NET）
 
 透過我們為 .NET 開發人員提供的全面的 Aspose.Slides 教程掌握 SmartArt 和圖表創建。這些逐步指南示範如何建立各種 SmartArt 類型、自訂節點和連接、實作組織結構圖以及編寫複雜的視覺層次結構。每個教學課程都提供了使用不同圖表佈局的實用 C# 程式碼範例，幫助您建立具有清晰、專業的視覺關係和流程的簡報，以增強資訊清晰度。
@@ -86,11 +81,3 @@
 - [下載 Aspose.Slides for Net](https://releases.aspose.com/slides/net/)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

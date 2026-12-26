@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí práce s PowerPointem v .NET pomocí Aspose.Slides
 
 ## Zavedení
@@ -202,11 +197,3 @@ A2: Ano, Aspose.Slides podporuje širokou škálu formátů souborů PowerPointu
 
 **Q3: Jaké jsou některé běžné případy použití Aspose.Slides v .NET?**
 A3: Mezi běžné případy použití patří automatizace generování sestav, vytváření šablon prezentací, aktualizace snímků daty z databází a vylepšení prezentací pomocí grafiky SmartArt a dalších vizuálních prvků.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

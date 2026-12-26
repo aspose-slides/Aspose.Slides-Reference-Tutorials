@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nieuwe mogelijkheden ontsluiten met Aspose.Slides voor Java-zelfstudies
 
 Bent u klaar om uw Java Slides-presentaties naar een hoger niveau te tillen? Aspose.Slides voor Java biedt een schat aan extra tools en functies waarmee u uw dia's kunt omtoveren tot boeiende meesterwerken. In dit artikel verkennen we de diverse tools en technieken die Aspose.Slides voor Java biedt, waarmee u presentaties kunt maken die een blijvende indruk achterlaten.
@@ -56,11 +50,3 @@ Leer hoe u PowerPoint-presentaties opent in Java met Aspose.Slides voor Java. St
 Leer hoe u uw PDF-documenten kunt beveiligen met toegangsrechten in Java Slides met Aspose.Slides. Deze stapsgewijze handleiding behandelt wachtwoordbeveiliging en meer.
 ### [Verifieer presentatie zonder laden in Java Slides](./verify-presentation-without-loading-in-java-slides/)
 Leer hoe u presentaties kunt verifiëren zonder ze te laden in Java Slides met Aspose.Slides voor Java. Zorg efficiënt voor bestandsintegriteit met deze stapsgewijze handleiding.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

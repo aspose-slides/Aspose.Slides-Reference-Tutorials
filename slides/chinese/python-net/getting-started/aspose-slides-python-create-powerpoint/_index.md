@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 创建和保存 PowerPoint 演示文稿
 
 在当今快节奏的商业环境中，快速创建专业的演示文稿至关重要。无论您是在准备演示文稿还是编写报告，自动化此流程都能节省时间并确保一致性。本教程将指导您使用“Aspose.Slides for Python”创建椭圆形的 PowerPoint 演示文稿并轻松保存。
@@ -147,11 +142,3 @@ Aspose.Slides 可用于各种场景：
 - [购买许可证](https://purchase.aspose.com/buy)
 - [免费试用和临时许可证](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

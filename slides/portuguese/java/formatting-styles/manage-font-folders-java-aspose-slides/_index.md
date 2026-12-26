@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine o gerenciamento de fontes em Java usando Aspose.Slides
 
 ## Introdução
@@ -183,11 +178,3 @@ R5: Ele não gerencia contratos de licença para fontes; garanta a conformidade 
 ## Recursos
 - **Documentação**: [Referência Java do Aspose.Slides](https://reference.aspose.com/slides/java/)
 - **Download**: [Últimos lançamentos](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

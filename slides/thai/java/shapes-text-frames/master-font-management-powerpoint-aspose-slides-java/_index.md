@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การจัดการแบบอักษรใน PowerPoint โดยใช้ Aspose.Slides Java
 
 การจัดการแบบอักษรอย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญเมื่อต้องสร้างงานนำเสนอที่มีความสอดคล้องและดูเป็นมืออาชีพ โดยเฉพาะอย่างยิ่งหากคุณต้องการให้เอกสารของคุณดูสม่ำเสมอบนแพลตฟอร์มและอุปกรณ์ต่างๆ บทช่วยสอนนี้ให้คำแนะนำที่ครอบคลุมเกี่ยวกับวิธีการโหลด แสดง และฝังแบบอักษรในงานนำเสนอ PowerPoint โดยใช้ Aspose.Slides สำหรับ Java
@@ -180,11 +175,3 @@ public class AddEmbeddedFonts {
    - ขนาดไฟล์อาจเพิ่มขึ้น ดังนั้นให้ฝังเฉพาะอักขระและแบบอักษรที่จำเป็นเท่านั้น
 5. **เป็นไปได้ไหมที่จะทำการจัดการแบบอักษรอัตโนมัติในงานนำเสนอหลาย ๆ รายการ?**
    - ใช่ โดยการรวมโค้ดนี้เข้าในสคริปต์หรือแอปพลิเคชันการประมวลผลแบบแบตช์
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

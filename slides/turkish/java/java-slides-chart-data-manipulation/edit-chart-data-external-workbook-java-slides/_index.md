@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Harici Çalışma Kitabındaki Grafik Verilerini Düzenleme
-
 
 ## Java Slaytlarında Harici Çalışma Kitabında Grafik Verilerini Düzenlemeye Giriş
 
@@ -111,11 +104,3 @@ Uygun Aspose.Cells sınıflarını ve bu formattaki verileri okumak ve yazmak i�
 ### Bu süreci birden fazla sunum için nasıl otomatikleştirebilirim?
 
 Birden fazla sunumu işlemek için bir döngü oluşturabilir, her birini yükleyebilir, istediğiniz değişiklikleri yapabilir ve değiştirilen sunumları tek tek kaydedebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

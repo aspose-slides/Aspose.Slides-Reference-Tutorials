@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint のジオメトリ図形からセグメントを削除する
 
 ## 導入
@@ -79,11 +73,3 @@ Aspose.Slides for Java は、PowerPoint プレゼンテーションをプログ�
 はい、すべての機能を使用するにはライセンスが必要です。ご購入いただけます。 [ここ](https://purchase.aspose.com/buy) または一時ライセンスを取得する [ここ](https://purchase。aspose.com/temporary-license/).
 ### Aspose.Slides for Java に関する詳細なドキュメントはどこで入手できますか?
 包括的なドキュメントが利用可能 [ここ](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

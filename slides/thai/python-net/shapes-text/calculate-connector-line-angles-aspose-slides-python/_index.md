@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # คำนวณมุมของเส้นเชื่อมต่อใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Python
 ## การแนะนำ
 คุณเคยเผชิญกับความท้าทายในการกำหนดมุมที่แม่นยำของเส้นเชื่อมต่อในงานนำเสนอ PowerPoint หรือไม่ ไม่ว่าคุณจะกำลังออกแบบสไลด์อัตโนมัติหรือสร้างงานนำเสนอแบบไดนามิก การคำนวณมุมเหล่านี้อย่างแม่นยำอาจเป็นเรื่องท้าทายหากไม่มีเครื่องมือที่เหมาะสม **Aspose.Slides สำหรับ Python**—ไลบรารีที่แข็งแกร่งที่ทำให้กระบวนการนี้ง่ายขึ้นอย่างง่ายดาย
@@ -155,11 +150,3 @@ def connector_line_angle():
    - บทช่วยสอนนี้มุ่งเน้นที่เส้นและตัวเชื่อมต่อ รูปร่างอื่นอาจต้องใช้วิธีการที่แตกต่างกัน
 4. **ฉันจะรวมสิ่งนี้เข้ากับระบบอื่นได้อย่างไร?**
    - ใช้ไลบรารี Python เช่น `requests` หรือ `smtplib` เพื่อแบ่งปันข้อมูลที่คำนวณกับแอปพลิเคชันภายนอก
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

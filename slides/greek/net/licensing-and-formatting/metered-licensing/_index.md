@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρήση αδειοδότησης με μετρητή
-
 
 ## Εισαγωγή
 
@@ -122,11 +115,3 @@ Console.WriteLine("Amount Consumed After: " + amountAfter.ToString());
 
 ### Υπάρχει κάποιο φόρουμ για υποστήριξη και συζητήσεις σχετικά με το Aspose.Slides;
 Ναι, μπορείτε να βρείτε υποστήριξη και να συμμετάσχετε σε συζητήσεις στο φόρουμ Aspose.Slides στη διεύθυνση [αυτός ο σύνδεσμος](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

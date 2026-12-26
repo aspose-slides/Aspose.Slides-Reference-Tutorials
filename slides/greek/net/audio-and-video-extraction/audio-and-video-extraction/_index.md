@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξοικείωση με την εξαγωγή ήχου και βίντεο με το Aspose.Slides για .NET
-
 
 ## Εισαγωγή
 
@@ -143,12 +136,3 @@ foreach (ISlide slide in pres.Slides)
 
 ### Ποιες άλλες εργασίες μπορώ να εκτελέσω με το Aspose.Slides για .NET;
 Το Aspose.Slides για .NET παρέχει ένα ευρύ φάσμα λειτουργιών, όπως δημιουργία, τροποποίηση και μετατροπή παρουσιάσεων PowerPoint. Μπορείτε να εξερευνήσετε την τεκμηρίωση για περισσότερες λεπτομέρειες: [Aspose.Slides για τεκμηρίωση .NET](https://reference.aspose.com/slides/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

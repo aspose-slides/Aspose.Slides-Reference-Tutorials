@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přidat vlastní vlastnosti do souborů PowerPointu pomocí Aspose.Slides v Pythonu
 ## Zavedení
 Správa prezentací v PowerPointu, které vyžadují podrobná, přizpůsobená metadata – například podrobnosti o autorství nebo sledování verzí – může být náročná. **Aspose.Slides pro Python** zjednodušuje to tím, že umožňuje bezproblémové přidávání vlastních vlastností dokumentů do souborů PowerPoint. Využitím této výkonné knihovny můžete snadno automatizovat a přizpůsobovat úlohy správy prezentací.
@@ -122,11 +117,3 @@ Doporučujeme vám, abyste tato řešení zkusili implementovat ve svém další
 - [Bezplatná zkušební verze](https://releases.aspose.com/slides/python-net/)
 - [Získání dočasné licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

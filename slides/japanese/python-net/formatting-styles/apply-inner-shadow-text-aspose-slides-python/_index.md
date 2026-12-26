@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用して PowerPoint のテキストに内側の影効果を適用する方法
 
 ## 導入
@@ -143,11 +138,3 @@ Aspose.Slides の機能をさらに詳しく調べるには、ライブラリで
 - **無料トライアル**ダウンロードして無料トライアルをお試しください [Aspose リリース](https://releases.aspose.com/slides/python-net/)
 
 これで知識が身についたので、Aspose.Slides for Python を試して、魅力的な PowerPoint プレゼンテーションを作成してみましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

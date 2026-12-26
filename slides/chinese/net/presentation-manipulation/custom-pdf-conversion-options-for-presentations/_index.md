@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 演示文稿的自定义 PDF 转换选项
-
 
 在文档管理和操作领域，Aspose.Slides for .NET 是一款功能强大的演示文稿处理工具，脱颖而出。它允许您将演示文稿转换为各种格式，包括 PDF，并具有高度的自定义功能。在本分步教程中，我们将探索如何使用 Aspose.Slides for .NET 执行自定义 PDF 转换。那就拿起您的编程工具，开始吧！
 
@@ -102,11 +95,3 @@ using (Presentation pres = new Presentation(dataDir + "ConvertToPDF.pptx"))
 对于任何技术或使用相关的问题，您可以访问 Aspose 社区论坛寻求支持 [这里](https://forum。aspose.com/).
 
 现在您已经掌握了执行自定义 PDF 转换的知识，请继续使用 Aspose.Slides for .NET 开启文档管理的新可能性！ 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

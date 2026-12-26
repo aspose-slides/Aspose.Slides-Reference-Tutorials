@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Расширенные свойства абзацев и шрифтов в Java PowerPoint
 
 ## Введение
@@ -43,11 +37,3 @@
 Узнайте, как получить прямоугольник части в PowerPoint с помощью Aspose.Slides для Java с помощью этого подробного пошагового руководства. Идеально подходит для разработчиков Java.
 ### [Визуализация с резервным шрифтом в Java PowerPoint](./render-with-fallback-font-java-powerpoint/)
 Узнайте, как визуализировать текст с резервными шрифтами в презентациях Java PowerPoint с помощью Aspose.Slides. Следуйте этому пошаговому руководству для беспроблемной реализации.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

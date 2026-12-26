@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lisensi di Aspose.Slides
-
 
 Dalam dunia pengembangan .NET, Aspose.Slides adalah pustaka yang kuat dan serbaguna yang memungkinkan Anda bekerja dengan file Microsoft PowerPoint secara terprogram. Baik Anda perlu membuat, memanipulasi, atau mengonversi presentasi PowerPoint, Aspose.Slides siap membantu Anda. Untuk memanfaatkan kemampuannya sepenuhnya, Anda perlu memahami pentingnya lisensi. Dalam panduan langkah demi langkah ini, kami akan membahas cara melisensikan Aspose.Slides untuk .NET dan memastikan bahwa aplikasi Anda siap untuk bekerja dengan lancar.
 
@@ -100,11 +93,3 @@ Ya, Anda dapat mengakses dokumentasi dan sumber daya untuk Aspose.Slides untuk .
 
 ### Dukungan apa saja yang tersedia untuk Aspose.Slides bagi pengguna .NET?
 Aspose menyediakan forum komunitas tempat Anda dapat mencari dukungan dan berinteraksi dengan pengguna Aspose lainnya. Anda dapat mengakses forum di [https://forum.aspose.com/](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

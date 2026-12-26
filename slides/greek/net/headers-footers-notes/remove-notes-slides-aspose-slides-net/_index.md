@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να αφαιρέσετε σημειώσεις από όλες τις διαφάνειες χρησιμοποιώντας το Aspose.Slides .NET
 
 ## Εισαγωγή
@@ -173,11 +168,3 @@ presentation.Save(outputDirectory + "RemoveNotesFromAllSlides_out.pptx", SaveFor
 - **Αγορά**Για εμπορική άδεια, επισκεφθείτε τη διεύθυνση [Σελίδα Αγοράς Aspose](https://purchase.aspose.com/buy).
 - **Δωρεάν δοκιμή**: Ξεκινήστε με μια δοκιμή για να αξιολογήσετε τα χαρακτηριστικά στο [Εκδόσεις Aspose Slides](https://releases.aspose.com/slides/net/).
 - **Προσωρινή Άδεια**Αποκτήστε μια δωρεάν προσωρινή άδεια από [Σελίδα Προσωρινής Άδειας Χρήσης Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

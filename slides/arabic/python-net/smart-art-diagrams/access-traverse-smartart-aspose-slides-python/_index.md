@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # الوصول إلى SmartArt والتنقل فيه في PowerPoint باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -164,11 +159,3 @@ for node in smart.all_nodes:
 - **منتدى الدعم**: [منتدى دعم Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 نأمل أن يُمكّنك هذا الدليل من الاستفادة القصوى من إمكانات Aspose.Slides في مشاريع بايثون الخاصة بك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

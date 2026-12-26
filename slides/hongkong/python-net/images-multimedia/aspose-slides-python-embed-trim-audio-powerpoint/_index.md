@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 在 PowerPoint 中嵌入和修剪音頻
 
 ## 介紹
@@ -149,11 +144,3 @@ current_pres = slides.Presentation()
   - 臨時執照： [臨時許可證頁面](https://purchase.aspose.com/temporary-license/)
 
 立即開始使用 Aspose.Slides Python 建立動態、多媒體豐富的簡報！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer un graphique à secteurs dans PowerPoint avec Aspose.Slides pour Python
 
 Créer des graphiques attrayants, comme le graphique en secteurs, peut considérablement améliorer vos présentations PowerPoint en rendant les informations complexes plus lisibles. Ce tutoriel vous guide dans la création d'un graphique en secteurs avec Aspose.Slides pour Python.
@@ -152,11 +147,3 @@ R : Oui, parcourez vos ensembles de données et utilisez le `add_chart` méthode
 - **Télécharger**: Obtenez la dernière version à partir de [Communiqués](https://releases.aspose.com/slides/python-net/).
 - **Achat et essai gratuit**:Accédez aux options de licence sur [Achat Aspose](https://purchase.aspose.com/buy) ou essayez un [Essai gratuit](https://releases.aspose.com/slides/python-net/).
 - **Soutien**:Rejoignez la discussion sur [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

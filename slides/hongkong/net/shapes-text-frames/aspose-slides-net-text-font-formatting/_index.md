@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 掌握簡報中的文字和字體格式
 
 在當今數位時代，創建具有視覺吸引力的簡報至關重要——無論是商務會議、教育講座還是個人專案。有效的簡報設計通常取決於在矩形或圓形等形狀內格式化文字的能力。本教程將指導您使用 **Aspose.Slides for .NET** 使用自訂文字和字體樣式來提升您的投影片。
@@ -204,11 +199,3 @@ using (Presentation pres = new Presentation())
 - [購買許可證](https://purchase.aspose.com/buy)
 - [免費試用版](https://releases.aspose.com/slides/net/)
 - [臨時執照申請](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@ weight: 3
 url: "/net/slide-management/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint Slide Management Tutorials for Aspose.Slides .NET
 
 Master slide manipulation with our detailed Aspose.Slides .NET tutorials. These step-by-step guides demonstrate how to create new slides, copy slides between presentations, manage slide layout and master slides, and organize your PowerPoint presentations programmatically. Each tutorial includes working C# code examples, implementation notes, and best practices to help you build applications that efficiently manage multi-slide presentations with clean, maintainable code.
@@ -74,11 +69,3 @@ Learn how to remove slides from PowerPoint presentations programmatically using 
 - [Download Aspose.Slides for Net](https://releases.aspose.com/slides/net/)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

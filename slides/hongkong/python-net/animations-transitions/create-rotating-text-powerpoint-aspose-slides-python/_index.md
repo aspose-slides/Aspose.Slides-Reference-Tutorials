@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 在 PowerPoint 中建立旋轉文本
 
 ## 介紹
@@ -163,11 +158,3 @@ A：使用 `text_frame。paragraphs.add_empty_paragraph()`.
 - **支援論壇：** [Aspose 論壇](https://forum.aspose.com/c/slides/11)
 
 利用這些資源來加深您對 Aspose.Slides for Python 的理解和掌握。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

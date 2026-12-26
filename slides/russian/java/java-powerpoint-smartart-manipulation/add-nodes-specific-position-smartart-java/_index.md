@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление узлов в определенное положение в SmartArt с помощью Java
 
 ## Введение
@@ -78,11 +72,3 @@ Aspose.Slides поддерживает различные форматы PowerPo
 Да, Aspose.Slides предоставляет библиотеки для нескольких языков программирования, включая .NET и Python.
 ### Существует ли пробная версия Aspose.Slides?
 Да, вы можете загрузить бесплатную пробную версию с сайта [здесь](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

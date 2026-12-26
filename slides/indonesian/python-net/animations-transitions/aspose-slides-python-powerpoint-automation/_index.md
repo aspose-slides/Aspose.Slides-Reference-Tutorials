@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Otomatiskan Animasi PowerPoint dengan Aspose.Slides untuk Python: Muat dan Ekstrak dengan Mudah
 
 ## Perkenalan
@@ -154,11 +149,3 @@ Untuk eksplorasi lebih lanjut, pertimbangkan untuk mengintegrasikan fungsionalit
 - **Dokumentasi**:Untuk referensi API terperinci, kunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/).
 - **Unduh**:Dapatkan uji coba gratis Anda di [Merilis Aspose Slides Python Net](https://releases.aspose.com/slides/python-net/).
 - **Pembelian dan Lisensi**:Untuk membeli atau memperoleh lisensi sementara, navigasikan ke [Toko Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

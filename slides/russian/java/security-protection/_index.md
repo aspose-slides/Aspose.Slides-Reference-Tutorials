@@ -5,11 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по безопасности и защите PowerPoint для Aspose.Slides Java
 
 Научитесь защищать документы PowerPoint с помощью наших всеобъемлющих учебных пособий по безопасности Aspose.Slides для разработчиков Java. Эти подробные руководства показывают, как реализовать защиту паролем, применять цифровые подписи, управлять шифрованием документов и контролировать разрешения на редактирование программным способом. Каждое учебное пособие содержит рабочие примеры кода Java для распространенных сценариев безопасности, помогая вам создавать приложения, которые поддерживают конфиденциальность и целостность данных, поддерживая при этом надлежащую совместную работу над содержимым презентации.
@@ -50,11 +45,3 @@
 - [Загрузить Aspose.Slides для Java](https://releases.aspose.com/slides/java/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

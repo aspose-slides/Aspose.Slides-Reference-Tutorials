@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie zarządzania właściwościami dokumentu za pomocą Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -161,11 +156,3 @@ A5: Odwiedź [Forum Aspose](https://forum.aspose.com/c/slides/11) o wsparcie spo
 - **Licencja tymczasowa:** [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 
 Rozpocznij już dziś przygodę z Aspose.Slides for Python i zrewolucjonizuj sposób obsługi prezentacji PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

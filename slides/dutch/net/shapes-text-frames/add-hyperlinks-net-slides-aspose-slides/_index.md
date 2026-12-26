@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hyperlinks toevoegen aan tekst in .NET-dia's met Aspose.Slides voor verbeterde interactiviteit
 
 ## Invoering
@@ -153,11 +148,3 @@ A: Controleer de URL en zorg ervoor dat deze correct is opgemaakt. Controleer in
 - **Steun:** [Word lid van het Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Met deze uitgebreide gids bent u goed toegerust om effectief hyperlinks toe te voegen, waardoor uw presentaties dynamischer en gebruiksvriendelijker worden. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

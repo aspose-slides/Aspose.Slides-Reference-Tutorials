@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET ile PowerPoint Slayt Küçük Resimlerini Kolayca Oluşturun
 
 ## giriiş
@@ -173,11 +168,3 @@ C5: Evet, deneme süresinin ötesinde tüm özelliklere erişim için geçerli b
 - **Satın almak**: Lisanslama ihtiyaçlarınız için şu adresi ziyaret edin: [Aspose Satın Alma](https://purchase.aspose.com/buy).
 - **Ücretsiz Deneme ve Geçici Lisans**: Deneme seçeneklerini keşfedin [Aspose Sürümleri](https://releases.aspose.com/slides/net/) ve geçici bir lisans almak için [Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/).
 - **Destek**: Sorularınız için şuraya gidin: [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

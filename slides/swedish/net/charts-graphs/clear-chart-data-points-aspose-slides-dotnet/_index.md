@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Rensa datapunkter för diagramserier i PowerPoint med Aspose.Slides för .NET
 
 ## Introduktion
@@ -153,11 +148,3 @@ Redo att omsätta denna kunskap i praktiken? Försök att implementera lösninge
 - **Gratis provperiod**Börja med en gratis provperiod för att utforska grundläggande funktioner.
 - **Tillfällig licens**Lås upp alla funktioner tillfälligt via detta [länk](https://purchase.aspose.com/temporary-license/).
 - **Stöd**Gå med i gemenskapen och få hjälp med deras [supportforum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

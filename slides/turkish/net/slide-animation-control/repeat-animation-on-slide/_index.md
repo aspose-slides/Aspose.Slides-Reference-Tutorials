@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides .NET ile PowerPoint Animasyonlarında Ustalaşma
 
 ## giriiş
@@ -74,11 +68,3 @@ Keşfedin [belgeleme](https://reference.aspose.com/slides/net/) Kapsamlı örnek
 Ziyaret etmek [Burada](https://purchase.aspose.com/temporary-license/) Geçici lisans alma hakkında bilgi için.
 ### Yardıma mı ihtiyacınız var veya daha fazla sorunuz mu var?
 Aspose.Slides topluluğuyla etkileşim kurun [destek forumu](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

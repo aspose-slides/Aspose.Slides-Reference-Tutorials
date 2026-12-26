@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PowerPoint 中建立格式化矩形
 
 ## 介紹
@@ -99,11 +93,3 @@ Aspose.Slides for Java 是一個函式庫，可讓開發人員以程式設計方
 是的，處理 `Presentation` 物件有助於釋放資源並避免記憶體洩漏。
 ### 在哪裡可以找到 Aspose.Slides for Java 的文檔？
 文件可用 [這裡](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

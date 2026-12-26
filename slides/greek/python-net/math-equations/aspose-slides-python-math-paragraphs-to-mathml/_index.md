@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξαγωγή Μαθηματικών Παραγράφων σε MathML χρησιμοποιώντας το Aspose.Slides σε Python: Ένας Πλήρης Οδηγός
 
 ## Εισαγωγή
@@ -40,7 +35,6 @@
 - Ένα συμβατό IDE ή πρόγραμμα επεξεργασίας κειμένου (π.χ., VSCode, PyCharm).
 - Βασικές γνώσεις προγραμματισμού σε Python.
   
-
 ## Ρύθμιση του Aspose.Slides για Python
 
 Για να ξεκινήσετε με το Aspose.Slides για Python, ακολουθήστε αυτά τα απλά βήματα.
@@ -138,11 +132,3 @@ math_paragraph.add(
 # Γράψτε την έξοδο σε ένα αρχείο MathML
 with open("YOUR_OUTPUT_DIRECTORY/mathml.xml\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

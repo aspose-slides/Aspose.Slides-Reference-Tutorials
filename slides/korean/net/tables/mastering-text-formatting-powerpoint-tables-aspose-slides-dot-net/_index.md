@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint 표의 텍스트 서식 마스터하기
 
 ## 소개
@@ -167,11 +162,3 @@ Aspose.Slides의 더 많은 기능을 알아보려면 포괄적인 설명서를 
 - **임시 면허**: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 
 Aspose.Slides로 전문적인 프레젠테이션 디자인을 향한 첫걸음을 내딛고 PowerPoint 슬라이드를 새로운 차원으로 끌어올리세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

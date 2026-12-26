@@ -5,11 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Изображения PowerPoint и мультимедийные руководства для Aspose.Slides Python
 
 Наши руководства по изображениям и мультимедиа демонстрируют, как улучшить презентации PowerPoint с помощью Aspose.Slides в Python. Эти пошаговые руководства охватывают вставку и форматирование изображений, добавление аудио- и видеоконтента, управление сжатием мультимедиа и программный контроль параметров воспроизведения. Каждое руководство включает полные примеры кода Python для распространенных сценариев интеграции мультимедиа, помогая вам создавать увлекательные презентации, которые эффективно сочетают визуальные элементы с богатым мультимедиаконтентом.
@@ -122,11 +117,3 @@
 - [Загрузить Aspose.Slides для Python-net](https://releases.aspose.com/slides/python-net/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

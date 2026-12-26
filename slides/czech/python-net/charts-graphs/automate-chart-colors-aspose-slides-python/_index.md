@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizujte barvy řad grafů v PowerPointu pomocí Aspose.Slides pro Python
 
 ## Zavedení
@@ -194,11 +189,3 @@ A4: Použijte smyčku k dynamickému přidávání řad a aplikování barev pom
 
 **Q5: Co když data mého grafu pocházejí z externího zdroje, jako je databáze?**
 A5: Integrace Aspose.Slides s databázovými konektory Pythonu (např. SQLAlchemy, PyODBC) pro načítání a vkládání dat přímo do grafů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

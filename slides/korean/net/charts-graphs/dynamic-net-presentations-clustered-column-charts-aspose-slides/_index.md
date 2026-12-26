@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용하여 .NET에서 클러스터형 막대형 차트로 동적 프레젠테이션 만들기
 
 ## 소개
@@ -192,11 +187,3 @@ Aspose.Slides를 사용할 때 최적의 성능을 얻으려면:
    - 설치 섹션에 자세히 설명된 대로 NuGet 패키지 관리자나 .NET CLI를 사용하여 프로젝트에 패키지를 추가합니다.
 3. **Aspose.Slides를 상업용으로 사용할 수 있나요?**
    - 네, 상업적 사용을 위한 라이센스를 구매할 수 있습니다. [Aspose 구매 페이지](https://purchase.aspose.com/slide).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

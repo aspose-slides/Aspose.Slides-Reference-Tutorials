@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sparåtgärder i Java PowerPoint
-
 
 ## Introduktion
 
@@ -40,11 +33,3 @@ Lär dig hur du sparar PowerPoint-presentationer till filer programmatiskt med A
 Lär dig hur du sparar PowerPoint-presentationer till en ström med Aspose.Slides för Java. Följ vår steg-för-steg-guide för sömlös integration.
 ### [Spara PowerPoint med lösenord](./save-powerpoint-with-password/)
 Lär dig hur du lägger till lösenordsskydd till PowerPoint-presentationer med Aspose.Slides för Java. Skydda dina bilder enkelt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

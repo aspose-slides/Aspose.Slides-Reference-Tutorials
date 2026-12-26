@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 删除 Java Slides 中未使用的布局母版
-
 
 ## Java Slides 中移除未使用的布局母版的介绍
 
@@ -131,11 +124,3 @@ System.out.println("Layout slides number in result presentation = " + pres.getLa
 ### 在哪里可以访问本文中使用的源代码？
 
 您可以在每步提供的代码片段中找到本文使用的源代码。只需将代码复制粘贴到您的 Java 项目中，即可实现从演示文稿中删除未使用的布局母版。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

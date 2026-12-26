@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python で PowerPoint のグラフ作成とカスタマイズをマスターする
 
 ## 導入
@@ -207,11 +202,3 @@ def set_chart_markers_with_images():
 - 「PowerPoint グラフのカスタマイズ」
 - 「Python を使用して PowerPoint でグラフを作成する」
 - 「Python プレゼンテーションの強化」
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # แปลง PowerPoint เป็น TIFF ขาวดำโดยใช้ Aspose.Slides สำหรับ Python: คู่มือฉบับสมบูรณ์
 ## การแนะนำ
 กำลังประสบปัญหาในการแปลงงานนำเสนอ PowerPoint ที่มีสีสันเป็นภาพ TIFF ขาวดำหรือไม่ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ไลบรารี Aspose.Slides ที่ทรงพลังสำหรับ Python ไม่ว่าเป้าหมายของคุณคือการประหยัดพื้นที่จัดเก็บหรือตอบสนองความต้องการด้านการพิมพ์เฉพาะ คุณลักษณะนี้จะช่วยเปลี่ยนเกมได้
@@ -104,11 +99,3 @@ presentation.save(output_directory + "BlackWhite_out.tiff", [2], slides.export.S
 - **ใบอนุญาตชั่วคราว:** [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน:** [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11)
 พร้อมที่จะเริ่มกระบวนการแปลงของคุณหรือยัง ลองใช้โซลูชันนี้วันนี้และสัมผัสถึงประโยชน์ด้วยตัวคุณเอง!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

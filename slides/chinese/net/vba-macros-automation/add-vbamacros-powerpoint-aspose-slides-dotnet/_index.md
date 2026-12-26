@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides .NET 将 VBA 宏添加到 PowerPoint：分步指南
 
 ## 介绍
@@ -170,11 +165,3 @@ presentation.Save(dataDir + "AddVBAMacros_out.pptm", SaveFormat.Pptm);
 - [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 
 本指南将帮助您使用 Aspose.Slides for .NET 将 VBA 宏有效地集成到 PowerPoint 演示文稿中。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

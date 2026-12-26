@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanuj eksportowanie SVG za pomocą Aspose.Slides dla .NET: przewodnik po formatowaniu kształtów i tekstu
 
 ## Wstęp
@@ -177,11 +172,3 @@ A: Uważaj na brakujące czcionki i upewnij się, że wszystkie zasoby (obrazy i
 - **Wsparcie:** [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Rozpocznij przygodę z formatem SVG dzięki Aspose.Slides już dziś i popraw jakość swoich projektów prezentacji!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

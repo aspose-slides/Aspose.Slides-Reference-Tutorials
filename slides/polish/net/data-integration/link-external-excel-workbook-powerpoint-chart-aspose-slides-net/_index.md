@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak połączyć zewnętrzny skoroszyt programu Excel z wykresem programu PowerPoint za pomocą Aspose.Slides .NET
 
 ## Wstęp
@@ -173,11 +168,3 @@ A4: Typowe problemy obejmują błędy ścieżki pliku lub brak aktualizacji dany
 
 **P5: Jak radzić sobie z dużymi plikami programu Excel zawierającymi wiele zestawów danych powiązanych z prezentacją?**
 A5: Aby zoptymalizować wydajność, rozważ podzielenie obszernych zestawów danych na kilka skoroszytów i do każdego wykresu dołącz tylko niezbędne arkusze.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

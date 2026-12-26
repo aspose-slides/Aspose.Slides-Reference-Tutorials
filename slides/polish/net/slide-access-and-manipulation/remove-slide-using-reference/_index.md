@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usuń slajd za pomocą odniesienia
-
 
 Jako doświadczony autor tekstów SEO, jestem tutaj, aby zapewnić Ci kompleksowy przewodnik na temat używania Aspose.Slides dla .NET do usuwania slajdów z prezentacji PowerPoint. W tym samouczku krok po kroku podzielimy proces na łatwe do opanowania kroki, zapewniając, że będziesz mógł je łatwo śledzić. Więc zaczynajmy!
 
@@ -109,11 +102,3 @@ Jeśli napotkasz jakiekolwiek problemy lub będziesz mieć pytania, możesz zwr�
 
 ### Czy mogę cofnąć usunięcie slajdu korzystając z Aspose.Slides dla .NET?
 Po usunięciu slajdu nie można go łatwo cofnąć. Zaleca się zachowanie kopii zapasowych prezentacji przed wprowadzeniem takich zmian.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

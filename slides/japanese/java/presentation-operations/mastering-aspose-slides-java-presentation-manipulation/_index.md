@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint プレゼンテーション操作のための Aspose.Slides Java のマスター
 
 Aspose.Slides for Java のパワーを、PowerPoint プレゼンテーションの自動化と操作に活かしましょう。この包括的なチュートリアルでは、プレゼンテーションの読み込み、スライドの図形へのアクセス、図形の方向の計算といった基本的な操作を解説します。
@@ -199,11 +194,3 @@ A5: 一度に 1 枚のスライドを処理し、ファイル ハンドルなど
 - **サポート：** [Asposeフォーラム](https://forum.aspose.com/c/slides/)
 
 効率的な PowerPoint 操作のために Aspose.Slides Java を習得する旅に出ましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 幻灯片中的箱线图
-
 
 ## Aspose.Slides for Java 中的箱线图简介
 
@@ -156,11 +149,3 @@ finally
 ### QuartileMethodType.Exclusive 是什么意思？
 
 这 `QuartileMethodType.Exclusive` 此设置指定四分位数计算应使用排他法。您可以根据数据和需求选择不同的四分位数计算方法。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

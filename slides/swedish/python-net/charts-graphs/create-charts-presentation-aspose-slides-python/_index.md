@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa och formatera diagram i PowerPoint-presentationer med hjälp av Aspose.Slides för Python
 
 ## Introduktion
@@ -211,11 +206,3 @@ Att använda Aspose.Slides för att lägga till och formatera diagram i presenta
 3. **Projektpresentationer:** Använd diagram för att effektivt illustrera projektets framsteg och resultat.
 
 Genom att följa den här guiden kan du använda Aspose.Slides för Python för att skapa slagkraftiga presentationer som sticker ut.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

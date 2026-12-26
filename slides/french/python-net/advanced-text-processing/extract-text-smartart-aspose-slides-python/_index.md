@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser Aspose.Slides pour Python : extraire du texte de SmartArt
 
 Exploitez la puissance d'Aspose.Slides pour Python pour extraire facilement du texte des graphiques SmartArt dans vos présentations PowerPoint. Ce guide complet vous guidera dans la mise en œuvre efficace de cette fonctionnalité, garantissant ainsi des projets performants et professionnels.
@@ -146,11 +141,3 @@ Vous maîtrisez désormais l'extraction de texte à partir de nœuds SmartArt da
    - Visitez le [Documentation Aspose](https://reference.aspose.com/slides/python-net/) pour des guides détaillés et des exemples.
 
 Lancez-vous dès aujourd'hui dans votre voyage avec Aspose.Slides pour Python et transformez la façon dont vous gérez les présentations PowerPoint par programmation !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

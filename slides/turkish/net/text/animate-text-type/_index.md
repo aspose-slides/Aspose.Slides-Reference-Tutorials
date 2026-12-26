@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET ile PowerPoint'te Harfe Göre Metni Canlandırın
 
 Aspose.Slides for .NET, PowerPoint sunumlarında programatik olarak gelişmiş animasyonlar oluşturmak için güçlü yetenekler sunar. Bu örnek, her harfin görünümü arasında özelleştirilebilir zamanlama ile metni harf harf ortaya çıkaran metin animasyonlarının nasıl oluşturulacağını gösterir.
@@ -19,11 +13,6 @@ Bu yaklaşımla, metnin dinamik olarak göründüğü, izleyicilerinizin dikkati
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/animate-text-type" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Kurulum Talimatları
 
 1. NuGet Paket Yöneticisi aracılığıyla .NET için Aspose.Slides'ı yükleyin:
@@ -42,11 +31,3 @@ Bu yaklaşımla, metnin dinamik olarak göründüğü, izleyicilerinizin dikkati
 
 - [Aspose.Slides .NET Belgeleri için](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides for .NET API Referansı](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

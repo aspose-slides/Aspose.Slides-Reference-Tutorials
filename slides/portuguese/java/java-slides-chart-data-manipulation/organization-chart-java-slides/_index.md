@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Organograma em Slides Java
-
 
 ## Introdução à criação de um organograma em slides Java usando Aspose.Slides
 
@@ -111,11 +104,3 @@ Você pode exportar a apresentação contendo o organograma para vários formato
 ### É possível criar estruturas organizacionais complexas com múltiplos níveis?
 
 Sim, o Aspose.Slides permite criar estruturas organizacionais complexas com vários níveis, adicionando e organizando formas dentro do organograma. Você pode definir relações hierárquicas entre as formas para representar a estrutura desejada.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

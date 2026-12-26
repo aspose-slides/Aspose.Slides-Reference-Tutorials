@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET için Aspose.Slides ile Grafik Renklendirme
-
 
 Bu adım adım kılavuzda, .NET için Aspose.Slides kullanarak bir grafikteki veri noktalarına renk ekleme sürecinde size yol göstereceğiz. Aspose.Slides, .NET uygulamalarında PowerPoint sunumlarıyla çalışmak için güçlü bir kütüphanedir. Bir grafikteki veri noktalarına renk eklemek, sunumlarınızı görsel olarak daha çekici ve anlaşılması daha kolay hale getirebilir.
 
@@ -39,7 +32,6 @@ Aspose.Slides for .NET ile çalışmaya başlamadan önce gerekli ad alanların�
 using Aspose.Slides.Export;
 using Aspose.Slides;
 ```
-
 
 Bu örnekte, Sunburst grafik türünü kullanarak bir grafikteki veri noktalarına renk ekleyeceğiz.
 
@@ -123,11 +115,3 @@ Bir grafikteki veri noktalarına renk eklemek, sunumlarınızı daha ilgi çekic
 
 ### Aspose.Slides for .NET desteğini nasıl alabilirim?
    Destek ve tartışmalar için şu adresi ziyaret edin: [Aspose.Slides forumu](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

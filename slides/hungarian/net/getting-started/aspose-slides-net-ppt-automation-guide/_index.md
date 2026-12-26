@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint automatizálás elsajátítása az Aspose.Slides .NET segítségével: Bemutatók létrehozása és mentése
 
 ## Bevezetés
@@ -156,11 +151,3 @@ V5: Igen, hozzáférhet a közösségi fórumokhoz és a hivatalos támogatási 
 - **Támogatás**Bármilyen kérdés esetén látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Kezdje el a PowerPoint automatizálás elsajátításának útját az Aspose.Slides for .NET segítségével, és emelje prezentációs képességeit!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

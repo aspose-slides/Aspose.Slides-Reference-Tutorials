@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides के साथ PowerPoint में टेक्स्ट और भाग प्रारूपों में महारत हासिल करें
 ## आकृतियाँ और पाठ फ़्रेम
 **वर्तमान यूआरएल:** मास्टरिंग-टेक्स्ट-पोर्शन-फॉर्मेट-एस्पोज-स्लाइड्स-नेट
@@ -146,11 +141,3 @@ Aspose.Slides विभिन्न प्रारूपों जैसे PPT
 - **सहयता मंच:** [Aspose समर्थन](https://forum.aspose.com/c/slides/11)
 
 .NET के लिए Aspose.Slides के साथ अपनी यात्रा शुरू करें और प्रोग्रामेटिक रूप से PowerPoint प्रस्तुतियों का पूर्ण नियंत्रण लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

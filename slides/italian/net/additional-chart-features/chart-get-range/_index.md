@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come ottenere l'intervallo di dati del grafico in Aspose.Slides per .NET
-
 
 Stai cercando di estrarre l'intervallo di dati da un grafico nella tua presentazione di PowerPoint utilizzando Aspose.Slides per .NET? Sei nel posto giusto. In questa guida passo passo, ti guideremo attraverso il processo di estrazione dell'intervallo di dati del grafico dalla tua presentazione. Aspose.Slides per .NET è una potente libreria che ti consente di lavorare con i documenti di PowerPoint a livello di codice, e l'estrazione dell'intervallo di dati del grafico è solo una delle tante attività che può aiutarti a svolgere.
 
@@ -101,11 +94,3 @@ Puoi richiedere una licenza temporanea da [Qui](https://purchase.aspose.com/temp
 
 ### Quali tipi di opzioni di supporto sono disponibili per gli utenti di Aspose.Slides per .NET?
 Puoi ottenere supporto e assistenza dalla comunità Aspose su [forum di supporto](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

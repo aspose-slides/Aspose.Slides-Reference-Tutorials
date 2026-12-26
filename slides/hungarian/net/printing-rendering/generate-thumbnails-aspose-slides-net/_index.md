@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint diaalakzatok bélyegképeinek generálása az Aspose.Slides .NET segítségével
 
 ## Bevezetés
@@ -148,11 +143,3 @@ Fedezze fel az Aspose.Slides további funkcióit, és fontolja meg integrálás�
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Az Aspose.Slides for .NET implementálása számos lehetőséget nyit meg a projektedben. Próbáld ki, és kezdd el fejleszteni az alkalmazásaidat még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

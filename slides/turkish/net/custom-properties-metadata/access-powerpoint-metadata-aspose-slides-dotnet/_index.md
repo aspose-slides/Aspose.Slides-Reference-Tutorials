@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak PowerPoint Meta Verilerine Erişim: Geliştiricinin Kılavuzu
 
 ## giriiş
@@ -159,11 +154,3 @@ Bu eğitimde, Aspose.Slides for .NET kullanarak yerleşik sunum özelliklerine n
 - **Destek:** [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu kaynakları keşfetmekten ve Aspose.Slides for .NET ile sunum işleme yeteneklerinizi geliştirmekten çekinmeyin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

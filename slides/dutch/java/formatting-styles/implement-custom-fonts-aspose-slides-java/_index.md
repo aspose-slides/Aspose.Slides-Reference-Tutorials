@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aangepaste lettertypen implementeren in Aspose.Slides voor Java: een uitgebreide handleiding
 
 ## Invoering
@@ -166,11 +161,3 @@ Overweeg als volgende stap om te experimenteren met verschillende lettertypecomb
 - Gratis proefperiode: [Aspose Slides voor Java gratis proefversie](https://releases.aspose.com/slides/java/)
 - Tijdelijke licentie: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - Steun: [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

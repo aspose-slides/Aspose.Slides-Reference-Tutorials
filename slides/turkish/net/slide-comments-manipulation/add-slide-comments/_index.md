@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Slayta Yorum Ekle
-
 
 Sunum yönetimi dünyasında, slaytlara yorum ekleme yeteneği oyunun kurallarını değiştirebilir. Yorumlar yalnızca iş birliğini geliştirmekle kalmaz, aynı zamanda slayt içeriğinin anlaşılmasına ve gözden geçirilmesine de yardımcı olur. Güçlü ve çok yönlü bir kütüphane olan Aspose.Slides for .NET ile sunum slaytlarınıza yorumları zahmetsizce dahil edebilirsiniz. Bu adım adım kılavuzda, Aspose.Slides for .NET kullanarak bir slayta yorum ekleme sürecini adım adım anlatacağız. İster deneyimli bir geliştirici olun, ister .NET geliştirme dünyasına yeni adım atan biri olun, bu eğitim ihtiyacınız olan tüm içgörüleri sağlayacaktır.
 
@@ -112,11 +105,3 @@ Aspose.Slides for .NET'i .NET uygulamanıza entegre etmek için kurulum ve kulla
 ### 5. Aspose.Slides for .NET'i satın almadan önce deneyebilir miyim?
 
 Evet, ücretsiz denemeyi kullanarak Aspose.Slides for .NET'i keşfedebilirsiniz. Ziyaret edin [Aspose.Slides ücretsiz deneme sayfası](https://releases.aspose.com/) Başlamak için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

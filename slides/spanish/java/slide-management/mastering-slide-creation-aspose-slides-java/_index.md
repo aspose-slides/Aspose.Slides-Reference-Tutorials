@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando la creación de diapositivas con Aspose.Slides para Java
 
 **Automatizar la creación de presentaciones con Aspose.Slides para Java**
@@ -231,11 +226,3 @@ Ya dominas los conceptos básicos de la creación y gestión de presentaciones c
 - "Aspose.Slides para Java"
 - "automatizar la creación de diapositivas"
 - Gestión de presentaciones en Java
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

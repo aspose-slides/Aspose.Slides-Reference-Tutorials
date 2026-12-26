@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าเวิร์กบุ๊กภายนอกใน Java Slides
-
 
 ## บทนำสู่การตั้งค่าเวิร์กบุ๊กภายนอกใน Java Slides
 
@@ -127,11 +120,3 @@ Aspose.Slides สำหรับ Java ได้รับการอัปเด
 ### ฉันสามารถเพิ่มแผนภูมิหลายรายการโดยอ้างอิงถึงสมุดงานภายนอกเดียวกันได้หรือไม่
 
 ใช่ คุณสามารถเพิ่มแผนภูมิหลายรายการลงในงานนำเสนอของคุณ โดยทั้งหมดอ้างอิงถึงเวิร์กบุ๊กภายนอกเดียวกัน เพียงทำตามขั้นตอนที่ระบุไว้ในบทช่วยสอนนี้ซ้ำสำหรับแผนภูมิแต่ละรายการที่คุณต้องการสร้าง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

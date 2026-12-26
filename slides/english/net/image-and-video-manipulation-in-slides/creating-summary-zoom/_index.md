@@ -7,12 +7,6 @@ weight: 16
 url: /net/image-and-video-manipulation-in-slides/creating-summary-zoom/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - Mastering Summary Zooms in .NET
 
 ## Introduction
@@ -87,11 +81,3 @@ Absolutely! You can include hyperlinks in your slides, and they will seamlessly 
 As of the latest version, there are no strict limitations on the number of sections you can add to a presentation.
 ### Is there a trial version available for Aspose.Slides?
 Yes, you can explore the features of Aspose.Slides by downloading the [free trial version](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

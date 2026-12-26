@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập tùy chọn tùy chỉnh chú giải trong Java Slides
-
 
 ## Giới thiệu về Tùy chọn tùy chỉnh Set Legend trong Java Slides
 
@@ -139,11 +132,3 @@ Bạn có thể điều chỉnh kích thước của chú giải bằng cách s�
 ## Tôi có thể tùy chỉnh các thuộc tính chú giải khác không?
 
 Có, bạn có thể tùy chỉnh nhiều thuộc tính khác nhau của chú giải, chẳng hạn như kiểu phông chữ, đường viền, màu nền, v.v. Khám phá tài liệu Aspose.Slides để biết thông tin chi tiết về cách tùy chỉnh chú giải thêm.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

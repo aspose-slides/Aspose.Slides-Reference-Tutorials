@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beispiel für Basisplatzhalter abrufen
-
 
 In der .NET-Entwicklung ist die Erstellung dynamischer und ansprechender PowerPoint-Präsentationen eine gängige Anforderung. Aspose.Slides für .NET ist eine leistungsstarke Bibliothek, die Entwicklern die nahtlose Arbeit mit PowerPoint-Dateien ermöglicht. In dieser Schritt-für-Schritt-Anleitung führen wir Sie durch die ersten Schritte mit Aspose.Slides für .NET und unterteilen jedes Beispiel in mehrere Schritte. Am Ende dieses Tutorials sind Sie bestens gerüstet, die Funktionen von Aspose.Slides für .NET zu nutzen und beeindruckende Präsentationen zu erstellen. Los geht‘s!
 
@@ -136,11 +129,3 @@ Wenn Sie eine temporäre Lizenz benötigen, können Sie diese anfordern [Hier](h
 
 ### 5. Wo kann ich Support erhalten oder Fragen zu Aspose.Slides für .NET stellen?
 Für Support und Diskussionen können Sie das Aspose.Slides für .NET-Forum besuchen [Hier](https://forum.aspose.com/)Es ist ein großartiger Ort, um Hilfe zu erhalten und mit der Aspose-Community in Kontakt zu treten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

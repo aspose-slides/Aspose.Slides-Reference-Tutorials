@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Teljes prezentáció konvertálása HTML-be médiafájlokkal Java diákban
-
 
 ## Bevezetés a teljes prezentáció HTML-be konvertálásához médiafájlokkal Java Slides-ben
 
@@ -133,11 +126,3 @@ Igen, az Aspose.Slides for Java egy robusztus és kereskedelmileg életképes me
 ### Hogyan férhetek hozzá a konvertált HTML prezentációhoz?
 
 Miután befejezte a konvertálást, a HTML-bemutatót a megadott fájl megkeresésével érheti el. `htmlDocumentFileName` változó.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

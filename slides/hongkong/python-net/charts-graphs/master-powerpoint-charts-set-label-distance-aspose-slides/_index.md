@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 PowerPoint 圖表：使用 Aspose.Slides for Python 設定分類軸標籤距離
 
 ## 介紹
@@ -185,11 +180,3 @@ save_presentation(presentation, "YOUR_OUTPUT_DIRECTORY/charts_set_category_axis_
 - [支援論壇](https://forum.aspose.com/c/slides/11)
 
 利用 Aspose.Slides 的強大功能來增強您的演示文稿，並毫不猶豫地使用這個多功能工具探索更多可能性。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

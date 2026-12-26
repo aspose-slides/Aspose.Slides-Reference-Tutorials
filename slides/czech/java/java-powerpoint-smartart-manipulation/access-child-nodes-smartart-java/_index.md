@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přístup k podřízeným uzlům v grafice SmartArt pomocí Javy
 
 ## Zavedení
@@ -89,11 +83,3 @@ Dočasné povolení můžete získat od [zde](https://purchase.aspose.com/tempor
 Dokumentace je k dispozici [zde](https://reference.aspose.com/slides/java/).
 ### Jaké je nejlepší IDE pro vývoj s Aspose.Slides pro Javu?
 IntelliJ IDEA a Eclipse jsou populární IDE, která dobře fungují s Aspose.Slides pro Javu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

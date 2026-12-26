@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando la creación y personalización de tablas en PowerPoint con Aspose.Slides para .NET
 
 ## Introducción
@@ -204,11 +199,3 @@ Ya has explorado cómo crear, personalizar y combinar celdas de tabla en present
 ## Recursos
 - [Documentación oficial de Aspose.Slides](https://reference.aspose.com/slides/net/)
 - [Página del producto Aspose.Slides](https://products.aspose.com/slides/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

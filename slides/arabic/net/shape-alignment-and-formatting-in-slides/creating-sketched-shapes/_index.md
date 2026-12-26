@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء أشكال مذهلة باستخدام Aspose.Slides
 
 ## مقدمة
@@ -82,11 +76,3 @@ pres.Save(outPptxFile, SaveFormat.Pptx);
 لشراء Aspose.Slides لـ .NET، قم بزيارة [صفحة الشراء](https://purchase.aspose.com/buy).
 ### 5. هل تقدمون تراخيص مؤقتة؟
 نعم، التراخيص المؤقتة متاحة [هنا](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

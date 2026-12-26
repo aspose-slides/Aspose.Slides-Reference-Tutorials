@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo hình dạng phác thảo trong .NET với Aspose.Slides: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -195,11 +190,3 @@ Bạn đã sẵn sàng để bắt đầu tạo các hình dạng phác thảo �
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 
 Bằng cách tận dụng các tài nguyên này, bạn có thể nâng cao hơn nữa các kỹ năng của mình và khám phá toàn bộ tiềm năng của Aspose.Slides cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

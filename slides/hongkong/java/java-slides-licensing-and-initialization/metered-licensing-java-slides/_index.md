@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 中的計量許可幻燈片
-
 
 ## Aspose.Slides for Java 中的計量許可簡介
 
@@ -115,12 +108,3 @@ catch (Exception ex)
 ### 我需要網路連線才能進行計量許可嗎？
 
 是的，需要網路連線來設定和驗證計量許可。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

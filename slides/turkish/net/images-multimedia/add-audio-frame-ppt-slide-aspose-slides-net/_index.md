@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanılarak PowerPoint Slaydına Ses Çerçevesi Nasıl Eklenir
 
 ## giriiş
@@ -172,11 +167,3 @@ Daha fazla araştırma ve destek için:
 - **Ücretsiz Denemeyi Deneyin:** [Buradan Başlayın](https://releases.aspose.com/slides/net/)
 - **Geçici Lisans Talebi:** [Geçici Lisans Başvurusu Yapın](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu:** [Aspose Topluluk Desteği](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como acessar e gerenciar comentários de slides do PowerPoint usando o Aspose.Slides para .NET
 
 ## Introdução
@@ -161,11 +156,3 @@ Para continuar explorando, considere integrar esta funcionalidade em sistemas ma
 - **Teste grátis**: Comece com um teste gratuito em [Página de Lançamentos](https://releases.aspose.com/slides/net/)
 - **Licença Temporária**: Solicite uma licença temporária de [Página de licença temporária do Aspose](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: Participe de discussões e busque ajuda no [Fórum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

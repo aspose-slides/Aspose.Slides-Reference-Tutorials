@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # JavaでAspose.Slidesを使用してPowerPointプレゼンテーションをカスタムCSS付きのHTMLにエクスポートする方法
 
 今日のデジタル世界では、プレゼンテーションを共有する際には、プラットフォーム間の互換性を確保することが不可欠です。PowerPointファイルをHTMLに変換することで、オンラインでのアクセシビリティが向上します。このチュートリアルでは、Aspose.Slides for Javaを使用して、カスタムCSSスタイルを適用したPPTXファイルをHTMLとしてエクスポートする方法を説明します。
@@ -160,11 +155,3 @@ JVM 設定を適切に構成し、コード内で効率的なリソース管理�
 - **購入**Aspose.Slidesの全機能にアクセスするには、ライセンスを購入してください。 [Aspose 購入ページ](https://purchase。aspose.com/buy).
 - **無料トライアルと一時ライセンス**Aspose.Slidesを無料トライアルで試すか、一時ライセンスをリクエストしてください。 [一時ライセンスページ](https://purchase。aspose.com/temporary-license/).
 - **サポートフォーラム**質問やコミュニティサポートについては、 [Aspose サポートフォーラム](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

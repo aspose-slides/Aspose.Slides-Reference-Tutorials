@@ -5,11 +5,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriels PowerPoint sur les équations mathématiques pour Aspose.Slides Python
 
 Apprenez à travailler avec du contenu mathématique dans PowerPoint grâce à nos tutoriels complets sur les équations Aspose.Slides pour Python. Ces guides pas à pas expliquent comment créer, modifier et mettre en forme des équations mathématiques, des notations scientifiques et des formules complexes par programmation. Chaque tutoriel fournit des exemples pratiques de code Python pour des scénarios d'équations courants, vous aidant à créer des présentations capables de communiquer efficacement des concepts mathématiques et scientifiques avec des équations correctement formatées.
@@ -35,11 +30,3 @@ Apprenez à convertir des expressions mathématiques complexes issues de présen
 - [Télécharger Aspose.Slides pour Python-net](https://releases.aspose.com/slides/python-net/)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

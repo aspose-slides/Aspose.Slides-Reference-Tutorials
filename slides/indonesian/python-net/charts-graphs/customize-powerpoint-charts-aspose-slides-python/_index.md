@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Sesuaikan Bagan PowerPoint dengan Aspose.Slides untuk Python: Sesuaikan Legenda dan Sumbu
 
 ## Perkenalan
@@ -212,11 +207,3 @@ Untuk penjelajahan lebih jauh, pelajari fitur-fitur Aspose.Slides yang lebih can
 - **Uji Coba Gratis**: [Memulai Uji Coba Gratis Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **Lisensi Sementara**: [Ajukan Permohonan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Forum Dukungan**: [Dukungan Komunitas Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

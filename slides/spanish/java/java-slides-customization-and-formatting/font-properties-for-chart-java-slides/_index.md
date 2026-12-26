@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Propiedades de fuente para gráficos en diapositivas de Java
-
 
 ## Introducción a las propiedades de fuente para gráficos en diapositivas de Java
 
@@ -110,11 +103,3 @@ Sí, puedes cambiar el estilo de fuente. Usar `chart.getTextFormat().getPortionF
 ### ¿Cómo personalizo las propiedades de fuente para elementos de gráfico específicos?
 
 Para personalizar las propiedades de fuente de elementos de gráfico específicos, como etiquetas de ejes o texto de leyenda, puede acceder a esos elementos y configurar sus propiedades de fuente utilizando métodos similares a los que se muestran arriba.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

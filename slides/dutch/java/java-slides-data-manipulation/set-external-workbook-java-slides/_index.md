@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Externe werkmap instellen in Java-dia's
-
 
 ## Inleiding tot het instellen van externe werkboeken in Java-dia's
 
@@ -127,11 +120,3 @@ Aspose.Slides voor Java wordt regelmatig bijgewerkt om compatibiliteit met de ni
 ### Kan ik meerdere grafieken toevoegen die naar dezelfde externe werkmap verwijzen?
 
 Ja, u kunt meerdere grafieken aan uw presentatie toevoegen, die allemaal naar dezelfde externe werkmap verwijzen. Herhaal hiervoor de stappen in deze tutorial voor elke grafiek die u wilt maken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

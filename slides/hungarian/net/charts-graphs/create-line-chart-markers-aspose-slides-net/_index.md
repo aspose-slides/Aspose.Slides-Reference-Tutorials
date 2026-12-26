@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan készítsünk vonaldiagramot jelölőkkel C#-ban az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -165,11 +160,3 @@ Ebben az oktatóanyagban megtanultad, hogyan hozhatsz létre vonaldiagramot jel�
 - Kísérletezz az Aspose.Slides-ban elérhető különböző diagramtípusokkal.
 - diagramok megjelenésének testreszabása a jobb vizuális hatás érdekében.
 - További, fejlettebb funkciókért tekintse meg az Aspose.Slides dokumentációját.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

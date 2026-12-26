@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides Java：在 PowerPoint 中連結形狀
 
 **介紹**
@@ -156,11 +151,3 @@ A5：確保檔案路徑正確，並檢查儲存作業過程中是否有權限問
 - **免費試用**：立即開始免費試用 [Aspose 下載](https://releases。aspose.com/slides/java/).
 - **臨時執照**透過以下方式申請 [此連結](https://purchase。aspose.com/temporary-license/).
 - **支援**：從社區獲取協助 [Aspose 論壇](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

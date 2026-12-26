@@ -7,14 +7,7 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter apresentação em PDF com atualização de progresso
-
 
 Na era digital atual, converter apresentações para PDF é uma necessidade comum, especialmente nos setores empresarial e educacional. O Aspose.Slides para .NET oferece uma solução poderosa para realizar essa tarefa com facilidade. Neste tutorial passo a passo, guiaremos você pelo processo de conversão de uma apresentação para PDF, acompanhando o andamento da conversão.
 
@@ -93,11 +86,3 @@ R: Sim, você pode acessar um teste gratuito em [https://releases.aspose.com/](h
 
 ### P: Onde posso obter suporte para o Aspose.Slides para .NET?
 R: Você pode encontrar suporte e discussões na comunidade em [https://forum.aspose.com/](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides .NET 将外部 Excel 工作簿链接到 PowerPoint 图表
 
 ## 介绍
@@ -173,11 +168,3 @@ A4：常见问题包括文件路径错误或数据未更新。请检查路径是
 
 **问题 5：如何处理链接到演示文稿的包含许多数据集的大型 Excel 文件？**
 A5：为了优化性能，请考虑将大量数据集拆分到多个工作簿中，并且仅将必要的工作表链接到每个图表。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

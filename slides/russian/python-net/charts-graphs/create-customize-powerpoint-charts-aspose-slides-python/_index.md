@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение создания и настройки диаграмм в PowerPoint с помощью Aspose.Slides для Python
 
 ## Введение
@@ -207,11 +202,3 @@ def set_chart_markers_with_images():
 - «Настройка диаграмм PowerPoint»
 - "создание диаграмм в PowerPoint с использованием Python"
 - «Улучшение представления Python»
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

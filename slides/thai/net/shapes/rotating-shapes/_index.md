@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสร้างและการหมุนรูปทรงสี่เหลี่ยมผืนผ้าใน PowerPoint
 
 Aspose.Slides สำหรับ .NET เป็น API ที่มีประสิทธิภาพที่ช่วยให้นักพัฒนาสามารถสร้าง แก้ไข และแปลงงานนำเสนอ PowerPoint ได้โดยไม่ต้องติดตั้ง Microsoft PowerPoint ตัวอย่างนี้แสดงวิธีการสร้างงานนำเสนอที่มีรูปสี่เหลี่ยมผืนผ้าที่หมุนได้ ซึ่งแสดงให้เห็นถึงความสามารถในการจัดการรูปร่างของไลบรารี
@@ -19,11 +13,6 @@ Aspose.Slides สำหรับ .NET เป็น API ที่มีประ�
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/rotating-shapes" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## คำแนะนำในการติดตั้ง
 
 1. ติดตั้งผ่านตัวจัดการแพ็กเกจ NuGet:
@@ -45,11 +34,3 @@ Aspose.Slides สำหรับ .NET เป็น API ที่มีประ�
 
 - [เอกสาร Aspose.Slides สำหรับ .NET](https://docs.aspose.com/slides/net/)
 - [เอกสารอ้างอิง Aspose.Slides สำหรับ API ของ .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

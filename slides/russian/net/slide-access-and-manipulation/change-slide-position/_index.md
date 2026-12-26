@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Отрегулируйте положение слайда в презентации с помощью Aspose.Slides
-
 
 Хотите реорганизовать слайды презентации и хотите узнать, как настроить их положение с помощью Aspose.Slides для .NET? Это пошаговое руководство проведет вас через весь процесс, гарантируя, что вы четко поймете каждый шаг. Прежде чем погрузиться в учебник, давайте рассмотрим предварительные условия и импортируем пространства имен, необходимые для начала работы.
 
@@ -119,11 +112,3 @@ Aspose.Slides для .NET — это библиотека, которая поз
 ### 5. Могу ли я попробовать Aspose.Slides для .NET перед покупкой?
 
 Да, вы можете изучить бесплатную пробную версию Aspose.Slides для .NET по адресу [Бесплатная пробная версия Aspose.Slides для .NET](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

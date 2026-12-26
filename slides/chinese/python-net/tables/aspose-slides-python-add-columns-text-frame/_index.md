@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 在文本框中添加列
 
 ## 介绍
@@ -157,11 +152,3 @@ if __name__ == "__main__":
 - **临时执照**： [申请临时许可证](https://purchase.aspose.com/temporary-license/)
 
 祝您演示愉快，并随意尝试使用 Aspose.Slides 来提升您的 PowerPoint 演示文稿！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

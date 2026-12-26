@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wdrożyć Javę: Utwórz katalog i dodaj kształt prostokąta za pomocą Aspose.Slides
 
 ## Wstęp
@@ -195,11 +190,3 @@ Gotowy, aby to wypróbować? Zanurz się w dokumentacji na [Dokumentacja Aspose]
 - **Kup licencję:** [Kup Aspose.Slides](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna:** [Rozpocznij z bezpłatną wersją próbną](https://releases.aspose.com/slides/java/)
 - **Licencja tymczasowa:** [Złóż wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

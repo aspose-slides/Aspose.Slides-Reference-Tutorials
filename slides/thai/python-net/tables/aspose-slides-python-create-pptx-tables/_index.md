@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างตาราง PPTX ใน Python โดยใช้ Aspose.Slides: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -198,11 +193,3 @@ def save_presentation(presentation):
 ## บทสรุป
 
 ตอนนี้คุณได้เรียนรู้วิธีการสร้างและปรับแต่งตาราง PPTX โดยใช้ Aspose.Slides สำหรับ Python แล้ว ไลบรารีอันทรงพลังนี้มอบการควบคุมที่ครอบคลุมสำหรับการออกแบบการนำเสนอของคุณ ช่วยให้คุณสามารถทำงานที่ซับซ้อนโดยอัตโนมัติได้อย่างมีประสิทธิภาพ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

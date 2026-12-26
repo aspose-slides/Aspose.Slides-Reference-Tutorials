@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dostęp do węzła podrzędnego w określonej pozycji w SmartArt
 
 ## Wstęp
@@ -106,11 +100,3 @@ Aspose.Slides obsługuje różne układy SmartArt, takie jak Lista, Proces, Cykl
 Możesz uzyskać wsparcie od [Forum społeczności Aspose](https://forum.aspose.com/c/slides/11) lub zapoznaj się z obszernym [dokumentacja](https://reference.aspose.com/slides/java/).
 ### Czy mogę kupić pełną licencję na Aspose.Slides dla Java?
 Tak, możesz zakupić pełną licencję od [strona zakupu](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

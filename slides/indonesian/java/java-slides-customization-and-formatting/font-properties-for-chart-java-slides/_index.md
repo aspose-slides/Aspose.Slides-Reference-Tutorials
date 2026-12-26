@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Properti Font untuk Bagan di Java Slides
-
 
 ## Pengenalan Properti Font untuk Bagan di Java Slides
 
@@ -110,11 +103,3 @@ Ya, Anda dapat mengubah gaya font. Gunakan `chart.getTextFormat().getPortionForm
 ### Bagaimana cara menyesuaikan properti font untuk elemen bagan tertentu?
 
 Untuk menyesuaikan properti font untuk elemen bagan tertentu, seperti label sumbu atau teks legenda, Anda dapat mengakses elemen tersebut dan mengatur properti fontnya menggunakan metode serupa seperti yang ditunjukkan di atas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

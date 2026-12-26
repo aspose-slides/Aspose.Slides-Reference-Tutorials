@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Προσθήκη και αφαίρεση λεζάντων βίντεο στο Aspose.Slides .NET: Ένας πλήρης οδηγός
 
 Στη σημερινή ψηφιακή εποχή, η προσέλκυση της προσοχής του κοινού σας κατά τη διάρκεια των παρουσιάσεων είναι πιο σημαντική από ποτέ. Η προσθήκη λεζάντων σε βίντεο σε διαφάνειες μπορεί να βελτιώσει σημαντικά την αλληλεπίδραση και την προσβασιμότητα. Είτε είστε προγραμματιστής είτε σχεδιαστής παρουσιάσεων, η εξειδίκευση στη διαχείριση λεζάντων βίντεο με το Aspose.Slides για .NET είναι απαραίτητη.
@@ -192,11 +187,3 @@ A5: Ενώ το Aspose.Slides χειρίζεται αποτελεσματικά 
 - **Αγορά Άδειας Χρήσης**: [Αγοράστε τώρα](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή**: [Έναρξη δωρεάν δοκιμής](https://releases.aspose.com/slides/net/)
 - **Προσωρινή Άδεια**: [Λήψη προσωρινής άδειας](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

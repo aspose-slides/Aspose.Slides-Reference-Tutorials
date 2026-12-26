@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définition de l'axe de position dans les diapositives Java
-
 
 ## Introduction à la définition de l'axe de position dans Aspose.Slides pour Java
 
@@ -108,11 +101,3 @@ if (pres != null) pres.dispose();
 ```
 
 Voilà pour ce tutoriel. Vous avez appris à définir l'axe des positions dans un graphique avec Aspose.Slides pour Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

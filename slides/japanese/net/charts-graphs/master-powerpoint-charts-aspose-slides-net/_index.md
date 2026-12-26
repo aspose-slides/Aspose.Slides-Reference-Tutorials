@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET で PowerPoint のグラフをマスターする
 
 ## 導入
@@ -276,11 +271,3 @@ class Program
 ## 結論
 
 この包括的なガイドに従うことで、PowerPointのグラフの作成とカスタマイズをマスターできます。 **Aspose.Slides .NET 版**このチュートリアルでは、環境の設定からグラフのビジュアルの強化、プレゼンテーションの保存まで、すべてを説明しました。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

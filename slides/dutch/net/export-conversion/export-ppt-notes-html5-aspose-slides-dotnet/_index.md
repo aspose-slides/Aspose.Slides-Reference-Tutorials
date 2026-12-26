@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Presentaties met notities exporteren naar HTML5 met Aspose.Slides voor .NET
 
 ## Invoering
@@ -174,11 +169,3 @@ Experimenteer met andere configuraties en verken complexere use cases om Aspose.
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Veel plezier met coderen en presenteren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rij of kolom uit PowerPoint-tabel verwijderen met Java
 
 ## Invoering
@@ -82,11 +76,3 @@ Gedetailleerde documentatie en voorbeelden vindt u op de [Aspose.Slides voor Jav
 Ja, Aspose.Slides wordt veel gebruikt in zakelijke omgevingen voor het automatiseren van PowerPoint-taken vanwege de robuuste functies en prestaties.
 ### Kan ik Aspose.Slides uitproberen voordat ik het koop?
 Ja, u kunt een gratis proefversie van Aspose.Slides downloaden van [hier](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

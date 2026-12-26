@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python을 이용한 PowerPoint 프레젠테이션 자동화: Python용 Aspose.Slides를 사용하여 모양과 애니메이션 추가
 
 ## 소개
@@ -229,11 +224,3 @@ def save_interactive_presentation():
 이 튜토리얼에서는 Python용 Aspose.Slides를 사용하여 PowerPoint 프레젠테이션을 자동화하는 방법을 알아보았습니다. 이제 텍스트가 포함된 도형을 추가하고, 애니메이션 효과를 구현하고, 사용자 지정 경로 애니메이션을 사용하여 인터랙티브 요소를 만들 수 있습니다. 이러한 기능을 더 자세히 알아보려면 다양한 도형 유형과 애니메이션 효과를 실험해 보세요.
 
 **다음 단계**: 이러한 기술을 여러분의 프로젝트에 적용해보고, 아래에 댓글로 여러분의 경험을 공유해 주세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie niestandardowej geometrii w programie PowerPoint
 
 ## Wstęp
@@ -114,11 +108,3 @@ Aspose.Slides for Java oferuje bezpłatną wersję próbną. Do dłuższego uży
 Nie jest wymagana żadna specjalna konfiguracja poza zainstalowaniem JDK i dołączeniem biblioteki Aspose.Slides do projektu.
 ### Gdzie mogę uzyskać pomoc dotyczącą Aspose.Slides?
 Możesz uzyskać wsparcie od [Forum wsparcia Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

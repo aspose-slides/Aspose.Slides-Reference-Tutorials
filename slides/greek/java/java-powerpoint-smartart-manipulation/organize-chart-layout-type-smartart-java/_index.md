@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Οργάνωση γραφήματος Τύπος διάταξης σε SmartArt χρησιμοποιώντας Java
 
 ## Εισαγωγή
@@ -63,11 +57,3 @@ presentation.save(dataDir + "OrganizeChartLayoutType_out.pptx", SaveFormat.Pptx)
 Ναι, μπορείτε να αποκτήσετε πρόσβαση σε μια δωρεάν δοκιμαστική έκδοση του Aspose.Slides για να εξερευνήσετε τις δυνατότητές του πριν πάρετε μια απόφαση αγοράς.
 ### Πού μπορώ να αναζητήσω υποστήριξη για ερωτήματα που σχετίζονται με το Aspose.Slides;
 Για οποιαδήποτε βοήθεια ή απορίες σχετικά με το Aspose.Slides, μπορείτε να επισκεφθείτε το φόρουμ υποστήριξης [εδώ](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

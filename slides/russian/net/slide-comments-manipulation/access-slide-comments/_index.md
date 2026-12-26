@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Доступ к комментариям к слайдам с помощью Aspose.Slides
-
 
 В мире динамических и интерактивных презентаций управление комментариями на слайдах может быть важной частью процесса совместной работы. Aspose.Slides for .NET предоставляет надежное и универсальное решение для доступа и управления комментариями к слайдам, улучшая рабочий процесс презентации. В этом пошаговом руководстве мы рассмотрим процесс доступа к комментариям к слайдам с помощью Aspose.Slides for .NET.
 
@@ -120,11 +113,3 @@ Aspose.Slides for .NET — мощная библиотека, позволяющ
 
 ### Могу ли я приобрести лицензию на Aspose.Slides для .NET?
 Да, вы можете приобрести лицензию на Aspose.Slides для .NET у [эта ссылка](https://purchase.aspose.com/buy) чтобы раскрыть весь потенциал библиотеки в ваших проектах.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

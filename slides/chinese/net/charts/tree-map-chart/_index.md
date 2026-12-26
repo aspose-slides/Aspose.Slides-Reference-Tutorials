@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
- 
 # 使用 Aspose.Slides 在 PowerPoint 中创建树形图
   
 使用 Aspose.Slides for .NET，在 PowerPoint 中轻松创建树形图。这款强大的 API 允许您使用代码设计出令人惊叹的视觉演示文稿。在本教程中，您将学习如何创建具有分层分支、主干和叶的树形图，以有效地呈现数据。无论您是生成动态报表还是可视化复杂的数据集，Aspose.Slides 都能让您轻松高效地完成所有操作。请按照以下分步指南在您的 .NET 应用程序中实现此解决方案。  
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/charts/tree-map-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## 安装说明：  
 要开始使用 Aspose.Slides for .NET，请按照以下步骤操作：  
@@ -46,11 +34,3 @@
 [Aspose.Slides for .NET API 参考](https://reference.aspose.com/slides/net/)
 
 如需支持和咨询，请访问 [Aspose.Slides 支持论坛](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

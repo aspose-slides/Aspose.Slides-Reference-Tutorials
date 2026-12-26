@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení PowerPointu s heslem
 
 ## Zavedení
@@ -75,11 +69,3 @@ Ano, Aspose.Slides umožňuje nastavit samostatná hesla pro oprávnění k úpr
 Ano, můžete si stáhnout bezplatnou zkušební verzi z Aspose. [webové stránky](https://releases.aspose.com/).
 ### Jak mohu získat technickou podporu pro Aspose.Slides?
 Technickou pomoc od komunity a pracovníků podpory Aspose můžete získat na fóru Aspose.Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ url: /sv/java/animations-transitions/
 weight: 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa maskinskrivningstextanimation och ange zoomnivå i Java
 
 Om du behöver programatiskt lägga till iögonfallande maskinskrivning‑liknande texteffekter **och** kontrollera visnings‑zoom för en PowerPoint‑fil, har du hamnat på rätt handledning. I den här guiden går vi igenom hur Aspose.Slides för Java låter dig animera text bokstav för bokstav, justera bild‑nivå‑zoom och kedja dessa åtgärder med smidiga bild‑övergångar — utan att någonsin öppna PowerPoint manuellt.
@@ -257,11 +253,3 @@ A: Du kan rendera den animerade bilden till en serie bilder med `Presentation.sa
 - [Hur man animera text bokstav för bokstav i Java med Aspose.Slides – En komplett guide](/slides/java/animations-transitions/animate-text-by-letter-aspose-slides-java/)
 - [Ställ in zoomnivåer PowerPoint Aspose Slides Java](/slides/java/animations-transitions/set-zoom-levels-powerpoint-aspose-slides-java/)
 - [Avancerade bildanimationer Aspose Slides Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

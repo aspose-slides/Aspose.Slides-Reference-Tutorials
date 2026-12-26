@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fitur Bagan Tambahan
-
 
 ## Perkenalan
 
@@ -40,11 +33,3 @@ Pelajari cara mengekstrak data grafik secara efisien menggunakan Aspose.Slides f
 Pelajari cara memulihkan buku kerja dari bagan menggunakan Aspose.Slides for .NET. Ekstrak data bagan dan buat buku kerja Excel secara terprogram.
 ### [Hapus Titik Data Seri Bagan Tertentu](./clear-specific-chart-series-data-points-data/)
 Pelajari cara menghapus titik data grafik tertentu di Aspose.Slides untuk .NET. Panduan langkah demi langkah dengan kode sumber disertakan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafico a raggiera in Java Slides
-
 
 ## Introduzione al grafico a raggiera in Java Slides con Aspose.Slides
 
@@ -176,11 +169,3 @@ Per aggiungere suggerimenti al grafico Sunburst, è possibile impostare il forma
 ### È possibile creare grafici Sunburst interattivi con collegamenti ipertestuali?
 
 Sì, è possibile creare grafici Sunburst interattivi con collegamenti ipertestuali aggiungendoli a specifici elementi o segmenti del grafico. Consultare la documentazione di Aspose.Slides per dettagli sull'aggiunta di collegamenti ipertestuali.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

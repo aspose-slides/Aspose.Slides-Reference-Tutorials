@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách chuyển đổi PPTX sang HTML với hình ảnh bên ngoài bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -163,11 +158,3 @@ A: Aspose.Slides xử lý hiệu quả các tệp lớn, nhưng phải đảm b�
 - **Diễn đàn hỗ trợ:** [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Triển khai giải pháp này vào các dự án của bạn để tăng cường khả năng truy cập và khả năng sử dụng của các bài thuyết trình trên nền tảng web. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

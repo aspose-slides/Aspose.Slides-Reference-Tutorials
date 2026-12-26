@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định dạng biểu đồ và hoạt hình trong Aspose.Slides
-
 
 Tạo các bài thuyết trình hấp dẫn với biểu đồ động và hoạt ảnh có thể tăng cường đáng kể tác động của thông điệp của bạn. Aspose.Slides for .NET giúp bạn đạt được điều đó. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn quy trình tạo hoạt ảnh và định dạng biểu đồ bằng Aspose.Slides for .NET. Chúng tôi sẽ chia nhỏ các bước thành các phần dễ quản lý để đảm bảo bạn nắm bắt khái niệm một cách kỹ lưỡng.
 
@@ -179,13 +172,3 @@ Có, bạn có thể mua giấy phép tạm thời tại [https://purchase.aspos
 ### 5. Tôi có thể nhận hỗ trợ hoặc đặt câu hỏi về Aspose.Slides cho .NET ở đâu?
 
 Để được hỗ trợ và giải đáp thắc mắc, hãy truy cập diễn đàn Aspose.Slides tại [https://forum.aspose.com/](https://forum.aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriel sur l'ajout de cadres photo avec Aspose.Slides .NET
 
 ## Introduction
@@ -72,11 +66,3 @@ Oui, vous pouvez obtenir un [essai gratuit](https://releases.aspose.com/) pour �
 Visitez le [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) pour demander l'aide de la communauté et des experts d'Aspose.
 ### Où puis-je acheter Aspose.Slides pour .NET ?
 Vous pouvez acheter Aspose.Slides pour .NET auprès du [page d'achat](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

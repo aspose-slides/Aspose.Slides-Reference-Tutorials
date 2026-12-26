@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diagramtengelyek címeinek elforgatása PowerPointban az Aspose.Slides for Java használatával: Lépésről lépésre útmutató
 ## Bevezetés
 Nehezen tudod a PowerPoint-bemutatóidban a diagramtengely-címek tájolásával? A forgatható diagramtengely-címek jelentősen javíthatják a bemutatód olvashatóságát és esztétikai megjelenését. Ebben az oktatóanyagban megvizsgáljuk, hogyan állíthatod be a diagramtengely-címek forgatási szögét az Aspose.Slides for Java használatával, amely precíz irányítást biztosít a PowerPoint-diagramjaid felett.
@@ -117,11 +112,3 @@ Ebben az oktatóanyagban bemutattuk, hogyan forgathatjuk el a diagramtengelyek c
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 Reméljük, hogy ez az útmutató segít elsajátítani a PowerPointban az Aspose.Slides for Java használatával történő forgatható diagramtengely-címek készítésének művészetét. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

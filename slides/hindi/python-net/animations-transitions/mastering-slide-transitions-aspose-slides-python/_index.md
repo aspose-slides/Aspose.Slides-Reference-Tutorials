@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides के साथ स्लाइड संक्रमण प्रकारों में महारत हासिल करना
 
 Aspose.Slides for Python का उपयोग करके अपने PowerPoint प्रेजेंटेशन को बेहतर बनाने के लिए इस व्यापक गाइड में आपका स्वागत है! यह ट्यूटोरियल आपको विभिन्न स्लाइड ट्रांज़िशन लागू करने के बारे में बताएगा, जो आपकी स्लाइड्स को अधिक गतिशील और आकर्षक बनाने के लिए एकदम सही है।
@@ -86,11 +81,3 @@ def apply_circle_transition():
         # प्रस्तुति सहेजें
         pres.save("YOUR_OUTPUT_DIRECTORY/transition_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

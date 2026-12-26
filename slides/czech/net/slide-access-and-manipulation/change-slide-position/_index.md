@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Úprava pozice snímku v prezentaci pomocí Aspose.Slides
-
 
 Chcete reorganizovat snímky své prezentace a zajímá vás, jak upravit jejich umístění pomocí Aspose.Slides pro .NET? Tento podrobný návod vás provede celým procesem a zajistí, že každému kroku jasně porozumíte. Než se pustíme do tutoriálu, projdeme si předpoklady a import jmenných prostorů, které potřebujete k zahájení.
 
@@ -119,11 +112,3 @@ Ano, Aspose.Slides pro .NET nabízí širokou škálu funkcí pro práci s preze
 ### 5. Mohu si Aspose.Slides pro .NET vyzkoušet před zakoupením?
 
 Ano, bezplatnou zkušební verzi Aspose.Slides pro .NET si můžete prohlédnout na adrese [Aspose.Slides pro .NET - zkušební verze zdarma](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

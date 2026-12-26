@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thêm khung âm thanh vào trang chiếu PowerPoint bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -172,11 +167,3 @@ Bước tiếp theo? Thử nghiệm với các cài đặt âm thanh khác nhau 
 - **Dùng thử miễn phí:** [Bắt đầu tại đây](https://releases.aspose.com/slides/net/)
 - **Yêu cầu cấp giấy phép tạm thời:** [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ:** [Hỗ trợ cộng đồng Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

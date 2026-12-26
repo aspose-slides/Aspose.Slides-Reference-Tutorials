@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment charger une présentation avec Aspose.Slides pour Java
 
 ## Introduction
@@ -150,11 +145,3 @@ Vous avez appris à charger une présentation avec Aspose.Slides pour Java, une 
 - **Documentation:** Guides complets et références API sur [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/).
 - **Télécharger:** Accédez à la dernière version d'Aspose.Slides depuis [Sorties d'Aspose](https://releases.aspose.com/slides/java/).
 - **Achat:** Explorez les options d'achat pour une utilisation commerciale [ici](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

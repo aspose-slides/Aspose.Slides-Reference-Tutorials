@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elemen Bagan Slide Java
-
 
 Apakah Anda siap untuk membawa keterampilan presentasi Anda ke tingkat berikutnya? Pelajari dunia grafik dinamis dalam slide Java menggunakan Aspose.Slides untuk Java. Dalam panduan komprehensif ini, kami akan memandu Anda melalui semua hal yang perlu Anda ketahui untuk menguasai elemen grafik dan membuat presentasi Anda benar-benar menonjol.
 
@@ -66,11 +59,3 @@ Jelajahi Aspose.Slides untuk Java dengan tutorial langkah demi langkah. Buat dia
 Buat Bagan Peta yang Menakjubkan dalam Presentasi PowerPoint dengan Aspose.Slides untuk Java. Panduan langkah demi langkah dan kode sumber untuk pengembang Java.
 ### [Bagan Sunburst dalam Java Slides](./sunburst-chart-java-slides/)
 Buat Bagan Sunburst yang Menakjubkan di Java Slides dengan Aspose.Slides. Pelajari Pembuatan Bagan dan Manipulasi Data Langkah demi Langkah.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

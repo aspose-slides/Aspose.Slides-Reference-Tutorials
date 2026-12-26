@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Allinea al centro il testo in PPTX utilizzando Aspose.Slides per .NET: guida per sviluppatori
 
 ## Introduzione
@@ -186,11 +181,3 @@ Pronti a migliorare la vostra presentazione? Provate a implementare queste tecni
 - **Forum di supporto**: [Supporto alla comunità Aspose](https://forum.aspose.com/c/slides/11)
 
 Intraprendi il tuo viaggio per padroneggiare le presentazioni con Aspose.Slides per .NET e guarda la tua produttività aumentare vertiginosamente!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

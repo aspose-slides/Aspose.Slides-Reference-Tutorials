@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak extrahovat nezpracovaný text z PowerPointu pomocí Aspose.Slides .NET - Komplexní průvodce
 
 ### Zavedení
@@ -150,11 +145,3 @@ Vyzkoušejte toto řešení implementovat do svých projektů ještě dnes!
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Tato komplexní příručka by vám měla pomoci bezproblémově integrovat extrakci textu do vašich .NET aplikací pomocí Aspose.Slides. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

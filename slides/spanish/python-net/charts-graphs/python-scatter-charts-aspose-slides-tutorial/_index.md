@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear y personalizar gráficos de dispersión en PowerPoint con Python y Aspose.Slides
 
 Crear presentaciones visualmente atractivas es crucial para transmitir eficazmente información basada en datos. Con el auge de la visualización de datos, integrar gráficos dinámicos, como diagramas de dispersión, en tus presentaciones nunca ha sido tan fácil con herramientas como Aspose.Slides para Python. Este tutorial te guiará en la creación y personalización de gráficos de dispersión en presentaciones de PowerPoint con Python.
@@ -203,11 +198,3 @@ En este tutorial, aprendiste a crear y personalizar gráficos de dispersión en 
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 Siguiendo este tutorial, estarás en el camino correcto para crear presentaciones dinámicas y visualmente atractivas con Python usando Aspose.Slides. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

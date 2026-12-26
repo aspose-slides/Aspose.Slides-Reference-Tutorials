@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन में स्लाइड टेक्स्ट फ़्रेम को स्वचालित करें: ऑटोफिट और कस्टमाइज़ेशन के लिए Aspose.Slides में महारत हासिल करें
 
 ## परिचय
@@ -172,11 +167,3 @@ def create_and_customize_auto_shape():
 - [लाइसेंस खरीदें](https://purchase.aspose.com/buy)
 - [निःशुल्क परीक्षण प्राप्त करें](https://releases.aspose.com/slides/python-net/)
 - [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

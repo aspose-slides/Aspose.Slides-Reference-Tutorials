@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG-k formázása prezentációkban
-
 
 Szeretnéd szemet gyönyörködtető SVG alakzatokkal feldobni a prezentációidat? Az Aspose.Slides for .NET lehet a tökéletes eszköz ehhez. Ebben az átfogó oktatóanyagban végigvezetünk az SVG alakzatok formázásának folyamatán a prezentációkban az Aspose.Slides for .NET használatával. Kövesd a mellékelt forráskódot, és alakítsd át prezentációidat vizuálisan vonzó remekművekké.
 
@@ -123,12 +116,3 @@ Az Aspose közösségi fórumot (a fenti linken) megtekintheted, ahol technikai 
 Vizuálisan vonzó prezentációk készítéséhez összpontosítson a dizájn egységességére, használjon kiváló minőségű grafikákat, és tartsa a tartalmát tömören és lebilincselően. Kísérletezzen a különböző formázási lehetőségekkel, ahogy azt ez az oktatóanyag is bemutatja.
 
 Most pedig alkalmazd ezeket a technikákat lenyűgöző prezentációk készítéséhez, amelyek lenyűgözik a közönségedet!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

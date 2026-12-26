@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriais de formatação e estilo do PowerPoint para Aspose.Slides Java
 
 Aprenda a criar apresentações de PowerPoint com estilo profissional com nossos tutoriais de formatação Java do Aspose.Slides. Estes guias abrangentes demonstram como aplicar e gerenciar temas de apresentação, trabalhar com esquemas de cores, implementar estilos consistentes e controlar elementos de layout programaticamente. Cada tutorial inclui exemplos práticos de código Java que mostram como criar slides visualmente atraentes com formatação consistente que aprimora a apresentação de informações e mantém a identidade da marca.
@@ -77,11 +72,3 @@ Aprenda a definir as cores de fundo dos slides em apresentações do PowerPoint 
 - [Baixe Aspose.Slides para Java](https://releases.aspose.com/slides/java/)
 - [Suporte gratuito](https://forum.aspose.com/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

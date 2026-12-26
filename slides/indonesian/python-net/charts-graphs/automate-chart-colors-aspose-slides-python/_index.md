@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Otomatiskan Warna Rangkaian Bagan PowerPoint dengan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -194,11 +189,3 @@ A4: Gunakan loop untuk menambahkan rangkaian secara dinamis dan terapkan warna m
 
 **Q5: Bagaimana jika data bagan saya berasal dari sumber eksternal seperti basis data?**
 A5: Integrasikan Aspose.Slides dengan konektor basis data Python (misalnya, SQLAlchemy, PyODBC) untuk mengambil dan menyisipkan data langsung ke dalam bagan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

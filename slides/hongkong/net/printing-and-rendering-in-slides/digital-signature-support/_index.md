@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 將數位簽章新增至 PowerPoint
 
 ## 介紹
@@ -70,11 +64,3 @@ Aspose.Slides 提供了以程式方式驗證數位簽章的方法。
 文件可用 [這裡](https://reference。aspose.com/slides/net/).
 ### 需要支援或有其他問題？
 訪問 [Aspose.Slides論壇](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

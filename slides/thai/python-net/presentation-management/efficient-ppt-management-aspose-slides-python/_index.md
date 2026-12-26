@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การสร้างงานนำเสนอ PowerPoint ขนาดใหญ่: Aspose.Slides สำหรับ Python
 
 ## การแนะนำ
@@ -160,11 +155,3 @@ A1: ใช่ ด้วยการกำหนดค่าตัวเลือ
 
 **คำถามที่ 2: ฉันต้องมีใบอนุญาตแบบชำระเงินเพื่อใช้คุณลักษณะเหล่านี้หรือไม่?**
 A2: การทดลองใช้ฟรีช่วยให้ใช้งานฟังก์ชันต่างๆ ได้ครบถ้วน หากต้องการใช้งานแบบขยายเวลา ควรพิจารณาซื้อ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

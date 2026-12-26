@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # HTML-tekst exporteren uit PowerPoint-dia's met Aspose.Slides .NET
 
 ## Invoering
@@ -168,11 +163,3 @@ A: Controleer de tekstopmaak en -stijl in uw originele presentatie. Sommige stij
 - **Ondersteuningsforum**: [Stel vragen](https://forum.aspose.com/c/slides/11)
 
 Ontdek deze bronnen om je kennis en vaardigheden met Aspose.Slides te vergroten. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

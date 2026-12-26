@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Έλεγχος κίνησης διαφανειών
-
 
 ## Εισαγωγή:
 
@@ -44,11 +37,3 @@
 Μάθετε πώς να επαναλαμβάνετε κινούμενες εικόνες σε μια διαφάνεια χρησιμοποιώντας το Aspose.Slides για .NET. Αυτός ο οδηγός βήμα προς βήμα παρέχει πηγαίο κώδικα και σαφείς οδηγίες για την προσθήκη συναρπαστικών κινούμενων εικόνων σε παρουσιάσεις PowerPoint μέσω προγραμματισμού.
 ### [Επαναφορά κίνησης σε διαφάνεια](./rewind-animation-on-slide/)
 Μάθετε πώς να επαναφέρετε κινούμενα σχέδια σε διαφάνειες PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET. Ακολουθήστε αυτόν τον αναλυτικό οδηγό με πλήρη παραδείγματα πηγαίου κώδικα για να βελτιώσετε δυναμικά τις παρουσιάσεις σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

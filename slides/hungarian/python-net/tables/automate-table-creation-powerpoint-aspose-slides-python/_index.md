@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Táblázatok létrehozásának automatizálása PowerPointban az Aspose.Slides for Python segítségével
 
 A strukturált táblázatok létrehozása a PowerPointban javíthatja az adatprezentáció áttekinthetőségét és hatását. Az „Aspose.Slides for Python” segítségével automatizálhatja ezt a folyamatot programozottan, Python használatával. Ez az útmutató segít az Aspose.Slides beállításában, a táblázatok nulláról történő létrehozásában és testreszabásában a kívánt formázási beállításokkal.
@@ -170,11 +165,3 @@ A2: A memória hatékony kezelése érdekében minden diákat külön-külön do
 
 **5. kérdés: Működhet az Aspose.Slides más Python könyvtárakkal egyszerre?**
 V5: Igen, integrálható más könyvtárakkal, amennyiben a függőségeket megfelelően kezelik.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

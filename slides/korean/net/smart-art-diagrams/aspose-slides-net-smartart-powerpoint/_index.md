@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET 마스터하기: PowerPoint에서 SmartArt를 손쉽게 추가하고 사용자 지정하기
 
 ## 소개
@@ -182,11 +177,3 @@ presentation.Save(outputDir + "/FillFormat_SmartArt_ShapeNode_out.pptx", SaveFor
 - **무료 체험**: [Aspose.Slides 무료 평가판 시작하기](https://releases.aspose.com/slides/net/)
 - **임시 면허**: [임시 면허 취득](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

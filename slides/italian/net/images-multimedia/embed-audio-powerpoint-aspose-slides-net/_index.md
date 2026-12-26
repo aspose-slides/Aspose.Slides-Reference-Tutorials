@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come incorporare l'audio nelle diapositive di PowerPoint utilizzando Aspose.Slides .NET: una guida completa
 
 ## Introduzione
@@ -176,11 +171,3 @@ Per ampliare le tue competenze, sperimenta altri elementi multimediali o automat
 - [Forum di supporto](https://forum.aspose.com/c/slides/11)
 
 Seguendo questa guida completa, sarai pronto a sfruttare Aspose.Slides per .NET nei tuoi progetti e creare presentazioni PowerPoint immersive. Buon divertimento!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

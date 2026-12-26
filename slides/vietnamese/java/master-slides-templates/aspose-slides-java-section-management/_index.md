@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Aspose.Slides cho Java: Quản lý phần trình bày hiệu quả
 ## Giới thiệu
 Quản lý các phần trình bày PowerPoint có thể tốn thời gian. Tự động hóa quy trình này bằng Aspose.Slides for Java giúp tiết kiệm thời gian và giảm lỗi. Hướng dẫn này sẽ hướng dẫn bạn cách quản lý các phần trình bày một cách liền mạch, nâng cao hiệu quả trong quy trình làm việc của bạn.
@@ -173,11 +168,3 @@ Hiểu được những đặc điểm này sẽ mở ra nhiều ứng dụng th
 2. **Tài liệu giáo dục:** Sắp xếp lại nội dung để tài liệu hướng dẫn rõ ràng và mạch lạc hơn.
 3. **Chiến dịch tiếp thị:** Cải thiện bài thuyết trình quảng cáo bằng cách sắp xếp lại các slide để tạo hiệu ứng.
 4. **Lập kế hoạch sự kiện:** Quản lý các bài thuyết trình lớn bằng cách phân đoạn chúng thành các phần được xác định rõ ràng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

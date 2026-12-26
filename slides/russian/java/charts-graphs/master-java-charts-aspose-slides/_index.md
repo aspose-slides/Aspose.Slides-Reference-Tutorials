@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение создания и управления диаграммами в презентациях Java с помощью Aspose.Slides
 
 **Введение**
@@ -200,11 +195,3 @@ A4: Используйте эффективные структуры данны�
 
 **В5: Где я могу найти больше примеров использования Aspose.Slides для Java?**
 А5: [Документация Aspose](https://reference.aspose.com/slides/java) предлагает подробные руководства и примеры.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

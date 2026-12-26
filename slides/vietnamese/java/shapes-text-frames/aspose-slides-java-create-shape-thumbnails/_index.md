@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo hình thu nhỏ hình dạng trong Java với Aspose.Slides: Hướng dẫn từng bước
 
 Việc tạo biểu diễn trực quan cho các slide PowerPoint của bạn có thể tăng cường khả năng truy cập và khả năng sử dụng của bài thuyết trình, đặc biệt là khi bạn cần hình thu nhỏ hoặc bản xem trước. Hướng dẫn này khám phá cách tạo hình thu nhỏ về hình dạng bên trong slide PowerPoint bằng thư viện Aspose.Slides for Java mạnh mẽ.
@@ -164,11 +159,3 @@ Bạn đã sẵn sàng triển khai giải pháp này vào dự án của mình 
 - [Thông tin dùng thử miễn phí](https://releases.aspose.com/slides/java/)
 - [Chi tiết Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose.Slides](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obter texto do nó SmartArt no Java PowerPoint
 
 ## Introdução
@@ -74,11 +68,3 @@ Sim, o Aspose.Slides para Java pode ser usado comercialmente. Você pode adquiri
 Sim, você pode obter uma avaliação gratuita do Aspose.Slides para Java [aqui](https://releases.aspose.com/).
 ### Onde posso encontrar suporte para o Aspose.Slides para Java?
 Para assistência técnica e suporte da comunidade, visite o [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

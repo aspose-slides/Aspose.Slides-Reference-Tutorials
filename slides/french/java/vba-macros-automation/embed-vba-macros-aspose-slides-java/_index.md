@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Intégrer des macros VBA dans PowerPoint avec Aspose.Slides pour Java
 
 Dans le contexte économique actuel, l'automatisation des tâches répétitives peut considérablement améliorer la productivité et gagner du temps. Un moyen efficace d'y parvenir est d'intégrer des macros Visual Basic pour Applications (VBA) dans vos diapositives PowerPoint grâce à Aspose.Slides pour Java. Ce tutoriel vous guidera tout au long du processus de création d'un objet de présentation, d'ajout de projets VBA, de configuration de ces derniers avec les références nécessaires et d'enregistrement de votre présentation finale au format PPTM.
@@ -108,11 +103,3 @@ import com.aspose.slides.*;
 VbaReferenceOleTypeLib stdoleReference = new VbaReferenceOleTypeLib(
         "stdole\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 增强您的 PowerPoint 演示文稿：使用 Aspose.Slides 添加图表和自定义线条
 ## 如何使用 Aspose.Slides for Python 向 PowerPoint 演示文稿添加图表和自定义线条
 欢迎阅读本指南，我们将探索如何使用 Aspose.Slides for Python 添加图表和自定义线条来提升 PowerPoint 演示文稿的品质。无论您是数据分析师、商务人士还是教育工作者，使用图表等视觉元素增强演示文稿对于有效沟通都至关重要。在本教程中，您将逐步学习如何在幻灯片中添加簇状柱形图，并使用其他图形功能对其进行自定义。
@@ -182,11 +177,3 @@ add_custom_lines_to_chart()
 - **下载：** 通过以下方式开始使用 Aspose.Slides [Python 版本](https://releases。aspose.com/slides/python-net/).
 - **购买：** 购买许可证即可完全访问所有功能 [Aspose 购买](https://purchase。aspose.com/buy).
 - **免费试用：** 无需购买即可访问有限版本 [免费试用页面](https://releases。aspose.com/slides/python-net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

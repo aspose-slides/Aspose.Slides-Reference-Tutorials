@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Moderne opmerkingen toevoegen aan PowerPoint-dia's met Aspose.Slides voor Python
 
 ## Invoering
@@ -172,11 +167,3 @@ Ontdek de extra functies van Aspose.Slides, zoals het toevoegen van multimedia-e
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Ga nu aan de slag en pas deze technieken toe om uw presentaties te verbeteren met moderne commentaarmogelijkheden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Převod PPT do TIFF s vlastními pixelovými formáty pomocí Aspose.Slides .NET
 
 ## Zavedení
@@ -161,11 +156,3 @@ A5: I když neexistuje žádný explicitní limit, výkon se může snížit př
 - **Stáhnout**: [Aspose.Slides ke stažení](https://releases.aspose.com/slides/net/)
 - **Nákup**: [Koupit Aspose.Slides](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze**: [Zahájit bezplatnou zkušební verzi](https://releases.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

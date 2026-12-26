@@ -62,10 +62,6 @@ url: /pl/java/charts-graphs/create-funnel-charts-powerpoint-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opanowanie tworzenia wykresu lejkowego w PowerPoint przy użyciu Aspose.Slides for Java
 
 ## Wprowadzenie
@@ -374,11 +370,3 @@ A: A temporary license is sufficient for evaluation; a full commercial license i
 - [Jak dodać wykres do PowerPoint przy użyciu Aspose.Slides for Java: przewodnik krok po kroku](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Jak edytować dane wykresu PowerPoint przy użyciu Aspose.Slides for Java: kompleksowy przewodnik](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
 - [Dodaj animację do wykresu PowerPoint przy użyciu Aspose.Slides for Java – przewodnik krok po kroku](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schriftfamilie in Java PowerPoint verwalten
 
 ## Einführung
@@ -74,11 +68,3 @@ Ja, mit Aspose.Slides können Sie benutzerdefinierte Schriftarten in Ihre Präse
 Ja, Aspose.Slides bietet APIs zum Erstellen, Ändern und Bearbeiten von PowerPoint-Präsentationen vollständig über Code.
 ### Gibt es eine Testversion für Aspose.Slides für Java?
 Ja, Sie können eine kostenlose Testversion von Aspose.Slides für Java herunterladen von [Hier](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

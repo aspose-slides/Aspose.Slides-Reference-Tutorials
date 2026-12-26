@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formanimationen leicht gemacht mit Aspose.Slides
 
 ## Einführung
@@ -89,11 +83,3 @@ Entdecken Sie die [Dokumentation](https://reference.aspose.com/slides/net/) und 
 Ja, Sie können eine Lizenz erwerben [Hier](https://purchase.aspose.com/buy) um das volle Potenzial von Aspose.Slides auszuschöpfen.
 ### Kann ich Aspose.Slides vor dem Kauf ausprobieren?
 Sicher! Nutzen Sie die [kostenlose Testversion](https://releases.aspose.com/) um die Funktionen von Aspose.Slides auszuprobieren, bevor Sie eine Verpflichtung eingehen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

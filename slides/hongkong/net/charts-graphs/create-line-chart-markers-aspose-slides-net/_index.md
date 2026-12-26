@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 在 C# 中建立標記的折線圖
 
 ## 介紹
@@ -165,11 +160,3 @@ pres.Save("DefaultMarkersInChart.pptx");
 - 嘗試 Aspose.Slides 中可用的不同圖表類型。
 - 自訂圖表的外觀以獲得更好的視覺效果。
 - 探索 Aspose.Slides 上的更多文件以了解更多高級功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Löschen Sie bestimmte Datenpunkte einer Diagrammreihe mit Aspose.Slides .NET
-
 
 Aspose.Slides für .NET ist eine leistungsstarke Bibliothek, mit der Sie programmgesteuert mit PowerPoint-Präsentationen arbeiten können. In diesem Tutorial führen wir Sie durch das Löschen bestimmter Diagrammreihen-Datenpunkte in einer PowerPoint-Präsentation mit Aspose.Slides für .NET. Am Ende dieses Tutorials können Sie Diagrammdatenpunkte problemlos bearbeiten.
 
@@ -103,11 +96,3 @@ Ja, Sie können das Erscheinungsbild von Diagrammen anpassen, indem Sie ihre Eig
 
 ### Gibt es eine Community oder Entwickler-Community für Aspose.Slides für .NET?
 Ja, Sie können der Aspose-Community in ihrem Forum beitreten, um zu diskutieren, Fragen zu stellen und Ihre Erfahrungen auszutauschen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comprimeer PowerPoint-lettertypen met Aspose.Slides Java voor kleinere bestandsgroottes
 
 ## Invoering
@@ -167,11 +162,3 @@ Door deze handleiding te volgen, hebt u geleerd hoe u ingesloten lettertypen in 
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Klaar om deze oplossing in je eigen presentaties te implementeren? Duik in Aspose.Slides voor Java en ontdek de volledige mogelijkheden van geautomatiseerde lettertypecompressie!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

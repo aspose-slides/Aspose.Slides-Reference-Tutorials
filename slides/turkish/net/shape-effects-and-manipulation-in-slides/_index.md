@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Slaytlarda Şekil Efektleri ve Manipülasyon
-
 
 ## giriiş
 
@@ -71,11 +64,3 @@ Aspose.Slides for .NET kullanarak bağlayıcı çizgi açılarını ayarlayarak 
 Aspose.Slides ile sunum slaytlarında bağlayıcıları kullanarak şekilleri nasıl bağlayacağınızı öğrenerek sunum becerilerinizi geliştirin. Görsel hikaye anlatımınızı bugün yükseltin!
 ### [Aspose.Slides ile Sunum Slaytlarında Bağlantı Sitesini Kullanarak Şekil Bağlama](./connecting-shape-using-connection-site/)
 Aspose.Slides ile sunum slaytlarındaki bağlantı sitelerini kullanarak şekilleri nasıl bağlayacağınızı öğrenerek sunum becerilerinizi geliştirin. Ayrıntılı kılavuzumuzu ve kod örneklerimizi takip edin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

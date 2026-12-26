@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 Python 中使用 Aspose.Slides 向 PowerPoint 文件添加自定义属性
 ## 介绍
 管理需要详细、自定义元数据（例如作者详细信息或版本跟踪）的 PowerPoint 演示文稿可能具有挑战性。 **Aspose.Slides for Python** 通过无缝添加自定义文档属性到您的 PowerPoint 文件，简化了这一过程。利用这个强大的库，您可以轻松地自动化和自定义演示文稿管理任务。
@@ -122,11 +117,3 @@ PowerPoint 中的自定义属性可用于各种实际场景，例如：
 - [免费试用](https://releases.aspose.com/slides/python-net/)
 - [临时执照获取](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

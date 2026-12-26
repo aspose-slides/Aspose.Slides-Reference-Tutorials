@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Oszlopok hozzáadása szövegdobozokhoz PowerPointban az Aspose.Slides for Python használatával
 
 ## Bevezetés
@@ -166,11 +161,3 @@ További kutatás céljából érdemes lehet kipróbálni az Aspose.Slides álta
 - Támogatás: [Aspose Fórum](https://forum.aspose.com/c/slides/11)
 
 Próbáld ki ezt a megoldást, hogy lásd, hogyan alakíthatja át a PowerPoint prezentációidat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

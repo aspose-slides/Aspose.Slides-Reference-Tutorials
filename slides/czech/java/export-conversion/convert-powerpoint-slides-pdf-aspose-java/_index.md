@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak převést konkrétní snímky PowerPointu do PDF pomocí Aspose.Slides pro Javu
 ## Zavedení
 Chcete sdílet pouze konkrétní snímky z prezentace v PowerPointu ve formátu PDF? Ať už jde o přizpůsobené zprávy, sdílení selektivních informací nebo efektivní správu velikosti dokumentu, převod vybraných snímků do PDF je klíčový. V tomto tutoriálu si ukážeme, jak toho dosáhnout pomocí Aspose.Slides pro Javu – výkonné knihovny určené pro programovou práci se soubory PowerPointu.
@@ -132,11 +127,3 @@ Chcete-li si i nadále zlepšovat dovednosti, prozkoumejte další funkce Aspose
 - **Bezplatná zkušební verze**Prozkoumejte funkce s bezplatnou zkušební verzí [zde](https://releases.aspose.com/slides/java/).
 - **Dočasná licence**Získejte dočasnou licenci prostřednictvím [Dočasná licence Aspose](https://purchase.aspose.com/temporary-license/).
 - **Podpora**Zapojte se do komunity na [Fórum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

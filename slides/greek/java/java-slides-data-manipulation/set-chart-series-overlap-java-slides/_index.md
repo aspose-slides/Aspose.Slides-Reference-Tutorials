@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός επικάλυψης σειρών γραφημάτων σε διαφάνειες Java
-
 
 ## Εισαγωγή στην επικάλυψη σειρών γραφημάτων σε Java Slides
 
@@ -118,11 +111,3 @@ finally
 ### Πού μπορώ να βρω περισσότερους πόρους και παραδείγματα για το Aspose.Slides για Java;
 
 Για ολοκληρωμένη τεκμηρίωση και παραδείγματα, επισκεφθείτε τη σελίδα αναφοράς Aspose.Slides για Java: [Aspose.Slides για αναφορά API Java](https://reference.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

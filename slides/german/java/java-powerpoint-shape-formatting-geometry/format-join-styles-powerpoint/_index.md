@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatieren von Verbindungsstilen in PowerPoint
 
 ## Einführung
@@ -120,11 +114,3 @@ Ja, Sie können eine kostenlose Testversion erhalten von [Hier](https://releases
 Linienverbindungsstile beziehen sich auf die Form der Ecken, an denen zwei Linien zusammentreffen. Gängige Stile sind Gehrung, Abschrägung und Rundung.
 ### Wo finde ich weitere Dokumentation zu Aspose.Slides für Java?
 Eine ausführliche Dokumentation finden Sie [Hier](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

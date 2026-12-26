@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat dan Menyimpan Gambar Bagan Menggunakan Aspose.Slides di Python: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -174,11 +169,3 @@ A5: Aspose.Slides mendukung ekspor presentasi dalam berbagai format seperti PDF,
 ## Sumber daya
 - **Dokumentasi**: [Aspose.Slides untuk Python](https://reference.aspose.com/slides/python-net/)
 - **Unduh**: [Halaman rilis](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

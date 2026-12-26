@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πρόσθετες λειτουργίες γραφήματος
-
 
 ## Εισαγωγή
 
@@ -40,11 +33,3 @@
 Μάθετε πώς να ανακτήσετε ένα βιβλίο εργασίας από ένα γράφημα χρησιμοποιώντας το Aspose.Slides για .NET. Εξαγάγετε δεδομένα γραφήματος και δημιουργήστε βιβλία εργασίας του Excel μέσω προγραμματισμού.
 ### [Διαγραφή συγκεκριμένων σημείων δεδομένων σειράς γραφημάτων](./clear-specific-chart-series-data-points-data/)
 Μάθετε πώς να διαγράφετε συγκεκριμένα σημεία δεδομένων γραφήματος στο Aspose.Slides για .NET. Οδηγός βήμα προς βήμα με τον πηγαίο κώδικα που περιλαμβάνεται.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

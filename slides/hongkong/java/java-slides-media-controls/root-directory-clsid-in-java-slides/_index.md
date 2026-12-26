@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 投影片中的根目錄 ClsId
-
 
 ## Aspose.Slides for Java 中設定根目錄 ClsId 的介紹
 
@@ -115,11 +108,3 @@ try {
 ### 我使用的 CLSID 有什麼限制嗎？
 
 您可以使用的 CLSID 通常由系統上安裝的應用程式決定。您應該使用與能夠處理超連結的有效應用程式相對應的 CLSID。請注意，使用無效的 CLSID 可能會導致意外行為。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

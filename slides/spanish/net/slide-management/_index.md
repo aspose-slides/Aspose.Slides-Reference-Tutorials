@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriales de gestión de diapositivas de PowerPoint para Aspose.Slides .NET
 
 Domine la manipulación de diapositivas con nuestros detallados tutoriales de Aspose.Slides .NET. Estas guías paso a paso le muestran cómo crear nuevas diapositivas, copiar diapositivas entre presentaciones, administrar el diseño de diapositivas y las diapositivas maestras, y organizar sus presentaciones de PowerPoint mediante programación. Cada tutorial incluye ejemplos de código C# funcionales, notas de implementación y buenas prácticas para ayudarle a crear aplicaciones que gestionen eficientemente presentaciones multidiapositiva con código limpio y fácil de mantener.
@@ -74,11 +69,3 @@ Aprenda a eliminar diapositivas de presentaciones de PowerPoint mediante program
 - [Descargar Aspose.Slides para Net](https://releases.aspose.com/slides/net/)
 - [Soporte gratuito](https://forum.aspose.com/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

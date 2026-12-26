@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Úprava SmartArt v Javě pomocí Aspose.Slides: Komplexní průvodce
 
 ## Zavedení
@@ -215,11 +210,3 @@ Nyní jste zvládli načítání, procházení, úpravy a ukládání prezentac�
 - **Stáhnout:** [Získejte Aspose.Slides pro Javu](https://releases.aspose.com/slides/java/)
 - **Nákup:** [Koupit Aspose.Slides](https://purchase.aspose.com/buy)
 - **Získání licence:** [Možnosti licence Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

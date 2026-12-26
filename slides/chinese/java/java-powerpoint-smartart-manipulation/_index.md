@@ -7,14 +7,7 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint SmartArt 操作
-
 
 ## 介绍
 
@@ -79,11 +72,3 @@
 了解如何使用 Aspose.Slides for Java 高效且以编程方式从 PowerPoint 演示文稿中的 SmartArt 中删除节点。
 ### [删除 SmartArt 中特定位置的节点](./remove-node-specific-position-smartart-java/)
 了解如何使用 Aspose.Slides for Java 移除 SmartArt 中特定位置的节点。轻松增强演示文稿的自定义功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

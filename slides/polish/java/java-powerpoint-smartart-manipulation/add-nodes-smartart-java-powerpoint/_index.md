@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie węzłów do SmartArt w programie Java PowerPoint
 
 ## Wstęp
@@ -79,11 +73,3 @@ Oczywiście, możesz przeglądać slajdy i dodawać węzły SmartArt według pot
 Tak, Aspose.Slides for Java oferuje kompleksowy zestaw funkcji do edycji prezentacji PowerPoint, w tym tworzenie slajdów, animacje i zarządzanie kształtami.
 ### Gdzie mogę szukać pomocy lub wsparcia dla Aspose.Slides dla Java?
 Możesz odwiedzić [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) Jeśli potrzebujesz wsparcia ze strony społeczności, lub zapoznaj się z dokumentacją, aby uzyskać szczegółowe wskazówki.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование всей презентации в HTML в Java Slides
-
 
 ## Введение в преобразование всей презентации в HTML в Java Slides
 
@@ -125,11 +118,3 @@ finally
 ### Могу ли я конвертировать отдельные слайды, а не всю презентацию?
 
 Да, вы можете конвертировать определенные слайды, выбрав их в коде перед сохранением презентации. Это дает вам контроль над тем, какие слайды будут конвертированы в HTML.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

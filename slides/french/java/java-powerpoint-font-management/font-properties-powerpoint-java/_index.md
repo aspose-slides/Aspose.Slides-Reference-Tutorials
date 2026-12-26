@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Propriétés de police dans PowerPoint avec Java
 
 ## Introduction
@@ -89,11 +83,3 @@ Oui, Aspose.Slides pour Java propose diverses options d'effets de texte pour am�
 Oui, vous pouvez télécharger une version d'essai gratuite à partir de [ici](https://releases.aspose.com/).
 ### Où puis-je trouver plus d'assistance et de ressources pour Aspose.Slides pour Java ?
 Vous pouvez visiter le forum Aspose.Slides [ici](https://forum.aspose.com/c/slides/11) pour le support et la documentation [ici](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

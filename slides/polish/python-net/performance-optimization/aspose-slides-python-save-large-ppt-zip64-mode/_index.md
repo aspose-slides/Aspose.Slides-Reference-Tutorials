@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zapisać duże prezentacje PowerPoint w Pythonie przy użyciu trybu ZIP64 Aspose.Slides
 
 ## Wstęp
@@ -160,11 +155,3 @@ Gotowy, aby to wypróbować? Wdróż rozwiązanie w swoim kolejnym projekcie i d
 - **Wsparcie:** Dołącz do dyskusji i poszukaj pomocy w [Forum Aspose](https://forum.aspose.com/c/slides/11).
 
 Już dziś wykorzystaj potencjał Aspose.Slides w swoich projektach Python i zmień sposób obsługi prezentacji PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

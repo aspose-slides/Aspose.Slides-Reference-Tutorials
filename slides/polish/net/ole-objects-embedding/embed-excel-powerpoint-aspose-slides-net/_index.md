@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Osadź program Excel w programie PowerPoint za pomocą Aspose.Slides dla platformy .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -177,11 +172,3 @@ Dzięki temu samouczkowi nauczyłeś się, jak osadzać ramki obiektów OLE w pr
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
 
 Po ukończeniu tego samouczka jesteś na dobrej drodze do opanowania automatyzacji prezentacji przy użyciu Aspose.Slides dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

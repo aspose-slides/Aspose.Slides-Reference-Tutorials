@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Osadzanie plików Excel w slajdach programu PowerPoint za pomocą Aspose.Slides dla języka Java
 
 dzisiejszym świecie skoncentrowanym na danych skuteczne integrowanie arkuszy kalkulacyjnych z prezentacjami jest kluczowe. Ten przewodnik pokaże Ci, jak osadzać pliki Microsoft Excel jako obiekty Object Linking and Embedding (OLE) przy użyciu potężnej biblioteki Aspose.Slides for Java.
@@ -191,11 +186,3 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak skutecznie osadz
 - **Bezpłatna wersja próbna**: Rozpocznij od bezpłatnego okresu próbnego, aby przetestować Aspose.Slides
 - **Licencja tymczasowa**:Uzyskaj tymczasową licencję tutaj: [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**:Dołącz do społeczności, aby uzyskać pomoc pod adresem [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

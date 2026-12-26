@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ulepsz swoje prezentacje PowerPoint dzięki Aspose.Slides .NET: Stosowanie efektów fazowania do kształtów
 
 ## Wstęp
@@ -185,12 +180,3 @@ tym samouczku sprawdziliśmy, jak stosować efekty fazowania do kształtów w pr
 - **Bezpłatna wersja próbna:** Zacznij od bezpłatnego okresu próbnego na [Próby Aspose](https://releases.aspose.com/slides/net/).
 - **Licencja tymczasowa:** Uzyskaj tymczasową licencję od [Strona licencji tymczasowej](https://purchase.aspose.com/temporary-license/).
 - **Forum wsparcia:** Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11) po pomoc.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

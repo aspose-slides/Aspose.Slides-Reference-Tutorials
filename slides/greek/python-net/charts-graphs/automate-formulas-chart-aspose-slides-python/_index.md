@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αυτοματοποιήστε τους τύπους γραφημάτων σε Python με το Aspose.Slides: Ένας ολοκληρωμένος οδηγός
 
 ## Εισαγωγή
@@ -185,11 +180,3 @@ def create_presentation():
 - **Άδεια Αγοράς:** [Αγοράστε το Aspose.Slides](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή:** [Προσωρινές άδειες](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ υποστήριξης:** [Φόρουμ Κοινότητας Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

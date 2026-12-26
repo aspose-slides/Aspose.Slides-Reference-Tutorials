@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용하여 Java에서 사용자 지정 크기로 PowerPoint를 TIFF로 변환
 ## 프레젠테이션 작업
 ### 소개
@@ -136,11 +131,3 @@ Aspose.Slides를 사용할 때 성능 최적화를 위해 다음 팁을 고려�
 ## 자원
 - [Aspose.Slides 문서](https://reference.aspose.com/slides/java/)
 - [Java용 Aspose.Slides 다운로드](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

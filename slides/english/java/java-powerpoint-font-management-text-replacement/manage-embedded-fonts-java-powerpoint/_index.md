@@ -7,12 +7,6 @@ weight: 11
 url: /java/java-powerpoint-font-management-text-replacement/manage-embedded-fonts-java-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manage Embedded Fonts in Java PowerPoint
 
 ## Introduction
@@ -112,11 +106,3 @@ Aspose.Slides for Java is compatible with JDK 8 and later versions.
 Managing embedded fonts ensures that your presentations look consistent across different devices and platforms, and helps reduce file size by removing unnecessary fonts.
 ### Where can I get support for Aspose.Slides for Java?
 You can get support from the [Aspose.Slides support forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

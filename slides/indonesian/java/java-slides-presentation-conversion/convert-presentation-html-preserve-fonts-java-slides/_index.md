@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengubah Presentasi ke HTML dengan Mempertahankan Font Asli di Slide Java
-
 
 ## Pengantar Konversi Presentasi ke HTML dengan Mempertahankan Font Asli di Slide Java
 
@@ -119,11 +112,3 @@ Contoh kode ini dirancang untuk file PPTX. Jika Anda perlu mengonversi file PPT 
 ### Bagaimana saya dapat menyesuaikan keluaran HTML lebih lanjut?
 
 Anda dapat menjelajahi `HtmlOptions` kelas untuk menyesuaikan berbagai aspek keluaran HTML, seperti ukuran slide, kualitas gambar, dan banyak lagi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

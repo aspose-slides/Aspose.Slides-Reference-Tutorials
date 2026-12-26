@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κατανόηση της δημιουργίας και βελτίωσης παρουσιάσεων με το Aspose.Slides για Python
 
 ## Εισαγωγή
@@ -170,11 +165,3 @@ pres.save(output_directory + "shapes_add_summary_zoom_frame.pptx", slides.export
 - [Δωρεάν δοκιμαστική πρόσβαση](https://releases.aspose.com/slides/python-net/)
 - [Πληροφορίες Προσωρινής Άδειας Χρήσης](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

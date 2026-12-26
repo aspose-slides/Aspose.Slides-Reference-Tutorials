@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python'da Aspose.Slides Kullanarak PowerPoint Slaytlarına Metin Kutusu Nasıl Eklenir
 
 ## giriiş
@@ -178,11 +173,3 @@ Denemeye hazır mısınız? Otomatik slayt düzenlemenin ne kadar güçlü olabi
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Anlayışınızı derinleştirmek ve Aspose.Slides for Python ile becerilerinizi geliştirmek için bu kaynakları keşfedin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

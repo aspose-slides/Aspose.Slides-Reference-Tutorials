@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chỉnh sửa hình ảnh và video trong Slide
-
 
 ## Giới thiệu về Xử lý hình ảnh và video trong Aspose.Slides
 
@@ -34,7 +27,6 @@ Trong suốt hướng dẫn này, chúng ta sẽ đi sâu vào sự phức tạp
 - Hoạt hình và chuyển tiếp: Khám phá thế giới hoạt hình và chuyển tiếp, đồng thời xem cách sử dụng hình ảnh và video để tạo ra chuỗi hình ảnh hấp dẫn.
 
 Đến cuối hướng dẫn này, bạn sẽ có nền tảng vững chắc trong việc sử dụng Aspose.Slides để thao tác hình ảnh và video trong bài thuyết trình của mình, nâng cao sức hấp dẫn trực quan và yếu tố tương tác của nội dung. Cho dù bạn là nhà phát triển muốn nâng cao bài thuyết trình kinh doanh hay nhà giáo dục đang tìm kiếm những cách sáng tạo để truyền đạt các khái niệm, hướng dẫn này chính là cánh cổng giúp bạn khai phá tiềm năng của đa phương tiện trong slide.
-
 
 ## Hướng dẫn chỉnh sửa hình ảnh và video trong Slides
 ### [Tạo hình thu nhỏ có giới hạn cho hình dạng trong Aspose.Slides](./creating-thumbnail-bounds-shape/)
@@ -61,11 +53,3 @@ Tìm hiểu cách nâng cao slide thuyết trình của bạn bằng cách thêm
 Tìm hiểu cách trích xuất dữ liệu tệp nhúng từ các đối tượng OLE trong bản trình bày PowerPoint bằng Aspose.Slides cho .NET. Thực hiện theo hướng dẫn từng bước này với mã nguồn để truy xuất và xử lý dữ liệu nhúng một cách liền mạch.
 ### [Tô màu các hình dạng bằng Gradient trong Slide trình bày bằng Aspose.Slides](./filling-shapes-gradient/)
 Tìm hiểu cách nâng cao slide thuyết trình của bạn bằng các gradient hấp dẫn bằng Aspose.Slides cho .NET. Thực hiện theo hướng dẫn từng bước này với mã nguồn đầy đủ để tô các hình dạng bằng gradient, từ tuyến tính đến xuyên tâm, thêm chiều sâu và kích thước.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-tabellhanteringshandledningar med Aspose.Slides för Java
 
 Upptäck hur du effektivt arbetar med tabeller i PowerPoint-presentationer med våra omfattande Aspose.Slides Java-handledningar. Dessa steg-för-steg-guider lär dig hur du skapar tabeller, formaterar celler och kantlinjer, sammanfogar celler, tillämpar stilar och fyller tabeller med data programmatiskt. Varje handledning ger praktiska Java-kodexempel för vanliga tabellmanipulationsuppgifter, vilket hjälper dig att bygga mer effektiva applikationer som kan presentera tabelldata tydligt och professionellt i dina presentationer.
@@ -74,11 +69,3 @@ Lär dig hur du programmatiskt uppdaterar PowerPoint-tabeller med Aspose.Slides 
 - [Ladda ner Aspose.Slides för Java](https://releases.aspose.com/slides/java/)
 - [Gratis support](https://forum.aspose.com/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تمكين عناصر التحكم في الوسائط في عروض PowerPoint باستخدام Python و Aspose.Slides
 
 ## مقدمة
@@ -153,11 +148,3 @@ pres.save(output_path, slides.export.SaveFormat.PPTX)
 - **نسخة تجريبية مجانية**: [ابدأ بالتجربة المجانية](https://releases.aspose.com/slides/python-net/)
 - **رخصة مؤقتة**: [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

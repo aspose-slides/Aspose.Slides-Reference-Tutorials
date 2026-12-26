@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint diakezelési oktatóanyagok az Aspose.Slides .NET-hez
 
 Sajátítsd el a diák kezelésének mesteri szintjét részletes Aspose.Slides .NET oktatóanyagainkkal. Ezek a lépésről lépésre bemutatják, hogyan hozhatsz létre új diákat, másolhatsz diákat a prezentációk között, kezelheted a diaelrendezést és a mesterdiákat, valamint hogyan rendszerezheted PowerPoint-prezentációidat programozottan. Minden oktatóanyag működő C# kódpéldákat, megvalósítási megjegyzéseket és ajánlott gyakorlatokat tartalmaz, amelyek segítenek olyan alkalmazások létrehozásában, amelyek hatékonyan kezelik a több diából álló prezentációkat tiszta, karbantartható kóddal.
@@ -74,11 +69,3 @@ Ismerje meg, hogyan távolíthat el diákat PowerPoint-bemutatókból programozo
 - [Aspose.Slides letöltése netre](https://releases.aspose.com/slides/net/)
 - [Ingyenes támogatás](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

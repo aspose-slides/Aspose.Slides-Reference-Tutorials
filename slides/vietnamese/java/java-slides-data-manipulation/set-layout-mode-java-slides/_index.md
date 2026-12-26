@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập chế độ bố trí trong Java Slides
-
 
 ## Giới thiệu về Set Layout Mode trong Java Slides
 
@@ -103,11 +96,3 @@ Có, bạn có thể tùy chỉnh vị trí và kích thước của biểu đ�
 ### Tôi có thể tìm thêm thông tin về Aspose.Slides cho Java ở đâu?
 
 Bạn có thể tìm thêm thông tin về Aspose.Slides cho Java trong [tài liệu](https://reference.aspose.com/slides/java/). Nó bao gồm các ví dụ và tham chiếu API chi tiết để giúp bạn làm việc với các slide và biểu đồ hiệu quả trong Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Presentaties maken met Aspose.Slides voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -149,11 +144,3 @@ Klaar om verder te gaan? Probeer deze oplossingen vandaag nog in uw projecten te
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Met deze bronnen bent u goed toegerust om Aspose.Slides voor .NET onder de knie te krijgen en uw mogelijkheden voor presentatie-automatisering te verbeteren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

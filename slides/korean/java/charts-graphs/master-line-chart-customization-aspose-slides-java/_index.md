@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용하여 Java에서 선형 차트 사용자 정의 마스터하기
 
 ## 소개
@@ -291,11 +286,3 @@ class LineChartExample {
 ## 결론
 
 이 가이드를 따라 하면 Aspose.Slides for Java를 사용하여 프레젠테이션에서 선형 차트를 효과적으로 만들고 사용자 지정할 수 있습니다. 다양한 차트 요소와 스타일을 실험하여 데이터의 시각적 효과를 높여 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

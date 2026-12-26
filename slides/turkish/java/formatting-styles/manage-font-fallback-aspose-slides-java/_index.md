@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Kullanarak Java'da Font Geri Dönüşünü Yönetin: Eksiksiz Bir Kılavuz
 
 ## giriiş
@@ -186,11 +181,3 @@ A: Kullanılmayan kaynakları bertaraf ederek ve gereksiz kural karmaşıklığ�
 
 **S: Aspose.Slides kullanımına ilişkin daha fazla örneği nerede bulabilirim?**
 A: Keşfedin [Aspose.Slides belgeleri](https://reference.aspose.com/slides/java/) Kapsamlı kılavuzlar, kod örnekleri ve eğitimler için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

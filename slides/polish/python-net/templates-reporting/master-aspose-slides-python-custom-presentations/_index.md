@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Aspose.Slides dla języka Python: tworzenie i dostosowywanie slajdów prezentacji
 
 ## Wstęp
@@ -183,11 +178,3 @@ A: Oczywiście. Aspose.Slides można bezproblemowo zintegrować z bibliotekami a
 - **Pobierać**: [Wydania slajdów Aspose](https://releases.aspose.com/slides/python-net/)
 - **Zakup**: [Kup licencję Aspose](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna**: [Rozpocznij bezpłatny okres próbny](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Java 將平鋪圖片新增至投影片
 
 ## 介紹
@@ -186,11 +181,3 @@ pres.save(outFilePath, SaveFormat.Pptx);
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/slides/11) 
 
 立即試用 Aspose.Slides for Java 並提升您的簡報等級！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Benutzerdefinierte Animationseffekte in Präsentationen mit Aspose.Slides für .NET meistern
 
 ## Einführung
@@ -172,11 +167,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Slides für .NET versch
 - [Herunterladen](https://releases.aspose.com/slides/net/)
 - [Kaufen](https://purchase.aspose.com/buy)
 - [Kostenlose Testversion](https://purchase.aspose.com/trial)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

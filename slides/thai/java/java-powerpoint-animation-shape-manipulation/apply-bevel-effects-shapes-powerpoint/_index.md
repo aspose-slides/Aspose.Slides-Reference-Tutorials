@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ใช้เอฟเฟ็กต์เอียงกับรูปร่างใน PowerPoint
 
 ## การแนะนำ
@@ -100,11 +94,3 @@ Aspose.Slides นำเสนอรุ่นทดลองใช้งานฟ
 ใช่ Aspose.Slides สำหรับ Java ช่วยให้คุณสามารถนำเอฟเฟ็กต์ 3D ต่างๆ ไปใช้ รวมถึงความลึก แสง และเอฟเฟ็กต์กล้อง
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Slides สำหรับ Java ได้จากที่ไหน
 คุณสามารถรับการสนับสนุนจากชุมชน Aspose และทีมสนับสนุนได้ที่ [ฟอรั่มสนับสนุน](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

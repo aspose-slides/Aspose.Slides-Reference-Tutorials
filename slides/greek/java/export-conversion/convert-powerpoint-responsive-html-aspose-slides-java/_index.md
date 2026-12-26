@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Μετατροπή παρουσιάσεων PowerPoint σε Responsive HTML χρησιμοποιώντας το Aspose.Slides για Java
 
 ## Εισαγωγή
@@ -162,11 +157,3 @@ presentation.save(title, SaveFormat.Html, htmlOptions);
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
 
 Ξεκινήστε σήμερα το ταξίδι σας στη δημιουργία δυναμικών, ευέλικτων παρουσιάσεων ιστού με το Aspose.Slides για Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

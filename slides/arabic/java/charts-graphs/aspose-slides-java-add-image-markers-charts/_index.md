@@ -57,11 +57,6 @@ url: /ar/java/charts-graphs/aspose-slides-java-add-image-markers-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استخدام Aspose Slides Maven Dependency للغة Java: إضافة علامات صورة إلى المخططات
 
 ## مقدمة
@@ -318,17 +313,8 @@ public class ConfigureAndSavePresentation {
 **تم الاختبار مع:** Aspose.Slides للغة Java 25.4 (jdk16)  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## الدروس ذات الصلة
 
 - [إنشاء مخطط في Java باستخدام Aspose.Slides – إضافة وتحقق من المخططات](/slides/java/charts-graphs/aspose-slides-java-create-validate-charts/)
 - [إنشاء مخططات خطية بعلامات افتراضية باستخدام Aspose.Slides للغة Java](/slides/java/charts-graphs/create-line-charts-aspose-slides-java/)
 - [تحسين مخططات PowerPoint بخطوط مخصصة باستخدام Aspose.Slides Java](/slides/java/charts-graphs/customize-powerpoint-charts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

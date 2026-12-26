@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animazione e layout di diapositive Java
-
 
 Vuoi dare vita alle tue presentazioni e creare slide accattivanti con Java? Aspose.Slides per Java è la soluzione ideale. In questa guida completa, esploreremo come padroneggiare l'animazione e il layout delle slide Java, garantendo che le tue presentazioni si distinguano dalle altre.
 
@@ -50,11 +43,3 @@ Ottimizza le tue presentazioni Java con Aspose.Slides per Java. Scopri come anim
 Ottimizza le tue presentazioni con le animazioni in serie in Aspose.Slides per Java. Segui la nostra guida passo passo con esempi di codice sorgente per creare coinvolgenti animazioni PowerPoint.
 ### [Animazione di elementi di serie in Java Slides](./animating-series-elements-java-slides/)
 Scopri come animare elementi di serie nelle diapositive di PowerPoint utilizzando Aspose.Slides per Java. Segui questa guida completa passo passo con codice sorgente per migliorare le tue presentazioni.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

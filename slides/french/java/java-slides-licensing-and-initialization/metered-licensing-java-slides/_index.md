@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diapositives sur les licences mesurées en Java
-
 
 ## Introduction aux licences mesurées dans Aspose.Slides pour Java
 
@@ -115,12 +108,3 @@ Si vous dépassez votre limite mesurée, vous devrez peut-être mettre à niveau
 ### Ai-je besoin d’une connexion Internet pour obtenir une licence mesurée ?
 
 Oui, une connexion Internet est requise pour définir et valider les licences mesurées.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

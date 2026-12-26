@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में रूट निर्देशिका ClsId
-
 
 ## Aspose.Slides for Java में रूट डायरेक्टरी ClsId सेट करने का परिचय
 
@@ -115,11 +108,3 @@ try {
 ### क्या मेरे द्वारा उपयोग किये जा सकने वाले CLSID पर कोई सीमाएं हैं?
 
 आप जिन CLSID का उपयोग कर सकते हैं, वे आम तौर पर सिस्टम पर इंस्टॉल किए गए एप्लिकेशन द्वारा निर्धारित किए जाते हैं। आपको ऐसे CLSID का उपयोग करना चाहिए जो हाइपरलिंक को संभालने में सक्षम वैध एप्लिकेशन से मेल खाते हों। ध्यान रखें कि अमान्य CLSID का उपयोग करने से अप्रत्याशित व्यवहार हो सकता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με το Aspose.Slides Python: Εξαγωγή μορφών διαφανειών διάταξης από το PowerPoint
 
 ## Εισαγωγή
@@ -148,11 +143,3 @@ def access_layout_slide_formats():
 - **Προσωρινή Άδεια:** [Αίτηση για προσωρινή άδεια](https://purchase.aspose.com/temporary-license/)
 
 Ακολουθώντας αυτόν τον οδηγό, θα είστε άρτια εξοπλισμένοι για να βελτιώσετε τις παρουσιάσεις PowerPoint σας μέσω προγραμματιστικής πρόσβασης και χειρισμού των μορφών διάταξης των διαφανειών.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

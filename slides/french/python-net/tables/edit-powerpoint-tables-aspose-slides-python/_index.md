@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment supprimer une ligne et une colonne d'un tableau PowerPoint avec Aspose.Slides en Python
 
 ## Introduction
@@ -165,11 +160,3 @@ Vous savez maintenant comment supprimer des lignes et des colonnes spécifiques 
 - **Forum d'assistance**: Pour toute question, visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11).
 
 Lancez-vous dès aujourd'hui dans votre voyage pour automatiser les modifications de présentations PowerPoint en tirant parti d'Aspose.Slides pour Python !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

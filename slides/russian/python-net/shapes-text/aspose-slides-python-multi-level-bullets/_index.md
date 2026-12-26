@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создать многоуровневые маркированные списки в презентациях с помощью Aspose.Slides для Python
 
 ## Введение
@@ -194,11 +189,3 @@ def create_presentation():
 ## Ресурсы
 
 - **Документация**Изучите подробные руководства и справочники API по адресу [Документация Aspose](https://reference.aspose.com/slides/python-net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การจัดการส่วนหัวและส่วนท้ายในการนำเสนอด้วย Python ด้วย Aspose.Slides
 
 ## การแนะนำ
@@ -180,11 +175,3 @@ def set_child_date_time_text():
 ## ส่วนคำถามที่พบบ่อย (H2)
 1. **ฉันจะตั้งค่าข้อความส่วนท้ายแบบกำหนดเองได้อย่างไร**
    - ใช้ `set_footer_and_child_footers_text` วิธีการโดยใช้ข้อความที่คุณต้องการเป็นพารามิเตอร์
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

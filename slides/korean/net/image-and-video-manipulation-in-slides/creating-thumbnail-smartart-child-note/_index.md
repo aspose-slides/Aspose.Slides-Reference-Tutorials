@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides에서 SmartArt 자식 노트의 썸네일 만들기
 
 ## 소개
@@ -70,11 +64,3 @@ A: 네, 임시면허를 취득할 수 있습니다. [여기](https://purchase.as
 A: 방문하세요 [Aspose.Slides 포럼](https://forum.aspose.com/c/slides/11) 커뮤니티에 참여하고, 질문하고, 해결책을 찾으세요.
 ### 질문: Aspose.Slides for .NET을 구매할 수 있나요?
 A: 물론입니다! 구매 옵션을 살펴보세요. [여기](https://purchase.aspose.com/buy) 프로젝트에서 Aspose.Slides의 잠재력을 최대한 활용하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

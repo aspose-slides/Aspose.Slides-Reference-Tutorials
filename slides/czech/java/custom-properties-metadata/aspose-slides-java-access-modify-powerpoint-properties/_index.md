@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Přístup k vlastním vlastnostem PowerPointu a jejich úprava pomocí Aspose.Slides pro Javu
 
 ## Zavedení
@@ -175,11 +170,3 @@ Pro další zkoumání a podporu:
 - **Dokumentace**: [Dokumentace k Aspose.Slides pro Javu](https://reference.aspose.com/slides/java/)
 - **Stáhnout**Získejte nejnovější verzi z [Vydání Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Nákup**Kupte si licenci na [Nákup Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - Menguasai Ringkasan Zoom dalam .NET
 
 ## Perkenalan
@@ -87,11 +81,3 @@ Tentu saja! Anda dapat menyertakan hyperlink di slide Anda, dan hyperlink terseb
 Pada versi terbaru, tidak ada batasan ketat pada jumlah bagian yang dapat Anda tambahkan ke presentasi.
 ### Apakah ada versi uji coba yang tersedia untuk Aspose.Slides?
 Ya, Anda dapat menjelajahi fitur Aspose.Slides dengan mengunduh [versi uji coba gratis](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kustomisasi dan Pemformatan Slide Java
-
 
 Dalam artikel ini, kita akan menyelami dunia kustomisasi dan pemformatan slide Java menggunakan Aspose.Slides untuk Java. Baik Anda seorang pengembang berpengalaman atau baru memulai presentasi Java, daftar tutorial kami akan menjadi panduan Anda untuk memanfaatkan potensi penuh Aspose.Slides. |
 
@@ -57,11 +50,3 @@ Pelajari cara mengatur properti font di slide Java menggunakan Aspose.Slides unt
 Sempurnakan Bagan Anda dengan Aspose.Slides untuk Java. Pelajari cara mengatur sumbu posisi di slide Java, membuat presentasi yang memukau, dan menyesuaikan tata letak bagan dengan mudah.
 ### [Mengatur Sudut Rotasi pada Java Slides](./setting-rotation-angle-java-slides/)
 Optimalkan slide Java Anda dengan Aspose.Slides untuk Java. Pelajari cara mengatur sudut rotasi untuk elemen teks. Panduan langkah demi langkah dengan kode sumber.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

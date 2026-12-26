@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan konvertáljunk PowerPoint jegyzeteket TIFF formátumba az Aspose.Slides for .NET használatával?
 
 ## Bevezetés
@@ -160,11 +155,3 @@ Megtanultad, hogyan konvertálhatsz PowerPoint jegyzeteket TIFF formátumba az A
 - **Támogatási fórum**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Ezzel az átfogó útmutatóval minden szükséges eszközzel felkészülhetsz arra, hogy PowerPoint jegyzeteket TIFF képekké konvertálj az Aspose.Slides for .NET segítségével. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управление шрифтами и замена текста в Java PowerPoint
 
 ## Введение
@@ -43,11 +37,3 @@
 Легко заменяйте шрифты в презентациях PowerPoint с помощью Java с Aspose.Slides. Следуйте нашему подробному руководству для плавного процесса перехода шрифтов.
 ### [Заменить текст в PowerPoint с помощью Java](./replace-text-powerpoint-java/)
 Узнайте, как заменить текст в презентациях PowerPoint с помощью Aspose.Slides для Java. Следуйте этому пошаговому руководству, чтобы автоматизировать обновления презентаций.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

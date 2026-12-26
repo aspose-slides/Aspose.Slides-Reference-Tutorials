@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak stosować efekty fazowania do kształtów w programie PowerPoint za pomocą Aspose.Slides i Pythona
 
 ## Wstęp
@@ -175,11 +170,3 @@ Gotowy, aby przenieść swoje umiejętności prezentacyjne na wyższy poziom? Sp
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
 
 Zacznij odkrywać ogromne możliwości pakietu Aspose.Slides dla języka Python i udoskonalaj swoje prezentacje już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Médiavezérlők az Aspose.Slides használatával Java-ban
-
 
 mai digitális korban a prezentációk nem csupán statikus diákról szólnak szöveggel és képekkel. Dinamikus, interaktív élményekké fejlődtek, amelyek lekötik és lekötik a közönség figyelmét. Ha Java fejlesztő vagy, és új dimenziót szeretnél adni prezentációidnak, jó helyen jársz. Ebben a cikkben azt vizsgáljuk meg, hogyan lehet médiavezérlőket implementálni Java diákba az Aspose.Slides for Java oktatóanyagok segítségével.
 
@@ -59,11 +52,3 @@ Java Slides megszakításkezelésének elsajátítása az Aspose.Slides for Java
 Ismerd meg, hogyan frissítheted a prezentációk tulajdonságait Java diákon az Aspose.Slides for Java segítségével. Testreszabhatod a szerzőt, a címet és egyebeket a hatásos prezentációkhoz.
 ### [Prezentáció tulajdonságainak frissítése egy másik prezentáció sablonként való használatával Java Slides-ben](./update-presentation-properties-using-another-presentation-as-a-template-in-java-slides/)
 Javítsa PowerPoint prezentációit frissített metaadatokkal az Aspose.Slides for Java segítségével. Ismerje meg, hogyan frissítheti a tulajdonságokat, például a szerzőt, a címet és a kulcsszavakat Java Slides sablonok segítségével.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

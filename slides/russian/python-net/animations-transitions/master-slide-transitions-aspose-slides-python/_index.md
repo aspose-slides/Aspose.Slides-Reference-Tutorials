@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение переходов между слайдами в PowerPoint с помощью Aspose.Slides для Python
 
 ## Введение
@@ -202,11 +197,3 @@ class PresentationManager:
 - **Бесплатная пробная версия:** [Бесплатная пробная версия Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **Временная лицензия:** [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать:** [Поддержка форума Aspose]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

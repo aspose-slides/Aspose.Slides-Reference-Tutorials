@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان تخطيطات الشرائح باستخدام Aspose.Slides .NET: دليل كامل للمطورين
 
 ## مقدمة
@@ -232,11 +227,3 @@ presentation.Slides.InsertEmptySlide(0, layoutSlide);
 
 **س3: كيف أتعامل مع تخطيطات الشرائح المختلفة لأقسام مختلفة من العرض التقديمي؟**
 A3: استخدم Aspose.Slides لتحديد أنواع التخطيط المناسبة وتطبيقها برمجيًا استنادًا إلى متطلبات القسم، مما يضمن التنسيق المتسق في جميع أنحاء العرض التقديمي الخاص بك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

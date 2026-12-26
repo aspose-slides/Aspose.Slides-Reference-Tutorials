@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างและจัดรูปแบบรูปร่างสี่เหลี่ยมผืนผ้าใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Java
 
 ## การแนะนำ
@@ -202,11 +197,3 @@ A: ใช่ คุณสามารถจัดรูปแบบรูปร�
 
 **ถาม: มีข้อจำกัดใด ๆ เมื่อใช้ Aspose.Slides สำหรับ Java หรือไม่**
 ตอบ: ไลบรารีนี้มีคุณลักษณะต่างๆ มากมาย แต่ควรตรวจสอบเอกสารล่าสุดเสมอเพื่อดูว่ามีข้อจำกัดในการใช้งานหรือไม่
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

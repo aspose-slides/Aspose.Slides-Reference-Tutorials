@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dia törlése szekvenciális index szerint
-
 
 ## Bevezetés a dia törléséhez szekvenciális index alapján
 
@@ -94,11 +87,3 @@ Természetesen törölhet diákat olyan feltételek alapján, mint a diák tarta
 ### Hogyan tudhatok meg többet az Aspose.Slides for .NET-ről?
 
 Az Aspose.Slides for .NET részletes dokumentációját és API-referenciáját a következő címen tekintheti meg: [dokumentációs oldal](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

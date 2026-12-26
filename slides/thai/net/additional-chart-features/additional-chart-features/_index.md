@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสำรวจคุณลักษณะแผนภูมิขั้นสูงด้วย Aspose.Slides สำหรับ .NET
-
 
 ในโลกของการแสดงภาพข้อมูลและการออกแบบงานนำเสนอ Aspose.Slides สำหรับ .NET ถือเป็นเครื่องมืออันทรงพลังในการสร้างแผนภูมิที่สวยงามและปรับปรุงการนำเสนอ PowerPoint ของคุณ คำแนะนำทีละขั้นตอนนี้จะแนะนำคุณเกี่ยวกับคุณลักษณะแผนภูมิขั้นสูงต่างๆ ที่ Aspose.Slides สำหรับ .NET นำเสนอ ไม่ว่าคุณจะเป็นนักพัฒนาหรือผู้ที่ชื่นชอบการนำเสนอ บทช่วยสอนนี้จะช่วยให้คุณใช้ประโยชน์จากศักยภาพทั้งหมดของไลบรารีนี้ได้
 
@@ -156,11 +149,3 @@ Aspose.Slides สำหรับ .NET มอบแพลตฟอร์มที
 ### ฉันจะได้รับการสนับสนุนหรือความช่วยเหลือเกี่ยวกับ Aspose.Slides สำหรับ .NET ได้อย่างไร
 
 หากมีคำถามทางเทคนิคหรือต้องการความช่วยเหลือ คุณสามารถเยี่ยมชมได้ที่ [ฟอรั่ม Aspose.Slides](https://forum.aspose.com/)ซึ่งคุณสามารถค้นหาคำตอบสำหรับคำถามทั่วไปและรับความช่วยเหลือจากชุมชนได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Converteer PPT naar SWF met Python: een stapsgewijze handleiding met Aspose.Slides
 ## Invoering
 Wilt u PowerPoint-presentaties naadloos converteren naar SWF-formaat met Python? Of u nu presentaties online wilt delen of ze wilt integreren in webapplicaties, de mogelijkheid om dia's als SWF-bestanden te exporteren kan enorm handig zijn. Aspose.Slides voor Python biedt een robuuste oplossing om deze conversie eenvoudig uit te voeren.
@@ -132,11 +127,3 @@ A5: Controleer de foutlogboeken op specifieke berichten, zorg dat alle paden cor
 - **Download**: [Aspose.Slides-releases](https://releases.aspose.com/slides/python-net/)
 - **Aankoop**: [Koop Aspose.Slides](https://purchase.aspose.com/buy)
 - **Gratis proefperiode**: [Aspose.Slides gratis proefversie](https://releases.aspose.com/slides/python-net/free-trial)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

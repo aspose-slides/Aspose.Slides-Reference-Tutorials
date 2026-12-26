@@ -5,11 +5,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint OLE 物件和 Aspose.Slides .NET 嵌入教學課程
 
 使用我們的 Aspose.Slides 教學掌握有關 OLE 物件和嵌入 .NET 的複雜示範元件。這些詳細的指南示範如何插入、提取和操作嵌入物件、管理連結檔案以及以程式設計方式處理複合簡報。每個教學課程都包含可用的 C# 程式碼範例，展示如何實現包含來自各種來源的嵌入內容的豐富 PowerPoint 文檔，並使用互動元素和外部應用程式功能增強幻燈片。
@@ -53,11 +48,3 @@
 - [下載 Aspose.Slides for Net](https://releases.aspose.com/slides/net/)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

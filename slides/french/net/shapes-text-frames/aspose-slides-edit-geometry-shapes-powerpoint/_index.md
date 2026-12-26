@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser l'édition de formes géométriques dans PowerPoint avec Aspose.Slides pour .NET | Tutoriel C#
 
 ## Introduction
@@ -213,11 +208,3 @@ A : Vous pouvez appeler `RemoveAt` dans une boucle ou une séquence pour supprim
 - **Essai gratuit**: [Obtenez un essai gratuit](https://releases.aspose.com/slides/net/)
 - **Permis temporaire**: [Demander un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien communautaire**: [Forum des diapositives Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatyzacja programu PowerPoint: lokalizowanie i manipulowanie kształtami na slajdach za pomocą Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -174,12 +169,3 @@ Aby lepiej poznać ofertę Aspose.Slides, rozważ zagłębienie się w bardziej 
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Ten samouczek został zaprojektowany, aby pomóc Ci rozpocząć automatyzację prezentacji PowerPoint za pomocą Pythona. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Presentaties afdrukken met standaardprinter in Aspose.Slides
 
 ## Invoering
@@ -59,11 +53,3 @@ Verken de documentatie [hier](https://reference.aspose.com/slides/net/) voor uit
 Ja, u kunt een tijdelijke licentie verkrijgen [hier](https://purchase.aspose.com/temporary-license/) voor testen en evalueren.
 ### Hoe kan ik hulp krijgen of contact opnemen met de Aspose.Slides-community?
 Bezoek de [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) om vragen te stellen, inzichten te delen en in contact te komen met andere ontwikkelaars.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

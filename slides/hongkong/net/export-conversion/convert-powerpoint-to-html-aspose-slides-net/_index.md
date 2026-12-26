@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 掌握 PowerPoint 到 HTML 的轉換（附嵌入字體）
 
 ## 介紹
@@ -168,11 +163,3 @@ Install-Package Aspose.Slides
 - **支持：** [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 
 使用 Aspose.Slides .NET 改變您的簡報共享體驗，並在所有平台上提供一致、高品質的內容。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

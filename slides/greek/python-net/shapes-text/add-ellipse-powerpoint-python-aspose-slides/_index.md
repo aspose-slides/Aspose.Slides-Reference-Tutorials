@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να προσθέσετε ένα σχήμα έλλειψης σε μια διαφάνεια του PowerPoint χρησιμοποιώντας το Aspose.Slides σε Python
 
 ## Εισαγωγή
@@ -136,11 +131,3 @@ def add_ellipse_to_slide():
 - **Φόρουμ Υποστήριξης**: [Γίνετε μέλος της κοινότητας](https://forum.aspose.com/c/slides/11)
 
 Ξεκινήστε να βελτιώνετε τις παρουσιάσεις σας σήμερα ενσωματώνοντας το Aspose.Slides στη ροή εργασίας σας. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

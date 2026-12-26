@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용하여 .NET 프레젠테이션에 오디오를 포함하고 트리밍하는 방법
 
 ## 소개
@@ -170,11 +165,3 @@ Aspose 커뮤니티 포럼은 훌륭한 자료입니다. [지원 포럼](https:/
 - **무료 체험**: [임시 면허](https://purchase.aspose.com/temporary-license/)
 
 이 종합 가이드는 Aspose.Slides를 사용하여 .NET 애플리케이션에 오디오를 통합하는 방법을 안내합니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

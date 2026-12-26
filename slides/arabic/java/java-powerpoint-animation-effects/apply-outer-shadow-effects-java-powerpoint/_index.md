@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تطبيق تأثيرات الظل الخارجي في Java PowerPoint
 
 ## مقدمة
@@ -122,11 +116,3 @@ Aspose.Slides for Java هي مكتبة قوية تسمح لك بإنشاء عر�
 يمكنك الحصول على ترخيص مؤقت من [موقع Aspose](https://purchase.aspose.com/temporary-license/).
 ### أين يمكنني العثور على المزيد من الأمثلة والوثائق الخاصة بـ Aspose.Slides؟
 يمكنك العثور على المزيد من الأمثلة والوثائق التفصيلية على [صفحة توثيق Aspose.Slides](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

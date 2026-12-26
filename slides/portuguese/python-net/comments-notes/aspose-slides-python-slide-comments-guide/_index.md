@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como adicionar e exibir comentários em slides do PowerPoint usando Aspose.Slides para Python: um guia passo a passo
 
 ## Introdução
@@ -80,11 +75,3 @@ Defina quem está adicionando o comentário e onde ele aparecerá no slide:
 # Adicionar um autor de comentário
 author = presentation.comment_authors.add_author("Jawad\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

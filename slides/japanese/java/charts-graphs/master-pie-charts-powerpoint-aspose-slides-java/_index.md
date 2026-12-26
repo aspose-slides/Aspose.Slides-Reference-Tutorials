@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用して PowerPoint で円グラフを作成およびカスタマイズする
 
 ## 導入
@@ -189,11 +184,3 @@ A3: データ処理を最適化し、大規模なデータセットを効率的�
 
 **Q4: 円グラフを他の形式でエクスポートすることは可能ですか?**
 A4: はい、Aspose.Slides は、幅広い互換性を実現するために、さまざまな画像およびドキュメント形式へのグラフのエクスポートをサポートしています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

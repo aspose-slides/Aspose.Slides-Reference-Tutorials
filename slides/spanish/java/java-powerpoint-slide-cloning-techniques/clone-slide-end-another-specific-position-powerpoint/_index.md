@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Clonar diapositiva al final de otra presentación en una posición específica
 
 ## Introducción
@@ -83,11 +77,3 @@ Sí, Aspose.Slides para Java admite la clonación de diapositivas entre presenta
 Para presentaciones grandes, asegúrese de administrar la memoria de manera eficiente desechando las presentaciones de manera adecuada y considerando usar las funciones avanzadas de Aspose para manejar archivos grandes.
 ### ¿Puedo personalizar las diapositivas clonadas?
 Por supuesto. Después de clonar, puedes manipular las diapositivas con la extensa API de Aspose.Slides para Java para adaptarlas a tus necesidades.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

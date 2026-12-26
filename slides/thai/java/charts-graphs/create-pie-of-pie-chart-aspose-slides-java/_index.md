@@ -68,11 +68,6 @@ url: /th/java/charts-graphs/create-pie-of-pie-chart-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เพิ่มแผนภูมิลงใน PowerPoint – สร้างแผนภูมิ Pie of Pie ด้วย Java และ Aspose.Slides
 
 ## แผนภูมิและกราฟ
@@ -252,12 +247,3 @@ A: หลังบันทึกไฟล์, ส่งสตรีมโดย
 - [Create Dynamic Chart Java – PowerPoint Charts Tutorials for Aspose.Slides](/slides/java/charts-graphs/)
 - [How to add pie chart PowerPoint with Aspose.Slides for Java](/slides/java/charts-graphs/aspose-slides-java-create-pie-chart/)
 - [How to Add Charts to PowerPoint Using Aspose.Slides for Java: A Step‑by‑Step Guide](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides를 사용하여 PowerPoint에 스트레치 오프셋 이미지 채우기를 추가하는 방법
 
 ## 소개
@@ -173,11 +168,3 @@ Aspose.Slides를 사용하는 동안 성능을 최적화하려면:
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/slides/11)
 
 이 가이드를 따라 하면 Aspose.Slides for Java를 사용하여 역동적인 이미지 채우기 기능을 갖춘 강력한 프레젠테이션을 만들 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

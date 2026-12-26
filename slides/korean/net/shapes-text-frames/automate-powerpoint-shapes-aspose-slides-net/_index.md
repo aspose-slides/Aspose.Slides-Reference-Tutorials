@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint 도형 자동화: 포괄적인 가이드
 
 ## 소개
@@ -126,11 +121,3 @@ foreach (var adj in shape.Adjustments)
 {
     // 예: Console.WriteLine("\ 지점 {0}의 유형은 \"{1}\"\입니다.
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

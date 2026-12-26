@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Slides Python: Cải thiện Slide của bạn với thụt lề dạng dấu đầu dòng và định dạng đoạn văn
 
 ## Giới thiệu
@@ -203,11 +198,3 @@ Các bước tiếp theo? Hãy thử tích hợp các kỹ năng này vào dự 
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
 
 Hãy bắt đầu hành trình tạo ra những bài thuyết trình ấn tượng với Aspose.Slides ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

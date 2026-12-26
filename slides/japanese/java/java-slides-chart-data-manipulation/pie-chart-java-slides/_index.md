@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドの円グラフ
-
 
 ## Aspose.Slides を使用して Java スライドで円グラフを作成する方法の紹介
 
@@ -291,11 +284,3 @@ presentation.save(dataDir + "PieChart_out.pptx", SaveFormat.Pptx);
 ### Aspose.Slides for Java の使用に関する詳細情報や例はどこで入手できますか?
 
 詳細情報、詳細なドキュメント、追加の例については、 [Aspose.Slides for Java ドキュメント](https://reference.aspose.com/slides/java/)ライブラリを効果的に使用するための包括的なリソースを提供します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

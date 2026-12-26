@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint Tablo Biçimlendirme ve Güncellemeler
-
 
 ## giriiş
 
@@ -44,11 +37,3 @@ Bu eğitimle Aspose.Slides for Java'yı kullanarak PowerPoint'te tablo sütunlar
 Aspose.Slides for Java kullanarak PowerPoint'te tablo satırları içindeki metni nasıl biçimlendireceğinizi öğrenin. Adım adım kılavuzumuzla sunumlarınızı geliştirin.
 ### [Java kullanarak PowerPoint'te Mevcut Tabloyu Güncelleyin](./update-existing-table-powerpoint-java/)
 Aspose.Slides ile Java kullanarak PowerPoint'te mevcut tabloları nasıl güncelleyeceğinizi öğrenin. Adım adım kılavuz, ayrıntılı talimatlar ve SSS dahildir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

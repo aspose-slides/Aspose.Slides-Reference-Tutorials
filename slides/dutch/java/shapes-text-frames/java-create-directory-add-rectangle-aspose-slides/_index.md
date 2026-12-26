@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java implementeren: een directory maken en een rechthoekige vorm toevoegen met Aspose.Slides
 
 ## Invoering
@@ -195,11 +190,3 @@ Klaar om het uit te proberen? Duik in de documentatie op [Aspose-documentatie](h
 - **Licentie kopen:** [Koop Aspose.Slides](https://purchase.aspose.com/buy)
 - **Gratis proefperiode:** [Aan de slag met een gratis proefperiode](https://releases.aspose.com/slides/java/)
 - **Tijdelijke licentie:** [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

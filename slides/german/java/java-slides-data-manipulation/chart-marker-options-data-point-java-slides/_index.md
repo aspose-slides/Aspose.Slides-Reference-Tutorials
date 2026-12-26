@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagrammmarkierungsoptionen für Datenpunkte in Java-Folien
-
 
 ## Einführung in Diagrammmarkierungsoptionen für Datenpunkte in Java-Folien
 
@@ -162,11 +155,3 @@ Ja, Sie können mit Aspose.Slides für Java verschiedene Aspekte des Diagramms a
 ### Wo kann ich auf die Dokumentation und Downloads zu Aspose.Slides für Java zugreifen?
 
 Die Dokumentation finden Sie unter [Hier](https://reference.aspose.com/slides/java/) und laden Sie die Bibliothek herunter unter [Hier](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

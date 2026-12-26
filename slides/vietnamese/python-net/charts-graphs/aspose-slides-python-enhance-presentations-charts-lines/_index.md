@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cải thiện bài thuyết trình PowerPoint của bạn: Thêm biểu đồ và đường tùy chỉnh bằng Aspose.Slides
 ## Cách thêm biểu đồ và đường tùy chỉnh vào bài thuyết trình PowerPoint bằng Aspose.Slides cho Python
 Chào mừng bạn đến với hướng dẫn toàn diện này, nơi chúng ta sẽ khám phá cách bạn có thể biến đổi bài thuyết trình PowerPoint của mình bằng cách thêm biểu đồ và các dòng tùy chỉnh bằng Aspose.Slides for Python. Cho dù bạn là nhà phân tích dữ liệu, chuyên gia kinh doanh hay nhà giáo dục, việc nâng cao bài thuyết trình bằng các yếu tố trực quan như biểu đồ là rất quan trọng để giao tiếp hiệu quả. Trong hướng dẫn này, bạn sẽ tìm hiểu quy trình từng bước để thêm biểu đồ cột nhóm và tùy chỉnh chúng bằng các tính năng đồ họa bổ sung trong slide của mình.
@@ -182,11 +177,3 @@ Trong hướng dẫn này, chúng tôi đã đề cập đến cách thêm biể
 - **Tải xuống:** Bắt đầu với Aspose.Slides qua [Bản phát hành Python](https://releases.aspose.com/slides/python-net/).
 - **Mua:** Mua giấy phép để có quyền truy cập đầy đủ vào tất cả các tính năng tại [Mua Aspose](https://purchase.aspose.com/buy).
 - **Dùng thử miễn phí:** Truy cập phiên bản giới hạn mà không cần mua thông qua [Trang dùng thử miễn phí](https://releases.aspose.com/slides/python-net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

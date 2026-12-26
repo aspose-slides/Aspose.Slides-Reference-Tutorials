@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET でプレゼンテーションスライドをマスターする
 
 ## Aspose.Slides for .NET を使用したプレゼンテーション スライドの作成と構成
@@ -185,11 +180,3 @@ Aspose.Slides for .NET を使ってプロフェッショナルなプレゼンテ
 - **[Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)**
 
 Aspose.Slides for .NET のパワーを活用して、プレゼンテーションの作成方法を今すぐ変革しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kumpulan Aturan Fallback dalam PowerPoint Java
 
 ## Perkenalan
@@ -81,11 +75,3 @@ Ya, Anda bisa mendapatkan versi uji coba gratis [Di Sini](https://releases.aspos
 Dokumentasi terperinci tersedia [Di Sini](https://reference.aspose.com/slides/java/).
 ### Bagaimana cara mendapatkan dukungan untuk Aspose.Slides untuk Java?
 Untuk dukungan, kunjungi forum Aspose.Slides [Di Sini](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

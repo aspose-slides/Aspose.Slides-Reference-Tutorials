@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengatur Gambar sebagai Latar Belakang di PowerPoint Menggunakan Aspose.Slides untuk Java
 
 ## Perkenalan
@@ -161,11 +156,3 @@ A: Kunjungi [Halaman lisensi sementara Aspose](https://purchase.aspose.com/tempo
 - **Mendukung:** [Bergabunglah dengan forum komunitas untuk mendapatkan bantuan](https://forum.aspose.com/c/slides/11)
 
 Dengan panduan ini, Anda kini siap untuk menyempurnakan presentasi PowerPoint Anda menggunakan Aspose.Slides untuk Java. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

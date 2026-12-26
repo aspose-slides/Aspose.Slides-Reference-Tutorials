@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-zelfstudies over kopteksten, voetteksten en notities voor Aspose.Slides .NET
 
 Beheers presentatiemetadata met onze gedetailleerde Aspose.Slides-tutorials voor kopteksten, voetteksten en notities in .NET. Deze praktische handleidingen laten zien hoe u professionele presentaties maakt door kopteksten en voetteksten te configureren, dianummers te beheren en uitgebreide sprekersnotities programmatisch te implementeren. Elke tutorial bevat werkende C#-codevoorbeelden die laten zien hoe u consistente aanvullende content over meerdere dia's implementeert, zodat uw presentaties alle benodigde contextuele informatie bevatten voor zowel het publiek als de presentatoren.
@@ -47,11 +42,3 @@ Leer hoe u de zichtbaarheid van voetteksten in alle dia's in PowerPoint kunt beh
 - [Download Aspose.Slides voor Net](https://releases.aspose.com/slides/net/)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

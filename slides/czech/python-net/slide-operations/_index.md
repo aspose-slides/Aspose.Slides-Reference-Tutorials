@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Návody na správu slidů v PowerPointu pro Aspose.Slides v Pythonu
 
 Zvládněte manipulaci se snímky s našimi podrobnými tutoriály o Aspose.Slides v Pythonu. Tyto podrobné návody ukazují, jak programově vytvářet nové snímky, duplikovat stávající snímky, měnit pořadí snímků, spravovat rozvržení snímků a uspořádávat prezentace v PowerPointu. Každý tutoriál obsahuje funkční příklady kódu v Pythonu, poznámky k implementaci a osvědčené postupy, které vám pomohou vytvářet aplikace, které efektivně spravují obsah prezentací pomocí čistého a snadno udržovatelného kódu.
@@ -65,11 +60,3 @@ Automatizujte klonování snímků ve vašich prezentacích v PowerPointu pomoc�
 - [Stáhnout Aspose.Slides pro Python-net](https://releases.aspose.com/slides/python-net/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

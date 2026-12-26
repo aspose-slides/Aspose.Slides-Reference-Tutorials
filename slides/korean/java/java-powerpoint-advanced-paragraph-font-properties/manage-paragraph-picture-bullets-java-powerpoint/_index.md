@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint에서 단락 그림 글머리 기호 관리
 
 ## 소개
@@ -112,11 +106,3 @@ Aspose.Slides for Java는 전체 기능을 사용하려면 라이선스가 필�
 네, 각 문단을 개별적으로 만들고 구성하여 하나의 자동 도형에 서로 다른 글머리 기호 스타일을 적용한 여러 문단을 추가할 수 있습니다.
 ### 더 많은 예와 지원은 어디에서 찾을 수 있나요?
 더 많은 예를 다음에서 찾을 수 있습니다. [선적 서류 비치](https://reference.aspose.com/slides/java/) Aspose 커뮤니티에서 지원을 받으세요. [포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

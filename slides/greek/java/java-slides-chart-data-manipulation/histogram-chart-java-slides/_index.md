@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Γράφημα ιστογράμματος σε διαφάνειες Java
-
 
 ## Εισαγωγή στο ιστόγραμμα σε διαφάνειες Java χρησιμοποιώντας το Aspose.Slides
 
@@ -120,11 +113,3 @@ finally
 ### Μπορώ να προσαρμόσω την εμφάνιση του γραφήματος ιστογράμματος;
 
 Ναι, μπορείτε να προσαρμόσετε την εμφάνιση του γραφήματος, συμπεριλαμβανομένων των χρωμάτων, των ετικετών και των αξόνων του, χρησιμοποιώντας το Aspose.Slides API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

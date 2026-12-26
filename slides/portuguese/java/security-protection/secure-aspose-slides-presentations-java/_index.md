@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como proteger apresentações Aspose.Slides com proteção contra gravação usando Java
 
 Bem-vindo a este guia completo sobre como proteger suas apresentações usando a poderosa biblioteca Aspose.Slides em Java! Hoje, vamos nos aprofundar na configuração de diretórios, na instanciação de objetos de apresentação, na aplicação de senhas de proteção contra gravação e no salvamento seguro de suas apresentações. Seja você um desenvolvedor experiente ou iniciante, este tutorial o equipará com as habilidades essenciais para proteger informações confidenciais em suas apresentações.
@@ -170,11 +165,3 @@ R5: Certifique-se de que o diretório existe e que você tem permissão de grava
 - **Licença de compra**: [Compre Aspose.Slides](https://purchase.aspose.com/buy)
 - **Teste grátis**: [Testes gratuitos do Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Licença Temporária**: [Obtenha uma licença temporária](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

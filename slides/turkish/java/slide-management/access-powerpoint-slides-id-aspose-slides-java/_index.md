@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java Kullanarak Kimliğe Göre PowerPoint Slaytlarına Erişim: Kapsamlı Bir Kılavuz
 
 ### giriiş
@@ -144,11 +139,3 @@ Daha fazla bilgi ve kaynak için:
 - **Destek Forumu**: [Aspose Slaytları Desteği](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for Java'nın gücünü kucaklayın ve sunum yönetimi görevlerinizi bugün kolaylaştırın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

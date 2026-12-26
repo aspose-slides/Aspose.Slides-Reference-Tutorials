@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint'te Paragraf Sonu Özellikleri
 
 ## giriiş
@@ -93,11 +87,3 @@ Kesinlikle, Aspose.Slides sunumlara grafikler, tablolar ve diğer öğeleri ekle
 Evet, Aspose.Slides API'sini kullanarak slaytlara animasyonlar ve geçişler ekleyebilirsiniz.
 ### Sorunlarla karşılaşırsam veya sorularım olursa nereden destek alabilirim?
 Ziyaret edebilirsiniz [Aspose.Slides forumu](https://forum.aspose.com/c/slides/11) destek ve topluluk tartışmaları için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # In Java-Folien schreibgeschützt speichern
-
 
 ## Einführung in das schreibgeschützte Speichern in Java-Folien mit Aspose.Slides für Java
 
@@ -135,11 +128,3 @@ Wenn Sie das Schreibschutzkennwort vergessen, gibt es keine integrierte Möglich
 ### Kann ich das schreibgeschützte Passwort nach dem Festlegen ändern?
 
 Ja, Sie können das schreibgeschützte Passwort nach der Festlegung ändern. Verwenden Sie die `setReadProtection(String newPassword)` -Methode mit dem neuen Kennwort, um das Kennwort für den schreibgeschützten Schutz zu aktualisieren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

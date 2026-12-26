@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ingesloten videoframe toevoegen in PowerPoint
 
 ## Invoering
@@ -101,11 +95,3 @@ Aspose.Slides ondersteunt verschillende videoformaten, waaronder MP4, AVI en WMV
 Ja, je hebt een geldige licentie nodig om Aspose.Slides te gebruiken. Je kunt een tijdelijke licentie aanvragen voor evaluatie.
 ### Kan ik de grootte en positie van het videoframe aanpassen?
 Ja, u kunt de grootte en positie aanpassen door de juiste parameters in te stellen wanneer u het videoframe toevoegt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

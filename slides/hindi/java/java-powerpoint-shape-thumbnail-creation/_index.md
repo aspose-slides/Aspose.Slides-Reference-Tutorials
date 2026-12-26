@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा पावरपॉइंट आकार और थंबनेल निर्माण
 
 ## परिचय
@@ -60,11 +54,3 @@ Aspose.Slides के साथ जावा में स्मार्टआ�
  इस व्यापक चरण-दर-चरण ट्यूटोरियल के साथ Java के लिए Aspose.Slides का उपयोग करके PowerPoint में सारांश ज़ूम बनाना सीखें।
 ### [पावरपॉइंट में ज़ूम फ़्रेम बनाएँ](./create-zoom-frame-powerpoint/)
 जानें कि Aspose.Slides for Java का उपयोग करके PowerPoint में आकर्षक ज़ूम फ़्रेम कैसे बनाएँ। अपनी प्रस्तुतियों में इंटरैक्टिव तत्व जोड़ने के लिए हमारी मार्गदर्शिका का पालन करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

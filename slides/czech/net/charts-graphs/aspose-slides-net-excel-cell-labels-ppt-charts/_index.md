@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak používat Aspose.Slides pro .NET: Hodnoty buněk v Excelu jako popisky grafů PPT
 
 ## Zavedení
@@ -150,11 +145,3 @@ Jako další krok zvažte prozkoumání dalších typů grafů a funkcí v Aspos
 - [Bezplatná zkušební verze a dočasná licence](https://releases.aspose.com/slides/net/)
 
 Jste připraveni posunout své prezentace na další úroveň? Ponořte se do Aspose.Slides pro .NET ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

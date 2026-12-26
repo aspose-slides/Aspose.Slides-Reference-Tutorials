@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Határok alakzatának bélyegképének létrehozása
 
 ## Bevezetés
@@ -65,11 +59,3 @@ Igen, a miniatűr képek tulajdonságait, például a méretét és a minőség�
 Igen, az Aspose.Slides for Java kiterjedt funkciókat kínál a PowerPoint-bemutatókkal való munkához, beleértve a diák kezelését, a szöveg kinyerését és a diagramok létrehozását.
 ### Van elérhető próbaverzió az Aspose.Slides for Java-hoz?
 Igen, letölthet egy ingyenes próbaverziót innen [itt](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

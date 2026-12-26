@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان تأثيرات العرض التقديمي ثلاثية الأبعاد باستخدام Aspose.Slides .NET
 ## مقدمة
 هل ترغب في تحسين عروضك التقديمية بتأثيرات ثلاثية الأبعاد آسرة؟ مع Aspose.Slides لـ .NET، يمكن للمطورين بسهولة تطبيق تدويرات ثلاثية الأبعاد معقدة على الأشكال داخل ملفات PowerPoint. سيساعدك هذا الدليل الشامل على إنشاء عروض تقديمية ديناميكية وجذابة بصريًا باستخدام إمكانيات Aspose.Slides ثلاثية الأبعاد.
@@ -153,11 +148,3 @@ pres.Save(outputDir + "/Rotation_out.pptx", SaveFormat.Pptx);
 - **نسخة تجريبية مجانية**:ابدأ بالتجربة في [موقع إصدار Aspose](https://releases.aspose.com/slides/net/).
 - **رخصة مؤقتة**:الحصول على ترخيص مؤقت من [هنا](https://purchase.aspose.com/temporary-license).
 - **منتدى الدعم**:انضم إلى المناقشة أو اطرح الأسئلة على Aspose's [منتدى الدعم](https://forum.aspose.com/c/slides/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

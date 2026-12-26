@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用して PowerPoint スライドとマスターレイアウトを複製する
 
 ## 導入
@@ -32,7 +27,6 @@ Javaを使用して、PowerPointのスライドとそのマスターレイアウ
 ### 必要なライブラリとバージョン
 - **Aspose.Slides for Java** バージョン 25.4 以降。
   
-
 ### 環境設定要件
 - Maven または Gradle のいずれかが設定されていることを確認するか、JAR を直接ダウンロードする準備をしてください。
 
@@ -180,12 +174,3 @@ destPres.save(dataDir + "YOUR_OUTPUT_DIRECTORY/CloneToAnotherPresentationWithMas
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 これらのリソースを活用して、Aspose.Slides を使用した Java アプリケーションの理解を深め、機能を拡張しましょう。コーディングを楽しみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

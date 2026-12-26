@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Effacer des points de données spécifiques à une série de graphiques avec Aspose.Slides .NET
-
 
 Aspose.Slides pour .NET est une bibliothèque puissante qui vous permet de travailler avec des présentations PowerPoint par programmation. Dans ce tutoriel, nous vous guiderons dans la suppression de points de données spécifiques d'une série de graphiques dans une présentation PowerPoint avec Aspose.Slides pour .NET. À la fin de ce tutoriel, vous serez capable de manipuler facilement les points de données d'un graphique.
 
@@ -103,11 +96,3 @@ Oui, vous pouvez personnaliser l’apparence des graphiques en modifiant leurs p
 
 ### Existe-t-il une communauté ou une communauté de développeurs pour Aspose.Slides pour .NET ?
 Oui, vous pouvez rejoindre la communauté Aspose sur leur forum pour discuter, poser des questions et partager vos expériences.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

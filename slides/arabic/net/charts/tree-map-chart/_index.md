@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
- 
 # إنشاء مخطط شجري في PowerPoint باستخدام Aspose.Slides
   
 إنشاء مخطط شجري في PowerPoint أصبح سهلاً للغاية مع Aspose.Slides لـ .NET. تتيح لك هذه الواجهة البرمجية القوية تصميم عروض تقديمية مرئية رائعة باستخدام الشيفرة البرمجية. في هذا البرنامج التعليمي، ستتعلم كيفية إنشاء مخطط شجري بفروع وجذوع وأوراق هرمية لتمثيل البيانات بفعالية. سواء كنت تُنشئ تقارير ديناميكية أو تُصوّر مجموعات بيانات معقدة، فإن Aspose.Slides يُسهّل الأمر ويجعله فعالاً. اتبع الدليل التفصيلي أدناه لتطبيق هذا الحل في تطبيق .NET الخاص بك.  
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/charts/tree-map-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## تعليمات التثبيت:  
 للبدء في استخدام Aspose.Slides لـ .NET، اتبع الخطوات التالية:  
@@ -46,11 +34,3 @@
 [مرجع Aspose.Slides لـ .NET API](https://reference.aspose.com/slides/net/)
 
 للحصول على الدعم والاستفسارات، قم بزيارة [منتدى دعم Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

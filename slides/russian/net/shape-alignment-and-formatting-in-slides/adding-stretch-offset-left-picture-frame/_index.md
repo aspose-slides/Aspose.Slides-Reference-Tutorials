@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление смещения растяжения влево в PowerPoint с помощью Aspose.Slide
 
 ## Введение
@@ -93,11 +87,3 @@ A: Aspose.Slides регулярно обновляется для обеспеч
 А: Исследуйте [Документация Aspose.Slides](https://reference.aspose.com/slides/net/) для получения подробных примеров и рекомендаций.
 ### В: Можно ли применить несколько смещений растяжения к одной фигуре?
 A: Да, вы можете комбинировать несколько смещений растяжения для достижения сложных и индивидуальных визуальных эффектов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

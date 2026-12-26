@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Regola gli angoli delle linee di collegamento in PowerPoint con Aspose.Slides
 
 ## Introduzione
@@ -95,11 +89,3 @@ La documentazione è disponibile [Qui](https://reference.aspose.com/slides/net/)
 Puoi ottenere una licenza temporanea [Qui](https://purchase.aspose.com/temporary-license/).
 ### Esiste un forum di supporto per Aspose.Slides?
 Sì, puoi visitare il forum di supporto [Qui](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

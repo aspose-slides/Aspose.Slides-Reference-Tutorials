@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint 텍스트 바꾸기 자동화: Python용 Aspose.Slides를 사용하여 찾기 및 바꾸기
 
 ## 소개
@@ -170,11 +165,3 @@ Aspose.Slides의 추가 기능을 살펴보세요. 예를 들어 멀티미디어
 - **무료 체험:** [Aspose 무료 체험판](https://releases.aspose.com/slides/python-net/)
 - **임시 면허:** [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼:** [Aspose 지원 커뮤니티](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

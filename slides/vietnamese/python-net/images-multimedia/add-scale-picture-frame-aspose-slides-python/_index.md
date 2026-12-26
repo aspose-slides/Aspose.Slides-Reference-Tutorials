@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thêm và thay đổi kích thước khung hình trong PowerPoint bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -166,11 +161,3 @@ Bây giờ, bạn đã hiểu rõ cách thêm khung hình ảnh với tỷ lệ 
 - **Dùng thử miễn phí**: Bắt đầu với bản dùng thử miễn phí tại đây [liên kết](https://releases.aspose.com/slides/python-net/).
 - **Giấy phép tạm thời**: Xin giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/).
 - **Diễn đàn hỗ trợ**: Để được giải đáp thắc mắc và hỗ trợ, hãy kiểm tra [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

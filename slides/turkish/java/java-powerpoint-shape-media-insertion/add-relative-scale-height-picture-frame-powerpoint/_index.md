@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te Göreceli Ölçek Yükseklik Resim Çerçevesi Ekleme
 
 ## giriiş
@@ -76,11 +70,3 @@ Kesinlikle, konum ve boyut parametrelerini ayarlayabilirsiniz. `addPictureFrame`
 Evet, Aspose.Slides for Java PNG, GIF, BMP ve daha fazlası dahil olmak üzere çeşitli resim formatlarını destekler.
 ### Aspose.Slides kullanıcıları için bir topluluk forumu veya destek kanalı var mı?
 Evet, kütüphaneyle ilgili her türlü soru, tartışma veya yardım için Aspose.Slides forumunu ziyaret edebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

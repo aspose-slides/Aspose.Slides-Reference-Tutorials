@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 自動化 PowerPoint 簡報：綜合指南
 
 在當今快節奏的數位世界中，創建引人入勝且充滿活力的簡報對於各行各業的專業人士來說至關重要。自動化自訂 PowerPoint 文件的過程可以節省時間並確保投影片設計和內容的一致性。本教學將引導您利用 Aspose.Slides for Java 輕鬆自動載入、修改和儲存 PowerPoint 簡報。
@@ -193,11 +188,3 @@ if (pres != null) pres.dispose();
 - [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 
 探索這些資源以加深您的理解並立即開始自動化 PowerPoint 簡報！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

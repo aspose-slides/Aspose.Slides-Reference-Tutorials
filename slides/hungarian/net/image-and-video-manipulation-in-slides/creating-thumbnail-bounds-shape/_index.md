@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alakzathatárokkal ellátott indexkép létrehozása az Aspose.Slides-ben
 
 ## Bevezetés
@@ -68,11 +62,3 @@ Igen, hozzáférhetsz egy ingyenes próbaverzióhoz [itt](https://releases.aspos
 Látogassa meg a [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11) kapcsolatba lépni a közösséggel és segítséget kérni tapasztalt fejlesztőktől.
 ### Szerezhetek ideiglenes licencet az Aspose.Slides-hoz?
 Igen, szerezhet ideiglenes jogosítványt [itt](https://purchase.aspose.com/temporary-license/) rövid távú projektigényekhez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

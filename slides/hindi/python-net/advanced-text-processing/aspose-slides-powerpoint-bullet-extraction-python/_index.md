@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन डेवलपर्स के लिए Aspose.Slides के साथ PowerPoint में बुलेट फिल फॉर्मेट एक्सट्रैक्शन में महारत हासिल करना
 
 ## परिचय
@@ -171,11 +166,3 @@ A4: बिल्कुल। Aspose.Slides आवश्यकतानुसा�
 
 **प्रश्न 5: क्या इस विधि से संसाधित की जा सकने वाली स्लाइडों की संख्या की कोई सीमा है?**
 A5: व्यावहारिक सीमा सिस्टम मेमोरी और प्रदर्शन पर निर्भर करती है, विशेष रूप से बहुत बड़ी प्रस्तुतियों के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

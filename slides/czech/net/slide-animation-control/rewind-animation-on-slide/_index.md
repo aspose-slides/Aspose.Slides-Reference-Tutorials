@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zvládnutí animací přetáčení v prezentacích s Aspose.Slides
 
 ## Zavedení
@@ -88,11 +82,3 @@ Ano, funkce si můžete prohlédnout získáním bezplatné zkušební verze od 
 Navštivte [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) vyhledat pomoc a zapojit se do komunity.
 ### Mohu si zakoupit dočasnou licenci pro Aspose.Slides pro .NET?
 Ano, můžete získat dočasnou licenci od [zde](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να μετατρέψετε συγκεκριμένες διαφάνειες PowerPoint σε PDF χρησιμοποιώντας το Aspose.Slides για Java
 ## Εισαγωγή
 Θέλετε να μοιραστείτε μόνο συγκεκριμένες διαφάνειες από μια παρουσίαση PowerPoint σε μορφή PDF; Είτε πρόκειται για προσαρμοσμένες αναφορές, επιλεκτική κοινή χρήση πληροφοριών είτε για αποτελεσματική διαχείριση του μεγέθους του εγγράφου, η μετατροπή επιλεγμένων διαφανειών σε PDF είναι ζωτικής σημασίας. Σε αυτό το σεμινάριο, θα δείξουμε πώς να το πετύχετε αυτό χρησιμοποιώντας το Aspose.Slides για Java—μια ισχυρή βιβλιοθήκη σχεδιασμένη για εργασία με αρχεία PowerPoint μέσω προγραμματισμού.
@@ -132,11 +127,3 @@ try {
 - **Δωρεάν δοκιμή**Εξερευνήστε τις λειτουργίες με διαθέσιμη μια δωρεάν δοκιμαστική περίοδο [εδώ](https://releases.aspose.com/slides/java/).
 - **Προσωρινή Άδεια**Αποκτήστε προσωρινή άδεια μέσω [Προσωρινή Άδεια Aspose](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη**: Αλληλεπιδράστε με την κοινότητα στο [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

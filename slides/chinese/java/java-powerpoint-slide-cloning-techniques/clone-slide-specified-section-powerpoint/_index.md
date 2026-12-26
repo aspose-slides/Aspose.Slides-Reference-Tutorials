@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将幻灯片克隆到 PowerPoint 中的指定部分
 
 ## 介绍
@@ -84,11 +78,3 @@ if (presentation != null) presentation.dispose();
 试用版有一些限制。如需完整功能，请考虑购买 [临时执照](https://purchase。aspose.com/temporary-license/).
 ### 在哪里可以找到更详细的文档？
 详细文档可在 [Aspose.Slides 文档页面](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dia's klonen in .NET met Aspose.Slides: een complete handleiding
 
 ## Invoering
@@ -169,11 +164,3 @@ A: Modulariseer uw code, gebruik waar mogelijk asynchrone bewerkingen en houd he
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Door Aspose.Slides voor .NET te gebruiken, kunt u uw presentatiemogelijkheden aanzienlijk verbeteren en workflows stroomlijnen. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

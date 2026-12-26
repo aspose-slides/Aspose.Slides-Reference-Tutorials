@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحويل PPT إلى PPTX باستخدام Aspose.Slides لـ Java: دليل المطور
 
 ## مقدمة
@@ -191,11 +186,3 @@ try {
 - **نسخة تجريبية مجانية:** ابدأ بفترة تجريبية مجانية لتقييم ميزات المكتبة في [نسخة تجريبية مجانية من Aspose Slides](https://releases.aspose.com/slides/java/).
 - **رخصة مؤقتة:** الحصول على ترخيص مؤقت من [ترخيص Aspose المؤقت](https://purchase.aspose.com/temporary-license/).
 - **يدعم:** انضم إلى المجتمع واطرح الأسئلة في [منتدى أسبوزي](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

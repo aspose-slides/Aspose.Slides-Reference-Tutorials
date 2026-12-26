@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Otočení textu v PowerPointu pomocí Javy
 
 ## Zavedení
@@ -83,11 +77,3 @@ Zkušební verzi Aspose.Slides si můžete stáhnout zdarma z [zde](https://rele
 Podrobnou dokumentaci naleznete na [Dokumentace k Aspose.Slides pro Javu](https://reference.aspose.com/slides/java/)Podporu od komunity můžete získat také na adrese [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### Jak získám dočasnou licenci pro Aspose.Slides?
 Dočasné povolení můžete získat od [zde](https://purchase.aspose.com/temporary-license/) vyhodnotit Aspose.Slides bez omezení.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

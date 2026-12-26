@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java ile PowerPoint Oluşturmada Ustalaşın: Adım Adım Kılavuz
 
 Java için Aspose.Slides kullanarak güçlü PowerPoint sunumları oluşturmaya yönelik bu kapsamlı kılavuza hoş geldiniz. İster yeni başlıyor olun ister becerilerinizi geliştirmek istiyor olun, ilgi çekici slaytlar oluşturmak için şu adımları izleyin.
@@ -189,11 +184,3 @@ Aspose.Slides'ın yeteneklerini daha fazla keşfetmek için belgelerini inceleme
 - **Destek**: Topluluk tartışmalarına katılın ve destek alın [Aspose'nin forumu](https://forum.aspose.com/c/slides/11).
 
 Bu kılavuzun faydalı olduğunu umuyoruz. Şimdi, Aspose.Slides for Java kullanarak dinamik PowerPoint sunumlarınızı güvenle oluşturun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

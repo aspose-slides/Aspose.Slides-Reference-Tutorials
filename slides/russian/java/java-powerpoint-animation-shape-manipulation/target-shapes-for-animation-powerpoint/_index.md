@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Целевые фигуры для анимации в PowerPoint
 
 ## Введение
@@ -70,11 +64,3 @@ try {
 Вы можете получить временную лицензию у [здесь](https://purchase.aspose.com/temporary-license/).
 ### Где можно купить Aspose.Slides для Java?
 Вы можете приобрести Aspose.Slides для Java на сайте [здесь](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

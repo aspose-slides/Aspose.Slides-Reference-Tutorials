@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 確定簡報檔案格式
 
 ## 介紹
@@ -162,11 +157,3 @@ Aspose.Slides 可以辨識各種示範格式，例如 PPTX 或未知格式。當
 - [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 
 有了這些資源，您可以進一步探索 Aspose.Slides 並在 Java 專案中充分發揮其潛力。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

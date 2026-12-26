@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cellen splitsen in een PowerPoint-tabel met behulp van Java
 
 ## Invoering
@@ -103,11 +97,3 @@ Ja, u kunt een gratis proefperiode krijgen van [hier](https://releases.aspose.co
 U kunt ondersteuning krijgen via het Aspose.Slides-forum [hier](https://forum.aspose.com/c/slides/11).
 ### Kan ik een tijdelijke licentie voor Aspose.Slides voor Java verkrijgen?
 Ja, u kunt een tijdelijke licentie krijgen van [hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

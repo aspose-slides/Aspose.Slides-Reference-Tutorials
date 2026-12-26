@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter imagens HTML incorporadas em slides Java
-
 
 ## Introdução à conversão de imagens HTML incorporadas em slides Java
 
@@ -133,12 +126,3 @@ Sim, você pode personalizar o modelo HTML modificando os arquivos HTML e CSS ge
 ### Como lidar com erros durante a conversão?
 
 Você pode encapsular o código de conversão em um bloco try-catch para lidar com exceções que podem ocorrer durante o processo de conversão.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

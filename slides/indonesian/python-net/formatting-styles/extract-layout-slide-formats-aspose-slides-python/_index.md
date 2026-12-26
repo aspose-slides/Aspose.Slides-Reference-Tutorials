@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Aspose.Slides Python: Mengekstrak Format Tata Letak Slide dari PowerPoint
 
 ## Perkenalan
@@ -148,11 +143,3 @@ Jelajahi lebih jauh dengan mengintegrasikan Aspose.Slides dengan sistem lain ata
 - **Lisensi Sementara:** [Ajukan Permohonan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 
 Dengan mengikuti panduan ini, Anda akan diperlengkapi dengan baik untuk menyempurnakan presentasi PowerPoint Anda melalui akses terprogram dan manipulasi format tata letak slide.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Szövegigazítás elsajátítása PowerPointban az Aspose.Slides Python használatával
 
 ## Bevezetés
@@ -229,11 +224,3 @@ A következő lépések magukban foglalhatják az Aspose.Slides egyéb funkciói
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/slides/11)
 
 Ezt az útmutatót követve jó úton haladsz a PowerPoint szövegigazításának elsajátításához az Aspose.Slides segítségével Pythonban. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

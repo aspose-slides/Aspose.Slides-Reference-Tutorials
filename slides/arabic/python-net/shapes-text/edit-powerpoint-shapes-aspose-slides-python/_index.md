@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحرير أشكال PowerPoint باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -204,11 +199,3 @@ import aspose.pydrawing as drawing
 - **تحميل**:احصل على أحدث إصدار من [إصدارات Aspose](https://releases.aspose.com/slides/python-net/).
 - **الشراء والترخيص**يزور [شراء Aspose](https://purchase.aspose.com/buy) للحصول على خيارات الترخيص.
 - **منتدى الدعم**:انضم إلى المناقشات أو اطرح الأسئلة على [منتديات أسبوزي](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

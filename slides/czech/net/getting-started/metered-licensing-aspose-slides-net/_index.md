@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementace měřeného licencování v Aspose.Slides pro .NET: Průvodce pro vývojáře
 
 ## Zavedení
@@ -169,11 +164,3 @@ Proč nezkusit implementovat měřené licencování ve svém dalším projektu?
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
 
 Dodržováním tohoto komplexního průvodce jste nyní vybaveni k implementaci měřeného licencování v Aspose.Slides pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

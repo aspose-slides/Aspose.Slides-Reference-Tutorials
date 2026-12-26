@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải Định dạng Liệt kê trong Java Slides
-
 
 ## Giới thiệu về Tải Định dạng Trình bày trong Java Slides
 
@@ -76,12 +69,3 @@ Bạn có thể nhận được hỗ trợ cho Aspose.Slides for Java bằng cá
 ### Aspose.Slides for Java có phù hợp cho các dự án thương mại không?
 
 Có, Aspose.Slides for Java phù hợp với các dự án thương mại. Nó cung cấp một bộ tính năng mạnh mẽ để làm việc với các bài thuyết trình PowerPoint trong các ứng dụng Java và được sử dụng rộng rãi trong cả môi trường thương mại và doanh nghiệp.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

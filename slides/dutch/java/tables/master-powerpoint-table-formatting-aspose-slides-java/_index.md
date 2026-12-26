@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-tabelopmaak onder de knie krijgen met Aspose.Slides Java: een uitgebreide handleiding
 
 Benut de kracht van Aspose.Slides voor Java om moeiteloos effectieve tabelopmaak te extraheren en toe te passen in uw PowerPoint-presentaties. Deze handleiding biedt uitgebreide instructies voor het ophalen van opmaakeigenschappen, zoals opvulopmaak, waardoor uw presentaties visueel verbluffend en professioneel afgewerkt worden.
@@ -174,11 +169,3 @@ Optimaliseer de toewijzing van bronnen, gebruik selectieve verwerking van dia's 
 - **Download**: [Aspose.Slides voor Java-releases](https://releases.aspose.com/slides/java/)
 - **Aankoop**: [Koop Aspose.Slides](https://purchase.aspose.com/buy)
 - **Gratis proefperiode**: [Begin met een gratis proefperiode](https://downloads.aspose.com/slides/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

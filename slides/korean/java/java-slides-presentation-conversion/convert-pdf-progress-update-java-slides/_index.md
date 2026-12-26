@@ -7,14 +7,7 @@
 "weight": 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides에서 진행 상황 업데이트를 포함한 PDF로 변환
-
 
 ## Aspose.Slides for Java를 사용하여 진행 상황 업데이트를 포함한 PowerPoint를 Java로 PDF로 변환하는 방법 소개
 
@@ -126,12 +119,3 @@ Aspose 웹사이트에서 Aspose.Slides for Java를 다운로드할 수 있습�
 ### PDF 변환 옵션을 어떻게 사용자 지정할 수 있나요?
 
 PDF 변환 옵션을 수정하여 사용자 정의할 수 있습니다. `PdfOptions` 호출하기 전에 객체를 `presentation.save` 메서드입니다. 여기에는 페이지 크기, 품질 등의 속성을 설정하는 것이 포함됩니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

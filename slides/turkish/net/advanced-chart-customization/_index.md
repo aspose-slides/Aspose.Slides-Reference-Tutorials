@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gelişmiş Grafik Özelleştirme
-
 
 ## giriiş
 
@@ -41,11 +34,3 @@ Aspose.Slides for .NET kullanarak veri görselleştirmelerinizi nasıl geliştir
 Aspose.Slides for .NET kullanarak grafik trend çizgilerinin nasıl oluşturulacağını öğrenin. Adım adım rehberlik ve kod örnekleriyle veri görselleştirmelerini geliştirin.
 ### [Grafik Varlıkları ve Biçimlendirme](./chart-entities/)
 Aspose.Slides for .NET kullanarak PowerPoint'te dinamik grafikler oluşturmayı ve biçimlendirmeyi öğrenin. Kaynak kodlu adım adım kılavuz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

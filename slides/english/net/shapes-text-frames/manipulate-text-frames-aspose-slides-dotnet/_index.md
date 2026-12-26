@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Text Frame Manipulation in PowerPoint with Aspose.Slides for .NET
 ## Introduction
 Have you ever faced the challenge of adjusting text frames within a PowerPoint presentation programmatically? Whether automating report generation or customizing templates, manipulating presentations can save time and enhance efficiency. This tutorial will guide you through using **Aspose.Slides for .NET** to load a PowerPoint file and adjust text frame properties seamlessly.
@@ -125,11 +120,3 @@ Consider diving deeper into Aspose.Slides to discover more advanced functionalit
 - **Free Trial**: [Start Free Trial](https://releases.aspose.com/slides/net/)
 - **Temporary License**: [Obtain Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support**: [Aspose Community Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

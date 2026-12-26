@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulering av hyperlänkar i Aspose.Slides
-
 
 Hyperlänkar är viktiga element i presentationer, eftersom de ger ett bekvämt sätt att navigera mellan bilder eller komma åt externa resurser. Aspose.Slides för .NET erbjuder kraftfulla funktioner för att lägga till och ta bort hyperlänkar i dina presentationsbilder. I den här handledningen guidar vi dig genom processen att manipulera hyperlänkar med Aspose.Slides för .NET. Vi kommer att gå igenom hur man lägger till hyperlänkar till en bild och tar bort hyperlänkar från en bild. Så, låt oss dyka in!
 
@@ -129,11 +122,3 @@ För djupgående dokumentation och communitysupport, besök [Aspose.Slides-dokum
 
 ### Hur kan jag få en tillfällig licens för Aspose.Slides?
 Om du behöver en tillfällig licens för Aspose.Slides kan du skaffa en. [här](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

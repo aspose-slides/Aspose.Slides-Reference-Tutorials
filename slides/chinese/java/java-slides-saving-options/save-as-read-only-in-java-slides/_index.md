@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 幻灯片中保存为只读
-
 
 ## 使用 Aspose.Slides for Java 在 Java Slides 中保存为只读的简介
 
@@ -135,11 +128,3 @@ presentation.getProtectionManager().removeWriteProtection();
 ### 设置只读密码后可以更改吗？
 
 是的，设置只读密码后您可以更改它。使用 `setReadProtection(String newPassword)` 方法用新密码更新只读保护密码。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

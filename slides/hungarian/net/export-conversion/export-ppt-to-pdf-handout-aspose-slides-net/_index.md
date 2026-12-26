@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan exportálhatunk egy prezentációt PDF-be Handout Layout alkalmazásban az Aspose.Slides .NET használatával
 
 ## Bevezetés
@@ -166,12 +161,3 @@ V5: Igen, a PDF-kimenetet testreszabhatja vízjelekkel a további beállítások
 - **Támogatási fórum**: [Aspose támogató közösség](https://forum.aspose.com/c/slides/11)
 
 Ez az átfogó útmutató segít hatékonyan megvalósítani az Aspose.Slides: PPT exportálása PDF-be kézikönyvet C#-ban. Próbáld ki, és nézd meg a különbséget!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

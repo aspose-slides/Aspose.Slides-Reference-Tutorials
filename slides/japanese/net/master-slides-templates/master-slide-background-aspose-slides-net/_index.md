@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して PowerPoint でマスター スライドの背景を設定する方法: 包括的なガイド
 
 ## 導入
@@ -136,11 +131,3 @@ Aspose.Slides for .NET を使ったマスタースライドの背景設定をマ
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 これで知識が身についたので、次のプレゼンテーション プロジェクトにこれらのテクニックを適用してみましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

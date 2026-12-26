@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में गुण सहेजें
-
 
 ## जावा स्लाइड्स में गुण सहेजने का परिचय
 
@@ -178,11 +171,3 @@ finally {
 ### मैं Aspose.Slides for Java और इसकी विशेषताओं के बारे में अधिक कैसे जान सकता हूँ?
 
 आप Aspose.Slides for Java दस्तावेज़न यहाँ देख सकते हैं [यहाँ](https://docs.aspose.com/slides/java/) लाइब्रेरी के उपयोग के बारे में विस्तृत जानकारी, ट्यूटोरियल और उदाहरण के लिए यहां क्लिक करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

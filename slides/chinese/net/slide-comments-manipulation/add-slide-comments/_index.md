@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 向幻灯片添加评论
-
 
 在演示文稿管理领域，为幻灯片添加注释的功能可能会带来翻天覆地的变化。注释不仅可以增强协作，还能帮助理解和修改幻灯片内容。借助 Aspose.Slides for .NET 这个功能强大且用途广泛的库，您可以轻松将注释添加到演示文稿幻灯片中。在本分步指南中，我们将引导您完成使用 Aspose.Slides for .NET 为幻灯片添加注释的整个过程。无论您是经验丰富的开发人员还是 .NET 开发领域的新手，本教程都将为您提供所需的全部见解。
 
@@ -112,11 +105,3 @@ using (Presentation pres = new Presentation())
 ### 5. 我可以在购买之前试用 Aspose.Slides for .NET 吗？
 
 是的，您可以通过免费试用探索 Aspose.Slides for .NET。访问 [Aspose.Slides 免费试用页面](https://releases.aspose.com/) 开始吧。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

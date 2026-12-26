@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดัชนีจุดข้อมูลแผนภูมิในสไลด์ Java
-
 
 ## บทนำสู่ดัชนีจุดข้อมูลแผนภูมิในสไลด์ Java
 
@@ -106,11 +99,3 @@ try {
 ### ฉันสามารถหาตัวอย่างและเอกสารเพิ่มเติมสำหรับ Aspose.Slides สำหรับ Java ได้ที่ไหน
 
 คุณสามารถค้นหาตัวอย่างและเอกสารประกอบที่ครอบคลุมสำหรับ Aspose.Slides สำหรับ Java ได้ที่เว็บไซต์เอกสารประกอบ Aspose [ที่นี่](https://reference-aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

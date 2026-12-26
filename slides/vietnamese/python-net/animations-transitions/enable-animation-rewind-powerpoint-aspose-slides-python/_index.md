@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách bật tua lại hoạt ảnh trong PowerPoint bằng Aspose.Slides cho Python
 
 ## Làm chủ Aspose.Slides cho Python: Bật tính năng tua lại hoạt ảnh trên trang chiếu PowerPoint
@@ -112,11 +107,3 @@ Lưu thay đổi vào một tập tin mới.
 ```python
 # Lưu bản trình bày đã sửa đổi\presentation.save(YOUR_OUTPUT_DIRECTORY + "AnimationRewind-out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

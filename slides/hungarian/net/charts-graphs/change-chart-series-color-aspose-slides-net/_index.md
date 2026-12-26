@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan módosíthatjuk a diagramsorozat színét PowerPointban az Aspose.Slides .NET használatával
 
 ## Bevezetés
@@ -165,11 +160,3 @@ következő lépések közé tartozik a diagramok további testreszabási lehet�
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
 
 Az Aspose.Slides elsajátításával felkészült leszel arra, hogy dinamikus és vizuálisan vonzó prezentációkat készíts, amelyek az igényeidre szabottak. Jó programozást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

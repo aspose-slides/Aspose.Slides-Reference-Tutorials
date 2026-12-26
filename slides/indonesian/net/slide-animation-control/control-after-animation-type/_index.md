@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai Efek After-Animation di PowerPoint dengan Aspose.Slides
 
 ## Perkenalan
@@ -95,11 +89,3 @@ Lihat dokumentasi [Di Sini](https://reference.aspose.com/slides/net/) untuk info
 Aspose.Slides mendukung berbagai format, termasuk PPTX, PPT, PDF, dan lainnya. Periksa dokumentasi untuk daftar lengkapnya.
 ### Di mana saya bisa mendapatkan dukungan atau mengajukan pertanyaan terkait Aspose.Slides?
 Kunjungi [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) untuk dukungan dan interaksi komunitas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

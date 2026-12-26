@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bevara originalteckensnitt - Konvertera presentation till HTML
-
 
 I den här omfattande guiden går vi igenom processen för att bevara originaltypsnitt när du konverterar en presentation till HTML med Aspose.Slides för .NET. Vi förser dig med nödvändig C#-källkod och förklarar varje steg i detalj. I slutet av den här handledningen kommer du att kunna säkerställa att typsnitten i ditt konverterade HTML-dokument förblir trogna den ursprungliga presentationen.
 
@@ -106,12 +99,3 @@ Aspose.Slides för .NET fokuserar främst på PowerPoint-presentationer. För at
 ### F5: Var kan jag få tillgång till ytterligare resurser och support?
 
 Du hittar mer dokumentation, handledningar och support på Asposes webbplats. Besök [Aspose.Slides för .NET-dokumentation](https://reference.aspose.com/slides/net/) för detaljerad information.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

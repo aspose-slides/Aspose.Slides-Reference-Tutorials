@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengonversi Gambar SVG ke Bentuk di PowerPoint dengan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -188,11 +183,3 @@ A5: Batasi penggunaan memori dengan memproses slide secara selektif dan memanfaa
 - **Uji Coba Gratis**: Mulailah dengan uji coba gratis melalui [Halaman Uji Coba Gratis](https://releases.aspose.com/slides/python-net/).
 - **Lisensi Sementara**: Ajukan permohonan waktu tambahan melalui [Halaman Lisensi Sementara](https://purchase.aspose.com/temporary-license/).
 - **Mendukung**: Bergabunglah dalam diskusi dan dapatkan bantuan di [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

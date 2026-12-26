@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Confronta le diapositive all'interno della presentazione
-
 
 ## Introduzione al confronto delle diapositive all'interno della presentazione
 
@@ -151,11 +144,3 @@ Certamente, puoi personalizzare gli indicatori visivi e gli stili di evidenziazi
 ### Esistono best practice per ottimizzare le prestazioni del confronto delle presentazioni?
 
 Sì, l'implementazione di algoritmi efficienti e la gestione dell'utilizzo della memoria sono essenziali per ottimizzare le prestazioni del confronto delle presentazioni.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

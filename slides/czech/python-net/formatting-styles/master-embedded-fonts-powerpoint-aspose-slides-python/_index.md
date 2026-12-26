@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak spravovat vložená písma v PowerPointu pomocí Aspose.Slides pro Python
 
 ## Zavedení
@@ -169,11 +164,3 @@ Doporučujeme vám implementovat tyto techniky do vašich projektů a prozkoumat
 - **Bezplatná zkušební verze:** [Aspose.Slides ke stažení v Pythonu .NET](https://releases.aspose.com/slides/python-net/)
 - **Dočasná licence:** [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora:** [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

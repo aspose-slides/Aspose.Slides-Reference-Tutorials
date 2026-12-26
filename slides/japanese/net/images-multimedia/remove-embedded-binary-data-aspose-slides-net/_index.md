@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET を使用して PPTX ファイルから埋め込まれたバイナリデータを削除する方法 | ステップバイステップガイド
 ## 導入
 PowerPointプレゼンテーションから不要なバイナリデータを削除してクリーンアップしたいとお考えですか？ファイルサイズの最適化や配布用プレゼンテーションの準備など、目的が何であれ、適切なツールを使えばこの作業を効率化できます。このガイドでは、.NET環境でPowerPointファイルを操作するために設計された強力なライブラリ、Aspose.Slides .NETを使用してワークフローを強化する方法をご紹介します。
@@ -167,11 +162,3 @@ A: 無料トライアルでは機能が制限されており、出力ファイ�
 
 **Q: Aspose.Slides を他のシステムやプラットフォームと統合するにはどうすればよいですか?**
 A: API を使用して、Web サービス、データベース、またはクラウド ストレージ ソリューションに接続し、自動化されたドキュメント処理ワークフローを実現します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

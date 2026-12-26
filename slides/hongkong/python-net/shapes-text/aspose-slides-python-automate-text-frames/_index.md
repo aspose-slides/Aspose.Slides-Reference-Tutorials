@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Python 自動化投影片文字框架：掌握 Aspose.Slides 的自動調整和自訂功能
 
 ## 介紹
@@ -172,11 +167,3 @@ Aspose.Slides 與 Python 可用於多種場景：
 - [購買許可證](https://purchase.aspose.com/buy)
 - [取得免費試用](https://releases.aspose.com/slides/python-net/)
 - [取得臨時許可證](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

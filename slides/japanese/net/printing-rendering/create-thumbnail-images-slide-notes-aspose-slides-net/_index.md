@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用してスライドノートからサムネイル画像を生成する
 ## 導入
 スライドノートなどの詳細情報をサムネイル形式で表示する必要がある場合、プレゼンテーションからビジュアルコンテンツを作成することは不可欠です。この包括的なガイドでは、プレゼンテーション管理タスクを簡素化する強力なライブラリであるAspose.Slides for .NETを使用して、スライドノートのサムネイル画像を生成する方法を説明します。
@@ -118,11 +113,3 @@ Aspose.Slides をコンテンツ管理プラットフォームなどの他のシ
 - [無料トライアルダウンロード](https://releases.aspose.com/slides/net/)
 - [臨時免許申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

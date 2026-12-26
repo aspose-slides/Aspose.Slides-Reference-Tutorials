@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak kontrolować ligatury czcionek podczas eksportowania prezentacji do HTML przy użyciu Aspose.Slides dla .NET
 
 ## Wstęp
@@ -177,11 +172,3 @@ A: Możesz użyć Aspose.Slides w kodzie zaplecza, aby przetwarzać i eksportowa
 - **Forum wsparcia**: [Społeczność wsparcia Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 Postępując zgodnie z tym przewodnikiem, będziesz dobrze wyposażony do zarządzania ligaturami czcionek w swoich eksportach prezentacji przy użyciu Aspose.Slides dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

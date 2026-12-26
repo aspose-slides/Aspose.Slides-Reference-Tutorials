@@ -7,14 +7,7 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekspor Presentasi ke HTML dengan File CSS
-
 
 Di era digital saat ini, membuat presentasi yang dinamis dan interaktif sangat penting untuk komunikasi yang efektif. Aspose.Slides for .NET memberdayakan pengembang untuk mengekspor presentasi ke HTML dengan file CSS, yang memungkinkan Anda untuk berbagi konten dengan lancar di berbagai platform. Dalam tutorial langkah demi langkah ini, kami akan memandu Anda melalui proses penggunaan Aspose.Slides for .NET untuk mencapainya.
 
@@ -81,12 +74,3 @@ Aspose.Slides untuk .NET terutama untuk C#, tetapi Aspose juga menawarkan versi 
 Dengan Aspose.Slides untuk .NET, Anda dapat dengan mudah mengubah presentasi PowerPoint Anda menjadi HTML dengan file CSS, memastikan pengalaman menonton yang lancar bagi audiens Anda.
 
 Sekarang, lanjutkan dan buat presentasi HTML yang menakjubkan dengan Aspose.Slides untuk .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用して PowerPoint のコネクタ ラインの角度を計算する
 ## 導入
 PowerPointプレゼンテーションでコネクタラインの正確な角度を求めるのに苦労したことはありませんか？スライドのデザインを自動化する場合でも、ダイナミックなプレゼンテーションを作成する場合でも、適切なツールがなければ、角度を正確に計算するのは困難です。 **Python 用 Aspose.Slides**このプロセスを簡単に簡素化する強力なライブラリです。
@@ -155,11 +150,3 @@ Aspose.Slides を使用する際に最適なパフォーマンスを確保する
    - このチュートリアルでは線とコネクタに焦点を当てています。他の図形では異なるアプローチが必要になる場合があります。
 4. **これを他のシステムと統合するにはどうすればいいでしょうか?**
    - Pythonライブラリを使用する `requests` または `smtplib` 計算されたデータを外部アプリケーションと共有します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

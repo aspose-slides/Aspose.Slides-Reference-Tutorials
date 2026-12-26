@@ -48,10 +48,6 @@ url: /hi/java/charts-graphs/create-format-powerpoint-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PPT में क्लस्टर्ड कॉलम चार्ट जोड़ें Aspose.Slides Java का उपयोग करके
 
 ## परिचय
@@ -270,10 +266,3 @@ A: कार्य को कई `Presentation` इंस्टैंसेज�
 - [Aspose.Slides for Java का उपयोग करके PowerPoint में चार्ट कैसे जोड़ें: चरण‑दर‑चरण गाइड](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [PowerPoint चार्ट Java बनाएं – Aspose.Slides का उपयोग करके चार्ट के साथ प्रस्तुतियों को सहेजें](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
 - [Aspose.Slides for Java का उपयोग करके PowerPoint चार्ट में एनीमेशन जोड़ें – चरण‑दर‑चरण गाइड](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

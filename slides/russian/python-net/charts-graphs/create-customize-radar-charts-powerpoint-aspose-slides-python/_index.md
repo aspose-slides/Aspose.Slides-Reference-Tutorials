@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание и настройка радиальных диаграмм в PowerPoint с помощью Aspose.Slides для Python
 
 ## Введение
@@ -248,11 +243,3 @@ with Presentation() as pres:
 ### Заключение
 
 Следуя этому руководству, вы узнали, как создавать, настраивать и настраивать радиальные диаграммы в PowerPoint с помощью Aspose.Slides для Python. Эти навыки помогут вам эффективнее представлять сложные данные, делая ваши презентации более интересными и информативными. Для дополнительных возможностей настройки изучите [Документация Aspose.Slides](https://docs.aspose.com/slides/python/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

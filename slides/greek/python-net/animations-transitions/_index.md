@@ -5,11 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εκπαιδευτικά βίντεο για κινούμενα σχέδια και μεταβάσεις PowerPoint για το Aspose.Slides Python
 
 Μάθετε να δημιουργείτε δυναμικές παρουσιάσεις με τα εκπαιδευτικά μας σεμινάρια κινουμένων σχεδίων Aspose.Slides για προγραμματιστές Python. Αυτοί οι λεπτομερείς οδηγοί σας καθοδηγούν στην προσθήκη μεταβάσεων διαφανειών, στην εφαρμογή κινουμένων σχεδίων στοιχείων, στη διαμόρφωση χρονισμού και εφέ και στη δημιουργία διαδραστικών ακολουθιών μέσω προγραμματισμού. Κάθε σεμινάριο περιλαμβάνει πρακτικά παραδείγματα κώδικα Python που δείχνουν πώς να δημιουργείτε ελκυστικές παρουσιάσεις με επαγγελματικά εφέ κίνησης που βελτιώνουν την παράδοση περιεχομένου και την εμπλοκή του κοινού.
@@ -92,11 +87,3 @@
 - [Λήψη Aspose.Slides για Python-net](https://releases.aspose.com/slides/python-net/)
 - [Δωρεάν Υποστήριξη](https://forum.aspose.com/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

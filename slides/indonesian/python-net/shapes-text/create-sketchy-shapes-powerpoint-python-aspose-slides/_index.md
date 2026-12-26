@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat Bentuk Sketsa di PowerPoint Menggunakan Python dan Aspose.Slides
 
 ## Perkenalan
@@ -156,11 +151,3 @@ Berikutnya, pertimbangkan untuk menjelajahi fungsi lain seperti animasi atau ele
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
 
 Jelajahi sumber daya ini untuk memperdalam pemahaman dan kemampuan Anda dengan Aspose.Slides untuk Python.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisera teckensnittsersättning i PowerPoint med Aspose.Slides för .NET
 
 ## Introduktion
@@ -172,11 +167,3 @@ A5: Absolut! Besök [Aspose Supportforum](https://forum.aspose.com/c/slides/11) 
 - **Gratis provperiod**Testa Aspose.Slides med en 30-dagars provperiod [här](https://releases.aspose.com/slides/net/).
 - **Tillfällig licens**Skaffa en tillfällig licens för utökad provning [här](https://purchase.aspose.com/temporary-license/).
 - **Stöd**Få hjälp från Aspose-communityn på [Aspose-forumet](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

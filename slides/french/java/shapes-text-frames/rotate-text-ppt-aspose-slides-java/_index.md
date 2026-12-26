@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Faire pivoter du texte dans PowerPoint avec Aspose.Slides pour Java : un guide complet
 ## Introduction
 Envie d'ajouter une touche créative à vos présentations PowerPoint ? La rotation du texte peut rendre vos diapositives plus attrayantes et visuellement plus attrayantes, notamment lorsque vous devez intégrer davantage d'informations dans un espace restreint ou mettre en valeur des sections spécifiques. Dans ce tutoriel, nous vous expliquerons comment faire pivoter du texte dans PowerPoint avec Aspose.Slides pour Java.
@@ -171,11 +166,3 @@ A5 : Les applications peuvent s’exécuter sur n’importe quelle plate-forme 
 - **Essai gratuit :** [Essayez maintenant](https://releases.aspose.com/slides/java/)
 - **Licence temporaire :** [Demandez ici](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance :** [Soutien communautaire Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

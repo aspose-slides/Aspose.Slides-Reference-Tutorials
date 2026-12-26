@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak implementovat Pythagorovu větu v PowerPointu pomocí Aspose.Slides .NET
 
 ## Zavedení
@@ -180,11 +175,3 @@ A5: Návštěva [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11) za
 - **Zakoupit licenci**Navštivte [Stránka nákupu](https://purchase.aspose.com/buy) pro více informací o licencování.
 - **Bezplatná zkušební verze**Začněte prozkoumávat s [Bezplatná zkušební verze Aspose](https://releases.aspose.com/slides/net/).
 - **Dočasná licence**Získejte dočasnou licenci od [Stránka s dočasnou licencí](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

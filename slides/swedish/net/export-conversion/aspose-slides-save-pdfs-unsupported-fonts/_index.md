@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man hanterar teckensnitt som inte stöds när man sparar presentationer som PDF-filer med Aspose.Slides .NET
 ## Introduktion
 dagens digitala landskap är presentationer avgörande för att effektivt kommunicera idéer. En vanlig utmaning uppstår dock när man exporterar presentationer till PDF-format på grund av teckensnitt som inte stöds. Dessa problem kan leda till formateringsinkonsekvenser som påverkar innehållets läsbarhet. Den här handledningen visar hur man åtgärdar detta problem med Aspose.Slides .NET genom att använda `PdfOptions.RasterizeUnsupportedFontStyles` egenskapen, vilket säkerställer att alla teckensnitt som inte stöds rastreras som bitmappar i den resulterande PDF-filen.
@@ -120,11 +115,3 @@ Redo att implementera den här lösningen? Testa den i dina projekt idag!
 - **Gratis provperiod**: [Prova gratis utvärderingsversion](https://releases.aspose.com/slides/net/)
 - **Tillfällig licens**: [Begär tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

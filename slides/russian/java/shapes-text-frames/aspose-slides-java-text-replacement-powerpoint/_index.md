@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Автоматизация замены текста в слайдах PowerPoint с помощью Aspose.Slides для Java
 **Откройте для себя мощь автоматизации PowerPoint: узнайте, как эффективно заменять текст на слайдах с помощью Aspose.Slides для Java**
 
@@ -149,11 +144,3 @@ demo pres.save("YOUR_DOCUMENT_DIRECTORY/UpdatedReplacingText.pptx", com.aspose.s
 - [Форум поддержки](https://forum.aspose.com/c/slides/11)
 
 Начните автоматизировать свои задачи PowerPoint уже сегодня с помощью Aspose.Slides для Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

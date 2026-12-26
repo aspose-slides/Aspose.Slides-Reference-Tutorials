@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java の PowerPoint コメントとレビュー機能チュートリアル
 
 コメントとレビューに関するチュートリアルでは、Aspose.Slides for Java を使用して PowerPoint ドキュメントに共同作業機能を実装する方法を解説します。これらのステップバイステップガイドでは、コメントの作成と管理、レビューワークフローの実装、コメントの表示設定、プログラムによるマークアップ機能の操作について解説します。各チュートリアルには、共同作業による注釈機能を活用してプレゼンテーションを強化し、チームのレビュープロセスを支援する実用的な Java コード例が含まれています。
@@ -32,11 +27,3 @@ Aspose.Slides for Java を使用して、PowerPoint スライドにコメント�
 - [Aspose.Slides for Javaをダウンロード](https://releases.aspose.com/slides/java/)
 - [無料サポート](https://forum.aspose.com/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

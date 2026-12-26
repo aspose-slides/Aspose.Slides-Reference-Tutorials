@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET：将 Excel 单元格值用作 PPT 图表标签
 
 ## 介绍
@@ -150,11 +145,3 @@ pres.Save(dataDir + "resultchart.pptx", Aspose.Slides.Export.SaveFormat.Pptx);
 - [免费试用和临时许可证](https://releases.aspose.com/slides/net/)
 
 准备好将您的演示文稿提升到一个新的水平吗？立即深入了解 Aspose.Slides for .NET！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

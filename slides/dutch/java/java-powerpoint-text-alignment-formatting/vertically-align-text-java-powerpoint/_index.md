@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst verticaal uitlijnen in Java PowerPoint
 
 ## Invoering
@@ -99,11 +93,3 @@ Aspose.Slides ondersteunt het genereren van presentaties die compatibel zijn met
 Bezoek de [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/) voor uitgebreide handleidingen, API-referenties en codevoorbeelden.
 ### Hoe kan ik ondersteuning krijgen voor Aspose.Slides?
 Voor technische assistentie en community-ondersteuning kunt u terecht op de [Aspose.Slides forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

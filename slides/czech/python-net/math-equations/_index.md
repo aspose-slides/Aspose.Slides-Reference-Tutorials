@@ -5,11 +5,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Výukové programy pro matematické rovnice v PowerPointu pro Aspose.Slides v Pythonu
 
 Naučte se pracovat s matematickým obsahem v PowerPointu s našimi komplexními tutoriály o rovnicích v Pythonu v Aspose.Slides. Tyto podrobné návody ukazují, jak programově vytvářet, upravovat a formátovat matematické rovnice, vědecké notace a složité vzorce. Každý tutoriál poskytuje praktické příklady kódu v Pythonu pro běžné scénáře s rovnicemi a pomáhá vám vytvářet prezentace, které efektivně sdělují matematické a vědecké koncepty pomocí správně formátovaných rovnic.
@@ -35,11 +30,3 @@ Naučte se, jak převádět složité matematické výrazy z prezentací do form
 - [Stáhnout Aspose.Slides pro Python-net](https://releases.aspose.com/slides/python-net/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

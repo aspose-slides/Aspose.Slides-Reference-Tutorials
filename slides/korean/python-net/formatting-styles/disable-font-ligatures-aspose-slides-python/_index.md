@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PPTX 내보내기에서 글꼴 합자를 비활성화하는 방법
 
 ## 소개
@@ -164,11 +159,3 @@ Aspose.Slides for Python을 사용하여 PowerPoint 프레젠테이션을 내보
 - [무료 체험판을 받아보세요](https://releases.aspose.com/slides/python-net/)
 - [임시 면허 취득](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼 접속](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

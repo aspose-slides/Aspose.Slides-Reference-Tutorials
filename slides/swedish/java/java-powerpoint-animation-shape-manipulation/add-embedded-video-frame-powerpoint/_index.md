@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till inbäddad videoram i PowerPoint
 
 ## Introduktion
@@ -101,11 +95,3 @@ Aspose.Slides stöder olika videoformat, inklusive MP4, AVI och WMV.
 Ja, du behöver en giltig licens för att använda Aspose.Slides. Du kan få en tillfällig licens för utvärdering.
 ### Kan jag anpassa storleken och positionen för videobildrutan?
 Ja, du kan anpassa storleken och positionen genom att ställa in lämpliga parametrar när du lägger till videobildrutan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

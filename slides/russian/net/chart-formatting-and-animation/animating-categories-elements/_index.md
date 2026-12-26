@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Мощная анимация диаграмм с помощью Aspose.Slides для .NET
-
 
 В мире презентаций анимация может оживить ваш контент, особенно при работе с диаграммами. Aspose.Slides для .NET предлагает ряд мощных функций, которые позволяют вам создавать потрясающие анимации для ваших диаграмм. В этом пошаговом руководстве мы проведем вас через процесс анимации элементов категории в диаграмме с помощью Aspose.Slides для .NET.
 
@@ -131,12 +124,3 @@ Aspose.Slides для .NET разработан для работы с разли
 
 ### 5. Существует ли форум сообщества для поддержки Aspose.Slides для .NET?
 Да, вы можете найти форум поддержки сообщества Aspose.Slides for .NET [здесь](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

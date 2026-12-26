@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเพิ่มไฮเปอร์ลิงก์ใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Python
 
 การสร้างงานนำเสนอที่น่าสนใจและโต้ตอบได้ถือเป็นสิ่งสำคัญในโลกดิจิทัลในปัจจุบัน ไม่ว่าคุณจะเป็นมืออาชีพทางธุรกิจหรือผู้สอน การเพิ่มไฮเปอร์ลิงก์จะช่วยเพิ่มการโต้ตอบได้อย่างมาก ด้วย Aspose.Slides สำหรับ Python การรวมไฮเปอร์ลิงก์เข้ากับสไลด์ PowerPoint ของคุณนั้นเป็นเรื่องง่าย บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการเพิ่มไฮเปอร์ลิงก์ลงในข้อความใน PowerPoint โดยใช้ Aspose.Slides: Python

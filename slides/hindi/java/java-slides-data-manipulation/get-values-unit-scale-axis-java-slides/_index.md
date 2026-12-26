@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में अक्ष से मान और इकाई स्केल प्राप्त करें
-
 
 ## जावा स्लाइड्स में अक्ष से मान और इकाई स्केल प्राप्त करने का परिचय
 
@@ -130,11 +123,3 @@ Aspose.Slides for Java को नवीनतम Java संस्करणो�
 ### मैं Aspose.Slides for Java के लिए और अधिक संसाधन और दस्तावेज़ कहां पा सकता हूं?
 
 आप यहां पर विस्तृत दस्तावेज और अतिरिक्त संसाधन पा सकते हैं [Aspose.Slides for Java दस्तावेज़](https://reference.aspose.com/slides/java/) वेबसाइट।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

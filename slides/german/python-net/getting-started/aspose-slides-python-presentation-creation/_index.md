@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Meistern Sie die Erstellung und Verbesserung von Präsentationen mit Aspose.Slides für Python
 
 ## Einführung
@@ -170,11 +165,3 @@ Um die Funktionen von Aspose.Slides weiter zu erkunden, sollten Sie in die umfan
 - [Kostenloser Testzugang](https://releases.aspose.com/slides/python-net/)
 - [Informationen zur temporären Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

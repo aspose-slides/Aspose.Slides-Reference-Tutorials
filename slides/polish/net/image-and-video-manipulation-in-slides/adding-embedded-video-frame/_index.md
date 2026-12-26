@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides — dodawanie osadzonych filmów wideo w prezentacjach .NET
 
 ## Wstęp
@@ -83,11 +77,3 @@ Oczywiście! Dostosuj parametry w `AddVideoFrame(x, y, width, height, video)` w 
 Liczba osadzonych filmów wideo jest zazwyczaj ograniczona pojemnością oprogramowania do prezentacji.
 ### Jak mogę uzyskać dalszą pomoc lub podzielić się swoim doświadczeniem?
 Odwiedź [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) w celu uzyskania wsparcia społeczności i dyskusji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

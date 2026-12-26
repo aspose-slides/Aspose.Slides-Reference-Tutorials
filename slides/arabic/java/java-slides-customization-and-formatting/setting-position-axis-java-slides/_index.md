@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ضبط محور الموضع في شرائح Java
-
 
 ## مقدمة لضبط محور الموضع في Aspose.Slides لـ Java
 
@@ -108,11 +101,3 @@ if (pres != null) pres.dispose();
 ```
 
 هذا كل ما في هذا البرنامج التعليمي. لقد تعلمت كيفية تعيين محور الموضع في مخطط باستخدام Aspose.Slides لجافا.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

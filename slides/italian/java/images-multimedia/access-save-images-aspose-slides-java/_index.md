@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Accedi e salva le immagini nelle presentazioni utilizzando Aspose.Slides Java
 
 Nel mondo digitale odierno, gestire efficacemente i contenuti delle presentazioni è fondamentale per trasmettere le informazioni in modo chiaro ed efficiente. Questo tutorial fornisce una guida completa all'utilizzo di Aspose.Slides per Java per accedere, salvare e ottimizzare le immagini delle presentazioni.
@@ -177,11 +172,3 @@ I prossimi passi potrebbero includere l'esplorazione di funzionalità più avanz
 - [Prova gratuita](https://releases.aspose.com/slides/java/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python ile PowerPoint Dönüşümünde Ustalaşın: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -205,11 +200,3 @@ Aspose.Slides'ın yeteneklerini daha fazla keşfetmek için slayt animasyonu dı
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu kılavuzun, Python için Aspose.Slides ile sunum dönüştürme ve dışa aktarma konusunda uzmanlaşmanıza yardımcı olmasını umuyoruz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

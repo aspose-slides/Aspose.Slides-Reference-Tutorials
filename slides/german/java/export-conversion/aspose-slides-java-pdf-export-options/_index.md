@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Umfassender Leitfaden zu PDF-Exportoptionen in Aspose.Slides für Java
 
 ## Einführung
@@ -188,11 +183,3 @@ A5: Zugriff auf ausführliche Dokumentation unter [Aspose.Slides Dokumentation](
 - **Support-Forum**: [Aspose Community-Unterstützung](https://forum.aspose.com/c/slides/11)
 
 Begeben Sie sich auf die Reise zur Beherrschung des PDF-Exports mit Aspose.Slides Java und verändern Sie die Art und Weise, wie Sie Informationen in digitalen Formaten präsentieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

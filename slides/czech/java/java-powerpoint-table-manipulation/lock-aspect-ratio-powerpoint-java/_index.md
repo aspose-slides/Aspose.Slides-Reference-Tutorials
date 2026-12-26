@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zamknout poměr stran v PowerPointu pomocí Javy
 
 ## Zavedení
@@ -69,11 +63,3 @@ Ano, Aspose.Slides pro Javu je navržen tak, aby efektivně zvládal složité s
 Můžete požádat o podporu komunitu Aspose.Slides [zde](https://forum.aspose.com/c/slides/11).
 ### Jak si mohu vyzkoušet Aspose.Slides pro Javu před zakoupením?
 Můžete získat bezplatnou zkušební verzi [zde](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

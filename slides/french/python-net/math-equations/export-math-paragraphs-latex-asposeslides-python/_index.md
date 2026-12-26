@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exporter des expressions mathématiques vers LaTeX avec Aspose.Slides pour Python : guide complet
 
 Dans le domaine de la documentation académique et technique, il est crucial de présenter clairement les expressions mathématiques. Convertir des équations complexes issues de présentations dans un format largement répandu comme LaTeX peut s'avérer complexe. **Aspose.Slides pour Python** Simplifie ce processus et permet une conversion fluide. Ce tutoriel vous guidera dans l'exportation de paragraphes mathématiques vers LaTeX à l'aide d'Aspose.Slides en Python.
@@ -156,11 +151,3 @@ A : Visitez le [Forum Aspose](https://forum.aspose.com/c/slides/11) ou consultez
 - **Essai gratuit**: [Essais gratuits d'Aspose](https://releases.aspose.com/slides/python-net/)
 - **Permis temporaire**: [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

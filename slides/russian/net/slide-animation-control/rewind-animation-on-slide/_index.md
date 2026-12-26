@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освоение анимации перемотки в презентациях с помощью Aspose.Slides
 
 ## Введение
@@ -88,11 +82,3 @@ Aspose.Slides для .NET регулярно обновляется для об�
 Посетите [Форум Aspose.Slides](https://forum.aspose.com/c/slides/11) обращаться за помощью и взаимодействовать с обществом.
 ### Могу ли я приобрести временную лицензию на Aspose.Slides для .NET?
 Да, вы можете получить временную лицензию у [здесь](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

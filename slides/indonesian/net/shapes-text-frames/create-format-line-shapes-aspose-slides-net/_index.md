@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat dan Memformat Bentuk Garis di .NET dengan Aspose.Slides: Panduan Lengkap
 
 ## Perkenalan
@@ -171,11 +166,3 @@ Langkah selanjutnya dapat mencakup penjelajahan jenis bentuk lain atau penginteg
    Instal melalui NuGet, Konsol Manajer Paket, atau .NET CLI seperti yang dijelaskan di bagian pengaturan.
 3. **Bisakah saya menggunakan Aspose.Slides dengan bahasa pemrograman lain?**
    Ya, Aspose menawarkan pustaka serupa untuk Java, C++, dan banyak lagi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

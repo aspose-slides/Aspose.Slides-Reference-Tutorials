@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Administrar encabezados y pies de página en Notes con Aspose.Slides .NET
-
 
 En la era digital actual, crear presentaciones atractivas e informativas es una habilidad vital. Como parte de este proceso, a menudo necesitará incluir encabezados y pies de página en sus diapositivas de notas para proporcionar contexto e información adicional. Aspose.Slides para .NET es una potente herramienta que le permite administrar fácilmente la configuración de encabezados y pies de página en las diapositivas de notas. En esta guía paso a paso, exploraremos cómo lograrlo usando Aspose.Slides para .NET.
 
@@ -128,11 +121,3 @@ Por supuesto, Aspose.Slides para .NET le permite automatizar presentaciones de P
 
 ### ¿Hay soporte técnico disponible para Aspose.Slides para usuarios de .NET?
 Sí, puede encontrar soporte y asistencia de la comunidad y los expertos de Aspose en [Foro de soporte de Aspose](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

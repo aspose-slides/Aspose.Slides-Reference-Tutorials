@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PowerPoint 中變更 SmartArt 形狀樣式
 
 ## 介紹
@@ -77,11 +71,3 @@ presentation.save(dataDir + "ChangeSmartArtStyle_out.pptx", SaveFormat.Pptx);
 是的，您可以從以下網站購買 Aspose.Slides for Java 的臨時許可證 [這裡](https://purchase。aspose.com/temporary-license/).
 ### 在哪裡可以找到 Aspose.Slides for Java 的詳細文件？
 您可以找到 Aspose.Slides for Java 的詳細文檔 [這裡](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

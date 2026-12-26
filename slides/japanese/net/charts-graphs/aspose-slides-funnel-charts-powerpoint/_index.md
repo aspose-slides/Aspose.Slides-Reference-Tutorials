@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して PowerPoint でファネル チャートを作成する方法
 
 ## 導入
@@ -161,11 +156,3 @@ A5: 堅牢ではありますが、一部の機能に完全にアクセスする�
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/slides/11)
 
 このチュートリアルでは、Aspose.Slides for .NET を使用して、PowerPoint でインパクトのあるファネル チャートを作成するために必要なツールと知識を紹介します。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

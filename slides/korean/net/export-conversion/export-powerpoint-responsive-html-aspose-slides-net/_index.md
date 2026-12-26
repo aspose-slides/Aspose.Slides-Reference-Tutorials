@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint를 반응형 HTML로 내보내기: 종합 가이드
 
 ## 소개
@@ -141,11 +136,3 @@ A: 문서나 포럼을 확인하세요. [Aspose 지원 포럼](https://forum.asp
 - **구입**: 라이선스 옵션은 다음에서 찾을 수 있습니다. [Aspose 구매](https://purchase.aspose.com/buy)
 - **무료 체험**: 무료 체험판으로 시작하세요 [Aspose 다운로드](https://releases.aspose.com/slides/net/)
 - **임시 면허**: 전체 기능 액세스를 위한 임시 라이센스를 요청하세요. [Aspose 임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 18
 url: /java/java-powerpoint-table-manipulation/remove-row-column-powerpoint-table-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remove Row or Column in PowerPoint Table using Java
 
 ## Introduction
@@ -82,11 +76,3 @@ Detailed documentation and examples can be found on the [Aspose.Slides for Java 
 Yes, Aspose.Slides is widely used in enterprise environments for automating PowerPoint tasks due to its robust features and performance.
 ### Can I try Aspose.Slides before purchasing?
 Yes, you can download a free trial of Aspose.Slides from [here](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

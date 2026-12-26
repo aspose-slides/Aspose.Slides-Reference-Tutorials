@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python を使って PowerPoint のチャートシリーズをアニメーション化する
 
 ## 導入
@@ -158,11 +153,3 @@ A5: 要素のインデックスとエフェクトの型を確認してくださ�
 - **無料トライアル:** まずは無料トライアルから [Aspose ダウンロード](https://releases。aspose.com/slides/python-net/).
 - **一時ライセンス:** 臨時免許を申請する [一時ライセンスページ](https://purchase。aspose.com/temporary-license/).
 - **サポート：** コミュニティから助けを得るには [Asposeフォーラム](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SVG létrehozása egyéni alakzatazonosítókkal prezentációkban
-
 
 Szeretnéd kihasználni az Aspose.Slides for .NET erejét egyéni alakzat-azonosítókkal rendelkező SVG fájlok létrehozásához? Jó helyen jársz! Ebben a lépésről lépésre bemutatóban a következő forráskódrészlet segítségével végigvezetünk a folyamaton. A végére felkészült leszel arra, hogy egyéni alakzat-azonosítókkal rendelkező SVG fájlokat hozz létre a prezentációidban.
 
@@ -86,12 +79,3 @@ Győződjön meg róla, hogy kicseréli `"pptxFileName.svg"` a kívánt kimeneti
    További dokumentációért látogassa meg a [Aspose.Slides .NET API-referencia](https://reference.aspose.com/slides/net/).
 
 Most pedig fedezd fel az SVG generálás végtelen lehetőségeit az Aspose.Slides for .NET segítségével. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में प्रेजेंटेशन को पासवर्ड-संरक्षित पीडीएफ में बदलें
-
 
 ## जावा स्लाइड्स में प्रेजेंटेशन को पासवर्ड-प्रोटेक्टेड पीडीएफ में बदलने का परिचय
 
@@ -81,7 +74,6 @@ if (presentation != null) presentation.dispose();
 ```
 
 बधाई हो! आपने Aspose.Slides for Java का उपयोग करके सफलतापूर्वक एक प्रेजेंटेशन को पासवर्ड-संरक्षित PDF में परिवर्तित कर लिया है।
-
 
 ## जावा स्लाइड्स में प्रेजेंटेशन को पासवर्ड-संरक्षित पीडीएफ में बदलने के लिए पूरा स्रोत कोड
 
@@ -154,11 +146,3 @@ Aspose.Slides मजबूत PDF पासवर्ड सुरक्षा �
 ### क्या Aspose.Slides for Java व्यावसायिक उपयोग के लिए उपयुक्त है?
 
 हां, Aspose.Slides for Java व्यावसायिक उपयोग के लिए उपयुक्त है। यह जावा अनुप्रयोगों में पावरपॉइंट प्रस्तुतियों के साथ काम करने के लिए कई सुविधाएँ प्रदान करता है और उद्योग में व्यापक रूप से उपयोग किया जाता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

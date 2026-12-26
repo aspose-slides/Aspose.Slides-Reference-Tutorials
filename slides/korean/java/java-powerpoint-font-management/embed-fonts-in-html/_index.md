@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java용 Aspose.Slides를 사용하여 HTML에 글꼴 삽입
 
 ## 소개
@@ -66,11 +60,3 @@ pres.save(outPath + "pres.html", SaveFormat.Html, htmlOptionsEmbed);
 방문할 수 있습니다 [Aspose.Slides 포럼](https://forum.aspose.com/c/slides/11) 커뮤니티 지원을 받으려면 Aspose 지원팀에 문의하거나 전문가의 도움을 받으세요.
 ### Aspose.Slides for Java에 대한 임시 라이선스를 구매할 수 있나요?
 네, 임시면허를 취득할 수 있습니다. [구매 페이지](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การวางเค้าโครงสไลด์ PowerPoint ด้วย Aspose.Slides สำหรับ Python
 การสร้างงานนำเสนอ PowerPoint ที่มีไดนามิกและดึงดูดสายตาถือเป็นสิ่งสำคัญในแวดวงการทำงานในปัจจุบัน ซึ่งการสื่อสารที่มีประสิทธิภาพสามารถสร้างหรือทำลายข้อความของคุณได้ การใช้เค้าโครงสไลด์ต่างๆ อย่างมีกลยุทธ์จะช่วยเพิ่มความสวยงามให้กับสไลด์ของคุณได้อย่างมาก หากคุณต้องการเพิ่มสไลด์ที่มีเค้าโครงแบบกำหนดเองให้กับงานนำเสนอ PowerPoint ของคุณโดยใช้ Aspose.Slides สำหรับ Python บทช่วยสอนนี้ออกแบบมาเพื่อคุณโดยเฉพาะ มาดูกันว่าคุณสามารถทำให้การสร้างสไลด์มีประสิทธิภาพและยืดหยุ่นได้อย่างไร
 
@@ -144,11 +139,3 @@ presentation.save(out_dir, slides.export.SaveFormat.PPTX)
 - **ทดลองใช้งานฟรี**- [เริ่มทดลองใช้งานฟรี](https://releases.aspose.com/slides/python-net/)
 - **ใบอนุญาตชั่วคราว**- [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 อย่าลังเลที่จะสำรวจทรัพยากรเหล่านี้และพัฒนาทักษะการนำเสนอของคุณไปสู่อีกระดับ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

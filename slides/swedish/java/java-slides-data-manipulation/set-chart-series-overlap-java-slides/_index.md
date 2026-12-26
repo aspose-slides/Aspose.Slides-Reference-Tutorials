@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in överlappning av diagramserier i Java-presentationer
-
 
 ## Introduktion till överlappning av diagramserier i Java-presentationer
 
@@ -118,11 +111,3 @@ Absolut! Aspose.Slides för Java tillhandahåller API:er för att skapa presenta
 ### Var kan jag hitta fler resurser och exempel för Aspose.Slides för Java?
 
 För omfattande dokumentation och exempel, besök referenssidan Aspose.Slides för Java: [Aspose.Slides för Java API-referens](https://reference.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

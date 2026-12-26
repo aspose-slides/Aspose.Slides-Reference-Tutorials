@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides를 사용한 PowerPoint 선형 차트의 사용자 지정 이미지 마커
 
 Aspose.Slides for .NET은 풍부한 기능을 갖춘 PowerPoint 프레젠테이션을 프로그래밍 방식으로 제작할 수 있는 포괄적인 기능을 제공합니다. 이 예제는 사용자 지정 이미지 마커를 사용하여 선형 차트를 만드는 방법을 보여줍니다. 이를 통해 표준 마커 대신 브랜드 이미지나 의미 있는 이미지를 사용하여 데이터 시각화를 향상시킬 수 있습니다. 이 라이브러리는 차트 요소에 대한 완벽한 제어 기능을 제공하여 개발자가 최소한의 노력으로 전문적인 프레젠테이션을 제작할 수 있도록 지원합니다.
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/charts/chart-marker-options-on-data-point" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## 설치 지침
 
@@ -44,11 +32,3 @@ PM> Install-Package Aspose.Slides.NET
 ## 추가 자료
 - [.NET용 Aspose.Slides 문서](https://docs.aspose.com/slides/net/)
 - [.NET API 참조용 Aspose.Slides](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

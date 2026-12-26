@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoạt hình các phần tử chuỗi trong Java Slides
-
 
 ## Giới thiệu về hoạt hình các phần tử chuỗi trong Java Slides
 
@@ -134,11 +127,3 @@ Có, sau khi lưu bản trình bày, bạn có thể mở nó trong ứng dụng
 ### Có tùy chọn hoạt ảnh nâng cao nào khả dụng trong Aspose.Slides cho Java không?
 
 Có, Aspose.Slides for Java cung cấp nhiều tùy chọn hoạt ảnh nâng cao, bao gồm đường dẫn chuyển động, thời gian và hoạt ảnh tương tác. Bạn có thể khám phá tài liệu và ví dụ do Aspose.Slides cung cấp để triển khai hoạt ảnh nâng cao trong bài thuyết trình của mình.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

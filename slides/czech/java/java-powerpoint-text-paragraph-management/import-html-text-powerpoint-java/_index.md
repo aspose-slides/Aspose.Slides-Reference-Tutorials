@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Import HTML textu v PowerPointu pomocí Javy
 
 ## Zavedení
@@ -76,11 +70,3 @@ Aspose.Slides automaticky zvládá většinu formátování HTML, včetně texto
 Ano, Aspose.Slides poskytuje API pro efektivní dávkové zpracování souborů PowerPoint v Javě.
 ### Kde najdu další příklady a podporu pro Aspose.Slides?
 Navštivte [Dokumentace k Aspose.Slides](https://reference.aspose.com/slides/java/) a [fórum podpory](https://forum.aspose.com/c/slides/11) pro podrobné příklady a pomoc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

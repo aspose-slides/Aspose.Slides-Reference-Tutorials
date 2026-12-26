@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # A szövegárnyék átlátszóságának beállítása PowerPointban az Aspose.Slides for Python segítségével
 
 ## Bevezetés
@@ -150,11 +145,3 @@ Fedezd fel a lehetőségeket további effektusok kísérletezésével az Aspose.
 - **Ideiglenes engedély**: Szerezz egyet itt: [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 
 Ez az útmutató segít abban, hogy hatékonyan fejlessze PowerPoint prezentációit az Aspose.Slides Pythonhoz segítségével. Élvezze a lenyűgöző vizuális elemek egyszerű létrehozását!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

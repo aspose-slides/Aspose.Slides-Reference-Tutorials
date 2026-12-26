@@ -71,11 +71,6 @@ url: /el/java/charts-graphs/aspose-slides-java-chart-creation-exportation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξαγωγή Διαγράμματος σε Excel και Δημιουργία Διαγραμμάτων με Aspose.Slides
 
 **Αποκτήστε Τεχνικές Οπτικοποίησης Δεδομένων με Aspose.Slides for Java**
@@ -304,16 +299,8 @@ public class Feature4 {
 }
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Δημιουργία διαγράμματος σε Java με Aspose.Slides – Προσθήκη & Επικύρωση Διαγραμμάτων](/slides/java/charts-graphs/aspose-slides-java-create-validate-charts/)
 - [Ανάκτηση Δεδομένων Workbook από Διαγράμματα PowerPoint χρησιμοποιώντας Aspose.Slides Java](/slides/java/charts-graphs/recover-workbook-data-powerpoint-charts-aspose-slides-java/)
 - [Πώς να Ενημερώσετε το Πεδίο Δεδομένων Διαγράμματος PowerPoint χρησιμοποιώντας Aspose.Slides for Java](/slides/java/charts-graphs/aspose-slides-java-modify-chart-data-range/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

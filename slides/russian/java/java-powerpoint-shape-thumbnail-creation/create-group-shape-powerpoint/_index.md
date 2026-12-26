@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать групповую фигуру в PowerPoint
 
 ## Введение
@@ -83,11 +77,3 @@ Aspose.Slides для Java создает презентации PowerPoint, со
 Aspose.Slides для Java не накладывает строгих ограничений на количество фигур, которые можно добавить в групповую фигуру.
 ### Можно ли применять анимацию к групповым фигурам с помощью Aspose.Slides для Java?
 Да, Aspose.Slides для Java обеспечивает комплексную поддержку применения анимации к групповым фигурам, позволяя создавать динамичные презентации.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

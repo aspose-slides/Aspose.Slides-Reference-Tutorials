@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在单独演示文稿的末尾复制幻灯片
-
 
 ## Aspose.Slides for .NET简介
 
@@ -111,11 +104,3 @@ Aspose.Slides for .NET 是一个库，它使 .NET 开发人员能够以编程方
 ### Aspose.Slides for .NET 只适用于幻灯片吗？
 
 不是，Aspose.Slides for .NET 提供的功能远不止幻灯片。您可以处理形状、图表、动画，甚至可以从演示文稿中提取文本和图像。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

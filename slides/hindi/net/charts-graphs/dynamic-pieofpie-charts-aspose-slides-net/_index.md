@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके PowerPoint में डायनामिक PieOfPie चार्ट कैसे बनाएं
 
 ## परिचय
@@ -190,11 +185,3 @@ chart.ChartData.Series[0].ParentSeriesGroup.PieSplitPosition = 53;
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides के साथ अपनी समझ को गहरा करने और अपनी क्षमताओं का विस्तार करने के लिए इन संसाधनों का अन्वेषण करें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

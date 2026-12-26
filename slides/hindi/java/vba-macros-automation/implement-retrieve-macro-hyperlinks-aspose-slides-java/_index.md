@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java में मैक्रो हाइपरलिंक्स को कैसे लागू करें और पुनः प्राप्त करें
 
 डिजिटल प्रस्तुतियों के आधुनिक युग में, मैक्रो हाइपरलिंक जैसे गतिशील तत्वों को जोड़ने से आपकी स्लाइड्स इंटरैक्टिव टूल में बदल सकती हैं। यह व्यापक मार्गदर्शिका आपको Aspose.Slides for Java का उपयोग करके मैक्रो हाइपरलिंक कार्यक्षमता को लागू करने और पुनर्प्राप्त करने के बारे में बताएगी - एक शक्तिशाली लाइब्रेरी जो आपकी प्रस्तुति क्षमताओं को समृद्ध करती है।
@@ -170,11 +165,3 @@ Java के लिए Aspose.Slides का उपयोग करते सम�
 - **खरीद विकल्प**: यहां खरीद विकल्प देखें: [Aspose खरीद](https://purchase.aspose.com/buy)
 - **निःशुल्क परीक्षण और अस्थायी लाइसेंस**: निःशुल्क परीक्षण शुरू करें या अस्थायी लाइसेंस प्राप्त करें: [निःशुल्क परीक्षण](https://releases.aspose.com/slides/java/) | [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: सहायता के लिए सामुदायिक मंच से जुड़ें: [एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

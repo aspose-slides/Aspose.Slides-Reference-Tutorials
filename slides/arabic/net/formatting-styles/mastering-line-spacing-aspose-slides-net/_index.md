@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان تباعد الأسطر في شرائح PowerPoint باستخدام Aspose.Slides لـ .NET
 ## مقدمة
 حسّن سهولة قراءة عروض PowerPoint التقديمية بإتقان ضبط مسافات الأسطر. سواء كنت تُعدّ عرض شرائح احترافيًا أو عرضًا تقديميًا تعليميًا، فإن تنسيق النص بشكل صحيح أساسي لتحسين الوضوح وتفاعل الجمهور. يرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Slides لـ .NET لضبط مسافات الأسطر بسلاسة.
@@ -137,11 +132,3 @@ document.Presentation.Save(outputDir + "/LineSpacing_out.pptx", SaveFormat.Pptx)
 ## موارد
 - **التوثيق**:استكشف وثائق API التفصيلية على [مرجع Aspose.Slides .NET](https://reference.aspose.com/slides/net/).
 - **تحميل**:يمكنك الوصول إلى أحدث إصدار من Aspose.Slides لـ .NET من NuGet أو [إصدارات Aspose](https://releases.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

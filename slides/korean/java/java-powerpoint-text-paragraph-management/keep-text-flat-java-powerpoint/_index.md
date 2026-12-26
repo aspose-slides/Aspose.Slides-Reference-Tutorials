@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint에서 텍스트를 평평하게 유지
 
 ## 소개
@@ -72,11 +66,3 @@ Aspose.Slides for Java는 개발자가 PowerPoint 프레젠테이션을 프로�
 네, 라이센스를 구매할 수 있습니다. [여기](https://purchase.aspose.com/buy).
 ### Java용 Aspose.Slides에 대한 커뮤니티 지원은 어디에서 받을 수 있나요?
 Aspose.Slides 커뮤니티 포럼에 가입하세요 [여기](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prezentációmanipuláció
 
 PowerPoint-feldolgozás területén az Aspose.Slides for .NET hatékony eszközként jelenik meg a prezentációk kezeléséhez. Ez az oktatóanyag-gyűjtemény átfogó útmutatást nyújt az Aspose.Slides képességeinek kihasználásához a prezentációk programozott kezeléséhez és javításához. A diák létrehozásától, módosításától és elrendezésétől a szöveg, képek és multimédiás elemek kezeléséig ezek az oktatóanyagok lépésről lépésre bemutatják a dinamikus prezentációk generálásának és testreszabásának világát. Akár prezentációs feladatokat automatizál, akár jelentéseket készít, akár interaktív diavetítéseket épít, ezek az oktatóanyagok felvértezik a fejlesztőket az Aspose.Slides hatékony használatához szükséges tudással.
@@ -59,11 +53,3 @@ Tanuld meg, hogyan exportálhatsz PowerPoint prezentációkat HTML-be CSS fájlo
 Ismerd meg, hogyan konvertálhatsz SVG fájlokat prezentációkhoz az Aspose.Slides for .NET segítségével. Ez az átfogó útmutató lépésről lépésre bemutatja a forráskódokat, és bemutatja a különböző SVG konverziós lehetőségeket.
 ### [SVG-k formázása prezentációkban](./formatting-svgs-in-presentations/)
 Optimalizáld prezentációidat lenyűgöző SVG-kkel az Aspose.Slides for .NET segítségével. Tanuld meg lépésről lépésre, hogyan formázhatod az SVG-ket hatásos vizuális megjelenítés érdekében. Emeld magasabb szintre prezentációidat még ma! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

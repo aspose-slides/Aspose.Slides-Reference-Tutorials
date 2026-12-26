@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat Bagan Organisasi Menggunakan Aspose.Slides untuk .NET: Panduan Lengkap
 Membuat bagan organisasi bisa jadi merepotkan jika dilakukan secara manual, terutama untuk tim besar atau struktur yang kompleks. **Aspose.Slides untuk .NET**, Anda dapat mengotomatiskan proses ini secara efisien dan akurat. Panduan ini memandu Anda membuat bagan organisasi dasar menggunakan Aspose.Slides for .NET.
 
@@ -135,11 +130,3 @@ Untuk informasi lebih rinci, jelajahi sumber daya berikut:
 - **Mendukung:** [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Siap untuk mencobanya? Mulailah dengan menyiapkan lingkungan Anda dan mengintegrasikan Aspose.Slides ke dalam proyek Anda berikutnya untuk pembuatan bagan organisasi yang lancar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear y agregar un gráfico de columnas agrupadas en presentaciones con Aspose.Slides para .NET
 
 ## Introducción
@@ -146,11 +141,3 @@ Aprendió a crear y agregar un gráfico de columnas agrupadas en una presentaci�
 - **Prueba gratuita:** [Pruebe Aspose.Slides para .NET](https://releases.aspose.com/slides/net/)
 - **Licencia temporal:** [Solicitar una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Foro de soporte:** [Comunidad de soporte de Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

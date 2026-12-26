@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come aggiungere linee di freccia in PowerPoint utilizzando Aspose.Slides Java
 
 ## Introduzione
@@ -178,11 +173,3 @@ Aspose.Slides Java offre numerose possibilità per integrare funzionalità di pr
 1. **Gestione del progetto:** Genera automaticamente linee temporali e dipendenze tra attività con frecce direzionali per visualizzare i progressi.
 2. **Strumenti didattici:** Crea diagrammi interattivi che aiutino a spiegare concetti complessi con percorsi chiari e indicati da frecce.
 3. **Rapporti aziendali:** Migliora i diagrammi di flusso e le mappe dei processi nei report utilizzando linee di freccia personalizzabili per una maggiore chiarezza.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

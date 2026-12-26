@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa PowerPoint-miniatyrer - Aspose.Slides .NET
 
 ## Introduktion
@@ -65,11 +59,3 @@ A: Du kan implementera felhanteringsmekanismer med hjälp av try-catch-block fö
 A: Aspose.Slides erbjuder flexibilitet för att skapa miniatyrbilder för olika former, inklusive textrutor, bilder och mer.
 ### F: Kan jag anpassa storleken och upplösningen på de genererade miniatyrbilderna?
 A: Ja, du kan justera parametrarna när du anropar `GetThumbnail` metod för att kontrollera storlek och upplösning.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

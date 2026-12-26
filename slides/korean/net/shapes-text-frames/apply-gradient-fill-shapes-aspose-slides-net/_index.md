@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 도형에 그라데이션 채우기를 적용하는 방법
 
 오늘날의 디지털 환경에서 시각적으로 매력적인 프레젠테이션을 만드는 것은 매우 중요합니다. 비즈니스 회의용 슬라이드든 교육용 슬라이드든, 그라데이션 채우기를 추가하면 평범한 PowerPoint 도형을 더욱 특별하게 만들 수 있습니다. 이 종합 가이드에서는 Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션의 타원 도형에 그라데이션 채우기를 적용하는 방법을 안내합니다.
@@ -156,11 +151,3 @@ pres.Save(Path.Combine(dataDir, "GradientEllipse.pptx"), SaveFormat.Pptx);
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
 
 오늘부터 Aspose.Slides for .NET의 힘을 활용하여 멋진 프레젠테이션을 만드는 여정을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

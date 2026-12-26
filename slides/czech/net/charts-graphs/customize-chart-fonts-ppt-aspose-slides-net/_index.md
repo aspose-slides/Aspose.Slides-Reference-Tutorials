@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Přizpůsobte si písma grafů v PowerPointu pomocí Aspose.Slides pro .NET
 ## Návrh hlavní prezentace
 
@@ -140,11 +135,3 @@ Aby vaše aplikace běžela hladce:
 - **Fórum podpory**: [Podpora Aspose](https://forum.aspose.com/c/slides/11)
 
 Nyní, když máte znalosti o úpravě písem grafů v PowerPointu pomocí Aspose.Slides pro .NET, je čas tyto dovednosti aplikovat a vytvářet poutavé prezentace!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

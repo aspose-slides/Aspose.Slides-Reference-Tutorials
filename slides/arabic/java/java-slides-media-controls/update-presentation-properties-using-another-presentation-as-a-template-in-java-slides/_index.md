@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديث خصائص العرض التقديمي باستخدام عرض تقديمي آخر كقالب في شرائح Java
-
 
 ## مقدمة لتحديث خصائص العرض التقديمي باستخدام عرض تقديمي آخر كقالب في شرائح Java
 
@@ -130,11 +123,3 @@ private static void updateByTemplate(String path, IDocumentProperties template)
 ### هل هناك أي قيود على نوع العروض التقديمية التي يمكن تحديثها؟
 
 لا، يمكنك تحديث خصائص العروض التقديمية بتنسيقات مختلفة، بما في ذلك PPTX وODP وPPT.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

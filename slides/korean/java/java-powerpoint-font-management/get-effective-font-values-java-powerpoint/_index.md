@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint에서 효과적인 글꼴 값 가져오기
 
 ## 소개
@@ -70,11 +64,3 @@ Aspose.Slides는 다양한 PowerPoint 형식에 대한 포괄적인 지원을 �
 네, Aspose.Slides를 사용하면 올바른 자격 증명을 제공하는 경우 암호로 보호된 프레젠테이션에서 글꼴 값에 액세스할 수 있습니다.
 ### 검색할 수 있는 글꼴 속성에 제한이 있나요?
 Aspose.Slides는 대부분의 일반적인 서식 관련 측면을 포함하여 글꼴 속성 검색을 위한 광범위한 기능을 제공합니다. 그러나 일부 고급 또는 특수 글꼴 기능은 이 방법을 통해 이용할 수 없습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

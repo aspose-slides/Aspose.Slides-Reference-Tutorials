@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengekspor Slide PowerPoint ke SVG Menggunakan Python
 ## Perkenalan
 Apakah Anda ingin mengonversi slide PowerPoint menjadi file SVG berkualitas tinggi secara terprogram? Baik Anda seorang pengembang yang membangun alat pelaporan otomatis atau memerlukan grafik vektor yang dapat diskalakan untuk presentasi, Aspose.Slides untuk Python adalah solusi ideal Anda. Panduan lengkap ini akan menunjukkan kepada Anda cara mengekspor slide presentasi ke SVG menggunakan Aspose.Slides, pustaka yang canggih untuk menangani file PowerPoint dalam Python.
@@ -130,11 +125,3 @@ Siap untuk mengembangkan keterampilan Anda lebih jauh? Pelajari dokumentasi tamb
 - [Uji Coba Gratis](https://releases.aspose.com/slides/python-net/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 幻灯片中的图表数据点索引
-
 
 ## Java 幻灯片中的图表数据点索引简介
 
@@ -106,11 +99,3 @@ try {
 ### 在哪里可以找到更多 Aspose.Slides for Java 的示例和文档？
 
 您可以在 Aspose 文档网站上找到 Aspose.Slides for Java 的全面示例和文档 [这里](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

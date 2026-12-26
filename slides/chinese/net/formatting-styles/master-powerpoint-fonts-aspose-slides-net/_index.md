@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 PowerPoint 字体：使用 Aspose.Slides .NET 修改段落的综合指南
 
 ## 介绍
@@ -171,11 +166,3 @@ Aspose.Slides for .NET 功能多样，可以集成到各种应用程序中：
 - **支持**： [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 
 希望本教程对您有所帮助。如果您有任何疑问或需要进一步帮助，欢迎随时通过支持论坛联系我们！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

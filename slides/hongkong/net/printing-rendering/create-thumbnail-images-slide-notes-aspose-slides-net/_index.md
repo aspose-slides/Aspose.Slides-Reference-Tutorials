@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 從投影片註解產生縮圖
 ## 介紹
 當您需要詳細資訊（例如縮圖形式的投影片註釋）時，從簡報創建視覺內容至關重要。本綜合指南將示範如何使用 Aspose.Slides for .NET（一個可簡化簡報管理任務的強大函式庫）來產生投影片註解的縮圖。
@@ -118,11 +113,3 @@ img.Save(outputDir + "/Notes_thumbnail_out.jpg", ImageFormat.Jpeg);
 - [免費試用版下載](https://releases.aspose.com/slides/net/)
 - [臨時執照申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

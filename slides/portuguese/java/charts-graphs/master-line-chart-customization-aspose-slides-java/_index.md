@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando a personalização de gráficos de linhas em Java com Aspose.Slides
 
 ## Introdução
@@ -291,11 +286,3 @@ Este código salva sua apresentação personalizada como um arquivo PPTX.
 ## Conclusão
 
 Seguindo este guia, você poderá usar o Aspose.Slides para Java com eficiência para criar e personalizar gráficos de linhas em suas apresentações. Experimente diferentes elementos e estilos de gráfico para aprimorar o apelo visual dos seus dados.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

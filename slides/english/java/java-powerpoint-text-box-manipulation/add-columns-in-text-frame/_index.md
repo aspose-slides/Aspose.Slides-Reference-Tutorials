@@ -7,12 +7,6 @@ weight: 11
 url: /java/java-powerpoint-text-box-manipulation/add-columns-in-text-frame/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Columns in Text Frame using Aspose.Slides for Java
 
 ## Introduction
@@ -89,11 +83,3 @@ Yes, you can download a free trial [here](https://releases.aspose.com/).
 Detailed documentation is available [here](https://reference.aspose.com/slides/java/).
 ### How can I get technical support for Aspose.Slides for Java?
 You can seek support from the community [here](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

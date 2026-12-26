@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj obraz do komórek tabeli w programie Java PowerPoint
 
 ## Wstęp
@@ -112,11 +106,3 @@ Aspose.Slides obsługuje różne formaty obrazów, w tym JPEG, PNG, BMP i inne.
 Możesz zapoznać się z [dokumentacja](https://reference.aspose.com/slides/java/) aby uzyskać bardziej szczegółowe informacje i przykłady.
 ### Jak mogę zakupić Aspose.Slides dla Java?
 Można go kupić tutaj [Strona internetowa Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

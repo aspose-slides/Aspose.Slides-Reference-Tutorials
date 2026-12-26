@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hangkeretek hozzáadása prezentációs diákhoz az Aspose.Slides használatával
 
 ## Bevezetés
@@ -71,11 +65,3 @@ Igen, felfedezheted az Aspose.Slides for .NET funkcióit a következővel: [ingy
 Látogassa meg a [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11) segítséget kérni és bekapcsolódni a közösségbe.
 ### Hogyan vásárolhatom meg az Aspose.Slides .NET-hez készült verziót?
 A könyvtárat megvásárolhatja a [Aspose áruház](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

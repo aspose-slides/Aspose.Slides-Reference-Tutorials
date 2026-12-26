@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Lettertypeligaturen beheren bij het exporteren van presentaties naar HTML met Aspose.Slides voor .NET
 
 ## Invoering
@@ -177,11 +172,3 @@ A: U kunt Aspose.Slides in uw backendcode gebruiken om presentaties indien nodig
 - **Ondersteuningsforum**: [Aspose.Slides Ondersteuningscommunity](https://forum.aspose.com/c/slides/11)
 
 Door deze handleiding te volgen, bent u goed toegerust om lettertypeligaturen in uw presentatie-exporten te beheren met Aspose.Slides voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

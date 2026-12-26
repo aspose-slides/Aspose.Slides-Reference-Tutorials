@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cancella i dati dei punti dati di serie di grafici specifici in Java Slides
-
 
 ## Introduzione alla cancellazione di dati di serie di grafici specifici in Java Slides
 
@@ -129,11 +122,3 @@ Per aggiungere nuovi punti dati a una serie di grafici, è possibile utilizzare 
 ### Dove posso trovare maggiori informazioni su Aspose.Slides per Java?
 
 Puoi trovare documentazione completa ed esempi nel [Documentazione di Aspose.Slides per Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

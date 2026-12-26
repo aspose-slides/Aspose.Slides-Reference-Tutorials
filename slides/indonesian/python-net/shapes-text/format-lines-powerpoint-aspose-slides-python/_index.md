@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pemformatan Garis di PowerPoint dengan Aspose.Slides untuk Python: Panduan Lengkap
 
 ## Perkenalan
@@ -209,11 +204,3 @@ Terapkan wawasan ini pada proyek presentasi Anda berikutnya dan tingkatkan dampa
 - **Beli Lisensi**:Untuk fitur lengkap, pertimbangkan untuk membeli lisensi melalui [Aspose Pembelian](https://purchase.aspose.com/buy).
 - **Uji Coba Gratis**: Evaluasi dengan lisensi sementara yang tersedia di [Lisensi Sementara](https://purchase.aspose.com/temporary-license/).
 - **Mendukung**:Akses bantuan dan dukungan komunitas melalui [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

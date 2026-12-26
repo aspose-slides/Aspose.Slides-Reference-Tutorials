@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn quản lý slide PowerPoint cho Aspose.Slides .NET
 
 Làm chủ thao tác slide với hướng dẫn chi tiết về Aspose.Slides .NET của chúng tôi. Các hướng dẫn từng bước này trình bày cách tạo slide mới, sao chép slide giữa các bài thuyết trình, quản lý bố cục slide và slide chính, và sắp xếp các bài thuyết trình PowerPoint của bạn theo chương trình. Mỗi hướng dẫn bao gồm các ví dụ về mã C# đang hoạt động, ghi chú triển khai và các phương pháp hay nhất để giúp bạn xây dựng các ứng dụng quản lý hiệu quả các bài thuyết trình nhiều slide với mã sạch, dễ bảo trì.
@@ -74,11 +69,3 @@ Tìm hiểu cách xóa slide khỏi bản trình bày PowerPoint theo chương t
 - [Tải xuống Aspose.Slides cho Net](https://releases.aspose.com/slides/net/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

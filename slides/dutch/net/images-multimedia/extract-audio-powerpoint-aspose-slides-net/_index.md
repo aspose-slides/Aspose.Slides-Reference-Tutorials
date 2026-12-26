@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Audio extraheren uit een PowerPoint-diatijdlijn met Aspose.Slides voor .NET
 ## Invoering
 Bent u op zoek naar een efficiënte **audio extraheren** Van de tijdlijn van je PowerPoint-dia's? Of het nu gaat om het hergebruiken van multimediacontent of het integreren van diapresentaties in andere applicaties, het extraheren van audio kan ongelooflijk nuttig zijn. Deze tutorial begeleidt je bij het gebruik ervan. **Aspose.Slides voor .NET** om deze taak te volbrengen.
@@ -128,11 +123,3 @@ A: De [Aspose Forum](https://forum.aspose.com/c/slides/11) is een geweldige bron
 - **Gratis proefperiode**: Begin met een gratis proefperiode die beschikbaar is op [Aspose gratis proefperiode](https://releases.aspose.com/slides/net/).
 - **Tijdelijke licentie**: Vraag het aan bij [Aspose Tijdelijke Licentie](https://purchase.aspose.com/temporary-license/).
 - **Steun**: Voor verdere hulp kunt u terecht op de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

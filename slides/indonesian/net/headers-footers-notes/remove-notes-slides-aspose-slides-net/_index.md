@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menghapus Catatan dari Semua Slide Menggunakan Aspose.Slides .NET
 
 ## Perkenalan
@@ -173,11 +168,3 @@ Siap untuk mencobanya? Terapkan solusinya pada proyek Anda berikutnya untuk meni
 - **Pembelian**:Untuk lisensi komersial, kunjungi [Halaman Pembelian Aspose](https://purchase.aspose.com/buy).
 - **Uji Coba Gratis**:Mulailah dengan uji coba untuk mengevaluasi fitur di [Rilisan Aspose Slides](https://releases.aspose.com/slides/net/).
 - **Lisensi Sementara**: Dapatkan lisensi sementara gratis dari [Halaman Lisensi Sementara Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

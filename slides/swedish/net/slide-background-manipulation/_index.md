@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulering av bildbakgrund med Aspose.Slides
-
 
 ## Introduktion
 
@@ -45,11 +38,3 @@ Lär dig hur du ställer in en bild som bildbakgrund med Aspose.Slides för .NET
 Lär dig hur du skapar bakgrunder för bildspel med Aspose.Slides i den här steg-för-steg-guiden. Ta dina presentationer till nästa nivå med engagerande bilder.
 ### [Ändra normal bildbakgrund](./change-slide-background-normal/)
 Lär dig hur du ändrar den vanliga bildbakgrunden för att fängsla din publik. Följ den här omfattande guiden för Aspose.Slides för .NET, komplett med steg-för-steg-instruktioner och kodexempel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

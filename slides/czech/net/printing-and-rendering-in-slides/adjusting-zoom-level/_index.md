@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Snadné nastavení úrovní přiblížení pomocí Aspose.Slides .NET
 
 ## Zavedení
@@ -68,11 +62,3 @@ Navštivte dokumentaci [zde](https://reference.aspose.com/slides/net/) pro podro
 V případě jakýchkoli dotazů nebo problémů navštivte fórum Aspose.Slides. [zde](https://forum.aspose.com/c/slides/11) hledat komunitu a podporu.
 ### 5. Jak si mohu zakoupit Aspose.Slides pro .NET?
 Chcete-li zakoupit Aspose.Slides pro .NET, klikněte [zde](https://purchase.aspose.com/buy) prozkoumat možnosti licencování.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

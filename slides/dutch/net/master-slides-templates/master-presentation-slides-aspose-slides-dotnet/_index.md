@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master presentatieslides met Aspose.Slides voor .NET
 
 ## Presentatieslides maken en configureren met Aspose.Slides voor .NET
@@ -185,11 +180,3 @@ Wat nu? Probeer deze functionaliteit uit te breiden door complexere dia-indeling
 - **[Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)**
 
 Omarm de kracht van Aspose.Slides voor .NET en transformeer vandaag nog de manier waarop u presentaties maakt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

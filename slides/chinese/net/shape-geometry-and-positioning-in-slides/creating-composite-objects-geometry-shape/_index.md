@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 掌握演示文稿中的复合几何形状
 
 ## 介绍
@@ -92,11 +86,3 @@ Aspose.Slides 支持多种编程语言，包括 Java 和 Python。但本教程�
 访问 [Aspose.Slides论坛](https://forum.aspose.com/c/slides/11) 寻求社区支持和援助。
 ### 问：我可以购买临时许可证吗？
 是的，您可以获得临时驾照 [这里](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

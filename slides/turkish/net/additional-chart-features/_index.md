@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ek Grafik Özellikleri
-
 
 ## giriiş
 
@@ -40,11 +33,3 @@ Aspose.Slides for .NET kullanarak grafik verilerini verimli bir şekilde nasıl 
 Aspose.Slides for .NET kullanarak bir grafikten çalışma kitabını nasıl kurtaracağınızı öğrenin. Grafik verilerini ayıklayın ve Excel çalışma kitaplarını programlı olarak oluşturun.
 ### [Belirli Grafik Serisi Veri Noktalarını Temizle](./clear-specific-chart-series-data-points-data/)
 Aspose.Slides for .NET'te belirli grafik veri noktalarının nasıl temizleneceğini öğrenin. Kaynak kodu dahil adım adım kılavuz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

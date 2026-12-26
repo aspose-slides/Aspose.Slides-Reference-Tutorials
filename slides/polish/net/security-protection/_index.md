@@ -5,11 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samouczki dotyczące bezpieczeństwa i ochrony programu PowerPoint dla Aspose.Slides .NET
 
 Naucz się zabezpieczać dokumenty PowerPoint dzięki naszym kompleksowym samouczkom dotyczącym bezpieczeństwa Aspose.Slides dla programistów .NET. Te szczegółowe przewodniki pokazują, jak wdrożyć ochronę hasłem, stosować podpisy cyfrowe, zarządzać szyfrowaniem dokumentów i programowo kontrolować uprawnienia do edycji. Każdy samouczek zawiera działające przykłady kodu C# dla typowych scenariuszy bezpieczeństwa, pomagając w tworzeniu aplikacji, które zachowują poufność i integralność danych, jednocześnie wspierając odpowiednią współpracę nad treścią prezentacji.
@@ -53,11 +48,3 @@ Dowiedz się, jak łatwo usunąć ochronę przed zapisem z prezentacji PowerPoin
 - [Pobierz Aspose.Slides dla sieci](https://releases.aspose.com/slides/net/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

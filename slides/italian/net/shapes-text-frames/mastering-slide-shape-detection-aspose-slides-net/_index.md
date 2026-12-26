@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare il rilevamento delle forme delle diapositive: trovare forme tramite testo alternativo utilizzando Aspose.Slides per .NET
 
 ## Introduzione
@@ -164,11 +159,3 @@ R: Prendi in considerazione l'utilizzo di API o middleware in grado di interagir
 - [Prova gratuita e licenza temporanea](https://releases.aspose.com/slides/net/)
 
 Padroneggiando queste competenze, potrai migliorare significativamente le tue capacità di gestione dei documenti utilizzando Aspose.Slides per .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

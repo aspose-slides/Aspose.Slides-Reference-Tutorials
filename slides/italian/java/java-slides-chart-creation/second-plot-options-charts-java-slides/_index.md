@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opzioni del secondo grafico per i grafici in Java Slides
-
 
 ## Introduzione alle opzioni del secondo grafico per i grafici in Java Slides
 
@@ -101,11 +94,3 @@ IL `PieSplitBy` La proprietà controlla come viene suddiviso il grafico a torta.
 ### Come si imposta la posizione della divisione in un grafico a torta?
 
 È possibile impostare la posizione della divisione in un grafico a torta utilizzando `setPieSplitPosition` metodo. Regola il valore per specificare la posizione desiderata.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

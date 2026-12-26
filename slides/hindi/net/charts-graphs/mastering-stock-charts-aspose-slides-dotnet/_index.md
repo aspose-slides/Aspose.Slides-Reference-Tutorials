@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET में स्टॉक चार्ट्स में महारत हासिल करना: एक व्यापक गाइड
 
 ## परिचय
@@ -187,11 +182,3 @@ Aspose.Slides .NET के साथ स्टॉक चार्ट में �
 - "Aspose.स्लाइड्स .NET"
 - "स्टॉक चार्ट निर्माण"
 - "वित्तीय रिपोर्टिंग विज़ुअलाइज़ेशन"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ url: /hi/java/charts-graphs/aspose-slides-java-clustered-column-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के साथ Aspose.Slides में क्लस्टर्ड कॉलम चार्ट कैसे बनाएं
 
 ## परिचय
@@ -246,11 +242,3 @@ A: आधिकारिक दस्तावेज़ीकरण और स�
 - [PowerPoint चार्ट Java बनाएं – Aspose.Slides का उपयोग करके चार्ट के साथ प्रस्तुतियों को सहेजें](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
 - [aspose slides maven निर्भरता: Aspose.Slides for Java का उपयोग करके प्रस्तुतियों में चार्ट जोड़ें और कॉन्फ़िगर करें](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Aspose.Slides for Java का उपयोग करके PowerPoint चार्ट में एनीमेशन जोड़ें – चरण‑दर‑चरण गाइड](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

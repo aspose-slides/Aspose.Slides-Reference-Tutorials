@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 在 PowerPoint 中有效率地進行投影片編號
 
 在當今快節奏的專業環境中，簡報是必不可少的溝通工具。有效管理投影片編號可以顯著提高簡報的清晰度和順序。本教學將教您如何使用 Aspose.Slides for Python 設定和渲染投影片編號，確保您的 PowerPoint 簡報保持其預期的順序。
@@ -160,11 +155,3 @@ print(f"Presentation saved with new slide numbering at {output_path}")
 - [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 
 踏上 Aspose.Slides for Python 之旅，改變您處理簡報的方式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

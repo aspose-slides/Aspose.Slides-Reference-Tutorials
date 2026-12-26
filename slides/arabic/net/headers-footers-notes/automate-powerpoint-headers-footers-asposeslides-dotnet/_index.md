@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # أتمتة رؤوس وتذييلات PowerPoint باستخدام Aspose.Slides لـ .NET
 ## إدارة الرؤوس والتذييلات وأرقام الشرائح ومواضع التاريخ والوقت في شرائح PowerPoint باستخدام Aspose.Slides لـ .NET
 ### مقدمة
@@ -129,11 +124,3 @@ presentation.Save(outputDir + "ModifiedPresentation.pptx", SaveFormat.Pptx);
 - [شراء ترخيص](https://purchase.aspose.com/buy)
 - [نسخة تجريبية مجانية وترخيص مؤقت](https://releases.aspose.com/slides/net/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

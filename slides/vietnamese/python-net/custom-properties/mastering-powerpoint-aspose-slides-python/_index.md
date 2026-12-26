@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thêm thuộc tính tùy chỉnh vào tệp PowerPoint bằng Aspose.Slides trong Python
 ## Giới thiệu
 Việc quản lý các bài thuyết trình PowerPoint yêu cầu siêu dữ liệu chi tiết, tùy chỉnh—chẳng hạn như thông tin tác giả hoặc theo dõi phiên bản—có thể là một thách thức. **Aspose.Slides cho Python** đơn giản hóa việc này bằng cách cho phép thêm liền mạch các thuộc tính tài liệu tùy chỉnh vào tệp PowerPoint của bạn. Bằng cách tận dụng thư viện mạnh mẽ này, bạn có thể tự động hóa và tùy chỉnh các tác vụ quản lý bản trình bày một cách dễ dàng.
@@ -122,11 +117,3 @@ Chúng tôi khuyến khích bạn thử triển khai các giải pháp này tron
 - [Dùng thử miễn phí](https://releases.aspose.com/slides/python-net/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

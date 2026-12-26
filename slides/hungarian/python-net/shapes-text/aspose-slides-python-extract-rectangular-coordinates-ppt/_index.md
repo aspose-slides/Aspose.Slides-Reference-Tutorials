@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan lehet kinyerni a téglalap alakú koordinátákat szövegből PowerPointban az Aspose.Slides for Python használatával
 
 ## Bevezetés
@@ -179,11 +174,3 @@ Próbáld meg megvalósítani ezt a megoldást a következő prezentációfeldol
 - **Letöltés**: Szerezd meg a legújabb verziót innen: [Aspose kiadások](https://releases.aspose.com/slides/python-net/).
 - **Vásárlás és ingyenes próbaverzió**: További erőforrásokhoz férhet hozzá a következőn keresztül: [Aspose vásárlás](https://purchase.aspose.com/buy) vagy kezdje el egy ingyenes próbaverzióval a következő címen: [Aspose letöltések](https://releases.aspose.com/slides/python-net/).
 - **Támogatás**Csatlakozz a közösséghez, hogy támogatást kapj a következővel kapcsolatban: [Aspose Fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

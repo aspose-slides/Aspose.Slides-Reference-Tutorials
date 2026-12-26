@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides を使って Python で PowerPoint のスライドカウントを自動化する
 
 ## Aspose.Slides for Python を使用して PowerPoint プレゼンテーションのスライドを開いて数える方法
@@ -146,11 +141,3 @@ Aspose.Slides を使用する際のパフォーマンスを最適化するには
 - **無料トライアル:** [Aspose 無料トライアル](https://releases.aspose.com/slides/python-net/)
 - **一時ライセンス:** [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 - **サポートフォーラム:** [Aspose サポート](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

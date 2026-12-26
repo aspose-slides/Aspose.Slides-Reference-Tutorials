@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Taal instellen in PowerPoint-vormen met Aspose.Slides voor .NET
 
 In de wereld van digitale presentaties kan het een uitdaging zijn om ervoor te zorgen dat uw content toegankelijk en correct opgemaakt is in verschillende talen. Met Aspose.Slides voor .NET kunt u moeiteloos taalkenmerken instellen voor tekst in vormen in PowerPoint-dia's. Deze functie is vooral handig bij het voorbereiden van meertalige documenten of het waarborgen van consistentie in wereldwijde communicatie.
@@ -108,11 +103,3 @@ Sla ten slotte uw presentatie op in het opgegeven pad:
 ```csharp
 pres.Save("YOUR_OUTPUT_DIRECTORY\	est1.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

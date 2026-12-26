@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guide för att bädda in OLE-objekt med Aspose.Slides för .NET
 
 ## Introduktion
@@ -91,11 +85,3 @@ Från och med den senaste versionen fokuserar Aspose.Slides på inbäddning och 
 Absolut. Du har fullständig programmatisk kontroll över OLE-objekt, vilket gör att du kan ändra deras egenskaper och utseende efter behov.
 ### Finns det några begränsningar för storleken på de inbäddade OLE-objekten?
 Även om det finns storleksbegränsningar är de generellt sett generösa. Det rekommenderas att testa med ditt specifika användningsfall för att säkerställa optimal prestanda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्मार्टआर्ट चाइल्ड नोट थंबनेल बनाएं
 
 ## परिचय
@@ -78,11 +72,3 @@ ImageIO.write(bmp, "jpeg", new File(dataDir + "SmartArt_ChildNote_Thumbnail_out.
 निश्चित रूप से! Aspose.Slides विभिन्न जटिलताओं के स्मार्टआर्ट आरेखों को बनाने और उनमें हेरफेर करने के लिए व्यापक समर्थन प्रदान करता है।
 ### क्या Aspose.Slides डेवलपर्स के लिए तकनीकी सहायता प्रदान करता है?
 हां, Aspose.Slides अपने माध्यम से डेवलपर्स के लिए समर्पित तकनीकी सहायता प्रदान करता है [मंच](https://forum.aspose.com/c/slides/11) और अन्य चैनल.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

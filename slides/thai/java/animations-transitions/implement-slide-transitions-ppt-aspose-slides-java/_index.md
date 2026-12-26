@@ -55,11 +55,6 @@ url: /th/java/animations-transitions/implement-slide-transitions-ppt-aspose-slid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บันทึก PowerPoint พร้อมการเปลี่ยนสไลด์โดยใช้ Aspose.Slides for Java
 
 การสร้างสไลด์เด็คที่ดูดีมักหมายถึงมากกว่าการมีเนื้อหาที่ยอดเยี่ยม – คุณยังต้องการการเปลี่ยนสไลด์ที่ราบรื่นเพื่อให้ผู้ชมของคุณมีส่วนร่วม **Using the Aspose Slides Maven dependency**, คุณสามารถบันทึก PowerPoint พร้อมการเปลี่ยนสไลด์โดยอัตโนมัติ, ทำให้การเปลี่ยนสไลด์เป็นอัตโนมัติ, และสร้างการนำเสนอ PowerPoint แบบไดนามิกในระดับใหญ่ได้ ในบทเรียนนี้คุณจะได้เรียนรู้วิธีตั้งค่าห้องสมุด, ใช้เอฟเฟกต์การเปลี่ยนสไลด์หลากหลาย, และสุดท้ายบันทึกการนำเสนอ
@@ -230,11 +225,3 @@ A7: แน่นอน – Aspose.Slides จัดการไฟล์ `.ppt` �
 - [สร้างการนำเสนอโดยโปรแกรมใน Java - ทำการเปลี่ยนสไลด์ PowerPoint อัตโนมัติด้วย Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
 - [เชี่ยวชาญการจัดการ Shape ของ PowerPoint ใน Java ด้วย Aspose.Slides: สร้างและเชื่อมต่อ Shape สำหรับการนำเสนอแบบไดนามิก](/slides/java/shapes-text-frames/mastering-powerpoint-shapes-asposeslides-java/)
 - [aspose slides maven - เชี่ยวชาญการเคลื่อนไหวสไลด์ขั้นสูงใน Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

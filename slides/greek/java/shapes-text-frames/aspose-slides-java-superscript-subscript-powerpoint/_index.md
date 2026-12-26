@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κατανόηση κειμένου Superscript και Subscript στο PowerPoint χρησιμοποιώντας Aspose.Slides για Java
 
 ## Εισαγωγή
@@ -219,12 +214,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 ## Πρόσθετοι Πόροι
 - [Τεκμηρίωση Aspose.Slides](https://docs.aspose.com/slides/java/)
 - [Οδηγός Ρύθμισης Περιβάλλοντος Ανάπτυξης Java](https://www.oracle.com/java/technologies/javase-jdk11-downloads.html)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

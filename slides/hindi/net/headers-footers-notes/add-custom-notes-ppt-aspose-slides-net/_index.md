@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके PowerPoint स्लाइड्स में कस्टम नोट्स जोड़ें: एक व्यापक गाइड
 ## परिचय
 कस्टम नोट्स को सहजता से जोड़कर अपने पावरपॉइंट प्रेजेंटेशन को बेहतर बनाएँ। चाहे आप एक अनुभवी डेवलपर हों या अभी शुरुआत कर रहे हों, यह गाइड आपको .NET के लिए Aspose.Slides का उपयोग करके वैयक्तिकृत नोट्स एम्बेड करने में मदद करेगी।
@@ -124,11 +119,3 @@ presentation.Save(System.IO.Path.Combine(outputDir, "ModifiedPresentation.pptx")
 - [निःशुल्क परीक्षण डाउनलोड](https://releases.aspose.com/slides/net/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

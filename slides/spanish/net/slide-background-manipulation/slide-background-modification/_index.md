@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modificación del fondo de diapositivas en Aspose.Slides
-
 
 Al crear presentaciones visualmente atractivas, el fondo juega un papel crucial. Aspose.Slides para .NET te permite personalizar los fondos de las diapositivas fácilmente. En este tutorial, exploraremos cómo modificar los fondos de las diapositivas con Aspose.Slides para .NET. 
 
@@ -131,12 +124,3 @@ Aspose.Slides para .NET ofrece una amplia gama de funciones, como la creación, 
 ### 5. ¿Puedo personalizar los fondos de diapositivas para varias diapositivas en una presentación?
 
 Sí, puedes modificar el fondo de cualquier diapositiva de una presentación con Aspose.Slides para .NET. Simplemente selecciona la diapositiva que quieres personalizar y sigue los pasos de este tutorial.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

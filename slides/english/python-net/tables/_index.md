@@ -5,11 +5,6 @@ weight: 5
 url: "/python-net/tables/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint Tables Management Tutorials with Aspose.Slides for Python
 
 Discover how to efficiently manipulate tables in PowerPoint with our comprehensive Aspose.Slides Python tutorials. These step-by-step guides teach you how to create tables, add and format rows and columns, customize cell appearance, merge cells, and populate tables with data. Each tutorial provides practical Python code examples for common table manipulation tasks, helping you build more efficient applications that can process and present tabular data effectively in PowerPoint presentations.
@@ -80,11 +75,3 @@ Learn how to dynamically create and manage tables in PowerPoint presentations wi
 - [Download Aspose.Slides for Python-net](https://releases.aspose.com/slides/python-net/)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

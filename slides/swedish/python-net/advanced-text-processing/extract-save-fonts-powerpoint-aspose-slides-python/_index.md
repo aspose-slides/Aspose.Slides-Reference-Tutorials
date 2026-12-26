@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man extraherar och sparar teckensnitt från PowerPoint-presentationer med hjälp av Aspose.Slides i Python
 
 ## Introduktion
@@ -163,11 +158,3 @@ För mer information och för att ladda ner den senaste versionen av Aspose.Slid
 - [Få stöd](https://forum.aspose.com/c/slides/11)
 
 Med dessa resurser är du väl rustad att fördjupa dig i PowerPoint-manipulationens värld med Aspose.Slides för Python. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

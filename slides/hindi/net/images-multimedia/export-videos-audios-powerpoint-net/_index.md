@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET का उपयोग करके PowerPoint प्रस्तुतियों से वीडियो और ऑडियो निर्यात करें
 
 ## परिचय
@@ -192,11 +187,3 @@ using (Presentation pres = new Presentation(hugePresentationWithAudiosAndVideosF
    - व्यापक दस्तावेज़ीकरण के साथ मजबूत एपीआई.
 2. **क्या मैं प्रस्तुतियों से अन्य प्रकार के मीडिया निकाल सकता हूँ?**
    - वर्तमान में, यह ट्यूटोरियल वीडियो और ऑडियो पर केंद्रित है। हालाँकि, Aspose.Slides विभिन्न मीडिया प्रकारों को निकालने का समर्थन करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

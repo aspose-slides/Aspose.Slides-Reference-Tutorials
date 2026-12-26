@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับโฟลเดอร์แบบอักษรใน PowerPoint โดยใช้ Java
 
 ## การแนะนำ
@@ -54,11 +48,3 @@ String[] fontFolders = FontsLoader.getFontFolders();
 คุณสามารถเยี่ยมชมฟอรั่ม Aspose.Slides ได้ [ที่นี่](https://forum.aspose.com/c/slides/11) เพื่อแสวงหาการสนับสนุนจากชุมชนหรือทีมสนับสนุน Aspose
 ### ฉันสามารถซื้อ Aspose.Slides สำหรับ Java ได้ที่ไหน
 คุณสามารถซื้อ Aspose.Slides สำหรับ Java ได้จากเว็บไซต์ [ที่นี่](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

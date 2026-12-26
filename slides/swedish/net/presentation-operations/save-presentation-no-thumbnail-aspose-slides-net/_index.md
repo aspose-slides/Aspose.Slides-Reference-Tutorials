@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man sparar en presentation utan att generera en ny miniatyrbild med Aspose.Slides för .NET
 
 ## Introduktion
@@ -155,11 +150,3 @@ För vidare läsning och stöd:
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/slides/11)
 
 Genom att utforska dessa resurser kan du fördjupa din förståelse och utnyttja Aspose.Slides till dess fulla potential. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

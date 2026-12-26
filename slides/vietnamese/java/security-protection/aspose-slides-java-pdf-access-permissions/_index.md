@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách bảo mật tệp PDF bằng Aspose.Slides cho Java: Hướng dẫn về quyền truy cập
 
 ## Giới thiệu
@@ -164,11 +159,3 @@ Bây giờ bạn đã biết cách triển khai quyền truy cập PDF bằng As
 - **Dùng thử miễn phí & Giấy phép tạm thời**: [Hãy thử Aspose.Slides cho Java](https://releases.aspose.com/slides/java/)
 
 Hãy bắt đầu bảo mật tệp PDF của bạn một cách tự tin bằng Aspose.Slides for Java ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

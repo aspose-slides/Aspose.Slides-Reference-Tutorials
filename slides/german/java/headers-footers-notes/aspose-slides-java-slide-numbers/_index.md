@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides für Java beherrschen: Foliennummern festlegen und abrufen
 
 ## Einführung
@@ -163,11 +158,3 @@ Sind Sie bereit, Ihre Präsentationsfähigkeiten auf die nächste Stufe zu heben
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Mit dieser Anleitung sind Sie bestens gerüstet, um die Foliennummerierung in Ihren Java-Anwendungen mit Aspose.Slides zu verwalten. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

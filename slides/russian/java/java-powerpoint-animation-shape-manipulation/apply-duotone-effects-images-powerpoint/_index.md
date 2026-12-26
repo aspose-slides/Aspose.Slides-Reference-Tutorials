@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Применение эффектов дуплекса к изображениям в PowerPoint
 
 ## Введение
@@ -94,11 +88,3 @@ Aspose.Slides для Java — это мощная библиотека, кото
 Да, вы можете получить бесплатную пробную версию [Страница бесплатной пробной версии Aspose.Slides](https://releases.aspose.com/).
 ### Где я могу найти больше примеров и документации по Aspose.Slides для Java?
 Подробную документацию и примеры вы можете найти на сайте [Страница документации Aspose.Slides](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

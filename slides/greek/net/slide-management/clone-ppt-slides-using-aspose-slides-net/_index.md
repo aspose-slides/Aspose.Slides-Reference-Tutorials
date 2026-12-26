@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κλωνοποίηση διαφανειών PowerPoint με το Aspose.Slides .NET: Ένας ολοκληρωμένος οδηγός για τη διαχείριση διαφανειών
 
 ## Εισαγωγή
@@ -159,11 +154,3 @@ destPres.Save(dataDir + "/YOUR_OUTPUT_DIRECTORY/CloneAnotherPresentationAtSpecif
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
 
 Επωφεληθείτε από αυτούς τους πόρους για να εξερευνήσετε περαιτέρω το Aspose.Slides και να βελτιώσετε τις παρουσιάσεις σας σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

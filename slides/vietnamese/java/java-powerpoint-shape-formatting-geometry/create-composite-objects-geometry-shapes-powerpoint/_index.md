@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo các đối tượng tổng hợp trong hình dạng hình học
 
 ## Giới thiệu
@@ -103,11 +97,3 @@ Có, nhưng bạn sẽ cần phải mua giấy phép. Bạn có thể tìm thêm
 Có, bạn có thể tải xuống bản dùng thử miễn phí từ [đây](https://releases.aspose.com/).
 ### Tôi có thể tìm thêm tài liệu và hỗ trợ ở đâu?
 Kiểm tra các [tài liệu](https://reference.aspose.com/slides/java/) Và [diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

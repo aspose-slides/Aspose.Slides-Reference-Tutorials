@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides .NET 管理 Notes 中的页眉和页脚
-
 
 在当今的数字时代，创建引人入胜且信息丰富的演示文稿是一项至关重要的技能。在此过程中，您可能经常需要在笔记幻灯片中添加页眉和页脚，以提供额外的上下文和信息。Aspose.Slides for .NET 是一款功能强大的工具，可让您轻松管理笔记幻灯片中的页眉和页脚设置。在本分步指南中，我们将探索如何使用 Aspose.Slides for .NET 实现此目的。
 
@@ -128,11 +121,3 @@ using (Presentation presentation = new Presentation("presentation.pptx"))
 
 ### Aspose.Slides for .NET 用户可以获得技术支持吗？
 是的，您可以从 Aspose 社区和专家那里获得支持和帮助 [Aspose 支持论坛](https://forum。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

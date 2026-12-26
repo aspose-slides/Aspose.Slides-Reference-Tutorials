@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में चार्ट श्रृंखला को कैसे एनिमेट करें
 
 ## परिचय
@@ -171,11 +166,3 @@ Aspose.Slides for Python का उपयोग करके PowerPoint मे�
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 आज ही Aspose.Slides for Python के साथ अपनी प्रस्तुतियों को बेहतर बनाना शुरू करें और अपने डेटा को जीवंत बनाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

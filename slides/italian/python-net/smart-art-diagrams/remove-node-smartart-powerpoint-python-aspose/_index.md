@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come rimuovere un nodo da SmartArt in PowerPoint utilizzando Python e Aspose.Slides
 
 Nel frenetico mondo digitale di oggi, creare presentazioni efficaci è essenziale per una comunicazione chiara. Gestire queste presentazioni può essere impegnativo, soprattutto quando sono necessarie modifiche precise come la rimozione di nodi specifici dalla grafica SmartArt. Questo tutorial vi guiderà nell'utilizzo di Aspose.Slides per Python per rimuovere un nodo figlio specifico da un oggetto SmartArt nelle diapositive di PowerPoint.
@@ -138,11 +133,3 @@ Per ulteriori informazioni:
 - [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Con questa guida completa, sarai pronto a ottimizzare le tue presentazioni PowerPoint utilizzando Aspose.Slides per Python. Buon divertimento!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

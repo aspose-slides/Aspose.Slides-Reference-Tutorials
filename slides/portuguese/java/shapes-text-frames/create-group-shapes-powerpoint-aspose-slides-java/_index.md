@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como criar uma forma de grupo no PowerPoint usando Aspose.Slides para Java
 
 ## Introdução
@@ -169,11 +164,3 @@ Você aprendeu a criar e configurar formas de grupo no PowerPoint usando o Aspos
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
 
 Este guia completo deve capacitá-lo a utilizar o Aspose.Slides para Java com eficiência na criação e no gerenciamento de formas de grupo em suas apresentações do PowerPoint. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

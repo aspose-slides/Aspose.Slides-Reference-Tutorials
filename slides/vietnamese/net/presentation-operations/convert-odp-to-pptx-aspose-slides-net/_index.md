@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển đổi ODP sang PPTX bằng Aspose.Slides .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -148,11 +143,3 @@ A5: Có, Aspose.Slides có thể xử lý nhiều tệp cùng lúc. Sử dụng 
 - **Diễn đàn hỗ trợ:** [Hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Chúng tôi hy vọng hướng dẫn này hữu ích. Hãy tham gia, thử nghiệm với Aspose.Slides cho .NET và biến đổi quy trình quản lý bài thuyết trình của bạn ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

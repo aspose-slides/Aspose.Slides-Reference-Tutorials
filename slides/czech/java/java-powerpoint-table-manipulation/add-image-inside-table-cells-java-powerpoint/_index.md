@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání obrázku do buněk tabulky v aplikaci Java PowerPoint
 
 ## Zavedení
@@ -112,11 +106,3 @@ Aspose.Slides podporuje různé obrazové formáty včetně JPEG, PNG, BMP a dal
 Můžete se odvolat na [dokumentace](https://reference.aspose.com/slides/java/) pro podrobnější informace a příklady.
 ### Jak si mohu zakoupit Aspose.Slides pro Javu?
 Můžete si ho zakoupit od [Webové stránky Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

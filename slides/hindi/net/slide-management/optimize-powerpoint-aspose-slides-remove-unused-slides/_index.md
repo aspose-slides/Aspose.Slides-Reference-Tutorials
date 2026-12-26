@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके PowerPoint में अप्रयुक्त मास्टर और लेआउट स्लाइड्स को कैसे हटाएं
 
 ## परिचय
@@ -177,11 +172,3 @@ Aspose.Slides.LowCode.Compress.RemoveUnusedLayoutSlides(pres);
 - **सहयता मंच:** [समुदाय में शामिल हों](https://forum.aspose.com/c/slides/11)
 
 अपने पावरपॉइंट प्रेजेंटेशन को ऑप्टिमाइज़ करने के लिए तैयार हैं? आज ही Aspose.Slides for .NET के साथ इन समाधानों को लागू करके शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

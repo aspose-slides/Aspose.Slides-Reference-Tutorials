@@ -7,12 +7,6 @@ weight: 10
 url: /java/java-powerpoint-text-highlighting-fallback-rules/highlight-text-powerpoint-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Highlight Text in PowerPoint with Java
 
 ## Introduction
@@ -70,11 +64,3 @@ You can obtain a temporary license [here](https://purchase.aspose.com/temporary-
 Aspose.Slides for Java supports saving presentations in various formats including PPTX, PPT, PDF, and more.
 ### Is Aspose.Slides for Java compatible with Java SE Development Kit?
 Yes, Aspose.Slides for Java is compatible with the Java SE Development Kit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

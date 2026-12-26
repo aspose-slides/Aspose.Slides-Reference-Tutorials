@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Эффективное обновление таблиц PowerPoint с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -171,11 +166,3 @@ void SaveFile(string fileName, byte[] content)
 - **Форум поддержки**: [Поддержка Aspose](https://forum.aspose.com/c/slides/11)
 
 В этом руководстве представлено подробное руководство по обновлению таблиц PowerPoint с помощью Aspose.Slides в .NET, обеспечивающее эффективное управление содержимым презентации.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

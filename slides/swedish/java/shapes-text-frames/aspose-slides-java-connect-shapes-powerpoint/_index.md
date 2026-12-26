@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra Aspose.Slides Java: Koppla samman former i PowerPoint
 
 **Introduktion**
@@ -156,11 +151,3 @@ A5: Kontrollera att filsökvägen är korrekt och kontrollera om det finns någr
 - **Gratis provperiod**Börja med en gratis provperiod på [Aspose-nedladdningar](https://releases.aspose.com/slides/java/).
 - **Tillfällig licens**Ansök om det via [den här länken](https://purchase.aspose.com/temporary-license/).
 - **Stöd**Få hjälp från samhället på [Aspose-forumet](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

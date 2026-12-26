@@ -62,10 +62,6 @@ url: /id/java/charts-graphs/customize-powerpoint-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menambahkan garis khusus ke diagram Aspose Slides di Java
 
 ## Pendahuluan
@@ -251,11 +247,3 @@ A5: Versi percobaan dapat menambahkan watermark dan membatasi beberapa fitur pre
 - [Buat Kustomisasi Garis Tren Diagram Aspose Slides Java](/slides/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-java/)
 - [Cara Mengedit Data Diagram PowerPoint Menggunakan Aspose.Slides untuk Java: Panduan Komprehensif](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
 - [Cara Memutar Judul Sumbu Diagram di PowerPoint Menggunakan Aspose.Slides untuk Java: Panduan Langkah demi Langkah](/slides/java/charts-graphs/rotate-chart-axis-titles-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

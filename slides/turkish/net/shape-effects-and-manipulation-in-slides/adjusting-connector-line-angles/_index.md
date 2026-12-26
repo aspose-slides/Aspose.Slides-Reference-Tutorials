@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te Aspose.Slides ile Bağlayıcı Çizgi Açılarını Ayarlayın
 
 ## giriiş
@@ -95,11 +89,3 @@ Belgeler mevcuttur [Burada](https://reference.aspose.com/slides/net/).
 Geçici bir lisans alabilirsiniz [Burada](https://purchase.aspose.com/temporary-license/).
 ### Aspose.Slides için bir destek forumu var mı?
 Evet, destek forumunu ziyaret edebilirsiniz [Burada](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

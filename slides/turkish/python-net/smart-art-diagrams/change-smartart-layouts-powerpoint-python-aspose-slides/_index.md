@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python ve Aspose.Slides Kullanarak PowerPoint'te SmartArt Düzenleri Nasıl Değiştirilir
 
 ## giriiş
@@ -155,11 +150,3 @@ A: Resmi keşfedin [Aspose belgeleri](https://reference.aspose.com/slides/python
 - **Ücretsiz Deneme**: [Aspose.Slides'ı Ücretsiz Deneyin](https://releases.aspose.com/slides/python-net/)
 - **Geçici Lisans**: [Geçici Lisans Talebinde Bulunun](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose Topluluk Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

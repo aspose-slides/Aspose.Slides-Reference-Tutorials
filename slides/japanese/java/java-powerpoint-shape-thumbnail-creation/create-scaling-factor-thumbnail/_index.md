@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # スケール係数サムネイルを作成
 
 ## 導入
@@ -74,11 +68,3 @@ Aspose.Slides for Javaのサポートについては、 [Aspose.Slides フォー
 Aspose.Slides for Javaは以下から購入できます。 [購入ページ](https://purchase。aspose.com/buy).
 ### Aspose.Slides for Java を使用するには一時ライセンスが必要ですか?
 はい、臨時免許証は取得できます。 [一時ライセンスページ](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

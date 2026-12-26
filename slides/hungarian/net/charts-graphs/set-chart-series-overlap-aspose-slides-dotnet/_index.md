@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan állítsuk be a diagramsorozatok átfedését az Aspose.Slides for .NET programban?
 
 ## Bevezetés
@@ -175,11 +170,3 @@ Javasoljuk, hogy próbálja meg megvalósítani ezeket a megoldásokat a projekt
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Ez az átfogó útmutató segít hatékonyan kezelni a diagramsorozatok átfedését a prezentációidban az Aspose.Slides for .NET használatával. Jó programozást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

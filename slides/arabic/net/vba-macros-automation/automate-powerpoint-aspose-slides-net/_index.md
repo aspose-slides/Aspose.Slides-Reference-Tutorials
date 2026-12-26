@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # أتمتة PowerPoint باستخدام Aspose.Slides .NET
 
 أتقن إدارة شرائح PowerPoint بكفاءة باستخدام مكتبة Aspose.Slides القوية في .NET. سيرشدك هذا البرنامج التعليمي إلى أتمتة مهام مثل فتح العروض التقديمية الحالية لعرض عدد الشرائح وإنشاء عروض جديدة من البداية.
@@ -168,11 +163,3 @@ Presentation presentation = new Presentation();
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 ابدأ رحلتك نحو إتقان أتمتة PowerPoint باستخدام Aspose.Slides لـ .NET، وعزز إنتاجيتك اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

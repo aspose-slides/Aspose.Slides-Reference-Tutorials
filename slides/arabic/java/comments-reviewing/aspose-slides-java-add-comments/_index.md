@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة تعليقات في العروض التقديمية باستخدام Aspose.Slides Java
 
 ## مقدمة
@@ -255,11 +250,3 @@ try {
 ## خاتمة
 
 إضافة التعليقات إلى العروض التقديمية باستخدام Aspose.Slides Java طريقة فعّالة لتعزيز التعاون وآليات التغذية الراجعة. باتباع هذا الدليل، ستحصل الآن على الأدوات اللازمة لإدارة تعليقات العروض التقديمية بكفاءة. واصل استكشاف ميزات Aspose.Slides لتحسين سير عمل عروضك التقديمية بشكل أكبر.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

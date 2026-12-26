@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man exporterar PowerPoint-presentationer till HTML med anpassad CSS med hjälp av Aspose.Slides i Java
 
 I dagens digitala värld är det avgörande att säkerställa kompatibilitet mellan plattformar när man delar presentationer. Att konvertera PowerPoint-filer till HTML förbättrar tillgängligheten online. Den här handledningen guidar dig genom att exportera PPTX-filer som HTML med Aspose.Slides för Java, med anpassad CSS-stil.
@@ -160,11 +155,3 @@ Besök [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/) 
 - **Köpa**Köp en licens för fullständig åtkomst till Aspose.Slides-funktioner på [Aspose köpsida](https://purchase.aspose.com/buy).
 - **Gratis provperiod och tillfällig licens**Testa Aspose.Slides med en gratis provperiod eller begär en tillfällig licens från [Sida för tillfällig licens](https://purchase.aspose.com/temporary-license/).
 - **Supportforum**För frågor och support från communityt, besök [Aspose Supportforum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

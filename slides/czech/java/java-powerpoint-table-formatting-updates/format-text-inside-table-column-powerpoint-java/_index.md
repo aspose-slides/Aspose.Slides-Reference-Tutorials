@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formátování textu uvnitř sloupce tabulky v PowerPointu pomocí Javy
 
 ## Zavedení
@@ -96,11 +90,3 @@ Rozhodně! Aspose.Slides nabízí rozsáhlé možnosti formátování, včetně 
 Zkušební verzi zdarma si můžete stáhnout z [Zkušební stránka Aspose zdarma](https://releases.aspose.com/).
 ### Kde najdu další příklady a dokumentaci?
 Podívejte se na [Dokumentace k Aspose.Slides](https://reference.aspose.com/slides/java/) pro podrobné příklady a návody.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

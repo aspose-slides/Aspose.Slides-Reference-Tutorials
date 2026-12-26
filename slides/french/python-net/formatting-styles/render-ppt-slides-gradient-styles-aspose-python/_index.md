@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment afficher des diapositives PowerPoint avec des styles de dégradé à l'aide d'Aspose.Slides en Python
 
 Créer des présentations visuellement attrayantes est essentiel, que vous soyez professionnel ou enseignant. Un moyen efficace d'améliorer vos diapositives est d'intégrer des styles de dégradé, une fonctionnalité qui ajoute de la profondeur et de la dimension à vos visuels. Ce guide étape par étape vous explique comment afficher des diapositives PowerPoint avec des styles de dégradé grâce à Aspose.Slides pour Python.
@@ -153,11 +148,3 @@ Dans ce tutoriel, vous avez appris à afficher des diapositives PowerPoint avec 
 - **Soutien**: Visitez le [Forum Aspose](https://forum.aspose.com/c/slides/11) pour le soutien et les discussions communautaires.
 
 Commencez à mettre en œuvre ces techniques dans vos projets dès aujourd’hui et donnez à vos présentations un avantage supplémentaire !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Γράφημα πίτας σε διαφάνειες Java
-
 
 ## Εισαγωγή στη δημιουργία γραφήματος πίτας σε Java Slides χρησιμοποιώντας το Aspose.Slides
 
@@ -291,11 +284,3 @@ presentation.save(dataDir + "PieChart_out.pptx", SaveFormat.Pptx);
 ### Πώς μπορώ να βρω περισσότερες πληροφορίες και παραδείγματα για την εργασία με το Aspose.Slides για Java;
 
 Για περισσότερες πληροφορίες, λεπτομερή τεκμηρίωση και επιπλέον παραδείγματα, μπορείτε να επισκεφθείτε την ιστοσελίδα [Aspose.Slides για τεκμηρίωση Java](https://reference.aspose.com/slides/java/)Παρέχει ολοκληρωμένους πόρους που θα σας βοηθήσουν να χρησιμοποιήσετε αποτελεσματικά τη βιβλιοθήκη.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงภาพฝัง HTML ใน Java Slides
-
 
 ## บทนำการแปลงภาพฝัง HTML ใน Java Slides
 
@@ -133,12 +126,3 @@ try {
 ### ฉันจะจัดการข้อผิดพลาดระหว่างการแปลงอย่างไร
 
 คุณสามารถห่อโค้ดการแปลงในบล็อก try-catch เพื่อจัดการข้อยกเว้นที่อาจเกิดขึ้นในระหว่างกระบวนการแปลงได้
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

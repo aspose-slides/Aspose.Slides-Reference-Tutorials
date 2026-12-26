@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dinamikus buborékméretek elsajátítása PowerPoint-diagramokban az Aspose.Slides for Python segítségével
 
 ## Bevezetés
@@ -168,12 +163,3 @@ Ha többet szeretne felfedezni, merüljön el a [Aspose.Slides dokumentáció](h
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
 
 Indulj el az utazásodra az Aspose.Slides Pythonhoz készült verziójával, és kezdj el dinamikus prezentációkat készíteni még ma!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

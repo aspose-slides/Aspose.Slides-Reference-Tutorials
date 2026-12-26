@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alineación y formato de formas en diapositivas
-
 
 ## Introducción
 
@@ -52,11 +45,3 @@ Aprende a crear atractivas diapositivas con formas esbozadas usando Aspose.Slide
 Aprenda a añadir desplazamiento de estiramiento a la izquierda en un marco de imagen en PowerPoint con Aspose.Slides para .NET. Guía paso a paso con un ejemplo completo de código fuente.
 ### [Sustitución del título de la imagen del marco de un objeto OLE en las diapositivas de una presentación](./substituting-picture-title-ole-object-frame/)
 Aprenda a sustituir los títulos de imagen de los marcos de objetos OLE en las diapositivas de una presentación con Aspose.Slides para .NET. Guía paso a paso con el código fuente completo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

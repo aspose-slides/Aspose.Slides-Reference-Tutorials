@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides と Python を使用してプレゼンテーションの図形をアニメーション化する: ステップバイステップガイド
 
 ## 導入
@@ -184,11 +179,3 @@ Aspose.Slides for Python の機能をさらに詳しく調べるには、ライ�
    プログラムでスライドを作成およびアニメーション化するための豊富な機能を提供します。
 5. **Aspose.Slides for Python に関するその他のリソースはどこで入手できますか?**  
    訪問 [Aspose ドキュメント](https://reference.aspose.com/slides/python-net/) 包括的なガイドと例については、こちらをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

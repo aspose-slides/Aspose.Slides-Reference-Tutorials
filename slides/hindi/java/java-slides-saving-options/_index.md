@@ -7,15 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स सेविंग विकल्प
-
-
 
 गतिशील प्रस्तुतियों की दुनिया में, जावा एक बहुमुखी भाषा के रूप में उभरी है, जो आपके स्लाइडशो को बेहतर बनाने के लिए ढेर सारे उपकरण और लाइब्रेरी प्रदान करती है। जब स्लाइड्स को प्रबंधित करने और अनुकूलित करने की बात आती है, तो Aspose.Slides for Java एक शक्तिशाली समाधान के रूप में सामने आता है। इस लेख में, हम Aspose.Slides for Java का उपयोग करके Java स्लाइड्स को सहेजने के विकल्पों के रोमांचक दायरे में उतरेंगे।
 
@@ -54,11 +46,3 @@ Aspose.Slides for Java का उपयोग करके Java स्लाइ�
 Aspose.Slides का उपयोग करके Java में PowerPoint प्रस्तुतियों को केवल पढ़ने के लिए सहेजना सीखें। चरण-दर-चरण निर्देशों और कोड उदाहरणों के साथ अपनी सामग्री को सुरक्षित रखें।
 ### [जावा स्लाइड्स में गुण सहेजें](./save-properties-in-java-slides/)
 Aspose.Slides for Java के साथ अपने PowerPoint प्रेजेंटेशन को ऑप्टिमाइज़ करें। गुण सेट करना, एन्क्रिप्शन अक्षम करना, पासवर्ड सुरक्षा जोड़ना और आसानी से सहेजना सीखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

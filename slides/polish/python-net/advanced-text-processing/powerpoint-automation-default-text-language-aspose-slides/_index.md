@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatyzacja ustawień języka tekstu programu PowerPoint za pomocą Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -170,11 +165,3 @@ Teraz wiesz, jak ustawić domyślny język tekstu w prezentacjach PowerPoint za 
 - **Bezpłatna wersja próbna**: [Aspose Bezpłatna wersja próbna](https://releases.aspose.com/slides/python-net/)
 - **Licencja tymczasowa**: [Uzyskaj licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

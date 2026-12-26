@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 슬라이드에서 차트 시리즈 자동 색상 지정
-
 
 ## Java용 Aspose.Slides에서 자동 차트 시리즈 색상 소개
 
@@ -198,11 +191,3 @@ series.getFormat().getFill().setFillType(FillType.NotDefined);
 ### Java용 Aspose.Slides 사용에 대한 자세한 정보는 어디에서 찾을 수 있나요?
 
 Java용 Aspose.Slides에 대한 자세한 정보와 설명서는 참조 설명서를 참조하세요. [여기](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg kiemelése regex használatával Java PowerPointban
 
 ## Bevezetés
@@ -70,11 +64,3 @@ Részletes példákat és átfogó dokumentációt tekinthet meg [itt](https://r
 Abszolút, a kiemelésen túl kiterjedt szövegszerkesztési funkciókat kínál, beleértve a betűtípus-stílusokat, az igazítást és egyebeket.
 ### Kipróbálhatom az Aspose.Slides-t Java-ban vásárlás előtt?
 Igen, elkezdheted egy [ingyenes próba](https://releases.aspose.com/) hogy felmérje a képességeit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides Java 掌握 PowerPoint 中的图表创建和自定义
 ## 介绍
 制作视觉上引人入胜的图表对于实现具有影响力的数据演示至关重要。然而，手动创建图表既耗时又容易出错。使用 Aspose.Slides for Java，您可以在 PowerPoint 幻灯片中高效地自动化图表自定义。本指南将指导您使用 Aspose.Slides 创建、自定义和增强簇状柱形图。
@@ -175,11 +170,3 @@ try {
 - [购买许可证](https://purchase.aspose.com/buy)
 - [免费试用版](https://releases.aspose.com/slides/java/)
 - [临时许可证申请](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

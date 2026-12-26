@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm chủ hiệu ứng Duotone trong Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -89,11 +83,3 @@ Có, Aspose.Slides được cập nhật thường xuyên để đảm bảo kh�
 Chắc chắn rồi. Khám phá tài liệu Aspose.Slides để biết các tùy chọn tùy chỉnh nâng cao.
 ### Có phiên bản dùng thử nào cho Aspose.Slides không?
 Có, bạn có thể tải xuống phiên bản dùng thử miễn phí [đây](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

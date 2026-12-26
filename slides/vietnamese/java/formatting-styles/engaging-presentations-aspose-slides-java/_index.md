@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo bài thuyết trình hấp dẫn với Aspose.Slides cho Java
 
 Trong thế giới kỹ thuật số ngày nay, việc tạo ra các bài thuyết trình hấp dẫn và tương tác trực quan là rất quan trọng để thu hút khán giả hiệu quả. Hướng dẫn toàn diện này sẽ hướng dẫn bạn cách sử dụng **Aspose.Slides cho Java** để thêm hình ảnh động và hình dạng vào dự án thuyết trình của bạn, làm cho chúng trở nên sống động và hấp dẫn hơn.
@@ -229,11 +224,3 @@ Bây giờ bạn đã học được cách cải thiện bài thuyết trình b�
 - "Aspose.Slides cho Java"
 - "Bài thuyết trình Java"
 - "slide động"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

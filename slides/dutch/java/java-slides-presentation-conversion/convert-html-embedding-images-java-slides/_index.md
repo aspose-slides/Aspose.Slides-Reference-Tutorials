@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converteer HTML-afbeeldingen in Java-dia's
-
 
 ## Inleiding tot het converteren van HTML-afbeeldingen in Java-dia's
 
@@ -133,12 +126,3 @@ Ja, je kunt de HTML-sjabloon aanpassen door de HTML- en CSS-bestanden die Aspose
 ### Hoe ga ik om met fouten tijdens de conversie?
 
 U kunt de conversiecode in een try-catch-blok verpakken om uitzonderingen af te handelen die tijdens het conversieproces kunnen optreden.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

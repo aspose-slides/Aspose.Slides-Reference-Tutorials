@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET を使用して、カスタム フォントを使用した HTML としてプレゼンテーションを保存する方法
 
 ## 導入
@@ -154,11 +149,3 @@ Aspose.Slides for .NET でカスタムフォントを使用して PowerPoint プ
 - [サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 今すぐ Aspose.Slides for .NET を導入し、自信を持ってプレゼンテーション変換を管理する方法を変革しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

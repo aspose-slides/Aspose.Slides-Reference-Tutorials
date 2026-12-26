@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diagramok létrehozása és formázása PowerPoint-bemutatókban az Aspose.Slides for Python használatával
 
 ## Bevezetés
@@ -211,11 +206,3 @@ Az Aspose.Slides használatával diagramokat adhatunk hozzá és formázhatunk a
 3. **Projekt prezentációk:** Használjon diagramokat a projekt előrehaladásának és eredményeinek hatékony szemléltetésére.
 
 Ezt az útmutatót követve az Aspose.Slides for Python segítségével hatásos és kiemelkedő prezentációkat hozhatsz létre.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

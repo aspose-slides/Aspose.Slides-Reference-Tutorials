@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menerapkan Efek Bayangan Luar di Java PowerPoint
 
 ## Perkenalan
@@ -122,11 +116,3 @@ Ya, Anda dapat menggunakan Aspose.Slides untuk Java dengan IDE Java apa pun sepe
 Anda bisa mendapatkan lisensi sementara dari [Situs web Aspose](https://purchase.aspose.com/temporary-license/).
 ### Di mana saya dapat menemukan lebih banyak contoh dan dokumentasi untuk Aspose.Slides?
 Anda dapat menemukan lebih banyak contoh dan dokumentasi terperinci di [Halaman dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

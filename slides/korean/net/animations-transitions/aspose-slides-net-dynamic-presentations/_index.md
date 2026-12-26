@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 활용한 동적 프레젠테이션: .NET에서 슬라이드 추가 및 확대/축소
 
 ## 소개
@@ -166,11 +161,3 @@ Aspose.Slides의 추가 기능을 탐색하려면 다음을 살펴보세요. [�
 - **무료 체험**: 무료 체험판을 통해 기능을 테스트해 보세요. [Aspose 시험](https://releases.aspose.com/slides/net/)
 - **임시 면허**: 임시 면허증을 요청하세요 [Aspose 라이센싱](https://purchase.aspose.com/temporary-license/)
 - **지원하다**커뮤니티에 참여하거나 도움을 요청하세요. [Aspose 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

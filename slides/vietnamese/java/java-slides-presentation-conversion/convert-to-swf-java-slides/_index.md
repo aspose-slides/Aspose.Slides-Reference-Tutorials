@@ -7,14 +7,7 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi sang SWF trong Java Slides
-
 
 ## Giới thiệu về Chuyển đổi Bản trình bày PowerPoint sang SWF trong Java bằng Aspose.Slides
 
@@ -132,11 +125,3 @@ Có, Aspose.Slides hỗ trợ nhiều định dạng đầu ra, bao gồm PDF, H
 ### Tôi có thể xử lý lỗi trong quá trình chuyển đổi như thế nào?
 
 Bạn có thể sử dụng khối try-catch để xử lý các ngoại lệ có thể xảy ra trong quá trình chuyển đổi. Hãy nhớ kiểm tra tài liệu Aspose.Slides để biết các khuyến nghị xử lý lỗi cụ thể.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

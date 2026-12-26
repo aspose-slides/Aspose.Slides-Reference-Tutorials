@@ -113,10 +113,6 @@ url: /tr/java/charts-graphs/create-powerpoint-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te Aspose.Slides for Java ile kümelenmiş sütun grafiği nasıl oluşturulur
 
 PowerPoint dosyasında kümelenmiş bir sütun grafiği oluşturmak, önce zahmetli XML düzenlemeleri veya tam bir Office kurulumunu gerektiriyordu. **Aspose.Slides for Java** ile grafiği programlı olarak oluşturabilir, verilerini ayarlayabilir ve görseli saniyeler içinde dışa aktarabilirsiniz. Bu öğreticide bir sunum oluşturma, kümelenmiş bir sütun grafiği ekleme ve temel veri aralığını okuma adımlarını gösteriyoruz, böylece daha sonra doğrulama ya da kaydetme yapabilirsiniz. Daha fazla bilgi için [Aspose web sitesini](https://releases.aspose.com/slides/java/) ziyaret edin.
@@ -291,10 +287,3 @@ Aspose.Slides for Java ile grafik oluşturmanın keyfini çıkarın!
 - [PowerPoint Manipülasyonunu Aspose.Slides Java ile Ustalaşın: Sunum İşlemleri için Kapsamlı Rehber](/slides/java/presentation-operations/aspose-slides-java-manipulate-pptx-presentations/)
 - [PowerPoint Slayt Otomasyonunu Aspose.Slides Java ile Ustalaşın: Toplu İşlem için Kapsamlı Rehber](/slides/java/batch-processing/automate-powerpoint-slides-aspose-slides-java/)
 - [Java'da Aspose.Slides Kullanarak Sunburst Grafikler Oluşturun: Kapsamlı Rehber](/slides/java/charts-graphs/create-sunburst-charts-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

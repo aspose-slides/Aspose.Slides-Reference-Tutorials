@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как изменить фон слайда в Aspose.Slides .NET
-
 
 В мире дизайна презентаций создание привлекательных и увлекательных слайдов имеет важное значение. Aspose.Slides для .NET — это мощный инструмент, позволяющий программно управлять презентациями PowerPoint. В этом пошаговом руководстве мы покажем вам, как изменить фон слайда с помощью Aspose.Slides для .NET. Это может помочь вам улучшить визуальную привлекательность ваших презентаций и сделать их более впечатляющими. 
 
@@ -107,11 +100,3 @@ Aspose.Slides for .NET предназначен для работы с широ�
 ### 5. Как получить временную лицензию на Aspose.Slides для .NET?
 
 Если вам нужна временная лицензия для вашего проекта, вы можете получить ее здесь: [здесь](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

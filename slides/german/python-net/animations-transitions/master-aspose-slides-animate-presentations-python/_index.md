@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Aspose.Slides: Animieren Sie PowerPoint-Präsentationen in Python
 
 ## Einführung
@@ -173,11 +168,3 @@ Sie verfügen nun über das nötige Wissen, um Aspose.Slides für Python effekti
 ### Nächste Schritte
 - Experimentieren Sie, indem Sie Ihren Folien Animationen und Effekte hinzufügen.
 - Entdecken Sie weitere Funktionen von Aspose.Slides, um Ihre Präsentationen zu verbessern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

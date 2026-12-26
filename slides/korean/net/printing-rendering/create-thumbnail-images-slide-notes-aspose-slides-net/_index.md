@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 슬라이드 노트에서 썸네일 이미지 생성
 ## 소개
 슬라이드 노트처럼 썸네일 형태의 세부 정보가 필요할 때 프레젠테이션에서 시각적 콘텐츠를 만드는 것은 필수적입니다. 이 종합 가이드에서는 프레젠테이션 관리 작업을 간소화하는 강력한 라이브러리인 Aspose.Slides for .NET을 사용하여 슬라이드 노트의 썸네일 이미지를 생성하는 방법을 보여줍니다.
@@ -118,11 +113,3 @@ Aspose.Slides를 콘텐츠 관리 플랫폼 등의 다른 시스템과 통합하
 - [무료 체험판 다운로드](https://releases.aspose.com/slides/net/)
 - [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

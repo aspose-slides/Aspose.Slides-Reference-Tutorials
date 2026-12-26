@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beépített tulajdonságok elérése a PowerPointban
 
 ## Bevezetés
@@ -109,11 +103,3 @@ Igen, a beépített tulajdonságok mellett egyéni tulajdonságokat is lekérhet
 Igen, átfogó dokumentációt találhat, és hozzáférhet a támogatási fórumokhoz a következő címen: [Aspose weboldal](https://reference.aspose.com/slides/java/).
 ### Van elérhető próbaverzió az Aspose.Slides for Java-hoz?
 Igen, letölthet egy ingyenes próbaverziót innen [itt](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides Python：使用项目符号缩进和段落格式增强幻灯片效果
 
 ## 介绍
@@ -203,11 +198,3 @@ Aspose.Slides 功能极其丰富。以下是该库在一些实际场景中的出
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/slides/11)
 
 立即开始使用 Aspose.Slides 创建令人惊叹的演示文稿的旅程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

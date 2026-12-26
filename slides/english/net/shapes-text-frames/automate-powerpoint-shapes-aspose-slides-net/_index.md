@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automate PowerPoint Shapes with Aspose.Slides for .NET: A Comprehensive Guide
 
 ## Introduction
@@ -131,11 +126,3 @@ foreach (var adj in shape.Adjustments)
 {
     // Example: Console.WriteLine("\	Type for point {0} is \"{1}\"\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

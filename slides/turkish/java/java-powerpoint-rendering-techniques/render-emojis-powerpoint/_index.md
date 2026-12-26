@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te Emojileri Oluştur
 
 ## giriiş
@@ -60,11 +54,3 @@ Evet, Aspose.Slides for Java API'sini kullanarak oluşturulan emojilerin boyutun
 Evet, Aspose.Slides for Java, PowerPoint'in tüm sürümleriyle uyumludur ve emojilerin farklı platformlarda sorunsuz bir şekilde oluşturulmasını sağlar.
 ### Aspose.Slides for Java için deneme sürümü mevcut mu?
 Evet, Aspose.Slides for Java'nın ücretsiz deneme sürümünü şu adresten indirebilirsiniz: [web sitesi](https://releases.aspose.com/) Satın almadan önce özelliklerini keşfetmek için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

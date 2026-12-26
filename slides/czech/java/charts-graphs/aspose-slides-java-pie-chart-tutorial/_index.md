@@ -70,11 +70,6 @@ url: /cs/java/charts-graphs/aspose-slides-java-pie-chart-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Přidání Excelu do PowerPointu: Dynamická prezentace s koláčovým grafem pomocí Aspose.Slides pro Java
 
 V dnešním prostředí řízeném daty **add Excel to PowerPoint** rychle a spolehlivě, aby vaše publikum mohlo vidět čísla ve vizuálním formátu. Tento tutoriál vás provede generováním PowerPointu z Excelu, vytvořením koláčového grafu v Javě a nastavením rozsahu dat grafu — vše pomocí Aspose.Slides pro Java. Na konci budete mít připravenou prezentaci, která načítá živá data přímo z Excel sešitu.
@@ -302,17 +297,8 @@ A: Ano — po získání série můžete nastavit `series.getDataPoints().ge
 **Testováno s:** Aspose.Slides 25.4 pro Java (JDK 16) & Aspose.Cells 25.4  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [How to Update PowerPoint Chart Data Range Using Aspose.Slides for Java](/slides/java/charts-graphs/aspose-slides-java-modify-chart-data-range/)
 - [How to add pie chart PowerPoint with Aspose.Slides for Java](/slides/java/charts-graphs/aspose-slides-java-create-pie-chart/)
 - [How to Add Charts to PowerPoint Using Aspose.Slides for Java: A Step-by-Step Guide](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

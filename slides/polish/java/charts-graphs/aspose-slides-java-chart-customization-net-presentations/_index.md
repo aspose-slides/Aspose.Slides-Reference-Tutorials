@@ -65,11 +65,6 @@ url: /pl/java/charts-graphs/aspose-slides-java-chart-customization-net-presentat
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie dostosowywania wykresów w prezentacjach .NET przy użyciu Aspose.Slides dla Java
 
 ## Wprowadzenie
@@ -244,17 +239,8 @@ Masz teraz kompletny, kompleksowy przewodnik, jak **add series to chart**, stwor
 **Testowano z:** Aspose.Slides for Java 25.4 (JDK 16)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Jak tworzyć wykresy słupkowe skumulowane oparte na procentach w .NET przy użyciu Aspose.Slides](/slides/net/charts-graphs/create-stacked-column-charts-asposeslides-dotnet/)
 - [Mistrzowskie tworzenie i manipulacja seriami wykresów z Aspose.Slides .NET dla efektywnej wizualizacji danych](/slides/net/charts-graphs/create-manipulate-chart-series-aspose-slides-net/)
 - [Usuwanie konkretnych punktów danych serii wykresu przy użyciu Aspose.Slides .NET](/slides/net/additional-chart-features/clear-specific-chart-series-data-points-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

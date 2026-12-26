@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportar párrafos matemáticos a MathML en presentaciones
-
 
 En el mundo de las presentaciones modernas, el contenido matemático suele desempeñar un papel crucial para transmitir ideas y datos complejos. Si trabajas con Aspose.Slides para .NET, ¡estás de suerte! Este tutorial te guiará en el proceso de exportar párrafos matemáticos a MathML, lo que te permitirá integrar contenido matemático a la perfección en tus presentaciones. Así que, adentrémonos en el mundo de MathML y Aspose.Slides.
 
@@ -81,12 +74,3 @@ No, no necesitas ser un experto. Aspose.Slides para .NET simplifica el proceso y
 Sí, puedes integrar fácilmente contenido MathML en tus presentaciones existentes usando Aspose.Slides para .NET.
 
 Ahora que has aprendido a exportar párrafos matemáticos a MathML con Aspose.Slides para .NET, estás listo para crear presentaciones dinámicas y atractivas con contenido matemático. ¡Que tengas una buena presentación!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aangepaste regels toevoegen in Java-dia's
-
 
 ## Inleiding tot het toevoegen van aangepaste regels in Java-dia's
 
@@ -116,11 +109,3 @@ shape.getLineFormat().setWidth(2); // Lijndikte instellen op 2 punten
 ### Is het mogelijk om meerdere regels aan een dia toe te voegen?
 
 Ja, je kunt meerdere regels aan een dia toevoegen door de stappen in deze tutorial te herhalen. Elke regel kan afzonderlijk worden aangepast.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

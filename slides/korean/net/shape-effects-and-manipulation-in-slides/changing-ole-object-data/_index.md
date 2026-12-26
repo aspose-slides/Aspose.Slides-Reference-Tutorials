@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides를 사용하여 프레젠테이션에서 OLE 개체 데이터 변경
 
 ## 소개
@@ -96,11 +90,3 @@ pres.Save(dataDir + "OleEdit_out.pptx", SaveFormat.Pptx);
 네, 무료 체험판을 이용하실 수 있습니다. [여기](https://releases.aspose.com/).
 ### .NET용 Aspose.Slides에 대한 지원은 어디에서 받을 수 있나요?
 지원 및 토론을 위해 다음을 방문하세요. [Aspose.Slides 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

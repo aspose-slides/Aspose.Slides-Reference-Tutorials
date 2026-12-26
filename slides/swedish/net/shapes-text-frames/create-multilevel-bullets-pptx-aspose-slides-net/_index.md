@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar flernivåpunkter i PowerPoint med Aspose.Slides för .NET
 
 ## Introduktion
@@ -197,11 +192,3 @@ Du har framgångsrikt lärt dig hur man skapar en PowerPoint-presentation med pu
 - **Supportforum:** [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Redo att ta dina presentationer till nästa nivå? Kasta dig in i Aspose.Slides för .NET och börja skapa idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

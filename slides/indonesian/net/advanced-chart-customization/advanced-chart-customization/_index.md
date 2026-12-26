@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kustomisasi Bagan Lanjutan di Aspose.Slides
-
 
 Membuat bagan yang menarik secara visual dan informatif merupakan bagian penting dari penyajian data dalam banyak aplikasi. Aspose.Slides for .NET menyediakan alat yang tangguh untuk kustomisasi bagan, yang memungkinkan Anda menyempurnakan setiap aspek bagan Anda. Dalam tutorial ini, kita akan menjelajahi teknik kustomisasi bagan tingkat lanjut menggunakan Aspose.Slides for .NET.
 
@@ -312,11 +305,3 @@ Ya, Aspose.Slides untuk .NET menyediakan opsi untuk mengekspor presentasi Anda d
 
 ### Di mana saya dapat menemukan lebih banyak tutorial dan contoh untuk Aspose.Slides for .NET?
 Anda dapat menemukan banyak tutorial, contoh kode, dan dokumentasi di Aspose.Slides [situs web](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

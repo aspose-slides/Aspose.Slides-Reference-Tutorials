@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samouczki dotyczące niestandardowych właściwości programu PowerPoint dla Aspose.Slides Python
 
 Nasze samouczki dotyczące niestandardowych właściwości zapewniają kompleksowe wskazówki dotyczące zarządzania metadanymi prezentacji przy użyciu Aspose.Slides w Pythonie. Te praktyczne przewodniki pokazują, jak dodawać, edytować i pobierać standardowe i niestandardowe właściwości dokumentu, wdrażać systemy śledzenia dokumentów i integrować metadane z systemami zewnętrznymi. Każdy samouczek zawiera kompletne przykłady kodu Pythona dla typowych scenariuszy zarządzania metadanymi, pomagając w tworzeniu solidnych aplikacji, które utrzymują krytyczne informacje o plikach PowerPoint przez cały cykl ich życia.
@@ -50,11 +45,3 @@ Dowiedz się, jak zarządzać i dostosowywać właściwości dokumentu PowerPoin
 - [Pobierz Aspose.Slides dla Python-net](https://releases.aspose.com/slides/python-net/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

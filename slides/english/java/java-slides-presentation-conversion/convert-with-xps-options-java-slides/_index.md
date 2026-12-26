@@ -7,14 +7,7 @@ weight: 34
 url: /java/presentation-conversion/convert-with-xps-options-java-slides/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert with XPS Options in Java Slides
-
 
 ## Introduction to Convert with XPS Options in Java Slides
 
@@ -122,12 +115,3 @@ Absolutely! Aspose.Slides for Java supports a wide range of export formats, incl
 ### How do I handle exceptions while using Aspose.Slides for Java?
 
 To handle exceptions, you can use try-catch blocks around your code when working with Aspose.Slides. Refer to the documentation for specific exception handling guidelines.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

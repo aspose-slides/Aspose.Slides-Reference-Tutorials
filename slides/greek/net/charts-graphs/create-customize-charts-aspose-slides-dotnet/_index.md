@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε και να προσαρμόσετε γραφήματα με το Aspose.Slides .NET: Εμφάνιση ποσοστών ως ετικέτες
 
 ## Εισαγωγή
@@ -191,11 +186,3 @@ A2: Ναι, μπορεί να ενσωματωθεί σε εφαρμογές ASP
 
 **Ε3: Είναι δυνατή η εξαγωγή γραφημάτων που δημιουργήθηκαν με το Aspose.Slides σε άλλες μορφές;**
 A3: Απολύτως! Μπορείτε να εξαγάγετε παρουσιάσεις που περιέχουν τα προσαρμοσμένα γραφήματα σας σε διάφορες μορφές, όπως αρχεία PDF και εικόνας, χρησιμοποιώντας τις δυνατότητες της βιβλιοθήκης.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

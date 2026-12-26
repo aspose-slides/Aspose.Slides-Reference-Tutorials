@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用母版將投影片複製到另一個簡報
 
 ## 介紹
@@ -91,11 +85,3 @@ Aspose.Slides for Java 提供免費試用版。要獲得全部功能，您需要
 您可以從 [Aspose購買頁面](https://purchase。aspose.com/temporary-license/).
 ### 在哪裡可以找到更多範例和文件？  
 訪問 [Aspose.Slides for Java 文檔](https://reference.aspose.com/slides/java/) 了解更多範例和詳細資訊。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Điền hình dạng bằng các mẫu trong Aspose.Slides cho Python
 
 Chào mừng bạn đến với hướng dẫn đầy đủ của chúng tôi về cách cải thiện bài thuyết trình bằng cách điền hình dạng bằng các mẫu sử dụng **Aspose.Slides cho Python**! Cho dù bạn là nhà phát triển dày dạn kinh nghiệm hay mới làm quen với tự động hóa bản trình bày, hướng dẫn này sẽ hướng dẫn bạn từng bước của quy trình. Khám phá cách tạo slide hấp dẫn về mặt hình ảnh một cách dễ dàng.
@@ -151,11 +146,3 @@ Chúng tôi khuyến khích bạn áp dụng những kỹ năng này vào dự �
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Khám phá các tài nguyên này để hiểu sâu hơn về Aspose.Slides for Python và đừng ngần ngại tham gia diễn đàn cộng đồng nếu bạn cần thêm trợ giúp. Hãy tận hưởng việc tạo ra các bài thuyết trình tuyệt đẹp!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

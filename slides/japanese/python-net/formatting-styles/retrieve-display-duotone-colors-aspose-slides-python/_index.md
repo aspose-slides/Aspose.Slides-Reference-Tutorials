@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python でデュオトーンカラーを取得して表示する
 
 ## 導入
@@ -150,11 +145,3 @@ Aspose.Slides for Python を使用して、効果的なデュオトーンカラ�
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/slides/11)
 
 このチュートリアルがお役に立てば幸いです。このソリューションを実装して、プレゼンテーションがどのように変化するかをご確認ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw zakres danych w slajdach Java
-
 
 ## Wprowadzenie do ustawiania zakresu danych w slajdach Java
 
@@ -105,11 +98,3 @@ Możesz uzyskać dostęp do określonych slajdów i kształtów w prezentacji za
 ### Gdzie mogę znaleźć więcej dokumentacji i przykładów dla Aspose.Slides dla Java?
 
 Obszerną dokumentację i przykłady dotyczące Aspose.Slides dla języka Java można znaleźć na stronie dokumentacji Aspose: [Aspose.Slides dla Java API References](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

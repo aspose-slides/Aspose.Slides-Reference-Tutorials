@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изменение фона слайда в Aspose.Slides
-
 
 Когда дело доходит до создания визуально привлекательных презентаций, фон играет решающую роль. Aspose.Slides для .NET позволяет вам с легкостью настраивать фон слайдов. В этом уроке мы рассмотрим, как изменять фон слайдов с помощью Aspose.Slides для .NET. 
 
@@ -131,12 +124,3 @@ Aspose.Slides для .NET предоставляет широкий спектр
 ### 5. Могу ли я настроить фоны для нескольких слайдов в презентации?
 
 Да, вы можете изменить фон слайда для любого слайда в презентации с помощью Aspose.Slides for .NET. Просто выберите слайд, который вы хотите настроить, и следуйте тем же шагам, которые описаны в этом руководстве.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

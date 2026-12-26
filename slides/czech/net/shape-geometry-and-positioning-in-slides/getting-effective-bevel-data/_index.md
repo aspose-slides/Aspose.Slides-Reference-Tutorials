@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odhalení kouzla efektivního vyhledávání dat o zkosení ve slidech
 
 ## Zavedení
@@ -77,11 +71,3 @@ Získejte dočasnou licenci od [zde](https://purchase.aspose.com/temporary-licen
 Ano, můžete si zakoupit Aspose.Slides pro .NET. [zde](https://purchase.aspose.com/buy) odemknout jeho prémiové funkce pro komerční projekty.
 ### Co když narazím na problémy během implementace?
 Vyhledejte pomoc od komunity Aspose.Slides pro .NET na [fórum podpory](https://forum.aspose.com/c/slides/11) za rychlá a užitečná řešení.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

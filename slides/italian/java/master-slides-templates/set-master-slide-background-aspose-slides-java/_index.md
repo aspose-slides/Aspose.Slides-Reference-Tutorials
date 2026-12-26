@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Imposta lo sfondo della diapositiva principale con Aspose.Slides per Java
 
 ## Introduzione
@@ -170,11 +165,3 @@ Pronti a migliorare la vostra presentazione? Iniziate a mettere in pratica quest
 - **Prova gratuita:** Inizia con una prova gratuita per testare Aspose.Slides [Qui](https://releases.aspose.com/slides/java/).
 - **Licenza temporanea:** Richiedi una licenza temporanea da [Licenza Aspose](https://purchase.aspose.com/temporary-license/).
 - **Forum di supporto:** Unisciti alla community per ricevere supporto su [Supporto Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -61,11 +61,6 @@ url: /cs/java/batch-processing/automate-directory-creation-java-aspose-slides-tu
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizace vytváření adresářů v Javě pomocí Aspose.Slides: Kompletní průvodce
 
 ## Úvod
@@ -251,12 +246,3 @@ A: Navštivte [Aspose Documentation](https://reference.aspose.com/slides/java/) 
 - [Java: Vytvoření adresáře a přidání obdélníkového tvaru pomocí Aspose.Slides | Kompletní průvodce](/slides/java/shapes-text-frames/java-create-directory-add-rectangle-aspose-slides/)
 - [Automatizace PowerPoint prezentací pomocí Aspose.Slides pro Java: Kompletní průvodce dávkovým zpracováním](/slides/java/batch-processing/automate-powerpoint-aspose-slides-java/)
 - [Automatizace úkolů v PowerPointu s Aspose.Slides pro Java: Kompletní průvodce dávkovým zpracováním souborů PPTX](/slides/java/batch-processing/aspose-slides-java-automation-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

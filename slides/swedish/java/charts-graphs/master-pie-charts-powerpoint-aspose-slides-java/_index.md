@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa och anpassa cirkeldiagram i PowerPoint med Aspose.Slides för Java
 
 ## Introduktion
@@ -189,11 +184,3 @@ A3: Optimera datahantering och överväg minneshanteringstekniker för att effek
 
 **F4: Är det möjligt att exportera cirkeldiagram till andra format?**
 A4: Ja, Aspose.Slides stöder export av diagram till olika bild- och dokumentformat för bredare kompatibilitet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

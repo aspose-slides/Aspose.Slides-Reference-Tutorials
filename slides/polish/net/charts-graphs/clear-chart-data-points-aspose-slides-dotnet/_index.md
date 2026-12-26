@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wyczyść punkty danych serii wykresów w programie PowerPoint za pomocą Aspose.Slides dla platformy .NET
 
 ## Wstęp
@@ -153,11 +148,3 @@ Gotowy, aby wprowadzić tę wiedzę w życie? Spróbuj wdrożyć rozwiązanie w 
 - **Bezpłatna wersja próbna**: Zacznij od bezpłatnego okresu próbnego, aby poznać podstawowe funkcje.
 - **Licencja tymczasowa**:Odblokuj pełne możliwości tymczasowo za pomocą tego [połączyć](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie**:Dołącz do społeczności i uzyskaj pomoc w ich zakresie [forum wsparcia](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

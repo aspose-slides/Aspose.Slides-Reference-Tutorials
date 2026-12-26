@@ -7,14 +7,7 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เรนเดอร์บันทึกขณะแปลงงานนำเสนอเป็น HTML
-
 
 ในยุคดิจิทัลทุกวันนี้ การแปลงงานนำเสนอเป็นรูปแบบ HTML กลายเป็นสิ่งจำเป็นทั่วไป ช่วยให้คุณสามารถแชร์งานนำเสนอของคุณบนเว็บได้อย่างง่ายดาย ทำให้เข้าถึงผู้คนได้มากขึ้น Aspose.Slides สำหรับ .NET เป็นเครื่องมืออันทรงพลังที่ช่วยลดความซับซ้อนของกระบวนการนี้ ในบทช่วยสอนทีละขั้นตอนนี้ เราจะแนะนำคุณตลอดกระบวนการแปลงงานนำเสนอเป็นรูปแบบ HTML โดยใช้ Aspose.Slides สำหรับ .NET
 
@@ -87,12 +80,3 @@ Aspose.Slides สำหรับ .NET ช่วยให้ควบคุมก
 หากคุณพบปัญหาหรือมีคำถาม คุณสามารถขอความช่วยเหลือได้ที่ [ฟอรั่ม Aspose.Slides](https://forum-aspose.com/).
 
 หากทำตามขั้นตอนเหล่านี้ คุณจะสามารถแปลงงานนำเสนอ PowerPoint ของคุณเป็น HTML ได้อย่างง่ายดายโดยใช้ Aspose.Slides สำหรับ .NET เพลิดเพลินกับการแชร์งานนำเสนอของคุณทางออนไลน์กับผู้ชมจำนวนมากขึ้น!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

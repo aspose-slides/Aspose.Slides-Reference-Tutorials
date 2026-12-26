@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hyperlinks toevoegen in PowerPoint met Aspose.Slides voor Python
 
 Het creëren van boeiende en interactieve presentaties is cruciaal in het huidige digitale landschap, of u nu een professional of een docent bent. Het toevoegen van hyperlinks verbetert de interactiviteit aanzienlijk. Met Aspose.Slides voor Python is het integreren van hyperlinks in uw PowerPoint-dia's eenvoudig. Deze tutorial begeleidt u bij het toevoegen van hyperlinks aan tekst in PowerPoint met behulp van Aspose.Slides: Python.

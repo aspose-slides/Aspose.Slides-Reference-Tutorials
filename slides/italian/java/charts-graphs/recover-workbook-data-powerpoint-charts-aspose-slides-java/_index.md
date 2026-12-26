@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Recupera i dati della cartella di lavoro dai grafici di PowerPoint utilizzando Aspose.Slides Java
 
 ## Introduzione
@@ -159,11 +154,3 @@ In questo tutorial, hai imparato come recuperare i dati delle cartelle di lavoro
 - **Prova gratuita**: [Prova Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Licenza temporanea**: [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto**: [Supporto Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

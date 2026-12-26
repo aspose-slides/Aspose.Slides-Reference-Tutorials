@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como remover uma linha e uma coluna de uma tabela do PowerPoint usando Aspose.Slides em Python
 
 ## Introdução
@@ -165,11 +160,3 @@ Agora você aprendeu a remover linhas e colunas específicas de tabelas no Power
 - **Fórum de Suporte**:Para dúvidas, visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11).
 
 Embarque hoje mesmo em sua jornada para automatizar edições de apresentações do PowerPoint aproveitando o Aspose.Slides para Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

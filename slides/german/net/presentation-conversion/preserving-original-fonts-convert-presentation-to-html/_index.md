@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Originalschriftarten beibehalten - Präsentation in HTML konvertieren
-
 
 In dieser umfassenden Anleitung führen wir Sie durch den Prozess der Beibehaltung der Originalschriftarten bei der Konvertierung einer Präsentation in HTML mit Aspose.Slides für .NET. Wir stellen Ihnen den erforderlichen C#-Quellcode zur Verfügung und erklären jeden Schritt detailliert. Am Ende dieses Tutorials können Sie sicherstellen, dass die Schriftarten in Ihrem konvertierten HTML-Dokument der Originalpräsentation entsprechen.
 
@@ -106,12 +99,3 @@ Aspose.Slides für .NET konzentriert sich hauptsächlich auf PowerPoint-Präsent
 ### F5: Wo kann ich auf zusätzliche Ressourcen und Support zugreifen?
 
 Weitere Dokumentation, Tutorials und Support finden Sie auf der Aspose-Website. Besuchen Sie [Aspose.Slides für .NET-Dokumentation](https://reference.aspose.com/slides/net/) für detaillierte Informationen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

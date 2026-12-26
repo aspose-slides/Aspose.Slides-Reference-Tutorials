@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides kullanarak .NET'te Slaytlara Köprü Ekleme
-
 
 Dijital sunumlar dünyasında etkileşim anahtardır. Slaytlarınıza köprüler eklemek sunumunuzu daha ilgi çekici ve bilgilendirici hale getirebilir. Aspose.Slides for .NET, PowerPoint sunumlarını programatik olarak oluşturmanıza, değiştirmenize ve düzenlemenize olanak tanıyan güçlü bir kütüphanedir. Bu eğitimde, Aspose.Slides for .NET kullanarak slaytlarınıza köprüler eklemeyi göstereceğiz. 
 
@@ -114,11 +107,3 @@ Aspose.Slides, eylem düğmeleri, multimedya öğeleri ve animasyonlar da dahil 
 ### 5. Aspose.Slides diğer programlama dilleri için de mevcut mu?
 
 Evet, Aspose.Slides Java ve Python da dahil olmak üzere çeşitli programlama dilleri için mevcuttur.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

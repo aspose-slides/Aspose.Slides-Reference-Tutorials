@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 在 PowerPoint 中旋轉文字：綜合指南
 ## 介紹
 想為您的 PowerPoint 簡報增添一些創意嗎？旋轉文字可以使您的投影片更具吸引力和視覺吸引力，特別是當您需要在有限的空間內容納更多資訊或突出顯示特定部分時。在本教程中，我們將指導您使用 Aspose.Slides for Java 在 PowerPoint 中旋轉文字。
@@ -171,11 +166,3 @@ A5：應用程式可以在任何支援 Java 的平台上運行，包括 Windows�
 - **免費試用：** [立即試用](https://releases.aspose.com/slides/java/)
 - **臨時執照：** [在此請求](https://purchase.aspose.com/temporary-license/)
 - **支援論壇：** [Aspose 社區支持](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

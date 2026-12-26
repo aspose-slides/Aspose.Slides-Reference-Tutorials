@@ -5,11 +5,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriales de objetos OLE e incrustación de PowerPoint para Aspose.Slides .NET
 
 Domine los componentes complejos de presentación con nuestros tutoriales de Aspose.Slides para objetos OLE e incrustación en .NET. Estas guías detalladas muestran cómo insertar, extraer y manipular objetos incrustados, administrar archivos vinculados y trabajar con presentaciones compuestas mediante programación. Cada tutorial incluye ejemplos de código C# que muestran cómo implementar documentos de PowerPoint enriquecidos con contenido incrustado de diversas fuentes, mejorando sus diapositivas con elementos interactivos y funcionalidades de aplicaciones externas.
@@ -53,11 +48,3 @@ Aprenda a extraer hipervínculos falsos y reales de diapositivas de PowerPoint c
 - [Descargar Aspose.Slides para Net](https://releases.aspose.com/slides/net/)
 - [Soporte gratuito](https://forum.aspose.com/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

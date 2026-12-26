@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định dạng văn bản bên trong cột bảng trong PowerPoint bằng Java
 
 ## Giới thiệu
@@ -96,11 +90,3 @@ Chắc chắn rồi! Aspose.Slides cho phép nhiều tùy chọn định dạng,
 Bạn có thể tải xuống bản dùng thử miễn phí từ [Trang dùng thử miễn phí Aspose](https://releases.aspose.com/).
 ### Tôi có thể tìm thêm ví dụ và tài liệu ở đâu?
 Kiểm tra các [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/) để biết ví dụ và hướng dẫn chi tiết.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,15 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # विशिष्ट स्लाइड को पीडीएफ प्रारूप में बदलें
-
-
 
 यदि आप Aspose.Slides for .NET का उपयोग करके PowerPoint प्रस्तुति से विशिष्ट स्लाइड्स को PDF प्रारूप में परिवर्तित करना चाहते हैं, तो आप सही जगह पर हैं। इस व्यापक ट्यूटोरियल में, हम आपको चरण दर चरण प्रक्रिया से गुजारेंगे, जिससे आपके लिए अपना लक्ष्य प्राप्त करना आसान हो जाएगा।
 
@@ -90,11 +82,3 @@ using (Presentation presentation = new Presentation(dataDir + "SelectedSlides.pp
 अतिरिक्त संसाधनों और दस्तावेज़ीकरण के लिए[API संदर्भ के लिए Aspose.Slides](https://reference.aspose.com/slides/net/).
 
 अब जब आपने .NET के लिए Aspose.Slides के साथ विशिष्ट स्लाइड्स को PDF में बदलने की कला में महारत हासिल कर ली है, तो आप अपने PowerPoint स्वचालन कार्यों को सुव्यवस्थित करने के लिए तैयार हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

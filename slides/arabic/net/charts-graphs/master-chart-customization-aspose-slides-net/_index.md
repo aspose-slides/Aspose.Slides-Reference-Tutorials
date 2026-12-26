@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تخصيص المخطط الرئيسي في Aspose.Slides .NET: إخفاء عناصر المخطط وتحسينها
 
 ## مقدمة
@@ -177,11 +172,3 @@ series.Format.Line.DashStyle = LineDashStyle.Solid;
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
 
 يقدم لك هذا الدليل نهجًا شاملاً لتخصيص المخططات في عروضك التقديمية باستخدام Aspose.Slides لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 在 PowerPoint 中嵌入 Excel：OLE 物件框架完整指南
 
 ## 介紹
@@ -22,7 +17,6 @@
 - 使用自訂圖示影像替換預設圖示影像的技術。
 - 設定 OLE 物件圖示標題的方法，以提高清晰度和顯示品質。
   
-
 在深入研究程式碼之前，讓我們先概述一下您開始所需的內容。
 
 ## 先決條件
@@ -211,11 +205,3 @@ using (Presentation pres = new Presentation()) {
    - 雖然您可以與嵌入的文檔進行交互，但編輯需要打開原始文件格式。
 5. **我可以在沒有授權的情況下使用 Aspose.Slides for .NET 嗎？**
    - 您可以嘗試一下，但有限制；取得許可證可消除浮水印並解鎖全部功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

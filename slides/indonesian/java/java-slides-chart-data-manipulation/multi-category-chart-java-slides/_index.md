@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bagan Multi-Kategori dalam Slide Java
-
 
 ## Pengenalan Bagan Multi-Kategori di Java Slides dengan Aspose.Slides
 
@@ -165,11 +158,3 @@ Untuk mengubah jenis grafik, ganti `ChartType.ClusteredColumn` dengan jenis baga
 ### Bagaimana cara menambahkan judul ke bagan?
 
 Anda dapat menambahkan judul ke grafik dengan menggunakan `ch.getChartTitle().getTextFrame().setText("Chart Title");` metode.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Egyéni betűtípus-kezelés elsajátítása Aspose.Slides Java segítségével
 
 ## Bevezetés
@@ -157,11 +152,3 @@ Ebben az oktatóanyagban megtanultad, hogyan tölthetsz be, jeleníthetsz meg é
 - [Aspose közösségi támogatás](https://forum.aspose.com/c/slides/11)
 
 Ezen technikák elsajátításával felkészült leszel arra, hogy lenyűgöző prezentációkat készíts egyéni betűtípusokkal az Aspose.Slides for Java használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

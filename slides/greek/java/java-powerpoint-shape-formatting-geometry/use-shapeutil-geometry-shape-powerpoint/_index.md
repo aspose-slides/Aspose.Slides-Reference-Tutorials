@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρησιμοποιήστε το ShapeUtil για γεωμετρικό σχήμα στο PowerPoint
 
 ## Εισαγωγή
@@ -83,11 +77,3 @@ pres.dispose();
 Ο `ShapeUtil` Η κλάση στο Aspose.Slides παρέχει βοηθητικές μεθόδους για την εργασία με σχήματα, όπως η μετατροπή γραφικών διαδρομών σε γεωμετρικές διαδρομές.
 ### Πού μπορώ να λάβω υποστήριξη για το Aspose.Slides;
 Μπορείτε να λάβετε υποστήριξη από το [Φόρουμ Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ url: /el/java/charts-graphs/aspose-slides-java-clustered-column-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε συγκεντρωτικό γράφημα στήλης σε Java με Aspose.Slides
 
 ## Εισαγωγή
@@ -267,10 +263,3 @@ A: Visit the official documentation and sample repository: [Aspose.Slides Docume
 - [Δημιουργία γραφήματος PowerPoint Java – Αποθήκευση παρουσιάσεων με γραφήματα χρησιμοποιώντας Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
 - [Εξάρτηση maven Aspose Slides: Προσθήκη και διαμόρφωση γραφημάτων σε παρουσιάσεις χρησιμοποιώντας Aspose.Slides for Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Προσθήκη animation σε γράφημα PowerPoint χρησιμοποιώντας Aspose.Slides for Java – Οδηγός βήμα‑βήμα](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

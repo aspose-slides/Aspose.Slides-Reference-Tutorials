@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 텍스트를 열로 분할
 
 ## 소개
@@ -138,11 +133,3 @@ string[] columnsText = textFrame.SplitTextByColumns();
 - **지원 포럼**: [Aspose 지원](https://forum.aspose.com/c/slides/11)
 
 다음 리소스를 탐색하여 Aspose.Slides for .NET에 대한 이해와 숙련도를 높여 보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

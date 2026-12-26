@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Géométrie et positionnement des formes dans les diapositives avec Aspose.Slides
-
 
 ## Introduction
 
@@ -59,11 +52,3 @@ Apprenez à intégrer efficacement les données de votre installation d'éclaira
 Découvrez comment améliorer vos diapositives de présentation avec des données de biseau efficaces grâce à Aspose.Slides. Un guide complet avec des instructions étape par étape et un exemple de code.
 ### [Masquer des formes dans les diapositives de présentation avec Aspose.Slides](./hiding-shapes/)
 Découvrez comment masquer des formes dans vos diapositives de présentation avec Aspose.Slides pour .NET. Guide étape par étape avec code source, FAQ et bonnes pratiques pour les présentations dynamiques.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

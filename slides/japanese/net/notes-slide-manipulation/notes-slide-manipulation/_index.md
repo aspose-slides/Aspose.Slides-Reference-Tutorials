@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides を使用したノートスライドの操作
-
 
 今日のデジタル時代において、魅力的なプレゼンテーションを作成することは不可欠なスキルです。Aspose.Slides for .NETは、プレゼンテーションスライドを簡単に操作およびカスタマイズできる強力なツールです。このステップバイステップガイドでは、Aspose.Slides for .NETを使用した基本的なタスクをいくつかご紹介します。ノートスライドのヘッダーとフッターの管理、特定のスライドのノートの削除、すべてのスライドからのノートの削除方法についても解説します。
 
@@ -173,12 +166,3 @@ Asposeコミュニティフォーラムでヘルプを求めたり、ディス�
 ### Aspose.Slides for .NET を使用して PowerPoint プレゼンテーションの他の側面を操作できますか?
 
 はい、Aspose.Slides for .NET は、スライド、図形、テキストなど、PowerPoint プレゼンテーションを操作するための幅広い機能を提供します。詳細については、ドキュメントをご覧ください。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

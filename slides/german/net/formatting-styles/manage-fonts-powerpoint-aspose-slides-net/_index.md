@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So verwalten Sie Schriftarten in PowerPoint mit Aspose.Slides für .NET
 ## Leitfaden zu Formatierung und Stilen
 
@@ -157,11 +152,3 @@ Bereit für den nächsten Schritt? Implementieren Sie diese Techniken in Ihren P
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Nachdem Sie nun über alle Tools und Kenntnisse verfügen, beginnen Sie mit der Implementierung von Aspose.Slides in Ihren .NET-Anwendungen, um die Schriftartenverwaltung in PowerPoint-Präsentationen zu optimieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

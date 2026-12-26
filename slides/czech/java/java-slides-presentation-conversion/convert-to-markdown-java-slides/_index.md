@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod do Markdownu v Java Slides
-
 
 ## Úvod Převod do Markdownu v Javě Slides
 
@@ -144,11 +137,3 @@ Ano, Aspose.Slides pro Javu je navržen pro malé i velké konverze, což zajiš
 ### Kde najdu další dokumentaci a zdroje?
 
 Dokumentaci k Aspose.Slides pro Javu naleznete na adrese [Aspose.Slides pro reference Java API](https://reference.aspose.com/slides/java/) pro podrobné informace a další příklady.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

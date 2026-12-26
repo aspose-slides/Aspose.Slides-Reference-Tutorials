@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # استنساخ الشرائح بكفاءة بين العروض التقديمية باستخدام واجهة برمجة تطبيقات Aspose.Slides Java
 
 ## مقدمة
@@ -193,11 +188,3 @@ destPres.save("YOUR_OUTPUT_DIRECTORY/Aspose_CloneToEnd_out.pptx", SaveFormat.Ppt
 - [شراء اشتراكات Aspose.Slides](https://purchase.aspose.com/buy)
 - [معلومات عن النسخة التجريبية المجانية والترخيص المؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

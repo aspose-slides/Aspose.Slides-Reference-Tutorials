@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides .NET 在 PowerPoint 中克隆幻灯片：完整指南
 
 ## 介绍
@@ -164,11 +159,3 @@ using Aspose.Slides;
 - **支持论坛：** [Aspose 支持社区](https://forum.aspose.com/c/slides/11)
 
 本综合指南为您提供使用 Aspose.Slides for .NET 有效地克隆演示文稿中的幻灯片的知识和工具，从而提高您的工作效率和演示质量。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

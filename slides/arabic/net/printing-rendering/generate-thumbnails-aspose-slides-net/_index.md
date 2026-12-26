@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء صور مصغرة لأشكال شرائح PowerPoint باستخدام Aspose.Slides .NET
 
 ## مقدمة
@@ -148,11 +143,3 @@ using (Presentation p = new Presentation(dataDir + "/HelloWorld.pptx"))
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 تطبيق Aspose.Slides لـ .NET في مشروعك يفتح آفاقًا واسعة. جرّبه وابدأ بتحسين تطبيقاتك اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

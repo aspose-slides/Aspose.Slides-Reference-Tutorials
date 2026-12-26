@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So rufen Sie effektive Tabellenwerte mit Aspose.Slides .NET ab: Ein umfassender Leitfaden für Entwickler
 
 Entdecken Sie die Grundlagen der Verwendung von Aspose.Slides .NET zum Abrufen und Bearbeiten von Tabellenwerten in PowerPoint-Präsentationen und verbessern Sie so Ihre Fähigkeiten im Präsentationsmanagement.
@@ -182,11 +177,3 @@ A5: Effiziente Speicherverwaltung und Ressourcennutzung sind entscheidend. Schli
 - **Dokumentation:** [Aspose.Slides für .NET-Referenz](https://reference.aspose.com/slides/net/)
 - **Herunterladen:** [Veröffentlicht Aspose.Slides für .NET](https://releases.aspose.com/slides/net/)
 - **Kaufen:** [Aspose.Slides kaufen](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

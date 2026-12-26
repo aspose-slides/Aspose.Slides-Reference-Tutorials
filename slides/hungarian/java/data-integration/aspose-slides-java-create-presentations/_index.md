@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides elsajátítása Java-ban: Dinamikus prezentációk készítése
 
 ## Bevezetés
@@ -175,11 +170,3 @@ A: Töltsd le a könyvtárat Maven/Gradle segítségével vagy közvetlenül, é
 - **Dokumentáció**Merüljön el mélyebben a funkciókban itt: [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/)
 - **Letöltés**: Szerezd meg a legújabb verziót innen: [Aspose.Slides Java kiadásokhoz](https://releases.aspose.com/slides/java/)
 - **Vásárlás**: Fedezze fel a vásárlási lehetőségeket itt: [Aspose vásárlás](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Het beheersen van na-animatie-effecten in PowerPoint met Aspose.Slides voor Python
 
 ## Invoering
@@ -191,11 +186,3 @@ A1: Installeren via pip met behulp van `pip install aspose.slides`.
 
 **V2: Kan ik de animatie-effecten op alle dia's tegelijk wijzigen?**
 A2: Ja, u kunt wijzigingen toepassen op meerdere dia's door door elke dia in de presentatie te itereren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

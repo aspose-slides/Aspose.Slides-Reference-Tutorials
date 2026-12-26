@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra bild- och anteckningsvyer: Ställ in och anpassa zoomnivåer i PowerPoint med Aspose.Slides .NET
 
 ## Introduktion
@@ -178,11 +173,3 @@ Du har nu lärt dig hur du anpassar zoomnivåer i PowerPoint-presentationer med 
 - **Gratis provperiod**Testa funktioner med [gratis provversion](https://releases.aspose.com/slides/net/).
 - **Tillfällig licens**Erhåll en tillfällig licens för utvärdering från [Aspose tillfällig licenssida](https://purchase.aspose.com/temporary-license/).
 - **Stöd**För hjälp, besök [Aspose Supportforum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

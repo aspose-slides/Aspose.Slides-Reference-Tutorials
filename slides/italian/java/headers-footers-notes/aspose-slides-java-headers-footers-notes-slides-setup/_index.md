@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come impostare intestazioni e piè di pagina per le diapositive di Notes in Java con Aspose.Slides
 
 Benvenuti a questa guida completa sulla configurazione di intestazioni e piè di pagina per le diapositive di note utilizzando Aspose.Slides per Java. Che stiate preparando presentazioni per il vostro team o per i clienti, avere informazioni coerenti per intestazioni e piè di pagina in tutte le diapositive può migliorare significativamente la professionalità dei vostri documenti.
@@ -177,11 +172,3 @@ R: Ottimizza le prestazioni caricando solo le diapositive necessarie e assicuran
 - **Scaricamento**: [Aspose.Slides per le versioni Java](https://releases.aspose.com/slides/java/)
 - **Acquistare**: [Acquista Aspose.Slides](https://purchase.aspose.com/buy)
 - **Prova gratuita**: [Prova Aspose.Slides gratuitamente](https://releases.aspose.com/slides/java/download)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

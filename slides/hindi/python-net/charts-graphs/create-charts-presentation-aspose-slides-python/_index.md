@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके पावरपॉइंट प्रेजेंटेशन में चार्ट बनाएं और प्रारूपित करें
 
 ## परिचय
@@ -211,11 +206,3 @@ populate_and_format_series_data()
 3. **परियोजना प्रस्तुतियाँ:** परियोजना की प्रगति और परिणामों को प्रभावी ढंग से दर्शाने के लिए चार्ट का उपयोग करें।
 
 इस गाइड का पालन करके, आप प्रभावशाली प्रस्तुतियाँ बनाने के लिए Aspose.Slides for Python का लाभ उठा सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

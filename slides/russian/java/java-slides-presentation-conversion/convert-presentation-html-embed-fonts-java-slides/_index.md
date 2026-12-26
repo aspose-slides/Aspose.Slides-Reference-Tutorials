@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование презентации в HTML с встраиванием всех шрифтов в слайды Java
-
 
 ## Введение в преобразование презентации в HTML с встраиванием всех шрифтов в слайды Java
 
@@ -116,11 +109,3 @@ finally
 ### Где я могу найти дополнительные ресурсы и документацию по Aspose.Slides для Java?
 
 Вы можете получить доступ к полной документации и ресурсам по Aspose.Slides для Java по адресу [Ссылки на API Aspose.Slides для Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

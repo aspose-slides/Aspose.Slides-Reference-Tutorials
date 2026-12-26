@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaスライドでプレゼンテーションをレスポンシブHTMLに変換する
-
 
 ## JavaスライドでプレゼンテーションをレスポンシブHTMLに変換する方法の紹介
 
@@ -116,11 +109,3 @@ Aspose.Slides for Javaをインストールするには、ウェブサイトに�
 ### プレゼンテーションを他の形式に変換することもできますか?
 
 はい、Aspose.Slides は PDF、画像など、幅広い出力形式をサポートしています。その他の変換オプションについては、ドキュメントをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # In Slide Trình Bày Với Aspose.Slides Trong .NET
 
 ## Giới thiệu
@@ -67,11 +61,3 @@ A: Truy cập Aspose.Slides [diễn đàn hỗ trợ](https://forum.aspose.com/c
 A: Chắc chắn rồi! Bạn có thể tải xuống phiên bản dùng thử miễn phí [đây](https://releases.aspose.com/).
 ### H: Làm thế nào để mua Aspose.Slides cho .NET?
 A: Bạn có thể mua thư viện [đây](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

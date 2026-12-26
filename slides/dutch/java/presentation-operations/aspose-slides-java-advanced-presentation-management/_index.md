@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java onder de knie krijgen: geavanceerde presentatie- en tekstbeheertechnieken
 
 ## Invoering
@@ -233,11 +228,3 @@ Als u uw presentatie opslaat, worden alle wijzigingen bewaard voor toekomstig ge
    ```
 
 **Parameters en methode Doel:** De `SaveFormat` enumeratie specificeert het formaat waarin de presentatie moet worden opgeslagen, bijvoorbeeld PPTX of PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

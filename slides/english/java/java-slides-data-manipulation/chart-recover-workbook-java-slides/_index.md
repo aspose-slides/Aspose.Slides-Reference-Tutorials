@@ -7,14 +7,7 @@ weight: 17
 url: /java/data-manipulation/chart-recover-workbook-java-slides/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chart Recover Workbook in Java Slides
-
 
 ## Introduction to Chart Recover Workbook in Java Slides
 
@@ -117,11 +110,3 @@ Absolutely! Aspose.Slides for Java is a powerful library for automating PowerPoi
 ### How can I access further documentation for Aspose.Slides for Java?
 
 For detailed documentation and references on Aspose.Slides for Java, visit the documentation page at [here](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

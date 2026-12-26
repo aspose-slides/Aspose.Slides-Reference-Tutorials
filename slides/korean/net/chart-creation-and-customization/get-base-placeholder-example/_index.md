@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 기본 자리 표시자 예제 가져오기
-
 
 .NET 개발 분야에서는 역동적이고 매력적인 PowerPoint 프레젠테이션을 만드는 것이 일반적인 요구 사항입니다. Aspose.Slides for .NET은 개발자가 PowerPoint 파일을 원활하게 작업할 수 있도록 지원하는 강력한 라이브러리입니다. 이 단계별 가이드에서는 Aspose.Slides for .NET을 시작하는 과정을 단계별로 안내하며, 각 예제를 여러 단계로 나누어 설명합니다. 이 튜토리얼을 마치면 Aspose.Slides for .NET의 기능을 활용하여 멋진 프레젠테이션을 제작할 수 있는 준비가 완료될 것입니다. 자, 시작해 볼까요!
 
@@ -136,11 +129,3 @@ Aspose.Slides for .NET은 .NET 애플리케이션에서 PowerPoint 프레젠테�
 
 ### 5. Aspose.Slides for .NET에 대한 지원이나 질문은 어디에서 받을 수 있나요?
 지원 및 토론을 위해 Aspose.Slides for .NET 포럼을 방문하세요. [여기](https://forum.aspose.com/)도움을 받고 Aspose 커뮤니티와 소통할 수 있는 좋은 곳입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

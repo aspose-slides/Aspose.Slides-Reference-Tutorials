@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint-animatie en -effecten
 
 ## Invoering
@@ -43,11 +37,3 @@ Leer hoe u eenvoudig buitenste schaduweffecten kunt toepassen in Java PowerPoint
 Leer hoe je innerlijke schaduweffecten toepast op vormen in Java PowerPoint-presentaties met Aspose.Slides. Verbeter je dia's met deze stapsgewijze handleiding.
 ### [Buitenschaduw toepassen in PowerPoint met Java](./apply-outer-shadow-powerpoint-java/)
 Leer hoe je een buitenschaduweffect toepast in PowerPoint met behulp van Java en Aspose.Slides. Verbeter je presentaties met diepte en visuele aantrekkingskracht.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

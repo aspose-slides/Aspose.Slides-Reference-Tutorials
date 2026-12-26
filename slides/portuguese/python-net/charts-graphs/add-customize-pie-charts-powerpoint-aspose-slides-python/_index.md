@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como adicionar e personalizar gráficos de pizza no PowerPoint usando Aspose.Slides para Python
 
 ## Introdução
@@ -207,11 +202,3 @@ Para ir mais longe, explore a integração de fontes de dados dinâmicas ou a au
 - "Aspose.Slides para Python"
 - "Gráfico de pizza do PowerPoint"
 - "automatize gráficos do PowerPoint com Python"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

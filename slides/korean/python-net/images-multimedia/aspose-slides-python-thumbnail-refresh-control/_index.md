@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python을 사용한 썸네일 새로 고침 제어 마스터하기
 
 ## 소개
@@ -156,11 +151,3 @@ A: 방문하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11) 
 - **지원하다**: 추가 지원이 필요하면 포럼에서 지원팀에 문의하세요.
 
 Aspose.Slides를 살펴보고 프레젠테이션 관리 워크플로를 강화하는 강력한 기능을 알아보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

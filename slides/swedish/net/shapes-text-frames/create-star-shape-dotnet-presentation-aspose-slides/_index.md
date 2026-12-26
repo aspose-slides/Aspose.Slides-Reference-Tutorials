@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar och sparar anpassade stjärnformer i .NET-presentationer med hjälp av Aspose.Slides
 
 Genom att använda unika former som stjärnor kan du förvandla dina presentationsbilder från vanliga till extraordinära. Den här handledningen guidar dig genom att skapa och spara anpassade stjärnformade geometrier med Aspose.Slides för .NET, vilket gör dina presentationer mer engagerande och visuellt tilltalande.
@@ -121,11 +116,3 @@ public static class PresentationCreator
     {
         string resultPath = Path.Combine("YOUR_OUTPUT_DIRECTORY\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

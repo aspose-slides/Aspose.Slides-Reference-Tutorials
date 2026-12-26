@@ -7,12 +7,6 @@ weight: 18
 url: /java/java-powerpoint-shape-formatting-geometry/create-formatted-rectangle-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Formatted Rectangle in PowerPoint
 
 ## Introduction
@@ -99,11 +93,3 @@ You can download a free trial of Aspose.Slides for Java from [here](https://rele
 Yes, disposing of the `Presentation` object helps free up resources and avoid memory leaks.
 ### Where can I find the documentation for Aspose.Slides for Java?
 The documentation is available [here](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

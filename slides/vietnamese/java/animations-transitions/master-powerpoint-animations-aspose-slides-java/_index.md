@@ -78,10 +78,6 @@ url: /vi/java/animations-transitions/master-powerpoint-animations-aspose-slides-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm chủ các hoạt ảnh PowerPoint trong Java với Aspose.Slides
 
 ## Giới thiệu
@@ -325,12 +321,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã biết **how to animate P
 - [Cách đặt chuyển đổi trong slide PowerPoint bằng Aspose.Slides cho Java](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
 - [Thêm hoạt ảnh Fly vào PowerPoint bằng Aspose Slides Java](/slides/java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-java/)
 - [Tạo Powerpoint động Java – Hướng dẫn các loại hoạt ảnh Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

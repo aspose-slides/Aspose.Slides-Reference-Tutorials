@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPointでテキストを垂直方向に揃える
 
 ## 導入
@@ -99,11 +93,3 @@ Aspose.Slides は、Microsoft PowerPoint のすべての主要バージョンと
 訪問 [Aspose.Slides ドキュメント](https://reference.aspose.com/slides/java/) 包括的なガイド、API リファレンス、コード サンプルについては、こちらをご覧ください。
 ### Aspose.Slides のサポートを受けるにはどうすればよいですか?
 技術サポートとコミュニティサポートについては、 [Aspose.Slides フォーラム](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

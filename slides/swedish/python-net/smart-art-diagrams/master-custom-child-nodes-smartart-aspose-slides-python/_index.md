@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra SmartArt-anpassade undernoder i PowerPoint med hjälp av Aspose.Slides för Python
 
 I dagens snabba affärs- och utbildningsmiljöer är det viktigt att skapa visuellt tilltalande och välstrukturerad grafik för effektiv kommunikation. Oavsett om du är en företagsexpert eller en lärare kan det att bemästra verktyg som PowerPoint avsevärt förbättra dina presentationsfärdigheter. Att manipulera underordnade noder i SmartArt-grafik kan vara utmanande och tidskrävande. Den här handledningen guidar dig genom att använda Aspose.Slides för Python för att förenkla processen och möjliggöra sömlös anpassning av SmartArt.
@@ -173,11 +168,3 @@ Redo att ta detta ett steg längre? Försök att implementera dessa tekniker i d
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/slides/11)
 
 Med den här guiden är du på god väg att bemästra SmartArt-manipulation i PowerPoint med hjälp av Aspose.Slides för Python. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

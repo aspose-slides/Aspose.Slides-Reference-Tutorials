@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí automatizace PowerPointu v C#: Přidání elipsy pomocí Aspose.Slides .NET
 
 ## Zavedení
@@ -163,11 +158,3 @@ Jako další krok prozkoumejte pokročilejší funkce Aspose.Slides prostudován
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/slides/11)
 
 Prozkoumejte tyto zdroje a prohloubete si znalosti a schopnosti s Aspose.Slides pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

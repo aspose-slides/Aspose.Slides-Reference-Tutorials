@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Manipulación de tablas maestras en archivos PPTX de PowerPoint con Aspose.Slides para Java
 Desbloquee el potencial de sus presentaciones dominando la manipulación de tablas en archivos de PowerPoint (PPTX) con Aspose.Slides para Java. Esta guía detallada le guiará en la creación, el acceso y la modificación de tablas en un documento PPTX.
 
@@ -175,11 +170,3 @@ Ya aprendió a usar Aspose.Slides para Java para gestionar tablas en archivos PP
 - **Apoyo:** https://forum.aspose.com/c/slides/11
 
 ¡Embárquese hoy mismo en su viaje con Aspose.Slides para Java y transforme el modo en que maneja los archivos de presentación en sus proyectos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

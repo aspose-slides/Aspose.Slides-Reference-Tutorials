@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man klonar en bild i samma presentation med hjälp av Aspose.Slides för Java
 
 Att klona bilder inom samma presentation kan spara tid och ansträngning, särskilt när du arbetar med stora eller komplexa presentationer. I den här handledningen guidar vi dig genom kloning av en bild med Aspose.Slides för Java, ett effektivt sätt att hantera dina PowerPoint-filer programmatiskt.
@@ -182,11 +177,3 @@ A: Kloning är generellt sett enkelt, men se till att din Java-miljö stöder al
 - [Gratis provperiod](https://releases.aspose.com/slides/java/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

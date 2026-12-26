@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เข้าถึงโหนดย่อยที่ตำแหน่งเฉพาะใน SmartArt
 
 ## การแนะนำ
@@ -106,11 +100,3 @@ Aspose.Slides รองรับเค้าโครง SmartArt ต่าง�
 คุณสามารถรับการสนับสนุนได้จาก [ฟอรั่มชุมชน Aspose](https://forum.aspose.com/c/slides/11) หรือดูข้อมูลเพิ่มเติม [เอกสารประกอบ](https://reference-aspose.com/slides/java/).
 ### ฉันสามารถซื้อลิขสิทธิ์เต็มรูปแบบสำหรับ Aspose.Slides สำหรับ Java ได้หรือไม่
 ใช่ คุณสามารถซื้อใบอนุญาตเต็มรูปแบบได้จาก [หน้าการซื้อ](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slayt Sunumu Dönüştürme
-
 
 Java slayt sunum dönüştürme dünyasına dalmaya hazır mısınız? Aspose.Slides for Java'nın gücü parmaklarınızın ucundayken, sunumlarınızı zahmetsizce dönüştürmenize olanak sağlayacak bir yolculuğa çıkmak üzeresiniz. Bu kapsamlı kılavuzda, sizi temel adımlarda yönlendireceğiz ve Java slayt sunum dönüştürme sanatında ustalaşmanız için değerli içgörüler sağlayacağız.
 
@@ -95,11 +88,3 @@ Aspose.Slides kullanarak PowerPoint sunumlarını Java'da XPS formatına nasıl 
 Aspose.Slides kullanarak PowerPoint sunumlarını Java'da SWF formatına dönüştürün. Sorunsuz dönüşüm için kaynak kodlu adım adım kılavuzumuzu izleyin.
 ### [Java Slaytlarında İlerleme Güncellemesiyle PDF'ye Dönüştürme](./convert-pdf-progress-update-java-slides/)
 Aspose.Slides for Java kullanarak Java'da PowerPoint'i İlerleme Güncellemeleriyle PDF'ye dönüştürün. Sorunsuz dönüşüm için kaynak kodu ve ilerleme takibi içeren adım adım kılavuz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

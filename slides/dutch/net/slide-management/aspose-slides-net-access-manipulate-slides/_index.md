@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Aspose.Slides .NET: efficiënte toegang tot en manipulatie van presentatieslides
 
 ## Invoering
@@ -171,11 +166,3 @@ Voor meer informatie en gedetailleerde documentatie kunt u de volgende websites 
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Met deze handleiding bent u goed toegerust om de mogelijkheden van Aspose.Slides voor .NET te benutten en de manier waarop u met presentatiebestanden in uw applicaties werkt te transformeren. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

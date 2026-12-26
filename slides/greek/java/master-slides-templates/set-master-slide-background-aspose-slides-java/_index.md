@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ορισμός φόντου κύριας διαφάνειας με το Aspose.Slides για Java
 
 ## Εισαγωγή
@@ -170,11 +165,3 @@ pres.save(dataDir + "/SetSlideBackgroundMaster_out.pptx", SaveFormat.Pptx);
 - **Δωρεάν δοκιμή:** Ξεκινήστε με μια δωρεάν δοκιμή για να δοκιμάσετε το Aspose.Slides [εδώ](https://releases.aspose.com/slides/java/).
 - **Προσωρινή Άδεια:** Αίτηση για προσωρινή άδεια από [Άδειες χρήσης Aspose](https://purchase.aspose.com/temporary-license/).
 - **Φόρουμ υποστήριξης:** Γίνετε μέλος της κοινότητας για υποστήριξη στο [Υποστήριξη Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

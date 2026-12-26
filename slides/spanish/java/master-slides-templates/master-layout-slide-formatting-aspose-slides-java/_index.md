@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando el formato de diapositivas en Aspose.Slides Java
 
 ## Introducción
@@ -144,11 +139,3 @@ A5: Visita [Documentación de Aspose.Slides](https://reference.aspose.com/slides
 - **Apoyo**: [Foro de la comunidad](https://forum.aspose.com/c/slides/11)
 
 ¡Explore estos recursos para mejorar aún más sus habilidades en Aspose.Slides y aprovechar al máximo sus potentes funciones!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

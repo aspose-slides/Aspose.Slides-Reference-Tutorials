@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET का उपयोग करके PowerPoint में पाइथागोरस प्रमेय को कैसे लागू करें
 
 ## परिचय
@@ -180,11 +175,3 @@ A5: विजिट करें [Aspose का समर्थन मंच](ht
 - **लाइसेंस खरीदें**मिलने जाना [खरीद पृष्ठ](https://purchase.aspose.com/buy) लाइसेंसिंग पर अधिक जानकारी के लिए.
 - **मुफ्त परीक्षण**: के साथ अन्वेषण शुरू करें [Aspose का निःशुल्क परीक्षण](https://releases.aspose.com/slides/net/).
 - **अस्थायी लाइसेंस**: से एक अस्थायी लाइसेंस प्राप्त करें [अस्थायी लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Deteksi Bentuk Slide: Menemukan Bentuk dengan Teks Alternatif Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -164,11 +159,3 @@ A: Pertimbangkan untuk menggunakan API atau middleware yang dapat berinteraksi d
 - [Uji Coba Gratis dan Lisensi Sementara](https://releases.aspose.com/slides/net/)
 
 Dengan menguasai keterampilan ini, Anda dapat meningkatkan kemampuan manajemen dokumen secara signifikan menggunakan Aspose.Slides for .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

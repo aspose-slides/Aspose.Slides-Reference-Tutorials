@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αντιγραφή διαφάνειας στο τέλος ξεχωριστής παρουσίασης
-
 
 ## Εισαγωγή στο Aspose.Slides για .NET
 
@@ -111,11 +104,3 @@
 ### Το Aspose.Slides για .NET λειτουργεί μόνο με διαφάνειες;
 
 Όχι, το Aspose.Slides για .NET παρέχει εκτεταμένες δυνατότητες πέρα από τις διαφάνειες. Μπορείτε να εργαστείτε με σχήματα, γραφήματα, κινούμενα σχέδια, ακόμη και να εξαγάγετε κείμενο και εικόνες από παρουσιάσεις.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

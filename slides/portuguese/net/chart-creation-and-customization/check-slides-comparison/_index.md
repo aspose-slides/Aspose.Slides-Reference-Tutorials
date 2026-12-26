@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comparar slides dentro da apresentação
-
 
 ## Introdução à comparação de slides em uma apresentação
 
@@ -151,11 +144,3 @@ Você pode exportar relatórios de comparação para formatos como PDF, DOCX e H
 ### Existem práticas recomendadas para otimizar o desempenho da comparação de apresentações?
 
 Sim, implementar algoritmos eficientes e gerenciar o uso de memória são essenciais para otimizar o desempenho da comparação de apresentações.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

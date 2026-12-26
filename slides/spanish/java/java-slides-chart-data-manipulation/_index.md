@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulación de datos de gráficos de diapositivas de Java
 
 ¿Listo para llevar tus presentaciones de diapositivas basadas en Java al siguiente nivel? Con Aspose.Slides para Java, puedes manipular fácilmente los datos de los gráficos y crear presentaciones visualmente impactantes y reveladoras que cautivarán a tu audiencia. En este artículo, exploraremos cómo Aspose.Slides permite a los desarrolladores Java dar vida a los gráficos basados en datos.
@@ -62,11 +56,3 @@ Cree gráficos normales en presentaciones de Java con Aspose.Slides para Java. G
 Aprende a crear organigramas impactantes en Java Slides con tutoriales paso a paso de Aspose.Slides. Personaliza y visualiza tu estructura organizativa fácilmente.
 ### [Gráfico circular en diapositivas de Java](./pie-chart-java-slides/)
 Aprende a crear gráficos circulares impactantes en presentaciones de PowerPoint con Aspose.Slides para Java. Guía paso a paso con código fuente para desarrolladores de Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

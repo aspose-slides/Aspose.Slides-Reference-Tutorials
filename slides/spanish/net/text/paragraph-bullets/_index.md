@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear viñetas personalizadas en presentaciones de PowerPoint
 
 Aspose.Slides para .NET ofrece potentes funciones para crear y manipular presentaciones de PowerPoint mediante programación. Este ejemplo se centra específicamente en la implementación de viñetas personalizadas en marcos de texto, mostrando cómo controlar el tipo, el color, la sangría y el tamaño de las viñetas. El código crea una presentación rectangular con dos párrafos: uno con viñetas de símbolos y otro con viñetas numeradas.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/paragraph-bullets" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrucciones de instalación
 
 1. Instale Aspose.Slides para .NET mediante el Administrador de paquetes NuGet:
@@ -44,11 +33,3 @@ Aspose.Slides para .NET ofrece potentes funciones para crear y manipular present
 
 - [Documentación de Aspose.Slides para .NET](https://docs.aspose.com/slides/net/)
 - [Referencia de la API de Aspose.Slides para .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

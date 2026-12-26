@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Slides για Python: Δημιουργήστε και προσαρμόστε τις διαφάνειες της παρουσίασής σας
 
 ## Εισαγωγή
@@ -183,11 +178,3 @@ def add_section_zoom_frame():
 - **Λήψη**: [Εκδόσεις Aspose Slides](https://releases.aspose.com/slides/python-net/)
 - **Αγορά**: [Αγοράστε Άδεια Χρήσης Aspose](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή**: [Ξεκινήστε τη δωρεάν δοκιμή σας](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

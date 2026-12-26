@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convertire diapositive PPT in PDF con note utilizzando Aspose.Slides per .NET
 
 ## Operazioni di presentazione master: converti le diapositive senza problemi con Aspose.Slides
@@ -175,11 +170,3 @@ Pronti a fare il passo successivo? Esplorate altre funzionalità di Aspose.Slide
 - [Forum di supporto](https://forum.aspose.com/c/slides/11)
 
 Seguendo questa guida, sarai pronto a gestire le tue presentazioni con facilità utilizzando Aspose.Slides per .NET. Scopri le funzionalità della libreria e trasforma il modo in cui gestisci e condividi i contenuti delle tue presentazioni!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So legen Sie Diagrammachseneinheiten in PowerPoint mit Aspose.Slides für Python fest
 
 ## Einführung
@@ -142,11 +137,3 @@ Experimentieren Sie mit verschiedenen Diagrammtypen und -konfigurationen, um Ihr
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Mit Aspose.Slides für Python können Sie Ihre PowerPoint-Präsentationen mit benutzerdefinierten Diagrammachseneinheiten optimieren und so sicherstellen, dass Ihre Daten sowohl zugänglich als auch professionell sind. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

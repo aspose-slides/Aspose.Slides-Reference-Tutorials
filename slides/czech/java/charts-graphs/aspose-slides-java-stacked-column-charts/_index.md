@@ -50,11 +50,6 @@ url: /cs/java/charts-graphs/aspose-slides-java-stacked-column-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose Slides Maven závislost: Skládaný sloupcový graf v Javě
 
 ## Úvod
@@ -349,17 +344,8 @@ Podle tohoto průvodce jste se naučili, jak **vytvořit skládaný sloupcový g
 **Testováno s:** Aspose.Slides 25.4 (jdk16 classifier)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Jak vytvořit seskupený sloupcový graf v Javě s Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-clustered-column-charts/)
 - [Jak nastavit formáty čísel v datových bodech grafu pomocí Aspose.Slides pro Java](/slides/java/charts-graphs/set-number-format-chart-data-points-aspose-slides-java/)
 - [Jak přidat a konfigurovat grafy v prezentacích pomocí Aspose.Slides pro Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

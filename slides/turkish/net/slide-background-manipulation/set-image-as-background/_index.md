@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides'ı kullanarak Görüntüyü Slayt Arka Planı Olarak Ayarlama
-
 
 Sunum tasarımı ve otomasyonu dünyasında, Aspose.Slides for .NET, geliştiricilerin PowerPoint sunumlarını kolaylıkla düzenlemelerine olanak tanıyan güçlü ve çok yönlü bir araçtır. İster özelleştirilmiş raporlar oluşturun, ister çarpıcı sunumlar yaratın veya slayt oluşturmayı otomatikleştirin, Aspose.Slides for .NET değerli bir varlıktır. Bu adım adım kılavuzda, bu olağanüstü kütüphaneyi kullanarak bir resmi slayt arka planı olarak nasıl ayarlayacağınızı göstereceğiz.
 
@@ -123,11 +116,3 @@ Aspose.Slides for .NET, öncelikle Windows ortamları için tasarlanmıştır. m
 ### 5. Aspose.Slides for .NET deneme sürümü sunuyor mu?
 
 Evet, Aspose.Slides for .NET'in ücretsiz deneme sürümünü şu web sitesinden edinebilirsiniz: [bu bağlantı](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

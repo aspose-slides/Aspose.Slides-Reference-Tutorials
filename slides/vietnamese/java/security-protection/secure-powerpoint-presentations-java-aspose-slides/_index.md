@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bảo mật bài thuyết trình PowerPoint bằng Java: Quản lý thư mục và mã hóa mật khẩu với Aspose.Slides
 
 ## Giới thiệu
@@ -223,11 +218,3 @@ Bạn đã sẵn sàng thử chưa? Bảo mật bài thuyết trình của bạn
 - [Phiên bản dùng thử miễn phí](https://releases.aspose.com/slides/java/)
 - [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diagramok létrehozása és kezelése PowerPointban az Aspose.Slides for Python használatával
 
 A PowerPoint-bemutatókban vizuálisan vonzó diagramok létrehozása jelentősen javíthatja az adatok megjelenítését, megkönnyítve az összetett információk hatékony közvetítését. A hatékony könyvtárral **Aspose.Slides Pythonhoz**, automatizálhatja a diagramok létrehozását és kezelését közvetlenül a Python szkriptekben. Ez az oktatóanyag végigvezeti Önt egy fürtözött oszlopdiagram létrehozásán, sorozatadatpontok hozzáadásán és tulajdonságok testreszabásán, például `invert_if_negative`.
@@ -168,11 +163,3 @@ V: Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/slid
 - **Ideiglenes engedély:** [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/)
 
 Ezekkel az erőforrásokkal és az oktatóanyagból származó tudással minden készen állsz arra, hogy dinamikus prezentációkat készíts az Aspose.Slides for Python használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer un nœud de SmartArt dans PowerPoint à l'aide de Java
 
 ## Introduction
@@ -72,11 +66,3 @@ Certainement ! Aspose.Slides pour Java offre des fonctionnalités et une robust
 Bien sûr ! Vous pouvez télécharger une version d'essai gratuite d'Aspose.Slides pour Java sur [ici](https://releases.aspose.com/).
 ### Où puis-je obtenir de l'aide pour Aspose.Slides pour Java ?
 Pour toute assistance technique ou question, vous pouvez visiter le [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

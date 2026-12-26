@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vários parágrafos no PowerPoint Java
 
 ## Introdução
@@ -121,11 +115,3 @@ O Aspose.Slides suporta vários formatos do PowerPoint, garantindo compatibilida
 Sim, você pode baixar uma versão de teste gratuita [aqui](https://releases.aspose.com/).
 ### Como posso obter suporte técnico, se necessário?
 Você pode obter suporte da comunidade Aspose.Slides [aqui](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

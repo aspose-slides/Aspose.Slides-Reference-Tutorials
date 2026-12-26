@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में स्मार्टआर्ट में महारत हासिल करें
 ## परिचय
 व्यावसायिक संचार में पावरपॉइंट एक महत्वपूर्ण उपकरण है, जो विचारों को दृश्य रूप से प्रस्तुत करने में सक्षम बनाता है। हालाँकि, आकर्षक स्लाइड तैयार करना समय लेने वाला हो सकता है। **पायथन के लिए Aspose.Slides** स्मार्टआर्ट आकृतियों के साथ आपके स्लाइड निर्माण को स्वचालित और उन्नत करके इस प्रक्रिया को सरल बनाता है।
@@ -181,11 +176,3 @@ A5: निर्माण प्रक्रिया के दौरान अ
 - **मुफ्त परीक्षण**: [निःशुल्क परीक्षण प्राप्त करें](https://releases.aspose.com/slides/python-net/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat Thumbnail Bentuk di Java dengan Aspose.Slides: Panduan Langkah demi Langkah
 
 Membuat representasi visual slide PowerPoint dapat meningkatkan aksesibilitas dan kegunaan presentasi, terutama saat Anda memerlukan gambar mini atau pratinjau. Tutorial ini membahas cara membuat gambar mini tampilan bentuk dalam slide PowerPoint menggunakan pustaka Aspose.Slides for Java yang canggih.
@@ -164,11 +159,3 @@ Siap menerapkan solusi ini dalam proyek Anda? Cobalah hari ini!
 - [Informasi Uji Coba Gratis](https://releases.aspose.com/slides/java/)
 - [Detail Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan Aspose.Slides](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

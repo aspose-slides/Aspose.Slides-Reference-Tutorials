@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση ως προκαθορισμένος τύπος προβολής σε διαφάνειες Java
-
 
 ## Εισαγωγή στην Αποθήκευση ως Προκαθορισμένος Τύπος Προβολής σε Διαφάνειες Java
 
@@ -117,11 +110,3 @@ finally
 ### Πού μπορώ να βρω περισσότερες πληροφορίες και τεκμηρίωση για το Aspose.Slides για Java;
 
 Για ολοκληρωμένη τεκμηρίωση και αναφορές σχετικά με το Aspose.Slides για Java, επισκεφθείτε την ιστοσελίδα τεκμηρίωσης: [Aspose.Slides για τεκμηρίωση Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

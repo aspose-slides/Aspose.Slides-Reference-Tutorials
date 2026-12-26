@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc tạo và tùy chỉnh bài thuyết trình với Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -214,11 +209,3 @@ public class FeatureSavePresentation {
 Bằng cách làm theo hướng dẫn này, bạn đã học cách sử dụng Aspose.Slides for Java để tạo và tùy chỉnh các bài thuyết trình PowerPoint theo chương trình. Cách tiếp cận này không chỉ tiết kiệm thời gian mà còn tăng cường tính nhất quán trên các tài liệu kinh doanh. Khám phá thêm bằng cách tìm hiểu sâu hơn về các tính năng khác của thư viện Aspose.Slides như thêm hoạt ảnh hoặc nhập dữ liệu từ các nguồn bên ngoài.
 
 Để biết thêm tài nguyên, hãy xem [Tài liệu Aspose.Slides cho Java](https://docs.aspose.com/slides/java/) và cân nhắc tham gia diễn đàn cộng đồng của họ để kết nối với những nhà phát triển khác.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

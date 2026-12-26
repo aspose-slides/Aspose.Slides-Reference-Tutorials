@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách Thêm & Xóa Phụ Đề Video Trong PowerPoint Sử Dụng Java Và Aspose.Slides
 
 ## Giới thiệu
@@ -191,11 +186,3 @@ Sẵn sàng nâng cao kỹ năng của bạn hơn nữa? Áp dụng các kỹ th
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://docs.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

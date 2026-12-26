@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 효과적인 데이터 관리를 위한 Aspose.Slides Java에서 CAD 계량 기능 구현
 
 ## 소개
@@ -206,11 +201,3 @@ Aspose.Slides Java의 CAD Metered 기능을 구현하면 애플리케이션 내 
 - **지원하다**: 문의사항은 다음 웹사이트를 방문하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이 가이드를 통해 Aspose.Slides Java의 강력한 기능과 측정 기능을 효과적으로 활용할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

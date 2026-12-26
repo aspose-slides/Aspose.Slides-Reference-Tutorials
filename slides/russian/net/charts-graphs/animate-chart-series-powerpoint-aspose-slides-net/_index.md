@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как анимировать ряд диаграмм в PowerPoint с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -187,11 +182,3 @@ A4: Да, Aspose.Slides допускает обработку на сторон�
 - **Бесплатная пробная версия**: [Попробуйте слайды Aspose](https://releases.aspose.com/slides/net/)
 - **Временная лицензия**: [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум Aspose - Слайды](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

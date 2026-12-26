@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء شكل مستطيل باستخدام تنسيق الخط المخصص في PowerPoint
 
 يوفر Aspose.Slides for .NET إمكانيات فعّالة لإنشاء وتعديل عروض PowerPoint التقديمية برمجيًا. يوضح هذا المثال كيفية إنشاء شكل مستطيل بتنسيق خطوط مخصص، بما في ذلك ضبط نمط الخط وعرضه ونمط الشرطة ولونه. يُنشئ هذا المثال عرضًا تقديميًا جديدًا، ويضيف مستطيلًا إلى الشريحة الأولى، ويطبق تنسيقًا محددًا على كلٍّ من التعبئة والمخطط التفصيلي للشكل، مما ينتج عنه عنصر جذاب بصريًا بتعبئة بيضاء ومخطط تفصيلي أزرق متقطع.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/format-lines" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## تعليمات التثبيت
 
 1. قم بتثبيت Aspose.Slides لـ .NET باستخدام إحدى الطرق التالية:
@@ -51,11 +40,3 @@
 ## روابط التوثيق
 - [توثيق Aspose.Slides لـ .NET](https://docs.aspose.com/slides/net/)
 - [مرجع Aspose.Slides لـ .NET API](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

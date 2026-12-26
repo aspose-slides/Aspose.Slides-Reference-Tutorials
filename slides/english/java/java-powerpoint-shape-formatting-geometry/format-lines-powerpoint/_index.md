@@ -7,12 +7,6 @@ weight: 16
 url: /java/java-powerpoint-shape-formatting-geometry/format-lines-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Format Lines in PowerPoint
 
 ## Introduction
@@ -95,11 +89,3 @@ Yes, Aspose.Slides for Java supports a wide range of shapes, and you can format 
 Yes, you can get a free trial from [here](https://releases.aspose.com/).
 ### Where can I find more detailed documentation?
 Detailed documentation is available on the [documentation page](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

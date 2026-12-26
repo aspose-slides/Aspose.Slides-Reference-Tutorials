@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo biểu đồ chính trong PowerPoint bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -219,11 +214,3 @@ A: Có, biểu đồ được tạo bằng Aspose.Slides tương thích với nh
 
 **H: Tôi có thể tùy chỉnh giao diện biểu đồ của mình như thế nào?**
 A: Khám phá tài liệu Aspose.Slides để biết các tùy chọn tùy chỉnh nâng cao như bảng màu và định dạng nhãn dữ liệu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

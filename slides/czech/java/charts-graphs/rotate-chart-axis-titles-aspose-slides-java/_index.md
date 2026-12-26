@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak otočit názvy os grafu v PowerPointu pomocí Aspose.Slides pro Javu: Podrobný návod
 ## Zavedení
 Máte potíže s orientací názvů os grafů ve vašich prezentacích v PowerPointu? Otáčení názvů os grafů může výrazně zlepšit čitelnost a estetickou přitažlivost vaší prezentace. V tomto tutoriálu se podíváme na to, jak nastavit úhel natočení názvů os grafů pomocí Aspose.Slides pro Javu, což vám nabízí přesnou kontrolu nad vašimi grafy v PowerPointu.
@@ -117,11 +112,3 @@ tomto tutoriálu jsme se zabývali tím, jak otáčet názvy os grafu pomocí As
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 Doufáme, že vám tento průvodce pomůže zvládnout umění otáčení názvů os grafu v PowerPointu pomocí Aspose.Slides pro Javu. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

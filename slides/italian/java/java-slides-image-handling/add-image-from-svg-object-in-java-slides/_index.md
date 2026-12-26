@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi immagine da oggetto SVG in Java Slides
-
 
 ## Introduzione all'aggiunta di immagini da oggetti SVG in Java Slides
 
@@ -128,11 +121,3 @@ Aspose.Slides per Java può gestire un'ampia gamma di immagini SVG. Tuttavia, im
 ### Posso personalizzare l'aspetto dell'immagine SVG, ad esempio colori o stili, dopo averla aggiunta alla diapositiva?
 
 Sì, puoi personalizzare l'aspetto dell'immagine SVG utilizzando l'ampia API di Aspose.Slides per Java. Puoi cambiare i colori, applicare stili e apportare altre modifiche a seconda delle tue esigenze.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

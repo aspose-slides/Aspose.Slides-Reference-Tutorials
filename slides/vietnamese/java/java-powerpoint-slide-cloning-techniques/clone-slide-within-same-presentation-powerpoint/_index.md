@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sao chép Slide trong cùng một bài thuyết trình
 
 ## Giới thiệu
@@ -75,11 +69,3 @@ Có, bạn có thể truy cập bản dùng thử miễn phí của Aspose.Slide
 Tài liệu về Aspose.Slides cho Java có sẵn trên [Trang web Aspose](https://reference.aspose.com/slides/java/).
 ### Làm thế nào tôi có thể mua Aspose.Slides cho Java?
 Bạn có thể mua Aspose.Slides cho Java bằng cách truy cập [trang mua hàng](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

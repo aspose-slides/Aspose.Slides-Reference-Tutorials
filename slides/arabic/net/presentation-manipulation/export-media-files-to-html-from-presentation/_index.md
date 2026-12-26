@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير ملفات الوسائط إلى HTML من العرض التقديمي
-
 
 في هذا البرنامج التعليمي، سنشرح لك عملية تصدير ملفات الوسائط إلى HTML من عرض تقديمي باستخدام Aspose.Slides لـ .NET. Aspose.Slides هي واجهة برمجة تطبيقات فعّالة تتيح لك العمل مع عروض PowerPoint التقديمية برمجيًا. بنهاية هذا الدليل، ستتمكن من تحويل عروضك التقديمية إلى تنسيق HTML بسهولة. هيا بنا نبدأ!
 
@@ -92,11 +85,3 @@ A4: يمكنك العثور على الدعم وطرح الأسئلة على م�
 أ5: يمكنك شراء ترخيص من [هذا الرابط](https://purchase.aspose.com/buy).
 
 بعد أن أكملتَ هذا البرنامج التعليمي، أصبحتَ تمتلك المهارات اللازمة لتصدير ملفات الوسائط إلى HTML من عروض PowerPoint التقديمية باستخدام Aspose.Slides لـ .NET. استمتع بمشاركة عروضك التقديمية الغنية بالوسائط المتعددة عبر الإنترنت!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

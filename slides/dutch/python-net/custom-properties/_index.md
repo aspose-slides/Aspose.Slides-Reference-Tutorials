@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-zelfstudies over aangepaste eigenschappen voor Aspose.Slides in Python
 
 Onze tutorials over aangepaste eigenschappen bieden uitgebreide begeleiding bij het beheren van presentatiemetadata met Aspose.Slides in Python. Deze praktische handleidingen laten zien hoe u standaard- en aangepaste documenteigenschappen kunt toevoegen, bewerken en ophalen, documentvolgsystemen kunt implementeren en metadata kunt integreren met externe systemen. Elke tutorial bevat complete Python-codevoorbeelden voor veelvoorkomende scenario's voor metadatabeheer, waarmee u robuuste applicaties kunt bouwen die essentiële informatie over uw PowerPoint-bestanden gedurende hun hele levenscyclus behouden.
@@ -50,11 +45,3 @@ Leer hoe u PowerPoint-documenteigenschappen kunt beheren en aanpassen met Aspose
 - [Download Aspose.Slides voor Python-net](https://releases.aspose.com/slides/python-net/)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

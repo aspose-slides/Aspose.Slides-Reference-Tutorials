@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So klonen Sie Folien über Abschnitte hinweg mit Aspose.Slides für Python: Eine umfassende Anleitung
 
 ## Einführung
@@ -156,11 +151,3 @@ A5: Es unterstützt mehrere Formate, darunter PPTX, PDF und Bildformate wie PNG 
 - [Kostenlose Testversion und temporäre Lizenz](https://releases.aspose.com/slides/python-net/)
 
 Weitere Hilfe erhalten Sie auf der [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

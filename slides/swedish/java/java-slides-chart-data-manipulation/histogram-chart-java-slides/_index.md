@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Histogramdiagram i Java Slides
-
 
 ## Introduktion till histogramdiagram i Java Slides med Aspose.Slides
 
@@ -120,11 +113,3 @@ Ett histogramdiagram används för att visualisera datafördelningen över ett k
 ### Kan jag anpassa utseendet på histogrammet?
 
 Ja, du kan anpassa diagrammets utseende, inklusive dess färger, etiketter och axlar, med hjälp av Aspose.Slides API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

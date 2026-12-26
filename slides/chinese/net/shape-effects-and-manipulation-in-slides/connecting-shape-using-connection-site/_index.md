@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides for .NET 掌握形状连接
 
 ## 介绍
@@ -86,11 +80,3 @@ Aspose.Slides 允许您使用单个连接器连接两个形状。要连接更多
 是的，您可以下载免费试用版 [这里](https://releases。aspose.com/).
 ### 我可以在哪里获得 Aspose.Slides 的支持？
 访问 [Aspose.Slides论坛](https://forum.aspose.com/c/slides/11) 以获得社区支持和讨论。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

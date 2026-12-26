@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Duplikuj slajd w wyznaczonej sekcji prezentacji
-
 
 świecie dynamicznych prezentacji Aspose.Slides for .NET jest niezawodnym narzędziem dla programistów. Niezależnie od tego, czy tworzysz porywające pokazy slajdów, czy automatyzujesz manipulację slajdami, Aspose.Slides for .NET oferuje solidną platformę do usprawnienia projektów prezentacji. W tym samouczku zagłębimy się w proces duplikowania slajdów w wyznaczonej sekcji prezentacji. Ten przewodnik krok po kroku pomoże Ci zrozumieć wymagania wstępne, zaimportować przestrzenie nazw i opanować proces.
 
@@ -117,11 +110,3 @@ Jeśli potrzebujesz tymczasowej licencji na konkretny projekt, odwiedź [ten lin
 ### 5. Gdzie mogę szukać pomocy i wsparcia dla Aspose.Slides dla .NET?
 
 W przypadku pytań lub problemów możesz odwiedzić stronę [Aspose.Slides dla forum wsparcia .NET](https://forum.aspose.com/). Społeczność i eksperci mogą tam udzielić Ci pomocy w Twoich zapytaniach.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Properti Kustom dan Metadata PowerPoint untuk Aspose.Slides .NET
 
 Tutorial properti kustom kami menunjukkan cara mengelola metadata dokumen menggunakan Aspose.Slides di .NET. Panduan praktis ini menunjukkan cara membaca dan menulis properti dokumen bawaan, membuat kolom metadata kustom, menerapkan sistem kategorisasi, dan memanfaatkan metadata untuk manajemen dokumen. Setiap tutorial menyertakan contoh kode C# yang berfungsi untuk skenario metadata umum, membantu Anda membangun aplikasi yang mempertahankan informasi presentasi yang komprehensif untuk pengaturan dan kemudahan pencarian yang lebih baik.
@@ -59,11 +54,3 @@ Pelajari cara memperbarui properti presentasi PowerPoint seperti penulis dan jud
 - [Unduh Aspose.Slides untuk Net](https://releases.aspose.com/slides/net/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

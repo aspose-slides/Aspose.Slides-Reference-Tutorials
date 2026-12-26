@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak utworzyć i sformatować kształt prostokąta w programie PowerPoint za pomocą Aspose.Slides dla języka Python
 ## Wstęp
 Czy zdarzyło Ci się kiedyś, że musiałeś szybko dodać niestandardowe kształty do prezentacji PowerPoint, ale miałeś problem z brakiem automatyzacji? Jeśli masz dość ręcznego formatowania prostokątów slajd po slajdzie, ten samouczek jest tutaj, aby uratować sytuację. Wykorzystując „Aspose.Slides for Python”, zautomatyzujemy dodawanie i stylizowanie kształtu prostokąta za pomocą zaledwie kilku linijek kodu. Do końca tego przewodnika opanujesz:
@@ -90,11 +85,3 @@ Następnie zastosujemy formatowanie do kształtu prostokąta, łącznie z kolore
    ```python
    pres.save("YOUR_OUTPUT_DIRECTORY/shapes_formatted_rectangle_out.pptx\
    ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

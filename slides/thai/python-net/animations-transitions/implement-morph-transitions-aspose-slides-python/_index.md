@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การนำการเปลี่ยนแปลงแบบ Morph ไปใช้งานในงานนำเสนอ PowerPoint โดยใช้ Aspose.Slides สำหรับ Python
 
 ## การแนะนำ
@@ -166,11 +161,3 @@ A5: บันทึกการนำเสนอเป็นประจำ จ
 - **ฟอรั่มสนับสนุน**- [รองรับสไลด์ Aspose](https://forum.aspose.com/c/slides/11)
 
 ด้วยทรัพยากรเหล่านี้ คุณจะพร้อมอย่างเต็มที่ในการสำรวจความสามารถทั้งหมดของ Aspose.Slides สำหรับ Python และยกระดับการนำเสนอ PowerPoint ของคุณไปสู่อีกระดับ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

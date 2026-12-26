@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách xử lý phông chữ không được hỗ trợ khi lưu bản trình bày dưới dạng PDF với Aspose.Slides .NET
 ## Giới thiệu
 Trong bối cảnh kỹ thuật số ngày nay, các bài thuyết trình đóng vai trò quan trọng trong việc truyền đạt ý tưởng một cách hiệu quả. Tuy nhiên, một thách thức phổ biến nảy sinh khi xuất bản các bài thuyết trình sang định dạng PDF do các kiểu phông chữ không được hỗ trợ. Những vấn đề này có thể dẫn đến sự không nhất quán về định dạng ảnh hưởng đến khả năng đọc nội dung. Hướng dẫn này trình bày cách giải quyết vấn đề này bằng cách sử dụng Aspose.Slides .NET bằng cách sử dụng `PdfOptions.RasterizeUnsupportedFontStyles` thuộc tính, đảm bảo rằng bất kỳ phông chữ nào không được hỗ trợ đều được quét thành ảnh bitmap trong tệp PDF kết quả.
@@ -120,11 +115,3 @@ Sẵn sàng triển khai giải pháp này? Hãy thử nó trong dự án của 
 - **Dùng thử miễn phí**: [Dùng thử phiên bản đánh giá miễn phí](https://releases.aspose.com/slides/net/)
 - **Giấy phép tạm thời**: [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

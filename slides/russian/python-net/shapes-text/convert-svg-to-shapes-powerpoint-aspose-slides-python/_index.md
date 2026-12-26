@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как преобразовать изображения SVG в фигуры в PowerPoint с помощью Aspose.Slides для Python
 
 ## Введение
@@ -188,11 +183,3 @@ A5: Ограничьте использование памяти, обрабат
 - **Бесплатная пробная версия**: Начните с бесплатной пробной версии через [Страница бесплатной пробной версии](https://releases.aspose.com/slides/python-net/).
 - **Временная лицензия**: Подать заявку на большее время через [Страница временной лицензии](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать**: Присоединяйтесь к обсуждениям и получайте помощь на [Форум Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

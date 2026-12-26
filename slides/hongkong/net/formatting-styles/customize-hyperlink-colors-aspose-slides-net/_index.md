@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides .NET：在 PowerPoint 中自訂超連結顏色
 
 ## 介紹
@@ -193,11 +188,3 @@ shape2.TextFrame.Paragraphs[0].Portions[0].PortionFormat.HyperlinkClick = new Hy
 - [支援論壇](https://forum.aspose.com/c/slides/11)
 
 透過遵循這份全面的指南，您現在可以使用 Aspose.Slides for .NET 透過生動的超連結來增強您的 PowerPoint 簡報。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

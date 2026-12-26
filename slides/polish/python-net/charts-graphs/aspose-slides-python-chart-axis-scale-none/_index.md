@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak ustawić skalę osi wykresu na BRAK za pomocą Aspose.Slides Python
 ## Wstęp
 Tworzenie atrakcyjnych wizualnie wykresów często wymaga precyzyjnego dostrojenia skali osi. Ten samouczek pokazuje ustawienie głównej skali jednostki osi poziomej na `NONE` do wykresu przy użyciu Aspose.Slides w Pythonie, idealne do dostosowywania wizualizacji danych w prezentacjach.
@@ -117,11 +112,3 @@ Wdróż to rozwiązanie w projekcie, aby udoskonalić prezentację danych!
 - [Bezpłatna wersja próbna](https://releases.aspose.com/slides/python-net/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir une présentation en PDF avec des diapositives masquées
-
 
 ## Introduction à Aspose.Slides pour .NET
 
@@ -103,11 +96,3 @@ Vous pouvez télécharger la bibliothèque Aspose.Slides pour .NET à partir de 
 ### Existe-t-il une documentation pour Aspose.Slides pour .NET ?
 
 Oui, vous pouvez trouver la documentation et des exemples d'utilisation d'Aspose.Slides pour .NET sur [ici](https://reference.aspose.com/slides/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Nomor Bullet Kustom di PowerPoint Java
 
 ## Perkenalan
@@ -90,11 +84,3 @@ Mengunjungi [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) untuk ba
 Ya, Anda dapat mengunduh uji coba gratis dari [Di Sini](https://releases.aspose.com/).
 ### Di mana saya dapat membeli Aspose.Slides?
 Anda dapat membeli Aspose.Slides dari [Di Sini](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

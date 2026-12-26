@@ -112,10 +112,6 @@ url: /ar/java/charts-graphs/create-powerpoint-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مخطط عمودي مجمع في PowerPoint باستخدام Aspose.Slides for Java
 
 كان إنشاء مخطط عمودي مجمع في ملف PowerPoint يتطلب تعديل XML مرهق أو تثبيت Office كامل. باستخدام **Aspose.Slides for Java** يمكنك إنشاء المخطط برمجياً، تعديل بياناته، وتصدير الصورة في ثوانٍ. يشرح هذا البرنامج التعليمي كيفية بناء عرض تقديمي، إدراج مخطط عمودي مجمع، وقراءة نطاق البيانات الأساسي حتى تتمكن من التحقق منه أو تسجيله لاحقًا. لمزيد من المعلومات، زر [Aspose website](https://releases.aspose.com/slides/java/).
@@ -290,10 +286,3 @@ String result = chart.getChartData().getRange();
 - [إتقان معالجة PowerPoint باستخدام Aspose.Slides Java: دليل شامل لعمليات العروض التقديمية](/slides/java/presentation-operations/aspose-slides-java-manipulate-pptx-presentations/)
 - [إتقان أتمتة شرائح PowerPoint باستخدام Aspose.Slides Java: دليل شامل للمعالجة الدفعية](/slides/java/batch-processing/automate-powerpoint-slides-aspose-slides-java/)
 - [إنشاء مخططات Sunburst في Java باستخدام Aspose.Slides: دليل شامل](/slides/java/charts-graphs/create-sunburst-charts-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-grafieken automatiseren met Aspose.Slides .NET
 
 ## Invoering
@@ -165,11 +160,3 @@ Overweeg voor verdere verkenning extra functies te integreren, zoals het toevoeg
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Verken deze bronnen om je begrip te verdiepen en je gebruik van Aspose.Slides .NET te verbeteren. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

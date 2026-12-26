@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدارة الخطوط المضمنة في Java PowerPoint
 
 ## مقدمة
@@ -112,11 +106,3 @@ Aspose.Slides for Java هي مكتبة فعّالة للعمل مع عروض Pow
 تضمن إدارة الخطوط المضمنة أن تبدو عروضك التقديمية متسقة عبر الأجهزة والمنصات المختلفة، وتساعد في تقليل حجم الملف عن طريق إزالة الخطوط غير الضرورية.
 ### أين يمكنني الحصول على الدعم لـ Aspose.Slides لـ Java؟
 يمكنك الحصول على الدعم من [منتدى دعم Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

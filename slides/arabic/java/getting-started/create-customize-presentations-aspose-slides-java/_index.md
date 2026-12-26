@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء العروض التقديمية وتخصيصها باستخدام Aspose.Slides لـ Java: دليل المبتدئين
 
 ## مقدمة
@@ -207,12 +202,3 @@ A3: يمكنك الحفظ بتنسيقات مختلفة مثل PPTX وPDF وال
 - **التوثيق**: [مرجع Aspose.Slides لـ Java](https://reference.aspose.com/slides/java/)
 - **تحميل**: [أحدث إصدار](https://releases.aspose.com/slides/java/)
 - **معلومات الترخيص**: [الحصول على ترخيص](https://purchase.aspose.com/purchase/slide)  
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

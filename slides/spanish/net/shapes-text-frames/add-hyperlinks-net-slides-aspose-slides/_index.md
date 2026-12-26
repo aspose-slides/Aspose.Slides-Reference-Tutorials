@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo agregar hipervínculos al texto en diapositivas .NET con Aspose.Slides para una mayor interactividad
 
 ## Introducción
@@ -153,11 +148,3 @@ A: Verifique la URL y asegúrese de que tenga el formato correcto. Compruebe la 
 - **Apoyo:** [Únase al foro de Aspose](https://forum.aspose.com/c/slides/11)
 
 Esta guía completa te ayudará a añadir hipervínculos eficazmente, haciendo que tus presentaciones sean más dinámicas y prácticas. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

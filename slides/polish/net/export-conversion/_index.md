@@ -5,11 +5,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samouczki dotyczące eksportu i konwersji programu PowerPoint dla Aspose.Slides .NET
 
 Nasze samouczki eksportu i konwersji zapewniają kompleksowe wskazówki dotyczące przekształcania prezentacji PowerPoint do różnych formatów wyjściowych przy użyciu Aspose.Slides w .NET. Te przewodniki krok po kroku obejmują konwersję do formatów PDF, HTML, SVG, obrazów, wideo i innych typów dokumentów z precyzyjną kontrolą nad ustawieniami wyjściowymi. Każdy samouczek zawiera działające przykłady kodu C# dla typowych scenariuszy konwersji, pomagając w budowaniu elastycznej funkcjonalności eksportu, która zachowuje wierność prezentacji w różnych formatach dystrybucji.
@@ -155,11 +150,3 @@ Dowiedz się, jak konwertować prezentacje programu PowerPoint bogate w emoji na
 - [Pobierz Aspose.Slides dla sieci](https://releases.aspose.com/slides/net/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

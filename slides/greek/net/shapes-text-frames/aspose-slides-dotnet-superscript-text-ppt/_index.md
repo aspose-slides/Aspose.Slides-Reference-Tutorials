@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να προσθέσετε κείμενο εκθέτη στο PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -170,11 +165,3 @@ textFrame.Paragraphs.Add(superPar);
 - **Δωρεάν δοκιμή**: Δοκιμάστε τις λειτουργίες δωρεάν χρησιμοποιώντας την δοκιμαστική έκδοση που είναι διαθέσιμη στο [Κυκλοφορίες](https://releases.aspose.com/slides/net/).
 - **Προσωρινή Άδεια**: Ζητήστε προσωρινή πρόσβαση εάν χρειάζεται στο [Προσωρινή Άδεια Aspose](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη**: Συμμετέχετε σε συζητήσεις και ζητήστε βοήθεια σχετικά με [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

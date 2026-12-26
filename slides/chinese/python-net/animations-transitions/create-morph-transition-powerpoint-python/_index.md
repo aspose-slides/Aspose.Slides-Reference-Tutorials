@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 在 PowerPoint 中创建变形过渡
 ## 介绍
 您是否想在 PowerPoint 演示文稿中添加动态过渡效果？微软推出的“Morph”过渡功能可无缝呈现幻灯片之间的动画变化，非常适合创建引人入胜且专业的演示文稿。本教程将指导您使用强大的 Aspose.Slides 库和 Python 实现此功能。
@@ -82,11 +77,3 @@ presentation.slides[1].slide_show_transition.type = slides.slideshow.TransitionT
     # 将演示文稿保存到指定的输出目录。
 presentation.save("YOUR_OUTPUT_DIRECTORY/transition_SupportOfMorphTransition_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak PowerPoint'i A4 Boyutuna Yeniden Boyutlandırma: Adım Adım Kılavuz
 
 ## giriiş
@@ -183,11 +178,3 @@ Bu kılavuzda, Aspose.Slides for .NET kullanarak bir PowerPoint sunumunu A4 form
 
 5. **Bunu diğer sistemlerle nasıl entegre edebilirim?**
    - Harici servislere bağlanmak için .NET'in birlikte çalışabilirlik özelliklerini veya REST API'lerini kullanın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET でバブルチャートのスケーリングをマスターする
 
 ## 導入
@@ -163,11 +158,3 @@ Aspose.Slides for .NET を使用して、PowerPoint プレゼンテーション�
 - **ライセンスを購入:** [今すぐ購入](https://purchase.aspose.com/buy)
 - **無料トライアルと一時ライセンス:** [始める](https://releases.aspose.com/slides/net/) ＆ [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - **サポートフォーラム:** [Aspose コミュニティ サポート](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

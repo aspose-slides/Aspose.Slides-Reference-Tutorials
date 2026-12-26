@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra PowerPoint-diagramanpassning med Aspose.Slides för Python: Din steg-för-steg-guide
 
 ## Introduktion
@@ -178,11 +173,3 @@ Du har nu en solid grund för att skapa, anpassa och spara PowerPoint-diagram me
    - Använda `pip install aspose.slides` att lägga till den i din miljö.
 2. **Kan jag använda det här biblioteket med andra diagramtyper?**
    - Ja, Aspose.Slides stöder olika diagramtyper; se dokumentationen för mer information.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

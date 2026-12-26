@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Breedte en hoogte ophalen uit grafiekgebied in Java-dia's
-
 
 ## Invoering
 
@@ -117,12 +110,3 @@ Ja, Aspose.Slides voor Java is een krachtige bibliotheek voor het automatiseren 
 ### Hoe kan ik meer te weten komen over Aspose.Slides voor Java?
 
 Uitgebreide documentatie en voorbeelden vindt u op de Aspose.Slides voor Java-documentatiepagina [hier](https://reference.aspose.com/slides/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

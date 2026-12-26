@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak načíst prezentaci pomocí Aspose.Slides pro Javu
 
 ## Zavedení
@@ -150,11 +145,3 @@ Naučili jste se, jak načíst prezentaci pomocí Aspose.Slides pro Javu, což j
 - **Dokumentace:** Komplexní průvodci a reference API na [Dokumentace k Aspose.Slides](https://reference.aspose.com/slides/java/).
 - **Stáhnout:** Získejte přístup k nejnovější verzi Aspose.Slides z [Aspose Releases](https://releases.aspose.com/slides/java/).
 - **Nákup:** Prozkoumejte možnosti nákupu pro komerční využití [zde](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

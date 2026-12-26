@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint Yazı Tiplerinde Ustalaşma: Aspose.Slides .NET ile Paragrafları Değiştirmeye Yönelik Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -171,11 +166,3 @@ A: Belirtilen yazı tiplerinin sisteminizde yüklü olduğundan veya Aspose.Slid
 - **Destek**: [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu eğitimin faydalı olduğunu umuyoruz. Herhangi bir sorunuz varsa veya daha fazla yardıma ihtiyacınız varsa, destek forumu aracılığıyla bize ulaşmaktan çekinmeyin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

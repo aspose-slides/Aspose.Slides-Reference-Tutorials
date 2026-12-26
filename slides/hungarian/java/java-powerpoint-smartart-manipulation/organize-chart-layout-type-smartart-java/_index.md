@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagram elrendezésének rendszerezése Írjon be SmartArt-ba Java használatával
 
 ## Bevezetés
@@ -63,11 +57,3 @@ Igen, a fejlesztők megtekinthetik az Aspose.Slides for Java által biztosított
 Igen, hozzáférhetsz az Aspose.Slides ingyenes próbaverziójához, hogy felfedezhesd a funkcióit, mielőtt meghozod a vásárlási döntésedet.
 ### Hol kérhetek támogatást az Aspose.Slides-szal kapcsolatos kérdésekkel kapcsolatban?
 Az Aspose.Slides-szel kapcsolatos segítségért vagy kérdésekért látogassa meg a támogatási fórumot [itt](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

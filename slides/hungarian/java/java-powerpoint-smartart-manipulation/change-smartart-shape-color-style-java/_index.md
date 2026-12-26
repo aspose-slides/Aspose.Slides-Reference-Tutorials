@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SmartArt alakzat színstílusának módosítása Java használatával
 
 ## Bevezetés
@@ -71,11 +65,3 @@ Természetesen beépítheted ezt a kódot kötegelt feldolgozási szkriptekbe, h
 Igen, az Aspose.Slides a PowerPoint verziók széles skáláját támogatja, így a legtöbb prezentációs fájllal kompatibilis.
 ### Hol kaphatok támogatást az Aspose.Slides-szal kapcsolatos kérdésekkel kapcsolatban?
 Meglátogathatod a [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11) segítségért a közösségtől és az Aspose támogató személyzetétől.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Klona PowerPoint-bilder och huvudlayouter med Aspose.Slides för Java
 
 ## Introduktion
@@ -32,7 +27,6 @@ Innan du börjar, se till att din utvecklingsmiljö är korrekt konfigurerad:
 ### Nödvändiga bibliotek och versioner
 - **Aspose.Slides för Java** version 25.4 eller senare.
   
-
 ### Krav för miljöinstallation
 - Se till att du har antingen Maven eller Gradle konfigurerat, eller var beredd att ladda ner JAR-filen direkt.
 
@@ -180,12 +174,3 @@ Redo att prova att implementera den här lösningen? Börja med att konfigurera 
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Utforska dessa resurser för att fördjupa din förståelse och utöka funktionerna i dina Java-applikationer med Aspose.Slides. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

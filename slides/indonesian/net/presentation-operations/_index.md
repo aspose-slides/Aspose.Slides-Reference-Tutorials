@@ -5,11 +5,6 @@
 "weight": 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Operasi File PowerPoint dengan Aspose.Slides untuk .NET
 
 Tutorial operasi presentasi kami menyediakan panduan komprehensif untuk menangani file PowerPoint secara terprogram dalam .NET. Ikuti panduan langkah demi langkah ini untuk mempelajari cara membuat presentasi baru, membuka file yang sudah ada dari berbagai sumber, menyimpan dalam berbagai format, dan mengonversi antara berbagai jenis presentasi yang populer. Tutorial praktis ini mencakup contoh kode lengkap untuk konversi file, manajemen properti presentasi, dan teknik pengoptimalan untuk membangun aplikasi pemrosesan PowerPoint yang tangguh dalam .NET.
@@ -92,11 +87,3 @@ Pelajari cara menyimpan presentasi PowerPoint dengan aman tanpa hyperlink JavaSc
 - [Unduh Aspose.Slides untuk Net](https://releases.aspose.com/slides/net/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

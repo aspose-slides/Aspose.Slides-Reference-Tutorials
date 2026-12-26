@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将PPT转换为PPTX格式
-
 
 如果您曾经需要使用 .NET 将 PowerPoint 文件从旧版 PPT 格式转换为新版 PPTX 格式，那么您来对地方了。在本分步教程中，我们将使用 Aspose.Slides for .NET API 引导您完成整个过程。借助这个强大的库，您可以轻松完成此类转换。让我们开始吧！
 
@@ -86,13 +79,3 @@ Aspose.Slides for .NET 是一个 .NET 库，允许开发人员以编程方式创
 
 ### 5. 在哪里可以获得有关 Aspose.Slides for .NET 的支持或询问相关问题？
 您可以在以下位置找到问题的答案并寻求支持 [Aspose.Slides 论坛](https://forum。aspose.com/).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -61,11 +61,6 @@ url: /vi/java/animations-transitions/master-aspose-slides-java-slide-creation-an
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm Chủ Việc Tạo Slide và Hoạt Ảnh với Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -212,12 +207,3 @@ A: Một bản dùng thử đầy đủ chức năng có sẵn; giấy phép mua
 - [Tạo PowerPoint Hoạt Ảnh Java – Hoạt ảnh biểu đồ PowerPoint với Aspose.Slides](/slides/java/animations-transitions/animate-powerpoint-charts-aspose-slides-java/)
 - [Tạo Powerpoint Động Java – Hướng dẫn các loại hoạt ảnh Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [Làm Chủ Tạo PowerPoint với Aspose.Slides cho Java: Hướng dẫn từng bước](/slides/java/getting-started/create-powerpoint-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@ weight: 21
 url: "/java/custom-properties-metadata/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint Custom Properties and Metadata Tutorials for Aspose.Slides Java
 
 Our custom properties tutorials demonstrate how to manage document metadata using Aspose.Slides in Java. These practical guides show you how to read and write built-in document properties, create custom metadata fields, implement categorization systems, and leverage metadata for document management. Each tutorial includes working Java code examples for common metadata scenarios, helping you build applications that maintain comprehensive presentation information for better organization and searchability.
@@ -53,11 +48,3 @@ Learn how to efficiently update and read presentation metadata using Aspose.Slid
 - [Download Aspose.Slides for Java](https://releases.aspose.com/slides/java/)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

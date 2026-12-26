@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Biểu đồ đa danh mục trong Java Slides
-
 
 ## Giới thiệu về Biểu đồ đa danh mục trong Java Slides với Aspose.Slides
 
@@ -165,11 +158,3 @@ Có, bạn có thể thêm chuỗi bổ sung vào biểu đồ bằng cách làm
 ### Làm thế nào để thêm tiêu đề vào biểu đồ?
 
 Bạn có thể thêm tiêu đề vào biểu đồ bằng cách sử dụng `ch.getChartTitle().getTextFrame().setText("Chart Title");` phương pháp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

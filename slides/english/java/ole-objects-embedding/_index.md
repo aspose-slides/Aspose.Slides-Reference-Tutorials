@@ -5,11 +5,6 @@ weight: 17
 url: "/java/ole-objects-embedding/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint OLE Objects and Embedding Tutorials for Aspose.Slides Java
 
 Master complex presentation components with our Aspose.Slides tutorials for OLE objects and embedding in Java. These detailed guides demonstrate how to insert, extract, and manipulate embedded objects, manage linked files, and work with compound presentations programmatically. Each tutorial includes working Java code examples that show how to implement rich PowerPoint documents containing embedded content from various sources, enhancing your slides with interactive elements and external application functionality.
@@ -44,11 +39,3 @@ Learn how to customize PowerPoint presentations by setting a custom CLSID with A
 - [Download Aspose.Slides for Java](https://releases.aspose.com/slides/java/)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

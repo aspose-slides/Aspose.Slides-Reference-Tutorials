@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การจัดรูปแบบข้อความและแบบอักษรในงานนำเสนอโดยใช้ Aspose.Slides สำหรับ .NET
 
 ในยุคดิจิทัลทุกวันนี้ การสร้างงานนำเสนอที่ดึงดูดสายตาถือเป็นสิ่งสำคัญ ไม่ว่าจะเป็นการประชุมทางธุรกิจ การบรรยายเชิงวิชาการ หรือโปรเจ็กต์ส่วนตัว การออกแบบงานนำเสนอที่มีประสิทธิภาพมักขึ้นอยู่กับความสามารถในการจัดรูปแบบข้อความภายในรูปทรงต่างๆ เช่น สี่เหลี่ยมผืนผ้าหรือวงกลม บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ **Aspose.Slides สำหรับ .NET** เพื่อยกระดับสไลด์ของคุณด้วยข้อความและรูปแบบอักษรที่กำหนดเอง
@@ -204,11 +199,3 @@ using (Presentation pres = new Presentation())
 - [ซื้อใบอนุญาต](https://purchase.aspose.com/buy)
 - [เวอร์ชันทดลองใช้งานฟรี](https://releases.aspose.com/slides/net/)
 - [ใบสมัครใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

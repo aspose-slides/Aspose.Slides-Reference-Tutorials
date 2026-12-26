@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo extraer datos de gráficos de presentaciones de PowerPoint con Aspose.Slides Java
 
 **Domine la extracción de datos de gráficos directamente desde presentaciones de PowerPoint con Aspose.Slides Java para mejorar el análisis y la generación de informes de datos.**
@@ -203,11 +198,3 @@ A estas alturas, ya deberías tener una sólida comprensión de cómo extraer da
 - [Solicitud de licencia temporal](https://purchase.aspose.com/temporary-license/)
 
 Sumérjase en el mundo de la extracción de datos con Aspose.Slides Java y transforme su forma de interactuar con sus presentaciones de PowerPoint.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

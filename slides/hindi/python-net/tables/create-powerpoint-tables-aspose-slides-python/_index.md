@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides और Python के साथ PowerPoint टेबल बनाएं
 
 PowerPoint प्रस्तुतियों में प्रोग्रामेटिक रूप से तालिकाएँ बनाना आपका समय बचा सकता है और दस्तावेज़ों में एकरूपता सुनिश्चित कर सकता है। चाहे आप रिपोर्ट बना रहे हों, प्रशिक्षण सामग्री बना रहे हों, या स्वचालित प्रस्तुति उपकरण विकसित कर रहे हों, Python के लिए Aspose.Slides का उपयोग करके आपके कोडबेस में तालिका निर्माण के सहज एकीकरण की अनुमति देकर इस प्रक्रिया को सरल बनाया जाता है। यह चरण-दर-चरण मार्गदर्शिका आपको Aspose.Slides और Python का उपयोग करके पहली स्लाइड पर PowerPoint तालिका बनाने के चरणों के माध्यम से ले जाएगी।
@@ -111,11 +106,3 @@ for row in table.rows:
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/tables_create_table_out.ppt\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

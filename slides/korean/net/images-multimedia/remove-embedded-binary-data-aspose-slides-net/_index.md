@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 PPTX 파일에서 내장된 바이너리 데이터를 제거하는 방법 | 단계별 가이드
 ## 소개
 불필요한 내장 바이너리 데이터를 제거하여 PowerPoint 프레젠테이션을 정리하고 싶으신가요? 파일 크기를 최적화하든 배포용 프레젠테이션을 준비하든, 적절한 도구를 사용하면 이 작업을 간소화할 수 있습니다. 이 가이드에서는 .NET 환경에서 PowerPoint 파일을 조작하도록 설계된 강력한 라이브러리인 Aspose.Slides .NET을 사용하여 워크플로를 개선하는 방법을 보여드리겠습니다.
@@ -167,11 +162,3 @@ A: 무료 체험판은 기능이 제한되어 있으며 출력 파일에 워터�
 
 **질문: Aspose.Slides를 다른 시스템이나 플랫폼과 통합하려면 어떻게 해야 하나요?**
 답변: API를 사용하여 웹 서비스, 데이터베이스 또는 클라우드 스토리지 솔루션에 연결하여 자동화된 문서 처리 워크플로를 구축하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

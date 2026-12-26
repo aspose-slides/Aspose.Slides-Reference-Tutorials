@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Create and Format a Rectangle Shape in PowerPoint Using Aspose.Slides for .NET
 ## Introduction
 Creating visually appealing presentations can significantly enhance the impact of your message, whether you're delivering a business pitch or presenting complex data. One way to make your slides stand out is by incorporating custom shapes with precise formatting—like rectangles that catch the eye with their color and border styling.
@@ -136,11 +131,3 @@ Try experimenting with different colors and border styles to see how they can en
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Embark on your journey to automate PowerPoint creation and formatting with Aspose.Slides for .NET today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

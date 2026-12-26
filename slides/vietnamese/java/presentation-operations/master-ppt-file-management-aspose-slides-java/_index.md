@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ quản lý tệp PPT với Aspose.Slides cho Java
 
 Trong thời đại kỹ thuật số ngày nay, các bài thuyết trình đóng vai trò quan trọng đối với cả giao tiếp chuyên nghiệp và học thuật. Quản lý hiệu quả các tệp này là điều cần thiết, đặc biệt là để đảm bảo tính bảo mật và hiệu suất tối ưu. Hãy tham khảo "Aspose.Slides for Java", một công cụ mạnh mẽ cho phép bạn tạo, thao tác và bảo mật các tệp thuyết trình một cách dễ dàng.
@@ -187,11 +182,3 @@ A: Có, bạn có thể tích hợp nó một cách liền mạch với Spring B
 - [Tài liệu Aspose.Slides](https://docs.aspose.com/slides/java/)
 - [Diễn đàn cộng đồng](https://forum.aspose.com/c/slides/)
 - [Tài liệu tham khảo API](https://apireference.aspose.com/slides/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

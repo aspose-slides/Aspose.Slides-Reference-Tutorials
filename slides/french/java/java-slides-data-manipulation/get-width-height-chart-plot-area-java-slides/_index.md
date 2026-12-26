@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenir la largeur et la hauteur de la zone de tracé du graphique dans les diapositives Java
-
 
 ## Introduction
 
@@ -117,12 +110,3 @@ Oui, Aspose.Slides pour Java est une bibliothèque puissante permettant d'automa
 ### Comment puis-je en savoir plus sur Aspose.Slides pour Java ?
 
 Vous trouverez une documentation complète et des exemples sur la page de documentation d'Aspose.Slides pour Java. [ici](https://reference.aspose.com/slides/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment récupérer les dossiers de polices dans Aspose.Slides pour .NET : guide complet
 
 ## Introduction
@@ -155,11 +150,3 @@ Pourquoi ne pas essayer de mettre en œuvre ces solutions dans votre prochain pr
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
 
 En suivant ce guide, vous serez désormais équipé pour gérer efficacement vos répertoires de polices avec Aspose.Slides pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

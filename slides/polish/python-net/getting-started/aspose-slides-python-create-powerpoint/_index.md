@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak utworzyć i zapisać prezentację PowerPoint za pomocą Aspose.Slides dla Pythona
 
 W dzisiejszym dynamicznym środowisku biznesowym szybkie tworzenie profesjonalnych prezentacji jest kluczowe. Niezależnie od tego, czy przygotowujesz prezentację, czy kompilujesz raport, automatyzacja tego procesu oszczędza czas i zapewnia spójność. Ten samouczek przeprowadzi Cię przez proces używania „Aspose.Slides for Python”, aby utworzyć prezentację PowerPoint o kształcie elipsy i zapisać ją bez wysiłku.
@@ -147,11 +142,3 @@ Spróbuj dodać dodatkowe slajdy lub zintegrować ten kod z większymi skryptami
 - [Kup licencję](https://purchase.aspose.com/buy)
 - [Bezpłatna wersja próbna i licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

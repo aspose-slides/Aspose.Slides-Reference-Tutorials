@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando a criação e personalização de apresentações com Aspose.Slides Java
 
 ## Introdução
@@ -203,11 +198,3 @@ Para garantir o desempenho ideal, considere o seguinte:
 - Monitore o uso de memória durante a manipulação da apresentação.
 
 Ao aplicar essas otimizações, você pode aumentar a velocidade e a eficiência em seus aplicativos de apresentação baseados em Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 在 PowerPoint 演示文稿中显示图表标签
 
 ## 介绍
@@ -142,11 +137,3 @@ def display_chart_labels():
 - 免费试用： [下载试用版](https://releases.aspose.com/slides/python-net/)
 - 临时执照： [获得临时许可证](https://purchase.aspose.com/temporary-license/)
 - 支持： [Aspose 论坛](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

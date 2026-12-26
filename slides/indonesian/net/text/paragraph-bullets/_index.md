@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Poin-Poin Khusus dalam Presentasi PowerPoint
 
 Aspose.Slides untuk .NET menyediakan kemampuan yang tangguh untuk membuat dan memanipulasi presentasi PowerPoint secara terprogram. Contoh ini secara khusus berfokus pada penerapan poin-poin khusus dalam bingkai teks, yang menunjukkan cara mengontrol jenis poin, warna, indentasi, dan ukuran. Kode tersebut membuat presentasi dengan bentuk persegi panjang yang berisi dua paragraf - satu dengan poin simbol dan satu lagi dengan gaya poin bernomor.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/paragraph-bullets" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Petunjuk Instalasi
 
 1. Instal Aspose.Slides untuk .NET menggunakan NuGet Package Manager:
@@ -44,11 +33,3 @@ Aspose.Slides untuk .NET menyediakan kemampuan yang tangguh untuk membuat dan me
 
 - [Dokumentasi Aspose.Slides untuk .NET](https://docs.aspose.com/slides/net/)
 - [Referensi API Aspose.Slides untuk .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

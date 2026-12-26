@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Установка языка в фигурах PowerPoint с помощью Aspose.Slides Python
 ## Введение
 Вам надоело вручную настраивать языковые параметры для текста в фигурах PowerPoint? Работаете ли вы над международными презентациями или вам нужна последовательная проверка орфографии на разных языках, автоматизация этого процесса может сэкономить время и повысить точность. Это всеобъемлющее руководство покажет вам, как настроить язык презентации и текст формы с помощью Aspose.Slides Python, мощной библиотеки, которая упрощает управление файлами PowerPoint программным способом.
@@ -137,11 +132,3 @@ A5: Посетите [Документация Aspose](https://reference.aspose.
 - **Покупка и бесплатная пробная версия:** Рассмотрите возможность подписки для полного доступа или начните с бесплатной пробной версии [Покупка Aspose](https://purchase.aspose.com/buy).
 - **Временная лицензия:** Получите временную лицензию через [Временная лицензия Aspose](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать:** Присоединяйтесь к обсуждениям и ищите помощь на [Форум Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

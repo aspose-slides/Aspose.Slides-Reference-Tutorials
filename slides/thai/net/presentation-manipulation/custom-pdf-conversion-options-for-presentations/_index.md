@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตัวเลือกการแปลง PDF แบบกำหนดเองสำหรับการนำเสนอ
-
 
 ในโลกของการจัดการและแก้ไขเอกสาร Aspose.Slides สำหรับ .NET ถือเป็นเครื่องมือที่มีประสิทธิภาพสำหรับการทำงานกับงานนำเสนอ ช่วยให้คุณสามารถแปลงงานนำเสนอเป็นรูปแบบต่างๆ รวมถึง PDF โดยสามารถปรับแต่งได้ในระดับสูง ในบทช่วยสอนแบบทีละขั้นตอนนี้ เราจะมาสำรวจวิธีใช้ Aspose.Slides สำหรับ .NET เพื่อแปลง PDF แบบกำหนดเอง ดังนั้น หยิบอุปกรณ์การเขียนโค้ดของคุณแล้วเริ่มกันเลย!
 
@@ -102,11 +95,3 @@ using (Presentation pres = new Presentation(dataDir + "ConvertToPDF.pptx"))
 หากมีคำถามเกี่ยวกับด้านเทคนิคหรือการใช้งาน คุณสามารถเยี่ยมชมฟอรัมชุมชน Aspose เพื่อรับการสนับสนุน [ที่นี่](https://forum-aspose.com/).
 
 ตอนนี้คุณมีความรู้ในการแปลง PDF แบบกำหนดเองแล้ว ไปปลดล็อกความเป็นไปได้ใหม่ๆ ในการจัดการเอกสารด้วย Aspose.Slides สำหรับ .NET ได้เลย! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

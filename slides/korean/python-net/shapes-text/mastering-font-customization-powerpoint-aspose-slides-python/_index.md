@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint 슬라이드의 글꼴 사용자 지정 마스터하기
 Python용 Aspose.Slides 라이브러리를 사용하여 프레젠테이션의 텍스트 스타일을 손쉽게 개선하는 방법을 알아보세요. 이 종합 가이드는 도형 내의 글꼴 속성을 설정하여 슬라이드를 시각적으로 매력적으로 만드는 방법을 안내합니다.
 
@@ -171,11 +166,3 @@ Aspose.Slides의 기능을 더 자세히 알아보려면 포괄적인 설명서�
 ## 자원
 - [Aspose.Slides 문서](https://reference.aspose.com/slides/python-net/)
 - [Python용 Aspose.Slides 다운로드](https://downloads.aspose.com/slides/python)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

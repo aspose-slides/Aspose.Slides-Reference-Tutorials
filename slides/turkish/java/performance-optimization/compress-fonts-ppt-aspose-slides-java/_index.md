@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Daha Küçük Dosya Boyutları İçin Aspose.Slides Java Kullanarak PowerPoint Yazı Tiplerini Sıkıştırın
 
 ## giriiş
@@ -167,11 +162,3 @@ Bu kılavuzu takip ederek, Aspose.Slides for Java kullanarak PowerPoint sunumlar
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu çözümü kendi sunumlarınızda uygulamaya hazır mısınız? Java için Aspose.Slides'a dalın ve otomatik yazı tipi sıkıştırmanın tüm potansiyelini keşfedin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

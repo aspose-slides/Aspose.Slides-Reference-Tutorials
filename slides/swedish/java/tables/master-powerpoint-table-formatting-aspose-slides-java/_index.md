@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra PowerPoint-tabellformatering med Aspose.Slides Java: En omfattande guide
 
 Utnyttja kraften i Aspose.Slides för Java för att enkelt extrahera och tillämpa effektiva tabellformat i dina PowerPoint-presentationer. Den här guiden ger omfattande instruktioner om hur du hämtar formateringsegenskaper, till exempel fyllningsformat, vilket gör dina presentationer visuellt snygga och professionellt polerade.
@@ -174,11 +169,3 @@ Optimera resursallokering, använd selektiv bearbetning av bilder och utnyttja m
 - **Ladda ner**: [Aspose.Slides för Java-versioner](https://releases.aspose.com/slides/java/)
 - **Köpa**: [Köp Aspose.Slides](https://purchase.aspose.com/buy)
 - **Gratis provperiod**: [Börja med en gratis provperiod](https://downloads.aspose.com/slides/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

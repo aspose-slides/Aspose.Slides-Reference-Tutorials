@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatiser la configuration de l'espacement de la grille PowerPoint avec Aspose.Slides .NET
 
 ## Introduction
@@ -166,11 +161,3 @@ Pour plus de lectures et d’outils :
 - **Forum d'assistance :** Accédez à l’aide et aux solutions de la communauté.
 
 Ce tutoriel vise à simplifier au maximum la configuration de vos présentations PowerPoint. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

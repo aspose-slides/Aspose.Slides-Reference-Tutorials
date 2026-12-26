@@ -5,11 +5,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial sugli oggetti OLE e l'incorporamento di PowerPoint per Aspose.Slides .NET
 
 Padroneggia componenti di presentazione complessi con i nostri tutorial Aspose.Slides per oggetti OLE e incorporamento in .NET. Queste guide dettagliate illustrano come inserire, estrarre e manipolare oggetti incorporati, gestire file collegati e lavorare con presentazioni composte a livello di codice. Ogni tutorial include esempi di codice C# funzionante che mostrano come implementare documenti PowerPoint complessi con contenuti incorporati provenienti da diverse fonti, migliorando le diapositive con elementi interattivi e funzionalità di applicazioni esterne.
@@ -53,11 +48,3 @@ Scopri come estrarre collegamenti ipertestuali sia falsi che reali dalle diaposi
 - [Scarica Aspose.Slides per Net](https://releases.aspose.com/slides/net/)
 - [Supporto gratuito](https://forum.aspose.com/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

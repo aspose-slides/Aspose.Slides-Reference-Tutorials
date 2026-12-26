@@ -13,11 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Enhance Presentations with Aspose.Slides for Python: Mastering Chart Creation and Formatting
 
 In today's data-driven world, effectively communicating complex information often requires the use of visual aids like charts in presentations. If you're a developer looking to automate or enhance your presentation capabilities using Python, leveraging the powerful features of Aspose.Slides can be transformative. This tutorial will guide you through adding and formatting charts with Aspose.Slides for Python.

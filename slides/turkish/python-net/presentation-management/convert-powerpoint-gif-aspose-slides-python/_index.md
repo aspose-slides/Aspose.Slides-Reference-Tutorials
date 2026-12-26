@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python ile PowerPoint'i Animasyonlu GIF'e Dönüştürmeyi Otomatikleştirin
 
 ## giriiş
@@ -139,11 +134,3 @@ Sonraki adımlar arasında Aspose.Slides'ın daha fazla özelliğini keşfetmek 
 - **İndirmek:** [Aspose.Slides Sürümleri](https://releases.aspose.com/slides/python-net/)
 - **Satın Alma ve Lisanslama:** [Aspose.Slides'ı satın al](https://purchase.aspose.com/buy), [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - **Destek:** [Aspose Forumları](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

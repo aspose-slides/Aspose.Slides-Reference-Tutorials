@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So legen Sie eine externe Arbeitsmappe für ein Diagramm in Aspose.Slides .NET fest: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -183,11 +178,3 @@ Ja, durch das regelmäßige erneute Abrufen und Einrichten der externen Arbeitsm
 - **Unterstützung**: [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Mit diesen Ressourcen sind Sie bestens gerüstet, um das volle Potenzial von Aspose.Slides in Ihren .NET-Projekten auszuschöpfen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

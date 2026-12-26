@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ODP konvertálása PPTX-be az Aspose.Slides .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -148,11 +143,3 @@ V5: Igen, az Aspose.Slides képes több fájl egyidejű kezelésére. Az optimá
 - **Támogatási fórum:** [Aspose támogatás](https://forum.aspose.com/c/slides/11)
 
 Reméljük, hogy ez az oktatóanyag hasznos volt. Merülj el a játékban, kísérletezz az Aspose.Slides for .NET-tel, és alakítsd át prezentációkezelési folyamatodat még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

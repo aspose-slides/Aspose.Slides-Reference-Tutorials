@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rotatiehoek instellen in Java-dia's
-
 
 ## Inleiding tot het instellen van de rotatiehoek in Java-dia's
 
@@ -108,11 +101,3 @@ Aspose.Slides voor Java biedt diverse opmaakopties voor grafiektitels, waaronder
 ### Is het mogelijk om de rotatie van tekst in de titel van een grafiekas te animeren?
 
 Ja, u kunt animatie-effecten toevoegen aan tekstelementen, waaronder de titels van diagramassen, met Aspose.Slides voor Java. Raadpleeg de documentatie voor informatie over het toevoegen van animaties aan uw presentaties.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

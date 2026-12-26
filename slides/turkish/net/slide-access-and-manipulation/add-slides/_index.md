@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sunuya Ek Slaytlar Ekle
-
 
 ## Sunuya Ek Slaytlar Eklemeye Giriş
 
@@ -115,11 +108,3 @@ Kesinlikle. Aspose.Slides'ın kapsamlı özelliklerini kullanarak eklenen slaytl
 ### Aspose.Slides for .NET hakkında daha fazla bilgiyi nerede bulabilirim?
 
 Ayrıntılı dokümantasyon ve örnekler için şuraya bakın: [Aspose.Slides for .NET belgeleri](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

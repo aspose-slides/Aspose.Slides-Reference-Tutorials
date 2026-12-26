@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Toegang tot presentatie-eigenschappen
 
 ## Invoering
@@ -72,11 +66,3 @@ Ja, u kunt de functionaliteiten van Aspose.Slides verkennen door gebruik te make
 Voor vragen of hulp kunt u terecht op de [Aspose.Slides forum](https://forum.aspose.com/c/slides/11), waar experts en de gemeenschap direct beschikbaar zijn om te helpen.
 ### Kan ik een tijdelijke licentie voor Aspose.Slides krijgen?
 Ja, tijdelijke licenties zijn beschikbaar voor evaluatie- of testdoeleinden. U kunt een tijdelijke licentie aanschaffen bij de [aankooppagina](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

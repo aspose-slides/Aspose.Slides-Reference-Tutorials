@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Förbättra presentationer: Lägga till matematiska former i bilder med Aspose.Slides för Java
 
 ## Introduktion
@@ -199,11 +194,3 @@ Ja, Aspose.Slides stöder olika format, inklusive PDF- och bildfiler.
 - **Dokumentation:** [Aspose.Slides för Java-dokumentation](https://reference.aspose.com/slides/java/)
 - **Ladda ner:** [Senaste utgåvorna](https://releases.aspose.com/slides/java/)
 - **Köpa:** [Köp Aspose.Slides för Java](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

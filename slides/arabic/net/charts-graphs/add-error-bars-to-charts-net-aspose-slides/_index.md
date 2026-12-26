@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة أشرطة الخطأ إلى مخططات .NET باستخدام Aspose.Slides
 
 ## مقدمة
@@ -155,11 +150,3 @@ presentation.Save(dataDir + "ErrorBars_out.pptx");
 - **تحميل:** احصل على أحدث إصدار من [إصدارات Aspose](https://releases.aspose.com/slides/net/)
 - **الشراء أو التجربة المجانية:** ابدأ بفترة تجريبية مجانية في [شراء Aspose](https://purchase.aspose.com/buy)
 - **يدعم:** هل تحتاج مساعدة؟ تفضل بزيارة [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

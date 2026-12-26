@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te Yorumları Oluştur
 
 ## giriiş
@@ -80,11 +74,3 @@ Evet, PNG'nin yanı sıra Java'nın ImageIO sınıfı tarafından desteklenen di
 Evet, Aspose.Slides'ı kullanarak PowerPoint uygulamasını açmadan resimlere yorum ekleyebilirsiniz.
 ### Yorumları doğrudan PDF belgesine aktarmanın bir yolu var mı?
 Evet, Aspose.Slides, yorumları doğrudan PDF belgelerine işleme işlevi sunarak belge iş akışınıza sorunsuz entegrasyon sağlar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

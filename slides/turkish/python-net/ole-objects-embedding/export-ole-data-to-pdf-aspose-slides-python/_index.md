@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python'da Aspose.Slides Kullanarak OLE Verilerini PDF'e Aktarma: Adım Adım Kılavuz
 
 ## giriiş
@@ -165,11 +160,3 @@ Bunu kendiniz denemeye hazır mısınız? Bu adımları uygulayın ve belge yön
 - **Destek**: Tartışmalara katılın veya yardım isteyin [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Bugün Python'da Aspose.Slides ile OLE verilerini PDF'ye aktarmaya başlayın ve belge yönetimi süreçlerinizi geliştirin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

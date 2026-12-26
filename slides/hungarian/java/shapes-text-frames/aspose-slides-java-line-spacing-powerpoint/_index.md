@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Sorközök elsajátítása PowerPoint prezentációkban az Aspose.Slides Java használatával
 
 ## Bevezetés
@@ -142,11 +137,3 @@ V5: Figyelje a memóriahasználatot, optimalizálja az egyszerre betöltött di�
 - **Letöltés**: Szerezd meg a legújabb könyvtárverziókat innen: [Aspose.Slides kiadások](https://releases.aspose.com/slides/java/).
 - **Vásárlás**További információ a vásárlási lehetőségekről: [Vásárolja meg az Aspose.Slides-t](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió és ideiglenes licenc**: Ideiglenes licenccel tesztelheti a funkciókat a következő címen: [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

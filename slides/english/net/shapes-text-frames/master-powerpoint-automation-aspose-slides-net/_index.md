@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automate PowerPoint Creation with Aspose.Slides .NET
 
 ## Introduction
@@ -179,11 +174,3 @@ Experiment with different shapes and effects or explore additional Aspose.Slides
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Embark on your journey to master PowerPoint automation with Aspose.Slides .NET today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

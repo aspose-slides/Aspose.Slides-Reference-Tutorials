@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าจุดยึดของกรอบข้อความใน PowerPoint ด้วย Java
 
 ## การแนะนำ
@@ -79,11 +73,3 @@ Aspose.Slides สำหรับ Java เป็นไลบรารีอัน
 ใช่ คุณสามารถดาวน์โหลดรุ่นทดลองใช้งานฟรีได้ [ที่นี่](https://releases-aspose.com/).
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Slides สำหรับ Java ได้จากที่ไหน
 คุณสามารถเยี่ยมชมฟอรั่มสนับสนุนได้ [ที่นี่](https://forum.aspose.com/c/slides/11) สำหรับคำถามหรือความช่วยเหลือใดๆ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

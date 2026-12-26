@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Presentationsmanipulation
 
 Inom PowerPoint-bearbetning framstår Aspose.Slides för .NET som ett kraftfullt verktyg för presentationshantering. Denna samling handledningar ger omfattande vägledning om hur du utnyttjar Aspose.Slides funktioner för att manipulera och förbättra presentationer programmatiskt. Från att skapa, modifiera och arrangera bilder till att hantera text, bilder och multimediaelement, erbjuder dessa handledningar en steg-för-steg-resa in i världen av dynamisk presentationsgenerering och anpassning. Oavsett om du automatiserar presentationsuppgifter, genererar rapporter eller bygger interaktiva bildspel, ger dessa handledningar utvecklare kunskapen att använda Aspose.Slides effektivt.
@@ -59,11 +53,3 @@ Lär dig hur du exporterar PowerPoint-presentationer till HTML med CSS-filer med
 Lär dig hur du utför SVG-konvertering för presentationer med Aspose.Slides för .NET. Den här omfattande guiden täcker steg-för-steg-instruktioner, exempel på källkod och olika SVG-konverteringsalternativ.
 ### [Formatera SVG-filer i presentationer](./formatting-svgs-in-presentations/)
 Optimera dina presentationer med fantastiska SVG-filer med Aspose.Slides för .NET. Lär dig steg för steg hur du formaterar SVG-filer för effektfull grafik. Förbättra dina presentationskunskaper idag! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

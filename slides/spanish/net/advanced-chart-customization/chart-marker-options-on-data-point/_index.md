@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uso de las opciones de marcador de gráfico en puntos de datos en Aspose.Slides .NET
-
 
 Al trabajar con presentaciones y visualización de datos, Aspose.Slides para .NET ofrece una amplia gama de potentes funciones para crear, personalizar y manipular gráficos. En este tutorial, exploraremos cómo usar las opciones de marcadores de gráficos en los puntos de datos para mejorar sus presentaciones. Esta guía paso a paso le guiará por el proceso, desde los prerrequisitos y la importación de espacios de nombres hasta el desglose de cada ejemplo en varios pasos.
 
@@ -156,11 +149,3 @@ Puede explorar tutoriales y recursos adicionales en el [Documentación de Aspose
 
 ### ¿Hay una versión de prueba de Aspose.Slides para .NET disponible?
 Sí, puedes probar Aspose.Slides para .NET descargando una versión de prueba gratuita desde [aquí](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

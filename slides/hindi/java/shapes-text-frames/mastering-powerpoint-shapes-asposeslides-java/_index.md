@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides के साथ जावा में पावरपॉइंट आकृतियों में महारत हासिल करना: गतिशील प्रस्तुतियों के लिए आकृतियाँ बनाएँ और कनेक्ट करें
 
 **गतिशील प्रस्तुतियों की शक्ति को अनलॉक करें: जावा के लिए Aspose.Slides के साथ आकार निर्माण और कनेक्शन में महारत हासिल करें**
@@ -184,11 +179,3 @@ presentation.save(outputPath, SaveFormat.Pptx);
 - [मुफ्त परीक्षण](https://releases.aspose.com/slides/java/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

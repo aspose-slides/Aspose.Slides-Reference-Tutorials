@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment ajouter des hyperliens dans PowerPoint avec Aspose.Slides pour Python
 
 Créer des présentations attrayantes et interactives est crucial dans le paysage numérique actuel, que vous soyez professionnel ou enseignant. L'ajout d'hyperliens améliore considérablement l'interactivité. Avec Aspose.Slides pour Python, l'intégration d'hyperliens dans vos diapositives PowerPoint est simple. Ce tutoriel vous guidera dans l'ajout d'hyperliens à du texte dans PowerPoint avec Aspose.Slides : Python.

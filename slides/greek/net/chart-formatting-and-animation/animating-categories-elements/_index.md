@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ισχυρές κινήσεις γραφημάτων με το Aspose.Slides για .NET
-
 
 Στον κόσμο των παρουσιάσεων, οι κινούμενες εικόνες μπορούν να ζωντανέψουν το περιεχόμενό σας, ειδικά όταν πρόκειται για γραφήματα. Το Aspose.Slides για .NET προσφέρει μια σειρά από ισχυρές λειτουργίες που σας επιτρέπουν να δημιουργήσετε εκπληκτικές κινούμενες εικόνες για τα γραφήματά σας. Σε αυτόν τον οδηγό βήμα προς βήμα, θα σας καθοδηγήσουμε στη διαδικασία δημιουργίας κίνησης στοιχείων κατηγορίας σε ένα γράφημα χρησιμοποιώντας το Aspose.Slides για .NET.
 
@@ -131,12 +124,3 @@ presentation.Save(dataDir + "AnimatingCategoriesElements_out.pptx", SaveFormat.P
 
 ### 5. Υπάρχει κάποιο φόρουμ κοινότητας για την υποστήριξη του Aspose.Slides για .NET;
 Ναι, μπορείτε να βρείτε ένα υποστηρικτικό φόρουμ κοινότητας για το Aspose.Slides για .NET [εδώ](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

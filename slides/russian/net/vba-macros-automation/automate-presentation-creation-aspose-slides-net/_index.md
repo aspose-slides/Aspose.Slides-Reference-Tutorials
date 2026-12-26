@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Автоматизируйте создание презентаций PowerPoint с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -191,11 +186,3 @@ static void FillPlanFact(Presentation pres, DataRow row, DataTable planFactTable
    - Библиотека, позволяющая разработчикам работать с презентациями PowerPoint программным способом без необходимости установки Microsoft Office.
 2. **Как получить лицензию на Aspose.Slides?**
    - Посещать [купить aspose.com](https://purchase.aspose.com/buy) чтобы получить дополнительную информацию о приобретении или запросе пробной лицензии.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

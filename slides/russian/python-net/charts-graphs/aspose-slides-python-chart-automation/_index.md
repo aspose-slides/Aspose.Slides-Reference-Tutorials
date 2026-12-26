@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Автоматизация создания диаграмм с помощью Aspose.Slides на Python: полное руководство
 
 ## Как создать и проверить макет диаграммы с помощью Aspose.Slides для Python
@@ -157,11 +152,3 @@
 - **Поддерживать**: [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Начните изучать Aspose.Slides для Python уже сегодня и выведите свои навыки создания презентаций на новый уровень!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

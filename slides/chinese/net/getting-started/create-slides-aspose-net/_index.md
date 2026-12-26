@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 创建和配置幻灯片
 
 ## 介绍
@@ -209,11 +204,3 @@ Aspose.Slides for .NET 可用于各种场景，例如：
 - [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 
 如果您还有其他问题或遇到具体挑战，欢迎随时访问 Aspose 论坛。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

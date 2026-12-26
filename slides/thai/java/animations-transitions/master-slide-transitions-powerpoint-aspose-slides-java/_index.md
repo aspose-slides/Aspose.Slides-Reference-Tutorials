@@ -76,10 +76,6 @@ url: /th/java/animations-transitions/master-slide-transitions-powerpoint-aspose-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก PowerPoint พร้อมการเปลี่ยนสไลด์โดยใช้ Aspose.Slides for Java
 ## คู่มือขั้นตอนโดยละเอียด
 
@@ -264,10 +260,3 @@ A: Ensure the slide index exists (e.g., avoid accessing index 2 when only two 
 - [วิธีตั้งค่าการเปลี่ยนสไลด์ใน PowerPoint ด้วย Aspose.Slides for Java](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
 - [aspose slides maven - การทำแอนิเมชันสไลด์ขั้นสูงใน Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [ไลบรารี java powerpoint: การเปลี่ยนสไลด์ด้วย Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PowerPoint 中建立縮放框
 
 ## 介紹
@@ -121,11 +115,3 @@ Aspose.Slides for Java 是一個強大的 API，用於以程式設計方式建�
 絕對地！您可以透過讀取圖像檔案並將其新增至簡報中，將自訂圖像新增至縮放框架。
 ### 在哪裡可以找到更多範例和文件？
 您可以在 [Aspose.Slides for Java 文件頁面](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

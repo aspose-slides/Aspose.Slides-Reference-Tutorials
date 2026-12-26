@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Activez la lecture seule de PowerPoint avec Aspose.Slides Java : sécurisez facilement vos présentations
 
 ## Introduction
@@ -153,11 +148,3 @@ Prêt à l'essayer ? Mettez cette solution en œuvre lors de votre prochaine pr
 - **Essai gratuit :** [Essayez Aspose.Slides gratuitement](https://releases.aspose.com/slides/java/)
 - **Licence temporaire :** [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien:** [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

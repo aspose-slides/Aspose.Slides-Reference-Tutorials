@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hyperlink-Manipulation in Aspose.Slides
-
 
 Hyperlinks sind essenzielle Elemente in Präsentationen, da sie eine bequeme Möglichkeit bieten, zwischen Folien zu navigieren oder auf externe Ressourcen zuzugreifen. Aspose.Slides für .NET bietet leistungsstarke Funktionen zum Hinzufügen und Entfernen von Hyperlinks in Ihren Präsentationsfolien. In diesem Tutorial führen wir Sie durch die Hyperlink-Manipulation mit Aspose.Slides für .NET. Wir behandeln das Hinzufügen und Entfernen von Hyperlinks zu einer Folie. Los geht’s!
 
@@ -129,11 +122,3 @@ Ausführliche Dokumentation und Community-Support finden Sie unter [Aspose.Slide
 
 ### Wie kann ich eine temporäre Lizenz für Aspose.Slides erhalten?
 Wenn Sie eine temporäre Lizenz für Aspose.Slides benötigen, können Sie eine erhalten [Hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

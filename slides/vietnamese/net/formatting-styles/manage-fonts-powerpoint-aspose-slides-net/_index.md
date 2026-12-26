@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách quản lý phông chữ trong PowerPoint bằng Aspose.Slides cho .NET
 ## Hướng dẫn định dạng & kiểu dáng
 
@@ -157,11 +152,3 @@ Sẵn sàng thực hiện bước tiếp theo? Triển khai các kỹ thuật n�
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Bây giờ bạn đã có đầy đủ các công cụ và kiến thức, hãy bắt đầu triển khai Aspose.Slides vào các ứng dụng .NET của bạn để hợp lý hóa việc quản lý phông chữ trong các bài thuyết trình PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

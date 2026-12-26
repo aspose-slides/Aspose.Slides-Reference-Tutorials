@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как выделить текст в PowerPoint с помощью Aspose.Slides для .NET: пошаговое руководство
 
 ## Введение
@@ -139,11 +134,3 @@ A: Пройдитесь по формам каждого слайда и при�
 - **Бесплатная пробная версия**: Попробуйте функции, загрузив их с сайта [сайт релизов](https://releases.aspose.com/slides/net/).
 - **Временная лицензия**: Получите временную лицензию [здесь](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать**: Присоединяйтесь к обсуждениям [Форумы Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

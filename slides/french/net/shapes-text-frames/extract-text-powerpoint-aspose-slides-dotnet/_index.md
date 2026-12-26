@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment extraire du texte brut d'une présentation PowerPoint avec Aspose.Slides .NET – Guide complet
 
 ### Introduction
@@ -150,11 +145,3 @@ Essayez d’implémenter cette solution dans vos projets dès aujourd’hui !
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
 
 Ce guide complet devrait vous aider à intégrer facilement l'extraction de texte à vos applications .NET grâce à Aspose.Slides. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

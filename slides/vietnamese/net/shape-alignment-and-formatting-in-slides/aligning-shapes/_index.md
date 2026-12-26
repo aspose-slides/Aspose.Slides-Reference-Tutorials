@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm chủ căn chỉnh hình dạng với Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -90,11 +84,3 @@ Chắc chắn rồi! Aspose.Slides cung cấp các phương pháp phân bổ hì
 Aspose.Slides for .NET chủ yếu được thiết kế cho các ứng dụng Windows, nhưng Aspose cũng cung cấp các thư viện cho Java và các nền tảng khác.
 ### Tôi có thể nhận được sự hỗ trợ hoặc trợ giúp thêm bằng cách nào?
 Ghé thăm [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11) để cộng đồng hỗ trợ và thảo luận.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

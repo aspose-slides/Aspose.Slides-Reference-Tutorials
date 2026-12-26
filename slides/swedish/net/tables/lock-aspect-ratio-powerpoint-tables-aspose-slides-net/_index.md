@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Lås bildförhållande i PowerPoint-tabeller med Aspose.Slides för .NET: En omfattande guide
 ## Introduktion
 I dagens dynamiska presentationsvärld är det avgörande att ha en konsekvent design för att leverera professionellt utseende på bilder. En vanlig utmaning som utvecklare möter när de arbetar med PowerPoint i C# är att justera tabellformer samtidigt som de behåller deras bildförhållande. Den här guiden visar hur man låser eller låser upp bildförhållandet för en tabellform i en PowerPoint-presentation med Aspose.Slides .NET, vilket säkerställer att dina tabeller ser perfekta ut varje gång.
@@ -108,11 +103,3 @@ A5: Optimera genom att endast bearbeta nödvändiga element och säkerställa ef
 - **Tillfällig licens**: [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum**: [Aspose-stöd](https://forum.aspose.com/c/slides/11)
 Ge dig ut på din resa mot att skapa professionella presentationer med Aspose.Slides och utforska alla dess kraftfulla funktioner!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

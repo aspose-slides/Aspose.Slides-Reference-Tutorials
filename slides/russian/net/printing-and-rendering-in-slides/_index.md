@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Печать и отображение в слайдах
-
 
 ## Введение:
 
@@ -49,11 +42,3 @@
 Узнайте, как печатать определенные слайды из презентаций PowerPoint с помощью Aspose.Slides для .NET. Наше пошаговое руководство охватывает установку, настройку и обработку исключений, предоставляя простой способ автоматизации задач PowerPoint.
 ### [Поддержка цифровых подписей в Aspose.Slides](./digital-signature-support/)
 Повысьте безопасность презентаций с помощью цифровых подписей с помощью Aspose.Slides для .NET. Изучите пошаговое добавление и проверку подписей в PowerPoint.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

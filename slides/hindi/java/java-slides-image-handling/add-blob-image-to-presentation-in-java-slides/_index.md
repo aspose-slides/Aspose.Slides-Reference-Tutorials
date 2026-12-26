@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में प्रेजेंटेशन में ब्लॉब इमेज जोड़ें
-
 
 ## जावा स्लाइड्स में प्रेजेंटेशन में ब्लॉब इमेज जोड़ने का परिचय
 
@@ -141,11 +134,3 @@ Aspose.Slides for Java को वेबसाइट से लाइब्रे
 ### क्या Aspose.Slides उन्नत पावरपॉइंट स्वचालन कार्यों के लिए उपयुक्त है?
 
 बिल्कुल! Aspose.Slides PowerPoint स्वचालन के लिए उन्नत क्षमताएँ प्रदान करता है, जिसमें स्लाइड निर्माण, संशोधन और डेटा निष्कर्षण शामिल है। यह आपके PowerPoint-संबंधित कार्यों को सुव्यवस्थित करने के लिए एक शक्तिशाली उपकरण है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

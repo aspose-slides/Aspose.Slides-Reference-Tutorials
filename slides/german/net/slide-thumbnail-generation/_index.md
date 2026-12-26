@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen von Folienminiaturen
-
 
 ## Einführung:
 
@@ -45,11 +38,3 @@ Erfahren Sie, wie Sie mit Aspose.Slides für .NET Miniaturbilder aus PowerPoint-
 Generieren Sie Miniaturansichten von Folien mit Notizen mit Aspose.Slides für .NET. Erfahren Sie Schritt für Schritt, wie Sie Notizen extrahieren, Miniaturansichten erstellen und Ihre PowerPoint-Bearbeitung verbessern. 
 ### [Miniaturansicht mit benutzerdefinierten Abmessungen generieren](./generate-thumbnail-with-custom-dimensions/)
 Erfahren Sie, wie Sie mit Aspose.Slides für .NET individuell dimensionierte Miniaturansichten in Folien erstellen. Schritt-für-Schritt-Anleitung mit Quellcode. Werten Sie Ihre Präsentationen mit ansprechenden Grafiken auf. 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

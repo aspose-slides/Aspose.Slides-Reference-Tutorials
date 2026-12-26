@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके पावरपॉइंट टेबल में पंक्ति या कॉलम हटाएं
 
 ## परिचय
@@ -82,11 +76,3 @@ Aspose.Slides पावरपॉइंट प्रस्तुतियों �
 हां, Aspose.Slides को इसकी मजबूत सुविधाओं और प्रदर्शन के कारण PowerPoint कार्यों को स्वचालित करने के लिए एंटरप्राइज़ वातावरण में व्यापक रूप से उपयोग किया जाता है।
 ### क्या मैं खरीदने से पहले Aspose.Slides आज़मा सकता हूँ?
 हां, आप Aspose.Slides का निःशुल्क परीक्षण डाउनलोड कर सकते हैं [यहाँ](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να προσθέσετε και να αφαιρέσετε λεζάντες βίντεο στο PowerPoint χρησιμοποιώντας Java και Aspose.Slides
 
 ## Εισαγωγή
@@ -191,11 +186,3 @@ try {
 
 ## Πόροι
 - [Τεκμηρίωση Aspose.Slides](https://docs.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

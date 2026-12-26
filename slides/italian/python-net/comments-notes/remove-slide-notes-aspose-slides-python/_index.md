@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Rimuovere in modo efficiente le note delle diapositive da PowerPoint utilizzando Aspose.Slides Python
 
 ## Introduzione
@@ -140,11 +135,3 @@ Come passaggi successivi, esplora altre funzionalità di Aspose.Slides o integra
 - **Forum di supporto:** [Comunità di supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Ci auguriamo che questo tutorial ti sia stato utile per illustrarti come utilizzare Aspose.Slides con Python per le tue presentazioni. Inizia subito a implementarlo ed esplora le vaste potenzialità di questa potente libreria!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

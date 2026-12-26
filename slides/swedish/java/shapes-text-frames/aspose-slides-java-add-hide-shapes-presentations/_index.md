@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Slides Java: Lägga till och dölja former i presentationer
 
 Vill du förbättra dina PowerPoint-presentationer genom att lägga till dynamiska former eller kontrollera deras synlighet programmatiskt? Den här handledningen guidar dig genom användningen av Aspose.Slides för Java, ett robust bibliotek utformat för att enkelt skapa och manipulera PowerPoint-filer. Oavsett om du automatiserar skapandet av bilder eller skräddarsyr innehållssynlighet, kan dessa färdigheter avsevärt effektivisera ditt arbetsflöde.
@@ -189,11 +184,3 @@ Försök att implementera dessa tekniker i dina projekt idag!
 - **Stöd**: [Aspose-forum](https://forum.aspose.com/c/slides/11)
 
 Ge dig ut på din resa mot att bemästra Aspose.Slides för Java idag och förändra hur du hanterar presentationsinnehåll!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

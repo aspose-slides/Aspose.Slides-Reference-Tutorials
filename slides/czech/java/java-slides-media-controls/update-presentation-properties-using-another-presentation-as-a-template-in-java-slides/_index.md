@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktualizace vlastností prezentace pomocí jiné prezentace jako šablony v aplikaci Java Slides
-
 
 ## Úvod do aktualizace vlastností prezentace pomocí jiné prezentace jako šablony v aplikaci Java Slides
 
@@ -130,11 +123,3 @@ Ano, kód si můžete upravit tak, aby aktualizoval konkrétní vlastnosti na z�
 ### Existuje nějaké omezení ohledně typu prezentací, které lze aktualizovat?
 
 Ne, vlastnosti prezentací v různých formátech, včetně PPTX, ODP a PPT, můžete aktualizovat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

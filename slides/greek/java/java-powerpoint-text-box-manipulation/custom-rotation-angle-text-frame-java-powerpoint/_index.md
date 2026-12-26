@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσαρμοσμένη γωνία περιστροφής για πλαίσιο κειμένου σε Java PowerPoint
 
 ## Εισαγωγή
@@ -72,11 +66,3 @@ presentation.save(dataDir + "textframe-rotation_out.pptx", SaveFormat.Pptx);
 Ναι, το Aspose.Slides έχει σχεδιαστεί για να χειρίζεται απαιτήσεις εταιρικού επιπέδου για τη δημιουργία και τη διαχείριση παρουσιάσεων PowerPoint.
 ### Πώς μπορώ να λάβω υποστήριξη για το Aspose.Slides για Java;
 Για τεχνική υποστήριξη και αλληλεπίδραση με την κοινότητα, επισκεφθείτε τη διεύθυνση [Φόρουμ Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides의 슬라이드 전환 효과
 
 # Aspose.Slides의 슬라이드 전환 효과
@@ -126,11 +120,3 @@ presentation.Save("SampleTransition_out.pptx", SaveFormat.Pptx);
 
 ### Aspose.Slides for .NET에 대한 무료 평가판이 있나요?
    네, 다음 링크에서 무료 평가판을 다운로드하여 Aspose.Slides for .NET을 사용해 보세요. [무료 체험](https://releases.aspose.com/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

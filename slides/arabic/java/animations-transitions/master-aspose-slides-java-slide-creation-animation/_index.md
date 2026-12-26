@@ -61,11 +61,6 @@ url: /ar/java/animations-transitions/master-aspose-slides-java-slide-creation-an
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إنشاء الشرائح والرسوم المتحركة باستخدام Aspose.Slides للـ Java
 
 ## مقدمة
@@ -213,12 +208,3 @@ presentation.save(dataDir, SaveFormat.Pptx);
 - [إنشاء PowerPoint متحرك Java – تحريك مخططات PowerPoint باستخدام Aspose.Slides](/slides/java/animations-transitions/animate-powerpoint-charts-aspose-slides-java/)
 - [إنشاء PowerPoint ديناميكي Java – دليل أنواع الرسوم المتحركة في Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [إتقان إنشاء PowerPoint باستخدام Aspose.Slides للـ Java: دليل خطوة بخطوة](/slides/java/getting-started/create-powerpoint-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

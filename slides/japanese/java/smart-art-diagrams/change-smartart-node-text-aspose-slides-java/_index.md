@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用して SmartArt ノード内のテキストを変更する方法
 
 PowerPointプレゼンテーションのSmartArtグラフィックの特定のノード内のテキストを簡単に変更する方法を学びましょう。 **Aspose.Slides for Java**。
@@ -173,11 +168,3 @@ Aspose.Slides for Javaを使用してSmartArtノード内のテキストを変�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for Java のパワーを活用して、PowerPoint 自動化スキルを新たなレベルに引き上げましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

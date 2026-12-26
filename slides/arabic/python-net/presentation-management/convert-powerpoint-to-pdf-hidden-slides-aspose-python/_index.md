@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحويل عروض PowerPoint إلى PDF بما في ذلك الشرائح المخفية باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -128,11 +123,3 @@ presentation.save(f"{target_directory}/convert_to_pdf_hidden_slides_out.pdf", \
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
 
 باستخدام Aspose.Slides لبايثون، ستتمكن من التعامل مع مهام معالجة العروض التقديمية المعقدة بسهولة. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

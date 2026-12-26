@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst roteren in PowerPoint met Java
 
 ## Invoering
@@ -83,11 +77,3 @@ U kunt een gratis proefversie van Aspose.Slides downloaden van [hier](https://re
 Voor gedetailleerde documentatie, bezoek [Aspose.Slides voor Java-documentatie](https://reference.aspose.com/slides/java/)U kunt ook ondersteuning krijgen van de community op [Aspose.Slides Forum](https://forum.aspose.com/c/slides/11).
 ### Hoe verkrijg ik een tijdelijke licentie voor Aspose.Slides?
 U kunt een tijdelijke vergunning verkrijgen bij [hier](https://purchase.aspose.com/temporary-license/) om Aspose.Slides zonder beperkingen te evalueren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

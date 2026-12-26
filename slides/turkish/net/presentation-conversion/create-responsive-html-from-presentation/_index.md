@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sunumdan Duyarlı HTML Oluşturun
-
 
 Aspose.Slides for .NET kullanarak bir sunumdan duyarlı HTML oluşturmak, PowerPoint sunumlarını web dostu formatlara dönüştürmek isteyen geliştiriciler için değerli bir beceridir. Bu eğitimde, sağlanan kaynak kodunu kullanarak sizi adım adım süreçte yönlendireceğiz.
 
@@ -88,11 +81,3 @@ Geçici lisanslama seçenekleri için şu adresi ziyaret edin: [bu bağlantı](h
 Destek ve tartışmalar için Aspose topluluk forumuna katılabilirsiniz [Burada](https://forum.aspose.com/).
 
 Artık sunumları duyarlı HTML'ye dönüştürme bilgisine sahip olduğunuza göre, devam edin ve içeriğinizi daha geniş bir kitleye erişilebilir hale getirin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

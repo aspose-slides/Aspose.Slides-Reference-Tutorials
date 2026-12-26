@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memasukkan Audio ke Slide PowerPoint Menggunakan Aspose.Slides .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -176,11 +171,3 @@ Untuk meningkatkan keterampilan Anda, bereksperimenlah dengan elemen multimedia 
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
 
 Dengan mengikuti panduan lengkap ini, Anda kini siap memanfaatkan Aspose.Slides for .NET dalam proyek Anda dan membuat presentasi PowerPoint yang imersif. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

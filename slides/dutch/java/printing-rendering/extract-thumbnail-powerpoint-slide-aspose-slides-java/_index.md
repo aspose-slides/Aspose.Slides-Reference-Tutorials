@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een PowerPoint-diaminiatuur extraheren met behulp van Java en Aspose.Slides
 
 ## Invoering
@@ -168,11 +163,3 @@ A4: Aspose.Slides werkt voornamelijk met dia-indelingen zoals PPTX. Voor PDF's k
 
 **V5: Wat als ik een `MemoryLeakException` bij het verwerken van grote bestanden?**
 A5: Zorg ervoor dat u alle bronnen op de juiste manier afvoert en overweeg om de heap-grootte die aan uw JVM is toegewezen, te vergroten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

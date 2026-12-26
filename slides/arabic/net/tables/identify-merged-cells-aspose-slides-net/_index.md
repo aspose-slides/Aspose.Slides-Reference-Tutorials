@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحديد الخلايا المدمجة في جداول PowerPoint باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -168,11 +163,3 @@ for (int i = 0; i < table.Rows.Count; i++)
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
 
 باتباع هذا الدليل، أصبحتَ الآن جاهزًا للتعامل مع الخلايا المدمجة في جداول PowerPoint بثقة. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

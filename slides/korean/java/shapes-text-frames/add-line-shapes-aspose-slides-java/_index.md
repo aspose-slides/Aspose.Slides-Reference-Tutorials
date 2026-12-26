@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java를 사용하여 PowerPoint 슬라이드에 선 모양을 추가하는 방법
 
 강력한 Aspose.Slides for Java 라이브러리를 사용하여 선 모양을 추가하여 PowerPoint 프레젠테이션을 더욱 멋지게 만드는 단계별 가이드에 오신 것을 환영합니다. 프레젠테이션을 자동화하든, 프로그래밍 방식으로 슬라이드를 사용자 지정하든, 슬라이드 요소 조작을 마스터하는 것은 매우 중요합니다. 이 튜토리얼에서는 PowerPoint 슬라이드에 간단한 선 모양을 쉽게 추가하는 방법을 보여드리겠습니다.
@@ -179,11 +174,3 @@ public class DirectoryManagement {
 - **무료 체험**: [무료 체험판으로 시작하세요](https://releases.aspose.com/slides/java/)
 - **임시 면허**: [임시 면허를 받으세요](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼**: [Aspose 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

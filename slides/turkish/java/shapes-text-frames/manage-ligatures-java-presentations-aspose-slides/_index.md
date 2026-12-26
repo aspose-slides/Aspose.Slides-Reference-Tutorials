@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides ile Java Sunumlarındaki Bağları Yönetin
 
 Java sunumlarında bağları yönetmeye ilişkin kapsamlı kılavuzumuza hoş geldiniz. **Aspose. Slaytlar**. İster deneyimli bir geliştirici olun ister yeni başlıyor olun, bu eğitim size ligature ayarlarıyla sunumları başlatma ve özelleştirme konusunda yol gösterecektir. Bu özellikleri gelişmiş sunum çıktıları için nasıl kullanacağınızı keşfedin.
@@ -178,12 +173,3 @@ Bu kılavuzu takip ederek, Aspose.Slides kullanarak Java sunumlarındaki bağlar
 - **Destek Forumu:** [Aspose Topluluk Desteği](https://forum.aspose.com/c/slides/11)
 
 Artık sunumlarınızdaki bağları yönetmede ustalaştığınıza göre, neden bu becerilerinizi test etmiyorsunuz? Aspose.Slides'ın sunduğu daha fazla şeyi keşfedin ve sunum oyununuzu bir üst seviyeye taşıyın!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

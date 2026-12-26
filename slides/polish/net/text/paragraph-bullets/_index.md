@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie niestandardowych punktów wypunktowanych w prezentacjach programu PowerPoint
 
 Aspose.Slides for .NET zapewnia solidne możliwości tworzenia i manipulowania prezentacjami PowerPoint programowo. Ten przykład koncentruje się konkretnie na implementacji niestandardowych punktów wypunktowania w ramkach tekstowych, pokazując, jak kontrolować typ wypunktowania, kolor, wcięcie i rozmiar. Kod tworzy prezentację o kształcie prostokąta zawierającą dwa akapity — jeden z symbolem wypunktowania i drugi ze stylem wypunktowania numerowanego.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/paragraph-bullets" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrukcje instalacji
 
 1. Zainstaluj Aspose.Slides dla .NET przy użyciu Menedżera pakietów NuGet:
@@ -44,11 +33,3 @@ Aspose.Slides for .NET zapewnia solidne możliwości tworzenia i manipulowania p
 
 - [Dokumentacja Aspose.Slides dla .NET](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides dla .NET API Reference](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

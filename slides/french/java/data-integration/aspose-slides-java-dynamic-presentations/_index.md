@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser Aspose.Slides Java : création de présentations PowerPoint dynamiques
 
 ## Introduction
@@ -217,11 +212,3 @@ N'hésitez pas à essayer d'implémenter ces solutions dans vos projets et voyez
 
 **Q : Comment gérer efficacement les grandes présentations ?**
 A : Utilisez des techniques de gestion de la mémoire et optimisez le contenu des diapositives pour améliorer les performances.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

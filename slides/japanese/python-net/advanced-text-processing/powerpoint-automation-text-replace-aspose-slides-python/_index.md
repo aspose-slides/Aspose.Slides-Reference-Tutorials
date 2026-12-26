@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint のテキスト置換を自動化: Aspose.Slides for Python で検索と置換を行う
 
 ## 導入
@@ -170,11 +165,3 @@ Aspose.Slides for Pythonを使って、PowerPointのテキスト置換とスタ�
 - **無料トライアル:** [Aspose 無料トライアル](https://releases.aspose.com/slides/python-net/)
 - **一時ライセンス:** [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 - **サポートフォーラム:** [Aspose サポートコミュニティ](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

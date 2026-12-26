@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod HTML prezentace s vloženými obrázky
-
 
 dnešním digitálním světě je potřeba převodu prezentací PowerPoint do formátu HTML stále důležitější. Ať už jde o sdílení obsahu online nebo vytváření webových prezentací, schopnost převést soubory PowerPoint do formátu HTML může být cenným přínosem. Aspose.Slides for .NET je výkonná knihovna, která vám umožňuje bezproblémově provádět takové převody. V tomto podrobném návodu vás provedeme procesem převodu prezentace HTML s vloženými obrázky pomocí Aspose.Slides for .NET.
 
@@ -123,11 +116,3 @@ Aspose.Slides pro .NET podporuje konverzi prezentací s různými prvky, včetn�
 
 ### Do jakých dalších formátů mohu převést prezentace v PowerPointu pomocí Aspose.Slides pro .NET?
 Aspose.Slides pro .NET podporuje převod do různých formátů, včetně PDF, obrázků a dalších. Úplný seznam podporovaných formátů naleznete v dokumentaci.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

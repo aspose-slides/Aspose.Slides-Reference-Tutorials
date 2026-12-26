@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java: Tabellenzellenformatierung in PowerPoint meistern
 
 ## So legen Sie die Schrifthöhe, Textausrichtung und vertikale Typisierung von Tabellenzellen mit Aspose.Slides für Java fest
@@ -213,11 +208,3 @@ Bereit, diese Techniken in die Praxis umzusetzen? Beginnen Sie damit, sie bei Ih
 
 1. **Wie ändere ich die Schriftgröße für den gesamten Text in einer Tabellenzelle?**
    - Verwenden `PortionFormat.setFontHeight()` um die gewünschte Schrifthöhe für alle Zellen festzulegen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

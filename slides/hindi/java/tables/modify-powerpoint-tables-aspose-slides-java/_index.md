@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Slides का उपयोग करके पावरपॉइंट टेबल्स को कुशलतापूर्वक संशोधित कैसे करें
 
 ## परिचय
@@ -180,11 +175,3 @@ Presentation presentation = new Presentation("YOUR_DOCUMENT_DIRECTORY/UpdateExis
 - **मुफ्त परीक्षण:** यहां से डाउनलोड करके निःशुल्क परीक्षण शुरू करें [एस्पोज रिलीज](https://releases.aspose.com/slides/java/).
 - **अस्थायी लाइसेंस:** सुविधाओं तक पूर्ण पहुँच के लिए अस्थायी लाइसेंस प्राप्त करें [अस्थायी लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/).
 - **सहायता:** दौरा करना [Aspose फ़ोरम](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

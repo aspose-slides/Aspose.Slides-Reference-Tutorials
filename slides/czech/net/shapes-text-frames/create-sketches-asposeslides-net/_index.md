@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytváření načrtnutých tvarů v .NET pomocí Aspose.Slides: Podrobný návod
 
 ## Zavedení
@@ -195,11 +190,3 @@ Jste připraveni začít vytvářet jedinečné načrtnuté tvary? Zkuste toto �
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
 
 Využitím těchto zdrojů si můžete dále zlepšit své dovednosti a prozkoumat plný potenciál Aspose.Slides pro .NET. Přeji vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

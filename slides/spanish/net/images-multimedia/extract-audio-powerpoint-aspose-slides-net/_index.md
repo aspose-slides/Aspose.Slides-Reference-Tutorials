@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo extraer audio de una diapositiva de PowerPoint usando Aspose.Slides para .NET
 ## Introducción
 ¿Estás buscando gestionar de manera eficiente **extraer audio** ¿Desde la línea de tiempo de tus diapositivas de PowerPoint? Ya sea para reutilizar contenido multimedia o integrar presentaciones en otras aplicaciones, extraer audio puede ser increíblemente útil. Este tutorial te guía en el uso de... **Aspose.Slides para .NET** para lograr esta tarea.
@@ -128,11 +123,3 @@ A: El [Foro de Aspose](https://forum.aspose.com/c/slides/11) Es un gran recurso 
 - **Prueba gratuita**:Comience con una prueba gratuita disponible en [Prueba gratuita de Aspose](https://releases.aspose.com/slides/net/).
 - **Licencia temporal**:Solicitarlo a [Licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/).
 - **Apoyo**:Para obtener más ayuda, visite el sitio [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

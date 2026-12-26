@@ -70,10 +70,6 @@ url: /es/java/animations-transitions/aspose-slides-java-enhance-presentations/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo dibujar un marco alrededor del texto y crear tablas en PowerPoint con Aspose.Slides para Java
 
 ## Introducción
@@ -318,10 +314,3 @@ R: La API transmite datos y libera recursos cuando se llama a `pres.dispose()`, 
 - [Aspose.Slides para Java: Dominio de la manipulación de tablas y texto PPTX en presentaciones de PowerPoint](/slides/java/tables/aspose-slides-java-pptx-table-text-manipulation-guide/)
 - [Cómo crear marcos de texto dinámicos en PowerPoint usando Aspose.Slides para Java](/slides/java/shapes-text-frames/dynamic-text-frames-powerpoint-aspose-slides-java/)
 - [Agregar columnas en el marco de texto usando Aspose.Slides para Java](/slides/java/java-powerpoint-text-box-manipulation/add-columns-in-text-frame/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sao chép Slide từ Bản trình bày khác sang Vị trí đã chỉ định
-
 
 ## Giới thiệu về Sao chép Slide từ Bài thuyết trình khác nhau đến Vị trí đã Chỉ định
 
@@ -145,11 +138,3 @@ Hoàn toàn có thể sửa đổi nội dung, định dạng và thuộc tính 
 ### Tôi có thể tìm thêm thông tin về Aspose.Slides cho .NET ở đâu?
 
 Bạn có thể tham khảo [tài liệu](https://reference.aspose.com/slides/net/) để biết thông tin chi tiết, ví dụ và tài liệu tham khảo API liên quan đến Aspose.Slides cho .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

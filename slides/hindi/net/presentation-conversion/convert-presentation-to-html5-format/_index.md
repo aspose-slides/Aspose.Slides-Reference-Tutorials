@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # प्रस्तुति को HTML5 प्रारूप में बदलें
 
 ## .NET के लिए Aspose.Slides का उपयोग करके प्रस्तुति को HTML5 प्रारूप में बदलें
@@ -89,11 +83,3 @@ namespace PresentationToHTML5Converter
 ### क्या Aspose.Slides का कोई परीक्षण संस्करण उपलब्ध है?
 
 हां, आप .NET के लिए Aspose.Slides का निःशुल्क परीक्षण संस्करण प्राप्त कर सकते हैं [डाउनलोड पृष्ठ](https://releases.aspose.com/slides/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

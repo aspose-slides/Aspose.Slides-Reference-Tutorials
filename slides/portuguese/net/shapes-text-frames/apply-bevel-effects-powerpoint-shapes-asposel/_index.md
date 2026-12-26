@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aprimore suas apresentações do PowerPoint com Aspose.Slides .NET: aplicando efeitos de chanfro a formas
 
 ## Introdução
@@ -185,12 +180,3 @@ Neste tutorial, exploramos como aplicar efeitos de chanfro a formas no PowerPoin
 - **Teste gratuito:** Comece com um teste gratuito em [Ensaios Aspose](https://releases.aspose.com/slides/net/).
 - **Licença temporária:** Obtenha uma licença temporária de [Página de Licença Temporária](https://purchase.aspose.com/temporary-license/).
 - **Fórum de suporte:** Visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11) para assistência.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

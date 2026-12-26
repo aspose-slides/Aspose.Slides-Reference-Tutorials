@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creación de una miniatura para una nota secundaria SmartArt en Aspose.Slides
 
 ## Introducción
@@ -70,11 +64,3 @@ R: Sí, puede obtener una licencia temporal de [aquí](https://purchase.aspose.c
 A: Visita el [Foro de Aspose.Slides](https://forum.aspose.com/c/slides/11) interactuar con la comunidad, hacer preguntas y encontrar soluciones.
 ### P: ¿Puedo comprar Aspose.Slides para .NET?
 A: ¡Claro! Explora las opciones de compra. [aquí](https://purchase.aspose.com/buy) para desbloquear todo el potencial de Aspose.Slides en sus proyectos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

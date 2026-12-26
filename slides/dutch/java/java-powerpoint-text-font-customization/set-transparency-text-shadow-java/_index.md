@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Transparantie van tekst in schaduw instellen met Java
 
 ## Invoering
@@ -78,11 +72,3 @@ Ja, u kunt een gratis proefversie verkrijgen via [hier](https://releases.aspose.
 De documentatie voor Aspose.Slides voor Java is te vinden [hier](https://reference.aspose.com/slides/java/).
 ### Hoe kan ik ondersteuning krijgen voor Aspose.Slides voor Java?
 Bezoek het Aspose.Slides-forum voor ondersteuning en interactie met de community. [hier](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

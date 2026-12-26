@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mendapatkan Posisi Aktual Label Data Grafik di Java Slides
-
 
 ## Pengantar untuk Mendapatkan Posisi Aktual Label Data Grafik di Java Slides
 
@@ -165,11 +158,3 @@ Anda dapat menyimpan presentasi yang dihasilkan menggunakan `save` metode. Berik
 ```java
 pres.save(dataDir + "GetActualPositionOFChartDatalabel.pptx", SaveFormat.Pptx);
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

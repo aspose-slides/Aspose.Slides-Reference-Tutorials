@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ الخصائص في شرائح Java
-
 
 ## مقدمة لحفظ الخصائص في شرائح Java
 
@@ -178,11 +171,3 @@ finally {
 ### كيف يمكنني معرفة المزيد عن Aspose.Slides لـ Java وميزاته؟
 
 يمكنك استكشاف وثائق Aspose.Slides لـ Java على [هنا](https://docs.aspose.com/slides/java/) للحصول على معلومات مفصلة، ودروس تعليمية، وأمثلة حول استخدام المكتبة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

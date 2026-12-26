@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvářejte nové prezentace programově
-
 
 Pokud chcete programově vytvářet prezentace v .NET, Aspose.Slides pro .NET je výkonný nástroj, který vám s tímto úkolem pomůže efektivně. Tento podrobný návod vás provede procesem vytváření nových prezentací pomocí poskytnutého zdrojového kódu.
 
@@ -95,11 +88,3 @@ Nyní můžete začít začleňovat tento kód do svých .NET projektů a genero
 
 4. ### Mohu si před zakoupením vyzkoušet Aspose.Slides pro .NET?
    Ano, můžete si stáhnout bezplatnou zkušební verzi Aspose.Slides pro .NET. [zde](https://releases.aspose.com/)Zkušební verze má omezení, proto si nezapomeňte ověřit, zda splňuje vaše požadavky.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

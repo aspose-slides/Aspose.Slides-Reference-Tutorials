@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la manipulation de tableaux dans PowerPoint avec Aspose.Slides pour Java
 
 ## Introduction
@@ -249,11 +244,3 @@ Maîtriser la manipulation de tableaux dans PowerPoint peut être bénéfique po
 - **Présentations d'analyse de données**:Affichez efficacement des ensembles de données complexes.
 
 En automatisant ces tâches, vous gagnez du temps et garantissez la cohérence de vos présentations.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

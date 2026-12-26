@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định dạng khung văn bản hiệu quả trong Java PowerPoint
 
 ## Giới thiệu
@@ -80,11 +74,3 @@ Trên thực tế, Aspose.Slides for Java hỗ trợ xuất bản trình bày sa
 Có, bạn có thể áp dụng hoạt ảnh vào khung văn bản và các thành phần khác trong bản trình bày PowerPoint của mình bằng Aspose.Slides for Java.
 ### Có hỗ trợ kỹ thuật cho Aspose.Slides cho Java không?
 Có, hỗ trợ kỹ thuật cho Aspose.Slides dành cho Java có sẵn thông qua [diễn đàn](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

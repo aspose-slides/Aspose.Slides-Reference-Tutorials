@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gradiëntachtergronden in PowerPoint-dia's beheersen met Aspose.Slides voor Python
 
 ## Invoering
@@ -218,11 +213,3 @@ Veelvoorkomende problemen zijn onder andere onjuiste instellingen voor het vulty
 - **Gratis proefperiode:** [Aspose gratis proefperiode](https://releases.aspose.com/slides/python-net/)
 - **Tijdelijke licentie:** [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum:** [Aspose-ondersteuning](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

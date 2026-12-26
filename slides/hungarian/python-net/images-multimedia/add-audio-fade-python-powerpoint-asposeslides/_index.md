@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint prezentációk fejlesztése: Hangfelvétel hozzáadása be- és kikapcsoláshoz az Aspose.Slides Pythonhoz használatával
 
 ## Bevezetés
@@ -208,11 +203,3 @@ V5: Használja az Aspose.Slides-t olyan könyvtárak mellett, mint a PyDub vagy 
 - **Letöltés:** [Szerezd meg az Aspose.Slides-t](https://releases.aspose.com/slides/python-net/)
 - **Vásárlás:** [Licenc vásárlása](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió:** [Kezdje itt](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

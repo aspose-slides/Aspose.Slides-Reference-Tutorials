@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar och fyller former med bilder i Aspose.Slides för .NET
 
 ## Introduktion
@@ -174,11 +169,3 @@ A5: Kontrollera att alla sökvägar är giltiga, att kataloger finns och att du 
 - **Gratis provperiod:** [Kom igång](https://releases.aspose.com/slides/net/)
 - **Tillfällig licens:** [Hämta här](https://purchase.aspose.com/temporary-license/)
 - **Stöd:** [Aspose-forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

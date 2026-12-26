@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET에서 차트에 대한 외부 통합 문서를 설정하는 방법: 단계별 가이드
 
 ## 소개
@@ -183,11 +178,3 @@ Aspose.Slides 프레젠테이션에 외부 데이터 소스를 통합하는 실�
 - **지원하다**: [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이러한 리소스를 활용하면 .NET 프로젝트에서 Aspose.Slides의 잠재력을 최대한 활용할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 克隆 PowerPoint 幻灯片和主布局
 
 ## 介绍
@@ -32,7 +27,6 @@
 ### 所需的库和版本
 - **Aspose.Slides for Java** 版本 25.4 或更高版本。
   
-
 ### 环境设置要求
 - 确保您已配置 Maven 或 Gradle，或者准备直接下载 JAR。
 
@@ -180,12 +174,3 @@ destPres.save(dataDir + "YOUR_OUTPUT_DIRECTORY/CloneToAnotherPresentationWithMas
 - [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 
 探索这些资源，加深您对 Aspose.Slides 的理解，并扩展 Java 应用程序的功能。祝您编程愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

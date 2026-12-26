@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení průhlednosti textu ve stínu pomocí Javy
 
 ## Zavedení
@@ -78,11 +72,3 @@ Ano, můžete získat bezplatnou zkušební verzi od [zde](https://releases.aspo
 Dokumentaci k Aspose.Slides pro Javu naleznete [zde](https://reference.aspose.com/slides/java/).
 ### Jak mohu získat podporu pro Aspose.Slides pro Javu?
 Pro podporu a interakci s komunitou navštivte fórum Aspose.Slides. [zde](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

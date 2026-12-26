@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχείριση κεφαλίδας και υποσέλιδου σε διαφάνειες
-
 
 # Δημιουργία δυναμικών κεφαλίδων και υποσέλιδων στο Aspose.Slides για .NET
 
@@ -139,11 +132,3 @@ A4: Μπορούν να ληφθούν προσωρινές άδειες [εδώ
 
 ### Ε5: Υπάρχει κάποια κοινότητα ή φόρουμ υποστήριξης για το Aspose.Slides για .NET;
 A5: Ναι, μπορείτε να επισκεφθείτε το φόρουμ υποστήριξης του Aspose.Slides για .NET [εδώ](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

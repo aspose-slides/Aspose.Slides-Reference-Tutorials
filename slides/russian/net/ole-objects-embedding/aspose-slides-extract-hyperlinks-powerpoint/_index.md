@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение извлечения гиперссылок в PowerPoint с использованием Aspose.Slides для .NET
 
 Откройте для себя методы бесшовного извлечения как отображаемых (поддельных) URL-адресов, так и реальных гиперссылок, встроенных в слайды PowerPoint, с помощью Aspose.Slides для .NET. Это руководство — ваше окончательное руководство по освоению извлечения гиперссылок, улучшению автоматизации документов и повышению точности данных.
@@ -169,11 +164,3 @@ string realHyperlink = portion.PortionFormat.AsIHyperlinkContainer.HyperlinkClic
 - [Форум поддержки](https://forum.aspose.com/c/slides/11)
 
 В этом руководстве представлен структурированный подход к освоению извлечения гиперссылок из файлов PowerPoint с помощью Aspose.Slides для .NET, что позволяет эффективно решать сложные задачи автоматизации документооборота.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

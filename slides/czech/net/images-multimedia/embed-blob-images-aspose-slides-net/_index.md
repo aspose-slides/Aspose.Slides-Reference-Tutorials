@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vkládání obrázků Blob do PowerPointu pomocí Aspose.Slides .NET
 
 ## Zavedení
@@ -179,11 +174,3 @@ Zkuste toto řešení implementovat ve svém dalším projektu a na vlastní ků
 - **Dokumentace**: [Dokumentace k Aspose.Slides .NET](https://reference.aspose.com/slides/net/)
 - **Stáhnout**: [Aspose.Slides pro verze .NET](https://releases.aspose.com/slides/net/)
 - **Nákup**: [Koupit Aspose.Slides](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

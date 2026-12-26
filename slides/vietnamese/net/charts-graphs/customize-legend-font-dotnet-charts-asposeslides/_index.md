@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tùy chỉnh phông chữ chú giải trong biểu đồ .NET bằng Aspose.Slides
 
 ## Giới thiệu
@@ -177,11 +172,3 @@ Chắc chắn rồi! Thư viện cũng tích hợp liền mạch vào các ứng
 - **Diễn đàn hỗ trợ**: [Hỗ trợ cộng đồng Aspose](https://forum.aspose.com/c/slides/11)
 
 Hãy bắt đầu hành trình tạo ra những bài thuyết trình hấp dẫn hơn bằng cách tùy chỉnh chú thích biểu đồ ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

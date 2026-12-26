@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.Slides pro Javu: Vytvářejte úžasná gradientní pozadí v PowerPointových slidech
 
 ## Zavedení
@@ -176,11 +171,3 @@ Návštěva [Dokumentace k Aspose.Slides](https://reference.aspose.com/slides/ja
 - **Dočasná licence:** https://purchase.aspose.com/temporary-license/
 
 Doufáme, že vám tento tutoriál pomůže vytvářet poutavější a profesionálnější prezentace. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

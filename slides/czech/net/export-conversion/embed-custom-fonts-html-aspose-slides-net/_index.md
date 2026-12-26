@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vložit vlastní písma do HTML pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -119,11 +114,3 @@ A5: Aspose.Slides aktuálně vkládá písma pro celou prezentaci. Vlastní ovl�
 - **Bezplatná zkušební verze**Začněte s bezplatnou zkušební verzí dostupnou na [Stránka s vydáními Aspose](https://releases.aspose.com/slides/net/).
 - **Dočasná licence**Získejte dočasnou licenci pro rozšířené hodnocení na adrese [Licencování Aspose](https://purchase.aspose.com/temporary-license/).
 - **Podpora**Zapojte se do diskusí a vyhledejte pomoc v [Fórum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

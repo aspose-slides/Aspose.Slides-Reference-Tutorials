@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint opslaan met wachtwoord
 
 ## Invoering
@@ -75,11 +69,3 @@ Ja, met Aspose.Slides kunt u aparte wachtwoorden instellen voor bewerkings- en w
 Ja, u kunt een gratis proefversie downloaden van Aspose [website](https://releases.aspose.com/).
 ### Hoe kan ik technische ondersteuning krijgen voor Aspose.Slides?
 Bezoek het Aspose.Slides-forum voor technische ondersteuning van de community en de ondersteunende medewerkers van Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

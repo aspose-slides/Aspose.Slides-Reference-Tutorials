@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides Java 載入、操作和儲存 PowerPoint 簡報
 
 在當今的數位世界中，創建動態簡報對於商業專業人士、教育工作者和內容創作者來說都至關重要。如果沒有合適的工具，以程式設計方式編輯 PowerPoint 檔案可能會很困難。本綜合指南將向您展示如何使用 Aspose.Slides Java 無縫載入、操作和儲存 PowerPoint 簡報。
@@ -171,11 +166,3 @@ Aspose.Slides Java 可用於各種實際場景：
 - [免費試用](https://releases.aspose.com/slides/java/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

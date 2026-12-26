@@ -7,14 +7,7 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Klonen von Formen in Präsentationsfolien mit Aspose.Slides
-
 
 ## Einführung
 
@@ -105,11 +98,3 @@ Geklonte Formen behalten die Interaktionen und Hyperlinks der Quellform bei. Sie
 ## Abschluss
 
 Das Klonen von Formen in Präsentationsfolien mit Aspose.Slides eröffnet Content-Erstellern und Entwicklern gleichermaßen kreative Möglichkeiten. Dieser Leitfaden führt Sie durch den Prozess, von der Installation bis zur erweiterten Anpassung, und bietet Ihnen die Tools, die Sie benötigen, um Ihre Präsentationen hervorzuheben. Mit Aspose.Slides optimieren Sie Ihren Workflow und erwecken Ihre Präsentationsvisionen mühelos zum Leben.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

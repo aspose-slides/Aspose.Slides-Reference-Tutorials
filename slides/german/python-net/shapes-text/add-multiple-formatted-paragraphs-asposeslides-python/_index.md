@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So fügen Sie mit Aspose.Slides für Python mehrere Absätze in PowerPoint hinzu und formatieren sie
 
 Dynamische und optisch ansprechende PowerPoint-Präsentationen lassen sich durch das programmgesteuerte Hinzufügen und Formatieren von Text deutlich verbessern. Dieses Tutorial führt Sie durch die Verwendung von Aspose.Slides für Python, um Ihren Folien mehrere Absätze mit individueller Formatierung hinzuzufügen und so die Präsentationserstellung oder Anwendungsintegration zu optimieren.
@@ -177,11 +172,3 @@ A5: Verwenden Sie Ressourcenverwaltungstechniken wie das Entsorgen von Objekten,
 ## Ressourcen
 - **Dokumentation**: [Aspose.Slides Dokumentation](https://docs.aspose.com/slides/python/)
 - **GitHub-Beispiele**: Erkunden Sie Codebeispiele im GitHub-Repository von Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

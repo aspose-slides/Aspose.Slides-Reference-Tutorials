@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างแผนภูมิฮิสโทแกรมใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Python
 
 ## การแนะนำ
@@ -177,11 +172,3 @@ def create_histogram_chart():
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
 
 บทช่วยสอนนี้ให้แนวทางที่มีโครงสร้างในการสร้างแผนภูมิฮิสโทแกรมใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Python ซึ่งจะทำให้คุณมีเครื่องมือต่างๆ ที่จำเป็นสำหรับการสร้างงานนำเสนอที่ใช้ข้อมูลเป็นหลักซึ่งน่าดึงดูดใจ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

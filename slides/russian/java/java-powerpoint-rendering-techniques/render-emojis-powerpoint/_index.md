@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Визуализация эмодзи в PowerPoint
 
 ## Введение
@@ -60,11 +54,3 @@ Aspose.Slides для Java поддерживает отображение шир
 Да, Aspose.Slides для Java совместим со всеми версиями PowerPoint, обеспечивая бесперебойную визуализацию эмодзи на разных платформах.
 ### Существует ли пробная версия Aspose.Slides для Java?
 Да, вы можете загрузить бесплатную пробную версию Aspose.Slides для Java с сайта [веб-сайт](https://releases.aspose.com/) чтобы изучить его особенности перед покупкой.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

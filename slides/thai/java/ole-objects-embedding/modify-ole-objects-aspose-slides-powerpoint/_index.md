@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการแก้ไขวัตถุ OLE ใน PowerPoint โดยใช้ Aspose.Slides และ Java
 
 ## การแนะนำ
@@ -176,11 +171,3 @@ try {
    - ตรวจสอบว่าสตรีมทั้งหมดถูกปิดอย่างถูกต้องและข้อมูลถูกเขียนลงในอ็อบเจ็กต์ OLE อย่างถูกต้อง
 4. **มีข้อจำกัดเกี่ยวกับขนาดไฟล์ที่ฉันสามารถแก้ไขได้โดยใช้วิธีนี้หรือไม่?**
    - แม้ว่าจะไม่มีข้อจำกัดที่เข้มงวด แต่โปรดตรวจสอบให้แน่ใจว่าระบบของคุณมีหน่วยความจำเพียงพอสำหรับการดำเนินการไฟล์ขนาดใหญ่
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

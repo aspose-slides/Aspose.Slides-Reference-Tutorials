@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak utworzyć i dodać wykres kołowy do prezentacji przy użyciu Aspose.Slides dla .NET
 ## Wstęp
 Tworzenie atrakcyjnych prezentacji często obejmuje więcej niż tylko tekst; elementy wizualne, takie jak wykresy, mogą znacznie zwiększyć wpływ opowiadania historii danych. Jeśli chcesz programowo dodać dynamiczne wykresy kołowe do prezentacji PowerPoint, **Aspose.Slides dla .NET** jest potężnym narzędziem, które sprawia, że to zadanie jest płynne i wydajne. Ten samouczek przeprowadzi Cię przez dodawanie wykresu kołowego do slajdu prezentacji i konfigurowanie go z zewnętrznymi źródłami danych.
@@ -130,11 +125,3 @@ Możesz dowiedzieć się więcej, dostosowując style wykresów, dodając więce
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
 Zacznij już dziś integrować Aspose.Slides ze swoimi projektami, aby udoskonalić i zautomatyzować prezentacje PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

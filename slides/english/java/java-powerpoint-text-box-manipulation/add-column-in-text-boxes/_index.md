@@ -7,12 +7,6 @@ weight: 10
 url: /java/java-powerpoint-text-box-manipulation/add-column-in-text-boxes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Column in Text Boxes with Aspose.Slides for Java
 
 ## Introduction
@@ -90,11 +84,3 @@ You can obtain a temporary license [here](https://purchase.aspose.com/temporary-
 No, Aspose.Slides does not require Microsoft Office to be installed on the machine.
 ### Where can I find more documentation about Aspose.Slides for Java?
 Detailed documentation is available [here](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

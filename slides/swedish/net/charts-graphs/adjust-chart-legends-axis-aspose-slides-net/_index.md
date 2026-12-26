@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man justerar diagramförklaringar och axelvärden med Aspose.Slides .NET
 
 Vill du förbättra dina PowerPoint-presentationers visuella attraktionskraft genom att justera diagramförklaringar och axelvärden? Oavsett om du är en utvecklare som strävar efter att skapa dynamiska rapporter eller någon som har till uppgift att förbättra presentationers estetik, kan det vara omvälvande att bemästra dessa funktioner i Aspose.Slides för .NET. Den här handledningen guidar dig genom att använda Aspose.Slides .NET för att justera teckenstorleken för förklaringar och konfigurera min- och maxvärden för vertikala axlar i dina diagram.
@@ -173,11 +168,3 @@ Redo att ta dina presentationsfärdigheter till nästa nivå? Försök att imple
 - [Gratis provperiod](https://releases.aspose.com/slides/net/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

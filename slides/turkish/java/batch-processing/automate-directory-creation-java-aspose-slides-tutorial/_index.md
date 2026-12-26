@@ -60,11 +60,6 @@ url: /tr/java/batch-processing/automate-directory-creation-java-aspose-slides-tu
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java'da Aspose.Slides Kullanarak Dizin Oluşturmayı Otomatikleştirme: Tam Kılavuz
 
 ## Giriş
@@ -250,11 +245,3 @@ C: API referansları, kod örnekleri ve en iyi uygulama kılavuzları için [Asp
 - [Java: Aspose.Slides Kullanarak Dizin Oluşturma ve Dikdörtgen Şekil Ekleme | Kapsamlı Kılavuz](/slides/java/shapes-text-frames/java-create-directory-add-rectangle-aspose-slides/)
 - [Aspose.Slides for Java ile PowerPoint Sunumlarını Otomatikleştirme: Toplu İşleme İçin Kapsamlı Kılavuz](/slides/java/batch-processing/automate-powerpoint-aspose-slides-java/)
 - [Aspose.Slides for Java ile PowerPoint Görevlerini Otomatikleştirme: PPTX Dosyaları için Toplu İşleme Kapsamlı Kılavuzu](/slides/java/batch-processing/aspose-slides-java-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

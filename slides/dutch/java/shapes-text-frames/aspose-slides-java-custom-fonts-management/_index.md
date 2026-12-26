@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beheersing van aangepaste lettertypen met Aspose.Slides Java
 
 ## Invoering
@@ -157,11 +152,3 @@ In deze tutorial heb je geleerd hoe je aangepaste lettertypen in presentaties ku
 - [Aspose Community Support](https://forum.aspose.com/c/slides/11)
 
 Door deze technieken onder de knie te krijgen, bent u goed toegerust om verbluffende presentaties te maken met aangepaste lettertypen met Aspose.Slides voor Java. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

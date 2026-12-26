@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo configurar el idioma en las formas de PowerPoint con Aspose.Slides para .NET
 
 En el mundo de las presentaciones digitales, garantizar que el contenido sea accesible y tenga el formato correcto en diferentes idiomas puede ser un desafío. Con Aspose.Slides para .NET, puede configurar fácilmente los atributos de idioma del texto dentro de las formas de las diapositivas de PowerPoint. Esta función es especialmente útil al preparar documentos multilingües o al garantizar la coherencia en las comunicaciones globales.
@@ -108,11 +103,3 @@ Por último, guarde su presentación en una ruta específica:
 ```csharp
 pres.Save("YOUR_OUTPUT_DIRECTORY\	est1.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

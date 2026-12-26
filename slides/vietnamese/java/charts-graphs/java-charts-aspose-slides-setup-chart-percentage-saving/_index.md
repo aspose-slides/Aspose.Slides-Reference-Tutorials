@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo và tùy chỉnh biểu đồ trong bài thuyết trình Java bằng Aspose.Slides
 
 ## Giới thiệu
@@ -211,11 +206,3 @@ public void savePresentation(Presentation presentation, String outputPath) {
 - **Quản lý bộ nhớ**: Xử lý `Presentation` các đối tượng kịp thời để giải phóng tài nguyên.
 - **Tối ưu hóa việc tải biểu đồ**: Chỉ tải các thành phần biểu đồ cần thiết vào bộ nhớ nếu có thể.
 - **Xử lý hàng loạt**:Khi xử lý nhiều bản trình bày, hãy cân nhắc xử lý chúng theo từng đợt để quản lý hiệu quả mức tiêu thụ tài nguyên.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,11 +36,6 @@ url: /ja/java/charts-graphs/add-pie-chart-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java を使用してプレゼンテーションに円グラフを追加する方法
 
 ## はじめに
@@ -238,11 +233,3 @@ A: はい、`aspose-slides` Maven アーティファクトにはフルチャー�
 - [Aspose.Slides を使用した Java の円グラフカラーカスタマイズ方法 – 完全ガイド](/slides/java/charts-graphs/aspose-slides-java-pie-charts-tutorial/)
 - [Aspose.Slides を使用した Java のパイ・オブ・パイチャート作成 – 包括的ガイド](/slides/java/charts-graphs/create-pie-of-pie-chart-aspose-slides-java/)
 - [Aspose.Slides for Java を使用した PowerPoint のチャートアニメーション – ステップバイステップガイド](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

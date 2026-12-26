@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jelszó-ellenőrző példa Java diákban
-
 
 ## Bevezetés a jelszó ellenőrzésébe Java diákban
 
@@ -107,11 +100,3 @@ presentationInfo.removePassword("current_password");
 ### Hol találok további dokumentációt az Aspose.Slides for Java-hoz?
 
 Az Aspose.Slides Java-hoz készült átfogó dokumentációját az Aspose weboldalán találod. [itt](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

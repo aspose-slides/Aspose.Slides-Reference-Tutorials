@@ -67,10 +67,6 @@ url: /tr/java/animations-transitions/
 weight: 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da daktilo metin animasyonu oluşturma ve yakınlaştırma seviyesini ayarlama
 
 Programlı olarak göz alıcı daktilo‑stili metin efektleri **ve** bir PowerPoint dosyasının görünüm yakınlaştırmasını kontrol etmeniz gerekiyorsa, doğru öğreticiye geldiniz. Bu rehberde Aspose.Slides for Java'nın metni harf‑harf animasyonlamanıza, slayt‑seviyesinde yakınlaştırmayı ayarlamanıza ve bu eylemleri sorunsuz slayt geçişleriyle birleştirmenize nasıl izin verdiğini adım adım göstereceğiz — PowerPoint'i manuel olarak hiç açmadan.
@@ -256,11 +252,3 @@ A: `Presentation.save("output", SaveFormat.Png)` kullanarak animasyonlu slaytı 
 - [Java'da Aspose.Slides Kullanarak Metni Harf‑Harfe Animasyonlama – Tam Kılavuz](/slides/java/animations-transitions/animate-text-by-letter-aspose-slides-java/)
 - [PowerPoint Zoom Seviyelerini Ayarlama – Aspose Slides Java](/slides/java/animations-transitions/set-zoom-levels-powerpoint-aspose-slides-java/)
 - [Gelişmiş Slayt Animasyonları – Aspose Slides Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar nós ao SmartArt no Java PowerPoint
 
 ## Introdução
@@ -79,11 +73,3 @@ Com certeza, você pode iterar pelos slides e adicionar nós SmartArt conforme n
 Sim, o Aspose.Slides para Java oferece um conjunto abrangente de recursos para manipulação do PowerPoint, incluindo criação de slides, animação e gerenciamento de formas.
 ### Onde posso buscar assistência ou suporte para o Aspose.Slides para Java?
 Você pode visitar o [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) para obter suporte da comunidade ou explore a documentação para obter orientações detalhadas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u de kleurstijl van SmartArt-vormen kunt wijzigen met Aspose.Slides .NET
 
 ## Invoering
@@ -170,11 +165,3 @@ A3: Gebruik de `SmartArtColorType` opsomming van vooraf gedefinieerde thema's, w
 - **Ondersteuningsforum:** [Aspose-ondersteuning](https://forum.aspose.com/c/slides/11)
 
 Verbeter vandaag nog uw PowerPoint-presentaties met Aspose.Slides!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 幻灯片中的旭日图
-
 
 ## 使用 Aspose.Slides 在 Java Slides 中介绍旭日图
 
@@ -176,11 +169,3 @@ finally
 ### 是否可以使用超链接创建交互式旭日图？
 
 是的，您可以通过向特定图表元素或图块添加超链接来创建带有超链接的交互式旭日图。有关添加超链接的详细信息，请参阅 Aspose.Slides 文档。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

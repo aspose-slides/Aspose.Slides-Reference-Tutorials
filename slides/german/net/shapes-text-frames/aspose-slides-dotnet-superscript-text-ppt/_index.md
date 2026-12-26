@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So fügen Sie hochgestellten Text in PowerPoint mit Aspose.Slides für .NET hinzu
 
 ## Einführung
@@ -170,11 +165,3 @@ Ja, Sie können auch tiefgestellten Text, Fett- oder Kursivschrift und mehr impl
 - **Kostenlose Testversion**: Testen Sie die Funktionen kostenlos mit der Testversion auf [Veröffentlichungen](https://releases.aspose.com/slides/net/).
 - **Temporäre Lizenz**: Fordern Sie bei Bedarf vorübergehenden Zugriff an unter [Aspose Temporäre Lizenz](https://purchase.aspose.com/temporary-license/).
 - **Unterstützung**: Nehmen Sie an Diskussionen teil und suchen Sie Hilfe auf der [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

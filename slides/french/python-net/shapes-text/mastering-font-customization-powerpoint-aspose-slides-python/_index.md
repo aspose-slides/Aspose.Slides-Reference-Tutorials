@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la personnalisation des polices dans les diapositives PowerPoint avec Aspose.Slides pour Python
 Découvrez comment améliorer facilement les styles de texte de vos présentations grâce à la bibliothèque Aspose.Slides pour Python. Ce guide complet vous explique comment définir les propriétés de police des formes pour des diapositives visuellement attrayantes.
 
@@ -171,11 +166,3 @@ Mettez en pratique ce que vous avez appris en adaptant une présentation à un p
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - [Télécharger Aspose.Slides pour Python](https://downloads.aspose.com/slides/python)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

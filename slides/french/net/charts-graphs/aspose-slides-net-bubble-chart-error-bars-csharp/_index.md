@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la visualisation des données : créer un graphique à bulles avec barres d'erreur à l'aide d'Aspose.Slides .NET
 
 ## Introduction
@@ -216,11 +211,3 @@ Pour des performances optimales lorsque vous travaillez avec Aspose.Slides :
 En suivant ce guide, vous avez appris à créer et personnaliser un graphique à bulles avec barres d'erreur dans PowerPoint à l'aide d'Aspose.Slides et de C#. Cette compétence vous permettra d'améliorer votre capacité à présenter efficacement vos données, rendant vos présentations plus informatives et attrayantes. Poursuivez votre exploration en expérimentant les différents types de graphiques et options de personnalisation proposés par la bibliothèque Aspose.Slides.
 
 Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bemästra geometriska former med ShapeUtil - Aspose.Slides .NET
 
 ## Introduktion
@@ -96,11 +90,3 @@ Ja, du kan hitta den kostnadsfria provperioden [här](https://releases.aspose.co
 Besök communitysupportforumet [här](https://forum.aspose.com/c/slides/11).
 ### Kan jag köpa en tillfällig licens för Aspose.Slides för .NET?
 Ja, du kan få ett tillfälligt körkort [här](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

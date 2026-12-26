@@ -70,11 +70,6 @@ url: /ja/java/batch-processing/automate-powerpoint-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用した PowerPoint の画像トリミング削除 – バッチ処理の包括的ガイド
 
 ## はじめに
@@ -336,11 +331,3 @@ IShape shape = slide.getShapes().get_Item(0);
 - [Aspose.Slides for Java を使用した PowerPoint のシェイプ調整: 包括的ガイド](/slides/java/shapes-text-frames/adjust-shapes-ppt-aspose-slides-java/)
 - [PowerPoint Java のバッチ処理 - Aspose.Slides のチュートリアル](/slides/java/batch-processing/)
 - [Aspose.Slides Java で PowerPoint のシェイプクローンを自動化: 包括的ガイド](/slides/java/shapes-text-frames/automate-shape-cloning-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

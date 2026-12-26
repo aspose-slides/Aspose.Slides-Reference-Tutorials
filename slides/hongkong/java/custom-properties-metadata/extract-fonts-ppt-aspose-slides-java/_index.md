@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 從 PowerPoint 中擷取字體：逐步指南
 
 在當今數位時代，有效地管理演示風格對於職業成功至關重要。無論您是自動產生報告還是確保設計一致性，從 PowerPoint 文件中提取字體都是必不可少的。本綜合指南將指導您使用 Aspose.Slides for Java——一個專為處理 PowerPoint 簡報而設計的強大程式庫。
@@ -184,11 +179,3 @@ Files.write(Paths.get(outFilePath), bytes);
 - **支援論壇：** 獲取社區協助 [Aspose 論壇](https://forum.aspose.com/c/slides/11)
 
 透過遵循本指南，您將提升使用 Java 和 Aspose.Slides 以程式設計方式處理 PowerPoint 檔案的技能。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

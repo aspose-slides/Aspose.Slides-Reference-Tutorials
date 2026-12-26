@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo nền chuyển màu trong PowerPoint bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -145,11 +140,3 @@ Sẵn sàng để tiến xa hơn? Khám phá các tính năng bổ sung và tùy
 - **Mua & Dùng thử miễn phí:** [Mua hoặc dùng thử Aspose.Slides miễn phí](https://purchase.aspose.com/buy)
 - **Giấy phép tạm thời:** [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ:** [Diễn đàn Aspose cho Slides](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

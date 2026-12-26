@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PowerPoint 中管理 ActiveX 控件
 
 ActiveX 控制項是強大的元素，可以增強 PowerPoint 簡報的功能和互動性。這些控制項可讓您在投影片中直接嵌入和操作多媒體播放器、資料輸入表單等物件。在本文中，我們將探討如何使用 Aspose.Slides for .NET 管理 PowerPoint 中的 ActiveX 控件，這是一個多功能庫，可在 .NET 應用程式中無縫整合和操作 PowerPoint 文件。
@@ -157,11 +151,3 @@ Aspose.Slides for .NET 透過提供使用者友善的 API 簡化了在 PowerPoin
 ### 我可以從投影片中刪除 ActiveX 控制項嗎？
 
 是的，您可以使用 `Remove` 方法 `Shapes` 收藏。將引用傳遞給 `IOleObjectFrame` 將控制項表示為 `Remove` 方法，控制項將從幻燈片中移除。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

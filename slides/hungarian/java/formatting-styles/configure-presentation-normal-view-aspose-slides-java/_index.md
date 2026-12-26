@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan konfiguráljuk a prezentáció normál nézetét az Aspose.Slides for Java használatával?
 
 ## Bevezetés
@@ -178,11 +173,3 @@ Elsajátítottad a Normál nézet állapot konfigurálását az Aspose.Slides-ba
 - **Vásárlás**Licencvásárláshoz látogasson el a következő oldalra: [Aspose vásárlás](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió**Kezdje egy próbaverzióval itt: [Aspose ingyenes próbaverziók](https://releases.aspose.com/slides/java/).
 - **Támogatás**Csatlakozz a [Aspose közösségi fórumok](https://forum.aspose.com/c/slides/11) támogatásért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java를 사용하여 쓰기 보호로 Aspose.Slides 프레젠테이션을 보호하는 방법
 
 강력한 Java 기반 Aspose.Slides 라이브러리를 사용하여 프레젠테이션을 보호하는 방법에 대한 종합 가이드에 오신 것을 환영합니다! 오늘은 디렉터리 설정, 프레젠테이션 객체 인스턴스화, 쓰기 보호 암호 적용, 프레젠테이션을 안전하게 저장하는 방법을 자세히 알아보겠습니다. 숙련된 개발자든 초보자든, 이 튜토리얼을 통해 프레젠테이션의 민감한 정보를 보호하는 데 필수적인 기술을 익힐 수 있습니다.
@@ -170,11 +165,3 @@ A5: 디렉터리가 있는지, 쓰기 권한이 있는지 확인하세요. 또�
 - **라이센스 구매**: [Aspose.Slides 구매](https://purchase.aspose.com/buy)
 - **무료 체험**: [Aspose.Slides 무료 체험판](https://releases.aspose.com/slides/java/)
 - **임시 면허**: [임시 면허를 받으세요](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

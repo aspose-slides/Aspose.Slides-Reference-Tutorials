@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αφαιρέσετε υπερσυνδέσμους από διαφάνειες με το Aspose.Slides .NET
-
 
 Στον κόσμο των επαγγελματικών παρουσιάσεων, είναι απαραίτητο να διασφαλίσετε ότι οι διαφάνειές σας φαίνονται τακτοποιημένες και κομψές. Ένα κοινό στοιχείο που συχνά γεμίζει τις διαφάνειες είναι οι υπερσύνδεσμοι. Είτε πρόκειται για υπερσυνδέσμους σε ιστότοπους, έγγραφα ή άλλες διαφάνειες μέσα στην παρουσίασή σας, ίσως θελήσετε να τους αφαιρέσετε για μια πιο καθαρή και πιο εστιασμένη εμφάνιση. Με το Aspose.Slides για .NET, μπορείτε εύκολα να ολοκληρώσετε αυτήν την εργασία. Σε αυτόν τον οδηγό βήμα προς βήμα, θα σας καθοδηγήσουμε στη διαδικασία αφαίρεσης υπερσυνδέσμων από διαφάνειες χρησιμοποιώντας το Aspose.Slides για .NET.
 
@@ -92,11 +85,3 @@ presentation.Save(dataDir + "RemovedHyperlink_out.pptx", SaveFormat.Pptx);
 
 ### Είναι διαθέσιμη τεχνική υποστήριξη για το Aspose.Slides για .NET;
 Ναι, μπορείτε να ζητήσετε τεχνική υποστήριξη και να επικοινωνήσετε με την κοινότητα Aspose στο [Φόρουμ Aspose](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

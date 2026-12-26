@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء وتخصيص مخططات TreeMap باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -179,11 +174,3 @@ A2: في حين يركز Aspose.Slides على إنشاء العروض التقد
 ## موارد
 - **التوثيق:** قم بزيارة [توثيق Aspose.Slides](https://docs.aspose.com/slides/python/) للحصول على معلومات مفصلة حول كافة الميزات.
 - **منتدى المجتمع:** انضم إلى المناقشات أو اطرح الأسئلة في [منتدى مجتمع Aspose](https://forum.aspose.com/c/slides/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

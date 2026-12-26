@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавьте анимацию к фигурам в PowerPoint
 
 ## Введение
@@ -116,11 +110,3 @@ Aspose.Slides поддерживает Java SE 6 и выше.
 Вы можете добавлять различные анимации к нескольким фигурам, повторяя шаги для каждой фигуры и указывая различные эффекты по мере необходимости.
 ### Где я могу найти больше примеров и документации?
 Проверьте [документация](https://reference.aspose.com/slides/java/) и [форум поддержки](https://forum.aspose.com/c/slides/11) для получения дополнительных примеров и помощи.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

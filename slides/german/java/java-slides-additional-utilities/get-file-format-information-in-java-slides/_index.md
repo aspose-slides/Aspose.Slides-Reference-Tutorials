@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Abrufen von Dateiformatinformationen in Java-Folien
-
 
 ## Einführung in das Abrufen von Dateiformatinformationen in Java-Folien
 
@@ -121,11 +114,3 @@ Aspose.Slides für Java ist eine kommerzielle Bibliothek, bietet aber eine koste
 ### Wie kann ich den Aspose-Support um Hilfe bitten?
 
 Sie erreichen den Aspose-Support über die Website. Dort stehen Ihnen spezielle Support-Kanäle zur Verfügung, die Ihnen bei allen Fragen und Problemen bei der Nutzung der Produkte helfen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

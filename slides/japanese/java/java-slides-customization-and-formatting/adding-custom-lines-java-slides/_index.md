@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドにカスタムラインを追加する
-
 
 ## Javaスライドにカスタムラインを追加する方法の紹介
 
@@ -116,11 +109,3 @@ shape.getLineFormat().setWidth(2); // 線の太さを2ポイントに設定す�
 ### スライドに複数の行を追加することは可能ですか?
 
 はい、このチュートリアルで説明した手順を繰り返すことで、スライドに複数の線を追加できます。各線は個別にカスタマイズできます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Pas PowerPoint-notitiedia's aan met Aspose.Slides voor Python
 
 ## Invoering
@@ -193,11 +188,3 @@ Klaar om je presentaties naar een hoger niveau te tillen? Probeer deze oplossing
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Ga aan de slag om professionelere en persoonlijkere presentaties te maken met Aspose.Slides voor Python. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

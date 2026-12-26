@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء PowerPoint باستخدام مخططات Excel الخارجية باستخدام Aspose.Slides لـ Python
 
 ## كيفية دمج مخططات Excel في عروض PowerPoint باستخدام Aspose.Slides لـ Python
@@ -160,11 +155,3 @@ def create_presentation_with_external_chart():
 - [توثيق Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - [تنزيل Aspose.Slides لـ Python](https://releases.aspose.com/slides/python-net/)
 - [شراء ترخيص](https://purchase.aspose.com/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Personnalisez les puces dans les diapositives avec Aspose.Slides .NET
 
 ## Introduction
@@ -208,11 +203,3 @@ Prêt à l'essayer ? Implémentez cette solution dans votre prochain projet et 
 - **Documentation:** [Référence Aspose.Slides .NET](https://reference.aspose.com/slides/net/)
 - **Télécharger:** [Communiqués de presse d'Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Achat:** [Page d'achat d'Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 掌握 Java 中的演示文稿管理
 
 ## 介绍
@@ -169,11 +164,3 @@ Aspose.Slides Java 可以在各种场景中改变游戏规则：
 ## 资源
 - **文档：** [Aspose.Slides Java 参考](https://reference.aspose.com/slides/java/)
 - **下载：** [Aspose.Slides 发布](https://releases.aspose.com/slides/java/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

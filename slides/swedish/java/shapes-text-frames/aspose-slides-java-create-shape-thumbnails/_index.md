@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar miniatyrbilder av former i Java med Aspose.Slides: En steg-för-steg-guide
 
 Att skapa visuella representationer av dina PowerPoint-bilder kan förbättra din presentations tillgänglighet och användbarhet, särskilt när du behöver miniatyrbilder eller förhandsvisningar. Den här handledningen utforskar hur man genererar en miniatyrbild av en forms utseende i en PowerPoint-bild med hjälp av det kraftfulla Aspose.Slides för Java-biblioteket.
@@ -164,11 +159,3 @@ Redo att implementera den här lösningen i dina projekt? Testa det idag!
 - [Information om gratis provperiod](https://releases.aspose.com/slides/java/)
 - [Information om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Aspose.Slides supportforum](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

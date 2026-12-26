@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างแอนิเมชั่น PowerPoint อัตโนมัติด้วย Aspose.Slides สำหรับ Python: โหลดและแยกได้อย่างง่ายดาย
 
 ## การแนะนำ
@@ -154,11 +149,3 @@ extract_animation_effects('YOUR_DOCUMENT_DIRECTORY/shapes_animation_example.pptx
 - **เอกสารประกอบ**:สำหรับข้อมูลอ้างอิง API โดยละเอียด โปรดไปที่ [เอกสารประกอบ Aspose](https://reference-aspose.com/slides/python-net/).
 - **ดาวน์โหลด**:รับทดลองใช้งานฟรีได้ที่ [เผยแพร่สไลด์ Aspose บน Python Net](https://releases-aspose.com/slides/python-net/).
 - **การจัดซื้อและการออกใบอนุญาต**:หากต้องการซื้อหรือได้รับใบอนุญาตชั่วคราว ให้ไปที่ [ร้านอาโพส](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

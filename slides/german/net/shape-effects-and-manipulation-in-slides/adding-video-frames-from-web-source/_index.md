@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial zum Einbetten von Videoframes mit Aspose.Slides für .NET
 
 ## Einführung
@@ -83,11 +77,3 @@ Aspose.Slides wird regelmäßig aktualisiert, um die Kompatibilität mit den neu
 Ja, Sie können mehrere Videos einbetten, indem Sie einer Folie zusätzliche Videobilder hinzufügen.
 ### Wo finde ich Unterstützung bei Fragen zu Aspose.Slides?
 Besuchen Sie die [Aspose.Slides Forum](https://forum.aspose.com/c/slides/11) für Community-Support und Diskussionen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

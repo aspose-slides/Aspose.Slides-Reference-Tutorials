@@ -7,14 +7,7 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj z opcjami XPS w slajdach Java
-
 
 ## Wprowadzenie do konwersji z opcjami XPS w slajdach Java
 
@@ -122,12 +115,3 @@ Oczywiście! Aspose.Slides for Java obsługuje szeroki zakres formatów eksportu
 ### Jak obsługiwać wyjątki podczas korzystania z Aspose.Slides dla Java?
 
 Aby obsługiwać wyjątki, możesz używać bloków try-catch w kodzie podczas pracy z Aspose.Slides. Zapoznaj się z dokumentacją, aby uzyskać szczegółowe wytyczne dotyczące obsługi wyjątków.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

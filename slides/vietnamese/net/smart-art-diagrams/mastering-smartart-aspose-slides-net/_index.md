@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc tạo SmartArt và thay đổi bố cục với Aspose.Slides .NET
 
 Tạo các bài thuyết trình hấp dẫn về mặt hình ảnh là điều tối quan trọng để giao tiếp hiệu quả, cho dù bạn đang trình bày ý tưởng kinh doanh hay tổ chức hội thảo kỹ thuật. Một cách hiệu quả để nâng cao các slide của bạn là kết hợp đồ họa SmartArt—một tính năng trong PowerPoint cho phép bạn dễ dàng thêm các sơ đồ trông chuyên nghiệp. Tuy nhiên, nếu bạn muốn tùy chỉnh các đồ họa này hơn nữa thì sao? Hướng dẫn này khám phá cách tạo và sửa đổi các bố cục SmartArt bằng Aspose.Slides .NET, một thư viện nâng cao để thao tác các tệp trình bày theo chương trình.
@@ -149,11 +144,3 @@ Tại sao không thử áp dụng những kỹ thuật này vào bài thuyết t
 - "Mua": https://purchase.aspose.com/buy
 - **Dùng thử miễn phí**: https://releases.aspose.com/slides/net/
 - **Giấy phép tạm thời**: https://purchase.aspose.com/temporary-license/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

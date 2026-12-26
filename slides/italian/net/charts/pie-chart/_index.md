@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creare un grafico a torta in PowerPoint utilizzando Aspose.Slides
 
 Aspose.Slides per .NET è una potente libreria che consente agli sviluppatori di creare, modificare e manipolare presentazioni di PowerPoint in modo semplice. In questo tutorial, imparerai a creare un grafico a torta personalizzato in PowerPoint utilizzando Aspose.Slides per .NET. La guida copre ogni aspetto, dall'inizializzazione della presentazione all'aggiunta di punti dati, dalla formattazione delle etichette al salvataggio della presentazione finale. Seguendo questa guida passo passo, sarai in grado di creare grafici di PowerPoint visivamente accattivanti in pochissimo tempo. Per la documentazione dettagliata,
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/charts/pie-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Istruzioni per l'installazione
 Per iniziare a utilizzare Aspose.Slides per .NET, segui questi passaggi:
 
@@ -51,11 +40,3 @@ Per iniziare a utilizzare Aspose.Slides per .NET, segui questi passaggi:
 ## Risorse
 [Documentazione di Aspose.Slides](https://docs.aspose.com/slides/net/)
 [Riferimento API Aspose.Slides](https://reference.aspose.com/slides/net/).
- 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

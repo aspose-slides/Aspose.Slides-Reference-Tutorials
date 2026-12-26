@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Informationen aus Diagrammen in Java-Folien ausblenden
-
 
 ## Einführung zum Ausblenden von Informationen aus Diagrammen in Java-Folien
 
@@ -180,11 +173,3 @@ Ja, Sie können den Diagrammtyp dynamisch ändern, indem Sie ein neues Diagramm 
 ### Wie kann ich den Titel und die Achsenbeschriftungen des Diagramms programmgesteuert ändern?
 
 Sie können den Titel und die Beschriftungen des Diagramms und der Achsen festlegen, indem Sie auf die jeweiligen Eigenschaften zugreifen und den gewünschten Text und die gewünschte Formatierung festlegen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

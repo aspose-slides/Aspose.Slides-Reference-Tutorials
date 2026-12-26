@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία γραφήματος ραντάρ σε διαφάνειες Java
-
 
 ## Εισαγωγή στη δημιουργία ενός γραφήματος ραντάρ σε διαφάνειες Java
 
@@ -276,11 +269,3 @@ series.getFormat().getLine().getFillFormat().getSolidFillColor().setColor(Color.
 ### Πώς μπορώ να αποθηκεύσω το γράφημα σε διαφορετική μορφή αρχείου;
 
 Μπορείτε να αλλάξετε τη μορφή εξόδου τροποποιώντας την επέκταση αρχείου στο `outPath` μεταβλητή και χρησιμοποιώντας την κατάλληλη `SaveFormat`Για παράδειγμα, για να αποθηκεύσετε ως PDF, χρησιμοποιήστε το `SaveFormat.Pdf`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

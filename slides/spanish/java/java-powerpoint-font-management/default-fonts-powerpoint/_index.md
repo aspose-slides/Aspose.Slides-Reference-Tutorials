@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fuentes predeterminadas en PowerPoint con Aspose.Slides para Java
 
 ## Introducción
@@ -79,11 +73,3 @@ Puede obtener soporte para Aspose.Slides para Java a través de [Foros de Aspose
 Sí, puedes explorar Aspose.Slides para Java a través de una prueba gratuita disponible en [lanzamientos.aspose.com](https://releases.aspose.com/).
 ### ¿Dónde puedo obtener una licencia temporal de Aspose.Slides para Java?
 Puede obtener una licencia temporal para Aspose.Slides para Java desde [página de compra](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

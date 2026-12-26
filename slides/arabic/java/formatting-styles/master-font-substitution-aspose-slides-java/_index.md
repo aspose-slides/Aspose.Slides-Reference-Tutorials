@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان استبدال الخطوط في عروض Java التقديمية باستخدام Aspose.Slides
 
 ## مقدمة
@@ -180,11 +175,3 @@ A4: Aspose.Slides متوافق مع العديد من الأطر؛ كل ما ع�
 - **نسخة تجريبية مجانية**: [ابدأ هنا](https://releases.aspose.com/slides/java/)
 - **رخصة مؤقتة**: [طلب واحد](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して PowerPoint グラフの凡例オプションをカスタマイズする方法
 
 ## 導入
@@ -178,11 +173,3 @@ Aspose.Slides for .NET を使用してグラフの凡例をカスタマイズす
 - [サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET の機能を活用することで、PowerPoint プレゼンテーションをダイナミックで情報豊かなプレゼンテーションに変えることができます。ぜひ今すぐお試しください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

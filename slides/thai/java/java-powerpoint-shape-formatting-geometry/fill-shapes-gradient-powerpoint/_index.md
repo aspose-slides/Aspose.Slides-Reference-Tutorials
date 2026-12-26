@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เติมรูปร่างด้วยการไล่ระดับสีใน PowerPoint
 
 ## การแนะนำ
@@ -114,11 +108,3 @@ Aspose.Slides สำหรับ Java เป็น API อันทรงพล�
 หากต้องการความช่วยเหลือ โปรดไปที่ [ฟอรั่ม Aspose.Slides](https://forum-aspose.com/c/slides/11).
 ### ฉันสามารถดาวน์โหลด Aspose.Slides สำหรับ Java เวอร์ชันล่าสุดได้ที่ไหน
 คุณสามารถดาวน์โหลดเวอร์ชันล่าสุดได้จาก [หน้าดาวน์โหลด Aspose.Slides](https://releases-aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

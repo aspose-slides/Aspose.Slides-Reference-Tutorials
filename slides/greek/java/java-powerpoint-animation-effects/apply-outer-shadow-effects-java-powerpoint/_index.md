@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφαρμογή εφέ εξωτερικής σκιάς σε Java PowerPoint
 
 ## Εισαγωγή
@@ -122,11 +116,3 @@ if (pres != null) pres.dispose();
 Μπορείτε να λάβετε προσωρινή άδεια από το [Ιστότοπος Aspose](https://purchase.aspose.com/temporary-license/).
 ### Πού μπορώ να βρω περισσότερα παραδείγματα και τεκμηρίωση για το Aspose.Slides;
 Μπορείτε να βρείτε περισσότερα παραδείγματα και λεπτομερή τεκμηρίωση στο [Σελίδα τεκμηρίωσης Aspose.Slides](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

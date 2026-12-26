@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان تحويل PowerPoint إلى HTML باستخدام الخطوط المضمنة باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -168,11 +163,3 @@ Install-Package Aspose.Slides
 - **يدعم:** [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 حسّن تجربة مشاركة عروضك التقديمية مع Aspose.Slides .NET، وقدّم محتوى متسقًا وعالي الجودة عبر جميع المنصات. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menambahkan & Menghapus Teks Video di PowerPoint Menggunakan Java dan Aspose.Slides
 
 ## Perkenalan
@@ -191,11 +186,3 @@ Siap untuk mengembangkan keterampilan Anda lebih jauh? Terapkan teknik-teknik in
 
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://docs.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi bài thuyết trình sang HTML bằng cách nhúng tất cả phông chữ vào Java Slides
-
 
 ## Giới thiệu về Chuyển đổi Bài thuyết trình sang HTML bằng cách Nhúng Tất cả Phông chữ vào Java Slides
 
@@ -116,11 +109,3 @@ Có, phương pháp này hiệu quả với các bài thuyết trình có nội 
 ### Tôi có thể tìm thêm tài nguyên và tài liệu về Aspose.Slides for Java ở đâu?
 
 Bạn có thể truy cập tài liệu và tài nguyên toàn diện cho Aspose.Slides cho Java tại [Tài liệu tham khảo API Aspose.Slides cho Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

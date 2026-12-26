@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak implementovat vlastní obrázek odrážky v grafice SmartArt pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -167,11 +162,3 @@ Dodržováním tohoto návodu jste úspěšně upravili uzel SmartArt s vlastní
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Využijte sílu Aspose.Slides pro .NET a vytvářejte prezentace, které vyniknou a efektivně sdělí vaše sdělení. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý Header và Footer trong Slides
-
 
 # Tạo Header và Footer động trong Aspose.Slides cho .NET
 
@@ -139,11 +132,3 @@ A4: Có thể xin giấy phép tạm thời [đây](https://purchase.aspose.com/
 
 ### Câu hỏi 5: Có cộng đồng hoặc diễn đàn hỗ trợ nào cho Aspose.Slides dành cho .NET không?
 A5: Có, bạn có thể truy cập diễn đàn hỗ trợ Aspose.Slides for .NET [đây](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

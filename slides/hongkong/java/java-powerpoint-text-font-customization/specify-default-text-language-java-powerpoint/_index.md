@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java PowerPoint 中指定預設文字語言
 
 ## 介紹
@@ -74,11 +68,3 @@ finally {
 是的，Aspose.Slides for Java 提供支援與流行雲端平台整合的 API。
 ### 我可以在購買之前評估 Aspose.Slides for Java 嗎？
 是的，您可以從以下網址取得 Aspose.Slides for Java 的免費試用版 [這裡](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer et enregistrer des images de graphiques avec Aspose.Slides en Python : guide étape par étape
 
 ## Introduction
@@ -174,11 +169,3 @@ A5 : Aspose.Slides permet d'exporter des présentations dans divers formats, te
 ## Ressources
 - **Documentation**: [Aspose.Slides pour Python](https://reference.aspose.com/slides/python-net/)
 - **Télécharger**: [Page des communiqués](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

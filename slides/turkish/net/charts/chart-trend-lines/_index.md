@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides Kullanarak PowerPoint Grafiklerine Trend Çizgileri Ekleyin
 
 PowerPoint grafiklerine trend çizgileri eklemek, veri görselleştirmesini geliştirebilir ve içgörüleri iyileştirebilir. [.NET için Aspose.Slides](https://docs.aspose.com/slides/net/)zahmetsizce PowerPoint sunumları oluşturabilir ve doğrudan C# uygulamalarınızda üstel, doğrusal, logaritmik ve polinom gibi çeşitli trend çizgileri ekleyebilirsiniz. Bu örnek, kümelenmiş sütun grafiklerine trend çizgileri eklemeye yönelik adım adım bir kılavuz göstererek sunumlarınızın hem profesyonel hem de bilgilendirici olmasını sağlar. Ayrıntılı API referansları için şu adresi ziyaret edin: [Aspose.Slides for .NET API Referansı](https://reference.aspose.com/slides/net/).
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/charts/chart-trend-lines" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Kurulum Talimatları
 Aspose.Slides for .NET'i kullanmaya başlamak için şu adımları izleyin:
 
@@ -36,12 +25,3 @@ Aspose.Slides for .NET'i kullanmaya başlamak için şu adımları izleyin:
 
 3. Lisans Başvurusu Yapın (İsteğe bağlı ancak önerilir)  
    Değerlendirme sınırlamaları olmadan tam işlevsellik için bir tane edinin [geçici lisans](https://purchase.aspose.com/temporary-license/) veya satın al [tam lisans](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

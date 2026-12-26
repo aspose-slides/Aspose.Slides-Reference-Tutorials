@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Poin-Poin Penting PowerPoint: Menggunakan Aspose.Slides .NET
 
 Selamat datang di panduan lengkap tentang cara membuat dan menyesuaikan poin-poin penting di PowerPoint menggunakan Aspose.Slides untuk .NET. Baik Anda seorang pengembang yang mengotomatiskan pembuatan presentasi atau menguasai fitur-fitur canggih PowerPoint, tutorial ini dirancang khusus untuk Anda. Temukan bagaimana Aspose.Slides dapat mengubah pendekatan Anda dalam menangani poin-poin penting di slide.
@@ -193,12 +188,3 @@ Siap untuk meningkatkan keterampilan Anda? Bereksperimenlah dengan gaya peluru y
    - Menggunakan `para.ParagraphFormat.Bullet.Char = Convert.ToChar(yourCharacterCode);` Di mana `yourCharacterCode` adalah kode Unicode simbol yang Anda inginkan.
 3. **Bagaimana jika jalur direktori saya berisi spasi atau karakter khusus?**
    - Lampirkan jalur Anda dalam tanda kutip, misalnya, `outputDir + "\Your Path Here\"`
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

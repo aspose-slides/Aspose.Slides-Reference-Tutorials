@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して PowerPoint から埋め込みビデオを抽出する方法
 ## 導入
 PowerPointプレゼンテーションに埋め込まれたビデオを抽出したいと思ったことはありませんか？コンテンツの再利用やアーカイブ化など、これらのメディアファイルを抽出することで、時間を節約し、貴重な情報を保護することができます。この包括的なガイドでは、Aspose.Slides for .NETを使用して、PowerPointプレゼンテーションから埋め込まれたビデオを効率的に抽出する方法を説明します。
@@ -133,11 +128,3 @@ Aspose.Slides を使用する際のパフォーマンスを最適化するには
 - [無料トライアル](https://releases.aspose.com/slides/net/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

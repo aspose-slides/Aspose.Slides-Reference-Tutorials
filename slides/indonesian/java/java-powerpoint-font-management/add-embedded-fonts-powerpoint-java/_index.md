@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Font Tertanam di PowerPoint menggunakan Java
 
 ## Perkenalan
@@ -77,11 +71,3 @@ Ya, menyematkan font dapat sedikit meningkatkan ukuran file presentasi, tetapi m
 Aspose.Slides untuk Java mendukung penyematan font TrueType, yang mencakup berbagai font yang umum digunakan dalam presentasi.
 ### Bisakah saya menanamkan font secara terprogram menggunakan Aspose.Slides untuk Java?
 Ya, seperti yang ditunjukkan dalam tutorial ini, Anda dapat menyematkan font secara terprogram menggunakan Aspose.Slides untuk Java API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

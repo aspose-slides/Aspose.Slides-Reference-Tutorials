@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κεντράρισμα κειμένου σε διαφάνειες PowerPoint με το Aspose.Slides για .NET
 
 Αυτό το σεμινάριο δείχνει πώς να στοιχίσετε κείμενο στο κέντρο μέσω προγραμματισμού σε διαφάνειες παρουσίασης PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET. Το παράδειγμα δείχνει πώς να φορτώσετε μια υπάρχουσα παρουσίαση, να αποκτήσετε πρόσβαση σε πλαίσια κειμένου μέσα σε σχήματα, να τροποποιήσετε το περιεχόμενο κειμένου και να εφαρμόσετε στοίχιση στο κέντρο σε παραγράφους. Αυτό είναι χρήσιμο για τη δημιουργία παρουσιάσεων με σταθερή μορφοποίηση ή για την αυτοματοποίηση της διαδικασίας ευθυγράμμισης κειμένου σε πολλές διαφάνειες.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/paragraphs-alignment" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Οδηγίες εγκατάστασης
 
 1. Εγκατάσταση μέσω του NuGet Package Manager:
@@ -48,11 +37,3 @@
 
 - [Aspose.Slides για τεκμηρίωση .NET](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides για αναφορά API .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

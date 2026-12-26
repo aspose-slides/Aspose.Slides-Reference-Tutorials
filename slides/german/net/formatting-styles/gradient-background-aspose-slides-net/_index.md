@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen Sie einen Farbverlaufshintergrund in PowerPoint mit Aspose.Slides für .NET
 
 ## Einführung
@@ -145,11 +140,3 @@ Bereit für den nächsten Schritt? Entdecken Sie die zusätzlichen Funktionen un
 - **Kauf & kostenlose Testversion:** [Kaufen oder testen Sie Aspose.Slides kostenlos](https://purchase.aspose.com/buy)
 - **Temporäre Lizenz:** [Fordern Sie eine temporäre Lizenz an](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung:** [Aspose-Forum für Folien](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Biểu đồ dữ liệu điểm chỉ mục trong Java Slides
-
 
 ## Giới thiệu về Chart Data Point Index trong Java Slides
 
@@ -106,11 +99,3 @@ Bạn có thể xuất bản trình bày PowerPoint có biểu đồ sang các �
 ### Tôi có thể tìm thêm ví dụ và tài liệu về Aspose.Slides cho Java ở đâu?
 
 Bạn có thể tìm thấy các ví dụ và tài liệu toàn diện về Aspose.Slides cho Java trên trang web tài liệu Aspose [đây](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

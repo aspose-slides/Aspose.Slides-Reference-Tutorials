@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Slides в Python: как изменить свойство «Сохранять текст плоским» для фигур и текста PowerPoint
 
 ## Введение
@@ -179,11 +174,3 @@ pres.dispose()
 - **Форум поддержки:** [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 В этом руководстве представлено всеобъемлющее руководство по внедрению Aspose.Slides Python для управления свойствами текста в PowerPoint. Счастливого кодирования, и пусть ваши презентации будут еще более впечатляющими!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

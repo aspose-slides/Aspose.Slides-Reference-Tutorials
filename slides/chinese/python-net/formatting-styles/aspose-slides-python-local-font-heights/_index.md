@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 设置演示文稿中的本地字体高度
 
 在当今这个以演示为主导的世界里，定制幻灯片至关重要。无论你是在向投资者推销，还是在会议上演讲，你的演示方式与你演示的内容同样重要。这就是 **Aspose.Slides for Python** 提供各种工具，助您轻松创建视觉震撼的演示文稿。本教程将指导您使用 Aspose.Slides 在文本框架内设置局部字体高度，这一功能可确保您的关键信息脱颖而出。
@@ -139,11 +134,3 @@ A5：使用循环遍历幻灯片集合并应用文本框自定义代码。
 - **购买**：要购买许可证，请前往 [Aspose 购买页面](https://purchase。aspose.com/buy).
 - **免费试用**：立即开始免费试用 [Aspose 免费试用](https://releases。aspose.com/slides/python-net/).
 - **支持**：如有疑问或需要支持，请访问 [Aspose 论坛](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

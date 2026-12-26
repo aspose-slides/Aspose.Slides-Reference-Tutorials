@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Audio in .NET-presentaties insluiten en bijsnijden met Aspose.Slides
 
 ## Invoering
@@ -170,11 +165,3 @@ Het Aspose communityforum is een uitstekende bron. Bezoek de [ondersteuningsforu
 - **Gratis proefperiode**: [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 
 Deze uitgebreide handleiding helpt je bij het integreren van audio in je .NET-applicaties met Aspose.Slides. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

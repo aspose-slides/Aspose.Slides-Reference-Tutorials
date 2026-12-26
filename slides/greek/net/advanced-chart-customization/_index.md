@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προηγμένη Προσαρμογή Γραφήματος
-
 
 ## Εισαγωγή
 
@@ -41,11 +34,3 @@
 Μάθετε πώς να δημιουργείτε γραμμές τάσης γραφήματος χρησιμοποιώντας το Aspose.Slides για .NET. Βελτιώστε τις οπτικοποιήσεις δεδομένων με βήμα προς βήμα οδηγίες και παραδείγματα κώδικα.
 ### [Οντότητες γραφήματος και μορφοποίηση](./chart-entities/)
 Μάθετε να δημιουργείτε και να μορφοποιείτε δυναμικά γραφήματα στο PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET. Οδηγός βήμα προς βήμα με πηγαίο κώδικα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

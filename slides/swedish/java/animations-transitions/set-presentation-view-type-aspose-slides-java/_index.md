@@ -15,11 +15,6 @@ url: /sv/java/animations-transitions/set-presentation-view-type-aspose-slides-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man ändrar Slide Master-vyn i PowerPoint programatiskt med Aspose.Slides för Java
 
 ## Introduktion
@@ -195,11 +190,3 @@ A: Verifiera att vytyp‑konstanten matchar önskat läge och att ingen annan ko
 **Senast uppdaterad:** 2026-04-12  
 **Testat med:** Aspose.Slides 25.4 för Java  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convertir ODP en PPTX avec Aspose.Slides .NET : guide complet
 
 ## Introduction
@@ -148,11 +143,3 @@ A5 : Oui, Aspose.Slides peut gérer plusieurs fichiers simultanément. Utilisez
 - **Forum d'assistance :** [Assistance Aspose](https://forum.aspose.com/c/slides/11)
 
 Nous espérons que ce tutoriel vous a été utile. Lancez-vous, testez Aspose.Slides pour .NET et transformez votre processus de gestion de présentations dès aujourd'hui !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

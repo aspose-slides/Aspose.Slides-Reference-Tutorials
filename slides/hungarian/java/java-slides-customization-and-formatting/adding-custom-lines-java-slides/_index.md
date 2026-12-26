@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyéni sorok hozzáadása Java diákban
-
 
 ## Bevezetés az egyéni sorok hozzáadásába Java diákban
 
@@ -116,11 +109,3 @@ shape.getLineFormat().setWidth(2); // Vonalvastagság beállítása 2 pontra
 ### Lehetséges több sort hozzáadni egy diához?
 
 Igen, több sort is hozzáadhatsz egy diához az ebben az oktatóanyagban említett lépések megismétlésével. Minden sor külön testreszabható.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

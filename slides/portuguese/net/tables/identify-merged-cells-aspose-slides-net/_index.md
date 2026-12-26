@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como identificar células mescladas em tabelas do PowerPoint usando Aspose.Slides para .NET
 
 ## Introdução
@@ -168,11 +163,3 @@ Pronto para experimentar? Implemente esta solução no seu próximo projeto e ve
 - [Fórum de Suporte](https://forum.aspose.com/c/slides/11)
 
 Seguindo este guia, você agora está preparado para lidar com células mescladas em tabelas do PowerPoint com confiança. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

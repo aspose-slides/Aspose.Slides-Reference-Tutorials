@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java 마스터하기: 선호하는 문화 설정 및 문화적 정확성을 위한 스프레드시트 수식 계산
 
 ## 소개
@@ -184,11 +179,3 @@ A: 방문 [Aspose 문서](https://reference.aspose.com/slides/java/) 포괄적�
 - **다운로드**: 최신 버전을 받으세요 [Aspose.Slides 릴리스](https://releases.aspose.com/slides/java/).
 - **구입**: 라이센스를 구매하세요 [Aspose 구매](https://purchase.aspose.com/buy).
 - **무료 체험**: Aspose를 사용해 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

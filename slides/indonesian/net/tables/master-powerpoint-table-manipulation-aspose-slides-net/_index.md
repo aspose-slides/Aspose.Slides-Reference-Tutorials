@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Otomatisasi Manipulasi Tabel PowerPoint dengan Aspose.Slides untuk .NET
 ## Perkenalan
 Memperbarui tabel dalam presentasi PowerPoint dapat menjadi tantangan bila dilakukan secara manual, terutama dengan kumpulan data besar. **Aspose.Slides untuk .NET** menawarkan solusi hebat untuk mengotomatiskan tugas-tugas ini, menghemat waktu dan mengurangi kesalahan.
@@ -139,11 +134,3 @@ Berikut beberapa pertanyaan umum yang mungkin Anda miliki:
 - [Versi Uji Coba Gratis](https://releases.aspose.com/slides/net/)
 - [Minta Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # प्रभावी डेटा विज़ुअलाइज़ेशन के लिए Aspose.Slides .NET के साथ मास्टर चार्ट श्रृंखला निर्माण और हेरफेर
 
 ## परिचय
@@ -152,11 +147,3 @@ Aspose.Slides के साथ काम करते समय:
 - **मुफ्त परीक्षण**: परीक्षण से शुरू करें [यहाँ](https://releases.aspose.com/slides/net/)
 - **अस्थायी लाइसेंस**: यहाँ से एक प्राप्त करें [Aspose अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच**: चर्चा में शामिल हों [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

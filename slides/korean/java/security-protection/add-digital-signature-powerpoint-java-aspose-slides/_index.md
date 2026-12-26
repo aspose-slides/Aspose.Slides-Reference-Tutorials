@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java와 Aspose.Slides를 사용하여 PowerPoint 프레젠테이션에 디지털 서명을 추가하는 방법
 
 오늘날의 디지털 시대에는 문서의 신뢰성과 무결성을 보장하는 것이 매우 중요합니다. 민감한 정보를 발표하거나 여러 팀과 협업할 때 PowerPoint 프레젠테이션에 디지털 서명을 추가하면 보안을 한층 강화할 수 있습니다. 이 튜토리얼에서는 Aspose.Slides for Java를 사용하여 PowerPoint 파일에 디지털 서명을 구현하는 방법을 안내합니다.
@@ -169,11 +164,3 @@ Aspose.Slides를 사용할 때 성능을 최적화하기 위해 다음 팁을 �
 - **지원하다**: 문의사항은 다음 웹사이트를 방문하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11).
 
 Aspose.Slides로 안전한 문서 처리를 도입하고 프레젠테이션 수준을 한 단계 높여보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

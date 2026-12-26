@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การสร้างและบันทึกงานนำเสนอ PowerPoint แบบอัตโนมัติด้วย Aspose.Slides .NET: การสร้างและบันทึกงานนำเสนอ
 
 ## การแนะนำ
@@ -156,11 +151,3 @@ A5: ใช่ คุณสามารถเข้าถึงฟอรัมช
 - **สนับสนุน**: หากมีคำถามใด ๆ โปรดไปที่ [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 เริ่มต้นการเดินทางของคุณเพื่อเชี่ยวชาญการสร้างระบบอัตโนมัติของ PowerPoint ด้วย Aspose.Slides สำหรับ .NET และยกระดับความสามารถในการนำเสนอของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

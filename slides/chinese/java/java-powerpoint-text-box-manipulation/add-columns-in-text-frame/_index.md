@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides for Java 在文本框中添加列
 
 ## 介绍
@@ -89,11 +83,3 @@ pres.save(outPptxFileName, SaveFormat.Pptx);
 提供详细文档 [这里](https://reference。aspose.com/slides/java/).
 ### 如何获得 Aspose.Slides for Java 的技术支持？
 你可以向社区寻求支持 [这里](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

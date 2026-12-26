@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat dan Mengonfigurasi Slide Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -209,11 +204,3 @@ Dalam tutorial ini, kami telah menjelajahi cara membuat dan mengonfigurasi slide
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Jangan ragu untuk menghubungi forum Aspose jika Anda memiliki pertanyaan lebih lanjut atau menghadapi tantangan tertentu. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

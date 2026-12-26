@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint에서 회전 텍스트 만들기
 
 ## 소개
@@ -163,11 +158,3 @@ A: 다음을 사용하여 추가 문단을 만듭니다. `text_frame.paragraphs.
 - **지원 포럼:** [Aspose 포럼](https://forum.aspose.com/c/slides/11)
 
 다음 자료를 활용하여 Aspose.Slides for Python에 대한 이해와 숙련도를 높여 보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

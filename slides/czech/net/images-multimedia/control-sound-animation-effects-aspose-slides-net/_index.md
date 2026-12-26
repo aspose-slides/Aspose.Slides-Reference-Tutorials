@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak ovládat zvuk v animacích PowerPointu pomocí Aspose.Slides .NET
 
 Vítejte v tomto komplexním průvodci ovládáním zvuku v animačních efektech pomocí Aspose.Slides .NET. Pokud jste se někdy potýkali s překrývajícími se zvuky, které snižovaly efektivitu vašich animací, je tento tutoriál určen právě vám! Prozkoumáme, jak... `StopPreviousSound` Tato vlastnost může zajistit plynulé zvukové přechody mezi snímky.
@@ -158,11 +153,3 @@ Neváhejte implementovat tato řešení ve svých projektech a podělte se o jak
 - **Bezplatná zkušební verze**: [Stažení zkušební verze](https://releases.aspose.com/slides/net/)
 - **Dočasná licence**: [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

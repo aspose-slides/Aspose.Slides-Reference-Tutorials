@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bestimmen Sie Präsentationsdateiformate mit Aspose.Slides für Java
 
 ## Einführung
@@ -162,11 +157,3 @@ Sie wissen nun, wie Sie Präsentationsdateiformate mit Aspose.Slides für Java b
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Mit diesen Ressourcen sind Sie bestens gerüstet, um Aspose.Slides weiter zu erkunden und sein volles Potenzial in Ihren Java-Projekten auszuschöpfen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

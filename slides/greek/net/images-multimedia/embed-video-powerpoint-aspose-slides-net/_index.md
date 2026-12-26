@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ενσωματώσετε ένα βίντεο σε μια διαφάνεια PowerPoint χρησιμοποιώντας το Aspose.Slides .NET
 
 ## Εισαγωγή
@@ -183,11 +178,3 @@ using (Presentation pres = new Presentation())
 - **Φόρουμ υποστήριξης:** [Κοινότητα Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Κατακτώντας αυτά τα βήματα, είστε άρτια εξοπλισμένοι για να δημιουργήσετε δυναμικές και πλούσιες σε πολυμέσα παρουσιάσεις χρησιμοποιώντας το Aspose.Slides για .NET. Ξεκινήστε να πειραματίζεστε σήμερα και δείτε τη διαφορά που μπορεί να κάνει στην παρουσίαση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

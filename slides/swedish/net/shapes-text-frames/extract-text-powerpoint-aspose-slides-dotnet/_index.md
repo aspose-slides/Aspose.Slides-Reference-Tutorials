@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man extraherar rå text från PowerPoint med hjälp av Aspose.Slides .NET - En omfattande guide
 
 ### Introduktion
@@ -150,11 +145,3 @@ Försök att implementera den här lösningen i dina projekt idag!
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Den här omfattande guiden bör hjälpa dig att sömlöst integrera textutvinning i dina .NET-applikationer med Aspose.Slides. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

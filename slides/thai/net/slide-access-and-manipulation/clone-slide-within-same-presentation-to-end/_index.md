@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คัดลอกสไลด์ไปยังจุดสิ้นสุดของงานนำเสนอที่มีอยู่
-
 
 ## บทนำสู่ Aspose.Slides สำหรับ .NET
 
@@ -104,11 +97,3 @@ presentation.Save("modified-presentation.pptx", SaveFormat.Pptx);
 ### ฉันสามารถปรับเปลี่ยนเนื้อหาสไลด์โดยใช้ Aspose.Slides ได้หรือไม่
 
 แน่นอน! Aspose.Slides ช่วยให้คุณไม่เพียงแค่ทำสำเนาสไลด์เท่านั้น แต่ยังจัดการเนื้อหา เช่น ข้อความ รูปภาพ รูปร่าง และแอนิเมชันด้วยโปรแกรมได้อีกด้วย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

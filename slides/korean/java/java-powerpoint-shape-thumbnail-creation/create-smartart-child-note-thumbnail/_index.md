@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SmartArt 자식 노트 썸네일 만들기
 
 ## 소개
@@ -78,11 +72,3 @@ ImageIO.write(bmp, "jpeg", new File(dataDir + "SmartArt_ChildNote_Thumbnail_out.
 물론입니다! Aspose.Slides는 다양한 복잡성의 SmartArt 다이어그램을 만들고 조작할 수 있는 포괄적인 지원을 제공합니다.
 ### Aspose.Slides는 개발자에게 기술 지원을 제공합니까?
 예, Aspose.Slides는 개발자를 위한 전담 기술 지원을 제공합니다. [법정](https://forum.aspose.com/c/slides/11) 및 기타 채널.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

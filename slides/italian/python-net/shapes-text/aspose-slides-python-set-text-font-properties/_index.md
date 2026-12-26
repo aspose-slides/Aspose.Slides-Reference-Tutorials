@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare Aspose.Slides per Python: impostare le proprietà del carattere del testo nelle presentazioni di PowerPoint
 
 ## Introduzione
@@ -184,11 +179,3 @@ Sentiti libero di approfondire provando implementazioni più complesse o integra
 - [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Inizia subito il tuo viaggio per creare presentazioni straordinarie con Aspose.Slides e Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

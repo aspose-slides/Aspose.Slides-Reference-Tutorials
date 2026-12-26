@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحديث الصيغ في الرسوم البيانية باستخدام Aspose.Slides لـ Java
 
 ## مقدمة
@@ -179,11 +174,3 @@ presentation.save(resultPath, SaveFormat.Pptx);
 - **نسخة تجريبية مجانية**: [نسخة تجريبية مجانية من Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **رخصة مؤقتة**: [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتديات أسبوزي](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

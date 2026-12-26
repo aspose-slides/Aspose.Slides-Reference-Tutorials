@@ -5,11 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint SmartArt och diagram handledning för Aspose.Slides Python
 
 Bemästra skapandet av visuella diagram med våra detaljerade Aspose.Slides SmartArt-handledningar för Python. Dessa steg-för-steg-guider visar hur man genererar olika SmartArt-typer, anpassar diagramelement, implementerar organisationsscheman och skapar processvisualiseringar programmatiskt. Varje handledning innehåller kompletta Python-kodexempel för att arbeta med dessa kraftfulla PowerPoint-funktioner, vilket hjälper dig att bygga presentationer som effektivt kommunicerar komplexa relationer och hierarkisk information genom visuella diagram.
@@ -86,11 +81,3 @@ Lär dig hur du ändrar SmartArt-nodtext i PowerPoint-presentationer med Python 
 - [Ladda ner Aspose.Slides för Python-net](https://releases.aspose.com/slides/python-net/)
 - [Gratis support](https://forum.aspose.com/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

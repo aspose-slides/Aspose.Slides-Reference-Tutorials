@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dodawać nowoczesne komentarze do slajdów programu PowerPoint za pomocą Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -172,11 +167,3 @@ Poznaj dodatkowe funkcje Aspose.Slides, takie jak dodawanie elementów multimedi
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 A teraz zastosuj te techniki, aby wzbogacić swoje prezentacje o nowoczesne funkcje komentowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

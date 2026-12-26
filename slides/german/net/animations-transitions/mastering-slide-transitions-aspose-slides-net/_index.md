@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Folienübergänge in PowerPoint mit Aspose.Slides .NET meistern
 
 ## Einführung
@@ -158,11 +153,3 @@ Experimentieren Sie mit verschiedenen Übergangstypen und erkunden Sie zusätzli
 - **Kostenlose Testversion**: Testen Sie die Aspose.Slides-Funktionen mit einem [kostenlose Testversion](https://releases.aspose.com/slides/net/).
 - **Temporäre Lizenz**: Erhalten Sie eine temporäre Lizenz für erweiterte Tests unter [Aspose Temporäre Lizenz](https://purchase.aspose.com/temporary-license/).
 - **Unterstützung**: Holen Sie sich Hilfe von der Community auf der [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

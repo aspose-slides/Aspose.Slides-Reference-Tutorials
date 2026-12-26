@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geometria i pozycjonowanie kształtów w slajdach przy użyciu Aspose.Slides
-
 
 ## Wstęp
 
@@ -59,11 +52,3 @@ Dowiedz się, jak skutecznie integrować dane z Light Rig ze slajdami prezentacj
 Dowiedz się, jak ulepszyć slajdy prezentacji za pomocą efektywnych danych bevel przy użyciu Aspose.Slides. Kompleksowy przewodnik z instrukcjami krok po kroku i przykładowym kodem.
 ### [Ukrywanie kształtów w slajdach prezentacji za pomocą Aspose.Slides](./hiding-shapes/)
 Dowiedz się, jak ukrywać kształty na slajdach prezentacji za pomocą Aspose.Slides dla .NET. Przewodnik krok po kroku z kodem źródłowym, często zadawanymi pytaniami i najlepszymi praktykami dla dynamicznych prezentacji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

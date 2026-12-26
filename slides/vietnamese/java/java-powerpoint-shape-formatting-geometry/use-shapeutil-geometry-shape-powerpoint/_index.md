@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng ShapeUtil cho Hình học trong PowerPoint
 
 ## Giới thiệu
@@ -83,11 +77,3 @@ Aspose.Slides cung cấp phiên bản dùng thử miễn phí, bạn có thể t
 Các `ShapeUtil` lớp trong Aspose.Slides cung cấp các phương thức tiện ích để làm việc với hình dạng, chẳng hạn như chuyển đổi đường dẫn đồ họa thành đường dẫn hình học.
 ### Tôi có thể nhận hỗ trợ cho Aspose.Slides ở đâu?
 Bạn có thể nhận được sự hỗ trợ từ [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

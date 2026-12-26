@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hatékony szövegkeret-formázás elsajátítása PowerPointban az Aspose.Slides for Java használatával
 
 ## Bevezetés
@@ -179,11 +174,3 @@ A következő lépések magukban foglalhatják a bonyolultabb diamanipulációk 
 - **Ingyenes próbaverzió**: [Próbáld ki az Aspose.Slides-t](https://releases.aspose.com/slides/java/)
 - **Ideiglenes engedély**: [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: [Aspose támogató közösség](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 生成 PowerPoint 幻灯片缩略图
 
 ## 介绍
@@ -145,11 +140,3 @@ img.save(output_directory + "thumbnail_from_slide_out.jpg", slides.ImageFormat.J
 - [支持论坛](https://forum.aspose.com/c/slides/11)
 
 利用 Aspose.Slides for Python 的强大功能来释放演示项目的新潜力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 保留原始字體 - 將簡報轉換為 HTML
-
 
 在本綜合指南中，我們將引導您完成使用 Aspose.Slides for .NET 將簡報轉換為 HTML 時保留原始字體的過程。我們將為您提供必要的 C# 原始程式碼並詳細解釋每個步驟。在本教學課程結束時，您將能夠確保轉換後的 HTML 文件中的字體與原始簡報保持一致。
 
@@ -106,12 +99,3 @@ Aspose.Slides for .NET 主要專注於 PowerPoint 簡報。要將其他文件格
 ### Q5：我可以在哪裡獲得更多資源和支援？
 
 您可以在 Aspose 網站上找到更多文件、教學和支援。訪問 [Aspose.Slides for .NET 文檔](https://reference.aspose.com/slides/net/) 了解詳細資訊。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

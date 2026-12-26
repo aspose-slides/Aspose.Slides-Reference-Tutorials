@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Добавление и удаление видеотитров в Aspose.Slides .NET: подробное руководство
 
 В сегодняшнюю цифровую эпоху привлечение внимания аудитории во время презентаций важнее, чем когда-либо. Добавление субтитров к видео на слайдах может значительно повысить вовлеченность и доступность. Независимо от того, являетесь ли вы разработчиком или дизайнером презентаций, освоение управления субтитрами видео с помощью Aspose.Slides для .NET имеет решающее значение.
@@ -192,11 +187,3 @@ A5: Хотя Aspose.Slides эффективно обрабатывает бол�
 - **Лицензия на покупку**: [Купить сейчас](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия**: [Начать бесплатную пробную версию](https://releases.aspose.com/slides/net/)
 - **Временная лицензия**: [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

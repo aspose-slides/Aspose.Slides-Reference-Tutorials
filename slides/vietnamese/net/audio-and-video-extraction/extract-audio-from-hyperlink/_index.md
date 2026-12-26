@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất âm thanh từ siêu liên kết PowerPoint bằng Aspose.Slides
-
 
 Trong thế giới thuyết trình đa phương tiện, âm thanh đóng vai trò quan trọng trong việc tăng cường tác động tổng thể của các slide của bạn. Bạn đã bao giờ bắt gặp một bài thuyết trình PowerPoint có siêu liên kết âm thanh và tự hỏi làm thế nào để trích xuất âm thanh cho các mục đích sử dụng khác chưa? Với Aspose.Slides for .NET, bạn có thể dễ dàng thực hiện nhiệm vụ này. Trong hướng dẫn từng bước này, chúng tôi sẽ hướng dẫn bạn quy trình trích xuất âm thanh từ siêu liên kết trong bài thuyết trình PowerPoint.
 
@@ -113,12 +106,3 @@ Có, bạn có thể lấy giấy phép tạm thời cho Aspose.Slides dành cho
 
 ### Có định dạng âm thanh nào khác được hỗ trợ để trích xuất ngoài MPG không?
 Aspose.Slides for .NET cho phép bạn trích xuất âm thanh ở nhiều định dạng khác nhau, không giới hạn ở MPG. Bạn có thể chuyển đổi sang định dạng ưa thích sau khi trích xuất.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

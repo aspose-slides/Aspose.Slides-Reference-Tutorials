@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 幻燈片中將 Blob 圖像新增至簡報
-
 
 ## Java 投影片中為簡報新增 Blob 影像的簡介
 
@@ -141,11 +134,3 @@ pres.save(dataDir + "presentationWithBlobImage.pptx", SaveFormat.Pptx);
 ### Aspose.Slides 適合進階 PowerPoint 自動化任務嗎？
 
 絕對地！ Aspose.Slides 為 PowerPoint 自動化提供了進階功能，包括投影片建立、修改和資料擷取。它是簡化 PowerPoint 相關任務的強大工具。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

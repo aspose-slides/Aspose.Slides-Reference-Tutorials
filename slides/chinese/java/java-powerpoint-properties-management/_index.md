@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint 属性管理
-
 
 ## 介绍
 
@@ -46,11 +39,3 @@
 了解如何使用 Aspose.Slides for Java 修改 PowerPoint 演示文稿中的内置属性。通过编程增强您的演示文稿。
 ### [使用新模板更新演示属性](./update-presentation-properties-new-template/)
 了解如何使用 Aspose.Slides for Java 更新演示文稿属性。通过无缝元数据修改增强您的 Java 项目。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

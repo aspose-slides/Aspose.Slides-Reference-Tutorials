@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # चार्ट स्वरूपण और एनीमेशन
-
 
 ## परिचय
 
@@ -43,11 +36,3 @@
 .NET के लिए Aspose.Slides का उपयोग करके चार्ट श्रृंखला को एनिमेट करना सीखें। आकर्षक डेटा विज़ुअलाइज़ेशन के साथ गतिशील प्रस्तुतियाँ बनाएँ।
 ### [चार्ट में श्रृंखला तत्वों को एनिमेट करना](./animating-series-elements/)
 .NET के लिए Aspose.Slides का उपयोग करके चार्ट श्रृंखला को एनिमेट करना सीखें। गतिशील दृश्यों के साथ आकर्षक प्रस्तुतियाँ बनाएँ। कोड उदाहरणों के साथ विशेषज्ञ गाइड।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

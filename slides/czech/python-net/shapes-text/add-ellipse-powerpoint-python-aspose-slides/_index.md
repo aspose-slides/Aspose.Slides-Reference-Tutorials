@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přidat elipsu do snímku v PowerPointu pomocí Aspose.Slides v Pythonu
 
 ## Zavedení
@@ -136,11 +131,3 @@ Chcete-li se hlouběji ponořit do Aspose.Slides pro Python:
 - **Fórum podpory**: [Připojte se ke komunitě](https://forum.aspose.com/c/slides/11)
 
 Začněte vylepšovat své prezentace ještě dnes začleněním Aspose.Slides do svého pracovního postupu. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

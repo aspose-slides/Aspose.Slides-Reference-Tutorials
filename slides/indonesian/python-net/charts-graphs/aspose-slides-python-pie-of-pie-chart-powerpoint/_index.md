@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat Diagram Lingkaran di PowerPoint Menggunakan Aspose.Slides untuk Python
 
 Membuat bagan yang menarik secara visual seperti bagan Pie of Pie dapat meningkatkan presentasi PowerPoint Anda secara signifikan dengan membuat informasi yang kompleks lebih mudah dicerna. Tutorial ini memandu Anda membuat bagan Pie of Pie menggunakan Aspose.Slides untuk Python.
@@ -152,11 +147,3 @@ A: Ya, ulangi set data Anda dan gunakan `add_chart` metode dalam konteks present
 - **Unduh**:Dapatkan versi terbaru dari [Rilis](https://releases.aspose.com/slides/python-net/).
 - **Pembelian dan Uji Coba Gratis**:Akses opsi lisensi di [Aspose Pembelian](https://purchase.aspose.com/buy) atau coba [Uji Coba Gratis](https://releases.aspose.com/slides/python-net/).
 - **Mendukung**: Bergabunglah dalam diskusi di [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

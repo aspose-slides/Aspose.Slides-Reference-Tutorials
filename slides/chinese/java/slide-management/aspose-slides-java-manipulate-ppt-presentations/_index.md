@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides for Java：自动化 PowerPoint 操作和 SmartArt 编辑
 
 ## 介绍
@@ -256,11 +251,3 @@ try {
 ## 结论
 
 遵循本指南，您可以使用 Aspose.Slides for Java 高效地自动化 PowerPoint 操作。这包括加载演示文稿、访问特定幻灯片和形状、操作 SmartArt 元素以及提取文本数据。这些功能对于希望通过自动化演示文稿管理简化工作流程的开发人员至关重要。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การจัดการไฮเปอร์ลิงก์ที่มีประสิทธิภาพในงานนำเสนอ Java ด้วย Aspose.Slides
 
 ## การแนะนำ
@@ -130,11 +125,3 @@ A: ทำซ้ำผ่านรูปร่างและส่วนข้�
 - **ทดลองใช้งานฟรี:** https://releases.aspose.com/slides/จาวา/
 - **ใบอนุญาตชั่วคราว:** https://purchase.aspose.com/ใบอนุญาตชั่วคราว/
 - **สนับสนุน:** ภาษาไทย: https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

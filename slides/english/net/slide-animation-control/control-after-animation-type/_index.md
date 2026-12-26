@@ -7,12 +7,6 @@ weight: 11
 url: /net/slide-animation-control/control-after-animation-type/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mastering After-Animation Effects in PowerPoint with Aspose.Slides
 
 ## Introduction
@@ -95,11 +89,3 @@ Refer to the documentation [here](https://reference.aspose.com/slides/net/) for 
 Aspose.Slides supports various formats, including PPTX, PPT, PDF, and more. Check the documentation for the full list.
 ### Where can I get support or ask questions related to Aspose.Slides?
 Visit the [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) for support and community interaction.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -70,10 +70,6 @@ url: /zh/java/charts-graphs/create-bubble-charts-powerpoint-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建气泡图 PowerPoint 使用 Aspose.Slides for Java
 
 ## 介绍
@@ -248,10 +244,3 @@ if (pres != null) pres.dispose();
 - [如何使用 Aspose.Slides for Java 将图表添加到 PowerPoint：一步步指南](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Java 使用 Aspose.Slides 创建 PowerPoint 图表](/slides/java/charts-graphs/aspose-slides-java-chart-manipulation/)
 - [创建 PowerPoint 图表 Java – 使用 Aspose.Slides 保存带图表的演示文稿](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

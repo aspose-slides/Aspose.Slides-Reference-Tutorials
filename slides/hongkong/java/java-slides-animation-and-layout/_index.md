@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 投影片動畫與版面
-
 
 您是否希望使用 Java 為您的簡報注入活力並創建引人入勝的幻燈片？ Aspose.Slides for Java 是您的首選解決方案。在本綜合指南中，我們將探討如何掌握 Java 投影片動畫和版面，確保您的簡報脫穎而出。
 
@@ -50,11 +43,3 @@ Aspose.Slides for Java 是一個強大的 API，讓 Java 開發人員能夠毫�
 使用 Aspose.Slides for Java 中的系列動畫優化您的簡報。請按照我們的逐步指南和原始程式碼範例來創建引人入勝的 PowerPoint 動畫。
 ### [Java 投影片中的動畫影集元素](./animating-series-elements-java-slides/)
 了解如何使用 Aspose.Slides for Java 為 PowerPoint 投影片中的系列元素製作動畫。請按照這份包含原始程式碼的全面逐步指南來增強您的簡報。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

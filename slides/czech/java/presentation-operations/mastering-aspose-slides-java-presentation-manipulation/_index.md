@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládněte Aspose.Slides v Javě pro manipulaci s prezentacemi v PowerPointu
 
 Objevte sílu Aspose.Slides pro Javu v automatizaci a manipulaci s prezentacemi v PowerPointu. Tento komplexní tutoriál vás provede základními operacemi, jako je načítání prezentací, přístup k tvarům snímků a výpočet směrů tvarů.
@@ -199,11 +194,3 @@ A5: Zpracovávejte jeden snímek najednou a zajistěte, aby byly zdroje, jako js
 - **Podpora:** [Fórum Aspose](https://forum.aspose.com/c/slides/)
 
 Vydejte se na cestu k zvládnutí Aspose.Slides v Javě pro efektivní práci s PowerPointem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

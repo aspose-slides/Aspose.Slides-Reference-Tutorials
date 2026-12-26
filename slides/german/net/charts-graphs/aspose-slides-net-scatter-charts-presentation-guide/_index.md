@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hinzufügen von Streudiagrammen zu Präsentationen mit Aspose.Slides .NET: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -190,11 +185,3 @@ Dieser Code speichert Ihre Präsentationsdatei an einem angegebenen Ort.
 
 ## Abschluss
 Sie haben Ihren Präsentationen nun erfolgreich Streudiagramme mit Aspose.Slides für .NET hinzugefügt. Entdecken Sie weitere Funktionen und Anpassungsmöglichkeiten in der Bibliothek, um Ihre Datenvisualisierungsfähigkeiten zu verbessern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

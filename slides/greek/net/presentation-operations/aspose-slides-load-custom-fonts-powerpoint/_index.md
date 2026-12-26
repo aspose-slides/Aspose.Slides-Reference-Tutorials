@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να φορτώσετε μια παρουσίαση PowerPoint με προσαρμοσμένες ρυθμίσεις γραμματοσειράς χρησιμοποιώντας το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -172,11 +167,3 @@ using (IPresentation presentation = new Presentation("MyPresentation.pptx", load
 - **Δωρεάν δοκιμή**: [Δωρεάν δοκιμή 30 ημερών](https://releases.aspose.com/slides/net/)
 - **Προσωρινή Άδεια**: [Αίτημα εδώ](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

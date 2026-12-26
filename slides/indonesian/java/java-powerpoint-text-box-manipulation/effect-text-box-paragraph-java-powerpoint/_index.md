@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Efek Kotak Teks Paragraf di Java PowerPoint
 
 ## Perkenalan
@@ -68,11 +62,3 @@ Dokumentasi terperinci tersedia [Di Sini](https://reference.aspose.com/slides/ja
 Anda bisa mendapatkan lisensi sementara dari [Di Sini](https://purchase.aspose.com/temporary-license/).
 ### Apakah Aspose.Slides untuk Java mendukung format file PowerPoint selain .pptx?
 Ya, ini mendukung berbagai format PowerPoint termasuk .ppt, .pptx, .pptm, dll.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

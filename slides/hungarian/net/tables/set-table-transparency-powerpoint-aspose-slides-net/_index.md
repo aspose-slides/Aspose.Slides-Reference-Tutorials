@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan állítsuk be a táblázat átlátszóságát PowerPointban az Aspose.Slides .NET használatával
 
 ## Bevezetés
@@ -153,11 +148,3 @@ Ellenőrizze az alakzatindexeket a prezentáció szerkezetének programozott vag
 - **Ingyenes próbaverzió:** [Ingyenes próbaverzió indítása](https://releases.aspose.com/slides/net/)
 - **Ideiglenes engedély:** [Ideiglenes beszerzés](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum:** [Aspose Közösség](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

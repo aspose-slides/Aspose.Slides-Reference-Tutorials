@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать миниатюру из слайда в заметках
-
 
 В мире современных презентаций визуальный контент — король. Создание привлекательных слайдов необходимо для эффективной коммуникации. Один из способов улучшить ваши презентации — это создание миниатюр из слайдов, особенно когда вы хотите подчеркнуть определенные детали или поделиться обзором. Aspose.Slides для .NET — это мощный инструмент, который поможет вам добиться этого без проблем. В этом пошаговом руководстве мы проведем вас через процесс создания миниатюр из слайдов в разделе заметок презентации с помощью Aspose.Slides для .NET.
 
@@ -122,11 +115,3 @@ bmp.Save(dataDir + "Notes_tnail_out.jpg", System.Drawing.Imaging.ImageFormat.Jpe
 
 ### Где я могу получить поддержку или дополнительную помощь по Aspose.Slides для .NET?
 Вы можете найти помощь и пообщаться с сообществом Aspose на сайте [Форум поддержки Aspose](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

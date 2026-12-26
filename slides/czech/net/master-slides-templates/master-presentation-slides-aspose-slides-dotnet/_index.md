@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hlavní prezentační snímky s Aspose.Slides pro .NET
 
 ## Vytváření a konfigurace prezentačních snímků pomocí Aspose.Slides pro .NET
@@ -185,11 +180,3 @@ Co bude dál? Zkuste tuto funkcionalitu rozšířit přidáním složitějších
 - **[Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)**
 
 Využijte sílu Aspose.Slides pro .NET a transformujte způsob, jakým vytváříte prezentace ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

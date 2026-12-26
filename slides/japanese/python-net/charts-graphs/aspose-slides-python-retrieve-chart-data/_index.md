@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides と Python を使用して PowerPoint からグラフデータを抽出する
 
 ## 導入
@@ -184,11 +179,3 @@ data += "FAQが更新されました。"
 この包括的なガイドは、Aspose.Slides for Python のパワーを最大限に活用し、チャートデータを効率的に管理・抽出するのに役立ちます。コーディングを楽しみましょう！
 
 data += "コンテンツが最適化されました。"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint에서 차트 축 제목 회전: 단계별 가이드
 ## 소개
 시각적으로 매력적인 프레젠테이션을 만들려면 데이터의 의미를 더 잘 전달하기 위해 차트를 맞춤 설정하는 작업이 필요한 경우가 많습니다. 특히 공간이 부족하거나 특정 디자인적 미학을 추구하는 경우 차트 축 제목의 방향을 조정하는 것이 일반적인 어려움 중 하나입니다. 이 튜토리얼에서는 Aspose.Slides for .NET을 사용하여 차트 축 제목의 회전 각도를 손쉽게 설정하는 방법을 설명합니다.
@@ -117,11 +112,3 @@ Aspose.Slides for .NET을 사용하여 차트 축 제목의 회전 각도를 설
 - **무료 체험**: [Aspose 무료 체험판](https://releases.aspose.com/slides/net/)
 - **임시 면허**: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

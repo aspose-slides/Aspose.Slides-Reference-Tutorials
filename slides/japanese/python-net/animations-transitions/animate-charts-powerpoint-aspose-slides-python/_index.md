@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用して PowerPoint のグラフをアニメーション化する方法
 
 PowerPointプレゼンテーションのグラフ要素にダイナミックアニメーションを追加するための包括的なガイドへようこそ **Python 用 Aspose.Slides**データ アナリスト、ビジネス プロフェッショナル、教育者など、誰であっても、このテクニックを習得すれば、静的なスライドを魅力的なストーリーテリング ツールに変えることができます。
@@ -192,11 +187,3 @@ A5: 無料トライアルはご利用いただけますが、長期使用には�
 - **サポートフォーラム**サポートが必要な場合は、 [Aspose サポートフォーラム](https://forum。aspose.com/c/slides/11).
 
 この包括的なガイドに従うことで、Aspose.Slides for Python を使って魅力的なアニメーション付き PowerPoint プレゼンテーションを作成できるようになります。アニメーション制作を楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

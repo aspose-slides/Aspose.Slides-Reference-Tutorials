@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menambahkan Efek Bayangan ke Bentuk di PowerPoint Menggunakan Aspose.Slides Python
 ## Perkenalan
 Sempurnakan presentasi PowerPoint Anda dengan menambahkan efek bayangan yang menarik secara visual ke bentuk menggunakan Python dan pustaka Aspose.Slides yang canggih. Tutorial ini akan memandu Anda menerapkan bayangan dinamis secara terprogram, meningkatkan estetika dan interaksi.
@@ -109,11 +104,3 @@ Simpan presentasi Anda ke file di direktori keluaran yang ditentukan:
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/text_ShadowEffects_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

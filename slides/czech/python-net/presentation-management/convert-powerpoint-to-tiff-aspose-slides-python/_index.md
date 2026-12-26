@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak převést prezentace v PowerPointu do obrázků TIFF pomocí Aspose.Slides v Pythonu
 
 ## Zavedení
@@ -162,11 +157,3 @@ Dalšími kroky jsou prozkoumání dalších funkcí Aspose.Slides a experimento
 - **Fórum podpory**: [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Jste připraveni začít s převodem vašich prezentací? Vyzkoušejte tento tutoriál a odemkněte plný potenciál Aspose.Slides pro Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 슬라이드의 퍼널 차트
-
 
 ## Java용 Aspose.Slides에서 깔때기형 차트 만들기 소개
 
@@ -145,11 +138,3 @@ pres.save(dataDir + "Funnel.pptx", SaveFormat.Pptx);
 ### 차트를 PDF나 이미지 등 다른 형식으로 내보낼 수 있나요?
 
 네, Aspose.Slides for Java를 사용하면 Funnel Chart가 포함된 프레젠테이션을 PDF, 이미지 형식 등 다양한 형식으로 내보낼 수 있습니다. `SaveFormat` 프레젠테이션을 저장할 때 원하는 출력 형식을 지정하는 옵션입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

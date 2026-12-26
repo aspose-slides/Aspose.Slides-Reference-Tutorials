@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحديد حجم الشريحة باستخدام Aspose.Slides لـ .NET: دليل شامل
 
 ## مقدمة
@@ -175,11 +170,3 @@ auxPresentation.Save("YOUR_DOCUMENT_DIRECTORY/Set_Size&Type_out.pptx", SaveForma
 - **تحميل**: [أحدث إصدارات Aspose.Slides لـ .NET](https://releases.aspose.com/slides/net/)
 - **الشراء والترخيص**: [شراء أو الحصول على رخصة مؤقتة](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية**: [ابدأ بالتقييم المجاني](https://releases.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

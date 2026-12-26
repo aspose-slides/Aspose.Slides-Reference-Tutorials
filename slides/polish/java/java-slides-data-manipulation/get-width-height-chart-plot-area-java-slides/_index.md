@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobierz szerokość i wysokość z obszaru wykresu w slajdach Java
-
 
 ## Wstęp
 
@@ -117,12 +110,3 @@ Tak, Aspose.Slides for Java to potężna biblioteka do automatyzacji zadań Powe
 ### Jak mogę dowiedzieć się więcej o Aspose.Slides dla Java?
 
 Obszerną dokumentację i przykłady można znaleźć na stronie dokumentacji Aspose.Slides for Java [Tutaj](https://reference.aspose.com/slides/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

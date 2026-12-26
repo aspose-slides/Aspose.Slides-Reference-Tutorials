@@ -69,11 +69,6 @@ url: /pt/java/charts-graphs/create-sunburst-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como Criar Gráficos Sunburst em Java Usando Aspose.Slides
 
 ## Introdução
@@ -161,12 +156,3 @@ Agora você tem um guia completo, passo a passo, de **como criar sunburst** em J
 - [Como Adicionar Gráficos ao PowerPoint Usando Aspose.Slides para Java: Um Guia Passo a Passo](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Domine a Personalização de Gráficos PowerPoint Usando Aspose.Slides Java para Apresentações Dinâmicas](/slides/java/charts-graphs/master-powerpoint-chart-customization-aspose-slides-java/)
 - [Anime Categorias de Gráficos PowerPoint com Aspose.Slides para Java | Guia Passo a Passo](/slides/java/charts-graphs/animate-ppt-chart-categories-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

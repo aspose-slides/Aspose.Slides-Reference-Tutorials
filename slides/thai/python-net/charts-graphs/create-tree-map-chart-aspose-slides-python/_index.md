@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างและปรับแต่งแผนภูมิ TreeMap ด้วย Aspose.Slides สำหรับ Python
 
 ## การแนะนำ
@@ -179,11 +174,3 @@ A5: แน่นอน! ใช้ลูปเพื่อสร้างแล�
 ## ทรัพยากร
 - **เอกสารประกอบ:** เยี่ยมชม [เอกสารประกอบ Aspose.Slides](https://docs.aspose.com/slides/python/) เพื่อดูข้อมูลโดยละเอียดเกี่ยวกับคุณสมบัติทั้งหมด
 - **ฟอรั่มชุมชน:** เข้าร่วมการสนทนาหรือถามคำถามใน [ฟอรั่มชุมชน Aspose](https://forum-aspose.com/c/slides/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

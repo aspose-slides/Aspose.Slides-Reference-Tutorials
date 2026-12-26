@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استكشاف ميزات المخططات المتقدمة باستخدام Aspose.Slides لـ .NET
-
 
 في عالم تصور البيانات وتصميم العروض التقديمية، تُعد Aspose.Slides for .NET أداةً فعّالة لإنشاء مخططات بيانية رائعة وتحسين عروض PowerPoint التقديمية. سيُرشدك هذا الدليل المُفصّل خطوة بخطوة إلى مختلف ميزات المخططات البيانية المُتقدمة التي يُقدمها Aspose.Slides for .NET. سواءً كنتَ مُطوّرًا أو مُتحمسًا للعروض التقديمية، سيساعدك هذا البرنامج التعليمي على الاستفادة القصوى من إمكانات هذه المكتبة.
 
@@ -156,11 +149,3 @@ using (Presentation pres = new Presentation(dataDir + "TestChart.pptx"))
 ### كيف يمكنني الحصول على الدعم أو المساعدة مع Aspose.Slides لـ .NET؟
 
 لأي أسئلة فنية أو دعم، يمكنك زيارة [منتدى Aspose.Slides](https://forum.aspose.com/)حيث يمكنك العثور على إجابات للأسئلة الشائعة والحصول على المساعدة من المجتمع.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

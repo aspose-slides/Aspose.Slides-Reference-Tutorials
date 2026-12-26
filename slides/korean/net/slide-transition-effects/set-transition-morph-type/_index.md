@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides를 사용하여 슬라이드에 전환 모프 유형을 설정하는 방법
-
 
 역동적인 프레젠테이션에서 적절한 전환 효과는 큰 차이를 만들어낼 수 있습니다. Aspose.Slides for .NET은 개발자가 멋진 PowerPoint 프레젠테이션을 제작할 수 있도록 지원하며, 특히 전환 효과를 설정할 수 있는 기능은 매우 유용합니다. 이 단계별 가이드에서는 Aspose.Slides for .NET을 사용하여 슬라이드에 전환 모핑 유형을 설정하는 방법을 자세히 알아보겠습니다. 이 기능은 프레젠테이션에 전문적인 느낌을 더할 뿐만 아니라 전반적인 사용자 경험도 향상시켜 줍니다.
 
@@ -109,13 +102,3 @@ Aspose.Slides for .NET에 대한 임시 라이센스는 다음에서 얻을 수 
 ### 5. Aspose.Slides for .NET을 사용하여 어떤 다른 전환 효과를 적용할 수 있나요?
 
 Aspose.Slides for .NET은 페이드, 푸시, 와이프 등 다양한 전환 효과를 제공합니다. 다음 문서에서 관련 내용을 확인할 수 있습니다. [.NET용 Aspose.Slides 문서 페이지](https://reference.aspose.com/slides/net/) 사용 가능한 모든 전환 유형에 대한 자세한 내용은 다음을 참조하세요.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

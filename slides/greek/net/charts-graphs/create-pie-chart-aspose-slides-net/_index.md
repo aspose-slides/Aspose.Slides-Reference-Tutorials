@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε και να προσθέσετε ένα γράφημα πίτας σε μια παρουσίαση χρησιμοποιώντας το Aspose.Slides για .NET
 ## Εισαγωγή
 Η δημιουργία ελκυστικών παρουσιάσεων συχνά περιλαμβάνει περισσότερα από απλό κείμενο. Τα οπτικά στοιχεία, όπως τα γραφήματα, μπορούν να ενισχύσουν σημαντικά τον αντίκτυπο της αφήγησης δεδομένων σας. Αν θέλετε να προσθέσετε δυναμικά κυκλικά γραφήματα στις παρουσιάσεις PowerPoint σας μέσω προγραμματισμού, **Aspose.Slides για .NET** είναι ένα ισχυρό εργαλείο που κάνει αυτή την εργασία απρόσκοπτη και αποτελεσματική. Αυτό το σεμινάριο θα σας καθοδηγήσει στην προσθήκη ενός κυκλικού γραφήματος σε μια διαφάνεια παρουσίασης και στη διαμόρφωσή του με εξωτερικές πηγές δεδομένων.
@@ -130,11 +125,3 @@ license.SetLicense("path/to/your/license.lic");
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
 Ξεκινήστε την ενσωμάτωση του Aspose.Slides στα έργα σας σήμερα για να βελτιώσετε και να αυτοματοποιήσετε τις παρουσιάσεις PowerPoint σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

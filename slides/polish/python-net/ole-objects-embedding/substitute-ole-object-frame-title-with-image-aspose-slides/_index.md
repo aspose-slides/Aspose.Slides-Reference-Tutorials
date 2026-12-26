@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zastąpić tytuł ramki obiektu OLE obrazem w programie PowerPoint za pomocą Aspose.Slides dla języka Python
 
 Czy chcesz ulepszyć swoje prezentacje PowerPoint, integrując dynamiczną zawartość? Dzięki Aspose.Slides dla Pythona możesz bez wysiłku zastąpić tytuł ramki obiektu OLE obrazem. Ten samouczek przeprowadzi Cię przez tę funkcję, pokazując, jak może ona przekształcić Twoje możliwości prezentacji.
@@ -157,11 +152,3 @@ A: Bezpłatne wersje próbne mogą mieć ograniczenia użytkowania. Rozważ naby
 - **Bezpłatna wersja próbna**: [Rozpocznij bezpłatny okres próbny](https://releases.aspose.com/slides/python-net/)
 - **Licencja tymczasowa**: [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

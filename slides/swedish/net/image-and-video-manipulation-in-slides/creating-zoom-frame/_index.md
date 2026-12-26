@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa dynamiska presentationer med Aspose.Slides zoomramar
 
 ## Introduktion
@@ -97,11 +91,3 @@ Besök [Aspose.Slides-forum](https://forum.aspose.com/c/slides/11) för stöd oc
 Du kan få en tillfällig licens [här](https://purchase.aspose.com/temporary-license/).
 ### F: Var kan jag köpa den fullständiga versionen av Aspose.Slides för .NET?
 Du kan köpa den fullständiga versionen [här](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

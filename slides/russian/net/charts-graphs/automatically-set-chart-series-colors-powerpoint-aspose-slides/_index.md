@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Автоматизируйте цвета рядов диаграмм в PowerPoint с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -191,11 +186,3 @@ presentation.Save(outputDir + "AutomaticColor_out.pptx", SaveFormat.Pptx);
 - [Форум поддержки](https://forum.aspose.com/c/slides/11)
 
 Следуя этому руководству, вы теперь готовы создавать красочные и профессиональные диаграммы в презентациях PowerPoint с помощью Aspose.Slides для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

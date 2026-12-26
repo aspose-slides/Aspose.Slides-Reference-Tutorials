@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用して PowerPoint の上付き文字と下付き文字をマスターする
 
 ## 導入
@@ -219,12 +214,3 @@ Aspose.Slides for Java を使えば、PowerPoint スライドに上付き文字�
 ## 追加リソース
 - [Aspose.Slides ドキュメント](https://docs.aspose.com/slides/java/)
 - [Java開発環境セットアップガイド](https://www.oracle.com/java/technologies/javase-jdk11-downloads.html)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides で PowerPoint に魅力的なグラデーションを作成する
 
 ## 導入
@@ -81,11 +75,3 @@ A: はい、無料トライアルをご利用いただけます [ここ](https:/
 A: 支援を求め、コミュニティと関わりましょう [Aspose.Slides フォーラム](https://forum。aspose.com/c/slides/11).
 ### Q: Aspose.Slides for .NET の一時ライセンスを購入できますか?
 A: もちろん、臨時免許証を取得することは可能です [ここ](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

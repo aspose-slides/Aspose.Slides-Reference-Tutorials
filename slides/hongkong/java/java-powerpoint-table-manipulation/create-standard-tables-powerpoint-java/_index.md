@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PowerPoint 中建立標準表格
 
 ## 介紹
@@ -109,11 +103,3 @@ Aspose.Slides for Java 是一個強大的 API，可讓開發人員以程式設�
 您可以從 [Aspose 購買頁面](https://purchase。aspose.com/buy).
 ### Aspose.Slides for Java 是否支援所有 PowerPoint 格式？
 是的，Aspose.Slides for Java 支援所有主要的 PowerPoint 格式，包括 PPT、PPTX、PPS 等。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

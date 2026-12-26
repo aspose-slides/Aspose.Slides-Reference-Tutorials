@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lisensi Terukur dalam Java Slides
-
 
 ## Pengantar Lisensi Terukur di Aspose.Slides untuk Java
 
@@ -115,12 +108,3 @@ Jika Anda melampaui batas terukur, Anda mungkin perlu meningkatkan lisensi Anda 
 ### Apakah saya memerlukan koneksi internet untuk lisensi terukur?
 
 Ya, koneksi internet diperlukan untuk menetapkan dan memvalidasi lisensi terukur.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

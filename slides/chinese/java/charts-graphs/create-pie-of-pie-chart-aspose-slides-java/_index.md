@@ -68,11 +68,6 @@ url: /zh/java/charts-graphs/create-pie-of-pie-chart-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 在 PowerPoint 中添加图表 – 使用 Aspose.Slides for Java 创建饼形图中的饼图
 
 ## 图表与图形
@@ -253,12 +248,3 @@ eString outputDir = "YOUR_OUTPUT_DIRECTORY";
 - [创建动态图表 Java – Aspose.Slides PowerPoint 图表教程](/slides/java/charts-graphs/)
 - [如何使用 Aspose.Slides for Java 在 PowerPoint 中添加饼图](/slides/java/charts-graphs/aspose-slides-java-create-pie-chart/)
 - [如何使用 Aspose.Slides for Java 向 PowerPoint 添加图表：一步步指南](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

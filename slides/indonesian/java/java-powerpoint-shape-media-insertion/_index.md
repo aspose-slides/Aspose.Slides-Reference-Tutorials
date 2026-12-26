@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Penyisipan Bentuk dan Media PowerPoint Java
-
 
 ## Perkenalan
 
@@ -61,11 +54,3 @@ Pelajari cara menambahkan stretch offset untuk mengisi gambar dalam presentasi P
 Pelajari cara mengintegrasikan konten video ke dalam presentasi PowerPoint dengan mudah menggunakan Aspose.Slides untuk Java. Slide Anda dilengkapi dengan elemen multimedia untuk menarik perhatian audiens Anda.
 ### [Tambahkan Bingkai Video dari Sumber Web di PowerPoint](./add-video-frame-web-source-powerpoint/)
 Pelajari cara menyempurnakan presentasi PowerPoint Anda dengan menambahkan bingkai video dari sumber web menggunakan Aspose.Slides untuk Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

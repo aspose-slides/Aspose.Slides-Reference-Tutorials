@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides ile Python'da Şekil Animasyon Efektlerine Erişim
 
 ## giriiş
@@ -155,11 +150,3 @@ Daha fazla bilgi ve daha fazlasını keşfetmek için:
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu öğreticiyi takip ederek artık Python için Aspose.Slides kullanarak sunum animasyonlarıyla çalışmak için sağlam bir temele sahip olmalısınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

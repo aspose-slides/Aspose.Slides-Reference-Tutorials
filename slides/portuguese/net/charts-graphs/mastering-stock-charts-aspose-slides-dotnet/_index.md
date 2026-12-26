@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando gráficos de ações no Aspose.Slides .NET: um guia completo
 
 ## Introdução
@@ -187,11 +182,3 @@ Dominar gráficos de ações com o Aspose.Slides .NET permite criar apresentaç�
 - "Aspose.Slides .NET"
 - "criação de gráficos de ações"
 - "visualização de relatórios financeiros"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

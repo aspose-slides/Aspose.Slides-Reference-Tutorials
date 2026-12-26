@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان تخصيص مخططات الخطوط في Java باستخدام Aspose.Slides
 
 ## مقدمة
@@ -291,11 +286,3 @@ class LineChartExample {
 ## خاتمة
 
 باتباع هذا الدليل، يمكنك استخدام Aspose.Slides لجافا بفعالية لإنشاء وتخصيص مخططات خطية في عروضك التقديمية. جرّب عناصر وأنماطًا مختلفة للمخططات لتحسين المظهر المرئي لبياناتك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

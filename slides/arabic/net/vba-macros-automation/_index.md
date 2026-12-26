@@ -5,11 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس تعليمية حول وحدات الماكرو والأتمتة في PowerPoint VBA لـ Aspose.Slides .NET
 
 أتقن أتمتة العروض التقديمية مع دروسنا التعليمية Aspose.Slides لـ VBA ومعالجة الماكرو في .NET. توضح هذه الأدلة الشاملة كيفية العمل مع وحدات الماكرو الحالية، وتنفيذ أتمتة العروض التقديمية، وإنشاء تسلسلات نصية، والتحكم في سلوك PowerPoint برمجيًا. يتضمن كل درس أمثلة مفصلة لأكواد C# لسيناريوهات الأتمتة الشائعة، مما يساعدك على بناء تطبيقات يمكنها الاستفادة من أتمتة PowerPoint الحالية مع توسيع الإمكانيات بما يتجاوز حدود PowerPoint الأصلية.
@@ -50,11 +45,3 @@
 - [تنزيل Aspose.Slides للشبكة](https://releases.aspose.com/slides/net/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak tworzyć miniatury kształtów w programie PowerPoint za pomocą Aspose.Slides dla języka Java: samouczek krok po kroku
 
 ## Wstęp
@@ -170,11 +165,3 @@ Gotowy, aby przenieść przetwarzanie PowerPoint na wyższy poziom? Spróbuj wdr
 - [Kup licencję](https://purchase.aspose.com/buy)
 - [Bezpłatna wersja próbna i licencje tymczasowe](https://releases.aspose.com/slides/java/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

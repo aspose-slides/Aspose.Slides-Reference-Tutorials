@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides .NET 在 PowerPoint 中访问和操作 SmartArt 形状
 
 在当今快节奏的数字世界中，创建动态且视觉上引人入胜的演示文稿至关重要。如果您正在处理包含复杂 SmartArt 图表的复杂 PowerPoint 文件，了解如何有效地访问和操作这些形状可以节省您的时间并增强演示文稿的影响力。本教程将指导您使用 Aspose.Slides for .NET 无缝识别和使用演示文稿中的 SmartArt 形状。
@@ -167,11 +162,3 @@ if (shape is ISmartArt smart)
 - [免费试用](https://releases.aspose.com/slides/net/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

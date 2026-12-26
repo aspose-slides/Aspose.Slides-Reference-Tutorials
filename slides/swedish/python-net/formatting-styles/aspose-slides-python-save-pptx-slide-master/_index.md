@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man sparar PPTX som bildmall med Aspose.Slides för Python
 
 I presentationernas värld är effektivitet och kontroll av största vikt. Oavsett om du förbereder ett affärsförslag eller en pedagogisk föreläsning kan möjligheten att manipulera bilder programmatiskt spara tid och säkerställa konsekvens. Den här handledningen guidar dig genom att använda Aspose.Slides för Python för att spara en PowerPoint-presentation i bildmallsvyn. Perfekt för utvecklare som vill automatisera sina bildhanteringsprocesser.
@@ -130,11 +125,3 @@ A: Engagera dig i samhället genom [Aspose-forumet](https://forum.aspose.com/c/s
 - **Tillfällig licens**: [Begär tillfällig licens](https://purchase.aspose.com/temporary-license/)
 
 Dyk ner i världen av automatiserad presentationshantering med Aspose.Slides för Python och förändra hur du hanterar dina bilder. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

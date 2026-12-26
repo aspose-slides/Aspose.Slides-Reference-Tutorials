@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να αφαιρέσετε μια γραμμή και μια στήλη από έναν πίνακα PowerPoint χρησιμοποιώντας το Aspose.Slides σε Python
 
 ## Εισαγωγή
@@ -165,11 +160,3 @@ pres = slides.Presentation()
 - **Φόρουμ Υποστήριξης**: Για ερωτήσεις, επισκεφθείτε την [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11).
 
 Ξεκινήστε σήμερα το ταξίδι σας για την αυτοματοποίηση των επεξεργασιών παρουσιάσεων PowerPoint αξιοποιώντας το Aspose.Slides για Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - Padroneggiare gli zoom riassuntivi in .NET
 
 ## Introduzione
@@ -87,11 +81,3 @@ Assolutamente! Puoi includere collegamenti ipertestuali nelle tue diapositive e 
 A partire dall'ultima versione, non ci sono più limitazioni rigorose sul numero di sezioni che è possibile aggiungere a una presentazione.
 ### Esiste una versione di prova disponibile per Aspose.Slides?
 Sì, puoi esplorare le funzionalità di Aspose.Slides scaricando il [versione di prova gratuita](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint alakzatbélyegképek létrehozása - Aspose.Slides .NET
 
 ## Bevezetés
@@ -65,11 +59,3 @@ A: A kivételek kezelésére try-catch blokkokkal hibakezelési mechanizmusokat 
 A: Az Aspose.Slides rugalmasságot biztosít különféle alakzatok, például szövegdobozok, képek és egyebek miniatűrjeinek létrehozásához.
 ### K: Testreszabhatom a létrehozott bélyegképek méretét és felbontását?
 V: Igen, a paramétereket a híváskor módosíthatja. `GetThumbnail` módszer a méret és a felbontás szabályozására.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

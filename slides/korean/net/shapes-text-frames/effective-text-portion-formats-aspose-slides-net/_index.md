@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint에서 텍스트 및 부분 형식 마스터하기
 ## 모양 및 텍스트 프레임
 **현재 URL:** 마스터링-텍스트-부분-포맷-aspose-slides-net
@@ -146,11 +141,3 @@ Aspose.Slides는 PPT, PPTX 등 다양한 형식을 지원하므로 대부분 Pow
 - **지원 포럼:** [Aspose 지원](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET을 사용하여 여정을 시작하고 PowerPoint 프레젠테이션을 프로그래밍 방식으로 완벽하게 제어하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

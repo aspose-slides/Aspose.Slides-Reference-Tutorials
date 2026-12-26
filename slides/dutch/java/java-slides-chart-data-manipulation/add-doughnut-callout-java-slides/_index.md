@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Voeg een donut-callout toe aan Java-dia's
-
 
 ## Inleiding tot het toevoegen van een donut-callout in Java-dia's met Aspose.Slides voor Java
 
@@ -188,11 +181,3 @@ Ja, u kunt zoveel datapunten als nodig toevoegen aan het ringdiagram. Breid eenv
 ### Hoe kan ik de positie en grootte van het ringdiagram op de dia aanpassen?
 
 U kunt de positie en de grootte van het ringdiagram wijzigen door de parameters in de `addChart` methode. De vier getallen in die methode komen overeen met de X- en Y-coördinaten van de linkerbovenhoek van de grafiek en respectievelijk de breedte en hoogte ervan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

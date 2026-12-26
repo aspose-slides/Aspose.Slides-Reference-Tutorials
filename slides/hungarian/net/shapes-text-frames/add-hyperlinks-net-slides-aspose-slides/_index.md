@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan adhatunk hiperhivatkozásokat a .NET diák szövegéhez az Aspose.Slides használatával a fokozott interaktivitás érdekében
 
 ## Bevezetés
@@ -153,11 +148,3 @@ A: Ellenőrizze az URL-t, és győződjön meg arról, hogy helyesen van formáz
 - **Támogatás:** [Csatlakozz az Aspose fórumhoz](https://forum.aspose.com/c/slides/11)
 
 Ez az átfogó útmutató biztosítja, hogy hatékonyan tudj hiperhivatkozásokat hozzáadni, így prezentációid dinamikusabbak és ötletesebbek lesznek. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Správa vlastností písma odstavce v aplikaci Java PowerPoint
 
 ## Zavedení
@@ -121,11 +115,3 @@ Ano, každá část odstavce může mít své vlastní vlastnosti písma.
 Ano, Aspose.Slides pro Javu podporuje gradientní výplň textu.
 ### Co když chci změny vrátit zpět?
 Před provedením změn znovu načtěte původní prezentaci nebo si uchovejte zálohu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -60,11 +60,6 @@ url: /nl/java/charts-graphs/create-line-charts-precision-data-formatting-java-as
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe je grafiekgegevenslabels formatteert voor nauwkeurige lijndiagrammen in Java
 
 ## Inleiding
@@ -240,12 +235,3 @@ Je hebt nu een compleet **java line chart example** dat grafiekgegevenslabels na
 - [Maak lijndiagrammen met standaardmarkers met Aspose.Slides for Java](/slides/java/charts-graphs/create-line-charts-aspose-slides-java/)
 - [Maak & formatteer diagrammen in Java met Aspose.Slides: Een uitgebreide gids](/slides/java/charts-graphs/create-format-charts-aspose-slides-java/)
 - [Hoe diagrammen toe te voegen en te configureren in presentaties met Aspose.Slides for Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

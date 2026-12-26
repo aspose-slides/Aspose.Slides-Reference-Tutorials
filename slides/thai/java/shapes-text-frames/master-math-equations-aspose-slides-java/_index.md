@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเรียนรู้สมการทางคณิตศาสตร์ในงานนำเสนอ: คู่มือฉบับสมบูรณ์ในการใช้ Aspose.Slides Java
 
 ## การแนะนำ
@@ -204,11 +199,3 @@ try {
 5. **ฉันจะเพิ่มประสิทธิภาพการทำงานเมื่อทำงานกับการนำเสนอขนาดใหญ่ได้อย่างไร**
    
    บริหารจัดการทรัพยากรอย่างมีประสิทธิภาพและกำจัดสิ่งของที่ไม่ได้ใช้อย่างทันท่วงที
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

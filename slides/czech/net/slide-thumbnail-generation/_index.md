@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generování miniatur snímků
-
 
 ## Zavedení:
 
@@ -45,11 +38,3 @@ Naučte se, jak generovat miniatury obrázků ze snímků PowerPointu pomocí As
 Vytvářejte miniatury ze snímků, které obsahují poznámky, pomocí nástroje Aspose.Slides pro .NET. Naučte se krok za krokem, jak extrahovat poznámky, vytvářet miniatury a vylepšovat práci s PowerPointem. 
 ### [Generovat miniaturu s vlastními rozměry](./generate-thumbnail-with-custom-dimensions/)
 Naučte se, jak generovat miniatury vlastní velikosti v slidech pomocí Aspose.Slides pro .NET. Podrobný návod se zdrojovým kódem. Vylepšete své prezentace poutavými vizuály. 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

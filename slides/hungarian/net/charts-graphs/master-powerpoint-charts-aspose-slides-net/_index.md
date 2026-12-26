@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-diagramok elsajátítása az Aspose.Slides .NET segítségével
 
 ## Bevezetés
@@ -276,11 +271,3 @@ class Program
 ## Következtetés
 
 Ezzel az átfogó útmutatóval elsajátíthatja a PowerPoint-diagramok létrehozását és testreszabását a következő eszközök segítségével: **Aspose.Slides .NET-hez**Ez az oktatóanyag mindent lefed a környezet beállításától kezdve a diagramok vizuális megjelenítésének javításán át a prezentáció mentéséig.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

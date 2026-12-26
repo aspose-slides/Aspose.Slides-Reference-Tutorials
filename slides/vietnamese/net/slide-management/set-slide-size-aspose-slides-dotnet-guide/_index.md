@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thiết lập kích thước slide với Aspose.Slides cho .NET: Hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -175,11 +170,3 @@ Khám phá thêm với các tài nguyên sau:
 - **Tải về**: [Phiên bản mới nhất của Aspose.Slides cho .NET](https://releases.aspose.com/slides/net/)
 - **Mua và cấp phép**: [Mua hoặc Nhận Giấy phép Tạm thời](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí**: [Bắt đầu với Đánh giá miễn phí](https://releases.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

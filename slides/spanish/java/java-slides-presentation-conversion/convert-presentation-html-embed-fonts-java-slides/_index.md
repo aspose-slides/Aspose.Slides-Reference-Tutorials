@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir una presentación a HTML con la opción "Incrustar todas las fuentes" en Java Slides
-
 
 ## Introducción a la conversión de presentaciones a HTML con la opción de incrustar todas las fuentes en diapositivas de Java
 
@@ -116,11 +109,3 @@ Sí, este método funciona para presentaciones con contenido complejo, como imá
 ### ¿Dónde puedo encontrar más recursos y documentación para Aspose.Slides para Java?
 
 Puede acceder a documentación completa y recursos para Aspose.Slides para Java en [Referencias de la API de Aspose.Slides para Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

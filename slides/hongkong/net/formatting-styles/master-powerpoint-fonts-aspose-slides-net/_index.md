@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 PowerPoint 字型：使用 Aspose.Slides .NET 修改段落的綜合指南
 
 ## 介紹
@@ -171,11 +166,3 @@ Aspose.Slides for .NET 功能多樣，可以整合到各種應用程式中：
 - **支援**： [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 
 我們希望本教學對您有所幫助。如果您有任何疑問或需要進一步的協助，請隨時透過支援論壇與我們聯繫！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

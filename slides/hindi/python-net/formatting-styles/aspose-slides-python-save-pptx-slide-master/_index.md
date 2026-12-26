@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides के साथ स्लाइड मास्टर के रूप में PPTX को कैसे सहेजें
 
 प्रस्तुतियों की दुनिया में, दक्षता और नियंत्रण सर्वोपरि हैं। चाहे आप कोई व्यावसायिक प्रस्ताव तैयार कर रहे हों या कोई शैक्षणिक व्याख्यान, प्रोग्रामेटिक रूप से स्लाइड्स में हेरफेर करने में सक्षम होने से समय की बचत हो सकती है और स्थिरता सुनिश्चित हो सकती है। यह ट्यूटोरियल आपको स्लाइड मास्टर दृश्य में पावरपॉइंट प्रेजेंटेशन को सहेजने के लिए पायथन के लिए Aspose.Slides का उपयोग करने के बारे में मार्गदर्शन करेगा। अपनी स्लाइड प्रबंधन प्रक्रियाओं को स्वचालित करने की चाह रखने वाले डेवलपर्स के लिए बिल्कुल सही।
@@ -130,11 +125,3 @@ presentation.save('YOUR_OUTPUT_DIRECTORY/save_as_predefined_view_type_out.pptx',
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 
 Aspose.Slides for Python के साथ स्वचालित प्रस्तुति प्रबंधन की दुनिया में गोता लगाएँ और अपनी स्लाइड्स को संभालने के तरीके को बदलें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u grafiekaswaarden extraheert met Aspose.Slides voor Python: een stapsgewijze handleiding
 
 ## Invoering
@@ -162,11 +157,3 @@ Door deze handleiding te volgen, hebt u geleerd hoe u aswaarden uit diagrammen i
 - **Gratis proefperiode:** [Probeer Aspose gratis](https://releases.aspose.com/slides/python-net/)
 - **Tijdelijke licentie:** [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum:** [Aspose-ondersteuning](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

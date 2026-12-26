@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 設定簡報的投影片編號
 
 ## 介紹
@@ -71,11 +65,3 @@ Aspose.Slides for .NET 讓您能夠透過輕鬆設定投影片編號來控制簡
 訪問 [Aspose.Slides論壇](https://forum.aspose.com/c/slides/11) 獲得社區支持或探索進階支援選項。
 ### 我可以在購買之前試用 Aspose.Slides 嗎？
 是的，您可以從下載免費試用版 [這裡](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

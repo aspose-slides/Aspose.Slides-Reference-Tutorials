@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beheers kop- en voetteksten in PowerPoint met Aspose.Slides voor Python
 
 In het digitale tijdperk van vandaag is het maken van professionele presentaties cruciaal. Of u nu een zakelijke pitch voorbereidt of een educatieve lezing geeft, verzorgde dia's met passende kop- en voetteksten zijn essentieel. Deze tutorial begeleidt u bij het gebruik van Aspose.Slides voor Python om kop- en voetteksten in PowerPoint-dia's efficiënt te beheren.
@@ -180,11 +175,3 @@ Probeer deze technieken voor header- en footerbeheer in je volgende project. Dee
 - **Documentatie:** [Aspose.Slides Python API-referentie](https://reference.aspose.com/slides/python-net/)
 - **Downloadbibliotheek:** [Aspose.Slides Downloads](https://releases.aspose.com/slides/python-net/)
 - **Licentie kopen:** [Koop Aspose.Slides](https://purchase.aspose.com/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

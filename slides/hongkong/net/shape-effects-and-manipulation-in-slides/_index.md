@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 投影片中的形狀效果和操作
-
 
 ## 介紹
 
@@ -71,11 +64,3 @@ Aspose.Slides 提供了一系列專為 .NET 開發人員量身打造的形狀操
 透過學習如何使用 Aspose.Slides 在簡報投影片中使用連接器連接形狀來增強您的簡報能力。今天就提升您的視覺敘事能力！
 ### [使用 Aspose.Slides 在簡報投影片中使用連接網站連接形狀](./connecting-shape-using-connection-site/)
 透過學習如何使用 Aspose.Slides 在簡報投影片中使用連接網站連接形狀來提高您的簡報技巧。遵循我們的詳細指南和程式碼範例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

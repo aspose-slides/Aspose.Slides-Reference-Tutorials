@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Aspose.Slides .NET: dostosowywanie kolorów hiperłączy w programie PowerPoint
 
 ## Wstęp
@@ -193,11 +188,3 @@ Poznaj inne funkcje Aspose.Slides, aby jeszcze bardziej dostosować i zautomatyz
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
 
 Dzięki temu kompleksowemu przewodnikowi jesteś teraz wyposażony, aby wzbogacić swoje prezentacje PowerPoint o żywe hiperłącza przy użyciu Aspose.Slides dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

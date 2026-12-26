@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come gestire la durata delle dissolvenze audio in PowerPoint utilizzando Aspose.Slides per Java
 
 ## Introduzione
@@ -178,11 +173,3 @@ A: Aspose.Slides consente di impostare le proprietà del volume su `IAudioFrame`
 - [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Sfruttando Aspose.Slides per Java, puoi creare presentazioni dinamiche e coinvolgenti con transizioni audio di livello professionale. Esplora più a fondo le funzionalità della libreria per sfruttarne appieno il potenziale.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

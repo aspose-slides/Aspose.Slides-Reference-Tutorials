@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här får du åtkomst till och hanterar kommentarer till PowerPoint-bilder med hjälp av Aspose.Slides för .NET
 
 ## Introduktion
@@ -161,11 +156,3 @@ För att fortsätta utforska, överväg att integrera den här funktionen i stö
 - **Gratis provperiod**Börja med en gratis provperiod på [Sida med utgåvor](https://releases.aspose.com/slides/net/)
 - **Tillfällig licens**Begär en tillfällig licens från [Aspose tillfällig licenssida](https://purchase.aspose.com/temporary-license/)
 - **Stöd**Delta i diskussioner och sök hjälp med [Aspose-forumet](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

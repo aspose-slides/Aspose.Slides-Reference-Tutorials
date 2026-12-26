@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vylepšení prezentací - Formátování obdélníkových tvarů pomocí Aspose.Slides
 
 ## Zavedení
@@ -84,11 +78,3 @@ Pro podporu a diskuzi navštivte [Fórum Aspose.Slides](https://forum.aspose.com
 Ano, máte přístup k bezplatné zkušební verzi [zde](https://releases.aspose.com/).
 ### Q5: Kde mohu zakoupit Aspose.Slides pro .NET?
 Můžete si koupit Aspose.Slides pro .NET [zde](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تغيير تخطيط SmartArt في PowerPoint باستخدام Java
 
 ## مقدمة
@@ -68,11 +62,3 @@ presentation.save(dataDir + "ChangeSmartArtLayout_out.pptx", SaveFormat.Pptx);
 بالتأكيد، يمكنك إنشاء رسومات SmartArt برمجيًا أو تعديل الرسومات الموجودة لتلبية متطلباتك.
 ### هل يوجد منتدى مجتمعي حيث يمكنني طلب المساعدة فيما يتعلق بـ Aspose.Slides؟
 نعم، يمكنك زيارة منتدى Aspose.Slides [هنا](https://forum.aspose.com/c/slides/11) لطرح الأسئلة والتفاعل مع المجتمع.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

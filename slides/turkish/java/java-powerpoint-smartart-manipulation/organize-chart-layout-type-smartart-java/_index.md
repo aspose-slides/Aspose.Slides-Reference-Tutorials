@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak SmartArt'ta Grafik Düzeni Türünü Organize Etme
 
 ## giriiş
@@ -63,11 +57,3 @@ Evet, geliştiriciler Java için Aspose.Slides tarafından sağlanan ayrıntıl�
 Evet, satın alma kararı vermeden önce özelliklerini keşfetmek için Aspose.Slides'ın ücretsiz deneme sürümüne erişebilirsiniz.
 ### Aspose.Slides ile ilgili sorularım için nereden destek alabilirim?
 Aspose.Slides ile ilgili herhangi bir yardım veya sorunuz varsa destek forumunu ziyaret edebilirsiniz [Burada](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

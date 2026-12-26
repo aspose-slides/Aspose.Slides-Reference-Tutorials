@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la gestion des en-têtes et des pieds de page dans PowerPoint avec Aspose.Slides pour Python
 
 À l'ère du numérique, créer des présentations professionnelles est crucial. Que vous prépariez un pitch commercial ou une conférence, des diapositives soignées avec des en-têtes et des pieds de page appropriés sont essentielles. Ce tutoriel vous guide dans l'utilisation d'Aspose.Slides pour Python pour gérer efficacement les en-têtes et les pieds de page des diapositives de notes PowerPoint.
@@ -180,11 +175,3 @@ Essayez d'appliquer ces techniques de gestion des en-têtes et pieds de page à 
 - **Documentation:** [Référence de l'API Python Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - **Télécharger la bibliothèque :** [Téléchargements Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **Licence d'achat :** [Acheter Aspose.Slides](https://purchase.aspose.com/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

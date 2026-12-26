@@ -7,12 +7,6 @@ keywords: [Aspose.Slides, PowerPoint, .NET, geometry path, shape manipulation, c
 url: /net/shapes/geometry-shape-remove-segment/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modify Geometry Paths in PowerPoint Shapes with Aspose.Slides
 
 Aspose.Slides for .NET provides powerful capabilities for programmatically modifying PowerPoint presentations, including advanced shape manipulation. This example demonstrates how to create custom shapes by modifying the geometry path of an existing shape - specifically by removing a segment from a heart shape to create a unique variant.
@@ -21,11 +15,6 @@ The geometry path defines the outline of a shape through a series of points and 
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/geometry-shape-remove-segment" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 
 1. Install via NuGet Package Manager:
@@ -54,11 +43,3 @@ The geometry path defines the outline of a shape through a series of points and 
 ## Documentation Resources
 - [Aspose.Slides for .NET Documentation](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides for .NET API Reference](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

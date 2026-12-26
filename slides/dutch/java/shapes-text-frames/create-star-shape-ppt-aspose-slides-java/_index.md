@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maak aangepaste stervormen in PowerPoint met Aspose.Slides voor Java
 ## Invoering
 Het maken van visueel aantrekkelijke PowerPoint-presentaties vereist vaak aangepaste vormen die de aandacht trekken en uw boodschap effectief overbrengen. Als u unieke stervormige paden in uw dia's wilt integreren met behulp van Java, begeleidt deze tutorial u door het proces met de krachtige Aspose.Slides-bibliotheek.
@@ -164,11 +159,3 @@ A3: Loop door de dia's met behulp van `pres.getSlides()` en pas dezelfde logica 
 
 **V4: Hoe kan ik de kleur van de stervorm veranderen?**
 A4: Gebruik de opvulopmaakinstellingen van Aspose.Slides om kleuren en stijlen aan te passen nadat u de vorm hebt gemaakt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

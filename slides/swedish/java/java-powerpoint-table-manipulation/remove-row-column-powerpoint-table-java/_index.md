@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort rad eller kolumn i PowerPoint-tabell med Java
 
 ## Introduktion
@@ -82,11 +76,3 @@ Detaljerad dokumentation och exempel finns på [Aspose.Slides för Java-dokument
 Ja, Aspose.Slides används flitigt i företagsmiljöer för att automatisera PowerPoint-uppgifter tack vare dess robusta funktioner och prestanda.
 ### Kan jag prova Aspose.Slides innan jag köper?
 Ja, du kan ladda ner en gratis provversion av Aspose.Slides från [här](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

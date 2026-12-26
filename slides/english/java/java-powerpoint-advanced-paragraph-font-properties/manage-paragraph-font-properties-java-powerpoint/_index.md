@@ -7,12 +7,6 @@ weight: 10
 url: /java/java-powerpoint-advanced-paragraph-font-properties/manage-paragraph-font-properties-java-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manage Paragraph Font Properties in Java PowerPoint
 
 ## Introduction
@@ -121,11 +115,3 @@ Yes, each portion of a paragraph can have its own font properties.
 Yes, Aspose.Slides for Java supports gradient fill for text.
 ### What if I want to undo the changes?
 Reload the original presentation or keep a backup before making changes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

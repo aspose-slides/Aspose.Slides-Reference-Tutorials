@@ -5,11 +5,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по объектам PowerPoint OLE и встроенному содержимому для Aspose.Slides Python
 
 Наши руководства по объектам OLE демонстрируют, как работать со встроенным содержимым в презентациях PowerPoint с помощью Aspose.Slides для Python. Эти всеобъемлющие руководства охватывают вставку электронных таблиц Excel, документов Word и других типов файлов в качестве встроенных объектов, управление связанными файлами и программный контроль поведения объектов. Каждое руководство включает практические примеры кода Python для распространенных сценариев встраивания, помогая вам создавать насыщенные презентации, которые легко интегрируют содержимое из нескольких источников.
@@ -47,11 +42,3 @@
 - [Загрузить Aspose.Slides для Python-net](https://releases.aspose.com/slides/python-net/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 在 Aspose.Slides .NET 中連接形狀：動態演示技術
 
 ## 介紹
@@ -208,11 +203,3 @@ A5：諮詢 [Aspose 的支援論壇](https://forum.aspose.com/c/slides/11) 尋�
 - **購買**： [購買許可證](https://purchase.aspose.com/buy)
 - **免費試用**： [立即開始](https://releases.aspose.com/slides/net/)
 - **臨時執照**： [在此申請](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java를 활용한 프레젠테이션 제작 및 데코레이션 마스터하기
 
 동적 프레젠테이션을 만드는 것은 특히 Java 애플리케이션에서 이 프로세스를 자동화하려는 경우 어려운 작업이 될 수 있습니다. 다행히도 **Java용 Aspose.Slides** PowerPoint 파일을 프로그래밍 방식으로 생성하고 조작할 수 있는 효율적인 솔루션을 제공합니다. 이 종합 가이드는 Aspose.Slides Java를 사용하여 프레젠테이션을 쉽게 제작하는 방법을 안내하며, 슬라이드 생성 및 장식 요소 추가에 중점을 둡니다.
@@ -181,11 +176,3 @@ CRM 플랫폼이나 문서 관리 시스템 등 다른 시스템과 통합하면
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이 가이드를 통해 Aspose.Slides Java를 활용하여 프레젠테이션 자동화를 구현하는 데 필요한 모든 것을 갖추게 되었습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

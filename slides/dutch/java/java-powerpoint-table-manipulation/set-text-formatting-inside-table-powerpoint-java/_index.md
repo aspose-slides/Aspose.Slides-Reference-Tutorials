@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekstopmaak in een tabel in PowerPoint instellen met Java
 
 ## Invoering
@@ -88,11 +82,3 @@ Ja, u kunt dynamisch tabellen maken en opmaken op basis van gegevensbronnen of v
 Implementeer foutbehandelingstechnieken zoals try-catch-blokken om uitzonderingen effectief te beheren tijdens presentatiemanipulatie.
 ### Waar kan ik meer bronnen en ondersteuning vinden voor Aspose.Slides voor Java?
 Bezoek de [Aspose.Slides voor Java-documentatie](https://reference.aspose.com/slides/java/) En [ondersteuningsforum](https://forum.aspose.com/c/slides/11) voor uitgebreide handleidingen, voorbeelden en hulp van de community.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

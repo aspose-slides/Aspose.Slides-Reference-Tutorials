@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo generar miniaturas de diapositivas de PowerPoint con Aspose.Slides para Python
 
 ## Introducción
@@ -145,11 +140,3 @@ Para mayor exploración y soporte:
 - [Foro de soporte](https://forum.aspose.com/c/slides/11)
 
 ¡Aproveche el poder de Aspose.Slides para Python para desbloquear nuevos potenciales en sus proyectos de presentación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

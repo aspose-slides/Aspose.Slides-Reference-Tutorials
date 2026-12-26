@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen Sie Skizzenstile in PowerPoint mit Aspose.Slides für Java
 
 ## Einführung
@@ -200,11 +195,3 @@ Herzlichen Glückwunsch! Sie haben gelernt, wie Sie mit Aspose.Slides für Java 
 - **Dokumentation**: Entdecken Sie detaillierte Anleitungen unter [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/java/).
 - **Herunterladen**: Holen Sie sich die neueste Version von [Aspose-Veröffentlichungen](https://releases.aspose.com/slides/java/).
 - **Kaufen**: Kaufen Sie eine Lizenz für die kommerzielle Nutzung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

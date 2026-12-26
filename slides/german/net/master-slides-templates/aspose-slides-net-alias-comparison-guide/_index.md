@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Alias-Vergleiche in Aspose.Slides .NET meistern: Ein umfassender Leitfaden
 
 ## Einführung
@@ -140,11 +135,3 @@ Versuchen Sie noch heute, diese Lösung in Ihren eigenen Präsentationen zu impl
 - **Temporäre Lizenz:** [Hier anfordern](https://purchase.aspose.com/temporary-license/)
 
 Begeben Sie sich noch heute auf Ihre Reise mit Aspose.Slides für .NET und heben Sie Ihre Animationsfähigkeiten auf die nächste Stufe!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat Bentuk Grup di PowerPoint Menggunakan Aspose.Slides untuk Java
 
 ## Perkenalan
@@ -169,11 +164,3 @@ Anda telah mempelajari cara membuat dan mengonfigurasi bentuk grup di PowerPoint
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Panduan lengkap ini akan membantu Anda memanfaatkan Aspose.Slides for Java secara efisien dalam membuat dan mengelola bentuk grup dalam presentasi PowerPoint Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

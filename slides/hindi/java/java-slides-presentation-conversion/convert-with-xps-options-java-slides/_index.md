@@ -7,14 +7,7 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में XPS विकल्पों के साथ कनवर्ट करें
-
 
 ## जावा स्लाइड्स में XPS विकल्पों के साथ कनवर्ट करने का परिचय
 
@@ -122,12 +115,3 @@ finally
 ### मैं Java के लिए Aspose.Slides का उपयोग करते समय अपवादों को कैसे संभालूँ?
 
 अपवादों को संभालने के लिए, आप Aspose.Slides के साथ काम करते समय अपने कोड के चारों ओर try-catch ब्लॉक का उपयोग कर सकते हैं। विशिष्ट अपवाद हैंडलिंग दिशा-निर्देशों के लिए दस्तावेज़ देखें।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استيراد شرائح PDF إلى PowerPoint باستخدام Python و Aspose.Slides
 
 ## مقدمة
@@ -151,11 +146,3 @@ with slides.Presentation() as pres:
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
 
 نأمل أن يكون هذا الدليل مفيدًا. إذا كانت لديك أي أسئلة أخرى، فلا تتردد في استكشاف الموارد أو التواصل مع مجتمع Aspose في منتدى الدعم. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

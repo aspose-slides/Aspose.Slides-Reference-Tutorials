@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Java 從 PowerPoint 中的幾何圖形中刪除線段
 ## 介紹
 無論您是在提出想法還是發表演講，創建具有視覺吸引力的簡報都至關重要。但是當投影片中的形狀需要精確調整時會發生什麼？本教學將指導您使用 Aspose.Slides for Java 從幾何形狀中刪除特定部分。此功能非常適合演示設計師和軟體開發人員，可提供對形狀操作的細粒度控制。
@@ -124,11 +119,3 @@ pres.save(resultPath, SaveFormat.Pptx);
 - **免費試用**： [Aspose.Slides免費下載](https://releases.aspose.com/slides/java/)
 - **臨時執照**： [申請臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

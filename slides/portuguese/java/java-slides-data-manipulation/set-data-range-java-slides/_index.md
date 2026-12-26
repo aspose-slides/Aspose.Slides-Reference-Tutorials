@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir intervalo de dados em slides Java
-
 
 ## Introdução ao Conjunto de Intervalos de Dados em Slides Java
 
@@ -105,11 +98,3 @@ Você pode acessar slides e formas específicas em uma apresentação usando a A
 ### Onde posso encontrar mais documentação e exemplos do Aspose.Slides para Java?
 
 Você pode encontrar ampla documentação e exemplos do Aspose.Slides para Java no site de documentação do Aspose: [Referências da API do Aspose.Slides para Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

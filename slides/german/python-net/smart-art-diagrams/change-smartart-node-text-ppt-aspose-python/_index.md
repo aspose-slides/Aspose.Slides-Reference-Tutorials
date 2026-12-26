@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ändern Sie SmartArt-Knotentext in PowerPoint mit Python und Aspose.Slides
 
 ## Einführung
@@ -133,11 +128,3 @@ A: Entdecken Sie zusätzliche Funktionen wie Animationen, Übergänge und Multim
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Die Implementierung dieser Lösung verbessert nicht nur Ihre PowerPoint-Präsentationen, sondern vereinfacht auch die Inhaltsaktualisierung und spart Ihnen Zeit und Aufwand. Probieren Sie es noch heute aus!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

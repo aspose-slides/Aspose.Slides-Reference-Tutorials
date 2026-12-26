@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crypter les présentations PowerPoint avec un mot de passe à l'aide d'Aspose.Slides en Python
 
 ## Introduction
@@ -148,11 +143,3 @@ Découvrez davantage de fonctionnalités offertes par Aspose.Slides, telles que 
 - **Licence d'essai gratuite**: [Obtenez un essai gratuit](https://releases.aspose.com/slides/python-net/)
 - **Permis temporaire**: [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance**: [Prise en charge des diapositives Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

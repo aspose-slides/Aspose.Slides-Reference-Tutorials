@@ -5,11 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint Master 投影片和範本教學（適用於 Aspose.Slides Java）
 
 我們的主投影片和範本教學提供了使用 Java 中的 Aspose.Slides 建立一致的簡報設計的深入指導。這些逐步指南示範如何建立和修改投影片母版、實現自訂佈局、設計可重複使用的範本以及保持簡報的格式一致性。每個教學課程都包含基於範本的簡報產生的詳細 Java 程式碼範例，可協助您建立可產生具有一致品牌和佈局的專業設計投影片的應用程式。
@@ -44,11 +39,3 @@
 - [下載 Aspose.Slides for Java](https://releases.aspose.com/slides/java/)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

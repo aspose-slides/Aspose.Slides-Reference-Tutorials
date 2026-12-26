@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopf- und Fußzeile in Folien verwalten
-
 
 # Erstellen dynamischer Kopf- und Fußzeilen in Aspose.Slides für .NET
 
@@ -139,11 +132,3 @@ A4: Temporäre Lizenzen können erworben werden [Hier](https://purchase.aspose.c
 
 ### F5: Gibt es eine Community oder ein Supportforum für Aspose.Slides für .NET?
 A5: Ja, Sie können das Aspose.Slides für .NET-Supportforum besuchen [Hier](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

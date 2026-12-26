@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用して PowerPoint スライドに線図形を追加する方法
 
 強力なAspose.Slides for Javaライブラリを使って線図形を追加し、PowerPointプレゼンテーションをより魅力的にする方法をステップバイステップで解説するガイドへようこそ。プレゼンテーション作成を自動化する場合でも、プログラムでスライドをカスタマイズする場合でも、スライド要素の操作方法を習得することは不可欠です。このチュートリアルでは、PowerPointスライドにシンプルな線図形を簡単に追加する方法をご紹介します。
@@ -179,11 +174,3 @@ Aspose.Slides for Java を使って、PowerPoint プレゼンテーションに�
 - **無料トライアル**： [無料トライアルから始める](https://releases.aspose.com/slides/java/)
 - **一時ライセンス**： [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポートフォーラム**： [Aspose フォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

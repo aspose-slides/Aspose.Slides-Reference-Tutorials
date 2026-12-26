@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint에서 텍스트를 세로로 정렬
 
 ## 소개
@@ -99,11 +93,3 @@ Aspose.Slides는 모든 주요 버전의 Microsoft PowerPoint와 호환되는 �
 방문하세요 [Aspose.Slides 문서](https://reference.aspose.com/slides/java/) 포괄적인 가이드, API 참조, 코드 샘플을 확인하세요.
 ### Aspose.Slides에 대한 지원은 어떻게 받을 수 있나요?
 기술 지원 및 커뮤니티 지원을 받으려면 다음을 방문하세요. [Aspose.Slides 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

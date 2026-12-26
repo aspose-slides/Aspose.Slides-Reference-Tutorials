@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando la gestión de fuentes personalizadas con Aspose.Slides Java
 
 ## Introducción
@@ -157,11 +152,3 @@ En este tutorial, aprendiste a cargar, renderizar y administrar fuentes personal
 - [Soporte comunitario de Aspose](https://forum.aspose.com/c/slides/11)
 
 Al dominar estas técnicas, estarás bien preparado para crear presentaciones impresionantes con fuentes personalizadas usando Aspose.Slides para Java. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

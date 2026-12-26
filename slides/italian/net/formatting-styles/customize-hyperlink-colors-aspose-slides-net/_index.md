@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare Aspose.Slides .NET: personalizzare i colori dei collegamenti ipertestuali in PowerPoint
 
 ## Introduzione
@@ -193,11 +188,3 @@ Esplora altre funzionalità di Aspose.Slides per personalizzare e automatizzare 
 - [Forum di supporto](https://forum.aspose.com/c/slides/11)
 
 Seguendo questa guida completa, ora sarai pronto a migliorare le tue presentazioni PowerPoint con collegamenti ipertestuali accattivanti utilizzando Aspose.Slides per .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

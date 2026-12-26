@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar och anpassar punktdiagram i PowerPoint med hjälp av Python och Aspose.Slides
 
 Att skapa visuellt tilltalande presentationer är avgörande för att effektivt förmedla datadrivna insikter. Med den ökande användningen av datavisualisering har det aldrig varit enklare att integrera dynamiska diagram som punktdiagram i dina presentationer med hjälp av verktyg som Aspose.Slides för Python. Den här handledningen guidar dig genom att skapa och anpassa punktdiagram i PowerPoint-presentationer med Python.
@@ -203,11 +198,3 @@ I den här handledningen har du lärt dig hur du skapar och anpassar punktdiagra
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Genom att följa den här handledningen är du på god väg att skapa dynamiska och visuellt tilltalande presentationer med Python med hjälp av Aspose.Slides. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

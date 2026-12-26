@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 라이센싱 및 포맷팅
-
 
 ## 소개
 
@@ -39,11 +32,3 @@ Aspose.Slides for .NET에서 계량형 라이선스를 효율적으로 사용하
 Aspose.Slides for .NET을 사용하여 차트 시각적 효과를 향상시키는 방법을 알아보세요. 데이터 포인트에 역동적인 색상을 추가하여 더욱 효과적인 프레젠테이션을 만들어 보세요.
 ### [차트에 사용자 정의 오차 막대 추가](./add-custom-error/)
 Aspose.Slides for .NET을 사용하여 차트에 사용자 지정 오차 막대를 추가하는 방법을 알아보세요. 정확한 데이터 시각화를 위해 오차 막대를 만들고, 스타일을 지정하고, 사용자 지정하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

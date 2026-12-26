@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Печать презентаций на принтере по умолчанию в Aspose.Slides
 
 ## Введение
@@ -59,11 +53,3 @@ presentation.Print();
 Да, вы можете получить временную лицензию. [здесь](https://purchase.aspose.com/temporary-license/) для тестирования и оценки.
 ### Как я могу обратиться за помощью или связаться с сообществом Aspose.Slides?
 Посетите [Форум Aspose.Slides](https://forum.aspose.com/c/slides/11) задавать вопросы, делиться идеями и общаться с другими разработчиками.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

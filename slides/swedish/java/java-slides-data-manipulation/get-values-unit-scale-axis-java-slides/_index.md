@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta värden och enhetsskala från axeln i Java Slides
-
 
 ## Introduktion till att hämta värden och enhetsskala från axeln i Java-presentationer
 
@@ -130,11 +123,3 @@ Ja, du kan använda Aspose.Slides för Java i kommersiella projekt. Det erbjuder
 ### Var kan jag hitta fler resurser och dokumentation för Aspose.Slides för Java?
 
 Du hittar omfattande dokumentation och ytterligare resurser på [Aspose.Slides för Java-dokumentation](https://reference.aspose.com/slides/java/) webbplats.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

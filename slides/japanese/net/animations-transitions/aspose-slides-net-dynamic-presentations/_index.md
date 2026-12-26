@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides によるダイナミックなプレゼンテーション: .NET でのスライドとズームの追加
 
 ## 導入
@@ -166,11 +161,3 @@ Aspose.Slidesのさらなる機能については、 [ドキュメント](https:
 - **無料トライアル**無料トライアルで機能をテストできます。 [Aspose トライアル](https://releases.aspose.com/slides/net/)
 - **一時ライセンス**一時ライセンスを申請する [Aspose ライセンス](https://purchase.aspose.com/temporary-license/)
 - **サポート**コミュニティに参加したり、助けを求めたり [Aspose フォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

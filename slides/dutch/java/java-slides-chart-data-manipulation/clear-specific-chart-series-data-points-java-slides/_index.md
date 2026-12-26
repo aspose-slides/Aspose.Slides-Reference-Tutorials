@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Specifieke grafiekreeksen wissen Gegevenspunten Gegevens in Java-dia's
-
 
 ## Inleiding tot het wissen van specifieke grafiekreeksen, gegevenspunten en gegevens in Java-dia's
 
@@ -129,11 +122,3 @@ Om nieuwe datapunten aan een grafiekreeks toe te voegen, kunt u de `addDataPoint
 ### Waar kan ik meer informatie vinden over Aspose.Slides voor Java?
 
 Uitgebreide documentatie en voorbeelden vindt u in de [Aspose.Slides voor Java-documentatie](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

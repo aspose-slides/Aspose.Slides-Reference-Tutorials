@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vícekategorický graf v Javě Slides
-
 
 ## Úvod do vícekategorizačních grafů v Javě - Slides s Aspose.Slides
 
@@ -165,11 +158,3 @@ Chcete-li změnit typ grafu, nahraďte `ChartType.ClusteredColumn` s požadovan�
 ### Jak mohu přidat název grafu?
 
 Název grafu můžete přidat pomocí `ch.getChartTitle().getTextFrame().setText("Chart Title");` metoda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

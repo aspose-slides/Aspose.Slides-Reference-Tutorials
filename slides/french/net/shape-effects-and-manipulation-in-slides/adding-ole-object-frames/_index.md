@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajout de cadres d'objets OLE à une présentation avec Aspose.Slides
 
 ## Introduction
@@ -92,11 +86,3 @@ R : Oui, Aspose.Slides prend en charge les derniers formats de fichiers PowerPoi
 : Absolument, vous pouvez ajuster la taille, la position et d’autres propriétés du cadre d’objet OLE selon vos préférences.
 ### Q : Où puis-je demander de l’aide si je rencontre des difficultés lors de la mise en œuvre ?
 A : Visitez le [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) pour le soutien et l’orientation de la communauté.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

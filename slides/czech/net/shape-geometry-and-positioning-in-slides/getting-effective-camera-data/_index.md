@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zvládnutí efektivní extrakce dat z kamery pomocí Aspose.Slides
 
 ## Zavedení
@@ -76,11 +70,3 @@ Navštivte [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) pro podp
 Dočasné povolení lze získat [zde](https://purchase.aspose.com/temporary-license/).
 ### Kde mohu zakoupit Aspose.Slides pro .NET?
 Chcete-li si zakoupit Aspose.Slides, navštivte [stránka nákupu](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

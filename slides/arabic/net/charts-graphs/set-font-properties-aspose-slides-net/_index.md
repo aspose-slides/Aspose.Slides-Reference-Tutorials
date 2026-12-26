@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تخصيص الخط الرئيسي في مخططات PowerPoint باستخدام Aspose.Slides لـ .NET
 
 ## كيفية تعيين خصائص الخط لنصوص المخططات باستخدام Aspose.Slides .NET
@@ -189,11 +184,3 @@ pres.Save(outputPath, SaveFormat.Pptx);
 - **نسخة تجريبية مجانية**:جرب الميزات مع [نسخة تجريبية مجانية](https://releases.aspose.com/slides/net/).
 - **رخصة مؤقتة**:احصل على مزيد من الوقت لاستكشاف القدرات عبر [الترخيص المؤقت](https://purchase.aspose.com/temporary-license/).
 - **يدعم**:انضم إلى المناقشات أو اطرح الأسئلة على [منتدى أسبوزي](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

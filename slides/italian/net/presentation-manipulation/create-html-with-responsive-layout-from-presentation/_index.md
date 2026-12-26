@@ -7,17 +7,9 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea HTML con layout reattivo dalla presentazione
 
-
 Nell'era digitale odierna, creare contenuti web responsive è una competenza fondamentale per sviluppatori e web designer. Fortunatamente, strumenti come Aspose.Slides per .NET semplificano la generazione di HTML con layout responsive a partire dalle presentazioni. In questo tutorial passo passo, vi guideremo attraverso il processo per ottenere questo risultato utilizzando il codice sorgente fornito.
-
 
 ## 1. Introduzione
 Nell'era delle presentazioni multimediali, è fondamentale poterle convertire in HTML responsive per la condivisione online. Aspose.Slides per .NET è un potente strumento che consente agli sviluppatori di automatizzare questo processo, risparmiando tempo e garantendo un'esperienza utente fluida su tutti i dispositivi.
@@ -80,11 +72,3 @@ Sebbene una conoscenza di base della programmazione sia utile, Aspose.Slides per
 Sì, puoi ottenere una licenza temporanea [Qui](https://purchase.aspose.com/temporary-license/).
 
 Ora che hai una guida completa per creare codice HTML responsive dalle presentazioni, sei sulla buona strada per migliorare l'accessibilità e l'attrattiva dei tuoi contenuti web. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

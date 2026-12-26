@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java を使用した PowerPoint 自動化の習得
 
 ## 導入
@@ -232,11 +227,3 @@ Aspose.Slides for Java を使用した PowerPoint プレゼンテーションの
 
 **質問5:** Aspose.Slides Java を使用してスライドの遷移を自動化することは可能ですか?
 - **答え:** はい、Aspose.Slides 機能を使用して、スライドの遷移をプログラムで設定および自動化できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

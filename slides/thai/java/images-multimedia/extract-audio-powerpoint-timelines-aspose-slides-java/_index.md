@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการแยกเสียงจากไทม์ไลน์สไลด์ PowerPoint โดยใช้ Aspose.Slides Java: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -167,11 +162,3 @@ A5: พิจารณาแบ่งงานของคุณและปร�
 - **ซื้อ**:รับใบอนุญาตของคุณโดยตรงได้ที่ [ร้านอาโพส](https://purchase-aspose.com/buy).
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว**:เริ่มทดลองใช้ใบอนุญาตชั่วคราวที่มีอยู่ในเว็บไซต์ของพวกเขา
 - **ฟอรั่มสนับสนุน**: เข้าร่วมชุมชนและรับการสนับสนุนได้ที่ [ฟอรั่ม Aspose](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

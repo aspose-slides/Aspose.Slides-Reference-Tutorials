@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo HTML đáp ứng từ bản trình bày
-
 
 Tạo HTML phản hồi từ bản trình bày bằng Aspose.Slides cho .NET là một kỹ năng có giá trị đối với các nhà phát triển muốn chuyển đổi bản trình bày PowerPoint sang định dạng thân thiện với web. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn từng bước thực hiện quy trình, sử dụng mã nguồn được cung cấp.
 
@@ -88,11 +81,3 @@ Có, bạn có thể dùng thử Aspose.Slides cho .NET miễn phí bằng cách
 Bạn có thể tham gia diễn đàn cộng đồng Aspose để được hỗ trợ và thảo luận [đây](https://forum.aspose.com/).
 
 Bây giờ bạn đã có kiến thức để chuyển đổi bài thuyết trình sang HTML phản hồi, hãy tiếp tục và làm cho nội dung của bạn dễ tiếp cận với nhiều đối tượng hơn. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominar el tamaño de diapositiva y las opciones de exportación a PDF en Aspose.Slides .NET
 
 ## Introducción
@@ -163,11 +158,3 @@ Ya domina la configuración del tamaño de las diapositivas de presentación y l
 - **Prueba gratuita:** [Empezar](https://releases.aspose.com/slides/net/)
 - **Licencia temporal:** [Solicitar aquí](https://purchase.aspose.com/temporary-license/)
 - **Foro de soporte:** [Comunidad Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

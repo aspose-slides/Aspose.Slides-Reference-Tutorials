@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET'te Çizgi Şekilleri Nasıl Oluşturulur ve Biçimlendirilir: Adım Adım Kılavuz
 
 Günümüzün dijital dünyasında, görsel olarak ilgi çekici sunumlar oluşturmak hayati önem taşır. İster bir iş profesyoneli, ister eğitimci veya tasarımcı olun, özel biçimlendirmeyle dinamik slaytlar oluşturmak mesajınızı önemli ölçüde geliştirebilir. .NET için Aspose.Slides ile sunumlarınıza çizgi şekilleri eklemek ve biçimlendirmek zahmetsiz hale gelir. Bu kılavuz, bu güçlü kütüphaneyle uygulamalı deneyim kazanmanızı sağlamak için her adımda size yol gösterecektir.
@@ -189,11 +184,3 @@ Sonraki adımlar, metin kutuları veya grafikler eklemek gibi Aspose.Slides'ın 
 
 3. **Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
    - Performansı optimize etmek için verimli veri yapıları kullanın, toplu işleme yapın ve nesneleri kullandıktan sonra atın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

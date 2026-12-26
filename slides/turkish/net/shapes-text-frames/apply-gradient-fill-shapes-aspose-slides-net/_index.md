@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanılarak Şekillere Gradyan Dolgu Nasıl Uygulanır
 
 Günümüzün dijital dünyasında görsel olarak ilgi çekici sunumlar oluşturmak hayati önem taşır. İster iş toplantıları için ister eğitim amaçlı slaytlar hazırlıyor olun, degrade dolgular eklemek PowerPoint şekillerinizi sıradanlıktan sıra dışılığa yükseltebilir. Bu kapsamlı kılavuz, bir PowerPoint sunumunda elips şekline degrade dolgu uygulamak için Aspose.Slides for .NET'i kullanma konusunda size yol gösterecektir.
@@ -156,11 +151,3 @@ Artık Aspose.Slides for .NET kullanarak PowerPoint sunumlarındaki şekillere d
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET'in gücünden yararlanarak bugün çarpıcı sunumlar oluşturma yolculuğunuza başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come impostare automaticamente i colori di riempimento delle serie nei grafici con Aspose.Slides per Python
 
 ## Introduzione
@@ -162,11 +157,3 @@ Prova a mettere in pratica queste tecniche per vedere quanto tempo e fatica puoi
 - **Prova gratuita**: [Prova Aspose.Slides gratuitamente](https://releases.aspose.com/slides/python-net/)
 - **Licenza temporanea**: [Richiedi l'accesso temporaneo](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: Visita il [Forum Aspose](https://forum.aspose.com/c/slides/11) per assistenza.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

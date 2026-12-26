@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αφαίρεση τμημάτων σχήματος - Εκπαιδευτικό βίντεο Aspose.Slides .NET
 
 ## Εισαγωγή
@@ -76,11 +70,3 @@ shape.SetGeometryPath(path);
 Όχι, οι αλλαγές είναι μη αναστρέψιμες μετά την αποθήκευση. Σκεφτείτε το ενδεχόμενο να αποθηκεύσετε αντίγραφα ασφαλείας πριν από την τροποποίηση.
 ### Πού μπορώ να αναζητήσω επιπλέον υποστήριξη ή βοήθεια;
 Επισκεφθείτε το [Φόρουμ Aspose.Slides](https://forum.aspose.com/c/slides/11) για υποστήριξη και συζήτηση από την κοινότητα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

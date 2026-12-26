@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Kullanarak .NET'te Sunburst Grafik Renklerini Özelleştirme
 
 ## giriiş
@@ -183,11 +178,3 @@ C: Evet, Aspose.Slides platformlar arasıdır ve Linux, macOS ve diğer ortamlar
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET'i kullanarak veri sunumu ve görselleştirmede yeni potansiyellerin kilidini açabilirsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

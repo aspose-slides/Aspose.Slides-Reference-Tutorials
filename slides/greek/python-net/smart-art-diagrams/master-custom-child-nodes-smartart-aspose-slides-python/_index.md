@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τους προσαρμοσμένους θυγατρικούς κόμβους SmartArt στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Python
 
 Στα σημερινά, ταχύτατα εξελισσόμενα επιχειρηματικά και εκπαιδευτικά περιβάλλοντα, η δημιουργία οπτικά ελκυστικών και καλά δομημένων γραφικών είναι απαραίτητη για την αποτελεσματική επικοινωνία. Είτε είστε εταιρικός επαγγελματίας είτε εκπαιδευτικός, η εξοικείωση με εργαλεία όπως το PowerPoint μπορεί να βελτιώσει σημαντικά τις δεξιότητές σας στις παρουσιάσεις. Ο χειρισμός θυγατρικών κόμβων μέσα σε γραφικά SmartArt μπορεί να είναι απαιτητικός και χρονοβόρος. Αυτό το σεμινάριο θα σας καθοδηγήσει στη χρήση του Aspose.Slides για Python για να απλοποιήσετε αυτήν τη διαδικασία, επιτρέποντας την απρόσκοπτη προσαρμογή του SmartArt.
@@ -173,11 +168,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/smart_art_custom_child_nodes_out.pptx", slides.
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
 
 Με αυτόν τον οδηγό, είστε σε καλό δρόμο για να τελειοποιήσετε τον χειρισμό SmartArt στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Python. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

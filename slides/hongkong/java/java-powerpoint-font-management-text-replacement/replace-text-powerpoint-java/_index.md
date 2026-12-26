@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PowerPoint 中取代文本
 
 ## 介紹
@@ -88,11 +82,3 @@ Aspose 提供免費試用版，您可以下載 [這裡](https://releases.aspose.
 是的，Aspose.Slides for Java 旨在高效處理大型複雜的簡報。
 ### 在哪裡可以找到更多範例和文件？
 您可以在 [Aspose.Slides for Java 文件頁面](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

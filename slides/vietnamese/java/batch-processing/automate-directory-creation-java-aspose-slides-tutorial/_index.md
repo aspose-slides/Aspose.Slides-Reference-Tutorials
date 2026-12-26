@@ -60,11 +60,6 @@ url: /vi/java/batch-processing/automate-directory-creation-java-aspose-slides-tu
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động tạo thư mục trong Java bằng Aspose.Slides: Hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -243,12 +238,3 @@ A: Truy cập [Aspose Documentation](https://reference.aspose.com/slides/java/) 
 - [Java: Tạo Thư mục & Thêm Hình Chữ Nhật Sử dụng Aspose.Slides | Hướng dẫn toàn diện](/slides/java/shapes-text-frames/java-create-directory-add-rectangle-aspose-slides/)
 - [Tự động hóa Bản trình chiếu PowerPoint bằng Aspose.Slides cho Java: Hướng dẫn toàn diện về Xử lý Hàng loạt](/slides/java/batch-processing/automate-powerpoint-aspose-slides-java/)
 - [Tự động hoá Nhiệm vụ PowerPoint với Aspose.Slides cho Java: Hướng dẫn đầy đủ về Xử lý Hàng loạt Tệp PPTX](/slides/java/batch-processing/aspose-slides-java-automation-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

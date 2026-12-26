@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ayrı Sunumun Sonundaki Slaydı Kopyala
-
 
 ## .NET için Aspose.Slides'a Giriş
 
@@ -111,11 +104,3 @@ Kesinlikle! Kopyalanan slaydın içeriğini tıpkı diğer slaytlar gibi düzenl
 ### Aspose.Slides for .NET yalnızca slaytlarla mı çalışır?
 
 Hayır, Aspose.Slides for .NET slaytların ötesinde kapsamlı yetenekler sunar. Şekiller, grafikler, animasyonlar ile çalışabilir ve hatta sunumlardan metin ve resim çıkarabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

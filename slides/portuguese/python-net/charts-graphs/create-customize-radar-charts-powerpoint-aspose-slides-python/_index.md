@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crie e personalize gráficos de radar no PowerPoint usando Aspose.Slides para Python
 
 ## Introdução
@@ -248,11 +243,3 @@ with Presentation() as pres:
 ### Conclusão
 
 Seguindo este guia, você aprendeu a criar, configurar e personalizar gráficos de radar no PowerPoint usando o Aspose.Slides para Python. Essas habilidades ajudarão você a apresentar dados complexos de forma mais eficaz, tornando suas apresentações mais envolventes e informativas. Para mais opções de personalização, explore o [Documentação do Aspose.Slides](https://docs.aspose.com/slides/python/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

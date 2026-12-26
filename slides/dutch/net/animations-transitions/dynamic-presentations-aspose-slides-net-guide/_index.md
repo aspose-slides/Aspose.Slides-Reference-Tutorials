@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Boeiende presentaties maken met Aspose.Slides.NET: een complete gids
 
 ## Invoering
@@ -211,11 +206,3 @@ Klaar om boeiende diavoorstellingen te maken? Begin vandaag nog met het implemen
 - **Steun:** Neem deel aan discussies en krijg hulp op de [Aspose Forum](https://forum.aspose.com/c/slides/11).
 
 Ga aan de slag met het maken van dynamische presentaties met Aspose.Slides voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

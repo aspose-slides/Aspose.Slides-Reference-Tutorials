@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Líneas de tendencia de gráficos en diapositivas de Java
-
 
 ## Introducción a las líneas de tendencia de gráficos en Java (diapositivas): Guía paso a paso
 
@@ -198,11 +191,3 @@ Sí, puede personalizar la visualización de la ecuación de la línea de tenden
 ### ¿Cómo puedo acceder a más recursos y ejemplos de Aspose.Slides para Java?
 
 Puede acceder a recursos adicionales, documentación y ejemplos para Aspose.Slides para Java en [Sitio web de Aspose](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

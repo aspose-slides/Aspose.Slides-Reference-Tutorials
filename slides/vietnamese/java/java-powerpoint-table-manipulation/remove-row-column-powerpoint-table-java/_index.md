@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa Hàng hoặc Cột trong Bảng PowerPoint bằng Java
 
 ## Giới thiệu
@@ -82,11 +76,3 @@ Tài liệu chi tiết và ví dụ có thể được tìm thấy trên [Tài l
 Có, Aspose.Slides được sử dụng rộng rãi trong môi trường doanh nghiệp để tự động hóa các tác vụ PowerPoint nhờ các tính năng và hiệu suất mạnh mẽ của nó.
 ### Tôi có thể dùng thử Aspose.Slides trước khi mua không?
 Có, bạn có thể tải xuống bản dùng thử miễn phí của Aspose.Slides từ [đây](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

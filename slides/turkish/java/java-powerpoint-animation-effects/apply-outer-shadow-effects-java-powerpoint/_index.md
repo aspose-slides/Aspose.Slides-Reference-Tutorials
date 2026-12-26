@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint'te Dış Gölge Efektlerini Uygula
 
 ## giriiş
@@ -122,11 +116,3 @@ Evet, Aspose.Slides for Java'yı IntelliJ IDEA, Eclipse veya NetBeans gibi herha
 Geçici bir lisansı şuradan alabilirsiniz: [Aspose web sitesi](https://purchase.aspose.com/temporary-license/).
 ### Aspose.Slides için daha fazla örnek ve dokümanı nerede bulabilirim?
 Daha fazla örnek ve ayrıntılı dokümanı şu adreste bulabilirsiniz: [Aspose.Slides dokümantasyon sayfası](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

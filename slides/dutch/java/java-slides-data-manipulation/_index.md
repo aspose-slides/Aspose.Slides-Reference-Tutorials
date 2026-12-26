@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides-gegevensmanipulatie
-
 
 Ben je klaar om de kunst van datamanipulatie met Java Slides onder de knie te krijgen? Zoek niet verder. In deze uitgebreide gids leggen we je de fijne kneepjes van het gebruik van Aspose.Slides voor Java uit om je slidepresentaties te maken, aan te passen en te verbeteren. Of je nu een ervaren ontwikkelaar bent of net begint met je reis in de wereld van Java Slides, onze tutorials geven je de kennis en vaardigheden die je nodig hebt.
 
@@ -104,11 +97,3 @@ Leer hoe u dynamische cirkeldiagrammen met automatische segmentkleuren maakt in 
 Leer hoe u callouts voor gegevenslabels instelt in Aspose.Slides voor Java. Stapsgewijze handleiding met broncode.
 ### [Datumnotatie instellen voor categorie-as in Java-dia's](./setting-date-format-category-axis-java-slides/)
 Leer hoe u een datumnotatie instelt voor de categorie-as in een PowerPoint-grafiek met Aspose.Slides voor Java. Stapsgewijze handleiding met broncode.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

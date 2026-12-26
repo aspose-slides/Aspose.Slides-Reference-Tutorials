@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides पायथन के लिए पावरपॉइंट टिप्पणियाँ और नोट्स ट्यूटोरियल
 
 हमारे टिप्पणियाँ और नोट्स ट्यूटोरियल आपको दिखाते हैं कि पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint दस्तावेज़ों में सहयोगी सुविधाओं को कैसे लागू किया जाए। ये चरण-दर-चरण मार्गदर्शिकाएँ स्पीकर नोट्स बनाना और उन्हें फ़ॉर्मेट करना, समीक्षा टिप्पणियों को प्रबंधित करना, नोट्स और टिप्पणियों की दृश्यता को नियंत्रित करना और प्रोग्रामेटिक रूप से सहयोग टूल के साथ काम करना शामिल करती हैं। प्रत्येक ट्यूटोरियल में व्यावहारिक पायथन कोड उदाहरण शामिल हैं जो यह प्रदर्शित करते हैं कि टीम सहयोग का समर्थन करने के लिए व्याख्यात्मक नोट्स और फ़ीडबैक तंत्र के साथ अपनी प्रस्तुतियों को कैसे बढ़ाया जाए।
@@ -44,11 +39,3 @@ Aspose.Slides for Python का उपयोग करके PowerPoint प्�
 - [Python-net के लिए Aspose.Slides डाउनलोड करें](https://releases.aspose.com/slides/python-net/)
 - [निःशुल्क सहायता](https://forum.aspose.com/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

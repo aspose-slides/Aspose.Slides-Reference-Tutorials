@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint에서 애니메이션 되감기를 활성화하는 방법
 
 ## Python용 Aspose.Slides 마스터하기: PowerPoint 슬라이드에서 애니메이션 되감기 기능 활성화
@@ -112,11 +107,3 @@ effect.timing.rewind = True
 ```python
 # 수정된 프레젠테이션을 저장합니다.\presentation.save(YOUR_OUTPUT_DIRECTORY + "AnimationRewind-out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

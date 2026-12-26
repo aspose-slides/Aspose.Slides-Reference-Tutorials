@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Προσαρμόστε τα σημεία κουκκίδων σε διαφάνειες με το Aspose.Slides .NET
 
 ## Εισαγωγή
@@ -208,11 +203,3 @@ if (bulletFormatEffective.Type != BulletType.None)
 - **Απόδειξη με έγγραφα:** [Αναφορά Aspose.Slides .NET](https://reference.aspose.com/slides/net/)
 - **Λήψη:** [Εκδόσεις Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Αγορά:** [Σελίδα Αγοράς Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

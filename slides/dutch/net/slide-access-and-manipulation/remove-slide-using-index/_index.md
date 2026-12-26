@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wis dia op sequentiële index
-
 
 ## Inleiding tot het wissen van dia's met behulp van sequentiële index
 
@@ -94,11 +87,3 @@ Jazeker, u kunt dia's wissen op basis van voorwaarden zoals de inhoud van de dia
 ### Hoe kan ik meer te weten komen over Aspose.Slides voor .NET?
 
 U kunt de gedetailleerde documentatie en API-referentie voor Aspose.Slides voor .NET op de [documentatiepagina](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

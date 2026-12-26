@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเพิ่มข้อคิดเห็นสมัยใหม่ลงในสไลด์โดยใช้ Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -164,11 +159,3 @@ pres.Save(Path.Combine(outputDir, "UpdatedPresentation.pptx"), SaveFormat.Pptx);
 - [การสนับสนุนและฟอรั่ม](https://forum.aspose.com/c/slides/11)
 
 การฝึกฝนเทคนิคเหล่านี้ให้เชี่ยวชาญจะช่วยให้คุณปรับปรุงการนำเสนอ PowerPoint ของคุณให้ดีขึ้นอย่างมีนัยสำคัญด้วย Aspose.Slides สำหรับ .NET ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

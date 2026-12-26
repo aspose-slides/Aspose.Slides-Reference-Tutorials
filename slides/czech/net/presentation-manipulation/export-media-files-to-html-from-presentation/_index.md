@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export mediálních souborů z prezentace do HTML
-
 
 tomto tutoriálu vás provedeme procesem exportu mediálních souborů do HTML z prezentace pomocí Aspose.Slides pro .NET. Aspose.Slides je výkonné API, které vám umožňuje programově pracovat s prezentacemi v PowerPointu. Po přečtení tohoto návodu budete schopni snadno převést své prezentace do formátu HTML. Tak pojďme na to!
 
@@ -92,11 +85,3 @@ A4: Podporu a dotazy můžete najít na fórech Aspose. [zde](https://forum.aspo
 A5: Licenci si můžete zakoupit od [tento odkaz](https://purchase.aspose.com/buy).
 
 Nyní, když jste dokončili tento tutoriál, máte dovednosti exportovat mediální soubory do HTML z prezentací v PowerPointu pomocí Aspose.Slides pro .NET. Užijte si sdílení svých multimediálních prezentací online!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

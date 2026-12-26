@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mendapatkan Folder Font di PowerPoint menggunakan Java
 
 ## Perkenalan
@@ -54,11 +48,3 @@ Ya, Anda dapat memperoleh lisensi sementara untuk tujuan evaluasi dari [Di Sini]
 Anda dapat mengunjungi forum Aspose.Slides [Di Sini](https://forum.aspose.com/c/slides/11) untuk mencari dukungan dari komunitas atau tim dukungan Aspose.
 ### Di mana saya dapat membeli Aspose.Slides untuk Java?
 Anda dapat membeli Aspose.Slides untuk Java dari situs web [Di Sini](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

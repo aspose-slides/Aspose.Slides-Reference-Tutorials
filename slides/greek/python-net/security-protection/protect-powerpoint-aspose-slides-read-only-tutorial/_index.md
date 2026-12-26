@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε μια παρουσίαση PowerPoint μόνο για ανάγνωση με το Aspose.Slides σε Python
 
 ## Εισαγωγή
@@ -147,11 +142,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/props_read_only_recommended_out.pptx", slides.e
 - **Υποστήριξη:** [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
 
 Μη διστάσετε να εξερευνήσετε αυτούς τους πόρους για να εμβαθύνετε την κατανόησή σας και να αξιοποιήσετε πλήρως τις δυνατότητες του Aspose.Slides στα έργα σας. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

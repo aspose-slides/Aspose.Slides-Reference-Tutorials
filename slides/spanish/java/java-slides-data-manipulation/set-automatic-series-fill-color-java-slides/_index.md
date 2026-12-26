@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer el color de relleno automático de series en Java Slides
-
 
 ## Introducción a la configuración automática del color de relleno de series en Java Slides
 
@@ -134,11 +127,3 @@ Sí, Aspose.Slides para Java ofrece una amplia gama de funciones, incluida manip
 ### ¿Dónde puedo encontrar más recursos y documentación?
 
 Puede acceder a la documentación completa de Aspose.Slides para Java en [aquí](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

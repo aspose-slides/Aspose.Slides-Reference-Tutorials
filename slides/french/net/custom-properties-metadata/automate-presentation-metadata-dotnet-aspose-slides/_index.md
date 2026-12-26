@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatiser les métadonnées PowerPoint avec .NET et Aspose.Slides : un guide étape par étape
 
 ## Introduction
@@ -177,11 +172,3 @@ Essayez-le et voyez comment cette fonctionnalité peut optimiser votre flux de t
 - [Téléchargement d'essai gratuit](https://releases.aspose.com/slides/net/)
 - [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forums de soutien](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

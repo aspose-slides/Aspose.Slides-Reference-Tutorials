@@ -62,10 +62,6 @@ url: /ru/java/charts-graphs/customize-powerpoint-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить пользовательские линии в диаграмму Aspose Slides на Java
 
 ## Введение
@@ -251,11 +247,3 @@ A5: Пробная версия может добавлять водяные з�
 - [Создать пользовательские линии тренда на диаграммах Aspose Slides Java](/slides/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-java/)
 - [Как редактировать данные диаграммы PowerPoint с помощью Aspose.Slides for Java: Полное руководство](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
 - [Как повернуть названия осей диаграммы в PowerPoint с помощью Aspose.Slides for Java: Пошаговое руководство](/slides/java/charts-graphs/rotate-chart-axis-titles-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

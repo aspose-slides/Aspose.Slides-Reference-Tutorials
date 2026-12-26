@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Het aanpassen van het legenda-lettertype in .NET-grafieken met Aspose.Slides
 
 ## Invoering
@@ -177,11 +172,3 @@ Absoluut! De bibliotheek integreert ook naadloos met webapplicaties.
 - **Ondersteuningsforum**: [Aspose Community Support](https://forum.aspose.com/c/slides/11)
 
 Begin vandaag nog met het maken van aantrekkelijkere presentaties door grafieklegenda's aan te passen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

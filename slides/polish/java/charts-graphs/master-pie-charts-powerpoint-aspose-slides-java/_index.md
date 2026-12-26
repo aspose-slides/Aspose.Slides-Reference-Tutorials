@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie i dostosowywanie wykresów kołowych w programie PowerPoint za pomocą Aspose.Slides dla języka Java
 
 ## Wstęp
@@ -189,11 +184,3 @@ A3: Optymalizacja przetwarzania danych i rozważenie zastosowania technik zarzą
 
 **P4: Czy można eksportować wykresy kołowe do innych formatów?**
 A4: Tak, Aspose.Slides obsługuje eksportowanie wykresów do różnych formatów obrazów i dokumentów, co zapewnia szerszą kompatybilność.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Конвертируйте PowerPoint в HTML с помощью Aspose.Slides для Python: со встроенными изображениями или без них
 
 ## Введение
@@ -190,11 +185,3 @@ A1: Да, Aspose.Slides для Python поддерживает преобраз�
 
 **В2: Как эффективно обрабатывать большие презентации при конвертации?**
 A2: Оптимизируйте изображения перед конвертацией и используйте пакетную обработку, где это возможно.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

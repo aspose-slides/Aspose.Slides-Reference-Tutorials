@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytváření kompozitních objektů v geometrických tvarech
 
 ## Zavedení
@@ -103,11 +97,3 @@ Ano, ale budete si muset zakoupit licenci. Více informací naleznete na [strán
 Ano, můžete si stáhnout bezplatnou zkušební verzi z [zde](https://releases.aspose.com/).
 ### Kde najdu další dokumentaci a podporu?
 Podívejte se na [dokumentace](https://reference.aspose.com/slides/java/) a [fórum podpory](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

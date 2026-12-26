@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Lider Çizgi Rengi
-
 
 ## Java için Aspose.Slides'da Lider Çizgi Rengine Giriş
 
@@ -124,11 +117,3 @@ Aspose.Slides for Java için teknik destek almak için Aspose destek forumunu zi
 ### Aspose.Slides for Java'yı diğer Java kütüphaneleri ve çerçeveleriyle birlikte kullanabilir miyim?
 
 Evet, Aspose.Slides for Java'yı projeniz için ihtiyaç duyduğunuzda diğer Java kütüphaneleri ve çerçeveleriyle entegre edebilirsiniz. Aspose.Slides, çeşitli PowerPoint özellikleriyle çalışmak için API'ler sağlar ve güçlü uygulamalar oluşturmak için diğer araçlar ve teknolojilerle birleştirmeyi mümkün kılar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

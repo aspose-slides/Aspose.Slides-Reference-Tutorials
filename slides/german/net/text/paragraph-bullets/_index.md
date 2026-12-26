@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen benutzerdefinierter Aufzählungspunkte in PowerPoint-Präsentationen
 
 Aspose.Slides für .NET bietet leistungsstarke Funktionen zum programmgesteuerten Erstellen und Bearbeiten von PowerPoint-Präsentationen. Dieses Beispiel konzentriert sich speziell auf die Implementierung benutzerdefinierter Aufzählungspunkte in Textrahmen und zeigt, wie Aufzählungstyp, Farbe, Einzug und Größe gesteuert werden. Der Code erstellt eine rechteckige Präsentation mit zwei Absätzen – einem mit einem symbolischen und einem nummerierten Aufzählungszeichen.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/paragraph-bullets" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanweisungen
 
 1. Installieren Sie Aspose.Slides für .NET mit dem NuGet Package Manager:
@@ -44,11 +33,3 @@ Aspose.Slides für .NET bietet leistungsstarke Funktionen zum programmgesteuerte
 
 - [Aspose.Slides für .NET-Dokumentation](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides für .NET API-Referenz](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

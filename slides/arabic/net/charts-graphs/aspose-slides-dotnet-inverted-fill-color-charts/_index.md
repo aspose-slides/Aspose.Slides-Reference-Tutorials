@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # عكس لون التعبئة في مخططات .NET باستخدام Aspose.Slides: دليل المطور
 ## مقدمة
 غالبًا ما يتطلب إنشاء عروض تقديمية جذابة بصريًا إضافة مخططات بيانية تُعبّر بفعالية عن رؤى البيانات. إذا كنت تُطوّر عروضًا تقديمية باستخدام Aspose.Slides لـ .NET، فسيوضح لك هذا الدليل كيفية إنشاء مخطط بياني أساسي وتطبيق ميزة لون التعبئة المعكوس، وهي أداة فعّالة لإبراز القيم السالبة في مجموعات البيانات. صُمّم هذا البرنامج التعليمي للمطورين الذين يرغبون في تحسين عروضهم التقديمية بالاستفادة من الميزات القوية لـ Aspose.Slides.
@@ -141,11 +136,3 @@ pres.Save("YOUR_DOCUMENT_DIRECTORY/SetInvertFillColorChart_out.pptx", SaveFormat
 - **شراء**:شراء التراخيص مباشرة من خلال [صفحة شراء Aspose](https://purchase.aspose.com/buy).
 - **نسخة تجريبية مجانية وترخيص مؤقت**:اختبار الميزات عبر [صفحة التجربة](https://releases.aspose.com/slides/net/) أو الحصول على ترخيص مؤقت لهم [صفحة الترخيص](https://purchase.aspose.com/temporary-license/).
 - **يدعم**:للحصول على المساعدة، قم بزيارة [منتدى دعم Aspose](https://forum.aspose.com/c/slides).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

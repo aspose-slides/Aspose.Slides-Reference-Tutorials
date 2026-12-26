@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint diák és mesterelrendezések klónozása az Aspose.Slides for Java használatával
 
 ## Bevezetés
@@ -32,7 +27,6 @@ Mielőtt elkezdené, győződjön meg arról, hogy a fejlesztői környezete meg
 ### Szükséges könyvtárak és verziók
 - **Aspose.Slides Java-hoz** 25.4-es vagy újabb verzió.
   
-
 ### Környezeti beállítási követelmények
 - Győződj meg róla, hogy a Maven vagy a Gradle konfigurálva van, vagy készülj fel a JAR közvetlen letöltésére.
 
@@ -180,12 +174,3 @@ Készen állsz kipróbálni ennek a megoldásnak a megvalósítását? Kezdd az 
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Böngészd át ezeket az anyagokat, hogy elmélyítsd a Java-alkalmazásaid megértését és bővítsd azok képességeit az Aspose.Slides segítségével. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập số lượng Bullets tùy chỉnh trong Java PowerPoint
 
 ## Giới thiệu
@@ -90,11 +84,3 @@ Thăm nom [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11) đ�
 Có, bạn có thể tải xuống bản dùng thử miễn phí từ [đây](https://releases.aspose.com/).
 ### Tôi có thể mua Aspose.Slides ở đâu?
 Bạn có thể mua Aspose.Slides từ [đây](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

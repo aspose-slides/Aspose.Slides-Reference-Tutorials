@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 幻灯片中的引导线颜色
-
 
 ## Aspose.Slides for Java 中引线颜色介绍
 
@@ -124,11 +117,3 @@ pres.save(outPath, SaveFormat.Pptx);
 ### 我可以将 Aspose.Slides for Java 与其他 Java 库和框架一起使用吗？
 
 是的，您可以根据项目需要将 Aspose.Slides for Java 与其他 Java 库和框架集成。Aspose.Slides 提供用于各种 PowerPoint 功能的 API，使其能够与其他工具和技术相结合，创建功能强大的应用程序。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

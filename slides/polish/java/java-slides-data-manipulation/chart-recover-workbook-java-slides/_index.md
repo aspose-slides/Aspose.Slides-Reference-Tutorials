@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wykres Odzyskaj skoroszyt w slajdach Java
-
 
 ## Wprowadzenie do skoroszytu Chart Recover w slajdach Java
 
@@ -117,11 +110,3 @@ Oczywiście! Aspose.Slides for Java to potężna biblioteka do automatyzacji zad
 ### Jak mogę uzyskać dostęp do dalszej dokumentacji Aspose.Slides dla Java?
 
 Aby uzyskać szczegółową dokumentację i odniesienia dotyczące Aspose.Slides dla języka Java, odwiedź stronę dokumentacji pod adresem [Tutaj](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

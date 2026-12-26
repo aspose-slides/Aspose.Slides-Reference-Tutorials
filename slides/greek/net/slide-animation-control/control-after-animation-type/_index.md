@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κατακτήστε τα εφέ μετά την κίνηση στο PowerPoint με το Aspose.Slides
 
 ## Εισαγωγή
@@ -95,11 +89,3 @@ pres.Save(outPath, SaveFormat.Pptx);
 Το Aspose.Slides υποστηρίζει διάφορες μορφές, όπως PPTX, PPT, PDF και άλλες. Δείτε την πλήρη λίστα στην τεκμηρίωση.
 ### Πού μπορώ να λάβω υποστήριξη ή να κάνω ερωτήσεις σχετικά με το Aspose.Slides;
 Επισκεφθείτε το [Φόρουμ Aspose.Slides](https://forum.aspose.com/c/slides/11) για υποστήριξη και αλληλεπίδραση με την κοινότητα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

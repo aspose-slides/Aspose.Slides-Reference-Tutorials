@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تضمين مقاطع الفيديو في عروض PowerPoint باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -184,11 +179,3 @@ using (Presentation pres = new Presentation())
 - **يدعم**:انضم إلى المناقشات أو اطرح الأسئلة على [منتدى أسبوزي](https://forum.aspose.com/c/slides/11).
 
 ابدأ رحلتك لأتمتة وتحسين عروض PowerPoint اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

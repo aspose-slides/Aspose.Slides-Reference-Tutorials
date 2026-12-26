@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Découper et intégrer des vidéos dans PowerPoint avec Aspose.Slides Python : guide complet
 
 ## Introduction
@@ -158,11 +153,3 @@ Vous savez désormais comment découper et intégrer des vidéos dans vos diapos
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Plongez, explorez les possibilités et améliorez vos présentations avec Aspose.Slides pour Python !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

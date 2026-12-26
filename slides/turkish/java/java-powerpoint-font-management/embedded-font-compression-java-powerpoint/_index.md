@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint'te Gömülü Yazı Tipi Sıkıştırma
 
 ## giriiş
@@ -72,11 +66,3 @@ Evet, sağlanan Aspose.Slides'ın ücretsiz deneme sürümüne erişebilirsiniz 
 Elbette! Aspose.Slides topluluğundan özel destek alabilirsiniz [forum](https://forum.aspose.com/c/slides/11) veya öncelikli yardım için geçici bir lisans almayı düşünün.
 ### Aspose.Slides for Java'nın lisanslı sürümünü nasıl satın alabilirim?
 Aspose.Slides for Java'nın lisanslı bir sürümünü, sağlanan web sitesini kullanarak satın alabilirsiniz. [satın alma bağlantısı](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

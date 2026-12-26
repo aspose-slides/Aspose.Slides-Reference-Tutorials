@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 掌握 PowerPoint 投影片中的行距
 ## 介紹
 透過掌握行距調整來提升 PowerPoint 簡報的可讀性。無論您是製作專業投影片還是教育簡報，正確的文字格式都是提高清晰度和觀眾參與度的關鍵。本教學將引導您使用 Aspose.Slides for .NET 無縫調整行距。
@@ -137,11 +132,3 @@ Aspose.Slides 支援各種 PowerPoint 格式，包括 PPT 和 PPTX。檢查 [文
 ## 資源
 - **文件**：查看詳細的 API 文檔 [Aspose.Slides .NET 參考](https://reference。aspose.com/slides/net/).
 - **下載**：從 NuGet 或造訪最新版本的 Aspose.Slides for .NET [Aspose 版本](https://releases。aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

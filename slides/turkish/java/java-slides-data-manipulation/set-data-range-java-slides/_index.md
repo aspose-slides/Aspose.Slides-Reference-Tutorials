@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Veri Aralığını Ayarlama
-
 
 ## Java Slaytlarında Veri Aralığını Ayarlamaya Giriş
 
@@ -105,11 +98,3 @@ Aspose.Slides for Java API'sini kullanarak bir sunumdaki belirli slaytlara ve ş
 ### Aspose.Slides for Java için daha fazla doküman ve örneği nerede bulabilirim?
 
 Aspose.Slides for Java için kapsamlı dokümanları ve örnekleri Aspose dokümantasyon web sitesinde bulabilirsiniz: [Java API Referansları için Aspose.Slides](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

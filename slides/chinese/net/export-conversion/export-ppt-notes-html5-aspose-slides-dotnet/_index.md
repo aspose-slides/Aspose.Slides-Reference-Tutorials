@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 将带注释的演示文稿导出为 HTML5
 
 ## 介绍
@@ -174,11 +169,3 @@ pres.Save(resultPath, SaveFormat.Html5, options);
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/slides/11)
 
 祝您编码和演示愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

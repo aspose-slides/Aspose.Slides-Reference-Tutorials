@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menghubungkan Font dalam HTML Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -126,11 +121,3 @@ public override void WriteFont(
     generator.AddHtml($"src: url('{path}');");
     generator.AddHtml(\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

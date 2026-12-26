@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Aspose.Slides Java: Wyodrębnianie danych obiektów OLE z prezentacji
 
 W dzisiejszym cyfrowym krajobrazie efektywne zarządzanie prezentacjami jest kluczowe, zwłaszcza w przypadku obiektów osadzonych, takich jak arkusze kalkulacyjne lub dokumenty w slajdach programu PowerPoint. Ten samouczek przeprowadzi Cię przez proces używania Aspose.Slides for Java do ładowania pliku prezentacji, uzyskiwania dostępu do jego zawartości i bezproblemowego wyodrębniania danych z osadzonych obiektów OLE (Object Linking and Embedding).
@@ -173,11 +168,3 @@ Następnym krokiem może być rozważenie zapoznania się z dodatkowymi funkcjam
 - [Bezpłatna wersja próbna i licencja tymczasowa](https://releases.aspose.com/slides/java/)
 
 Ten samouczek wyposaży Cię w wiedzę niezbędną do zarządzania obiektami OLE w prezentacjach przy użyciu Aspose.Slides for Java, usprawniając tym samym Twój obieg pracy związany z obsługą złożonych typów plików.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

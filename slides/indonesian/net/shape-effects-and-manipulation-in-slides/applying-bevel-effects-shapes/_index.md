@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai Efek Bevel di Aspose.Slides - Tutorial Langkah demi Langkah
 
 ## Perkenalan
@@ -83,11 +77,3 @@ Ya, Aspose.Slides diperbarui secara berkala untuk memastikan kompatibilitas deng
 Meskipun tidak umum, Anda dapat bereksperimen dengan menumpuk beberapa bentuk atau memanipulasi properti bevel untuk memperoleh efek serupa.
 ### 5. Apakah ada efek 3D lain yang tersedia di Aspose.Slides?
 Tentu saja! Aspose.Slides menawarkan berbagai efek 3D untuk menambah kedalaman dan realisme pada elemen presentasi Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

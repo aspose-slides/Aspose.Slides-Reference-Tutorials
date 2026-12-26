@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Преобразование заметок презентации PowerPoint в HTML с помощью Aspose.Slides .NET
 ## Введение
 Преобразование ваших презентаций PowerPoint и их сопровождающих заметок в легко распространяемый формат HTML становится простым с Aspose.Slides .NET. Это всеобъемлющее руководство проведет вас через рендеринг слайдов презентации и заметок, с легкостью превращая ваши файлы .pptx в документы HTML.
@@ -117,11 +112,3 @@ pres.Save(outputDir + "/Output.html", SaveFormat.Html, opt);
 - **Бесплатная пробная версия**: [Начать](https://releases.aspose.com/slides/net/)
 - **Временная лицензия**: [Запросить здесь](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки**: [Помощь сообществу Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

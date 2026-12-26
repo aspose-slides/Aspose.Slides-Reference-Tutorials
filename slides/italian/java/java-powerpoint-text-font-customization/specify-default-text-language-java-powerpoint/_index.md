@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Specificare la lingua di testo predefinita in Java PowerPoint
 
 ## Introduzione
@@ -74,11 +68,3 @@ Puoi esplorare la documentazione completa e gli esempi aggiuntivi su [Pagina di 
 Sì, Aspose.Slides per Java fornisce API che supportano l'integrazione con le piattaforme cloud più diffuse.
 ### Posso valutare Aspose.Slides per Java prima di acquistarlo?
 Sì, puoi ottenere una prova gratuita di Aspose.Slides per Java da [Qui](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides ile Java'da Şifre Korumalı Sunumlar Nasıl Açılır
 
 ## giriiş
@@ -159,11 +154,3 @@ Daha derinlere dalmaya hazır mısınız? Bu çözümü bugün projelerinize uyg
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu eğitimin faydalı olduğunu umuyoruz. Aspose.Slides'ı kullanma konusunda daha fazla ipucu ve püf noktası için blogumuzu takipte kalın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

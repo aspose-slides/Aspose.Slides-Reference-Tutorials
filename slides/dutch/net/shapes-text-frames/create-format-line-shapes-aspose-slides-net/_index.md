@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Lijnvormen maken en opmaken in .NET met Aspose.Slides: een complete handleiding
 
 ## Invoering
@@ -171,11 +166,3 @@ Volgende stappen kunnen zijn het verkennen van andere vormtypen of het integrere
    Installeer het via NuGet, de Package Manager Console of de .NET CLI zoals beschreven in het installatiegedeelte.
 3. **Kan ik Aspose.Slides gebruiken met andere programmeertalen?**
    Ja, Aspose biedt vergelijkbare bibliotheken voor Java, C++ en meer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

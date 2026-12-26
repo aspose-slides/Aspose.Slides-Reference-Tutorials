@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java के साथ PowerPoint में ट्रीमैप चार्ट पर महारत हासिल करना
 
 ## परिचय
@@ -194,11 +189,3 @@ public class AsposeSlidesDemo {
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
 
 इन संसाधनों के साथ, आप अपनी पावरपॉइंट प्रस्तुतियों को बढ़ाने के लिए Aspose.Slides क्षमताओं का अन्वेषण जारी रखने के लिए अच्छी तरह से सुसज्जित हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

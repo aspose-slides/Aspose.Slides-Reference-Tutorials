@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET でスライドのサイズを設定する方法: 完全ガイド
 
 ## 導入
@@ -175,11 +170,3 @@ auxPresentation.Save("YOUR_DOCUMENT_DIRECTORY/Set_Size&Type_out.pptx", SaveForma
 - **ダウンロード**： [Aspose.Slides for .NET の最新リリース](https://releases.aspose.com/slides/net/)
 - **購入とライセンス**： [一時ライセンスを購入または取得する](https://purchase.aspose.com/buy)
 - **無料トライアル**： [無料評価から始めましょう](https://releases.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

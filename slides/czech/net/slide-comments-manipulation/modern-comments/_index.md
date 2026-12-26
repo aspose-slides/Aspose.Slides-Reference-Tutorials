@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Moderní správa komentářů pomocí Aspose.Slides
-
 
 Aspose.Slides pro .NET je výkonná knihovna, která umožňuje vývojářům programově pracovat s prezentacemi v PowerPointu. Jednou z funkcí, které nabízí, je moderní správa komentářů, která vám umožňuje bezproblémově přidávat, upravovat a interagovat s komentáři ve vašich prezentacích. V tomto podrobném návodu vás provedeme procesem správy moderních komentářů pomocí Aspose.Slides pro .NET.
 
@@ -117,11 +110,3 @@ Moderní komentáře můžete programově aktualizovat nebo mazat přístupem k 
 ### 5. Mohu si Aspose.Slides pro .NET vyzkoušet před zakoupením?
 
 Jistě! Bezplatnou zkušební verzi Aspose.Slides pro .NET si můžete stáhnout z [odkaz na bezplatnou zkušební verzi](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

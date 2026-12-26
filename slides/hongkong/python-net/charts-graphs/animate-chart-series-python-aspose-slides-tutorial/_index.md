@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Python 製作 PowerPoint 圖表系列動畫
 
 ## 介紹
@@ -158,11 +153,3 @@ A5：驗證元素索引和效果類型。檢查您的 Python 環境設定是否�
 - **免費試用：** 開始免費試用 [Aspose 下載](https://releases。aspose.com/slides/python-net/).
 - **臨時執照：** 申請臨時駕照 [臨時執照頁面](https://purchase。aspose.com/temporary-license/).
 - **支持：** 獲取社區協助 [Aspose 論壇](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

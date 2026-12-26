@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Reszponzív HTML létrehozása prezentációból
-
 
 A reszponzív HTML létrehozása prezentációból az Aspose.Slides for .NET használatával értékes készség azoknak a fejlesztőknek, akik PowerPoint prezentációkat szeretnének webbarát formátumba konvertálni. Ebben az oktatóanyagban lépésről lépésre végigvezetjük a folyamaton, a mellékelt forráskód segítségével.
 
@@ -88,11 +81,3 @@ Ideiglenes engedélyezési lehetőségekért látogasson el ide: [ez a link](htt
 Csatlakozhatsz az Aspose közösségi fórumhoz támogatásért és beszélgetésekért [itt](https://forum.aspose.com/).
 
 Most, hogy megvan a tudásod a prezentációk reszponzív HTML-lé konvertálásához, tedd tartalmaidat szélesebb közönség számára is elérhetővé. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

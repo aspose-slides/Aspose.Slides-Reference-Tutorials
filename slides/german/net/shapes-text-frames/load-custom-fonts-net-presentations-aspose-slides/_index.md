@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So laden und verwenden Sie benutzerdefinierte Schriftarten in .NET-Präsentationen mit Aspose.Slides
 
 ## Einführung
@@ -178,11 +173,3 @@ A: Optimieren Sie, indem Sie die Anzahl der geladenen Schriftarten reduzieren un
 - **Kostenlose Testversion:** [Kostenlose Aspose-Testversionen](https://releases.aspose.com/slides/net/)
 - **Temporäre Lizenz:** [Temporäre Lizenz anfordern](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung:** [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

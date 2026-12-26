@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatieren von SVGs in Präsentationen
-
 
 Möchten Sie Ihre Präsentationen mit auffälligen SVG-Formen aufwerten? Aspose.Slides für .NET ist dafür das perfekte Werkzeug. In diesem umfassenden Tutorial führen wir Sie durch die Formatierung von SVG-Formen in Präsentationen mit Aspose.Slides für .NET. Folgen Sie dem bereitgestellten Quellcode und verwandeln Sie Ihre Präsentationen in optisch ansprechende Meisterwerke.
 
@@ -123,12 +116,3 @@ Sie können das Aspose-Community-Forum (Link oben) besuchen, um technischen Supp
 Für optisch ansprechende Präsentationen achten Sie auf einheitliches Design, verwenden Sie hochwertige Grafiken und halten Sie Ihre Inhalte prägnant und ansprechend. Experimentieren Sie mit verschiedenen Formatierungsoptionen, wie in diesem Tutorial gezeigt.
 
 Wenden Sie diese Techniken jetzt an, um beeindruckende Präsentationen zu erstellen, die Ihr Publikum fesseln!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

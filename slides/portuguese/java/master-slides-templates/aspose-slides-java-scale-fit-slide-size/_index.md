@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o tamanho do slide e o ajuste de escala no Aspose.Slides para Java
 ## Introdução
 Com dificuldades para ajustar o conteúdo da apresentação às dimensões específicas dos slides? Com o Aspose.Slides para Java, você pode definir facilmente os tamanhos dos slides e usar o recurso "Ajuste à Escala" para garantir que seu conteúdo se encaixe perfeitamente. Este guia completo mostrará como implementar essas configurações de forma eficaz em suas apresentações.
@@ -128,11 +123,3 @@ R5: Sim, desde que você tenha configurado corretamente seu projeto com o Aspose
 - **Opções de compra**: Considere adquirir uma licença para acesso ininterrupto em [Aspose Compra](https://purchase.aspose.com/buy).
 - **Teste gratuito e licenciamento**: Comece com um teste gratuito ou solicite uma licença temporária através de [Teste gratuito do Aspose](https://releases.aspose.com/slides/java/) e [Licença Temporária](https://purchase.aspose.com/temporary-license/).
 - **Comunidade de Suporte**: Participe de discussões e busque ajuda no [Fórum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

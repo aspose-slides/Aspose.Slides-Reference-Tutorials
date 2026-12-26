@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een cirkeldiagram maken en toevoegen aan een presentatie met Aspose.Slides voor .NET
 ## Invoering
 Het maken van boeiende presentaties omvat vaak meer dan alleen tekst; visuele elementen zoals grafieken kunnen de impact van uw data storytelling aanzienlijk vergroten. Als u dynamische cirkeldiagrammen programmatisch aan uw PowerPoint-presentaties wilt toevoegen, **Aspose.Slides voor .NET** is een krachtige tool die deze taak naadloos en efficiënt maakt. Deze tutorial begeleidt je bij het toevoegen van een cirkeldiagram aan een presentatieslide en het configureren ervan met externe gegevensbronnen.
@@ -130,11 +125,3 @@ Ontdek meer door de grafiekstijl aan te passen, meer grafiektypen toe te voegen 
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 Integreer Aspose.Slides vandaag nog in uw projecten en verbeter en automatiseer uw PowerPoint-presentaties!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

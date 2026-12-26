@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して PowerPoint プレゼンテーションからハイパーリンクを削除する方法
 
 ## 導入
@@ -165,11 +160,3 @@ Aspose.Slides for .NET を使用して、PowerPoint プレゼンテーション�
 - **無料トライアル:** まずは無料トライアルをご利用ください [ダウンロードページ](https://releases.aspose.com/slides/net/)
 - **一時ライセンス:** 臨時免許証を取得する [Aspose ライセンス](https://purchase.aspose.com/temporary-license/)
 - **サポート：** 質問やサポートを受けるには [Asposeフォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

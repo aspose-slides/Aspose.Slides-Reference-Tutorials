@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man laddar externa teckensnitt i Java med Aspose.Slides: En steg-för-steg-guide
 
 ## Introduktion
@@ -177,11 +172,3 @@ När du arbetar med externa resurser som typsnitt, tänk på:
 
 ## Slutsats
 Du har nu lärt dig hur du laddar externa teckensnitt till Aspose.Slides för Java, vilket förbättrar dina presentationers visuella attraktionskraft. Genom att följa dessa steg kan du integrera anpassade typsnitt sömlöst och ge dina dokument en professionell touch.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

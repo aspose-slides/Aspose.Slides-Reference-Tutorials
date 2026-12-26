@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Organigram in Java-dia's
-
 
 ## Inleiding tot het maken van een organigram in Java Slides met Aspose.Slides
 
@@ -111,11 +104,3 @@ U kunt de presentatie met het organigram exporteren naar verschillende formaten 
 ### Is het mogelijk om complexe organisatiestructuren met meerdere niveaus te creëren?
 
 Ja, met Aspose.Slides kunt u complexe organisatiestructuren met meerdere niveaus creëren door vormen toe te voegen en te rangschikken binnen het organigram. U kunt hiërarchische relaties tussen vormen definiëren om de gewenste structuur weer te geven.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

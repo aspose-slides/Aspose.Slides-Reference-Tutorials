@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Celranden toevoegen aan tabel in Java PowerPoint
 
 ## Invoering
@@ -104,11 +98,3 @@ Absoluut! Je kunt afbeeldingen in tabelcellen invoegen met Aspose.Slides.
 Ja, u kunt het proces automatiseren door door de dia's te bladeren en de logica voor het maken van tabellen op elke dia toe te passen.
 ### Welke bestandsformaten ondersteunt Aspose.Slides?
 Aspose.Slides ondersteunt verschillende formaten, waaronder PPT, PPTX, PDF en meer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

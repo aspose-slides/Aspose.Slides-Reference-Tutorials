@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Slides .NET: Efficient Loading and Exporting of Presentations
 ## Introduction
 Managing presentation files can be challenging, especially when dealing with inconsistent font styles across different systems. This tutorial demonstrates how to use **Aspose.Slides for .NET** to load presentations with specified default fonts and export them in various formats seamlessly. Whether you're preparing slides for international audiences or ensuring consistency across platforms, these features will enhance your workflow.
@@ -159,11 +154,3 @@ By integrating Aspose.Slides for .NET into your projects, you can efficiently ma
 - **Support Forum**: [Aspose.Slides Community Support](https://forum.aspose.com/c/slides/11)
 
 Embark on your journey to master presentation management with Aspose.Slides for .NET today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställa in bild som bildbakgrund med Aspose.Slides
-
 
 I världen av presentationsdesign och automatisering är Aspose.Slides för .NET ett kraftfullt och mångsidigt verktyg som låter utvecklare enkelt manipulera PowerPoint-presentationer. Oavsett om du bygger anpassade rapporter, skapar fantastiska presentationer eller automatiserar bildgenerering är Aspose.Slides för .NET en värdefull tillgång. I den här steg-för-steg-guiden visar vi dig hur du ställer in en bild som bildbakgrund med hjälp av detta fantastiska bibliotek.
 
@@ -123,11 +116,3 @@ Aspose.Slides för .NET är främst utformat för Windows-miljöer. För macOS k
 ### 5. Erbjuder Aspose.Slides för .NET en testversion?
 
 Ja, du kan få en gratis provversion av Aspose.Slides för .NET från webbplatsen på [den här länken](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

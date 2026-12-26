@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Regelafstand in PowerPoint-presentaties beheersen met Aspose.Slides Java
 
 ## Invoering
@@ -142,11 +137,3 @@ A5: Houd het geheugengebruik in de gaten, optimaliseer het aantal dia's dat tege
 - **Download**: Download de nieuwste bibliotheekversies van [Aspose.Slides-releases](https://releases.aspose.com/slides/java/).
 - **Aankoop**: Meer informatie over aankoopopties vindt u op [Koop Aspose.Slides](https://purchase.aspose.com/buy).
 - **Gratis proefversie en tijdelijke licentie**: Test functies met een tijdelijke licentie door naar [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

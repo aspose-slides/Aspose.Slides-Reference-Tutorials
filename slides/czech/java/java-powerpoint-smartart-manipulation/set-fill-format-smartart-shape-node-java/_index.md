@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení formátu výplně pro uzel tvaru SmartArt v Javě
 
 ## Zavedení
@@ -73,11 +67,3 @@ Rozsáhlé zdroje podpory, včetně fór a dokumentace, naleznete na webových s
 Rozhodně! Aspose.Slides pro Javu nabízí širokou škálu možností přizpůsobení, abyste si vzhled tvarů SmartArt přizpůsobili svým preferencím.
 ### Je Aspose.Slides pro Javu vhodný pro začátečníky i zkušené vývojáře?
 Ano, Aspose.Slides pro Javu je určen pro vývojáře všech úrovní dovedností a nabízí intuitivní API a komplexní dokumentaci pro usnadnění integrace a používání.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

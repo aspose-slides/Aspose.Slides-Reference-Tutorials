@@ -5,11 +5,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Makro PowerPoint VBA dan Otomatisasi untuk Aspose.Slides Java
 
 Kuasai otomatisasi presentasi dengan tutorial Aspose.Slides kami untuk VBA dan penanganan makro di Java. Panduan komprehensif ini menunjukkan cara bekerja dengan makro yang ada, menerapkan otomatisasi presentasi, membuat urutan skrip, dan mengendalikan perilaku PowerPoint secara terprogram. Setiap tutorial menyertakan contoh kode Java terperinci untuk skenario otomatisasi umum, membantu Anda membangun aplikasi yang dapat memanfaatkan otomatisasi PowerPoint yang ada sekaligus memperluas kemampuan di luar batasan PowerPoint asli.
@@ -50,11 +45,3 @@ Pelajari cara mengotomatiskan presentasi PowerPoint dengan Aspose.Slides Java, m
 - [Unduh Aspose.Slides untuk Java](https://releases.aspose.com/slides/java/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

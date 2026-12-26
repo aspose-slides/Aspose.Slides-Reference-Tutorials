@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσαρμογή κειμένου και γραμματοσειράς Java PowerPoint
 
 ## Εισαγωγή
@@ -110,11 +104,3 @@
 Μάθετε πώς να ενσωματώνετε προσαρμοσμένες γραμματοσειρές σε παρουσιάσεις PowerPoint χρησιμοποιώντας το Aspose.Slides για Java. Βελτιώστε την οπτική σας εμφάνιση χωρίς κόπο.
 ### [Δημιουργία WordArt στο PowerPoint χρησιμοποιώντας Java](./create-wordart-powerpoint-java/)
 Μάθετε πώς να δημιουργείτε εντυπωσιακά WordArt σε παρουσιάσεις PowerPoint χρησιμοποιώντας Java με το Aspose.Slides. Βήμα προς βήμα οδηγός για προγραμματιστές.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

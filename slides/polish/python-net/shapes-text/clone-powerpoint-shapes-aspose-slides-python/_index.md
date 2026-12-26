@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Klonowanie kształtów programu PowerPoint za pomocą Aspose.Slides w Pythonie: przewodnik dla programistów
 
 ## Wstęp
@@ -163,11 +158,3 @@ Rozważ zapoznanie się z innymi funkcjami Aspose.Slides, takimi jak przejścia 
 - **Zakup**: [Kup licencję już dziś](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna i licencja tymczasowa**:Dostępne na oficjalnej stronie Aspose
 - **Forum wsparcia**Odwiedzać [Wsparcie Aspose](https://forum.aspose.com/c/slides/11) po pomoc
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

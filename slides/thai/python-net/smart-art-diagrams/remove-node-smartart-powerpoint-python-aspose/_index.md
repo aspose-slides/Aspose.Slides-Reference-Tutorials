@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการลบโหนดออกจาก SmartArt ใน PowerPoint โดยใช้ Python และ Aspose.Slides
 
 ในโลกดิจิทัลที่เปลี่ยนแปลงอย่างรวดเร็วในปัจจุบัน การสร้างงานนำเสนอที่มีประสิทธิภาพถือเป็นสิ่งสำคัญสำหรับการสื่อสารที่ชัดเจน การรักษางานนำเสนอเหล่านี้ไว้อาจเป็นเรื่องท้าทาย โดยเฉพาะอย่างยิ่งเมื่อต้องมีการปรับแต่งที่แม่นยำ เช่น การลบโหนดเฉพาะออกจากกราฟิก SmartArt บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Slides สำหรับ Python เพื่อลบโหนดย่อยเฉพาะออกจากอ็อบเจ็กต์ SmartArt ในสไลด์ PowerPoint ของคุณ
@@ -138,11 +133,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/smart_art_remove_node_pos_out.pptx", slides.exp
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 คู่มือที่ครอบคลุมนี้จะช่วยให้คุณปรับแต่งการนำเสนอ PowerPoint ของคุณให้มีประสิทธิภาพยิ่งขึ้นด้วย Aspose.Slides สำหรับ Python ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

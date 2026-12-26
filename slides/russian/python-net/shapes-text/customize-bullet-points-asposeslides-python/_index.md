@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как настроить маркированные списки в презентациях с помощью Aspose.Slides для Python
 
 ## Введение
@@ -208,11 +203,3 @@ A4: Проверьте настройки среды Python, убедитесь,
 
 **В5: Существуют ли какие-либо ограничения при использовании Aspose.Slides в бесплатной пробной версии?**
 A5: Бесплатная пробная версия может ограничивать некоторые функции; рассмотрите возможность получения временной лицензии для получения полной функциональности.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

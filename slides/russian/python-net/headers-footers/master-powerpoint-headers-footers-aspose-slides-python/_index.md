@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение управления верхними и нижними колонтитулами в PowerPoint с помощью Aspose.Slides для Python
 
 В сегодняшнюю цифровую эпоху создание профессиональных презентаций имеет решающее значение. Готовите ли вы бизнес-презентацию или читаете образовательную лекцию, отполированные слайды с соответствующими верхними и нижними колонтитулами имеют важное значение. Это руководство проведет вас через использование Aspose.Slides для Python для эффективного управления верхними и нижними колонтитулами в слайдах заметок PowerPoint.
@@ -180,11 +175,3 @@ def manage_individual_notes_slide_header_footer():
 - **Документация:** [Справочник по API Python Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - **Скачать библиотеку:** [Загрузки Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **Лицензия на покупку:** [Купить Aspose.Slides](https://purchase.aspose.com/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

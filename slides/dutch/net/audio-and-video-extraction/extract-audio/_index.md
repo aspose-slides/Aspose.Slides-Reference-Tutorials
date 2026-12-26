@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Audio uit dia extraheren
-
 
 In de wereld van presentaties kan het toevoegen van audio aan je dia's de algehele impact en betrokkenheid vergroten. Aspose.Slides voor .NET biedt een krachtige set tools voor het werken met presentaties. In deze tutorial laten we stap voor stap zien hoe je audio uit een dia haalt. Of je nu een ontwikkelaar bent die dit proces wil automatiseren of gewoon geïnteresseerd bent in hoe het werkt, deze tutorial leidt je door het proces.
 
@@ -95,11 +88,3 @@ Ja, Aspose.Slides voor .NET biedt een breed scala aan functies voor het werken m
 
 ### 5. Waar kan ik aanvullende ondersteuning vinden of vragen stellen over Aspose.Slides voor .NET?
 kunt de [Aspose.Slides voor .NET Support Forum](https://forum.aspose.com/) om hulp te zoeken, vragen te stellen of uw ervaringen te delen met de Aspose-community.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

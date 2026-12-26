@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PowerPoint에서 테이블 복제
 
 ## 소개
@@ -127,11 +121,3 @@ Java용 Aspose.Slides는 Java 애플리케이션에서 PowerPoint 프레젠테�
 네, 프로덕션 용도로는 라이선스가 필요합니다. 임시 라이선스를 받으실 수 있습니다. [여기](https://purchase.aspose.com/temporary-license/).
 ### Aspose.Slides에 대한 지원은 어디에서 받을 수 있나요?
 Aspose.Slides에서 지원을 받을 수 있습니다. [지원 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

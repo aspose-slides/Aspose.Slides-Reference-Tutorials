@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργία και Χειρισμός Σειρών Κύριων Γραφημάτων με το Aspose.Slides .NET για Αποτελεσματική Οπτικοποίηση Δεδομένων
 
 ## Εισαγωγή
@@ -152,11 +147,3 @@ series[0].DataPoints.AddDataPointForBarSeries(chart.ChartData.ChartDataWorkbook.
 - **Δωρεάν δοκιμή**: Ξεκινήστε με μια δοκιμή [εδώ](https://releases.aspose.com/slides/net/)
 - **Προσωρινή Άδεια**: Αποκτήστε ένα από [Προσωρινή Άδεια Aspose](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ Υποστήριξης**: Συμμετέχετε σε συζητήσεις στο [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

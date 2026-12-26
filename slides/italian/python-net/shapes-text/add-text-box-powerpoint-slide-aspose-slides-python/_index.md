@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come aggiungere una casella di testo alle diapositive di PowerPoint utilizzando Aspose.Slides in Python
 
 ## Introduzione
@@ -178,11 +173,3 @@ Pronti a provarlo? Implementate questi passaggi nel vostro prossimo progetto per
 - [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Esplora queste risorse per approfondire la tua comprensione e migliorare le tue competenze con Aspose.Slides per Python. Buon divertimento!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

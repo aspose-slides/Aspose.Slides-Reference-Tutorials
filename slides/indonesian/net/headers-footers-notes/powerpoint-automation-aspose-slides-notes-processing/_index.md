@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Otomatiskan Pemrosesan Catatan Presentasi PowerPoint dengan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -156,11 +151,3 @@ Coba terapkan solusi ini di proyek Anda dan jelajahi dokumentasi lengkap yang te
 - **Forum Dukungan**: [Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Dengan mengikuti panduan ini, Anda dapat mengintegrasikan otomatisasi PowerPoint ke dalam aplikasi .NET Anda dengan mudah menggunakan Aspose.Slides. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

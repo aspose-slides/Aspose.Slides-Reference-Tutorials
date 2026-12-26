@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Edit OLE Objects in PowerPoint Using Aspose.Slides .NET: A Step-by-Step Guide
 
 ## Introduction
@@ -205,11 +200,3 @@ Next steps could include exploring more advanced features of Aspose.Slides or in
 - [Aspose Documentation](https://reference.aspose.com/slides/net/)
 - [Download Aspose.Slides .NET](https://downloads.aspose.com/slides/net)
 - [Community Forum](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

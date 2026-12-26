@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ingesloten lettertypen beheren in Java PowerPoint
 
 ## Invoering
@@ -112,11 +106,3 @@ Aspose.Slides voor Java is compatibel met JDK 8 en latere versies.
 Door ingesloten lettertypen te beheren, zorgt u ervoor dat uw presentaties er op verschillende apparaten en platforms consistent uitzien. Bovendien kunt u de bestandsgrootte verkleinen door onnodige lettertypen te verwijderen.
 ### Waar kan ik ondersteuning krijgen voor Aspose.Slides voor Java?
 U kunt ondersteuning krijgen van de [Aspose.Slides ondersteuningsforum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

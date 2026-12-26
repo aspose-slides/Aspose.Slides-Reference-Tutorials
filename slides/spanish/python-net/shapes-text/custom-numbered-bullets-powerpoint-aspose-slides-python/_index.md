@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Listas numeradas personalizadas con viñetas en PowerPoint con Aspose.Slides para Python
 
 ## Introducción
@@ -111,11 +106,3 @@ Por último, guarde su presentación configurada:
 ```python
 # Guarde la presentación\presentation.save("SU_DIRECTORIO_DE_SALIDA/text_set_custom_bullets_number_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 프레젠테이션을 XAML 형식으로 내보내기
-
 
 소프트웨어 개발 분야에서는 복잡한 작업을 간소화하는 도구가 필수적입니다. Aspose.Slides for .NET은 PowerPoint 프레젠테이션을 프로그래밍 방식으로 작업할 수 있는 도구 중 하나입니다. 이 단계별 튜토리얼에서는 Aspose.Slides for .NET을 사용하여 프레젠테이션을 XAML 형식으로 내보내는 방법을 살펴보겠습니다. 
 
@@ -121,11 +114,3 @@ Aspose.Slides for .NET은 PowerPoint 프레젠테이션을 프로그래밍 방�
 지원 및 커뮤니티 토론을 찾을 수 있습니다. [여기](https://forum.aspose.com/).
 
 더 많은 튜토리얼과 리소스를 보려면 다음을 방문하세요. [Aspose.Slides API 문서](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

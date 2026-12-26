@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maak box-and-whisker-diagrammen in Python met Aspose.Slides
 
 ## Een box-and-whiskerdiagram maken met Aspose.Slides voor Python
@@ -221,11 +216,3 @@ Door Aspose.Slides met Python te integreren, kunt u naadloos en programmatisch r
 - **Stroomlijn gegevensinvoer:** Zorg ervoor dat uw datasets schoon en goed gestructureerd zijn voordat u grafieken genereert, om fouten tijdens de visualisatie te voorkomen.
 - **Optimaliseer grafiekaanpassing:** Maak verstandig gebruik van de aanpassingsopties van Aspose.Slides om de leesbaarheid van grafieken te verbeteren zonder de presentatie te overladen met overbodige elementen.
 - **Automatiseer repetitieve taken:** Maak gebruik van Python-scripts om repetitieve taken, zoals het opmaken van gegevens en het genereren van grafieken, te automatiseren. Zo bespaart u tijd en vermindert u de kans op fouten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

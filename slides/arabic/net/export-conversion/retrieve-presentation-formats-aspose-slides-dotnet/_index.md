@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استرداد تنسيقات ملفات العروض التقديمية باستخدام Aspose.Slides لـ .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -183,11 +178,3 @@ switch (info.LoadFormat)
 - **يدعم**: [منتدى Aspose - الشرائح](https://forum.aspose.com/c/slides/11) 
 
 ابدأ رحلتك مع Aspose.Slides واكتشف إمكانات إدارة العروض التقديمية الآلية في .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

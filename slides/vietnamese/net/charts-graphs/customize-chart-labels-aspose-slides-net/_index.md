@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tùy chỉnh nhãn biểu đồ PowerPoint bằng Aspose.Slides .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -170,11 +165,3 @@ Sẵn sàng hành động chưa? Triển khai giải pháp này vào dự án ti
 - **Ủng hộ**Để được trợ giúp thêm, hãy tham gia thảo luận trong [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11).
 
 Hãy bắt đầu hành trình tạo ra những bài thuyết trình sống động và hấp dẫn ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

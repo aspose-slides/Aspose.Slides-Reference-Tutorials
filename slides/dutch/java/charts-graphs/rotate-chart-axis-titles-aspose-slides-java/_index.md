@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u grafiekastitels in PowerPoint roteert met Aspose.Slides voor Java: een stapsgewijze handleiding
 ## Invoering
 Worstel je met de richting van de astitels van diagrammen in je PowerPoint-presentaties? Het roteren van astitels van diagrammen kan de leesbaarheid en esthetische aantrekkingskracht van je presentatie aanzienlijk verbeteren. In deze tutorial onderzoeken we hoe je de rotatiehoek voor astitels van diagrammen instelt met Aspose.Slides voor Java, waardoor je nauwkeurige controle hebt over je PowerPoint-diagrammen.
@@ -117,11 +112,3 @@ In deze tutorial hebben we behandeld hoe je astitels van grafieken kunt roteren 
 - [Aanvraag tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 We hopen dat deze gids je helpt de kunst van het roteren van grafiekastitels in PowerPoint onder de knie te krijgen met Aspose.Slides voor Java. Veel plezier met programmeren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gandakan Slide ke Bagian yang Ditunjuk dalam Presentasi
-
 
 Dalam dunia presentasi dinamis, Aspose.Slides for .NET merupakan alat yang andal bagi para pengembang. Baik Anda membuat tayangan slide yang memikat atau mengotomatiskan manipulasi slide, Aspose.Slides for .NET menawarkan platform yang tangguh untuk menyederhanakan proyek presentasi Anda. Dalam tutorial ini, kita akan menyelami proses menduplikasi slide dalam bagian tertentu dari presentasi. Panduan langkah demi langkah ini akan membantu Anda memahami prasyarat, mengimpor namespace, dan menguasai prosesnya.
 
@@ -117,11 +110,3 @@ Jika Anda memerlukan lisensi sementara untuk proyek tertentu, kunjungi [tautan i
 ### 5. Di mana saya dapat mencari bantuan dan dukungan untuk Aspose.Slides for .NET?
 
 Untuk pertanyaan atau masalah apa pun, Anda dapat mengunjungi [Forum dukungan Aspose.Slides untuk .NET](https://forum.aspose.com/)Komunitas dan pakar di sana dapat membantu menjawab pertanyaan Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

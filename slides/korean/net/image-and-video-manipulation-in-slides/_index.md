@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 슬라이드에서의 이미지 및 비디오 조작
-
 
 ## Aspose.Slides에서의 이미지 및 비디오 조작 소개
 
@@ -34,7 +27,6 @@
 - 애니메이션과 전환: 애니메이션과 전환의 세계로 뛰어들어 이미지와 비디오를 사용하여 매력적인 시각적 시퀀스를 만드는 방법을 알아보세요.
 
 이 튜토리얼을 마치면 Aspose.Slides를 사용하여 프레젠테이션 내 이미지와 비디오를 조작하고 콘텐츠의 시각적 매력과 참여도를 높이는 데 필요한 탄탄한 기반을 갖추게 될 것입니다. 비즈니스 프레젠테이션을 개선하려는 개발자든, 개념을 전달하는 혁신적인 방법을 찾는 교육자든, 이 튜토리얼은 슬라이드에서 멀티미디어의 잠재력을 최대한 활용하는 데 도움이 될 것입니다.
-
 
 ## 슬라이드 튜토리얼에서 이미지 및 비디오 조작
 ### [Aspose.Slides에서 모양에 대한 경계가 있는 썸네일 만들기](./creating-thumbnail-bounds-shape/)
@@ -61,11 +53,3 @@ Aspose.Slides for .NET을 사용하여 내장된 비디오 프레임을 추가�
 Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션의 OLE 개체에서 내장 파일 데이터를 추출하는 방법을 알아보세요. 소스 코드와 함께 단계별 가이드를 따라 내장 데이터를 원활하게 검색하고 처리하세요.
 ### [Aspose.Slides를 사용하여 프레젠테이션 슬라이드의 모양에 그라데이션 채우기](./filling-shapes-gradient/)
 Aspose.Slides for .NET을 사용하여 매력적인 그라디언트로 프레젠테이션 슬라이드를 더욱 돋보이게 하는 방법을 알아보세요. 완전한 소스 코드가 포함된 이 단계별 가이드를 따라 선형에서 방사형까지 다양한 그라디언트로 도형을 채우고 깊이와 차원감을 더해 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

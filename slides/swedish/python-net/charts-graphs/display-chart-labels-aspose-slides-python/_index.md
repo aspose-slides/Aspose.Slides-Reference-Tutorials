@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här visar du diagrametiketter i PowerPoint-presentationer med hjälp av Aspose.Slides för Python
 
 ## Introduktion
@@ -142,11 +137,3 @@ Genom att följa den här handledningen har du lärt dig hur du visar diagrameti
 - Gratis provperiod: [Ladda ner testversionen](https://releases.aspose.com/slides/python-net/)
 - Tillfällig licens: [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - Stöd: [Aspose-forumet](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

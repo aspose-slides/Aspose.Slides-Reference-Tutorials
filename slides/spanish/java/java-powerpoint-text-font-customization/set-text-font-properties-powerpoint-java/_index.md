@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer propiedades de fuente de texto en PowerPoint con Java
 
 ## Introducción
@@ -93,11 +87,3 @@ Sí, puedes usar Aspose.Slides para trabajar con plantillas de PowerPoint.
 Sí, Aspose.Slides permite exportar presentaciones a varios formatos, incluido PDF.
 ### ¿Dónde puedo encontrar más ayuda y soporte para Aspose.Slides?
 Visita [Foro de Aspose.Slides](https://forum.aspose.com/c/slides/11) para apoyo y orientación de la comunidad.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

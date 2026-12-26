@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra presentationsskapande med Aspose.Slides Java: Lägg till former och hantera kataloger
 
 Välkommen till din omfattande guide om hur du använder Aspose.Slides för Java! Om du kämpar med att skapa presentationer programmatiskt eller hantera kataloger effektivt, visar den här handledningen hur du lägger till former som ellipser till bilder samtidigt som du säkerställer att kataloger hanteras sömlöst. I slutet av den här guiden kommer du att behärska användningen av Aspose.Slides Java för att förbättra ditt arbetsflöde för att skapa presentationer.
@@ -214,11 +209,3 @@ Att optimera din användning av Aspose.Slides Java är nyckeln:
 I den här handledningen har du lärt dig hur du skapar kataloger om de inte finns och lägger till ellipsformer i dina presentationsbilder med hjälp av Aspose.Slides för Java. Dessa färdigheter kan avsevärt förbättra hur du automatiserar och hanterar presentationer. 
 
 Nästa steg? Försök att integrera dessa funktioner i ett större projekt eller utforska mer avancerade funktioner i Aspose.Slides för Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

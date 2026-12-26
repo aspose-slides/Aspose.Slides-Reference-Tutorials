@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # チャートの作成とカスタマイズ
-
 
 ## 導入：
 
@@ -35,11 +28,3 @@ Aspose.Slides for .NET を使用してプレゼンテーション内のスライ
 Aspose.Slides for .NET を使用して、基本プレースホルダーを備えた動的な PowerPoint プレゼンテーションを作成する方法を学習します。
 ### [スライドのヘッダーとフッターを管理する](./header-footer-manager/)
 Aspose.Slides for .NET を使用してスライドのヘッダーとフッターを管理する方法を学びましょう。プレゼンテーションを簡単かつ正確にカスタマイズできます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

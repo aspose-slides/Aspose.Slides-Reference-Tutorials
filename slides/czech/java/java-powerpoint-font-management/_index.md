@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Správa písem v PowerPointu v Javě
 
 ## Zavedení
@@ -80,11 +74,3 @@ Naučte se, jak provádět nahrazování písem v prezentacích v PowerPointu v 
 Naučte se formátovat textové rámečky v prezentacích v PowerPointu v Javě s Aspose.Slides pro Javu. Vylepšete vizuální atraktivitu svých snímků bez námahy.
 ### [Efektivní styl textu v PowerPointu v Javě](./effective-text-style-data-java-powerpoint/)
 Zvládněte manipulaci se styly textu v prezentacích PowerPointu v Javě s Aspose.Slides pro Javu. Dynamicky si přizpůsobte formátování pro tvorbu působivého obsahu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

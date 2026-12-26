@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ανοίξετε και να αποθηκεύσετε παρουσιάσεις PowerPoint που προστατεύονται με κωδικό πρόσβασης χρησιμοποιώντας το Aspose.Slides .NET
 
 ## Εισαγωγή
@@ -167,11 +162,3 @@ pres.Save(outputPath, Aspose.Slides.Export.SaveFormat.Pptx);
 - **Λήψη**: Πρόσβαση σε εκδόσεις μέσω [Aspose Κυκλοφορίες](https://releases.aspose.com/slides/net/).
 - **Αγορά**: Εξετάστε το ενδεχόμενο αγοράς μιας πλήρους άδειας χρήσης εάν χρειάζεστε εκτεταμένες λειτουργίες και υποστήριξη.
 - **Δωρεάν δοκιμή**Ξεκινήστε με μια δωρεάν δοκιμαστική έκδοση για να εξερευνήσετε τις δυνατότητες του Aspose.Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

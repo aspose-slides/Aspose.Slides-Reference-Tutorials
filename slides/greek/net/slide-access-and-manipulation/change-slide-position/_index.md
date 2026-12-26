@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσαρμογή θέσης διαφάνειας μέσα στην παρουσίαση με το Aspose.Slides
-
 
 Θέλετε να αναδιοργανώσετε τις διαφάνειες της παρουσίασής σας και αναρωτιέστε πώς να προσαρμόσετε τις θέσεις τους με το Aspose.Slides για .NET; Αυτός ο οδηγός βήμα προς βήμα θα σας καθοδηγήσει στη διαδικασία, διασφαλίζοντας ότι κατανοείτε κάθε βήμα με σαφήνεια. Πριν εμβαθύνουμε στο σεμινάριο, ας δούμε τις προϋποθέσεις και τους χώρους ονομάτων εισαγωγής που χρειάζεστε για να ξεκινήσετε.
 
@@ -119,11 +112,3 @@ pres.Save(dataDir + "Aspose_out.pptx", SaveFormat.Pptx);
 ### 5. Μπορώ να δοκιμάσω το Aspose.Slides για .NET πριν το αγοράσω;
 
 Ναι, μπορείτε να εξερευνήσετε μια δωρεάν δοκιμαστική έκδοση του Aspose.Slides για .NET στη διεύθυνση [Aspose.Slides για δωρεάν δοκιμή .NET](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

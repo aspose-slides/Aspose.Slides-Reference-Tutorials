@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menghapus Catatan dari Slide Tertentu Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -138,11 +133,3 @@ J: Aspose.Slides tidak menawarkan fungsi pratinjau langsung. Pertimbangkan untuk
 - **Mendukung:** [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Mulailah perjalanan Anda dengan Aspose.Slides untuk .NET hari ini dan ubah cara Anda mengelola presentasi PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

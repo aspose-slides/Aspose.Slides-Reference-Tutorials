@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment implémenter le langage de texte par défaut dans les présentations Java avec Aspose.Slides
 
 ## Introduction
@@ -186,12 +181,3 @@ Dans ce tutoriel, vous avez appris à utiliser Aspose.Slides pour Java pour déf
 - [Forum d'assistance](https://forum.aspose.com/c/slides/11)
 
 N'hésitez pas à nous contacter pour toute question ou à partager votre expérience avec Aspose.Slides dans les commentaires ci-dessous. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

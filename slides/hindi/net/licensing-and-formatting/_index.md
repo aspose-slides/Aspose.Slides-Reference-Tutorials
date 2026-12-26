@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # लाइसेंसिंग और स्वरूपण
-
 
 ## परिचय
 
@@ -39,11 +32,3 @@ Aspose.Slides को अपने प्रोजेक्ट में एक�
 जानें कि Aspose.Slides for .NET के साथ चार्ट विज़ुअल को कैसे बेहतर बनाया जाए। अधिक प्रभावशाली प्रस्तुतियों के लिए डेटा बिंदुओं में गतिशील रंग जोड़ें।
 ### [चार्ट में कस्टम त्रुटि बार जोड़ें](./add-custom-error/)
 .NET के लिए Aspose.Slides का उपयोग करके चार्ट में कस्टम त्रुटि बार जोड़ने का तरीका जानें। सटीक डेटा विज़ुअलाइज़ेशन के लिए त्रुटि बार बनाएँ, स्टाइल करें और कस्टमाइज़ करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

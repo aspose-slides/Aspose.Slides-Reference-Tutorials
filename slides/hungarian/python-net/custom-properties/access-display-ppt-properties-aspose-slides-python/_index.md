@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint dokumentum tulajdonságainak elérése és megjelenítése az Aspose.Slides használatával Pythonban
 
 ## Bevezetés
@@ -163,11 +158,3 @@ Következő lépésként érdemes lehet az Aspose.Slides további funkcióit is 
 - **Ingyenes próbaverzió**: Kezdje ingyenes próbaverzióval itt: [Az Aspose kiadási oldala](https://releases.aspose.com/slides/python-net/)
 - **Ideiglenes engedély**: Ideiglenes jogosítvány beszerzése [itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**Segítségért látogassa meg a következőt: [Aspose támogatói fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

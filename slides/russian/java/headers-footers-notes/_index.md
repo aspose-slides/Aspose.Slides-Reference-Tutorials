@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по верхним и нижним колонтитулам PowerPoint и примечаниям для Aspose.Slides Java
 
 Освойте метаданные презентации с помощью наших подробных учебных пособий Aspose.Slides для заголовков, нижних колонтитулов и заметок на Java. Эти практические руководства показывают, как создавать профессиональные презентации, настраивая верхние и нижние колонтитулы, управляя номерами слайдов и реализуя комплексные заметки докладчика программным способом. Каждое учебное пособие включает рабочие примеры кода Java, которые показывают, как реализовать согласованный дополнительный контент на нескольких слайдах, гарантируя, что ваши презентации будут включать всю необходимую контекстную информацию как для аудитории, так и для докладчиков.
@@ -47,11 +42,3 @@
 - [Загрузить Aspose.Slides для Java](https://releases.aspose.com/slides/java/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

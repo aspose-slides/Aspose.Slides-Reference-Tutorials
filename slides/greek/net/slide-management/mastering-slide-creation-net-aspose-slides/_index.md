@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κατανόηση της δημιουργίας διαφανειών σε .NET χρησιμοποιώντας το Aspose.Slides
 
 ## Εισαγωγή
@@ -250,11 +245,3 @@ pres.Save(dataDir + "/RectShpLn_out.pptx", SaveFormat.Pptx);
 
 3. **Υπάρχει υποστήριξη για άλλες γλώσσες προγραμματισμού εκτός από την C#;**  
    Ενώ έχει σχεδιαστεί κυρίως για χρήση με C#, το Aspose.Slides μπορεί να ενσωματωθεί σε έργα που χρησιμοποιούν άλλες υποστηριζόμενες γλώσσες όπως το VB.NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

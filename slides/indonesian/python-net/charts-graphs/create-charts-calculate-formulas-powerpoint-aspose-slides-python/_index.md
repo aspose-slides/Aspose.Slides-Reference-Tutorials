@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pembuatan Bagan dan Perhitungan Rumus di PowerPoint dengan Aspose.Slides untuk Python
 
 Membuat grafik dinamis dan melakukan perhitungan rumus dalam presentasi PowerPoint dapat meningkatkan daya tarik visual dan wawasan berbasis data dari slide Anda secara signifikan. Dengan **Aspose.Slides untuk Python**, Anda dapat mengotomatiskan tugas-tugas ini secara efisien, menjadikannya alat yang sangat berharga bagi para pengembang yang ingin membuat presentasi profesional secara terprogram. Tutorial ini akan memandu Anda dalam membuat bagan kolom berkelompok dan menghitung rumus dalam buku kerja data bagan menggunakan Aspose.Slides untuk Python.
@@ -209,11 +204,3 @@ Dengan mengikuti panduan ini, Anda dapat menggunakan Aspose.Slides for Python se
 - **Kata kunci utama**: Aspose.Slides untuk Python
 - **Kata kunci sekunder 1**: Pembuatan bagan PowerPoint
 - **Kata kunci sekunder 2**: Perhitungan rumus di PowerPoint
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

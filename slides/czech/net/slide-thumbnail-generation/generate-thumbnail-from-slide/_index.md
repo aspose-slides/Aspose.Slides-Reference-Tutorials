@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generování miniatur snímků pomocí Aspose.Slides pro .NET
-
 
 Ve světě digitálních prezentací je vytváření poutavých a informativních miniatur snímků nezbytnou součástí upoutání pozornosti publika. Aspose.Slides for .NET je výkonná knihovna, která vám umožňuje generovat miniatury ze snímků ve vašich .NET aplikacích. V tomto podrobném návodu vám ukážeme, jak toho s Aspose.Slides for .NET dosáhnout.
 
@@ -114,12 +107,3 @@ Ano, můžete získat bezplatnou zkušební verzi Aspose.Slides pro .NET od [Str
 
 ### Jak mohu získat podporu pro Aspose.Slides pro .NET, pokud narazím na problémy nebo mám dotazy?
 Můžete vyhledat pomoc a zapojit se do diskusí na fóru podpory komunity Aspose. [zde](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

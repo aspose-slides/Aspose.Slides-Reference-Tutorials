@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man animerar diagramserier i PowerPoint med hjälp av Aspose.Slides för Python
 
 ## Introduktion
@@ -171,11 +166,3 @@ Utforska andra funktioner i Aspose.Slides för att ytterligare anpassa dina pres
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Börja förbättra dina presentationer idag med Aspose.Slides för Python och väcka dina data till liv!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

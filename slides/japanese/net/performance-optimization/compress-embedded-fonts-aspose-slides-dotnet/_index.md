@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint プレゼンテーションの最適化: Aspose.Slides for .NET を使用して埋め込みフォントを圧縮する
 ## パフォーマンス最適化ガイド
 **URL**: パワーポイントの最適化 Aspose スライド ネット
@@ -145,11 +140,3 @@ Aspose.Slides のパフォーマンスを最適化するには:
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET を試して、プレゼンテーションのワークフローを効率化しましょう。ぜひ成功事例を共有してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

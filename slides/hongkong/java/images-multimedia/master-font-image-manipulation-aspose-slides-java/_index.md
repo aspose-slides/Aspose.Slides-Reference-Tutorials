@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 掌握 PowerPoint 中的字型和影像處理
 
 在當今數位時代，創建具有視覺吸引力的簡報對於有效溝通至關重要。一個常見的挑戰是處理不可用的字體或有效地從幻燈片中提取圖像。本教程將指導您使用 **Aspose.Slides for Java**，確保您的演示專業且精美。
@@ -185,11 +180,3 @@ class PresentationSetup {
 - [下載](https://releases.aspose.com/slides/java/)
 - [購買](https://purchase.aspose.com/buy)
 - [免費試用](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

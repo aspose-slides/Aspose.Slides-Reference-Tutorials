@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dostęp do slajdów programu PowerPoint według identyfikatora za pomocą Aspose.Slides Java: kompleksowy przewodnik
 
 ### Wstęp
@@ -144,11 +139,3 @@ Więcej informacji i zasobów:
 - **Forum wsparcia**: [Wsparcie Aspose Slides](https://forum.aspose.com/c/slides/11)
 
 Skorzystaj z potencjału Aspose.Slides for Java i usprawnij zarządzanie prezentacjami już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

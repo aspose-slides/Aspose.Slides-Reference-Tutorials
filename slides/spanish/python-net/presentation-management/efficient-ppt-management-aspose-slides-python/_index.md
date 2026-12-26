@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando presentaciones de PowerPoint de gran tamaño: Aspose.Slides para Python
 
 ## Introducción
@@ -160,11 +155,3 @@ A1: Sí, con las opciones de administración de blobs configuradas adecuadamente
 
 **P2: ¿Necesito una licencia paga para utilizar estas funciones?**
 A2: Una prueba gratuita permite la funcionalidad completa. Para un uso prolongado, considere comprar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

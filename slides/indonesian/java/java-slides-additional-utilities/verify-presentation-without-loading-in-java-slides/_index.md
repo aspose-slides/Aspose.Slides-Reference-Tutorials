@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verifikasi Presentasi Tanpa Memuat Slide di Java
-
 
 ## Pengantar untuk Memverifikasi Presentasi Tanpa Memuat Slide di Java
 
@@ -88,11 +81,3 @@ Tentu saja! Aspose.Slides untuk Java menawarkan berbagai fitur untuk bekerja den
 ### Di mana saya dapat menemukan lebih banyak sumber daya dan dokumentasi untuk Aspose.Slides untuk Java?
 
 Anda dapat mengakses dokumentasi dan sumber daya yang komprehensif untuk Aspose.Slides untuk Java di [Di Sini](https://reference.aspose.com/slides/java/)Dokumentasi ini akan membantu Anda menguasai API dan fungsinya.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

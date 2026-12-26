@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menyesuaikan Legenda Bagan dan Nilai Sumbu Menggunakan Aspose.Slides .NET
 
 Apakah Anda ingin meningkatkan daya tarik visual presentasi PowerPoint Anda dengan menyesuaikan legenda bagan dan nilai sumbu? Apakah Anda seorang pengembang yang ingin membuat laporan dinamis atau seseorang yang bertugas meningkatkan estetika presentasi, menguasai fitur-fitur ini di Aspose.Slides for .NET dapat menjadi hal yang transformatif. Tutorial ini akan memandu Anda menggunakan Aspose.Slides .NET untuk menyesuaikan ukuran font legenda dan mengonfigurasi nilai minimum dan maksimum sumbu vertikal di bagan Anda.
@@ -173,11 +168,3 @@ Siap untuk meningkatkan keterampilan presentasi Anda ke tingkat berikutnya? Coba
 - [Uji Coba Gratis](https://releases.aspose.com/slides/net/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

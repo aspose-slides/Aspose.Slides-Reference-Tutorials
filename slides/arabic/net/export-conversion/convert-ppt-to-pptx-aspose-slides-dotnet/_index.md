@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحويل PPT إلى PPTX باستخدام Aspose.Slides لـ .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -154,11 +149,3 @@ A1: PPT هو التنسيق الثنائي الأقدم، بينما يستخد�
 - **يدعم**: [دعم منتدى Aspose](https://forum.aspose.com/c/slides/11)
 
 مع هذا الدليل، ستتمكن من تحويل ملفات PPT إلى PPTX بكفاءة باستخدام Aspose.Slides لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

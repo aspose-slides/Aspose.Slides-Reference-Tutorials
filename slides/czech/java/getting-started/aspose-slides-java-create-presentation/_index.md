@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tvorba hlavních prezentací v Javě: Tutoriál Aspose.Slides pro přidávání a úpravu slidů
 
 Vytváření profesionálních prezentací může být náročné, ale se správnými nástroji, jako je Aspose.Slides pro Javu, se to stane bezproblémovým. Tato příručka se zabývá přidáváním snímků, úpravou pozadí, vkládáním textových polí, aplikací rámečků pro zoom a efektivním ukládáním vaší práce.
@@ -235,11 +230,3 @@ Aspose.Slides pro Javu je všestranný a lze jej použít v různých scénář�
 
 ## Závěr
 Dodržováním tohoto návodu můžete efektivně využít Aspose.Slides pro Javu k zefektivnění tvorby prezentací. Ať už přidáváte snímky, upravujete rozvržení nebo integrujete do větších systémů, tyto techniky zvyšují produktivitu a zajišťují profesionální výsledky.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

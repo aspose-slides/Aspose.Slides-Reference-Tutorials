@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ quản lý phông chữ trong PowerPoint với Aspose.Slides Java
 
 ## Giới thiệu
@@ -181,11 +176,3 @@ A5: Có, hãy tìm sự giúp đỡ từ [Diễn đàn Aspose](https://forum.asp
 - **Ủng hộ:** [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Hãy bắt đầu hành trình tạo các bài thuyết trình PowerPoint sống động và hấp dẫn về mặt hình ảnh bằng Aspose.Slides Java ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

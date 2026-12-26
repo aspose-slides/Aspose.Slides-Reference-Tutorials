@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как извлечь данные о световой установке из слайда PowerPoint с помощью Aspose.Slides для Java
 
 ## Введение
@@ -154,11 +149,3 @@ public class GetLightRigEffectiveDataExample {
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Изучите эти ресурсы, чтобы углубить свое понимание Aspose.Slides для Java. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

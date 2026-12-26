@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء مخططات بيانية في شرائح PowerPoint باستخدام Aspose.Slides لـ Python
 ## مقدمة
 يُعدّ إنشاء عروض تقديمية جذابة بصريًا أمرًا بالغ الأهمية للتواصل الفعال، سواءً كنت تعرض فكرةً على مستثمرين أو تشارك رؤىً في مؤتمر. في كثير من الأحيان، يُمكن لتصور البيانات من خلال الرسوم البيانية أن يُعزز تأثير عرضك التقديمي بشكل كبير. ومع ذلك، قد تستغرق إضافة هذه العناصر وإدارتها يدويًا وقتًا طويلاً. باستخدام Aspose.Slides لـ Python، يُمكنك أتمتة هذه العملية بكفاءة.
@@ -120,11 +115,3 @@ for worksheet in workbook.worksheets:
 - **نسخة تجريبية مجانية**: [ابدأ تجربتك المجانية](https://releases.aspose.com/slides/python-net/)
 - **رخصة مؤقتة**: [احصل على وصول مؤقت](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم**: [انضم إلى دعم المجتمع](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

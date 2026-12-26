@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Koptekst en voettekst beheren in Notities met Aspose.Slides .NET
-
 
 In het digitale tijdperk van vandaag is het maken van boeiende en informatieve presentaties een essentiële vaardigheid. Als onderdeel hiervan moet u vaak kop- en voetteksten in uw notitiedia's opnemen om extra context en informatie te bieden. Aspose.Slides voor .NET is een krachtige tool waarmee u eenvoudig kop- en voettekstinstellingen in notitiedia's kunt beheren. In deze stapsgewijze handleiding leggen we uit hoe u dit kunt doen met Aspose.Slides voor .NET.
 
@@ -128,11 +121,3 @@ Absoluut, met Aspose.Slides voor .NET kunt u PowerPoint-presentaties automatiser
 
 ### Is er technische ondersteuning beschikbaar voor Aspose.Slides voor .NET-gebruikers?
 Ja, u kunt ondersteuning en hulp krijgen van de Aspose-community en experts op de [Aspose-ondersteuningsforum](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

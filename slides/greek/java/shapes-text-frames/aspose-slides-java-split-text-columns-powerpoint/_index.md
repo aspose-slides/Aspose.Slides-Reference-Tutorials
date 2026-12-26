@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αποτελεσματικός διαχωρισμός κειμένου σε στήλες στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Java
 
 ## Εισαγωγή
@@ -194,11 +189,3 @@ String[] columnsText = textFrame.splitTextByColumns();
 - **Φόρουμ υποστήριξης:** [Συμμετέχετε στη συζήτηση](https://forum.aspose.com/c/slides/11)
 
 Μη διστάσετε να πειραματιστείτε και να εξερευνήσετε περαιτέρω με το Aspose.Slides για Java, βελτιώνοντας τις παρουσιάσεις σας με τρόπους που δεν φανταζόσασταν ποτέ δυνατούς!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

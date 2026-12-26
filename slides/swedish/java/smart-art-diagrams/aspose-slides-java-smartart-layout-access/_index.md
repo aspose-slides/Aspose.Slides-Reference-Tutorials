@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Åtkomst till och identifiera SmartArt-layouter i PowerPoint med hjälp av Java och Aspose.Slides
 
 ## Introduktion
@@ -166,11 +161,3 @@ A: Optimera genom att hantera resurser noggrant och överväg batchbearbetning d
 - **Gratis provperiod**: [Starta gratis provperiod](https://releases.aspose.com/slides/java/)
 - **Tillfällig licens**: [Skaffa tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

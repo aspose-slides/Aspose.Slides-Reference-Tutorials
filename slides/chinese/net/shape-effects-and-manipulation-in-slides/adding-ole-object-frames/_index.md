@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 将 OLE 对象框架添加到演示文稿中
 
 ## 介绍
@@ -92,11 +86,3 @@ pres.Save(dataDir + "OleEmbed_out.pptx", SaveFormat.Pptx);
 答：当然可以，您可以根据自己的喜好调整OLE对象框架的大小、位置和其他属性。
 ### 问：如果我在实施过程中遇到挑战，可以向哪里寻求帮助？
 答：访问 [Aspose.Slides论坛](https://forum.aspose.com/c/slides/11) 寻求社区支持和指导。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

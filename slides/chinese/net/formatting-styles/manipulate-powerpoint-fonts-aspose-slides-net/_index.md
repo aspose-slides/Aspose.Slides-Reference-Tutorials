@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides .NET 操作 PowerPoint 字体属性
 
 ## 介绍
@@ -163,11 +158,3 @@ pres.Save(dataDir + "WelcomeFont_out.pptx", SaveFormat.Pptx);
 - [支持论坛](https://forum.aspose.com/c/slides/11)
 
 利用 Aspose.Slides for .NET 的强大功能将您的演示技巧提升到新的水平！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

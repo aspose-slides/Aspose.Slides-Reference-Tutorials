@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides'ta Köprü Bağlantısı Manipülasyonu
-
 
 Köprüler, slaytlar arasında gezinmek veya harici kaynaklara erişmek için kullanışlı bir yol sağladıkları için sunumlarda olmazsa olmaz unsurlardır. Aspose.Slides for .NET, sunum slaytlarınıza köprü eklemek ve kaldırmak için güçlü özellikler sunar. Bu eğitimde, Aspose.Slides for .NET kullanarak köprü manipülasyonu sürecinde size rehberlik edeceğiz. Bir slayda köprü eklemeyi ve bir slayttan köprüleri kaldırmayı ele alacağız. Hadi başlayalım!
 
@@ -129,11 +122,3 @@ Ayrıntılı dokümantasyon ve topluluk desteği için şu adresi ziyaret edin: 
 
 ### Aspose.Slides için geçici lisansı nasıl alabilirim?
 Aspose.Slides için geçici bir lisansa ihtiyacınız varsa, bir tane alabilirsiniz [Burada](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

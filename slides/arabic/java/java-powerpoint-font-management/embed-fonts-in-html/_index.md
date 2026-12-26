@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تضمين الخطوط في HTML باستخدام Aspose.Slides لـ Java
 
 ## مقدمة
@@ -66,11 +60,3 @@ pres.save(outPath + "pres.html", SaveFormat.Html, htmlOptionsEmbed);
 يمكنك زيارة [منتدى Aspose.Slides](https://forum.aspose.com/c/slides/11) للحصول على دعم المجتمع أو الاتصال بدعم Aspose للحصول على مساعدة متخصصة.
 ### هل يمكنني شراء ترخيص مؤقت لـ Aspose.Slides لـ Java؟
 نعم يمكنك الحصول على ترخيص مؤقت من [صفحة الشراء](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

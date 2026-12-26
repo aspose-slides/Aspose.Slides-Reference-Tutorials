@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 幻灯片中的形状对齐和格式
-
 
 ## 介绍
 
@@ -52,11 +45,3 @@
 学习如何使用 Aspose.Slides for .NET 在 PowerPoint 中为图片框架添加向左拉伸偏移。分步指南，包含完整的源代码示例。
 ### [替换演示文稿幻灯片中的 OLE 对象框架的图片标题](./substituting-picture-title-ole-object-frame/)
 学习如何使用 Aspose.Slides for .NET 替换演示文稿幻灯片中 OLE 对象框架的图片标题。提供包含完整源代码的分步指南。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

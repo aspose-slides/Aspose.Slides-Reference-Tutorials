@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment ajouter une zone de texte avec une ombre intérieure avec Aspose.Slides pour .NET
 
 ## Introduction
@@ -174,11 +169,3 @@ Vous avez appris à ajouter une zone de texte avec un effet d'ombre intérieure 
 - **Forum d'assistance**: [Prise en charge des diapositives Aspose](https://forum.aspose.com/c/slides/11)
 
 En suivant ce guide, vous serez sur la bonne voie pour créer des présentations époustouflantes avec des effets visuels optimisés grâce à Aspose.Slides pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

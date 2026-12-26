@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PowerPoint 中建立藝術字
 
 ## 介紹
@@ -93,11 +87,3 @@ pres.save(resultPath, SaveFormat.Pptx);
 是的，您可以下載免費試用版 [這裡](https://releases。aspose.com/).
 ### 如何獲得 Aspose.Slides for Java 的技術支援？
 您可以在 Aspose 論壇上獲得社群和專家的幫助 [這裡](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение клонирования слайдов в презентациях PowerPoint с помощью Aspose.Slides для Java
 
 Хотите ли вы оптимизировать дублирование слайдов в презентациях PowerPoint? Это руководство представляет мощное решение с использованием Aspose.Slides для Java, позволяющее вам клонировать слайды программным способом и экономить время. Узнайте, как эффективно автоматизировать этот процесс.
@@ -128,11 +123,3 @@ pres.save(dataDir + "/Aspose_CloneWithInSamePresentation_out.pptx", SaveFormat.P
 - Бесплатная пробная версия: [Начните с бесплатной пробной версии](https://releases.aspose.com/slides/java/)
 - Временная лицензия: [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - Поддерживать: [Форум сообщества Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

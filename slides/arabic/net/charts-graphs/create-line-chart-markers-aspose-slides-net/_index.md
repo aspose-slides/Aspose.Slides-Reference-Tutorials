@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء مخطط خطي مع علامات في C# باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -165,11 +160,3 @@ pres.Save("DefaultMarkersInChart.pptx");
 - قم بتجربة أنواع المخططات المختلفة المتوفرة في Aspose.Slides.
 - قم بتخصيص مظهر المخططات للحصول على تأثير بصري أفضل.
 - استكشف الوثائق الإضافية حول Aspose.Slides للحصول على وظائف أكثر تقدمًا.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

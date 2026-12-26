@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare le gerarchie dei commenti in PPTX con Aspose.Slides per Python
 
 ## Introduzione
@@ -233,11 +228,3 @@ Integrando Aspose.Slides per Python nel tuo flusso di lavoro, puoi migliorare si
 - **Licenza temporanea:** [Ottieni la tua patente temporanea](https://purchase.aspose.com/temporary-license/)
 
 Con questa guida, sarai sulla buona strada per padroneggiare la gestione dei commenti in PowerPoint usando Aspose.Slides per Python. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

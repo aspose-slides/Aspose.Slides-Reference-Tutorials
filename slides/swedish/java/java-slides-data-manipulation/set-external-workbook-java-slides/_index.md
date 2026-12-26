@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in extern arbetsbok i Java Slides
-
 
 ## Introduktion till att ställa in extern arbetsbok i Java-presentationer
 
@@ -127,11 +120,3 @@ Aspose.Slides för Java uppdateras regelbundet för att säkerställa kompatibil
 ### Kan jag lägga till flera diagram som refererar till samma externa arbetsbok?
 
 Ja, du kan lägga till flera diagram i din presentation, som alla refererar till samma externa arbetsbok. Upprepa bara stegen som beskrivs i den här handledningen för varje diagram du vill skapa.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

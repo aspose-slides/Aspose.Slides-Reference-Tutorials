@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gegevenspunten uit grafiekreeksen wissen in PowerPoint met Aspose.Slides voor .NET
 
 ## Invoering
@@ -153,11 +148,3 @@ Klaar om deze kennis in de praktijk te brengen? Probeer de oplossing eens in uw 
 - **Gratis proefperiode**: Begin met een gratis proefperiode om de basisfuncties te ontdekken.
 - **Tijdelijke licentie**: Ontgrendel tijdelijk de volledige mogelijkheden via deze [link](https://purchase.aspose.com/temporary-license/).
 - **Steun**: Word lid van de community en krijg hulp bij hun [ondersteuningsforum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

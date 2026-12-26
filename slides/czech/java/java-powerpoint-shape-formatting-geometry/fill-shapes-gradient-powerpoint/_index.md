@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vyplňování tvarů přechodem v PowerPointu
 
 ## Zavedení
@@ -114,11 +108,3 @@ Zarážky přechodu jsou specifické body v přechodu, které definují barvu a 
 Pro podporu navštivte [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### Kde si mohu stáhnout nejnovější verzi Aspose.Slides pro Javu?
 Nejnovější verzi si můžete stáhnout z [Stránka pro stažení Aspose.Slides](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

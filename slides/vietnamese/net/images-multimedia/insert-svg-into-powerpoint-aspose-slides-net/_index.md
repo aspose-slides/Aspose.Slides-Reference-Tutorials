@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách chèn SVG vào bài thuyết trình PowerPoint bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -145,11 +140,3 @@ Khám phá thêm bằng cách tìm hiểu tài liệu mở rộng của Aspose.S
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 
 Hãy thử nghiệm các tài nguyên này để tận dụng tối đa sức mạnh của Aspose.Slides cho .NET trong các dự án của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

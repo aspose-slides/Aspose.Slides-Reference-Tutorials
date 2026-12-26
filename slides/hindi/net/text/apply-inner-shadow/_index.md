@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Slides में टेक्स्टबॉक्स के साथ पावरपॉइंट प्रेजेंटेशन बनाएं
 
 Aspose.Slides for .NET एक शक्तिशाली API है जो डेवलपर्स को Microsoft PowerPoint की आवश्यकता के बिना PowerPoint प्रस्तुतियाँ बनाने, संशोधित करने और परिवर्तित करने की अनुमति देता है। यह उदाहरण दर्शाता है कि कस्टमाइज़्ड टेक्स्टबॉक्स के साथ प्रस्तुति कैसे बनाई जाए, फ़ॉर्मेटिंग कैसे लागू की जाए और इसे PPTX फ़ाइल के रूप में कैसे सहेजा जाए।
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/apply-inner-shadow" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## स्थापना निर्देश
 
 1. NuGet पैकेज मैनेजर के माध्यम से इंस्टॉल करें:
@@ -42,11 +31,3 @@ Aspose.Slides for .NET एक शक्तिशाली API है जो ड�
 
 - [.NET दस्तावेज़ीकरण के लिए Aspose.Slides](https://docs.aspose.com/slides/net/)
 - [.NET API संदर्भ के लिए Aspose.Slides](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

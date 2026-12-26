@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 활용한 동적 프레젠테이션 마스터링: 슬라이드 생성 자동화
 ## 소개
 여러 개의 PowerPoint 슬라이드를 수동으로 만드는 데 어려움을 겪고 계신가요? **.NET용 Aspose.Slides** 이 작업을 효율적으로 자동화하는 강력한 솔루션을 제공합니다. 이 튜토리얼에서는 .NET 환경에서 Aspose.Slides를 설정하고 C#을 사용하여 슬라이드를 동적으로 추가하는 방법을 안내합니다. 숙련된 개발자든 .NET을 처음 사용하는 개발자든 이러한 기술을 활용하면 생산성을 크게 향상시킬 수 있습니다.
@@ -165,11 +160,3 @@ Aspose.Slides는 다양한 시나리오에서 사용할 수 있습니다.
 - **구입**: [Aspose.Slides 구매](https://purchase.aspose.com/buy)
 - **무료 체험**: [Aspose.Slides를 무료로 사용해 보세요](https://releases.aspose.com/slides/net/)
 - **임시 면허**: [임시 면허 신청](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

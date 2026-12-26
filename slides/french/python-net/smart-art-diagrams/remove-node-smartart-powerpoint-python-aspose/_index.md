@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment supprimer un nœud de SmartArt dans PowerPoint avec Python et Aspose.Slides
 
 Dans le monde numérique actuel, où tout va très vite, créer des présentations efficaces est essentiel pour une communication claire. La maintenance de ces présentations peut s'avérer complexe, notamment lorsque des ajustements précis, comme la suppression de nœuds spécifiques dans les graphiques SmartArt, sont nécessaires. Ce tutoriel vous guide dans l'utilisation d'Aspose.Slides pour Python pour supprimer un nœud enfant spécifique d'un objet SmartArt dans vos diapositives PowerPoint.
@@ -138,11 +133,3 @@ Pour plus d'informations :
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
 
 Grâce à ce guide complet, vous serez parfaitement équipé pour optimiser vos présentations PowerPoint avec Aspose.Slides pour Python. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

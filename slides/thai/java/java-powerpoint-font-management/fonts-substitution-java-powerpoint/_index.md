@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแทนที่แบบอักษรใน Java PowerPoint
 
 ## การแนะนำ
@@ -98,11 +92,3 @@ Aspose.Slides ได้รับการปรับปรุงเพื่อ
 
 ### ผู้ใช้ Aspose.Slides มีการสนับสนุนด้านเทคนิคหรือไม่
 ใช่ Aspose ให้การสนับสนุนทางเทคนิคที่ครอบคลุมสำหรับผู้ใช้ Aspose.Slides ผ่านทางฟอรัมเฉพาะ ซึ่งให้ความช่วยเหลือและคำแนะนำในการใช้งานและการแก้ไขปัญหา
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

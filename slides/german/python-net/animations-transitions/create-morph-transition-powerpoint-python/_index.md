@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen Sie einen Morph-Übergang in PowerPoint mit Aspose.Slides für Python
 ## Einführung
 Möchten Sie Ihren PowerPoint-Präsentationen dynamische Übergänge hinzufügen? Der von Microsoft eingeführte „Morph“-Übergang animiert nahtlos den Wechsel zwischen Folien – ideal für ansprechende und professionelle Präsentationen. Dieses Tutorial führt Sie durch die Implementierung dieser Funktion mithilfe der leistungsstarken Aspose.Slides-Bibliothek in Python.
@@ -82,11 +77,3 @@ Speichern Sie Ihre Arbeit:
     # Speichern Sie die Präsentation im angegebenen Ausgabeverzeichnis.
 presentation.save("YOUR_OUTPUT_DIRECTORY/transition_SupportOfMorphTransition_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

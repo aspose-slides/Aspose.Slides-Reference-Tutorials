@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generuj pliki SVG z niestandardowymi identyfikatorami kształtów w prezentacjach
-
 
 Czy chcesz wykorzystać moc Aspose.Slides dla .NET do generowania plików SVG z niestandardowymi identyfikatorami kształtów? Jesteś we właściwym miejscu! W tym samouczku krok po kroku przeprowadzimy Cię przez proces, korzystając z następującego fragmentu kodu źródłowego. Na koniec będziesz dobrze wyposażony do tworzenia plików SVG z niestandardowymi identyfikatorami kształtów w swoich prezentacjach.
 
@@ -86,12 +79,3 @@ I masz! Udało Ci się wygenerować pliki SVG z niestandardowymi identyfikatoram
    Aby uzyskać dodatkową dokumentację, odwiedź stronę [Aspose.Slides dla .NET API Reference](https://reference.aspose.com/slides/net/).
 
 Teraz przejdź dalej i odkryj nieograniczone możliwości generowania SVG z Aspose.Slides dla .NET. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

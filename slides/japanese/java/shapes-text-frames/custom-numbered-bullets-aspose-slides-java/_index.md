@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用して PowerPoint でカスタム番号付き箇条書きを作成する
 
 魅力的で整理されたPowerPointプレゼンテーションを作成することは、特に複雑なデータや詳細な説明を扱う場合には不可欠です。スライドの明瞭性とプロフェッショナル性を高める強力な機能の一つが、カスタム番号付き箇条書きです。このチュートリアルでは、Aspose.Slides for Javaを使用してこの機能を実装する方法を説明します。
@@ -199,11 +194,3 @@ A: よくある問題としては、段落の書式設定が間違っている�
 - **無料トライアル**： [Aspose 無料トライアル](https://releases.aspose.com/slides/java/)
 - **一時ライセンス**： [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/slides/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

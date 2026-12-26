@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como alterar as cores do PowerPoint SmartArt usando Aspose.Slides para Python
 
 ## Introdução
@@ -160,11 +155,3 @@ Os próximos passos incluem explorar outros recursos oferecidos pelo Aspose.Slid
 - **Teste gratuito:** Experimente o Aspose.Slides sem limitações usando o teste gratuito disponível [aqui](https://releases.aspose.com/slides/python-net/).
 - **Licença temporária:** Avalie todos os recursos com uma licença temporária visitando [esta página](https://purchase.aspose.com/temporary-license/).
 - **Apoiar:** Precisa de ajuda? Participe da discussão em [Fóruns Aspose](https://forum.aspose.com/c/slides/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

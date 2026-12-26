@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konvertera PPT-bild till PDF med anteckningar med Aspose.Slides för .NET
 
 ## Huvudpresentationsåtgärder: Konvertera bilder sömlöst med Aspose.Slides
@@ -175,11 +170,3 @@ Redo att ta nästa steg? Utforska fler funktioner i Aspose.Slides genom att dyka
 - [Supportforum](https://forum.aspose.com/c/slides/11)
 
 Genom att följa den här guiden har du rustat dig för att enkelt hantera presentationer med Aspose.Slides för .NET. Fördjupa dig i bibliotekets funktioner och förändra hur du hanterar och delar ditt presentationsinnehåll!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

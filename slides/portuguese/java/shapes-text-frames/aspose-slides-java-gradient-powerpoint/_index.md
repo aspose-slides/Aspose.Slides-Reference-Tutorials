@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o Aspose.Slides para Java: Crie Fundos Gradientes Impressionantes em Slides do PowerPoint
 
 ## Introdução
@@ -176,11 +171,3 @@ Visita [Documentação do Aspose.Slides](https://reference.aspose.com/slides/jav
 - **Licença temporária:** https://purchase.aspose.com/temporary-license/
 
 Esperamos que este tutorial ajude você a criar apresentações mais envolventes e profissionais. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

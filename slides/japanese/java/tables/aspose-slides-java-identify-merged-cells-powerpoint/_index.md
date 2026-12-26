@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java を使用して PowerPoint テーブル内の結合セルを識別する方法
 
 ## 導入
@@ -196,11 +191,3 @@ Aspose.Slides for Javaを使用して、PowerPointの表内の結合セルを識
 - **無料トライアル**まずは無料トライアルで機能を評価してください [Aspose 無料トライアル](https://releases。aspose.com/slides/java/).
 - **一時ライセンス**延長評価のための一時ライセンスを申請する [Aspose 一時ライセンス](https://purchase。aspose.com/temporary-license/).
 - **サポート**コミュニティのディスカッションに参加したり、 [Asposeフォーラム](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

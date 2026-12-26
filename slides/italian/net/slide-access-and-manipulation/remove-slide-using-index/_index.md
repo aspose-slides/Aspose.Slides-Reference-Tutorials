@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cancella diapositiva per indice sequenziale
-
 
 ## Introduzione a Cancella diapositiva tramite indice sequenziale
 
@@ -94,11 +87,3 @@ Certamente, è possibile cancellare le diapositive in base a condizioni come il 
 ### Come posso saperne di più su Aspose.Slides per .NET?
 
 È possibile esplorare la documentazione dettagliata e il riferimento API per Aspose.Slides per .NET su [pagina di documentazione](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

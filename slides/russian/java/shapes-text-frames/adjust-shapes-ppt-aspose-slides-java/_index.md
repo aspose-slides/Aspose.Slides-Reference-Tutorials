@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Настройка фигур в PowerPoint с помощью Aspose.Slides для Java
 ## Освойте навыки настройки PowerPoint!
 В современном цифровом ландшафте создание впечатляющих презентаций PowerPoint имеет решающее значение как для профессионалов, так и для ученых. Настройка таких фигур, как прямоугольники и стрелки, может значительно улучшить визуальную привлекательность ваших слайдов. Однако ручная настройка этих элементов может быть утомительной. Это руководство научит вас, как без усилий настраивать формы прямоугольников и стрелок в презентациях PowerPoint с помощью Aspose.Slides для Java, оптимизируя процесс настройки для получения профессионально выглядящих результатов.
@@ -160,11 +155,3 @@ demo pres.save(outFilePath, SaveFormat.Pptx);
 ### Следующие шаги
 - Поэкспериментируйте с другими типами форм и корректировками.
 - Интегрируйте функции Aspose.Slides в более крупные проекты или системы.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

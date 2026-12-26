@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Toegang tot dia-opmerkingen met Aspose.Slides
-
 
 In de wereld van dynamische en interactieve presentaties kan het beheren van opmerkingen binnen uw dia's een cruciaal onderdeel zijn van het samenwerkingsproces. Aspose.Slides voor .NET biedt een robuuste en veelzijdige oplossing voor het openen en bewerken van dia-opmerkingen, wat uw presentatieworkflow verbetert. In deze stapsgewijze handleiding gaan we dieper in op het openen van dia-opmerkingen met Aspose.Slides voor .NET.
 
@@ -120,11 +113,3 @@ U kunt de documentatie raadplegen op [reference.aspose.com/slides/net/](https://
 
 ### Kan ik een licentie voor Aspose.Slides voor .NET aanschaffen?
 Ja, u kunt een licentie voor Aspose.Slides voor .NET aanschaffen bij [deze link](https://purchase.aspose.com/buy) om het volledige potentieel van de bibliotheek in uw projecten te benutten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

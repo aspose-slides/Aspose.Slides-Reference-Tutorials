@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozzáférés a SmartArthoz adott elrendezéssel Java PowerPointban
 
 ## Bevezetés
@@ -102,11 +96,3 @@ Az Aspose.Slides ingyenes próbaverziót kínál, de a teljes funkciók elérés
 Támogatást kaphatsz a [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11) ahol a közösség és a fejlesztők segíthetnek.
 ### Lehetséges automatizálni a SmartArt-ábrák létrehozását PowerPointban az Aspose.Slides for Java használatával?
 Természetesen az Aspose.Slides for Java átfogó eszközöket kínál a SmartArt programok létrehozásához és kezeléséhez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

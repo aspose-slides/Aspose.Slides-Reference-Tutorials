@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션에서 VBA 매크로를 제거하는 방법
 
 ## 소개
@@ -157,11 +152,3 @@ A5: 네, 하지만 적절한 면허가 필요합니다. [구매 옵션](https://
 - **다운로드**: 최신 버전을 받으세요 [Aspose 릴리스](https://releases.aspose.com/slides/java/).
 - **구매 및 라이센스**: 구매 옵션 및 라이센스 취득에 대해 자세히 알아보세요. [Aspose 구매](https://purchase.aspose.com/buy) 그리고 [임시 면허](https://purchase.aspose.com/temporary-license/).
 - **커뮤니티 지원**: 토론에 참여하세요 [Aspose 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

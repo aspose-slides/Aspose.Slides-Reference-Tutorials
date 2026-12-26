@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เทคนิคการโคลนสไลด์ PowerPoint ของ Java
 
 ##  การแนะนำ
@@ -57,11 +51,3 @@
 โคลนสไลด์ภายในงานนำเสนอเดียวกันโดยใช้ Aspose.Slides สำหรับ Java พร้อมคู่มือของเรา เหมาะสำหรับนักพัฒนาที่ต้องการปรับปรุงการจัดการ PowerPoint ให้มีประสิทธิภาพยิ่งขึ้น
 ### [โคลนสไลด์เพื่อสิ้นสุดในงานนำเสนอเดียวกัน](./clone-slide-end-within-same-presentation-powerpoint/)
 เรียนรู้วิธีโคลนสไลด์ไปยังตอนจบของงานนำเสนอโดยใช้ Aspose.Slides สำหรับ Java ด้วยคู่มือทีละขั้นตอนนี้ เหมาะอย่างยิ่งสำหรับนักพัฒนา Java
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

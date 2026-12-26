@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizar marcos de texto de diapositivas en Python: Dominar Aspose.Slides para autoajuste y personalización
 
 ## Introducción
@@ -172,11 +167,3 @@ Hemos explorado cómo Aspose.Slides para Python puede automatizar los ajustes de
 - [Comprar una licencia](https://purchase.aspose.com/buy)
 - [Obtenga una prueba gratuita](https://releases.aspose.com/slides/python-net/)
 - [Adquirir una licencia temporal](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

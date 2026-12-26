@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Impara a creare diapositive di PowerPoint con testo in ombra interna utilizzando Aspose.Slides .NET
 ## Introduzione
 Creare presentazioni visivamente accattivanti è essenziale, soprattutto quando si desidera che le diapositive si distinguano. L'aggiunta di effetti di testo sofisticati, come le ombre interne, può migliorare significativamente l'aspetto visivo delle diapositive. Questo tutorial vi guiderà nella creazione di una diapositiva di PowerPoint utilizzando Aspose.Slides per .NET e nell'applicazione di un suggestivo effetto ombra interna al testo.
@@ -152,11 +147,3 @@ A4: Assolutamente sì. È possibile programmare la creazione di slide e applicar
 
 **D5: Come posso acquistare una licenza per le funzionalità estese?**
 A5: Visita il [pagina di acquisto](https://purchase.aspose.com/buy) per esplorare le opzioni di licenza più adatte alle tue esigenze.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

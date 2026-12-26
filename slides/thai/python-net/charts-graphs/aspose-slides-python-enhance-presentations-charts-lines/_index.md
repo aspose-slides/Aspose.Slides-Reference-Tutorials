@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เพิ่มประสิทธิภาพการนำเสนอ PowerPoint ของคุณ: เพิ่มแผนภูมิและเส้นที่กำหนดเองโดยใช้ Aspose.Slides
 ## วิธีการเพิ่มแผนภูมิและเส้นแบบกำหนดเองในงานนำเสนอ PowerPoint ด้วย Aspose.Slides สำหรับ Python
 ยินดีต้อนรับสู่คู่มือฉบับสมบูรณ์นี้ ซึ่งเราจะมาสำรวจว่าคุณสามารถเปลี่ยนแปลงงานนำเสนอ PowerPoint ของคุณได้อย่างไรโดยการเพิ่มแผนภูมิและเส้นแบบกำหนดเองโดยใช้ Aspose.Slides สำหรับ Python ไม่ว่าคุณจะเป็นนักวิเคราะห์ข้อมูล มืออาชีพทางธุรกิจ หรือผู้ให้การศึกษา การปรับปรุงงานนำเสนอด้วยองค์ประกอบภาพ เช่น แผนภูมิ ถือเป็นสิ่งสำคัญสำหรับการสื่อสารที่มีประสิทธิภาพ ในบทช่วยสอนนี้ คุณจะได้เรียนรู้ขั้นตอนทีละขั้นตอนในการเพิ่มแผนภูมิคอลัมน์แบบคลัสเตอร์และปรับแต่งแผนภูมิเหล่านั้นด้วยคุณลักษณะกราฟิกเพิ่มเติมในสไลด์ของคุณ
@@ -182,11 +177,3 @@ add_custom_lines_to_chart()
 - **ดาวน์โหลด:** เริ่มต้นใช้งาน Aspose.Slides ผ่านทาง [การเปิดตัว Python](https://releases-aspose.com/slides/python-net/).
 - **ซื้อ:** ซื้อใบอนุญาตเพื่อเข้าถึงฟีเจอร์ทั้งหมดได้อย่างเต็มรูปแบบที่ [การซื้อ Aspose](https://purchase-aspose.com/buy).
 - **ทดลองใช้งานฟรี:** เข้าถึงเวอร์ชันจำกัดโดยไม่ต้องซื้อผ่าน [หน้าทดลองใช้งานฟรี](https://releases-aspose.com/slides/python-net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

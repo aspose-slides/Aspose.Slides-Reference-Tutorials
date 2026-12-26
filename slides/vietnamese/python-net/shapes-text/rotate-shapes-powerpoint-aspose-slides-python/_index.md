@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Xoay hình dạng trong PowerPoint bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -166,11 +161,3 @@ A5: Đặt `shape.rotation` theo giá trị độ mong muốn của bạn, đả
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Hãy khám phá những tài nguyên này để hiểu sâu hơn và mở rộng kỹ năng của bạn với Aspose.Slides cho Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 내장 글꼴을 포함한 PowerPoint에서 HTML로 변환하는 마스터링
 
 ## 소개
@@ -168,11 +163,3 @@ Aspose.Slides .NET을 사용하여 PPT를 내장된 글꼴이 있는 HTML로 변
 - **지원하다:** [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides .NET으로 프레젠테이션 공유 경험을 혁신하고 모든 플랫폼에서 일관되고 고품질의 콘텐츠를 제공하세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

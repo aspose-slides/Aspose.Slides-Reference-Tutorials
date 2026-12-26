@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφέ παραγράφου πλαισίου κειμένου σε Java PowerPoint
 
 ## Εισαγωγή
@@ -68,11 +62,3 @@ try {
 Μπορείτε να λάβετε προσωρινή άδεια από [εδώ](https://purchase.aspose.com/temporary-license/).
 ### Υποστηρίζει το Aspose.Slides για Java μορφές αρχείων PowerPoint εκτός από .pptx;
 Ναι, υποστηρίζει διάφορες μορφές PowerPoint, όπως .ppt, .pptx, .pptm, κ.λπ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

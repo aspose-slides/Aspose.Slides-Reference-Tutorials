@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET के साथ पावरपॉइंट ऑटोमेशन में महारत हासिल करना: प्रेजेंटेशन बनाना और सहेजना
 
 ## परिचय
@@ -156,11 +151,3 @@ A5: हाँ, आप सामुदायिक मंचों और आध�
 - **सहायता**किसी भी प्रश्न के लिए, यहां जाएं [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET के साथ पावरपॉइंट स्वचालन में महारत हासिल करने की अपनी यात्रा शुरू करें और अपनी प्रस्तुति क्षमताओं को उन्नत करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

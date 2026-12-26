@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser les styles de texte efficaces dans PowerPoint avec Aspose.Slides pour .NET
 
 ## Introduction
@@ -185,11 +180,3 @@ Prêt à améliorer vos compétences en gestion de présentations ? Implémente
 - **Essai gratuit**: [Essai gratuit d'Aspose](https://releases.aspose.com/slides/net/)
 - **Permis temporaire**: [Licence temporaire Aspose](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Στοίχιση κειμένου στο κέντρο σε PPTX χρησιμοποιώντας το Aspose.Slides για .NET: Οδηγός για προγραμματιστές
 
 ## Εισαγωγή
@@ -186,11 +181,3 @@ pres.Save(outputFilePath, SaveFormat.Pptx);
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη Κοινότητας Aspose](https://forum.aspose.com/c/slides/11)
 
 Ξεκινήστε το ταξίδι σας για να τελειοποιήσετε τις παρουσιάσεις διαφανειών με το Aspose.Slides για .NET και δείτε την παραγωγικότητά σας να εκτοξεύεται!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

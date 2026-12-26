@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعيين نقرة ارتباط تشعبي للماكرو في Aspose.Slides لـ .NET
-
 
 في عالم تطوير البرمجيات الحديث، يُعد إنشاء عروض تقديمية ديناميكية وتفاعلية جانبًا أساسيًا. Aspose.Slides for .NET مكتبة فعّالة تتيح لك العمل مع العروض التقديمية بسلاسة. سواء كنت تُنشئ عرضًا تقديميًا تجاريًا أو عرض شرائح تعليميًا، فإن إمكانية ضبط نقرات روابط الماكرو تُحسّن تجربة المستخدم بشكل كبير. في هذا الدليل المُفصّل، سنشرح لك عملية ضبط نقرات روابط الماكرو باستخدام Aspose.Slides for .NET. 
 
@@ -114,11 +107,3 @@ Aspose.Slides for .NET هي مكتبة تجارية متوفرة بنسخة تج
 
 ### أين يمكنني الحصول على المساعدة أو الدعم لـ Aspose.Slides لـ .NET؟
 إذا واجهت مشكلات أو كانت لديك أسئلة، فيمكنك طلب المساعدة في منتدى دعم Aspose [هنا](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

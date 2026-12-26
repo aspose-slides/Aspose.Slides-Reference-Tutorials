@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PowerPoint에서 HTML 텍스트 가져오기
 
 ## 소개
@@ -76,11 +70,3 @@ Aspose.Slides는 텍스트 스타일과 기본 레이아웃을 포함한 대부�
 네, Aspose.Slides는 Java로 PowerPoint 파일을 효율적으로 일괄 처리할 수 있는 API를 제공합니다.
 ### Aspose.Slides에 대한 더 많은 예제와 지원은 어디에서 찾을 수 있나요?
 방문하세요 [Aspose.Slides 문서](https://reference.aspose.com/slides/java/) 그리고 [지원 포럼](https://forum.aspose.com/c/slides/11) 자세한 예와 도움말을 보려면 여기를 클릭하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

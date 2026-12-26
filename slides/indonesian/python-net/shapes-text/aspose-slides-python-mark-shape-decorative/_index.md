@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menandai Bentuk sebagai Dekoratif di Aspose.Slides untuk Python: Panduan Lengkap
 
 Dalam dunia presentasi yang serba cepat, memiliki kendali atas setiap detail sangatlah penting. Baik Anda sedang mempersiapkan slide untuk konferensi atau rapat tim, konten yang menarik secara visual dapat membuat perbedaan. Salah satu fitur yang sering diabaikan tetapi sangat berguna dalam desain presentasi adalah menandai bentuk tertentu sebagai hiasan. Tutorial ini akan memandu Anda menggunakan Aspose.Slides untuk Python untuk membuat dan menandai bentuk sebagai hiasan dengan mudah, meningkatkan estetika slide Anda tanpa mengubah fungsionalitas intinya.
@@ -138,11 +133,3 @@ Anda telah mempelajari cara memanfaatkan Aspose.Slides untuk Python guna menamba
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Tutorial ini bertujuan untuk memberikan pemahaman menyeluruh tentang cara menandai bentuk sebagai hiasan menggunakan Aspose.Slides untuk Python. Cobalah dan lihat bagaimana tutorial ini dapat menyempurnakan desain presentasi Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

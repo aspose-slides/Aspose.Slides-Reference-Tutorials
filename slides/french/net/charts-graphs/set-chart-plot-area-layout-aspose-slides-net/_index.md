@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Définir la disposition des zones de tracé des graphiques dans PowerPoint à l'aide d'Aspose.Slides .NET
 
 ## Introduction
@@ -150,11 +145,3 @@ Pour explorer davantage les fonctionnalités d'Aspose.Slides, pensez à tester d
 - **Forum d'assistance**: Engagez-vous auprès de la communauté et obtenez du soutien à [Forums Aspose](https://forum.aspose.com/c/slides/11)
 
 Grâce à ce tutoriel, vous êtes désormais prêt à améliorer vos présentations avec Aspose.Slides .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

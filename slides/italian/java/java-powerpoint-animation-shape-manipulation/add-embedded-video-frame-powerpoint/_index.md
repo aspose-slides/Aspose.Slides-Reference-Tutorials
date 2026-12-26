@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi un fotogramma video incorporato in PowerPoint
 
 ## Introduzione
@@ -101,11 +95,3 @@ Aspose.Slides supporta vari formati video, tra cui MP4, AVI e WMV.
 Sì, è necessaria una licenza valida per utilizzare Aspose.Slides. È possibile ottenere una licenza temporanea per la valutazione.
 ### Posso personalizzare le dimensioni e la posizione del fotogramma video?
 Sì, puoi personalizzare le dimensioni e la posizione impostando i parametri appropriati quando aggiungi il fotogramma video.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

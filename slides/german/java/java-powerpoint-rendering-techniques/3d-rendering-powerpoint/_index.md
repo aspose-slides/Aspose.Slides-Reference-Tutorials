@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D-Rendering in PowerPoint
 
 ## Einführung
@@ -80,11 +74,3 @@ Absolut! Aspose.Slides bietet umfassende Unterstützung für das Hinzufügen von
 Obwohl Aspose.Slides erweiterte 3D-Rendering-Funktionen bietet, müssen die Auswirkungen auf die Leistung unbedingt berücksichtigt werden, insbesondere bei der Arbeit mit komplexen Szenen oder großen Präsentationen.
 ### Wo finde ich zusätzliche Ressourcen und Support für Aspose.Slides?
 Besuchen Sie die [Aspose.Slides-Forum](https://forum.aspose.com/c/slides/11) für Hilfe, Dokumentation und Community-Support.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

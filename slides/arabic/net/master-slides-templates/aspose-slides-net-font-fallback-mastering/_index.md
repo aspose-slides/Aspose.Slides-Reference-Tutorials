@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان استخدام الخطوط البديلة في العروض التقديمية باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -204,11 +199,3 @@ using (Presentation pres = new Presentation(dataDir + "input.pptx"))
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
 
 ابدأ بتنفيذ هذه التقنيات اليوم وارتقِ بلعبة العرض التقديمي لديك باستخدام Aspose.Slides لـ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

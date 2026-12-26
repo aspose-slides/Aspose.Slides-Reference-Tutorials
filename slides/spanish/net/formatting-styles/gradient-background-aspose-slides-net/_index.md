@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear un fondo degradado en PowerPoint con Aspose.Slides para .NET
 
 ## Introducción
@@ -145,11 +140,3 @@ Siguiendo esta guía, aprendiste a configurar un fondo degradado en diapositivas
 - **Compra y prueba gratuita:** [Compre o pruebe Aspose.Slides gratis](https://purchase.aspose.com/buy)
 - **Licencia temporal:** [Solicitar una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo:** [Foro de Aspose para diapositivas](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

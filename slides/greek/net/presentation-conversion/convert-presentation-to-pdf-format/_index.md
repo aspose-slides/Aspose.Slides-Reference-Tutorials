@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή παρουσίασης σε μορφή PDF
-
 
 ## Εισαγωγή στο Aspose.Slides για .NET
 
@@ -115,11 +108,3 @@ presentation.Save(outputPdf, SaveFormat.Pdf, pdfOptions);
 ### Υπάρχει διαθέσιμη δοκιμαστική έκδοση;
 
 Ναι, μπορείτε να κατεβάσετε μια δωρεάν δοκιμαστική έκδοση του Aspose.Slides για .NET από το [εδώ](https://products.aspose.com/slides/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

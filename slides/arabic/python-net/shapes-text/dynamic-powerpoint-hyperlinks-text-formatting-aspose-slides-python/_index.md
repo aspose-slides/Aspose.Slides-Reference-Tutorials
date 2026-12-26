@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة ارتباطات تشعبية وتنسيق النص في PowerPoint باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -216,11 +211,3 @@ def create_and_format_text():
    - نعم، يمكنك تطبيق الارتباطات التشعبية على عناصر نصية مختلفة داخل PowerPoint باستخدام Aspose.Slides.
 3. **ما هي بعض المشكلات الشائعة عند إعداد Aspose.Slides لـ Python؟**
    - تأكد من أن لديك الإصدار الصحيح من Python وأن جميع التبعيات مثبتة بشكل صحيح.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

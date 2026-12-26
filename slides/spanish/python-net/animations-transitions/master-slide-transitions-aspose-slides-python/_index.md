@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando las transiciones de diapositivas en PowerPoint con Aspose.Slides para Python
 
 ## Introducción
@@ -202,11 +197,3 @@ Ya dominas el arte de añadir transiciones de diapositivas en presentaciones de 
 - **Prueba gratuita:** [Prueba gratuita de Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **Licencia temporal:** [Adquirir Licencia Temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo:** [Soporte del foro de Aspose]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

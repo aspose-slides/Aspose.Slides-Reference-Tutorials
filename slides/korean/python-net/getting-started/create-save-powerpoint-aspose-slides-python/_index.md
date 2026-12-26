@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python에서 Aspose.Slides를 사용하여 PowerPoint 만들기 및 저장
 
 ## Python용 Aspose.Slides 마스터하기: PowerPoint 프레젠테이션을 직접 만들어 스트림에 저장
@@ -162,11 +157,3 @@ demo_ppt_stream = save_to_stream(demo_presentation)
 - **다운로드**: [Python용 Aspose.Slides 받기](https://releases.aspose.com/slides/python-net/)
 - **구매 및 무료 체험**: [면허 취득](https://purchase.aspose.com/buy) 그리고 ~로 시작하다 [무료 체험](https://releases.aspose.com/slides/python-net/).
 - **지원하다**: 추가 지원이 필요하면 가입하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

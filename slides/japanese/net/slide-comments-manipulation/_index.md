@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # スライドコメントの操作
-
 
 ## 導入
 
@@ -35,11 +28,3 @@ Aspose.Slides for .NET を使用して親コメントを追加し、インタラ
 Aspose.Slides API で、プレゼンテーションに深みとインタラクション性を加えましょう。.NET を使ってスライドにコメントを簡単に組み込む方法を学びましょう。エンゲージメントを高め、聴衆を魅了しましょう。
 ### [最新のコメント管理](./modern-comments/)
 Aspose.Slides の最新のコメント管理機能で、コラボレーションとフィードバックのプロセスを強化します。プレゼンテーションにおけるコミュニケーションを効率化し、生産性を最大化する方法を学びましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come importare diapositive PDF in PowerPoint utilizzando Python e Aspose.Slides
 
 ## Introduzione
@@ -151,11 +146,3 @@ Valuta l'opportunità di esplorare ulteriori funzionalità di Aspose.Slides, com
 - [Forum di supporto](https://forum.aspose.com/c/slides/11)
 
 Speriamo che questa guida ti sia stata utile. Per ulteriori domande, non esitare a consultare le risorse o a interagire con la community di Aspose sul forum di supporto. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

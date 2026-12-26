@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So überprüfen Sie PowerPoint-Präsentationskennwörter mit Aspose.Slides für .NET
 
 ## Einführung
@@ -164,11 +159,3 @@ A: Besuchen Sie die offizielle [Aspose-Dokumentation](https://reference.aspose.c
 - **Support-Forum**: [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Versuchen Sie, diese Schritte zu implementieren, um das Potenzial von Aspose.Slides für .NET in Ihren Projekten auszuschöpfen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

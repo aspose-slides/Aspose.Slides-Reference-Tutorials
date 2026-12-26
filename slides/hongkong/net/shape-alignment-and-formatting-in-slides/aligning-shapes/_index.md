@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides for .NET 掌握形狀對齊
 
 ## 介紹
@@ -90,11 +84,3 @@ Aspose.Slides 提供各種對齊選項，包括 AlignTop、AlignRight、AlignBot
 Aspose.Slides for .NET 主要為 Windows 應用程式設計，但 Aspose 也為 Java 和其他平台提供了程式庫。
 ### 我如何獲得進一步的協助或支持？
 訪問 [Aspose.Slides 論壇](https://forum.aspose.com/c/slides/11) 以獲得社區支持和討論。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

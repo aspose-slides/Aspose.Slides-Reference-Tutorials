@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zachování původních písem - Převod prezentace do HTML
-
 
 V tomto komplexním průvodci vás provedeme procesem zachování původních písem při převodu prezentace do HTML pomocí Aspose.Slides pro .NET. Poskytneme vám potřebný zdrojový kód v jazyce C# a podrobně vysvětlíme každý krok. Po dokončení tohoto tutoriálu budete schopni zajistit, aby písma ve vašem převedeném HTML dokumentu zůstala věrná původní prezentaci.
 
@@ -106,12 +99,3 @@ Aspose.Slides pro .NET se primárně zaměřuje na prezentace v PowerPointu. Pro
 ### Q5: Kde mohu získat další zdroje a podporu?
 
 Další dokumentaci, návody a podporu naleznete na webových stránkách Aspose. Navštivte [Dokumentace k Aspose.Slides pro .NET](https://reference.aspose.com/slides/net/) pro podrobné informace.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

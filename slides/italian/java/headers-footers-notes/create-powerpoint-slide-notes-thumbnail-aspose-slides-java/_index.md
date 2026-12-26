@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crea miniature di note di diapositive di PowerPoint utilizzando Aspose.Slides per Java
 
 Nel frenetico mondo digitale di oggi, creare presentazioni visivamente accattivanti e informative è fondamentale. Un aspetto spesso trascurato, ma fondamentale, per migliorare le slide di una presentazione è l'uso efficace delle note delle slide come miniature. Questo tutorial illustra come sfruttare Aspose.Slides per Java per creare un'immagine miniatura a partire dalle note associate a una diapositiva di PowerPoint.
@@ -158,11 +153,3 @@ R: Verificare la compatibilità nella documentazione di Aspose.Slides per i requ
 - **Supporto**: [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Seguendo questa guida, sarai sulla buona strada per migliorare le tue presentazioni con Aspose.Slides per Java. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

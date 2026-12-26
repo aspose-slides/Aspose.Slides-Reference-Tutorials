@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la gestione dei commenti in PowerPoint con Aspose.Slides Java
 
 **Aggiungere e rimuovere in modo efficiente i commenti dei genitori nelle presentazioni di PowerPoint utilizzando Aspose.Slides Java**
@@ -191,11 +186,3 @@ Questo tutorial ti ha guidato nell'aggiunta e nella rimozione di commenti princi
    - Visita il [Forum Aspose](https://forum.aspose.com/c/slides/11) per ricevere supporto dalla community o contattare il servizio clienti per ulteriore assistenza.
 
 ## Risorse
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

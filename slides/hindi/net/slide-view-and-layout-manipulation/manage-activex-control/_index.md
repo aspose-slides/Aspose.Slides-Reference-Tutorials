@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint में ActiveX नियंत्रण प्रबंधित करें
 
 ActiveX नियंत्रण शक्तिशाली तत्व हैं जो आपके PowerPoint प्रस्तुतियों की कार्यक्षमता और अन्तरक्रियाशीलता को बढ़ा सकते हैं। ये नियंत्रण आपको मल्टीमीडिया प्लेयर, डेटा एंट्री फ़ॉर्म और अधिक जैसे ऑब्जेक्ट को सीधे अपनी स्लाइड में एम्बेड और हेरफेर करने की अनुमति देते हैं। इस लेख में, हम .NET के लिए Aspose.Slides का उपयोग करके PowerPoint में ActiveX नियंत्रणों को प्रबंधित करने का तरीका जानेंगे, जो एक बहुमुखी लाइब्रेरी है जो आपके .NET अनुप्रयोगों में PowerPoint फ़ाइलों के सहज एकीकरण और हेरफेर को सक्षम बनाती है।
@@ -157,11 +151,3 @@ Aspose.Slides for .NET उपयोगकर्ता-अनुकूल API प
 ### क्या मैं किसी स्लाइड से ActiveX नियंत्रण हटा सकता हूँ?
 
 हां, आप किसी स्लाइड से ActiveX नियंत्रण को हटा सकते हैं. `Remove` की विधि `Shapes` संग्रह। संदर्भ को पास करें `IOleObjectFrame` नियंत्रण को एक तर्क के रूप में प्रस्तुत करना `Remove` विधि, और नियंत्रण स्लाइड से हटा दिया जाएगा.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

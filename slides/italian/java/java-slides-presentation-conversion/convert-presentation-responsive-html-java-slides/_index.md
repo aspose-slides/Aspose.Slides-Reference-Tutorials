@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertire la presentazione in HTML reattivo in Java Slides
-
 
 ## Introduzione alla conversione di presentazioni in HTML reattivo in Java Slides
 
@@ -116,11 +109,3 @@ Assolutamente sì! Aspose.Slides offre potenti funzionalità per l'elaborazione 
 ### Posso convertire le presentazioni anche in altri formati?
 
 Sì, Aspose.Slides supporta un'ampia gamma di formati di output, inclusi PDF, immagini e altri. Puoi consultare la documentazione per ulteriori opzioni di conversione.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

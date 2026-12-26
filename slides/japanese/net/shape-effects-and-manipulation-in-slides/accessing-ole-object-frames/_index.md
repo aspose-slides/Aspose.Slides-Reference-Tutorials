@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides を使用してプレゼンテーション スライドの OLE オブジェクト フレームにアクセスする
-
 
 ## 導入
 
@@ -107,11 +100,3 @@ Aspose.Slides は、埋め込みドキュメント、スプレッドシート、
 プレゼンテーションの世界では、OLEオブジェクトフレームの力を活用することで、コンテンツのインタラクティブ性とエンゲージメントを新たな次元へと引き上げることができます。Aspose.Slides for .NETは、OLEオブジェクトフレームへのアクセスと操作を簡素化し、他のアプリケーションのコンテンツをシームレスに統合して、プレゼンテーションをより充実したものにします。ステップバイステップのガイドに従い、付属のコードサンプルを活用することで、ダイナミックで魅力的なスライド作成の可能性が無限に広がります。
 
 Aspose.Slides を使用して OLE オブジェクト フレームの可能性を最大限に引き出し、プレゼンテーションを視聴者の注目を集めるインタラクティブなエクスペリエンスに変えましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

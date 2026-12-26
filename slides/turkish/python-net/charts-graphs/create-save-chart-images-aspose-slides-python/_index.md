@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python'da Aspose.Slides Kullanarak Grafik Görüntüleri Nasıl Oluşturulur ve Kaydedilir: Adım Adım Kılavuz
 
 ## giriiş
@@ -174,11 +169,3 @@ A5: Aspose.Slides, sunumların PDF, XPS veya resim dosyaları gibi çeşitli bi�
 ## Kaynaklar
 - **Belgeleme**: [Python için Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - **İndirmek**: [Sürüm sayfası](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

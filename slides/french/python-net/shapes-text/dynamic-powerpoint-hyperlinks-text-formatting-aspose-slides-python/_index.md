@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment ajouter des hyperliens et formater du texte dans PowerPoint avec Aspose.Slides pour Python
 
 ## Introduction
@@ -216,11 +211,3 @@ Prêt à améliorer vos présentations ? Essayez ces solutions pour votre proch
    - Oui, vous pouvez appliquer des hyperliens à divers éléments de texte dans PowerPoint à l’aide d’Aspose.Slides.
 3. **Quels sont les problèmes courants lors de la configuration d’Aspose.Slides pour Python ?**
    - Assurez-vous que vous disposez de la bonne version de Python et que toutes les dépendances sont correctement installées.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - Skapa gruppformer i .NET
 
 ## Introduktion
@@ -106,12 +100,3 @@ Besök Aspose.Slides [forum](https://forum.aspose.com/c/slides/11) för stöd oc
 Du kan få en tillfällig licens [här](https://purchase.aspose.com/temporary-license/).
 ### Var kan jag köpa en fullständig licens för Aspose.Slides?
 Du kan köpa en licens från [köpsida](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

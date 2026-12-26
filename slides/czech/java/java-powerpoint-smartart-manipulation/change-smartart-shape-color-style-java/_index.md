@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Změna stylu barvy tvaru SmartArt pomocí Javy
 
 ## Zavedení
@@ -71,11 +65,3 @@ Tento kód samozřejmě můžete začlenit do skriptů pro dávkové zpracován�
 Ano, Aspose.Slides podporuje širokou škálu verzí PowerPointu, což zajišťuje kompatibilitu s většinou prezentačních souborů.
 ### Kde mohu získat podporu pro dotazy týkající se Aspose.Slides?
 Můžete navštívit [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) za pomoc od komunity a podpůrného personálu Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

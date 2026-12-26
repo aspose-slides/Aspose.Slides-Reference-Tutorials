@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie efektów 3D: stosowanie obrotu 3D do kształtów za pomocą Aspose.Slides dla Java
 
 W dzisiejszym dynamicznym świecie prezentacji dodanie głębi i wymiaru może sprawić, że Twoje slajdy się wyróżnią. Niezależnie od tego, czy jesteś doświadczonym programistą, czy nowicjuszem w programowaniu, stosowanie efektów obrotu 3D do kształtów w prezentacjach PowerPoint przy użyciu Aspose.Slides for Java może znacznie poprawić atrakcyjność wizualną. Ten samouczek przeprowadzi Cię przez proces tworzenia urzekających efektów 3D na kształtach prostokątnych.
@@ -159,11 +154,3 @@ Gotowy, aby podnieść poziom swojej prezentacji? Spróbuj wdrożyć to, czego n
 - [Bezpłatna wersja próbna](https://releases.aspose.com/slides/java/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

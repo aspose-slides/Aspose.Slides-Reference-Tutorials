@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra formjustering i PowerPoint med Aspose.Slides för .NET
 
 ## Introduktion
@@ -190,11 +185,3 @@ Redo att ta dina presentationsfärdigheter till nästa nivå? Implementera dessa
 - **Gratis provperiod**Börja med en gratis provperiod tillgänglig på deras [Utgivningsplats](https://releases.aspose.com/slides/net/)
 - **Tillfällig licens**Ansök om ett tillfälligt körkort via [Licenssida](https://purchase.aspose.com/temporary-license/)
 - **Stöd**Delta i diskussioner och sök hjälp på [Aspose-forumet](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

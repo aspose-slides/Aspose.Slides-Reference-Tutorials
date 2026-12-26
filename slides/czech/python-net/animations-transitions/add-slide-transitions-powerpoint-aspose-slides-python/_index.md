@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak implementovat jednoduché přechody mezi snímky v PowerPointu pomocí Aspose.Slides pro Python
 
 ## Zavedení
@@ -140,11 +135,3 @@ Používejte bloky try-except kolem kódu pro elegantní zachycení a zpracován
 - **Fórum podpory**: [Podpora komunity Aspose](https://forum.aspose.com/c/slides/11)
 
 Tato komplexní příručka vám poskytne vše, co potřebujete k zahájení práce s Aspose.Slides pro Python a k vytváření prezentací, které vyniknou. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ตั้งค่าเค้าโครงพื้นที่พล็อตแผนภูมิใน PowerPoint โดยใช้ Aspose.Slides .NET
 
 ## การแนะนำ
@@ -150,11 +145,3 @@ presentation.Save(dataDir, Aspose.Slides.Export.SaveFormat.Pptx);
 - **ฟอรั่มสนับสนุน**:มีส่วนร่วมกับชุมชนและรับการสนับสนุนได้ที่ [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11)
 
 ด้วยบทช่วยสอนนี้ คุณจะพร้อมแล้วที่จะปรับปรุงการนำเสนอของคุณโดยใช้ Aspose.Slides .NET ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

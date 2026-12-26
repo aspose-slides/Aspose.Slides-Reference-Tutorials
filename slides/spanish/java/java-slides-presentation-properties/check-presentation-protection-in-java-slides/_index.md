@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comprobar la protección de la presentación en Java Slides
-
 
 ## Introducción a la comprobación de la protección de presentaciones en Java Slides
 
@@ -121,11 +114,3 @@ Si olvida la contraseña de protección de una presentación, no hay una forma i
 ### ¿Aspose.Slides para Java es compatible con los últimos formatos de archivos de PowerPoint?
 
 Sí, Aspose.Slides para Java admite los últimos formatos de archivos de PowerPoint, incluidos los archivos .pptx.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

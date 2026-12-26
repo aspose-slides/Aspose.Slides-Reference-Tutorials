@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Personnaliser les polices des graphiques dans PowerPoint avec Aspose.Slides pour .NET
 ## Conception de présentation principale
 
@@ -140,11 +135,3 @@ Personnaliser les polices des graphiques dans les présentations PowerPoint avec
 - **Forum d'assistance**: [Assistance Aspose](https://forum.aspose.com/c/slides/11)
 
 Maintenant que vous disposez des connaissances nécessaires pour personnaliser les polices des graphiques dans PowerPoint à l'aide d'Aspose.Slides pour .NET, il est temps d'appliquer ces compétences et de créer des présentations convaincantes !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

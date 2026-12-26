@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Eigenschappen van lichtinstallaties extraheren en manipuleren in PowerPoint met Aspose.Slides voor Python
 
 ## Invoering
@@ -175,11 +170,3 @@ Klaar om actie te ondernemen? Probeer deze oplossing eens in uw volgende project
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Door deze tutorial te volgen, bent u goed toegerust om de kracht van Aspose.Slides voor Python in uw projecten te benutten. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

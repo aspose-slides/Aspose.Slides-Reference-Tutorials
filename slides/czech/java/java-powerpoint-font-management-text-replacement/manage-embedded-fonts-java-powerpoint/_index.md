@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Správa vložených písem v PowerPointu v Javě
 
 ## Zavedení
@@ -112,11 +106,3 @@ Aspose.Slides pro Javu je kompatibilní s JDK 8 a novějšími verzemi.
 Správa vložených písem zajišťuje, že vaše prezentace budou vypadat konzistentně na různých zařízeních a platformách, a pomáhá zmenšit velikost souboru odstraněním nepotřebných písem.
 ### Kde mohu získat podporu pro Aspose.Slides pro Javu?
 Podporu můžete získat od [Fórum podpory Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

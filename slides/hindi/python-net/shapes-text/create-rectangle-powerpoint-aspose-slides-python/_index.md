@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python का उपयोग करके PowerPoint में एक सरल आयत कैसे बनाएं और सहेजें
 ## परिचय
 क्या आपको कभी PowerPoint प्रस्तुतियों में आकृतियों के निर्माण को स्वचालित करने की आवश्यकता पड़ी है? चाहे व्यावसायिक बैठकों या शैक्षिक उद्देश्यों के लिए स्लाइडशो तैयार करना हो, आयतों जैसे सुसंगत डिज़ाइन तत्वों को जोड़ना आपकी प्रस्तुति की दृश्य अपील को काफी हद तक बढ़ा सकता है। यह ट्यूटोरियल आपको Aspose.Slides for Python का उपयोग करके एक नई PowerPoint प्रस्तुति की पहली स्लाइड पर एक सरल आयत आकार बनाने और सहेजने के बारे में मार्गदर्शन करेगा।
@@ -117,11 +112,3 @@ Aspose.Slides दस्तावेज़ में गहराई से ज�
 - [निःशुल्क परीक्षण डाउनलोड](https://releases.aspose.com/slides/python-net/)
 - [अस्थायी लाइसेंस के लिए आवेदन करें](https://purchase.aspose.com/temporary-license/)
 - [Aspose समुदाय समर्थन मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

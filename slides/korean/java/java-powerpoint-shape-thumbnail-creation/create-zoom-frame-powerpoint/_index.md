@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint에서 확대/축소 프레임 만들기
 
 ## 소개
@@ -121,11 +115,3 @@ Java용 Aspose.Slides를 다음에서 다운로드할 수 있습니다. [웹사�
 물론입니다! 이미지 파일을 읽어 프레젠테이션에 추가하면 Zoom 프레임에 사용자 지정 이미지를 추가할 수 있습니다.
 ### 더 많은 예와 문서는 어디에서 찾을 수 있나요?
 포괄적인 문서와 예제는 다음에서 찾을 수 있습니다. [Java용 Aspose.Slides 문서 페이지](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

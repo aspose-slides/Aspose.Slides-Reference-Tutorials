@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la gestion des en-têtes et pieds de page PowerPoint avec Aspose.Slides pour Java
 
 ## Introduction
@@ -212,11 +207,3 @@ A : Oui, utilisez `setFooterAndChildFootersVisibility(true)` pour des paramètre
 - [Documentation](https://reference.aspose.com/slides/java/)
 - [Télécharger Aspose.Slides pour Java](https://releases.aspose.com/slides/java/)
 - [Licence d'achat](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

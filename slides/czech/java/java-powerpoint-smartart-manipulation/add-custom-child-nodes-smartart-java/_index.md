@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání vlastních podřízených uzlů do prvku SmartArt pomocí Javy
 
 ## Zavedení
@@ -87,11 +81,3 @@ Rozhodně! S Aspose.Slides pro Javu si můžete programově přizpůsobit vzhled
 Ano, na webových stránkách Aspose najdete komplexní dokumentaci a přístup k fórům podpory komunity.
 ### Je k dispozici zkušební verze Aspose.Slides pro Javu?
 Ano, můžete si stáhnout bezplatnou zkušební verzi Aspose.Slides pro Javu z webových stránek, abyste si před nákupem prohlédli její funkce a možnosti. [zde](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

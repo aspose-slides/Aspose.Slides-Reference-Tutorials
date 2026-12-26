@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So greifen Sie mit Aspose.Slides für Java auf SmartArt-Formen in einer Präsentation zu und bearbeiten sie
 ## Einführung
 Möchten Sie SmartArt-Formen in Ihren PowerPoint-Präsentationen programmgesteuert mit Java bearbeiten und darauf zugreifen? Mit den richtigen Tools können Sie diese grafischen Elemente einfach identifizieren und nutzen und so sowohl die Funktionalität als auch die Ästhetik Ihrer Folien verbessern. Diese Anleitung zeigt Ihnen, wie Sie Aspose.Slides für Java effizient nutzen können.
@@ -140,11 +135,3 @@ Die nächsten Schritte könnten das Erkunden weiterer von Aspose.Slides angebote
 - **Kostenlose Testversion:** https://releases.aspose.com/slides/java/
 - **Temporäre Lizenz:** https://purchase.aspose.com/temporary-license/
 - **Unterstützung:** https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

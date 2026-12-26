@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menerapkan Gradient Fill ke Bentuk di PowerPoint Menggunakan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -179,11 +174,3 @@ Cobalah menerapkan teknik ini dalam proyek Anda!
 - [Unduh Uji Coba Gratis](https://releases.aspose.com/slides/python-net/)
 - [Informasi Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

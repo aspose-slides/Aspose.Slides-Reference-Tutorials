@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में केवल पढ़ने के लिए सहेजें
-
 
 ## Aspose.Slides for Java का उपयोग करके Java स्लाइड्स को केवल पढ़ने के लिए सहेजें का परिचय
 
@@ -135,11 +128,3 @@ presentation.getProtectionManager().removeWriteProtection();
 ### क्या मैं केवल पढ़ने योग्य पासवर्ड सेट करने के बाद उसे बदल सकता हूँ?
 
 हां, आप इसे सेट करने के बाद केवल पढ़ने के लिए पासवर्ड बदल सकते हैं। `setReadProtection(String newPassword)` केवल पढ़ने के लिए सुरक्षा पासवर्ड को अद्यतन करने के लिए नए पासवर्ड के साथ विधि का उपयोग करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

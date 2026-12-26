@@ -6,12 +6,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET पावरपॉइंट ट्यूटोरियल के माध्यम से पायथन: पायथन के लिए मास्टर एस्पोज.स्लाइड्स (2025 गाइड)
 
 ## .NET के माध्यम से Python के लिए Aspose.Slides क्यों चुनें? आपका संपूर्ण ट्यूटोरियल संसाधन
@@ -125,11 +119,3 @@ pip install aspose-slides
 - **अपडेट रहें** साथ हमारे [ब्लॉग](https://blog.aspose.com/category/slides/) नवीनतम सुविधाओं और विकास युक्तियों की विशेषता
 
 आज ही .NET के माध्यम से Python के लिए Aspose.Slides के साथ अपनी यात्रा शुरू करें और प्रोग्रामेटिक रूप से PowerPoint प्रस्तुतियों को बनाने और प्रबंधित करने के तरीके को बदलें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

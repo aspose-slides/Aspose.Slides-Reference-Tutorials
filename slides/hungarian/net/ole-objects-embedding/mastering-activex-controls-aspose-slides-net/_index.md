@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ActiveX-vezérlők elsajátítása PowerPointban az Aspose.Slides for .NET segítségével
 
 ## Bevezetés
@@ -199,11 +194,3 @@ Készen állsz, hogy a következő szintre emeld a képességeidet? Próbálj ki
 
 1. **Mi az Aspose.Slides .NET-hez?**
    Az Aspose.Slides for .NET egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy programozottan hozzanak létre, szerkesszenek és manipuláljanak PowerPoint-bemutatókat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

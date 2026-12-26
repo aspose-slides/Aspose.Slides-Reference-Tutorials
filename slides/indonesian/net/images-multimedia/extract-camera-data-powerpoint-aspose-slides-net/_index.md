@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pengambilan Data Kamera yang Efektif di PowerPoint Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -159,11 +154,3 @@ Siap untuk mempelajarinya lebih dalam? Cobalah menerapkan teknik ini dalam proye
 - **Forum Dukungan**: [Dukungan Komunitas Aspose](https://forum.aspose.com/c/slides/11)
 
 Mulailah perjalanan Anda dengan Aspose.Slides untuk .NET dan ubah cara Anda menangani presentasi PowerPoint hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

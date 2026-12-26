@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So ändern Sie Folienpositionen in .NET mit Aspose.Slides für PowerPoint
 
 ## Einführung
@@ -139,11 +134,3 @@ A5: Über die Folienbearbeitung hinaus können Sie Animationen hinzufügen, Mult
 - **Kostenlose Testversion:** [Beginnen Sie mit der kostenlosen Testversion von Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Temporäre Lizenz:** [Holen Sie sich eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung:** [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

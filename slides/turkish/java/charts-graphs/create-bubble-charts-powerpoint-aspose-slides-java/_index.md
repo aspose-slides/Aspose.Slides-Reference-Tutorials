@@ -72,10 +72,6 @@ url: /tr/java/charts-graphs/create-bubble-charts-powerpoint-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for Java ile balon grafik PowerPoint oluşturma
 
 ## Giriş
@@ -252,11 +248,3 @@ C: Absolutely. You can customize colors, fonts, borders, and data labels via the
 - [PowerPoint'e Grafik Ekleme Aspose.Slides for Java Kullanarak: Adım‑Adım Kılavuz](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Java ile Aspose.Slides kullanarak PowerPoint grafiği oluşturma](/slides/java/charts-graphs/aspose-slides-java-chart-manipulation/)
 - [PowerPoint Grafik Oluşturma Java – Aspose.Slides ile Grafikli Sunumları Kaydetme](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

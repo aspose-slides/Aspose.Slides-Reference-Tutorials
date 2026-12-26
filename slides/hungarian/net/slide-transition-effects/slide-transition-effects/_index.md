@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diaátmeneti effektek az Aspose.Slides-ben
 
 # Diaátmeneti effektek az Aspose.Slides-ben
@@ -126,11 +120,3 @@ Kérdése van vagy segítségre van szüksége? Látogassa meg az Aspose.Slides 
 
 ### Van ingyenes próbaverzió az Aspose.Slides for .NET-hez?
    Igen, kipróbálhatod az Aspose.Slides for .NET-et egy ingyenes próbaverzió letöltésével erről a linkről: [Ingyenes próbaverzió](https://releases.aspose.com/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

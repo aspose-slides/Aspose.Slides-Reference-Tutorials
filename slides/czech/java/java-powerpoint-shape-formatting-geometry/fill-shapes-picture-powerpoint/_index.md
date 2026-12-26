@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vyplňte tvary obrázkem v PowerPointu
 
 ## Zavedení
@@ -88,11 +82,3 @@ Velikost obrázku uvnitř tvaru můžete změnit úpravou rozměrů tvaru nebo z
 Aspose.Slides pro Javu podporuje širokou škálu obrazových formátů, včetně mimo jiné JPEG, PNG, GIF, BMP a TIFF.
 ### Mohu na vyplněné tvary aplikovat efekty?
 Ano, Aspose.Slides pro Javu poskytuje komplexní API pro aplikaci různých efektů, jako jsou stíny, odrazy a 3D rotace, na vyplněné tvary.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

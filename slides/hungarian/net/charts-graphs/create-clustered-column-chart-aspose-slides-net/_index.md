@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan hozhatunk létre és adhatunk hozzá csoportosított oszlopdiagramot prezentációkban az Aspose.Slides for .NET használatával?
 
 ## Bevezetés
@@ -146,11 +141,3 @@ Készen állsz kipróbálni? Kezdd a mellékelt kódrészletekkel, és igazítsd
 - **Ingyenes próbaverzió:** [Próbáld ki az Aspose.Slides-t .NET-hez](https://releases.aspose.com/slides/net/)
 - **Ideiglenes engedély:** [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum:** [Aspose támogató közösség](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

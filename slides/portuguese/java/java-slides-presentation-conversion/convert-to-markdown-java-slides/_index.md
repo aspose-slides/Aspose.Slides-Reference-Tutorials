@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter para Markdown em Slides Java
-
 
 ## Introdução à conversão para Markdown em slides Java
 
@@ -144,11 +137,3 @@ Sim, o Aspose.Slides para Java foi projetado para conversões de pequena e grand
 ### Onde posso encontrar mais documentação e recursos?
 
 Você pode consultar a documentação do Aspose.Slides para Java em [Referências da API do Aspose.Slides para Java](https://reference.aspose.com/slides/java/) para obter informações detalhadas e exemplos adicionais.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint에서 원형 차트를 만들고 사용자 지정하는 방법
 
 ## 소개
@@ -192,11 +187,3 @@ presentation.Save(outputDir + "/Pie.pptx", Aspose.Slides.Export.SaveFormat.Pptx)
    - 사용 `IsColorVaried` 에 `ParentSeriesGroup` 다양한 슬라이스 색상을 사용할 수 있습니다.
 3. **많은 차트를 다룰 때 프레젠테이션 속도가 느리면 어떻게 해야 하나요?**
    - 가능한 경우 데이터 복잡성을 줄이고 차트 객체를 재사용하여 최적화합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

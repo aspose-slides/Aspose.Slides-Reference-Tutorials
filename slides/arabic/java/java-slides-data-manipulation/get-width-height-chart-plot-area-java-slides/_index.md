@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على العرض والارتفاع من منطقة رسم المخطط في شرائح Java
-
 
 ## مقدمة
 
@@ -117,12 +110,3 @@ finally
 ### كيف يمكنني معرفة المزيد عن Aspose.Slides لـ Java؟
 
 يمكنك العثور على وثائق وأمثلة موسعة على صفحة وثائق Aspose.Slides لـ Java [هنا](https://reference.aspose.com/slides/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

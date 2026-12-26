@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Java 在文本框中添加列：分步指南
 
 在动态的演示文稿世界中，提高效率和自定义至关重要。调整 PowerPoint 中的文本布局可以显著提升演示文稿的效果。本指南将指导您使用 **Aspose.Slides for Java** 在演示幻灯片中的文本框中添加列，同时通过处理演示对象来确保正确的资源管理。
@@ -176,11 +171,3 @@ finally {
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/slides/11)
 
 通过本指南，您就可以使用 Aspose.Slides for Java 增强您的 PowerPoint 演示文稿！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

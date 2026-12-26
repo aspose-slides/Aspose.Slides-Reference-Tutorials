@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengotomatiskan Bagan PowerPoint Menggunakan Aspose.Slides .NET
 
 ## Perkenalan
@@ -165,11 +160,3 @@ Untuk eksplorasi lebih lanjut, pertimbangkan untuk mengintegrasikan fitur tambah
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
 
 Jelajahi sumber daya ini untuk memperdalam pemahaman Anda dan memperluas penggunaan Aspose.Slides .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

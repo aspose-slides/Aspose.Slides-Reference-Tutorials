@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint 评论和审阅功能 Aspose.Slides Java 教程
 
 我们的注释和审阅教程将向您展示如何使用 Aspose.Slides for Java 在 PowerPoint 文档中实现协作功能。这些分步指南涵盖了创建和管理注释、实施审阅工作流程、控制注释可见性以及以编程方式使用标记功能。每个教程都包含实用的 Java 代码示例，演示如何使用协作注释功能增强您的演示文稿，以支持团队审阅流程。
@@ -32,11 +27,3 @@
 - [下载 Aspose.Slides for Java](https://releases.aspose.com/slides/java/)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

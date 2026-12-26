@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Master ile Slaytı Başka Bir Sunuma Klonlama
 
 ## giriiş
@@ -91,11 +85,3 @@ Aspose.Slides for Java ücretsiz deneme sürümü sunar. Tam işlevsellik için 
 Geçici bir lisansı şuradan alabilirsiniz: [Aspose satın alma sayfası](https://purchase.aspose.com/temporary-license/).
 ### Daha fazla örnek ve dokümanı nerede bulabilirim?  
 Ziyaret edin [Java belgeleri için Aspose.Slides](https://reference.aspose.com/slides/java/) Daha fazla örnek ve detaylı bilgi için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

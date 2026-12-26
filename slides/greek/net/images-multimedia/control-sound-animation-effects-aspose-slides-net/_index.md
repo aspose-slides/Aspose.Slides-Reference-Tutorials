@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ελέγξετε τον ήχο σε κινούμενα σχέδια PowerPoint με το Aspose.Slides .NET
 
 Καλώς ορίσατε σε αυτόν τον ολοκληρωμένο οδηγό για τον έλεγχο του ήχου σε εφέ κίνησης χρησιμοποιώντας το Aspose.Slides .NET. Αν ποτέ δυσκολευτήκατε με επικαλυπτόμενους ήχους που έκαναν τις κινήσεις σας λιγότερο αποτελεσματικές, αυτό το σεμινάριο είναι για εσάς! Θα εξερευνήσουμε πώς... `StopPreviousSound` Η ιδιότητα μπορεί να διασφαλίσει απρόσκοπτες μεταβάσεις ήχου μεταξύ των διαφανειών.
@@ -158,11 +153,3 @@ pres.Save(outPath, SaveFormat.Pptx);
 - **Δωρεάν δοκιμή**: [Λήψη δοκιμαστικής έκδοσης](https://releases.aspose.com/slides/net/)
 - **Προσωρινή Άδεια**: [Αποκτήστε Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Förbättra PowerPoint-presentationer: Lägg till ljudfade in/ut med Aspose.Slides för Python
 
 ## Introduktion
@@ -208,11 +203,3 @@ A5: Använd Aspose.Slides tillsammans med bibliotek som PyDub eller moviepy för
 - **Ladda ner:** [Hämta Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **Köpa:** [Köp en licens](https://purchase.aspose.com/buy)
 - **Gratis provperiod:** [Börja här](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

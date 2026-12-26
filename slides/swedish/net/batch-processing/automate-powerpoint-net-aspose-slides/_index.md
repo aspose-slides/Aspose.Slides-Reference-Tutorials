@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering .NET PowerPoint Automation: Ladda och animera med Aspose.Slides
 
 ## Introduktion
@@ -161,11 +156,3 @@ A5: Utforska den officiella [Aspose.Slides-dokumentation](https://reference.aspo
 - **Stöd**: [Aspose-forum för bilder](https://forum.aspose.com/c/slides/11)
 
 Lycka till med automatiseringen! Utforska möjligheterna med Aspose.Slides och väcka dina presentationer till liv programmatiskt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

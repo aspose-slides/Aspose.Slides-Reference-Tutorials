@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение иерархий комментариев в PPTX с помощью Aspose.Slides для Python
 
 ## Введение
@@ -233,11 +228,3 @@ pres.save("output/comments_remove_comment_out.pptx", slides.export.SaveFormat.PP
 - **Временная лицензия:** [Получите временную лицензию](https://purchase.aspose.com/temporary-license/)
 
 С этим руководством вы на пути к освоению управления комментариями в PowerPoint с помощью Aspose.Slides для Python. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

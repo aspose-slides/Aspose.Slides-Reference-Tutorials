@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa och formatera autoformer i PowerPoint med Aspose.Slides för .NET: En steg-för-steg-guide
 
 ## Introduktion
@@ -186,11 +181,3 @@ I den här handledningen utforskade vi hur man skapar och formaterar autoformer 
 - **Tillfällig licens**: [Begär här](https://purchase.aspose.com/temporary-license/)
 
 Genom att följa den här guiden bör du vara väl rustad för att skapa och anpassa autoformer i PowerPoint-presentationer med hjälp av Aspose.Slides för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

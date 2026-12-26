@@ -66,11 +66,6 @@ schemas:
     answer: No, the Aspose.Slides for Java .NET wrapper handles type conversion automatically.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Create charts in .NET using Aspose.Slides for Java
 
 ## Introduction
@@ -361,17 +356,8 @@ A: No, the Aspose.Slides for Java .NET wrapper handles type conversion automatic
 **Tested With:** Aspose.Slides for Java 25.4  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [How to Embed Charts in .NET Presentations Using Aspose.Slides for Effective Data Visualization](/slides/net/charts-graphs/embed-charts-net-presentations-aspose-slides/)
 - [How to Retrieve Chart Data Source Type Using Aspose.Slides for .NET - Charts & Graphs](/slides/net/charts-graphs/retrieve-chart-data-source-aspose-slides-dotnet/)
 - [Master Chart Series Creation and Manipulation with Aspose.Slides .NET for Effective Data Visualization](/slides/net/charts-graphs/create-manipulate-chart-series-aspose-slides-net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

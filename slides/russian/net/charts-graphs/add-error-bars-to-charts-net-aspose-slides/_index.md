@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как добавить планки погрешностей в диаграммы .NET с помощью Aspose.Slides
 
 ## Введение
@@ -155,11 +150,3 @@ presentation.Save(dataDir + "ErrorBars_out.pptx");
 - **Скачать:** Получите последнюю версию с сайта [Релизы Aspose](https://releases.aspose.com/slides/net/)
 - **Покупка или бесплатная пробная версия:** Начните с бесплатной пробной версии на [Покупка Aspose](https://purchase.aspose.com/buy)
 - **Поддерживать:** Нужна помощь? Посетите [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

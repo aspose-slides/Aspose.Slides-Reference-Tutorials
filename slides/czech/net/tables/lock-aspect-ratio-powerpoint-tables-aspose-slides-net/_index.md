@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zamknutí poměru stran v tabulkách PowerPointu pomocí Aspose.Slides pro .NET: Komplexní průvodce
 ## Zavedení
 V dnešním dynamickém světě prezentací je udržování konzistentního designu klíčové pro vytváření profesionálně vypadajících slajdů. Jednou z běžných výzev, kterým vývojáři čelí při práci s PowerPointem v jazyce C#, je úprava tvarů tabulek při zachování jejich poměru stran. Tato příručka ukazuje, jak uzamknout nebo odemknout poměr stran tvaru tabulky v prezentaci PowerPoint pomocí Aspose.Slides .NET a zajistit tak, aby vaše tabulky vypadaly vždy perfektně.
@@ -108,11 +103,3 @@ A5: Optimalizujte zpracováním pouze nezbytných prvků a zajistěte efektivní
 - **Dočasná licence**: [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory**: [Podpora Aspose](https://forum.aspose.com/c/slides/11)
 Vydejte se na cestu k tvorbě profesionálních prezentací s Aspose.Slides a prozkoumejte všechny jeho výkonné funkce!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

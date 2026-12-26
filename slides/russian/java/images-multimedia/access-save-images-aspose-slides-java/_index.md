@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Доступ к изображениям и их сохранение в презентациях с помощью Aspose.Slides Java
 
 В современном цифровом мире эффективное управление содержимым презентации имеет решающее значение для четкой и эффективной передачи информации. Это руководство предоставляет исчерпывающее руководство по использованию Aspose.Slides для Java для доступа, сохранения и оптимизации изображений из презентаций.
@@ -177,11 +172,3 @@ image.save(outputPath, ImageFormat.Jpeg, qualityLevel);
 - [Бесплатная пробная версия](https://releases.aspose.com/slides/java/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

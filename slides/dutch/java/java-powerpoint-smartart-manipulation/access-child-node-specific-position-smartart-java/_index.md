@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Toegang tot onderliggend knooppunt op specifieke positie in SmartArt
 
 ## Invoering
@@ -106,11 +100,3 @@ Aspose.Slides ondersteunt verschillende SmartArt-indelingen, zoals Lijst, Proces
 U kunt ondersteuning krijgen van de [Aspose communityforum](https://forum.aspose.com/c/slides/11) of raadpleeg de uitgebreide [documentatie](https://reference.aspose.com/slides/java/).
 ### Kan ik een volledige licentie voor Aspose.Slides voor Java kopen?
 Ja, u kunt een volledige licentie kopen bij de [aankooppagina](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

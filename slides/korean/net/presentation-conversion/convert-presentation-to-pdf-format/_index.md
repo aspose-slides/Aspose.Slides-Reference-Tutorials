@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 프레젠테이션을 PDF 형식으로 변환
-
 
 ## .NET용 Aspose.Slides 소개
 
@@ -115,11 +108,3 @@ Aspose.Slides for .NET을 사용하면 프레젠테이션을 PDF 형식으로 �
 ### 체험판이 있나요?
 
 예, Aspose.Slides for .NET의 무료 평가판 버전을 다운로드할 수 있습니다. [여기](https://products.aspose.com/slides/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

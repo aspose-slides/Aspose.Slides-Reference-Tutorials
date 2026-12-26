@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memisahkan Sel dalam Tabel PowerPoint menggunakan Java
 
 ## Perkenalan
@@ -103,11 +97,3 @@ Ya, Anda bisa mendapatkan uji coba gratis dari [Di Sini](https://releases.aspose
 Anda bisa mendapatkan dukungan dari forum Aspose.Slides [Di Sini](https://forum.aspose.com/c/slides/11).
 ### Dapatkah saya memperoleh lisensi sementara untuk Aspose.Slides untuk Java?
 Ya, Anda bisa mendapatkan lisensi sementara dari [Di Sini](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

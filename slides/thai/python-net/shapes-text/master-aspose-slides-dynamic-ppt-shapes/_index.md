@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้ Aspose.Slides สำหรับรูปทรง PowerPoint แบบไดนามิก
 ## สร้างและปรับแต่งสไลด์ใน Python: คู่มือฉบับสมบูรณ์
 ### การแนะนำ
@@ -152,11 +147,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/shapes_line_format_out.pptx", slides.export.Sav
    - ใช่ครับ ใช้ `FillType.GRADIENT` แทนที่ `FILL_TYPE-SOLID`.
 3. **จะเกิดอะไรขึ้นถ้ารูปร่างของฉันทับซ้อนกัน?**
    - ปรับตำแหน่งรูปร่างหรือลำดับเลเยอร์โดยใช้คุณสมบัติ z-order
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

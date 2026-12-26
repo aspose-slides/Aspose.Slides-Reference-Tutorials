@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách điều chỉnh độ trong suốt của bóng đổ văn bản trong PowerPoint bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -36,7 +31,6 @@ Trước khi bắt đầu viết mã, hãy đảm bảo những điều sau:
 - Môi trường phát triển hỗ trợ C#, chẳng hạn như Visual Studio.
 - .NET Core hoặc .NET Framework, tùy thuộc vào nhu cầu của dự án bạn.
   
-
 ### Điều kiện tiên quyết về kiến thức
 - Hiểu biết cơ bản về lập trình C# và các nguyên tắc hướng đối tượng.
 - Kinh nghiệm làm việc với các tệp PowerPoint theo chương trình sẽ có lợi nhưng không bắt buộc.
@@ -83,11 +77,3 @@ Tải tệp PowerPoint của bạn bằng Aspose.Slides cho .NET.
 ```csharp
 string dataDir = Path.Combine("YOUR_DOCUMENT_DIRECTORY\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

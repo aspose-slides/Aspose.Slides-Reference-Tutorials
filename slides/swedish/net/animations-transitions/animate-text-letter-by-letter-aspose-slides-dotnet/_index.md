@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Animera text med bokstav i PowerPoint med hjälp av Aspose.Slides .NET
 
 ## Introduktion
@@ -156,11 +151,3 @@ Att animera text bokstav för bokstav med Aspose.Slides för .NET kan förbättr
 - **Gratis provperiod**Testa funktioner med en gratis provperiod på [Aspose Gratis Provperiod](https://releases.aspose.com/slides/net/).
 - **Tillfällig licens**Ansök här: [Aspose tillfällig licens](https://purchase.aspose.com/temporary-license/).
 - **Stöd**Behöver du hjälp? Kontakta oss på [Aspose Supportforum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 以程式設計方式在投影片上新增文字框
 
 ## 介紹
@@ -75,11 +69,3 @@ pres.save(dataDir + "TextBox_out.pptx", SaveFormat.Pptx);
 您可以獲得 [臨時執照](https://purchase.aspose.com/temporary-license/) 來自 Aspose。
 ### Aspose.Slides 是否支援將簡報轉換為其他格式？
 是的，它支援各種格式，包括 PDF 和圖像。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

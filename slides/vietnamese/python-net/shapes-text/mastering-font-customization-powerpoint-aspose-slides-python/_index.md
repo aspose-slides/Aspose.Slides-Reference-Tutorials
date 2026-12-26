@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tùy chỉnh phông chữ chính trong PowerPoint Slides bằng Aspose.Slides cho Python
 Khám phá sức mạnh của việc nâng cao kiểu chữ của bài thuyết trình của bạn một cách dễ dàng bằng cách sử dụng thư viện Aspose.Slides cho Python. Hướng dẫn toàn diện này sẽ hướng dẫn bạn cách thiết lập các thuộc tính phông chữ trong hình dạng để làm cho các slide của bạn hấp dẫn về mặt thị giác.
 
@@ -171,11 +166,3 @@ Hãy thử áp dụng những gì bạn đã học bằng cách tùy chỉnh bà
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - [Tải xuống Aspose.Slides cho Python](https://downloads.aspose.com/slides/python)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

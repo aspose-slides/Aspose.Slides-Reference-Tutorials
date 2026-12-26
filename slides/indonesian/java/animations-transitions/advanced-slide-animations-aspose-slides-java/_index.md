@@ -52,10 +52,6 @@ url: /id/java/animations-transitions/advanced-slide-animations-aspose-slides-jav
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Slides Maven: menguasai animasi slide lanjutan di Java
 
 Di dunia presentasi yang bergerak cepat saat ini, mempelajari **cara menambahkan animasi** dengan Aspose Slides Maven memberi Anda kekuatan untuk membuat efek slide yang menarik tanpa berurusan dengan API tingkat rendah. Baik Anda membuat kuliah edukatif, demo produk, atau presentasi investor dengan taruhan tinggi, animasi yang tepat menjaga fokus audiens dan meningkatkan retensi pesan. Panduan ini memandu Anda menggunakan **Aspose.Slides** untuk Java dengan **Maven** untuk membuat, menyesuaikan, dan menyimpan animasi slide lanjutan dengan cepat dan dapat diandalkan.
@@ -334,10 +330,3 @@ try {
 - [Tambahkan animasi ke diagram PowerPoint menggunakan Aspose.Slides untuk Java – Panduan Langkah‑per‑Langkah](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
 - [Tambahkan Fly Animation Powerpoint Aspose Slides Java](/slides/java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-java/)
 - [Buat Powerpoint Dinamis Java – Panduan Tipe Animasi Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

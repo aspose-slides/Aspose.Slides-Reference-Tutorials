@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj ramkę obrazu o względnej skali wysokości w programie PowerPoint
 
 ## Wstęp
@@ -76,11 +70,3 @@ Oczywiście, możesz dostosować parametry położenia i rozmiaru w `addPictureF
 Tak, Aspose.Slides for Java obsługuje różne formaty obrazów, w tym PNG, GIF, BMP i inne.
 ### Czy istnieje forum społecznościowe lub kanał wsparcia dostępny dla użytkowników Aspose.Slides?
 Tak, możesz odwiedzić forum Aspose.Slides, aby zadać pytania, porozmawiać lub uzyskać pomoc dotyczącą biblioteki.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

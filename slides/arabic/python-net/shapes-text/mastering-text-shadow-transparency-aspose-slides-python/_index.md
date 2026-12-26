@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ضبط شفافية ظل النص في PowerPoint باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -150,11 +145,3 @@ pres.save('YOUR_OUTPUT_DIRECTORY/text_transparency_out.pptx', slides.export.Save
 - **رخصة مؤقتة**:احصل على واحدة هنا: [ترخيص Aspose المؤقت](https://purchase.aspose.com/temporary-license/)
 
 يُمكّنك هذا الدليل من تحسين عروض PowerPoint التقديمية بفعالية باستخدام Aspose.Slides للغة بايثون. استمتع بإنشاء عروض مرئية مذهلة بسهولة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

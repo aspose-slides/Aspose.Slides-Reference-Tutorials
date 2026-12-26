@@ -81,11 +81,6 @@ url: /vi/java/charts-graphs/aspose-slides-java-create-pie-chart/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Thêm biểu đồ tròn PowerPoint với Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -240,17 +235,8 @@ A: Kiểm tra [Aspose.Slides Documentation](https://reference.aspose.com/slides/
 **Kiểm tra với:** Aspose.Slides cho Java 25.4 (phân loại JDK 16)  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Cách Thêm Biểu Đồ vào PowerPoint Sử dụng Aspose.Slides cho Java: Hướng Dẫn Từng Bước](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Hoạt Họa Biểu Đồ PowerPoint Sử dụng Aspose.Slides cho Java – Hướng Dẫn Từng Bước](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
 - [Tạo và Xác Thực Bố Cục Biểu Đồ trong PowerPoint Sử dụng Aspose.Slides cho Java | Hướng Dẫn Tối Ưu SEO](/slides/java/charts-graphs/create-validate-chart-layouts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

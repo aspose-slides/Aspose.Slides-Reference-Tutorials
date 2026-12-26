@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Åtkomst till och manipulering av SmartArt-undernoder i Aspose.Slides .NET | Guide och handledning
 
 ## Hur man programmatiskt får åtkomst till en specifik SmartArt-undernod med hjälp av Aspose.Slides .NET
@@ -167,11 +162,3 @@ A5: Se till att indexet är inom gränserna genom att kontrollera storleken på 
 - **Supportforum:** [Stöd för Aspose-bilder](https://forum.aspose.com/c/slides/11)
 
 Genom att följa den här guiden kan du effektivt komma åt och manipulera SmartArt-undernoder i dina presentationer med hjälp av Aspose.Slides .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

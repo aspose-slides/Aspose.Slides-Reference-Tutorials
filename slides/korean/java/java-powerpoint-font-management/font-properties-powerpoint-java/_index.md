@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용한 PowerPoint의 글꼴 속성
 
 ## 소개
@@ -89,11 +83,3 @@ Aspose.Slides for Java를 사용하면 Java를 사용하여 PowerPoint 프레젠
 네, 무료 평가판을 다운로드할 수 있습니다. [여기](https://releases.aspose.com/).
 ### Aspose.Slides for Java에 대한 추가 지원과 리소스는 어디에서 찾을 수 있나요?
 Aspose.Slides 포럼을 방문할 수 있습니다. [여기](https://forum.aspose.com/c/slides/11) 지원 및 문서화 [여기](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

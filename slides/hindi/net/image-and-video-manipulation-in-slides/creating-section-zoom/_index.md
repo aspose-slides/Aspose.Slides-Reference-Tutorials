@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides अनुभाग ज़ूम - अपनी प्रस्तुतियों को उन्नत करें
 
 ## परिचय
@@ -78,11 +72,3 @@ pres.Save(resultPath, SaveFormat.Pptx);
 हां, आप Aspose.Slides की सुविधाओं का उपयोग करके पता लगा सकते हैं [मुफ्त परीक्षण](https://releases.aspose.com/).
 ### मैं Aspose.Slides-संबंधित प्रश्नों के लिए समर्थन कहां से प्राप्त कर सकता हूं?
 किसी भी सहायता या प्रश्न के लिए, यहां जाएं [Aspose.Slides फ़ोरम](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

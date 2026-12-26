@@ -70,11 +70,6 @@ url: /hi/java/charts-graphs/customize-chart-legends-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java में लेजेंड फ़ॉन्ट रंग कैसे बदलें
 
 ## परिचय
@@ -258,12 +253,3 @@ legend टेक्स्ट को कस्टमाइज़ करना क
 - [PowerPoint चार्ट्स को बेहतर बनाना: फ़ॉन्ट और एक्सिस कस्टमाइज़ेशन Aspose.Slides for Java के साथ](/slides/java/charts-graphs/enhance-powerpoint-charts-aspose-slides-java/)
 - [Aspose.Slides for Java: डायनामिक टेक्स्ट फ्रेम्स और फ़ॉन्ट कस्टमाइज़ेशन गाइड](/slides/java/shapes-text-frames/aspose-slides-java-dynamic-text-frames-fonts/)
 - [Aspose.Slides for Java का उपयोग करके PowerPoint चार्ट्स को एनीमेट करें – चरण‑दर‑चरण गाइड](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

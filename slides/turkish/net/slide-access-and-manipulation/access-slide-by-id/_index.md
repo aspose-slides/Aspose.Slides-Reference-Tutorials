@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Benzersiz Tanımlayıcıya Göre Slayda Erişim
-
 
 ## .NET için Aspose.Slides'a Giriş
 
@@ -120,11 +113,3 @@ Kesinlikle. İster birkaç slayttan oluşan basit bir sunum, ister karmaşık i�
 ### Daha detaylı dokümantasyon ve kaynakları nerede bulabilirim?
 
 .NET için Aspose.Slides'da kapsamlı belgeler, kod örnekleri, öğreticiler ve daha fazlasını bulabilirsiniz [belgeleme](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

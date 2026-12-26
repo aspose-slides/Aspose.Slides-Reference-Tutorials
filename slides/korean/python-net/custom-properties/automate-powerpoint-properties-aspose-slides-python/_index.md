@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python에서 Aspose.Slides를 사용하여 PowerPoint 속성 자동화: 사용자 정의 속성 관리 가이드
 
 ## 소개
@@ -139,11 +134,3 @@ PowerPoint 속성을 수정하는 것이 유익할 수 있는 실제 응용 프�
 - **선적 서류 비치**: 포괄적인 가이드와 API 참조를 탐색하세요. [Aspose 문서](https://reference.aspose.com/slides/python-net/).
 - **다운로드**: Aspose.Slides의 최신 버전을 받으세요. [다운로드 페이지](https://releases.aspose.com/slides/python-net/).
 - **구입**: 전체 기능에 대한 라이센스 구매를 고려하세요. [구매 페이지](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

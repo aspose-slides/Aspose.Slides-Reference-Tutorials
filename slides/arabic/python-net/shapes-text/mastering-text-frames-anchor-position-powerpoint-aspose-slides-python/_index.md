@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تعيين موضع تثبيت إطارات النص في PowerPoint باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -148,11 +143,3 @@ portion.text = "A quick brown fox jumps over the lazy dog. A quick brown fox jum
 ```python
 # قم بتحديد دليل الإخراج وحفظ العرض التقديمي\presentation.save("YOUR_OUTPUT_DIRECTORY/text_set_anchor_text_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استنساخ شريحة مع شريحة رئيسية باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -162,11 +157,3 @@ dest_pres.save("YOUR_OUTPUT_DIRECTORY/crud_clone_with_master_out.pptx")
 - **نسخة تجريبية مجانية**:ابدأ بفترة تجريبية مجانية لاختبار الميزات في [تنزيلات Aspose](https://releases.aspose.com/slides/python-net/).
 - **رخصة مؤقتة**:تقدم بطلب للحصول على ترخيص مؤقت [هنا](https://purchase.aspose.com/temporary-license/).
 - **يدعم**:انضم إلى منتدى المجتمع لطرح الأسئلة والمناقشات على [منتدى أسبوزي](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

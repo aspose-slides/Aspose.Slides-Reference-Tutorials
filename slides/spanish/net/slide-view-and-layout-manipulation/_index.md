@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulación de la vista de diapositivas y el diseño
-
 
 ## Introducción
 
@@ -37,11 +30,3 @@ Aprenda a administrar presentaciones en modo de vista normal con Aspose.Slides p
 Aprenda a vincular vídeos a diapositivas de PowerPoint con Aspose.Slides para .NET. Esta guía paso a paso incluye el código fuente y consejos para crear presentaciones interactivas y atractivas con vídeos vinculados.
 ### [Administrar el control ActiveX en la presentación](./manage-activex-control/)
 Aprenda a mejorar sus presentaciones de PowerPoint con controles ActiveX usando Aspose.Slides para .NET. Nuestra guía paso a paso abarca la inserción, manipulación, personalización, gestión de eventos y más.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

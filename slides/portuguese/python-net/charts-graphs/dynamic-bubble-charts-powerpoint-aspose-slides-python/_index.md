@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crie gráficos de bolhas dinâmicos impressionantes no PowerPoint usando Aspose.Slides para Python
 
 ## Introdução
@@ -171,11 +166,3 @@ Pronto para ir mais longe? Explore outros tipos de gráficos ou personalize suas
 - [Fórum de Suporte](https://forum.aspose.com/c/slides/11)
 
 Com este guia, você agora está preparado para criar gráficos de bolhas dinâmicos e atraentes que aprimoram suas apresentações de dados. Boa criação de gráficos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo eliminar notas en una diapositiva específica con Aspose.Slides .NET
-
 
 En esta guía paso a paso, te guiaremos en el proceso de eliminar notas en una diapositiva específica de una presentación de PowerPoint con Aspose.Slides para .NET. Aspose.Slides es una potente biblioteca que te permite trabajar con archivos de PowerPoint mediante programación. Tanto si eres desarrollador como si buscas automatizar tareas en presentaciones de PowerPoint, este tutorial te ayudará a lograrlo fácilmente.
 
@@ -90,11 +83,3 @@ Si bien algunos conocimientos de programación son útiles, Aspose.Slides propor
 
 ### ¿Hay una versión de prueba de Aspose.Slides para .NET disponible?
 Sí, puedes explorar Aspose.Slides descargando una prueba gratuita desde [aquí](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

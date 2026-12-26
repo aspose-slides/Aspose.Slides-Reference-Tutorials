@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حساب الصيغ في شرائح جافا
-
 
 ## مقدمة لحساب الصيغ في شرائح Java باستخدام Aspose.Slides
 
@@ -122,12 +115,3 @@ try {
 ### كيف أحسب الصيغ في مصنف؟
 
 يمكنك حساب الصيغ في مصنف باستخدام `calculateFormulas` طريقة `IChartDataWorkbook` في Aspose.Slides.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java をマスターする: プレゼンテーションに図形を追加および非表示にする
 
 動的な図形を追加したり、プログラムで表示/非表示を制御したりして、PowerPointプレゼンテーションをより魅力的にしたいと思いませんか？このチュートリアルでは、PowerPointファイルの作成と操作を容易にするために設計された強力なライブラリ、Aspose.Slides for Javaの使い方を解説します。スライド作成の自動化やコンテンツの表示/非表示の調整など、これらのスキルを習得することで、ワークフローを大幅に効率化できます。
@@ -189,11 +184,3 @@ Aspose.Slides for Java を使用して、プログラムで図形を追加した
 - **サポート**： [Aspose フォーラム](https://forum.aspose.com/c/slides/11)
 
 今すぐ Aspose.Slides for Java をマスターする旅に乗り出し、プレゼンテーション コンテンツの処理方法を変革しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládněte vlastní číslované odrážky v PowerPointu pomocí Aspose.Slides pro Javu
 
 Vytváření poutavých a dobře organizovaných prezentací v PowerPointu je nezbytné, zejména při práci se složitými daty nebo podrobnými pokyny. Jednou z účinných funkcí, která může zvýšit srozumitelnost a profesionalitu vašich snímků, jsou vlastní číslované odrážky. Tento tutoriál vás provede implementací této funkce pomocí Aspose.Slides pro Javu.
@@ -199,11 +194,3 @@ A: Mezi běžné problémy patří nesprávné formátování odstavce nebo chyb
 - **Bezplatná zkušební verze**: [Bezplatná zkušební verze Aspose](https://releases.aspose.com/slides/java/)
 - **Dočasná licence**: [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/slides/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

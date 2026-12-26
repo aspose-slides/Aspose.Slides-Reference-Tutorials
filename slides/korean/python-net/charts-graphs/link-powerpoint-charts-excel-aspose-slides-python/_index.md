@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint 차트를 Excel에 연결
 
 ## 소개
@@ -169,11 +164,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/charts_set_external_workbook_with_update_chart_
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 Python용 Aspose.Slides의 강력한 기능을 활용하면 워크플로우를 간소화하고 눈에 띄는 데이터 기반 프레젠테이션을 만들 수 있습니다. 다음 프로젝트에 이 솔루션을 구현하여 프레젠테이션 역량이 어떻게 향상되는지 직접 확인해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

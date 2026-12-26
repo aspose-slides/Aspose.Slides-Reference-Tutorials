@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में मीडिया फ़ाइलों के साथ संपूर्ण प्रस्तुति को HTML में बदलें
-
 
 ## जावा स्लाइड्स में मीडिया फ़ाइलों के साथ संपूर्ण प्रस्तुति को HTML में परिवर्तित करने का परिचय
 
@@ -133,11 +126,3 @@ Java के लिए Aspose.Slides को स्थापित करने �
 ### मैं परिवर्तित HTML प्रस्तुति तक कैसे पहुंच सकता हूं?
 
 एक बार जब आप रूपांतरण पूरा कर लेते हैं, तो आप निर्दिष्ट फ़ाइल का पता लगाकर HTML प्रस्तुति तक पहुँच सकते हैं `htmlDocumentFileName` चर।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

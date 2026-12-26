@@ -71,11 +71,6 @@ url: /pl/java/batch-processing/automate-powerpoint-slides-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mistrzowska automatyzacja slajdów PowerPoint przy użyciu Aspose.Slides Java
 
 ## Wprowadzenie
@@ -309,12 +304,3 @@ A: Tak, użyj metody `Slide.getThumbnail()`, aby renderować każdy slajd jako P
 - [Przetwarzanie wsadowe PowerPoint Java - Samouczki Aspose.Slides](/slides/java/batch-processing/)
 - [Tworzenie prezentacji programowo w Javie - Automatyzacja przejść PowerPoint przy użyciu Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
 - [Jak dodać wykresy do PowerPoint przy użyciu Aspose.Slides for Java: Przewodnik krok po kroku](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

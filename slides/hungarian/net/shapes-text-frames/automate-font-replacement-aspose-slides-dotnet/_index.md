@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Betűtípus-csere automatizálása PowerPointban az Aspose.Slides for .NET segítségével
 
 ## Bevezetés
@@ -172,11 +167,3 @@ A5: Feltétlenül! Látogass el [Aspose Támogatási Fórum](https://forum.aspos
 - **Ingyenes próbaverzió**: Tesztelje az Aspose.Slides-t 30 napos próbaidőszakkal [itt](https://releases.aspose.com/slides/net/).
 - **Ideiglenes engedély**: Szerezzen be ideiglenes engedélyt hosszabbított teszteléshez [itt](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**Kérjen segítséget az Aspose közösségtől a következő címen: [Aspose Fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

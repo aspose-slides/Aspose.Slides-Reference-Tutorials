@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar moldura de altura de escala relativa no PowerPoint
 
 ## Introdução
@@ -76,11 +70,3 @@ Com certeza, você pode ajustar os parâmetros de posição e tamanho no `addPic
 Sim, o Aspose.Slides para Java suporta vários formatos de imagem, incluindo PNG, GIF, BMP e muito mais.
 ### Existe um fórum da comunidade ou canal de suporte disponível para usuários do Aspose.Slides?
 Sim, você pode visitar o fórum Aspose.Slides para quaisquer dúvidas, discussões ou assistência relacionada à biblioteca.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

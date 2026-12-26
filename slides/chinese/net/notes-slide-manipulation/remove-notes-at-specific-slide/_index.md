@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Slides .NET 删除特定幻灯片上的注释
-
 
 在本分步指南中，我们将引导您使用 Aspose.Slides for .NET 移除 PowerPoint 演示文稿中特定幻灯片上的注释。Aspose.Slides 是一个功能强大的库，允许您以编程方式处理 PowerPoint 文件。无论您是开发人员还是希望自动执行 PowerPoint 演示文稿中任务的用户，本教程都能帮助您轻松实现这一目标。
 
@@ -90,11 +83,3 @@ Aspose.Slides for .NET 是一个商业库，您可以在其网站上找到定价
 
 ### 是否有 Aspose.Slides for .NET 的试用版？
 是的，您可以通过下载免费试用版来探索 Aspose.Slides [这里](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

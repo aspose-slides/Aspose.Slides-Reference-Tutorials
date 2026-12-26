@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo configurar la vista del patrón de diapositivas en PPTX con Aspose.Slides .NET: una guía completa
 
 ## Introducción
@@ -155,11 +150,3 @@ Envuelva su código en bloques try-catch para gestionar posibles errores con ele
 - **Apoyo:** [Foro de Aspose](https://forum.aspose.com/c/slides/11)
 
 Siguiendo esta guía, ya estás listo para aprovechar el potencial de Aspose.Slides para .NET en tus proyectos. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

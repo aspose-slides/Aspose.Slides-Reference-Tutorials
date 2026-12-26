@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanarak Yazı Tiplerini Koruyarak PPTX'i HTML'e Dönüştürme
 
 ## giriiş
@@ -182,11 +177,3 @@ Denemeye hazır mısınız? Bu çözümü projelerinize uygulayın ve farkı gö
 - **Ücretsiz Deneme**: [Aspose.Slides Ücretsiz Denemeler](https://releases.aspose.com/slides/python-net/)
 - **Geçici Lisans**: [Geçici Lisans Başvurusunda Bulunun](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

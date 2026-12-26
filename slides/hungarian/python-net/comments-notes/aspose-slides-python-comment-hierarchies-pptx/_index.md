@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PPTX kommenthierarchiák elsajátítása Aspose.Slides for Python segítségével
 
 ## Bevezetés
@@ -233,11 +228,3 @@ Az Aspose.Slides for Python integrálásával a munkafolyamatodba jelentősen ja
 - **Ideiglenes engedély:** [Szerezd meg az ideiglenes jogosítványodat](https://purchase.aspose.com/temporary-license/)
 
 Ezzel az útmutatóval jó úton haladsz afelé, hogy elsajátítsd a PowerPointban a megjegyzéskezelést az Aspose.Slides Pythonhoz használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

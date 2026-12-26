@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Notizen aus allen Folien entfernen
-
 
 Wenn Sie als .NET-Entwickler mit PowerPoint-Präsentationen arbeiten, müssen Sie möglicherweise Notizen von allen Folien Ihrer Präsentation entfernen. Dies ist hilfreich, um Ihre Folien zu bereinigen und zusätzliche Informationen zu entfernen, die nicht für Ihr Publikum bestimmt sind. In dieser Schritt-für-Schritt-Anleitung führen wir Sie durch die Verwendung von Aspose.Slides für .NET, um diese Aufgabe effizient zu erledigen.
 
@@ -105,11 +98,3 @@ Sie können eine temporäre Lizenz für Test- und Entwicklungszwecke anfordern b
 ### 5. Unterstützt Aspose.Slides für .NET die neuesten PowerPoint-Formate?
 
 Ja, Aspose.Slides für .NET unterstützt eine Vielzahl von PowerPoint-Formaten, einschließlich der neuesten Versionen. Weitere Informationen finden Sie in der Dokumentation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

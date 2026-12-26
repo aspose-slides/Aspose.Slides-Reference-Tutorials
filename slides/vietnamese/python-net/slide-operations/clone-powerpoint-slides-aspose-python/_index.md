@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Sao chép các slide PowerPoint bằng Aspose.Slides cho Python
 
 ## Cách sao chép một slide từ bài thuyết trình này sang bài thuyết trình khác bằng Aspose.Slides trong Python
@@ -157,11 +152,3 @@ Sẵn sàng thực hiện bước tiếp theo? Hãy thử nghiệm với các c�
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Bằng cách thành thạo các kỹ thuật này, bạn sẽ nâng cao khả năng quản lý bài thuyết trình hiệu quả và chính xác. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

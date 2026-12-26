@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอนการจัดการรูปร่างและข้อความใน PowerPoint สำหรับ Aspose.Slides .NET
 
 บทช่วยสอนเกี่ยวกับการจัดการรูปร่างและข้อความของเรามีคำแนะนำโดยละเอียดสำหรับการสร้างและปรับเปลี่ยนองค์ประกอบการนำเสนอด้วย .NET ปฏิบัติตามคำแนะนำที่เป็นประโยชน์เหล่านี้เพื่อเรียนรู้วิธีการเพิ่มรูปร่างต่างๆ สร้างและจัดรูปแบบกรอบข้อความ ใช้เอฟเฟกต์ข้อความ และนำเนื้อหาข้อความแบบไดนามิกไปใช้ บทช่วยสอนเหล่านี้ประกอบด้วยตัวอย่างโค้ด C# ที่สมบูรณ์สำหรับการดำเนินการรูปร่างและข้อความทั่วไป ช่วยให้คุณสร้างแอปพลิเคชันที่สามารถควบคุมเนื้อหา PowerPoint ได้อย่างแม่นยำด้วยองค์ประกอบการออกแบบและการจัดวางตัวอักษรระดับมืออาชีพ
@@ -290,11 +285,3 @@
 - [ดาวน์โหลด Aspose.Slides สำหรับ Net](https://releases.aspose.com/slides/net/)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

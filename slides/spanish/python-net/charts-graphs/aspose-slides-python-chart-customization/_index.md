@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando la personalización de gráficos con Aspose.Slides para Python: Ocultar información y aplicar estilo a series
 
 ## Introducción
@@ -207,11 +202,3 @@ Seleccione la primera serie para modificar su estilo de marcador y propiedades d
 - **Optimizar recursos**:Asegúrese de que su código sea eficiente para manejar grandes conjuntos de datos sin problemas de rendimiento.
 - **Manejo de errores**:Implemente el manejo de errores para administrar posibles problemas con el acceso a archivos o la manipulación de datos.
 - **Escalabilidad**:Diseñe sus scripts para que sean escalables para necesidades futuras, como personalizaciones de gráficos adicionales.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

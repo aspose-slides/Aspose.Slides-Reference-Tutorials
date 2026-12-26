@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # मौजूदा प्रस्तुति के अंत में स्लाइड की प्रतिलिपि बनाएँ
-
 
 ## .NET के लिए Aspose.Slides का परिचय
 
@@ -104,11 +97,3 @@ presentation.Save("modified-presentation.pptx", SaveFormat.Pptx);
 ### क्या मैं Aspose.Slides का उपयोग करके स्लाइड सामग्री को संशोधित कर सकता हूँ?
 
 बिल्कुल! Aspose.Slides आपको न केवल स्लाइड्स की प्रतिलिपि बनाने की अनुमति देता है, बल्कि प्रोग्रामेटिक रूप से उनकी सामग्री, जैसे पाठ, चित्र, आकार और एनिमेशन में भी हेरफेर करने की अनुमति देता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

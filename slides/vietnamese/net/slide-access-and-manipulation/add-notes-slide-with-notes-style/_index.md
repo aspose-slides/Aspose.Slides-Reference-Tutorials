@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm định dạng ghi chú phong cách với Aspose.Slides cho .NET
-
 
 Trong thế giới thuyết trình, không chỉ là nội dung bạn truyền tải mà còn là cách bạn trình bày nội dung đó. Định dạng ghi chú phong cách có thể tạo ra sự khác biệt đáng kể trong tác động của bài thuyết trình của bạn. Với Aspose.Slides for .NET, bạn có thể dễ dàng cải thiện bài thuyết trình PowerPoint của mình bằng cách thêm ghi chú phong cách với các dấu đầu dòng và ký hiệu. Trong hướng dẫn từng bước này, chúng tôi sẽ hướng dẫn bạn quy trình thêm định dạng ghi chú phong cách vào các slide PowerPoint của mình.
 
@@ -117,11 +110,3 @@ Có, bạn có thể xin giấy phép tạm thời cho mục đích thử nghi�
 
 ### Có diễn đàn cộng đồng hoặc hỗ trợ nào dành cho Aspose.Slides dành cho .NET không?
 Có, bạn có thể tìm kiếm sự trợ giúp và tham gia thảo luận trên diễn đàn cộng đồng Aspose.Slides for .NET [đây](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

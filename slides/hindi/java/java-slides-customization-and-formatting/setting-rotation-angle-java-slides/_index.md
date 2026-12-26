@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में रोटेशन कोण सेट करना
-
 
 ## जावा स्लाइड्स में रोटेशन कोण सेट करने का परिचय
 
@@ -108,11 +101,3 @@ Aspose.Slides for Java चार्ट शीर्षकों के लिए
 ### क्या चार्ट अक्ष शीर्षक में पाठ के घूर्णन को एनिमेट करना संभव है?
 
 हां, आप Aspose.Slides for Java का उपयोग करके, चार्ट अक्ष शीर्षकों सहित टेक्स्ट तत्वों में एनिमेशन प्रभाव जोड़ सकते हैं। अपनी प्रस्तुतियों में एनिमेशन जोड़ने के बारे में जानकारी के लिए दस्तावेज़ देखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

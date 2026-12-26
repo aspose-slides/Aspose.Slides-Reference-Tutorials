@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # スライドの図形検出をマスターする: Aspose.Slides for .NET を使用して代替テキストで図形を検索する
 
 ## 導入
@@ -164,11 +159,3 @@ A: シームレスな統合のために、Aspose.Slides と対話できる API �
 - [無料トライアルと一時ライセンス](https://releases.aspose.com/slides/net/)
 
 これらのスキルを習得することで、Aspose.Slides for .NET を使用したドキュメント管理機能を大幅に強化できます。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

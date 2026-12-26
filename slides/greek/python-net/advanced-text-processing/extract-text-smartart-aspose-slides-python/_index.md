@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με το Aspose.Slides για Python: Εξαγωγή κειμένου από το SmartArt
 
 Ξεκλειδώστε τη δύναμη του Aspose.Slides για Python για να εξάγετε κείμενο από γραφικά SmartArt σε παρουσιάσεις PowerPoint απρόσκοπτα. Αυτός ο ολοκληρωμένος οδηγός θα σας καθοδηγήσει στην αποτελεσματική εφαρμογή αυτής της λειτουργικότητας, διασφαλίζοντας ότι τα έργα σας είναι αποτελεσματικά και επαγγελματικά.
@@ -146,11 +141,3 @@ if smart_art:
    - Επισκεφθείτε το [Τεκμηρίωση Aspose](https://reference.aspose.com/slides/python-net/) για λεπτομερείς οδηγούς και παραδείγματα.
 
 Ξεκινήστε το ταξίδι σας με το Aspose.Slides για Python σήμερα και μεταμορφώστε τον τρόπο που διαχειρίζεστε τις παρουσιάσεις PowerPoint μέσω προγραμματισμού!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

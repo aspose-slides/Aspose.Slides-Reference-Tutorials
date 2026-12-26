@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creazione di una forma rettangolare con formattazione di linea personalizzata in PowerPoint
 
 Aspose.Slides per .NET offre potenti funzionalità per la creazione e la modifica programmatica di presentazioni PowerPoint. Questo esempio illustra come creare una forma rettangolare con formattazione personalizzata delle linee, inclusa l'impostazione di stile, larghezza, motivo tratteggiato e colore. Il codice di esempio crea una nuova presentazione, aggiunge un rettangolo alla prima diapositiva e applica una formattazione specifica sia al riempimento che al contorno della forma, ottenendo un elemento visivamente accattivante con un riempimento bianco e un contorno tratteggiato blu.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/format-lines" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Istruzioni per l'installazione
 
 1. Installa Aspose.Slides per .NET utilizzando uno dei seguenti metodi:
@@ -51,11 +40,3 @@ Aspose.Slides per .NET offre potenti funzionalità per la creazione e la modific
 ## Link alla documentazione
 - [Documentazione di Aspose.Slides per .NET](https://docs.aspose.com/slides/net/)
 - [Riferimento API Aspose.Slides per .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

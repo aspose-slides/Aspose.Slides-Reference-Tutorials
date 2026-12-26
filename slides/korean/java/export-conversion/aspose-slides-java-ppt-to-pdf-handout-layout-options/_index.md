@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java를 사용하여 핸드아웃 레이아웃을 포함한 PowerPoint를 PDF로 변환
 
 ## 소개
@@ -163,11 +158,3 @@ A: 레이아웃 옵션을 사용하면 페이지당 4개 또는 9개 슬라이�
 - **지원 포럼:** [Aspose 커뮤니티 지원](https://forum.aspose.com/c/slides/11)
 
 이 튜토리얼은 Aspose.Slides for Java를 사용하여 정교한 프레젠테이션 변환 기능을 구현하는 방법을 알려드립니다. 지금 바로 이 기능들을 실험하고 프로젝트에 통합해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

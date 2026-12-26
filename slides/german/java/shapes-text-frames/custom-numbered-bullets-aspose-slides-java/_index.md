@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Benutzerdefinierte nummerierte Aufzählungspunkte in PowerPoint mit Aspose.Slides für Java erstellen
 
 Die Erstellung ansprechender und gut strukturierter PowerPoint-Präsentationen ist unerlässlich, insbesondere bei komplexen Daten oder detaillierten Anweisungen. Eine leistungsstarke Funktion, die die Übersichtlichkeit und Professionalität Ihrer Folien steigert, sind individuell nummerierte Aufzählungspunkte. Dieses Tutorial führt Sie durch die Implementierung dieser Funktion mit Aspose.Slides für Java.
@@ -199,11 +194,3 @@ A: Häufige Probleme sind falsche Absatzformatierungen oder Fehler beim Zugriff 
 - **Kostenlose Testversion**: [Kostenlose Aspose-Testversion](https://releases.aspose.com/slides/java/)
 - **Temporäre Lizenz**: [Erhalten Sie eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/slides/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

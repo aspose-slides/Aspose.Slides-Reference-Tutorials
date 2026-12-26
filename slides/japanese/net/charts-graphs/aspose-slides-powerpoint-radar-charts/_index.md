@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET でダイナミックな PowerPoint レーダーチャートを作成する
 
 ## 導入
@@ -222,11 +217,3 @@ A5: [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11) �
 - **サポート**： [フォーラムでヘルプを受ける](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET を活用して、魅力的なレーダー チャートなどを活用してプレゼンテーションのレベルを高めましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

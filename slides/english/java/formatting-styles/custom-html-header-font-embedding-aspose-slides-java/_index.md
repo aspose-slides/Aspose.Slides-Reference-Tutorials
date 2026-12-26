@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Custom HTML Header & Font Embedding in Java with Aspose.Slides
 
 ## Introduction
@@ -189,11 +184,3 @@ To further explore Aspose.Slides features, consider diving into its comprehensiv
    - Yes, Aspose provides libraries for .NET, C++, PHP, Python, Android, Node.js, and more.
 4. **What if my fonts are not displaying correctly after conversion?**
    - Ensure that the font files are accessible and properly referenced.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

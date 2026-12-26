@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Paragrafi multipli in Java PowerPoint
 
 ## Introduzione
@@ -121,11 +115,3 @@ Aspose.Slides supporta vari formati PowerPoint, garantendo la compatibilità tra
 Sì, puoi scaricare una versione di prova gratuita [Qui](https://releases.aspose.com/).
 ### Come posso ottenere supporto tecnico se necessario?
 Puoi ottenere supporto dalla community Aspose.Slides [Qui](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

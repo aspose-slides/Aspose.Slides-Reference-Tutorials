@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изменение диаграмм в PowerPoint с помощью Aspose.Slides
 
 Aspose.Slides for .NET предоставляет мощные API для создания и изменения презентаций PowerPoint программным способом. Этот пример демонстрирует, как работать с диаграммами в существующих презентациях, обновляя данные диаграмм, добавляя новые серии и изменяя типы диаграмм — и все это без необходимости установки Microsoft PowerPoint.
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/charts/existing-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Инструкция по установке
 
@@ -45,11 +33,3 @@ Aspose.Slides for .NET предоставляет мощные API для соз
 
 - [Документация Aspose.Slides для .NET](https://docs.aspose.com/slides/net/)
 - [Справочник API Aspose.Slides для .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा पावरपॉइंट में पैराग्राफ फ़ॉन्ट गुण प्रबंधित करें
 
 ## परिचय
@@ -121,11 +115,3 @@ if (presentation != null) presentation.dispose();
 हां, Java के लिए Aspose.Slides पाठ के लिए ग्रेडिएंट भरण का समर्थन करता है।
 ### यदि मैं परिवर्तनों को पूर्ववत करना चाहूं तो क्या होगा?
 परिवर्तन करने से पहले मूल प्रस्तुति को पुनः लोड करें या उसका बैकअप रखें.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

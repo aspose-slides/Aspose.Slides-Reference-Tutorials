@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การเชื่อมโยงแบบอักษรที่กำหนดเองในการแปลง HTML ด้วย Aspose.Slides Java
 
 ## การแนะนำ
@@ -181,11 +176,3 @@ A5: ตรวจสอบให้แน่ใจว่าเซิร์ฟเ�
 - **สนับสนุน**:ร่วมพูดคุยกันได้ในกระทู้ของ Aspose [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11) สำหรับการสอบถามหรือความช่วยเหลือในการแก้ไขปัญหา
 
 เมื่อดำเนินการตามขั้นตอนเหล่านี้ คุณจะสามารถแปลงงานนำเสนอได้อย่างราบรื่นด้วยการเชื่อมโยงฟอนต์แบบกำหนดเองโดยใช้ Aspose.Slides Java ช่วยให้มั่นใจได้ว่าไฟล์ของคุณจะดูดีไม่ว่าจะดูจากที่ใดก็ตาม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

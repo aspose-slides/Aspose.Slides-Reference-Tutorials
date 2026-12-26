@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คุณสมบัติที่แนะนำให้อ่านอย่างเดียวใน Java Slides
-
 
 ## การแนะนำการเปิดใช้งานคุณสมบัติที่แนะนำแบบอ่านอย่างเดียวใน Java Slides
 
@@ -96,11 +89,3 @@ pres.getProtectionManager().setPassword("YourPassword");
 ```
 
 อย่าลืมเปลี่ยน `"YourPassword"` ด้วยรหัสผ่านที่คุณต้องการ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

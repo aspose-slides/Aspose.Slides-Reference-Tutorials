@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # プレゼンテーション内のスライドを比較する
-
 
 ## プレゼンテーション内のスライドの比較の概要
 
@@ -151,11 +144,3 @@ Aspose.Slides for .NETは以下からダウンロードできます。  [Aspose.
 ### プレゼンテーション比較のパフォーマンスを最適化するためのベストプラクティスはありますか?
 
 はい、効率的なアルゴリズムを実装し、メモリ使用量を管理することが、プレゼンテーション比較のパフォーマンスを最適化する鍵となります。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

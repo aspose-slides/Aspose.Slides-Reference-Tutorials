@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용하여 .NET 프레젠테이션에서 사용자 지정 별 모양을 만들고 저장하는 방법
 
 별처럼 독특한 모양을 사용하면 프레젠테이션 슬라이드를 평범한 것에서 특별한 것으로 바꿀 수 있습니다. 이 튜토리얼에서는 Aspose.Slides for .NET을 사용하여 사용자 지정 별 모양 도형을 만들고 저장하는 방법을 안내합니다. 이를 통해 프레젠테이션을 더욱 매력적이고 시각적으로 멋지게 만들 수 있습니다.
@@ -121,11 +116,3 @@ public static class PresentationCreator
     {
         string resultPath = Path.Combine("YOUR_OUTPUT_DIRECTORY\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

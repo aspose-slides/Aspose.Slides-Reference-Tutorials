@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Boxdiagramm in Java-Folien
-
 
 ## Einführung in das Boxdiagramm in Aspose.Slides für Java
 
@@ -156,11 +149,3 @@ Ja, Sie können dem Boxdiagramm mehrere Datenreihen hinzufügen, indem Sie zusä
 ### Was bedeutet QuartileMethodType.Exclusive?
 
 Der `QuartileMethodType.Exclusive` Die Einstellung gibt an, dass die Quartilberechnungen mit der exklusiven Methode durchgeführt werden sollen. Sie können je nach Daten und Anforderungen verschiedene Quartilberechnungsmethoden wählen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

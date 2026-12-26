@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - .NET'te Özet Yakınlaştırmayı Ustalaştırma
 
 ## giriiş
@@ -87,11 +81,3 @@ Kesinlikle! Slaytlarınıza köprüler ekleyebilirsiniz ve bunlar Özet Yakınla
 Son sürümde, bir sunuma ekleyebileceğiniz bölüm sayısı konusunda katı bir sınırlama bulunmamaktadır.
 ### Aspose.Slides için deneme sürümü mevcut mu?
 Evet, Aspose.Slides'ın özelliklerini indirerek keşfedebilirsiniz. [ücretsiz deneme sürümü](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

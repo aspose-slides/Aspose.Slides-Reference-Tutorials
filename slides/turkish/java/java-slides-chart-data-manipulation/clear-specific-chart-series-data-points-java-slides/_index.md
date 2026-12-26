@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Belirli Grafik Serisi Veri Noktalarını Temizle
-
 
 ## Java Slaytlarında Net Belirli Grafik Serisi Veri Noktalarına Giriş
 
@@ -129,11 +122,3 @@ Bir grafik serisine yeni veri noktaları eklemek için şunu kullanabilirsiniz: 
 ### Aspose.Slides for Java hakkında daha fazla bilgiyi nerede bulabilirim?
 
 Kapsamlı dokümanları ve örnekleri şu adreste bulabilirsiniz: [Java belgeleri için Aspose.Slides](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

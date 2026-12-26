@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การตั้งค่าคำอธิบายภาพสำหรับป้ายข้อมูลใน Java Slides
-
 
 ## บทนำสู่การตั้งค่าคำอธิบายภาพสำหรับป้ายข้อมูลใน Aspose.Slides สำหรับ Java
 
@@ -211,11 +204,3 @@ lbl.getDataLabelFormat().getLeaderLinesFormat().getFormat().getLine().getFillFor
 ```
 
 เหล่านี้คือตัวเลือกการปรับแต่งทั่วไปสำหรับป้ายข้อมูลและคำอธิบายประกอบใน Aspose.Slides สำหรับ Java คุณสามารถปรับแต่งลักษณะที่ปรากฏให้เหมาะกับความต้องการเฉพาะของคุณได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

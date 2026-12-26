@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konwertuj prezentacje Java do PDF z nieobsługiwanymi czcionkami za pomocą Aspose.Slides
 
 ## Wstęp
@@ -165,11 +160,3 @@ Gotowy, aby to wypróbować? Odwiedź zasoby poniżej i zacznij wdrażać już d
 - **Bezpłatna wersja próbna:** [Rozpocznij z bezpłatną wersją próbną](https://releases.aspose.com/slides/java/)
 - **Licencja tymczasowa:** [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie:** [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

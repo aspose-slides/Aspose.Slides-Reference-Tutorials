@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides ile .NET'te Dinamik Balon Grafikleri: Eksiksiz Bir Kılavuz
 
 ## giriiş
@@ -150,11 +145,3 @@ Sunum becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Bu teknikle
 - **Destek Forumu**: [Topluluğa Katılın](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides ile dinamik grafik oluşturma deneyimine dalın ve bugün veri görselleştirmede yeni olasılıkların kilidini açın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

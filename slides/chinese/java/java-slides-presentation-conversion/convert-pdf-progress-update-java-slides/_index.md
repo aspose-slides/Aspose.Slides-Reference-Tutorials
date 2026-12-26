@@ -7,14 +7,7 @@
 "weight": 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java Slides 中将进度更新转换为 PDF
-
 
 ## 使用 Aspose.Slides for Java 将 PowerPoint 转换为 PDF 并进行进度更新的简介
 
@@ -126,12 +119,3 @@ class ExportProgressHandler implements IProgressCallback
 ### 如何自定义 PDF 转换选项？
 
 您可以通过修改 `PdfOptions` 调用之前的对象 `presentation.save` 方法。这包括设置页面大小、质量等属性。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

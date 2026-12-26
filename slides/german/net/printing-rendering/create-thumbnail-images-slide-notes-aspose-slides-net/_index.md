@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Generieren Sie Miniaturbilder aus Foliennotizen mit Aspose.Slides für .NET
 ## Einführung
 Das Erstellen visueller Inhalte aus Präsentationen ist unerlässlich, wenn Sie detaillierte Informationen wie Foliennotizen in Miniaturansichten benötigen. Diese umfassende Anleitung zeigt, wie Sie mit Aspose.Slides für .NET, einer leistungsstarken Bibliothek zur Vereinfachung der Präsentationsverwaltung, Miniaturansichten von Foliennotizen erstellen.
@@ -118,11 +113,3 @@ Um Ihre Fähigkeiten weiter zu verbessern, vertiefen Sie sich in die [Aspose-Dok
 - [Kostenloser Testdownload](https://releases.aspose.com/slides/net/)
 - [Antrag auf eine vorübergehende Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

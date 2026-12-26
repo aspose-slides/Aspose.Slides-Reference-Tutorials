@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразовать в анимацию в слайдах Java
-
 
 # Введение в преобразование в анимацию в слайдах Java с помощью Aspose.Slides для Java
 
@@ -138,12 +131,3 @@ try {
 ### Где я могу найти дополнительные ресурсы и документацию по Aspose.Slides для Java?
 
 Подробную документацию и ресурсы по Aspose.Slides для Java можно найти на сайте [Справочник API Aspose.Slides для Java](https://reference.aspose.com/slides/java/) страница.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

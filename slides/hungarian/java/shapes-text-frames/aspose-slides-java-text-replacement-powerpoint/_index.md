@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Szövegcsere automatizálása PowerPoint diákban az Aspose.Slides for Java segítségével
 **Engedd szabadjára a PowerPoint automatizálás erejét: Tanuld meg, hogyan cserélhetsz hatékonyan szöveget a diákon az Aspose.Slides for Java használatával**
 
@@ -149,11 +144,3 @@ Az útmutató követésével most már elsajátíthatod a PowerPoint diákon a s
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
 
 Kezdje el PowerPoint-feladatainak automatizálását még ma az Aspose.Slides Java-verziójával!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použití vnitřního stínu v prezentacích v PowerPointu v Javě
 
 ## Zavedení
@@ -102,11 +96,3 @@ Můžete přidat různé tvary pomocí `addAutoShape` metodu a určení typu tva
 Ano, můžete si přizpůsobit různé parametry efektu stínu, jako je poloměr rozostření, směr, vzdálenost a barva, podle svých potřeb.
 ### Kde najdu podrobnější dokumentaci?
 Můžete se odvolat na [Dokumentace k Aspose.Slides](https://reference.aspose.com/slides/java/) pro podrobné informace a příklady.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

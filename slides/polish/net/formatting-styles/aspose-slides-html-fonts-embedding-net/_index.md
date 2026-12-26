@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Osadzanie niestandardowych nagłówków HTML i czcionek w Aspose.Slides dla .NET
 
 ## Wstęp
@@ -162,11 +157,3 @@ Gotowy, aby to wypróbować? Wdróż rozwiązanie w swoim kolejnym projekcie!
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Rozpocznij przygodę z udoskonalaniem prezentacji dokumentów dzięki Aspose.Slides i przejmij pełną kontrolę nad sposobem wyświetlania treści online!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

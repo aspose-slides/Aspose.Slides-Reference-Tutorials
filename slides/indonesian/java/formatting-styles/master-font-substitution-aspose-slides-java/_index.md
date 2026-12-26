@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Substitusi Font dalam Presentasi Java dengan Aspose.Slides
 
 ## Perkenalan
@@ -180,11 +175,3 @@ A5: Uji coba gratis dapat memberlakukan batasan tertentu pada fungsionalitas, se
 - **Uji Coba Gratis**: [Mulai di sini](https://releases.aspose.com/slides/java/)
 - **Lisensi Sementara**: [Permintaan Satu](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

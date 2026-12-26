@@ -7,14 +7,7 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل العرض التقديمي بأكمله إلى HTML في Java Slides
-
 
 ## مقدمة لتحويل العرض التقديمي بأكمله إلى HTML في شرائح Java
 
@@ -125,11 +118,3 @@ finally
 ### هل يمكنني تحويل شرائح محددة بدلاً من العرض التقديمي بأكمله؟
 
 نعم، يمكنك تحويل شرائح محددة بتحديدها في الكود قبل حفظ العرض التقديمي. هذا يمنحك التحكم في الشرائح التي سيتم تحويلها إلى HTML.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

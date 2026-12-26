@@ -5,11 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอนเกี่ยวกับแอนิเมชั่นและการเปลี่ยนผ่านของ PowerPoint สำหรับ Aspose.Slides Python
 
 เรียนรู้การสร้างงานนำเสนอแบบไดนามิกด้วยบทช่วยสอนแอนิเมชั่น Aspose.Slides สำหรับนักพัฒนา Python คำแนะนำโดยละเอียดเหล่านี้จะแนะนำคุณเกี่ยวกับการเพิ่มการเปลี่ยนภาพสไลด์ การนำแอนิเมชั่นองค์ประกอบไปใช้ การกำหนดค่าเวลาและเอฟเฟกต์ และการสร้างลำดับแบบโต้ตอบด้วยโปรแกรม บทช่วยสอนแต่ละบทประกอบด้วยตัวอย่างโค้ด Python ในทางปฏิบัติที่สาธิตวิธีการสร้างงานนำเสนอที่น่าสนใจพร้อมเอฟเฟกต์แอนิเมชั่นระดับมืออาชีพที่ช่วยเพิ่มการนำเสนอเนื้อหาและการมีส่วนร่วมของผู้ชม
@@ -92,11 +87,3 @@
 - [ดาวน์โหลด Aspose.Slides สำหรับ Python-net](https://releases.aspose.com/slides/python-net/)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

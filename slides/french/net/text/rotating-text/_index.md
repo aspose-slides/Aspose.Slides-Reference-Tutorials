@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer du texte vertical dans PowerPoint avec Aspose.Slides
 
 Aspose.Slides pour .NET offre de puissantes fonctionnalités pour créer et manipuler des présentations PowerPoint par programmation. Cet exemple montre comment créer une présentation contenant un rectangle avec du texte pivoté verticalement. Le texte est orienté à 270 degrés, ce qui permet une lecture de bas en haut. Cette technique est utile pour créer des étiquettes latérales, des mises en page de texte uniques ou des éléments de design spécifiques dans vos présentations.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/rotating-text" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instructions d'installation
 
 1. Installer Aspose.Slides pour .NET
@@ -53,11 +42,3 @@ Aspose.Slides pour .NET offre de puissantes fonctionnalités pour créer et mani
 Pour plus d’informations, reportez-vous aux ressources suivantes :
 - [Documentation Aspose.Slides pour .NET](https://docs.aspose.com/slides/net/)
 - [Référence de l'API Aspose.Slides pour .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить прямоугольные координаты абзаца в Java Slides
-
 
 ## Введение в получение прямоугольных координат абзаца в Aspose.Slides для Java
 
@@ -120,11 +113,3 @@ finally
 ### Нужна ли мне лицензия для использования Aspose.Slides для Java?
 
 Да, обычно вам нужна действующая лицензия для использования Aspose.Slides для Java в производственной среде. Вы можете получить лицензию на веб-сайте Aspose. Однако они могут предлагать пробную версию для тестирования и оценки.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

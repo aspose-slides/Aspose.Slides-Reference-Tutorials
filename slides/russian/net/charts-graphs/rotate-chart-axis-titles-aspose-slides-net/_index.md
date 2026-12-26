@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Поворот заголовков осей диаграммы в PowerPoint с помощью Aspose.Slides для .NET: пошаговое руководство
 ## Введение
 Создание визуально привлекательных презентаций часто подразумевает настройку диаграмм для лучшего представления истории ваших данных. Одной из распространенных проблем является настройка ориентации заголовков осей диаграммы, особенно при работе с ограниченным пространством или стремлении к определенной эстетике дизайна. В этом руководстве основное внимание уделяется тому, как можно легко задать угол поворота заголовка оси диаграммы с помощью Aspose.Slides для .NET.
@@ -117,11 +112,3 @@ using (Presentation pres = new Presentation())
 - **Бесплатная пробная версия**: [Бесплатные пробные версии Aspose](https://releases.aspose.com/slides/net/)
 - **Временная лицензия**: [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

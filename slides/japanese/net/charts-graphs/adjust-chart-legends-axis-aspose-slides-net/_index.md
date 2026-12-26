@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET を使用してグラフの凡例と軸の値を調整する方法
 
 グラフの凡例や軸の値を調整して、PowerPointプレゼンテーションのビジュアル効果を高めたいとお考えですか？動的なレポートの作成を目指す開発者の方でも、プレゼンテーションの美観向上を任されている方でも、Aspose.Slides for .NETのこれらの機能をマスターすれば、劇的な変化がもたらされるでしょう。このチュートリアルでは、Aspose.Slides .NETを使って、グラフの凡例のフォントサイズを調整し、縦軸の最小値と最大値を設定する方法を解説します。
@@ -173,11 +168,3 @@ Aspose.Slides for .NET を使用してグラフの凡例と軸の値を調整し
 - [無料トライアル](https://releases.aspose.com/slides/net/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

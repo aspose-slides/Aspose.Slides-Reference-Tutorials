@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Truy cập & Sửa đổi Thuộc tính PowerPoint với Aspose.Slides .NET
 
 Trong thời đại kỹ thuật số ngày nay, việc quản lý hiệu quả các tài liệu trình bày là rất quan trọng đối với các chuyên gia trong nhiều ngành. Cho dù bạn là nhà phát triển tự động hóa quy trình làm việc của tài liệu hay chuyên gia kinh doanh đang tìm kiếm hiệu quả, việc hiểu cách truy cập và sửa đổi các thuộc tính của tài liệu có thể giúp tăng đáng kể năng suất. Hướng dẫn toàn diện này sẽ chỉ cho bạn cách sử dụng Aspose.Slides cho .NET để quản lý siêu dữ liệu trình bày một cách liền mạch.
@@ -230,11 +225,3 @@ Các bước tiếp theo? Khám phá tài liệu mở rộng có sẵn tại [T�
 
 **Câu hỏi 4: Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**
 - Xử lý theo từng đợt và đảm bảo quản lý tài nguyên phù hợp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

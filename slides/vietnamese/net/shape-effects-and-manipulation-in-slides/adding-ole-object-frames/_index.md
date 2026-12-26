@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Khung Đối tượng OLE vào Bài thuyết trình bằng Aspose.Slides
 
 ## Giới thiệu
@@ -92,11 +86,3 @@ A: Có, Aspose.Slides hỗ trợ các định dạng tệp PowerPoint mới nh�
 A: Hoàn toàn có thể, bạn có thể điều chỉnh kích thước, vị trí và các thuộc tính khác của Khung đối tượng OLE theo sở thích của mình.
 ### H: Tôi có thể tìm kiếm sự hỗ trợ ở đâu nếu gặp khó khăn trong quá trình thực hiện?
 A: Ghé thăm [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11) để được cộng đồng hỗ trợ và hướng dẫn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenga datos efectivos de la cámara en PowerPoint
 
 ## Introducción
@@ -78,11 +72,3 @@ Puede obtener ayuda de la [Foro de Aspose.Slides](https://forum.aspose.com/c/sli
 Sí, se pueden comprar licencias comerciales. [aquí](https://purchase.aspose.com/buy).
 ### ¿Dónde puedo encontrar la documentación de Aspose.Slides para Java?
 La documentación está disponible [aquí](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

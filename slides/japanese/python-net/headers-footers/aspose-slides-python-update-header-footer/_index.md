@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用してプレゼンテーションのヘッダーとフッターの更新を自動化する
 
 ## 導入
@@ -157,11 +152,3 @@ Aspose.Slides for Python を使用する場合:
 - **無料トライアルと一時ライセンス:** [無料トライアルまたは一時ライセンスを取得する](https://releases.aspose.com/slides/python-net/)
 
 これらのリソースを活用して、Aspose.Slides for Python の理解と応用を深めましょう。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu dưới dạng Chỉ đọc trong Java Slides
-
 
 ## Giới thiệu về Lưu dưới dạng Chỉ đọc trong Java Slides Sử dụng Aspose.Slides cho Java
 
@@ -135,11 +128,3 @@ Nếu bạn quên mật khẩu bảo vệ ghi, không có cách tích hợp nào
 ### Tôi có thể thay đổi mật khẩu chỉ đọc sau khi đã cài đặt không?
 
 Có, bạn có thể thay đổi mật khẩu chỉ đọc sau khi thiết lập. Sử dụng `setReadProtection(String newPassword)` phương pháp sử dụng mật khẩu mới để cập nhật mật khẩu bảo vệ chỉ đọc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

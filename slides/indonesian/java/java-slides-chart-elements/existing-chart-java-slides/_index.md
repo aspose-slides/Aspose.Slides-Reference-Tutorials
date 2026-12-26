@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bagan yang Ada di Slide Java
-
 
 ## Pengenalan Bagan yang Ada di Slide Java menggunakan Aspose.Slides untuk Java
 
@@ -192,11 +185,3 @@ Untuk mengubah nama seri, gunakan `fact.getCell(worksheetIndex, columnIndex, row
 ### Apakah ada cara untuk menghapus seri dari bagan?
 
 Ya, Anda dapat menghapus seri dari bagan dengan menggunakan `chart.getChartData().getSeries().removeAt(index)` metode, dimana `index` adalah indeks seri yang ingin Anda hapus.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

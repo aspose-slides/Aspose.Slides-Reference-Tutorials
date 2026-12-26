@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java kullanarak PowerPoint'te Metni Döndürme: Kapsamlı Bir Kılavuz
 ## giriiş
 PowerPoint sunumlarınıza yaratıcı bir dokunuş katmak mı istiyorsunuz? Metni döndürmek, özellikle sınırlı alana daha fazla bilgi sığdırmanız veya belirli bölümleri vurgulamanız gerektiğinde slaytlarınızı daha ilgi çekici ve görsel olarak çekici hale getirebilir. Bu eğitimde, Aspose.Slides for Java kullanarak PowerPoint'te metni döndürme konusunda size rehberlik edeceğiz.
@@ -171,11 +166,3 @@ C5: Uygulamalar Windows, macOS ve Linux dahil olmak üzere Java'yı destekleyen 
 - **Ücretsiz Deneme:** [Şimdi deneyin](https://releases.aspose.com/slides/java/)
 - **Geçici Lisans:** [Burada Talep Edin](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu:** [Aspose Topluluk Desteği](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

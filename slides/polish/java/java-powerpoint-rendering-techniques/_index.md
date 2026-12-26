@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Techniki renderowania w programie Java PowerPoint
-
 
 ## Wstęp
 
@@ -46,11 +39,3 @@ Dowiedz się, jak tworzyć oszałamiające renderowania 3D w programie PowerPoin
 Dowiedz się, jak bez wysiłku renderować emotikony w prezentacjach PowerPoint za pomocą Aspose.Slides dla Java. Zwiększ zaangażowanie za pomocą ekspresyjnych wizualizacji.
 ### [Opcje renderowania w programie PowerPoint](./render-options-powerpoint/)
 Dowiedz się, jak manipulować opcjami renderowania w prezentacjach PowerPoint za pomocą Aspose.Slides for Java. Dostosuj slajdy, aby uzyskać optymalny efekt wizualny.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

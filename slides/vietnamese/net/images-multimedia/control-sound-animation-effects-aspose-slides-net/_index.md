@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách kiểm soát âm thanh trong hoạt ảnh PowerPoint bằng Aspose.Slides .NET
 
 Chào mừng bạn đến với hướng dẫn toàn diện này về cách kiểm soát âm thanh trong hiệu ứng hoạt hình bằng Aspose.Slides .NET. Nếu bạn đã từng vật lộn với âm thanh chồng chéo khiến hoạt hình của bạn kém hiệu quả hơn, hướng dẫn này dành cho bạn! Chúng ta sẽ khám phá cách `StopPreviousSound` Thuộc tính này có thể đảm bảo chuyển tiếp âm thanh liền mạch giữa các trang chiếu.
@@ -158,11 +153,3 @@ Hãy thoải mái triển khai các giải pháp này vào dự án của bạn 
 - **Dùng thử miễn phí**: [Tải xuống phiên bản dùng thử](https://releases.aspose.com/slides/net/)
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

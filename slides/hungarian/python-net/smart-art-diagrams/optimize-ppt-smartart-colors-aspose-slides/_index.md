@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan módosítsuk a PowerPoint SmartArt színeit az Aspose.Slides for Python használatával?
 
 ## Bevezetés
@@ -160,11 +155,3 @@ A következő lépések közé tartozik az Aspose.Slides által kínált egyéb 
 - **Ingyenes próbaverzió:** Próbáld ki az Aspose.Slides-t korlátozások nélkül az ingyenes próbaverzióval [itt](https://releases.aspose.com/slides/python-net/).
 - **Ideiglenes engedély:** A teljes funkciók kipróbálásához ideiglenes licenccel látogasson el ide: [ez az oldal](https://purchase.aspose.com/temporary-license/).
 - **Támogatás:** Segítségre van szüksége? Csatlakozzon a beszélgetéshez a következő oldalon: [Aspose fórumok](https://forum.aspose.com/c/slides/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

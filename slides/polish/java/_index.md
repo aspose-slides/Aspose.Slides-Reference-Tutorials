@@ -51,10 +51,6 @@ url: /pl/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać biblioteki java powerpoint – tworzenie Powerpoint w Javie
 
 W tym przewodniku dowiesz się, jak **używać biblioteki java powerpoint**, aby tworzyć, edytować i konwertować pliki PowerPoint w całości w Javie. Aspose.Slides for Java udostępnia czysto‑Java API, które eliminuje potrzebę Microsoft Office, umożliwiając generowanie plików PPTX, dodawanie wykresów, wstawianie tabel oraz eksport do PDF lub HTML — wszystko z jednej bazy kodu.
@@ -277,10 +273,3 @@ Rozpocznij swoją przygodę z Aspose.Slides for Java już dziś i zmień sposób
 - [Jak tworzyć i konfigurować prezentacje z Aspose.Slides Java: przewodnik krok po kroku](/slides/java/getting-started/create-configure-presentation-aspose-slides-java/)
 - [Zależność Maven Aspose Slides: dodaj i konfiguruj wykresy w prezentacjach przy użyciu Aspose.Slides for Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Jak tworzyć i dostosowywać tabele PowerPoint z Aspose.Slides for Java: przewodnik krok po kroku](/slides/java/tables/aspose-slides-java-powerpoint-tables/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

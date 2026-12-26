@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een afbeelding als achtergrond instellen in PowerPoint met Aspose.Slides voor Java
 
 ## Invoering
@@ -161,11 +156,3 @@ A: Bezoek [Aspose's tijdelijke licentiepagina](https://purchase.aspose.com/tempo
 - **Steun:** [Sluit je aan bij het communityforum voor hulp](https://forum.aspose.com/c/slides/11)
 
 Met deze handleiding bent u nu klaar om uw PowerPoint-presentaties te verbeteren met Aspose.Slides voor Java. Veel plezier met programmeren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menambahkan Makro VBA ke PowerPoint Menggunakan Aspose.Slides & Python
 
 ## Perkenalan
@@ -200,11 +195,3 @@ Siap untuk melangkah lebih jauh? Cobalah menerapkan teknik ini dalam proyek Anda
 - **Pembelian**: Jelajahi opsi lisensi di [Halaman Pembelian Aspose](https://purchase.aspose.com/buy).
 - **Uji Coba Gratis**:Coba fitur-fitur gratis di [Uji Coba Gratis Aspose](https://releases.aspose.com/slides/python-net/).
 - **Lisensi Sementara**: Ajukan permohonan lisensi sementara di situs web Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

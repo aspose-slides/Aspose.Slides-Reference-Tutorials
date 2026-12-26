@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके स्मार्टआर्ट में बुलेट फिल फॉर्मेट सेट करें
 
 ## परिचय
@@ -79,11 +73,3 @@ presentation.save(dataDir + "out.pptx", SaveFormat.Pptx);
 हां, आप एक निःशुल्क परीक्षण के साथ Aspose.Slides की विशेषताओं का पता लगा सकते हैं। बस इसे यहाँ से डाउनलोड करें [वेबसाइट](https://releases.aspose.com/slides/java/) और अन्वेषण शुरू करें.
 ### मैं Java के लिए Aspose.Slides का समर्थन कहां पा सकता हूं?
 किसी भी प्रश्न या सहायता के लिए, आप Aspose.Slides फोरम पर जा सकते हैं [इस लिंक](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

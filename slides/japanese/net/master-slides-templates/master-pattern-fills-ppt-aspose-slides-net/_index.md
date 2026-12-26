@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET を使用した PowerPoint のパターン塗りつぶしの習得
 
 ## 導入
@@ -177,11 +172,3 @@ Aspose.Slides の機能をさらに詳しく調べるには、アニメーショ
 - **サポートフォーラム**： [Aspose フォーラム - スライド](https://forum.aspose.com/c/slides/11)
 
 今すぐ Aspose.Slides for .NET で魅力的なプレゼンテーションを作成する旅に乗り出し、これまで考えられなかった方法で創造力を発揮しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

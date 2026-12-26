@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - เชื่อมต่อรูปทรงอย่างราบรื่นใน .NET
 
 ## การแนะนำ
@@ -85,11 +79,3 @@ Aspose.Slides สำหรับ .NET รองรับการเชื่อ
 สำรวจเอกสาร Aspose.Slides เพื่อดูวิธีการปรับแต่งรูปลักษณ์ของตัวเชื่อมต่อ เช่น สไตล์เส้นและสี
 ### มีฟอรัมชุมชนสำหรับการสนับสนุน Aspose.Slides หรือไม่
 ใช่ คุณสามารถค้นหาความช่วยเหลือและแบ่งปันประสบการณ์ของคุณได้ใน [ฟอรั่ม Aspose.Slides](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

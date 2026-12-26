@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Testreszabhatja a PowerPoint diagrambetűtípusait az Aspose.Slides for .NET segítségével
 ## Mester prezentációtervezés
 
@@ -140,11 +135,3 @@ A PowerPoint-bemutatókban a diagramok betűtípusainak testreszabása az Aspose
 - **Támogatási fórum**: [Aspose támogatás](https://forum.aspose.com/c/slides/11)
 
 Most, hogy felvértezve a PowerPoint diagrambetűtípusok testreszabásához szükséges tudással rendelkezel az Aspose.Slides for .NET segítségével, itt az ideje, hogy alkalmazd ezeket a készségeket, és lenyűgöző prezentációkat készíts!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

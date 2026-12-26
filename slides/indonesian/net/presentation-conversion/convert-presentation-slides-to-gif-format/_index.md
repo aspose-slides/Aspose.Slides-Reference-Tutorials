@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi Slide Presentasi ke Format GIF
-
 
 ## Pengantar Aspose.Slides untuk .NET
 
@@ -141,11 +134,3 @@ Ya, Aspose.Slides untuk .NET dapat digunakan dalam proyek pribadi dan komersial.
 ### Di mana saya dapat menemukan lebih banyak contoh kode dan dokumentasi?
 
 Anda dapat menemukan lebih banyak contoh kode dan dokumentasi terperinci tentang penggunaan Aspose.Slides untuk .NET di [dokumentasi](https://reference.aspose.com).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

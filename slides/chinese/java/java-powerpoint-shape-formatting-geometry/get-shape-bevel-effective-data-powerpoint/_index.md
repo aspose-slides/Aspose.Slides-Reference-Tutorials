@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PowerPoint 中获取形状斜面有效数据
 
 ## 介绍
@@ -66,11 +60,3 @@ Aspose.Slides 确保与各种版本的 PowerPoint 兼容，允许您在不同的
 当然，您可以完全控制斜角效果属性，并可以根据您的要求进行自定义。
 ### 在哪里可以找到有关 Aspose.Slides 的更多资源和支持？
 您可以访问 [Aspose.Slides论坛](https://forum.aspose.com/c/slides/11) 如有任何问题、支持或需要额外资源。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

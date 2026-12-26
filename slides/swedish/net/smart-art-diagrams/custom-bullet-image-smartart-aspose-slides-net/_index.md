@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man implementerar en anpassad punktbild i SmartArt med hjälp av Aspose.Slides för .NET
 
 ## Introduktion
@@ -167,11 +162,3 @@ Genom att följa den här guiden har du framgångsrikt anpassat en SmartArt-nod 
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Omfamna kraften i Aspose.Slides för .NET för att skapa presentationer som sticker ut och kommunicerar ditt budskap effektivt. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

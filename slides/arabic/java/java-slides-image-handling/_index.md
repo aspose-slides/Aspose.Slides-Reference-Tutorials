@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة الصور في Java Slides باستخدام Aspose.Slides لـ Java
-
 
 هل أنت مستعد لتحسين شرائح جافا الخاصة بك بصور خلابة؟ في هذه المقالة، سنتعمق في عالم معالجة الصور باستخدام دروس Aspose.Slides لجافا. سواء كنت مطورًا محترفًا أو بدأت رحلتك للتو، سيرشدك هذا الدليل الشامل خلال العملية خطوة بخطوة.
 
@@ -50,11 +43,3 @@
 تعرّف على كيفية إضافة صور SVG متجهة من مصادر خارجية إلى شرائح جافا باستخدام Aspose.Slides. أنشئ عروضًا تقديمية رائعة بمؤثرات بصرية عالية الجودة.
 ### [تحويل كائن صورة SVG إلى مجموعة من الأشكال في شرائح Java](./convert-svg-image-object-into-group-of-shapes-in-java-slides/)
 تعرّف على كيفية تحويل صور SVG إلى مجموعة أشكال في Java Slides باستخدام Aspose.Slides لـ Java. دليل خطوة بخطوة مع أمثلة برمجية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

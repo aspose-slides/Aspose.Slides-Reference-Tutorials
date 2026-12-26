@@ -7,14 +7,7 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi toàn bộ bài thuyết trình sang HTML trong Java Slides
-
 
 ## Giới thiệu về Chuyển đổi toàn bộ bài thuyết trình sang HTML trong Java Slides
 
@@ -125,11 +118,3 @@ Có, Aspose.Slides for Java hỗ trợ nhiều định dạng đầu ra, bao g�
 ### Tôi có thể chuyển đổi từng slide cụ thể thay vì toàn bộ bài thuyết trình không?
 
 Có, bạn có thể chuyển đổi các slide cụ thể bằng cách chọn chúng trong mã trước khi lưu bản trình bày. Điều này cho phép bạn kiểm soát các slide nào được chuyển đổi thành HTML.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

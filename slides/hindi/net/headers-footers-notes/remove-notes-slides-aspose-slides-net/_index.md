@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET का उपयोग करके सभी स्लाइड्स से नोट्स कैसे हटाएँ?
 
 ## परिचय
@@ -173,11 +168,3 @@ presentation.Save(outputDirectory + "RemoveNotesFromAllSlides_out.pptx", SaveFor
 - **खरीदना**: वाणिज्यिक लाइसेंस के लिए, यहां जाएं [Aspose खरीद पृष्ठ](https://purchase.aspose.com/buy).
 - **मुफ्त परीक्षण**: सुविधाओं का मूल्यांकन करने के लिए एक परीक्षण से शुरुआत करें [Aspose स्लाइड्स रिलीज़](https://releases.aspose.com/slides/net/).
 - **अस्थायी लाइसेंस**: से निःशुल्क अस्थायी लाइसेंस प्राप्त करें [Aspose अस्थायी लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

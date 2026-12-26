@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Toegang tot en opslaan van afbeeldingen in presentaties met Aspose.Slides Java
 
 In de huidige digitale wereld is het effectief beheren van presentatiecontent cruciaal om informatie duidelijk en efficiënt over te brengen. Deze tutorial biedt een uitgebreide handleiding voor het gebruik van Aspose.Slides voor Java om afbeeldingen uit presentaties te openen, op te slaan en te optimaliseren.
@@ -177,11 +172,3 @@ Volgende stappen kunnen zijn het verkennen van meer geavanceerde functies van As
 - [Gratis proefperiode](https://releases.aspose.com/slides/java/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formattazione e animazione dei grafici
-
 
 ## Introduzione
 
@@ -43,11 +36,3 @@ Scopri come aggiungere animazioni accattivanti agli elementi delle categorie dei
 Scopri come animare serie di grafici utilizzando Aspose.Slides per .NET. Crea presentazioni dinamiche con visualizzazioni dati coinvolgenti.
 ### [Elementi della serie animata nel grafico](./animating-series-elements/)
 Impara ad animare serie di grafici usando Aspose.Slides per .NET. Crea presentazioni coinvolgenti con elementi visivi dinamici. Guida esperta con esempi di codice.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

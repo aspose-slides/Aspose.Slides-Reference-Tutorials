@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用して PowerPoint アニメーションで前のサウンドを停止する方法
 
 ## 導入
@@ -146,11 +141,3 @@ PowerPointプレゼンテーションのオーディオエクスペリエンス�
 - **サポートフォーラム**： [Aspose サポートコミュニティ](https://forum.aspose.com/c/slides/11)
 
 今すぐこのソリューションを実装して、PowerPoint のオーディオ トランジションを制御しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

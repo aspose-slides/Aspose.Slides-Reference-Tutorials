@@ -15,11 +15,6 @@ url: /de/java/animations-transitions/set-presentation-view-type-aspose-slides-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wie man die Folienmaster‑Ansicht in PowerPoint programmgesteuert mit Aspose.Slides für Java ändert
 
 ## Einführung
@@ -205,11 +200,3 @@ A: Überprüfen Sie, ob die Konstante des Ansichtstyps dem gewünschten Modus en
 **Zuletzt aktualisiert:** 2026-04-12  
 **Getestet mit:** Aspose.Slides 25.4 for Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

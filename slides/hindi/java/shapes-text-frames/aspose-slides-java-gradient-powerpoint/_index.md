@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Slides में महारत हासिल करना: पावरपॉइंट स्लाइड्स में शानदार ग्रेडिएंट बैकग्राउंड बनाएं
 
 ## परिचय
@@ -176,11 +171,3 @@ Aspose.Slides for Java के साथ, PowerPoint स्लाइड में
 - **अस्थायी लाइसेंस:** https://purchase.aspose.com/temporary-license/
 
 हमें उम्मीद है कि यह ट्यूटोरियल आपको अधिक आकर्षक और पेशेवर प्रस्तुतियाँ बनाने में सक्षम बनाएगा। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

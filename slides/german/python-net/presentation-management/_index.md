@@ -5,11 +5,6 @@
 "weight": 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorials zur Verwaltung von PowerPoint-Präsentationen mit Aspose.Slides für Python
 
 Unsere Tutorials zur Präsentationsverwaltung bieten umfassende Anleitungen zur programmgesteuerten Bearbeitung von PowerPoint-Dateien in Python. Folgen Sie diesen Schritt-für-Schritt-Anleitungen, um zu lernen, wie Sie neue Präsentationen erstellen, vorhandene Dateien aus verschiedenen Quellen öffnen, in verschiedenen Formaten speichern und zwischen gängigen Präsentationstypen konvertieren. Diese praktischen Tutorials enthalten vollständige Codebeispiele zur Dateikonvertierung, zur Verwaltung von Präsentationseigenschaften und zu Optimierungstechniken, um robuste PowerPoint-Verarbeitungsanwendungen in Python zu erstellen.
@@ -164,11 +159,3 @@ Erfahren Sie, wie Sie die Größe von PowerPoint-Folien mit Aspose.Slides für P
 - [Laden Sie Aspose.Slides für Python-net herunter](https://releases.aspose.com/slides/python-net/)
 - [Kostenloser Support](https://forum.aspose.com/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

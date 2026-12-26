@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Μετατροπή PowerPoint σε TIFF με σημειώσεις χρησιμοποιώντας το Aspose.Slides σε Java
 
 ## Εισαγωγή
@@ -112,11 +107,3 @@ try {
     // Αποθηκεύστε την παρουσίαση σε μορφή TIFF με προσαρμοσμένες επιλογές
     pres.save(dir + "TestNotes_out.tiff\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

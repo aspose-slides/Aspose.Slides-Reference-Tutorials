@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Houd tekst plat in Java PowerPoint
 
 ## Invoering
@@ -72,11 +66,3 @@ Bezoek [hier](https://releases.aspose.com/) om een gratis proefversie te downloa
 Ja, u kunt een licentie kopen [hier](https://purchase.aspose.com/buy).
 ### Waar kan ik communityondersteuning krijgen voor Aspose.Slides voor Java?
 Word lid van het Aspose.Slides communityforum [hier](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

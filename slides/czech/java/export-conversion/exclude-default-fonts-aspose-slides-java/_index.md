@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vyloučit výchozí písma z převodu HTML pomocí Aspose.Slides pro Javu
 ## Zavedení
 Při převodu prezentací do HTML je zachování vlastních písem klíčové kvůli výchozímu nastavení písem. Tato příručka ukazuje, jak vám Aspose.Slides pro Javu může pomoci vyloučit tato výchozí nastavení a zajistit konzistentní typografii napříč různými platformami.
@@ -123,11 +118,3 @@ Experimentujte s různými vyloučeními písem a sledujte, jak ovlivňují kone
 - [Bezplatná zkušební verze](https://releases.aspose.com/slides/java/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

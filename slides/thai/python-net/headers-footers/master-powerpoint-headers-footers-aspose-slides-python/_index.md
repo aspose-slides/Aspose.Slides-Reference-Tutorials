@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การจัดการส่วนหัวและส่วนท้ายใน PowerPoint ด้วย Aspose.Slides สำหรับ Python
 
 ในยุคดิจิทัลทุกวันนี้ การสร้างงานนำเสนอแบบมืออาชีพถือเป็นสิ่งสำคัญ ไม่ว่าคุณจะกำลังเตรียมการนำเสนอทางธุรกิจหรือบรรยายในเชิงวิชาการ สไลด์ที่สวยงามพร้อมส่วนหัวและส่วนท้ายที่เหมาะสมก็ถือเป็นสิ่งสำคัญ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Slides สำหรับ Python เพื่อจัดการส่วนหัวและส่วนท้ายในสไลด์บันทึกย่อของ PowerPoint อย่างมีประสิทธิภาพ
@@ -180,11 +175,3 @@ def manage_individual_notes_slide_header_footer():
 - **เอกสารประกอบ:** [เอกสารอ้างอิง API ของ Aspose.Slides Python](https://reference.aspose.com/slides/python-net/)
 - **ดาวน์โหลดห้องสมุด:** [ดาวน์โหลด Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **ซื้อใบอนุญาต:** [ซื้อ Aspose.Slides](https://purchase.aspose.com/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

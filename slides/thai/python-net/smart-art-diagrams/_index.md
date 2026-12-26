@@ -5,11 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอน PowerPoint SmartArt และไดอะแกรมสำหรับ Aspose.Slides Python
 
 เรียนรู้การสร้างไดอะแกรมภาพด้วยบทช่วยสอน Aspose.Slides SmartArt สำหรับ Python ของเรา คำแนะนำทีละขั้นตอนเหล่านี้จะแสดงวิธีการสร้าง SmartArt ประเภทต่างๆ ปรับแต่งองค์ประกอบไดอะแกรม นำแผนผังองค์กรไปใช้ และสร้างการแสดงภาพกระบวนการด้วยโปรแกรม บทช่วยสอนแต่ละบทประกอบด้วยตัวอย่างโค้ด Python ที่สมบูรณ์สำหรับการทำงานกับฟีเจอร์ PowerPoint ที่ทรงพลังเหล่านี้ ช่วยให้คุณสร้างการนำเสนอที่สื่อสารความสัมพันธ์ที่ซับซ้อนและข้อมูลลำดับชั้นได้อย่างมีประสิทธิภาพผ่านไดอะแกรมภาพ
@@ -86,11 +81,3 @@
 - [ดาวน์โหลด Aspose.Slides สำหรับ Python-net](https://releases.aspose.com/slides/python-net/)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

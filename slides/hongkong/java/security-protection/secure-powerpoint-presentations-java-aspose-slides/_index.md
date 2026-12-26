@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Java 進行安全的 PowerPoint 簡報：使用 Aspose.Slides 進行目錄管理和密碼加密
 
 ## 介紹
@@ -223,11 +218,3 @@ pres.save(outputPath, SaveFormat.Pptx); // 儲存為 PPTX 檔案。
 - [免費試用版](https://releases.aspose.com/slides/java/)
 - [申請臨時許可證](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

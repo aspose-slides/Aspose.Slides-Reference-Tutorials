@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # プレゼンテーションを埋め込みフォント付き HTML に変換する
-
 
 今日のデジタル時代では、プレゼンテーションやドキュメントをオンラインで共有することが当たり前になっています。しかし、プレゼンテーションをHTMLに変換する際、フォントが正しく表示されるかどうかという問題がよく発生します。このステップバイステップのチュートリアルでは、Aspose.Slides for .NETを使用してプレゼンテーションを埋め込みフォント付きのHTMLに変換する手順を解説し、ドキュメントが意図したとおりに表示されるようにします。
 
@@ -128,12 +121,3 @@ Aspose.Slides for .NET は優れたフォント埋め込み機能を備えてい
 ### 5. Aspose.Slides for .NET に関する追加のリソースとサポートはどこで入手できますか?
 
 ドキュメントを含む豊富なリソースにアクセスできます。 [Aspose.Slides for .NET API リファレンス](https://reference。aspose.com/slides/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

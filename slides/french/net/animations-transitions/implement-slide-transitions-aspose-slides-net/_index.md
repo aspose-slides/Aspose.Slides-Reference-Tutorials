@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment implémenter des transitions de diapositives dans PowerPoint avec Aspose.Slides pour .NET
 
 ## Introduction
@@ -146,11 +141,3 @@ Vous maîtrisez désormais les transitions de diapositives avec Aspose.Slides po
 - **Documentation:** Accédez aux guides et aux références API sur [Documentation Aspose](https://reference.aspose.com/slides/net/).
 - **Téléchargements :** Retrouvez les dernières sorties via [Téléchargements d'Aspose](https://releases.aspose.com/slides/net/).
 - **Achat et essai :** Explorez les options de licence sur [Achat Aspose](https://purchase.aspose.com/buy) ou démarrez un essai gratuit sur [Essai gratuit d'Aspose](https://releases.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

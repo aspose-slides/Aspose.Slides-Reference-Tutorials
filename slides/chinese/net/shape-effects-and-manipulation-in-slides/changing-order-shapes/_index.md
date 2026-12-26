@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides for .NET 重塑演示幻灯片
 
 ## 介绍
@@ -78,11 +72,3 @@ Aspose.Slides for .NET 简化了以编程方式操作演示文稿幻灯片的任
 答：访问 [Aspose.Slides论坛](https://forum.aspose.com/c/slides/11) 获得支持并参与社区活动。
 ### 问：如何获得 Aspose.Slides for .NET 的临时许可证？
 答：您可以获得 [临时执照](https://purchase.aspose.com/temporary-license/) 用于评估目的。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

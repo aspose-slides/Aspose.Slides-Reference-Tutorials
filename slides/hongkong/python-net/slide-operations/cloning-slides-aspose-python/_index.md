@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 跨部分複製幻燈片：綜合指南
 
 ## 介紹
@@ -156,11 +151,3 @@ A5：它支援多種格式，包括 PPTX、PDF 和 PNG 或 JPEG 等影像格式�
 - [免費試用和臨時許可證](https://releases.aspose.com/slides/python-net/)
 
 如需進一步協助，請訪問 [Aspose 論壇](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

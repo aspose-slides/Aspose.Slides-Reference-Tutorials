@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definindo o eixo de posição em slides Java
-
 
 ## Introdução à configuração do eixo de posição no Aspose.Slides para Java
 
@@ -108,11 +101,3 @@ if (pres != null) pres.dispose();
 ```
 
 É isso por enquanto neste tutorial. Você aprendeu a definir o eixo de posição em um gráfico usando o Aspose.Slides para Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

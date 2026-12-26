@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jegyzetek dianézetének konvertálása PDF formátumba
-
 
 Ebben az átfogó útmutatóban végigvezetünk a Jegyzetek dianézetének PDF formátumba konvertálásának folyamatán az Aspose.Slides for .NET segítségével. Részletes utasításokat és kódrészleteket találsz a feladat egyszerű elvégzéséhez.
 
@@ -86,11 +79,3 @@ Abszolút! Az Aspose.Slides for .NET számos lehetőséget kínál a PDF-kimenet
 További oktatóanyagokat és példákat találhatsz a következő oldalon: [Aspose.Slides .NET API dokumentációhoz](https://reference.aspose.com/slides/net/).
 
 Most, hogy sikeresen konvertáltad a Jegyzetek dianézetét PDF formátumba, felfedezheted az Aspose.Slides for .NET további funkcióit és lehetőségeit, hogy fokozd PowerPoint automatizálási feladataidat. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

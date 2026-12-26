@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Format Isi untuk Node Bentuk SmartArt di Java
 
 ## Perkenalan
@@ -73,11 +67,3 @@ Anda dapat menemukan sumber daya dukungan yang luas, termasuk forum dan dokument
 Tentu saja! Aspose.Slides untuk Java menyediakan berbagai pilihan penyesuaian untuk menyesuaikan tampilan bentuk SmartArt sesuai dengan preferensi Anda.
 ### Apakah Aspose.Slides untuk Java cocok untuk pemula dan pengembang berpengalaman?
 Ya, Aspose.Slides untuk Java melayani pengembang dari semua tingkat keterampilan, menawarkan API intuitif dan dokumentasi komprehensif untuk memfasilitasi integrasi dan penggunaan yang mudah.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

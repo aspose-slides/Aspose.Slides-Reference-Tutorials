@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Προσαρμόστε τις ετικέτες γραφημάτων του PowerPoint χρησιμοποιώντας το Aspose.Slides .NET: Ένας ολοκληρωμένος οδηγός
 
 ## Εισαγωγή
@@ -170,11 +165,3 @@ using Aspose.Slides.Charts;
 - **Υποστήριξη**Για επιπλέον βοήθεια, συμμετάσχετε σε συζητήσεις στο [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11).
 
 Ξεκινήστε σήμερα το ταξίδι σας στη δημιουργία δυναμικών και οπτικά ελκυστικών παρουσιάσεων!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

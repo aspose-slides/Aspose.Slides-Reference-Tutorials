@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 幻燈片存取和操作
 
 ## 介紹：
@@ -52,11 +46,3 @@
 了解如何使用 Aspose.Slides for .NET 逐步刪除 PowerPoint 投影片。我們的指南提供了清晰的說明和完整的原始程式碼，以幫助您以程式設計方式按順序索引刪除投影片。
 ### [透過引用刪除投影片](./remove-slide-using-reference/)
 了解如何使用 Aspose.Slides for .NET 以程式設計方式刪除 PowerPoint 簡報中的投影片。透過本逐步指南簡化演示操作。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

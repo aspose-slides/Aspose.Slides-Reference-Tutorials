@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kuasai Poin-poin Bernomor Kustom di PowerPoint Menggunakan Aspose.Slides untuk Java
 
 Membuat presentasi PowerPoint yang menarik dan terorganisasi dengan baik sangatlah penting, terutama saat menangani data yang kompleks atau instruksi yang terperinci. Salah satu fitur hebat yang dapat meningkatkan kejelasan dan profesionalisme slide Anda adalah poin-poin bernomor khusus. Tutorial ini akan memandu Anda dalam menerapkan fungsi ini menggunakan Aspose.Slides untuk Java.
@@ -199,11 +194,3 @@ A: Masalah umum meliputi format paragraf yang salah atau kesalahan akses bingkai
 - **Uji Coba Gratis**: [Uji Coba Gratis Aspose](https://releases.aspose.com/slides/java/)
 - **Lisensi Sementara**: [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/slides/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

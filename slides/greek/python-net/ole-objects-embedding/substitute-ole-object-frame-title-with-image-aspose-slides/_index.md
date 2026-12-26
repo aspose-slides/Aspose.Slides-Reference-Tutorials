@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να αντικαταστήσετε τον τίτλο πλαισίου αντικειμένου OLE με μια εικόνα στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Python
 
 Θέλετε να βελτιώσετε τις παρουσιάσεις σας στο PowerPoint ενσωματώνοντας δυναμικό περιεχόμενο; Με το Aspose.Slides για Python, μπορείτε να αντικαταστήσετε εύκολα τον τίτλο ενός πλαισίου αντικειμένου OLE με μια εικόνα. Αυτό το σεμινάριο θα σας καθοδηγήσει σε αυτήν τη λειτουργία, παρουσιάζοντας πώς μπορεί να μεταμορφώσει τις δυνατότητες των παρουσιάσεών σας.
@@ -157,11 +152,3 @@ def replace_picture_title_of_ole_object_frame():
 - **Δωρεάν δοκιμή**: [Έναρξη δωρεάν δοκιμής](https://releases.aspose.com/slides/python-net/)
 - **Προσωρινή Άδεια**: [Λήψη προσωρινής άδειας](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Åtkomst till ändring av egenskaper i Java-presentationer
-
 
 ## Introduktion till Access-ändring av egenskaper i Java-presentationer
 
@@ -125,11 +118,3 @@ Du kan hantera fel genom att använda Javas undantagshanteringsmekanismer. Aspos
 ### Var kan jag hitta mer dokumentation och exempel?
 
 Du hittar omfattande dokumentation och kodexempel för Aspose.Slides för Java på [här](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

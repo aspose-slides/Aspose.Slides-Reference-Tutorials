@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Löschen Sie Diagrammserien-Datenpunkte in PowerPoint mit Aspose.Slides Python
 
 ## Einführung
@@ -170,11 +165,3 @@ Bereit für den nächsten Schritt? Implementieren Sie diese Lösung und beginnen
 - [Kostenloser Testzugang](https://releases.aspose.com/slides/python-net/)
 - [Erwerb einer temporären Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

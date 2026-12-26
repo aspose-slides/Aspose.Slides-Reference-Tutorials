@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Diagram Létrehozása PowerPointban az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -219,11 +214,3 @@ V: Igen, az Aspose.Slides segítségével létrehozott diagramok kompatibilisek 
 
 **K: Hogyan tudom tovább testreszabni a diagramom megjelenését?**
 A: Az Aspose.Slides dokumentációjában további testreszabási lehetőségeket, például színsémákat és adatcímkék formázását találod.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

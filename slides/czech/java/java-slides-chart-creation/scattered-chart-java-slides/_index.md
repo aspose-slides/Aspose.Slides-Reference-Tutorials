@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozptýlený graf v Javě Slides
-
 
 ## Úvod do rozptýleného grafu v Aspose.Slides pro Javu
 
@@ -180,11 +173,3 @@ series.getMarker().setSymbol(MarkerStyleType.Circle);
 Neváhejte prozkoumat další možnosti přizpůsobení v dokumentaci k Aspose.Slides pro Javu.
 
 Nezapomeňte vyměnit `"Your Document Directory"` se skutečnou cestou, kam chcete prezentaci uložit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

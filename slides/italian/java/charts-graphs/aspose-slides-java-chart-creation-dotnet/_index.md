@@ -68,11 +68,6 @@ url: /it/java/charts-graphs/aspose-slides-java-chart-creation-dotnet/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crea grafici in .NET usando Aspose.Slides per Java
 
 ## Introduzione
@@ -363,17 +358,8 @@ A: No, il wrapper .NET di Aspose.Slides per Java gestisce automaticamente la con
 **Tested With:** Aspose.Slides for Java 25.4  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial correlati
 
 - [Come incorporare grafici in presentazioni .NET usando Aspose.Slides per una visualizzazione efficace dei dati](/slides/net/charts-graphs/embed-charts-net-presentations-aspose-slides/)
 - [Come recuperare il tipo di origine dati del grafico usando Aspose.Slides per .NET - Grafici & Diagrammi](/slides/net/charts-graphs/retrieve-chart-data-source-aspose-slides-dotnet/)
 - [Creare e manipolare serie di grafici con Aspose.Slides .NET per una visualizzazione efficace dei dati](/slides/net/charts-graphs/create-manipulate-chart-series-aspose-slides-net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

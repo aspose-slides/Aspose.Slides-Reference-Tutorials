@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή παρουσίασης σε Responsive HTML σε Java Slides
-
 
 ## Εισαγωγή στη μετατροπή παρουσίασης σε Responsive HTML σε διαφάνειες Java
 
@@ -116,11 +109,3 @@ finally
 ### Μπορώ να μετατρέψω παρουσιάσεις και σε άλλες μορφές;
 
 Ναι, το Aspose.Slides υποστηρίζει ένα ευρύ φάσμα μορφών εξόδου, όπως PDF, εικόνες και άλλα. Μπορείτε να εξερευνήσετε την τεκμηρίωση για πρόσθετες επιλογές μετατροπής.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

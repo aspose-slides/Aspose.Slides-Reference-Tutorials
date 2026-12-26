@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alineación y formato de texto de PowerPoint en Java
 
 ## Introducción
@@ -53,11 +47,3 @@ Aprenda a reemplazar texto eficientemente en presentaciones de PowerPoint con As
 Aprenda a extraer texto de nodos SmartArt en presentaciones de PowerPoint en Java con Aspose.Slides. Guía sencilla y paso a paso para desarrolladores.
 ### [Resaltar texto usando expresiones regulares en PowerPoint con Java](./highlight-text-using-regex-java-powerpoint/)
 Aprenda a resaltar texto en PowerPoint usando patrones de expresiones regulares con Aspose.Slides para Java. Mejore sus presentaciones dinámicamente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

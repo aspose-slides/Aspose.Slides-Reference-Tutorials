@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Thiết lập chiều cao phông chữ cục bộ trong bài thuyết trình bằng Aspose.Slides cho Python
 
 Trong thế giới thuyết trình ngày nay, việc tùy chỉnh slide là điều cần thiết. Cho dù bạn đang thuyết trình trước các nhà đầu tư hay thuyết trình tại các hội nghị, cách bạn thuyết trình có thể quan trọng như nội dung bạn trình bày. Đó là nơi **Aspose.Slides cho Python** đi kèm, cung cấp các công cụ để tạo các bài thuyết trình trực quan tuyệt đẹp một cách dễ dàng. Hướng dẫn này hướng dẫn bạn cách thiết lập chiều cao phông chữ cục bộ trong khung văn bản bằng Aspose.Slides—một tính năng đảm bảo các thông điệp chính của bạn nổi bật.
@@ -139,11 +134,3 @@ A5: Sử dụng vòng lặp để lặp lại các bộ sưu tập slide và áp
 - **Mua**: Để mua giấy phép, hãy truy cập [Trang mua hàng Aspose](https://purchase.aspose.com/buy).
 - **Dùng thử miễn phí**: Bắt đầu với bản dùng thử miễn phí tại [Bản dùng thử miễn phí của Aspose](https://releases.aspose.com/slides/python-net/).
 - **Ủng hộ**: Để có câu hỏi hoặc hỗ trợ, hãy truy cập [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

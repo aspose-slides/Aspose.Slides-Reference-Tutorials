@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Manipulace s hlavní tabulkou v prezentacích v Javě pomocí Aspose.Slides
 
 ## Zavedení
@@ -208,11 +203,3 @@ Jste připraveni začít? Zkuste tato řešení implementovat ve svém dalším 
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
 
 S touto příručkou jste dobře připraveni začít vylepšovat své prezentace pomocí Aspose.Slides pro Javu. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

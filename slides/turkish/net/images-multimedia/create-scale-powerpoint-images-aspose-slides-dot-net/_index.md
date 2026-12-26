@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET Kullanarak PowerPoint Görüntüleri Nasıl Oluşturulur ve Ölçeklendirilir
 
 **giriiş**
@@ -31,7 +26,6 @@ Başlamadan önce her şeyin doğru şekilde ayarlandığından emin olun:
 ### Gerekli Kütüphaneler ve Sürümler
 - **.NET için Aspose.Slides**: PowerPoint dosyalarını düzenlemek için temel kütüphane. 22.10 veya sonraki bir sürümün yüklü olduğundan emin olun.
   
-
 ### Çevre Kurulum Gereksinimleri
 - **Geliştirme Ortamı**: Visual Studio (2019 veya üzeri) gibi bir .NET geliştirme ortamı kullanın.
 
@@ -167,11 +161,3 @@ Küçük resimler oluşturma veya baskıya hazır içerik hazırlama gibi görev
 - [Ücretsiz Deneme Sürümü](https://releases.aspose.com/slides/net/)
 - [Geçici Lisans Başvurusu](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

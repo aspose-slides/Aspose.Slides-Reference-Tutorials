@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint에서 조명 장비에 효과적인 데이터 가져오기
 
 ## 소개
@@ -74,11 +68,3 @@ Java용 Aspose.Slides는 Java를 사용하여 PowerPoint 파일을 만들고, �
 문서는 다음에서 확인할 수 있습니다. [이 링크](https://reference.aspose.com/slides/java/).
 ### Aspose.Slides에 대한 지원은 어떻게 받을 수 있나요?
 Aspose.Slides 지원 포럼에서 지원을 받을 수 있습니다. [여기](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

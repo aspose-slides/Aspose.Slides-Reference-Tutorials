@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java में SVG को आकृतियों में बदलें: एक संपूर्ण गाइड
 ## परिचय
 क्या आप SVG छवियों को संपादन योग्य आकृतियों के समूह के रूप में एकीकृत करके अपनी प्रस्तुतियों को बेहतर बनाना चाहते हैं? Aspose.Slides for Java के साथ, आप जटिल SVG ग्राफ़िक्स को आसानी से लचीले आकार समूहों में बदल सकते हैं। यह मार्गदर्शिका आपको जावा-आधारित प्रस्तुति अनुप्रयोगों में SVG छवियों को आकार संग्रह में परिवर्तित करने के बारे में बताएगी।
@@ -146,11 +141,3 @@ Aspose.Slides के साथ काम करते समय, प्रदर
 - **मुफ्त परीक्षण:** [निःशुल्क संस्करण आज़माएँ](https://releases.aspose.com/slides/java/)
 - **अस्थायी लाइसेंस:** [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता:** [Aspose फ़ोरम](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

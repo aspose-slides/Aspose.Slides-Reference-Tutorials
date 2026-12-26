@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo implementar el reemplazo de fuentes basado en reglas en presentaciones con Aspose.Slides para Python
 
 ## Introducción
@@ -171,11 +166,3 @@ Siguiendo esta guía, aprendiste a implementar el reemplazo de fuentes basado en
 - [Foro de soporte](https://forum.aspose.com/c/slides/11)
 
 ¿Listo para poner en práctica tus nuevas habilidades? ¡Empieza a explorar todo el potencial de Aspose.Slides para Python hoy mismo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

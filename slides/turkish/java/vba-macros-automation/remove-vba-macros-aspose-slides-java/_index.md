@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java Kullanarak PowerPoint Sunumlarından VBA Makroları Nasıl Kaldırılır
 
 ## giriiş
@@ -157,11 +152,3 @@ A5: Evet, ancak uygun bir lisansa ihtiyacınız var. Onların [satın alma seçe
 - **İndirmek**: En son sürümü şu adresten edinin: [Aspose Sürümleri](https://releases.aspose.com/slides/java/).
 - **Satın Alma ve Lisanslama**: Satın alma seçenekleri ve lisans edinme hakkında daha fazla bilgi edinmek için şu adresi ziyaret edin: [Aspose Satın Alma](https://purchase.aspose.com/buy) Ve [Geçici Lisans](https://purchase.aspose.com/temporary-license/).
 - **Topluluk Desteği**: Tartışmaya katılın [Aspose Forumları](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

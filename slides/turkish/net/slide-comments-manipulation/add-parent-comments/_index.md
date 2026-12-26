@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides kullanarak Slayta Üst Yorumlar Ekleyin
-
 
 PowerPoint sunumlarınızı etkileşimli özelliklerle zenginleştirmek mi istiyorsunuz? Aspose.Slides for .NET yorumları ve yanıtları eklemenize olanak tanır ve izleyicileriniz için dinamik ve ilgi çekici bir deneyim yaratır. Bu adım adım eğitimde, Aspose.Slides for .NET kullanarak slaytlara üst yorumların nasıl ekleneceğini göstereceğiz. Hadi başlayalım ve bu heyecan verici özelliği keşfedelim.
 
@@ -168,11 +161,3 @@ Aspose.Slides for .NET, en son sürümlerle uyumluluğu garanti altına alarak �
 
 ### Aspose.Slides for .NET için herhangi bir lisanslama seçeneği mevcut mu?
 Evet, geçici lisanslar da dahil olmak üzere lisanslama seçeneklerini Aspose web sitesinde inceleyebilirsiniz [Burada](https://purchase.aspose.com/buy) veya ücretsiz denemeyi deneyin [Burada](https://releases.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

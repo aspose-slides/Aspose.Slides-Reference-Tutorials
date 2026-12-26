@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides Java 將形狀匯出為 SVG：逐步指南
 
 ## 介紹
@@ -215,11 +210,3 @@ class Main {
 - [支援論壇](https://forum.aspose.com/c/slides/11)
 
 探索這些資源以加深您的理解並充分利用 Aspose.Slides for Java 的潛力。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

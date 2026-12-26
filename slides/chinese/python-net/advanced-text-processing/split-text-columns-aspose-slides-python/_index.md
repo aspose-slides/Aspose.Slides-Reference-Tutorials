@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 将文本拆分为列：分步指南
 
 欢迎阅读本指南，了解如何使用 Aspose.Slides for Python 自动将 PowerPoint 演示文稿中的文本拆分为多列。本教程面向经验丰富的开发人员和新手，指导您如何利用 Aspose.Slides 高效地转换文本框架。
@@ -140,11 +135,3 @@ Aspose.Slides 将文本拆分成列的功能在各种情况下都非常有价值
 - **免费试用：** 从评估开始 [Aspose 免费试用](https://releases.aspose.com/slides/python-net/)
 - **临时执照：** 申请您的许可证 [这里](https://purchase.aspose.com/temporary-license/)
 - **支持：** 加入社区讨论 [Aspose 论坛](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

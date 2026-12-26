@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint में सारांश ज़ूम बनाएँ
 
 ## परिचय
@@ -115,11 +109,3 @@ Aspose.Slides for Java एक शक्तिशाली लाइब्रे�
 आप अस्थायी लाइसेंस प्राप्त कर सकते हैं [Aspose खरीद पृष्ठ](https://purchase.aspose.com/temporary-license/).
 ### मैं Aspose.Slides for Java के लिए और अधिक उदाहरण और समर्थन कहां पा सकता हूं?
 आप अधिक उदाहरण पा सकते हैं और सहायता प्राप्त कर सकते हैं [Aspose.Slides समर्थन मंच](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

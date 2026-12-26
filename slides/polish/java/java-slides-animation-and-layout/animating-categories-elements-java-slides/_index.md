@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animowanie elementów kategorii w slajdach Java
-
 
 ## Wprowadzenie do animowania elementów kategorii w slajdach Java
 
@@ -73,7 +66,6 @@ presentation.save(dataDir + "AnimatingCategoriesElements_out.pptx", SaveFormat.P
 
 Na koniec zapisz zmodyfikowaną prezentację z animowanym wykresem do nowego pliku. Zastąp `"AnimatingCategoriesElements_out.pptx"` z wybraną nazwą pliku wyjściowego.
 
-
 ## Kompletny kod źródłowy do animowania elementów kategorii w slajdach Java
 ```java
 // Ścieżka do katalogu dokumentów.
@@ -125,12 +117,3 @@ Tak, możesz zastosować podobne animacje do innych typów wykresów, modyfikuj�
 ### Jak mogę dowiedzieć się więcej o Aspose.Slides dla Java?
 
 Aby uzyskać pełną dokumentację i dodatkowe zasoby, odwiedź stronę [Aspose.Slides dla Java API Reference](https://reference.aspose.com/slides/java/). Możesz również pobrać bibliotekę z [Tutaj](https://releases.aspose.com/slides/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

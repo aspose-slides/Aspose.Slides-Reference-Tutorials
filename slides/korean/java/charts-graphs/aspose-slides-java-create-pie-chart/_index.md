@@ -79,11 +79,6 @@ url: /ko/java/charts-graphs/aspose-slides-java-create-pie-chart/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java를 사용하여 파이 차트 PowerPoint 추가
 
 ## 소개
@@ -232,15 +227,7 @@ A: 자세한 API 레퍼런스와 샘플 프로젝트는 공식 [Aspose.Slides Do
 **테스트 환경:** Aspose.Slides for Java 25.4 (JDK 16 classifier)  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 - [Aspose.Slides for Java를 사용하여 PowerPoint에 차트 추가하는 방법: 단계별 가이드](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Aspose.Slides for Java를 사용하여 PowerPoint 차트 애니메이션 만들기 – 단계별 가이드](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
 - [Aspose.Slides for Java를 사용하여 PowerPoint에서 차트 레이아웃 생성 및 검증 | SEO 최적화 가이드](/slides/java/charts-graphs/create-validate-chart-layouts-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Slides ile Sunum Belgesi Özelliklerine Erişim ve Bunları Değiştirme
 
 Sunumlardaki belge özelliklerini etkili bir şekilde yönetmek için Aspose.Slides for Java'yı kullanma konusunda bu ayrıntılı kılavuza hoş geldiniz. Bu eğitim, hem deneyimli geliştiriciler hem de yeni başlayanlar için tasarlanmıştır ve projelerinizde Aspose.Slides'ı kullanmanız için gereken becerileri sağlar.
@@ -179,11 +174,3 @@ Artık Aspose.Slides for Java kullanarak belge özelliklerine erişme ve bunlar�
 - **Destek:** [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Bu kılavuzla, Aspose.Slides for Java kullanarak sunumlardaki belge özelliklerini yönetmek için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

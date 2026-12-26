@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Průvodce přidáním vodítek pro kreslení v PowerPointu pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -158,11 +153,3 @@ A: Ano, podporuje různé formáty, jako je PDF a obrázky, pro konverzní úloh
 - **Podpora**: [Fóra Aspose](https://forum.aspose.com/c/slides/11)
 
 Dodržováním tohoto návodu jste na dobré cestě k zvládnutí umění přidávání vodítek k kreslení v PowerPointu pomocí Aspose.Slides pro .NET. Přejeme vám hodně štěstí s programováním!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

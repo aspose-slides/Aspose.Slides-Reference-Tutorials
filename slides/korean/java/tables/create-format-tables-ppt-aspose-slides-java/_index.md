@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides를 사용하여 PowerPoint에서 표를 만들고 서식을 지정하는 방법
 PowerPoint 프레젠테이션에서 표를 만드는 것은 데이터를 명확하고 효과적으로 구성하는 데 필수적인 기술입니다. Aspose.Slides for Java를 사용하면 이 과정을 프로그래밍 방식으로 자동화하여 시간을 절약하고 프레젠테이션 전체의 일관성을 유지할 수 있습니다. 이 단계별 가이드는 Aspose.Slides를 사용하여 표를 만들고, 테두리를 사용자 지정하고, PPTX 파일로 저장하는 방법을 안내합니다.
 
@@ -167,11 +162,3 @@ pres.save("output.pptx", SaveFormat.Pptx);
 - **무료 체험:** [Aspose 무료 체험판 다운로드](https://releases.aspose.com/slides/java/)
 - **임시 면허:** [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼:** [Aspose 슬라이드 지원](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

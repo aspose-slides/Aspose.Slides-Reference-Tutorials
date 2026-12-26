@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides Python 掌握缩略图刷新控制
 
 ## 介绍
@@ -156,11 +151,3 @@ def refresh_thumbnail_presentation():
 - **支持**：如需进一步帮助，请联系论坛上的支持团队。
 
 深入了解 Aspose.Slides 并发现其强大的功能以增强您的演示管理工作流程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

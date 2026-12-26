@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi sang PDF Compliance trong Java Slides
-
 
 ## Giới thiệu về Chuyển đổi sang PDF Compliance trong Java Slides
 
@@ -122,11 +115,3 @@ Có, thông thường bạn cần có giấy phép hợp lệ cho Aspose.Slides 
 ## Tôi có thể tìm thêm thông tin về Aspose.Slides cho Java và tuân thủ PDF ở đâu?
 
 Để biết thêm thông tin chi tiết về Aspose.Slides for Java và các tính năng của nó, bao gồm cài đặt tuân thủ PDF, bạn có thể tham khảo tài liệu trên [Tài liệu tham khảo API Aspose.Slides cho Java](https://reference.aspose.com/slides/java/)Ngoài ra, bạn có thể khám phá các ví dụ về mã và hướng dẫn để nâng cao hơn nữa kiến thức của mình về thư viện.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

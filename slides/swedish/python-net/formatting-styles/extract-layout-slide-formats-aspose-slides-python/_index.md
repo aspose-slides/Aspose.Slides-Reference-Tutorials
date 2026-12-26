@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Slides Python: Extrahera layoutbildformat från PowerPoint
 
 ## Introduktion
@@ -148,11 +143,3 @@ Utforska vidare genom att integrera Aspose.Slides med andra system eller förbä
 - **Tillfällig licens:** [Ansök om en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 
 Genom att följa den här guiden kommer du att vara väl rustad för att förbättra dina PowerPoint-presentationer genom programmatisk åtkomst och manipulering av layoutbildformat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

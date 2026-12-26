@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vykreslit snímky s komentáři a poznámkami v Javě pomocí Aspose.Slides
 ## Zavedení
 Vykreslování snímků s komentáři a poznámkami je klíčové pro vylepšení prezentací. Aspose.Slides pro Javu vám umožňuje vizualizovat všechny aspekty prezentace a zajišťuje, že nebude přehlédnuta žádná kritická zpětná vazba ani informace. Ať už připravujete zprávu nebo kontrolujete zpětnou vazbu od týmu, integrace komentářů a poznámek přímo do vykreslování snímků může zefektivnit váš proces.
@@ -132,11 +127,3 @@ Chcete-li dále prozkoumat možnosti Aspose.Slides, zvažte experimentování s 
 - **Stáhnout:** Získejte nejnovější verzi z [Aspose.Slides ke stažení](https://releases.aspose.com/slides/java/).
 - **Zakoupení a zkušební licence:** Návštěva [Nákupní stránka Aspose](https://purchase.aspose.com/buy) nebo začněte s bezplatnou zkušební verzí na [Bezplatná zkušební verze Aspose](https://releases.aspose.com/slides/java/).
 - **Fórum podpory:** V případě dotazů se podívejte na [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

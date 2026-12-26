@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET에서 테이블 셀 텍스트 서식을 사용자 지정하여 향상된 프레젠테이션을 만드세요.
 
 오늘날처럼 빠르게 변화하는 디지털 세상에서 시각적으로 매력적이고 유익한 프레젠테이션을 만드는 것은 매우 중요합니다. 비즈니스 프레젠테이션이든 교육 세미나든, 콘텐츠의 형식은 프레젠테이션의 효과에 큰 영향을 미칠 수 있습니다. 이 튜토리얼에서는 프레젠테이션 제작 및 조작을 간소화하는 강력한 도구인 Aspose.Slides for .NET을 사용하여 표와 셀의 텍스트 형식을 사용자 지정하는 방법을 안내합니다.
@@ -224,11 +219,3 @@ A: 왼쪽, 가운데, 오른쪽, 정렬 등 다양한 정렬 옵션을 사용할
 - **지원하다:** [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 다음 단계로 넘어가 Aspose.Slides .NET을 사용하여 청중을 사로잡는 멋진 프레젠테이션을 만들어 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

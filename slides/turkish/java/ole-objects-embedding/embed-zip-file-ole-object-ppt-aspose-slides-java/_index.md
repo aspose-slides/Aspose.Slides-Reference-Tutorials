@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java ile ZIP Dosyalarını PowerPoint'e Gömün
 
 Günümüzün veri odaklı dünyasında, dosyaları sunumlara sorunsuz bir şekilde entegre etmek iş akışlarını kolaylaştırabilir ve iş birliğini geliştirebilir. Bu kapsamlı kılavuz, Java uygulamalarında PowerPoint dosyalarını işlemek için kapsamlı işlevsellik sağlayan güçlü bir kitaplık olan Aspose.Slides for Java kullanarak bir ZIP dosyasını bir PowerPoint slaydına OLE nesnesi olarak yerleştirme sürecinde size yol gösterecektir.
@@ -205,12 +200,3 @@ Doğru dosya yolunun ve MIME türünün kullanıldığından emin olun ve dosya 
 - [Ücretsiz Deneme](https://releases.aspose.com/slides/java/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license)
 - [Özellikleri Keşfedin](https://products.aspose.com/slides)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

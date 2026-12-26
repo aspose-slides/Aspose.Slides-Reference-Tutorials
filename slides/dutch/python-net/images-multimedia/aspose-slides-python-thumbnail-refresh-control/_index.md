@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Miniatuurvernieuwing onder de knie krijgen met Aspose.Slides Python
 
 ## Invoering
@@ -156,11 +151,3 @@ A: Bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11) 
 - **Steun**: Voor verdere hulp kunt u contact opnemen met het ondersteuningsteam op hun forum.
 
 Duik in Aspose.Slides en ontdek de krachtige mogelijkheden om uw presentatiebeheerworkflow te verbeteren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

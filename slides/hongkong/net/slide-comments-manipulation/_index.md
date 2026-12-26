@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 投影片評論操作
-
 
 ## 介紹
 
@@ -35,11 +28,3 @@
 使用 Aspose.Slides API 為您的簡報添加深度和互動性。了解如何使用 .NET 輕鬆地將註解整合到投影片中。增強參與度並吸引觀眾。
 ### [現代評論管理](./modern-comments/)
 使用 Aspose.Slides 透過現代評論管理增強協作和回饋流程。了解如何簡化簡報中的溝通並最大程度提高工作效率。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

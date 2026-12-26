@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar nodos secundarios personalizados en SmartArt mediante Java
 
 ## Introducción
@@ -87,11 +81,3 @@ Aspose.Slides para Java está diseñado para funcionar sin problemas con diferen
 Sí, puede encontrar documentación completa y acceso a foros de soporte de la comunidad en el sitio web de Aspose.
 ### ¿Hay una versión de prueba disponible de Aspose.Slides para Java?
 Sí, puede descargar una versión de prueba gratuita de Aspose.Slides para Java desde el sitio web para explorar sus características y capacidades antes de realizar una compra. [aquí](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

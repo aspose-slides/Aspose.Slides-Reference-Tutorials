@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 슬라이드에 화살표 모양 선 추가
 
 ## 소개
@@ -82,11 +76,3 @@ Aspose.Slides는 다양한 PowerPoint 형식을 지원하여 여러 버전 간�
 네, TextFrame을 만들고 속성을 적절히 설정하여 줄에 텍스트를 추가할 수 있습니다.
 ### Aspose.Slides에 대한 추가 리소스와 지원은 어디에서 찾을 수 있나요?
 방문하세요 [Aspose.Slides 포럼](https://forum.aspose.com/c/slides/11) 지원 및 탐색을 위해 [선적 서류 비치](https://reference.aspose.com/slides/java/) 자세한 내용은.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

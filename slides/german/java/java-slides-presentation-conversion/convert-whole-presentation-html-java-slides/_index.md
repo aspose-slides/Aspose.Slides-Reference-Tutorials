@@ -7,14 +7,7 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertieren Sie die gesamte Präsentation in HTML in Java Slides
-
 
 ## Einführung in die Konvertierung der gesamten Präsentation in HTML in Java Slides
 
@@ -125,11 +118,3 @@ Ja, Aspose.Slides für Java unterstützt verschiedene Ausgabeformate, darunter P
 ### Kann ich statt der gesamten Präsentation nur bestimmte Folien konvertieren?
 
 Ja, Sie können bestimmte Folien konvertieren, indem Sie sie vor dem Speichern der Präsentation im Code auswählen. So haben Sie Kontrolle darüber, welche Folien in HTML konvertiert werden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

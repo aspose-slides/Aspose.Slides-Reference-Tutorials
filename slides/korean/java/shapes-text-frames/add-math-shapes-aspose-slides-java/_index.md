@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 프레젠테이션 향상: Aspose.Slides for Java를 사용하여 슬라이드에 수학 모양 추가
 
 ## 소개
@@ -199,11 +194,3 @@ private static void forEachMathElement(IMathElement root) {
 - **선적 서류 비치:** [Java용 Aspose.Slides 문서](https://reference.aspose.com/slides/java/)
 - **다운로드:** [최신 릴리스](https://releases.aspose.com/slides/java/)
 - **구입:** [Java용 Aspose.Slides 구매](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

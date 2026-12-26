@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan testreszabhatjuk a diagramjelmagyarázatokat PowerPointban az Aspose.Slides for Python használatával
 
 ## Bevezetés
@@ -140,11 +135,3 @@ A következő lépések közé tartozik az Aspose.Slides egyéb funkcióinak fel
 - **Támogatási fórum**: [Aspose támogató közösség](https://forum.aspose.com/c/slides/11)
 
 Lépj be az utadra, hogy dinamikusabb és vizuálisan vonzóbb prezentációkat készíthess az Aspose.Slides Pythonhoz segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

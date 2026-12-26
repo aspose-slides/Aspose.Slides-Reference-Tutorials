@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een dia binnen dezelfde presentatie klonen met Aspose.Slides voor Java
 
 Het klonen van dia's binnen dezelfde presentatie kan je tijd en moeite besparen, vooral wanneer je werkt aan grote of complexe presentaties. In deze tutorial laten we je zien hoe je een dia kunt klonen met Aspose.Slides voor Java, een efficiënte manier om je PowerPoint-bestanden programmatisch te beheren.
@@ -182,11 +177,3 @@ A: Klonen is over het algemeen eenvoudig, maar zorg ervoor dat uw Java-omgeving 
 - [Gratis proefperiode](https://releases.aspose.com/slides/java/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

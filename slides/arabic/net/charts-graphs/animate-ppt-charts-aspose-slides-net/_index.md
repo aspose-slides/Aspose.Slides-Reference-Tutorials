@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحريك مخططات PowerPoint باستخدام Aspose.Slides .NET: دليل شامل
 
 أضفِ الحيوية إلى عروض PowerPoint التقديمية من خلال تحريك سلسلة من المخططات بفعالية باستخدام Aspose.Slides لـ .NET. سيرشدك هذا البرنامج التعليمي خطوة بخطوة خلال عملية تحميل العرض التقديمي، والوصول إلى شرائحه، وتطبيق الرسوم المتحركة الديناميكية على نقاط بيانات المخطط.
@@ -172,11 +167,3 @@ presentation.Save(outputDir + "/AnimatingSeriesElements_out.pptx", SaveFormat.Pp
 - **شراء الترخيص**: [شراء ترخيص](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية**: [جرب Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **رخصة مؤقتة**: [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile PowerPoint'te Harici Yazı Tipini Yükle
 
 ## giriiş
@@ -71,11 +65,3 @@ Evet, her yazı tipi dosyası için işlemi tekrarlayarak birden fazla harici ya
 Yazı tipi dosyası TrueType (.ttf) biçiminde ve makul boyut sınırları içinde olduğu sürece, onu başarıyla yükleyebilmelisiniz.
 ### Harici yazı tiplerinin yüklenmesi sunumun farklı PowerPoint sürümleriyle uyumluluğunu etkiler mi?
 Hayır, yazı tipleri gömülü olduğu veya harici olarak yüklendiği sürece sunum farklı PowerPoint sürümleriyle uyumlu kalır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

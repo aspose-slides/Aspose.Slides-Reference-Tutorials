@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod zobrazení snímků s poznámkami do formátu PDF
-
 
 V tomto komplexním průvodci vás provedeme procesem převodu zobrazení snímků v aplikaci Notes do formátu PDF pomocí nástroje Aspose.Slides pro .NET. Najdete zde podrobné pokyny a úryvky kódu, které vám pomohou tohoto úkolu bez námahy dosáhnout.
 
@@ -86,11 +79,3 @@ Rozhodně! Aspose.Slides pro .NET nabízí různé možnosti pro přizpůsobení
 Další návody a příklady si můžete prohlédnout na [Dokumentace k Aspose.Slides pro .NET API](https://reference.aspose.com/slides/net/).
 
 Nyní, když jste úspěšně převedli zobrazení snímků v aplikaci Notes do formátu PDF, můžete prozkoumat další funkce a možnosti Aspose.Slides pro .NET a vylepšit tak své automatizované úlohy v PowerPointu. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

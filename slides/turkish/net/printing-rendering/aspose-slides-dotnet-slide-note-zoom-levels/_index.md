@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Slayt ve Not Görünümlerinde Ustalaşma: Aspose.Slides .NET ile PowerPoint'te Yakınlaştırma Düzeylerini Ayarlama ve Özelleştirme
 
 ## giriiş
@@ -178,11 +173,3 @@ Artık Aspose.Slides .NET kullanarak PowerPoint sunumlarında yakınlaştırma s
 - **Ücretsiz Deneme**: Özellikleri test edin [ücretsiz deneme sürümü](https://releases.aspose.com/slides/net/).
 - **Geçici Lisans**: Değerlendirme için geçici bir lisans alın [Aspose Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/).
 - **Destek**: Yardım için şu adresi ziyaret edin: [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

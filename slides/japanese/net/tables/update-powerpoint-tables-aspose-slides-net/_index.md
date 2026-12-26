@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して PowerPoint の表を効率的に更新する
 
 ## 導入
@@ -171,11 +166,3 @@ Aspose.Slides を使用する場合、パフォーマンスを最適化するた
 - **サポートフォーラム**： [Aspose サポート](https://forum.aspose.com/c/slides/11)
 
 このチュートリアルでは、.NET で Aspose.Slides を使用して PowerPoint テーブルを更新し、プレゼンテーション コンテンツを効率的に管理するための包括的なガイドを提供します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξαγωγές Master SVG με Aspose.Slides για .NET: Οδηγός μορφοποίησης σχήματος και κειμένου
 
 ## Εισαγωγή
@@ -177,11 +172,3 @@ class MySvgShapeFormattingController : ISvgShapeAndTextFormattingController
 - **Υποστήριξη:** [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
 
 Ξεκινήστε το ταξίδι σας στο SVG με το Aspose.Slides σήμερα και αναβαθμίστε την ποιότητα των παρουσιάσεών σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

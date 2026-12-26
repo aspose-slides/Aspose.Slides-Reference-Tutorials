@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание биржевых диаграмм с помощью Aspose.Slides на Python
 
 В современном мире, где все основано на данных, визуализация финансовой информации имеет решающее значение для принятия обоснованных решений. Независимо от того, представляете ли вы инвестиционные возможности или анализируете рыночные тенденции, биржевые диаграммы предоставляют четкий и лаконичный способ представления сложных наборов данных. Это пошаговое руководство поможет вам создать биржевую диаграмму с помощью мощной библиотеки Aspose.Slides в Python.
@@ -162,11 +157,3 @@ pres.save("charts_stock_chart_out.pptx", slides.export.SaveFormat.PPTX)
 - [Купить лицензию](https://purchase.aspose.com/buy)
 - [Бесплатная пробная версия и временная лицензия](https://releases.aspose.com/slides/python-net/)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

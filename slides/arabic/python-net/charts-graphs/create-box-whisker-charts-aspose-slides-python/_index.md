@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء مخططات الصندوق والشارب في بايثون باستخدام Aspose.Slides
 
 ## كيفية إنشاء مخطط الصندوق والشارب باستخدام Aspose.Slides لـ Python
@@ -221,11 +216,3 @@ def setup_presentation():
 - **تبسيط إدخال البيانات:** تأكد من أن مجموعات البيانات الخاصة بك نظيفة ومنظمة بشكل جيد قبل إنشاء المخططات البيانية لتجنب الأخطاء أثناء التصور.
 - **تحسين تخصيص الرسم البياني:** استخدم خيارات التخصيص في Aspose.Slides بحكمة لتحسين قابلية قراءة المخطط دون زيادة تحميل العرض التقديمي بعناصر مفرطة.
 - **أتمتة المهام المتكررة:** استخدم نصوص Python لأتمتة المهام المتكررة مثل تنسيق البيانات وإنشاء المخططات، مما يوفر الوقت ويقلل الأخطاء.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

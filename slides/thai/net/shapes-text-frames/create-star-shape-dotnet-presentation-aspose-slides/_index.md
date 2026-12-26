@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างและบันทึกรูปดาวแบบกำหนดเองในงานนำเสนอ .NET โดยใช้ Aspose.Slides
 
 การใช้รูปทรงเฉพาะตัว เช่น ดาว สามารถเปลี่ยนสไลด์การนำเสนอของคุณจากธรรมดาให้กลายเป็นพิเศษได้ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการสร้างและบันทึกรูปทรงเรขาคณิตรูปดาวแบบกำหนดเองโดยใช้ Aspose.Slides สำหรับ .NET ซึ่งจะทำให้การนำเสนอของคุณน่าสนใจและดึงดูดสายตามากขึ้น
@@ -121,11 +116,3 @@ public static class PresentationCreator
     {
         string resultPath = Path.Combine("YOUR_OUTPUT_DIRECTORY\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

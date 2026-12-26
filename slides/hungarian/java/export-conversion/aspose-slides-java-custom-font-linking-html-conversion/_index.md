@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Egyéni betűtípus-összekapcsolás elsajátítása HTML-konverzióban Aspose.Slides Java segítségével
 
 ## Bevezetés
@@ -181,11 +176,3 @@ A3: Az Aspose.Slides segítségével kinyerheti ezeket a betűtípusokat, és fe
 - **Támogatás**Csatlakozz az Aspose beszélgetéséhez [támogató fórum](https://forum.aspose.com/c/slides/11) kérdésekkel vagy hibaelhárítási segítséggel kapcsolatban.
 
 Ezen lépések végrehajtásával zökkenőmentesen konvertálhatsz prezentációkat egyéni betűtípus-összekapcsolásokkal az Aspose.Slides Java használatával, biztosítva, hogy fájljaid nagyszerűen nézzenek ki, függetlenül attól, hogy hol tekintik meg őket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

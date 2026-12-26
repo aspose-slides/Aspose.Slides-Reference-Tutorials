@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides .NET 生成 PowerPoint 幻灯片形状的缩略图
 
 ## 介绍
@@ -148,11 +143,3 @@ using (Presentation p = new Presentation(dataDir + "/HelloWorld.pptx"))
 - [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 
 在您的项目中实施 Aspose.Slides for .NET 将带来无限可能。立即尝试并开始增强您的应用程序！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

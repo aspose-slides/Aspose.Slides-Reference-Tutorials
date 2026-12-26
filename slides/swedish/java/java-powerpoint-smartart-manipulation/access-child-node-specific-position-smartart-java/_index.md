@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Åtkomst till underordnad nod på specifik position i SmartArt
 
 ## Introduktion
@@ -106,11 +100,3 @@ Aspose.Slides stöder olika SmartArt-layouter som Lista, Process, Cykel, Hierark
 Du kan få stöd från [Aspose community forum](https://forum.aspose.com/c/slides/11) eller hänvisa till den omfattande [dokumentation](https://reference.aspose.com/slides/java/).
 ### Kan jag köpa en fullständig licens för Aspose.Slides för Java?
 Ja, du kan köpa en fullständig licens från [köpsida](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengekstrak File Tertanam dari Objek PowerPoint OLE Menggunakan Aspose.Slides Java
 
 ## Perkenalan
@@ -177,11 +172,3 @@ A: Meskipun uji coba gratis tersedia, penggunaan jangka panjang memerlukan pembe
 - **Dukungan dan Komunitas**: Bergabunglah dalam diskusi atau cari bantuan di [Forum Aspose](https://forum.aspose.com/c/slides/11). 
 
 Mulailah perjalanan Anda hari ini untuk membuka potensi penuh presentasi dengan Aspose.Slides untuk Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

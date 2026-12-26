@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hinzufügen und Formatieren von Bilderrahmen in PowerPoint mithilfe der Python-Bibliothek Aspose.Slides
 
 ## Einführung
@@ -196,11 +191,3 @@ Herzlichen Glückwunsch, Sie beherrschen das Hinzufügen und Formatieren von Bil
 - **Herunterladen**: Holen Sie sich die neueste Version von [Aspose-Veröffentlichungen](https://releases.aspose.com/slides/python-net/).
 - **Kaufen**: Erwägen Sie den Kauf einer Lizenz für erweiterte Nutzung bei [Aspose Kauf](https://purchase.aspose.com/buy).
 - **Kostenlose Testversion und temporäre Lizenz**: Testen Sie Aspose.Slides mit der kostenlosen Testversion oder einer temporären Lizenz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

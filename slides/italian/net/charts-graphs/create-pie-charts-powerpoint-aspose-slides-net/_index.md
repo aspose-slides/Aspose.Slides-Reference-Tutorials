@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare un grafico a torta in PowerPoint utilizzando Aspose.Slides per .NET
 
 ## Introduzione
@@ -164,11 +159,3 @@ Per ulteriori approfondimenti:
 - **Forum di supporto**: [Supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Speriamo che questo tutorial ti aiuti a migliorare le tue presentazioni con Aspose.Slides. Prova a implementare queste funzionalità ed esplora le possibilità!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

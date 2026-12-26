@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn toàn diện về các tùy chọn xuất PDF trong Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -188,11 +183,3 @@ A5: Truy cập tài liệu chi tiết tại [Tài liệu Aspose.Slides](https://
 - **Diễn đàn hỗ trợ**: [Hỗ trợ cộng đồng Aspose](https://forum.aspose.com/c/slides/11)
 
 Bắt đầu hành trình làm chủ việc xuất PDF bằng Aspose.Slides Java và thay đổi cách bạn trình bày thông tin ở định dạng kỹ thuật số!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

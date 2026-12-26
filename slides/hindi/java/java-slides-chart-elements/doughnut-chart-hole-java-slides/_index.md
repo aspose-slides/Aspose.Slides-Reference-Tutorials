@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में डोनट चार्ट होल
-
 
 ## जावा स्लाइड्स में छेद वाले डोनट चार्ट का परिचय
 
@@ -102,11 +95,3 @@ finally
 ### क्या चार्ट में शीर्षक जोड़ना संभव है?
 
 ज़रूर! आप चार्ट में शीर्षक जोड़ सकते हैं `setTitle` विधि पर `IChart` ऑब्जेक्ट और वांछित शीर्षक पाठ प्रदान करना।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة ارتباطات تشعبية في PowerPoint باستخدام Aspose.Slides للغة Python
 
 يُعد إنشاء عروض تقديمية جذابة وتفاعلية أمرًا بالغ الأهمية في عالمنا الرقمي اليوم، سواءً كنتَ خبيرًا في مجال الأعمال أو مُعلّمًا. تُحسّن إضافة الروابط التشعبية التفاعل بشكل ملحوظ. مع Aspose.Slides لـ Python، أصبح دمج الروابط التشعبية في شرائح PowerPoint أمرًا سهلًا. سيرشدك هذا البرنامج التعليمي إلى كيفية إضافة روابط تشعبية إلى النص في PowerPoint باستخدام Aspose.Slides: Python.

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # العلامات الافتراضية في الرسم البياني في شرائح Java
-
 
 ## مقدمة عن العلامات الافتراضية في المخططات في شرائح Java
 
@@ -150,11 +143,3 @@ pres.save(dataDir + "DefaultMarkersInChart.pptx", SaveFormat.Pptx);
 ### هل يمكنني إضافة تسميات إلى نقاط البيانات؟
 
 نعم، يمكنك إضافة تسميات إلى نقاط البيانات باستخدام `IDataPoint.getLabel()` الطريقة وتخصيصها حسب الحاجة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

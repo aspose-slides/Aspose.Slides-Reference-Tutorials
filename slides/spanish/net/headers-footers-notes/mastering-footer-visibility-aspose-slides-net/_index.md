@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Visibilidad del pie de página maestro en PowerPoint con Aspose.Slides para .NET
 
 ## Introducción
@@ -186,11 +181,3 @@ Te animamos a que pruebes estas soluciones en tus propios proyectos. ¡Explora m
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 Con estos recursos, estás bien preparado para empezar a mejorar tus presentaciones de PowerPoint con Aspose.Slides para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

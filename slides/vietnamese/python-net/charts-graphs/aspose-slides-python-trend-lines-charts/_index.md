@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Slides cho Python: Thêm Đường xu hướng vào Biểu đồ trong Bài thuyết trình
 
 ## Giới thiệu
@@ -246,11 +241,3 @@ save_presentation_with_trend_lines()
 ### Phần kết luận
 
 Bằng cách làm theo hướng dẫn này, bạn đã học cách sử dụng Aspose.Slides for Python để tạo và tùy chỉnh các đường xu hướng trong biểu đồ trong các bài thuyết trình. Các kỹ thuật này có thể tăng cường đáng kể sức hấp dẫn trực quan và chiều sâu phân tích của các slide dữ liệu của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

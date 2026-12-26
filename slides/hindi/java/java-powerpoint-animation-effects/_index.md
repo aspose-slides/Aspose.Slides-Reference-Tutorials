@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा पावरपॉइंट एनीमेशन और प्रभाव
 
 ## परिचय
@@ -43,11 +37,3 @@
 Aspose.Slides का उपयोग करके Java PowerPoint प्रस्तुतियों में आकृतियों पर आंतरिक छाया प्रभाव लागू करना सीखें। इस चरण-दर-चरण मार्गदर्शिका के साथ अपनी स्लाइड्स को बेहतर बनाएँ।
 ### [जावा के साथ PowerPoint में बाहरी छाया लागू करें](./apply-outer-shadow-powerpoint-java/)
 Aspose.Slides के साथ Java का उपयोग करके PowerPoint में बाहरी छाया प्रभाव लागू करना सीखें। अपनी प्रस्तुतियों को गहराई और दृश्य अपील के साथ बेहतर बनाएँ।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

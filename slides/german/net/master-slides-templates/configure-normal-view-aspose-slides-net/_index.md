@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konfigurieren der Normalansicht in Aspose.Slides .NET: Ein umfassender Leitfaden für Präsentationen
 
 ## Einführung
@@ -168,11 +163,3 @@ Die Beherrschung der normalen Ansichtszustandskonfiguration mit Aspose.Slides ve
 - [Kostenloser Testzugang](https://releases.aspose.com/slides/net/)
 - [Antrag auf eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

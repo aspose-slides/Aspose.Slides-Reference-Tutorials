@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Allineamento e raggruppamento delle forme nelle presentazioni di PowerPoint
 
 Aspose.Slides per .NET offre potenti funzionalità per la creazione e la manipolazione di presentazioni PowerPoint a livello di codice. Questo esempio illustra come allineare le forme all'interno delle diapositive e utilizzare forme raggruppate nelle presentazioni PowerPoint. Imparerai come posizionare i rettangoli in base a coordinate specifiche, allinearli rispetto alla diapositiva o tra loro e allineare selettivamente le forme all'interno dei gruppi.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/shapes-alignment" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Istruzioni per l'installazione
 
 1. Installa Aspose.Slides per .NET utilizzando uno di questi metodi:
@@ -54,11 +43,3 @@ Aspose.Slides per .NET offre potenti funzionalità per la creazione e la manipol
 
 - [Documentazione di Aspose.Slides per .NET](https://docs.aspose.com/slides/net/)
 - [Riferimento API Aspose.Slides per .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

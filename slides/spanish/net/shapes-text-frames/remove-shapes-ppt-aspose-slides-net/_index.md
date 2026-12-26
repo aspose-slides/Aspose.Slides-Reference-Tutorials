@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo eliminar formas de diapositivas de PowerPoint con Aspose.Slides para .NET
 
 ## Introducción
@@ -190,11 +185,3 @@ Experimenta con el código proporcionado y descubre cómo adaptarlo a tus necesi
 - **Prueba gratuita**:Comienza con una prueba gratuita desde [Descargas de Aspose](https://releases.aspose.com/slides/net/)
 - **Licencia temporal**:Obtener una licencia temporal a través de [Licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**:Únete a la discusión en el [Foros de Aspose](https://forum.aspose.com/c/slides/11) para obtener ayuda adicional.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

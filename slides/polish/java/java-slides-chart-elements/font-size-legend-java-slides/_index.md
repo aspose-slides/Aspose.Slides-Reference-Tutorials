@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Legenda rozmiaru czcionki w slajdach Java
-
 
 ## Wprowadzenie do legendy rozmiaru czcionki w slajdach Java
 
@@ -143,11 +136,3 @@ Tutaj wyłączamy automatyczne skalowanie osi i określamy minimalne i maksymaln
 ### Gdzie mogę znaleźć więcej informacji i dokumentacji na temat Aspose.Slides?
 
 Możesz znaleźć pełną dokumentację i odniesienia API dla Aspose.Slides dla Java na stronie dokumentacji Aspose. Odwiedź [Tutaj](https://reference.aspose.com/slides/java/) Aby uzyskać szczegółowe informacje dotyczące korzystania z biblioteki.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Úprava pozadí snímku v Aspose.Slides
-
 
 Pokud jde o vytváření vizuálně poutavých prezentací, pozadí hraje klíčovou roli. Aspose.Slides pro .NET vám umožňuje snadno přizpůsobit pozadí snímků. V tomto tutoriálu se podíváme na to, jak upravit pozadí snímků pomocí Aspose.Slides pro .NET. 
 
@@ -131,12 +124,3 @@ Aspose.Slides pro .NET nabízí širokou škálu funkcí, včetně vytváření 
 ### 5. Mohu si přizpůsobit pozadí snímků pro více snímků v prezentaci?
 
 Ano, pozadí libovolného snímku v prezentaci můžete upravit pomocí Aspose.Slides pro .NET. Jednoduše vyberte snímek, který chcete upravit, a postupujte podle kroků popsaných v tomto tutoriálu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

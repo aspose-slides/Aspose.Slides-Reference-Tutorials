@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tối ưu hóa bài thuyết trình PowerPoint với Aspose.Slides Java
 
 ## Cách giảm kích thước tệp và cải thiện hiệu suất bằng cách xóa các slide Master và Layout không sử dụng bằng Aspose.Slides cho Java
@@ -173,11 +168,3 @@ Bước tiếp theo, hãy khám phá các chức năng bổ sung của Aspose.Sl
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Với hướng dẫn toàn diện này, giờ đây bạn đã sẵn sàng tối ưu hóa bài thuyết trình PowerPoint của mình bằng Aspose.Slides trong Java. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizza la configurazione della spaziatura della griglia di PowerPoint utilizzando Aspose.Slides .NET
 
 ## Introduzione
@@ -166,11 +161,3 @@ Per ulteriori letture e strumenti:
 - **Forum di supporto:** Accedi all'aiuto e alle soluzioni della community.
 
 Questo tutorial mira a rendere la tua esperienza di configurazione delle presentazioni PowerPoint il più fluida possibile. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

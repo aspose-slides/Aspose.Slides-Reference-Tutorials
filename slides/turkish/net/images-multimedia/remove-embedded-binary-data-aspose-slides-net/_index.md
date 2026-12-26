@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET Kullanarak PPTX Dosyalarından Gömülü İkili Veriler Nasıl Kaldırılır | Adım Adım Kılavuz
 ## giriiş
 Gereksiz gömülü ikili verileri kaldırarak bir PowerPoint sunumunu temizlemek mi istiyorsunuz? Amacınız dosya boyutlarını optimize etmek veya sunumları dağıtıma hazırlamak olsun, bu görev doğru araçlarla kolaylaştırılabilir. Bu kılavuzda, .NET ortamlarında PowerPoint dosyalarını düzenlemek için tasarlanmış güçlü bir kitaplık olan Aspose.Slides .NET'i kullanarak iş akışınızı nasıl geliştireceğinizi göstereceğiz.
@@ -167,11 +162,3 @@ A: Ücretsiz deneme sınırlı işlevsellik sunar ve çıktı dosyalarında fili
 
 **S: Aspose.Slides'ı diğer sistemlerle veya platformlarla nasıl entegre edebilirim?**
 A: Otomatik belge işleme iş akışları için web servislerine, veritabanlarına veya bulut depolama çözümlerine bağlanmak amacıyla API'lerini kullanın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

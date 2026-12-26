@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial di formattazione e stile di PowerPoint per Aspose.Slides .NET
 
 Scopri come creare presentazioni PowerPoint dallo stile professionale con i nostri tutorial di formattazione Aspose.Slides .NET. Queste guide complete illustrano come applicare e gestire i temi delle presentazioni, utilizzare le combinazioni di colori, implementare stili coerenti e controllare gli elementi di layout a livello di codice. Ogni tutorial include esempi pratici di codice C# che mostrano come creare diapositive visivamente accattivanti con una formattazione coerente che migliora la presentazione delle informazioni e mantiene l'identità del brand.
@@ -77,11 +72,3 @@ Scopri come accedere e modificare a livello di codice gli sfondi delle diapositi
 - [Scarica Aspose.Slides per Net](https://releases.aspose.com/slides/net/)
 - [Supporto gratuito](https://forum.aspose.com/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Sematkan File ZIP di PowerPoint dengan Aspose.Slides Java
 
 Dalam dunia yang digerakkan oleh data saat ini, mengintegrasikan file ke dalam presentasi dengan lancar dapat memperlancar alur kerja dan meningkatkan kolaborasi. Panduan lengkap ini akan memandu Anda melalui proses penyematan file ZIP sebagai objek OLE di dalam slide PowerPoint menggunakan Aspose.Slides for Java—pustaka canggih yang menyediakan fungsionalitas ekstensif untuk menangani file PowerPoint dalam aplikasi Java.
@@ -205,12 +200,3 @@ Pastikan jalur file dan tipe MIME yang benar digunakan, dan periksa adanya kesal
 - [Uji Coba Gratis](https://releases.aspose.com/slides/java/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license)
 - [Jelajahi Fitur](https://products.aspose.com/slides)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

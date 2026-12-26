@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menyesuaikan Poin-Poin Penting dalam Presentasi Menggunakan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -208,11 +203,3 @@ A4: Verifikasi pengaturan lingkungan Python Anda, pastikan semua dependensi teri
 
 **Q5: Apakah ada batasan penggunaan Aspose.Slides dalam uji coba gratis?**
 A5: Uji coba gratis dapat membatasi fitur tertentu; pertimbangkan untuk mendapatkan lisensi sementara untuk fungsionalitas penuh.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

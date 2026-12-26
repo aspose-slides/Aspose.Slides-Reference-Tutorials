@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन में Aspose.Slides के साथ स्टॉक चार्ट बनाएं
 
 आज की डेटा-संचालित दुनिया में, सूचित निर्णय लेने के लिए वित्तीय जानकारी को विज़ुअलाइज़ करना महत्वपूर्ण है। चाहे आप निवेश के अवसर प्रस्तुत कर रहे हों या बाज़ार के रुझानों का विश्लेषण कर रहे हों, स्टॉक चार्ट जटिल डेटासेट को दर्शाने का एक स्पष्ट और संक्षिप्त तरीका प्रदान करते हैं। यह चरण-दर-चरण मार्गदर्शिका आपको पायथन में शक्तिशाली Aspose.Slides लाइब्रेरी का उपयोग करके स्टॉक चार्ट बनाने में मदद करेगी।
@@ -162,11 +157,3 @@ pres.save("charts_stock_chart_out.pptx", slides.export.SaveFormat.PPTX)
 - [लाइसेंस खरीदें](https://purchase.aspose.com/buy)
 - [निःशुल्क परीक्षण और अस्थायी लाइसेंस](https://releases.aspose.com/slides/python-net/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

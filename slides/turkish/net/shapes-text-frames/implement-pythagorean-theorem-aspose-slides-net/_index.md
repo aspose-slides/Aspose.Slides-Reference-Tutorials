@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET Kullanarak PowerPoint'te Pisagor Teoremi Nasıl Uygulanır
 
 ## giriiş
@@ -180,11 +175,3 @@ A5: Ziyaret [Aspose'un Destek Forumu](https://forum.aspose.com/c/slides/11) Topl
 - **Lisans Satın Alın**Ziyaret etmek [Satın Alma Sayfası](https://purchase.aspose.com/buy) Lisanslama hakkında daha fazla bilgi için.
 - **Ücretsiz Deneme**: Keşfetmeye başlayın [Aspose'un Ücretsiz Denemesi](https://releases.aspose.com/slides/net/).
 - **Geçici Lisans**: Geçici bir lisans alın [Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konvertera PowerPoint-bilder till EMF med Aspose.Slides för .NET
 ## Introduktion
 Vill du smidigt konvertera PowerPoint-bilder till ett mångsidigt format som Enhanced Metafile (EMF) för högkvalitativ utskrift eller inbäddning i program? Den här handledningen guidar dig genom hur du använder **Aspose.Slides för .NET** för att omvandla den första bilden i din presentation till en EMF-fil.
@@ -132,11 +127,3 @@ Du har nu konverterat PowerPoint-bilder till EMF-format med hjälp av Aspose.Sli
 - **Köpa**Köp en kommersiell licens på [Aspose-köp](https://purchase.aspose.com/buy)
 - **Gratis provperiod**Börja med en 30-dagars provperiod på [Gratis provperiod](https://releases.aspose.com/slides/net/)
 - **Tillfällig licens**Begär en tillfällig licens från [Aspose-licensiering](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere un frame di oggetto OLE in PowerPoint
 
 ## Introduzione
@@ -88,11 +82,3 @@ Assolutamente sì! Aspose.Slides offre ampie opzioni per personalizzare l'aspett
 Sì, puoi scaricare una versione di prova gratuita da [Qui](https://releases.aspose.com/).
 ### Dove posso trovare supporto per Aspose.Slides per Java?
 Puoi cercare supporto e assistenza nel forum Aspose.Slides [Qui](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

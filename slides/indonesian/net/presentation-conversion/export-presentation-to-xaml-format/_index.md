@@ -7,14 +7,7 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekspor Presentasi ke Format XAML
-
 
 Dalam dunia pengembangan perangkat lunak, penting untuk memiliki alat yang dapat menyederhanakan tugas-tugas yang rumit. Aspose.Slides for .NET adalah salah satu alat yang memungkinkan Anda bekerja dengan presentasi PowerPoint secara terprogram. Dalam tutorial langkah demi langkah ini, kita akan menjelajahi cara mengekspor presentasi ke format XAML menggunakan Aspose.Slides for .NET. 
 
@@ -121,11 +114,3 @@ Anda bisa mendapatkan lisensi sementara [Di Sini](https://purchase.aspose.com/te
 Anda dapat menemukan dukungan dan diskusi komunitas [Di Sini](https://forum.aspose.com/).
 
 Untuk tutorial dan sumber daya lebih lanjut, kunjungi [Dokumentasi API Aspose.Slides](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

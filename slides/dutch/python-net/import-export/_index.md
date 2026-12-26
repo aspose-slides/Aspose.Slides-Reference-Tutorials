@@ -5,11 +5,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-zelfstudies voor het importeren en exporteren van gegevens in Aspose.Slides Python
 
 Onze import- en exporttutorials bieden gedetailleerde richtlijnen voor het uitwisselen van gegevens tussen PowerPoint en externe bronnen met behulp van Aspose.Slides in Python. Deze stapsgewijze handleidingen laten zien hoe u kunt importeren vanuit databases, CSV-bestanden en andere gegevensbronnen, en hoe u presentatie-inhoud kunt exporteren naar verschillende formaten. Elke tutorial bevat complete Python-codevoorbeelden voor veelvoorkomende scenario's voor gegevensuitwisseling, zodat u robuuste integraties kunt bouwen die uw presentaties verbinden met uw data-ecosysteem.
@@ -26,11 +21,3 @@ Leer hoe je PowerPoint-dia's exporteert naar hoogwaardige SVG-bestanden met Aspo
 - [Download Aspose.Slides voor Python-net](https://releases.aspose.com/slides/python-net/)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

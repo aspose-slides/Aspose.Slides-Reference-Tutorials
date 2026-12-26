@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraer audio de la línea de tiempo de PowerPoint
-
 
 En el mundo de las presentaciones multimedia, el sonido puede ser una herramienta poderosa para transmitir tu mensaje eficazmente. Aspose.Slides para .NET ofrece una solución integral para extraer audio de presentaciones de PowerPoint. En esta guía paso a paso, te mostraremos cómo extraer audio de una presentación de PowerPoint con Aspose.Slides para .NET.
 
@@ -118,11 +111,3 @@ Sí, Aspose.Slides ofrece amplias funciones para la manipulación y edición de 
 ### 5. ¿Dónde puedo encontrar documentación completa de Aspose.Slides para .NET?
 
 Puede encontrar documentación detallada y ejemplos de Aspose.Slides para .NET [aquí](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

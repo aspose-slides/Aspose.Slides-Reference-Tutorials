@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การจัดการการนำเสนอด้วย Aspose.Slides .NET: โหลด เข้าถึง และคำนวณ
 
 ในโลกดิจิทัลที่เปลี่ยนแปลงอย่างรวดเร็วในปัจจุบัน การจัดการการนำเสนอ PowerPoint อย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญสำหรับผู้เชี่ยวชาญในอุตสาหกรรมต่างๆ ไม่ว่าคุณจะเป็นนักพัฒนาที่ควบคุมเครื่องมือรายงานอัตโนมัติหรือมืออาชีพทางธุรกิจที่ควบคุมกระบวนการนำเสนอ การเรียนรู้การจัดการโปรแกรมของไฟล์ PPTX จะช่วยเพิ่มประสิทธิภาพการทำงานได้อย่างมาก บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Slides .NET เพื่อโหลด เข้าถึง และประมวลผลการนำเสนอ PowerPoint ได้อย่างง่ายดาย
@@ -211,11 +206,3 @@ class LineDirectionCalculator
 - **ซื้อใบอนุญาต:** เยี่ยม [ซื้อ Aspose.Slides](https://purchase.aspose.com/buy) สำหรับตัวเลือกการซื้อ
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว:** เริ่มต้นด้วยการทดลองใช้ฟรีหรือรับใบอนุญาตชั่วคราวได้ที่ [ใบอนุญาตชั่วคราว](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน:** เข้าร่วมการสนทนาของชุมชนบน [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11) สำหรับการสนับสนุนและเคล็ดลับ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

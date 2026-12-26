@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använda anpassade teckensnitt i PowerPoint med Java
 
 ## Introduktion
@@ -78,11 +72,3 @@ Se till att du har rätt licenser för att distribuera alla anpassade teckensnit
 Aspose.Slides för Java stöder användningen av ett brett utbud av anpassade teckensnitt, och det finns ingen inneboende begränsning som biblioteket inför.
 ### Kan jag bädda in anpassade teckensnitt direkt i PowerPoint-filen med hjälp av Aspose.Slides för Java?
 Ja, Aspose.Slides för Java låter dig bädda in anpassade teckensnitt i själva presentationsfilen för sömlös distribution.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용하여 .NET에서 사용자 지정 차트 만들기
 ## Aspose.Slides를 사용하여 .NET에서 차트를 만들고 사용자 지정하는 방법
 ### 소개
@@ -160,11 +155,3 @@ Aspose.Slides의 추가 기능을 알아보려면 다음을 방문하세요. [As
 ### 자원
 - [Aspose Slides 문서](https://reference.aspose.com/slides/net/)
 - [Aspose.Slides 다운로드](https://releases.aspose.com/slides/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

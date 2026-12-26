@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adattartomány beállítása Java diákban
-
 
 ## Bevezetés az adattartomány beállításába Java diákban
 
@@ -105,11 +98,3 @@ Az Aspose.Slides for Java API segítségével hozzáférhetsz egy prezentáció 
 ### Hol találok további dokumentációt és példákat az Aspose.Slides for Java-hoz?
 
 Az Aspose.Slides Java-verziójához részletes dokumentációt és példákat talál az Aspose dokumentációs weboldalán: [Aspose.Slides Java API-hivatkozásokhoz](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

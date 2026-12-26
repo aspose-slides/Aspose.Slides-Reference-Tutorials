@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Slides لـ Python: استخراج النص من SmartArt
 
 استغل قوة Aspose.Slides لبايثون لاستخراج النصوص من رسومات SmartArt في عروض PowerPoint التقديمية بسلاسة. سيرشدك هذا الدليل الشامل إلى كيفية تطبيق هذه الوظيفة بفعالية، مما يضمن كفاءة واحترافية مشاريعك.
@@ -146,11 +141,3 @@ if smart_art:
    - قم بزيارة [وثائق Aspose](https://reference.aspose.com/slides/python-net/) للحصول على إرشادات وأمثلة مفصلة.
 
 ابدأ رحلتك مع Aspose.Slides for Python اليوم وقم بتغيير طريقة إدارة عروض PowerPoint التقديمية برمجيًا!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

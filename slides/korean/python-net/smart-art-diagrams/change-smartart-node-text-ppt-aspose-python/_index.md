@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python과 Aspose.Slides를 사용하여 PowerPoint에서 SmartArt 노드 텍스트 수정
 
 ## 소개
@@ -133,11 +128,3 @@ A: 네, .NET과 Java를 포함한 다양한 플랫폼을 지원합니다.
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/slides/11)
 
 이 솔루션을 구현하면 PowerPoint 프레젠테이션의 질을 향상시킬 뿐만 아니라 콘텐츠 업데이트 프로세스도 간소화하여 시간과 노력을 절약할 수 있습니다. 지금 바로 사용해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

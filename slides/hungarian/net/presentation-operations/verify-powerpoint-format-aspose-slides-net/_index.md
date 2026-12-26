@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint formátum ellenőrzése betöltés nélkül az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -167,11 +162,3 @@ Megvizsgáltuk, hogyan lehet hatékonyan ellenőrizni a prezentációs formátum
 - **Ingyenes próbaverzió**: Kezdje az ingyenes próbaverzióval, amely elérhető a következő címen: [Aspose letöltések](https://releases.aspose.com/slides/net/).
 - **Ideiglenes engedély**: Szerezzen be ideiglenes engedélyt meghosszabbított tesztelésre a következőtől: [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**Bármilyen kérdés vagy probléma esetén látogassa meg a következőt: [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

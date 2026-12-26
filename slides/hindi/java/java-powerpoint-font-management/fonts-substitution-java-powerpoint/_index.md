@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा पावरपॉइंट में फ़ॉन्ट प्रतिस्थापन
 
 ## परिचय
@@ -98,11 +92,3 @@ Aspose.Slides को प्रदर्शन के लिए अनुकू�
 
 ### क्या Aspose.Slides उपयोगकर्ताओं के लिए तकनीकी सहायता उपलब्ध है?
 हां, Aspose अपने समर्पित मंचों के माध्यम से Aspose.Slides उपयोगकर्ताओं के लिए व्यापक तकनीकी सहायता प्रदान करता है, कार्यान्वयन और समस्या निवारण के लिए सहायता और मार्गदर्शन प्रदान करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

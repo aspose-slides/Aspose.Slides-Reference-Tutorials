@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Aspose.Slides Java: Mengekstrak Data Objek OLE dari Presentasi
 
 Dalam lanskap digital saat ini, mengelola presentasi secara efisien sangatlah penting, terutama saat menangani objek tertanam seperti lembar kerja atau dokumen dalam slide PowerPoint. Tutorial ini akan memandu Anda menggunakan Aspose.Slides untuk Java guna memuat file presentasi, mengakses kontennya, dan mengekstrak data dari objek OLE (Object Linking and Embedding) tertanam dengan lancar.
@@ -173,11 +168,3 @@ Sebagai langkah berikutnya, pertimbangkan untuk menjelajahi fitur tambahan Aspos
 - [Uji Coba Gratis dan Lisensi Sementara](https://releases.aspose.com/slides/java/)
 
 Tutorial ini membekali Anda dengan pengetahuan untuk mengelola objek OLE dalam presentasi menggunakan Aspose.Slides untuk Java, menyederhanakan alur kerja Anda dalam menangani jenis file yang kompleks.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

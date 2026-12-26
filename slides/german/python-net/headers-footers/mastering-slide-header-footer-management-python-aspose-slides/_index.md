@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschen der Kopf- und Fußzeilenverwaltung in Python-Präsentationen mit Aspose.Slides
 
 ## Einführung
@@ -180,11 +175,3 @@ Experimentieren Sie mit weiteren Funktionen von Aspose.Slides, um Ihre Präsenta
 ## FAQ-Bereich (H2)
 1. **Wie lege ich einen benutzerdefinierten Fußzeilentext fest?**
    - Verwenden Sie die `set_footer_and_child_footers_text` Methode mit Ihrem gewünschten Text als Parameter.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

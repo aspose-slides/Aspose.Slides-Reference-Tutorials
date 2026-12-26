@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة صورة كبيرة بكفاءة ككتلة في PowerPoint باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -134,11 +129,3 @@ A4: يقومون تلقائيًا بإدارة الموارد مثل تدفقا�
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
 
 لا تتردد في استكشاف هذه الموارد لمزيد من المعلومات والدعم. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

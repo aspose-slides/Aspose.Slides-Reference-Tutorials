@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulasi Kotak Teks PowerPoint Java
 
 ## Perkenalan
@@ -60,11 +54,3 @@ Pelajari cara menyesuaikan sudut rotasi untuk bingkai teks di Java PowerPoint me
 Pelajari cara menerapkan format isian poin dalam PowerPoint Java menggunakan Aspose.Slides untuk Java. Kuasai gaya poin dan tingkatkan presentasi Anda.
 ### [Efek Kotak Teks Paragraf di Java PowerPoint](./effect-text-box-paragraph-java-powerpoint/)
 Pelajari cara menyempurnakan presentasi PowerPoint di Java dengan efek teks dinamis menggunakan Aspose.Slides untuk integrasi dan penyesuaian yang mulus.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

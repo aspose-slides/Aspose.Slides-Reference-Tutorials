@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kompres Font PowerPoint Menggunakan Aspose.Slides Java untuk Ukuran File yang Lebih Kecil
 
 ## Perkenalan
@@ -167,11 +162,3 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengompresi font yang 
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Siap menerapkan solusi ini dalam presentasi Anda sendiri? Pelajari Aspose.Slides untuk Java dan jelajahi potensi penuh kompresi font otomatis!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

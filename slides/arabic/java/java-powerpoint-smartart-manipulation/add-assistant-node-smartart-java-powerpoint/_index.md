@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة عقدة مساعد إلى SmartArt في Java PowerPoint
 
 ## مقدمة
@@ -78,11 +72,3 @@ pres.save(dataDir + "ChangeAssistantNode_out.pptx", SaveFormat.Pptx);
 نعم، يمكنك تخصيص المظهر باستخدام الخصائص والطرق المختلفة التي يوفرها Aspose.Slides.
 ### هل هناك حد لعدد العقد في SmartArt؟
 يدعم SmartArt في PowerPoint عددًا كبيرًا من العقد، ولكن يوصى بالحفاظ عليه بشكل معقول لتحسين إمكانية القراءة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

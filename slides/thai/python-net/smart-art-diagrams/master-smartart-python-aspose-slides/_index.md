@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้ SmartArt ใน Python ด้วย Aspose.Slides: สร้างการนำเสนอแบบไดนามิก
 
 ## การแนะนำ
@@ -158,11 +153,3 @@ A: แน่นอน! คุณสามารถปรับเปลี่ย
 - **ใบอนุญาตชั่วคราว**:รับใบอนุญาตชั่วคราวเพื่อประเมินผลิตภัณฑ์อย่างเต็มรูปแบบ
 
 **ฟอรั่มสนับสนุน**:หากคุณพบปัญหากรุณาเยี่ยมชม [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11) เพื่อขอความช่วยเหลือ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

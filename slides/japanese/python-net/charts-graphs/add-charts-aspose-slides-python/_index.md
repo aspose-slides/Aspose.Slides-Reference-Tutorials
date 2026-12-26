@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用してスライドにグラフを追加する方法: ステップバイステップガイド
 
 ## 導入
@@ -214,11 +209,3 @@ Aspose.Slides は、.NET、Java、C++ など、複数のプラットフォーム
 - **ドキュメント**： [Aspose ドキュメント](https://reference.aspose.com/slides/python-net/)
 - **ダウンロード**： [Aspose リリース](https://releases.aspose.com/slides/python-net/)
 - **購入**： [Aspose 購入](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

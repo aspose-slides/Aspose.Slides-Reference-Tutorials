@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zmiana rozmiaru slajdów programu PowerPoint do formatu A4 za pomocą Aspose.Slides w Pythonie: kompleksowy przewodnik
 
 ## Wstęp
@@ -192,11 +187,3 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak zmieniać rozmia
 ## Zasoby
 - **Dokumentacja**:Przeglądaj szczegółowe przewodniki na [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/)
 - **Pobierz Aspose.Slides**:Pobierz najnowszą wersję z [Strona internetowa Aspose](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

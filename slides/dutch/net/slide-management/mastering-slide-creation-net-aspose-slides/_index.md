@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Het beheersen van het maken van dia's in .NET met Aspose.Slides
 
 ## Invoering
@@ -250,11 +245,3 @@ Klaar om deze technieken in uw projecten toe te passen? Duik in de verdere docum
 
 3. **Is er ondersteuning voor andere programmeertalen naast C#?**  
    Hoewel Aspose.Slides primair is ontworpen voor gebruik met C#, kan het worden geïntegreerd in projecten die gebruikmaken van andere ondersteunde talen, zoals VB.NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

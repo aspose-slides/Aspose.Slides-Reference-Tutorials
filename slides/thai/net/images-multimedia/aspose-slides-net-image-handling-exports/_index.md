@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # หลักการจัดการและการส่งออกภาพใน PowerPoint โดยใช้ Aspose.Slides .NET
 
 ในยุคดิจิทัลทุกวันนี้ การสร้างงานนำเสนอที่น่าสนใจถือเป็นสิ่งสำคัญยิ่งกว่าที่เคย ไม่ว่าคุณจะเป็นนักพัฒนาที่สร้างเครื่องมือสร้างรายงานอัตโนมัติหรือบุคคลที่จัดการสไลด์โชว์ระดับมืออาชีพ การจัดการรูปภาพภายในไฟล์ PowerPoint อย่างมีประสิทธิภาพสามารถปรับปรุงเวิร์กโฟลว์ของคุณได้อย่างมาก ในบทช่วยสอนนี้ เราจะมาสำรวจวิธีใช้ประโยชน์จาก Aspose.Slides สำหรับ .NET เพื่อโหลดงานนำเสนอและจัดการการส่งออกรูปภาพอย่างง่ายดายและแม่นยำ
@@ -208,11 +203,3 @@ using (Presentation presentation = new Presentation(pptxFile))
 
 4. **ปัญหาทั่วไปบางประการเมื่อทำงานกับรูปภาพใน PowerPoint โดยใช้ Aspose.Slides มีอะไรบ้าง**
    - ปัญหาทั่วไป ได้แก่ การจัดการคอลเลกชันภาพว่าง การเพิ่มประสิทธิภาพการใช้ทรัพยากร และการรับรองความเข้ากันได้ระหว่างเวอร์ชัน .NET ที่แตกต่างกัน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

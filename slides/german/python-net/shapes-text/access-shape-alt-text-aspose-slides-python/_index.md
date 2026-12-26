@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zugriff auf alternativen Formtext in PowerPoint mit Aspose.Slides für Python
 
 ## Einführung
@@ -164,11 +159,3 @@ Sind Sie bereit, Ihre neuen Fähigkeiten in die Praxis umzusetzen? Implementiere
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Begeben Sie sich auf die Reise, Ihre Präsentationen mit Aspose.Slides zu automatisieren und zu verbessern, und wenden Sie sich gerne an die Community, um Unterstützung zu erhalten oder Ihre Erfolgsgeschichten zu teilen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

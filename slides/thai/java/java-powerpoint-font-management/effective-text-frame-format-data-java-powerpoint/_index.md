@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รูปแบบข้อมูลกรอบข้อความที่มีประสิทธิภาพใน Java PowerPoint
 
 ## การแนะนำ
@@ -80,11 +74,3 @@ Aspose.Slides สำหรับ Java รองรับการส่งออ
 ใช่ คุณสามารถนำแอนิเมชันไปใช้กับกรอบข้อความและองค์ประกอบอื่นๆ ในงานนำเสนอ PowerPoint ของคุณได้โดยใช้ Aspose.Slides สำหรับ Java
 ### มีการสนับสนุนด้านเทคนิคสำหรับ Aspose.Slides สำหรับ Java หรือไม่
 ใช่ การสนับสนุนด้านเทคนิคสำหรับ Aspose.Slides สำหรับ Java พร้อมให้บริการผ่านทาง [ฟอรั่ม](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

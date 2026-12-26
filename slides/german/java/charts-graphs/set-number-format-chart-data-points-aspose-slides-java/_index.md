@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So legen Sie Zahlenformate in Diagrammdatenpunkten mit Aspose.Slides für Java fest
 
 Haben Sie Probleme mit der Formatierung von Datenpunkten in Diagrammen mit Java? Egal, ob Sie Präsentationen vorbereiten oder präzise Zahlenformate benötigen, dieses Tutorial führt Sie durch die Einrichtung und Anpassung Ihrer Diagrammdatenpunkte mit Aspose.Slides. 
@@ -215,11 +210,3 @@ Bereit, tiefer einzutauchen? Weitere Ressourcen finden Sie hier:
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
 
 Wir hoffen, dieser Leitfaden war hilfreich. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

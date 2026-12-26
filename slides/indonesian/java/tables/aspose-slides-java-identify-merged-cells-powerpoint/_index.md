@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengidentifikasi Sel yang Digabungkan dalam Tabel PowerPoint Menggunakan Aspose.Slides Java
 
 ## Perkenalan
@@ -196,11 +191,3 @@ Berfokuslah pada manajemen memori yang efisien dan sederhanakan logika kode Anda
 - **Uji Coba Gratis**: Mulailah dengan uji coba gratis untuk mengevaluasi fitur di [Uji Coba Gratis Aspose](https://releases.aspose.com/slides/java/).
 - **Lisensi Sementara**: Minta lisensi sementara untuk evaluasi yang diperpanjang dari [Aspose Lisensi Sementara](https://purchase.aspose.com/temporary-license/).
 - **Mendukung**: Bergabunglah dalam diskusi komunitas atau cari bantuan di [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

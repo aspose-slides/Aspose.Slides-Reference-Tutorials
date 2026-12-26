@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Konversi Presentasi Java dengan Aspose.Slides
 ## Perkenalan
 Dalam lingkungan digital yang serba cepat saat ini, mengelola file presentasi secara efisien sangat penting bagi bisnis dan individu. Baik Anda mengonversi presentasi ke format yang berbeda atau mengoptimalkan penggunaan sumber daya, alat yang tepat dapat membuat semua perbedaan. Panduan lengkap ini akan memandu Anda dalam menggunakan **Aspose.Slides untuk Java** untuk menginisialisasi objek presentasi dari sebuah file dan menyimpannya dalam format lain—menyederhanakan alur kerja Anda sekaligus memastikan manajemen sumber daya yang optimal.
@@ -121,11 +116,3 @@ Anda kini telah menguasai dasar-dasar mengonversi presentasi menggunakan Aspose.
 - [Uji Coba Gratis](https://releases.aspose.com/slides/java/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

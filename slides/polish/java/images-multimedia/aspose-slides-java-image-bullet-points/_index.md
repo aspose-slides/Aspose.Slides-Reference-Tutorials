@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dodawanie punktów wypunktowania obrazów w Aspose.Slides dla Java: kompleksowy przewodnik
 
 ## Wstęp
@@ -221,11 +216,3 @@ Stosuj regularnie `System.gc()` po przetworzeniu obszernych prezentacji w celu z
 - **Dokumentacja:** [Aspose.Slides dla Java Reference](https://reference.aspose.com/slides/java/)
 - **Pobierać:** [Najnowsze wydania](https://releases.aspose.com/slides/java/)
 - **Zakup:** Kup pełną licencję [Tutaj](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

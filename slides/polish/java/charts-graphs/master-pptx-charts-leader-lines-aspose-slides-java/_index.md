@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie wykresów PPTX i linii odniesienia za pomocą Aspose.Slides dla Java
 
 ## Wstęp
@@ -201,11 +196,3 @@ Aby pójść dalej, zapoznaj się z obszernym [Dokumentacja Aspose.Slides](https
 - **Dokumentacja:** [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/)
 - **Pobierać:** [Najnowsze wydania](https://releases.aspose.com/slides/java/)
 - **Zakup:** [Kup teraz](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

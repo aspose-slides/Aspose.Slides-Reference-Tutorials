@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الوصول إلى إطارات كائنات OLE في شرائح العرض التقديمي باستخدام Aspose.Slides
-
 
 ## مقدمة
 
@@ -107,11 +100,3 @@ foreach (ISlide slide in presentation.Slides)
 في عالم العروض التقديمية، يُمكنك الاستفادة من قوة إطارات كائنات OLE للارتقاء بمحتواك إلى آفاق جديدة من التفاعل والتفاعل. يُبسط Aspose.Slides for .NET عملية الوصول إلى إطارات كائنات OLE ومعالجتها، مما يُمكّنك من دمج محتوى التطبيقات الأخرى بسلاسة وإثراء عروضك التقديمية. باتباع الدليل التفصيلي واستخدام أمثلة التعليمات البرمجية المُقدمة، ستُطلق العنان لعالم من الإمكانيات لإنشاء شرائح ديناميكية وجذابة.
 
 قم بإلغاء قفل إمكانات إطارات كائنات OLE باستخدام Aspose.Slides وقم بتحويل عروضك التقديمية إلى تجارب تفاعلية تجذب انتباه جمهورك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

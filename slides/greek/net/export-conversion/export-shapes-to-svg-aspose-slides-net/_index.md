@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξαγωγή σχημάτων PowerPoint σε SVG χρησιμοποιώντας το Aspose.Slides .NET: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -161,11 +156,3 @@ using (Presentation pres = new Presentation(dataDir + "/TestExportShapeToSvg.ppt
 - **Αγορά & Άδεια Χρήσης**Επίσκεψη [Αγορά Aspose](https://purchase.aspose.com/buy) για επιλογές αδειοδότησης.
 - **Δωρεάν δοκιμή**Ξεκινήστε με μια δωρεάν δοκιμαστική περίοδο για να δοκιμάσετε το Aspose.Slides [εδώ](https://releases.aspose.com/slides/net/).
 - **Υποστήριξη**Γίνετε μέλος της κοινότητας ή κάντε ερωτήσεις στο [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

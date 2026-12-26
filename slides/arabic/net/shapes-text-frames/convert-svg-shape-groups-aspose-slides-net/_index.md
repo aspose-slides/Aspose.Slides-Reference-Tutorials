@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # حوّل عروضك التقديمية: حوّل صور SVG إلى مجموعات أشكال باستخدام Aspose.Slides .NET
 
 ## مقدمة
@@ -30,7 +25,6 @@
 ### المكتبات والتبعيات المطلوبة
 - **Aspose.Slides لـ .NET**هذه المكتبة ضرورية لمعالجة ملفات PowerPoint برمجيًا. تأكد من أن لديك الإصدار 21.7 أو أحدث.
   
-
 ### متطلبات إعداد البيئة
 - بيئة تطوير تدعم C# (على سبيل المثال، Visual Studio).
 - المعرفة الأساسية ببرمجة .NET.
@@ -150,11 +144,3 @@ Presentation pres = new Presentation();
 - **تحميل**:احصل على أحدث إصدار من [إصدارات Aspose](https://releases.aspose.com/slides/net/).
 - **الشراء والتجربة المجانية**يزور [صفحة شراء Aspose](https://purchase.aspose.com/buy) لمزيد من المعلومات حول الحصول على التراخيص.
 - **يدعم**:انضم إلى المناقشات أو اطلب المساعدة في [منتدى أسبوزي](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar columnas en un marco de texto usando Aspose.Slides para Java
 
 ## Introducción
@@ -89,11 +83,3 @@ Sí, puedes descargar una prueba gratuita [aquí](https://releases.aspose.com/).
 La documentación detallada está disponible [aquí](https://reference.aspose.com/slides/java/).
 ### ¿Cómo puedo obtener soporte técnico para Aspose.Slides para Java?
 Puedes buscar apoyo de la comunidad. [aquí](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

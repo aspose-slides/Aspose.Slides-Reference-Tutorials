@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc sao chép và tùy chỉnh Slide với Aspose.Slides Python
 
 Chào mừng bạn đến với hướng dẫn xác định về cách thiết lập kích thước slide và sao chép slide bằng Aspose.Slides cho Python! Nếu bạn đã từng gặp khó khăn trong việc duy trì kích thước slide nhất quán khi sao chép slide thuyết trình, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bằng cách tận dụng Aspose.Slides, bạn có thể đảm bảo rằng các slide được sao chép của mình hoàn toàn khớp với slide nguồn về mặt kích thước, mang lại trải nghiệm liền mạch trong bất kỳ tác vụ tự động hóa PowerPoint nào.
@@ -185,11 +180,3 @@ A5: Nhiều thư viện hoạt động tốt khi kết hợp với nhau. Ví d�
 - **Dùng thử miễn phí:** [Bắt đầu dùng thử miễn phí](https://releases.aspose.com/slides/python-net/)
 - **Giấy phép tạm thời:** [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ:** [Hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir les propriétés de police de texte dans PowerPoint avec Java
 
 ## Introduction
@@ -93,11 +87,3 @@ Oui, vous pouvez utiliser Aspose.Slides pour travailler avec des modèles PowerP
 Oui, Aspose.Slides permet d'exporter des présentations vers différents formats, y compris PDF.
 ### Où puis-je trouver plus d’aide et de support pour Aspose.Slides ?
 Visite [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) pour le soutien et l’orientation de la communauté.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

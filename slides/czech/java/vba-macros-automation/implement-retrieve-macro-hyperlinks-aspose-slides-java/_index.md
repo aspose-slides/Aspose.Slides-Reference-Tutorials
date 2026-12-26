@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak implementovat a načíst makro hypertextové odkazy v Aspose.Slides pro Javu
 
 V moderní éře digitálních prezentací může přidání dynamických prvků, jako jsou makro hypertextové odkazy, proměnit vaše snímky v interaktivní nástroje. Tato komplexní příručka vás provede implementací a načtením funkce makro hypertextových odkazů pomocí Aspose.Slides pro Javu – výkonné knihovny, která obohacuje vaše prezentační možnosti.
@@ -170,11 +165,3 @@ tomto tutoriálu jsme prozkoumali, jak přidávat a načítat makro hypertextov�
 - **Možnosti nákupu**Prozkoumejte možnosti nákupu zde: [Nákup Aspose](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze a dočasná licence**Začněte bezplatnou zkušební verzi nebo si získejte dočasnou licenci na adrese: [Bezplatné zkušební verze](https://releases.aspose.com/slides/java/) | [Dočasné licence](https://purchase.aspose.com/temporary-license/)
 - **Podpora**Připojte se k komunitnímu fóru a získejte podporu: [Fórum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

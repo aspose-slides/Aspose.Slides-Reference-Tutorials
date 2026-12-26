@@ -50,11 +50,6 @@ url: /nl/java/charts-graphs/aspose-slides-java-stacked-column-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose Slides Maven-afhankelijkheid: Gestapelde kolomgrafiek in Java
 
 ## Introductie
@@ -353,17 +348,8 @@ Door deze gids te volgen heeft u geleerd hoe u een **gestapelde kolomgrafiek** i
 **Tested With:** Aspose.Slides 25.4 (jdk16 classifier)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Hoe een gegroepeerde kolomgrafiek maken in Java met Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-clustered-column-charts/)
 - [Hoe getalformaten instellen in grafiekdatapunten met Aspose.Slides voor Java](/slides/java/charts-graphs/set-number-format-chart-data-points-aspose-slides-java/)
 - [Hoe grafieken toevoegen en configureren in presentaties met Aspose.Slides voor Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

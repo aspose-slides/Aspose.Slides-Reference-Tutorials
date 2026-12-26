@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إنشاء المخططات وتخصيصها في PowerPoint باستخدام Aspose.Slides Java
 ## مقدمة
 يُعدّ إنشاء مخططات بيانية جذابة بصريًا أمرًا أساسيًا لعروض البيانات المؤثرة. ومع ذلك، قد يكون الإنشاء اليدوي مُستهلكًا للوقت ومُعرّضًا للأخطاء. مع Aspose.Slides لـ Java، يُمكنك أتمتة تخصيص المخططات البيانية بكفاءة ضمن شرائح PowerPoint. سيُرشدك هذا الدليل إلى كيفية إنشاء مخططات بيانية عمودية مُجمّعة وتخصيصها وتحسينها باستخدام Aspose.Slides.
@@ -175,11 +170,3 @@ try {
 - [شراء ترخيص](https://purchase.aspose.com/buy)
 - [نسخة تجريبية مجانية](https://releases.aspose.com/slides/java/)
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

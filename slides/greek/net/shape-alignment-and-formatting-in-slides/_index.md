@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Στοίχιση και μορφοποίηση σχήματος σε διαφάνειες
-
 
 ## Εισαγωγή
 
@@ -52,11 +45,3 @@
 Μάθετε πώς να προσθέσετε μετατόπιση τεντώματος προς τα αριστερά για ένα πλαίσιο εικόνας στο PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET. Οδηγός βήμα προς βήμα με πλήρες παράδειγμα πηγαίου κώδικα.
 ### [Αντικατάσταση τίτλου εικόνας σε πλαίσιο αντικειμένου OLE σε διαφάνειες παρουσίασης](./substituting-picture-title-ole-object-frame/)
 Μάθετε πώς να αντικαθιστάτε τίτλους εικόνων σε πλαίσια αντικειμένων OLE σε διαφάνειες παρουσίασης χρησιμοποιώντας το Aspose.Slides για .NET. Οδηγός βήμα προς βήμα με πλήρη πηγαίο κώδικα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

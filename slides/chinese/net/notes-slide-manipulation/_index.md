@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 注释幻灯片操作
 
 ## 介绍
@@ -47,11 +41,3 @@
 了解如何使用 Aspose.Slides for .NET 从 PowerPoint 演示文稿中的特定幻灯片中删除注释。按照我们完整的源代码分步指南，以编程方式无缝操作您的幻灯片。
 ### [从所有幻灯片中删除注释](./remove-notes-from-all-slides/)
 学习如何使用 Aspose.Slides for .NET 从 PowerPoint 演示文稿的所有幻灯片中删除注释。按照本指南和完整的源代码示例，轻松实现您的目标。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

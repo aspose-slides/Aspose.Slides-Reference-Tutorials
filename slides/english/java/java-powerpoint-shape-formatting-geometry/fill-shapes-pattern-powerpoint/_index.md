@@ -7,12 +7,6 @@ weight: 11
 url: /java/java-powerpoint-shape-formatting-geometry/fill-shapes-pattern-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fill Shapes with Pattern in PowerPoint
 
 ## Introduction
@@ -102,11 +96,3 @@ Yes, you can get a free trial from [here](https://releases.aspose.com/).
 Yes, Aspose.Slides for Java allows you to open, edit, and save existing PowerPoint presentations.
 ### Where can I get support for Aspose.Slides for Java?
 You can get support from the [Aspose.Slides support forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

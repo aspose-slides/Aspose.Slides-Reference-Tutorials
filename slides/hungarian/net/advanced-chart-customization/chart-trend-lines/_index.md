@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagram trendvonalak feltárása az Aspose.Slides for .NET programban
-
 
 Az adatvizualizáció és -prezentáció világában a diagramok beépítése hatékony módja lehet az információk hatékony közvetítésének. Az Aspose.Slides for .NET funkciókban gazdag eszközkészletet biztosít a diagramokkal való munkához, beleértve a trendvonalak diagramokhoz való hozzáadásának lehetőségét is. Ebben az oktatóanyagban lépésről lépésre bemutatjuk, hogyan adhatunk trendvonalakat diagramokhoz az Aspose.Slides for .NET használatával. 
 
@@ -153,11 +146,3 @@ Az Aspose.Slides .NET-hez való megvásárlásához látogassa meg a vásárlás
 
 ### Szükségem van ideiglenes licencre az Aspose.Slides for .NET-hez?
 Az Aspose.Slides for .NET ideiglenes licencét a következő címen szerezheti be: [ez a link](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

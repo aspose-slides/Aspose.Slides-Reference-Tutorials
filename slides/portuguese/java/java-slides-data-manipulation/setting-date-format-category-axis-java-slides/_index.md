@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definindo o formato de data para o eixo de categoria em slides Java
-
 
 ## Introdução à configuração do formato de data para o eixo de categoria em slides Java
 
@@ -147,11 +140,3 @@ Sim, você pode definir formatos de data diferentes para eixos de categoria em d
 ### Como adiciono mais pontos de dados ao gráfico?
 
 Para adicionar mais pontos de dados ao gráfico, use o `getDataPoints().addDataPointForLineSeries` método na série de dados e fornecer os valores dos dados.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

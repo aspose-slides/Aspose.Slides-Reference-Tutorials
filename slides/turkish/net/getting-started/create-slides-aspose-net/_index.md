@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanılarak Slaytlar Nasıl Oluşturulur ve Yapılandırılır
 
 ## giriiş
@@ -209,11 +204,3 @@ Bu eğitimde, .NET için Aspose.Slides kullanarak slaytların nasıl oluşturula
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Daha fazla sorunuz varsa veya belirli zorluklarla karşılaşırsanız Aspose forumunda bize ulaşmaktan çekinmeyin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

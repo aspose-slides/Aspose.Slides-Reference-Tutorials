@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak změnit barvu řady grafů v PowerPointu pomocí Aspose.Slides .NET
 
 ## Zavedení
@@ -165,11 +160,3 @@ Další kroky zahrnují prozkoumání dalších úprav grafů, jako je přidán�
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
 
 Zvládnutím Aspose.Slides budete dobře vybaveni k vytváření dynamických a vizuálně poutavých prezentací přizpůsobených vašim specifickým potřebám. Přejeme vám šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

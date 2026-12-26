@@ -7,14 +7,7 @@
 "weight": 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversion en PDF avec mise à jour de la progression dans Java Slides
-
 
 ## Introduction à la conversion de PowerPoint en PDF avec mises à jour de progression en Java à l'aide d'Aspose.Slides pour Java
 
@@ -126,12 +119,3 @@ Oui, Aspose.Slides pour Java fournit des fonctionnalités étendues pour travail
 ### Comment puis-je personnaliser les options de conversion PDF ?
 
 Vous pouvez personnaliser les options de conversion PDF en modifiant le `PdfOptions` objet avant d'appeler le `presentation.save` méthode. Cela inclut la définition de propriétés telles que la taille de la page, la qualité, etc.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

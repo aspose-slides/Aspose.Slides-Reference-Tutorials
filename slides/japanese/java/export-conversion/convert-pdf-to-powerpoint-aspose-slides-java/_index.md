@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java で PDF を PowerPoint に変換する
 
 ## 導入
@@ -157,11 +152,3 @@ Aspose.Slides for Javaを使ってPDFドキュメントをPowerPointプレゼン
 - **無料トライアル:** 試用版をダウンロードするには [Aspose 無料トライアル](https://releases。aspose.com/slides/java/).
 - **一時ライセンス:** 一時ライセンスを取得するには [Aspose 一時ライセンス](https://purchase。aspose.com/temporary-license/).
 - **サポート：** ご質問は、 [Asposeフォーラム](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

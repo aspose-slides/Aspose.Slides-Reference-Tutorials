@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení formátu výplně odrážek v SmartArt pomocí Javy
 
 ## Zavedení
@@ -79,11 +73,3 @@ Aspose.Slides vám skutečně umožňuje přizpůsobit si všechny aspekty tvar�
 Ano, funkce Aspose.Slides si můžete vyzkoušet s bezplatnou zkušební verzí. Jednoduše si ji stáhněte z [webové stránky](https://releases.aspose.com/slides/java/) a začněte prozkoumávat.
 ### Kde najdu podporu pro Aspose.Slides pro Javu?
 V případě jakýchkoli dotazů nebo potřeby pomoci můžete navštívit fórum Aspose.Slides na adrese [tento odkaz](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

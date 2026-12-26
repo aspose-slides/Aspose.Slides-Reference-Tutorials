@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập Quyền truy cập vào PDF trong Java Slides
-
 
 ## Giới thiệu về Thiết lập Quyền truy cập vào PDF trong Java Slides
 
@@ -112,11 +105,3 @@ Aspose.Slides for Java cung cấp nhiều tính năng bảo mật khác nhau, ba
 ### Tôi có thể tìm thêm tài nguyên và tài liệu về Aspose.Slides for Java ở đâu?
 
 Bạn có thể truy cập tài liệu toàn diện về Aspose.Slides cho Java tại [đây](https://reference.aspose.com/slides/java/). Ngoài ra, bạn có thể tải xuống thư viện từ [đây](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

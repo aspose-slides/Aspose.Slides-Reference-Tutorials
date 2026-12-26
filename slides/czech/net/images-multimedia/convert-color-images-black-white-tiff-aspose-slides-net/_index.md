@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Převod barevných obrázků do černobílého TIFF pomocí Aspose.Slides pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -148,11 +143,3 @@ Jste připraveni uvést do praxe to, co jste se naučili? Začněte experimentov
 - **Fórum podpory:** [Podpora Aspose](https://forum.aspose.com/c/slides/11)
 
 Vydejte se na cestu s Aspose.Slides pro .NET a odemkněte si výkonné funkce pro zpracování obrazu pro vaše aplikace ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

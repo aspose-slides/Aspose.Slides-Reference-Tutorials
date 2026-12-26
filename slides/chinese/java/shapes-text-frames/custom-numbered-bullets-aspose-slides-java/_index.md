@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 掌握 PowerPoint 中的自定义编号项目符号
 
 创建引人入胜且条理清晰的 PowerPoint 演示文稿至关重要，尤其是在处理复杂数据或详细说明时。自定义编号项目符号是一项强大的功能，可以提升幻灯片的清晰度和专业性。本教程将指导您使用 Aspose.Slides for Java 实现此功能。
@@ -199,11 +194,3 @@ presentation.save(outputDir + "/CustomNumberedBullets-slides.pptx", SaveFormat.P
 - **免费试用**： [Aspose 免费试用](https://releases.aspose.com/slides/java/)
 - **临时执照**： [获得临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/slides/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

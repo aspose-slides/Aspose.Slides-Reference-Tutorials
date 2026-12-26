@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドでチャート画像を取得する
-
 
 ## Javaスライドでチャート画像を取得する方法の紹介
 
@@ -100,11 +93,3 @@ Aspose.Slides for Java は、スライドの作成、テキスト操作、図形
 ### チャート画像を別の形式で保存できますか?
 
 もちろんです！適切なファイル拡張子を指定することで、チャート画像をJPEGやGIFなどのさまざまな形式で保存できます。 `ImageIO.write` 方法。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

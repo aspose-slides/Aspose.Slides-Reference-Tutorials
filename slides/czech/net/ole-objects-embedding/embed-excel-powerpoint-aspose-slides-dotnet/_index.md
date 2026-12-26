@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vložení Excelu do PowerPointu pomocí Aspose.Slides pro .NET: Kompletní průvodce rámci objektů OLE
 
 ## Zavedení
@@ -22,7 +17,6 @@ Vkládání složitých dokumentů, jako jsou excelovské tabulky, do prezentac�
 - Techniky pro nahrazení výchozího obrázku ikony vlastním.
 - Metody pro nastavení popisků ikon objektů OLE pro zlepšení přehlednosti a kvality prezentace.
   
-
 Než se ponoříme do kódu, pojďme si nastínit, co k začátku potřebujete.
 
 ## Předpoklady
@@ -211,11 +205,3 @@ Díky tomuto tutoriálu jste se naučili, jak přidávat a upravovat rámce obje
    - I když můžete s vloženým dokumentem pracovat, úpravy vyžadují otevření původního formátu souboru.
 5. **Mohu používat Aspose.Slides pro .NET bez licence?**
    - Můžete to vyzkoušet s omezeními; získání licence odstraní vodoznaky a odemkne plnou funkčnost.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

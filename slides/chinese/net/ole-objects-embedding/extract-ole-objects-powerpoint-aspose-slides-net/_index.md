@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 从 PowerPoint 中提取 OLE 对象
 
 ## 介绍
@@ -185,11 +180,3 @@ using Aspose.Slides;
 - [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 
 通过遵循这份全面的指南，您现在可以使用 Aspose.Slides for .NET 高效地管理和提取 PowerPoint 演示文稿中的 OLE 对象。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

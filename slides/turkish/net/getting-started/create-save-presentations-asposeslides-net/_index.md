@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET Kullanarak Bir Sunum Nasıl Oluşturulur ve Kaydedilir
 
 ## giriiş
@@ -148,11 +143,3 @@ A: Çözümler için belgeleri ve topluluk forumlarını kontrol edin veya şura
 - **Lisans Satın Alın:** Üretim amaçlı kullanım için lisans satın alın [Aspose Satın Alma](https://purchase.aspose.com/buy).
 - **Ücretsiz Denemeyi Deneyin:** Özellikleri değerlendirmek için ücretsiz denemeyle başlayın [Aspose Denemeleri](https://releases.aspose.com/slides/net/).
 - **Geçici Lisans:** Geçici bir lisans talep edin [Aspose Geçici Lisanslar](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

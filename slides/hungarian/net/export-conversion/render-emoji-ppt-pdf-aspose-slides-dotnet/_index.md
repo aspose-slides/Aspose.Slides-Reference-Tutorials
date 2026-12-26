@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPointban található emojik renderelése PDF-be az Aspose.Slides .NET használatával
 
 ## Bevezetés
@@ -154,11 +149,3 @@ Készen állsz kipróbálni? Merülj el a megvalósításban, és nézd meg, hog
 - **Ingyenes próbaverzió**: [Kezdje itt](https://releases.aspose.com/slides/net/)
 - **Ideiglenes engedély**: [Kérjen most](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: [Aspose közösségi támogatás](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

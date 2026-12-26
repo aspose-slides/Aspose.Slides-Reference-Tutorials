@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ενσωματώσετε και να περικόψετε ήχο σε παρουσιάσεις .NET χρησιμοποιώντας το Aspose.Slides
 
 ## Εισαγωγή
@@ -170,11 +165,3 @@ license.SetLicense("path_to_your_license_file");
 - **Δωρεάν δοκιμή**: [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 
 Αυτός ο ολοκληρωμένος οδηγός σάς εξοπλίζει για να ενσωματώσετε ήχο στις εφαρμογές .NET σας χρησιμοποιώντας το Aspose.Slides. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

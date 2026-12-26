@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o fallback de fontes em apresentações usando Aspose.Slides para .NET
 
 ## Introdução
@@ -204,11 +199,3 @@ Pronto para aplicar o que aprendeu? Mergulhe fundo experimentando regras e cená
 - [Fórum de Suporte](https://forum.aspose.com/c/slides/11)
 
 Comece a implementar essas técnicas hoje mesmo e eleve o nível da sua apresentação com o Aspose.Slides para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

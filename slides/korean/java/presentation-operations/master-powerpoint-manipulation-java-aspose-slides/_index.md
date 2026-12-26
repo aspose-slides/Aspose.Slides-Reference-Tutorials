@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용하여 Java에서 PowerPoint 자동화 마스터하기
 
 PowerPoint 프레젠테이션을 프로그래밍 방식으로 자동화하면 보고서 생성이나 동적 프레젠테이션 생성 등의 작업을 간소화할 수 있습니다. 이 포괄적인 가이드에서는 PowerPoint 파일을 손쉽게 처리할 수 있도록 특별히 설계된 강력한 라이브러리인 Aspose.Slides for Java를 사용하여 SmartArt 노드를 로드, 탐색, 조작하고 프레젠테이션을 저장하는 방법을 살펴봅니다.
@@ -214,11 +209,3 @@ pres.save(outputDir + "RemoveSmartArtNode_out.pptx", SaveFormat.Pptx);
 
 5. **Aspose.Slides를 기존 애플리케이션에 통합할 수 있나요?**  
    네, 다양한 Java 애플리케이션과 쉽게 통합되어 PowerPoint 자동화 기능을 향상시킬 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

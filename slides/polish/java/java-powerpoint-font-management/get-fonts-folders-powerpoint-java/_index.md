@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobierz foldery czcionek w programie PowerPoint za pomocą języka Java
 
 ## Wstęp
@@ -54,11 +48,3 @@ Tak, możesz uzyskać licencje tymczasowe do celów ewaluacyjnych [Tutaj](https:
 Możesz odwiedzić forum Aspose.Slides [Tutaj](https://forum.aspose.com/c/slides/11) aby szukać wsparcia u społeczności lub w zespole wsparcia Aspose.
 ### Gdzie mogę kupić Aspose.Slides dla Java?
 Możesz zakupić Aspose.Slides dla Java na stronie internetowej [Tutaj](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

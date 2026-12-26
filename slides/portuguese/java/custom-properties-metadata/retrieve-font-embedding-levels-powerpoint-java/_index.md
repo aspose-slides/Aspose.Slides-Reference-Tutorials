@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine os níveis de incorporação de fontes no PowerPoint usando Java
 ## Introdução
 Garantir que suas fontes sejam exibidas corretamente em diferentes dispositivos e plataformas ao compartilhar apresentações do PowerPoint pode ser desafiador. Este guia demonstra como recuperar os níveis de incorporação de fontes de um arquivo do PowerPoint usando o Aspose.Slides para Java, uma biblioteca poderosa projetada para processamento de documentos.
@@ -133,11 +128,3 @@ Ao trabalhar com o Aspose.Slides para Java, considere estas dicas para otimizar 
 ## Conclusão
 Neste tutorial, você aprendeu a recuperar o nível de incorporação de fontes no PowerPoint usando o Aspose.Slides para Java, entre outros recursos de gerenciamento de fontes. Ao entender essas técnicas, você pode garantir que suas apresentações tenham uma aparência consistente em diferentes plataformas e estejam em conformidade com os requisitos de licenciamento.
 Para uma exploração mais aprofundada, considere explorar recursos mais avançados do Aspose.Slides ou experimentar integrar essa funcionalidade em fluxos de trabalho maiores de processamento de documentos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

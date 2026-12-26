@@ -7,12 +7,6 @@ weight: 13
 url: /java/java-powerpoint-slide-cloning-techniques/clone-slide-specified-section-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Clone Slide into Specified Section in PowerPoint
 
 ## Introduction
@@ -84,11 +78,3 @@ You can download a free trial from the [Aspose.Slides free trial page](https://r
 The trial version has some limitations. For full features, consider getting a [temporary license](https://purchase.aspose.com/temporary-license/).
 ### Where can I find more detailed documentation?
 Detailed documentation is available on the [Aspose.Slides documentation page](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

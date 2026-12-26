@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides ile PowerPoint Şekillerindeki Geometri Yollarını Değiştirin
 
 .NET için Aspose.Slides, gelişmiş şekil düzenlemesi de dahil olmak üzere PowerPoint sunumlarını programatik olarak değiştirmek için güçlü yetenekler sunar. Bu örnek, var olan bir şeklin geometri yolunu değiştirerek özel şekillerin nasıl oluşturulacağını gösterir - özellikle benzersiz bir varyant oluşturmak için bir kalp şeklinden bir segmenti kaldırarak.
@@ -19,11 +13,6 @@ Geometri yolu, bir şeklin ana hatlarını bir dizi nokta ve segment aracılığ
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/geometry-shape-remove-segment" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Kurulum Talimatları
 
 1. NuGet Paket Yöneticisi aracılığıyla kurulum:
@@ -52,11 +41,3 @@ Geometri yolu, bir şeklin ana hatlarını bir dizi nokta ve segment aracılığ
 ## Belgeleme Kaynakları
 - [Aspose.Slides .NET Belgeleri için](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides for .NET API Referansı](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Istniejący wykres w slajdach Java
-
 
 ## Wprowadzenie do istniejących wykresów w slajdach Java przy użyciu Aspose.Slides dla Java
 
@@ -192,11 +185,3 @@ Aby zmienić nazwy serii, użyj `fact.getCell(worksheetIndex, columnIndex, rowIn
 ### Czy istnieje sposób na usunięcie serii z wykresu?
 
 Tak, możesz usunąć serię z wykresu, używając `chart.getChartData().getSeries().removeAt(index)` metoda, gdzie `index` jest indeksem serii, którą chcesz usunąć.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

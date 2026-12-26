@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Intégration d'en-têtes HTML et de polices personnalisées en Java avec Aspose.Slides
 
 ## Introduction
@@ -184,11 +179,3 @@ Pour explorer davantage les fonctionnalités d'Aspose.Slides, pensez à vous plo
    - Oui, Aspose fournit des bibliothèques pour .NET, C++, PHP, Python, Android, Node.js, et plus encore.
 4. **Que faire si mes polices ne s’affichent pas correctement après la conversion ?**
    - Assurez-vous que les fichiers de polices sont accessibles et correctement référencés.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java'da PowerPoint Grafiklerinde Ustalaşma: Dinamik Sunum Geliştirmeleri için Aspose.Slides
 
 ## giriiş
@@ -187,11 +182,3 @@ Daha fazla bilgi edinmek ve destek almak için:
 - **Satın Alma ve Lisanslama:** [Aspose.Slides'ı satın al](https://purchase.aspose.com/buy) veya [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - **Ücretsiz Deneme:** [Şimdi Deneyin](https://releases.aspose.com/slides/java/)
 - **Destek:** [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

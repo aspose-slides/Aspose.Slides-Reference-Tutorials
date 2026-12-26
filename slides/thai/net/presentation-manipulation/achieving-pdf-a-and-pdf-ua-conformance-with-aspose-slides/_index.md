@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การบรรลุมาตรฐาน PDF/A และ PDF/UA ด้วย Aspose.Slides
-
 
 ## การแนะนำ
 
@@ -135,11 +128,3 @@ Install-Package Aspose.Slides
 ### จำเป็นต้องปฏิบัติตาม PDF/UA สำหรับเอกสารทั้งหมดหรือไม่
 
 การปฏิบัติตามมาตรฐาน PDF/UA มีความสำคัญอย่างยิ่งสำหรับเอกสารที่ตั้งใจให้ผู้ใช้ที่มีความทุพพลภาพเข้าถึงได้ อย่างไรก็ตาม ความจำเป็นในการปฏิบัติตามมาตรฐาน PDF/UA ขึ้นอยู่กับข้อกำหนดเฉพาะของกลุ่มเป้าหมายของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

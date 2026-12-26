@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides Yakınlaştırma Çerçeveleri ile Dinamik Sunumlar Oluşturun
 
 ## giriiş
@@ -97,11 +91,3 @@ Ziyaret edin [Aspose.Slides forumu](https://forum.aspose.com/c/slides/11) Destek
 Geçici bir lisans alabilirsiniz [Burada](https://purchase.aspose.com/temporary-license/).
 ### S: Aspose.Slides for .NET'in tam sürümünü nereden satın alabilirim?
 Tam sürümü satın alabilirsiniz [Burada](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

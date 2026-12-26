@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides Java 设置幻灯片背景颜色：综合指南
 
 ## 介绍
@@ -156,11 +151,3 @@ A5：是的，使用 `pres.getSlides().get_Item(index)` 并根据需要应用独
 - **支持论坛**： [Aspose 社区支持](https://forum.aspose.com/c/slides/11)
 
 掌握这些技巧后，您就能充分利用 Aspose.Slides Java 实现强大的演示自动化和自定义功能。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

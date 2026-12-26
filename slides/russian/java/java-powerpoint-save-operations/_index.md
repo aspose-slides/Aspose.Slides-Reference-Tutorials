@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Операции сохранения Java PowerPoint
-
 
 ## Введение
 
@@ -40,11 +33,3 @@
 Узнайте, как сохранять презентации PowerPoint в поток с помощью Aspose.Slides для Java. Следуйте нашему пошаговому руководству для бесшовной интеграции.
 ### [Сохранить PowerPoint с паролем](./save-powerpoint-with-password/)
 Узнайте, как добавить защиту паролем в презентации PowerPoint с помощью Aspose.Slides для Java. Защитите свои слайды с легкостью.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

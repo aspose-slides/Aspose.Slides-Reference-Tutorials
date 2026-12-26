@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 在 Aspose.Slides for Python 中使用图案填充形状
 
 欢迎阅读我们的完整指南，了解如何通过使用图案填充形状来增强演示文稿 **Aspose.Slides for Python**！无论您是经验丰富的开发人员，还是演示自动化的新手，本教程都将引导您完成整个流程的每个步骤。探索如何轻松创建视觉上引人入胜的幻灯片。
@@ -151,11 +146,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/shapes_filltype_pattern_out.pptx", slides.expor
 - [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 
 探索这些资源，加深您对 Aspose.Slides for Python 的理解。如果您需要进一步的帮助，欢迎加入社区论坛。享受创建精彩演示文稿的乐趣！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

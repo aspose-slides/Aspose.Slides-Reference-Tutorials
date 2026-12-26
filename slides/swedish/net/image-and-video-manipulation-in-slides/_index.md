@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bild- och videomanipulation i bilder
-
 
 ## Introduktion till bild- och videomanipulation i Aspose.Slides
 
@@ -34,7 +27,6 @@ Under den här handledningen kommer vi att fördjupa oss i komplikationerna med 
 - Animering och övergångar: Dyk ner i animationernas och övergångarnas värld och se hur bilder och videor kan användas för att skapa fängslande visuella sekvenser.
 
 När du har avslutat den här handledningen har du en solid grund i att använda Aspose.Slides för att manipulera bilder och videor i dina presentationer, vilket höjer den visuella attraktionskraften och engagemangsfaktorn för ditt innehåll. Oavsett om du är en utvecklare som strävar efter att förbättra affärspresentationer eller en lärare som söker innovativa sätt att förmedla koncept, är den här handledningen din väg till att frigöra potentialen hos multimedia i bilder.
-
 
 ## Handledningar för bild- och videomanipulation i presentationer
 ### [Skapa miniatyrbild med gränser för form i Aspose.Slides](./creating-thumbnail-bounds-shape/)
@@ -61,11 +53,3 @@ Lär dig hur du förbättrar dina presentationsbilder genom att lägga till inb�
 Lär dig hur du extraherar inbäddade fildata från OLE-objekt i PowerPoint-presentationer med Aspose.Slides för .NET. Följ den här steg-för-steg-guiden med källkod för att smidigt hämta och bearbeta inbäddade data.
 ### [Fylla former med gradient i presentationsbilder med Aspose.Slides](./filling-shapes-gradient/)
 Lär dig hur du förbättrar dina presentationsbilder med fängslande gradienter med Aspose.Slides för .NET. Följ den här steg-för-steg-guiden med komplett källkod för att fylla former med gradienter, från linjära till radiella, och lägga till djup och dimension.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

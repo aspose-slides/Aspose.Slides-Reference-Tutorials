@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So legen Sie Foliengrößen mit Aspose.Slides für Python fest
 
 Möchten Sie die Foliengrößen Ihrer PowerPoint-Präsentationen programmgesteuert mit Python anpassen? Diese umfassende Anleitung führt Sie durch das Festlegen der Foliengrößen in PowerPoint-Dateien mit Aspose.Slides für Python. Mit diesem Tutorial können Sie Ihre Präsentationslayouts genau an Ihre Bedürfnisse anpassen.
@@ -141,11 +136,3 @@ Dieses Tutorial behandelte das Festlegen der Foliengröße in PowerPoint mit Asp
 - [Kostenlose Testversion und temporäre Lizenz](https://releases.aspose.com/slides/python-net/)
 
 Erkunden Sie diese Ressourcen, um Ihre Fähigkeiten zur Präsentationsautomatisierung mit Aspose.Slides für Python weiter zu verbessern!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

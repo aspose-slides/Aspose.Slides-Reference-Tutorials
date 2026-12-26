@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte formátovaný obdélník v PowerPointu
 
 ## Zavedení
@@ -99,11 +93,3 @@ Zkušební verzi Aspose.Slides pro Javu si můžete stáhnout zdarma z [zde](htt
 Ano, likvidace `Presentation` Objekt pomáhá uvolnit zdroje a zabránit únikům paměti.
 ### Kde najdu dokumentaci k Aspose.Slides pro Javu?
 Dokumentace je k dispozici [zde](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

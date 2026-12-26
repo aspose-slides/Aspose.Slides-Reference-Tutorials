@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ustaw tło slajdu programu PowerPoint na niebieskie za pomocą Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -163,11 +158,3 @@ Zachęcamy Państwa do wypróbowania tych rozwiązań w swoich projektach!
 - [Bezpłatny dostęp próbny](https://releases.aspose.com/slides/python-net/)
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

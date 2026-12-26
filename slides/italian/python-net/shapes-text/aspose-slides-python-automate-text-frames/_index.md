@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizzare le cornici di testo delle diapositive in Python: padroneggiare Aspose.Slides per l'adattamento automatico e la personalizzazione
 
 ## Introduzione
@@ -172,11 +167,3 @@ Abbiamo esplorato come Aspose.Slides per Python possa automatizzare la regolazio
 - [Acquista una licenza](https://purchase.aspose.com/buy)
 - [Ottieni una prova gratuita](https://releases.aspose.com/slides/python-net/)
 - [Acquisire una licenza temporanea](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

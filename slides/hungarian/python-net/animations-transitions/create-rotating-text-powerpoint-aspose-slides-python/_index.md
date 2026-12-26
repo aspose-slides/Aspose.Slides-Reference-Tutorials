@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Forgó szöveg létrehozása PowerPointban az Aspose.Slides for Python használatával
 
 ## Bevezetés
@@ -163,11 +158,3 @@ A: A nagy alakzatok befolyásolhatják a teljesítményt, ezért szükség szeri
 - **Támogatási fórumok:** [Aspose Fórum](https://forum.aspose.com/c/slides/11)
 
 Használd ki ezeket az anyagokat, hogy elmélyítsd az Aspose.Slides Pythonhoz való megértését és elsajátítását. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

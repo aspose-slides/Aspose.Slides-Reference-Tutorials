@@ -12,11 +12,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Chart Manipulation in PowerPoint Using Aspose.Slides for .NET
 
 ## Introduction
@@ -169,11 +164,3 @@ Explore other features like slide transitions or animations to further enhance y
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
 
 Embark on your journey to master chart manipulation in PowerPoint with Aspose.Slides .NET today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Java 为 Aspose.Slides 演示文稿设置写保护
 
 欢迎阅读这份全面的指南，了解如何使用 Java 中强大的 Aspose.Slides 库保护您的演示文稿！今天，我们将深入探讨如何设置目录、实例化演示文稿对象、应用写保护密码以及如何安全地保存演示文稿。无论您是经验丰富的开发人员还是刚刚入门，本教程都将帮助您掌握保护演示文稿中敏感信息的基本技能。
@@ -170,11 +165,3 @@ A5：请确保目录存在且您有写入权限。另外，请检查保存操作
 - **购买许可证**： [购买 Aspose.Slides](https://purchase.aspose.com/buy)
 - **免费试用**： [Aspose.Slides 免费试用](https://releases.aspose.com/slides/java/)
 - **临时执照**： [获得临时许可证](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

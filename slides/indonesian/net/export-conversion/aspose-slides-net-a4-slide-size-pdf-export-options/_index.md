@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Ukuran Slide & Opsi Ekspor PDF di Aspose.Slides .NET
 
 ## Perkenalan
@@ -163,11 +158,3 @@ Anda kini telah menguasai pengaturan ukuran slide presentasi dan konfigurasi ops
 - **Uji Coba Gratis:** [Memulai](https://releases.aspose.com/slides/net/)
 - **Lisensi Sementara:** [Minta di sini](https://purchase.aspose.com/temporary-license/)
 - **Forum Dukungan:** [Komunitas Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

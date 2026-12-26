@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освоение целей анимации с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -70,11 +64,3 @@ foreach (ISlide slide in pres.Slides)
 Да, Aspose.Slides предоставляет возможность настраивать продолжительность и время каждой анимации.
 ### Где я могу найти больше примеров и документации по Aspose.Slides?
 Исследуйте [Документация Aspose.Slides для .NET](https://reference.aspose.com/slides/net/) для получения подробной информации и примеров.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

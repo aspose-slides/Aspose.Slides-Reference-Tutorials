@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χειρισμός πλαισίου κειμένου Java PowerPoint
 
 ## Εισαγωγή
@@ -60,11 +54,3 @@
 Μάθετε πώς να εφαρμόζετε μορφές συμπλήρωσης κουκκίδων σε Java PowerPoint χρησιμοποιώντας το Aspose.Slides για Java. Κατακτήστε τα στυλ συμπλήρωσης κουκκίδων και βελτιώστε τις παρουσιάσεις σας.
 ### [Εφέ παραγράφου πλαισίου κειμένου σε Java PowerPoint](./effect-text-box-paragraph-java-powerpoint/)
 Μάθετε πώς να βελτιώνετε παρουσιάσεις PowerPoint σε Java με δυναμικά εφέ κειμένου χρησιμοποιώντας το Aspose.Slides για απρόσκοπτη ενσωμάτωση και προσαρμογή.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

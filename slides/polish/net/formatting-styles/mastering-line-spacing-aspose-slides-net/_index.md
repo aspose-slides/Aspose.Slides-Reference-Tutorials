@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie odstępu między wierszami w slajdach programu PowerPoint za pomocą Aspose.Slides dla platformy .NET
 ## Wstęp
 Popraw czytelność swoich prezentacji PowerPoint, opanowując regulacje odstępu między wierszami. Niezależnie od tego, czy tworzysz profesjonalny pokaz slajdów, czy prezentację edukacyjną, właściwe formatowanie tekstu jest kluczem do poprawy przejrzystości i zaangażowania odbiorców. Ten samouczek przeprowadzi Cię przez korzystanie z Aspose.Slides dla .NET w celu płynnego dostosowywania odstępu między wierszami.
@@ -137,11 +132,3 @@ Odwiedź oficjalną stronę [Dokumentacja Aspose](https://reference.aspose.com/s
 ## Zasoby
 - **Dokumentacja**:Przeglądaj szczegółową dokumentację API na stronie [Aspose.Slides .NET Dokumentacja](https://reference.aspose.com/slides/net/).
 - **Pobierać**:Uzyskaj dostęp do najnowszej wersji Aspose.Slides dla .NET z NuGet lub [Wydania Aspose](https://releases.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

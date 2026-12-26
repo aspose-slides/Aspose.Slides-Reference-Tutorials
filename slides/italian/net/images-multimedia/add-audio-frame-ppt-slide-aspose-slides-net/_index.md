@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come aggiungere un fotogramma audio a una diapositiva di PowerPoint utilizzando Aspose.Slides per .NET
 
 ## Introduzione
@@ -172,11 +167,3 @@ Per ulteriori approfondimenti e supporto:
 - **Prova la versione di prova gratuita:** [Inizia qui](https://releases.aspose.com/slides/net/)
 - **Richiesta di licenza temporanea:** [Richiedi una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto:** [Supporto alla comunità Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

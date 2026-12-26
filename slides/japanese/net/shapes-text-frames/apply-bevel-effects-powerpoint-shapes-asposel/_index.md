@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET で PowerPoint プレゼンテーションを強化: 図形にベベル効果を適用する
 
 ## 導入
@@ -185,12 +180,3 @@ Aspose.Slides for .NET を使用する場合は、次のパフォーマンスの
 - **無料トライアル:** まずは無料トライアルから [Aspose トライアル](https://releases。aspose.com/slides/net/).
 - **一時ライセンス:** 臨時免許証を取得する [一時ライセンスページ](https://purchase。aspose.com/temporary-license/).
 - **サポートフォーラム:** 訪問 [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11) 援助をお願いします。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

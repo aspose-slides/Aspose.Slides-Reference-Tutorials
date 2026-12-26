@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET で PowerPoint を自動化する
 
 .NETの強力なAspose.Slidesライブラリを使って、PowerPointのスライドを効率的に管理する方法をマスターしましょう。このチュートリアルでは、既存のプレゼンテーションを開いてスライド数を取得したり、新しいプレゼンテーションを最初から作成したりするなどのタスクを自動化する方法を説明します。
@@ -168,11 +163,3 @@ PowerPointファイルを開き、スライドの総数を取得します。こ�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET を使用して PowerPoint の自動化をマスターし、今すぐ生産性を向上させましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

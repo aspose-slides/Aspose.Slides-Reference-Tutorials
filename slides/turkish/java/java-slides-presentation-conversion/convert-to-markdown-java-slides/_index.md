@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Markdown'a Dönüştürme
-
 
 ## Giriş Java Slaytlarında Markdown'a Dönüştürme
 
@@ -144,11 +137,3 @@ Evet, Aspose.Slides for Java hem küçük ölçekli hem de büyük ölçekli dö
 ### Daha fazla doküman ve kaynağı nerede bulabilirim?
 
 Java için Aspose.Slides belgelerine şu adresten başvurabilirsiniz: [Java API Referansları için Aspose.Slides](https://reference.aspose.com/slides/java/) Ayrıntılı bilgi ve ek örnekler için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Konversi PowerPoint ke PDF dengan Aspose.Slides untuk Python
 
 Di era digital, mengonversi presentasi Microsoft PowerPoint ke dalam format yang dapat diakses secara universal seperti Portable Document Format (PDF) sangat penting untuk berbagi informasi secara efisien. Tutorial ini akan memandu Anda menggunakan Aspose.Slides untuk Python guna mengonversi file .pptx ke dalam PDF yang sesuai—khususnya, memastikan kepatuhan terhadap standar seperti PDF/A-1a, PDF/A-1b, dan PDF/UA. Standar-standar ini penting untuk tujuan pengarsipan dan aksesibilitas.
@@ -191,11 +186,3 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara mengonversi presentas
 - Uji Coba Gratis: [Uji Coba Gratis Aspose Slides](https://releases.aspose.com/slides/python-net/)
 - Lisensi Sementara: [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - Mendukung: [Forum Aspose untuk Slide](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

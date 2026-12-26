@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OLE-objectgegevens wijzigen in een presentatie met Aspose.Slides
 
 ## Invoering
@@ -96,11 +90,3 @@ U kunt de bibliotheek downloaden vanaf de releasepagina [hier](https://releases.
 Ja, u kunt deelnemen aan de gratis proefperiode [hier](https://releases.aspose.com/).
 ### Waar kan ik ondersteuning krijgen voor Aspose.Slides voor .NET?
 Voor ondersteuning en discussies kunt u terecht op de [Aspose.Slides forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

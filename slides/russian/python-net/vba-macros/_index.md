@@ -5,11 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по управлению макросами PowerPoint VBA для Aspose.Slides Python
 
 Освойте обработку макросов VBA с помощью наших подробных учебных пособий Aspose.Slides для разработчиков Python. Эти исчерпывающие руководства показывают, как извлекать, сохранять, изменять и управлять проектами и макросами VBA в презентациях PowerPoint программным способом. Каждое учебное пособие включает рабочие примеры кода Python для распространенных сценариев управления макросами, помогая вам создавать приложения, которые могут эффективно обрабатывать презентации, содержащие код автоматизации, при этом поддерживая соответствующие элементы управления безопасностью.
@@ -35,11 +30,3 @@
 - [Загрузить Aspose.Slides для Python-net](https://releases.aspose.com/slides/python-net/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konversi PowerPoint ke HTML Menggunakan Aspose.Slides untuk Python: Dengan atau Tanpa Gambar Tertanam
 
 ## Perkenalan
@@ -190,11 +185,3 @@ A1: Ya, Aspose.Slides untuk Python mendukung konversi file PPTX ke HTML dengan b
 
 **Q2: Bagaimana cara menangani presentasi besar secara efisien saat mengonversi?**
 A2: Optimalkan gambar sebelum konversi dan gunakan pemrosesan batch jika memungkinkan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

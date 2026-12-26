@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPointでカスタム箇条書き番号を設定する
 
 ## 導入
@@ -90,11 +84,3 @@ Aspose.Slides は、97 ～ 2003 から最新バージョンまでの PowerPoint 
 はい、無料トライアルは以下からダウンロードできます。 [ここ](https://releases。aspose.com/).
 ### Aspose.Slides はどこで購入できますか?
 Aspose.Slidesは以下から購入できます。 [ここ](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

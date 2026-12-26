@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して PowerPoint プレゼンテーションにビデオを埋め込む方法
 
 ## 導入
@@ -184,11 +179,3 @@ A5: 訪問 [Aspose ドキュメント](https://reference.aspose.com/slides/net/)
 - **サポート**ディスカッションに参加したり、質問したり [Asposeフォーラム](https://forum。aspose.com/c/slides/11).
 
 今すぐ、PowerPoint プレゼンテーションを自動化し、強化する旅に出ましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

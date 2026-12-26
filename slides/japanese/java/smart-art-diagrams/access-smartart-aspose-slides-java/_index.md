@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用してプレゼンテーション内の SmartArt 図形にアクセスし操作する方法
 ## 導入
 Javaを使ってPowerPointプレゼンテーション内のSmartArt図形をプログラム的に操作・アクセスしたいとお考えですか？適切なツールを使えば、これらのグラフィック要素を簡単に識別・操作でき、スライドの機能性と美しさの両方を向上させることができます。このガイドでは、Aspose.Slides for Javaを活用してこのタスクを効率的に実現する方法を説明します。
@@ -140,11 +135,3 @@ SmartArt 図形にアクセスして操作することは、さまざまなシ�
 - **無料トライアル:** https://releases.aspose.com/slides/java/
 - **一時ライセンス:** https://purchase.aspose.com/temporary-license/
 - **サポート：** https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

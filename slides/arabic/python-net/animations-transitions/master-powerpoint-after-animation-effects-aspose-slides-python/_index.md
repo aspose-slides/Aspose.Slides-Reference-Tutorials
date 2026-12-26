@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان تأثيرات After-Animation في PowerPoint باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -191,11 +186,3 @@ A1: التثبيت عبر pip باستخدام `pip install aspose.slides`.
 
 **س2: هل يمكنني تغيير تأثيرات الرسوم المتحركة على كافة الشرائح مرة واحدة؟**
 ج2: نعم، يمكنك تطبيق التغييرات على شرائح متعددة من خلال التكرار عبر كل شريحة في العرض التقديمي.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Folie innerhalb derselben Präsentation klonen
-
 
 ## Einführung in Aspose.Slides für .NET
 
@@ -113,11 +106,3 @@ Ja, Sie können Folien zwischen verschiedenen Präsentationen mit ähnlichen Tec
 ### Wo finde ich weitere Informationen zu Aspose.Slides für .NET?
 
 Ausführlichere Dokumentation und Beispiele finden Sie auf der [Aspose.Slides für .NET-Dokumentation](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

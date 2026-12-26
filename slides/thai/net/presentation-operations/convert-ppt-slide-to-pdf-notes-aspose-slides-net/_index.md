@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # แปลงสไลด์ PPT เป็น PDF ด้วย Notes โดยใช้ Aspose.Slides สำหรับ .NET
 
 ## จัดการการนำเสนออย่างมืออาชีพ: แปลงสไลด์อย่างราบรื่นด้วย Aspose.Slides
@@ -175,11 +170,3 @@ using (Presentation presentation = new Presentation(dataDir + "/Sample.pptx"))
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
 
 เมื่อทำตามคำแนะนำนี้ คุณจะสามารถจัดการการนำเสนอได้อย่างง่ายดายโดยใช้ Aspose.Slides สำหรับ .NET เจาะลึกความสามารถของไลบรารีและเปลี่ยนแปลงวิธีการจัดการและแบ่งปันเนื้อหาการนำเสนอของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo agregar y escalar un marco de imagen en PowerPoint con Aspose.Slides para Python
 
 ## Introducción
@@ -166,11 +161,3 @@ A estas alturas, ya deberías tener una sólida comprensión de cómo agregar ma
 - **Prueba gratuita**:Empiece con una prueba gratuita en este [enlace](https://releases.aspose.com/slides/python-net/).
 - **Licencia temporal**:Obtener una licencia temporal [aquí](https://purchase.aspose.com/temporary-license/).
 - **Foro de soporte**:Para consultas y soporte, consulte la [Foros de Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

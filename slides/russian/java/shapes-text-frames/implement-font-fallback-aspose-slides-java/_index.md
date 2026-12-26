@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Реализация резервного шрифта в Aspose.Slides Java
 ## Введение
 Обеспечение отображения в презентации правильных шрифтов, особенно при работе с несколькими языками и сценариями, может быть сложной задачей. Aspose.Slides для Java предоставляет надежные решения для бесперебойного управления правилами резервного копирования шрифтов, помогая вам поддерживать визуальную целостность в различных системах и на разных устройствах.
@@ -117,11 +112,3 @@ A5: Для коммерческих приложений приобретите 
 - **Скачать**: Получите последнюю версию с сайта [Релизы Aspose.Slides](https://releases.aspose.com/slides/java/).
 - **Покупка и пробная версия**: Узнайте больше о вариантах лицензирования на [Страница покупки Aspose](https://purchase.aspose.com/buy) и начните с бесплатной пробной версии.
 - **Поддерживать**: По вопросам посетите [Форум Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

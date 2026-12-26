@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Lijnopmaak in PowerPoint onder de knie krijgen met Aspose.Slides voor Python: een complete gids
 
 ## Invoering
@@ -209,11 +204,3 @@ Neem deze inzichten mee naar uw volgende presentatieproject en verhoog de visuel
 - **Koop een licentie**: Voor alle functies kunt u overwegen een licentie aan te schaffen via [Aspose Aankoop](https://purchase.aspose.com/buy).
 - **Gratis proefperiode**: Evalueer met een tijdelijke licentie beschikbaar op [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/).
 - **Steun**: Krijg toegang tot hulp en ondersteuning van de community via de [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

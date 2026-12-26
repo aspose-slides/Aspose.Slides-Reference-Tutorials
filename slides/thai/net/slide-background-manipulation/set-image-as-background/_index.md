@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การตั้งค่ารูปภาพเป็นพื้นหลังสไลด์โดยใช้ Aspose.Slides
-
 
 ในโลกแห่งการออกแบบและการทำงานอัตโนมัติของงานนำเสนอ Aspose.Slides สำหรับ .NET เป็นเครื่องมือที่มีประสิทธิภาพและหลากหลายที่ช่วยให้ผู้พัฒนาสามารถจัดการงานนำเสนอ PowerPoint ได้อย่างง่ายดาย ไม่ว่าคุณจะกำลังสร้างรายงานที่กำหนดเอง สร้างงานนำเสนอที่สวยงาม หรือสร้างสไลด์อัตโนมัติ Aspose.Slides สำหรับ .NET ก็เป็นทรัพยากรที่มีค่า ในคู่มือทีละขั้นตอนนี้ เราจะแสดงวิธีตั้งค่ารูปภาพเป็นพื้นหลังของสไลด์โดยใช้ไลบรารีอันยอดเยี่ยมนี้
 
@@ -123,11 +116,3 @@ Aspose.Slides สำหรับ .NET ได้รับการออกแบ
 ### 5. Aspose.Slides สำหรับ .NET มีเวอร์ชันทดลองใช้งานหรือไม่
 
 ใช่ คุณสามารถทดลองใช้ Aspose.Slides สำหรับ .NET ได้ฟรีจากเว็บไซต์ที่ [ลิงค์นี้](https://releases-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

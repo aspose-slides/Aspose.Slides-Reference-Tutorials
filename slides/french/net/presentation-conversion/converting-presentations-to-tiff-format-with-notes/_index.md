@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversion de présentations au format TIFF avec des notes
-
 
 Dans le monde des présentations numériques, la possibilité de les convertir en différents formats peut s'avérer extrêmement utile. L'un de ces formats est le TIFF (Tagged Image File Format). Les fichiers TIFF sont réputés pour la haute qualité de leurs images et leur compatibilité avec diverses applications. Dans ce tutoriel étape par étape, nous vous montrerons comment convertir des présentations au format TIFF, avec leurs annotations, grâce à l'API Aspose.Slides pour .NET.
 
@@ -86,11 +79,3 @@ Pour obtenir de l'aide et discuter avec la communauté, visitez le forum Aspose.
  Oui, Aspose.Slides pour .NET prend en charge différents formats de sortie, notamment les PDF, les images, etc. Consultez la documentation pour plus de détails.
 
 Maintenant que vous avez les connaissances nécessaires pour convertir des présentations au format TIFF avec des notes à l'aide d'Aspose.Slides pour .NET, allez-y et explorez les possibilités de cette puissante API dans vos projets.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

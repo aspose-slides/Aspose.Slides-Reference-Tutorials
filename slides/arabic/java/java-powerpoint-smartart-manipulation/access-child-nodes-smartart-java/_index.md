@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الوصول إلى العقد الفرعية في SmartArt باستخدام Java
 
 ## مقدمة
@@ -89,11 +83,3 @@ if (pres != null) pres.dispose();
 الوثائق متاحة [هنا](https://reference.aspose.com/slides/java/).
 ### ما هو أفضل IDE لتطوير البرامج باستخدام Aspose.Slides لـ Java؟
 IntelliJ IDEA وEclipse عبارة عن بيئات تطوير متكاملة شائعة تعمل بشكل جيد مع Aspose.Slides لـ Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

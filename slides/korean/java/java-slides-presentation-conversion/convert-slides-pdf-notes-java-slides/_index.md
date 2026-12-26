@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides에서 노트를 사용하여 슬라이드를 PDF로 변환
-
 
 ## Java에서 슬라이드를 노트와 함께 PDF로 변환하는 방법 소개
 
@@ -132,11 +125,3 @@ Java용 Aspose.Slides를 설치하려면 다음 단계를 따르세요.
 ### Java용 Aspose.Slides에 대한 추가 문서는 어디에서 찾을 수 있나요?
 
 다음 사이트에서 Aspose.Slides for Java에 대한 자세한 문서를 찾을 수 있습니다. [Java용 Aspose.Slides API 참조](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

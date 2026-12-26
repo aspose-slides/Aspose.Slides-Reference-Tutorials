@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Python 中的 Aspose.Slides 将 HTML 导入 PowerPoint 幻灯片
 在当今快节奏的世界里，有效地呈现数据至关重要。您是否曾面临将网页内容转换为精美演示文稿的挑战？本教程将指导您使用 Aspose.Slides for Python 将 HTML 文本导入 PowerPoint 幻灯片，节省时间和精力，同时保持格式的完整性。
 ## 您将学到什么：
@@ -124,11 +119,3 @@ presentation = slides.Presentation()
 - **临时执照**： [获得临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持**： [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 有了本指南，您就可以使用 HTML 内容提升演示文稿的质量。祝您演示愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

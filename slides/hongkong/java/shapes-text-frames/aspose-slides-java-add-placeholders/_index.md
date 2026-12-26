@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 為 Java 投影片新增佔位符：開發人員綜合指南
 
 ## 介紹
@@ -187,11 +182,3 @@ A5：透過處理未使用的物件並有效管理記憶體進行最佳化。定
 ## 資源
 - **文件**： [Aspose.Slides Java 文檔](https://reference.aspose.com/slides/java/)
 - **下載**： [取得 Aspose.Slides for Java](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

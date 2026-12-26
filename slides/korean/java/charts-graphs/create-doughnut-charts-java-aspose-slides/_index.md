@@ -47,11 +47,6 @@ url: /ko/java/charts-graphs/create-doughnut-charts-java-aspose-slides/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java와 Aspose.Slides에서 도넛 차트 추가 방법
 
 ## 소개
@@ -341,11 +336,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/chart_presentation.pptx", SaveFormat.Pptx);
 - [Aspose.Slides for Java를 사용하여 PowerPoint에 차트 추가: 단계별 가이드](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Aspose.Slides와 Java로 파이 차트 색상 사용자 지정 – 완전 가이드](/slides/java/charts-graphs/aspose-slides-java-pie-charts-tutorial/)
 - [Aspose.Slides for Java로 PowerPoint 차트 카테고리 애니메이션 | 단계별 가이드](/slides/java/charts-graphs/animate-ppt-chart-categories-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

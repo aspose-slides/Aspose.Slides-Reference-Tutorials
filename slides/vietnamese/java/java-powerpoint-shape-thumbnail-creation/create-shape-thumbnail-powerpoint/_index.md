@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hình thu nhỏ trong PowerPoint
 
 ## Giới thiệu
@@ -68,11 +62,3 @@ Có, Aspose.Slides cung cấp giấy phép thương mại cho các doanh nghiệ
 Chắc chắn rồi! Bạn có thể tải xuống phiên bản dùng thử miễn phí của Aspose.Slides từ [đây](https://releases.aspose.com/) để đánh giá các tính năng và khả năng của nó.
 ### Tôi có thể tìm hỗ trợ cho Aspose.Slides ở đâu?
 Nếu bạn có bất kỳ câu hỏi nào hoặc cần hỗ trợ với Aspose.Slides, bạn có thể truy cập [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11) để được hỗ trợ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

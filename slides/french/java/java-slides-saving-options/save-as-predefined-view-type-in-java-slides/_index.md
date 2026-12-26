@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer comme type de vue prédéfini dans les diapositives Java
-
 
 ## Introduction à l'enregistrement en tant que type de vue prédéfini dans les diapositives Java
 
@@ -117,11 +110,3 @@ Oui, Aspose.Slides pour Java est parfaitement adapté aux tâches de traitement 
 ### Où puis-je trouver plus d'informations et de documentation sur Aspose.Slides pour Java ?
 
 Pour une documentation complète et des références relatives à Aspose.Slides pour Java, veuillez visiter le site Web de documentation : [Documentation Aspose.Slides pour Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

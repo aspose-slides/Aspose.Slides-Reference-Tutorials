@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan adhatunk hozzá légyanimációkat PowerPointban az Aspose.Slides for Python használatával
 
 ## Bevezetés
@@ -186,11 +181,3 @@ Készen állsz az animáció elkezdésére? Próbáld ki ezeket a technikákat a
    - Optimalizáljon kisebb szakaszok egyenkénti feldolgozásával, vagy szükség szerint módosítsa a diák tartalmát.
 5. **Hogyan automatizálhatom az ismétlődő feladatokat az Aspose.Slides segítségével?**
    - Használjon Python szkripteket a gyakori feladatok automatizálásához és a munkafolyamatok egyszerűsítéséhez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

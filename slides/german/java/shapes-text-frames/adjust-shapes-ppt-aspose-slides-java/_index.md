@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Anpassen von Formen in PowerPoint mit Aspose.Slides für Java
 ## Meistern Sie Ihre Fähigkeiten zur PowerPoint-Anpassung!
 In der heutigen digitalen Welt ist die Erstellung wirkungsvoller PowerPoint-Präsentationen für Fachleute und Wissenschaftler gleichermaßen entscheidend. Das Anpassen von Formen wie Rechtecken und Pfeilen kann die visuelle Attraktivität Ihrer Folien deutlich steigern. Das manuelle Anpassen dieser Elemente kann jedoch mühsam sein. Diese Anleitung zeigt Ihnen, wie Sie Rechteck- und Pfeilformen in PowerPoint-Präsentationen mit Aspose.Slides für Java mühelos anpassen und so den Anpassungsprozess für professionelle Ergebnisse optimieren.
@@ -160,11 +155,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie Rechteck- und Pfeilformen in Power
 ### Nächste Schritte
 - Experimentieren Sie mit anderen Formtypen und Anpassungen.
 - Integrieren Sie Aspose.Slides-Funktionen in größere Projekte oder Systeme.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

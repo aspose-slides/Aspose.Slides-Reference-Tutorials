@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Presentatie converteren naar PDF met verborgen dia's
-
 
 ## Inleiding tot Aspose.Slides voor .NET
 
@@ -103,11 +96,3 @@ U kunt de Aspose.Slides voor .NET-bibliotheek downloaden van [hier](https://rele
 ### Is er documentatie voor Aspose.Slides voor .NET?
 
 Ja, u kunt de documentatie en gebruiksvoorbeelden voor Aspose.Slides voor .NET vinden op [hier](https://reference.aspose.com/slides/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

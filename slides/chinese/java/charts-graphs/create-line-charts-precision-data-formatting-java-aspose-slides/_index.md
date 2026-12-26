@@ -59,11 +59,6 @@ url: /zh/java/charts-graphs/create-line-charts-precision-data-formatting-java-as
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 Java 中为精确折线图格式化图表数据标签
 
 ## 介绍
@@ -241,11 +236,3 @@ Aspose.Slides for Java 的图表功能远超基础演示：
 - [使用 Aspose.Slides for Java 创建带默认标记的折线图](/slides/java/charts-graphs/create-line-charts-aspose-slides-java/)
 - [使用 Aspose.Slides 在 Java 中创建和格式化图表：综合指南](/slides/java/charts-graphs/create-format-charts-aspose-slides-java/)
 - [如何使用 Aspose.Slides for Java 在演示文稿中添加和配置图表](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

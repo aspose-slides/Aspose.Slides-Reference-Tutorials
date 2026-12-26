@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides का उपयोग करके जावा प्रस्तुतियों में डिफ़ॉल्ट टेक्स्ट भाषा को कैसे लागू करें
 
 ## परिचय
@@ -186,12 +181,3 @@ public class Main {
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
 
 किसी भी प्रश्न के लिए बेझिझक हमसे संपर्क करें या नीचे टिप्पणी में Aspose.Slides का उपयोग करके अपने अनुभव साझा करें। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

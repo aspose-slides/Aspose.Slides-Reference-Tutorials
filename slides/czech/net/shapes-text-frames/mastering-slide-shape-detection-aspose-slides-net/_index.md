@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí detekce tvarů snímků: Hledání tvarů pomocí alternativního textu s využitím Aspose.Slides pro .NET
 
 ## Zavedení
@@ -164,11 +159,3 @@ A: Zvažte použití API nebo middlewaru, které mohou interagovat s Aspose.Slid
 - [Bezplatná zkušební verze a dočasná licence](https://releases.aspose.com/slides/net/)
 
 Zvládnutím těchto dovedností můžete výrazně vylepšit své schopnosti správy dokumentů pomocí Aspose.Slides pro .NET. Přeji vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

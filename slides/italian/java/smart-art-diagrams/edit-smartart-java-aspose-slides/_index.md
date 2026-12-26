@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Modifica SmartArt in Java utilizzando Aspose.Slides: una guida completa
 
 ## Introduzione
@@ -215,11 +210,3 @@ Ora hai imparato come caricare, scorrere, modificare e salvare presentazioni con
 - **Scaricamento:** [Ottieni Aspose.Slides per Java](https://releases.aspose.com/slides/java/)
 - **Acquistare:** [Acquista Aspose.Slides](https://purchase.aspose.com/buy)
 - **Acquisizione della licenza:** [Opzioni di licenza Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So fügen Sie mit Aspose.Slides Java Pfeillinien in PowerPoint hinzu
 
 ## Einführung
@@ -178,11 +173,3 @@ Aspose.Slides Java bietet zahlreiche Möglichkeiten, automatisierte Präsentatio
 1. **Projektmanagement:** Generieren Sie automatisch Zeitleisten und Aufgabenabhängigkeiten mit Richtungspfeilen, um den Fortschritt zu visualisieren.
 2. **Lehrmittel:** Erstellen Sie interaktive Diagramme, die mit klaren, durch Pfeile angezeigten Pfaden dabei helfen, komplexe Konzepte zu erklären.
 3. **Geschäftsberichte:** Verbessern Sie Flussdiagramme und Prozesskarten in Berichten mit anpassbaren Pfeillinien zur besseren Übersichtlichkeit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Incorpore fontes em apresentações do PowerPoint com Aspose.Slides para Python
 
 ## Introdução
@@ -146,11 +141,3 @@ R5: O recurso de incorporação de fontes é específico do Aspose.Slides; no en
 - **Fórum de Suporte**: [Suporte à Comunidade Aspose](https://forum.aspose.com/c/slides/11)
 
 Aproveitando esses recursos, você pode aprimorar suas habilidades e utilizar o Aspose.Slides para Python em todo o seu potencial. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

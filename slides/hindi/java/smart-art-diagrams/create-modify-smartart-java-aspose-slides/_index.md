@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides के साथ जावा में स्मार्टआर्ट निर्माण और संशोधन में महारत हासिल करें
 
 ## परिचय
@@ -168,11 +163,3 @@ Aspose.Slides के साथ काम करते समय प्रदर�
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for Java का उपयोग करके अपनी प्रस्तुतियों को आकर्षक स्मार्टआर्ट ग्राफिक्स के साथ जीवंत बनाने के लिए आज ही इन चरणों का कार्यान्वयन शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

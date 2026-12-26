@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργία παρουσιάσεων PowerPoint μέσω προγραμματισμού με το Aspose.Slides για Java
 
 ## Εισαγωγή
@@ -182,11 +177,3 @@ presentation.save(dataDir + "AutoshapesExample_out.pptx", SaveFormat.Pptx); // �
 - **Δωρεάν δοκιμή:** Πειραματιστείτε με χαρακτηριστικά χρησιμοποιώντας ένα [δωρεάν δοκιμή](https://releases.aspose.com/slides/java/).
 - **Προσωρινή Άδεια:** Υποβολή αίτησης για προσωρινή άδεια στο [Σελίδα Προσωρινής Άδειας Χρήσης Aspose](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη:** Συμμετέχετε στη συζήτηση ή ζητήστε βοήθεια στο [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

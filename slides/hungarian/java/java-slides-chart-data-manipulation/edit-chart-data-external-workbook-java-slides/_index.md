@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagramadatok szerkesztése külső munkafüzetben Java Slides-ben
-
 
 ## Bevezetés a külső munkafüzetben lévő diagramadatok szerkesztésébe Java Slides-ben
 
@@ -111,11 +104,3 @@ A kódot úgy alakíthatod, hogy különböző külső munkafüzet-formátumokat
 ### Hogyan automatizálhatom ezt a folyamatot több prezentációhoz?
 
 Létrehozhat egy ciklust több prezentáció feldolgozásához, mindegyik betöltéséhez, a kívánt módosítások elvégzéséhez, majd a módosított prezentációk egyenkénti mentéséhez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

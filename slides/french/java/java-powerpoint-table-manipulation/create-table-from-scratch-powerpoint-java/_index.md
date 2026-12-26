@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un tableau à partir de zéro dans PowerPoint avec Java
 
 ## Introduction
@@ -94,11 +88,3 @@ Vous pouvez demander une licence temporaire auprès du [site](https://purchase.a
 Aspose.Slides est compatible avec Java SE 6 et supérieur.
 ### Où puis-je trouver la documentation Aspose.Slides ?
 La documentation est disponible [ici](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

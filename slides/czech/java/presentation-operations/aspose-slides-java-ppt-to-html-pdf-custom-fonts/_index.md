@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Převod PPT do HTML/PDF s vlastními fonty pomocí Aspose.Slides pro Javu
 
 Vítejte v tomto komplexním průvodci, jak využít Aspose.Slides pro Javu k převodu prezentací v PowerPointu do formátů HTML a PDF s nastavením výchozího běžného písma. Ať už usilujete o konzistentní typografii napříč platformami, nebo chcete zefektivnit pracovní postup správy dokumentů, tento tutoriál vám pomůže bez námahy využít sílu Aspose.Slides.
@@ -146,11 +141,3 @@ Zkuste implementovat tyto konverze ve svých projektech nebo prozkoumejte pokro�
 - **Stáhnout:** Získejte knihovnu z [Vydání Aspose.Slides](https://releases.aspose.com/slides/java/).
 - **Zakoupení a zkušební licence:** Návštěva [Nákupní stránka Aspose](https://purchase.aspose.com/buy) pro více informací.
 - **Podpora:** Oslovte prostřednictvím [Fórum podpory](https://forum.aspose.com/c/slides/11) pokud potřebujete pomoc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

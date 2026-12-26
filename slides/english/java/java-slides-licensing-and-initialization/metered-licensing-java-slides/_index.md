@@ -7,14 +7,7 @@ weight: 10
 url: /java/licensing-and-initialization/metered-licensing-java-slides/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Metered Licensing in Java Slides
-
 
 ## Introduction to Metered Licensing in Aspose.Slides for Java
 
@@ -115,12 +108,3 @@ If you exceed your metered limit, you may need to upgrade your licensing or cont
 ### Do I need an internet connection for metered licensing?
 
 Yes, an internet connection is required to set and validate metered licensing.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

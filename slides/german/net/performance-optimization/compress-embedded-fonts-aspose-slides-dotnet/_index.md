@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-Präsentationen optimieren: Eingebettete Schriftarten mit Aspose.Slides für .NET komprimieren
 ## Leitfaden zur Leistungsoptimierung
 **URL**: Optimieren Sie PowerPoint-Aspose-Folien-Net
@@ -145,11 +140,3 @@ Bereit für weitere Optimierungen? Experimentieren Sie mit verschiedenen Präsen
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Testen Sie Aspose.Slides für .NET, um Ihre Präsentations-Workflows zu optimieren. Teilen Sie Ihre Erfolgsgeschichten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

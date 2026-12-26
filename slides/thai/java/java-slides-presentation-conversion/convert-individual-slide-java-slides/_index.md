@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงสไลด์แต่ละสไลด์ใน Java Slides
-
 
 ## บทนำการแปลงสไลด์แต่ละสไลด์ใน Java Slides
 
@@ -178,11 +171,3 @@ public static class CustomFormattingController implements IHtmlFormattingControl
 ### ฉันจะจัดการการจัดรูปแบบเพิ่มเติมสำหรับรูปร่างและข้อความภายในสไลด์ได้อย่างไร
 
 คุณสามารถขยายเวลาได้ `CustomFormattingController` คลาสสำหรับจัดการการจัดรูปแบบเฉพาะรูปร่างโดยการใช้งาน `writeShapeStart` และ `writeShapeEnd` วิธีการและการใช้ตรรกะการจัดรูปแบบแบบกำหนดเองภายในนั้น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

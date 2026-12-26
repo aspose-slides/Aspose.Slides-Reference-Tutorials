@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides를 사용하여 프레젠테이션 속성 탐색
-
 
 끊임없이 진화하는 디지털 커뮤니케이션 세계에서 매력적인 프레젠테이션은 필수입니다. 숙련된 전문가든 Java 슬라이드 프레젠테이션을 이제 막 시작하는 초보자든, 프레젠테이션 속성 기술을 마스터하는 것은 매우 중요합니다. 다행히 Aspose.Slides for Java는 프레젠테이션을 더욱 빛나게 만들어 줄 강력한 도구와 기능 세트를 제공합니다.
 
@@ -65,11 +58,3 @@ Aspose.Slides for Java를 사용하여 Java 슬라이드의 프레젠테이션 �
 Aspose.Slides로 Java 슬라이드 쇼를 최적화하세요. 맞춤 설정으로 매력적인 프레젠테이션을 제작하세요. 단계별 가이드와 FAQ를 살펴보세요.
 ### [Java Slides의 읽기 전용 권장 속성](./read-only-recommended-properties-in-java-slides/)
 Aspose.Slides for Java를 사용하여 Java PowerPoint 프레젠테이션에서 읽기 전용 권장 속성을 활성화하는 방법을 알아보세요. 소스 코드 예제와 함께 단계별 가이드를 따라 프레젠테이션 보안을 강화하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

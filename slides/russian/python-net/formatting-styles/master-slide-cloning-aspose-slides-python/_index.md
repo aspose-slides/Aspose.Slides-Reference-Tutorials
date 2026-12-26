@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение клонирования и настройки слайдов с помощью Aspose.Slides Python
 
 Добро пожаловать в полное руководство по настройке размера слайда и клонированию слайдов с помощью Aspose.Slides для Python! Если вы когда-либо испытывали трудности с сохранением согласованных размеров слайдов при дублировании слайдов презентации, этот урок покажет вам, как это сделать. Используя Aspose.Slides, вы можете быть уверены, что ваши клонированные слайды идеально соответствуют исходным по размеру, обеспечивая бесперебойный опыт в любой задаче автоматизации PowerPoint.
@@ -185,11 +180,3 @@ A5: Многие библиотеки хорошо работают в танд�
 - **Бесплатная пробная версия:** [Начать бесплатную пробную версию](https://releases.aspose.com/slides/python-net/)
 - **Временная лицензия:** [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки:** [Поддержка Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

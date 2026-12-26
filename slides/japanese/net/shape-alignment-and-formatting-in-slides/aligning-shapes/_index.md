@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET で図形の配置をマスターする
 
 ## 導入
@@ -90,11 +84,3 @@ Aspose.Slides には、AlignTop、AlignRight、AlignBottom、AlignLeft など、
 Aspose.Slides for .NET は主に Windows アプリケーション向けに設計されていますが、Aspose は Java やその他のプラットフォーム用のライブラリも提供しています。
 ### さらに援助やサポートを受けるにはどうすればよいですか?
 訪問 [Aspose.Slides フォーラム](https://forum.aspose.com/c/slides/11) コミュニティのサポートとディスカッションのため。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

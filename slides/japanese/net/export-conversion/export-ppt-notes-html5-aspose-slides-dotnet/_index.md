@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して、メモ付きのプレゼンテーションを HTML5 にエクスポートする方法
 
 ## 導入
@@ -174,11 +169,3 @@ Aspose.Slides for .NET を使用して、メモ付きのプレゼンテーショ
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/slides/11)
 
 コーディングとプレゼンテーションを楽しんでください!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

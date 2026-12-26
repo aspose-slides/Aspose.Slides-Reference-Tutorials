@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak usunąć przycięte obszary obrazu w programie PowerPoint za pomocą Aspose.Slides .NET
 
 ## Wstęp
@@ -160,11 +155,3 @@ Teraz wiesz, jak skutecznie usuwać przycięte obszary obrazu z prezentacji Powe
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
 
 Możesz swobodnie przeglądać te zasoby i zadawać pytania na forum pomocy technicznej, jeśli napotkasz jakiekolwiek wyzwania. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

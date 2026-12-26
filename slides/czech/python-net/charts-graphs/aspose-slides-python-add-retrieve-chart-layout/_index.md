@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.Slides pro Python: Přidání a načtení rozvržení grafu
 
 Vizuální prvky hrají klíčovou roli v upoutání pozornosti a efektivním sdělování informací v prezentacích. S Aspose.Slides pro Python můžete programově přidávat sofistikované grafy do snímků a bezproblémově načítat jejich rozměry rozvržení. Tento tutoriál vás provede přidáváním a správou rozvržení grafů pomocí Aspose.Slides, což vám umožní bez námahy vytvářet poutavé prezentace.
@@ -156,11 +151,3 @@ Jste připraveni vyzkoušet implementaci tohoto řešení ve svých projektech? 
 - [Bezplatná zkušební verze](https://releases.aspose.com/slides/python-net/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

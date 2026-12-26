@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa anpassad stjärngeometri i Python med hjälp av Aspose.Slides för presentationer
 
 ## Introduktion
@@ -203,11 +198,3 @@ För att utforska Aspose.Slides möjligheter ytterligare, överväg att utforska
 - **Supportforum:** [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Redo att prova att skapa anpassade geometrier i dina presentationer? Börja idag med Aspose.Slides för Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET で PowerPoint のテキストと部分書式をマスターする
 ## 図形とテキストフレーム
 **現在のURL:** テキスト部分フォーマットのマスター - Aspose - スライド - Net
@@ -146,11 +141,3 @@ Aspose.Slides は、PPT、PPTX などのさまざまな形式をサポートし�
 - **サポートフォーラム:** [Aspose サポート](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET を使いこなして、PowerPoint プレゼンテーションをプログラムで完全に制御しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

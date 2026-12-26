@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Μετατροπή PPTX σε HTML με μέσα ενημέρωσης χρησιμοποιώντας το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -170,11 +165,3 @@ VideoPlayerHtmlController controller = new VideoPlayerHtmlController(
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
 
 Καλή μετατροπή και μη διστάσετε να εξερευνήσετε τις τεράστιες δυνατότητες του Aspose.Slides για .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

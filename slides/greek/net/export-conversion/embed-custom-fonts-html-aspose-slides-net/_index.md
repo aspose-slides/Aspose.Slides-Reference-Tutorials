@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ενσωματώσετε προσαρμοσμένες γραμματοσειρές σε HTML χρησιμοποιώντας το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -119,11 +114,3 @@ A5: Το Aspose.Slides ενσωματώνει αυτήν τη στιγμή γρ�
 - **Δωρεάν δοκιμή**Ξεκινήστε με μια δωρεάν δοκιμαστική περίοδο που είναι διαθέσιμη στο [Σελίδα έκδοσης Aspose](https://releases.aspose.com/slides/net/).
 - **Προσωρινή Άδεια**Αποκτήστε προσωρινή άδεια για εκτεταμένη αξιολόγηση στο [Άδειες χρήσης Aspose](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη**: Συμμετέχετε σε συζητήσεις και ζητήστε βοήθεια στο [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

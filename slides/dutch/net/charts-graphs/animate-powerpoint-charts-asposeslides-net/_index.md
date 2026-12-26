@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Leer PowerPoint-grafieken animeren met Aspose.Slides voor .NET: een handleiding voor ontwikkelaars
 ## Invoering
 Het creëren van dynamische en visueel aantrekkelijke presentaties is cruciaal, vooral bij het programmatisch animeren van grafieken in PowerPoint-bestanden. Met **Aspose.Slides voor .NET**, kunt u animaties naadloos integreren in grafiekcategorieën, rechtstreeks vanuit uw .NET-toepassingen. Deze tutorial begeleidt u bij het gebruik van Aspose.Slides om PowerPoint-presentaties te laden, te bewerken, te animeren en op te slaan, met de nadruk op grafiekanimatie.
@@ -161,11 +156,3 @@ Klaar om je PowerPoint-presentaties naar een hoger niveau te tillen? Implementee
 - **Download Aspose.Slides**: Download de nieuwste versie van [Aspose-releases](https://releases.aspose.com/slides/net/).
 - **Koop een licentie**: Voor commercieel gebruik, bezoek [Aspose Aankoop](https://purchase.aspose.com/buy).
 - **Gratis proefperiode**: Begin met een gratis proefperiode bij [Aspose gratis proefversies](https://releases.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

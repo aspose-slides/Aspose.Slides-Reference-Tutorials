@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajout de lignes simples aux diapositives de présentation avec Aspose.Slides
 
 ## Introduction
@@ -75,11 +69,3 @@ A : Explorez la documentation [ici](https://reference.aspose.com/slides/net/).
 A : Visite [ici](https://purchase.aspose.com/temporary-license/) pour les licences temporaires.
 ### Q : Vous rencontrez des difficultés ? Où puis-je obtenir de l'aide ?
 : Demandez de l'aide sur le [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

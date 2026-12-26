@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Add Slide Comments in PowerPoint Using Aspose.Slides for .NET
 
 ## Introduction
@@ -186,11 +181,3 @@ Explore further resources to enhance your mastery of Aspose.Slides for .NET:
 - **Purchase Options**: [Buy Aspose.Slides](https://purchase.aspose.com/buy)
 - **Free Trial and Temporary License**: [Try for Free](https://releases.aspose.com/slides/net/), [Get a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support Forum**: Engage with the community on the [Aspose Support Forums]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

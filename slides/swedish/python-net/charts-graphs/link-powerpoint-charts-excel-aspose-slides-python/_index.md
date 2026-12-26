@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Länka PowerPoint-diagram till Excel med Aspose.Slides för Python
 
 ## Introduktion
@@ -169,11 +164,3 @@ Genom att följa den här handledningen har du lärt dig hur du ställer in en e
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Genom att utnyttja kraften i Aspose.Slides för Python kan du effektivisera ditt arbetsflöde och skapa datadrivna presentationer som sticker ut. Försök att implementera den här lösningen i ditt nästa projekt för att se hur den förändrar dina presentationsmöjligheter!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

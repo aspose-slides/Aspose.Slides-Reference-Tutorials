@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين بيانات الرسم البياني من المصنف في شرائح Java
-
 
 ## مقدمة لتعيين بيانات الرسم البياني من المصنف في شرائح Java
 
@@ -150,11 +143,3 @@ try {
 ### أين يمكنني العثور على المزيد من الأمثلة والموارد للعمل مع Aspose.Slides لـ Java؟
 
 يمكنك استكشاف أمثلة وموارد إضافية على [موقع Aspose](https://www.aspose.com/)بالإضافة إلى ذلك، توفر وثائق Aspose.Slides for Java إرشادات شاملة حول كيفية العمل مع المكتبة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

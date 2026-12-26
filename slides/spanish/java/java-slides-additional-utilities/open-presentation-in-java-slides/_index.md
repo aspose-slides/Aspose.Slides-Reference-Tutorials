@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Abrir presentación en Java Slides
-
 
 ## Introducción a cómo abrir una presentación en Aspose.Slides para Java
 
@@ -120,11 +113,3 @@ Para obtener soporte técnico, informes de errores y ayuda con el uso de Aspose.
 ### ¿Puedo convertir presentaciones de PowerPoint a otros formatos usando Aspose.Slides para Java?
 
 Sí, Aspose.Slides para Java permite convertir presentaciones de PowerPoint a varios formatos, como PDF, imágenes, HTML y más. Puede consultar la documentación y los ejemplos de la biblioteca para aprender a realizar estas conversiones mediante programación.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

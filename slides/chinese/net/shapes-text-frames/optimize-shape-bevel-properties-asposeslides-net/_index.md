@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 检索和优化形状斜角属性
 
 ## 介绍
@@ -150,11 +145,3 @@ double height = threeDEffectiveData.BevelTop.Height;
 - **支持：** [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 
 我们希望本教程能够帮助您在项目中有效地使用 Aspose.Slides for .NET。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Otomatiskan Pembuatan Thumbnail PowerPoint SmartArt dengan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -162,11 +157,3 @@ Siap untuk meningkatkan keterampilan otomatisasi PowerPoint Anda ke tingkat beri
 - **Forum Dukungan**: [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Mulailah mengotomatiskan presentasi PowerPoint Anda hari ini dan lepaskan potensi penuh Aspose.Slides untuk .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

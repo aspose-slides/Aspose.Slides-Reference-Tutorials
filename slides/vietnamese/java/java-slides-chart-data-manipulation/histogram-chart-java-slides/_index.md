@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Biểu đồ Histogram trong Java Slides
-
 
 ## Giới thiệu về Biểu đồ Histogram trong Java Slides sử dụng Aspose.Slides
 
@@ -120,11 +113,3 @@ Biểu đồ Histogram được sử dụng để trực quan hóa sự phân b�
 ### Tôi có thể tùy chỉnh giao diện của Biểu đồ Histogram không?
 
 Có, bạn có thể tùy chỉnh giao diện của biểu đồ, bao gồm màu sắc, nhãn và trục, bằng cách sử dụng API Aspose.Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να προσθέσετε προσαρμοσμένες ιδιότητες σε αρχεία PowerPoint χρησιμοποιώντας το Aspose.Slides σε Python
 ## Εισαγωγή
 Η διαχείριση παρουσιάσεων PowerPoint που απαιτούν λεπτομερή, προσαρμοσμένα μεταδεδομένα—όπως λεπτομέρειες συντάκτη ή παρακολούθηση έκδοσης—μπορεί να είναι δύσκολη. **Aspose.Slides για Python** απλοποιεί αυτό επιτρέποντας την απρόσκοπτη προσθήκη προσαρμοσμένων ιδιοτήτων εγγράφων στα αρχεία PowerPoint σας. Αξιοποιώντας αυτήν την ισχυρή βιβλιοθήκη, μπορείτε να αυτοματοποιήσετε και να προσαρμόσετε τις εργασίες διαχείρισης παρουσιάσεων με ευκολία.
@@ -122,11 +117,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/props_add_custom_document_properties_ou
 - [Δωρεάν δοκιμή](https://releases.aspose.com/slides/python-net/)
 - [Απόκτηση Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

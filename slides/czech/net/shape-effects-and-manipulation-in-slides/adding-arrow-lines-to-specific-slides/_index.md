@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání čar ve tvaru šipky na konkrétní snímky pomocí Aspose.Slides
 
 ## Zavedení
@@ -84,11 +78,3 @@ A: Navštivte [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) pro p
 A: Můžete získat dočasný řidičský průkaz [zde](https://purchase.aspose.com/temporary-license/).
 ### Otázka: Kde mohu zakoupit Aspose.Slides pro .NET?
 A: Můžete si koupit Aspose.Slides [zde](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

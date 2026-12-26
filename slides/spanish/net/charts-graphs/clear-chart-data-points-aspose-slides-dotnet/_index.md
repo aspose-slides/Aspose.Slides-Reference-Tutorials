@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Borrar puntos de datos de series de gráficos en PowerPoint con Aspose.Slides para .NET
 
 ## Introducción
@@ -153,11 +148,3 @@ Aprendió a borrar puntos de datos específicos de series de gráficos en PowerP
 - **Prueba gratuita**:Comience con una prueba gratuita para explorar las funciones básicas.
 - **Licencia temporal**:Desbloquea capacidades completas temporalmente a través de esto [enlace](https://purchase.aspose.com/temporary-license/).
 - **Apoyo**Únase a la comunidad y obtenga ayuda en sus [foro de soporte](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

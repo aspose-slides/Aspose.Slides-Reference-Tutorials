@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvářet útržkovité tvary v PowerPointu pomocí Pythonu a Aspose.Slides
 
 ## Zavedení
@@ -156,11 +151,3 @@ Dále zvažte prozkoumání dalších funkcí, jako jsou animace nebo interaktiv
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
 
 Prozkoumejte tyto zdroje a prohloubejte své znalosti a schopnosti s Aspose.Slides pro Python.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

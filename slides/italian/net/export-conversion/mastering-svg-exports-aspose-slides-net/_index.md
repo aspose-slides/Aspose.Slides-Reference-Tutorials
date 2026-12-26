@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggia le esportazioni SVG con Aspose.Slides per .NET: guida alla formattazione di forme e testo
 
 ## Introduzione
@@ -177,11 +172,3 @@ R: Fai attenzione ai font mancanti e assicurati che tutte le risorse (immagini, 
 - **Supporto:** [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Intraprendi oggi stesso il tuo viaggio SVG con Aspose.Slides e migliora la qualità dei tuoi progetti di presentazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

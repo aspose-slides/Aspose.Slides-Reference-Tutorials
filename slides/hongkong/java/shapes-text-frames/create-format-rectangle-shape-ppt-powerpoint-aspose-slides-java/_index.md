@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 在 PowerPoint 中建立並格式化矩形
 
 ## 介紹
@@ -202,11 +197,3 @@ public void addFormattedRectangle(String presPath) {
 
 **Q：使用 Aspose.Slides for Java 有什麼限制嗎？**
 答：該庫功能豐富，但請務必查看最新文件以了解任何使用限制。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

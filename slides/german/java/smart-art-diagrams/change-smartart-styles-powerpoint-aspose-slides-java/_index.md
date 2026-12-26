@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So ändern Sie SmartArt-Stile in PowerPoint mit Aspose.Slides für Java
 Transformieren Sie Ihre PowerPoint-Präsentationen durch die nahtlose Anpassung von SmartArt-Stilen mit Aspose.Slides für Java. Diese umfassende Anleitung führt Sie durch den Prozess und ermöglicht Ihnen, die visuelle Attraktivität und Professionalität mühelos zu verbessern.
 
@@ -164,11 +159,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie Aspose.Slides für Java nutzen, um
 - **Unterstützung:** [Aspose Forum-Support](https://forum.aspose.com/c/slides/11) 
 
 Wenn Sie diese Funktionen beherrschen, sind Sie auf dem besten Weg, dynamische und ansprechende PowerPoint-Präsentationen mit Aspose.Slides für Java zu erstellen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

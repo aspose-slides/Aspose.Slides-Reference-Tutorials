@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Külső Excel-munkafüzet csatolása PowerPoint-diagramhoz az Aspose.Slides .NET használatával
 
 ## Bevezetés
@@ -173,11 +168,3 @@ A3: Az Aspose.Slides támogatja a legújabb és legszélesebb körben használt 
 
 **5. kérdés: Hogyan kezelhetem a nagyméretű Excel-fájlokat, amelyekhez sok adathalmaz kapcsolódik egy bemutatóhoz?**
 5. válasz: A teljesítmény optimalizálása érdekében érdemes lehet a kiterjedt adathalmazokat több munkafüzetbe felosztani, és csak a szükséges lapokat csatolni az egyes diagramokhoz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

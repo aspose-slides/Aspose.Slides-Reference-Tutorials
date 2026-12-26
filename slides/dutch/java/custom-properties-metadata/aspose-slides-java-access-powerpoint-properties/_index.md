@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Toegang krijgen tot PowerPoint-eigenschappen met Aspose.Slides voor Java
 
 ## Invoering
@@ -174,11 +169,3 @@ Klaar om verder te gaan? Implementeer de oplossing in je volgende project!
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Omarm vandaag nog de kracht van Aspose.Slides Java voor uw presentatiebeheer!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τον χειρισμό διαφάνειας πίνακα PowerPoint με το Aspose.Slides σε Java
 
 ## Εισαγωγή
@@ -210,11 +205,3 @@ A5: Να χρησιμοποιείτε πάντα μια συμβατή έκδο�
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
 
 Βυθιστείτε σε αυτούς τους πόρους για να διευρύνετε την κατανόησή σας και τις δυνατότητές σας με το Aspose.Slides Java. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

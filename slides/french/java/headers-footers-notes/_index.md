@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriels PowerPoint sur les en-têtes, pieds de page et notes pour Aspose.Slides Java
 
 Maîtrisez les métadonnées de vos présentations grâce à nos tutoriels Aspose.Slides détaillés sur les en-têtes, pieds de page et notes en Java. Ces guides pratiques expliquent comment créer des présentations professionnelles en configurant les en-têtes et pieds de page, en gérant la numérotation des diapositives et en intégrant des notes de présentation complètes par programmation. Chaque tutoriel inclut des exemples de code Java fonctionnels qui montrent comment intégrer du contenu complémentaire cohérent sur plusieurs diapositives, garantissant ainsi que vos présentations incluent toutes les informations contextuelles nécessaires, tant pour le public que pour les présentateurs.
@@ -47,11 +42,3 @@ Apprenez à gérer efficacement les en-têtes, les pieds de page, les numéros d
 - [Télécharger Aspose.Slides pour Java](https://releases.aspose.com/slides/java/)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

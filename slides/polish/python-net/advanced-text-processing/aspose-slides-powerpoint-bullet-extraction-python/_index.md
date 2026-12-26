@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie ekstrakcji formatu wypełnienia punktowego w programie PowerPoint za pomocą Aspose.Slides dla programistów Python
 
 ## Wstęp
@@ -171,11 +166,3 @@ A4: Zdecydowanie. Aspose.Slides pozwala na ustawianie i aktualizowanie stylów w
 
 **P5: Czy istnieje ograniczenie liczby slajdów, które mogę przetworzyć tą metodą?**
 A5: Praktyczny limit zależy od pamięci i wydajności systemu, zwłaszcza w przypadku bardzo dużych prezentacji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

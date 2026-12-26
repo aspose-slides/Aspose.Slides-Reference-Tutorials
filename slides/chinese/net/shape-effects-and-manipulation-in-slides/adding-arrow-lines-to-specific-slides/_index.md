@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 将箭头形线条添加到特定幻灯片
 
 ## 介绍
@@ -84,11 +78,3 @@ using (Presentation pres = new Presentation())
 答：你可以获得临时驾照 [这里](https://purchase。aspose.com/temporary-license/).
 ### 问：我可以在哪里购买 Aspose.Slides for .NET？
 答：您可以购买 Aspose.Slides [这里](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

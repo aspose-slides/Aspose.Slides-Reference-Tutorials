@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 프레젠테이션을 마크다운 형식으로 변환
-
 
 오늘날 디지털 시대에는 프레젠테이션을 다양한 형식으로 변환하는 것이 점점 더 중요해지고 있습니다. 학생, 비즈니스 전문가, 콘텐츠 제작자 등 누구에게나 파워포인트 프레젠테이션을 마크다운 형식으로 변환하는 능력은 매우 중요한 기술입니다. 마크다운은 텍스트 문서와 웹 콘텐츠의 서식을 지정하는 데 널리 사용되는 경량 마크업 언어입니다. 이 단계별 튜토리얼에서는 Aspose.Slides for .NET을 사용하여 프레젠테이션을 마크다운 형식으로 변환하는 과정을 안내합니다.
 
@@ -106,12 +99,3 @@ Aspose.Slides for .NET은 무료 평가판 버전을 제공하지만 전체 기�
 ### 질문 5: Aspose.Slides for .NET의 임시 라이선스에 어디서 액세스할 수 있나요?
 
 Aspose.Slides for .NET에 대한 임시 라이선스를 다음에서 얻을 수 있습니다. [https://purchase.aspose.com/temporary-license/](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

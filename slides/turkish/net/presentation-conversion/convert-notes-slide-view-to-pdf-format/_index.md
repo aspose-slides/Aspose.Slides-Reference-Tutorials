@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Not Slayt Görünümünü PDF Formatına Dönüştür
-
 
 Bu kapsamlı kılavuzda, Aspose.Slides for .NET kullanarak Notes Slide View'ı PDF Formatına dönüştürme sürecinde size yol göstereceğiz. Bu görevi zahmetsizce başarmak için ayrıntılı talimatlar ve kod parçacıkları bulacaksınız.
 
@@ -86,11 +79,3 @@ Kesinlikle! Aspose.Slides for .NET, PDF çıktısını özelleştirmek için dü
 Ek öğreticileri ve örnekleri şu adreste inceleyebilirsiniz: [Aspose.Slides for .NET API belgeleri](https://reference.aspose.com/slides/net/).
 
 Artık Notes Slayt Görünümünü PDF Formatına başarıyla dönüştürdüğünüze göre, PowerPoint otomasyon görevlerinizi geliştirmek için Aspose.Slides for .NET'in daha fazla özelliğini ve yeteneğini keşfedebilirsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

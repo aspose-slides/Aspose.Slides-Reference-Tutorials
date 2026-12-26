@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment vérifier les mots de passe PowerPoint avec Aspose.Slides en Python
 
 ## Introduction
@@ -202,11 +197,3 @@ Les prochaines étapes incluent l’exploration de fonctionnalités plus avancé
 - [Informations sur l'essai gratuit](https://releases.aspose.com/slides/python-net/)
 - [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

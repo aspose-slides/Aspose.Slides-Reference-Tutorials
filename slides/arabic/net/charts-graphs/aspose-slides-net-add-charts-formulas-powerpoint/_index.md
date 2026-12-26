@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Slides .NET: إضافة المخططات والصيغ إلى عروض PowerPoint التقديمية
 
 ## مقدمة
@@ -194,11 +189,3 @@ presentation.Save(outpptxFile, SaveFormat.Pptx);
   نعم، توفر Aspose مكتبات مماثلة للغات Java وC++ وPython والمزيد.
 - **أين يمكنني العثور على المزيد من الموارد حول استخدام Aspose.Slides؟**
   قم بزيارة [وثائق Aspose](https://docs.aspose.com/slides/net/) أو انضم إلى منتديات مجتمعهم للحصول على الدعم.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

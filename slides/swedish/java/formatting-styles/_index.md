@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-formaterings- och stylinghandledning för Aspose.Slides Java
 
 Lär dig hur du skapar professionellt utformade PowerPoint-presentationer med våra Aspose.Slides Java-formateringshandledningar. Dessa omfattande guider visar hur du tillämpar och hanterar presentationsteman, arbetar med färgscheman, implementerar konsekvent stil och kontrollerar layoutelement programmatiskt. Varje handledning innehåller praktiska Java-kodexempel som visar hur du skapar visuellt tilltalande bilder med konsekvent formatering som förbättrar informationspresentationen och bibehåller varumärkesidentiteten.
@@ -77,11 +72,3 @@ Lär dig hur du ställer in bakgrundsfärger för bilder i PowerPoint-presentati
 - [Ladda ner Aspose.Slides för Java](https://releases.aspose.com/slides/java/)
 - [Gratis support](https://forum.aspose.com/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

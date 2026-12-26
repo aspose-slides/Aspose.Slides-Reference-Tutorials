@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear un gráfico circular en PowerPoint con Aspose.Slides
 
 Aspose.Slides para .NET es una potente biblioteca que permite a los desarrolladores crear, editar y manipular presentaciones de PowerPoint sin problemas. En este tutorial, aprenderá a crear un gráfico circular personalizado en PowerPoint con Aspose.Slides para .NET. La guía abarca todo, desde la inicialización de la presentación hasta la adición de puntos de datos, el formato de etiquetas y el guardado de la presentación final. Siguiendo esta guía paso a paso, podrá crear gráficos de PowerPoint visualmente atractivos en un abrir y cerrar de ojos. Para obtener documentación detallada,
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/charts/pie-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrucciones de instalación
 Para comenzar a utilizar Aspose.Slides para .NET, siga estos pasos:
 
@@ -51,11 +40,3 @@ Para comenzar a utilizar Aspose.Slides para .NET, siga estos pasos:
 ## Recursos
 [Documentación de Aspose.Slides](https://docs.aspose.com/slides/net/)
 [Referencia de la API de Aspose.Slides](https://reference.aspose.com/slides/net/).
- 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

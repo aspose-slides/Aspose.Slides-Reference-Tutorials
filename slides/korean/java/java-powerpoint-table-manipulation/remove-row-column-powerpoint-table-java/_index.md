@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PowerPoint 표의 행 또는 열 제거
 
 ## 소개
@@ -82,11 +76,3 @@ Aspose.Slides는 슬라이드 생성, 텍스트 서식 지정 등 PowerPoint 프
 네, Aspose.Slides는 강력한 기능과 성능 덕분에 기업 환경에서 PowerPoint 작업을 자동화하는 데 널리 사용됩니다.
 ### 구매하기 전에 Aspose.Slides를 사용해 볼 수 있나요?
 네, Aspose.Slides의 무료 평가판을 다운로드할 수 있습니다. [여기](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides を使用して PowerPoint で円グラフを作成する
 
 Aspose.Slides for .NETは、開発者がPowerPointプレゼンテーションをシームレスに作成、編集、操作できるようにする強力なライブラリです。このチュートリアルでは、Aspose.Slides for .NETを使用してPowerPointでカスタマイズされた円グラフを作成する方法を学習します。このガイドでは、プレゼンテーションの初期化からデータポイントの追加、ラベルの書式設定、そして最終的なプレゼンテーションの保存まで、あらゆる手順を網羅しています。このステップバイステップのガイドに従うことで、視覚的に魅力的なPowerPointグラフをすぐに作成できるようになります。詳細なドキュメントについては、
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/charts/pie-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## インストール手順
 Aspose.Slides for .NET を使い始めるには、次の手順に従います。
 
@@ -51,11 +40,3 @@ Aspose.Slides for .NET を使い始めるには、次の手順に従います。
 ## リソース
 [Aspose.Slides ドキュメント](https://docs.aspose.com/slides/net/)
 [Aspose.Slides API リファレンス](https://reference。aspose.com/slides/net/).
- 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

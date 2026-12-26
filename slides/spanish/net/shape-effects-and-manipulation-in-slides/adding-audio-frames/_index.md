@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo añadir marcos de audio a las diapositivas de una presentación con Aspose.Slides
 
 ## Introducción
@@ -71,11 +65,3 @@ Sí, puedes explorar las características de Aspose.Slides para .NET con el [pru
 Visita el [Foro de Aspose.Slides](https://forum.aspose.com/c/slides/11) buscar ayuda y comprometerse con la comunidad.
 ### ¿Cómo compro Aspose.Slides para .NET?
 Puedes adquirir la biblioteca en [Tienda Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

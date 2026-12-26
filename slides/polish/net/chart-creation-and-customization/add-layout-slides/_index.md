@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj slajdy układu do prezentacji
-
 
 W dzisiejszej erze cyfrowej, tworzenie efektownych prezentacji jest podstawową umiejętnością. Dobrze ustrukturyzowana i wizualnie atrakcyjna prezentacja może skutecznie przekazać Twoją wiadomość. Aspose.Slides for .NET to potężne narzędzie, które pomoże Ci tworzyć oszałamiające prezentacje w mgnieniu oka. W tym przewodniku krok po kroku, pokażemy, jak używać Aspose.Slides for .NET, aby dodawać slajdy układu do swojej prezentacji. Podzielimy proces na łatwe do wykonania kroki, zapewniając, że dokładnie zrozumiesz koncepcje. Zaczynajmy!
 
@@ -112,11 +105,3 @@ Możesz uzyskać tymczasową licencję, odwiedzając stronę [ten link](https://
 
 ### Gdzie mogę uzyskać pomoc lub wsparcie dotyczące Aspose.Slides dla .NET?
 Jeśli masz jakieś pytania lub potrzebujesz pomocy, możesz odwiedzić forum Aspose.Slides for .NET pod adresem [Forum społeczności Aspose](https://forum.aspose.com/)Społeczność jest aktywna i pomocna w odpowiadaniu na zapytania użytkowników.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

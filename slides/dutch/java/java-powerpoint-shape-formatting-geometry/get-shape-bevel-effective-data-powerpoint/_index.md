@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Effectieve gegevens over vormafschuining ophalen in PowerPoint
 
 ## Invoering
@@ -66,11 +60,3 @@ Aspose.Slides zorgt voor compatibiliteit met verschillende versies van PowerPoin
 Absoluut, u heeft volledige controle over de eigenschappen van het afschuiningseffect en kunt deze aanpassen aan uw wensen.
 ### Waar kan ik meer bronnen en ondersteuning voor Aspose.Slides vinden?
 kunt de [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) voor vragen, ondersteuning of aanvullende informatie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

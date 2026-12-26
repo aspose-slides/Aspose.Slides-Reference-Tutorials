@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kustomisasi Font Utama dalam Grafik PowerPoint Menggunakan Aspose.Slides untuk .NET
 
 ## Cara Mengatur Properti Font untuk Teks Bagan Menggunakan Aspose.Slides .NET
@@ -189,11 +184,3 @@ A: Tidak ada batasan bawaan dari Aspose.Slides, tetapi perhatikan kinerja dengan
 - **Uji Coba Gratis**:Coba fitur dengan [Versi Uji Coba Gratis](https://releases.aspose.com/slides/net/).
 - **Lisensi Sementara**: Dapatkan lebih banyak waktu untuk mengeksplorasi kemampuan melalui [Lisensi Sementara](https://purchase.aspose.com/temporary-license/).
 - **Mendukung**: Bergabunglah dalam diskusi atau ajukan pertanyaan di [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

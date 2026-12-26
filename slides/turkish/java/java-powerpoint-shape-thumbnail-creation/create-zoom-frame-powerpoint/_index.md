@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te Yakınlaştırma Çerçevesi Oluşturma
 
 ## giriiş
@@ -121,11 +115,3 @@ Evet, Aspose.Slides, Yakınlaştırma Çerçevelerinin çizgi stili, renk ve ark
 Kesinlikle! Resim dosyalarını okuyup sunuma ekleyerek Zoom Frames'e özel resimler ekleyebilirsiniz.
 ### Daha fazla örnek ve dokümanı nerede bulabilirim?
 Kapsamlı dokümanları ve örnekleri şu adreste bulabilirsiniz: [Java için Aspose.Slides dokümantasyon sayfası](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

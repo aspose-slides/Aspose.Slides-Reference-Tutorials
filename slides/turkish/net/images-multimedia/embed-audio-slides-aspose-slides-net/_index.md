@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak Slaytlara Ses Ekleme: Adım Adım Kılavuz
 
 ## giriiş
@@ -166,11 +161,3 @@ Daha fazla okuma ve kaynak için:
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET ile sunumlarınıza ses yerleştirmeyi otomatikleştirme yolculuğunuza bugün başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

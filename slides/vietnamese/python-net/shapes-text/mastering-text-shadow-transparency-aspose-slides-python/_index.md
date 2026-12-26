@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Điều chỉnh độ trong suốt của bóng đổ văn bản trong PowerPoint bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -150,11 +145,3 @@ Khám phá thêm bằng cách thử nghiệm các hiệu ứng khác trong Aspos
 - **Giấy phép tạm thời**: Nhận một cái ở đây: [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/)
 
 Hướng dẫn này giúp bạn nâng cao hiệu quả bài thuyết trình PowerPoint của mình bằng Aspose.Slides for Python. Hãy tận hưởng việc tạo hình ảnh tuyệt đẹp một cách dễ dàng!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET'te Font Klasörleri Nasıl Alınır: Eksiksiz Bir Kılavuz
 
 ## giriiş
@@ -155,11 +150,3 @@ Bu çözümleri bir sonraki sunum projenizde uygulamaya ne dersiniz?
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu kılavuzu takip ederek artık Aspose.Slides for .NET ile font dizinlerini etkili bir şekilde yönetmeye hazırsınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

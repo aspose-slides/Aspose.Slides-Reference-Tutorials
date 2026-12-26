@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java Kullanarak PowerPoint'te Grafik Eksen Başlıkları Nasıl Döndürülür: Adım Adım Kılavuz
 ## giriiş
 PowerPoint sunumlarınızdaki grafik eksen başlıklarının yönüyle mi mücadele ediyorsunuz? Dönen grafik eksen başlıkları, sunumunuzun okunabilirliğini ve estetik çekiciliğini önemli ölçüde artırabilir. Bu eğitimde, Java için Aspose.Slides kullanarak grafik eksen başlıkları için dönüş açısının nasıl ayarlanacağını inceleyeceğiz ve PowerPoint grafikleriniz üzerinde hassas kontrol sağlayacağız.
@@ -117,11 +112,3 @@ Bu eğitimde, Java için Aspose.Slides kullanarak grafik ekseni başlıklarını
 - [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 Bu kılavuzun, Aspose.Slides for Java kullanarak PowerPoint'te grafik eksen başlıklarını döndürme sanatında ustalaşmanıza yardımcı olmasını umuyoruz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

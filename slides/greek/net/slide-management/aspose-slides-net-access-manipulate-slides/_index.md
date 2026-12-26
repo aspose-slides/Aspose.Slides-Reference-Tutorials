@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Aspose.Slides .NET: Αποτελεσματική πρόσβαση και χειρισμός διαφανειών παρουσίασης
 
 ## Εισαγωγή
@@ -171,11 +166,3 @@ System.Console.WriteLine("Slide Number: " + slide.SlideNumber);
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
 
 Με αυτόν τον οδηγό, είστε πλήρως εξοπλισμένοι για να αξιοποιήσετε τις δυνατότητες του Aspose.Slides για .NET και να μεταμορφώσετε τον τρόπο που εργάζεστε με αρχεία παρουσιάσεων στις εφαρμογές σας. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

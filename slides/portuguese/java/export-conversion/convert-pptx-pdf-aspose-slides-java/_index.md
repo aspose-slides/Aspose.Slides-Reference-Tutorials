@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Converter PPTX para PDF com Aspose.Slides Java
 
 ## Como renderizar uma apresentação do PowerPoint em PDF usando Aspose.Slides Java
@@ -148,11 +143,3 @@ R5: Sim, o Aspose.Slides permite a personalização da aparência e dos recursos
 - **Fórum de Suporte**: [Comunidade de Suporte Aspose](https://forum.aspose.com/c/slides/11)
 
 Seguindo este guia, você poderá integrar o Aspose.Slides Java com eficiência aos seus projetos para renderizar apresentações do PowerPoint como PDFs. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

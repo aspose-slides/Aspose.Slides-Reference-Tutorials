@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 자바 파워포인트 도형 및 썸네일 생성
 
 ## 소개
@@ -60,11 +54,3 @@ Aspose.Slides를 사용하여 Java로 SmartArt 자식 노트 축소판을 만드
  이 포괄적인 단계별 튜토리얼을 통해 Aspose.Slides for Java를 사용하여 PowerPoint에서 요약 확대/축소를 만드는 방법을 알아보세요.
 ### [PowerPoint에서 확대/축소 프레임 만들기](./create-zoom-frame-powerpoint/)
 Aspose.Slides for Java를 사용하여 PowerPoint에서 매력적인 확대/축소 프레임을 만드는 방법을 알아보세요. 프레젠테이션에 인터랙티브 요소를 추가하는 방법에 대한 가이드를 참고하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

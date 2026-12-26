@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเพิ่มคอลัมน์ในกรอบข้อความโดยใช้ Aspose.Slides สำหรับ Python
 
 ## การแนะนำ
@@ -157,11 +152,3 @@ if __name__ == "__main__":
 - **ใบอนุญาตชั่วคราว**- [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 
 มีความสุขกับการนำเสนอ และอย่าลังเลที่จะทดลองใช้ Aspose.Slides เพื่อยกระดับการนำเสนอ PowerPoint ของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

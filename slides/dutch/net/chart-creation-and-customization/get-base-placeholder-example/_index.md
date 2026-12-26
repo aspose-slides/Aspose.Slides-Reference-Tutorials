@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Voorbeeld van basisplaatsaanduiding ophalen
-
 
 In de wereld van .NET-ontwikkeling is het maken van dynamische en boeiende PowerPoint-presentaties een veelvoorkomende vereiste. Aspose.Slides voor .NET is een krachtige bibliotheek waarmee ontwikkelaars naadloos met PowerPoint-bestanden kunnen werken. In deze stapsgewijze handleiding leiden we je door het proces om aan de slag te gaan met Aspose.Slides voor .NET, waarbij we elk voorbeeld in meerdere stappen opsplitsen. Aan het einde van deze tutorial ben je goed toegerust om de mogelijkheden van Aspose.Slides voor .NET te benutten en verbluffende presentaties te maken. Laten we beginnen!
 
@@ -136,11 +129,3 @@ Als u een tijdelijke vergunning nodig heeft, kunt u deze aanvragen [hier](https:
 
 ### 5. Waar kan ik ondersteuning krijgen of vragen stellen over Aspose.Slides voor .NET?
 Voor ondersteuning en discussies kunt u het Aspose.Slides voor .NET-forum bezoeken [hier](https://forum.aspose.com/)Het is een geweldige plek om hulp te krijgen en in contact te komen met de Aspose-community.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

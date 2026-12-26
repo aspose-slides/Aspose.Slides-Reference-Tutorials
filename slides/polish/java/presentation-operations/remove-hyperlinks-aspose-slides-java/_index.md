@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak usunąć hiperłącza z prezentacji PowerPoint za pomocą Aspose.Slides Java
 
 ## Wstęp
@@ -169,11 +164,3 @@ A5: Tak, można przechodzić przez katalogi i programowo stosować tę samą log
 - **Forum wsparcia:** Dołącz do dyskusji i uzyskaj pomoc na [Fora Aspose](https://forum.aspose.com/c/slides/11).
 
 Implementacja Aspose.Slides do zarządzania plikami PowerPoint może znacznie zwiększyć możliwości obsługi dokumentów. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

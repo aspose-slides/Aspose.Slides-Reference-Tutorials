@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenha dados eficazes do Light Rig no PowerPoint
 
 ## Introdução
@@ -74,11 +68,3 @@ Você pode obter uma licença temporária em [aqui](https://purchase.aspose.com/
 A documentação está disponível em [este link](https://reference.aspose.com/slides/java/).
 ### Como obtenho suporte para o Aspose.Slides?
 Você pode obter suporte no fórum de suporte do Aspose.Slides [aqui](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

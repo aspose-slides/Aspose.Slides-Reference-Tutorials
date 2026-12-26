@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java में महारत हासिल करना: स्लाइड्स और छवियों को प्रभावी ढंग से प्रबंधित करने के लिए एक व्यापक गाइड
 
 ## परिचय
@@ -187,11 +182,3 @@ Aspose.Slides के साथ काम करते समय, इष्टत
    - हां, आप Aspose.Slides का उपयोग करके मौजूदा PPTX फ़ाइलों को खोल, संपादित और सहेज सकते हैं।
 3. **मैं बड़ी छवि फ़ाइलों को कैसे संभालूँ?**
    - प्रदर्शन को बेहतर बनाने के लिए अपनी छवियों का आकार बदलकर उन्हें अनुकूलित करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

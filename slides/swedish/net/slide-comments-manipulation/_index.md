@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulering av bildkommentarer
-
 
 ## Introduktion
 
@@ -35,11 +28,3 @@ Lär dig hur du kan förbättra dina presentationer med interaktiva element geno
 Lägg till djup och interaktion i dina presentationer med Aspose.Slides API. Lär dig hur du enkelt integrerar kommentarer i dina bilder med .NET. Öka engagemanget och fängsla din publik.
 ### [Modern kommentarhantering](./modern-comments/)
 Förbättra samarbete och feedbackprocesser med modern kommentarshantering med Aspose.Slides. Lär dig hur du effektiviserar kommunikationen i dina presentationer och maximerar produktiviteten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

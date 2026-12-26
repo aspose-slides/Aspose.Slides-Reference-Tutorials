@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memutar Teks di PowerPoint menggunakan Java
 
 ## Perkenalan
@@ -83,11 +77,3 @@ Anda dapat mengunduh uji coba gratis Aspose.Slides dari [Di Sini](https://releas
 Untuk dokumentasi lebih rinci, kunjungi [Dokumentasi Aspose.Slides untuk Java](https://reference.aspose.com/slides/java/)Anda juga bisa mendapatkan dukungan dari komunitas di [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Slides?
 Anda dapat memperoleh lisensi sementara dari [Di Sini](https://purchase.aspose.com/temporary-license/) untuk mengevaluasi Aspose.Slides tanpa batasan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

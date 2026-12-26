@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอนการจัดการตาราง PowerPoint ด้วย Aspose.Slides สำหรับ Java
 
 ค้นพบวิธีการทำงานกับตารางในงานนำเสนอ PowerPoint ได้อย่างมีประสิทธิภาพด้วยบทช่วยสอน Java ของ Aspose.Slides ที่ครอบคลุมของเรา คำแนะนำทีละขั้นตอนเหล่านี้จะสอนคุณถึงวิธีการสร้างตาราง การจัดรูปแบบเซลล์และเส้นขอบ การผสานเซลล์ การใช้สไตล์ และการเติมข้อมูลลงในตารางด้วยโปรแกรม บทช่วยสอนแต่ละบทมีตัวอย่างโค้ด Java ที่เป็นประโยชน์สำหรับงานจัดการตารางทั่วไป ช่วยให้คุณสร้างแอปพลิเคชันที่มีประสิทธิภาพมากขึ้นซึ่งสามารถนำเสนอข้อมูลในรูปแบบตารางได้อย่างชัดเจนและเป็นมืออาชีพในงานนำเสนอของคุณ
@@ -74,11 +69,3 @@
 - [ดาวน์โหลด Aspose.Slides สำหรับ Java](https://releases.aspose.com/slides/java/)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

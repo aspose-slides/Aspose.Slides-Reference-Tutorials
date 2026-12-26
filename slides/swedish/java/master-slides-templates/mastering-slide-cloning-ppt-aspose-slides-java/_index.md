@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra kloning av bilder i PowerPoint-presentationer med Aspose.Slides för Java
 
 Vill du effektivisera duplicering av bilder i dina PowerPoint-presentationer? Den här guiden introducerar en kraftfull lösning med Aspose.Slides för Java, som gör att du kan klona bilder programmatiskt och spara tid. Upptäck hur du automatiserar processen effektivt.
@@ -128,11 +123,3 @@ den här handledningen har du lärt dig hur du klonar bilder i en PowerPoint-pre
 - Gratis provperiod: [Börja med en gratis provperiod](https://releases.aspose.com/slides/java/)
 - Tillfällig licens: [Begär en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - Stöd: [Aspose Community Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

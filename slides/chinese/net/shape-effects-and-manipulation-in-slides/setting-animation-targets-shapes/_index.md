@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides for .NET 掌握动画目标
 
 ## 介绍
@@ -70,11 +64,3 @@ foreach (ISlide slide in pres.Slides)
 是的，Aspose.Slides 提供了自定义每个动画的持续时间和时间的选项。
 ### 在哪里可以找到 Aspose.Slides 的更多示例和文档？
 探索 [Aspose.Slides for .NET 文档](https://reference.aspose.com/slides/net/) 了解详细信息和示例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

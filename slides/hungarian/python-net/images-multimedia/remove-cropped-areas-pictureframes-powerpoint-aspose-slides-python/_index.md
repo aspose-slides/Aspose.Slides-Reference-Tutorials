@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan távolítsuk el a levágott területeket a képkeretekből PowerPointban az Aspose.Slides for Python használatával
 
 Problémád van a PowerPoint képek nem kívánt levágott részeivel? Ez az oktatóanyag végigvezet ezen területek eltávolításán az Aspose.Slides Pythonhoz készült könyvtár használatával. A lépésről lépésre haladó folyamat követésével fejlesztheted a PowerPoint diákon belüli képek hatékony kezelésének képességét.
@@ -111,11 +106,3 @@ V5: Használja a Python hibakereső eszközeit, és tekintse meg az Aspose dokum
 - [Ingyenes próbaverzió](https://releases.aspose.com/slides/python-net/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

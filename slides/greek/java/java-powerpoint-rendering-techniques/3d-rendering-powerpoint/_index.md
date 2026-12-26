@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Τρισδιάστατη απεικόνιση στο PowerPoint
 
 ## Εισαγωγή
@@ -80,11 +74,3 @@ try {
 Ενώ το Aspose.Slides προσφέρει προηγμένες λειτουργίες τρισδιάστατης απόδοσης, είναι σημαντικό να λάβετε υπόψη τις επιπτώσεις στην απόδοση, ειδικά όταν εργάζεστε με σύνθετες σκηνές ή μεγάλες παρουσιάσεις.
 ### Πού μπορώ να βρω πρόσθετους πόρους και υποστήριξη για το Aspose.Slides;
 Μπορείτε να επισκεφθείτε το [Φόρουμ Aspose.Slides](https://forum.aspose.com/c/slides/11) για βοήθεια, τεκμηρίωση και υποστήριξη της κοινότητας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

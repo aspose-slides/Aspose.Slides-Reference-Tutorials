@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用して PowerPoint の画像を圧縮する: ステップバイステップ ガイド
 
 ## 導入
@@ -197,11 +192,3 @@ Aspose.Slides は多彩な機能を備えており、次のような用途に最
 - 「PowerPointで画像を圧縮する」
 - 「Aspose.Slides for Java」
 - 「PowerPoint最適化ツール」
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

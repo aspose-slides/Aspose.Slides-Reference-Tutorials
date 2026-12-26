@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí tvorby slidů v .NET pomocí Aspose.Slides
 
 ## Zavedení
@@ -250,11 +245,3 @@ Jste připraveni tyto techniky aplikovat ve svých projektech? Ponořte se do da
 
 3. **Existuje podpora i pro jiné programovací jazyky kromě C#?**  
    Ačkoli je Aspose.Slides primárně navržen pro použití s C#, lze jej integrovat do projektů využívajících i jiné podporované jazyky, jako je VB.NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 幻燈片中轉換 HTML 嵌入圖像
-
 
 ## Java 投影片中 HTML 嵌入影像轉換簡介
 
@@ -133,12 +126,3 @@ try {
 ### 如何處理轉換過程中的錯誤？
 
 您可以將轉換程式碼包裝在try-catch區塊中，以處理轉換過程中可能發生的異常。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

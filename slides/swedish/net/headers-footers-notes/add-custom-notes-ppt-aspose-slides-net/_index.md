@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Lägg till anpassade anteckningar till PowerPoint-bilder med hjälp av Aspose.Slides för .NET: En omfattande guide
 ## Introduktion
 Förbättra dina PowerPoint-presentationer genom att lägga till anpassade anteckningar sömlöst. Oavsett om du är en erfaren utvecklare eller precis har börjat, hjälper den här guiden dig att bädda in personliga anteckningar med Aspose.Slides för .NET.
@@ -124,11 +119,3 @@ Du har lärt dig hur du lägger till anpassade anteckningar till PowerPoint-bild
 - [Gratis provversion nedladdning](https://releases.aspose.com/slides/net/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

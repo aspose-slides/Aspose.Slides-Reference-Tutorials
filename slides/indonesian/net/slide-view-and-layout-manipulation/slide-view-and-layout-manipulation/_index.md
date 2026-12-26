@@ -7,17 +7,9 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tampilan Slide dan Manipulasi Tata Letak di Aspose.Slides
 
-
 Dalam dunia pengembangan perangkat lunak, membuat dan memanipulasi presentasi PowerPoint secara terprogram merupakan persyaratan umum. Aspose.Slides for .NET menyediakan perangkat canggih yang memungkinkan pengembang untuk bekerja dengan file PowerPoint dengan lancar. Salah satu aspek penting dalam bekerja dengan presentasi adalah manipulasi tampilan slide dan tata letak. Dalam panduan ini, kita akan membahas proses penggunaan Aspose.Slides for .NET untuk mengelola tampilan slide dan tata letak, dengan memberikan petunjuk langkah demi langkah dan contoh kode.
-
 
 ## Pengantar Aspose.Slides untuk .NET
 
@@ -140,12 +132,3 @@ Anda dapat menyimpan presentasi yang dimodifikasi dalam berbagai format, termasu
 ## Kesimpulan
 
 Aspose.Slides untuk .NET menyederhanakan proses pengerjaan presentasi PowerPoint secara terprogram. Dalam panduan ini, kami mengeksplorasi langkah-langkah mendasar dari tampilan slide dan manipulasi tata letak. Dari memuat presentasi hingga menyesuaikan konten slide, Aspose.Slides menyediakan perangkat yang tangguh bagi pengembang untuk membuat presentasi yang dinamis dan menarik dengan mudah.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

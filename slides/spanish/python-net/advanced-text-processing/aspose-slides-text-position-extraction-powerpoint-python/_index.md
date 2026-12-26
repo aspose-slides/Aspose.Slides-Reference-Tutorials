@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extraer posiciones de texto de PowerPoint usando Aspose.Slides en Python
 
 ## Introducción
@@ -162,11 +157,3 @@ Explore más funciones de Aspose.Slides, como la manipulación de diapositivas o
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 Con este tutorial, podrás gestionar la posición del texto en las diapositivas de PowerPoint de forma eficiente. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

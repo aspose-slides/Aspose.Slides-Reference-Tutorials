@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Βελτιώστε τις παρουσιάσεις - Μορφοποιήστε ορθογώνια σχήματα με το Aspose.Slides
 
 ## Εισαγωγή
@@ -84,11 +78,3 @@ pres.Save(dataDir + "RectShp2_out.pptx", SaveFormat.Pptx);
 Ναι, μπορείτε να έχετε πρόσβαση στη δωρεάν δοκιμαστική περίοδο [εδώ](https://releases.aspose.com/).
 ### Ε5: Πού μπορώ να αγοράσω το Aspose.Slides για .NET;
 Μπορείτε να αγοράσετε το Aspose.Slides για .NET [εδώ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสร้างไฮเปอร์ลิงก์แบบเปลี่ยนแปลงได้ใน Aspose.Slides สำหรับ .NET
-
 
 ในโลกของการพัฒนาซอฟต์แวร์สมัยใหม่ การสร้างงานนำเสนอแบบไดนามิกพร้อมไฮเปอร์ลิงก์แบบโต้ตอบถือเป็นสิ่งสำคัญสำหรับการดึงดูดผู้ชม Aspose.Slides สำหรับ .NET เป็นเครื่องมืออันทรงพลังที่ช่วยให้คุณสามารถจัดการและปรับแต่งงานนำเสนอ PowerPoint ได้ รวมถึงการสร้างไฮเปอร์ลิงก์ที่เปลี่ยนแปลงได้ ในคู่มือทีละขั้นตอนนี้ เราจะแนะนำคุณเกี่ยวกับกระบวนการสร้างไฮเปอร์ลิงก์ที่เปลี่ยนแปลงได้โดยใช้ Aspose.Slides สำหรับ .NET 
 
@@ -104,11 +97,3 @@ Aspose.Slides สำหรับ .NET รองรับ .NET Framework หล�
 
 ### 5. Aspose.Slides สำหรับ .NET เหมาะสำหรับการสร้างเนื้อหา e-learning แบบโต้ตอบหรือไม่
 ใช่ Aspose.Slides สำหรับ .NET เป็นเครื่องมืออเนกประสงค์ที่สามารถใช้สร้างเนื้อหา e-learning แบบโต้ตอบได้ รวมถึงไฮเปอร์ลิงก์ แบบทดสอบ และองค์ประกอบมัลติมีเดีย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

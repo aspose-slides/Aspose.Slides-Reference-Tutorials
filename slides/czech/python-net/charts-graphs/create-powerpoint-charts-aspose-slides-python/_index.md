@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvářet a manipulovat s grafy v PowerPointu pomocí Aspose.Slides pro Python
 
 Vytváření vizuálně poutavých grafů v prezentaci PowerPoint může výrazně vylepšit prezentaci dat a usnadnit efektivní sdělení složitých informací. Díky výkonné knihovně **Aspose.Slides pro Python**, můžete automatizovat vytváření a manipulaci s grafy přímo ve vašich skriptech Pythonu. Tento tutoriál vás provede vytvořením klastrovaného sloupcového grafu, přidáním datových bodů řady a přizpůsobením vlastností, jako je `invert_if_negative`.
@@ -168,11 +163,3 @@ A: Navštivte [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11) o po
 - **Dočasná licence:** [Získat dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 
 S těmito zdroji a znalostmi získanými v tomto tutoriálu jste dobře vybaveni k zahájení tvorby dynamických prezentací pomocí Aspose.Slides pro Python. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

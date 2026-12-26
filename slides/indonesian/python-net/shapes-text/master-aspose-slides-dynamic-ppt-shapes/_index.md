@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kuasai Aspose.Slides untuk Bentuk PowerPoint yang Dinamis
 ## Membuat dan Menata Slide dalam Python: Panduan Lengkap
 ### Perkenalan
@@ -152,11 +147,3 @@ Menguasai pembuatan dan penataan bentuk menggunakan Aspose.Slides for Python mem
    - Ya, gunakan `FillType.GRADIENT` menggantikan `FILL_TYPE.SOLID`.
 3. **Bagaimana jika bentuk saya tumpang tindih?**
    - Sesuaikan posisi bentuk atau tatanan pelapisan menggunakan properti z-order.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

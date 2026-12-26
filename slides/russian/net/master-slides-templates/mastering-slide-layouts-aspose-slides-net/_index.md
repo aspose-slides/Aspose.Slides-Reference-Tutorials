@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение макетов слайдов с помощью Aspose.Slides .NET: полное руководство для разработчиков
 
 ## Введение
@@ -232,11 +227,3 @@ A2: Распространенные проблемы включают в себ
 
 **В3: Как работать с различными макетами слайдов для разных разделов презентации?**
 A3: Используйте Aspose.Slides для программного выбора и применения соответствующих типов макетов на основе требований разделов, обеспечивая единообразное форматирование всей презентации.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

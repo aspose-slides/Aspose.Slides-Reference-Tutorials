@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak usunąć segment z kształtów geometrycznych w programie PowerPoint za pomocą Aspose.Slides dla języka Java
 ## Wstęp
 Tworzenie atrakcyjnych wizualnie prezentacji jest niezbędne, niezależnie od tego, czy przedstawiasz pomysł, czy prowadzisz wykład. Ale co się stanie, gdy kształty na slajdach będą wymagały precyzyjnych korekt? Ten samouczek przeprowadzi Cię przez usuwanie określonych segmentów z kształtów geometrycznych za pomocą Aspose.Slides dla Java. Idealna dla projektantów prezentacji i programistów oprogramowania, ta funkcja oferuje precyzyjną kontrolę nad manipulacją kształtami.
@@ -124,11 +119,3 @@ A: Oczywiście. Kup lub uzyskaj tymczasową licencję, aby zapewnić pełną fun
 - **Bezpłatna wersja próbna**: [Aspose.Slides Darmowe Pobieranie](https://releases.aspose.com/slides/java/)
 - **Licencja tymczasowa**: [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Fora Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

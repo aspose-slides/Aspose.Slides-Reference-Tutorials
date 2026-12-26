@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Aspose.Slides .NET: Menambahkan Bagan dan Rumus ke Presentasi PowerPoint
 
 ## Perkenalan
@@ -194,11 +189,3 @@ Anda kini telah mempelajari cara memanfaatkan Aspose.Slides for .NET untuk menam
   Ya, Aspose menyediakan pustaka serupa untuk Java, C++, Python, dan banyak lagi.
 - **Di mana saya dapat menemukan lebih banyak sumber daya tentang penggunaan Aspose.Slides?**
   Kunjungi [Dokumentasi Aspose](https://docs.aspose.com/slides/net/) atau bergabung dengan forum komunitas mereka untuk mendapatkan dukungan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 自訂 PowerPoint Notes 投影片
 
 ## 介紹
@@ -193,11 +188,3 @@ create_directory_if_not_exists("YOUR_OUTPUT_DIRECTORY")
 - [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 
 踏上旅程，使用 Aspose.Slides for Python 創建更專業、更個人化的簡報。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

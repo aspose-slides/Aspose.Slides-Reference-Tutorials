@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides Java：將簡報載入並匯出為 HTML
 
 在當今數位時代，高效管理簡報文件對於依賴動態內容共享的企業和個人來說至關重要。無論是更新培訓手冊還是分發行銷宣傳，無縫加載和匯出簡報的能力都可以節省時間並提高生產力。在本教程中，我們將探討如何利用 Aspose.Slides for Java 將現有簡報檔案轉換為 HTML——一種為內容分發開闢新途徑的多功能格式。
@@ -206,11 +201,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 ## 性能考慮
 
 - **記憶體管理：** 使用 `dispose()` 努力釋放資源並防止記憶體洩漏。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

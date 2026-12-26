@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo rotar los títulos de los ejes de un gráfico en PowerPoint con Aspose.Slides para Java: guía paso a paso
 ## Introducción
 ¿Tiene problemas con la orientación de los títulos de los ejes de los gráficos en sus presentaciones de PowerPoint? Rotarlos puede mejorar significativamente la legibilidad y el atractivo de su presentación. En este tutorial, exploraremos cómo configurar el ángulo de rotación de los títulos de los ejes de los gráficos con Aspose.Slides para Java, lo que le ofrece un control preciso sobre sus gráficos de PowerPoint.
@@ -117,11 +112,3 @@ En este tutorial, explicamos cómo rotar los títulos de los ejes de los gráfic
 - [Solicitud de licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
 Esperamos que esta guía te ayude a dominar el arte de rotar los títulos de los ejes de los gráficos en PowerPoint con Aspose.Slides para Java. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

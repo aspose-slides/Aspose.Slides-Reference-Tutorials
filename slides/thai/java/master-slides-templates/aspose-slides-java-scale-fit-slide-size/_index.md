@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้ขนาดและมาตราส่วนของสไลด์ที่พอดีใน Aspose.Slides สำหรับ Java
 ## การแนะนำ
 คุณกำลังประสบปัญหาในการปรับเนื้อหาการนำเสนอให้พอดีกับขนาดสไลด์ที่กำหนดหรือไม่ ด้วย Aspose.Slides สำหรับ Java คุณสามารถกำหนดขนาดสไลด์ได้อย่างง่ายดาย และใช้ฟีเจอร์ "Scale Fit" เพื่อให้แน่ใจว่าเนื้อหาของคุณพอดีอย่างสมบูรณ์แบบ คู่มือฉบับสมบูรณ์นี้จะแสดงให้คุณเห็นถึงวิธีการนำการตั้งค่าเหล่านี้ไปใช้อย่างมีประสิทธิภาพในการนำเสนอของคุณ
@@ -128,11 +123,3 @@ A5: ใช่ ตราบใดที่คุณได้กำหนดค่
 - **ตัวเลือกการซื้อ**:ควรพิจารณาซื้อใบอนุญาตเพื่อการเข้าถึงแบบไม่หยุดชะงักที่ [การซื้อ Aspose](https://purchase-aspose.com/buy).
 - **ทดลองใช้งานฟรีและการออกใบอนุญาต**:เริ่มต้นด้วยการทดลองใช้ฟรีหรือขอใบอนุญาตชั่วคราวผ่าน [ทดลองใช้ Aspose ฟรี](https://releases.aspose.com/slides/java/) และ [ใบอนุญาตชั่วคราว](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุนชุมชน**:เข้าร่วมการสนทนาและขอความช่วยเหลือได้ที่ [ฟอรั่ม Aspose](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPointでカスタムジオメトリを作成する
 
 ## 導入
@@ -114,11 +108,3 @@ Aspose.Slides for Javaは無料トライアルを提供しています。継続�
 JDK をインストールし、プロジェクトに Aspose.Slides ライブラリを含める以外に特別な設定は必要ありません。
 ### Aspose.Slides のサポートはどこで受けられますか?
 サポートを受けるには [Aspose.Slides サポートフォーラム](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

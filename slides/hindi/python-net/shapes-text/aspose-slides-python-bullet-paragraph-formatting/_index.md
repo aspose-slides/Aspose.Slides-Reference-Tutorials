@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python में महारत हासिल करें: बुलेट इंडेंटेशन और पैराग्राफ़ फ़ॉर्मेटिंग के साथ अपनी स्लाइड्स को बेहतर बनाएँ
 
 ## परिचय
@@ -203,11 +198,3 @@ Aspose.Slides अविश्वसनीय रूप से बहुमुख
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
 
 आज ही Aspose.Slides के साथ शानदार प्रस्तुतियाँ बनाने की अपनी यात्रा शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

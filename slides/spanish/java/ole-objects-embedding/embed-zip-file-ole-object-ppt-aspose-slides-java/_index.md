@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Incrustar archivos ZIP en PowerPoint con Aspose.Slides Java
 
 En el mundo actual, dominado por los datos, la integración fluida de archivos en las presentaciones puede optimizar los flujos de trabajo y mejorar la colaboración. Esta guía completa le guiará en el proceso de incrustar un archivo ZIP como objeto OLE en una diapositiva de PowerPoint con Aspose.Slides para Java, una potente biblioteca que ofrece una amplia funcionalidad para gestionar archivos de PowerPoint en aplicaciones Java.
@@ -205,12 +200,3 @@ Asegúrese de que se utilice la ruta de archivo y el tipo MIME correctos y verif
 - [Prueba gratuita](https://releases.aspose.com/slides/java/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license)
 - [Explorar funciones](https://products.aspose.com/slides)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

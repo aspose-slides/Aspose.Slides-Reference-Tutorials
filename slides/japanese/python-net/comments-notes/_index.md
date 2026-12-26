@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python 向け PowerPoint コメントとノートのチュートリアル
 
 コメントとノートのチュートリアルでは、Aspose.Slides for Python を使用して PowerPoint ドキュメントに共同作業機能を実装する方法を解説します。これらのステップバイステップガイドでは、発表者ノートの作成と書式設定、レビューコメントの管理、ノートとコメントの表示/非表示の制御、そしてプログラムによる共同作業ツールの操作について解説します。各チュートリアルには、説明ノートやフィードバック機能を活用してプレゼンテーションを強化し、チームコラボレーションを支援する実用的な Python コード例が含まれています。
@@ -44,11 +39,3 @@ Aspose.Slides for Python を使用して、PowerPoint プレゼンテーショ�
 - [Python-net 用 Aspose.Slides をダウンロード](https://releases.aspose.com/slides/python-net/)
 - [無料サポート](https://forum.aspose.com/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

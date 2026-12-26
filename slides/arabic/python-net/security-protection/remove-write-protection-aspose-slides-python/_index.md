@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إزالة الحماية ضد الكتابة من PowerPoint باستخدام Aspose.Slides في Python
 
 ## مقدمة
@@ -147,11 +142,3 @@ presentation.save(output_directory + 'save_remove_write_protection_out.pptx', sl
 - **نسخة تجريبية مجانية**:ابدأ بفترة تجريبية مجانية في [نسخة تجريبية مجانية من Aspose](https://releases.aspose.com/slides/python-net/).
 - **رخصة مؤقتة**:الحصول على ترخيص مؤقت من [ترخيص Aspose المؤقت](https://purchase.aspose.com/temporary-license/).
 - **يدعم**:احصل على المساعدة بشأن [منتدى أسبوزي](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

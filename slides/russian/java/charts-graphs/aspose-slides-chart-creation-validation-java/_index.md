@@ -60,11 +60,6 @@ url: /ru/java/charts-graphs/aspose-slides-chart-creation-validation-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создать диаграмму с помощью Aspose.Slides for Java
 
 Создание профессиональных презентаций с динамическими диаграммами необходимо для всех, кто нуждается в быстрой и эффективной визуализации данных — будь то разработчик, автоматизирующий генерацию отчетов, или аналитик, представляющий сложные наборы данных. В этом руководстве вы узнаете, **как создавать диаграммы**, добавлять кластеризованную столбчатую диаграмму в слайд PowerPoint и проверять макет с помощью Aspose.Slides for Java.
@@ -278,12 +273,3 @@ A: Убедитесь, что индекс слайда существует (`p
 - [Как добавить диаграммы в PowerPoint с помощью Aspose.Slides for Java: пошаговое руководство](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Создание анимированного PowerPoint Java – анимация диаграмм PowerPoint с Aspose.Slides](/slides/java/animations-transitions/animate-powerpoint-charts-aspose-slides-java/)
 - [Как создать кластеризованную столбчатую диаграмму в Java с Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-clustered-column-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

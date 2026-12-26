@@ -54,11 +54,6 @@ url: /cs/java/animations-transitions/implement-slide-transitions-ppt-aspose-slid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Uložte PowerPoint s přechody pomocí Aspose.Slides pro Java
 
 Vytvoření profesionální sady snímků často znamená víc než jen skvělý obsah – chcete také plynulé změny snímků, které udrží publikum zaujaté. **Using the Aspose Slides Maven dependency**, můžete programově uložit PowerPoint s přechody, automatizovat změny snímků a generovat dynamické PowerPoint prezentace ve velkém měřítku. V tomto tutoriálu se naučíte, jak nastavit knihovnu, aplikovat různé efekty přechodů a nakonec prezentaci uložit.
@@ -229,12 +224,3 @@ A7: Ano – Aspose.Slides zpracovává starší `.ppt` i moderní `.pptx` soubor
 - [Vytvořte prezentaci programově v Javě – Automatizujte přechody PowerPoint pomocí Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
 - [Mistrovství tvarů PowerPoint v Javě s Aspose.Slides: Vytváření a propojení tvarů pro dynamické prezentace](/slides/java/shapes-text-frames/mastering-powerpoint-shapes-asposeslides-java/)
 - [aspose slides maven – Pokročilé animace snímků v Javě](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

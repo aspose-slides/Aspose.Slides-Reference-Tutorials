@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء نقاط مخصصة في عروض PowerPoint التقديمية
 
 يوفر Aspose.Slides لـ .NET إمكانيات فعّالة لإنشاء عروض PowerPoint التقديمية وتعديلها برمجيًا. يركز هذا المثال تحديدًا على تطبيق نقاط نقطية مخصصة في إطارات النصوص، موضحًا كيفية التحكم في نوع النقاط، ولونها، ومسافة بادئتها، وحجمها. يُنشئ الكود عرضًا تقديميًا بشكل مستطيل يحتوي على فقرتين - إحداهما بنمط نقطي رمزي والأخرى بنمط نقطي مرقم.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/paragraph-bullets" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## تعليمات التثبيت
 
 1. قم بتثبيت Aspose.Slides لـ .NET باستخدام NuGet Package Manager:
@@ -44,11 +33,3 @@
 
 - [توثيق Aspose.Slides لـ .NET](https://docs.aspose.com/slides/net/)
 - [مرجع Aspose.Slides لـ .NET API](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

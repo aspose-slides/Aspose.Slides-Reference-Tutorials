@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hình học tùy chỉnh trong C# với Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -102,11 +96,3 @@ Vâng, bạn có thể khám phá một [dùng thử miễn phí](https://releas
 Tìm kiếm sự hỗ trợ và tham gia với cộng đồng tại [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### 5. Tôi có thể mua Aspose.Slides cho .NET ở đâu?
 Bạn có thể mua Aspose.Slides cho .NET [đây](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

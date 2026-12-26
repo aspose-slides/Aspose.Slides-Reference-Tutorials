@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET を使用して PowerPoint スライドにビデオを埋め込む方法
 
 ## 導入
@@ -183,11 +178,3 @@ Aspose.Slides の機能をさらに詳しく調べるには、追加のメディ
 - **サポートフォーラム:** [Aspose サポートコミュニティ](https://forum.aspose.com/c/slides/11)
 
 これらの手順をマスターすれば、Aspose.Slides for .NET を使って、ダイナミックでマルチメディアを駆使したプレゼンテーションを作成できるようになります。今すぐ試してみて、プレゼンテーションの成果にどのような変化をもたらすかをご確認ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

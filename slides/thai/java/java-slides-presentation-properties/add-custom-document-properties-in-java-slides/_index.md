@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มคุณสมบัติเอกสารที่กำหนดเองใน Java Slides
-
 
 ## บทนำเกี่ยวกับการเพิ่มคุณสมบัติเอกสารแบบกำหนดเองใน Java Slides
 
@@ -145,11 +138,3 @@ for (int i = 0; i < documentProperties.getCustomCount(); i++) {
 ```
 
 โค้ดนี้จะแสดงชื่อและค่าของคุณสมบัติที่กำหนดเองทั้งหมดในงานนำเสนอ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

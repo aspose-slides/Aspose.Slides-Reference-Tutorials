@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Twórz oszałamiające dynamiczne wykresy bąbelkowe w programie PowerPoint za pomocą Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -171,11 +166,3 @@ Gotowy, aby pójść dalej? Poznaj dodatkowe typy wykresów lub dostosuj swoje p
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
 
 Dzięki temu przewodnikowi jesteś teraz wyposażony w narzędzia do tworzenia atrakcyjnych dynamicznych wykresów bąbelkowych, które wzbogacą Twoje prezentacje danych. Miłego tworzenia wykresów!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

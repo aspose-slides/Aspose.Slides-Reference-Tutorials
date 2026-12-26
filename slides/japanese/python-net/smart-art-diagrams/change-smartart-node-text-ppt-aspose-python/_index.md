@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python と Aspose.Slides を使用して PowerPoint の SmartArt ノードのテキストを変更する
 
 ## 導入
@@ -133,11 +128,3 @@ A: アニメーション、トランジション、マルチメディア統合�
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/slides/11)
 
 このソリューションを導入することで、PowerPointプレゼンテーションの質が向上するだけでなく、コンテンツ更新プロセスが効率化され、時間と労力を節約できます。ぜひ今すぐお試しください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

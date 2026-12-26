@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставка фигур и медиафайлов в Java PowerPoint
-
 
 ## Введение
 
@@ -61,11 +54,3 @@
 Узнайте, как легко интегрировать видеоконтент в презентации PowerPoint с помощью Aspose.Slides для Java. Ваши слайды с элементами мультимедиа для привлечения аудитории.
 ### [Добавить видеокадр из веб-источника в PowerPoint](./add-video-frame-web-source-powerpoint/)
 Узнайте, как улучшить презентации PowerPoint, добавляя видеокадры из веб-источников с помощью Aspose.Slides для Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

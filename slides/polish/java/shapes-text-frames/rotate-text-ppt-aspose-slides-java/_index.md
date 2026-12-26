@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Obróć tekst w programie PowerPoint za pomocą Aspose.Slides dla Java: kompleksowy przewodnik
 ## Wstęp
 Chcesz dodać kreatywny akcent do swoich prezentacji PowerPoint? Obracanie tekstu może sprawić, że Twoje slajdy będą bardziej angażujące i atrakcyjne wizualnie, szczególnie gdy musisz zmieścić więcej informacji w ograniczonej przestrzeni lub wyróżnić określone sekcje. W tym samouczku przeprowadzimy Cię przez obracanie tekstu w programie PowerPoint przy użyciu Aspose.Slides for Java.
@@ -171,11 +166,3 @@ A5: Aplikacje można uruchamiać na dowolnej platformie obsługującej Javę, w 
 - **Bezpłatna wersja próbna:** [Spróbuj teraz](https://releases.aspose.com/slides/java/)
 - **Licencja tymczasowa:** [Zapytaj tutaj](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia:** [Wsparcie społeczności Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

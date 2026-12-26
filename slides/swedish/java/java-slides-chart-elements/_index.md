@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java-presentationer Diagramelement
-
 
 Är du redo att ta dina presentationsfärdigheter till nästa nivå? Dyk ner i världen av dynamiska diagram i Java-bilder med hjälp av Aspose.Slides för Java. I den här omfattande guiden guidar vi dig igenom allt du behöver veta för att bemästra diagramelement och få dina presentationer att verkligen sticka ut.
 
@@ -66,11 +59,3 @@ Utforska Aspose.Slides för Java med steg-för-steg-handledningar. Skapa fantast
 Skapa fantastiska kartdiagram i PowerPoint-presentationer med Aspose.Slides för Java. Steg-för-steg-guide och källkod för Java-utvecklare.
 ### [Sunburst-diagram i Java-presentationer](./sunburst-chart-java-slides/)
 Skapa fantastiska Sunburst-diagram i Java Slides med Aspose.Slides. Lär dig steg-för-steg-diagramskapande och datamanipulation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

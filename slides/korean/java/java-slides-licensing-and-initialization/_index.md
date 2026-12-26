@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides 라이센싱 및 초기화
-
 
 Java Slides의 세계에서 라이선스 취득과 초기화는 매우 중요한 첫 단계입니다. Aspose.Slides for Java는 멋진 프레젠테이션과 슬라이드쇼 제작을 위한 강력한 플랫폼을 제공합니다. 이 글에서는 Aspose.Slides for Java의 라이선스 취득 및 초기화 과정을 안내하여 매력적인 프레젠테이션을 제작하는 데 필요한 모든 도구를 갖추도록 도와드리겠습니다.
 
@@ -46,11 +39,3 @@ Aspose.Slides for Java 라이선스를 취득하는 것은 동적 슬라이드 �
 ## Java Slides 라이선싱 및 초기화 튜토리얼
 ### [Java Slides의 계량형 라이선스](./metered-licensing-java-slides/)
 계량형 라이선스를 통해 Aspose.Slides를 Java 사용에 최적화하세요. 라이선스 설정 및 API 사용량 모니터링 방법을 알아보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

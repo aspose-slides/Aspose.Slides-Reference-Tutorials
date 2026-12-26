@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Добавление и форматирование рамок изображений в PowerPoint с помощью библиотеки Python Aspose.Slides
 
 ## Введение
@@ -196,11 +191,3 @@ pres.save(output_path, slides.export.SaveFormat.PPTX)
 - **Скачать**: Получите последнюю версию с сайта [Релизы Aspose](https://releases.aspose.com/slides/python-net/).
 - **Покупка**: Рассмотрите возможность покупки лицензии для расширенного использования на [Покупка Aspose](https://purchase.aspose.com/buy).
 - **Бесплатная пробная версия и временная лицензия**: Протестируйте Aspose.Slides с бесплатной пробной версией или временной лицензией.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

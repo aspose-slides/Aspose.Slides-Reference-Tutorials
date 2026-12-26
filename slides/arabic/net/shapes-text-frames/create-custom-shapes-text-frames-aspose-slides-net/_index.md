@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء وتخصيص الأشكال وإطارات النص في .NET باستخدام Aspose.Slides
 
 ## مقدمة
@@ -140,11 +135,3 @@ ellipse.TextFrame.Text = "Your Text Here";
    
 2. **كيف أحفظ العرض التقديمي بعد إجراء التغييرات؟**
    - استخدم `presentation.Save("filename.pptx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

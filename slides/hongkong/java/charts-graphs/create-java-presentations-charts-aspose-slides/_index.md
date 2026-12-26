@@ -10,11 +10,6 @@ url: /zh-hant/java/charts-graphs/create-java-presentations-charts-aspose-slides/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Java 在簡報中加入圖表
 
 ## 簡介
@@ -272,11 +267,3 @@ A: 能。先以 JDBC 取得資料，然後在儲存前將資料寫入活頁簿�
 **最後更新：** 2026-03-20  
 **測試環境：** Aspose.Slides for Java 25.4 (JDK 16)  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

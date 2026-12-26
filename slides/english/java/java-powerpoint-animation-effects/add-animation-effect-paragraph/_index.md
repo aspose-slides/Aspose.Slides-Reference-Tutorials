@@ -7,12 +7,6 @@ weight: 10
 url: /java/java-powerpoint-animation-effects/add-animation-effect-paragraph/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Animation Effect in Paragraph with Aspose.Slides for Java
 
 ## Introduction
@@ -89,11 +83,3 @@ Aspose.Slides supports a wide range of animations, including entrance, exit, emp
 Yes, Aspose.Slides is designed to work with presentations created in various versions of PowerPoint.
 ### Where can I get help if I run into issues?
 You can visit the [support forum](https://forum.aspose.com/c/slides/11) for assistance from the Aspose.Slides community and support team.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

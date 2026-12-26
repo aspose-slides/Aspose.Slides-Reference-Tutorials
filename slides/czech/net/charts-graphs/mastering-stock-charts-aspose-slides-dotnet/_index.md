@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí burzovních grafů v Aspose.Slides .NET: Komplexní průvodce
 
 ## Zavedení
@@ -187,11 +182,3 @@ Zvládnutí burzovních grafů s Aspose.Slides .NET vám umožní vytvářet dyn
 - „Aspose.Slides .NET“
 - "tvorba burzovních grafů"
 - "vizualizace finančního reportingu"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

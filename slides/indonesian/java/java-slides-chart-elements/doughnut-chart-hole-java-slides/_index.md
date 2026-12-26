@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lubang Bagan Donat di Slide Java
-
 
 ## Pengenalan Bagan Donat dengan Lubang di Slide Java
 
@@ -102,11 +95,3 @@ Ya, Anda dapat menambahkan label ke segmen diagram donat menggunakan `setDataPoi
 ### Apakah mungkin untuk menambahkan judul pada bagan?
 
 Tentu saja! Anda dapat menambahkan judul ke grafik menggunakan `setTitle` metode pada `IChart` objek dan memberikan teks judul yang diinginkan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

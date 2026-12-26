@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Přístup ke snímku podle ID v PowerPointu pomocí Aspose.Slides pro .NET: Komplexní implementační průvodce
 
 ## Zavedení
@@ -152,11 +147,3 @@ Zvažte prozkoumání dalších funkcí Aspose.Slides pro další vylepšení va
 - **Bezplatná zkušební verze**: [Stáhnout zde](https://releases.aspose.com/slides/net/)
 - **Dočasná licence**: [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory**: [Podpora Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan tehetjük írásvédelemmel ellátott Aspose.Slides prezentációkat Java használatával
 
 Üdvözlünk ebben az átfogó útmutatóban, amely bemutatja, hogyan teheted biztonságossá prezentációidat a hatékony Java nyelvű Aspose.Slides könyvtár használatával! Ma a könyvtárak létrehozásával, a prezentációs objektumok példányosításával, az írásvédelmi jelszavak alkalmazásával és a prezentációk biztonságos mentésével foglalkozunk. Akár tapasztalt fejlesztő vagy, akár most kezded, ez az oktatóanyag felvértezi Önt a prezentációidban található bizalmas információk védelméhez szükséges alapvető készségekkel.
@@ -170,11 +165,3 @@ V5: Győződjön meg arról, hogy a könyvtár létezik, és hogy rendelkezik í
 - **Licenc vásárlása**: [Vásárolja meg az Aspose.Slides-t](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió**: [Aspose.Slides ingyenes próbaverziók](https://releases.aspose.com/slides/java/)
 - **Ideiglenes engedély**: [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

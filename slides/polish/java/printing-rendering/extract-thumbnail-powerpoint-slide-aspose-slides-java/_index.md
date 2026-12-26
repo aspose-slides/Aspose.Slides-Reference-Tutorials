@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wyodrębnić miniaturę slajdu programu PowerPoint za pomocą języka Java i Aspose.Slides
 
 ## Wstęp
@@ -168,11 +163,3 @@ A4: Aspose.Slides działa głównie z formatami slajdów, takimi jak PPTX. W prz
 
 **P5: Co się stanie, jeśli napotkam `MemoryLeakException` podczas przetwarzania dużych plików?**
 A5: Upewnij się, że wszystkie zasoby są właściwie wykorzystywane i rozważ zwiększenie rozmiaru sterty przydzielonego do maszyny wirtualnej Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

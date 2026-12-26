@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vykreslení komentářů v PowerPointu
 
 ## Zavedení
@@ -80,11 +74,3 @@ Ano, kromě PNG můžete vykreslovat komentáře i do jiných obrazových formá
 Ano, pomocí Aspose.Slides můžete vykreslovat komentáře k obrázkům bez nutnosti otevírat aplikaci PowerPoint.
 ### Existuje způsob, jak vykreslit komentáře přímo do dokumentu PDF?
 Ano, Aspose.Slides nabízí funkce pro vykreslování komentářů přímo do PDF dokumentů, což umožňuje bezproblémovou integraci do vašeho pracovního postupu s dokumenty.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

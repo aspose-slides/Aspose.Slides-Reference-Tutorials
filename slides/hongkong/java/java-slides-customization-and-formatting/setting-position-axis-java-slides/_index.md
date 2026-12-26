@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java Slides 中設定位置軸
-
 
 ## Aspose.Slides for Java 中位置軸設定簡介
 
@@ -108,11 +101,3 @@ if (pres != null) pres.dispose();
 ```
 
 這就是本教程的全部內容。您已經了解如何使用 Aspose.Slides for Java 設定圖表中的位置軸。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

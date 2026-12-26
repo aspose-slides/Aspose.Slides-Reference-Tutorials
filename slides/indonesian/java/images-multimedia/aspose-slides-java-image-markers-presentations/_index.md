@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat Presentasi Menarik dengan Penanda Gambar di Aspose.Slides Java
 
 ## Perkenalan
@@ -221,11 +216,3 @@ Dengan mengikuti langkah-langkah ini, Anda dapat membuat presentasi yang menarik
 - "Membuat Presentasi yang Menarik"
 - "Penanda Gambar dalam Bagan"
 - "Aspose.Slides untuk Java"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

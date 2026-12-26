@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenir des données efficaces en biseau de forme dans PowerPoint
 
 ## Introduction
@@ -66,11 +60,3 @@ Aspose.Slides assure la compatibilité avec différentes versions de PowerPoint,
 Absolument, vous avez un contrôle total sur les propriétés de l'effet de biseau et pouvez les personnaliser selon vos besoins.
 ### Où puis-je trouver plus de ressources et d'assistance pour Aspose.Slides ?
 Vous pouvez visiter le [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) pour toute question, assistance ou ressources supplémentaires.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

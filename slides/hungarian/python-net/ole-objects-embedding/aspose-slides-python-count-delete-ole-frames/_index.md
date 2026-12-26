@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # OLE objektumkeretek számlálása és törlése az Aspose.Slides Pythonhoz segítségével
 
 A modern digitális világban a hatékony prezentációkezelés kulcsfontosságú. Ez az oktatóanyag megtanítja, hogyan használja **Aspose.Slides Pythonhoz** az OLE (Objektumcsatolás és beágyazás) keretek számlálására és törlésére PowerPoint-bemutatókban, optimalizálva mind a tartalomminőséget, mind a fájlteljesítményt.
@@ -149,11 +144,3 @@ Következő lépések? Próbáld meg integrálni ezeket a funkciókat egy nagyob
 - [Aspose.Slides letöltése Pythonhoz](https://releases.aspose.com/slides/python-net/)
 - [Licenc vásárlása](https://purchase.aspose.com/buy)
 - [Ingyenes próbaverzió és ideiglenes licenc](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

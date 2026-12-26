@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cirkeldiagrammen maken en aanpassen in .NET-presentaties met Aspose.Slides
 
 ## Invoering
@@ -241,11 +236,3 @@ U hebt nu geleerd hoe u cirkeldiagrammen in .NET-presentaties kunt maken en aanp
 Als u de mogelijkheden van Aspose.Slides voor .NET verder wilt verkennen, kunt u zich verdiepen in aanvullende functies zoals het maken van andere grafiektypen of het integreren van complexere ontwerpelementen in uw dia's.
 
 Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

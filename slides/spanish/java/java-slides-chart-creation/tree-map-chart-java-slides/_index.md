@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gráfico de mapa de árbol en diapositivas de Java
-
 
 ## Diapositivas de introducción al gráfico de mapa de árbol en Java
 
@@ -160,11 +153,3 @@ Sí, puede crear varios gráficos de mapa de árbol en una sola presentación si
 ### ¿Cómo guardo la presentación con el gráfico de mapa de árbol?
 
 Utilice el `pres.save()` Método para guardar la presentación con el gráfico de mapa de árbol en el formato deseado (por ejemplo, PPTX).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

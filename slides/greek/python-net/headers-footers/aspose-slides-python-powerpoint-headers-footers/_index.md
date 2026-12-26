@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Διαχείριση κεφαλίδων και υποσέλιδων PowerPoint με το Aspose.Slides σε Python
 
 ## Εισαγωγή
@@ -181,11 +176,3 @@ A5: Χρησιμοποιήστε σενάρια Python για να τροποπ�
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη Κοινότητας Aspose](https://forum.aspose.com/c/slides/11)
 
 Ακολουθώντας αυτόν τον οδηγό, μπορείτε να διαχειριστείτε αποτελεσματικά τα στοιχεία παρουσίασης χρησιμοποιώντας το Aspose.Slides για Python και να δημιουργήσετε επαγγελματικές διαφάνειες με ευκολία. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

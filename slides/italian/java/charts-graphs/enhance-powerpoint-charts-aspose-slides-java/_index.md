@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Miglioramento dei grafici di PowerPoint: personalizzazione di font e assi con Aspose.Slides per Java
 
 Creare grafici visivamente accattivanti è fondamentale quando si presentano dati, ma è altrettanto importante che siano leggibili e trasmettano accuratamente il messaggio desiderato. Con **Aspose.Slides per Java**, puoi personalizzare facilmente i tuoi grafici nelle presentazioni di PowerPoint regolando le dimensioni dei caratteri delle legende e configurando i valori degli assi. Questo tutorial ti guiderà attraverso il miglioramento dell'estetica dei grafici utilizzando queste funzionalità.
@@ -184,11 +179,3 @@ Personalizzando le legende dei grafici e i valori degli assi, puoi migliorare si
 - Forum di supporto: [Supporto Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 Vi invitiamo a sperimentare queste funzionalità e ad esplorare gli ulteriori miglioramenti offerti da Aspose.Slides per Java. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

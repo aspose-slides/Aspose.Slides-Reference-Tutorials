@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eseguire la stampa unione nelle presentazioni
 
 ## Introduzione
@@ -158,11 +152,3 @@ Per supporto e assistenza, puoi visitare il [Forum di Aspose.Slides](https://for
 Certamente! Puoi usufruire di una prova gratuita di Aspose.Slides per .NET da [Qui](https://releases.aspose.com/).
 ## Conclusione
 In questo tutorial abbiamo esplorato le entusiasmanti funzionalità di Aspose.Slides per .NET nell'esecuzione della stampa unione nelle presentazioni. Seguendo la guida passo passo, puoi creare presentazioni dinamiche e personalizzate senza sforzo. Migliora la tua esperienza di sviluppo .NET con Aspose.Slides per una generazione di presentazioni impeccabile.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

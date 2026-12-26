@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan adhatunk hozzá és jeleníthetünk meg megjegyzéseket PowerPoint diákon az Aspose.Slides for Python használatával: Lépésről lépésre útmutató
 
 ## Bevezetés
@@ -80,11 +75,3 @@ Adja meg, hogy ki írja hozzá a megjegyzést, és hol jelenjen meg a dián:
 # Hozzászólás szerzőjének hozzáadása
 author = presentation.comment_authors.add_author("Jawad\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

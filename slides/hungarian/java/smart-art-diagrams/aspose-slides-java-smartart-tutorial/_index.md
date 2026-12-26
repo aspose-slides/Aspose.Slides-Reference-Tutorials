@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java elsajátítása: SmartArt-ok létrehozása és testreszabása
 
 Használja ki az Aspose.Slides Java erejét, hogy lenyűgöző prezentációkat készítsen a SmartArt grafikák zökkenőmentes integrálásával. Kövesse ezt az átfogó oktatóanyagot egy SmartArt prezentáció betöltéséhez, előkészítéséhez, hozzáadásához, testreszabásához és mentéséhez az Aspose.Slides for Java segítségével.
@@ -219,11 +214,3 @@ V: Telepítenie kell a Java Development Kitet (JDK) a gépére. Győződjön meg
 
 **K: Használhatom ezt az útmutatót kereskedelmi projektekhez?**
 V: Igen, de győződjön meg az Aspose licencfeltételeinek betartásáról, ha az alkalmazásokat a könyvtáruk használatával tervezi terjeszteni vagy értékesíteni.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Export Math Paragraphs to MathML Using Aspose.Slides in Python: A Comprehensive Guide
 
 ## Introduction
@@ -45,7 +40,6 @@ Make sure to have the following:
 - A compatible IDE or text editor (e.g., VSCode, PyCharm).
 - Basic knowledge of Python programming.
   
-
 ## Setting Up Aspose.Slides for Python
 
 To get started with Aspose.Slides for Python, follow these simple steps.
@@ -143,11 +137,3 @@ Finally, write the mathematical paragraph to a MathML file:
 # Write the output to a MathML file
 with open("YOUR_OUTPUT_DIRECTORY/mathml.xml\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

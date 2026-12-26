@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как удалить фигуры из слайдов PowerPoint с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -190,11 +185,3 @@ pres.Save("YOUR_OUTPUT_DIRECTORY/RemoveShape_out.pptx", SaveFormat.Pptx);
 - **Бесплатная пробная версия**: Начните с бесплатной пробной версии от [Загрузки Aspose](https://releases.aspose.com/slides/net/)
 - **Временная лицензия**: Получите временную лицензию через [Временная лицензия Aspose](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: Присоединяйтесь к обсуждению на [Форумы Aspose](https://forum.aspose.com/c/slides/11) для получения дополнительной помощи.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

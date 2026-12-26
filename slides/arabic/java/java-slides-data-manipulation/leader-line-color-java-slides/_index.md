@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # لون الخط الرئيسي في شرائح Java
-
 
 ## مقدمة إلى لون الخط الرئيسي في Aspose.Slides لـ Java
 
@@ -124,11 +117,3 @@ pres.save(outPath, SaveFormat.Pptx);
 ### هل يمكنني استخدام Aspose.Slides لـ Java مع مكتبات Java وأطر العمل الأخرى؟
 
 نعم، يمكنك دمج Aspose.Slides لجافا مع مكتبات وأطر عمل جافا أخرى حسب حاجة مشروعك. يوفر Aspose.Slides واجهات برمجة تطبيقات للعمل مع ميزات PowerPoint المتنوعة، مما يتيح دمجه مع أدوات وتقنيات أخرى لإنشاء تطبيقات فعّالة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

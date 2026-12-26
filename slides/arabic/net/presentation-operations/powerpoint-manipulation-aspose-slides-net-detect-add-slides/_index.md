@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إدارة ملفات PowerPoint باستخدام Aspose.Slides .NET: اكتشاف التنسيقات وإضافة الشرائح بسهولة
 
 ## مقدمة
@@ -198,11 +193,3 @@ Console.WriteLine("New slide added successfully.");
 - **يدعم:** [https://forum.aspose.com/c/slides/11](https://forum.aspose.com/c/slides/11)
 
 مع هذا الدليل الشامل، ستكون جاهزًا تمامًا للاستفادة من Aspose.Slides لـ .NET في مشاريعك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

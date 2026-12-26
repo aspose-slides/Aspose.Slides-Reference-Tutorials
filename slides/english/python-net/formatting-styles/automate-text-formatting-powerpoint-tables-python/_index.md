@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automate PowerPoint Table Text Formatting Using Python and Aspose.Slides
 ## Introduction
 Are you tired of manually adjusting text formats inside tables in your PowerPoint presentations? Whether it's changing font sizes, aligning text, or setting vertical alignment, doing these tasks manually can be time-consuming and prone to errors. In this tutorial, we will explore how to automate text formatting within specific columns of a table using Aspose.Slides for Python—a powerful library that simplifies these tasks with precision.
@@ -138,11 +133,3 @@ Ready to apply these techniques? Try implementing the solution in your next Powe
    - Aspose.Slides is designed for PowerPoint presentations; consider using Aspose.Cells for Excel-related tasks.
 4. **How do I handle large tables efficiently with Aspose.Slides?**
    - Process data in chunks and optimize resource usage by closing objects promptly.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

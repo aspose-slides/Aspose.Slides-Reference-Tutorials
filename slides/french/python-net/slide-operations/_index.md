@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriels de gestion de diapositives PowerPoint pour Aspose.Slides Python
 
 Maîtrisez la manipulation des diapositives grâce à nos tutoriels Python détaillés sur Aspose.Slides. Ces guides pas à pas expliquent comment créer, dupliquer, réorganiser, gérer la mise en page et organiser vos présentations PowerPoint par programmation. Chaque tutoriel comprend des exemples de code Python fonctionnels, des notes d'implémentation et des bonnes pratiques pour vous aider à créer des applications qui gèrent efficacement le contenu de vos présentations avec un code clair et maintenable.
@@ -65,11 +60,3 @@ Automatisez le clonage de diapositives dans vos présentations PowerPoint avec A
 - [Télécharger Aspose.Slides pour Python-net](https://releases.aspose.com/slides/python-net/)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

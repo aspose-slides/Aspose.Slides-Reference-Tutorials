@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Udržování textu v PowerPointu v Javě – plochý text
 
 ## Zavedení
@@ -72,11 +66,3 @@ Návštěva [zde](https://releases.aspose.com/) stáhnout si bezplatnou zkušebn
 Ano, můžete si zakoupit licenci [zde](https://purchase.aspose.com/buy).
 ### Kde mohu získat podporu komunity pro Aspose.Slides pro Javu?
 Připojte se ke komunitnímu fóru Aspose.Slides [zde](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

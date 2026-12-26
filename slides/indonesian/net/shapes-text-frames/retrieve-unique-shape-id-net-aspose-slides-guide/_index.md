@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mendapatkan ID Bentuk Unik di .NET Menggunakan Aspose.Slides: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -171,11 +166,3 @@ Untuk informasi dan alat lebih lanjut, kunjungi sumber daya berikut:
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Dengan menerapkan panduan ini, Anda kini siap menangani identifikasi bentuk dalam aplikasi .NET dengan Aspose.Slides. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

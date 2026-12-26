@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear un diagrama de caja y bigotes en PowerPoint con Aspose.Slides .NET
 
 ## Introducción
@@ -172,11 +167,3 @@ Asegúrese de que su `dataDir` La ruta es precisa y accesible desde el contexto 
 - **Compra:** [Comprar Aspose.Slides](https://purchase.aspose.com/buy)
 - **Prueba gratuita:** [Obtenga una licencia temporal gratuita](https://purchase.aspose.com/temporary-license/)
 - **Foro de soporte:** [Comunidad de soporte de Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

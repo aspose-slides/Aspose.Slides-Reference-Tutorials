@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer un graphique linéaire avec des marqueurs en C# avec Aspose.Slides pour .NET
 
 ## Introduction
@@ -165,11 +160,3 @@ Dans ce tutoriel, vous avez appris à créer un graphique en courbes avec des ma
 - Expérimentez avec différents types de graphiques disponibles dans Aspose.Slides.
 - Personnalisez l'apparence des graphiques pour un meilleur impact visuel.
 - Explorez la documentation supplémentaire sur Aspose.Slides pour des fonctionnalités plus avancées.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

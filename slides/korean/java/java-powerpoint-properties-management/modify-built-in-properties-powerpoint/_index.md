@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint에서 기본 제공 속성 수정
 
 ## 소개
@@ -73,11 +67,3 @@ Aspose.Slides는 PPT, PPTX, PPS 등 다양한 PowerPoint 형식을 지원하여 
 Aspose.Slides는 광범위한 기능을 제공하지만, 일부 고급 기능은 PowerPoint 형식과 버전에 따라 제한될 수 있습니다.
 ### Aspose.Slides에 대한 기술 지원을 받을 수 있나요?
 네, 도움을 요청하고 토론에 참여할 수 있습니다. [Aspose.Slides 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

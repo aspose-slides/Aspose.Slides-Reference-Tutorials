@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak tworzyć i manipulować wykresami w programie PowerPoint za pomocą Aspose.Slides dla języka Python
 
 Tworzenie atrakcyjnych wizualnie wykresów w prezentacji PowerPoint może znacznie ulepszyć prezentację danych, ułatwiając skuteczne przekazywanie złożonych informacji. Dzięki potężnej bibliotece **Aspose.Slides dla Pythona**, możesz zautomatyzować tworzenie i manipulację wykresami bezpośrednio w skryptach Pythona. Ten samouczek przeprowadzi Cię przez tworzenie wykresu kolumnowego klastrowanego, dodawanie punktów danych serii i dostosowywanie właściwości, takich jak `invert_if_negative`.
@@ -168,11 +163,3 @@ A: Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11) aby uz
 - **Licencja tymczasowa:** [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 
 Dzięki tym zasobom i wiedzy zdobytej w tym samouczku jesteś dobrze wyposażony, aby zacząć tworzyć dynamiczne prezentacje przy użyciu Aspose.Slides dla Pythona. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

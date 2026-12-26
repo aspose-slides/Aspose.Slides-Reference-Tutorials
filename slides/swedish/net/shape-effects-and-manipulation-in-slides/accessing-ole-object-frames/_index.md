@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Åtkomst till OLE-objektramar i presentationsbilder med Aspose.Slides
-
 
 ## Introduktion
 
@@ -107,11 +100,3 @@ Ja, du kan hantera interaktioner och beteenden hos OLE-objekt i dina presentatio
 I presentationernas värld kan möjligheten att utnyttja kraften hos OLE-objektramar lyfta ditt innehåll till nya höjder av interaktivitet och engagemang. Aspose.Slides för .NET förenklar processen att komma åt och manipulera OLE-objektramar, vilket gör att du sömlöst kan integrera innehåll från andra applikationer och berika dina presentationer. Genom att följa steg-för-steg-guiden och använda de kodexempel som tillhandahålls låser du upp en värld av möjligheter för dynamiska och fängslande bilder.
 
 Frigör potentialen hos OLE-objektramar med Aspose.Slides och förvandla dina presentationer till interaktiva upplevelser som fångar publikens uppmärksamhet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 优化 PowerPoint 演示文稿：使用 Aspose.Slides for .NET 压缩嵌入字体
 ## 性能优化指南
 **网址**：优化 PowerPoint Aspose 幻灯片网络
@@ -145,11 +140,3 @@ Console.WriteLine("Result file size = {0:N0} bytes", fi.Length);
 - [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 
 试用 Aspose.Slides for .NET 来简化您的演示工作流程。分享您的成功案例！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

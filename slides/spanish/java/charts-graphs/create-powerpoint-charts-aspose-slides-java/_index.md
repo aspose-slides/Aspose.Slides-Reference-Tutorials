@@ -114,10 +114,6 @@ url: /es/java/charts-graphs/create-powerpoint-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un gráfico de columnas agrupadas en PowerPoint con Aspose.Slides para Java
 
 Crear un gráfico de columnas agrupadas en un archivo PowerPoint solía requerir manipular XML tedioso o una instalación completa de Office. Con **Aspose.Slides for Java** puedes generar el gráfico programáticamente, ajustar sus datos y exportar la visualización en segundos. Este tutorial te guía a través de la construcción de una presentación, la inserción de un gráfico de columnas agrupadas y la lectura del rango de datos subyacente para que puedas validar o registrar la información más tarde. Para obtener más información, visita el [sitio web de Aspose](https://releases.aspose.com/slides/java/).
@@ -292,10 +288,3 @@ R: Visita el [foro de soporte de Aspose](https://forum.aspose.com/c/slides/11) p
 - [Domina la manipulación de PowerPoint con Aspose.Slides Java: Guía completa para operaciones de presentación](/slides/java/presentation-operations/aspose-slides-java-manipulate-pptx-presentations/)
 - [Domina la automatización de diapositivas de PowerPoint con Aspose.Slides Java: Guía completa para procesamiento por lotes](/slides/java/batch-processing/automate-powerpoint-slides-aspose-slides-java/)
 - [Crear gráficos Sunburst en Java usando Aspose.Slides: Guía completa](/slides/java/charts-graphs/create-sunburst-charts-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用してテキストを列に分割する: ステップバイステップガイド
 
 Aspose.Slides for Python を使用して、PowerPoint プレゼンテーション内のテキストを複数の列に分割するプロセスを自動化する包括的なガイドへようこそ。このチュートリアルは、経験豊富な開発者と初心者の両方を対象としており、Aspose.Slides を活用してテキストフレームを効率的に変換する方法を解説します。
@@ -140,11 +135,3 @@ PythonでAspose.Slidesを使ってテキストを列に分割する方法をし�
 - **無料トライアル:** 評価から始めましょう [Aspose 無料トライアル](https://releases.aspose.com/slides/python-net/)
 - **一時ライセンス:** ライセンスを申請する [ここ](https://purchase.aspose.com/temporary-license/)
 - **サポート：** コミュニティのディスカッションに参加する [Asposeフォーラム](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

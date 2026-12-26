@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajout de lignes en forme de flèche aux diapositives de présentation à l'aide d'Aspose.Slides
 
 ## Introduction
@@ -87,11 +81,3 @@ Explorer la documentation [ici](https://reference.aspose.com/slides/net/) pour d
 Oui, vous pouvez essayer Aspose.Slides gratuitement. Téléchargez-le. [ici](https://releases.aspose.com/).
 ### Comment puis-je obtenir de l'aide pour Aspose.Slides ?
 Visitez la communauté [forum](https://forum.aspose.com/c/slides/11) pour toute assistance ou question.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

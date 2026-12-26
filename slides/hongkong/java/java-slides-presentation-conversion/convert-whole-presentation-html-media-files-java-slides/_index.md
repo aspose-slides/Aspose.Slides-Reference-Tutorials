@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 幻燈片中的媒體檔案將整個簡報轉換為 HTML
-
 
 ## Java 投影片中如何使用媒體檔案將整個簡報轉換為 HTML
 
@@ -133,11 +126,3 @@ finally
 ### 我如何存取轉換後的 HTML 簡報？
 
 完成轉換後，您可以透過定位到 `htmlDocumentFileName` 多變的。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

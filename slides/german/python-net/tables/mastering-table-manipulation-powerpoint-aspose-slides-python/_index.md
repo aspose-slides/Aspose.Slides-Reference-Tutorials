@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisieren von PowerPoint-Tabellenaktualisierungen mit Aspose.Slides und Python
 
 ## Einführung
@@ -134,11 +129,3 @@ Bereit, Ihre PowerPoint-Updates zu automatisieren? Setzen Sie diese Schritte noc
 - **Kostenlose Testversion**: [Testpaket](https://releases.aspose.com/slides/python-net/)
 - **Temporäre Lizenz**: [Hier bewerben](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum**: [Aspose-Unterstützung](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

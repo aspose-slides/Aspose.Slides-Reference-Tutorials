@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi sang HTML5 trong Java Slides
-
 
 ## Giới thiệu về Chuyển đổi Bản trình bày PowerPoint sang HTML5 trong Java bằng Aspose.Slides
 
@@ -113,11 +106,3 @@ Có, bạn có thể chuyển đổi các định dạng PowerPoint khác sang H
 ### Aspose.Slides có tương thích với phiên bản Java mới nhất không?
 
 Aspose.Slides thường xuyên được cập nhật để hỗ trợ các phiên bản Java mới nhất, vì vậy hãy đảm bảo bạn đang sử dụng phiên bản thư viện tương thích.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

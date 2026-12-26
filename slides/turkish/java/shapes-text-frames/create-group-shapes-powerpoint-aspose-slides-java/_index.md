@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java Kullanarak PowerPoint'te Grup Şekli Nasıl Oluşturulur
 
 ## giriiş
@@ -169,11 +164,3 @@ Aspose.Slides for Java kullanarak PowerPoint'te grup şekillerinin nasıl oluşt
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu kapsamlı rehber, PowerPoint sunumlarınızda grup şekilleri oluşturma ve yönetmede Aspose.Slides for Java'yı verimli bir şekilde kullanmanıza olanak sağlamalıdır. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

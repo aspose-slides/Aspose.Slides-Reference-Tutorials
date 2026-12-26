@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างและจัดรูปแบบรูปร่างสี่เหลี่ยมผืนผ้าใน PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET
 ## การแนะนำ
 การสร้างงานนำเสนอที่ดึงดูดสายตาสามารถช่วยเพิ่มผลกระทบของข้อความของคุณได้อย่างมาก ไม่ว่าคุณจะกำลังนำเสนอข้อมูลทางธุรกิจหรือกำลังนำเสนอข้อมูลที่ซับซ้อน วิธีหนึ่งที่จะทำให้สไลด์ของคุณโดดเด่นคือการรวมรูปร่างที่กำหนดเองพร้อมการจัดรูปแบบที่แม่นยำ เช่น รูปสี่เหลี่ยมผืนผ้าที่ดึงดูดสายตาด้วยสีและการจัดรูปแบบขอบ
@@ -131,11 +126,3 @@ pres.Save(dataDir + "/RectShp2_out.pptx", Aspose.Slides.Export.SaveFormat.Pptx);
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 เริ่มต้นการเดินทางของคุณในการสร้างและการจัดรูปแบบ PowerPoint อัตโนมัติด้วย Aspose.Slides สำหรับ .NET วันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

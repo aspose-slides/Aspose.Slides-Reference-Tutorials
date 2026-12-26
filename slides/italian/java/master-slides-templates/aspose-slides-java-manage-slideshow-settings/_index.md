@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Aspose.Slides per Java: gestione efficiente delle impostazioni e dei modelli delle presentazioni
 
 ## Introduzione
@@ -193,11 +188,3 @@ Quando lavori con Aspose.Slides, tieni a mente questi suggerimenti per ottenere 
 
 ## Conclusione
 In questo tutorial, hai imparato a gestire efficacemente le impostazioni delle presentazioni utilizzando Aspose.Slides per Java. Dalla configurazione di tempi e colori delle penne alla clonazione delle diapositive e all'impostazione di intervalli di visualizzazione specifici, queste tecniche consentono agli sviluppatori di migliorare la qualità e l'automazione delle presentazioni.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

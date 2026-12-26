@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisera PowerPoint-diagrammanipulation med Aspose.Slides i Python
 
 Frigör kraften i automatiserad diagramhantering i dina PowerPoint-presentationer genom att utnyttja Aspose.Slides för Python. Oavsett om du är dataanalytiker eller utvecklare visar den här guiden dig hur du effektivt och smidigt kan komma åt, modifiera och förbättra diagram i PPTX-filer.
@@ -188,11 +183,3 @@ A: Kontrollera vanliga fallgropar som felaktiga formindex eller datatyper som in
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/slides/11)
 
 Omfamna kraften i Aspose.Slides för Python och revolutionera dina diagrammanipulationsmöjligheter idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

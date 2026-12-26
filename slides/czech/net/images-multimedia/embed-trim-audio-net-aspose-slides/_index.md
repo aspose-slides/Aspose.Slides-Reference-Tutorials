@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vložit a oříznout zvuk v prezentacích .NET pomocí Aspose.Slides
 
 ## Zavedení
@@ -170,11 +165,3 @@ Fórum komunity Aspose je vynikajícím zdrojem. Navštivte [fórum podpory](htt
 - **Bezplatná zkušební verze**: [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 
 Tato komplexní příručka vás vybaví pro integraci zvuku do vašich .NET aplikací pomocí Aspose.Slides. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

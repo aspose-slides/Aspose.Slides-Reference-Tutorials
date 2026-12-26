@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hantera sidhuvud och sidfot i presentationer
-
 
 # Skapa dynamiska sidhuvuden och sidfot i Aspose.Slides för .NET
 
@@ -139,11 +132,3 @@ A4: Tillfälliga licenser kan erhållas [här](https://purchase.aspose.com/tempo
 
 ### F5: Finns det ett community- eller supportforum för Aspose.Slides för .NET?
 A5: Ja, du kan besöka supportforumet för Aspose.Slides för .NET [här](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

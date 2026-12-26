@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides elsajátítása Pythonban: Trendvonalak hozzáadása diagramokhoz prezentációkban
 
 ## Bevezetés
@@ -246,11 +241,3 @@ save_presentation_with_trend_lines()
 ### Következtetés
 
 Az útmutató követésével megtanultad, hogyan használhatod az Aspose.Slides Pythonhoz készült verzióját trendvonalak létrehozására és testreszabására a prezentációkban található diagramokban. Ezek a technikák jelentősen növelhetik az adatvezérelt diák vizuális vonzerejét és analitikai mélységét.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

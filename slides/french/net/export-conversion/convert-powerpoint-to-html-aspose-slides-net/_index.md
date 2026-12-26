@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtrisez la conversion PowerPoint en HTML avec polices intégrées grâce à Aspose.Slides pour .NET
 
 ## Introduction
@@ -168,11 +163,3 @@ Prêt à mettre ces connaissances en pratique ? Essayez ces solutions dès aujo
 - **Soutien:** [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
 
 Transformez votre expérience de partage de présentations avec Aspose.Slides .NET et diffusez du contenu cohérent et de haute qualité sur toutes les plateformes. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

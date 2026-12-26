@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SmartArt alakzat elérése PowerPointban Java használatával
 
 ## Bevezetés
@@ -92,11 +86,3 @@ Igen, vásárolhatsz licencet [itt](https://purchase.aspose.com/buy).
 Igen, kaphatsz támogatást az Aspose közösségtől [itt](https://forum.aspose.com/c/slides/11).
 ### Hogyan szerezhetek ideiglenes licencet az Aspose.Slides for Java-hoz?  
 Ideiglenes jogosítványt szerezhet [itt](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

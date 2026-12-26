@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides जावा ट्यूटोरियल: सेटअप, स्लाइड फ़ॉर्मेटिंग और दस्तावेज़ प्रबंधन
 ## Java के लिए Aspose.Slides के साथ आरंभ करना
 **Aspose.Slides का उपयोग करके जावा में पावरपॉइंट प्रेजेंटेशन निर्माण को स्वचालित करें**
@@ -214,11 +209,3 @@ Aspose.Slides को अन्य प्रणालियों, जैसे �
 ## प्रदर्शन संबंधी विचार
 बड़े प्रस्तुतीकरणों के साथ काम करते समय:
 - **मेमोरी उपयोग अनुकूलित करें:** बड़े डेटासेट को संभालने के लिए मेमोरी-कुशल डेटा संरचनाओं और तकनीकों का उपयोग करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โคลนสไลด์ที่ตอนท้ายของการนำเสนออื่นในตำแหน่งเฉพาะ
 
 ## การแนะนำ
@@ -83,11 +77,3 @@ Aspose.Slides สำหรับ Java นำเสนอรุ่นทดลอ
 สำหรับการนำเสนอขนาดใหญ่ ให้แน่ใจว่ามีการจัดการหน่วยความจำอย่างมีประสิทธิภาพด้วยการกำจัดการนำเสนออย่างถูกต้องและพิจารณาใช้คุณลักษณะขั้นสูงของ Aspose เพื่อจัดการไฟล์ขนาดใหญ่
 ### ฉันสามารถปรับแต่งสไลด์ที่โคลนได้หรือไม่
 แน่นอน หลังจากโคลนแล้ว คุณสามารถจัดการสไลด์ได้โดยใช้ Aspose.Slides สำหรับ API ที่ครอบคลุมของ Java เพื่อให้เหมาะกับความต้องการของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

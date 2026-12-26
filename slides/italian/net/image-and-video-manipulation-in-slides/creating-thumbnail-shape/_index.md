@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea miniature di forme di PowerPoint - Aspose.Slides .NET
 
 ## Introduzione
@@ -65,11 +59,3 @@ R: È possibile implementare meccanismi di gestione degli errori utilizzando blo
 R: Aspose.Slides offre la flessibilità necessaria per creare miniature per varie forme, tra cui caselle di testo, immagini e altro ancora.
 ### D: Posso personalizzare le dimensioni e la risoluzione delle miniature generate?
 A: Sì, puoi regolare i parametri quando chiami il `GetThumbnail` metodo per controllare le dimensioni e la risoluzione.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

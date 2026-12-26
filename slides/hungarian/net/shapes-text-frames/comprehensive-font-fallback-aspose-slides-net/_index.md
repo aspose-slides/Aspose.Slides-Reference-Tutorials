@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Betűtípus-tartalék implementálása az Aspose.Slides .NET-hez: Átfogó útmutató
 
 ## Bevezetés
@@ -175,11 +170,3 @@ További kutatáshoz:
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Reméljük, hogy ez az útmutató segít hatékonyan kezelni a betűtípus-tartalékokat .NET alkalmazásaiban az Aspose.Slides használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

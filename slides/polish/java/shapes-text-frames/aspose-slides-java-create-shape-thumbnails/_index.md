@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak tworzyć miniatury kształtów w Javie za pomocą Aspose.Slides: przewodnik krok po kroku
 
 Tworzenie wizualnych reprezentacji slajdów programu PowerPoint może zwiększyć dostępność i użyteczność prezentacji, zwłaszcza gdy potrzebujesz miniatur lub podglądów. Ten samouczek pokazuje, jak wygenerować obraz miniatury wyglądu kształtu w slajdzie programu PowerPoint przy użyciu potężnej biblioteki Aspose.Slides for Java.
@@ -164,11 +159,3 @@ Gotowy wdrożyć to rozwiązanie w swoich projektach? Wypróbuj je już dziś!
 - [Informacje o bezpłatnej wersji próbnej](https://releases.aspose.com/slides/java/)
 - [Szczegóły licencji tymczasowej](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose.Slides](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

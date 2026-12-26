@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 投影片中的樹狀圖
-
 
 ## Java 投影片中的樹狀圖圖表介紹
 
@@ -160,11 +153,3 @@ finally
 ### 如何保存帶有樹狀圖的簡報？
 
 使用 `pres.save()` 方法以所需格式（例如 PPTX）儲存帶有樹狀圖的簡報。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

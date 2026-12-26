@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Оптимизация сеток PowerPoint с помощью Aspose.Slides Python: пошаговое руководство
 ## Введение
 Хотите освободиться от ограничений интервалов по умолчанию в слайдах PowerPoint? Достижение оптимальных свойств сетки может значительно улучшить ваши презентации, сделав их более впечатляющими и профессиональными. Это руководство проведет вас через оптимизацию свойств сетки слайдов с помощью Aspose.Slides для Python.
@@ -120,11 +115,3 @@ Aspose.Slides можно интегрировать с инструментам�
 - **Временная лицензия**: [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 Воспользуйтесь этими ресурсами, чтобы улучшить свое мастерство создания презентаций PowerPoint с помощью Aspose.Slides Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

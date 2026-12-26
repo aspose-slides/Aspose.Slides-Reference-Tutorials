@@ -5,11 +5,6 @@
 "weight": 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по управлению презентациями PowerPoint с помощью Aspose.Slides для Python
 
 Наши руководства по управлению презентациями предоставляют исчерпывающее руководство по программной обработке файлов PowerPoint в Python. Следуйте этим пошаговым руководствам, чтобы узнать, как создавать новые презентации, открывать существующие файлы из различных источников, сохранять в различных форматах и конвертировать между популярными типами презентаций. Эти практические руководства включают полные примеры кода для преобразования файлов, управления свойствами презентации и методов оптимизации для создания надежных приложений обработки PowerPoint в Python.
@@ -164,11 +159,3 @@
 - [Загрузить Aspose.Slides для Python-net](https://releases.aspose.com/slides/python-net/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

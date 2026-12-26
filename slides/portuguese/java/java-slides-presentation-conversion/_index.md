@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversão de apresentação de slides Java
-
 
 Pronto para mergulhar no mundo da conversão de apresentações de slides em Java? Com o poder do Aspose.Slides para Java ao seu alcance, você está prestes a embarcar em uma jornada que o capacitará a transformar suas apresentações sem esforço. Neste guia completo, guiaremos você pelas etapas essenciais e forneceremos insights valiosos para dominar a arte da conversão de apresentações de slides em Java.
 
@@ -95,11 +88,3 @@ Aprenda a converter apresentações do PowerPoint para o formato XPS em Java usa
 Converta apresentações do PowerPoint para o formato SWF em Java usando o Aspose.Slides. Siga nosso guia passo a passo com o código-fonte para uma conversão perfeita.
 ### [Converter para PDF com atualização de progresso em slides Java](./convert-pdf-progress-update-java-slides/)
 Converta PowerPoint para PDF com atualizações de progresso em Java usando o Aspose.Slides para Java. Guia passo a passo com código-fonte e acompanhamento do progresso para uma conversão perfeita.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

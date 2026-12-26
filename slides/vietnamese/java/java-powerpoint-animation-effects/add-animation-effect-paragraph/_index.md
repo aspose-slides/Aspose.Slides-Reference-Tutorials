@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm hiệu ứng hoạt hình vào đoạn văn với Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -89,11 +83,3 @@ Aspose.Slides hỗ trợ nhiều hiệu ứng hoạt ảnh, bao gồm hiệu ứ
 Có, Aspose.Slides được thiết kế để hoạt động với các bài thuyết trình được tạo trên nhiều phiên bản PowerPoint khác nhau.
 ### Tôi có thể nhận trợ giúp ở đâu nếu gặp vấn đề?
 Bạn có thể ghé thăm [diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11) để được cộng đồng và nhóm hỗ trợ Aspose.Slides hỗ trợ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

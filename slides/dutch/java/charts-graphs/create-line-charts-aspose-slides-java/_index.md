@@ -12,11 +12,6 @@ url: /nl/java/charts-graphs/create-line-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maak lijndiagrammen met standaard markers met Aspose.Slides voor Java
 
 ## Introductie
@@ -215,11 +210,3 @@ Voor diepere duiken, bekijk de [official documentation](https://docs.aspose.com/
 **Laatst bijgewerkt:** 2026-03-23  
 **Getest met:** Aspose.Slides for Java 25.4 (jdk16)  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Slides: PowerPoint Sunumlarında PPTX Tablo ve Metin Düzenlemede Ustalaşma
 
 PowerPoint görevlerinizi zahmetsizce otomatikleştirin **Java için Aspose.Slides** PPTX dosyalarındaki tabloları ve metni düzenlemek için. Bu eğitim, sunumları başlatma, slaytlara erişme, tabloları ekleme ve özelleştirme, hücre metnini düzenleme, satırları ve sütunları kopyalama ve değişikliklerinizi etkili bir şekilde kaydetme konusunda size rehberlik eder.
@@ -216,11 +211,3 @@ Artık PPTX dosyalarındaki tabloları ve metinleri düzenlemek için Aspose.Sli
 - "Java için Aspose.Slides"
 - "PPTX tablo manipülasyonu"
 - "Java ile PowerPoint otomasyonu"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

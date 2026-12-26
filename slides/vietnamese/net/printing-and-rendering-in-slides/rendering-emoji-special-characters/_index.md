@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hiển thị Emoji và Ký tự đặc biệt trong Aspose.Slides
 
 ## Giới thiệu
@@ -59,11 +53,3 @@ Có, hãy khám phá bản dùng thử miễn phí [đây](https://releases.aspo
 Tham gia cộng đồng Aspose.Slides [diễn đàn](https://forum.aspose.com/c/slides/11) để được hỗ trợ và thảo luận.
 ### Tôi có thể sử dụng Aspose.Slides mà không cần giấy phép vĩnh viễn không?
 Có, xin giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/) để sử dụng trong thời gian ngắn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

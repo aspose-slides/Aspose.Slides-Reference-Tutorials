@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET PowerPoint オートメーションの習得: Aspose.Slides による読み込みとアニメーション
 
 ## 導入
@@ -161,11 +156,3 @@ A5: 公式の [Aspose.Slides ドキュメント](https://reference.aspose.com/sl
 - **サポート**： [スライド用 Aspose フォーラム](https://forum.aspose.com/c/slides/11)
 
 自動化を楽しみましょう! Aspose.Slides の可能性を探求し、プログラムでプレゼンテーションを生き生きと表現しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

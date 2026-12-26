@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides के साथ चार्ट अनुकूलन में महारत हासिल करना: जानकारी छिपाना और स्टाइलिंग श्रृंखला
 
 ## परिचय
@@ -207,11 +202,3 @@ def customize_series_style():
 - **संसाधनों का अनुकूलन करें**: सुनिश्चित करें कि आपका कोड प्रदर्शन संबंधी समस्याओं के बिना बड़े डेटासेट को संभालने में सक्षम है।
 - **त्रुटि प्रबंधन**: फ़ाइल एक्सेस या डेटा हेरफेर से संबंधित संभावित समस्याओं के प्रबंधन के लिए त्रुटि प्रबंधन को लागू करें।
 - **अनुमापकता**: अपनी स्क्रिप्ट को भविष्य की आवश्यकताओं के लिए स्केलेबल बनाने के लिए डिज़ाइन करें, जैसे कि अतिरिक्त चार्ट अनुकूलन।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML एम्बेडिंग छवियों को जावा स्लाइड्स में परिवर्तित करें
-
 
 ## HTML एम्बेडिंग इमेज को जावा स्लाइड में बदलने का परिचय
 
@@ -133,12 +126,3 @@ try {
 ### मैं रूपांतरण के दौरान त्रुटियों को कैसे संभालूँ?
 
 रूपांतरण प्रक्रिया के दौरान होने वाले अपवादों को संभालने के लिए आप रूपांतरण कोड को try-catch ब्लॉक में लपेट सकते हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

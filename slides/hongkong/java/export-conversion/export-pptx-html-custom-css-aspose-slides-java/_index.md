@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Java 中的 Aspose.Slides 將 PowerPoint 簡報匯出為帶有自訂 CSS 的 HTML
 
 在當今的數位世界中，共享簡報時確保跨平台相容性至關重要。將 PowerPoint 檔案轉換為 HTML 可增強線上可存取性。本教學將指導您使用 Aspose.Slides for Java 將 PPTX 檔案匯出為 HTML，並帶有自訂 CSS 樣式。
@@ -160,11 +155,3 @@ Aspose.Slides for Java 是一個功能強大的函式庫，可讓開發人員以
 - **購買**：購買授權即可完全存取 Aspose.Slides 功能 [Aspose 購買頁面](https://purchase。aspose.com/buy).
 - **免費試用和臨時許可證**：免費試用 Aspose.Slides 或向 [臨時許可證頁面](https://purchase。aspose.com/temporary-license/).
 - **支援論壇**：如有疑問或需要社區支持，請訪問 [Aspose 支援論壇](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

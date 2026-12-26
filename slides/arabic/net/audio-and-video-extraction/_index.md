@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج الصوت والفيديو
-
 
 ## مقدمة:
 
@@ -39,11 +32,3 @@
 تعلّم كيفية استخراج الصوت من عروض PowerPoint الزمنية باستخدام Aspose.Slides لـ .NET. دليل خطوة بخطوة مع أمثلة برمجية.
 ### [استخراج الفيديو من الشريحة](./extract-video/)
 إتقان استخراج الفيديو من شرائح PowerPoint باستخدام Aspose.Slides لـ .NET. اتبع دليلنا مع أمثلة برمجية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

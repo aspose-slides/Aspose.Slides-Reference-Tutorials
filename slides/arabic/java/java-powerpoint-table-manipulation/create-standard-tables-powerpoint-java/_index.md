@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء جداول قياسية في PowerPoint باستخدام Java
 
 ## مقدمة
@@ -109,11 +103,3 @@ Aspose.Slides for Java عبارة عن واجهة برمجة تطبيقات قو
 يمكنك شراء ترخيص من [صفحة شراء Aspose](https://purchase.aspose.com/buy).
 ### هل يدعم Aspose.Slides for Java جميع تنسيقات PowerPoint؟
 نعم، يدعم Aspose.Slides for Java جميع تنسيقات PowerPoint الرئيسية بما في ذلك PPT وPPTX وPPS والمزيد.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

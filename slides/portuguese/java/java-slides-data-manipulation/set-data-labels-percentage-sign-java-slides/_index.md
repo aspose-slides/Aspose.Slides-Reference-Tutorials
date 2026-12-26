@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir rótulos de dados e sinal de porcentagem em slides Java
-
 
 ## Introdução ao Conjunto de Rótulos de Dados e Sinal de Porcentagem no Aspose.Slides para Java
 
@@ -184,12 +177,3 @@ Sim, você pode personalizar o tamanho da fonte dos rótulos de dados definindo 
 ### Como posso adicionar mais séries ao gráfico?
 
 Você pode adicionar séries adicionais ao gráfico usando o `add` método sobre o `IChartSeriesCollection` objeto.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

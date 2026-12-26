@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie programu Java PowerPoint: stosowanie cienia wewnętrznego do tekstu za pomocą Aspose.Slides
 
 ## Wstęp
@@ -192,11 +187,3 @@ A: Odwiedź [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/jav
 - **Dokumentacja**: Zapoznaj się ze szczegółowymi wskazówkami na stronie [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/).
 - **Pobierać**:Pobierz najnowszą wersję z [Wydania](https://releases.aspose.com/slides/java/).
 - **Zakup**:Uzyskaj licencję bezpośrednio przez [Strona zakupu Aspose](https://www.aspose.com/purchase/default.aspx).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

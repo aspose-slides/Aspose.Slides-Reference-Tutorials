@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Melakukan Mail Merge dalam Presentasi
 
 ## Perkenalan
@@ -158,11 +152,3 @@ Untuk dukungan dan bantuan, Anda dapat mengunjungi [Forum Aspose.Slides](https:/
 Tentu saja! Anda dapat memanfaatkan uji coba gratis Aspose.Slides untuk .NET dari [Di Sini](https://releases.aspose.com/).
 ## Kesimpulan
 Dalam tutorial ini, kami mengeksplorasi kemampuan Aspose.Slides for .NET yang menarik dalam melakukan penggabungan surat dalam presentasi. Dengan mengikuti panduan langkah demi langkah, Anda dapat membuat presentasi yang dinamis dan personal dengan mudah. Tingkatkan pengalaman pengembangan .NET Anda dengan Aspose.Slides untuk pembuatan presentasi yang lancar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

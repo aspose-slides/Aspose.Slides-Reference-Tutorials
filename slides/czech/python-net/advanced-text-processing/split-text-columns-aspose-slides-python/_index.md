@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Rozdělení textu do sloupců pomocí Aspose.Slides pro Python: Podrobný návod
 
 Vítejte v tomto komplexním průvodci automatizací procesu rozdělení textu do více sloupců v prezentacích PowerPointu pomocí Aspose.Slides pro Python. Tento tutoriál je určen jak pro zkušené vývojáře, tak pro začátečníky a provede vás využitím Aspose.Slides k efektivní transformaci textových rámců.
@@ -140,11 +135,3 @@ Jste připraveni implementovat toto řešení? Vyzkoušejte ho a uvidíte, jaký
 - **Bezplatná zkušební verze:** Začněte s hodnocením na [Bezplatná zkušební verze Aspose](https://releases.aspose.com/slides/python-net/)
 - **Dočasná licence:** Požádejte o licenci [zde](https://purchase.aspose.com/temporary-license/)
 - **Podpora:** Zapojte se do komunitních diskusí na [Fórum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

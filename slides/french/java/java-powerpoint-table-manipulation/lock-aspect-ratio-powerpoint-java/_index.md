@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verrouiller le rapport hauteur/largeur dans PowerPoint à l'aide de Java
 
 ## Introduction
@@ -69,11 +63,3 @@ Oui, Aspose.Slides pour Java est conçu pour gérer efficacement des scénarios 
 Vous pouvez demander de l'aide à la communauté Aspose.Slides [ici](https://forum.aspose.com/c/slides/11).
 ### Comment puis-je essayer Aspose.Slides pour Java avant de l'acheter ?
 Vous pouvez obtenir une version d'essai gratuite [ici](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

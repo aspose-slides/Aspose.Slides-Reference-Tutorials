@@ -7,14 +7,7 @@ weight: 11
 url: /net/slide-access-and-manipulation/access-slide-by-id/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Access Slide by Unique Identifier
-
 
 ## Introduction to Aspose.Slides for .NET
 
@@ -120,11 +113,3 @@ Absolutely. Whether you're working on a simple presentation with a few slides or
 ### Where can I find more detailed documentation and resources?
 
 You can find comprehensive documentation, code samples, tutorials, and more on Aspose.Slides for .NET in the [documentation](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java'da Aspose.Slides ile Çizgi Grafik Özelleştirmede Ustalaşma
 
 ## giriiş
@@ -291,11 +286,3 @@ Bu kod özelleştirilmiş sunumunuzu PPTX dosyası olarak kaydeder.
 ## Çözüm
 
 Bu kılavuzu izleyerek, sunumlarınızda çizgi grafikleri oluşturmak ve özelleştirmek için Aspose.Slides for Java'yı etkili bir şekilde kullanabilirsiniz. Verilerinizin görsel çekiciliğini artırmak için farklı grafik öğeleri ve stilleri deneyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

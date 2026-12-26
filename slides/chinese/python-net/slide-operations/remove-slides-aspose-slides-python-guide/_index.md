@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 删除幻灯片：综合指南
 
 欢迎阅读我们的详细指南 **使用 Aspose.Slides for Python** 通过引用以编程方式从演示文稿中删除幻灯片。无论您是要自动化 PowerPoint 幻灯片管理，还是要与其他系统集成，此功能都不可或缺。
@@ -152,11 +147,3 @@ def remove_slides_using_reference():
 - [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 
 希望本指南能帮助您掌握使用 Aspose.Slides for Python 移除幻灯片的技巧。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

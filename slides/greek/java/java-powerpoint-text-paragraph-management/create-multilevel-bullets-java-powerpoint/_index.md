@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργήστε κουκκίδες πολλαπλών επιπέδων σε Java PowerPoint
 
 ## Εισαγωγή
@@ -117,11 +111,3 @@ pres.save(dataDir + "MultilevelBullet.pptx", SaveFormat.Pptx);
 Ναι, το Aspose.Slides παρέχει API για την αυτοματοποίηση της δημιουργίας, της τροποποίησης και του χειρισμού παρουσιάσεων PowerPoint.
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.Slides για Java;
 Μπορείτε να λάβετε υποστήριξη από την κοινότητα και τους ειδικούς του Aspose.Slides στη διεύθυνση [Φόρουμ Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

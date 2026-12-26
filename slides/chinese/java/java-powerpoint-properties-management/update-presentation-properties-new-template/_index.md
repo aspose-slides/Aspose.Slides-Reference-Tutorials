@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用新模板更新演示属性
 
 ## 介绍
@@ -83,11 +77,3 @@ updateByTemplate(dataDir + "doc3.ppt", template);
 当然，Aspose.Slides 为演示属性提供了广泛的自定义选项，允许您根据特定要求进行定制。
 ### 在哪里可以找到 Aspose.Slides 的额外支持和资源？
 您可以浏览 Aspose.Slides 文档、加入社区论坛或联系 Aspose 支持以获取任何帮助或咨询。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

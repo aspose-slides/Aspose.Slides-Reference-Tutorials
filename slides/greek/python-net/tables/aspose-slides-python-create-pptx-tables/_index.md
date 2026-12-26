@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργήστε πίνακες PPTX σε Python χρησιμοποιώντας το Aspose.Slides: Ένας ολοκληρωμένος οδηγός
 
 ## Εισαγωγή
@@ -198,11 +193,3 @@ def save_presentation(presentation):
 ## Σύναψη
 
 Τώρα μάθατε πώς να δημιουργείτε και να προσαρμόζετε πίνακες PPTX χρησιμοποιώντας το Aspose.Slides για Python. Αυτή η ισχυρή βιβλιοθήκη προσφέρει εκτεταμένο έλεγχο στα σχέδια των παρουσιάσεών σας, επιτρέποντάς σας να αυτοματοποιείτε αποτελεσματικά πολύπλοκες εργασίες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

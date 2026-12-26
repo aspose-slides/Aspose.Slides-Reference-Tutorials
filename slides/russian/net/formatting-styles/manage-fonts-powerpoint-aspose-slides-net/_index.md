@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как управлять шрифтами в PowerPoint с помощью Aspose.Slides для .NET
 ## Руководство по форматированию и стилям
 
@@ -157,11 +152,3 @@ EmbeddingLevel embeddingLevel = pres.FontsManager.GetFontEmbeddingLevel(bytes, f
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Теперь, когда у вас есть все инструменты и знания, начните внедрять Aspose.Slides в свои приложения .NET, чтобы оптимизировать управление шрифтами в презентациях PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

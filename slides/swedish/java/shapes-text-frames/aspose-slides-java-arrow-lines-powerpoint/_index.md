@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man lägger till pillinjer i PowerPoint med hjälp av Aspose.Slides Java
 
 ## Introduktion
@@ -178,11 +173,3 @@ Aspose.Slides Java erbjuder många möjligheter att integrera automatiserade pre
 1. **Projektledning:** Generera automatiskt tidslinjer och uppgiftsberoenden med riktningspilar för att visualisera förloppet.
 2. **Utbildningsverktyg:** Skapa interaktiva diagram som hjälper till att förklara komplexa begrepp med tydliga, pilmarkerade vägar.
 3. **Affärsrapporter:** Förbättra flödesscheman och processkartor i rapporter med hjälp av anpassningsbara pillinjer för tydlighetens skull.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

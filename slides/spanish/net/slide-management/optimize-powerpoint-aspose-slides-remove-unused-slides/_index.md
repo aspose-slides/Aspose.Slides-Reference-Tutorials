@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo eliminar diapositivas maestras y de diseño no utilizadas en PowerPoint con Aspose.Slides para .NET
 
 ## Introducción
@@ -177,11 +172,3 @@ Considere explorar más funciones dentro de la biblioteca Aspose.Slides para mej
 - **Foro de soporte:** [Únete a la comunidad](https://forum.aspose.com/c/slides/11)
 
 ¿Listo para optimizar tus presentaciones de PowerPoint? ¡Empieza hoy mismo a implementar estas soluciones con Aspose.Slides para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

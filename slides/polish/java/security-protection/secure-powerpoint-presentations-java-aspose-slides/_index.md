@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bezpieczne prezentacje PowerPoint w Javie: zarządzanie katalogami i szyfrowanie haseł za pomocą Aspose.Slides
 
 ## Wstęp
@@ -223,11 +218,3 @@ Gotowy, aby to wypróbować? Zabezpiecz swoje prezentacje już dziś!
 - [Bezpłatna wersja próbna](https://releases.aspose.com/slides/java/)
 - [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides'ta Şekil için Ölçekleme Faktörüyle Küçük Resim Oluşturma
 
 ## giriiş
@@ -63,11 +57,3 @@ Aspose.Slides için geçici bir lisans edinmek için şu adresi ziyaret edebilir
 Herhangi bir soru veya yardım için Aspose.Slides destek forumunu ziyaret etmekten çekinmeyin [Burada](https://forum.aspose.com/c/slides/11).
 ### S5: Aspose.Slides for .NET'i satın alabilir miyim?
 Elbette! Aspose.Slides for .NET'i satın almak için lütfen satın alma sayfasını ziyaret edin [Burada](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Манипулирование данными Java Slides
-
 
 Вы готовы овладеть искусством манипулирования данными Java Slides? Не ищите дальше. В этом всеобъемлющем руководстве мы проведем вас через тонкости использования Aspose.Slides для Java для создания, изменения и улучшения ваших презентаций слайдов. Независимо от того, являетесь ли вы опытным разработчиком или только начинаете свой путь в мире Java Slides, наши руководства снабдят вас необходимыми знаниями и навыками.
 
@@ -104,11 +97,3 @@ Aspose.Slides for Java выделяется как лучший выбор дл�
 Узнайте, как настроить выноски для меток данных в Aspose.Slides для Java. Пошаговое руководство с исходным кодом.
 ### [Настройка формата даты для оси категорий в слайдах Java](./setting-date-format-category-axis-java-slides/)
 Узнайте, как задать формат даты для оси категорий в диаграмме PowerPoint с помощью Aspose.Slides для Java. Пошаговое руководство с исходным кодом.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

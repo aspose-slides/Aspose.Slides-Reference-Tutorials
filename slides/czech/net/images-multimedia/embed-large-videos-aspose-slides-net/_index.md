@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vložit velká videa do PowerPointu pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -156,11 +151,3 @@ Jako další kroky prozkoumejte další funkce, jako jsou přechody mezi snímky
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Vydejte se na cestu k tvorbě poutavých, multimediálně bohatých prezentací ještě dnes s Aspose.Slides pro .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

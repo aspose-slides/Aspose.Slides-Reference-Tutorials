@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách triển khai định lý Pythagore trong PowerPoint bằng Aspose.Slides .NET
 
 ## Giới thiệu
@@ -180,11 +175,3 @@ A5: Ghé thăm [Diễn đàn hỗ trợ của Aspose](https://forum.aspose.com/c
 - **Mua giấy phép**Thăm nom [Trang mua hàng](https://purchase.aspose.com/buy) để biết thêm thông tin về cấp phép.
 - **Dùng thử miễn phí**: Bắt đầu khám phá với [Bản dùng thử miễn phí của Aspose](https://releases.aspose.com/slides/net/).
 - **Giấy phép tạm thời**: Xin giấy phép tạm thời từ [Trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

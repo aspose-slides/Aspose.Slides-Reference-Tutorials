@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Külső árnyék alkalmazása PowerPointban Java-val
 
 ## Bevezetés
@@ -129,11 +123,3 @@ Igen, nemcsak alakzatokra, hanem az alakzatokon belüli egyes szövegrészekre i
 
 ### Hol találok további forrásokat és támogatást az Aspose.Slides-hez?
 Hivatkozhat a [dokumentáció](https://reference.aspose.com/slides/java/) részletes API-referenciákért és a [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11) a közösségi támogatásért és a beszélgetésekért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

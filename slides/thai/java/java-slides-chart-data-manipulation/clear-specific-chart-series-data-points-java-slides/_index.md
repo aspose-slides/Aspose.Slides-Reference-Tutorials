@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เคลียร์ข้อมูลชุดแผนภูมิเฉพาะเจาะจงในสไลด์ Java
-
 
 ## บทนำสู่การล้างข้อมูลชุดแผนภูมิเฉพาะจุดข้อมูลในสไลด์ Java
 
@@ -129,11 +122,3 @@ finally
 ### ฉันสามารถหาข้อมูลเพิ่มเติมเกี่ยวกับ Aspose.Slides สำหรับ Java ได้ที่ไหน
 
 คุณสามารถค้นหาเอกสารและตัวอย่างที่ครอบคลุมได้ใน [เอกสาร Aspose.Slides สำหรับ Java](https://reference-aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تغيير ألوان سلسلة المخططات الدائرية في بايثون باستخدام Aspose.Slides: دليل خطوة بخطوة
 
 ## مقدمة
@@ -185,11 +180,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/charts_changing_series_color_out.pptx", slides.
 - **نسخة تجريبية مجانية:** [نسخة تجريبية مجانية من Aspose Slides](https://releases.aspose.com/slides/python-net/)
 - **رخصة مؤقتة:** [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم:** [منتدى أسبوزي](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

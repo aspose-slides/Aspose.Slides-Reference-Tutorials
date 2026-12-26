@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mediensteuerung mit Aspose.Slides für Java
-
 
 Im digitalen Zeitalter beschränken sich Präsentationen nicht mehr nur auf statische Folien mit Text und Bildern. Sie haben sich zu dynamischen, interaktiven Erlebnissen entwickelt, die das Publikum fesseln und begeistern. Als Java-Entwickler möchten Sie Ihren Präsentationen eine neue Dimension verleihen. Hier erfahren Sie, wie Sie Mediensteuerelemente in Java-Folien mithilfe von Aspose.Slides für Java-Tutorials implementieren.
 
@@ -59,11 +52,3 @@ Meistern Sie die Unterbrechungsbehandlung von Java Slides mit Aspose.Slides für
 Erfahren Sie, wie Sie Präsentationseigenschaften in Java-Folien mit Aspose.Slides für Java aktualisieren. Passen Sie Autor, Titel und mehr für wirkungsvolle Präsentationen an.
 ### [Aktualisieren Sie die Präsentationseigenschaften mithilfe einer anderen Präsentation als Vorlage in Java Slides](./update-presentation-properties-using-another-presentation-as-a-template-in-java-slides/)
 Verbessern Sie PowerPoint-Präsentationen mit aktualisierten Metadaten mithilfe von Aspose.Slides für Java. Erfahren Sie, wie Sie Eigenschaften wie Autor, Titel und Schlüsselwörter mithilfe von Vorlagen in Java Slides aktualisieren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

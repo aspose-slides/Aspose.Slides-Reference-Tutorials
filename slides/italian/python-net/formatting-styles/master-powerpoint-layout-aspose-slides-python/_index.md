@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare i layout delle diapositive di PowerPoint con Aspose.Slides per Python
 Creare presentazioni PowerPoint dinamiche e visivamente accattivanti è fondamentale nel panorama professionale odierno, dove una comunicazione efficace può fare la differenza. Utilizzando strategicamente diversi layout di diapositiva, è possibile migliorare significativamente le proprie diapositive. Se desiderate aggiungere diapositive con layout personalizzati alle vostre presentazioni PowerPoint utilizzando Aspose.Slides per Python, questo tutorial è pensato proprio per voi. Scopriamo insieme come semplificare la creazione di diapositive con facilità e flessibilità.
 
@@ -144,11 +139,3 @@ Esplora queste risorse per approfondire le funzionalità di Aspose.Slides:
 - **Prova gratuita**: [Inizia la prova gratuita](https://releases.aspose.com/slides/python-net/)
 - **Licenza temporanea**: [Richiedi licenza temporanea](https://purchase.aspose.com/temporary-license/)
 Sentiti libero di esplorare queste risorse e di portare le tue capacità di presentazione a un livello superiore!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vormen verbinden met behulp van connectoren in PowerPoint
 
 ## Invoering
@@ -90,11 +84,3 @@ Ja, u kunt meerdere vormen met elkaar verbinden met behulp van de complexe conne
 Jazeker, u kunt eenvoudig tekst toevoegen aan vormen en connectoren via een programma met Aspose.Slides voor Java.
 ### Is er een communityforum of ondersteuningskanaal beschikbaar voor Aspose.Slides voor Java-gebruikers?
 Ja, u kunt nuttige bronnen vinden, vragen stellen en met andere gebruikers in contact komen op het Aspose.Slides-forum [hier](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงงานนำเสนอเป็น HTML ด้วยแบบอักษรฝังตัว
-
 
 ในยุคดิจิทัลทุกวันนี้ การแบ่งปันงานนำเสนอและเอกสารออนไลน์กลายเป็นเรื่องปกติไปแล้ว อย่างไรก็ตาม ความท้าทายประการหนึ่งที่มักเกิดขึ้นคือการตรวจสอบให้แน่ใจว่าแบบอักษรของคุณแสดงอย่างถูกต้องเมื่อแปลงงานนำเสนอเป็น HTML บทช่วยสอนทีละขั้นตอนนี้จะแนะนำคุณตลอดกระบวนการใช้ Aspose.Slides สำหรับ .NET เพื่อแปลงงานนำเสนอเป็น HTML พร้อมแบบอักษรที่ฝังไว้ เพื่อให้แน่ใจว่าเอกสารของคุณมีลักษณะตามที่คุณตั้งใจไว้
 
@@ -128,12 +121,3 @@ pres.Save("pres.html", SaveFormat.Html, htmlOptionsEmbed);
 ### 5. ฉันสามารถค้นหาทรัพยากรเพิ่มเติมและการสนับสนุนสำหรับ Aspose.Slides สำหรับ .NET ได้จากที่ใด
 
 คุณสามารถเข้าถึงทรัพยากรมากมาย รวมถึงเอกสารเกี่ยวกับ [เอกสารอ้างอิง Aspose.Slides สำหรับ API ของ .NET](https://reference-aspose.com/slides/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

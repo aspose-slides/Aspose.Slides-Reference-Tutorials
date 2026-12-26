@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Улучшение презентаций PowerPoint: добавление плавного усиления/затухания звука с помощью Aspose.Slides для Python
 
 ## Введение
@@ -208,11 +203,3 @@ A5: Используйте Aspose.Slides вместе с библиотекам�
 - **Скачать:** [Получить Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **Покупка:** [Купить лицензию](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия:** [Начните здесь](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

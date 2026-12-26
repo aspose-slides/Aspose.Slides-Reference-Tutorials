@@ -73,11 +73,6 @@ url: /th/java/charts-graphs/create-sunburst-charts-powerpoint-aspose-slides-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีเพิ่มแผนภูมิ Sunburst ใน PowerPoint ด้วย Aspose (Java)
 
 ## บทนำ
@@ -274,17 +269,8 @@ A: เยี่ยมชม [Aspose forum](https://forum.aspose.com/c/slides/11)
 **ทดสอบด้วย:** Aspose.Slides for Java 24.12  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [วิธีเพิ่มแผนภูมิใน PowerPoint ด้วย Aspose.Slides for Java: คู่มือขั้นตอน](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [ทำแอนิเมชันแผนภูมิ PowerPoint ด้วย Aspose.Slides for Java – คู่มือขั้นตอน](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
 - [สร้างแผนภูมิใน Java ด้วย Aspose.Slides – เพิ่มและตรวจสอบแผนภูมิ](/slides/java/charts-graphs/aspose-slides-java-create-validate-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

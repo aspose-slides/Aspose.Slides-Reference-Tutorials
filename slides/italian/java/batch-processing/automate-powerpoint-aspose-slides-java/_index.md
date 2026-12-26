@@ -72,11 +72,6 @@ url: /it/java/batch-processing/automate-powerpoint-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Rimuovere il ritaglio immagine da PowerPoint con Aspose.Slides per Java – Guida completa all'elaborazione batch
 
 ## Introduzione
@@ -355,12 +350,3 @@ IShape shape = slide.getShapes().get_Item(0);
 - [Regola le forme in PowerPoint usando Aspose.Slides per Java: Guida completa](/slides/java/shapes-text-frames/adjust-shapes-ppt-aspose-slides-java/)
 - [Elaborazione batch di PowerPoint Java - Tutorial per Aspose.Slides](/slides/java/batch-processing/)
 - [Automatizza la clonazione delle forme in PowerPoint con Aspose.Slides Java: Guida completa](/slides/java/shapes-text-frames/automate-shape-cloning-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

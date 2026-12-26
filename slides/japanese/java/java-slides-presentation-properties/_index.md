@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides でプレゼンテーションのプロパティを調べる
-
 
 絶えず進化するデジタルコミュニケーションの世界では、魅力的なプレゼンテーションは不可欠です。経験豊富なプロフェッショナルであっても、Javaスライドプレゼンテーションの初心者であっても、プレゼンテーションプロパティの習得は不可欠です。Aspose.Slides for Javaは、プレゼンテーションを輝かせるための強力なツールと機能を提供します。
 
@@ -65,11 +58,3 @@ Aspose.Slides for Java を使用して、Java スライドのプレゼンテー�
 Aspose.Slides で Java スライドショーを最適化しましょう。カスタマイズした設定で魅力的なプレゼンテーションを作成できます。ステップバイステップガイドと FAQ をご覧ください。
 ### [Javaスライドの読み取り専用推奨プロパティ](./read-only-recommended-properties-in-java-slides/)
 Aspose.Slides for Java を使用して、Java PowerPoint プレゼンテーションで読み取り専用推奨プロパティを有効にする方法を学びます。プレゼンテーションのセキュリティを強化するには、ソースコード例を含むステップバイステップのガイドに従ってください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

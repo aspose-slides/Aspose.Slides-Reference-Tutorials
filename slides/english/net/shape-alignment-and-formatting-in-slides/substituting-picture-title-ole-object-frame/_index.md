@@ -7,12 +7,6 @@ weight: 15
 url: /net/shape-alignment-and-formatting-in-slides/substituting-picture-title-ole-object-frame/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Embedding OLE Objects Guide with Aspose.Slides for .NET
 
 ## Introduction
@@ -91,11 +85,3 @@ As of the latest version, Aspose.Slides focuses on OLE object embedding and disp
 Certainly. You have full programmatic control over OLE objects, allowing you to modify their properties and appearance as needed.
 ### Are there any limitations to the size of the embedded OLE objects?
 While there are size limitations, they are generally generous. It's recommended to test with your specific use case to ensure optimal performance.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

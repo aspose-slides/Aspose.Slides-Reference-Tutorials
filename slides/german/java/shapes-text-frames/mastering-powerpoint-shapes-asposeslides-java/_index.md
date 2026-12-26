@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-Formen in Java mit Aspose.Slides meistern: Formen für dynamische Präsentationen erstellen und verbinden
 
 **Entfesseln Sie die Kraft dynamischer Präsentationen: Meistern Sie die Erstellung von Formen und Verbindungen mit Aspose.Slides für Java**
@@ -184,11 +179,3 @@ Sie beherrschen nun die Grundlagen zum Erstellen und Verbinden von Formen in Pow
 - [Kostenlose Testversion](https://releases.aspose.com/slides/java/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

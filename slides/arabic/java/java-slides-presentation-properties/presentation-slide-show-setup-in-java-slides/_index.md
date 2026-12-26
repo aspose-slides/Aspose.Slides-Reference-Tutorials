@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إعداد عرض الشرائح التقديمي في Java Slides
-
 
 ## مقدمة لإعداد عرض الشرائح التقديمي في Java Slides
 
@@ -154,11 +147,3 @@ try {
 ### كيف يمكنني تخصيص إعدادات عرض الشرائح بشكل أكبر؟
 
 يمكنك استكشاف إعدادات عرض الشرائح الإضافية التي يوفرها Aspose.Slides لجافا لتخصيص تجربة عرض الشرائح بما يناسب احتياجاتك. راجع الوثائق على [هنا](https://reference.aspose.com/slides/java/) للحصول على معلومات مفصلة حول الخيارات والتكوينات المتاحة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

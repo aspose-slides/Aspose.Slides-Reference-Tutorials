@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod prezentace do formátu TIFF s vlastním formátem obrázku
-
 
 ## Převod prezentace do formátu TIFF s vlastním formátem obrázku pomocí Aspose.Slides pro .NET
 
@@ -100,11 +93,3 @@ Během procesu konverze je důležité elegantně zpracovat potenciální chyby.
 ### Podporuje Aspose.Slides pro .NET i jiné výstupní formáty než TIFF?
 
 Ano, kromě TIFF podporuje Aspose.Slides pro .NET řadu výstupních formátů pro převod prezentací, včetně PDF, JPEG, PNG, GIF a dalších. To vám dává flexibilitu při výběru nejvhodnějšího formátu pro váš konkrétní případ použití.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

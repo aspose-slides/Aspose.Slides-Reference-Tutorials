@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xác thực Bố cục Biểu đồ được Thêm vào Java Slides
-
 
 ## Giới thiệu về Xác thực Bố cục Biểu đồ trong Aspose.Slides cho Java
 
@@ -105,12 +98,3 @@ Có, bạn có thể tùy chỉnh dữ liệu biểu đồ bằng cách thêm v�
 ### Tôi phải làm sao nếu muốn sửa đổi các thuộc tính khác của biểu đồ?
 
 Bạn có thể truy cập nhiều thuộc tính biểu đồ khác nhau và tùy chỉnh chúng theo yêu cầu của mình. Khám phá tài liệu Aspose.Slides để biết thông tin toàn diện về thao tác biểu đồ.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

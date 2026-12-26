@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xóa siêu liên kết khỏi slide bằng Aspose.Slides .NET
-
 
 Trong thế giới thuyết trình chuyên nghiệp, việc đảm bảo các slide của bạn trông gọn gàng và ngăn nắp là điều cần thiết. Một yếu tố phổ biến thường làm lộn xộn các slide là siêu liên kết. Cho dù bạn đang xử lý các siêu liên kết đến các trang web, tài liệu hay các slide khác trong bài thuyết trình của mình, bạn có thể muốn xóa chúng để có giao diện sạch hơn và tập trung hơn. Với Aspose.Slides for .NET, bạn có thể dễ dàng thực hiện nhiệm vụ này. Trong hướng dẫn từng bước này, chúng tôi sẽ hướng dẫn bạn quy trình xóa siêu liên kết khỏi các slide bằng Aspose.Slides for .NET.
 
@@ -92,11 +85,3 @@ Có, Aspose.Slides for .NET cung cấp nhiều tính năng, bao gồm tạo, ch�
 
 ### Có hỗ trợ kỹ thuật cho Aspose.Slides dành cho .NET không?
 Có, bạn có thể tìm kiếm hỗ trợ kỹ thuật và tham gia cộng đồng Aspose trên [Diễn đàn Aspose](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

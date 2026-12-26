@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Effectief cameragegevens ophalen in PowerPoint met Aspose.Slides voor .NET
 
 ## Invoering
@@ -159,11 +154,3 @@ Klaar om er dieper in te duiken? Probeer deze technieken eens in je volgende Pow
 - **Ondersteuningsforum**: [Aspose Community Support](https://forum.aspose.com/c/slides/11)
 
 Ga aan de slag met Aspose.Slides voor .NET en transformeer vandaag nog de manier waarop u PowerPoint-presentaties verwerkt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

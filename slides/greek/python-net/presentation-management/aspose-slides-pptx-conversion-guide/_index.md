@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Μετατροπή Master PowerPoint με Aspose.Slides για Python: Ένας ολοκληρωμένος οδηγός
 
 ## Εισαγωγή
@@ -205,11 +200,3 @@ def export_slides_to_images():
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Ελπίζουμε ότι αυτός ο οδηγός θα σας βοηθήσει να κατανοήσετε τη μετατροπή και την εξαγωγή παρουσιάσεων με το Aspose.Slides για Python.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

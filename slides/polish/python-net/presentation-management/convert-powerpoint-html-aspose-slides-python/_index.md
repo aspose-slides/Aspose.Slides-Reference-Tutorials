@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konwersja PowerPoint do HTML za pomocą Aspose.Slides dla Pythona: z osadzonymi obrazami lub bez
 
 ## Wstęp
@@ -190,11 +185,3 @@ A1: Tak, Aspose.Slides for Python obsługuje konwersję plików PPTX do HTML prz
 
 **P2: Jak skutecznie obsługiwać duże prezentacje podczas konwersji?**
 A2: Przed konwersją należy zoptymalizować obrazy i w miarę możliwości zastosować przetwarzanie wsadowe.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tölcsérdiagramok létrehozása PowerPointban az Aspose.Slides for Python használatával
 
 ## Bevezetés
@@ -179,11 +174,3 @@ Gratulálunk, hogy létrehoztál egy tölcsérdiagramot az Aspose.Slides Pythonh
 - **Licenc vásárlása**: [Vásároljon most](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió**: [Ingyenes próbaverzió](https://releases.aspose.com/slides/python-net/)
 - **Ideiglenes engedély**: [Ideiglenes hozzáférés igénylése](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

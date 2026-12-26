@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET ile PowerPoint'i otomatikleştirin
 
 .NET'teki güçlü Aspose.Slides kütüphanesini kullanarak verimli PowerPoint slayt yönetiminde ustalaşın. Bu eğitim, slayt sayılarını almak ve sıfırdan yenilerini oluşturmak için mevcut sunumları açma gibi görevleri otomatikleştirmede size rehberlik edecektir.
@@ -168,11 +163,3 @@ Bu eğitimde, slayt yönetimine odaklanarak Aspose.Slides for .NET ile PowerPoin
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET ile PowerPoint otomasyonunda ustalaşma yolculuğunuza başlayın ve bugün üretkenliğinizi artırın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

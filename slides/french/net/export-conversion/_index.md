@@ -5,11 +5,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriels d'exportation et de conversion PowerPoint pour Aspose.Slides .NET
 
 Nos tutoriels d'exportation et de conversion vous guident dans la conversion de présentations PowerPoint vers différents formats de sortie grâce à Aspose.Slides dans .NET. Ces guides pas à pas couvrent la conversion aux formats PDF, HTML, SVG, image, vidéo et autres types de documents, avec un contrôle précis des paramètres de sortie. Chaque tutoriel inclut des exemples de code C# fonctionnels pour des scénarios de conversion courants, vous permettant de créer des fonctionnalités d'exportation flexibles garantissant la fidélité de vos présentations sur différents formats de distribution.
@@ -155,11 +150,3 @@ Découvrez comment convertir des présentations PowerPoint riches en emojis en P
 - [Télécharger Aspose.Slides pour le Web](https://releases.aspose.com/slides/net/)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

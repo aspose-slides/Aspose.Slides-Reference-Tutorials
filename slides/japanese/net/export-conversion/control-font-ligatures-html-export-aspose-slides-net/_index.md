@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用してプレゼンテーションを HTML にエクスポートする際にフォントの合字を制御する方法
 
 ## 導入
@@ -177,11 +172,3 @@ A: バックエンド コード内で Aspose.Slides を使用して、必要に�
 - **サポートフォーラム**： [Aspose.Slides サポート コミュニティ](https://forum.aspose.com/c/slides/11)
 
 このガイドに従うことで、Aspose.Slides for .NET を使用してプレゼンテーションのエクスポート時にフォントの合字を適切に管理できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

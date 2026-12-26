@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapande av former och miniatyrer i Java PowerPoint
 
 ## Introduktion
@@ -60,11 +54,3 @@ Lär dig hur du skapar miniatyrer av SmartArt-anteckningar i Java med Aspose.Sli
  Lär dig hur du skapar en sammanfattningszoomning i PowerPoint med Aspose.Slides för Java med den här omfattande steg-för-steg-handledningen.
 ### [Skapa zoomram i PowerPoint](./create-zoom-frame-powerpoint/)
 Lär dig hur du skapar engagerande zoomramar i PowerPoint med Aspose.Slides för Java. Följ vår guide för att lägga till interaktiva element i dina presentationer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

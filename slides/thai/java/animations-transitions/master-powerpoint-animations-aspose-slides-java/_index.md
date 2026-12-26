@@ -76,10 +76,6 @@ url: /th/java/animations-transitions/master-powerpoint-animations-aspose-slides-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เชี่ยวชาญการเคลื่อนไหว PowerPoint ใน Java ด้วย Aspose.Slides
 
 ## บทนำ
@@ -322,12 +318,3 @@ Aspose.Slides รองรับ **เอฟเฟกต์การเคลื
 - [วิธีตั้งค่าการเปลี่ยนสไลด์ใน PowerPoint ด้วย Aspose.Slides for Java](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
 - [เพิ่มการเคลื่อนไหว Fly ใน Powerpoint ด้วย Aspose Slides Java](/slides/java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-java/)
 - [สร้าง Powerpoint แบบไดนามิก Java – คู่มือประเภทการเคลื่อนไหวของ Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

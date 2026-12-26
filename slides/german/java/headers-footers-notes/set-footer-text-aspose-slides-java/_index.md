@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So implementieren Sie Fußzeilentext in Präsentationen mit Aspose.Slides für Java
 
 Im heutigen wettbewerbsintensiven Geschäftsumfeld ist die Erstellung professioneller Präsentationen entscheidend. Eine Fußzeile mit Ihrem Markennamen kann Ihre Präsentation durch Kontaktinformationen oder Sitzungsnotizen aufwerten. Wenn Sie diesen Prozess mit Aspose.Slides in Java automatisieren, ist das Einrichten von Fußzeilen so einfach wie nie zuvor. Dieses Tutorial führt Sie durch die Implementierung der Funktion „Fußzeilentext festlegen“ in Aspose.Slides für Java.
@@ -184,11 +179,3 @@ A5: Entdecken Sie die umfassende [Aspose.Slides-Dokumentation](https://reference
 - **Support-Forum**: [Aspose Community-Unterstützung](https://forum.aspose.com/c/slides/11)
 
 Jetzt, da Sie mit diesem Wissen ausgestattet sind, können Sie gleich mit der Einrichtung Ihrer Präsentationsfußzeilen beginnen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Grafieken maken en aanpassen met Aspose.Slides .NET: percentages weergeven als labels
 
 ## Invoering
@@ -191,11 +186,3 @@ A2: Ja, het kan worden geïntegreerd in ASP.NET-applicaties. Zorg voor een corre
 
 **V3: Is het mogelijk om grafieken die met Aspose.Slides zijn gemaakt, te exporteren naar andere formaten?**
 A3: Absoluut! Je kunt presentaties met je aangepaste grafieken exporteren naar verschillende formaten, zoals PDF en afbeeldingsbestanden, met behulp van de mogelijkheden van de bibliotheek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

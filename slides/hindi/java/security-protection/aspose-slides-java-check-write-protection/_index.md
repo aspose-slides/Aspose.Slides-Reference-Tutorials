@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # व्यापक गाइड: Aspose.Slides Java का उपयोग करके प्रेजेंटेशन लेखन सुरक्षा जाँच को लागू करना
 
 ## परिचय
@@ -171,12 +166,3 @@ Aspose.Slides के साथ काम करते समय, इन प्�
    आप इसे Maven या Gradle निर्भरता के रूप में जोड़ सकते हैं, या JAR फ़ाइलों को सीधे उनके रिलीज़ पृष्ठ से डाउनलोड कर सकते हैं।
 3. **क्या मैं खोलने और सहेजने की क्रियाओं पर पासवर्ड सुरक्षा की अलग-अलग जांच कर सकता हूँ?**  
    हां, उपयोग करें `IPresentationInfo` खुले पासवर्ड के लिए और `IProtectionManager` सहेजने से संबंधित लेखन सुरक्षा का प्रबंधन करने के लिए.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

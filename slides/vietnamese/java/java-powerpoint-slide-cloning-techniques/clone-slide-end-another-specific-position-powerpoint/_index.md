@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sao chép Slide ở Cuối Bài thuyết trình Khác tại Vị trí Cụ thể
 
 ## Giới thiệu
@@ -83,11 +77,3 @@ Có, Aspose.Slides for Java hỗ trợ sao chép các slide giữa các bài thu
 Đối với các bài thuyết trình lớn, hãy đảm bảo quản lý bộ nhớ hiệu quả bằng cách sắp xếp các bài thuyết trình hợp lý và cân nhắc sử dụng các tính năng nâng cao của Aspose để xử lý các tệp lớn.
 ### Tôi có thể tùy chỉnh các slide đã sao chép không?
 Hoàn toàn đúng. Sau khi sao chép, bạn có thể thao tác các slide bằng API mở rộng của Aspose.Slides for Java để phù hợp với nhu cầu của mình.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

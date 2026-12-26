@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Videobijschriften toevoegen en verwijderen in Aspose.Slides .NET: een uitgebreide handleiding
 
 In het digitale tijdperk van vandaag is het belangrijker dan ooit om de aandacht van uw publiek te trekken tijdens presentaties. Het toevoegen van ondertiteling aan video's in slides kan de betrokkenheid en toegankelijkheid aanzienlijk vergroten. Of u nu ontwikkelaar of presentatieontwerper bent, het beheersen van video-ondertitelingbeheer met Aspose.Slides voor .NET is essentieel.
@@ -192,11 +187,3 @@ A5: Hoewel Aspose.Slides grote bestanden efficiënt kan verwerken, kunt u overwe
 - **Aankooplicentie**: [Nu kopen](https://purchase.aspose.com/buy)
 - **Gratis proefperiode**: [Gratis proefperiode starten](https://releases.aspose.com/slides/net/)
 - **Tijdelijke licentie**: [Tijdelijke licentie verkrijgen](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

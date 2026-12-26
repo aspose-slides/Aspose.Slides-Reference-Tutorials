@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vlastní číslované seznamy s odrážkami v PowerPointu pomocí Aspose.Slides pro Python
 
 ## Zavedení
@@ -111,11 +106,3 @@ Nakonec uložte nakonfigurovanou prezentaci:
 ```python
 # Uložit prezentaci\presentation.save("VÁŠ_VÝSTUPNÍ_ADRESÁŘ/text_set_custom_bullets_number_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

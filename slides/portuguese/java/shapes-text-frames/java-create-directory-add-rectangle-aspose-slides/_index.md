@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como implementar Java: crie um diretório e adicione um retângulo usando Aspose.Slides
 
 ## Introdução
@@ -195,11 +190,3 @@ Pronto para experimentar? Explore a documentação em [Documentação Aspose](ht
 - **Licença de compra:** [Compre Aspose.Slides](https://purchase.aspose.com/buy)
 - **Teste gratuito:** [Comece com o teste gratuito](https://releases.aspose.com/slides/java/)
 - **Licença temporária:** [Solicitar licença temporária](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

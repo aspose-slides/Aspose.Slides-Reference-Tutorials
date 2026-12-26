@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ SmartArt trong PowerPoint với Aspose.Slides Java
 
 ## Tạo bài thuyết trình hấp dẫn bằng Aspose.Slides Java: Tự động hóa đồ họa SmartArt trong PowerPoint
@@ -265,11 +260,3 @@ Lệnh này lưu bản trình bày đã sửa đổi ở định dạng PPTX the
 Bằng cách làm theo hướng dẫn này, bạn đã học cách tự động hóa và cải thiện các bài thuyết trình PowerPoint bằng Aspose.Slides for Java. Bây giờ bạn có thể lập trình tạo đồ họa SmartArt, tùy chỉnh chúng bằng văn bản và màu sắc, và lưu tác phẩm của mình một cách hiệu quả. Khám phá thêm các tính năng của Aspose.Slides để mở rộng chức năng của ứng dụng của bạn.
 
 Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

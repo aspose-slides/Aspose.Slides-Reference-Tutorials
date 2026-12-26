@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides .NET 设置图表中的数据范围
 
 ## 介绍
@@ -141,11 +136,3 @@ presentation.Save(dataDir + "/SetDataRange_out.pptx", SaveFormat.Pptx);
 - **支持论坛：** [Aspose.Slides 支持](https://forum.aspose.com/c/slides/11)
 
 踏上 Aspose.Slides 之旅，彻底改变您管理 PowerPoint 演示文稿的方式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

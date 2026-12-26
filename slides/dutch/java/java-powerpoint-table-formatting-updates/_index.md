@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint-tabelopmaak en updates
-
 
 ## Invoering
 
@@ -44,11 +37,3 @@ Leer hoe je tekst in tabelkolommen in PowerPoint opmaakt met Aspose.Slides voor 
 Leer hoe je tekst in tabelrijen in PowerPoint opmaakt met Aspose.Slides voor Java. Verbeter je presentaties met onze stapsgewijze handleiding.
 ### [Bestaande tabel in PowerPoint bijwerken met Java](./update-existing-table-powerpoint-java/)
 Leer hoe u bestaande tabellen in PowerPoint kunt bijwerken met Java en Aspose.Slides. Inclusief stapsgewijze handleiding, gedetailleerde instructies en veelgestelde vragen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

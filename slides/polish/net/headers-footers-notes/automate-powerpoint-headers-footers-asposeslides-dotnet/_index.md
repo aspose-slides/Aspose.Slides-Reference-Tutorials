@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zautomatyzuj nagłówki i stopki programu PowerPoint za pomocą Aspose.Slides dla platformy .NET
 ## Zarządzanie nagłówkami, stopkami, numerami slajdów i symbolami zastępczymi daty i godziny w slajdach programu PowerPoint za pomocą Aspose.Slides dla platformy .NET
 ### Wstęp
@@ -129,11 +124,3 @@ Zachęcamy do zastosowania tych technik w kolejnym projekcie!
 - [Kup licencję](https://purchase.aspose.com/buy)
 - [Bezpłatna wersja próbna i licencja tymczasowa](https://releases.aspose.com/slides/net/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

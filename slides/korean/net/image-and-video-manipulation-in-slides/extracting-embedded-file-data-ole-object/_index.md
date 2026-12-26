@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET용 Aspose.Slides - OLE 개체 데이터 추출 튜토리얼
 
 ## 소개
@@ -89,11 +83,3 @@ Aspose.Slides 문서를 살펴보세요 [여기](https://reference.aspose.com/sl
 네, 무료 체험판을 받으실 수 있습니다. [여기](https://releases.aspose.com/).
 ### Aspose.Slides 관련 질의에 대한 지원을 어떻게 받을 수 있나요?
 Aspose.Slides 지원 포럼을 방문하세요 [여기](https://forum.aspose.com/c/slides/11) 도움이 필요하면.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

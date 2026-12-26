@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides für Python meistern: Erstellen und Anpassen Ihrer Präsentationsfolien
 
 ## Einführung
@@ -183,11 +178,3 @@ A: Absolut. Aspose.Slides lässt sich nahtlos in Datenanalyse- oder Visualisieru
 - **Herunterladen**: [Aspose Slides-Veröffentlichungen](https://releases.aspose.com/slides/python-net/)
 - **Kaufen**: [Aspose-Lizenz kaufen](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion**: [Starten Sie Ihre kostenlose Testversion](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

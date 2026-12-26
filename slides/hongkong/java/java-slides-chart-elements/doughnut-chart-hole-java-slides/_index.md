@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 投影片中的甜甜圈圖漏洞
-
 
 ## Java 投影片中的孔甜甜圈圖介紹
 
@@ -102,11 +95,3 @@ finally
 ### 可以為圖表添加標題嗎？
 
 當然！您可以使用 `setTitle` 方法 `IChart` 物件並提供所需的標題文字。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مخطط الحصول على النطاق في شرائح Java
-
 
 ## مقدمة إلى مخطط الحصول على النطاق في شرائح Java
 
@@ -106,12 +99,3 @@ Aspose.Slides لجافا هي مكتبة تجارية، ولكن يمكنك اس
 ### أين يمكنني العثور على المزيد من الموارد والوثائق الخاصة بـ Aspose.Slides for Java؟
 
 يمكنك العثور على وثائق وموارد شاملة لـ Aspose.Slides for Java على الموقع: [توثيق Aspose.Slides لـ Java](https://reference.aspose.com/slides/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

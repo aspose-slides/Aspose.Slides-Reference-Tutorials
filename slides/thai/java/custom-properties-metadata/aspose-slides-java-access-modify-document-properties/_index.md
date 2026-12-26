@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เข้าถึงและแก้ไขคุณสมบัติเอกสารการนำเสนอด้วย Aspose.Slides สำหรับ Java
 
 ยินดีต้อนรับสู่คู่มือโดยละเอียดเกี่ยวกับการใช้ Aspose.Slides สำหรับ Java เพื่อจัดการคุณสมบัติของเอกสารในงานนำเสนออย่างมีประสิทธิภาพ บทช่วยสอนนี้ได้รับการออกแบบมาสำหรับทั้งนักพัฒนาที่มีประสบการณ์และผู้เริ่มต้น โดยให้ทักษะที่จำเป็นในการใช้ประโยชน์จาก Aspose.Slides ในโครงการของคุณ
@@ -179,11 +174,3 @@ documentProperties.setLinksUpToDate(จริง);
 - **สนับสนุน:** [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11)
 
 ด้วยคู่มือนี้ คุณจะพร้อมแล้วสำหรับการจัดการคุณสมบัติของเอกสารในการนำเสนอโดยใช้ Aspose.Slides สำหรับ Java ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

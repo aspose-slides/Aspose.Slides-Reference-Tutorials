@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java onder de knie krijgen: dynamische PowerPoint-presentaties maken
 
 ## Invoering
@@ -217,11 +212,3 @@ A: Ja, Aspose.Slides is een zelfstandige bibliotheek waarvoor geen Microsoft Off
 
 **V: Hoe kan ik grote presentaties efficiënt verzorgen?**
 A: Gebruik geheugenbeheertechnieken en optimaliseer de inhoud van dia's om de prestaties te verbeteren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

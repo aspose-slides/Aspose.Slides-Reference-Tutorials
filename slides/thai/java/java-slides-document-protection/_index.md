@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การป้องกันเอกสารโดยใช้ Aspose.Slides สำหรับ Java
 
 ในโลกของเอกสารดิจิทัลที่เปลี่ยนแปลงอยู่ตลอดเวลา การรักษาความปลอดภัยและความสมบูรณ์ของเนื้อหาถือเป็นสิ่งสำคัญที่สุด เอกสาร Java Slides ก็ไม่มีข้อยกเว้นสำหรับกฎนี้ และนั่นคือจุดที่ Aspose.Slides สำหรับ Java เข้ามาช่วยเหลือ ในคู่มือฉบับสมบูรณ์นี้ เราจะแนะนำคุณเกี่ยวกับบทช่วยสอนที่จำเป็นสำหรับการปกป้องเอกสารโดยใช้ Aspose.Slides สำหรับ Java
@@ -42,11 +36,3 @@ Aspose.Slides สำหรับ Java เปิดโอกาสให้คุ
 ## บทช่วยสอนการป้องกันเอกสาร Java Slides
 ### [ลบการป้องกันการเขียนใน Java Slides](./remove-write-protection-in-java-slides/)
 เรียนรู้วิธีลบการป้องกันการเขียนในงานนำเสนอ Java Slides โดยใช้ Aspose.Slides สำหรับ Java คำแนะนำทีละขั้นตอนพร้อมโค้ดต้นฉบับ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

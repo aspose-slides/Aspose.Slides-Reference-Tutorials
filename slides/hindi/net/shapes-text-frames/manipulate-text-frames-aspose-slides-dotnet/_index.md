@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides के साथ PowerPoint में टेक्स्ट फ़्रेम मैनिपुलेशन में महारत हासिल करें
 ## परिचय
 क्या आपने कभी PowerPoint प्रेजेंटेशन में टेक्स्ट फ़्रेम को प्रोग्रामेटिक रूप से एडजस्ट करने की चुनौती का सामना किया है? चाहे रिपोर्ट जनरेशन को ऑटोमेट करना हो या टेम्प्लेट को कस्टमाइज़ करना हो, प्रेजेंटेशन में बदलाव करने से समय की बचत हो सकती है और दक्षता बढ़ सकती है। यह ट्यूटोरियल आपको उपयोग करने में मार्गदर्शन करेगा **.NET के लिए Aspose.Slides** पावरपॉइंट फ़ाइल लोड करने और टेक्स्ट फ़्रेम गुणों को सहजता से समायोजित करने के लिए।
@@ -120,11 +115,3 @@ Aspose.Slides के प्रदर्शन को अनुकूलित �
 - **मुफ्त परीक्षण**: [निशुल्क आजमाइश शुरु करें](https://releases.aspose.com/slides/net/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: [Aspose सामुदायिक मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

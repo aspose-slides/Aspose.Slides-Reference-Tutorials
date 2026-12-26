@@ -7,14 +7,7 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tùy chọn chuyển đổi SVG cho bài thuyết trình
-
 
 Trong thời đại kỹ thuật số, hình ảnh đóng vai trò quan trọng trong việc truyền tải thông tin hiệu quả. Khi làm việc với các bài thuyết trình trong .NET, khả năng chuyển đổi các thành phần trình bày sang đồ họa vector có thể mở rộng (SVG) là một tính năng có giá trị. Aspose.Slides cho .NET cung cấp một giải pháp mạnh mẽ để chuyển đổi SVG, cung cấp tính linh hoạt và khả năng kiểm soát quá trình kết xuất. Trong hướng dẫn từng bước này, chúng ta sẽ khám phá cách sử dụng Aspose.Slides cho .NET để chuyển đổi các hình dạng trình bày sang SVG, bao gồm các đoạn mã cần thiết.
 
@@ -89,12 +82,3 @@ Có, Aspose.Slides cho .NET được cập nhật thường xuyên để đảm 
 Bạn có thể tìm thấy các tài nguyên, tài liệu và hỗ trợ bổ sung trên [Tài liệu tham khảo API Aspose.Slides](https://reference.aspose.com/slides/net/).
 
 Bây giờ bạn đã hiểu rõ về chuyển đổi SVG với Aspose.Slides cho .NET, bạn có thể cải thiện bài thuyết trình của mình bằng đồ họa có thể mở rộng chất lượng cao. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Átfogó útmutató a PDF exportálási lehetőségekhez az Aspose.Slides Java-ban
 
 ## Bevezetés
@@ -188,11 +183,3 @@ A5: Részletes dokumentáció a következő címen érhető el: [Aspose.Slides d
 - **Támogatási fórum**: [Aspose közösségi támogatás](https://forum.aspose.com/c/slides/11)
 
 Kezdje el a PDF exportálás mesteri útját az Aspose.Slides Java segítségével, és alakítsa át az információk digitális formátumban történő bemutatásának módját!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

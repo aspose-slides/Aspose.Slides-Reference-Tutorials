@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Rimuovere i collegamenti ipertestuali da PowerPoint utilizzando Aspose.Slides per Python
 ## Introduzione
 Navigare in una presentazione PowerPoint piena di elementi può essere frustrante, soprattutto quando è necessario rimuovere collegamenti ipertestuali non necessari. Questo tutorial ti guiderà nell'utilizzo di "Aspose.Slides per Python" per rimuovere efficacemente tutti i collegamenti ipertestuali dalle tue presentazioni.
@@ -105,11 +100,3 @@ A5: Il [Forum della comunità Aspose](https://forum.aspose.com/c/slides/11) è i
 - **Prova gratuita**: Accedi alla versione di prova tramite [Link di prova gratuito di Aspose](https://releases.aspose.com/slides/python-net/)
 - **Licenza temporanea**: Richiedilo a [Pagina della licenza temporanea Aspose](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: Contattaci tramite il [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 在 PowerPoint 中创建圆环图
 创建视觉上引人入胜的图表对于有效呈现数据至关重要。圆环图非常适合展示整体的各个部分，因此非常适合基于百分比的数据可视化。本教程将指导您使用强大的 Aspose.Slides for .NET 库在 PowerPoint 中创建动态圆环图。
 
@@ -238,11 +233,3 @@ class ConfigureDataLabels
 
 ## 结论
 通过本指南，您学习了如何使用 Aspose.Slides for .NET 在 PowerPoint 中创建动态圆环图。这个强大的库支持广泛的自定义功能，使您能够根据演示需求精确定制图表。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

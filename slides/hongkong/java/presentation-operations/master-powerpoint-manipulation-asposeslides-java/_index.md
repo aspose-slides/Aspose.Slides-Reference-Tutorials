@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Java 中的 Aspose.Slides 掌握 PowerPoint 表格透明度操作
 
 ## 介紹
@@ -210,11 +205,3 @@ A5：請務必使用與您的 Aspose.Slides 庫版本相容的 JDK 版本，如�
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/slides/11)
 
 深入研究這些資源，以進一步加深您對 Aspose.Slides Java 的理解和能力。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

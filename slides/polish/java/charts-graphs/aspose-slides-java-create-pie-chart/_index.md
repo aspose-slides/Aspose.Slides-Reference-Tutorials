@@ -81,11 +81,6 @@ url: /pl/java/charts-graphs/aspose-slides-java-create-pie-chart/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dodaj wykres kołowy PowerPoint przy użyciu Aspose.Slides dla Javy
 
 ## Wprowadzenie
@@ -238,17 +233,8 @@ A: Sprawdź oficjalną [Aspose.Slides Documentation](https://reference.aspose.co
 **Testowano z:** Aspose.Slides for Java 25.4 (JDK 16 classifier)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Jak dodać wykresy do PowerPoint przy użyciu Aspose.Slides for Java: Przewodnik krok po kroku](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Animuj wykresy w PowerPoint przy użyciu Aspose.Slides for Java – Przewodnik krok po kroku](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
 - [Tworzenie i weryfikacja układów wykresów w PowerPoint przy użyciu Aspose.Slides for Java | Przewodnik zoptymalizowany pod SEO](/slides/java/charts-graphs/create-validate-chart-layouts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

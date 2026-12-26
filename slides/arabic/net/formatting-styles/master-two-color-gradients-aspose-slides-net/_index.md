@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تطبيق تدرجات لونية ثنائية في PowerPoint باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -156,11 +151,3 @@ img.Save(outPath, ImageFormat.Png);
 - **يدعم:** [منتدى أسبوزي](https://forum.aspose.com/c/slides/11)
 
 ابدأ رحلتك لإتقان أتمتة العرض التقديمي باستخدام Aspose.Slides لـ .NET اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi Tanpa Opsi XPS di Java Slides
-
 
 ## Pendahuluan Mengonversi PowerPoint ke XPS Tanpa Opsi XPS di Aspose.Slides untuk Java
 
@@ -101,11 +94,3 @@ Ya, Aspose.Slides untuk Java menyediakan berbagai format output selain XPS, sepe
 ### Bagaimana saya dapat menangani pengecualian selama proses konversi?
 
 Anda dapat menerapkan penanganan pengecualian untuk menangani kesalahan yang mungkin terjadi selama proses konversi dengan baik. Seperti yang ditunjukkan dalam kode, `try` Dan `finally` blok digunakan untuk memastikan pembuangan sumber daya yang tepat bahkan jika terjadi pengecualian.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

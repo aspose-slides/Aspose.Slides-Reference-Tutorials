@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Emojik renderelése PowerPointban
 
 ## Bevezetés
@@ -60,11 +54,3 @@ Igen, a megjelenített emojik méretét, pozícióját és egyéb tulajdonságai
 Igen, az Aspose.Slides for Java kompatibilis a PowerPoint összes verziójával, biztosítva az emojik zökkenőmentes megjelenítését a különböző platformokon.
 ### Van elérhető próbaverzió az Aspose.Slides for Java-hoz?
 Igen, letöltheti az Aspose.Slides ingyenes próbaverzióját Java-hoz innen: [weboldal](https://releases.aspose.com/) hogy vásárlás előtt megismerkedjen a tulajdonságaival.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

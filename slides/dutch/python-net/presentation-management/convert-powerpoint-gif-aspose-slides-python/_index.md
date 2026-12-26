@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatiseer de conversie van PowerPoint naar geanimeerde GIF's met Aspose.Slides voor Python
 
 ## Invoering
@@ -139,11 +134,3 @@ De volgende stappen omvatten het verkennen van meer functies van Aspose.Slides o
 - **Downloaden:** [Aspose.Slides-releases](https://releases.aspose.com/slides/python-net/)
 - **Aankoop en licenties:** [Koop Aspose.Slides](https://purchase.aspose.com/buy), [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - **Steun:** [Aspose Forums](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

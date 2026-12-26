@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra textramar i PowerPoint med Aspose.Slides .NET
 
 ## Skapa och konfigurera textramar i PowerPoint med hjälp av Aspose.Slides .NET
@@ -150,11 +145,3 @@ A: Följ bästa praxis, såsom att kassera oanvända objekt och optimera prestan
 - **Supportforum**: [Aspose-stöd](https://forum.aspose.com/c/slides/11)
 
 Ge dig ut på din resa mot att skapa polerade, automatiserade PowerPoint-presentationer med Aspose.Slides för .NET idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

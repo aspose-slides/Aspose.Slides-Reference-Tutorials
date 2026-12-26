@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Lépésről lépésre útmutató prezentációk létrehozásához és formázásához az Aspose.Slides for Java segítségével
 
 ## Bevezetés
@@ -228,11 +223,3 @@ public class SavePresentation {
 1. **Automatizált jelentéskészítés**: Jelentések automatikus létrehozása és terjesztése dinamikus adatokkal.
 2. **Oktatási eszközök**: Olyan alkalmazások fejlesztése, amelyek oktatási célokra egyéni prezentációkat generálnak.
 3. **Marketingkampányok**: Vizuálisan vonzó prezentációk tervezése a marketingtevékenységek támogatása érdekében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

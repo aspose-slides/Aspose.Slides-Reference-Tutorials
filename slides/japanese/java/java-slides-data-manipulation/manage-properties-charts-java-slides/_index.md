@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドでプロパティチャートを管理する
-
 
 ## Aspose.Slides を使用した Java スライドのプロパティとグラフの管理の概要
 
@@ -206,11 +199,3 @@ X軸とY軸に異なる回転角度を設定するには、 `chart.getRotation3D
 ### 他にカスタマイズできる 3D プロパティは何ですか?
 
 Aspose.Slides のドキュメントを参照すると、深度、遠近感、照明など、グラフのその他の 3D プロパティを調べることができます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

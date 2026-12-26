@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment contrôler le son dans les animations PowerPoint avec Aspose.Slides .NET
 
 Bienvenue dans ce guide complet sur le contrôle du son dans les effets d'animation avec Aspose.Slides .NET. Si vous avez déjà rencontré des problèmes de chevauchement de sons, ce qui nuit à l'efficacité de vos animations, ce tutoriel est fait pour vous ! Nous explorerons comment `StopPreviousSound` la propriété peut assurer des transitions audio fluides entre les diapositives.
@@ -158,11 +153,3 @@ N'hésitez pas à mettre en œuvre ces solutions dans vos projets et à partager
 - **Essai gratuit**: [Téléchargement de la version d'essai](https://releases.aspose.com/slides/net/)
 - **Permis temporaire**: [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

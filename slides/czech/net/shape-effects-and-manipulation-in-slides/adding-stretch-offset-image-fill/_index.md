@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání roztaženého odsazení pro výplň obrázku v prezentacích PowerPointu
 
 ## Zavedení
@@ -79,11 +73,3 @@ Navštivte [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) pro podp
 Viz [dokumentace](https://reference.aspose.com/slides/net/) pro podrobné informace.
 ### Mohu si zakoupit Aspose.Slides pro .NET?
 Ano, produkt si můžete koupit [zde](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proprietà del carattere per il grafico in Java Slides
-
 
 ## Introduzione alle proprietà dei caratteri per i grafici in Java Slides
 
@@ -110,11 +103,3 @@ Sì, puoi cambiare lo stile del carattere. Usa `chart.getTextFormat().getPortion
 ### Come posso personalizzare le proprietà dei caratteri per specifici elementi del grafico?
 
 Per personalizzare le proprietà del carattere per specifici elementi del grafico, come le etichette degli assi o il testo della legenda, è possibile accedere a tali elementi e impostarne le proprietà del carattere utilizzando metodi simili a quelli mostrati sopra.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

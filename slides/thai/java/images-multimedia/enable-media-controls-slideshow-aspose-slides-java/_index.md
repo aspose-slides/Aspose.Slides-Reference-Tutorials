@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีเปิดใช้งานการควบคุมสื่อในโหมดสไลด์โชว์โดยใช้ Aspose.Slides สำหรับ Java: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -161,11 +156,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 - **สนับสนุน:** [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11)
 
 เราหวังว่าคู่มือนี้จะเป็นประโยชน์ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

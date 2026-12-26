@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как реализовать теорему Пифагора в PowerPoint с помощью Aspose.Slides .NET
 
 ## Введение
@@ -180,11 +175,3 @@ A4: Хотя Aspose.Slides эффективен, оптимальное упра
 - **Купить лицензию**Посещать [Страница покупки](https://purchase.aspose.com/buy) для получения дополнительной информации о лицензировании.
 - **Бесплатная пробная версия**: Начните исследование с [Бесплатная пробная версия Aspose](https://releases.aspose.com/slides/net/).
 - **Временная лицензия**: Получите временную лицензию от [Страница временной лицензии](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

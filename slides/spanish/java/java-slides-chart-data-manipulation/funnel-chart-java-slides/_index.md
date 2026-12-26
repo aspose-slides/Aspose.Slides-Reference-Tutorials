@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gráfico de embudo en diapositivas de Java
-
 
 ## Introducción a la creación de un gráfico de embudo en Aspose.Slides para Java
 
@@ -145,11 +138,3 @@ Puede ajustar la posición y el tamaño del gráfico de embudo modificando las c
 ### ¿Puedo exportar el gráfico a diferentes formatos, como PDF o imagen?
 
 Sí, Aspose.Slides para Java te permite exportar la presentación con el gráfico de embudo a varios formatos, incluyendo PDF, imágenes y más. Puedes usar el `SaveFormat` opciones para especificar el formato de salida deseado al guardar la presentación.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

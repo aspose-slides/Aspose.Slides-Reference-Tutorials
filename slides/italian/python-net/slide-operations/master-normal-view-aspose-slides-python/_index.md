@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggia lo stato di visualizzazione normale nelle presentazioni utilizzando Aspose.Slides per Python
 ## Introduzione
 Gestire efficacemente le viste delle presentazioni è fondamentale per migliorare il coinvolgimento degli utenti e semplificare i flussi di lavoro. Questo tutorial illustrerà come personalizzare le impostazioni di visualizzazione normale utilizzando Aspose.Slides per Python, semplificando la regolazione degli stati delle barre orizzontali e verticali, la configurazione delle proprietà di ripristino superiore e la gestione della visibilità delle icone di contorno.
@@ -119,11 +114,3 @@ Come passaggi successivi, valuta la possibilità di sperimentare altre funzional
 - **Prova gratuita**: [Inizia una prova gratuita](https://releases.aspose.com/slides/python-net/)
 - **Licenza temporanea**: [Ottieni la licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

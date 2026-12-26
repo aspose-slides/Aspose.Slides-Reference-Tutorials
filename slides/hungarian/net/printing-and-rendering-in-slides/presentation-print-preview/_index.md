@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prezentációk nyomtatási kimenetének előnézete az Aspose.Slides-ban
 
 ## Bevezetés
@@ -79,11 +73,3 @@ A dokumentáció elérhető a következő címen: [Aspose.Slides .NET dokumentá
 Látogatás [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/) ideiglenes engedély megszerzése tesztelési célokra.
 ### Segítségre van szüksége, vagy további kérdései vannak?
 Látogassa meg a [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11) hogy segítséget kapjon és kapcsolatba lépjen a közösséggel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

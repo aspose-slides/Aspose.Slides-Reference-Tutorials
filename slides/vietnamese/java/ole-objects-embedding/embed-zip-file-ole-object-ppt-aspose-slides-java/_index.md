@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Nhúng tệp ZIP vào PowerPoint bằng Aspose.Slides Java
 
 Trong thế giới dữ liệu ngày nay, việc tích hợp liền mạch các tệp vào bản trình bày có thể hợp lý hóa quy trình làm việc và tăng cường sự cộng tác. Hướng dẫn toàn diện này sẽ hướng dẫn bạn quy trình nhúng tệp ZIP dưới dạng đối tượng OLE trong trang chiếu PowerPoint bằng Aspose.Slides for Java—một thư viện mạnh mẽ cung cấp chức năng mở rộng để xử lý tệp PowerPoint trong các ứng dụng Java.
@@ -205,12 +200,3 @@ Bạn có thể bắt đầu bằng bản dùng thử miễn phí, nhưng bạn 
 - [Dùng thử miễn phí](https://releases.aspose.com/slides/java/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license)
 - [Khám phá các tính năng](https://products.aspose.com/slides)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

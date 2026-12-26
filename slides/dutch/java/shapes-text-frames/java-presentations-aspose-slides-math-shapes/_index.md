@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u wiskundige vormen toevoegt aan Java-presentaties met Aspose.Slides voor Java
 
 **Verbeter uw Java-presentaties door wiskundige expressies toe te voegen met Aspose.Slides voor Java**
@@ -197,11 +192,3 @@ Klaar om verbluffende, op wiskunde gebaseerde dia's te maken? Begin vandaag nog 
 - [Licenties kopen](https://purchase.aspose.com/buy)
 - [Gratis proefversie en tijdelijke licentie](https://releases.aspose.com/slides/java/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

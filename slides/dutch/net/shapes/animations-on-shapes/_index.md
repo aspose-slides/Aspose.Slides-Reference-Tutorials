@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geanimeerde teksteffecten maken in PowerPoint met Aspose.Slides
 
 Aspose.Slides voor .NET biedt krachtige mogelijkheden voor het programmatisch creëren van geanimeerde teksteffecten in PowerPoint-presentaties. Dit voorbeeld demonstreert hoe u een tekstvak met animatie-effecten maakt, inclusief een aangepast bewegingspad dat wordt geactiveerd door een klik op een knop. De code creëert een presentatie met een rechthoekige vorm met tekst, past een PathFootball-animatie toe en voegt een aangepast, door de gebruiker gedefinieerd bewegingspad toe dat interactief kan worden geactiveerd.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/animations-on-shapes" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installatie-instructies
 
 1. Installeer Aspose.Slides voor .NET met behulp van een van de volgende methoden:
@@ -53,11 +42,3 @@ Aspose.Slides voor .NET biedt krachtige mogelijkheden voor het programmatisch cr
 
 - [Aspose.Slides voor .NET-documentatie](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides voor .NET API-referentie](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

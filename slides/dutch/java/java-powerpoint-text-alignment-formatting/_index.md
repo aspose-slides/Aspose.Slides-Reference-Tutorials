@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint-tekstuitlijning en -opmaak
 
 ## Invoering
@@ -53,11 +47,3 @@ Leer hoe je efficiënt tekst in PowerPoint-presentaties kunt vervangen met Aspos
 Leer hoe u tekst uit SmartArt-knooppunten in Java PowerPoint-presentaties kunt extraheren met Aspose.Slides. Eenvoudige, stapsgewijze handleiding voor ontwikkelaars.
 ### [Tekst markeren met Regex in Java PowerPoint](./highlight-text-using-regex-java-powerpoint/)
 Leer hoe u tekst in PowerPoint kunt markeren met behulp van regex-patronen met Aspose.Slides voor Java. Verbeter uw presentaties dynamisch.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

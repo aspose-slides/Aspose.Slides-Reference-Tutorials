@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer un graphique linéaire avec des marqueurs dans PowerPoint avec Aspose.Slides pour Python
 
 ## Introduction
@@ -211,11 +206,3 @@ Prêt à mettre en œuvre ces solutions ? Créez une présentation dès aujourd
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
 
 En utilisant Aspose.Slides pour Python, vous pouvez créer facilement des présentations percutantes et informatives. Bon travail graphique !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

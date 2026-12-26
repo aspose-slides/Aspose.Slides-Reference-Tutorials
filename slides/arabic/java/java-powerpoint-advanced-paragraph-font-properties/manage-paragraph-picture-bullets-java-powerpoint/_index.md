@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدارة نقاط صور الفقرات في Java PowerPoint
 
 ## مقدمة
@@ -112,11 +106,3 @@ Aspose.Slides for Java هي مكتبة قوية تسمح لمطوري Java بإ�
 نعم، يمكنك إضافة فقرات متعددة ذات أنماط نقطية مختلفة إلى شكل تلقائي واحد عن طريق إنشاء كل فقرة وتكوينها بشكل فردي.
 ### أين يمكنني العثور على المزيد من الأمثلة والدعم؟
 يمكنك العثور على المزيد من الأمثلة في [التوثيق](https://reference.aspose.com/slides/java/) واحصل على الدعم من مجتمع Aspose على [المنتديات](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

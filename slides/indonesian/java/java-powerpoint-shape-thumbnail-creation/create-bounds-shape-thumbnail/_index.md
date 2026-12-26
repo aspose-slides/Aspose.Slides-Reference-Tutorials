@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Thumbnail Bentuk Batas
 
 ## Perkenalan
@@ -65,11 +59,3 @@ Ya, Anda dapat menyesuaikan properti gambar mini, seperti ukuran dan kualitas, s
 Ya, Aspose.Slides untuk Java menyediakan fungsionalitas yang luas untuk bekerja dengan presentasi PowerPoint, termasuk manipulasi slide, ekstraksi teks, dan pembuatan bagan.
 ### Apakah ada versi uji coba yang tersedia untuk Aspose.Slides untuk Java?
 Ya, Anda dapat mengunduh versi uji coba gratis dari [Di Sini](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

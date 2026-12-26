@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Python 和 Aspose.Slides 在 PowerPoint 中创建草图形状
 
 ## 介绍
@@ -156,11 +151,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/shapes_sketch_format_out.pptx",
 - [支持论坛](https://forum.aspose.com/c/slides/11)
 
 探索这些资源以加深您对 Aspose.Slides for Python 的理解和能力。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

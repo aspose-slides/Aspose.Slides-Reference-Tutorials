@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Диаграмма солнечных лучей в слайдах Java
-
 
 ## Введение в диаграмму Sunburst в слайдах Java с Aspose.Slides
 
@@ -176,11 +169,3 @@ finally
 ### Можно ли создавать интерактивные диаграммы Sunburst с гиперссылками?
 
 Да, вы можете создавать интерактивные диаграммы Sunburst с гиперссылками, добавляя гиперссылки к определенным элементам или сегментам диаграммы. Подробности добавления гиперссылок см. в документации Aspose.Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

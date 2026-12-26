@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με το Aspose.Slides Python: Βελτιώστε τις διαφάνειές σας με εσοχή κουκκίδων και μορφοποίηση παραγράφων
 
 ## Εισαγωγή
@@ -203,11 +198,3 @@ pres.save(f"{dir_path}/text_paragraph_indent_out.pptx")
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
 
 Ξεκινήστε το ταξίδι σας στη δημιουργία εκπληκτικών παρουσιάσεων με το Aspose.Slides σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

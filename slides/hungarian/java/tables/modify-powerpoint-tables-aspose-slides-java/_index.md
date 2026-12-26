@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan módosíthatunk hatékonyan PowerPoint-táblázatokat az Aspose.Slides for Java használatával?
 
 ## Bevezetés
@@ -180,11 +175,3 @@ V: Igen, használhat olyan módszereket, mint például `getRows().addClone()` m
 - **Ingyenes próbaverzió:** Kezdje egy ingyenes próbaverzióval a letöltéssel innen: [Aspose kiadások](https://releases.aspose.com/slides/java/).
 - **Ideiglenes engedély:** Szerezzen be ideiglenes licencet a funkciók teljes eléréséhez a következőn keresztül: [ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/).
 - **Támogatás:** Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

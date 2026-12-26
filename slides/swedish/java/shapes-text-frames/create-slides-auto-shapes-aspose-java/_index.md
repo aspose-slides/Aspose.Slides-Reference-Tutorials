@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa PowerPoint-bilder med autoformer med hjälp av Aspose.Slides för Java
 ## Introduktion
 Att skapa dynamiska presentationer programmatiskt kan spara tid och förbättra konsekvensen mellan projekt. Oavsett om du automatiserar rapporter eller genererar bildspel i realtid är det ovärderligt att bemästra bildskapandet i Java. Den här guiden guidar dig genom hur du skapar kataloger, genererar PowerPoint-presentationer, lägger till autoformer, formaterar text med punkter och sparar ditt arbete med Aspose.Slides för Java.
@@ -147,11 +142,3 @@ För mer detaljerad information och support:
 - **Gratis provperiod och tillfällig licens:** [Aspose-nedladdningar](https://releases.aspose.com/slides/java/) & [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum:** [Ställ frågor på Aspose-forumet](https://forum.aspose.com/c/slides/11)
 Experimentera med dessa tekniker och utforska hur de kan passa in i dina projekt. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

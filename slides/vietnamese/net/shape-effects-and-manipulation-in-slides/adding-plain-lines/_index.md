@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm các dòng đơn giản vào slide thuyết trình bằng Aspose.Slides
 
 ## Giới thiệu
@@ -75,11 +69,3 @@ A: Khám phá tài liệu [đây](https://reference.aspose.com/slides/net/).
 A: Ghé thăm [đây](https://purchase.aspose.com/temporary-license/) để xin giấy phép tạm thời.
 ### Q: Gặp vấn đề? Tôi có thể nhận hỗ trợ ở đâu?
 A: Tìm kiếm sự trợ giúp trên [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

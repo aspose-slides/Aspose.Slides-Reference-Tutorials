@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj pojedynczy slajd w slajdach Java
-
 
 ## Wprowadzenie do konwersji pojedynczych slajdów w Java Slides
 
@@ -178,11 +171,3 @@ Tak, możesz zmodyfikować kod, aby przechodził przez wiele plików prezentacji
 ### Jak radzić sobie z dodatkowym formatowaniem kształtów i tekstu na slajdach?
 
 Możesz rozszerzyć `CustomFormattingController` klasa do obsługi formatowania specyficznego dla kształtu poprzez implementację `writeShapeStart` I `writeShapeEnd` metod i stosowania w nich niestandardowej logiki formatowania.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pratinjau Hasil Cetak Presentasi di Aspose.Slides
 
 ## Perkenalan
@@ -79,11 +73,3 @@ Dokumentasinya tersedia di [Dokumentasi Aspose.Slides .NET](https://reference.as
 Mengunjungi [Lisensi Sementara](https://purchase.aspose.com/temporary-license/) untuk mendapatkan lisensi sementara untuk tujuan pengujian.
 ### Butuh dukungan atau punya pertanyaan lebih lanjut?
 Kunjungi [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) untuk mendapatkan bantuan dan terhubung dengan masyarakat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

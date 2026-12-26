@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создавать и сохранять пользовательские формы звезд в презентациях .NET с помощью Aspose.Slides
 
 Использование уникальных форм, таких как звезды, может превратить ваши слайды презентации из обычных в необычные. Это руководство проведет вас через создание и сохранение пользовательских геометрических фигур в форме звезд с помощью Aspose.Slides для .NET, что сделает ваши презентации более интересными и визуально привлекательными.
@@ -121,11 +116,3 @@ public static class PresentationCreator
     {
         string resultPath = Path.Combine("YOUR_OUTPUT_DIRECTORY\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

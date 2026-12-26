@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisieren Sie die Erstellung von PowerPoint-Diagrammen mit Aspose.Slides für Python – Schritt-für-Schritt-Anleitung
 
 Die automatisierte Diagrammerstellung in PowerPoint kann die visuelle Wirkung Ihrer Präsentation deutlich verbessern und gleichzeitig Zeit bei manuellen Datenvisualisierungsaufgaben sparen. Dieser umfassende Leitfaden konzentriert sich auf die Verwendung von Aspose.Slides für Python zum Erstellen und Anpassen von Diagrammen in PowerPoint-Präsentationen – ideal für Entwickler, die ihren Workflow optimieren möchten.
@@ -185,11 +180,3 @@ Sie haben gelernt, wie Sie eine PowerPoint-Präsentation initialisieren und Diag
 - [Laden Sie Aspose.Slides herunter](https://releases.aspose.com/slides/python-net/)
 - [Erwerben Sie eine Lizenz](https://purchase.aspose.com/buy)
 - [Kostenlose Testversion](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

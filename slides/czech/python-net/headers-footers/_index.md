@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Výukové programy pro záhlaví a zápatí v PowerPointu pro Aspose.Slides v Pythonu
 
 Naše tutoriály o záhlavích a zápatích vám ukážou, jak implementovat konzistentní branding a informace napříč snímky pomocí Aspose.Slides v Pythonu. Tyto komplexní průvodce ukazují, jak programově přidávat loga společností, čísla stránek, informace o datu/čase a vlastní metadata do prezentací. Každý tutoriál poskytuje funkční příklady kódu v Pythonu pro běžné scénáře záhlaví a zápatí, což vám pomůže vytvářet aplikace, které produkují profesionálně značkové prezentace s konzistentními informacemi zobrazenými na všech snímcích.
@@ -38,11 +33,3 @@ Naučte se, jak efektivně spravovat záhlaví a zápatí v prezentacích v Powe
 - [Stáhnout Aspose.Slides pro Python-net](https://releases.aspose.com/slides/python-net/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

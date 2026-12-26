@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET을 활용한 프레젠테이션의 3D 회전 마스터링
 
 ## 소개
@@ -68,11 +62,3 @@ pres.Save("Your Document Directory" + "Rotation_out.pptx", SaveFormat.Pptx);
 네, 임시면허를 취득할 수 있습니다. [여기](https://purchase.aspose.com/temporary-license/).
 ### Aspose.Slides for .NET에 대한 자세한 문서는 어디에서 찾을 수 있나요?
 문서가 제공됩니다 [여기](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

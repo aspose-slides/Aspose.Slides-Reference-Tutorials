@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gráfico de funil em slides Java
-
 
 ## Introdução ao Gráfico de Funil em Slides Java
 
@@ -152,11 +145,3 @@ Você pode lidar com erros e exceções usando mecanismos padrão de tratamento 
 ### Onde posso encontrar mais exemplos e documentação do Aspose.Slides para Java?
 
 Você pode encontrar mais exemplos e documentação detalhada sobre o uso do Aspose.Slides para Java no [documentação](https://docs.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

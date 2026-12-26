@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pembuatan SmartArt dan Perubahan Tata Letak dengan Aspose.Slides .NET
 
 Membuat presentasi yang menarik secara visual sangat penting untuk komunikasi yang efektif, baik saat Anda menyampaikan ide bisnis atau seminar teknis. Salah satu cara ampuh untuk menyempurnakan slide Anda adalah dengan menyertakan grafik SmartArt—fitur di PowerPoint yang memungkinkan Anda menambahkan diagram yang tampak profesional dengan mudah. Namun, bagaimana jika Anda ingin menyesuaikan grafik ini lebih lanjut? Tutorial ini membahas cara membuat dan memodifikasi tata letak SmartArt menggunakan Aspose.Slides .NET, pustaka tingkat lanjut untuk memanipulasi file presentasi secara terprogram.
@@ -149,11 +144,3 @@ Mengapa tidak mencoba menerapkan teknik ini dalam presentasi Anda berikutnya? Ba
 - "Pembelian": https://purchase.aspose.com/buy
 - **Uji Coba Gratis**: https://releases.aspose.com/slides/net/
 - **Lisensi Sementara**: https://purchase.aspose.com/lisensi-sementara/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

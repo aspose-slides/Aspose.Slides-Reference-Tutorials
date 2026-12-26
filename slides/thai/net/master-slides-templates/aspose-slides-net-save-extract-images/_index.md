@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การจัดการการนำเสนอด้วย Aspose.Slides สำหรับ .NET: การบันทึกและแยกภาพจากไฟล์ PowerPoint
 
 ## การแนะนำ
@@ -168,11 +163,3 @@ foreach (IPPImage img in slide.Images)
 - **สนับสนุน**:หากต้องการความช่วยเหลือเพิ่มเติม โปรดติดต่อผ่าน [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 เริ่มต้นการเดินทางของคุณด้วย Aspose.Slides วันนี้และปฏิวัติวิธีการจัดการการนำเสนอของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Histogramdiagram in Java-dia's
-
 
 ## Inleiding tot histogrammen in Java-dia's met Aspose.Slides
 
@@ -120,11 +113,3 @@ Een histogram wordt gebruikt om de spreiding van gegevens over een continu inter
 ### Kan ik het uiterlijk van het histogram aanpassen?
 
 Ja, u kunt het uiterlijk van het diagram aanpassen, inclusief de kleuren, labels en assen, met behulp van de Aspose.Slides API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

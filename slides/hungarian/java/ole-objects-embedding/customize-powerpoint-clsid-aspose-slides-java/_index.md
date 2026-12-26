@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan állítsunk be egyéni CLSID-t PowerPointban az Aspose.Slides for Java használatával
 
 ## Bevezetés
@@ -148,11 +143,3 @@ A: Fájlok mentésekor ellenőrizze a fájl elérési útját és az engedélyek
 - **Ingyenes próbaverzió**: [Kezdés](https://releases.aspose.com/slides/java/)
 - **Ideiglenes engedély**: [Kérelem itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

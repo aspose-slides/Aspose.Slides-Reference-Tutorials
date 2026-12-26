@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uzyskaj informacje o formacie pliku w slajdach Java
-
 
 ## Wprowadzenie do pobierania informacji o formacie pliku w slajdach Java
 
@@ -121,11 +114,3 @@ Aspose.Slides for Java to komercyjna biblioteka, ale oferuje bezpłatną wersję
 ### Jak mogę skontaktować się z pomocą techniczną Aspose, aby uzyskać pomoc?
 
 Możesz skontaktować się z pomocą techniczną Aspose za pośrednictwem ich strony internetowej. Udostępniają dedykowane kanały pomocy technicznej, aby pomóc Ci w przypadku jakichkolwiek pytań lub problemów, na które możesz natrafić podczas korzystania z ich produktów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

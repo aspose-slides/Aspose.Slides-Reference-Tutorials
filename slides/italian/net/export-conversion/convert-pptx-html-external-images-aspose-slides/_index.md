@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come convertire PPTX in HTML con immagini esterne utilizzando Aspose.Slides per .NET
 
 ## Introduzione
@@ -163,11 +158,3 @@ R: Aspose.Slides elabora in modo efficiente file di grandi dimensioni, ma assicu
 - **Forum di supporto:** [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Implementa questa soluzione nei tuoi progetti per migliorare l'accessibilità e l'usabilità delle presentazioni sulle piattaforme web. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

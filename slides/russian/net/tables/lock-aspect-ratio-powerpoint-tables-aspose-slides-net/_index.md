@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Блокировка пропорций в таблицах PowerPoint с помощью Aspose.Slides для .NET: подробное руководство
 ## Введение
 В сегодняшнем динамичном мире презентаций поддержание единообразного дизайна имеет решающее значение для предоставления профессионально выглядящих слайдов. Одной из распространенных проблем, с которой сталкиваются разработчики при работе с PowerPoint с использованием C#, является настройка форм таблиц с сохранением их пропорций. В этом руководстве показано, как заблокировать или разблокировать пропорции формы таблицы в презентации PowerPoint с помощью Aspose.Slides .NET, гарантируя, что ваши таблицы всегда будут выглядеть идеально.
@@ -108,11 +103,3 @@ A5: Оптимизируйте, обрабатывая только необхо
 - **Временная лицензия**: [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки**: [Поддержка Aspose](https://forum.aspose.com/c/slides/11)
 Начните свой путь к созданию профессиональных презентаций с Aspose.Slides и изучите все его мощные возможности!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

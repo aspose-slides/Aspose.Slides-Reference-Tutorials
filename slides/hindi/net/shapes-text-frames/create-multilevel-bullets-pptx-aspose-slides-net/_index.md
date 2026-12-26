@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides के साथ PowerPoint में मल्टीलेवल बुलेट पॉइंट कैसे बनाएं
 
 ## परिचय
@@ -197,11 +192,3 @@ pres.Save("YOUR_OUTPUT_DIRECTORY/MultilevelBullet.pptx", SaveFormat.Pptx); // �
 - **सहयता मंच:** [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 अपनी प्रस्तुतियों को अगले स्तर पर ले जाने के लिए तैयार हैं? .NET के लिए Aspose.Slides में गोता लगाएँ और आज ही बनाना शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

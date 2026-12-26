@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Videókeretek hozzáadása - oktatóanyag az Aspose.Slides for .NET segítségével
 
 ## Bevezetés
@@ -75,11 +69,3 @@ Teljesen! Teljes mértékben szabályozhatod a lejátszási beállításokat, p�
 Igen, az Aspose.Slides for .NET képességeit a próbaverzió letöltésével fedezheti fel. [itt](https://releases.aspose.com/).
 ### 5. kérdés: Hol találok támogatást az Aspose.Slides for .NET-hez?
 Bármilyen kérdés vagy segítség esetén látogassa meg a [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

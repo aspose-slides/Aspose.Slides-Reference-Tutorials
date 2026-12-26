@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การทำให้ PowerPoint เป็นระบบอัตโนมัติ: ค้นหาและจัดการรูปร่างในสไลด์โดยใช้ Aspose.Slides สำหรับ Python
 
 ## การแนะนำ
@@ -174,12 +169,3 @@ def find_shape_in_slide(presentation_path, slide_index=0):
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 บทช่วยสอนนี้ได้รับการออกแบบมาเพื่อให้คุณเริ่มต้นสร้างการนำเสนอ PowerPoint อัตโนมัติโดยใช้ Python ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

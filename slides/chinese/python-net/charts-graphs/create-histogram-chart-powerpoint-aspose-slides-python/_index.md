@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Python 在 PowerPoint 中创建直方图
 
 ## 介绍
@@ -177,11 +172,3 @@ def create_histogram_chart():
 - [支持论坛](https://forum.aspose.com/c/slides/11)
 
 本教程提供了使用 Aspose.Slides for Python 在 PowerPoint 中创建直方图的结构化方法，为您提供制作引人注目的数据驱动演示文稿所需的工具。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертируйте слайды в PDF с помощью заметок
-
 
 # Напишите пошаговое руководство по преобразованию слайдов в PDF с примечаниями с помощью Aspose.Slides для .NET
 
@@ -106,11 +99,3 @@ auxPresentation.Save(outPath + "PDFnotes_out.pdf", SaveFormat.Pdf, pdfOptions);
 Да, вы можете приобрести временную лицензию по адресу [https://purchase.aspose.com/temporary-license/](https://purchase.aspose.com/temporary-license/).
 
 В заключение, используя Aspose.Slides for .NET, вы можете легко преобразовать слайды PowerPoint в формат PDF с нетронутыми примечаниями. Это ценный инструмент для профессионалов, которым нужно делиться презентациями с коллегами и клиентами, гарантируя, что важный контекст не будет потерян.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

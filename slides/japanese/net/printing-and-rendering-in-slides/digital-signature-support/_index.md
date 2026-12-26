@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides で PowerPoint にデジタル署名を追加する
 
 ## 導入
@@ -70,11 +64,3 @@ Aspose.Slides は、デジタル署名をプログラムで検証する方法を
 ドキュメントは入手可能です [ここ](https://reference。aspose.com/slides/net/).
 ### サポートが必要ですか、または追加の質問がありますか?
 訪問 [Aspose.Slides フォーラム](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

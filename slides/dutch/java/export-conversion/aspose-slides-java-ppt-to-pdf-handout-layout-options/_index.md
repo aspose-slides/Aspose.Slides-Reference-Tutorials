@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint converteren naar PDF met hand-outindeling met Aspose.Slides Java
 
 ## Invoering
@@ -163,11 +158,3 @@ A: De lay-outopties maken configuraties mogelijk zoals vier of negen dia's per p
 - **Ondersteuningsforum:** [Aspose Community Support](https://forum.aspose.com/c/slides/11)
 
 Deze tutorial geeft je de kennis om geavanceerde presentatieconversiefuncties te implementeren met Aspose.Slides voor Java. Begin vandaag nog met experimenteren en integreer deze mogelijkheden in je projecten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

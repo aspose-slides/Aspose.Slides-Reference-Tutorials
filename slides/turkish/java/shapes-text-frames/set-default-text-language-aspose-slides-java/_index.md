@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Kullanarak Java Sunumlarında Varsayılan Metin Dili Nasıl Uygulanır
 
 ## giriiş
@@ -186,12 +181,3 @@ Bu eğitimde, sunumlarınızda varsayılan bir metin dili belirlemek için Aspos
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Herhangi bir sorunuz varsa veya Aspose.Slides'ı kullanma deneyimlerinizi aşağıdaki yorumlarda paylaşmaktan çekinmeyin. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

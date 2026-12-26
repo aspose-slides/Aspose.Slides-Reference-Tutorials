@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thao tác siêu liên kết
-
 
 ## Giới thiệu:
 
@@ -35,11 +28,3 @@ Tìm hiểu cách thêm siêu liên kết vào slide trong PowerPoint bằng Asp
 Tìm hiểu cách quản lý hiệu quả các siêu liên kết trong bài thuyết trình bằng Aspose.Slides cho .NET. Tự động hóa các tác vụ, tạo menu tương tác và tăng cường sự tương tác của người dùng.
 ### [Tạo siêu liên kết có thể thay đổi](./mutable-hyperlink/)
 Học cách tạo siêu liên kết có thể thay đổi bằng Aspose.Slides cho .NET. Hướng dẫn từng bước với mã nguồn cho các bài thuyết trình động.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

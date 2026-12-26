@@ -69,11 +69,6 @@ url: /ko/java/charts-graphs/aspose-slides-java-pie-chart-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Excel을 PowerPoint에 추가: Aspose.Slides for Java를 사용한 파이 차트 동적 프레젠테이션
 
 오늘날 데이터 중심 환경에서 **Excel을 PowerPoint에 추가**를 빠르고 안정적으로 수행하여 청중이 숫자를 시각적으로 확인할 수 있습니다. 이 튜토리얼에서는 Excel에서 PowerPoint를 생성하고, Java로 파이 차트를 만들며, 차트 데이터 범위를 구성하는 방법을 Aspose.Slides for Java와 함께 안내합니다. 끝까지 따라 하면 Excel 워크북에서 실시간 데이터를 직접 가져오는 프레젠테이션을 바로 만들 수 있습니다.
@@ -301,17 +296,8 @@ A: 예. 시리즈를 가져온 후 `series.getDataPoints().get_Item(i).getFormat
 **테스트 환경:** Aspose.Slides 25.4 for Java (JDK 16) 및 Aspose.Cells 25.4  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.Slides for Java를 사용하여 PowerPoint 차트 데이터 범위 업데이트하는 방법](/slides/java/charts-graphs/aspose-slides-java-modify-chart-data-range/)
 - [Aspose.Slides for Java로 파이 차트 PowerPoint 추가하는 방법](/slides/java/charts-graphs/aspose-slides-java-create-pie-chart/)
 - [Aspose.Slides for Java를 사용하여 PowerPoint에 차트 추가하기: 단계별 가이드](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

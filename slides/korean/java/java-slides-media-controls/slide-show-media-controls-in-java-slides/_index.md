@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides의 슬라이드 쇼 미디어 컨트롤
-
 
 ## Java Slides의 슬라이드 쇼 미디어 컨트롤 소개
 
@@ -116,11 +109,3 @@ try {
 ### Java Slides에서 비디오에 자막이나 캡션을 추가하는 방법이 있나요?
 
 네, Java Slides에서 비디오가 포함된 슬라이드에 텍스트 프레임이나 도형을 추가하여 비디오에 자막이나 캡션을 추가할 수 있습니다. 그런 다음 타이밍 설정을 사용하여 텍스트를 비디오 재생과 동기화할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

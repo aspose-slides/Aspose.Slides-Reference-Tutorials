@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เน้นข้อความอัตโนมัติใน PowerPoint โดยใช้ Aspose.Slides และ Regex กับ Python
 
 ## การแนะนำ
@@ -156,11 +151,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/text_highlight_regex_out.pptx", slides.
 - **สนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 เริ่มต้นการเดินทางของคุณในการสร้างการนำเสนอ PowerPoint อัตโนมัติและใช้เวลาของคุณให้คุ้มค่าที่สุดด้วย Aspose.Slides Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

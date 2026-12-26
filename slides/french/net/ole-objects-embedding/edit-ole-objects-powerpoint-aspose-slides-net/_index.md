@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Modifier des objets OLE dans PowerPoint avec Aspose.Slides .NET : guide étape par étape
 
 ## Introduction
@@ -200,11 +195,3 @@ Les prochaines étapes pourraient inclure l’exploration de fonctionnalités pl
 - [Documentation Aspose](https://reference.aspose.com/slides/net/)
 - [Télécharger Aspose.Slides .NET](https://downloads.aspose.com/slides/net)
 - [Forum communautaire](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

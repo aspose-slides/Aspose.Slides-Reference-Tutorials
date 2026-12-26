@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET के लिए पावरपॉइंट फ़ॉर्मेटिंग और स्टाइलिंग ट्यूटोरियल
 
 हमारे Aspose.Slides .NET फ़ॉर्मेटिंग ट्यूटोरियल के साथ पेशेवर रूप से स्टाइल किए गए पावरपॉइंट प्रेजेंटेशन बनाना सीखें। ये व्यापक गाइड प्रदर्शित करते हैं कि प्रेजेंटेशन थीम को कैसे लागू और प्रबंधित किया जाए, रंग योजनाओं के साथ काम किया जाए, सुसंगत स्टाइलिंग को लागू किया जाए और लेआउट तत्वों को प्रोग्रामेटिक रूप से नियंत्रित किया जाए। प्रत्येक ट्यूटोरियल में व्यावहारिक C# कोड उदाहरण शामिल हैं जो दिखाते हैं कि सुसंगत फ़ॉर्मेटिंग के साथ दृश्यमान रूप से आकर्षक स्लाइड कैसे बनाएं जो सूचना प्रस्तुति को बढ़ाता है और ब्रांड पहचान बनाए रखता है।
@@ -77,11 +72,3 @@ Aspose.Slides for .NET का उपयोग करके PowerPoint प्र�
 - [Aspose.Slides for Net डाउनलोड करें](https://releases.aspose.com/slides/net/)
 - [निःशुल्क सहायता](https://forum.aspose.com/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

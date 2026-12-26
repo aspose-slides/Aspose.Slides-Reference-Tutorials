@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเปิดและบันทึก PowerPoint ที่ได้รับการป้องกันด้วยรหัสผ่านโดยใช้ Aspose.Slides .NET
 
 ## การแนะนำ
@@ -167,11 +162,3 @@ Aspose.Slides สำหรับ .NET มีความยืดหยุ่น
 - **ดาวน์โหลด**: การเข้าถึงเผยแพร่ผ่าน [การเปิดตัว Aspose](https://releases-aspose.com/slides/net/).
 - **ซื้อ**:ควรพิจารณาซื้อใบอนุญาตเต็มรูปแบบหากคุณต้องการคุณลักษณะและการสนับสนุนเพิ่มเติม
 - **ทดลองใช้งานฟรี**:เริ่มต้นด้วยการทดลองใช้ฟรีเพื่อสำรวจความสามารถของ Aspose.Slides
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

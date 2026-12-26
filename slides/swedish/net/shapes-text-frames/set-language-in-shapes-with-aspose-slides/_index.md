@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här ställer du in språk i PowerPoint-former med hjälp av Aspose.Slides för .NET
 
 den digitala presentationsvärlden kan det vara en utmaning att säkerställa att ditt innehåll är tillgängligt och korrekt formaterat på olika språk. Med Aspose.Slides för .NET kan du enkelt ställa in språkattribut för text i former i PowerPoint-bilder. Den här funktionen är särskilt fördelaktig när du förbereder flerspråkiga dokument eller säkerställer konsekvens i global kommunikation.
@@ -108,11 +103,3 @@ Slutligen, spara din presentation till en angiven sökväg:
 ```csharp
 pres.Save("YOUR_OUTPUT_DIRECTORY\	est1.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

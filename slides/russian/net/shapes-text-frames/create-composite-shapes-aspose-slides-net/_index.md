@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание составных фигур в .NET с использованием Aspose.Slides
 ## Введение
 Разработка сложных презентаций часто требует объединения нескольких геометрических фигур в связные проекты. С Aspose.Slides для .NET создание составных пользовательских фигур становится простым. Эта многофункциональная библиотека позволяет вам легко объединять различные геометрические контуры, идеально подходящие для создания привлекательных слайдов для деловых или академических презентаций.
@@ -131,11 +126,3 @@ pres.Save(resultPath, Aspose.Slides.Export.SaveFormat.Pptx);
 - **Поддерживать**: [Форумы Aspose](https://forum.aspose.com/c/slides/11)
 
 Удачного вам программирования, и пусть ваши презентации будут такими же динамичными и интересными, как ваши идеи!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

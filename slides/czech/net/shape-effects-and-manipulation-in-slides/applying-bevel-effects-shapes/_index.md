@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zvládnutí efektů zkosení v Aspose.Slides - Podrobný návod
 
 ## Zavedení
@@ -83,11 +77,3 @@ Ano, Aspose.Slides je pravidelně aktualizován, aby byla zajištěna kompatibil
 I když to není běžné, můžete experimentovat s překrýváním více tvarů nebo manipulací s vlastnostmi zkosení, abyste dosáhli podobného efektu.
 ### 5. Jsou v Aspose.Slides k dispozici i další 3D efekty?
 Rozhodně! Aspose.Slides nabízí řadu 3D efektů, které dodají prvkům vaší prezentace hloubku a realismus.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка текста и шрифтов Java PowerPoint
 
 ## Введение
@@ -110,11 +104,3 @@
 Узнайте, как интегрировать пользовательские шрифты в презентации PowerPoint с помощью Aspose.Slides для Java. Улучшайте визуальную привлекательность без усилий.
 ### [Создание WordArt в PowerPoint с использованием Java](./create-wordart-powerpoint-java/)
 Узнайте, как создавать захватывающие WordArt в презентациях PowerPoint с помощью Java с Aspose.Slides. Пошаговое руководство для разработчиков.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

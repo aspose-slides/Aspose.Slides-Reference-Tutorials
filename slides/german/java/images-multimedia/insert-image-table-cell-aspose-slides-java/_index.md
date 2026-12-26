@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So fügen Sie mit Aspose.Slides für Java ein Bild in eine Tabellenzelle ein
 
 ## Einführung
@@ -175,11 +170,3 @@ A4: Es gibt keine bestimmte Begrenzung, aber bedenken Sie die Auswirkungen auf d
 
 **F5: Wie erhalte ich Unterstützung, wenn Probleme auftreten?**
 A5: Besuch [Asposes Support-Forum](https://forum.aspose.com/) um Hilfe.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

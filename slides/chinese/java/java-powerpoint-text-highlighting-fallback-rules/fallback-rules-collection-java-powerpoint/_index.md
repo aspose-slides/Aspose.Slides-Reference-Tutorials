@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint 中的后备规则集合
 
 ## 介绍
@@ -81,11 +75,3 @@ try {
 提供详细文档 [这里](https://reference。aspose.com/slides/java/).
 ### 如何获得 Aspose.Slides for Java 的支持？
 如需支持，请访问 Aspose.Slides 论坛 [这里](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

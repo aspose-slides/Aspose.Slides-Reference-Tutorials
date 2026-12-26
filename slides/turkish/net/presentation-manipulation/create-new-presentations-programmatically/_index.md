@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programatik Olarak Yeni Sunumlar Oluşturun
-
 
 .NET'te programatik olarak sunumlar oluşturmak istiyorsanız, .NET için Aspose.Slides bu görevi etkili bir şekilde gerçekleştirmenize yardımcı olacak güçlü bir araçtır. Bu adım adım eğitim, sağlanan kaynak kodunu kullanarak yeni sunumlar oluşturma sürecinde size rehberlik edecektir.
 
@@ -95,11 +88,3 @@ Artık bu kodu .NET projelerinize dahil ederek özel ihtiyaçlarınıza göre ta
 
 4. ### Satın almadan önce Aspose.Slides for .NET'i deneyebilir miyim?
    Evet, Aspose.Slides for .NET'in ücretsiz deneme sürümünü indirebilirsiniz [Burada](https://releases.aspose.com/)Deneme sürümünün bazı kısıtlamaları vardır, bu nedenle gereksinimlerinizi karşılayıp karşılamadığını kontrol ettiğinizden emin olun.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

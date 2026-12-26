@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm hình ảnh vào slide PowerPoint bằng Aspose.Slides
 
 Aspose.Slides for .NET cung cấp các khả năng mạnh mẽ để tạo và sửa đổi các bài thuyết trình PowerPoint theo chương trình. Ví dụ này minh họa cách tải hình ảnh bên ngoài và thêm vào slide thuyết trình dưới dạng khung hình - một yêu cầu phổ biến khi tạo báo cáo, tạo mẫu hoặc xây dựng bài thuyết trình động từ các nguồn dữ liệu.
@@ -19,11 +13,6 @@ Mã bên dưới xử lý mọi thứ từ việc tạo bản trình bày mới 
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/add-stretch-offset-for-image-fill" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Hướng dẫn cài đặt
 
 1. Cài đặt Aspose.Slides cho .NET bằng một trong các phương pháp sau:
@@ -41,11 +30,3 @@ Mã bên dưới xử lý mọi thứ từ việc tạo bản trình bày mới 
 
 - [Aspose.Slides cho Tài liệu .NET](https://docs.aspose.com/slides/net/)
 - [Tài liệu tham khảo API Aspose.Slides cho .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Indexkép létrehozása diákban egyéni méretekkel
-
 
 PowerPoint-bemutatók egyéni bélyegképeinek létrehozása értékes eszköz lehet, akár interaktív alkalmazást épít, akár a felhasználói élményt javítja, akár a tartalmat különböző platformokra optimalizálja. Ebben az oktatóanyagban végigvezetjük Önt az egyéni bélyegképek PowerPoint-bemutatókból történő létrehozásának folyamatán az Aspose.Slides for .NET könyvtár segítségével. Ez a hatékony könyvtár lehetővé teszi a PowerPoint-fájlok programozott kezelését, konvertálását és javítását .NET-alkalmazásokban.
 
@@ -123,11 +116,3 @@ Bár a .NET programozás némi ismerete előnyös, az Aspose.Slides for .NET egy
 
 ### Elérhető technikai támogatás az Aspose.Slides for .NET-hez?
 Igen, hozzáférhetsz a technikai támogatáshoz és a közösségi fórumokhoz [itt](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

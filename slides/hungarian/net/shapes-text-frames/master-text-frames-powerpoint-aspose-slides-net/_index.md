@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Szövegkeretek elsajátítása PowerPointban az Aspose.Slides .NET segítségével
 
 ## Szövegkeretek létrehozása és konfigurálása PowerPointban az Aspose.Slides .NET használatával
@@ -150,11 +145,3 @@ A: Kövesse a legjobb gyakorlatokat, például a nem használt objektumok selejt
 - **Támogatási fórum**: [Aspose támogatás](https://forum.aspose.com/c/slides/11)
 
 Kezdje el útját a kifinomult, automatizált PowerPoint-bemutatók készítéséhez még ma az Aspose.Slides for .NET segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

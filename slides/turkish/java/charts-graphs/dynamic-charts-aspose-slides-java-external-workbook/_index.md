@@ -67,11 +67,6 @@ url: /tr/java/charts-graphs/dynamic-charts-aspose-slides-java-external-workbook/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java sunumlarında Aspose.Slides kullanarak grafik oluşturma: harici çalışma kitaplarına bağlama
 
 ## Giriş
@@ -234,12 +229,3 @@ A5: Kesinlikle. API, başsız (head‑less) çalışır; böylece sunumları bir
 - [Java'da Aspose.Slides ile Grafik Oluşturma: Kapsamlı Rehber](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
 - [Aspose.Slides for Java ile PowerPoint'e Grafik Ekleme: Adım Adım Rehber](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Aspose.Slides for Java ile PowerPoint Grafiklerini Canlandırma – Adım Adım Rehber](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

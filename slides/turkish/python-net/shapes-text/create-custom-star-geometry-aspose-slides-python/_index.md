@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Sunumlar için Aspose.Slides Kullanarak Python'da Özel Yıldız Geometrisi Oluşturun
 
 ## giriiş
@@ -203,11 +198,3 @@ Aspose.Slides'ın yeteneklerini daha fazla keşfetmek için animasyon veya slayt
 - **Destek Forumu:** [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Sunumlarınızda özel geometriler oluşturmayı denemeye hazır mısınız? Bugün Python için Aspose.Slides ile başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

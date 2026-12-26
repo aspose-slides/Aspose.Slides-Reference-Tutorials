@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET meistern: Diagramme und Formeln zu PowerPoint-Präsentationen hinzufügen
 
 ## Einführung
@@ -194,11 +189,3 @@ Sie haben nun erfahren, wie Sie mit Aspose.Slides für .NET dynamische Diagramme
   Ja, Aspose bietet ähnliche Bibliotheken für Java, C++, Python und mehr.
 - **Wo finde ich weitere Ressourcen zur Verwendung von Aspose.Slides?**
   Besuchen Sie die [Aspose-Dokumentation](https://docs.aspose.com/slides/net/) oder nehmen Sie an den Community-Foren teil, um Unterstützung zu erhalten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengekstrak Data Bagan dari Presentasi PowerPoint Menggunakan Aspose.Slides Java
 
 **Kuasai ekstraksi data bagan langsung dari presentasi PowerPoint dengan Aspose.Slides Java untuk analisis dan pelaporan data yang lebih baik.**
@@ -203,11 +198,3 @@ Siap untuk mengembangkan keterampilan Anda lebih jauh? Cobalah menerapkan solusi
 - [Aplikasi Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 
 Selami dunia ekstraksi data dengan Aspose.Slides Java dan ubah cara Anda berinteraksi dengan presentasi PowerPoint Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

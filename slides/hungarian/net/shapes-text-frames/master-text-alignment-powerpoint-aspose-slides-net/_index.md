@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Szövegigazítás mestere PowerPoint-táblázatokban az Aspose.Slides for .NET segítségével
 
 ## Bevezetés
@@ -178,11 +173,3 @@ Készen állsz arra, hogy ezt megvalósítsd a projektjeidben? Merülj el az al�
 - **Támogatási fórum**: [Aspose közösségi segítségnyújtás](https://forum.aspose.com/c/slides/11)
 
 Ezt az útmutatót követve jó úton haladsz a szövegigazítás elsajátításában a PowerPoint-táblázatokban az Aspose.Slides for .NET használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

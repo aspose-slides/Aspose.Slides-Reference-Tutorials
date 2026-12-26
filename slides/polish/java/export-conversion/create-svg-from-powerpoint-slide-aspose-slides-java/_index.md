@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak konwertować slajdy programu PowerPoint do formatu SVG za pomocą Aspose.Slides dla języka Java
 
 ## Wstęp
@@ -191,11 +186,3 @@ A4: Częste problemy obejmują nieprawidłowe specyfikacje ścieżki lub niepraw
 
 **P5: Jak zagwarantować wysoką wydajność Aspose.Slides?**
 A5: Stosuj efektywne praktyki zarządzania pamięcią, takie jak usuwanie obiektów po zakończeniu operacji i korzystanie z buforowanych strumieni do operacji na plikach.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

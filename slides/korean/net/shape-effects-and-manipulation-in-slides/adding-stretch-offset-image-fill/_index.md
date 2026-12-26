@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint 프레젠테이션에서 이미지 채우기에 스트레치 오프셋 추가
 
 ## 소개
@@ -79,11 +73,3 @@ Aspose.Slides for .NET을 사용하면 PowerPoint 프레젠테이션을 더욱 �
 를 참조하세요 [선적 서류 비치](https://reference.aspose.com/slides/net/) 자세한 내용은.
 ### Aspose.Slides for .NET을 구매할 수 있나요?
 네, 제품을 구매하실 수 있습니다. [여기](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

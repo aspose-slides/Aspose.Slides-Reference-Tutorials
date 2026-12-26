@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak převést prezentaci v PowerPointu do PDF chráněného heslem pomocí Aspose.Slides pro Python
 
 dnešní digitální době je bezpečné sdílení prezentací klíčové. Představte si, že potřebujete distribuovat svůj obchodní návrh nebo vzdělávací materiály a zároveň zajistit, aby k nim měly přístup pouze oprávněné osoby. A právě zde se hodí převod vaší prezentace v PowerPointu do PDF souboru chráněného heslem. Tento tutoriál vás provede používáním Aspose.Slides pro Python, abyste této funkce dosáhli bezproblémově.
@@ -99,11 +94,3 @@ def save(presentation, path, format, options):
 # Použití falešných metod k simulaci skutečných funkcí Aspose.Slides pro ilustrační účely.
 save(presentation, output_dir + "secure_pptx.pdf\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء الشرائح وتكوينها باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -209,11 +204,3 @@ pres.Save(dataDir + "/IndentedTextSlide.pptx", SaveFormat.Pptx);
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 لا تتردد في التواصل معنا عبر منتدى Aspose إذا كانت لديك أي أسئلة أخرى أو واجهت أي تحديات. نتمنى لك برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

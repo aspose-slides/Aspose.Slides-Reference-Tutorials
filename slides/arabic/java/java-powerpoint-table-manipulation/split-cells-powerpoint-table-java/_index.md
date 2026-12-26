@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تقسيم الخلايا في جدول PowerPoint باستخدام Java
 
 ## مقدمة
@@ -103,11 +97,3 @@ try {
 يمكنك الحصول على الدعم من منتدى Aspose.Slides [هنا](https://forum.aspose.com/c/slides/11).
 ### هل يمكنني الحصول على ترخيص مؤقت لـ Aspose.Slides لـ Java؟
 نعم يمكنك الحصول على ترخيص مؤقت من [هنا](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

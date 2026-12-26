@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gerenciar marcadores de imagem de parágrafo no Java PowerPoint
 
 ## Introdução
@@ -112,11 +106,3 @@ O Aspose.Slides para Java requer uma licença para funcionalidade completa. Voc�
 Sim, você pode adicionar vários parágrafos com diferentes estilos de marcadores a uma única AutoForma criando e configurando cada parágrafo individualmente.
 ### Onde posso encontrar mais exemplos e suporte?
 Você pode encontrar mais exemplos em [documentação](https://reference.aspose.com/slides/java/) e obter suporte da comunidade Aspose no [fóruns](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

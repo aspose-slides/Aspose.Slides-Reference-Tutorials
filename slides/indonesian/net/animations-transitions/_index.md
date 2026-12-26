@@ -5,11 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Animasi dan Transisi PowerPoint untuk Aspose.Slides .NET
 
 Tutorial animasi kami menunjukkan cara membuat presentasi dinamis menggunakan Aspose.Slides untuk .NET. Panduan terperinci ini mencakup penerapan transisi slide, penerapan efek masuk dan keluar, pembuatan urutan animasi kustom, dan pengendalian pengaturan waktu dan pemicu secara terprogram. Setiap tutorial mencakup contoh kode C# yang berfungsi untuk skenario animasi umum, membantu Anda membangun aplikasi yang menghasilkan presentasi PowerPoint yang menarik dan interaktif dengan efek gerakan profesional.
@@ -71,11 +66,3 @@ Pelajari cara menerapkan transisi slide dinamis secara terprogram dalam presenta
 - [Unduh Aspose.Slides untuk Net](https://releases.aspose.com/slides/net/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

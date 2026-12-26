@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menerapkan Aspose.Slides Python: Membuat Bagan Buku Kerja Eksternal di PowerPoint
 
 ## Perkenalan
@@ -186,11 +181,3 @@ Siap mencoba solusi ini sendiri? Pelajari kodenya dan mulailah membuat presentas
 
 5. **Bagaimana cara mendapatkan lisensi sementara untuk akses fitur lengkap?**
    - Mengunjungi [Halaman lisensi sementara Aspose](https://purchase.aspose.com/temporary-license/) untuk meminta satu, memberikan waktu tambahan untuk mengevaluasi kemampuan produk.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีตั้งค่าเวิร์กบุ๊กภายนอกสำหรับแผนภูมิใน Aspose.Slides .NET: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -183,11 +178,3 @@ Aspose.Slides สำหรับ .NET เป็นไลบรารีอัน
 - **สนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 ด้วยทรัพยากรเหล่านี้ คุณจะพร้อมอย่างเต็มที่ในการใช้ศักยภาพทั้งหมดของ Aspose.Slides ในโปรเจ็กต์ .NET ของคุณ เขียนโค้ดอย่างมีความสุข!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

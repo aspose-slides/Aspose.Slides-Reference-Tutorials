@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ovládání animace snímků
-
 
 ## Zavedení:
 
@@ -44,11 +37,3 @@ Naučte se, jak ovládat typy animací v PowerPointových slidech pomocí Aspose
 Naučte se, jak opakovat animace na snímku pomocí Aspose.Slides pro .NET. Tato podrobná příručka poskytuje zdrojový kód a jasné pokyny pro programově přidávání poutavých animací do prezentací v PowerPointu.
 ### [Animace přetočení na snímku](./rewind-animation-on-slide/)
 Naučte se, jak přetočit animace na slidech PowerPointu pomocí Aspose.Slides pro .NET. Postupujte podle tohoto podrobného návodu s kompletními příklady zdrojového kódu a dynamicky vylepšete své prezentace.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

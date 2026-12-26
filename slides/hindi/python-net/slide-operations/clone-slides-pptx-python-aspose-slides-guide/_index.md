@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides और Python के साथ PowerPoint PPTX में स्लाइड क्लोनिंग में महारत हासिल करें
 
 ## परिचय
@@ -153,11 +148,3 @@ pres.save('YOUR_OUTPUT_DIRECTORY/crud_add_clone3_out.pptx', slides.export.SaveFo
 - **सहायता**: [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 पायथन के लिए Aspose.Slides के साथ अपनी यात्रा शुरू करें और पावरपॉइंट प्रस्तुतियों को संभालने के तरीके को बदल दें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

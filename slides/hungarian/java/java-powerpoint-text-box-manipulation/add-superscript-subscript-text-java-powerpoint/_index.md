@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Felső és alsó indexű szöveg hozzáadása Java PowerPointban
 
 ## Bevezetés
@@ -97,11 +91,3 @@ Ideiglenes jogosítványt szerezhetsz [itt](https://purchase.aspose.com/temporar
 Igen, letölthet egy ingyenes próbaverziót innen [itt](https://releases.aspose.com/).
 ### Hol kaphatok támogatást az Aspose.Slides for Java-hoz?
 Támogatásért és beszélgetésekért látogassa meg a [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

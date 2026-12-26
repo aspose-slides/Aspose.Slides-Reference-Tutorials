@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कस्टम छवि प्रारूप के साथ प्रस्तुति को TIFF में बदलें
-
 
 ## .NET के लिए Aspose.Slides का उपयोग करके कस्टम छवि प्रारूप के साथ प्रस्तुति को TIFF में बदलें
 
@@ -100,11 +93,3 @@ Aspose.Slides for .NET एक मजबूत लाइब्रेरी है
 ### क्या Aspose.Slides for .NET TIFF के अलावा अन्य आउटपुट प्रारूपों का समर्थन करता है?
 
 हां, TIFF के अलावा, Aspose.Slides for .NET, PDF, JPEG, PNG, GIF, और अन्य सहित प्रस्तुतियों को परिवर्तित करने के लिए कई प्रकार के आउटपुट प्रारूपों का समर्थन करता है। यह आपको अपने विशिष्ट उपयोग के मामले के लिए सबसे उपयुक्त प्रारूप चुनने की सुविधा देता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

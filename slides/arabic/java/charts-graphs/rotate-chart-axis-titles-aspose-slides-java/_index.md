@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تدوير عناوين محاور المخطط في PowerPoint باستخدام Aspose.Slides لـ Java: دليل خطوة بخطوة
 ## مقدمة
 هل تواجه صعوبة في توجيه عناوين محاور المخططات في عروض PowerPoint التقديمية؟ يُمكن لتدوير عناوين محاور المخططات أن يُحسّن بشكل كبير من سهولة قراءة عرضك التقديمي وجاذبيته الجمالية. في هذا البرنامج التعليمي، سنستكشف كيفية ضبط زاوية دوران عناوين محاور المخططات باستخدام Aspose.Slides لـ Java، مما يُتيح لك تحكمًا دقيقًا في مخططات PowerPoint.
@@ -117,11 +112,3 @@ pres.save("YOUR_DOCUMENT_DIRECTORY/test.pptx", SaveFormat.Pptx);
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 نأمل أن يساعدك هذا الدليل في إتقان فن تدوير عناوين محاور المخططات في PowerPoint باستخدام Aspose.Slides لجافا. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

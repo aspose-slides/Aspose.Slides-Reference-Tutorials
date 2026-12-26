@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare stili di testo efficaci in PowerPoint con Aspose.Slides per .NET
 
 ## Introduzione
@@ -185,11 +180,3 @@ Pronti a portare le vostre competenze di gestione delle presentazioni a un livel
 - **Prova gratuita**: [Prova gratuita di Aspose](https://releases.aspose.com/slides/net/)
 - **Licenza temporanea**: [Licenza temporanea Aspose](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

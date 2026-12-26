@@ -5,11 +5,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java용 PowerPoint OLE 개체 및 임베딩 자습서
 
 Aspose.Slides의 OLE 개체 및 Java 임베드 튜토리얼을 통해 복잡한 프레젠테이션 구성 요소를 완벽하게 익혀 보세요. 이 상세한 가이드는 임베드된 개체를 삽입, 추출 및 조작하고, 연결된 파일을 관리하고, 복합 프레젠테이션을 프로그래밍 방식으로 처리하는 방법을 보여줍니다. 각 튜토리얼에는 다양한 소스의 임베드된 콘텐츠를 포함하는 리치 PowerPoint 문서를 구현하고, 대화형 요소와 외부 애플리케이션 기능을 활용하여 슬라이드를 강화하는 방법을 보여주는 Java 코드 예제가 포함되어 있습니다.
@@ -44,11 +39,3 @@ Aspose.Slides for Java를 사용하여 사용자 지정 CLSID를 설정하여 Po
 - [Java용 Aspose.Slides 다운로드](https://releases.aspose.com/slides/java/)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

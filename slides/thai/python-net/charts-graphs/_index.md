@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอนการสร้างแผนภูมิและกราฟ PowerPoint ด้วย Aspose.Slides Python
 
 เรียนรู้การสร้างภาพข้อมูลใน PowerPoint ด้วยบทช่วยสอนแผนภูมิ Aspose.Slides ที่ครอบคลุมสำหรับ Python คำแนะนำที่เป็นประโยชน์เหล่านี้จะแสดงให้คุณเห็นถึงวิธีการสร้างแผนภูมิประเภทต่างๆ ปรับแต่งองค์ประกอบแผนภูมิ จัดรูปแบบองค์ประกอบภาพ และทำงานกับแหล่งข้อมูลแบบไดนามิก บทช่วยสอนแต่ละบทมีตัวอย่างโค้ด Python โดยละเอียดสำหรับการนำแผนภูมิที่ดูเป็นมืออาชีพมาใช้ ซึ่งจะช่วยแสดงภาพข้อมูลของคุณได้อย่างมีประสิทธิภาพ และเพิ่มความสามารถในการวิเคราะห์ของแอปพลิเคชัน Python ที่ใช้ PowerPoint
@@ -251,11 +246,3 @@
 - [ดาวน์โหลด Aspose.Slides สำหรับ Python-net](https://releases.aspose.com/slides/python-net/)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

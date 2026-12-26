@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 在 PowerPoint 中旋转文本
 
 ## 介绍
@@ -199,11 +194,3 @@ A5：探索全面的文档和社区论坛，获取深入的指南和支持。
 - **支持**： [社区支持论坛](https://forum.aspose.com/c/slides/11)
 
 探索这些资源，加深您的理解，并使用 Aspose.Slides 增强您的演示体验。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

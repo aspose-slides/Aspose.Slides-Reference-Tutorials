@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как изменить объекты OLE в PowerPoint с помощью Aspose.Slides и Java
 
 ## Введение
@@ -176,11 +171,3 @@ try {
    - Убедитесь, что все потоки закрыты правильно и данные правильно записаны в объект OLE.
 4. **Существуют ли ограничения на размер файлов, которые я могу изменить с помощью этого метода?**
    - Хотя строгих ограничений нет, убедитесь, что в вашей системе достаточно памяти для операций с большими файлами.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

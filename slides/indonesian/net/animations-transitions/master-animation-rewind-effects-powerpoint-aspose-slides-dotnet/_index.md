@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Efek Animasi Rewind di PowerPoint dengan Aspose.Slides untuk .NET
 
 Dalam dunia presentasi, melibatkan audiens Anda adalah kuncinya. Animasi yang memikat dapat mengubah slide yang biasa-biasa saja menjadi pengalaman yang memukau. Namun, setelah animasi berakhir, sering kali animasi tersebut menghilang tanpa meninggalkan jejak. Dengan Aspose.Slides for .NET, Anda dapat menyempurnakan animasi Anda dengan mengaktifkannya untuk diputar ulang, sehingga audiens dapat meninjau konten dinamis dengan lancar. Tutorial ini akan memandu Anda mengelola efek pemutaran ulang animasi menggunakan Aspose.Slides for .NET.
@@ -181,11 +176,3 @@ A5: Ya, Aspose.Slides mendukung berbagai fitur PowerPoint, termasuk transisi, an
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
 
 Cobalah menerapkan solusi ini dalam proyek presentasi Anda berikutnya, dan saksikan bagaimana audiens Anda berinteraksi dengan konten Anda seperti belum pernah sebelumnya!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

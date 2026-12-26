@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PowerPoint에서 처음부터 표 만들기
 
 ## 소개
@@ -94,11 +88,3 @@ Aspose는 다음을 제공합니다. [무료 체험](https://releases.aspose.com
 Aspose.Slides는 Java SE 6 이상과 호환됩니다.
 ### Aspose.Slides 문서는 어디에서 찾을 수 있나요?
 문서가 제공됩니다 [여기](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

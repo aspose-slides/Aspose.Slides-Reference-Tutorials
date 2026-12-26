@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie wyrównywania kształtów w programie PowerPoint z Aspose.Slides dla platformy .NET
 
 ## Wstęp
@@ -190,11 +185,3 @@ Gotowy, aby przenieść swoje umiejętności prezentacyjne na wyższy poziom? Wd
 - **Bezpłatna wersja próbna**:Rozpocznij od bezpłatnego okresu próbnego dostępnego na ich stronie [Miejsce wydania](https://releases.aspose.com/slides/net/)
 - **Licencja tymczasowa**:Złóż wniosek o tymczasową licencję za pośrednictwem [Strona licencji](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**:Dołącz do dyskusji i poszukaj pomocy na [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # محاذاة الشكل الرئيسية في PowerPoint باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -236,11 +231,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/shapes_align_out.pptx", slides.export.SaveForma
 
 **س3: هل هناك نسخة مجانية متاحة؟**
 ج: يُقدّم Aspose.Slides نسخة تجريبية مجانية لاستكشاف ميزاته. للاستخدام طويل الأمد، يُنصح بشراء ترخيص.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kopteksten en voetteksten instellen in Notitiedia's met Aspose.Slides voor .NET
 ## Invoering
 Moet u kopteksten, voetteksten, dianummers of datum en tijd consistent instellen voor alle dia's in een presentatie? Met Aspose.Slides voor .NET verloopt deze taak vlekkeloos. Deze tutorial begeleidt u bij het configureren van de koptekst en voettekst van uw hoofdnotities in C#. Of u nu zakelijke rapporten of educatief materiaal voorbereidt, het beheersen van deze functies bespaart u aanzienlijk veel tijd.
@@ -140,11 +135,3 @@ Voor meer informatie en hulpmiddelen:
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Met deze bronnen bent u goed toegerust om dieper in Aspose.Slides voor .NET te duiken en het volledige potentieel ervan in uw projecten te benutten. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

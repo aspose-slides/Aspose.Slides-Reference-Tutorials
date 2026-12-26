@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como adicionar e dimensionar uma moldura de imagem no PowerPoint usando Aspose.Slides para Python
 
 ## Introdução
@@ -166,11 +161,3 @@ Agora, você já deve ter uma sólida compreensão de como adicionar molduras co
 - **Teste grátis**: Comece com um teste gratuito neste [link](https://releases.aspose.com/slides/python-net/).
 - **Licença Temporária**: Obter uma licença temporária [aqui](https://purchase.aspose.com/temporary-license/).
 - **Fórum de Suporte**:Para dúvidas e suporte, consulte o [Fóruns Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドで未使用のレイアウトマスターを削除する
-
 
 ## Javaスライドで未使用のレイアウトマスターを削除する方法の紹介
 
@@ -131,11 +124,3 @@ Aspose.Slides for Javaは、以下のライブラリをダウンロードして�
 ### この記事で使用されているソースコードにはどこでアクセスできますか?
 
 この記事で使用したソースコードは、各ステップで提供されるコードスニペット内にあります。このコードをコピーしてJavaプロジェクトに貼り付けるだけで、プレゼンテーション内の未使用のレイアウトマスターが削除されます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

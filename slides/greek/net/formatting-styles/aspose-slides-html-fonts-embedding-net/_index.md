@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ενσωμάτωση προσαρμοσμένων κεφαλίδων και γραμματοσειρών HTML στο Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -162,11 +157,3 @@ public class CustomHeaderAndFontsController : EmbedAllFontsHtmlController
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
 
 Ξεκινήστε το ταξίδι σας για να βελτιώσετε τις παρουσιάσεις εγγράφων με το Aspose.Slides και αποκτήστε τον πλήρη έλεγχο του τρόπου με τον οποίο εμφανίζεται το περιεχόμενό σας στο διαδίκτυο!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

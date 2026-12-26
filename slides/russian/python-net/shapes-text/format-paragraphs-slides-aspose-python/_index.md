@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Форматирование абзацев в слайдах с помощью Aspose.Slides для Python
 
 ## Введение
@@ -163,11 +158,3 @@ if __name__ == "__main__":
 - **Форум поддержки**: [Поддержка Aspose](https://forum.aspose.com/c/slides/11)
 
 Используя Aspose.Slides для Python, вы можете улучшить свои презентации с помощью динамического и визуально привлекательного форматирования текста. Попробуйте реализовать эти функции сегодня, чтобы вывести создание слайдов на новый уровень!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

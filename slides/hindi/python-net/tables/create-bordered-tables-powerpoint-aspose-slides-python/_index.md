@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में बॉर्डर वाली तालिकाएँ कैसे बनाएँ और फ़ॉर्मेट करें
 
 ## परिचय
@@ -167,11 +162,3 @@ A5: हाँ, आप इसका उपयोग करके अलग-अल
 - **खरीदना**: के माध्यम से लाइसेंस सुरक्षित करें [Aspose खरीद](https://purchase.aspose.com/buy)
 - **मुफ्त परीक्षण**: सुविधाओं का परीक्षण करें [निःशुल्क परीक्षण लाइसेंस](https://releases.aspose.com/slides/python-net/)
 - **अस्थायी लाइसेंस**: एक अस्थायी प्राप्त करें
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

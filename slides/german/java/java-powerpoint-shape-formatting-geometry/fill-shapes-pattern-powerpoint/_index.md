@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Füllen Sie Formen mit Mustern in PowerPoint
 
 ## Einführung
@@ -102,11 +96,3 @@ Ja, Sie können eine kostenlose Testversion erhalten von [Hier](https://releases
 Ja, mit Aspose.Slides für Java können Sie vorhandene PowerPoint-Präsentationen öffnen, bearbeiten und speichern.
 ### Wo erhalte ich Support für Aspose.Slides für Java?
 Unterstützung erhalten Sie von der [Aspose.Slides-Supportforum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

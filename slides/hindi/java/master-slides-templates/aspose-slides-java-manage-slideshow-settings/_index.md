@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए मास्टर Aspose.Slides: स्लाइड शो सेटिंग्स और टेम्पलेट्स को कुशलतापूर्वक प्रबंधित करें
 
 ## परिचय
@@ -193,11 +188,3 @@ Aspose.Slides के साथ काम करते समय, इष्टत
 
 ## निष्कर्ष
 इस ट्यूटोरियल में, आपने सीखा है कि Aspose.Slides for Java का उपयोग करके स्लाइड शो सेटिंग को प्रभावी ढंग से कैसे प्रबंधित किया जाए। टाइमिंग और पेन कलर को कॉन्फ़िगर करने से लेकर स्लाइड क्लोन करने और विशिष्ट डिस्प्ले रेंज सेट करने तक, ये तकनीक डेवलपर्स को प्रेजेंटेशन क्वालिटी और ऑटोमेशन को बढ़ाने में सक्षम बनाती हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

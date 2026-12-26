@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Улучшение диаграмм PowerPoint с помощью закругленных границ в Aspose.Slides
 
 ## Введение
@@ -166,11 +161,3 @@ presentation.save(
 - [Форум поддержки](https://forum.aspose.com/c/slides/11)
 
 Начните улучшать свои презентации PowerPoint с помощью Aspose.Slides для Python уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

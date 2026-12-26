@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách triển khai biểu đồ TreeMap trong bài thuyết trình của bạn bằng Aspose.Slides .NET
 ## Giới thiệu
 Tạo các bài thuyết trình hấp dẫn về mặt hình ảnh là rất quan trọng để thu hút sự chú ý của khán giả và truyền tải dữ liệu phức tạp một cách hiệu quả. Một công cụ mạnh mẽ cho mục đích này là biểu đồ TreeMap, có thể giúp bạn trình bày dữ liệu phân cấp theo định dạng dễ hiểu. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn cách thêm biểu đồ TreeMap vào bài thuyết trình PowerPoint của mình bằng Aspose.Slides .NET, một thư viện đa năng được thiết kế để đơn giản hóa việc làm việc với các bài thuyết trình theo chương trình.
@@ -166,11 +161,3 @@ Sẵn sàng thực hiện bước tiếp theo? Hãy thử triển khai giải ph
 - **Ủng hộ:** [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
 
 Bằng cách làm theo hướng dẫn này, bạn sẽ thành thạo cách sử dụng biểu đồ TreeMap trong các bài thuyết trình bằng Aspose.Slides .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

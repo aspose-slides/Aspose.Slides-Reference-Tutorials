@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Klona bilder i presentationer med Aspose.Slides .NET: En omfattande guide
 
 ## Introduktion
@@ -164,11 +159,3 @@ A: Optimera minnesanvändningen genom att hantera resurser och använda effektiv
 - **Supportforum**Engagera dig i samhället eller sök stöd på [Asposes forum](https://forum.aspose.com/c/slides/11).
 
 Vi hoppas att den här handledningen har varit till hjälp. Lycka till med kodningen och njut av att använda Aspose.Slides för dina presentationer!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipolazione dei collegamenti ipertestuali
-
 
 ## Introduzione:
 
@@ -35,11 +28,3 @@ Scopri come aggiungere collegamenti ipertestuali alle diapositive di PowerPoint 
 Scopri come gestire efficacemente i collegamenti ipertestuali nelle presentazioni utilizzando Aspose.Slides per .NET. Automatizza le attività, crea menu interattivi e migliora il coinvolgimento degli utenti.
 ### [Creazione di collegamenti ipertestuali modificabili](./mutable-hyperlink/)
 Impara a creare collegamenti ipertestuali modificabili utilizzando Aspose.Slides per .NET. Guida passo passo con codice sorgente per presentazioni dinamiche.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

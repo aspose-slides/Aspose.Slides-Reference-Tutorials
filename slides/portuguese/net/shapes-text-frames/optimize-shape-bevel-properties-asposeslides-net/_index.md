@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como recuperar e otimizar propriedades de chanfro de forma usando Aspose.Slides para .NET
 
 ## Introdução
@@ -150,11 +145,3 @@ Explore recursos adicionais do Aspose.Slides para personalizar ainda mais suas a
 - **Apoiar:** [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
 
 Esperamos que este tutorial capacite você a usar o Aspose.Slides para .NET com eficiência em seus projetos. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

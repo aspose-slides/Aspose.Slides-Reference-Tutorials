@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remplacement des polices basées sur des règles dans Java PowerPoint
 
 ## Introduction
@@ -85,11 +79,3 @@ Oui, Aspose.Slides permet aux développeurs de définir des règles de substitut
 Oui, Aspose.Slides offre un support robuste pour les applications Java, permettant une intégration et une manipulation transparentes des fichiers PowerPoint.
 ### Où puis-je trouver plus de ressources et d'assistance pour Aspose.Slides ?
 Pour des ressources supplémentaires, de la documentation et de l'assistance, visitez le [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

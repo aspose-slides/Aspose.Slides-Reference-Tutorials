@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PowerPoint 표의 셀 분할
 
 ## 소개
@@ -103,11 +97,3 @@ Aspose.Slides for Java를 사용하여 PowerPoint 표를 프로그래밍 방식�
 Aspose.Slides 포럼에서 지원을 받을 수 있습니다. [여기](https://forum.aspose.com/c/slides/11).
 ### Aspose.Slides for Java에 대한 임시 라이선스를 얻을 수 있나요?
 네, 임시 면허를 받을 수 있습니다. [여기](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

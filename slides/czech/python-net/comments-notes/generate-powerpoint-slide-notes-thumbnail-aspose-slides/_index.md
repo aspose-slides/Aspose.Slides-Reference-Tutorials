@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vygenerovat miniaturu z poznámek ke snímku pomocí Aspose.Slides v Pythonu
 
 ## Zavedení
@@ -148,11 +143,3 @@ Další kroky by mohly zahrnovat prozkoumání dalších funkcí Aspose.Slides n
 - [Bezplatná zkušební verze Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - [Dočasná licence pro Aspose.Slides](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

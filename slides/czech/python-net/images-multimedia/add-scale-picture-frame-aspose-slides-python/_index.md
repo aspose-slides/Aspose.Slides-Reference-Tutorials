@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přidat a změnit velikost rámečku obrázku v PowerPointu pomocí Aspose.Slides pro Python
 
 ## Zavedení
@@ -166,11 +161,3 @@ Nyní byste měli mít solidní znalosti o tom, jak přidávat obrazové rámeč
 - **Bezplatná zkušební verze**Začněte s bezplatnou zkušební verzí zde [odkaz](https://releases.aspose.com/slides/python-net/).
 - **Dočasná licence**Získejte dočasnou licenci [zde](https://purchase.aspose.com/temporary-license/).
 - **Fórum podpory**V případě dotazů a potřeby podpory se podívejte na [Fóra Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

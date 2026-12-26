@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Grafiekconfiguratie in .NET onder de knie krijgen met Aspose.Slides
 
 ## Invoering
@@ -207,11 +202,3 @@ Met deze stappen heb je geleerd hoe je effectief grafieken kunt configureren met
 - "Aspose.Slides voor .NET"
 - "grafiekconfiguratie in .NET"
 - "Aspose.Slides-diagram aanpassen"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

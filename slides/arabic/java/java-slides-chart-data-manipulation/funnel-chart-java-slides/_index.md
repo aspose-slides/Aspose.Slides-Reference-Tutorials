@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مخطط القمع في شرائح Java
-
 
 ## مقدمة لإنشاء مخطط قمعي في Aspose.Slides لـ Java
 
@@ -145,11 +138,3 @@ pres.save(dataDir + "Funnel.pptx", SaveFormat.Pptx);
 ### هل يمكنني تصدير الرسم البياني إلى تنسيقات مختلفة، مثل PDF أو صورة؟
 
 نعم، يتيح لك Aspose.Slides لجافا تصدير العرض التقديمي باستخدام مخطط القمع إلى تنسيقات مختلفة، بما في ذلك PDF وتنسيقات الصور وغيرها. يمكنك استخدام `SaveFormat` خيارات لتحديد تنسيق الإخراج المطلوب عند حفظ العرض التقديمي.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

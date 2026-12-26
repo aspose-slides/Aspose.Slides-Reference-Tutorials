@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドのファネルチャート
-
 
 ## Aspose.Slides for Java でファネル チャートを作成する方法の紹介
 
@@ -145,11 +138,3 @@ pres.save(dataDir + "Funnel.pptx", SaveFormat.Pptx);
 ### チャートを PDF や画像などの別の形式でエクスポートできますか?
 
 はい、Aspose.Slides for Javaでは、ファネルチャートを含むプレゼンテーションをPDF、画像形式など、様々な形式でエクスポートできます。 `SaveFormat` プレゼンテーションを保存するときに、希望の出力形式を指定するオプション。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách Thêm Cột Vào Khung Văn Bản Sử Dụng Aspose.Slides Cho Java: Hướng Dẫn Từng Bước
 
 Trong thế giới năng động của các bài thuyết trình, việc nâng cao hiệu quả và tùy chỉnh là rất quan trọng. Điều chỉnh bố cục văn bản trong PowerPoint có thể cải thiện đáng kể hiệu quả của bài thuyết trình của bạn. Hướng dẫn này sẽ hướng dẫn bạn cách sử dụng **Aspose.Slides cho Java** để thêm các cột vào khung văn bản trong trang trình bày trong khi vẫn đảm bảo quản lý tài nguyên hợp lý bằng cách loại bỏ đối tượng trình bày.
@@ -176,11 +171,3 @@ Sẵn sàng triển khai chưa? Hãy thử nghiệm và xem cách bố trí văn
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
 
 Với hướng dẫn này, bạn đã sẵn sàng cải thiện bài thuyết trình PowerPoint của mình bằng Aspose.Slides for Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

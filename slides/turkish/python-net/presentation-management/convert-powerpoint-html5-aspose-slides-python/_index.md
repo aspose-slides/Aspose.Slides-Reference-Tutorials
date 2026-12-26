@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kapsamlı Kılavuz: Aspose.Slides ile PowerPoint'i Python'da HTML5'e Dönüştürme
 ## giriiş
 Konuşmacı notlarını ve yorumlarını korurken PowerPoint sunumlarınızı tamamen etkileşimli HTML5 belgelerine dönüştürün. Bu dönüşüm, eğitimciler, pazarlamacılar ve sunumlara çeşitli cihazlardan erişilmesi gereken herkes için paha biçilmezdir.
@@ -137,11 +132,3 @@ Standart kütüphanelere sahip Python 3.6+; büyük dosyalar için yeterli belle
 - **Ücretsiz Deneme**: [Ücretsiz Özellikleri Deneyin](https://releases.aspose.com/slides/python-net/)
 - **Geçici Lisans**: [Geçici Lisans Talebinde Bulunun](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

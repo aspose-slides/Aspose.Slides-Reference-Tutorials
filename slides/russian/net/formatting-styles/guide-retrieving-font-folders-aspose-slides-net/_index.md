@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как извлечь папки шрифтов в Aspose.Slides для .NET: полное руководство
 
 ## Введение
@@ -155,11 +150,3 @@ string[] fontFolders = FontsLoader.GetFontFolders();
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Следуя этому руководству, вы теперь готовы эффективно управлять каталогами шрифтов с помощью Aspose.Slides для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

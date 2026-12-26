@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Truy cập siêu dữ liệu PowerPoint bằng Aspose.Slides cho .NET: Hướng dẫn dành cho nhà phát triển
 
 ## Giới thiệu
@@ -159,11 +154,3 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách truy cập các thu
 - **Ủng hộ:** [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Hãy thoải mái khám phá những tài nguyên này và nâng cao khả năng xử lý bài thuyết trình của bạn với Aspose.Slides cho .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

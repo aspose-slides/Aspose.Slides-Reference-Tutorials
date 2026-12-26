@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างแผนภูมิเส้นด้วยเครื่องหมายใน C# โดยใช้ Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -165,11 +160,3 @@ pres.Save("DefaultMarkersInChart.pptx");
 - ทดลองใช้ประเภทแผนภูมิต่างๆ ที่มีอยู่ใน Aspose.Slides
 - ปรับแต่งลักษณะที่ปรากฏของแผนภูมิเพื่อให้เกิดผลกระทบทางภาพที่ดีขึ้น
 - สำรวจเอกสารเพิ่มเติมเกี่ยวกับ Aspose.Slides เพื่อดูฟังก์ชันขั้นสูงเพิ่มเติม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

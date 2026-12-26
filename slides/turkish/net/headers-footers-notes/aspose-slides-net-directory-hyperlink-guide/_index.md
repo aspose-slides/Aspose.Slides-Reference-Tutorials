@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET'te Ustalaşma: Dizin ve Köprü Bağlantısı İşlevselliğiyle Sunumlar Oluşturma
 
 ## giriiş
@@ -175,11 +170,3 @@ Aspose.Slides'ın belgelerine daha derinlemesine dalmanız ve bu becerileri proj
 ## SSS Bölümü
 **1. Aspose.Slides for .NET'i nasıl yüklerim?**
    - .NET CLI, Paket Yöneticisi Konsolu veya NuGet Paket Yöneticisi Kullanıcı Arayüzü aracılığıyla kurulum yapabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

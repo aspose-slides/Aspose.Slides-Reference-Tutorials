@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание и форматирование прямоугольной фигуры в PowerPoint с помощью Aspose.Slides для Java
 
 ## Введение
@@ -202,11 +197,3 @@ A: Убедитесь, что пути к каталогам действите�
 
 **В: Существуют ли какие-либо ограничения при использовании Aspose.Slides для Java?**
 A: Библиотека обладает богатым набором функций, но всегда проверяйте последнюю версию документации на предмет ограничений по использованию.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

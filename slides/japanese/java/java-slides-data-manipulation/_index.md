@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドデータ操作
-
 
 Javaスライドのデータ操作をマスターする準備はできていますか？もう探す必要はありません。この包括的なガイドでは、Aspose.Slides for Javaを使ってスライドプレゼンテーションを作成、変更、そして強化するための詳細な手順を解説します。経験豊富な開発者の方でも、Javaスライドの世界への旅を始めたばかりの方でも、このチュートリアルは必要な知識とスキルを身に付けることができます。
 
@@ -104,11 +97,3 @@ Aspose.Slides for Javaを使用して、Java PowerPointプレゼンテーショ�
 Aspose.Slides for Javaでデータラベルの吹き出しを設定する方法を学びましょう。ソースコード付きのステップバイステップガイドです。
 ### [Javaスライドのカテゴリ軸の日付形式を設定する](./setting-date-format-category-axis-java-slides/)
 Aspose.Slides for Javaを使用して、PowerPointグラフのカテゴリ軸に日付形式を設定する方法を学びます。ソースコード付きのステップバイステップガイドです。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

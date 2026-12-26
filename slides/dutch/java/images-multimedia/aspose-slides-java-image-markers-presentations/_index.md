@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Boeiende presentaties maken met afbeeldingsmarkeringen in Aspose.Slides Java
 
 ## Invoering
@@ -221,11 +216,3 @@ Door deze stappen te volgen, kunt u visueel aantrekkelijke presentaties maken me
 - "Boeiende presentaties maken"
 - "Afbeeldingsmarkeringen in diagrammen"
 - "Aspose.Slides voor Java"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

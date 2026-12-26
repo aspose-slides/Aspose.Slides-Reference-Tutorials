@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการแยกภาพขนาดย่อของสไลด์ PowerPoint โดยใช้ Java และ Aspose.Slides
 
 ## การแนะนำ
@@ -168,11 +163,3 @@ A4: Aspose.Slides ใช้งานได้กับรูปแบบสไ�
 
 **คำถามที่ 5: จะเกิดอะไรขึ้นหากฉันพบ `MemoryLeakException` เมื่อประมวลผลไฟล์ขนาดใหญ่?**
 A5: ตรวจสอบให้แน่ใจว่าคุณกำลังกำจัดทรัพยากรทั้งหมดอย่างถูกต้อง และพิจารณาเพิ่มขนาดฮีปที่จัดสรรให้กับ JVM ของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

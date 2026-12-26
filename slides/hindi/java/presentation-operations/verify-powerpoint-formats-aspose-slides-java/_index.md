@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java के साथ कुशल पावरपॉइंट प्रारूप सत्यापन
 
 ## परिचय
@@ -168,11 +163,3 @@ int loadFormat = PresentationFactory.getInstance().getPresentationInfo(filePath)
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
 
 इस व्यापक गाइड के साथ, अब आप Aspose.Slides का उपयोग करके अपने जावा प्रोजेक्ट्स में प्रस्तुति प्रारूपों को अधिक कुशलता से संभालने के लिए सुसज्जित हैं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

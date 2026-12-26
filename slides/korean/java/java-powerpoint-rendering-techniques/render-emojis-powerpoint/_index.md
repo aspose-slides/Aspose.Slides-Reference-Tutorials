@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint에서 이모티콘 렌더링
 
 ## 소개
@@ -60,11 +54,3 @@ Java용 Aspose.Slides는 표준 유니코드 이모지와 사용자 정의 이�
 네, Aspose.Slides for Java는 모든 버전의 PowerPoint와 호환되므로 다양한 플랫폼에서 이모지를 원활하게 렌더링할 수 있습니다.
 ### Java용 Aspose.Slides의 평가판이 있나요?
 예, Aspose.Slides for Java의 무료 평가판 버전을 다운로드할 수 있습니다. [웹사이트](https://releases.aspose.com/) 구매하기 전에 기능을 확인해보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

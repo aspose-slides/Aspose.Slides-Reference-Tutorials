@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Lägg till och validera diagram i PowerPoint med hjälp av Aspose.Slides för .NET
 
 ## Introduktion
@@ -197,11 +192,3 @@ Redo att höja din presentationsförmåga? Kasta dig in i Aspose.Slides för .NE
 - **Gratis provperiod**: [Börja med en gratis provperiod](https://releases.aspose.com/slides/net/)
 - **Tillfällig licens**: [Skaffa din tillfälliga licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum**: [Stöd för Aspose.Slides](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

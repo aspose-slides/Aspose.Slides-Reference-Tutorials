@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získejte obdélníkové souřadnice odstavce v Java Slides
-
 
 ## Úvod do načítání obdélníkových souřadnic odstavce v Aspose.Slides pro Javu
 
@@ -120,11 +113,3 @@ Další příklady kódu a podrobnou dokumentaci k Aspose.Slides pro Javu nalezn
 ### Potřebuji licenci k používání Aspose.Slides pro Javu?
 
 Ano, k používání Aspose.Slides pro Javu v produkčním prostředí obvykle potřebujete platnou licenci. Licenci můžete získat na webových stránkách Aspose. Mohou však nabízet zkušební verzi pro účely testování a vyhodnocení.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

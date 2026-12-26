@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा पावरपॉइंट टेक्स्ट और पैराग्राफ प्रबंधन
 
 ## परिचय
@@ -63,11 +57,3 @@ Aspose.Slides for Java का उपयोग करके PowerPoint में 
 Aspose.Slides for Java का उपयोग करके PowerPoint स्लाइड में पैराग्राफ़ इंडेंट को प्रोग्रामेटिक रूप से सेट करना सीखें। अपनी प्रेजेंटेशन फ़ॉर्मेटिंग को आसानी से बेहतर बनाएँ।
 ### [जावा का उपयोग करके PowerPoint में पैराग्राफ संरेखित करें](./align-paragraphs-powerpoint-java/)
 Aspose.Slides for Java का उपयोग करके PowerPoint प्रस्तुतियों में पैराग्राफ़ को संरेखित करना सीखें। सटीक फ़ॉर्मेटिंग के लिए हमारे चरण-दर-चरण मार्गदर्शिका का पालन करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

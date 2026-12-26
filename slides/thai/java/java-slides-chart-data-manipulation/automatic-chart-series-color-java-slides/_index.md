@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แผนภูมิสีชุดอัตโนมัติใน Java Slides
-
 
 ## การแนะนำแผนภูมิสีอัตโนมัติใน Aspose.Slides สำหรับ Java
 
@@ -198,11 +191,3 @@ series.getFormat().getFill().setFillType(FillType.NotDefined);
 ### ฉันสามารถหาข้อมูลเพิ่มเติมเกี่ยวกับการทำงานกับ Aspose.Slides สำหรับ Java ได้จากที่ใด
 
 สำหรับข้อมูลเพิ่มเติมและเอกสารโดยละเอียดเกี่ยวกับ Aspose.Slides สำหรับ Java คุณสามารถเยี่ยมชมเอกสารอ้างอิงได้ [ที่นี่](https://reference-aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides Python 庫在 PowerPoint 中新增和格式化圖片框架
 
 ## 介紹
@@ -196,11 +191,3 @@ pres.save(output_path, slides.export.SaveFormat.PPTX)
 - **下載**：從取得最新版本 [Aspose 版本](https://releases。aspose.com/slides/python-net/).
 - **購買**：考慮購買許可證以延長使用期限 [Aspose 購買](https://purchase。aspose.com/buy).
 - **免費試用和臨時許可證**：使用免費試用版或臨時授權測試 Aspose.Slides。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

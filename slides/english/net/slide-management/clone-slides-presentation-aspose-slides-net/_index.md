@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Clone Slides in Presentations Using Aspose.Slides .NET: A Comprehensive Guide
 
 ## Introduction
@@ -169,11 +164,3 @@ A: Optimize memory usage by managing resources and using efficient data structur
 - **Support Forum**: Engage with the community or seek support at [Aspose's forum](https://forum.aspose.com/c/slides/11).
 
 We hope this tutorial has been helpful. Happy coding, and enjoy leveraging Aspose.Slides for your presentations!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

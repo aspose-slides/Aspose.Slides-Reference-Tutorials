@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Truy cập Slide theo Chỉ mục tuần tự
-
 
 ## Giới thiệu về Access Slide theo chỉ mục tuần tự
 
@@ -94,11 +87,3 @@ Aspose.Slides for .NET cung cấp nhiều chức năng, bao gồm tạo bài thu
 ### Làm thế nào tôi có thể tìm hiểu thêm về tự động hóa PowerPoint bằng Aspose.Slides?
 
 Để tìm hiểu thêm về tự động hóa PowerPoint bằng Aspose.Slides, bạn có thể khám phá tài liệu chi tiết và các mẫu mã có sẵn trên [tài liệu](https://reference.aspose.com/slides/net/) trang.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

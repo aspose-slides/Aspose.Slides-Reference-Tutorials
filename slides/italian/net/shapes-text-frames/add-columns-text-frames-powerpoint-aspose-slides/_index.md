@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come aggiungere colonne alle cornici di testo in PowerPoint utilizzando Aspose.Slides per .NET
 ## Introduzione
 Organizzare i contenuti in colonne all'interno di una forma in PowerPoint può migliorare significativamente le presentazioni. Questo tutorial vi guiderà nell'aggiunta di colonne alle cornici di testo utilizzando Aspose.Slides per .NET, migliorando sia l'estetica che l'efficienza del flusso di lavoro.
@@ -130,11 +125,3 @@ Prova a implementare questi passaggi e sperimenta diverse configurazioni. Non di
 - [Acquista licenze](https://purchase.aspose.com/buy)
 - [Prova gratuita e licenza temporanea](https://releases.aspose.com/slides/net/)
 - [Forum di supporto](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

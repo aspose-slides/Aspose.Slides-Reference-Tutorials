@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание PowerPoint с внешними диаграммами Excel с помощью Aspose.Slides для Python
 
 ## Как интегрировать диаграммы Excel в презентации PowerPoint с помощью Aspose.Slides для Python
@@ -160,11 +155,3 @@ def create_presentation_with_external_chart():
 - [Документация Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - [Загрузить Aspose.Slides для Python](https://releases.aspose.com/slides/python-net/)
 - [Купить лицензию](https://purchase.aspose.com/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

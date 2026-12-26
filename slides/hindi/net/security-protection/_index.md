@@ -5,11 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET के लिए PowerPoint सुरक्षा और संरक्षण ट्यूटोरियल
 
 .NET डेवलपर्स के लिए हमारे व्यापक Aspose.Slides सुरक्षा ट्यूटोरियल के साथ PowerPoint दस्तावेज़ों को सुरक्षित करना सीखें। ये विस्तृत गाइड प्रदर्शित करते हैं कि पासवर्ड सुरक्षा को कैसे लागू किया जाए, डिजिटल हस्ताक्षर कैसे लागू किए जाएं, दस्तावेज़ एन्क्रिप्शन को कैसे प्रबंधित किया जाए और प्रोग्रामेटिक रूप से संपादन अनुमतियों को कैसे नियंत्रित किया जाए। प्रत्येक ट्यूटोरियल सामान्य सुरक्षा परिदृश्यों के लिए काम करने वाले C# कोड उदाहरण प्रदान करता है, जो आपको प्रस्तुति सामग्री पर उचित सहयोग का समर्थन करते हुए डेटा गोपनीयता और अखंडता बनाए रखने वाले एप्लिकेशन बनाने में मदद करता है।
@@ -53,11 +48,3 @@ Aspose.Slides for .NET का उपयोग करके PowerPoint प्र�
 - [Aspose.Slides for Net डाउनलोड करें](https://releases.aspose.com/slides/net/)
 - [निःशुल्क सहायता](https://forum.aspose.com/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

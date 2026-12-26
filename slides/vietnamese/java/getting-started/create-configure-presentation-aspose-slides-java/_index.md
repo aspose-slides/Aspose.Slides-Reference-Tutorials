@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo và cấu hình bài thuyết trình bằng Aspose.Slides Java
 
 Tạo các bài thuyết trình động theo chương trình có thể hợp lý hóa quy trình làm việc, đặc biệt là khi xử lý dữ liệu trực quan như biểu đồ. Trong hướng dẫn này, bạn sẽ học cách tạo và cấu hình các bài thuyết trình bằng Aspose.Slides for Java, cho phép tự động hóa việc tạo bài thuyết trình hấp dẫn về mặt hình ảnh và nhiều thông tin.
@@ -194,11 +189,3 @@ A5: Đảm bảo tất cả tài nguyên được xử lý đúng cách và ki�
 - **Dùng thử miễn phí**: [Bắt đầu với bản dùng thử miễn phí](https://releases.aspose.com/slides/java/)
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET Kullanarak PowerPoint Slaytlarında Metin Değiştirmeyi Otomatikleştirin
 
 ## giriiş
@@ -185,11 +180,3 @@ Daha detaylı inceleme ve gelişmiş özellikler için:
 - [Topluluk Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET ile otomasyonun gücünü kucaklayın ve sunumlarınızı yönetme biçiminizi bugünden değiştirin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

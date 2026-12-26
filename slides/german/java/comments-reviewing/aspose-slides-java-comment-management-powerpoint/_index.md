@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschen Sie die Kommentarverwaltung in PowerPoint mit Aspose.Slides Java
 
 **Effizientes Hinzufügen und Entfernen übergeordneter Kommentare in PowerPoint-Präsentationen mit Aspose.Slides Java**
@@ -191,11 +186,3 @@ Dieses Tutorial hat Sie durch das Hinzufügen und Entfernen von übergeordneten 
    - Besuchen Sie die [Aspose Forum](https://forum.aspose.com/c/slides/11) für Community-Support oder wenden Sie sich für weitere Hilfe an den Kundendienst.
 
 ## Ressourcen
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

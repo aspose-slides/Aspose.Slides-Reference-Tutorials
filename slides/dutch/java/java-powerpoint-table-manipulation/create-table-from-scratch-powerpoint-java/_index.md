@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een tabel vanaf nul in PowerPoint met Java
 
 ## Invoering
@@ -94,11 +88,3 @@ U kunt een tijdelijke vergunning aanvragen bij de [site](https://purchase.aspose
 Aspose.Slides is compatibel met Java SE 6 en hoger.
 ### Waar kan ik de Aspose.Slides-documentatie vinden?
 De documentatie is beschikbaar [hier](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

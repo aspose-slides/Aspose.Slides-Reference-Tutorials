@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cree presentaciones de PowerPoint con gráficos externos de Excel usando Aspose.Slides para Python
 
 ## Cómo integrar gráficos de Excel en presentaciones de PowerPoint con Aspose.Slides para Python
@@ -160,11 +155,3 @@ Al integrar Aspose.Slides para Python en su flujo de trabajo, podrá crear prese
 - [Documentación de Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - [Descargar Aspose.Slides para Python](https://releases.aspose.com/slides/python-net/)
 - [Comprar una licencia](https://purchase.aspose.com/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

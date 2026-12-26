@@ -5,11 +5,6 @@
 "weight": 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samouczki zarządzania prezentacjami PowerPoint z Aspose.Slides dla Pythona
 
 Nasze samouczki dotyczące zarządzania prezentacjami zapewniają kompleksowe wskazówki dotyczące obsługi plików PowerPoint programowo w Pythonie. Postępuj zgodnie z tymi przewodnikami krok po kroku, aby dowiedzieć się, jak tworzyć nowe prezentacje, otwierać istniejące pliki z różnych źródeł, zapisywać w różnych formatach i konwertować między popularnymi typami prezentacji. Te praktyczne samouczki obejmują kompletne przykłady kodu do konwersji plików, zarządzania właściwościami prezentacji i technik optymalizacji w celu tworzenia solidnych aplikacji do przetwarzania PowerPoint w Pythonie.
@@ -164,11 +159,3 @@ Dowiedz się, jak zmienić rozmiar slajdów programu PowerPoint do formatu A4 za
 - [Pobierz Aspose.Slides dla Python-net](https://releases.aspose.com/slides/python-net/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

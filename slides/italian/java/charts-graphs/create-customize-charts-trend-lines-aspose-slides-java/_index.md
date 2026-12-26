@@ -94,10 +94,6 @@ url: /it/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare un grafico a colonne raggruppate e aggiungere linee di tendenza usando Aspose.Slides per Java
 
 Creare presentazioni accattivanti spesso inizia con una visualizzazione chiara dei dati. In questa guida **creerai oggetti grafico a colonne raggruppate**, per poi arricchirli con una varietà di linee di tendenza — esponenziale, lineare, logaritmica, media mobile, polinomiale e potenza — utilizzando la potente API Aspose.Slides per Java.
@@ -278,11 +274,3 @@ R: Sì, una licenza acquistata di Aspose.Slides rimuove i limiti di valutazione 
 - [aspose slides maven dependency: Add and Configure Charts in Presentations Using Aspose.Slides for Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Add animation to PowerPoint chart using Aspose.Slides for Java – A Step‑by‑Step Guide](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
 - [Create PowerPoint Chart Java – Save Presentations with Charts Using Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-save-presentations-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

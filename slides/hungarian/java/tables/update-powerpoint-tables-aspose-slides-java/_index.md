@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint táblázatok betöltése és frissítése az Aspose.Slides használatával Java-ban
 
 ## Bevezetés
@@ -181,11 +176,3 @@ Készen állsz a kezdésre? Alkalmazd ezeket a megoldásokat a projektjeidben, �
 - **Aspose.Slides letöltése**: Szerezd meg a legújabb verziót innen: [itt](https://releases.aspose.com/slides/java/).
 - **Vásárlás és licencelés**Vásárlási lehetőségekért látogasson el a következő oldalra: [Aspose vásárlás](https://purchase.aspose.com/buy)Szerezzen be egy ingyenes próbaverziót vagy ideiglenes licencet a kezdéshez.
 - **Támogatás**Segítségre van szüksége? Csatlakozzon a beszélgetésekhez a következő oldalon: [Aspose Fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

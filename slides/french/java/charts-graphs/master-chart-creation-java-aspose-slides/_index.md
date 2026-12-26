@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la création et la personnalisation de graphiques dans Java Slides avec Aspose.Slides
 
 Exploitez toute la puissance de la visualisation de données en maîtrisant la création et la personnalisation de graphiques avec Aspose.Slides pour Java. Ce tutoriel complet vous guide dans la création, la configuration et l'enregistrement de graphiques dans des diapositives PowerPoint pour rendre vos données attrayantes et pertinentes.
@@ -219,11 +214,3 @@ Prêt à améliorer vos présentations ? Essayez ces solutions dès aujourd'hui
 
 ## Ressources
 - [Documentation Aspose.Slides](https://docs.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

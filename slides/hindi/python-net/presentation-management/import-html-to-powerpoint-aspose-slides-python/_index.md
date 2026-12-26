@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन में Aspose.Slides का उपयोग करके PowerPoint स्लाइड्स में HTML कैसे आयात करें
 आज की तेज़-रफ़्तार दुनिया में, डेटा को प्रभावी ढंग से प्रस्तुत करना महत्वपूर्ण है। क्या आपने कभी वेब-आधारित सामग्री को एक शानदार प्रस्तुति में बदलने की चुनौती का सामना किया है? यह ट्यूटोरियल आपको Aspose.Slides for Python का उपयोग करके PowerPoint स्लाइड में HTML टेक्स्ट आयात करने के बारे में मार्गदर्शन करेगा, जिससे फ़ॉर्मेटिंग अखंडता को बनाए रखते हुए समय और प्रयास की बचत होगी।
 ## आप क्या सीखेंगे:
@@ -124,11 +119,3 @@ Aspose.Slides के साथ काम करते समय प्रदर�
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 इस गाइड के साथ, आप HTML सामग्री का उपयोग करके अपनी प्रस्तुतियों को बेहतर बनाने के लिए अच्छी तरह से सुसज्जित हैं। प्रस्तुतिकरण का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

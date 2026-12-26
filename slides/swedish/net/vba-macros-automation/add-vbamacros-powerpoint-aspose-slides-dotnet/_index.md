@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man lägger till VBA-makron i PowerPoint med hjälp av Aspose.Slides .NET: En steg-för-steg-guide
 
 ## Introduktion
@@ -170,11 +165,3 @@ Genom att följa den här guiden har du lärt dig hur du lägger till VBAMacros 
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Den här guiden utrustar dig för att effektivt integrera VBA-makron i PowerPoint-presentationer med hjälp av Aspose.Slides för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

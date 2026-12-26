@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل عرض شرائح الملاحظات في شرائح Java
-
 
 ## مقدمة لتحويل عرض شرائح الملاحظات في شرائح Java باستخدام Aspose.Slides
 
@@ -109,12 +102,3 @@ finally
 ### أين يمكنني العثور على المزيد من أمثلة التعليمات البرمجية والبرامج التعليمية لـ Aspose.Slides لـ Java؟
 
 يمكنك العثور على مجموعة كبيرة من أمثلة التعليمات البرمجية والبرامج التعليمية في [توثيق Aspose.Slides لـ Java](https://reference.aspose.com/slides/java/). استكشف الوثائق لمعرفة المزيد حول إمكانيات هذه المكتبة القوية.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

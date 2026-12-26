@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Slides Java: تقنيات متقدمة لإدارة العروض التقديمية والنصوص
 
 ## مقدمة
@@ -233,11 +228,3 @@ public class PresentationSetup {
    ```
 
 **المعلمات والغرض من الطريقة:** ال `SaveFormat` يحدد التعداد التنسيق الذي سيتم حفظ العرض التقديمي به، مثل PPTX أو PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

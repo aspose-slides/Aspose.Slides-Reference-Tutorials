@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser Aspose.Slides pour Java : ajout d'hyperliens dans les présentations
 
 Bienvenue dans ce guide complet sur l'exploitation de la puissance d'Aspose.Slides pour Java pour créer et mettre en forme des hyperliens dans vos présentations PowerPoint. Que vous soyez un développeur expérimenté ou débutant, ce tutoriel vous fournira tout le nécessaire pour enrichir vos diapositives par programmation.
@@ -210,11 +205,3 @@ R : Les problèmes courants incluent un formatage d’URL incorrect et des para
 
 **Q : Où puis-je trouver plus d’exemples d’utilisation d’Aspose.Slides pour Java ?**
 A : Visitez le site officiel [Documentation Aspose](https://reference.aspose.com/slides/java/) pour des guides complets et des exemples de code.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

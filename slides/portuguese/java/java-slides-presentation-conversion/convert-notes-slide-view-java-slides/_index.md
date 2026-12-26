@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter visualização de slides de notas em slides Java
-
 
 ## Introdução à conversão de notas para visualização de slides em Java usando Aspose.Slides
 
@@ -109,12 +102,3 @@ O Aspose.Slides foi projetado para funcionar com vários formatos do PowerPoint,
 ### Onde posso encontrar mais exemplos de código e tutoriais para Aspose.Slides para Java?
 
 Você pode encontrar uma grande variedade de exemplos de código e tutoriais no [Documentação do Aspose.Slides para Java](https://reference.aspose.com/slides/java/). Explore a documentação para saber mais sobre os recursos desta poderosa biblioteca.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

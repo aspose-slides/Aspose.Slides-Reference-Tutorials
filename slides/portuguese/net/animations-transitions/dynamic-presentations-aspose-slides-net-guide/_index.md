@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Criando Apresentações Envolventes com Aspose.Slides.NET: Um Guia Completo
 
 ## Introdução
@@ -211,11 +206,3 @@ Pronto para criar apresentações de slides envolventes? Comece a implementar es
 - **Apoiar:** Participe de discussões e obtenha ajuda sobre [Fórum Aspose](https://forum.aspose.com/c/slides/11).
 
 Embarque em sua jornada para criar apresentações dinâmicas usando o Aspose.Slides para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

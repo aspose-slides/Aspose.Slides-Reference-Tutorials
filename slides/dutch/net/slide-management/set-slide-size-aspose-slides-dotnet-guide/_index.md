@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diagrootte instellen met Aspose.Slides voor .NET: een complete handleiding
 
 ## Invoering
@@ -175,11 +170,3 @@ Ontdek meer met behulp van deze bronnen:
 - **Download**: [Nieuwste releases van Aspose.Slides voor .NET](https://releases.aspose.com/slides/net/)
 - **Aankoop en licenties**: [Koop of ontvang een tijdelijke licentie](https://purchase.aspose.com/buy)
 - **Gratis proefperiode**: [Begin met een gratis evaluatie](https://releases.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

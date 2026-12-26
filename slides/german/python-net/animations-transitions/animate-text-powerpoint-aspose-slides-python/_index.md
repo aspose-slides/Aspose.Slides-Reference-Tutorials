@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Text in PowerPoint mit Aspose.Slides für Python animieren: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -137,11 +132,3 @@ Speichern Sie Ihre Präsentation abschließend in einem bestimmten Verzeichnis:
     # Speichern Sie die Präsentation mit Animationen
 presentation.save("YOUR_OUTPUT_DIRECTORY/AnimateTextEffect_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Techniques de rendu PowerPoint Java
-
 
 ## Introduction
 
@@ -46,11 +39,3 @@ Apprenez à créer de superbes rendus 3D dans PowerPoint avec Aspose.Slides pour
 Apprenez à afficher facilement des émojis dans vos présentations PowerPoint grâce à Aspose.Slides pour Java. Stimulez l'engagement avec des visuels expressifs.
 ### [Options de rendu dans PowerPoint](./render-options-powerpoint/)
 Apprenez à manipuler les options de rendu dans les présentations PowerPoint avec Aspose.Slides pour Java. Personnalisez vos diapositives pour un impact visuel optimal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatiser la mise en forme des cadres de texte PowerPoint avec Aspose.Slides
 
 ## Maîtriser la personnalisation des diapositives en Python : extraire des données de format de cadre de texte efficaces
@@ -167,11 +162,3 @@ La bibliothèque gère efficacement les présentations volumineuses, mais testez
 - **Accès d'essai gratuit**: [Commencez votre essai gratuit](https://releases.aspose.com/slides/python-net/)
 - **Informations sur la licence temporaire**: [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance**: [Communauté de soutien Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

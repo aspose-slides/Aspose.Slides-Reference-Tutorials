@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dukungan untuk Interupsi di Java Slides
 
 # Pengantar Dukungan Interupsi di Java Slides dengan Aspose.Slides untuk Java
@@ -141,11 +135,3 @@ Penanganan interupsi sangat berguna dalam skenario saat Anda perlu memproses pre
 ### Di mana saya dapat mengakses lebih banyak sumber daya dan dokumentasi untuk Aspose.Slides untuk Java?
 
 Anda dapat menemukan dokumentasi, tutorial, dan contoh lengkap untuk Aspose.Slides untuk Java di [Situs web Aspose](https://reference.aspose.com/slides/java/)Selain itu, Anda dapat menghubungi tim dukungan Aspose untuk mendapatkan bantuan terkait kasus penggunaan spesifik Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して PowerPoint にスライドコメントを追加する方法
 
 ## 導入
@@ -181,11 +176,3 @@ Aspose.Slides for .NET の習得度を高めるために、さらにリソース
 - **購入オプション**： [Aspose.Slides を購入](https://purchase.aspose.com/buy)
 - **無料トライアルと一時ライセンス**： [無料でお試しください](https://releases.aspose.com/slides/net/)、 [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポートフォーラム**[Aspose サポート フォーラム] でコミュニティに参加しましょう
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

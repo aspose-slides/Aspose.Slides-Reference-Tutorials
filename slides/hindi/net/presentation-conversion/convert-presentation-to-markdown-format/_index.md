@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # प्रस्तुति को मार्कडाउन प्रारूप में बदलें
-
 
 आज के डिजिटल युग में, प्रस्तुतियों को विभिन्न प्रारूपों में परिवर्तित करने की आवश्यकता तेजी से महत्वपूर्ण हो गई है। चाहे आप छात्र हों, व्यावसायिक पेशेवर हों या सामग्री निर्माता हों, अपने पावरपॉइंट प्रस्तुतियों को मार्कडाउन प्रारूप में परिवर्तित करने की क्षमता होना एक मूल्यवान कौशल हो सकता है। मार्कडाउन एक हल्की मार्कअप भाषा है जिसका व्यापक रूप से टेक्स्ट दस्तावेज़ों और वेब सामग्री को प्रारूपित करने के लिए उपयोग किया जाता है। इस चरण-दर-चरण ट्यूटोरियल में, हम आपको .NET के लिए Aspose.Slides का उपयोग करके प्रस्तुतियों को मार्कडाउन प्रारूप में परिवर्तित करने की प्रक्रिया के माध्यम से मार्गदर्शन करेंगे।
 
@@ -106,12 +99,3 @@ pres.Save(Path.Combine(outPath, "pres.md"), SaveFormat.Md, mdOptions);
 ### प्रश्न 5: मैं Aspose.Slides for .NET के लिए अस्थायी लाइसेंस कहां से प्राप्त कर सकता हूं?
 
 आप Aspose.Slides for .NET के लिए अस्थायी लाइसेंस यहां से प्राप्त कर सकते हैं [https://purchase.aspose.com/temporary-license/](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

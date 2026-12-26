@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengatur Bahasa dalam Bentuk PowerPoint Menggunakan Aspose.Slides untuk .NET
 
 Dalam dunia presentasi digital, memastikan konten Anda dapat diakses dan diformat dengan benar dalam berbagai bahasa dapat menjadi tantangan. Dengan Aspose.Slides untuk .NET, Anda dapat dengan mudah mengatur atribut bahasa untuk teks dalam bentuk di slide PowerPoint. Fitur ini sangat bermanfaat saat menyiapkan dokumen multibahasa atau memastikan konsistensi dalam komunikasi global.
@@ -108,11 +103,3 @@ Terakhir, simpan presentasi Anda ke jalur yang ditentukan:
 ```csharp
 pres.Save("YOUR_OUTPUT_DIRECTORY\	est1.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

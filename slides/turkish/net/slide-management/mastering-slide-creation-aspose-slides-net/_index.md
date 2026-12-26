@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Slayt Oluşturmada Ustalaşma: Aspose.Slides ile .NET Slaytlarında Metin Ekleme ve Özelleştirme
 
 ## giriiş
@@ -159,11 +154,3 @@ Görüntüler veya grafikler gibi farklı slayt öğelerini deneyerek daha fazla
 - **Belgeler:** Ayrıntılı kılavuzları keşfedin [Aspose Belgeleri](https://reference.aspose.com/slides/net/).
 - **İndirmek:** En son sürüme şuradan erişin: [Bültenler Sayfası](https://releases.aspose.com/slides/net/).
 - **Satın Alma ve Deneme:** Lisanslama seçenekleri ve ücretsiz denemeler hakkında daha fazla bilgi edinin [satın alma sayfası](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

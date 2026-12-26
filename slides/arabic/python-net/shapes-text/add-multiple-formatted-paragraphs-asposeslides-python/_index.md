@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة وتنسيق فقرات متعددة في PowerPoint باستخدام Aspose.Slides لـ Python
 
 يمكن تحسين إنشاء عروض PowerPoint التقديمية الديناميكية والجذابة بصريًا بشكل ملحوظ عن طريق إضافة النصوص وتنسيقها برمجيًا. يرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Slides لـ Python لإضافة فقرات متعددة بتنسيق مخصص إلى شرائحك، مما يُسهّل إنشاء العروض التقديمية أو دمج التطبيقات.
@@ -177,11 +172,3 @@ def add_multiple_paragraphs():
 ## موارد
 - **التوثيق**: [توثيق Aspose.Slides](https://docs.aspose.com/slides/python/)
 - **أمثلة على GitHub**:استكشف أمثلة التعليمات البرمجية على مستودع Aspose's GitHub.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

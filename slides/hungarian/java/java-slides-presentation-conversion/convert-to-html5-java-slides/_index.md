@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML5-re konvertálás Java Slides-ben
-
 
 ## Bevezetés a PowerPoint prezentációk HTML5-vé konvertálásához Java-ban az Aspose.Slides használatával
 
@@ -113,11 +106,3 @@ Igen, más PowerPoint formátumokat is konvertálhatsz HTML5-re az Aspose.Slides
 ### Kompatibilis az Aspose.Slides a legújabb Java verziókkal?
 
 Az Aspose.Slides rendszeresen frissül, hogy támogassa a legújabb Java verziókat, ezért győződjön meg arról, hogy a könyvtár kompatibilis verzióját használja.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

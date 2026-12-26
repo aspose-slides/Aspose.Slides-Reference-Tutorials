@@ -5,11 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-animaties en overgangen-tutorials voor Aspose.Slides .NET
 
 Onze animatietutorials laten zien hoe je dynamische presentaties maakt met Aspose.Slides voor .NET. Deze gedetailleerde handleidingen behandelen het implementeren van dia-overgangen, het toepassen van in- en uitgangseffecten, het maken van aangepaste animatiesequenties en het programmatisch regelen van timing en triggers. Elke tutorial bevat werkende C#-codevoorbeelden voor veelvoorkomende animatiescenario's, waarmee je applicaties kunt bouwen die boeiende, interactieve PowerPoint-presentaties met professionele bewegingseffecten produceren.
@@ -71,11 +66,3 @@ Leer hoe u programmatisch dynamische diaovergangen kunt toepassen in PowerPoint-
 - [Download Aspose.Slides voor Net](https://releases.aspose.com/slides/net/)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

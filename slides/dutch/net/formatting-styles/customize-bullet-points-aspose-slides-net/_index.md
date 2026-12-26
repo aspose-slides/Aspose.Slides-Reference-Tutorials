@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Pas opsommingstekens in dia's aan met Aspose.Slides .NET
 
 ## Invoering
@@ -208,11 +203,3 @@ Klaar om het uit te proberen? Implementeer deze oplossing in uw volgende project
 - **Documentatie:** [Aspose.Slides .NET-referentie](https://reference.aspose.com/slides/net/)
 - **Downloaden:** [Aspose.Slides-releases](https://releases.aspose.com/slides/net/)
 - **Aankoop:** [Aspose Aankooppagina](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

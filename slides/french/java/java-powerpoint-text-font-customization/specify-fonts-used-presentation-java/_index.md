@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spécifier les polices utilisées dans la présentation avec Java
 
 ## Introduction
@@ -79,11 +73,3 @@ Oui, vous pouvez spécifier des polices à différents niveaux, notamment au niv
 Aspose.Slides n'impose pas de limitations strictes sur le nombre de polices personnalisées ; cependant, tenez compte des implications en termes de performances.
 ### Puis-je charger dynamiquement des polices au moment de l'exécution sans les intégrer dans mon application ?
 Oui, vous pouvez charger des polices à partir de sources externes ou de mémoire comme démontré dans ce didacticiel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

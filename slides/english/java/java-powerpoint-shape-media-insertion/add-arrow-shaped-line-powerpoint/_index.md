@@ -7,12 +7,6 @@ weight: 10
 url: /java/java-powerpoint-shape-media-insertion/add-arrow-shaped-line-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Arrow Shaped Line in PowerPoint
 
 ## Introduction
@@ -84,11 +78,3 @@ You can explore the documentation, download the library, and access support foru
 Documentation: [Aspose.Slides for Java Documentation](https://reference.aspose.com/slides/java/)
 Download: [Aspose.Slides for Java Download](https://releases.aspose.com/slides/java/)
 Support: [Aspose.Slides for Java Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

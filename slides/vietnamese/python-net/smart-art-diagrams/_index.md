@@ -5,11 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn PowerPoint SmartArt và Sơ đồ cho Aspose.Slides Python
 
 Làm chủ việc tạo sơ đồ trực quan với hướng dẫn chi tiết Aspose.Slides SmartArt dành cho Python của chúng tôi. Các hướng dẫn từng bước này trình bày cách tạo nhiều loại SmartArt khác nhau, tùy chỉnh các thành phần sơ đồ, triển khai biểu đồ tổ chức và tạo hình ảnh quy trình theo chương trình. Mỗi hướng dẫn bao gồm các ví dụ mã Python hoàn chỉnh để làm việc với các tính năng PowerPoint mạnh mẽ này, giúp bạn xây dựng các bài thuyết trình truyền đạt hiệu quả các mối quan hệ phức tạp và thông tin phân cấp thông qua sơ đồ trực quan.
@@ -86,11 +81,3 @@ Tìm hiểu cách thay đổi văn bản nút SmartArt trong bản trình bày P
 - [Tải xuống Aspose.Slides cho Python-net](https://releases.aspose.com/slides/python-net/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

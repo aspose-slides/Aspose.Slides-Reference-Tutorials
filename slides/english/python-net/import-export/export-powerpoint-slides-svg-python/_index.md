@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Export PowerPoint Slides to SVG Using Python
 ## Introduction
 Are you looking to convert PowerPoint slides into high-quality SVG files programmatically? Whether you're a developer building automated reporting tools or need scalable vector graphics for presentations, Aspose.Slides for Python is your ideal solution. This comprehensive guide will show you how to export presentation slides to SVG using Aspose.Slides, a powerful library for handling PowerPoint files in Python.
@@ -135,11 +130,3 @@ Ready to take your skills further? Dive into additional documentation, experimen
 - [Free Trial](https://releases.aspose.com/slides/python-net/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

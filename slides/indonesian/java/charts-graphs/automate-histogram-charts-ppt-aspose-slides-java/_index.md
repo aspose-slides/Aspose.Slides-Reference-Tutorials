@@ -62,11 +62,6 @@ url: /id/java/charts-graphs/automate-histogram-charts-ppt-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menambahkan Diagram Histogram di PowerPoint dengan Aspose.Slides
 
 ## Pendahuluan
@@ -297,17 +292,8 @@ A: Aspose.Slides dapat membaca dan menulis baik `.ppt` maupun `.pptx`. Cukup uba
 **Tested With:** Aspose.Slides untuk Java 25.4 (JDK 16)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Cara Menambahkan Diagram ke PowerPoint Menggunakan Aspose.Slides untuk Java: Panduan Langkah‑ demi‑ Langkah](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [Cara menambahkan diagram pai PowerPoint dengan Aspose.Slides untuk Java](/slides/java/charts-graphs/aspose-slides-java-create-pie-chart/)
 - [Animasi Diagram PowerPoint Menggunakan Aspose.Slides untuk Java – Panduan Langkah‑ demi‑ Langkah](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

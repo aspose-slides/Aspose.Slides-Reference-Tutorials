@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comparar diapositivas dentro de una presentación
-
 
 ## Introducción a la comparación de diapositivas dentro de una presentación
 
@@ -151,11 +144,3 @@ Puede exportar informes de comparación a formatos como PDF, DOCX y HTML para co
 ### ¿Existen prácticas recomendadas para optimizar el rendimiento de la comparación de presentaciones?
 
 Sí, implementar algoritmos eficientes y administrar el uso de la memoria son claves para optimizar el rendimiento de la comparación de presentaciones.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animasi dan Tata Letak Slide Java
-
 
 Apakah Anda ingin menghidupkan presentasi Anda dan membuat slide yang menarik dengan Java? Aspose.Slides untuk Java adalah solusi yang tepat untuk Anda. Dalam panduan lengkap ini, kita akan membahas cara menguasai animasi dan tata letak slide Java, memastikan presentasi Anda menonjol dari yang lain.
 
@@ -50,11 +43,3 @@ Optimalkan presentasi Java Anda dengan Aspose.Slides untuk Java. Pelajari cara m
 Optimalkan presentasi Anda dengan animasi seri di Aspose.Slides untuk Java. Ikuti panduan langkah demi langkah kami dengan contoh kode sumber untuk membuat animasi PowerPoint yang menarik.
 ### [Animasi Elemen Seri di Java Slides](./animating-series-elements-java-slides/)
 Pelajari cara menganimasikan elemen seri dalam slide PowerPoint menggunakan Aspose.Slides untuk Java. Ikuti panduan langkah demi langkah yang komprehensif ini dengan kode sumber untuk menyempurnakan presentasi Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

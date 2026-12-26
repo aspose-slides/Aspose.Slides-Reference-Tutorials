@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementando o licenciamento medido no Aspose.Slides para .NET: um guia para desenvolvedores
 
 ## Introdução
@@ -169,11 +164,3 @@ Que tal implementar o licenciamento medido no seu próximo projeto? Explore os r
 - [Fórum de Suporte](https://forum.aspose.com/c/slides/11)
 
 Seguindo este guia completo, você agora está preparado para implementar o licenciamento medido no Aspose.Slides para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

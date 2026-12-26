@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een dia klonen met een hoofddia met Aspose.Slides voor Python
 
 ## Invoering
@@ -162,11 +157,3 @@ De volgende stappen omvatten het verkennen van andere functies van Aspose.Slides
 - **Gratis proefperiode**: Begin met een gratis proefperiode om functies te testen op [Aspose-downloads](https://releases.aspose.com/slides/python-net/).
 - **Tijdelijke licentie**: Vraag een tijdelijke vergunning aan [hier](https://purchase.aspose.com/temporary-license/).
 - **Steun**: Sluit je aan bij het communityforum voor vragen en discussies op [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

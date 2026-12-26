@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Büyük PowerPoint Sunumlarında Ustalaşma: Python için Aspose.Slides
 
 ## giriiş
@@ -160,11 +155,3 @@ C1: Evet, uygun Blob Yönetim Seçenekleri yapılandırıldığında, Aspose.Sli
 
 **S2: Bu özellikleri kullanmak için ücretli bir lisansa ihtiyacım var mı?**
 A2: Ücretsiz deneme tam işlevselliğe izin verir. Uzun süreli kullanım için satın almayı düşünün
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

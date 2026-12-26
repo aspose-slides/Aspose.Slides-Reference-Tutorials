@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Properti Font Teks di PowerPoint dengan Java
 
 ## Perkenalan
@@ -93,11 +87,3 @@ Ya, Anda dapat menggunakan Aspose.Slides untuk bekerja dengan templat PowerPoint
 Ya, Aspose.Slides memungkinkan mengekspor presentasi ke berbagai format termasuk PDF.
 ### Di mana saya dapat menemukan bantuan dan dukungan lebih lanjut untuk Aspose.Slides?
 Mengunjungi [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) untuk dukungan dan panduan komunitas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

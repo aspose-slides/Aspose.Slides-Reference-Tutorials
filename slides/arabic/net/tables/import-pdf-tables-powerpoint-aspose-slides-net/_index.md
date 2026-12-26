@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # استيراد جداول PDF إلى PowerPoint بكفاءة باستخدام Aspose.Slides .NET
 
 ## مقدمة
@@ -159,11 +154,3 @@ pres.Save(resultPath, SaveFormat.Pptx);
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
 
 ابدأ في أتمتة تحويلات PDF إلى PowerPoint اليوم واستمتع بزيادة الإنتاجية بشكل مباشر!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

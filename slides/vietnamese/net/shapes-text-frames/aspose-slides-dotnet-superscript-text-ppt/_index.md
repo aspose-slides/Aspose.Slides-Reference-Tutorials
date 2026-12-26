@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thêm văn bản chỉ số trên trong PowerPoint bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -170,11 +165,3 @@ Có, bạn cũng có thể thêm văn bản chỉ số dưới, kiểu in đậm
 - **Dùng thử miễn phí**: Kiểm tra các tính năng miễn phí bằng phiên bản dùng thử có sẵn trên [Phát hành](https://releases.aspose.com/slides/net/).
 - **Giấy phép tạm thời**: Yêu cầu quyền truy cập tạm thời nếu cần tại [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**: Tham gia thảo luận và tìm kiếm sự trợ giúp trên [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

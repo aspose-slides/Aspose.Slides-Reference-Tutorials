@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การใช้ฟอนต์สำรองในงานนำเสนอโดยใช้ Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -204,11 +199,3 @@ using (Presentation pres = new Presentation(dataDir + "input.pptx"))
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
 
 เริ่มนำเทคนิคเหล่านี้ไปใช้ตั้งแต่วันนี้ และยกระดับการนำเสนอของคุณด้วย Aspose.Slides สำหรับ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Převod PPTX do TIFF v Javě: Vlastní pixelový formát s Aspose.Slides
 
 ## Zavedení
@@ -169,11 +164,3 @@ Jste připraveni implementovat tato řešení? Zkuste ještě dnes převést ně
    - Upravte nastavení formátu pixelů nebo rozlišení v `TiffOptions` pro menší velikosti souborů.
 4. **Jak mám během konverze zpracovat výjimky?**
    - Implementujte bloky try-catch pro efektivní správu výjimek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

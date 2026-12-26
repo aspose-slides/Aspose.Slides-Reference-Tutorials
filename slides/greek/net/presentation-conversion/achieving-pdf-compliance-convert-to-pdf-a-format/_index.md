@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή PowerPoint σε PDF/A με το Aspose.Slides για .NET
-
 
 # Πώς να επιτύχετε συμμόρφωση με το Aspose.Slides για .NET σε PDF
 
@@ -107,11 +100,3 @@ presentation.Save(dataDir, SaveFormat.Pdf, pdfOptions);
 
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.Slides για .NET εάν αντιμετωπίσω οποιοδήποτε πρόβλημα;
 Εάν έχετε ερωτήσεις ή αντιμετωπίσετε προβλήματα, μπορείτε να ζητήσετε βοήθεια και υποστήριξη στο [Φόρουμ Aspose.Slides](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides Java 掌握 PowerPoint 表格格式：综合指南
 
 利用 Aspose.Slides for Java 的强大功能，轻松提取并应用 PowerPoint 演示文稿中有效的表格格式。本指南提供了有关检索格式属性（例如填充格式）的全面说明，使您的演示文稿拥有惊艳的视觉效果和专业的润色。
@@ -174,11 +169,3 @@ Aspose.Slides 支持分层表结构；您可以根据需要遍历和操作它们
 - **下载**： [Aspose.Slides for Java 版本](https://releases.aspose.com/slides/java/)
 - **购买**： [购买 Aspose.Slides](https://purchase.aspose.com/buy)
 - **免费试用**： [从免费试用开始](https://downloads.aspose.com/slides/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

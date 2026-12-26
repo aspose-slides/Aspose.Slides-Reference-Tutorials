@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till en pilformad linje i PowerPoint
 
 ## Introduktion
@@ -84,11 +78,3 @@ Du kan utforska dokumentationen, ladda ner biblioteket och få tillgång till su
 Dokumentation: [Aspose.Slides för Java-dokumentation](https://reference.aspose.com/slides/java/)
 Ladda ner: [Nedladdning av Aspose.Slides för Java](https://releases.aspose.com/slides/java/)
 Stöd: [Aspose.Slides för Java supportforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ρύθμιση παρουσίασης διαφανειών σε Java Slides
-
 
 ## Εισαγωγή στη Ρύθμιση Παρουσίασης Διαφανειών σε Java Slides
 
@@ -154,11 +147,3 @@ try {
 ### Πώς μπορώ να προσαρμόσω περαιτέρω τις ρυθμίσεις της παρουσίασης διαφανειών;
 
 Μπορείτε να εξερευνήσετε πρόσθετες ρυθμίσεις προβολής διαφανειών που παρέχονται από το Aspose.Slides για Java για να προσαρμόσετε την εμπειρία προβολής διαφανειών στις ανάγκες σας. Ανατρέξτε στην τεκμηρίωση στη διεύθυνση [εδώ](https://reference.aspose.com/slides/java/) για λεπτομερείς πληροφορίες σχετικά με τις διαθέσιμες επιλογές και διαμορφώσεις.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

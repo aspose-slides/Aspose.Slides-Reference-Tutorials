@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides Java 存取和儲存簡報中的圖像
 
 在當今的數位世界中，有效管理簡報內容對於清晰有效地傳達訊息至關重要。本教程提供了有關使用 Aspose.Slides for Java 存取、保存和優化簡報中的圖像的全面指南。
@@ -177,11 +172,3 @@ image.save(outputPath, ImageFormat.Jpeg, qualityLevel);
 - [免費試用](https://releases.aspose.com/slides/java/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
 - [支援論壇](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

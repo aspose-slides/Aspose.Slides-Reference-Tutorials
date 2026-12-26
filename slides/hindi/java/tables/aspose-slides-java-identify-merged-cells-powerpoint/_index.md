@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java का उपयोग करके PowerPoint तालिकाओं में मर्ज किए गए कक्षों की पहचान कैसे करें
 
 ## परिचय
@@ -196,11 +191,3 @@ if (pres != null) pres.dispose();
 - **मुफ्त परीक्षण**: सुविधाओं का मूल्यांकन करने के लिए निःशुल्क परीक्षण से शुरुआत करें [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/slides/java/).
 - **अस्थायी लाइसेंस**: विस्तारित मूल्यांकन के लिए अस्थायी लाइसेंस का अनुरोध करें [Aspose अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/).
 - **सहायता**: समुदाय चर्चा में शामिल हों या मदद मांगें [एस्पोज फोरम](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

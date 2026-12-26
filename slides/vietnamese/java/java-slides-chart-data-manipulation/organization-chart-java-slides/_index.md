@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Biểu đồ tổ chức trong Java Slides
-
 
 ## Giới thiệu về việc tạo sơ đồ tổ chức trong Java Slides bằng Aspose.Slides
 
@@ -111,11 +104,3 @@ Bạn có thể xuất bản trình bày có chứa biểu đồ tổ chức san
 ### Liệu có thể tạo ra các cấu trúc tổ chức phức tạp với nhiều cấp độ không?
 
 Có, Aspose.Slides cho phép bạn tạo các cấu trúc tổ chức phức tạp với nhiều cấp độ bằng cách thêm và sắp xếp các hình dạng trong biểu đồ tổ chức. Bạn có thể xác định các mối quan hệ phân cấp giữa các hình dạng để thể hiện cấu trúc mong muốn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

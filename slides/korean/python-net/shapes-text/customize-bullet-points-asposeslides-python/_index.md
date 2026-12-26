@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 프레젠테이션의 글머리 기호를 사용자 지정하는 방법
 
 ## 소개
@@ -208,11 +203,3 @@ A4: Python 환경 설정을 확인하고, 모든 종속성이 설치되었는지
 
 **질문 5: Aspose.Slides를 무료 평가판으로 사용하는 데 제한 사항이 있나요?**
 A5: 무료 체험판에서는 일부 기능이 제한될 수 있습니다. 모든 기능을 사용하려면 임시 라이선스를 구매하는 것이 좋습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

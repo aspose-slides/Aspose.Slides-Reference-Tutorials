@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Notities uit alle dia's verwijderen met Aspose.Slides .NET
 
 ## Invoering
@@ -173,11 +168,3 @@ Klaar om het uit te proberen? Implementeer de oplossing in uw volgende project v
 - **Aankoop**: Voor een commerciële licentie, bezoek [Aspose Aankooppagina](https://purchase.aspose.com/buy).
 - **Gratis proefperiode**: Begin met een proefperiode om de functies te evalueren [Aspose Slides-releases](https://releases.aspose.com/slides/net/).
 - **Tijdelijke licentie**: Ontvang een gratis tijdelijke licentie van [Aspose Tijdelijke Licentiepagina](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

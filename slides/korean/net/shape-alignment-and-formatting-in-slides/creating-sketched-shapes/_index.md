@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides로 멋진 스케치 모양 만들기
 
 ## 소개
@@ -82,11 +76,3 @@ pres.Save(outPptxFile, SaveFormat.Pptx);
 .NET용 Aspose.Slides를 구매하려면 다음을 방문하세요. [구매 페이지](https://purchase.aspose.com/buy).
 ### 5. 임시 면허를 제공하시나요?
 네, 임시 라이센스를 사용할 수 있습니다. [여기](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

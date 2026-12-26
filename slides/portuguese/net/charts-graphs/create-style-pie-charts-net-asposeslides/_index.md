@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como criar e personalizar gráficos de pizza em apresentações .NET usando Aspose.Slides
 
 ## Introdução
@@ -241,11 +236,3 @@ Agora você aprendeu a criar e personalizar gráficos de pizza em apresentaçõe
 Para explorar mais os recursos do Aspose.Slides para .NET, considere explorar recursos adicionais, como criar outros tipos de gráficos ou integrar elementos de design mais complexos aos seus slides.
 
 Boa codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

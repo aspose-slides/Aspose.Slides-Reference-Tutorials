@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Add a Line Shape to a PowerPoint Slide Using Aspose.Slides for Java
 
 Welcome to our step-by-step guide on enhancing your PowerPoint presentations by adding line shapes using the powerful Aspose.Slides for Java library. Whether you're automating presentation creation or customizing slides programmatically, mastering slide element manipulation is crucial. In this tutorial, we'll show you how to add a simple line shape to your PowerPoint slides with ease.
@@ -184,11 +179,3 @@ You've now learned how to enhance PowerPoint presentations by adding line shapes
 - **Free Trial**: [Start with a Free Trial](https://releases.aspose.com/slides/java/)
 - **Temporary License**: [Get a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support Forum**: [Aspose Forums](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,11 +49,6 @@ url: /tr/java/charts-graphs/aspose-slides-java-pie-charts-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java ile Pasta Grafikler Oluşturma: Tam Bir Kılavuz
 
 ## Giriş
@@ -282,17 +277,8 @@ C: Kesinlikle—Aspose.Slides for Java platformdan bağımsızdır ve uyumlu bir
 **Test Edilen Versiyon:** Aspose.Slides for Java 25.4 (JDK 16)  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Eğitimler
 
 - [Java Sunumlarında Aspose.Slides Kullanarak Pasta Grafik Oluşturma: Kapsamlı Bir Rehber](/slides/java/charts-graphs/creating-pie-charts-java-presentations-aspose-slides/)
 - [Aspose.Slides ile Java'da Pasta Grafiklerde Uzmanlaşma: Kapsamlı Bir Rehber](/slides/java/charts-graphs/master-pie-charts-aspose-slides-java/)
 - [Aspose.Slides ile Java'da Grafik Metinlerini Döndürme: Kapsamlı Bir Rehber](/slides/java/charts-graphs/rotate-chart-texts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

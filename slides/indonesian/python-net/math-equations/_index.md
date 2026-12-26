@@ -5,11 +5,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Persamaan Matematika PowerPoint untuk Aspose.Slides Python
 
 Pelajari cara bekerja dengan konten matematika di PowerPoint dengan tutorial persamaan Aspose.Slides kami yang komprehensif untuk Python. Panduan langkah demi langkah ini menunjukkan cara membuat, mengedit, dan memformat persamaan matematika, notasi ilmiah, dan rumus kompleks secara terprogram. Setiap tutorial menyediakan contoh kode Python praktis untuk skenario persamaan umum, membantu Anda membuat presentasi yang dapat mengomunikasikan konsep matematika dan ilmiah secara efektif dengan persamaan yang diformat dengan tepat.
@@ -35,11 +30,3 @@ Pelajari cara mengonversi ekspresi matematika kompleks dari presentasi ke format
 - [Unduh Aspose.Slides untuk Python-net](https://releases.aspose.com/slides/python-net/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

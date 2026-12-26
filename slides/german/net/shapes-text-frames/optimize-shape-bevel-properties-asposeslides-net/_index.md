@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So rufen Sie die Abschrägungseigenschaften von Formen mit Aspose.Slides für .NET ab und optimieren sie
 
 ## Einführung
@@ -150,11 +145,3 @@ Entdecken Sie zusätzliche Funktionen von Aspose.Slides, um Ihre Präsentationen
 - **Unterstützung:** [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Wir hoffen, dass dieses Tutorial Ihnen hilft, Aspose.Slides für .NET effektiv in Ihren Projekten einzusetzen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

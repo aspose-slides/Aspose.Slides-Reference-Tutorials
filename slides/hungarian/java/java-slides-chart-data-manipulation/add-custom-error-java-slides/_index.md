@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyéni hiba hozzáadása Java diákban
-
 
 ## Bevezetés az egyéni hibasávok hozzáadásához Java diákban az Aspose.Slides használatával
 
@@ -158,11 +151,3 @@ Végigjárhatja az adatpontokat, és egyéni hibasáv-értékeket állíthat be 
 ### Lehetséges elrejteni a hibasávokat bizonyos adatpontoknál?
 
 Igen, az egyes adatpontok hibasávjainak láthatóságát a következő beállítással szabályozhatja: `setVisible` a tulajdona `IErrorBarsFormat` objektum.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

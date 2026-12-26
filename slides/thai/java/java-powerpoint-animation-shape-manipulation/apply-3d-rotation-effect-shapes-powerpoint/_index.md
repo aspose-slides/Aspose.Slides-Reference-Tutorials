@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ใช้เอฟเฟกต์การหมุน 3 มิติกับรูปทรงใน PowerPoint
 
 ## การแนะนำ
@@ -92,11 +86,3 @@ Aspose.Slides สำหรับ Java เป็น API อันทรงพล�
 คุณสามารถเยี่ยมชม [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11) เพื่อขอความช่วยเหลือและหารือปัญหาต่างๆ
 ### ฉันสามารถใช้ Aspose.Slides สำหรับ Java ในโปรเจ็กต์เชิงพาณิชย์ได้หรือไม่
 ใช่ แต่คุณต้องซื้อใบอนุญาต คุณสามารถซื้อได้จาก [หน้าการซื้อ](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

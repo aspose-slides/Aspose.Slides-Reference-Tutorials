@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí vlastností písma odstavce v PowerPointu s Aspose.Slides pro Python
 
 Vylepšete své prezentace v PowerPointu dynamickým přizpůsobením písem odstavců pomocí Pythonu. Tento tutoriál vás provede správou vlastností písem odstavců v slidech PowerPointu pomocí výkonné knihovny Aspose.Slides, která vám umožní bez námahy vytvářet vizuálně přitažlivé a profesionálně stylizované prezentace.
@@ -190,11 +185,3 @@ A: I když tento příklad upravuje konkrétní snímky, můžete iterovat přes
 - **Fórum podpory**: [Podpora Aspose](https://forum.aspose.com/c/slides/11)
 
 Nyní, když jste dokončili tento tutoriál, začněte experimentovat s Aspose.Slides a vdechněte obsahu své prezentace život!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

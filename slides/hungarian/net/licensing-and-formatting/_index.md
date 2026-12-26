@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Licencelés és formázás
-
 
 ## Bevezetés
 
@@ -39,11 +32,3 @@ Tanuld meg, hogyan használhatod hatékonyan a mért licencelést az Aspose.Slid
 Ismerje meg, hogyan javíthatja a diagramok vizuális megjelenítését az Aspose.Slides for .NET segítségével. Adjon dinamikus színeket az adatpontokhoz a hatásosabb prezentációk érdekében.
 ### [Egyéni hibasávok hozzáadása a diagramhoz](./add-custom-error/)
 Tanuld meg, hogyan adhatsz hozzá egyéni hibasávokat diagramokhoz az Aspose.Slides for .NET használatával. Hozz létre, formázz és szabj testre hibasávokat a pontos adatvizualizáció érdekében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

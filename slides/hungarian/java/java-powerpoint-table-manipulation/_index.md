@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint táblázatkezelés
 
 ## Bevezetés
@@ -68,11 +62,3 @@ Tanuld meg, hogyan állíthatod be az első sort fejlécként PowerPoint táblá
 Tanuld meg, hogyan formázhatod a szöveget PowerPoint-táblázatokban az Aspose.Slides for Java segítségével. Lépésről lépésre útmutató kódpéldákkal fejlesztőknek.
 ### [Standard táblázatok létrehozása PowerPointban Java használatával](./create-standard-tables-powerpoint-java/)
 Tanuld meg, hogyan hozhatsz létre szabványos táblázatokat PowerPointban Java nyelven az Aspose.Slides segítségével. Kövesd részletes, lépésről lépésre szóló útmutatónkat a zökkenőmentes élményért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

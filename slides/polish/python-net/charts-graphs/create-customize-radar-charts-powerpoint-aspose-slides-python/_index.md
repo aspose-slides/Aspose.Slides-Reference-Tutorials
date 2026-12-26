@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie i dostosowywanie wykresów radarowych w programie PowerPoint przy użyciu Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -248,11 +243,3 @@ with Presentation() as pres:
 ### Wniosek
 
 Dzięki temu przewodnikowi nauczyłeś się, jak tworzyć, konfigurować i dostosowywać wykresy radarowe w programie PowerPoint przy użyciu Aspose.Slides dla języka Python. Te umiejętności pomogą Ci skuteczniej prezentować złożone dane, dzięki czemu Twoje prezentacje będą bardziej angażujące i pouczające. Aby uzyskać więcej opcji dostosowywania, zapoznaj się z [Dokumentacja Aspose.Slides](https://docs.aspose.com/slides/python/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

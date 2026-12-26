@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java で PowerPoint スライドのテキストを強調表示する
 
 ## 導入
@@ -177,11 +172,3 @@ presentation.save(outputDir + "SomePresentation-out2.pptx", SaveFormat.Pptx);
 - [購入](https://purchase.aspose.com/buy)
 - [無料トライアル](https://releases.aspose.com/slides/java/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

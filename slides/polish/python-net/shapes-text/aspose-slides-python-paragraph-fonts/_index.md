@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie właściwości czcionki akapitu w programie PowerPoint za pomocą Aspose.Slides dla języka Python
 
 Ulepsz swoje prezentacje PowerPoint, dynamicznie dostosowując czcionki akapitów za pomocą Pythona. Ten samouczek przeprowadzi Cię przez zarządzanie właściwościami czcionek akapitów w slajdach PowerPointa, wykorzystując potężną bibliotekę Aspose.Slides, umożliwiającą łatwe tworzenie atrakcyjnych wizualnie i profesjonalnie stylizowanych prezentacji.
@@ -190,11 +185,3 @@ O: Chociaż w tym przykładzie modyfikujemy konkretne slajdy, możesz powtórzy�
 - **Forum wsparcia**: [Wsparcie Aspose](https://forum.aspose.com/c/slides/11)
 
 Teraz, gdy ukończyłeś ten samouczek, możesz zacząć eksperymentować z Aspose.Slides, aby tchnąć życie w treść swojej prezentacji!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF/A- en PDF/UA-conformiteit bereiken met Aspose.Slides
-
 
 ## Invoering
 
@@ -135,11 +128,3 @@ Om de toegankelijkheid van PDF/UA-documenten te garanderen, kunt u de functies v
 ### Is PDF/UA-compatibel voor alle documenten?
 
 PDF/UA-compliance is vooral belangrijk voor documenten die toegankelijk moeten zijn voor gebruikers met een beperking. De noodzaak van PDF/UA-compliance hangt echter af van de specifieke eisen van uw doelgroep.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

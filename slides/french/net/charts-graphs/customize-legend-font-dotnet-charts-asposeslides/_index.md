@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment personnaliser la police de légende des graphiques .NET avec Aspose.Slides
 
 ## Introduction
@@ -177,11 +172,3 @@ Absolument ! La bibliothèque s'intègre parfaitement aux applications web.
 - **Forum d'assistance**: [Soutien communautaire Aspose](https://forum.aspose.com/c/slides/11)
 
 Lancez-vous dans votre voyage pour créer des présentations plus attrayantes en personnalisant les légendes des graphiques dès aujourd'hui !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

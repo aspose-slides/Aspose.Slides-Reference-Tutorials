@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドのドーナツグラフの穴
-
 
 ## Javaスライドの穴付きドーナツチャートの紹介
 
@@ -102,11 +95,3 @@ finally
 ### チャートにタイトルを追加することは可能ですか?
 
 もちろんです！チャートにタイトルを追加するには、 `setTitle` 方法 `IChart` オブジェクトを作成し、希望するタイトル テキストを提供します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

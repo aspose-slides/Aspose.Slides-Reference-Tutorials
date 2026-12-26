@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как загрузить презентацию с помощью Aspose.Slides для Java
 
 ## Введение
@@ -150,11 +145,3 @@ Aspose.Slides можно интегрировать с другими систе
 - **Документация:** Подробные руководства и справочные материалы по API на сайте [Документация Aspose.Slides](https://reference.aspose.com/slides/java/).
 - **Скачать:** Получите доступ к последней версии Aspose.Slides из [Релизы Aspose](https://releases.aspose.com/slides/java/).
 - **Покупка:** Изучите варианты приобретения для коммерческого использования [здесь](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

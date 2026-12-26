@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ định dạng văn bản và phần trong PowerPoint với Aspose.Slides cho .NET
 ## Hình dạng & Khung văn bản
 **URL hiện tại:** làm chủ-định dạng phần văn bản-aspose-slides-net
@@ -146,11 +141,3 @@ Aspose.Slides hỗ trợ nhiều định dạng như PPT, PPTX và các định 
 - **Diễn đàn hỗ trợ:** [Hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Hãy bắt đầu hành trình của bạn với Aspose.Slides cho .NET và kiểm soát hoàn toàn các bài thuyết trình PowerPoint theo chương trình!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس تنسيق وتصميم PowerPoint لـ Aspose.Slides .NET
 
 تعلّم كيفية إنشاء عروض تقديمية احترافية على PowerPoint من خلال دروسنا التعليمية حول تنسيق Aspose.Slides .NET. توضح هذه الأدلة الشاملة كيفية تطبيق سمات العروض التقديمية وإدارتها، واستخدام أنظمة الألوان، وتطبيق تنسيق متناسق، والتحكم في عناصر التخطيط برمجيًا. يتضمن كل درس أمثلة عملية بلغة C# توضح كيفية إنشاء شرائح جذابة بصريًا بتنسيق متناسق، مما يُحسّن عرض المعلومات ويحافظ على هوية العلامة التجارية.
@@ -77,11 +72,3 @@
 - [تنزيل Aspose.Slides للشبكة](https://releases.aspose.com/slides/net/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

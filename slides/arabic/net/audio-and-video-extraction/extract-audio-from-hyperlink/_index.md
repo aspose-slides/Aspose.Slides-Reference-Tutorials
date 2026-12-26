@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج الصوت من الروابط التشعبية في PowerPoint باستخدام Aspose.Slides
-
 
 في عالم العروض التقديمية متعددة الوسائط، يلعب الصوت دورًا حيويًا في تعزيز التأثير العام لشرائحك. هل سبق لك أن صادفت عرضًا تقديميًا على PowerPoint يحتوي على روابط صوتية وتساءلت عن كيفية استخراج الصوت لاستخدامات أخرى؟ مع Aspose.Slides لـ .NET، يمكنك تحقيق هذه المهمة بسهولة. في هذا الدليل التفصيلي، سنشرح لك عملية استخراج الصوت من رابط في عرض تقديمي على PowerPoint.
 
@@ -113,12 +106,3 @@ File.WriteAllBytes(outMediaPath, audioData);
 
 ### هل هناك تنسيقات صوتية أخرى مدعومة للاستخراج، إلى جانب MPG؟
 يتيح لك Aspose.Slides for .NET استخراج الصوت بتنسيقات متعددة، بما في ذلك MPG. يمكنك تحويله إلى التنسيق الذي تفضله بعد الاستخراج.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

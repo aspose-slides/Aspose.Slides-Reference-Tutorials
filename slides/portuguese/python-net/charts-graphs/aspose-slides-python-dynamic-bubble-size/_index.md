@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando tamanhos de bolhas dinâmicas em gráficos do PowerPoint com Aspose.Slides para Python
 
 ## Introdução
@@ -168,12 +163,3 @@ Para explorar mais, mergulhe no [Documentação do Aspose.Slides](https://refere
 - [Fórum de Suporte](https://forum.aspose.com/c/slides/11)
 
 Embarque em sua jornada com o Aspose.Slides para Python e comece a criar apresentações dinâmicas hoje mesmo!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

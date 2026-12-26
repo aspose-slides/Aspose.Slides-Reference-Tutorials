@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Динамические презентации с Aspose.Slides: добавление слайдов и масштабирование в .NET
 
 ## Введение
@@ -166,11 +161,3 @@ pres.Save(resultPath, SaveFormat.Pptx);
 - **Бесплатная пробная версия**: Тестируйте функциональные возможности с помощью бесплатной пробной версии, доступной по адресу [Испытания Aspose](https://releases.aspose.com/slides/net/)
 - **Временная лицензия**: Запросите временную лицензию у [Лицензирование Aspose](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**Взаимодействуйте с сообществом или обратитесь за помощью [Форумы Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

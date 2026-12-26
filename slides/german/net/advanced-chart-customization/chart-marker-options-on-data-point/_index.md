@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwenden von Diagrammmarkierungsoptionen für Datenpunkte in Aspose.Slides .NET
-
 
 Für Präsentationen und Datenvisualisierungen bietet Aspose.Slides für .NET eine Vielzahl leistungsstarker Funktionen zum Erstellen, Anpassen und Bearbeiten von Diagrammen. In diesem Tutorial erfahren Sie, wie Sie Diagrammmarkierungsoptionen für Datenpunkte nutzen, um Ihre Diagrammpräsentationen zu verbessern. Diese Schritt-für-Schritt-Anleitung führt Sie durch den Prozess, angefangen bei den Voraussetzungen und dem Importieren von Namespaces bis hin zur Aufteilung jedes Beispiels in mehrere Schritte.
 
@@ -156,11 +149,3 @@ Weitere Tutorials und Ressourcen finden Sie im [Aspose.Slides-Dokumentation](htt
 
 ### Gibt es eine Testversion von Aspose.Slides für .NET?
 Ja, Sie können Aspose.Slides für .NET ausprobieren, indem Sie eine kostenlose Testversion von herunterladen [Hier](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

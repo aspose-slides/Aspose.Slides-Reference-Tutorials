@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mise en forme et mises à jour des tableaux PowerPoint Java
-
 
 ## Introduction
 
@@ -44,11 +37,3 @@ Apprenez à mettre en forme du texte dans les colonnes d'un tableau PowerPoint a
 Apprenez à mettre en forme du texte dans les lignes d'un tableau dans PowerPoint avec Aspose.Slides pour Java. Améliorez vos présentations grâce à notre guide étape par étape.
 ### [Mettre à jour un tableau existant dans PowerPoint à l'aide de Java](./update-existing-table-powerpoint-java/)
 Apprenez à mettre à jour des tableaux existants dans PowerPoint avec Java et Aspose.Slides. Guide étape par étape, instructions détaillées et FAQ inclus.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

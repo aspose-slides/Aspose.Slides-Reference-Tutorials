@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Node ke SmartArt di Java PowerPoint
 
 ## Perkenalan
@@ -79,11 +73,3 @@ Tentu saja, Anda dapat mengulang-ulang slide dan menambahkan simpul SmartArt ses
 Ya, Aspose.Slides untuk Java menawarkan serangkaian fitur lengkap untuk manipulasi PowerPoint, termasuk pembuatan slide, animasi, dan manajemen bentuk.
 ### Di mana saya dapat mencari bantuan atau dukungan untuk Aspose.Slides untuk Java?
 Anda dapat mengunjungi [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) untuk dukungan komunitas atau jelajahi dokumentasi untuk panduan terperinci.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

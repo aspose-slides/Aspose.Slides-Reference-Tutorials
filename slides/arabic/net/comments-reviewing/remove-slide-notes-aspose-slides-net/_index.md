@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إزالة الملاحظات من شريحة معينة باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -138,11 +133,3 @@ mgr.RemoveNotesSlide();
 - **يدعم:** [منتدى أسبوزي](https://forum.aspose.com/c/slides/11)
 
 ابدأ رحلتك مع Aspose.Slides لـ .NET اليوم وقم بتغيير طريقة إدارتك لعروض PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint opslaan in bestand
 
 ## Invoering
@@ -72,11 +66,3 @@ Absoluut! Aspose.Slides voor Java biedt uitgebreide ondersteuning voor het expor
 Ja, u kunt dynamisch animaties, overgangen en andere visuele effecten toevoegen aan dia's met behulp van de uitgebreide functies van Aspose.Slides voor Java.
 ### Waar kan ik hulp of ondersteuning krijgen als ik problemen ondervind met Aspose.Slides voor Java?
 Als u vragen hebt of problemen ondervindt bij het gebruik van Aspose.Slides voor Java, kunt u hulp zoeken op de communityforums [hier](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

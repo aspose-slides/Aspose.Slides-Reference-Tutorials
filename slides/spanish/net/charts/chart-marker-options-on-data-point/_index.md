@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Marcadores de imagen personalizados en gráficos de líneas de PowerPoint con Aspose.Slides
 
 Aspose.Slides para .NET ofrece funciones completas para crear presentaciones de PowerPoint con numerosas funciones mediante programación. Este ejemplo muestra cómo crear un gráfico de líneas con marcadores de imagen personalizados, lo que permite mejorar la visualización de datos con imágenes de marca o significativas en lugar de marcadores estándar. La biblioteca ofrece control total sobre los elementos del gráfico, lo que permite a los desarrolladores crear presentaciones profesionales con un mínimo esfuerzo.
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/charts/chart-marker-options-on-data-point" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Instrucciones de instalación
 
@@ -44,11 +32,3 @@ PM> Install-Package Aspose.Slides.NET
 ## Recursos adicionales
 - [Documentación de Aspose.Slides para .NET](https://docs.aspose.com/slides/net/)
 - [Referencia de la API de Aspose.Slides para .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

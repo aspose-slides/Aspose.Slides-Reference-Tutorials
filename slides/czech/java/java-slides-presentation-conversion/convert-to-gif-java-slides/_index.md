@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod do GIFu v Java Slides
-
 
 ## Úvod do převodu do GIFu v Java Slides
 
@@ -119,11 +112,3 @@ Ano, Aspose.Slides pro Javu je vhodný pro dávkové převody. Můžete procház
 ### Kde mohu získat přístup ke knihovně Aspose.Slides pro Javu?
 
 Aspose.Slides pro Javu si můžete stáhnout z webových stránek Aspose: [Stáhněte si Aspose.Slides pro Javu](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

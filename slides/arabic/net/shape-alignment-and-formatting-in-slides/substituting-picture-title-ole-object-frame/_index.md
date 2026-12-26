@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل تضمين كائنات OLE باستخدام Aspose.Slides لـ .NET
 
 ## مقدمة
@@ -91,11 +85,3 @@ oof.SubstitutePictureTitle = "Caption example";
 بالتأكيد. لديك تحكم برمجي كامل بكائنات OLE، مما يسمح لك بتعديل خصائصها ومظهرها حسب الحاجة.
 ### هل هناك أي قيود على حجم كائنات OLE المضمنة؟
 على الرغم من وجود قيود على الحجم، إلا أنها عادةً ما تكون سخية. يُنصح باختبارها مع حالة استخدامك الخاصة لضمان الأداء الأمثل.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

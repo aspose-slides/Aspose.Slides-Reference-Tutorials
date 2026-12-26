@@ -67,10 +67,6 @@ url: /ko/java/animations-transitions/retrieve-powerpoint-animations-aspose-slide
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint 애니메이션 효과 추출 - Aspose.Slides Java
 
 ## 소개
@@ -268,10 +264,3 @@ A: 라이브러리 버전을 확인하고, 프레젠테이션 경로가 올바�
 - [동적 PowerPoint Java 만들기 – Aspose.Slides 애니메이션 유형 가이드](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [Aspose.Slides for Java를 사용해 PowerPoint 차트에 애니메이션 추가 – 단계별 가이드](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
 - [Aspose.Slides Java로 PowerPoint 자동화 마스터하기: 단계별 가이드](/slides/java/getting-started/mastering-presentation-loading-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

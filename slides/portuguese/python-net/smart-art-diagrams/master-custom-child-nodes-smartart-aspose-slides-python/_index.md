@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando os nós filhos personalizados do SmartArt no PowerPoint usando Aspose.Slides para Python
 
 Nos ambientes corporativos e educacionais dinâmicos de hoje, criar gráficos visualmente atraentes e bem estruturados é essencial para uma comunicação eficaz. Seja você um profissional corporativo ou um educador, dominar ferramentas como o PowerPoint pode aprimorar significativamente suas habilidades de apresentação. Manipular nós filhos em gráficos SmartArt pode ser desafiador e demorado. Este tutorial guiará você pelo uso do Aspose.Slides para Python para simplificar esse processo, permitindo a personalização perfeita do SmartArt.
@@ -173,11 +168,3 @@ Pronto para dar um passo adiante? Experimente implementar essas técnicas no seu
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/slides/11)
 
 Com este guia, você está no caminho certo para dominar a manipulação de SmartArt no PowerPoint usando o Aspose.Slides para Python. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

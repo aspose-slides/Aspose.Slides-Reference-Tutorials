@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como adicionar hiperlinks a formas no PowerPoint usando Aspose.Slides para Java
 
 ## Introdução
@@ -205,11 +200,3 @@ Você aprendeu a adicionar hiperlinks a formas no PowerPoint usando o Aspose.Sli
 - [Fórum de Suporte](https://forum.aspose.com/c/slides/11)
 
 Esperamos que este tutorial tenha sido útil. Boa programação e boas apresentações!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

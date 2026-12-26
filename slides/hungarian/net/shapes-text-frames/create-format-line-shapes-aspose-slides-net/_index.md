@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vonalformák létrehozása és formázása .NET-ben az Aspose.Slides segítségével: Teljes körű útmutató
 
 ## Bevezetés
@@ -171,11 +166,3 @@ következő lépések magukban foglalhatják más alakzattípusok felfedezését
    Telepítse a NuGet, a Package Manager Console vagy a .NET CLI segítségével a beállítási szakaszban leírtak szerint.
 3. **Használhatom az Aspose.Slides-t más programozási nyelvekkel?**
    Igen, az Aspose hasonló könyvtárakat kínál Java, C++ és más nyelvekhez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

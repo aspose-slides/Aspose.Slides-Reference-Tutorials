@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Správa řádkování v PowerPointu v Javě
 
 ## Zavedení
@@ -70,11 +64,3 @@ Můžete si prohlédnout podrobnou dokumentaci [zde](https://reference.aspose.co
 Ano, můžete si stáhnout bezplatnou zkušební verzi z [zde](https://releases.aspose.com/).
 ### Jak mohu získat technickou podporu pro Aspose.Slides?
 Pro technickou pomoc navštivte stránky Aspose.Slides. [fórum podpory](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

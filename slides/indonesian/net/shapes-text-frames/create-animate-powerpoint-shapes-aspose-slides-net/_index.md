@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat & Menganimasikan Bentuk PowerPoint dengan Aspose.Slides untuk .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -34,7 +29,6 @@ Sebelum memulai, pastikan Anda memiliki persyaratan berikut:
 ### Persyaratan Pengaturan Lingkungan
 - Lingkungan pengembangan dengan .NET terinstal (misalnya, Visual Studio).
   
-
 ### Prasyarat Pengetahuan
 - Pemahaman dasar tentang C# dan keakraban dengan pemrograman berorientasi objek.
 - Beberapa pengetahuan tentang cara bekerja dengan presentasi di PowerPoint akan bermanfaat.
@@ -141,11 +135,3 @@ using (Presentation presentation = new Presentation())
     // Simpan presentasi ke jalur yang ditentukan dalam format PPTX
     presentation.Save(dataDir + "presentation-out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

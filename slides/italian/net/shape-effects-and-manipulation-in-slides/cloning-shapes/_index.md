@@ -7,14 +7,7 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Clonazione di forme nelle diapositive di una presentazione con Aspose.Slides
-
 
 ## Introduzione
 
@@ -105,11 +98,3 @@ Le forme clonate mantengono le interazioni e i collegamenti ipertestuali della f
 ## Conclusione
 
 Sfruttare la potenza della clonazione delle forme nelle slide delle presentazioni con Aspose.Slides apre un mondo di possibilità creative sia per i creatori di contenuti che per gli sviluppatori. Questa guida ti ha guidato attraverso il processo, dall'installazione alla personalizzazione avanzata, fornendoti gli strumenti necessari per far risaltare le tue presentazioni. Con Aspose.Slides, puoi semplificare il tuo flusso di lavoro e dare vita alle tue idee di presentazione senza sforzo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

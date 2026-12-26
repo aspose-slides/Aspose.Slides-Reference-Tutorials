@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak obrátit stav SmartArt pomocí Aspose.Slides pro .NET: Podrobný návod
 
 ## Zavedení
@@ -167,11 +162,3 @@ Další kroky? Zvažte prozkoumání dalších manipulací s prvky SmartArt nebo
 - **Bezplatná zkušební verze**: [Vyzkoušejte Aspose.Slides zdarma](https://releases.aspose.com/slides/net/)
 - **Dočasná licence**: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory**: [Podpora komunity Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

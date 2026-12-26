@@ -37,11 +37,6 @@ url: /cs/java/charts-graphs/add-pie-chart-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přidat koláčový graf do prezentace pomocí Aspose.Slides Java
 
 ## Úvod
@@ -238,12 +233,3 @@ A: Ano, Maven artefakt `aspose-slides` obsahuje kompletní grafický engine.
 - [Jak přizpůsobit barvy koláčového grafu v Javě pomocí Aspose.Slides – Kompletní průvodce](/slides/java/charts-graphs/aspose-slides-java-pie-charts-tutorial/)
 - [Vytvoření grafu Pie of Pie v Javě s Aspose.Slides: Komplexní průvodce](/slides/java/charts-graphs/create-pie-of-pie-chart-aspose-slides-java/)
 - [Animace grafů v PowerPointu pomocí Aspose.Slides pro Java – Průvodce krok za krokem](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

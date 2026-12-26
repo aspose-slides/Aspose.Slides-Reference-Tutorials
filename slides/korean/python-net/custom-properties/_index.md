@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python을 위한 PowerPoint 사용자 지정 속성 튜토리얼
 
 사용자 지정 속성 튜토리얼은 Python에서 Aspose.Slides를 사용하여 프레젠테이션 메타데이터를 관리하는 방법에 대한 포괄적인 지침을 제공합니다. 이 실용적인 가이드는 표준 및 사용자 지정 문서 속성을 추가, 편집 및 검색하고, 문서 추적 시스템을 구현하고, 외부 시스템과 메타데이터를 통합하는 방법을 보여줍니다. 각 튜토리얼에는 일반적인 메타데이터 관리 시나리오에 대한 완전한 Python 코드 예제가 포함되어 있어 PowerPoint 파일의 수명 주기 전반에 걸쳐 중요한 정보를 유지하는 강력한 애플리케이션을 구축하는 데 도움이 됩니다.
@@ -50,11 +45,3 @@ Python용 Aspose.Slides를 사용하여 PowerPoint 문서 속성을 관리하고
 - [Python-net용 Aspose.Slides 다운로드](https://releases.aspose.com/slides/python-net/)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint Grafiklerini Geliştirme: Aspose.Slides for Java ile Yazı Tipi ve Eksen Özelleştirme
 
 Verileri sunarken görsel olarak çekici grafikler oluşturmak çok önemlidir, ancak okunabilir olmaları ve amaçlanan mesajı doğru bir şekilde iletmeleri de aynı derecede önemlidir. **Java için Aspose.Slides**, efsanelerin yazı tipi boyutlarını ayarlayarak ve eksen değerlerini yapılandırarak PowerPoint sunumlarındaki grafiklerinizi kolayca özelleştirebilirsiniz. Bu eğitim, bu özellikleri kullanarak grafik estetiğini geliştirmenize rehberlik edecektir.
@@ -184,11 +179,3 @@ Grafik efsanelerini ve eksen değerlerini özelleştirerek, veri sunumlarınız�
 - Destek Forumu: [Aspose.Slides Desteği](https://forum.aspose.com/c/slides/11)
 
 Bu özellikleri denemenizi ve Aspose.Slides for Java'nın sunduğu diğer geliştirmeleri keşfetmenizi öneririz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

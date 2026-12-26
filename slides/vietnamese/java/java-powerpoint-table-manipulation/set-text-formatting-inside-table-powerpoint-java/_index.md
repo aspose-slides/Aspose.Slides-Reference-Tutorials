@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập định dạng văn bản bên trong bảng trong PowerPoint bằng Java
 
 ## Giới thiệu
@@ -88,11 +82,3 @@ Có, bạn có thể tạo và định dạng bảng động dựa trên nguồn
 Triển khai các kỹ thuật xử lý lỗi như khối try-catch để quản lý các ngoại lệ một cách hiệu quả trong quá trình xử lý trình bày.
 ### Tôi có thể tìm thêm tài nguyên và hỗ trợ cho Aspose.Slides for Java ở đâu?
 Ghé thăm [Tài liệu Aspose.Slides cho Java](https://reference.aspose.com/slides/java/) Và [diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11) để có hướng dẫn toàn diện, ví dụ và hỗ trợ cộng đồng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

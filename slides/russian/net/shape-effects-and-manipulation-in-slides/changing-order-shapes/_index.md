@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изменение формы слайдов презентации с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -78,11 +72,3 @@ A: Да, вы можете изучить возможности с помощь
 А: Посетите [Форум Aspose.Slides](https://forum.aspose.com/c/slides/11) получить поддержку и взаимодействовать с сообществом.
 ### В: Как получить временную лицензию на Aspose.Slides для .NET?
 A: Вы можете приобрести [временная лицензия](https://purchase.aspose.com/temporary-license/) для целей оценки.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

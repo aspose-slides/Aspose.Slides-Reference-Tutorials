@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Διαίρεση κειμένου σε στήλες χρησιμοποιώντας το Aspose.Slides για Python: Οδηγός βήμα προς βήμα
 
 Καλώς ορίσατε σε αυτόν τον ολοκληρωμένο οδηγό για την αυτοματοποίηση της διαδικασίας διαίρεσης κειμένου σε πολλαπλές στήλες σε παρουσιάσεις PowerPoint χρησιμοποιώντας το Aspose.Slides για Python. Αυτό το σεμινάριο έχει σχεδιαστεί τόσο για έμπειρους προγραμματιστές όσο και για νέους χρήστες, και σας καθοδηγεί στην αξιοποίηση του Aspose.Slides για τον αποτελεσματικό μετασχηματισμό πλαισίων κειμένου.
@@ -140,11 +135,3 @@ for column in columns_text:
 - **Δωρεάν δοκιμή:** Ξεκινήστε με μια αξιολόγηση στο [Δωρεάν δοκιμή Aspose](https://releases.aspose.com/slides/python-net/)
 - **Προσωρινή Άδεια:** Ζητήστε την άδειά σας [εδώ](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη:** Συμμετέχετε στις συζητήσεις της κοινότητας σχετικά με το [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

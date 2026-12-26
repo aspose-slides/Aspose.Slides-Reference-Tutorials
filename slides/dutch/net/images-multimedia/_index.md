@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-afbeeldingen en multimediahandleidingen voor Aspose.Slides .NET
 
 Onze tutorials over afbeeldingen en multimedia laten zien hoe u PowerPoint-presentaties kunt verbeteren met rich media met Aspose.Slides in .NET. Deze praktische handleidingen begeleiden u bij het invoegen en opmaken van afbeeldingen, het toevoegen van audio- en videoclips, het maken van afbeeldingsalbums en het beheren van instellingen voor het afspelen van media. Elke tutorial bevat gedetailleerde C#-codevoorbeelden voor veelvoorkomende multimediascenario's, zodat u aantrekkelijkere presentatietoepassingen kunt bouwen die dia's effectief combineren met visuele en audio-elementen.
@@ -131,11 +126,3 @@ Leer hoe u SVG-bestanden efficiënt naar EMF-formaat kunt converteren met Aspose
 - [Download Aspose.Slides voor Net](https://releases.aspose.com/slides/net/)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

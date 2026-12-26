@@ -7,12 +7,6 @@ keywords: [Aspose.Slides, .NET, PowerPoint, C#, image, picture frame, presentati
 url: /net/shapes/add-stretch-offset-for-image-fill/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adding Images to PowerPoint Slides with Aspose.Slides
 
 Aspose.Slides for .NET provides powerful capabilities for programmatically creating and modifying PowerPoint presentations. This example demonstrates how to load an external image and add it to a presentation slide as a picture frame - a common requirement when generating reports, creating templates, or building presentations dynamically from data sources.
@@ -21,11 +15,6 @@ The code below handles everything from creating a new presentation to adding the
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/add-stretch-offset-for-image-fill" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 
 1. Install Aspose.Slides for .NET using one of these methods:
@@ -43,11 +32,3 @@ The code below handles everything from creating a new presentation to adding the
 
 - [Aspose.Slides for .NET Documentation](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides for .NET API Reference](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

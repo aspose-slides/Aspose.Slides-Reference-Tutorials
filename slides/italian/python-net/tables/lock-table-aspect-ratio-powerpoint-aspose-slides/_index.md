@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come bloccare le proporzioni di una tabella in PowerPoint con Aspose.Slides per Python
 
 ## Introduzione
@@ -162,11 +157,3 @@ In questo tutorial, hai imparato come bloccare le proporzioni delle tabelle nell
 - [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Inizia subito a migliorare le tue presentazioni con Aspose.Slides per Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

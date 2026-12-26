@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beheers het aanpassen van PowerPoint-grafieken met Aspose.Slides voor Python: uw stapsgewijze handleiding
 
 ## Invoering
@@ -178,11 +173,3 @@ Je hebt nu een solide basis voor het maken, aanpassen en opslaan van PowerPoint-
    - Gebruik `pip install aspose.slides` om het aan uw omgeving toe te voegen.
 2. **Kan ik deze bibliotheek gebruiken met andere grafiektypen?**
    - Ja, Aspose.Slides ondersteunt verschillende grafiektypen. Raadpleeg de documentatie voor meer informatie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

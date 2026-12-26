@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatiseer de configuratie van PowerPoint-rasterafstand met Aspose.Slides .NET
 
 ## Invoering
@@ -166,11 +161,3 @@ Voor meer informatie en hulpmiddelen:
 - **Ondersteuningsforum:** Krijg toegang tot hulp en oplossingen van de community.
 
 Deze tutorial is bedoeld om het configureren van PowerPoint-presentaties zo soepel mogelijk te laten verlopen. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

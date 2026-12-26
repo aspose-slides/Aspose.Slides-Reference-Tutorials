@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vonaldiagram testreszabásának elsajátítása Java nyelven az Aspose.Slides segítségével
 
 ## Bevezetés
@@ -291,11 +286,3 @@ Ez a kód PPTX fájlként menti el a testreszabott prezentációdat.
 ## Következtetés
 
 Ezt az útmutatót követve hatékonyan használhatod az Aspose.Slides for Java programot vonaldiagramok létrehozására és testreszabására a prezentációidban. Kísérletezz különböző diagramelemekkel és stílusokkal az adataid vizuális vonzerejének fokozása érdekében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργήστε δυναμικές παρουσιάσεις με γραφήματα ομαδοποιημένων στηλών σε .NET χρησιμοποιώντας το Aspose.Slides
 
 ## Εισαγωγή
@@ -192,11 +187,3 @@ pres.Save(outputPath + "/AsposeChart_out.pptx", Aspose.Slides.Export.SaveFormat.
    - Χρησιμοποιήστε το NuGet Package Manager ή το .NET CLI για να προσθέσετε το πακέτο στο έργο σας, όπως περιγράφεται λεπτομερώς στην ενότητα εγκατάστασης.
 3. **Μπορώ να χρησιμοποιήσω το Aspose.Slides για εμπορικές εφαρμογές;**
    - Ναι, μπορείτε να αγοράσετε μια άδεια χρήσης για εμπορική χρήση από [Σελίδα Αγοράς της Aspose](https://purchase.aspose.com/slide).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

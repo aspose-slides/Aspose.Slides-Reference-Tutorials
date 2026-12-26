@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा पावरपॉइंट में टेक्स्ट को सपाट रखें
 
 ## परिचय
@@ -72,11 +66,3 @@ Aspose.Slides for Java एक जावा एपीआई है जो डे�
 हां, आप लाइसेंस खरीद सकते हैं [यहाँ](https://purchase.aspose.com/buy).
 ### मैं Aspose.Slides for Java के लिए सामुदायिक समर्थन कहां से प्राप्त कर सकता हूं?
 Aspose.Slides समुदाय फोरम में शामिल हों [यहाँ](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 图表创建和定制
-
 
 ## 介绍：
 
@@ -35,11 +28,3 @@
 了解如何使用 Aspose.Slides for .NET 创建带有基本占位符的动态 PowerPoint 演示文稿。
 ### [管理幻灯片中的页眉和页脚](./header-footer-manager/)
 了解如何使用 Aspose.Slides for .NET 管理幻灯片中的页眉和页脚。轻松精准地自定义您的演示文稿。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

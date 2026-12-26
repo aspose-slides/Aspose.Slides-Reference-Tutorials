@@ -47,11 +47,6 @@ url: /ar/java/charts-graphs/aspose-slides-java-pie-charts-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء مخططات دائرية باستخدام Aspose.Slides للـ Java: دليل كامل
 
 ## مقدمة
@@ -279,17 +274,8 @@ presentation.save("PieChartPresentation.pptx", SaveFormat.Pptx);
 **تم الاختبار مع:** Aspose.Slides للـ Java 25.4 (JDK 16)  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [كيفية إنشاء مخططات دائرية في عروض Java باستخدام Aspose.Slides: دليل شامل](/slides/java/charts-graphs/creating-pie-charts-java-presentations-aspose-slides/)
 - [إتقان المخططات الدائرية في Java باستخدام Aspose.Slides: دليل شامل](/slides/java/charts-graphs/master-pie-charts-aspose-slides-java/)
 - [تدوير نصوص المخططات في Java باستخدام Aspose.Slides: دليل شامل](/slides/java/charts-graphs/rotate-chart-texts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

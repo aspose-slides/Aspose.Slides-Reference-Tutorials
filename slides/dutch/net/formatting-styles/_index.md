@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-opmaak- en stylinghandleidingen voor Aspose.Slides .NET
 
 Leer hoe u professioneel vormgegeven PowerPoint-presentaties maakt met onze Aspose.Slides .NET-opmaaktutorials. Deze uitgebreide handleidingen laten zien hoe u presentatiethema's toepast en beheert, met kleurenschema's werkt, consistente styling implementeert en lay-outelementen programmatisch beheert. Elke tutorial bevat praktische C#-codevoorbeelden die laten zien hoe u visueel aantrekkelijke dia's maakt met consistente opmaak die de presentatie van informatie verbetert en de merkidentiteit behoudt.
@@ -77,11 +72,3 @@ Leer hoe u programmatisch toegang krijgt tot dia-achtergronden in PowerPoint-pre
 - [Download Aspose.Slides voor Net](https://releases.aspose.com/slides/net/)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

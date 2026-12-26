@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc tạo và tùy chỉnh biểu đồ trong Java Slides với Aspose.Slides
 
 Mở khóa sức mạnh của trực quan hóa dữ liệu bằng cách thành thạo việc tạo và tùy chỉnh biểu đồ bằng Aspose.Slides for Java. Hướng dẫn toàn diện này hướng dẫn bạn cách tạo, cấu hình và lưu biểu đồ trong các slide PowerPoint để làm cho dữ liệu của bạn hấp dẫn và sâu sắc.
@@ -219,11 +214,3 @@ Bạn đã sẵn sàng nâng cao bài thuyết trình của mình chưa? Hãy th
 
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://docs.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

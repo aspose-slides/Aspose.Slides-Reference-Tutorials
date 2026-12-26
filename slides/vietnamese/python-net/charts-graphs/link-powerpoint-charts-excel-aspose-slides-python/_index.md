@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Liên kết biểu đồ PowerPoint với Excel bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -169,11 +164,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách thiết lập
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Bằng cách tận dụng sức mạnh của Aspose.Slides for Python, bạn có thể hợp lý hóa quy trình làm việc của mình và tạo các bài thuyết trình dựa trên dữ liệu nổi bật. Hãy thử triển khai giải pháp này trong dự án tiếp theo của bạn để xem nó biến đổi khả năng thuyết trình của bạn như thế nào!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

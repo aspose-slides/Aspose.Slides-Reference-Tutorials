@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-diabeheerhandleidingen voor Aspose.Slides .NET
 
 Bewerk hoofddia's met onze gedetailleerde Aspose.Slides .NET-tutorials. Deze stapsgewijze handleidingen laten zien hoe u nieuwe dia's maakt, dia's tussen presentaties kopieert, de dia-indeling en hoofddia's beheert en uw PowerPoint-presentaties programmatisch organiseert. Elke tutorial bevat werkende C#-codevoorbeelden, implementatienotities en best practices om u te helpen applicaties te bouwen die presentaties met meerdere dia's efficiënt beheren met overzichtelijke, onderhoudbare code.
@@ -74,11 +69,3 @@ Leer hoe u dia's programmatisch uit PowerPoint-presentaties verwijdert met Aspos
 - [Download Aspose.Slides voor Net](https://releases.aspose.com/slides/net/)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

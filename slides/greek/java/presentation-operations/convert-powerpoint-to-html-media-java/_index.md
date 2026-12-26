@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Μετατροπή παρουσιάσεων PowerPoint σε HTML με ενσωματωμένα μέσα χρησιμοποιώντας το Aspose.Slides για Java
 
 ## Εισαγωγή
@@ -182,11 +177,3 @@ A5: Ναι, μπορείτε να αποθηκεύσετε και να επεξ�
 - **Δωρεάν δοκιμή**: [Δοκιμάστε το Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Προσωρινή Άδεια**: [Αποκτήστε Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

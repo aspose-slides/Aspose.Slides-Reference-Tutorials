@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение выравнивания фигур в PowerPoint с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -190,11 +185,3 @@ SlideUtil.AlignShapes(ShapesAlignmentType.AlignLeft, false, groupShape, new int[
 - **Бесплатная пробная версия**: Начните с бесплатной пробной версии, доступной на их сайте [Сайт релиза](https://releases.aspose.com/slides/net/)
 - **Временная лицензия**Подайте заявку на временную лицензию через [Страница лицензии](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: Присоединяйтесь к обсуждениям и обращайтесь за помощью на [Форум Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

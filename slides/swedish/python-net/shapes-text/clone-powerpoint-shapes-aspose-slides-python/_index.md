@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Klona PowerPoint-former med Aspose.Slides i Python: En utvecklarguide
 
 ## Introduktion
@@ -163,11 +158,3 @@ Du har lärt dig hur man klonar PowerPoint-former med Aspose.Slides i Python, fr
 - **Köpa**: [Köp en licens idag](https://purchase.aspose.com/buy)
 - **Gratis provperiod och tillfällig licens**Tillgänglig på Asposes officiella webbplats
 - **Supportforum**Besök [Aspose-stöd](https://forum.aspose.com/c/slides/11) för hjälp
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Загрузка и отображение данных диаграммы с помощью Aspose.Slides .NET: подробное руководство
 
 ## Введение
@@ -149,11 +144,3 @@ foreach (IChartDataPoint dataPoint in chart.ChartData.Series[0].DataPoints)
 - **Форум поддержки**: [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Используя эти шаги и ресурсы, вы будете на пути к освоению манипуляции диаграммами в презентациях PowerPoint с использованием Aspose.Slides для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

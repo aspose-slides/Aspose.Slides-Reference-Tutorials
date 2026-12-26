@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как открыть и сохранить защищенные паролем презентации PowerPoint с помощью Aspose.Slides .NET
 
 ## Введение
@@ -167,11 +162,3 @@ Aspose.Slides для .NET универсален и может быть инте
 - **Скачать**: Доступ к релизам через [Релизы Aspose](https://releases.aspose.com/slides/net/).
 - **Покупка**: Рассмотрите возможность приобретения полной лицензии, если вам нужны расширенные функции и поддержка.
 - **Бесплатная пробная версия**: Начните с бесплатной пробной версии, чтобы изучить возможности Aspose.Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

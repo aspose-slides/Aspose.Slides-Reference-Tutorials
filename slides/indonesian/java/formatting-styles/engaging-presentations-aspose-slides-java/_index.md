@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat Presentasi Menarik dengan Aspose.Slides untuk Java
 
 Dalam dunia digital saat ini, membuat presentasi yang menarik secara visual dan interaktif sangat penting untuk melibatkan audiens secara efektif. Panduan lengkap ini akan memandu Anda dalam menggunakan **Aspose.Slides untuk Java** untuk menambahkan animasi dan bentuk dalam proyek presentasi Anda, menjadikannya lebih dinamis dan menarik.
@@ -229,11 +224,3 @@ Anda sekarang telah mempelajari cara meningkatkan presentasi menggunakan **Aspos
 - "Aspose.Slides untuk Java"
 - "Presentasi Java"
 - "slide dinamis"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

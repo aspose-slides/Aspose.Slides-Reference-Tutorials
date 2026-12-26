@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # แปลง PowerPoint เป็น PDF ที่ป้องกันด้วยรหัสผ่านด้วย Aspose.Slides Java: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -123,11 +118,3 @@ presentation.save(outputDir + "PasswordProtectedPDF_out.pdf", SaveFormat.Pdf, pd
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/slides/java/)
 - [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

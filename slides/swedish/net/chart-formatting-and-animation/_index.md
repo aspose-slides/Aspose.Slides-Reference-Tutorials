@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagramformatering och animering
-
 
 ## Introduktion
 
@@ -43,11 +36,3 @@ Lär dig hur du lägger till fängslande animationer till diagramkategorielement
 Lär dig hur du animerar diagramserier med Aspose.Slides för .NET. Skapa dynamiska presentationer med engagerande datavisualiseringar.
 ### [Animera serieelement i diagram](./animating-series-elements/)
 Lär dig animera diagramserier med Aspose.Slides för .NET. Skapa engagerande presentationer med dynamiska bilder. Expertguide med kodexempel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

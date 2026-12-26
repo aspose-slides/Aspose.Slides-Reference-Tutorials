@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET 向け PowerPoint 図形とテキスト操作チュートリアル
 
 図形とテキストの操作に関するチュートリアルでは、.NET でプレゼンテーション要素を作成および変更するための詳細なガイダンスを提供しています。これらの実践的なガイドに従って、さまざまな図形の追加、テキストフレームの作成と書式設定、テキスト効果の適用、動的なテキストコンテンツの実装方法を習得してください。これらのチュートリアルには、一般的な図形とテキストの操作に関する完全な C# コード例が含まれており、プロフェッショナルなタイポグラフィとデザイン要素を使用して PowerPoint コンテンツを正確に制御できるアプリケーションの構築に役立ちます。
@@ -290,11 +285,3 @@ Aspose.Slides for .NET を使用して、PowerPoint プレゼンテーション�
 - [Aspose.Slides for Net をダウンロード](https://releases.aspose.com/slides/net/)
 - [無料サポート](https://forum.aspose.com/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

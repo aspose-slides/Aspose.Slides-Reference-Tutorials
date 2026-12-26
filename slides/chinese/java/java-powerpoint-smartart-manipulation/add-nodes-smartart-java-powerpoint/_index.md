@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java PowerPoint 中向 SmartArt 添加节点
 
 ## 介绍
@@ -79,11 +73,3 @@ pres.save(dataDir + "AddSmartArtNode_out.pptx", SaveFormat.Pptx);
 是的，Aspose.Slides for Java 提供了一套全面的 PowerPoint 操作功能，包括幻灯片创建、动画和形状管理。
 ### 我可以在哪里寻求有关 Aspose.Slides for Java 的帮助或支持？
 您可以访问 [Aspose.Slides论坛](https://forum.aspose.com/c/slides/11) 寻求社区支持或浏览文档以获取详细指导。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

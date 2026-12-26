@@ -7,12 +7,6 @@ weight: 13
 url: /java/java-powerpoint-smartart-manipulation/organize-chart-layout-type-smartart-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Organize Chart Layout Type in SmartArt using Java
 
 ## Introduction
@@ -63,11 +57,3 @@ Yes, developers can refer to the detailed documentation provided by Aspose.Slide
 Yes, you can access a free trial version of Aspose.Slides to explore its features before making a purchase decision.
 ### Where can I seek support for Aspose.Slides-related queries?
 For any assistance or queries regarding Aspose.Slides, you can visit the support forum [here](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

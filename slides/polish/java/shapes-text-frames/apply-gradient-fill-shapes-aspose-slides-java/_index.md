@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zastosować wypełnienie gradientowe do kształtów za pomocą Aspose.Slides Java
 Tworzenie atrakcyjnych wizualnie prezentacji jest niezbędne, niezależnie od tego, czy przedstawiasz pomysł, czy prezentujesz swoją pracę. Jednym ze sposobów na ulepszenie slajdów programu PowerPoint jest zastosowanie wypełnień gradientowych do kształtów. W tym samouczku zagłębimy się w to, jak możesz użyć biblioteki Aspose.Slides for Java, aby zastosować oszałamiające wypełnienie gradientowe do kształtu elipsy w prezentacji programu PowerPoint.
 
@@ -168,11 +163,3 @@ A5: Wyciągnij rękę poprzez [Forum wsparcia Aspose](https://forum.aspose.com/c
 - **Dokumentacja:** Dowiedz się więcej o funkcjach Aspose.Slides na stronie [Dokumentacja Aspose](https://reference.aspose.com/slides/java/).
 - **Pobierać:** Pobierz najnowszą wersję z [Wydania](https://releases.aspose.com/slides/java/).
 - **Kup licencję:** Kup licencję do użytku komercyjnego na [Strona zakupowa Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอนคุณสมบัติที่กำหนดเองของ PowerPoint สำหรับ Aspose.Slides Python
 
 บทช่วยสอนคุณสมบัติแบบกำหนดเองของเราให้คำแนะนำที่ครอบคลุมสำหรับการจัดการข้อมูลเมตาของงานนำเสนอโดยใช้ Aspose.Slides ใน Python คำแนะนำที่เป็นประโยชน์เหล่านี้แสดงให้เห็นถึงวิธีการเพิ่ม แก้ไข และเรียกค้นคุณสมบัติเอกสารมาตรฐานและแบบกำหนดเอง การนำระบบติดตามเอกสารไปใช้ และบูรณาการข้อมูลเมตากับระบบภายนอก บทช่วยสอนแต่ละบทประกอบด้วยตัวอย่างโค้ด Python ที่สมบูรณ์สำหรับสถานการณ์การจัดการข้อมูลเมตาทั่วไป ช่วยให้คุณสร้างแอปพลิเคชันที่แข็งแกร่งซึ่งรักษาข้อมูลสำคัญเกี่ยวกับไฟล์ PowerPoint ของคุณตลอดวงจรชีวิตของไฟล์
@@ -50,11 +45,3 @@
 - [ดาวน์โหลด Aspose.Slides สำหรับ Python-net](https://releases.aspose.com/slides/python-net/)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

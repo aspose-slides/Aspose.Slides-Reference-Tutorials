@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschen der Schriftartenersetzung in Präsentationen mit Aspose.Slides .NET
 
 ## Einführung
@@ -155,11 +150,3 @@ Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/slides/net/
 - **Unterstützung:** [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Begeben Sie sich noch heute auf die Reise zur Beherrschung von Aspose.Slides und revolutionieren Sie die Art und Weise, wie Sie Präsentationen auf verschiedenen Plattformen handhaben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

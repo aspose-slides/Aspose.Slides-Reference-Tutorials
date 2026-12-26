@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Καθαρισμός συγκεκριμένων σημείων δεδομένων σειράς γραφημάτων με το Aspose.Slides .NET
-
 
 Το Aspose.Slides για .NET είναι μια ισχυρή βιβλιοθήκη που σας επιτρέπει να εργάζεστε με παρουσιάσεις PowerPoint μέσω προγραμματισμού. Σε αυτό το σεμινάριο, θα σας καθοδηγήσουμε στη διαδικασία εκκαθάρισης συγκεκριμένων σημείων δεδομένων σειράς γραφημάτων σε μια παρουσίαση PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET. Μέχρι το τέλος αυτού του σεμιναρίου, θα μπορείτε να χειρίζεστε σημεία δεδομένων γραφημάτων με ευκολία.
 
@@ -103,11 +96,3 @@ pres.Save(dataDir + "ClearSpecificChartSeriesDataPointsData.pptx", SaveFormat.Pp
 
 ### Υπάρχει κάποια κοινότητα ή κοινότητα προγραμματιστών για το Aspose.Slides για .NET;
 Ναι, μπορείτε να γίνετε μέλος της κοινότητας Aspose στο φόρουμ τους για συζητήσεις, ερωτήσεις και κοινοποίηση των εμπειριών σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

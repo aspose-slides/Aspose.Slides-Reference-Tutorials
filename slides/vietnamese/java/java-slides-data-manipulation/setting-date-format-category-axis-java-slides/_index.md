@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập định dạng ngày cho trục danh mục trong Java Slides
-
 
 ## Giới thiệu về Thiết lập Định dạng Ngày cho Trục Danh mục trong Java Slides
 
@@ -147,11 +140,3 @@ Có, bạn có thể thiết lập các định dạng ngày khác nhau cho các
 ### Làm thế nào để thêm nhiều điểm dữ liệu vào biểu đồ?
 
 Để thêm nhiều điểm dữ liệu hơn vào biểu đồ, hãy sử dụng `getDataPoints().addDataPointForLineSeries` phương pháp trên chuỗi dữ liệu và cung cấp các giá trị dữ liệu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

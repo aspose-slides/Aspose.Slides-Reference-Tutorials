@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเพิ่มรูปทรงทางคณิตศาสตร์ในงานนำเสนอ Java โดยใช้ Aspose.Slides สำหรับ Java
 
 **เพิ่มประสิทธิภาพการนำเสนอ Java ของคุณด้วยการเพิ่มนิพจน์ทางคณิตศาสตร์ด้วย Aspose.Slides สำหรับ Java**
@@ -197,11 +192,3 @@ pres.save(outPptxFile, SaveFormat.Pptx);
 - [การซื้อใบอนุญาต](https://purchase.aspose.com/buy)
 - [ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว](https://releases.aspose.com/slides/java/)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

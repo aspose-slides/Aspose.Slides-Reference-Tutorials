@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Клонировать слайд в указанный раздел в PowerPoint
 
 ## Введение
@@ -84,11 +78,3 @@ if (presentation != null) presentation.dispose();
 Пробная версия имеет некоторые ограничения. Для получения полных функций рассмотрите возможность получения [временная лицензия](https://purchase.aspose.com/temporary-license/).
 ### Где я могу найти более подробную документацию?
 Подробная документация доступна на [Страница документации Aspose.Slides](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

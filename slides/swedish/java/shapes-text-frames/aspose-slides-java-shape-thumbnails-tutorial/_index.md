@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar miniatyrbilder av former i PowerPoint med Aspose.Slides för Java: En steg-för-steg-handledning
 
 ## Introduktion
@@ -170,11 +165,3 @@ Redo att ta din PowerPoint-bearbetning till nästa nivå? Försök att implement
 - [Köp en licens](https://purchase.aspose.com/buy)
 - [Gratis provperiod och tillfälliga licenser](https://releases.aspose.com/slides/java/)
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

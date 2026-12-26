@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη ενσωματωμένου καρέ βίντεο στο PowerPoint
 
 ## Εισαγωγή
@@ -101,11 +95,3 @@ if (pres != null) pres.dispose();
 Ναι, χρειάζεστε μια έγκυρη άδεια χρήσης για να χρησιμοποιήσετε το Aspose.Slides. Μπορείτε να αποκτήσετε μια προσωρινή άδεια χρήσης για αξιολόγηση.
 ### Μπορώ να προσαρμόσω το μέγεθος και τη θέση του καρέ βίντεο;
 Ναι, μπορείτε να προσαρμόσετε το μέγεθος και τη θέση ορίζοντας τις κατάλληλες παραμέτρους κατά την προσθήκη του καρέ βίντεο.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

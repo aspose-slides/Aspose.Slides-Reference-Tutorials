@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar ett cirkeldiagram i PowerPoint med hjälp av Aspose.Slides för Python
 
 Att skapa visuellt tilltalande diagram som Pie of Pie-diagrammet kan förbättra dina PowerPoint-presentationer avsevärt genom att göra komplex information mer lättsmält. Den här handledningen guidar dig genom att skapa ett Pie of Pie-diagram med Aspose.Slides för Python.
@@ -152,11 +147,3 @@ A: Ja, gå igenom dina datamängder och använd `add_chart` metod inom ett enda 
 - **Ladda ner**Hämta den senaste versionen från [Utgåvor](https://releases.aspose.com/slides/python-net/).
 - **Köp och gratis provperiod**Få åtkomst till licensalternativ på [Aspose-köp](https://purchase.aspose.com/buy) eller prova en [Gratis provperiod](https://releases.aspose.com/slides/python-net/).
 - **Stöd**Delta i diskussionen på [Aspose-forumet](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

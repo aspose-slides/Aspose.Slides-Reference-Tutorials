@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint で表のセル内に画像を追加する
 
 ## 導入
@@ -112,11 +106,3 @@ Aspose.Slides は、JPEG、PNG、BMP など、さまざまな画像形式をサ�
 参照するには [ドキュメント](https://reference.aspose.com/slides/java/) より詳しい情報と例については、こちらをご覧ください。
 ### Aspose.Slides for Java を購入するにはどうすればよいですか?
 ご購入は [Aspose ウェブサイト](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

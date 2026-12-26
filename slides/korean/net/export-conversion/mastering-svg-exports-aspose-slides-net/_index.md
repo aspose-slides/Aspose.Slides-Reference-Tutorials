@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용한 SVG 내보내기 마스터하기: 모양 및 텍스트 서식 가이드
 
 ## 소개
@@ -177,11 +172,3 @@ A: 누락된 글꼴이 있는지 확인하고 모든 리소스(이미지 등)가
 - **지원하다:** [Aspose 포럼](https://forum.aspose.com/c/slides/11)
 
 지금 Aspose.Slides로 SVG 여정을 시작하고 프레젠테이션 프로젝트의 품질을 높여보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

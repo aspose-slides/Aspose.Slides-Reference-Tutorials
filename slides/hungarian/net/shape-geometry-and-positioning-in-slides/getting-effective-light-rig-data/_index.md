@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hatékony világítástechnikai adatok elsajátítása az Aspose.Slides segítségével
 
 ## Bevezetés
@@ -72,11 +66,3 @@ A dokumentáció elérhető [itt](https://reference.aspose.com/slides/net/).
 Látogassa meg a támogatási fórumot [itt](https://forum.aspose.com/c/slides/11).
 ### Vásárolhatok ideiglenes licencet az Aspose.Slides for .NET-hez?
 Igen, szerezhet ideiglenes jogosítványt [itt](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

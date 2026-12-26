@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi Slide Tertentu ke PDF di Java Slides
-
 
 ## Pengantar untuk Mengonversi Slide Tertentu ke PDF di Java Slides
 
@@ -115,11 +108,3 @@ Anda dapat menyesuaikan tampilan PDF yang dikonversi dengan memodifikasi konten 
 ### Di mana saya dapat menemukan lebih banyak contoh dan dokumentasi untuk Aspose.Slides untuk Java?
 
 Anda dapat menemukan dokumentasi lengkap dan contoh kode di halaman dokumentasi Aspose.Slides untuk Java [Di Sini](https://reference.aspose.com/slides/java/)Jelajahi dokumentasi untuk menemukan lebih banyak fitur dan kasus penggunaan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

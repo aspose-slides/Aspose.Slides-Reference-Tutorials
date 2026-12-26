@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสร้างแผนภูมิสไลด์ Java
-
 
 คุณพร้อมที่จะปลดล็อกพลังของแผนภูมิแบบไดนามิกในสไลด์ Java ของคุณหรือยัง ด้วย Aspose.Slides สำหรับ Java คุณสามารถสร้างแผนภูมิที่น่าดึงดูดใจได้อย่างง่ายดาย คู่มือที่ครอบคลุมนี้จะพาคุณผ่านขั้นตอนสำคัญต่างๆ ตั้งแต่การติดตั้งจนถึงการสร้างแผนภูมิที่สมบูรณ์แบบ
 
@@ -43,11 +36,3 @@
 เรียนรู้วิธีปรับแต่งแผนภูมิใน Java Slides โดยใช้ Aspose.Slides สำหรับ Java สำรวจตัวเลือกพล็อตที่สองและปรับปรุงการนำเสนอของคุณ
 ### [แผนภูมิแผนที่ต้นไม้ในสไลด์ Java](./tree-map-chart-java-slides/)
 สร้างแผนภูมิแผนผังต้นไม้ใน Java Slides โดยใช้ Aspose.Slides สำหรับ Java คำแนะนำทีละขั้นตอนพร้อมโค้ดต้นฉบับสำหรับการแสดงภาพข้อมูลแบบลำดับชั้น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

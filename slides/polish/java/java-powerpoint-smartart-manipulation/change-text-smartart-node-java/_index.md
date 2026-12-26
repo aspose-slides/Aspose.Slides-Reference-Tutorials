@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zmiana tekstu w węźle SmartArt za pomocą Java
 
 ## Wstęp
@@ -68,11 +62,3 @@ Oczywiście, możesz modyfikować różne właściwości, takie jak kolor, rozmi
 Tak, Aspose.Slides obsługuje szeroką gamę układów SmartArt, dzięki czemu możesz wybrać taki, który najlepiej odpowiada potrzebom Twojej prezentacji.
 ### Gdzie mogę znaleźć więcej materiałów i pomocy dla Aspose.Slides?
 Możesz odwiedzić [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/) aby uzyskać szczegółowe odniesienia do API i samouczki. Dodatkowo możesz zwrócić się o pomoc do [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) lub rozważ zakup [licencja tymczasowa](https://purchase.aspose.com/temporary-license/) Aby uzyskać profesjonalne wsparcie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

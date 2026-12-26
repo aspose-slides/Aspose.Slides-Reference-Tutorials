@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak převést PPT do HTML s vloženými fonty pomocí Aspose.Slides pro Javu
 
 ## Zavedení
@@ -182,11 +177,3 @@ Jste připraveni to vyzkoušet? Implementujte toto řešení ve svých projektec
 - **Stáhnout**Získejte nejnovější verzi z [Aspose Releases](https://releases.aspose.com/slides/java/).
 - **Nákup a zkušební verze**Získejte přístup k možnostem nákupu a spusťte bezplatnou zkušební verzi na [Nákup Aspose](https://purchase.aspose.com/buy) a [Bezplatná zkušební verze](https://releases.aspose.com/slides/java/).
 - **Fórum podpory**: Připojte se ke komunitě Aspose, kde najdete otázky a podporu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

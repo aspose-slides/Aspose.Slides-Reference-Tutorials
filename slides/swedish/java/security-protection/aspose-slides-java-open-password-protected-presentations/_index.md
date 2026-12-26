@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man öppnar lösenordsskyddade presentationer i Java med Aspose.Slides
 
 ## Introduktion
@@ -159,11 +154,3 @@ Redo att dyka djupare? Implementera den här lösningen i dina projekt idag och 
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Vi hoppas att den här handledningen har varit till hjälp. För fler tips och tricks om hur du använder Aspose.Slides, håll utkik efter vår blogg!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

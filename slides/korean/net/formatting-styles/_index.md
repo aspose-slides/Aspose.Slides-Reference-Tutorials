@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 위한 PowerPoint 서식 및 스타일 튜토리얼
 
 Aspose.Slides .NET 서식 지정 튜토리얼을 통해 전문적인 스타일의 PowerPoint 프레젠테이션을 만드는 방법을 알아보세요. 이 포괄적인 가이드는 프레젠테이션 테마를 적용 및 관리하고, 색 구성표를 사용하고, 일관된 스타일을 구현하고, 레이아웃 요소를 프로그래밍 방식으로 제어하는 방법을 보여줍니다. 각 튜토리얼에는 정보 표현을 향상시키고 브랜드 정체성을 유지하는 일관된 서식을 사용하여 시각적으로 매력적인 슬라이드를 만드는 방법을 보여주는 실용적인 C# 코드 예제가 포함되어 있습니다.
@@ -77,11 +72,3 @@ Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션의 슬라�
 - [Net용 Aspose.Slides 다운로드](https://releases.aspose.com/slides/net/)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

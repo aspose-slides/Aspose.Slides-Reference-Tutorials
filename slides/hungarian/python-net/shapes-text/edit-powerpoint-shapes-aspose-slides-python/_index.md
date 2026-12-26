@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint alakzatok szerkesztése az Aspose.Slides for Python segítségével
 
 ## Bevezetés
@@ -204,11 +199,3 @@ Próbáld ki a tanultakat egy valós projektben, vagy hozz létre saját prezent
 - **Letöltés**: Szerezd meg a legújabb verziót innen: [Aspose kiadások](https://releases.aspose.com/slides/python-net/).
 - **Vásárlás és licencelés**Látogatás [Aspose vásárlás](https://purchase.aspose.com/buy) licencelési lehetőségekért.
 - **Támogatási fórum**: Csatlakozzon a beszélgetésekhez vagy tegyen fel kérdéseket a következő címen: [Aspose Fórumok](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

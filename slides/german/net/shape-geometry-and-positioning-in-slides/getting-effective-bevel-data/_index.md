@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enthüllung der Magie des effektiven Abrufs von Abschrägungsdaten in Folien
 
 ## Einführung
@@ -77,11 +71,3 @@ Erwerben Sie eine temporäre Lizenz von [Hier](https://purchase.aspose.com/tempo
 Ja, Sie können Aspose.Slides für .NET erwerben [Hier](https://purchase.aspose.com/buy) um seine Premiumfunktionen für kommerzielle Projekte freizuschalten.
 ### Was passiert, wenn ich während der Implementierung auf Probleme stoße?
 Suchen Sie Unterstützung bei der Aspose.Slides für .NET-Community auf der [Support-Forum](https://forum.aspose.com/c/slides/11) für schnelle und hilfreiche Lösungen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

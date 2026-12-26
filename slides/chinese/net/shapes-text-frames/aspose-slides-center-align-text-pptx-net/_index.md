@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 在 PPTX 中居中对齐文本：开发人员指南
 
 ## 介绍
@@ -186,11 +181,3 @@ pres.Save(outputFilePath, SaveFormat.Pptx);
 - **支持论坛**： [Aspose 社区支持](https://forum.aspose.com/c/slides/11)
 
 使用 Aspose.Slides for .NET 开始掌握幻灯片演示的旅程，并观察您的工作效率飙升！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

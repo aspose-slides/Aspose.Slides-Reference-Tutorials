@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでプレゼンテーションで使用するフォントを指定する
 
 ## 導入
@@ -79,11 +73,3 @@ try {
 Aspose.Slides ではカスタム フォントの数に厳密な制限はありませんが、パフォーマンスへの影響を考慮してください。
 ### アプリケーションにフォントを埋め込まずに、実行時に動的にフォントを読み込むことはできますか?
 はい、このチュートリアルで説明されているように、外部ソースまたはメモリからフォントを読み込むことができます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

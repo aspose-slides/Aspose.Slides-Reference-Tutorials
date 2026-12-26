@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides를 사용하여 PowerPoint에서 오디오 트리밍
 
 Aspose.Slides for Java를 사용하여 오디오 클립을 효율적으로 다듬어 PowerPoint 프레젠테이션을 더욱 풍성하게 만들어 보세요. 기업 프레젠테이션이나 교육 자료 제작 등 어떤 작업을 하든, 원활한 오디오 관리는 청중의 참여를 유지하는 데 매우 중요합니다.
@@ -163,11 +158,3 @@ A: 방문 [Aspose 웹사이트](https://purchase.aspose.com/temporary-license/) 
 - **지원하다:** 방문하세요 [Aspose 포럼](https://forum.aspose.com/c/slides/11) 커뮤니티와 공식적인 지원을 위해.
 
 이제 준비가 되었으니, Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션의 오디오 클립을 자신 있게 다듬어 보세요. 즐거운 프레젠테이션 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

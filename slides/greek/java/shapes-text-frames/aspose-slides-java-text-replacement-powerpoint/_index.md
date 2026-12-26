@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αυτοματοποίηση αντικατάστασης κειμένου σε διαφάνειες PowerPoint με το Aspose.Slides για Java
 **Ξεκλειδώστε τη δύναμη του αυτοματισμού του PowerPoint: Μάθετε πώς να αντικαθιστάτε αποτελεσματικά κείμενο σε διαφάνειες χρησιμοποιώντας το Aspose.Slides για Java**
 
@@ -149,11 +144,3 @@ demo pres.save("YOUR_DOCUMENT_DIRECTORY/UpdatedReplacingText.pptx", com.aspose.s
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
 
 Ξεκινήστε την αυτοματοποίηση των εργασιών σας στο PowerPoint σήμερα με το Aspose.Slides για Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

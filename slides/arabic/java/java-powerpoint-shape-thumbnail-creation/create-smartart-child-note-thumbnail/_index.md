@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء صورة مصغرة لملاحظة فرعية في SmartArt
 
 ## مقدمة
@@ -78,11 +72,3 @@ ImageIO.write(bmp, "jpeg", new File(dataDir + "SmartArt_ChildNote_Thumbnail_out.
 بالتأكيد! يوفر Aspose.Slides دعمًا شاملاً لإنشاء ومعالجة مخططات SmartArt بدرجات متفاوتة من التعقيد.
 ### هل يقدم Aspose.Slides الدعم الفني للمطورين؟
 نعم، يوفر Aspose.Slides دعمًا فنيًا مخصصًا للمطورين من خلال [المنتدى](https://forum.aspose.com/c/slides/11) وقنوات أخرى.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

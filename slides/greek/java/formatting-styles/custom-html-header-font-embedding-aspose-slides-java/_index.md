@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ενσωμάτωση προσαρμοσμένης κεφαλίδας HTML και γραμματοσειράς σε Java με το Aspose.Slides
 
 ## Εισαγωγή
@@ -184,11 +179,3 @@ public class CustomHeaderAndFontsController extends EmbedAllFontsHtmlController 
    - Ναι, το Aspose παρέχει βιβλιοθήκες για .NET, C++, PHP, Python, Android, Node.js και άλλα.
 4. **Τι γίνεται αν οι γραμματοσειρές μου δεν εμφανίζονται σωστά μετά τη μετατροπή;**
    - Βεβαιωθείτε ότι τα αρχεία γραμματοσειρών είναι προσβάσιμα και ότι υπάρχουν σωστές αναφορές.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 C#에서 마커가 있는 선형 차트를 만드는 방법
 
 ## 소개
@@ -165,11 +160,3 @@ pres.Save("DefaultMarkersInChart.pptx");
 - Aspose.Slides에서 제공하는 다양한 차트 유형을 실험해 보세요.
 - 더 나은 시각적 효과를 위해 차트의 모양을 사용자 정의하세요.
 - 더욱 고급 기능을 알아보려면 Aspose.Slides에 대한 추가 문서를 살펴보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

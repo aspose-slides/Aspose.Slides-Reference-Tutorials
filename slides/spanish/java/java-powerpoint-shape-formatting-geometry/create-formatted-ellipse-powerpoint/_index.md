@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear una elipse formateada en PowerPoint
 
 ## Introducción
@@ -103,11 +97,3 @@ Sí, Aspose.Slides es un producto comercial y necesita una licencia para su func
 Puede encontrar documentación detallada sobre Aspose.Slides para Java [página de documentación](https://reference.aspose.com/slides/java/).
 ### ¿Hay soporte disponible para Aspose.Slides?
 Sí, Aspose ofrece soporte a través de su [foro](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

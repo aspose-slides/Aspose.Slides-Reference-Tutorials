@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # スライドで効果的なベベルデータ取得の魔法を公開
 
 ## 導入
@@ -77,11 +71,3 @@ Console.WriteLine("Height: " + threeDEffectiveData.BevelTop.Height);
 はい、Aspose.Slides for .NETを購入できます。 [ここ](https://purchase.aspose.com/buy) 商用プロジェクト向けのプレミアム機能のロックを解除します。
 ### 実装中に問題が発生した場合はどうなりますか?
 Aspose.Slides for .NETコミュニティからのサポートについては、 [サポートフォーラム](https://forum.aspose.com/c/slides/11) 迅速かつ役立つ解決策を提供します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

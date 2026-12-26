@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Platzhalter zu Java-Folien hinzufügen mit Aspose.Slides: Ein umfassender Leitfaden für Entwickler
 
 ## Einführung
@@ -187,11 +182,3 @@ A5: Optimieren Sie die Leistung, indem Sie nicht verwendete Objekte entfernen un
 ## Ressourcen
 - **Dokumentation**: [Aspose.Slides Java-Dokumentation](https://reference.aspose.com/slides/java/)
 - **Herunterladen**: [Holen Sie sich Aspose.Slides für Java](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

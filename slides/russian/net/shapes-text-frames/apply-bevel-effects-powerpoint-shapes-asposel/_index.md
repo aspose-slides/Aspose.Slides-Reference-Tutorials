@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Улучшите свои презентации PowerPoint с помощью Aspose.Slides .NET: применение эффектов скоса к фигурам
 
 ## Введение
@@ -185,12 +180,3 @@ pres.Save(dataDir + "Bevel_out.pptx", SaveFormat.Pptx);
 - **Бесплатная пробная версия:** Начните с бесплатной пробной версии на [Испытания Aspose](https://releases.aspose.com/slides/net/).
 - **Временная лицензия:** Получите временную лицензию от [Страница временной лицензии](https://purchase.aspose.com/temporary-license/).
 - **Форум поддержки:** Посетите [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11) за помощь.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

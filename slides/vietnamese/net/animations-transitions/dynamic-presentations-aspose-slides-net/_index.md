@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ các bài thuyết trình động với Aspose.Slides .NET: Tự động tạo slide
 ## Giới thiệu
 Bạn đang gặp khó khăn khi phải tạo nhiều slide PowerPoint theo cách thủ công? **Aspose.Slides cho .NET** cung cấp giải pháp mạnh mẽ để tự động hóa tác vụ này một cách hiệu quả. Hướng dẫn này sẽ hướng dẫn bạn thiết lập Aspose.Slides trong môi trường .NET của bạn và thêm slide động bằng C#. Cho dù bạn là nhà phát triển có kinh nghiệm hay mới làm quen với .NET, những kỹ năng này có thể nâng cao đáng kể năng suất của bạn.
@@ -165,11 +160,3 @@ Bước tiếp theo, hãy cân nhắc khám phá các tính năng nâng cao hơn
 - **Mua**: [Mua Aspose.Slides](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí**: [Dùng thử Aspose.Slides miễn phí](https://releases.aspose.com/slides/net/)
 - **Giấy phép tạm thời**: [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用してチャートのカテゴリ軸の日付形式をカスタマイズする方法
 
 ## 導入
@@ -254,11 +249,3 @@ A3: はい、Excel や SQL データベースなどのシステムと統合し�
 - 「グラフの日付形式をカスタマイズする」
 - 「Aspose.Slides for .NET」
 - 「チャートのカスタマイズチュートリアル」
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides에서 외부 통합 문서 설정
-
 
 ## Java 슬라이드에서 외부 통합 문서 설정 소개
 
@@ -127,11 +120,3 @@ Aspose.Slides for Java는 최신 Java 버전과의 호환성을 보장하기 위
 ### 동일한 외부 통합 문서를 참조하는 여러 차트를 추가할 수 있나요?
 
 네, 프레젠테이션에 여러 차트를 추가할 수 있으며, 모두 동일한 외부 통합 문서를 참조합니다. 만들려는 각 차트에 대해 이 튜토리얼에 설명된 단계를 반복하기만 하면 됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

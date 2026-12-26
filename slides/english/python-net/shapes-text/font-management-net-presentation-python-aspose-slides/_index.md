@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Font Management in .NET Presentations Using Python and Aspose.Slides
 ## Introduction
 Are you looking to master font management within your .NET PowerPoint presentations using Python? Whether creating a presentation from scratch or enhancing an existing one, effective font management can transform how your content is perceived. This tutorial guides you through managing fonts in .NET presentations with Aspose.Slides for Python—a powerful library simplifying PowerPoint file manipulation.
@@ -147,11 +142,3 @@ You’ve now mastered font management in .NET presentations using Aspose.Slides 
 - **Documentation**: [Aspose.Slides Python Reference](https://reference.aspose.com/slides/python-net/)
 - **Download**: [Aspose.Slides Releases](https://releases.aspose.com/slides/python-net/)
 - **Purchase**: [Buy Aspose.Slides](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

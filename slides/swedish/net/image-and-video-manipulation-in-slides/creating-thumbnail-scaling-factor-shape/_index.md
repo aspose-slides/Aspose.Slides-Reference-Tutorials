@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa miniatyrbild med skalningsfaktor för form i Aspose.Slides
 
 ## Introduktion
@@ -63,11 +57,3 @@ Du kan skaffa en tillfällig licens för Aspose.Slides genom att besöka [den h�
 För eventuella frågor eller hjälp, besök gärna Aspose.Slides supportforum. [här](https://forum.aspose.com/c/slides/11).
 ### F5: Kan jag köpa Aspose.Slides för .NET?
 Absolut! För att köpa Aspose.Slides för .NET, besök köpsidan. [här](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

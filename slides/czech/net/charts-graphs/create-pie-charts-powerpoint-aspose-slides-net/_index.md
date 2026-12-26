@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvořit koláčový graf v PowerPointu pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -164,11 +159,3 @@ Pro další zkoumání:
 - **Fórum podpory**: [Podpora Aspose](https://forum.aspose.com/c/slides/11)
 
 Doufáme, že vám tento tutoriál pomůže vylepšit vaše prezentace pomocí Aspose.Slides. Vyzkoušejte implementovat tyto funkce a prozkoumejte jejich možnosti!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

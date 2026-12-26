@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorials zur PowerPoint-Folienverwaltung für Aspose.Slides .NET
 
 Meistern Sie die Folienbearbeitung mit unseren ausführlichen Aspose.Slides .NET-Tutorials. Diese Schritt-für-Schritt-Anleitungen zeigen Ihnen, wie Sie neue Folien erstellen, Folien zwischen Präsentationen kopieren, Folienlayout und Masterfolien verwalten und Ihre PowerPoint-Präsentationen programmgesteuert organisieren. Jedes Tutorial enthält funktionierende C#-Codebeispiele, Implementierungshinweise und Best Practices, die Ihnen beim Erstellen von Anwendungen helfen, die Präsentationen mit mehreren Folien effizient und mit sauberem, wartungsfreundlichem Code verwalten.
@@ -74,11 +69,3 @@ Erfahren Sie, wie Sie mit Aspose.Slides für .NET Folien programmgesteuert aus P
 - [Laden Sie Aspose.Slides für Net herunter](https://releases.aspose.com/slides/net/)
 - [Kostenloser Support](https://forum.aspose.com/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

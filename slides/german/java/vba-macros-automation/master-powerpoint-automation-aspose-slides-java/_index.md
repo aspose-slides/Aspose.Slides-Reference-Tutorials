@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-Automatisierung meistern mit Aspose.Slides Java
 
 ## Einführung
@@ -232,11 +227,3 @@ Versuchen Sie, diese Techniken in einem echten Projekt anzuwenden, oder erkunden
 
 **F5:** Ist es möglich, Folienübergänge mit Aspose.Slides Java zu automatisieren?
 - **A:** Ja, Sie können Folienübergänge mithilfe der Aspose.Slides-Funktionen programmgesteuert festlegen und automatisieren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تخطي روابط JavaScript في صادرات PowerPoint باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -140,11 +135,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/JavaScriptLink-out.pptx", slides.export.حفظ 
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
 
 ابدأ رحلتك مع Aspose.Slides واكتشف الإمكانات الكاملة لعروض PowerPoint الخاصة بك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

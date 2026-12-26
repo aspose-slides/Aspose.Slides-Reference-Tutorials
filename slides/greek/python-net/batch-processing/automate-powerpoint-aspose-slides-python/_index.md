@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αυτοματοποιήστε παρουσιάσεις PowerPoint χρησιμοποιώντας το Aspose.Slides Python: Οδηγός μαζικής επεξεργασίας
 
 ## Εισαγωγή
@@ -158,11 +153,3 @@ A5: Απαιτείται έγκυρη άδεια χρήσης για την πλ
 - **Δωρεάν δοκιμή**Δοκιμάστε τις λειτουργίες δωρεάν χρησιμοποιώντας την δοκιμαστική έκδοση στο [Σελίδα έκδοσης του Aspose](https://releases.aspose.com/slides/python-net/).
 - **Προσωρινή Άδεια**: Αποκτήστε προσωρινή άδεια [εδώ](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη**Λάβετε βοήθεια από την κοινότητα στο φόρουμ υποστήριξης του Aspose στη διεύθυνση [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

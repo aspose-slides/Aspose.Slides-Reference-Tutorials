@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертировать презентацию в PDF со скрытыми слайдами
-
 
 ## Введение в Aspose.Slides для .NET
 
@@ -103,11 +96,3 @@ class Program
 ### Есть ли документация по Aspose.Slides для .NET?
 
 Да, вы можете найти документацию и примеры использования Aspose.Slides для .NET по адресу [здесь](https://reference.aspose.com/slides/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

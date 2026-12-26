@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Effizientes Klonen von Folien zwischen Präsentationen mit der Aspose.Slides Java-API
 
 ## Einführung
@@ -193,11 +188,3 @@ Bereit für den nächsten Schritt? Versuchen Sie, diese Lösung noch heute in Ih
 - [Kaufen Sie Aspose.Slides-Abonnements](https://purchase.aspose.com/buy)
 - [Informationen zur kostenlosen Testversion und zur temporären Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

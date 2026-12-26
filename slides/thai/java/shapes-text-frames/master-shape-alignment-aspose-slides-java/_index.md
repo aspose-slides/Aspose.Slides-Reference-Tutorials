@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การจัดตำแหน่งรูปร่างในงานนำเสนอ PowerPoint ด้วย Aspose.Slides สำหรับ Java
 การสร้างงานนำเสนอที่ดึงดูดสายตาถือเป็นสิ่งสำคัญสำหรับการสื่อสารที่มีประสิทธิภาพ ความท้าทายทั่วไปประการหนึ่งคือการจัดวางรูปทรงให้ตรงกันอย่างแม่นยำเพื่อให้แน่ใจว่าสไลด์จะดูเป็นมืออาชีพและเป็นระเบียบ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Slides สำหรับ Java เพื่อสร้างและจัดวางรูปทรงในงานนำเสนอ PowerPoint อย่างมีประสิทธิภาพ
 
@@ -195,11 +190,3 @@ Presentation pres = new Presentation();
 - "การจัดตำแหน่งรูปร่าง PowerPoint"
 - "บทช่วยสอน Java ของ Aspose.Slides"
 - “ห้องสมุดนำเสนอภาษา Java”
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

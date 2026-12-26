@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 將 PPT 轉換為具有自訂字體的 HTML/PDF
 
 歡迎閱讀本綜合指南，了解如何利用 Aspose.Slides for Java 將 PowerPoint 簡報轉換為 HTML 和 PDF 格式，同時指定預設常規字體。無論您的目標是跨平台的一致排版還是希望簡化文件管理工作流程，本教學都將幫助您輕鬆利用 Aspose.Slides 的強大功能。
@@ -146,11 +141,3 @@ pres.save(outPath + "Presentation-out-ArialBlack.pdf", SaveFormat.Pdf, pdfOpts);
 - **下載：** 從以下位置取得庫 [Aspose.Slides 發布](https://releases。aspose.com/slides/java/).
 - **購買和試用許可證：** 訪問 [Aspose 購買頁面](https://purchase.aspose.com/buy) 了解更多詳情。
 - **支持：** 透過 [支援論壇](https://forum.aspose.com/c/slides/11) 如果你需要幫助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Komma igång-handledningar för .NET-utvecklare
 
 Börja din resa med dessa viktiga Aspose.Slides-handledningar som guidar dig genom installation, licenskonfiguration och hur du skapar dina första PowerPoint-presentationer i .NET. Våra nybörjarvänliga guider visar hur du konfigurerar din utvecklingsmiljö, initierar Aspose.Slides-biblioteket och utför grundläggande presentationsåtgärder. Följ dessa handledningar för att snabbt behärska grunderna och förbereda dig för mer avancerade presentationsautomationsuppgifter i dina .NET-applikationer.
@@ -41,11 +36,3 @@ Lär dig hur du automatiserar PowerPoint-presentationer med Aspose.Slides för .
 - [Ladda ner Aspose.Slides för nätet](https://releases.aspose.com/slides/net/)
 - [Gratis support](https://forum.aspose.com/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

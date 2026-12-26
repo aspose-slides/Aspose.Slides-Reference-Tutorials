@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドの既存のチャート
-
 
 ## Aspose.Slides for Java を使用した Java スライドの既存チャートの紹介
 
@@ -192,11 +185,3 @@ pres.save(dataDir + "AsposeChartModified_out.pptx", SaveFormat.Pptx);
 ### チャートからシリーズを削除する方法はありますか?
 
 はい、チャートから系列を削除するには、 `chart.getChartData().getSeries().removeAt(index)` 方法、ここで `index` 削除するシリーズのインデックスです。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

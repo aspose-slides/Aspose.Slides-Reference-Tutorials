@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar deslocamento de alongamento para preenchimento de imagem no PowerPoint
 
 ## Introdução
@@ -72,11 +66,3 @@ O Aspose.Slides para Java pode manipular imagens de vários tamanhos, mas é rec
 Sim, você pode aplicar uma ampla gama de efeitos e transformações a imagens usando a extensa API do Aspose.Slides para Java.
 ### Onde posso encontrar mais recursos e suporte para o Aspose.Slides para Java?
 Você pode visitar o [Documentação do Aspose.Slides para Java](https://reference.aspose.com/slides/java/) para guias detalhados e explorar o [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) para apoio da comunidade.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

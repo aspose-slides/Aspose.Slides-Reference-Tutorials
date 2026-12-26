@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como exportar PPTX para PDF com Aspose.Slides para Java: Obtenha conformidade com A1a, A1b e UA
 
 ## Introdução
@@ -226,11 +221,3 @@ A5: Visite o [Documentação do Aspose.Slides](https://reference.aspose.com/slid
 - **Teste grátis**: https://releases.aspose.com/slides/java/
 - **Licença Temporária**: https://purchase.aspose.com/temporary-license/
 - **Apoiar**: https://forum.aspose.com/c/slides/11
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

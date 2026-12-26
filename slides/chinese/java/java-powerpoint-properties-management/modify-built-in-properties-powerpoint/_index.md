@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PowerPoint 中修改内置属性
 
 ## 介绍
@@ -73,11 +67,3 @@ Aspose.Slides 支持各种 PowerPoint 格式，包括 PPT、PPTX、PPS 等，确
 虽然 Aspose.Slides 提供了广泛的功能，但某些高级功能可能会受到 PowerPoint 格式和版本的限制。
 ### Aspose.Slides 是否提供技术支持？
 是的，您可以寻求帮助并参与讨论 [Aspose.Slides论坛](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

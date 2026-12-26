@@ -5,22 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργία μορφοποιημένων πλαισίων κειμένου στο PowerPoint με το Aspose.Slides
 
 Το Aspose.Slides για .NET είναι ένα ισχυρό API που επιτρέπει στους προγραμματιστές να δημιουργούν, να τροποποιούν και να μετατρέπουν παρουσιάσεις του Microsoft PowerPoint χωρίς να απαιτείται εγκατάσταση του Microsoft Office. Αυτό το παράδειγμα δείχνει πώς να δημιουργήσετε μια παρουσίαση με ένα μορφοποιημένο πλαίσιο κειμένου, εφαρμόζοντας προσαρμοσμένα στυλ γραμματοσειράς, μεγέθη και χρώματα για να βελτιώσετε την οπτική σας εμφάνιση.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/font-family" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Οδηγίες εγκατάστασης
 
 1. Εγκατάσταση μέσω του NuGet Package Manager:
@@ -49,11 +39,3 @@
 - [Aspose.Slides για τεκμηρίωση .NET](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides για αναφορά API .NET](https://reference.aspose.com/slides/net/)
 - [Δωρεάν Φόρουμ Υποστήριξης Aspose.Slides](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

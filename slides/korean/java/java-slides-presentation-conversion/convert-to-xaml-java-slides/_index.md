@@ -7,14 +7,7 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides에서 XAML로 변환
-
 
 ## 소개 Java Slides에서 XAML로 변환
 
@@ -169,11 +162,3 @@ XAML(Extensible Application Markup Language)은 애플리케이션에서 사용�
 ### Aspose.Slides에서 지원하는 다른 출력 형식이 있나요?
 
 네, Aspose.Slides는 PDF, HTML, 이미지 등 다양한 출력 형식을 지원합니다. API 문서에서 이러한 옵션을 살펴보실 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

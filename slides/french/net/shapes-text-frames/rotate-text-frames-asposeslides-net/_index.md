@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Faire pivoter les cadres de texte dans PowerPoint avec Aspose.Slides .NET
 
 ## Introduction
@@ -154,11 +149,3 @@ En suivant ce guide, vous avez appris à faire pivoter efficacement du texte dan
 - **Essai gratuit :** [Commencez avec l'essai gratuit d'Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Licence temporaire :** [Demander une licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien:** [Forum Aspose pour les diapositives](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

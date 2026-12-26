@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การโหลดฟอนต์ภายนอกในงานนำเสนอ Python ด้วย Aspose.Slides
 
 การปรับแต่งแบบอักษรสามารถเพิ่มประสิทธิภาพให้กับงานนำเสนอของคุณได้อย่างมาก คู่มือฉบับสมบูรณ์นี้จะสอนคุณถึงวิธีการโหลดแบบอักษรภายนอกโดยใช้ Aspose.Slides สำหรับ Python เพื่อให้แน่ใจว่าสไลด์ของคุณมีความเป็นมืออาชีพและไม่ซ้ำใคร
@@ -141,11 +136,3 @@ slides.FontsLoader.load_external_font(font_data)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
 
 หากทำตามคำแนะนำนี้ คุณจะสามารถปรับปรุงการนำเสนอของคุณด้วยแบบอักษรที่กำหนดเองได้ โดยใช้ประโยชน์จากศักยภาพทั้งหมดของ Aspose.Slides สำหรับ Python ลองใช้ดู แล้วดูว่ามันจะเปลี่ยนแปลงโครงการของคุณอย่างไร!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

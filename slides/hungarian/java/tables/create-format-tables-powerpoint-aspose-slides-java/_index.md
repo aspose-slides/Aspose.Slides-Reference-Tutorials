@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Táblázatok létrehozása és formázása PowerPointban az Aspose.Slides Java használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -187,11 +182,3 @@ Arra biztatunk, hogy kísérletezzen ezekkel a képességekkel, és integrálja 
 - **Támogatás**: [Aspose Közösségi Fórum](https://forum.aspose.com/c/slides/11)
 
 Reméljük, hogy ez az oktatóanyag hasznos volt. Jó kódolást, és élvezd a PowerPoint-bemutatóid fejlesztését az Aspose.Slides for Java segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 슬라이드의 글꼴 크기 범례
-
 
 ## Java Slides의 글꼴 크기 범례 소개
 
@@ -143,11 +136,3 @@ chart.getAxes().getVerticalAxis().setMaxValue(10);
 ### Aspose.Slides에 대한 자세한 정보와 문서는 어디에서 찾을 수 있나요?
 
 Aspose.Slides for Java에 대한 포괄적인 문서와 API 참조는 Aspose 문서 웹사이트에서 확인하실 수 있습니다. [여기](https://reference.aspose.com/slides/java/) 도서관 이용에 대한 자세한 내용은 여기를 참조하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

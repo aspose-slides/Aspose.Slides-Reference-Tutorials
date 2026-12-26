@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-Schriftarten beherrschen: Ein umfassender Leitfaden zum Ändern von Absätzen mit Aspose.Slides .NET
 
 ## Einführung
@@ -171,11 +166,3 @@ A: Stellen Sie sicher, dass die angegebenen Schriftarten auf Ihrem System instal
 - **Unterstützung**: [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Wir hoffen, dieses Tutorial war hilfreich. Bei Fragen oder für weitere Hilfe wenden Sie sich gerne an unser Support-Forum!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

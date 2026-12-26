@@ -7,17 +7,9 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从演示文稿创建具有响应式布局的 HTML
 
-
 在当今的数字时代，创建响应式 Web 内容对于 Web 开发人员和设计师来说是一项至关重要的技能。幸运的是，像 Aspose.Slides for .NET 这样的工具可以更轻松地从演示文稿生成具有响应式布局的 HTML。在本分步教程中，我们将指导您使用提供的源代码完成此操作。
-
 
 ## 1. 简介
 在多媒体演示文稿盛行的时代，将其转换为响应式 HTML 以便在线共享至关重要。Aspose.Slides for .NET 是一款功能强大的工具，可帮助开发人员自动化此过程，从而节省时间并确保跨设备的无缝用户体验。
@@ -80,11 +72,3 @@ Aspose.Slides for .NET 是一款商业产品，但您可以免费试用 [这里]
 是的，您可以获得临时驾照 [这里](https://purchase。aspose.com/temporary-license/).
 
 现在，您已经掌握了从演示文稿创建响应式 HTML 的全面指南，可以顺利提升 Web 内容的可访问性和吸引力。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

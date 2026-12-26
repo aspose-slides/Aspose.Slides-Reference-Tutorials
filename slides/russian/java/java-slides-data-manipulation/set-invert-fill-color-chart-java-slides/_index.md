@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить инвертировать цвет заливки диаграммы в Java Slides
-
 
 ## Введение в установку инвертированной цветовой заливки диаграммы в Java Slides
 
@@ -161,11 +154,3 @@ if (pres != null) pres.dispose();
 ### Могу ли я сохранить диаграмму в разных форматах?
 
 Да, вы можете сохранить диаграмму в разных форматах с помощью Aspose.Slides for Java. В приведенном примере кода мы сохранили презентацию как файл PPTX. Вы можете использовать разные `SaveFormat` возможность сохранения в других форматах, таких как PDF, PNG или SVG, в зависимости от ваших требований.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

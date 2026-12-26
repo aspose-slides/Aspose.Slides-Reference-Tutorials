@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přidat horní index v PowerPointu pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -170,11 +165,3 @@ Ano, můžete také implementovat dolní index, tučné nebo kurzívní písmo a
 - **Bezplatná zkušební verze**Vyzkoušejte si funkce zdarma pomocí zkušební verze dostupné na [Vydání](https://releases.aspose.com/slides/net/).
 - **Dočasná licence**V případě potřeby požádejte o dočasný přístup na [Dočasná licence Aspose](https://purchase.aspose.com/temporary-license/).
 - **Podpora**Zapojte se do diskusí a vyhledejte pomoc na [Fórum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

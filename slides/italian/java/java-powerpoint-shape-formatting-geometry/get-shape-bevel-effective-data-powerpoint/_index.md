@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni dati efficaci con Shape Bevel in PowerPoint
 
 ## Introduzione
@@ -66,11 +60,3 @@ Aspose.Slides garantisce la compatibilità con diverse versioni di PowerPoint, c
 Certamente, hai il pieno controllo sulle proprietà dell'effetto smussatura e puoi personalizzarle in base alle tue esigenze.
 ### Dove posso trovare ulteriori risorse e supporto per Aspose.Slides?
 Puoi visitare il [Forum di Aspose.Slides](https://forum.aspose.com/c/slides/11) per qualsiasi domanda, supporto o risorse aggiuntive.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

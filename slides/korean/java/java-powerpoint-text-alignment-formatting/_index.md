@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint 텍스트 정렬 및 서식
 
 ## 소개
@@ -53,11 +47,3 @@ Aspose.Slides for Java를 사용하여 PowerPoint 프레젠테이션의 텍스�
 Aspose.Slides를 사용하여 Java PowerPoint 프레젠테이션의 SmartArt 노드에서 텍스트를 추출하는 방법을 알아보세요. 개발자를 위한 쉽고 단계별 가이드입니다.
 ### [Java PowerPoint에서 정규식을 사용하여 텍스트 강조 표시](./highlight-text-using-regex-java-powerpoint/)
 Aspose.Slides for Java를 사용하여 PowerPoint에서 정규식 패턴을 사용하여 텍스트를 강조 표시하는 방법을 알아보세요. 프레젠테이션을 더욱 역동적으로 향상시켜 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

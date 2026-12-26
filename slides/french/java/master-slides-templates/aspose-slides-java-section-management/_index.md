@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser Aspose.Slides pour Java : gestion efficace des sections de présentation
 ## Introduction
 Gérer les sections d'une présentation PowerPoint peut être chronophage. L'automatisation de ce processus avec Aspose.Slides pour Java permet de gagner du temps et de réduire les erreurs. Ce tutoriel vous guidera dans la gestion fluide des sections d'une présentation, améliorant ainsi l'efficacité de votre flux de travail.
@@ -173,11 +168,3 @@ La compréhension de ces caractéristiques ouvre diverses applications pratiques
 2. **Matériel pédagogique :** Réorganiser le contenu pour plus de clarté et de fluidité logique dans les supports pédagogiques.
 3. **Campagnes marketing :** Affinez les présentations promotionnelles en restructurant les diapositives pour plus d’impact.
 4. **Planification d'événements :** Gérez de grandes présentations en les segmentant en sections bien définies.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

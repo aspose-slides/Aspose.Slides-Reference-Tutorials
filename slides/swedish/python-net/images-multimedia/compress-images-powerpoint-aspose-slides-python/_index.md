@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man komprimerar bilder i PowerPoint med Aspose.Slides Python
 ## Optimera PowerPoint-presentationer genom att komprimera bilder effektivt
 ### Introduktion
@@ -123,11 +118,3 @@ Utforska fler funktioner i Aspose.Slides för att ytterligare förbättra dina p
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Genom att utnyttja dessa resurser kan du fördjupa din förståelse och effektivt använda Aspose.Slides för Python för att hantera PowerPoint-presentationer. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

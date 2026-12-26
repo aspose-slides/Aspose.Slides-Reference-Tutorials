@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Accéder aux diapositives PowerPoint par identifiant avec Aspose.Slides Java : guide complet
 
 ### Introduction
@@ -144,11 +139,3 @@ Pour plus d'informations et de ressources :
 - **Forum d'assistance**: [Prise en charge des diapositives Aspose](https://forum.aspose.com/c/slides/11)
 
 Adoptez la puissance d'Aspose.Slides pour Java et rationalisez vos tâches de gestion de présentation dès aujourd'hui !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

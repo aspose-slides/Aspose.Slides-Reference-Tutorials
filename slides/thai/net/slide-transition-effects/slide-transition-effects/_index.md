@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เอฟเฟกต์การเปลี่ยนสไลด์ใน Aspose.Slides
 
 # เอฟเฟกต์การเปลี่ยนสไลด์ใน Aspose.Slides
@@ -126,11 +120,3 @@ presentation.Save("SampleTransition_out.pptx", SaveFormat.Pptx);
 
 ### มี Aspose.Slides สำหรับ .NET ให้ทดลองใช้งานฟรีหรือไม่
    ใช่ คุณสามารถลองใช้ Aspose.Slides สำหรับ .NET ได้โดยดาวน์โหลดรุ่นทดลองใช้งานฟรีจากลิงก์นี้: [ทดลองใช้งานฟรี](https://releases.aspose.com/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

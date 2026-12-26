@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyelaraskan Teks Secara Vertikal di PowerPoint Java
 
 ## Perkenalan
@@ -99,11 +93,3 @@ Aspose.Slides mendukung pembuatan presentasi yang kompatibel dengan semua versi 
 Kunjungi [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/) untuk panduan lengkap, referensi API, dan contoh kode.
 ### Bagaimana saya bisa mendapatkan dukungan untuk Aspose.Slides?
 Untuk bantuan teknis dan dukungan komunitas, kunjungi [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

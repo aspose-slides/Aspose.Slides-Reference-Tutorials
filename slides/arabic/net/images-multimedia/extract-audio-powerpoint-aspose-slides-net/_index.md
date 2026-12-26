@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استخراج الصوت من الجدول الزمني لشريحة PowerPoint باستخدام Aspose.Slides لـ .NET
 ## مقدمة
 هل تبحث عن الكفاءة؟ **استخراج الصوت** من الجدول الزمني لشرائح PowerPoint؟ سواءً كان ذلك لإعادة استخدام محتوى الوسائط المتعددة أو دمج عروض الشرائح في تطبيقات أخرى، فإن استخراج الصوت مفيد للغاية. يرشدك هذا البرنامج التعليمي خلال استخدام **Aspose.Slides لـ .NET** لتحقيق هذه المهمة.
@@ -128,11 +123,3 @@ File.WriteAllBytes(outMediaPath, audio);
 - **نسخة تجريبية مجانية**:ابدأ بالتجربة المجانية المتوفرة على [نسخة تجريبية مجانية من Aspose](https://releases.aspose.com/slides/net/).
 - **رخصة مؤقتة**:اطلبها من [ترخيص Aspose المؤقت](https://purchase.aspose.com/temporary-license/).
 - **يدعم**:للحصول على مزيد من المساعدة، قم بزيارة [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

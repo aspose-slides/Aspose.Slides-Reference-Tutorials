@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตัวเลือกเครื่องหมายแผนภูมิบนจุดข้อมูลใน Java Slides
-
 
 ## การแนะนำตัวเลือกเครื่องหมายแผนภูมิบนจุดข้อมูลใน Java Slides
 
@@ -162,11 +155,3 @@ pres.save(dataDir + "AsposeScatterChart.pptx", SaveFormat.Pptx);
 ### ฉันสามารถเข้าถึงเอกสารและดาวน์โหลด Aspose.Slides สำหรับ Java ได้ที่ไหน
 
 คุณสามารถหาเอกสารประกอบได้ที่ [ที่นี่](https://reference.aspose.com/slides/java/) และดาวน์โหลดห้องสมุดได้ที่ [ที่นี่](https://releases-aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

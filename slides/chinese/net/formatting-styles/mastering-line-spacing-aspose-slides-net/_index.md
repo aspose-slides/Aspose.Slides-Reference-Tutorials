@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 掌握 PowerPoint 幻灯片中的行距
 ## 介绍
 掌握行距调整技巧，提升 PowerPoint 演示文稿的可读性。无论您是制作专业幻灯片还是教育演示文稿，正确的文本格式都是提高清晰度和观众参与度的关键。本教程将指导您使用 Aspose.Slides for .NET 无缝调整行距。
@@ -137,11 +132,3 @@ Aspose.Slides 支持多种 PowerPoint 格式，包括 PPT 和 PPTX。查看 [文
 ## 资源
 - **文档**：查看详细的 API 文档 [Aspose.Slides .NET 参考](https://reference。aspose.com/slides/net/).
 - **下载**：从 NuGet 或访问最新版本的 Aspose.Slides for .NET [Aspose 版本](https://releases。aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

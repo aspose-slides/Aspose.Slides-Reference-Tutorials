@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint speciális bekezdés- és betűtípus-tulajdonságok
 
 ## Bevezetés
@@ -43,11 +37,3 @@ Tanuld meg, hogyan adhatsz hozzá egyéni képjeleket PowerPoint diákhoz az Asp
 Tanuld meg, hogyan készítheted el a PowerPointban a szakasztéglalapot az Aspose.Slides for Java segítségével ezzel a részletes, lépésről lépésre szóló útmutatóval. Tökéletes Java-fejlesztők számára.
 ### [Tartalék betűtípussal történő renderelés Java PowerPointban](./render-with-fallback-font-java-powerpoint/)
 Tanuld meg, hogyan jeleníthetsz meg szöveget tartalék betűtípusokkal Java PowerPoint prezentációkban az Aspose.Slides segítségével. Kövesd ezt a lépésről lépésre szóló útmutatót a zökkenőmentes megvalósításhoz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

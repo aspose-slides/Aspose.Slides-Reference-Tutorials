@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengatur Efek Transisi pada Slide di Aspose.Slides untuk .NET
-
 
 Dalam dunia presentasi yang dinamis dan menarik, transisi visual memegang peranan penting. Aspose.Slides for .NET menyediakan platform yang tangguh dan serbaguna untuk membuat presentasi dengan efek transisi yang memukau. Dalam panduan langkah demi langkah ini, kita akan menjelajahi cara mengatur efek transisi pada slide menggunakan Aspose.Slides for .NET, mengubah presentasi Anda menjadi mahakarya yang memikat.
 
@@ -124,11 +117,3 @@ Anda dapat menemukan dokumentasi terperinci dan mengakses komunitas dukungan di 
 ### 5. Apakah ada uji coba gratis yang tersedia untuk Aspose.Slides untuk .NET?
 
 Ya, Anda dapat menjelajahi Aspose.Slides untuk .NET dengan mengunduh uji coba gratis dari [Di Sini](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

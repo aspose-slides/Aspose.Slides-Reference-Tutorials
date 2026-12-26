@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Panduan untuk Menambahkan Panduan Gambar di PowerPoint Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -158,11 +153,3 @@ A: Ya, ia mendukung berbagai format seperti PDF dan gambar untuk tugas konversi.
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Dengan mengikuti panduan ini, Anda sudah berada di jalur yang benar untuk menguasai seni menambahkan panduan menggambar di PowerPoint menggunakan Aspose.Slides for .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

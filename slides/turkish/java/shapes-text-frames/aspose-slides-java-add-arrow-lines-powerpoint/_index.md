@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java'da Ustalaşma: PowerPoint Slaytlarına Ok Şekilli Çizgiler Ekleme
 
 ## giriiş
@@ -175,12 +170,3 @@ A5: En son sürümü şu adresten indirin: [Java sürümleri için Aspose.Slides
 - **İndirmek:** [Son Sürümler](https://releases.aspose.com/slides/java/)
 - **Satın almak:** [Aspose.Slides'ı satın al](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme:** [Aspose Ücretsiz Deneme](
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

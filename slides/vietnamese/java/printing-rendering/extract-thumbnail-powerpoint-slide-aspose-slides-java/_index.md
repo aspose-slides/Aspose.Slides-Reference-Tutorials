@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách trích xuất hình thu nhỏ của trang trình bày PowerPoint bằng Java và Aspose.Slides
 
 ## Giới thiệu
@@ -168,11 +163,3 @@ A4: Aspose.Slides chủ yếu hoạt động với các định dạng slide nh�
 
 **Câu hỏi 5: Nếu tôi gặp phải một `MemoryLeakException` khi xử lý các tập tin lớn?**
 A5: Đảm bảo bạn đang xử lý tất cả tài nguyên đúng cách và cân nhắc tăng kích thước heap được phân bổ cho JVM của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

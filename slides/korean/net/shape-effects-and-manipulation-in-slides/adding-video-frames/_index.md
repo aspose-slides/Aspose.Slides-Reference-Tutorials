@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET을 사용하여 비디오 프레임 추가하기 튜토리얼
 
 ## 소개
@@ -75,11 +69,3 @@ Aspose.Slides for .NET을 사용하여 프레젠테이션 슬라이드에 비디
 예, 평가판 버전을 다운로드하여 Aspose.Slides for .NET의 기능을 탐색할 수 있습니다. [여기](https://releases.aspose.com/).
 ### 질문 5: .NET용 Aspose.Slides에 대한 지원은 어디에서 찾을 수 있나요?
 문의사항이나 도움이 필요하시면 다음을 방문하세요. [Aspose.Slides 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

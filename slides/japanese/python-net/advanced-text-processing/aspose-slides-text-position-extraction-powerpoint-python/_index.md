@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python で Aspose.Slides を使用して PowerPoint からテキストの位置を抽出する
 
 ## 導入
@@ -162,11 +157,3 @@ Aspose.Slides for Python を使用して、PowerPoint スライドからテキ�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 このチュートリアルでは、PowerPointスライド内のテキストの位置を効率的に処理できるようになります。コーディングを楽しんでください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

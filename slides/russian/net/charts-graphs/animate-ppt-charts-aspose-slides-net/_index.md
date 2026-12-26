@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Анимация диаграмм PowerPoint с помощью Aspose.Slides .NET: подробное руководство
 
 Оживите свои презентации PowerPoint, эффективно анимируя ряды диаграмм с помощью Aspose.Slides для .NET. Это пошаговое руководство проведет вас через процесс загрузки презентации, доступа к ее слайдам и применения динамической анимации к точкам данных диаграммы.
@@ -172,11 +167,3 @@ Aspose предлагает [форум поддержки](https://forum.aspose
 - **Лицензия на покупку**: [Купить лицензию](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия**: [Попробуйте Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Временная лицензия**: [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

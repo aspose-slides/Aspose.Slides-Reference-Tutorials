@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастер Aspose.Slides Java для работы с презентациями PowerPoint
 
 Откройте для себя мощь Aspose.Slides для Java в автоматизации и управлении презентациями PowerPoint. Это всеобъемлющее руководство проведет вас через основные операции, такие как загрузка презентаций, доступ к формам слайдов и расчет направлений форм.
@@ -199,11 +194,3 @@ A5: Обрабатывайте по одному слайду за раз и о�
 - **Поддерживать:** [Форум Aspose](https://forum.aspose.com/c/slides/)
 
 Начните свой путь к освоению Aspose.Slides Java для эффективной работы с PowerPoint.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

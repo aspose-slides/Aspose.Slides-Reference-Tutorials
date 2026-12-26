@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके पावरपॉइंट में स्मार्टआर्ट तक पहुंचें
 
 ## परिचय
@@ -92,11 +86,3 @@ Aspose.Slides for Java एक सशुल्क लाइब्रेरी ह
 Aspose.Slides, PowerPoint में उपलब्ध सभी प्रकार के स्मार्टआर्ट लेआउट का समर्थन करता है, जिसमें संगठनात्मक चार्ट, सूचियाँ, चक्र आदि शामिल हैं।
 ### मैं Aspose.Slides for Java के लिए समर्थन कहां से प्राप्त कर सकता हूं?
 सहायता के लिए, यहां जाएं [Aspose.Slides फ़ोरम](https://forum.aspose.com/c/slides/11), जहां आप प्रश्न पूछ सकते हैं और समुदाय और Aspose डेवलपर्स से सहायता प्राप्त कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

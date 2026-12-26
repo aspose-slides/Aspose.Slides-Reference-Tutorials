@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Otwórz prezentację chronioną hasłem w Java Slides
-
 
 ## Wprowadzenie do prezentacji chronionych hasłem w języku Java
 
@@ -121,11 +114,3 @@ Aspose.Slides umożliwia ustawienie i zmianę hasła dla prezentacji, ale nie of
 ### Gdzie mogę znaleźć więcej przykładów i dokumentacji Aspose.Slides dla Java?
 
 Pełną dokumentację i dodatkowe przykłady można znaleźć w [Aspose.Slides dla dokumentacji Java](https://reference.aspose.com/slides/java/) i na [Forum Aspose.Slides](https://forum.aspose.com/c/slides).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides에서 데이터 범위 설정
-
 
 ## Java에서 데이터 범위 설정 소개 슬라이드
 
@@ -105,11 +98,3 @@ Aspose.Slides for Java API를 사용하여 프레젠테이션 내의 특정 슬�
 ### Java용 Aspose.Slides에 대한 추가 문서와 예제는 어디에서 찾을 수 있나요?
 
 Aspose.Slides for Java에 대한 광범위한 문서와 예제는 Aspose 문서 웹사이트에서 찾을 수 있습니다. [Java용 Aspose.Slides API 참조](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

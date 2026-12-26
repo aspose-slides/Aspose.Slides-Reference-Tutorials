@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освоение составных геометрических фигур в презентациях
 
 ## Введение
@@ -92,11 +86,3 @@ Aspose.Slides поддерживает различные языки прогр�
 Посетите [Форум Aspose.Slides](https://forum.aspose.com/c/slides/11) за общественную поддержку и помощь.
 ### В: Могу ли я приобрести временную лицензию?
 Да, вы можете получить временную лицензию. [здесь](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Эффекты перехода слайдов в Aspose.Slides
 
 # Эффекты перехода слайдов в Aspose.Slides
@@ -126,11 +120,3 @@ presentation.Save("SampleTransition_out.pptx", SaveFormat.Pptx);
 
 ### Существует ли бесплатная пробная версия Aspose.Slides для .NET?
    Да, вы можете попробовать Aspose.Slides для .NET, загрузив бесплатную пробную версию по этой ссылке: [Бесплатная пробная версия](https://releases.aspose.com/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

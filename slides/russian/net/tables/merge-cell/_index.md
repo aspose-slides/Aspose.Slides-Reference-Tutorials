@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание и форматирование таблиц в PowerPoint с помощью Aspose.Slides
 
 Aspose.Slides для .NET предоставляет мощные возможности для создания сложных структур таблиц в презентациях PowerPoint. С помощью этой библиотеки вы можете создавать таблицы с настраиваемыми размерами, применять детальное форматирование к границам ячеек и стратегически объединять ячейки для создания сложных макетов. В этом примере показано, как создать таблицу 4x4, применить ко всем ячейкам однородные красные границы шириной 5 пикселей и реализовать определенный шаблон объединения ячеек для создания настраиваемого макета.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/tables/merge-cell" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Инструкция по установке
 
 1. Установка через менеджер пакетов NuGet:
@@ -44,11 +33,3 @@ Aspose.Slides для .NET предоставляет мощные возможн
 ## Ресурсы
 - [Документация Aspose.Slides для .NET](https://docs.aspose.com/slides/net/)
 - [Справочник API Aspose.Slides для .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Superscripttekst toevoegen in PowerPoint met Aspose.Slides voor .NET
 
 ## Invoering
@@ -170,11 +165,3 @@ Ja, u kunt ook subscript-tekst, vetgedrukte of cursieve stijlen en nog veel meer
 - **Gratis proefperiode**: Test de functies gratis met de proefversie die beschikbaar is op [Uitgaven](https://releases.aspose.com/slides/net/).
 - **Tijdelijke licentie**: Vraag indien nodig tijdelijke toegang aan op [Aspose Tijdelijke Licentie](https://purchase.aspose.com/temporary-license/).
 - **Steun**: Neem deel aan discussies en zoek hulp op de [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

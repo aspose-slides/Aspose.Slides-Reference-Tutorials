@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come recuperare le proprietà del sistema di illuminazione di PowerPoint utilizzando Aspose.Slides .NET
 
 ## Introduzione
@@ -136,11 +131,3 @@ Pronti a migliorare le vostre presentazioni? Provate a implementare queste funzi
 - [Forum di supporto](https://forum.aspose.com/c/slides/11)
 
 Esplora più a fondo Aspose.Slides e sfrutta appieno il potenziale delle tue presentazioni PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

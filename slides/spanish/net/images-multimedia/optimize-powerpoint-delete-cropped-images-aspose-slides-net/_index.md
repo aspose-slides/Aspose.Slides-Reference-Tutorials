@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo eliminar áreas recortadas de una imagen en PowerPoint con Aspose.Slides .NET
 
 ## Introducción
@@ -160,11 +155,3 @@ Ya aprendió a eliminar eficazmente las áreas recortadas de las imágenes de la
 - [Foro de soporte](https://forum.aspose.com/c/slides/11)
 
 Explora estos recursos y haz preguntas en el foro de soporte si tienes alguna dificultad. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

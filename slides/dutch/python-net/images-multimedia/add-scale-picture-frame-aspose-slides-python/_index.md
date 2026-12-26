@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een fotolijst toevoegen en schalen in PowerPoint met Aspose.Slides voor Python
 
 ## Invoering
@@ -166,11 +161,3 @@ Je zou nu een goed begrip moeten hebben van hoe je fotokaders met relatieve scha
 - **Gratis proefperiode**: Begin met een gratis proefperiode op deze [link](https://releases.aspose.com/slides/python-net/).
 - **Tijdelijke licentie**: Een tijdelijke licentie verkrijgen [hier](https://purchase.aspose.com/temporary-license/).
 - **Ondersteuningsforum**: Voor vragen en ondersteuning, kijk op de [Aspose-forums](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

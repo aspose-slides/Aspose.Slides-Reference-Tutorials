@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python 구현 방법: PowerPoint에서 외부 통합 문서 차트 만들기
 
 ## 소개
@@ -186,11 +181,3 @@ def create_presentation_with_external_chart():
 
 5. **모든 기능을 사용할 수 있는 임시 라이선스를 받으려면 어떻게 해야 하나요?**
    - 방문하다 [Aspose의 임시 라이센스 페이지](https://purchase.aspose.com/temporary-license/) 요청하면 제품의 성능을 평가할 수 있는 추가 시간을 제공합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

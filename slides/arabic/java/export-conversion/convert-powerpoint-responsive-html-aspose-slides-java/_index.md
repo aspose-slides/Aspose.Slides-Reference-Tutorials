@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحويل عروض PowerPoint إلى HTML متجاوب باستخدام Aspose.Slides لـ Java
 
 ## مقدمة
@@ -162,11 +157,3 @@ presentation.save(title, SaveFormat.Html, htmlOptions);
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/slides/11)
 
 ابدأ رحلتك في إنشاء عروض تقديمية ديناميكية ومستجيبة على الويب اليوم باستخدام Aspose.Slides لـ Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí správy písem v PowerPointu s Aspose.Slides v Javě
 
 ## Zavedení
@@ -181,11 +176,3 @@ A5: Ano, vyhledejte pomoc od [Fóra Aspose](https://forum.aspose.com/c/slides/11
 - **Podpora:** [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Vydejte se na cestu k tvorbě dynamických a vizuálně poutavých prezentací v PowerPointu s využitím Aspose.Slides v Javě ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Applicare l'effetto di rotazione 3D alle forme in PowerPoint
 
 ## Introduzione
@@ -92,11 +86,3 @@ Sì, puoi ottenere un [prova gratuita](https://releases.aspose.com/) o un [licen
 Puoi visitare il [forum di supporto](https://forum.aspose.com/c/slides/11) per ricevere assistenza e discutere di eventuali problemi.
 ### Posso utilizzare Aspose.Slides per Java in progetti commerciali?
 Sì, ma è necessario acquistare una licenza. Puoi acquistarne una da [pagina di acquisto](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

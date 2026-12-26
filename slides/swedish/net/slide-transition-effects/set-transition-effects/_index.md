@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man ställer in övergångseffekter på bilder i Aspose.Slides för .NET
-
 
 I en värld av dynamiska och engagerande presentationer spelar visuella övergångar en avgörande roll. Aspose.Slides för .NET erbjuder en kraftfull och mångsidig plattform för att skapa presentationer med fantastiska övergångseffekter. I den här steg-för-steg-guiden utforskar vi hur man ställer in övergångseffekter på bilder med Aspose.Slides för .NET och förvandlar dina presentationer till fängslande mästerverk.
 
@@ -124,11 +117,3 @@ Du hittar detaljerad dokumentation och tillgång till supportgruppen på [Aspose
 ### 5. Finns det en gratis provversion av Aspose.Slides för .NET?
 
 Ja, du kan utforska Aspose.Slides för .NET genom att ladda ner en gratis provversion från [här](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

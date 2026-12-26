@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить изображение из объекта SVG в слайды Java
-
 
 ## Введение в добавление изображения из объекта SVG в слайды Java
 
@@ -128,11 +121,3 @@ Aspose.Slides for Java может обрабатывать широкий спе
 ### Могу ли я настроить внешний вид SVG-изображения, например цвета или стили, после его добавления на слайд?
 
 Да, вы можете настроить внешний вид изображения SVG с помощью обширного API Aspose.Slides for Java. Вы можете изменять цвета, применять стили и вносить другие изменения по мере необходимости.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

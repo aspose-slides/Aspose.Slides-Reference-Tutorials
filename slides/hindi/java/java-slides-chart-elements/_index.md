@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड चार्ट तत्व
-
 
 क्या आप अपने प्रेजेंटेशन कौशल को अगले स्तर पर ले जाने के लिए तैयार हैं? Aspose.Slides for Java का उपयोग करके Java स्लाइड में गतिशील चार्ट की दुनिया में गोता लगाएँ। इस व्यापक गाइड में, हम आपको चार्ट तत्वों में महारत हासिल करने और अपनी प्रस्तुतियों को वास्तव में अलग बनाने के लिए आवश्यक सभी जानकारी से अवगत कराएँगे।
 
@@ -66,11 +59,3 @@ Aspose.Slides for Java के साथ PowerPoint प्रस्तुति�
 Aspose.Slides for Java के साथ PowerPoint प्रस्तुतियों में शानदार मानचित्र चार्ट बनाएँ। Java डेवलपर्स के लिए चरण-दर-चरण मार्गदर्शिका और स्रोत कोड।
 ### [जावा स्लाइड्स में सनबर्स्ट चार्ट](./sunburst-chart-java-slides/)
 Aspose.Slides के साथ जावा स्लाइड्स में शानदार सनबर्स्ट चार्ट बनाएं। चरण-दर-चरण चार्ट निर्माण और डेटा हेरफेर सीखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

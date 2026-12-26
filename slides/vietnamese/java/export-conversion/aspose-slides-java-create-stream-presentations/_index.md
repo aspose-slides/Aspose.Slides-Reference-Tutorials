@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc tạo bài thuyết trình và phát trực tuyến với Aspose.Slides Java
 
 ## Giới thiệu
@@ -167,11 +162,3 @@ A: Hoàn toàn có thể. Bạn có thể truyền trực tiếp bài thuyết t
 ## Tài nguyên
 Để khám phá và hỗ trợ thêm:
 - **Tài liệu:** [Tài liệu tham khảo Aspose.Slides cho Java](https://reference.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

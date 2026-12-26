@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hapus Master Tata Letak yang Tidak Digunakan di Java Slides
-
 
 ## Pengantar untuk Menghapus Master Tata Letak yang Tidak Digunakan di Java Slides
 
@@ -131,11 +124,3 @@ Tidak, menghapus master tata letak yang tidak digunakan tidak akan memengaruhi f
 ### Di mana saya dapat mengakses kode sumber yang digunakan dalam artikel ini?
 
 Anda dapat menemukan kode sumber yang digunakan dalam artikel ini dalam potongan kode yang disediakan di setiap langkah. Cukup salin dan tempel kode tersebut ke proyek Java Anda untuk menerapkan penghapusan master tata letak yang tidak digunakan dalam presentasi Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

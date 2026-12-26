@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Clonar diapositiva dentro de la misma presentación
 
 ## Introducción
@@ -75,11 +69,3 @@ Sí, puede acceder a una prueba gratuita de Aspose.Slides para Java visitando el
 La documentación de Aspose.Slides para Java está disponible en [Sitio web de Aspose](https://reference.aspose.com/slides/java/).
 ### ¿Cómo puedo comprar Aspose.Slides para Java?
 Puede comprar Aspose.Slides para Java visitando el sitio web [página de compra](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

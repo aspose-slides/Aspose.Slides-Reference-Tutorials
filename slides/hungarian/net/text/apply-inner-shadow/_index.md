@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint prezentációk készítése TextBox segítségével az Aspose.Slides for .NET programban
 
 Az Aspose.Slides for .NET egy hatékony API, amely lehetővé teszi a fejlesztők számára PowerPoint-bemutatók létrehozását, módosítását és konvertálását Microsoft PowerPoint nélkül. Ez a példa bemutatja, hogyan hozhat létre bemutatót testreszabott szövegmezővel, hogyan alkalmazhat formázást, és hogyan mentheti el PPTX fájlként.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/apply-inner-shadow" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások
 
 1. Telepítés a NuGet csomagkezelőn keresztül:
@@ -42,11 +31,3 @@ Az Aspose.Slides for .NET egy hatékony API, amely lehetővé teszi a fejlesztő
 
 - [Aspose.Slides .NET dokumentációhoz](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides .NET API-referencia](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

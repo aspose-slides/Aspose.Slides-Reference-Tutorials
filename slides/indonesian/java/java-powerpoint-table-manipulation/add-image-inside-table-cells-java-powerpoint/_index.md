@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Gambar di Dalam Sel Tabel di Java PowerPoint
 
 ## Perkenalan
@@ -112,11 +106,3 @@ Aspose.Slides mendukung berbagai format gambar termasuk JPEG, PNG, BMP, dan bany
 Anda dapat merujuk ke [dokumentasi](https://reference.aspose.com/slides/java/) untuk informasi dan contoh yang lebih rinci.
 ### Bagaimana saya dapat membeli Aspose.Slides untuk Java?
 Anda dapat membelinya dari [Situs web Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

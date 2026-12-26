@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak odstranit tvary ze snímků PowerPointu pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -190,11 +185,3 @@ Nebojte se experimentovat s poskytnutým kódem a zkuste si ho přizpůsobit sv�
 - **Bezplatná zkušební verze**Začněte s bezplatnou zkušební verzí od [Soubory ke stažení Aspose](https://releases.aspose.com/slides/net/)
 - **Dočasná licence**Získejte dočasnou licenci prostřednictvím [Dočasná licence Aspose](https://purchase.aspose.com/temporary-license/)
 - **Podpora**Zapojte se do diskuse na téma [Fóra Aspose](https://forum.aspose.com/c/slides/11) pro další pomoc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

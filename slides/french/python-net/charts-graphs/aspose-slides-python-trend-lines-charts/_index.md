@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser Aspose.Slides pour Python : Ajout de courbes de tendance aux graphiques des présentations
 
 ## Introduction
@@ -246,11 +241,3 @@ save_presentation_with_trend_lines()
 ### Conclusion
 
 En suivant ce guide, vous avez appris à utiliser Aspose.Slides pour Python pour créer et personnaliser des courbes de tendance dans vos présentations. Ces techniques peuvent considérablement améliorer l'attrait visuel et la profondeur analytique de vos diapositives basées sur les données.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

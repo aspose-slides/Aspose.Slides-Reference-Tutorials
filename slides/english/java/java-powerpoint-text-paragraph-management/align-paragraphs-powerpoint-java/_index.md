@@ -7,12 +7,6 @@ weight: 17
 url: /java/java-powerpoint-text-paragraph-management/align-paragraphs-powerpoint-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Align Paragraphs in PowerPoint using Java
 
 ## Introduction
@@ -80,11 +74,3 @@ Explore comprehensive documentation and code samples at [Aspose.Slides for Java 
 Aspose.Slides supports a wide range of PowerPoint formats, ensuring compatibility across different versions.
 ### Can I try Aspose.Slides before purchasing?
 Yes, you can download a free trial version from [here](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

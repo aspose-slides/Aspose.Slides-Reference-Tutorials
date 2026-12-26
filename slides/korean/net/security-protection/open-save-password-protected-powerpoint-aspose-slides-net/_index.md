@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 암호로 보호된 PowerPoint를 열고 저장하는 방법
 
 ## 소개
@@ -167,11 +162,3 @@ Aspose.Slides for .NET은 다재다능하여 다양한 비즈니스 프로세스
 - **다운로드**: 릴리스에 액세스하려면 다음을 사용하세요. [Aspose 릴리스](https://releases.aspose.com/slides/net/).
 - **구입**: 확장된 기능과 지원이 필요한 경우 전체 라이선스 구매를 고려하세요.
 - **무료 체험**: Aspose.Slides의 기능을 알아보려면 무료 체험판을 시작하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

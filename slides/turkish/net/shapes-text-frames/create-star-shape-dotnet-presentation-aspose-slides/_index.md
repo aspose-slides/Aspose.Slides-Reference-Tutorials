@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Kullanarak .NET Sunularında Özel Yıldız Şekilleri Nasıl Oluşturulur ve Kaydedilir
 
 Yıldızlar gibi benzersiz şekilleri dahil etmek, sunum slaytlarınızı sıradan olandan sıra dışı olana dönüştürebilir. Bu eğitim, Aspose.Slides for .NET kullanarak özel yıldız şekilli geometriler oluşturma ve kaydetme konusunda size rehberlik ederek sunumlarınızı daha ilgi çekici ve görsel olarak çekici hale getirir.
@@ -121,11 +116,3 @@ public static class PresentationCreator
     {
         string resultPath = Path.Combine("YOUR_OUTPUT_DIRECTORY\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

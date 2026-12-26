@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zaawansowana personalizacja wykresu
-
 
 ## Wstęp
 
@@ -41,11 +34,3 @@ Dowiedz się, jak ulepszyć wizualizacje danych za pomocą Aspose.Slides dla .NE
 Dowiedz się, jak tworzyć linie trendów wykresu za pomocą Aspose.Slides dla .NET. Ulepsz wizualizacje danych dzięki wskazówkom krok po kroku i przykładom kodu.
 ### [Jednostki wykresu i formatowanie](./chart-entities/)
 Naucz się tworzyć i formatować dynamiczne wykresy w programie PowerPoint przy użyciu Aspose.Slides dla .NET. Przewodnik krok po kroku z kodem źródłowym.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

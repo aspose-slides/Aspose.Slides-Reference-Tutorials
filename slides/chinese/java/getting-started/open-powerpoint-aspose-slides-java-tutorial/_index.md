@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 在 Java 中打开 PowerPoint：综合指南
 
 ## 介绍
@@ -164,11 +159,3 @@ Aspose.Slides 支持多种 PowerPoint 文件格式。但是，请务必检查 [�
 - **支持：** [Aspose 论坛 - 幻灯片类别](https://forum.aspose.com/c/slides/11)
 
 本指南全面讲解了如何使用 Aspose.Slides Java 打开和处理 PowerPoint 演示文稿。掌握这些知识后，您将能够高效地将演示文稿管理功能集成到您的 Java 应用程序中。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

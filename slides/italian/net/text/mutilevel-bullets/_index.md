@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creazione di elenchi puntati multilivello in PowerPoint con Aspose.Slides
 
 Aspose.Slides per .NET offre una potente API per creare e manipolare presentazioni PowerPoint a livello di codice. Questo esempio illustra come creare una presentazione con elenchi puntati multilivello, mostrando come aggiungere una forma automatica con una cornice di testo e formattare i paragrafi con diversi stili di elenco puntato e livelli di rientro. È possibile creare facilmente contenuti gerarchici con simboli di elenco puntato personalizzati per ogni livello di rientro, perfetti per creare presentazioni strutturate e professionali senza richiedere l'installazione di Microsoft PowerPoint.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/mutilevel-bullets" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Istruzioni per l'installazione
 
 1. Installa tramite NuGet Package Manager:
@@ -47,11 +36,3 @@ Aspose.Slides per .NET offre una potente API per creare e manipolare presentazio
 
 - [Documentazione di Aspose.Slides per .NET](https://docs.aspose.com/slides/net/)
 - [Riferimento API Aspose.Slides per .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställa in bildnummer för presentationer med Aspose.Slides
 
 ## Introduktion
@@ -71,11 +65,3 @@ Se [Aspose.Slides licenssida](https://purchase.aspose.com/buy) för detaljerad i
 Besök [Aspose.Slides-forum](https://forum.aspose.com/c/slides/11) för samhällsbaserat stöd eller utforska alternativ för premiumsupport.
 ### Kan jag prova Aspose.Slides innan jag köper?
 Ja, du kan ladda ner en gratis testversion från [här](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

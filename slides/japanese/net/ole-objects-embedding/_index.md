@@ -5,11 +5,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET 向け PowerPoint OLE オブジェクトと埋め込みチュートリアル
 
 Aspose.SlidesのOLEオブジェクトと.NETへの埋め込みに関するチュートリアルで、複雑なプレゼンテーションコンポーネントをマスターしましょう。これらの詳細なガイドでは、埋め込みオブジェクトの挿入、抽出、操作、リンクファイルの管理、複合プレゼンテーションのプログラムによる操作方法を説明します。各チュートリアルには、様々なソースからの埋め込みコンテンツを含むリッチなPowerPointドキュメントの実装方法を示すC#のコード例が含まれており、インタラクティブな要素や外部アプリケーション機能でスライドを強化できます。
@@ -53,11 +48,3 @@ Aspose.Slides for .NET を使用して、PowerPoint スライドから偽のハ�
 - [Aspose.Slides for Net をダウンロード](https://releases.aspose.com/slides/net/)
 - [無料サポート](https://forum.aspose.com/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

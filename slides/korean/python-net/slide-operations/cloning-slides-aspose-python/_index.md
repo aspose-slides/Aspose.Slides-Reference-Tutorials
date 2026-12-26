@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 여러 섹션에 걸쳐 슬라이드를 복제하는 방법: 포괄적인 가이드
 
 ## 소개
@@ -156,11 +151,3 @@ A5: PPTX, PDF, PNG나 JPEG와 같은 이미지 포맷을 포함한 다양한 포
 - [무료 체험판 및 임시 라이센스](https://releases.aspose.com/slides/python-net/)
 
 추가 지원이 필요하면 다음을 방문하세요. [Aspose 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

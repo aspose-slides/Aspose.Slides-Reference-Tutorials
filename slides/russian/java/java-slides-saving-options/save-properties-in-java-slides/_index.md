@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранение свойств в слайдах Java
-
 
 ## Введение в сохранение свойств в слайдах Java
 
@@ -178,11 +171,3 @@ finally {
 ### Как я могу узнать больше об Aspose.Slides для Java и его возможностях?
 
 Вы можете изучить документацию Aspose.Slides для Java по адресу [здесь](https://docs.aspose.com/slides/java/) для получения подробной информации, учебных пособий и примеров по использованию библиотеки.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

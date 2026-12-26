@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء العروض التقديمية الرئيسية في Java باستخدام Aspose.Slides: دليل شامل
 
 **إنشاء العروض التقديمية وتخصيصها وحفظها بسلاسة باستخدام Aspose.Slides لـ Java**
@@ -247,11 +242,3 @@ public class FeatureSavePresentation {
 - تحسين شكل وتقديم النص للعروض التقديمية الكبيرة.
 
 تأكد من اختبار كافة التعليمات البرمجية في بيئات مختلفة للتوافق.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

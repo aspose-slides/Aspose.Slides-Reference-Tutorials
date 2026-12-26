@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slide 在 PowerPoint 中加入向左拉伸偏移
 
 ## 介紹
@@ -93,11 +87,3 @@ pres.Save(dataDir + "StretchOffsetLeftForPictureFrame_out.pptx", SaveFormat.Pptx
 答：探索 [Aspose.Slides 文檔](https://reference.aspose.com/slides/net/) 以獲得全面的範例和指導。
 ### Q：我可以對單一形狀套用多個拉伸偏移嗎？
 答：是的，您可以組合多個拉伸偏移來實現複雜和客製化的視覺效果。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo añadir formato de notas con estilo con Aspose.Slides para .NET
-
 
 En el mundo de las presentaciones, no solo importa el contenido, sino también cómo lo presentas. Un formato elegante para las notas puede marcar una diferencia significativa en el impacto de tu presentación. Con Aspose.Slides para .NET, puedes mejorar fácilmente tus presentaciones de PowerPoint añadiendo notas elegantes con viñetas y símbolos. En esta guía paso a paso, te guiaremos en el proceso de añadir formato elegante para notas a tus diapositivas de PowerPoint.
 
@@ -117,11 +110,3 @@ Sí, puede obtener una licencia temporal para fines de prueba y evaluación de [
 
 ### ¿Existe un foro comunitario o soporte disponible para Aspose.Slides para .NET?
 Sí, puede buscar ayuda y participar en debates en el foro de la comunidad de Aspose.Slides para .NET [aquí](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

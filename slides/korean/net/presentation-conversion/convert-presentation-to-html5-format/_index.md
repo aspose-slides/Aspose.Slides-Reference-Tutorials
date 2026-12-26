@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 프레젠테이션을 HTML5 형식으로 변환
 
 ## Aspose.Slides for .NET을 사용하여 프레젠테이션을 HTML5 형식으로 변환
@@ -89,11 +83,3 @@ namespace PresentationToHTML5Converter
 ### Aspose.Slides 평가판이 있나요?
 
 예, Aspose.Slides for .NET의 무료 평가판 버전을 받을 수 있습니다. [다운로드 페이지](https://releases.aspose.com/slides/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

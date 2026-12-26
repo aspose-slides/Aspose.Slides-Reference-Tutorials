@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحويل PowerPoint إلى صيغة TIFF بالأبيض والأسود باستخدام Aspose.Slides لـ Python: دليل كامل
 ## مقدمة
 هل تواجه صعوبة في تحويل عروض PowerPoint التقديمية الملونة إلى صور TIFF بالأبيض والأسود؟ سيرشدك هذا البرنامج التعليمي إلى كيفية استخدام مكتبة Aspose.Slides القوية للغة بايثون. سواءً كان هدفك توفير مساحة تخزين أو تلبية متطلبات طباعة محددة، ستُحدث هذه الميزة نقلة نوعية.
@@ -104,11 +99,3 @@ presentation.save(output_directory + "BlackWhite_out.tiff", [2], slides.export.S
 - **رخصة مؤقتة:** [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم:** [منتدى أسبوزي](https://forum.aspose.com/c/slides/11)
 هل أنت مستعد لبدء رحلة التحول؟ طبّق هذا الحل اليوم وشاهد الفوائد بنفسك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

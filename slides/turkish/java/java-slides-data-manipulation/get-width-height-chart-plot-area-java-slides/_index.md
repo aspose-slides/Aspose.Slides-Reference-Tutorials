@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Grafik Çizim Alanından Genişlik ve Yükseklik Alın
-
 
 ## giriiş
 
@@ -117,12 +110,3 @@ Evet, Aspose.Slides for Java, Java uygulamalarında PowerPoint görevlerini otom
 ### Aspose.Slides for Java hakkında daha fazla bilgi nasıl edinebilirim?
 
 Aspose.Slides for Java dokümantasyon sayfasında kapsamlı dokümanlar ve örnekler bulabilirsiniz [Burada](https://reference.aspose.com/slides/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proprietà avanzate dei paragrafi e dei caratteri di Java PowerPoint
 
 ## Introduzione
@@ -43,11 +37,3 @@ Scopri come aggiungere elenchi puntati personalizzati alle diapositive di PowerP
 Scopri come ottenere il rettangolo di porzione in PowerPoint utilizzando Aspose.Slides per Java con questo tutorial dettagliato e passo dopo passo. Perfetto per gli sviluppatori Java.
 ### [Rendering con il font di fallback in Java PowerPoint](./render-with-fallback-font-java-powerpoint/)
 Scopri come visualizzare il testo con font di fallback nelle presentazioni PowerPoint in Java utilizzando Aspose.Slides. Segui questa guida passo passo per un'implementazione impeccabile.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

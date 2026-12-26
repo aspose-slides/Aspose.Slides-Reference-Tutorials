@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでプレゼンテーション言語と図形テキストを設定する
 
 ## 導入
@@ -77,11 +71,3 @@ pres.dispose();
 詳細なドキュメントが利用可能です [ここ](https://reference。aspose.com/slides/java/).
 ### Aspose.Slides for Java ではどのようなサポート オプションが利用できますか?
 Aspose.Slidesフォーラムをご覧ください [ここ](https://forum.aspose.com/c/slides/11) コミュニティのサポートのため。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

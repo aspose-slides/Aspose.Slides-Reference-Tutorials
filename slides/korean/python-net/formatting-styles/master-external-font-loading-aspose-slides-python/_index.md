@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용하여 Python 프레젠테이션에 외부 글꼴 로드하기
 
 글꼴을 맞춤 설정하면 프레젠테이션의 시각적 효과를 크게 향상시킬 수 있습니다. 이 종합 가이드에서는 Aspose.Slides for Python을 사용하여 외부 글꼴을 로드하는 방법을 안내하여 슬라이드를 전문적이면서도 독창적으로 제작할 수 있도록 합니다.
@@ -141,11 +136,3 @@ slides.FontsLoader.load_external_font(font_data)
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이 가이드를 따라 하면 Aspose.Slides for Python의 잠재력을 최대한 활용하여 프레젠테이션을 더욱 멋지게 꾸밀 수 있습니다. 직접 사용해 보시고 프로젝트가 어떻게 달라지는지 직접 확인해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides を使用してプレゼンテーションに OLE オブジェクト フレームを追加する
 
 ## 導入
@@ -92,11 +86,3 @@ A: はい、Aspose.Slides は PPTX を含む最新の PowerPoint ファイル形
 A: はい、OLE オブジェクト フレームのサイズ、位置、その他のプロパティは、好みに応じて調整できます。
 ### Q: 実装中に問題が発生した場合、どこでサポートを受けることができますか?
 A: をご覧ください [Aspose.Slides フォーラム](https://forum.aspose.com/c/slides/11) コミュニティのサポートとガイダンスのため。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

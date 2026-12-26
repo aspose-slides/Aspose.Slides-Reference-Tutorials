@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение управления шрифтами в PowerPoint с помощью Aspose.Slides Java
 
 ## Введение
@@ -181,11 +176,3 @@ A5: Да, обратитесь за помощью к [Форумы Aspose](http
 - **Поддерживать:** [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Начните свой путь по созданию динамичных и визуально привлекательных презентаций PowerPoint с помощью Aspose.Slides Java уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.Slides v Javě: Přidání a úprava pozadí snímků pomocí duotone efektů
 
 ## Zavedení
@@ -204,11 +199,3 @@ public class GetEffectiveDuotoneColors {
 
 ## Závěr
 Dodržováním tohoto návodu jste se naučili, jak vylepšit své prezentace pomocí Aspose.Slides pro Javu. Nyní můžete přidávat vlastní obrázky jako pozadí snímků a používat stylové dvoubarevné efekty pro vytvoření vizuálně poutavých snímků. Experimentujte s různými barvami a obrázky a najděte perfektní kombinaci pro své prezentace.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

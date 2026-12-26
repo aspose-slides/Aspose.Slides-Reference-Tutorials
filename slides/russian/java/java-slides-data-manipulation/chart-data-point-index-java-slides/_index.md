@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Индекс точек данных диаграммы в слайдах Java
-
 
 ## Введение в индекс точек данных диаграммы в слайдах Java
 
@@ -106,11 +99,3 @@ try {
 ### Где я могу найти больше примеров и документации по Aspose.Slides для Java?
 
 Подробные примеры и документацию по Aspose.Slides для Java можно найти на веб-сайте документации Aspose. [здесь](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

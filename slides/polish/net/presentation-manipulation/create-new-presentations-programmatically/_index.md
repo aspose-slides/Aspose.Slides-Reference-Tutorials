@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Twórz nowe prezentacje programowo
-
 
 Jeśli chcesz tworzyć prezentacje programowo w .NET, Aspose.Slides for .NET to potężne narzędzie, które pomoże Ci sprawnie wykonać to zadanie. Ten samouczek krok po kroku przeprowadzi Cię przez proces tworzenia nowych prezentacji przy użyciu dostarczonego kodu źródłowego.
 
@@ -95,11 +88,3 @@ Teraz możesz zacząć włączać ten kod do swoich projektów .NET, aby generow
 
 4. ### Czy mogę wypróbować Aspose.Slides dla .NET przed zakupem?
    Tak, możesz pobrać bezpłatną wersję próbną Aspose.Slides dla platformy .NET [Tutaj](https://releases.aspose.com/)Wersja próbna ma ograniczenia, więc sprawdź, czy spełnia Twoje wymagania.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

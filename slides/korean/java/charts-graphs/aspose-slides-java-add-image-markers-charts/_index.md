@@ -56,11 +56,6 @@ url: /ko/java/charts-graphs/aspose-slides-java-add-image-markers-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose Slides Maven Dependency for Java 사용 방법: 차트에 이미지 마커 추가
 
 ## 소개
@@ -316,17 +311,8 @@ A: Aspose.Slides for Java는 JDK 8부터 JDK 21까지 지원합니다. 예�
 **테스트 환경:** Aspose.Slides for Java 25.4 (jdk16)  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.Slides를 사용한 Java 차트 만들기 – 차트 추가 및 검증](/slides/java/charts-graphs/aspose-slides-java-create-validate-charts/)
 - [Aspose.Slides for Java를 사용한 기본 마커 라인 차트 만들기](/slides/java/charts-graphs/create-line-charts-aspose-slides-java/)
 - [Aspose.Slides Java를 사용한 맞춤형 라인으로 PowerPoint 차트 강화](/slides/java/charts-graphs/customize-powerpoint-charts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

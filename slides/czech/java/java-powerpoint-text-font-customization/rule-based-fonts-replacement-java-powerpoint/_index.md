@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nahrazení písem založených na pravidlech v PowerPointu v Javě
 
 ## Zavedení
@@ -85,11 +79,3 @@ Ano, Aspose.Slides umožňuje vývojářům definovat vlastní pravidla pro nahr
 Ano, Aspose.Slides nabízí robustní podporu pro Java aplikace, což umožňuje bezproblémovou integraci a manipulaci se soubory PowerPoint.
 ### Kde najdu další zdroje a podporu pro Aspose.Slides?
 Další zdroje, dokumentaci a podporu naleznete na [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

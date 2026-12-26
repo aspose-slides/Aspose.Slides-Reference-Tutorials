@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides를 사용하여 SmartArt 자식 노드에 액세스하기: 단계별 가이드
 
 ## 소개
@@ -176,11 +171,3 @@ A5: 네, 다양한 버전의 PowerPoint 형식을 광범위하게 지원하여 �
 ## 자원
 - **선적 서류 비치**: [Java용 Aspose.Slides 참조](https://reference.aspose.com/slides/java/)
 - **다운로드**: [최신 릴리스](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

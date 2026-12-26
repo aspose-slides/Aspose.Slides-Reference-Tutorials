@@ -7,14 +7,7 @@ weight: 22
 url: /java/chart-data-manipulation/organization-chart-java-slides/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Organization Chart in Java Slides
-
 
 ## Introduction to Creating an Organization Chart in Java Slides using Aspose.Slides
 
@@ -111,11 +104,3 @@ You can export the presentation containing the organization chart to various for
 ### Is it possible to create complex organizational structures with multiple levels?
 
 Yes, Aspose.Slides allows you to create complex organizational structures with multiple levels by adding and arranging shapes within the organization chart. You can define hierarchical relationships between shapes to represent the desired structure.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

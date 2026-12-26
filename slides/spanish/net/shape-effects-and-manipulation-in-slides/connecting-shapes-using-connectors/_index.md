@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides: conecta formas sin problemas en .NET
 
 ## Introducción
@@ -85,11 +79,3 @@ Aspose.Slides para .NET admite la conexión de varias formas, incluidas formas b
 Explore la documentación de Aspose.Slides para conocer métodos para personalizar la apariencia del conector, como el estilo de línea y el color.
 ### ¿Existe un foro comunitario para soporte de Aspose.Slides?
 Sí, puedes encontrar ayuda y compartir tus experiencias en el [Foro de Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

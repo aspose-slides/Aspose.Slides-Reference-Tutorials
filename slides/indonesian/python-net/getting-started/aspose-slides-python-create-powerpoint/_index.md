@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat dan Menyimpan Presentasi PowerPoint Menggunakan Aspose.Slides untuk Python
 
 Dalam lingkungan bisnis yang serba cepat saat ini, membuat presentasi profesional dengan cepat sangatlah penting. Baik Anda sedang mempersiapkan promosi atau menyusun laporan, mengotomatiskan proses ini akan menghemat waktu dan memastikan konsistensi. Tutorial ini akan memandu Anda menggunakan "Aspose.Slides for Python" untuk membuat presentasi PowerPoint dengan bentuk elips dan menyimpannya dengan mudah.
@@ -147,11 +142,3 @@ Cobalah menggabungkan slide tambahan atau integrasikan kode ini ke dalam skrip o
 - [Beli Lisensi](https://purchase.aspose.com/buy)
 - [Uji Coba Gratis dan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

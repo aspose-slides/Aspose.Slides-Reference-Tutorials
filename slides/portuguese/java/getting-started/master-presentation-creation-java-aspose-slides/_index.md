@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine a criação de apresentações em Java usando Aspose.Slides: um guia completo
 
 **Crie, personalize e salve apresentações facilmente usando Aspose.Slides para Java**
@@ -247,11 +242,3 @@ Para um desempenho ideal, considere o seguinte:
 - Otimize a renderização de formas e textos para apresentações grandes.
 
 Garanta que todo o código seja testado em diferentes ambientes para compatibilidade.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

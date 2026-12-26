@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como incorporar quadros de vídeo em slides do PowerPoint usando Aspose.Slides para Python
 
 ## Introdução
@@ -188,11 +183,3 @@ Pronto para experimentar? Experimente incorporar vídeos no PowerPoint!
 - [Obtenha um teste gratuito](https://releases.aspose.com/slides/python-net/)
 - [Solicitar uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

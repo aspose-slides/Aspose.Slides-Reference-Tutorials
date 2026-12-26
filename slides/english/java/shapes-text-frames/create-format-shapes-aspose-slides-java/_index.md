@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Create and Format Shapes in Java Using Aspose.Slides
 
 **Master Presentation Automation with Aspose.Slides for Java: Efficiently Create Directories, Instantiate Presentations, and Add Professionally Formatted Ellipse Shapes**
@@ -218,11 +213,3 @@ By following this tutorial, you've learned how to set up Aspose.Slides for Java,
 - "Aspose.Slides for Java"
 - "Create directories in Java"
 - "Format shapes with Aspose.Slides"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

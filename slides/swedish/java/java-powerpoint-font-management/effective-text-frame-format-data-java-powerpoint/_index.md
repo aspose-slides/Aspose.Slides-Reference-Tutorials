@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Effektiv textramformatdata i Java PowerPoint
 
 ## Introduktion
@@ -80,11 +74,3 @@ Aspose.Slides för Java stöder faktiskt export av presentationer till populära
 Ja, du kan använda animeringar på textramar och andra element i dina PowerPoint-presentationer med Aspose.Slides för Java.
 ### Finns teknisk support tillgänglig för Aspose.Slides för Java?
 Ja, teknisk support för Aspose.Slides för Java är tillgänglig via [forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # แผนภูมิ PowerPoint ที่กำหนดเองใน .NET โดยใช้ Aspose.Slides
 
 ## การแนะนำ
@@ -226,11 +221,3 @@ presentation.Save("YOUR_OUTPUT_DIRECTORY/MarkOptions_out.pptx", SaveFormat.Pptx)
 
 5. **ตัวเลือกการออกใบอนุญาตสำหรับการใช้ Aspose.Slides ในโปรเจ็กต์เชิงพาณิชย์มีอะไรบ้าง**
    - คุณสามารถเริ่มต้นด้วยการทดลองใช้ฟรีหรือใบอนุญาตชั่วคราว และซื้อใบอนุญาตเต็มรูปแบบสำหรับการใช้งานเชิงพาณิชย์
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

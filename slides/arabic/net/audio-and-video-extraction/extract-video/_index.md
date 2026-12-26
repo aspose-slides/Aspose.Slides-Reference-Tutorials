@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخراج الفيديو من الشريحة باستخدام Aspose.Slides لـ .NET
-
 
 Aspose.Slides for .NET مكتبة فعّالة تتيح لك العمل مع عروض PowerPoint التقديمية في بيئة .NET. من ميزاتها المفيدة إمكانية استخراج مقاطع الفيديو من الشرائح. في هذا الدليل التفصيلي، سنوضح لك كيفية استخراج مقطع فيديو من شريحة PowerPoint باستخدام Aspose.Slides for .NET.
 
@@ -118,11 +111,3 @@ Aspose.Slides for .NET هي مكتبة تتيح لتطبيقات .NET العمل
 
 ### أين يمكنني الحصول على الدعم لـ Aspose.Slides لـ .NET؟
 يمكنك العثور على الدعم على [منتدى Aspose.Slides](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

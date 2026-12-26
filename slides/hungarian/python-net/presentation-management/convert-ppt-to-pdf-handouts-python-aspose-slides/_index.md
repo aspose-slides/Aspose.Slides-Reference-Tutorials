@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-anyagok konvertálása PDF-be Python és Aspose.Slides használatával
 
 ## Bevezetés
@@ -180,11 +175,3 @@ Következő lépésként érdemes lehet az Aspose.Slides további funkcióit is 
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Használja ki az Aspose.Slides erejét, hogy prezentációinak megosztása zökkenőmentes és professzionális legyen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

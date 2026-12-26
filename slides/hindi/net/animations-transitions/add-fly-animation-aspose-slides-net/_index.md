@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET का उपयोग करके पैराग्राफ में 'फ्लाई' एनीमेशन प्रभाव कैसे जोड़ें
 ## परिचय
 चाहे आप कोई विचार प्रस्तुत कर रहे हों या कोई मुख्य भाषण दे रहे हों, आकर्षक प्रस्तुतियाँ बनाना बहुत ज़रूरी है। अपने दर्शकों को आकर्षित करने का एक तरीका गतिशील एनिमेशन का उपयोग करना है, जैसे कि PowerPoint में "फ्लाई" प्रभाव। यह ट्यूटोरियल आपको .NET के लिए Aspose.Slides का उपयोग करके अपनी स्लाइड्स के भीतर विशिष्ट पैराग्राफ़ में इस एनिमेशन को जोड़ने के बारे में मार्गदर्शन करता है।
@@ -126,11 +121,3 @@ Aspose.Slides सुविधाओं को और अधिक जानन�
 - **सहयता मंच**: [प्रश्न पूछें](https://forum.aspose.com/c/slides/11)
 
 अपनी समझ को गहरा करने और अपनी परियोजनाओं में Aspose.Slides की क्षमता को अधिकतम करने के लिए इन संसाधनों का अन्वेषण करें। एनिमेशन का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

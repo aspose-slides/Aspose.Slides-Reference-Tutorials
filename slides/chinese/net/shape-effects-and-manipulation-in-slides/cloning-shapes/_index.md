@@ -7,14 +7,7 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 克隆演示文稿幻灯片中的形状
-
 
 ## 介绍
 
@@ -105,11 +98,3 @@ presentation.Save("output.pptx", SaveFormat.Pptx);
 ## 结论
 
 使用 Aspose.Slides 解锁演示文稿幻灯片中形状克隆的强大功能，为内容创作者和开发者开启了无限创意的大门。本指南将引导您完成从安装到高级定制的整个过程，为您提供所需的工具，让您的演示文稿脱颖而出。使用 Aspose.Slides，您可以简化工作流程，轻松将您的演示文稿愿景变为现实。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

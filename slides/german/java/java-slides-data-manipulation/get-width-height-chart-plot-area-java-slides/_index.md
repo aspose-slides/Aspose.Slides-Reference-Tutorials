@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ermitteln Sie Breite und Höhe aus dem Diagramm-Plotbereich in Java-Folien
-
 
 ## Einführung
 
@@ -117,12 +110,3 @@ Ja, Aspose.Slides für Java ist eine leistungsstarke Bibliothek zur Automatisier
 ### Wie kann ich mehr über Aspose.Slides für Java erfahren?
 
 Ausführliche Dokumentation und Beispiele finden Sie auf der Dokumentationsseite von Aspose.Slides für Java [Hier](https://reference.aspose.com/slides/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te Ses Çerçevesi Ekleme
 
 ## giriiş
@@ -83,11 +77,3 @@ Evet, farklı platformlarla uyumlu, gömülü ses çerçeveleri içeren PowerPoi
 Java için Aspose.Slides, ses oynatıcısının görünümünü tercihlerinize göre ayarlamanıza olanak tanıyan kapsamlı özelleştirme seçenekleri sunar.
 ### Aspose.Slides for Java için deneme sürümü mevcut mu?
 Evet, Aspose.Slides for Java'nın ücretsiz deneme sürümüne şu adresten erişebilirsiniz: [web sitesi](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

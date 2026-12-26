@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Python 中的 Aspose.Slides：如何修改 PowerPoint 形狀和文字的「保持文字平整」屬性
 
 ## 介紹
@@ -179,11 +174,3 @@ pres.dispose()
 - **支援論壇：** [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 
 本教學提供了實施 Aspose.Slides Python 來管理 PowerPoint 中的文字屬性的全面指南。祝您編碼愉快，希望您的簡報更具影響力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Java 在投影片模式下啟用媒體控制項：完整指南
 
 ## 介紹
@@ -161,11 +156,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 - **支持：** [Aspose 論壇](https://forum.aspose.com/c/slides/11)
 
 我們希望本指南對您有所幫助。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

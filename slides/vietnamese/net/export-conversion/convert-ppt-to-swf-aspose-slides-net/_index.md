@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách chuyển đổi bản trình bày PowerPoint (PPT) sang định dạng SWF bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -188,11 +183,3 @@ Sẵn sàng để nâng cao kỹ năng của bạn hơn nữa? Khám phá thêm 
 - **Dùng thử miễn phí:** Kiểm tra Aspose.Slides với bản dùng thử miễn phí [đây](https://releases.aspose.com/slides/net/).
 - **Giấy phép tạm thời:** Nộp đơn xin nó [đây](https://purchase.aspose.com/temporary-license/).
 - **Diễn đàn hỗ trợ:** Để biết thêm thông tin, hãy truy cập [diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odebrání řádku nebo sloupce v tabulce PowerPointu pomocí Javy
 
 ## Zavedení
@@ -82,11 +76,3 @@ Podrobnou dokumentaci a příklady naleznete na [Dokumentace k Aspose.Slides pro
 Ano, Aspose.Slides se díky svým robustním funkcím a výkonu široce používá v podnikových prostředích pro automatizaci úloh v PowerPointu.
 ### Mohu si Aspose.Slides vyzkoušet před zakoupením?
 Ano, můžete si stáhnout bezplatnou zkušební verzi Aspose.Slides z [zde](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

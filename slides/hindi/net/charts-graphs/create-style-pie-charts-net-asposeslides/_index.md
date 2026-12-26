@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides का उपयोग करके .NET प्रस्तुतियों में पाई चार्ट कैसे बनाएं और अनुकूलित करें
 
 ## परिचय
@@ -241,11 +236,3 @@ public static void AddCustomLabelsToPieChart(IChart chart)
 .NET के लिए Aspose.Slides की क्षमताओं का और अधिक पता लगाने के लिए, अतिरिक्त सुविधाओं पर विचार करें, जैसे कि अन्य चार्ट प्रकार बनाना या अपनी स्लाइड्स में अधिक जटिल डिज़ाइन तत्वों को एकीकृत करना।
 
 हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

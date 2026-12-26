@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Optimalizace prezentací v PowerPointu s Aspose.Slides v Javě
 
 ## Jak zmenšit velikost souboru a zlepšit výkon odstraněním nepoužívaných hlavních a rozvržených snímků pomocí Aspose.Slides pro Javu
@@ -173,11 +168,3 @@ Jako další krok prozkoumejte další funkce Aspose.Slides, jako je konverze sn
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 S tímto komplexním průvodcem jste nyní připraveni optimalizovat své prezentace v PowerPointu pomocí Aspose.Slides v Javě. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

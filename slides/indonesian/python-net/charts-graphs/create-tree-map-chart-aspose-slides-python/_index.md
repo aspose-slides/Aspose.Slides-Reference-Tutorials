@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat dan Menyesuaikan Bagan TreeMap dengan Aspose.Slides untuk Python
 
 ## Perkenalan
@@ -179,11 +174,3 @@ A5: Tentu saja! Gunakan loop untuk membuat dan mengonfigurasi beberapa grafik se
 ## Sumber daya
 - **Dokumentasi:** Kunjungi [Dokumentasi Aspose.Slides](https://docs.aspose.com/slides/python/) untuk informasi terperinci tentang semua fitur.
 - **Forum Komunitas:** Bergabunglah dalam diskusi atau ajukan pertanyaan di [Forum Komunitas Aspose](https://forum.aspose.com/c/slides/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

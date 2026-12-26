@@ -5,11 +5,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Objek OLE PowerPoint dan Konten Tertanam untuk Aspose.Slides Python
 
 Tutorial objek OLE kami menunjukkan cara bekerja dengan konten tertanam dalam presentasi PowerPoint menggunakan Aspose.Slides untuk Python. Panduan komprehensif ini mencakup penyisipan lembar kerja Excel, dokumen Word, dan jenis file lainnya sebagai objek tertanam, pengelolaan file tertaut, dan pengendalian perilaku objek secara terprogram. Setiap tutorial mencakup contoh kode Python praktis untuk skenario penyematan umum, membantu Anda membuat presentasi kaya yang mengintegrasikan konten dari berbagai sumber secara mulus.
@@ -47,11 +42,3 @@ Pelajari cara mengubah teks TextBox, keterangan tombol, dan gambar di PowerPoint
 - [Unduh Aspose.Slides untuk Python-net](https://releases.aspose.com/slides/python-net/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

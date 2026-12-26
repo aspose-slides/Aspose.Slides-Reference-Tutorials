@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να προσθέσετε στήλες σε ένα πλαίσιο κειμένου χρησιμοποιώντας το Aspose.Slides για Python
 
 ## Εισαγωγή
@@ -157,11 +152,3 @@ if __name__ == "__main__":
 - **Προσωρινή Άδεια**: [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 
 Καλή παρουσίαση και μη διστάσετε να πειραματιστείτε με το Aspose.Slides για να αναβαθμίσετε τις παρουσιάσεις σας στο PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Διαχείριση κύριων αρχείων και χειρισμός σχημάτων σε Java με το Aspose.Slides
 
 ## Εισαγωγή
@@ -212,11 +207,3 @@ finally {
 
 **Ε3: Τι συμβαίνει εάν ξεχάσω να απορρίψω ένα αντικείμενο παρουσίασης στο Aspose.Slides;**
 Η παράλειψη της απόρριψης μπορεί να οδηγήσει σε διαρροές μνήμης και αναποτελεσματική χρήση πόρων, επηρεάζοντας την απόδοση των εφαρμογών.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

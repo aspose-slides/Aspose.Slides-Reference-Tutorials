@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Drukowanie i renderowanie w slajdach
-
 
 ## Wstęp:
 
@@ -49,11 +42,3 @@ Dowiedz się, jak ulepszyć slajdy prezentacji za pomocą Aspose.Slides dla .NET
 Dowiedz się, jak drukować określone slajdy z prezentacji PowerPoint przy użyciu Aspose.Slides dla .NET. Nasz przewodnik krok po kroku obejmuje instalację, dostosowywanie i obsługę wyjątków, zapewniając bezproblemowy sposób automatyzacji zadań PowerPoint.
 ### [Obsługa podpisów cyfrowych w Aspose.Slides](./digital-signature-support/)
 Zwiększ bezpieczeństwo prezentacji dzięki podpisom cyfrowym przy użyciu Aspose.Slides dla .NET. Naucz się dodawać i weryfikować podpisy w programie PowerPoint krok po kroku.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

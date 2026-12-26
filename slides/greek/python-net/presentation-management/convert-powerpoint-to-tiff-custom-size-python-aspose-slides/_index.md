@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Μετατροπή παρουσιάσεων PowerPoint σε TIFF με προσαρμοσμένες διαστάσεις χρησιμοποιώντας το Aspose.Slides για Python
 
 Η μετατροπή παρουσιάσεων PowerPoint σε εικόνες TIFF υψηλής ανάλυσης είναι απαραίτητη για σκοπούς κοινής χρήσης, αρχειοθέτησης και εκτύπωσης. Αυτό το σεμινάριο σας καθοδηγεί στη χρήση του Aspose.Slides για Python για να μετατρέψετε τις παρουσιάσεις σας σε μορφή TIFF με προσαρμοσμένες διαστάσεις. Θα μάθετε πώς να διαχειρίζεστε την ποιότητα της εικόνας, να συμπεριλαμβάνετε σημειώσεις και σχόλια διάταξης και να βελτιστοποιείτε την απόδοση μετατροπής.
@@ -105,11 +100,3 @@ tiff_options = slides.export.TiffOptions()
         # Καθορίστε τον κατάλογο εξόδου και το όνομα αρχείου
         pres.save("YOUR_OUTPUT_DIRECTORY/convert_to_tiff_custom_size_out.tiff\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

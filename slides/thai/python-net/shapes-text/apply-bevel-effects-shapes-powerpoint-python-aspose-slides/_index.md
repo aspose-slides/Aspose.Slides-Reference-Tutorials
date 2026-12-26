@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการใช้เอฟเฟ็กต์เอียงกับรูปร่างใน PowerPoint โดยใช้ Aspose.Slides และ Python
 
 ## การแนะนำ
@@ -175,11 +170,3 @@ pres.save(f"{directory}/shapes_apply_bevel_effects_out.pptx")
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
 
 เริ่มสำรวจความสามารถอันมากมายของ Aspose.Slides สำหรับ Python และยกระดับการนำเสนอของคุณวันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

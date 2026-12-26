@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytváření miniatur tvarů v PowerPointu - Aspose.Slides .NET
 
 ## Zavedení
@@ -65,11 +59,3 @@ A: Mechanismy pro zpracování chyb můžete implementovat pomocí bloků try-ca
 A: Aspose.Slides poskytuje flexibilitu pro vytváření miniatur pro různé tvary, včetně textových polí, obrázků a dalších.
 ### Otázka: Mohu si přizpůsobit velikost a rozlišení generovaných miniatur?
 A: Ano, parametry můžete upravit při volání `GetThumbnail` metoda pro ovládání velikosti a rozlišení.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

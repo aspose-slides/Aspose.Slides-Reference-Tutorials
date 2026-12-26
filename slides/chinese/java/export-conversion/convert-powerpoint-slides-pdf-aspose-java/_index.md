@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Java 将特定的 PowerPoint 幻灯片转换为 PDF
 ## 介绍
 您是否希望仅将 PowerPoint 演示文稿中的特定幻灯片以 PDF 格式共享？无论是定制报告、选择性信息共享，还是高效管理文档大小，将选定的幻灯片转换为 PDF 都至关重要。在本教程中，我们将演示如何使用 Aspose.Slides for Java 实现此目的——这是一个功能强大的库，旨在以编程方式处理 PowerPoint 文件。
@@ -132,11 +127,3 @@ try {
 - **免费试用**：免费试用，探索各项功能 [这里](https://releases。aspose.com/slides/java/).
 - **临时执照**：通过以下方式获取临时许可证 [Aspose临时许可证](https://purchase。aspose.com/temporary-license/).
 - **支持**与社区互动 [Aspose 论坛](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

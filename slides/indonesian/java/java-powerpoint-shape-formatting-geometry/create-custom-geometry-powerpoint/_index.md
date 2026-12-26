@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Geometri Kustom di PowerPoint
 
 ## Perkenalan
@@ -114,11 +108,3 @@ Aspose.Slides untuk Java menawarkan uji coba gratis. Untuk penggunaan lebih lama
 Tidak ada pengaturan khusus yang diperlukan selain menginstal JDK dan menyertakan pustaka Aspose.Slides dalam proyek Anda.
 ### Di mana saya bisa mendapatkan dukungan untuk Aspose.Slides?
 Anda bisa mendapatkan dukungan dari [Forum dukungan Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

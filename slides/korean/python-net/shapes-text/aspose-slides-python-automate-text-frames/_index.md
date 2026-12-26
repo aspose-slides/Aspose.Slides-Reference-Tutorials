@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python에서 슬라이드 텍스트 프레임 자동화: Aspose.Slides를 이용한 자동 맞춤 및 사용자 지정 마스터하기
 
 ## 소개
@@ -172,11 +167,3 @@ Aspose.Slides for Python을 사용하여 프레젠테이션에서 텍스트 프�
 - [라이센스 구매](https://purchase.aspose.com/buy)
 - [무료 체험판을 받아보세요](https://releases.aspose.com/slides/python-net/)
 - [임시 면허 취득](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chế độ xem Slide và thao tác bố cục
-
 
 ## Giới thiệu
 
@@ -37,11 +30,3 @@ Tìm hiểu cách quản lý bài thuyết trình ở trạng thái xem bình th
 Tìm hiểu cách liên kết video với slide PowerPoint bằng Aspose.Slides for .NET. Hướng dẫn từng bước này bao gồm mã nguồn và mẹo để tạo các bài thuyết trình tương tác và hấp dẫn với video được liên kết.
 ### [Quản lý ActiveX Control trong Presentation](./manage-activex-control/)
 Tìm hiểu cách cải thiện bài thuyết trình PowerPoint bằng các điều khiển ActiveX bằng Aspose.Slides cho .NET. Hướng dẫn từng bước của chúng tôi bao gồm chèn, thao tác, tùy chỉnh, xử lý sự kiện và nhiều hơn nữa.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

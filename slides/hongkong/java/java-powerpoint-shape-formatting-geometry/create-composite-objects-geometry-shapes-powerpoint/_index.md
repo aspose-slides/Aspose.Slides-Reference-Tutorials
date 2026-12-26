@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立幾何形狀的複合對象
 
 ## 介紹
@@ -103,11 +97,3 @@ Aspose.Slides for Java 是一個功能強大的函式庫，用於在 Java 中建
 是的，您可以從下載免費試用版 [這裡](https://releases。aspose.com/).
 ### 在哪裡可以找到更多文件和支援？
 查看 [文件](https://reference.aspose.com/slides/java/) 和 [支援論壇](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

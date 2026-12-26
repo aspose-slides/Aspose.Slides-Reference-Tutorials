@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Koppla former med kopplingar i Python med hjälp av Aspose.Slides
 
 ## Introduktion
@@ -161,11 +156,3 @@ Besök Aspose.Slides-dokumentationen för omfattande guider och ytterligare anv�
 - **Stöd**: [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Med den här kunskapen är du väl rustad att börja skapa sofistikerade presentationer med Aspose.Slides för Python. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

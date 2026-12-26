@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u de transparantie van tekstschaduw in PowerPoint kunt aanpassen met Aspose.Slides voor Java
 
 ## Invoering
@@ -156,11 +151,3 @@ A5: Absoluut, zolang u toegang hebt tot de Aspose.Slides-bibliotheek binnen uw c
 - **Gratis proefperiode**: [Aspose.Slides gratis downloaden](https://releases.aspose.com/slides/java/)
 - **Tijdelijke licentie**: [Een tijdelijke licentie verkrijgen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

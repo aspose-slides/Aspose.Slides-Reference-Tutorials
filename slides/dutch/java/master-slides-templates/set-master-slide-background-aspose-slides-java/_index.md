@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Stel een hoofddia-achtergrond in met Aspose.Slides voor Java
 
 ## Invoering
@@ -170,11 +165,3 @@ Klaar om je presentatie naar een hoger niveau te tillen? Begin vandaag nog met d
 - **Gratis proefperiode:** Begin met een gratis proefperiode om Aspose.Slides te testen [hier](https://releases.aspose.com/slides/java/).
 - **Tijdelijke licentie:** Vraag een tijdelijke licentie aan bij [Aspose-licenties](https://purchase.aspose.com/temporary-license/).
 - **Ondersteuningsforum:** Sluit je aan bij de community voor ondersteuning op [Aspose-ondersteuning](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

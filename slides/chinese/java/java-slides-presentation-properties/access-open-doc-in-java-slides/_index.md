@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java Slides 中访问 Open Doc
-
 
 ## Java 幻灯片中 Access Open Doc 简介
 
@@ -94,11 +87,3 @@ Aspose.Slides for Java 提供创建、编辑和转换 PowerPoint 演示文稿、
 ### 如果我有疑问或问题，如何联系 Aspose 支持？
 
 您可以通过 Aspose 网站上列出的支持渠道联系其支持团队。他们提供专门的支持服务，以协助您解决任何疑问或遇到的问题。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

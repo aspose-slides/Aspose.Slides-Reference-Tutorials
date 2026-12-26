@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dia klónozása egy másik prezentációból a megadott pozícióba
-
 
 ## Bevezetés a diák klónozásába különböző prezentációkból megadott pozícióba
 
@@ -145,11 +138,3 @@ Természetesen módosíthatod a klónozott dia tartalmát, formázását és tul
 ### Hol találok további információt az Aspose.Slides for .NET-ről?
 
 Hivatkozhat a [dokumentáció](https://reference.aspose.com/slides/net/) részletes információkért, példákért és API-hivatkozásokért az Aspose.Slides for .NET-hez kapcsolódóan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

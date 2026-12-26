@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # แปลง PowerPoint เป็น GIF แบบเคลื่อนไหวโดยอัตโนมัติด้วย Aspose.Slides สำหรับ Python
 
 ## การแนะนำ
@@ -139,11 +134,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/convert_to_gif_out.gif", slides.export.
 - **ดาวน์โหลด:** [การเปิดตัว Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **การซื้อและการออกใบอนุญาต:** [ซื้อ Aspose.Slides](https://purchase.aspose.com/buy)- [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน:** [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Kullanarak .NET'te Benzersiz Şekil Kimlikleri Nasıl Alınır: Adım Adım Kılavuz
 
 ## giriiş
@@ -171,11 +166,3 @@ Daha fazla bilgi ve araç için aşağıdaki kaynakları ziyaret edin:
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu kılavuzu uygulayarak, artık Aspose.Slides ile .NET uygulamalarında şekil tanımlamayı ele alabilecek donanıma sahipsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

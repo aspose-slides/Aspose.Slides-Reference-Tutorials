@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložit jako pouze pro čtení v Javě Slides
-
 
 ## Úvod do ukládání prezentací pouze pro čtení v Javě pomocí Aspose.Slides pro Javu
 
@@ -135,11 +128,3 @@ Pokud zapomenete heslo pro ochranu proti zápisu, neexistuje žádný vestavěn�
 ### Mohu heslo pouze pro čtení po jeho nastavení změnit?
 
 Ano, heslo pouze pro čtení můžete po nastavení změnit. Použijte `setReadProtection(String newPassword)` metodu s novým heslem pro aktualizaci hesla ochrany pouze pro čtení.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

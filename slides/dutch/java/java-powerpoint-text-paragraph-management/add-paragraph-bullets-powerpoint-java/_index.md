@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alinea-opsommingstekens toevoegen in PowerPoint met behulp van Java
 
 ## Invoering
@@ -97,11 +91,3 @@ Ja, u kunt unieke opsommingstekenstijlen programmatisch op verschillende dia's t
 Ja, Aspose.Slides ondersteunt Java 11 en hogere versies.
 ### Waar kan ik meer voorbeelden en documentatie vinden?
 Bezoek [Aspose.Slides voor Java-documentatie](https://reference.aspose.com/slides/java/) voor uitgebreide handleidingen en voorbeelden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

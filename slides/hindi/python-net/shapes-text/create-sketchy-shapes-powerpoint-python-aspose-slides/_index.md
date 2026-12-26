@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पाइथन और एस्पोज.स्लाइड्स का उपयोग करके पावरपॉइंट में स्केची आकृतियाँ कैसे बनाएँ
 
 ## परिचय
@@ -156,11 +151,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/shapes_sketch_format_out.pptx",
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for Python के साथ अपनी समझ और क्षमताओं को गहरा करने के लिए इन संसाधनों का अन्वेषण करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

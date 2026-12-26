@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Médiafájlok exportálása HTML formátumba prezentációból
-
 
 Ebben az oktatóanyagban végigvezetünk azon, hogyan exportálhatsz médiafájlokat HTML formátumba egy prezentációból az Aspose.Slides for .NET használatával. Az Aspose.Slides egy hatékony API, amely lehetővé teszi a PowerPoint prezentációk programozott kezelését. Az útmutató végére könnyedén konvertálhatod prezentációidat HTML formátumba. Akkor kezdjük is!
 
@@ -92,11 +85,3 @@ A4: Támogatást találhatsz és kérdéseket tehetsz fel az Aspose fórumokon. 
 A5: Licenc vásárlása lehetséges innen: [ez a link](https://purchase.aspose.com/buy).
 
 Most, hogy elvégezted ezt az oktatóanyagot, elsajátítottad a szükséges készségeket ahhoz, hogy PowerPoint-bemutatókból HTML formátumba exportálj médiafájlokat az Aspose.Slides for .NET segítségével. Élvezd multimédiás tartalmakban gazdag prezentációid online megosztását!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

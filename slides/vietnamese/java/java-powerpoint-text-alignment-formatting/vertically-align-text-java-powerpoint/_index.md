@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Căn chỉnh theo chiều dọc văn bản trong Java PowerPoint
 
 ## Giới thiệu
@@ -99,11 +93,3 @@ Aspose.Slides hỗ trợ tạo các bài thuyết trình tương thích với t�
 Ghé thăm [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/) để có hướng dẫn toàn diện, tài liệu tham khảo API và mẫu mã.
 ### Tôi có thể nhận được hỗ trợ cho Aspose.Slides như thế nào?
 Để được hỗ trợ kỹ thuật và hỗ trợ cộng đồng, hãy truy cập [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

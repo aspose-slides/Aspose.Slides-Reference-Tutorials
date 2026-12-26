@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat WordArt di PowerPoint menggunakan Java
 
 ## Perkenalan
@@ -93,11 +87,3 @@ Tentu saja, Aspose.Slides dirancang untuk skalabilitas dan kinerja, membuatnya i
 Ya, Anda dapat mengunduh versi uji coba gratis [Di Sini](https://releases.aspose.com/).
 ### Bagaimana saya bisa mendapatkan dukungan teknis untuk Aspose.Slides untuk Java?
 Anda bisa mendapatkan bantuan dari komunitas dan pakar di forum Aspose [Di Sini](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

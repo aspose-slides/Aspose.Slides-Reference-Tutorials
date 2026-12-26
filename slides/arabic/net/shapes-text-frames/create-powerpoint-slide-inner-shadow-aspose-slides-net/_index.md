@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إنشاء شرائح PowerPoint مع نص الظل الداخلي باستخدام Aspose.Slides .NET
 ## مقدمة
 إنشاء عروض تقديمية جذابة بصريًا أمرٌ أساسي، خاصةً عندما ترغب في إبراز شرائحك. إضافة تأثيرات نصية متطورة، مثل الظلال الداخلية، تُحسّن بشكل كبير من المظهر البصري لشرائحك. سيرشدك هذا البرنامج التعليمي إلى كيفية إنشاء شريحة PowerPoint باستخدام Aspose.Slides لـ .NET، وتطبيق تأثير ظل داخلي رائع على نصك.
@@ -152,11 +147,3 @@ A3: قد تنشأ مشكلات مثل تكوينات المسار غير الص�
 
 **س5: كيف يمكنني شراء ترخيص للميزات الموسعة؟**
 أ5: قم بزيارة [صفحة الشراء](https://purchase.aspose.com/buy) لاستكشاف خيارات الترخيص التي تناسب احتياجاتك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

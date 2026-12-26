@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Marcadores padrão no gráfico em slides Java
-
 
 ## Introdução aos marcadores padrão em gráficos em slides Java
 
@@ -150,11 +143,3 @@ Para modificar as cores do gráfico, você pode usar o `IChartSeriesFormat` e `I
 ### Posso adicionar rótulos aos pontos de dados?
 
 Sim, você pode adicionar rótulos aos pontos de dados usando o `IDataPoint.getLabel()` método e personalizá-los conforme necessário.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

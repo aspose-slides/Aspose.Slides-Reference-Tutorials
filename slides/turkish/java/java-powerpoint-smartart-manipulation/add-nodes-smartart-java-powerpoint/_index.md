@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint'te SmartArt'a Düğümler Ekleme
 
 ## giriiş
@@ -79,11 +73,3 @@ Kesinlikle, slaytlar arasında gezinebilir ve gerektiğinde SmartArt düğümler
 Evet, Aspose.Slides for Java, slayt oluşturma, animasyon ve şekil yönetimi de dahil olmak üzere PowerPoint düzenleme için kapsamlı bir özellik paketi sunar.
 ### Aspose.Slides for Java için yardım veya desteği nereden alabilirim?
 Ziyaret edebilirsiniz [Aspose.Slides forumu](https://forum.aspose.com/c/slides/11) Topluluk desteği için veya detaylı rehberlik için belgeleri inceleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

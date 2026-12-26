@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε κλικ σε υπερσύνδεσμο μακροεντολής στο Aspose.Slides για .NET
-
 
 Στον κόσμο της σύγχρονης ανάπτυξης λογισμικού, η δημιουργία δυναμικών και διαδραστικών παρουσιάσεων αποτελεί βασική πτυχή. Το Aspose.Slides για .NET είναι μια ισχυρή βιβλιοθήκη που σας επιτρέπει να εργάζεστε με παρουσιάσεις με απρόσκοπτο τρόπο. Είτε δημιουργείτε μια επαγγελματική παρουσίαση είτε μια εκπαιδευτική παρουσίαση διαφανειών, η δυνατότητα ορισμού κλικ σε υπερσυνδέσμους μακροεντολών μπορεί να βελτιώσει σημαντικά την εμπειρία χρήστη. Σε αυτόν τον οδηγό βήμα προς βήμα, θα σας καθοδηγήσουμε στη διαδικασία ορισμού κλικ σε υπερσύνδεσμο μακροεντολών χρησιμοποιώντας το Aspose.Slides για .NET. 
 
@@ -114,11 +107,3 @@ Console.WriteLine("Shape action type is {0}", shape.HyperlinkClick.ActionType);
 
 ### Πού μπορώ να λάβω βοήθεια ή υποστήριξη για το Aspose.Slides για .NET;
 Εάν αντιμετωπίσετε προβλήματα ή έχετε ερωτήσεις, μπορείτε να ζητήσετε βοήθεια στο φόρουμ υποστήριξης του Aspose. [εδώ](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

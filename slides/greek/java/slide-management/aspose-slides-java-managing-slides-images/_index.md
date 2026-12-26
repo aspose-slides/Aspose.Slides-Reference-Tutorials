@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κατανόηση του Aspose.Slides Java: Ένας ολοκληρωμένος οδηγός για την αποτελεσματική διαχείριση διαφανειών και εικόνων
 
 ## Εισαγωγή
@@ -187,11 +182,3 @@ try {
    - Ναι, μπορείτε να ανοίξετε, να επεξεργαστείτε και να αποθηκεύσετε υπάρχοντα αρχεία PPTX χρησιμοποιώντας το Aspose.Slides.
 3. **Πώς μπορώ να χειριστώ μεγάλα αρχεία εικόνας;**
    - Βελτιστοποιήστε τις εικόνες σας αλλάζοντας το μέγεθός τους για να βελτιώσετε την απόδοση.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

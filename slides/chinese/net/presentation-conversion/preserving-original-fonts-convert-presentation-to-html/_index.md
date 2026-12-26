@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 保留原始字体 - 将演示文稿转换为 HTML
-
 
 在本指南中，我们将引导您了解如何在使用 Aspose.Slides for .NET 将演示文稿转换为 HTML 时保留原始字体。我们将提供必要的 C# 源代码，并详细解释每个步骤。完成本教程后，您将能够确保转换后的 HTML 文档中的字体与原始演示文稿保持一致。
 
@@ -106,12 +99,3 @@ Aspose.Slides for .NET 主要专注于 PowerPoint 演示文稿。要将其他文
 ### Q5：我可以在哪里获得更多资源和支持？
 
 您可以在 Aspose 网站上找到更多文档、教程和支持。访问 [Aspose.Slides for .NET 文档](https://reference.aspose.com/slides/net/) 了解详细信息。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

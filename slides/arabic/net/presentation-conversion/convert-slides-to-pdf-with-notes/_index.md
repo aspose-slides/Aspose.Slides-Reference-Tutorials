@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل الشرائح إلى PDF مع الملاحظات
-
 
 # اكتب دليلًا تعليميًا خطوة بخطوة حول تحويل الشرائح إلى ملف PDF مع الملاحظات باستخدام Aspose.Slides لـ .NET
 
@@ -106,11 +99,3 @@ auxPresentation.Save(outPath + "PDFnotes_out.pdf", SaveFormat.Pdf, pdfOptions);
 نعم، يمكنك شراء ترخيص مؤقت في [https://purchase.aspose.com/temporary-license/](https://purchase.aspose.com/temporary-license/).
 
 في الختام، باستخدام Aspose.Slides لـ .NET، يمكنك بسهولة تحويل شرائح PowerPoint إلى صيغة PDF مع الحفاظ على الملاحظات. إنها أداة قيّمة للمحترفين الذين يحتاجون إلى مشاركة العروض التقديمية مع زملائهم وعملائهم مع ضمان حفظ السياق المهم.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

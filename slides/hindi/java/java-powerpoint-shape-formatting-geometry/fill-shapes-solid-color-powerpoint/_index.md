@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पावरपॉइंट में ठोस रंग से आकृतियाँ भरें
 
 ## परिचय
@@ -93,11 +87,3 @@ Aspose.Slides for Java, जावा में पावरपॉइंट प�
 हां, आप यहां से निःशुल्क परीक्षण संस्करण डाउनलोड कर सकते हैं [Aspose वेबसाइट](https://releases.aspose.com/).
 ### मुझे अधिक दस्तावेज और सहायता कहां मिल सकती है?
 विस्तृत दस्तावेज यहां उपलब्ध है [Aspose वेबसाइट](https://reference.aspose.com/slides/java/), और आप सहायता मांग सकते हैं [Aspose फ़ोरम](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

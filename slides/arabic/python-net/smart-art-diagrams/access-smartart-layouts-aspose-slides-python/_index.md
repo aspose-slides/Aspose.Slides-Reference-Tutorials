@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # الوصول إلى تخطيطات SmartArt وتحديدها في PowerPoint باستخدام Aspose.Slides Python
 
 ## مقدمة
@@ -140,12 +135,3 @@ with slides.Presentation("YOUR_DOCUMENT_DIRECTORY/smart_art_access_shape.pptx") 
 - **نسخة تجريبية مجانية**: [جرب Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **رخصة مؤقتة**: [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/slides/11)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

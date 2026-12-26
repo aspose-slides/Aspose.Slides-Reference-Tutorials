@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่ารูปแบบการเติมสำหรับโหนดรูปร่าง SmartArt ใน Java
 
 ## การแนะนำ
@@ -73,11 +67,3 @@ presentation.save(dataDir + "FillFormat_SmartArt_ShapeNode_out.pptx", SaveFormat
 แน่นอน! Aspose.Slides สำหรับ Java มอบตัวเลือกการปรับแต่งมากมายเพื่อปรับแต่งรูปลักษณ์ของรูปทรง SmartArt ตามความต้องการของคุณ
 ### Aspose.Slides สำหรับ Java เหมาะกับทั้งผู้เริ่มต้นและนักพัฒนาที่มีประสบการณ์หรือไม่
 ใช่ Aspose.Slides สำหรับ Java ตอบสนองความต้องการของนักพัฒนาในทุกระดับทักษะ ด้วยการเสนอ API ที่ใช้งานง่ายและเอกสารประกอบที่ครอบคลุมเพื่ออำนวยความสะดวกในการบูรณาการและการใช้งานที่ง่ายดาย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

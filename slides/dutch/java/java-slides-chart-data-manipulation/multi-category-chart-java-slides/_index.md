@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafiek met meerdere categorieën in Java-dia's
-
 
 ## Inleiding tot multi-categorie diagrammen in Java-dia's met Aspose.Slides
 
@@ -165,11 +158,3 @@ Om het grafiektype te wijzigen, vervangt u `ChartType.ClusteredColumn` met het g
 ### Hoe kan ik een titel aan de grafiek toevoegen?
 
 U kunt een titel aan de grafiek toevoegen met behulp van de `ch.getChartTitle().getTextFrame().setText("Chart Title");` methode.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

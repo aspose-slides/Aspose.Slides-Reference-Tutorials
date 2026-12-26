@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint를 스트림에 저장
 
 ## 소개
@@ -73,11 +67,3 @@ if (presentation != null) presentation.dispose();
 네, 무료 평가판을 다운로드할 수 있습니다. [웹사이트](https://releases.aspose.com/).
 ### Java용 Aspose.Slides에 대한 지원은 어디에서 찾을 수 있나요?
 기술 지원 및 커뮤니티 지원을 받으려면 다음을 방문하세요. [Aspose.Slides 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

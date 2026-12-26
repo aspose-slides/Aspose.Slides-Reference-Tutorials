@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort skrivskydd i Java Slides
-
 
 ## Introduktion till att ta bort skrivskydd i Java Slides
 
@@ -116,11 +109,3 @@ Ja, att ta bort skrivskyddet programmatiskt bör göras med försiktighet och en
 ### Var kan jag hitta mer information om Aspose.Slides för Java?
 
 Du kan läsa dokumentationen för Aspose.Slides för Java på [här](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

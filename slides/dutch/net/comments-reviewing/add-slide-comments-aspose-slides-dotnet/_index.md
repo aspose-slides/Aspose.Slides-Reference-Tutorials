@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dia-opmerkingen toevoegen in PowerPoint met Aspose.Slides voor .NET
 
 ## Invoering
@@ -181,11 +176,3 @@ Ontdek meer bronnen om uw kennis van Aspose.Slides voor .NET te vergroten:
 - **Aankoopopties**: [Koop Aspose.Slides](https://purchase.aspose.com/buy)
 - **Gratis proefversie en tijdelijke licentie**: [Gratis proberen](https://releases.aspose.com/slides/net/), [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum**: Neem deel aan de community op de [Aspose Support Forums]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

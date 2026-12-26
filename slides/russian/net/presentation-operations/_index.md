@@ -5,11 +5,6 @@
 "weight": 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по работе с файлами PowerPoint с Aspose.Slides для .NET
 
 Наши руководства по работе с презентациями предоставляют исчерпывающее руководство по программной обработке файлов PowerPoint в .NET. Следуйте этим пошаговым руководствам, чтобы узнать, как создавать новые презентации, открывать существующие файлы из различных источников, сохранять в различных форматах и конвертировать между популярными типами презентаций. Эти практические руководства включают полные примеры кода для преобразования файлов, управления свойствами презентации и методов оптимизации для создания надежных приложений обработки PowerPoint в .NET.
@@ -92,11 +87,3 @@
 - [Загрузить Aspose.Slides для Net](https://releases.aspose.com/slides/net/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में वीडियो ब्लॉब कैसे जोड़ें: एक व्यापक गाइड
 
 Aspose.Slides for Python का उपयोग करके अपने PowerPoint प्रस्तुतियों में वीडियो फ़ाइलों को सहजता से एकीकृत करने के बारे में इस विस्तृत गाइड में आपका स्वागत है। चाहे आप एक अनुभवी डेवलपर हों या अभी शुरुआत कर रहे हों, यह ट्यूटोरियल आपको मल्टीमीडिया तत्वों को प्रभावी ढंग से जोड़ने के लिए आवश्यक कौशल से लैस करेगा।
@@ -164,11 +159,3 @@ Aspose.Slides का उपयोग करते समय इष्टतम �
 - **सहयता मंच**: [Aspose समुदाय समर्थन](https://forum.aspose.com/c/slides/11)
 
 आज ही अधिक गतिशील और आकर्षक प्रस्तुतियाँ बनाने की अपनी यात्रा शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

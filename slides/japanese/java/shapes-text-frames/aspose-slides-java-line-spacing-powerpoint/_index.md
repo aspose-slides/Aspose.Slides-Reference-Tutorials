@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java を使用した PowerPoint プレゼンテーションの行間調整
 
 ## 導入
@@ -142,11 +137,3 @@ A5: メモリ使用量を監視し、一度にロードされるスライドの�
 - **ダウンロード**最新のライブラリバージョンを入手するには [Aspose.Slides リリース](https://releases。aspose.com/slides/java/).
 - **購入**購入オプションの詳細については、 [Aspose.Slides を購入](https://purchase。aspose.com/buy).
 - **無料トライアルと一時ライセンス**一時ライセンスで機能をテストするには、 [一時ライセンス](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

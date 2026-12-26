@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Chart Creation and Customization in PowerPoint with Aspose.Slides Java
 ## Introduction
 Crafting visually appealing charts is essential for impactful data presentations. However, manual creation can be time-consuming and error-prone. With Aspose.Slides for Java, automate chart customization efficiently within your PowerPoint slides. This guide will walk you through creating, customizing, and enhancing clustered column charts using Aspose.Slides.
@@ -180,11 +175,3 @@ Ready to try it out? Start implementing these solutions in your projects today!
 - [Purchase a License](https://purchase.aspose.com/buy)
 - [Free Trial Version](https://releases.aspose.com/slides/java/)
 - [Temporary License Request](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

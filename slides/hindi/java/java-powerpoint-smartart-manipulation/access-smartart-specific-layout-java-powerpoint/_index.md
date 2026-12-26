@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा पावरपॉइंट में विशिष्ट लेआउट के साथ स्मार्टआर्ट तक पहुंचें
 
 ## परिचय
@@ -102,11 +96,3 @@ Aspose.Slides निःशुल्क परीक्षण प्रदान 
 आप यहाँ से सहायता प्राप्त कर सकते हैं [Aspose.Slides फ़ोरम](https://forum.aspose.com/c/slides/11) जहां समुदाय और डेवलपर्स आपकी सहायता कर सकते हैं।
 ### क्या Aspose.Slides for Java का उपयोग करके PowerPoint में SmartArt के निर्माण को स्वचालित करना संभव है?
 बिल्कुल, Aspose.Slides for Java स्मार्टआर्ट को प्रोग्रामेटिक रूप से बनाने और उसमें हेरफेर करने के लिए व्यापक उपकरण प्रदान करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

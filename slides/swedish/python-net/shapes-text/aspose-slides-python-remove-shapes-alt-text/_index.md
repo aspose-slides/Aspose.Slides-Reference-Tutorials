@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man tar bort former med hjälp av alt-text med hjälp av Aspose.Slides för Python
 
 ## Introduktion
@@ -150,11 +145,3 @@ Vid det här laget bör du ha en gedigen förståelse för hur man tar bort form
 - [Köplicens](https://purchase.aspose.com/buy)
 - [Gratis provperiod och tillfälliga licenser](https://releases.aspose.com/slides/python-net/)
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

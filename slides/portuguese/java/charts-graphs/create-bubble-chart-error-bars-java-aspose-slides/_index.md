@@ -50,11 +50,6 @@ url: /pt/java/charts-graphs/create-bubble-chart-error-bars-java-aspose-slides/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como Inicializar Apresentação Aspose Slides e Criar um Gráfico de Bolhas com Barras de Erro Personalizadas em Java
 
 ## Introdução
@@ -322,12 +317,3 @@ Neste tutorial, você aprendeu como **initialize presentation aspose slides**, c
 - [Como Criar Gráficos de Bolhas no PowerPoint Usando Aspose.Slides para Java (Tutorial)](/slides/java/charts-graphs/create-bubble-charts-powerpoint-aspose-slides-java/)
 - [Criar gráfico em Java com Aspose.Slides – Adicionar & Validar Gráficos](/slides/java/charts-graphs/aspose-slides-java-create-validate-charts/)
 - [Como Criar Gráfico em Java com Aspose.Slides: Um Guia Abrangente](/slides/java/charts-graphs/aspose-slides-java-chart-creation-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

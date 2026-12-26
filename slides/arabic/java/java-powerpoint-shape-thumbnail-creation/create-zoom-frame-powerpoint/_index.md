@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء إطار تكبير/تصغير في PowerPoint
 
 ## مقدمة
@@ -121,11 +115,3 @@ Aspose.Slides for Java عبارة عن واجهة برمجة تطبيقات قو
 بالتأكيد! يمكنك إضافة صور مخصصة إلى إطارات Zoom من خلال قراءة ملفات الصور وإضافتها إلى العرض التقديمي.
 ### أين يمكنني العثور على المزيد من الأمثلة والوثائق؟
 يمكنك العثور على وثائق وأمثلة شاملة على [صفحة توثيق Aspose.Slides لـ Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

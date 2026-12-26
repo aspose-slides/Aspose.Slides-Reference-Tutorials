@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить относительную шкалу высоты рамки рисунка в PowerPoint
 
 ## Введение
@@ -76,11 +70,3 @@ Aspose.Slides для Java совместим с различными верси�
 Да, Aspose.Slides для Java поддерживает различные форматы изображений, включая PNG, GIF, BMP и другие.
 ### Существует ли форум сообщества или канал поддержки для пользователей Aspose.Slides?
 Да, вы можете посетить форум Aspose.Slides для получения любых вопросов, обсуждений или помощи относительно библиотеки.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

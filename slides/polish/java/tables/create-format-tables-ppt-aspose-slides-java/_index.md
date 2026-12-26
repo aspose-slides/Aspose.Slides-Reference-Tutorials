@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak utworzyć i sformatować tabelę w programie PowerPoint za pomocą Aspose.Slides dla języka Java
 Tworzenie tabel w prezentacjach PowerPoint jest podstawową umiejętnością do przejrzystego i skutecznego organizowania danych. Dzięki mocy Aspose.Slides for Java możesz zautomatyzować ten proces programowo, oszczędzając czas i zapewniając spójność w swoich prezentacjach. Ten przewodnik krok po kroku przeprowadzi Cię przez proces tworzenia tabeli, dostosowywania jej obramowań i zapisywania jej jako pliku PPTX przy użyciu Aspose.Slides.
 
@@ -167,11 +162,3 @@ Więcej informacji znajdziesz w następujących zasobach:
 - **Bezpłatna wersja próbna:** [Pobierz bezpłatną wersję próbną Aspose](https://releases.aspose.com/slides/java/)
 - **Licencja tymczasowa:** [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia:** [Wsparcie Aspose Slides](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ukrywanie kształtów w programie PowerPoint za pomocą samouczka Aspose.Slides .NET
 
 ## Wstęp
@@ -81,11 +75,3 @@ Przeglądaj dokumentację [Tutaj](https://reference.aspose.com/slides/net/) aby 
 Tak, możesz uzyskać tymczasową licencję [Tutaj](https://purchase.aspose.com/temporary-license/) w celach testowych.
 ### W jaki sposób mogę uzyskać wsparcie społeczności dla Aspose.Slides?
 Dołącz do społeczności Aspose.Slides na [forum](https://forum.aspose.com/c/slides/11) w celu omówienia i uzyskania pomocy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

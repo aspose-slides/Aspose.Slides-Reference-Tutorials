@@ -5,22 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 在 PowerPoint 中创建格式化文本框
 
 Aspose.Slides for .NET 是一个功能强大的 API，允许开发人员创建、修改和转换 Microsoft PowerPoint 演示文稿，而无需安装 Microsoft Office。此示例演示了如何创建带有格式化文本框的演示文稿，并应用自定义字体样式、大小和颜色以增强视觉吸引力。
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/font-family" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安装说明
 
 1. 通过 NuGet 包管理器安装：
@@ -49,11 +39,3 @@ Aspose.Slides for .NET 是一个功能强大的 API，允许开发人员创建�
 - [Aspose.Slides for .NET 文档](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides for .NET API 参考](https://reference.aspose.com/slides/net/)
 - [Aspose.Slides 免费支持论坛](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Create a Line Chart with Markers in PowerPoint Using Aspose.Slides for Python
 
 ## Introduction
@@ -216,11 +211,3 @@ Ready to implement these solutions? Try creating a presentation today and see ho
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 By leveraging Aspose.Slides for Python, you're equipped to create compelling and informative presentations with ease. Happy charting!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

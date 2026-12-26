@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java ile Büyük PowerPoint Sunumları için Zip64 Modunu Yapılandırma
 
 Büyük PowerPoint sunumlarını yönetmek, dosya boyutu sınırlamaları nedeniyle zor olabilir. Bu eğitim, Aspose.Slides for Java kullanarak PowerPoint dosyalarınızda Zip64 modunu yapılandırmanıza rehberlik ederek en büyük sunumların bile sorunsuz bir şekilde işlenmesini sağlar.
@@ -140,11 +135,3 @@ A: Try-catch bloklarını etkili bir şekilde kullanın. Hataları ayıklamak i�
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides'ı deneyin ve sunumlarınızın tüm potansiyelini ortaya çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

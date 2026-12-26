@@ -69,10 +69,6 @@ url: /tr/java/animations-transitions/animate-powerpoint-charts-aspose-slides-jav
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # pptx grafiklerine Java ve Aspose.Slides ile animasyon ekleme
 
 ## Animasyonlu PowerPoint Java sunumları oluşturma: adım adım rehber
@@ -251,10 +247,3 @@ presentation.dispose();
 - [Dinamik Powerpoint Java Oluşturma – Aspose.Slides Animasyon Türleri Rehberi](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [Java'da Aspose.Slides ile PowerPoint'i Animasyonlu Hale Getirme – Sunumları Kolayca Yükleyin ve Animasyon Ekleyin](/slides/java/animations-transitions/master-aspose-slides-java-powerpoint-animations/)
 - [Aspose.Slides for Java Kullanarak PowerPoint'e Grafik Ekleme: Adım Adım Rehber](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

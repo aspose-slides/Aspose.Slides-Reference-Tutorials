@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Folien- und Notizenansichten meistern: Zoomstufen in PowerPoint mit Aspose.Slides .NET festlegen und anpassen
 
 ## Einführung
@@ -178,11 +173,3 @@ Sie haben nun gelernt, wie Sie die Zoomstufen in PowerPoint-Präsentationen mit 
 - **Kostenlose Testversion**: Testen Sie Funktionen mit dem [kostenlose Testversion](https://releases.aspose.com/slides/net/).
 - **Temporäre Lizenz**: Erhalten Sie eine temporäre Lizenz zur Evaluierung von [Aspose Temporäre Lizenzseite](https://purchase.aspose.com/temporary-license/).
 - **Unterstützung**: Weitere Hilfe erhalten Sie auf der [Aspose Support Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

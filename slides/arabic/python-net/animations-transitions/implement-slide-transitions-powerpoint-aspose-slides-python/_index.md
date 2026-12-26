@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان انتقالات الشرائح في PowerPoint باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -140,11 +135,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/transition_SampleTransition_out.pptx", slides.e
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 قم بتعزيز عروضك التقديمية باستخدام Aspose.Slides for Python وارتقِ بمستوى عرضك التقديمي اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

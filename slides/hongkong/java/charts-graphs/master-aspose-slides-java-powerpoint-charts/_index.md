@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides Java：建立和增強 PowerPoint 簡報
 
 ## 介紹
@@ -177,11 +172,3 @@ presentation.save(outputPath, SaveFormat.Pptx);
 - 探索定期報告或儀表板的幻燈片所建立的自動化。
 
 準備好將您的演示技巧提升到一個新的水平嗎？
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

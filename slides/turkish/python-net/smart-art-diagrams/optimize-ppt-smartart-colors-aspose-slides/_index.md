@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanılarak PowerPoint SmartArt Renkleri Nasıl Değiştirilir
 
 ## giriiş
@@ -160,11 +155,3 @@ Sonraki adımlar arasında Aspose.Slides tarafından sunulan animasyonlar ekleme
 - **Ücretsiz Deneme:** Ücretsiz denemeyi kullanarak Aspose.Slides'ı sınırlama olmaksızın deneyin [Burada](https://releases.aspose.com/slides/python-net/).
 - **Geçici Lisans:** Geçici bir lisansla tüm özellikleri değerlendirmek için şu adresi ziyaret edin: [bu sayfa](https://purchase.aspose.com/temporary-license/).
 - **Destek:** Yardıma mı ihtiyacınız var? Tartışmaya katılın [Aspose forumları](https://forum.aspose.com/c/slides/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

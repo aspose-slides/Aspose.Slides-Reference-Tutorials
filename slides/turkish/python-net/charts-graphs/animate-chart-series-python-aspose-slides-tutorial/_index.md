@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint Grafik Dizisini Python Kullanarak Canlandırın
 
 ## giriiş
@@ -158,11 +153,3 @@ A5: Eleman dizinlerini ve efekt türlerini doğrulayın. Uyumluluk sorunları i�
 - **Ücretsiz Deneme:** Ücretsiz denemeyle başlayın [Aspose İndirmeleri](https://releases.aspose.com/slides/python-net/).
 - **Geçici Lisans:** Geçici lisans başvurusunda bulunun [geçici lisans sayfası](https://purchase.aspose.com/temporary-license/).
 - **Destek:** Topluluktan yardım alın [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

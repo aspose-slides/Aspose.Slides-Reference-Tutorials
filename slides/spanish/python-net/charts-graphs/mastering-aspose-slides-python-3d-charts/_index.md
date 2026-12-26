@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando Aspose.Slides en Python: Crea y personaliza gráficos 3D para presentaciones dinámicas
 
 ## Introducción
@@ -206,11 +201,3 @@ En este tutorial, exploramos cómo crear y personalizar gráficos 3D con Aspose.
 ## Sección de preguntas frecuentes
 1. **¿Cómo instalo Aspose.Slides para Python?**
    - Usar `pip install aspose.slides` para agregarlo a su entorno.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

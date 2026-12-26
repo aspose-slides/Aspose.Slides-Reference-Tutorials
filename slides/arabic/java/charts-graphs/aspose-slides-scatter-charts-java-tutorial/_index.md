@@ -44,11 +44,6 @@ url: /ar/java/charts-graphs/aspose-slides-scatter-charts-java-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تخصيص مخطط مبعثر Aspose في Java
 
 في هذا البرنامج التعليمي ستكتشف **كيفية تخصيص المخطط** — وبشكل خاص مخطط مبعثر — باستخدام مكتبة Aspose.Slides for Java القوية. سنستعرض إعداد المشروع، إنشاء مخطط مبعثر، تعديل أنواع السلاسل والرموز، وأخيرًا حفظ العرض التقديمي. في النهاية، ستكون قادرًا على إنشاء مخططات مبعثرة ذات مظهر احترافي برمجيًا وتخصيص كل تفصيل بصري ليتطابق مع علامتك التجارية أو احتياجات التقارير.
@@ -228,17 +223,8 @@ pres.save("YOUR_OUTPUT_DIRECTORY/AsposeChart_out.pptx", SaveFormat.Pptx);
 **تم الاختبار مع:** Aspose.Slides for Java 25.4 (jdk16 classifier)  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [إنشاء وتخصيص مخططات PowerPoint في Java باستخدام Aspose.Slides](/slides/java/charts-graphs/java-aspose-slides-powerpoint-charts-automation/)
 - [كيفية إنشاء مخطط فقاعة في PowerPoint باستخدام Aspose.Slides for Java (دليل)](/slides/java/charts-graphs/create-bubble-charts-powerpoint-aspose-slides-java/)
 - [إنشاء وتخصيص مخططات مع خطوط الاتجاه في Aspose.Slides for Java](/slides/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

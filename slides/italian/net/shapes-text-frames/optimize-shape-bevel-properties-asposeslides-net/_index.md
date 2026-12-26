@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come recuperare e ottimizzare le proprietà di smussatura delle forme utilizzando Aspose.Slides per .NET
 
 ## Introduzione
@@ -150,11 +145,3 @@ Esplora le funzionalità aggiuntive di Aspose.Slides per personalizzare ulterior
 - **Supporto:** [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Ci auguriamo che questo tutorial ti aiuti a utilizzare efficacemente Aspose.Slides per .NET nei tuoi progetti. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

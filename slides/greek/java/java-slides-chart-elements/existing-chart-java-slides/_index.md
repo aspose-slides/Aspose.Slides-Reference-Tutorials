@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Υπάρχον γράφημα σε διαφάνειες Java
-
 
 ## Εισαγωγή σε υπάρχοντα γραφήματα σε διαφάνειες Java χρησιμοποιώντας το Aspose.Slides για Java
 
@@ -192,11 +185,3 @@ pres.save(dataDir + "AsposeChartModified_out.pptx", SaveFormat.Pptx);
 ### Υπάρχει τρόπος να αφαιρέσω μια σειρά από το διάγραμμα;
 
 Ναι, μπορείτε να αφαιρέσετε μια σειρά από το γράφημα χρησιμοποιώντας το `chart.getChartData().getSeries().removeAt(index)` μέθοδος, όπου `index` είναι ο δείκτης της σειράς που θέλετε να καταργήσετε.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

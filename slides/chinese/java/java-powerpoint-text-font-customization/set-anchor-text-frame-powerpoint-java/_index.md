@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PowerPoint 中设置文本框的锚点
 
 ## 介绍
@@ -79,11 +73,3 @@ Aspose.Slides for Java 是一个功能强大的库，允许 Java 开发人员创
 是的，您可以下载免费试用版 [这里](https://releases。aspose.com/).
 ### 在哪里可以获得 Aspose.Slides for Java 的支持？
 您可以访问支持论坛 [这里](https://forum.aspose.com/c/slides/11) 如有任何疑问或需要帮助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

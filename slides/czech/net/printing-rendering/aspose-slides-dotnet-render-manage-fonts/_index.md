@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak používat Aspose.Slides pro .NET k vykreslování a správě slidů v PowerPointu
 
 ## Zavedení
@@ -175,11 +170,3 @@ Zjistěte více o Aspose.Slides:
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
 
 Nebojte se experimentovat a integrovat tato řešení do svých projektů. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

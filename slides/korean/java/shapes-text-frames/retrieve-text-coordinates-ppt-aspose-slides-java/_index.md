@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides를 사용하여 PowerPoint 슬라이드의 텍스트 부분 좌표 검색
 
 ## 소개
@@ -146,11 +141,3 @@ Aspose.Slides for Java를 사용하여 텍스트 부분 좌표를 가져오면 �
 - **다운로드:** 라이브러리에서 다운로드하세요 [Aspose.Slides 릴리스](https://releases.aspose.com/slides/java/)
 - **구매 및 라이센스:** 구매 및 라이센스에 대해 자세히 알아보세요. [Aspose 구매](https://purchase.aspose.com/buy)
 - **무료 체험:** 무료 체험판을 시작하세요 [Aspose 임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

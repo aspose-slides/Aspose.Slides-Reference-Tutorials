@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u een PPT naar HTML converteert met ingesloten lettertypen met Aspose.Slides voor Java
 
 ## Invoering
@@ -182,11 +177,3 @@ Klaar om het uit te proberen? Implementeer deze oplossing vandaag nog in uw proj
 - **Download**: Download de nieuwste versie van [Aspose-releases](https://releases.aspose.com/slides/java/).
 - **Aankoop en proefperiode**: Krijg toegang tot aankoopopties en start een gratis proefperiode op [Aspose Aankoop](https://purchase.aspose.com/buy) En [Gratis proefperiode](https://releases.aspose.com/slides/java/).
 - **Ondersteuningsforum**: Sluit je aan bij de Aspose-community voor vragen en ondersteuning.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

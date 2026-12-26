@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การใช้ Aspose.Slides .NET: ปรับแต่งสีไฮเปอร์ลิงก์ใน PowerPoint
 
 ## การแนะนำ
@@ -193,11 +188,3 @@ shape2.TextFrame.Paragraphs[0].Portions[0].PortionFormat.HyperlinkClick = new Hy
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
 
 เมื่อปฏิบัติตามคำแนะนำที่ครอบคลุมนี้แล้ว คุณก็พร้อมที่จะปรับปรุงการนำเสนอ PowerPoint ของคุณด้วยไฮเปอร์ลิงก์ที่สดใสโดยใช้ Aspose.Slides สำหรับ .NET แล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java elsajátítása: Alapértelmezett betűtípusok beállítása és prezentációk konvertálása
 
 ## Bevezetés
@@ -206,11 +201,3 @@ Ebben az oktatóanyagban megtanultad, hogyan állíthatsz be alapértelmezett be
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
 
 Indulj el az utazásra az Aspose.Slides Java-verziójával, és fejleszd prezentációs képességeidet még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vylepšete své prezentace v PowerPointu: Přidejte grafy a vlastní čáry pomocí Aspose.Slides
 ## Jak přidat grafy a vlastní čáry do prezentací v PowerPointu pomocí Aspose.Slides pro Python
 Vítejte v tomto komplexním průvodci, kde prozkoumáme, jak můžete transformovat své prezentace v PowerPointu přidáním grafů a vlastních čar pomocí Aspose.Slides pro Python. Ať už jste datový analytik, obchodní profesionál nebo pedagog, vylepšení prezentací vizuálními prvky, jako jsou grafy, je klíčové pro efektivní komunikaci. V tomto tutoriálu se naučíte krok za krokem postup přidání seskupených sloupcových grafů a jejich přizpůsobení pomocí dalších grafických prvků ve vašich snímcích.
@@ -182,11 +177,3 @@ V tomto tutoriálu jsme se zabývali tím, jak přidávat grafy a vlastní čár
 - **Stáhnout:** Začněte s Aspose.Slides přes [Verze Pythonu](https://releases.aspose.com/slides/python-net/).
 - **Nákup:** Zakupte si licenci pro plný přístup ke všem funkcím na [Nákup Aspose](https://purchase.aspose.com/buy).
 - **Bezplatná zkušební verze:** Získejte přístup k omezené verzi bez nutnosti zakoupení prostřednictvím [Stránka s bezplatnou zkušební verzí](https://releases.aspose.com/slides/python-net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

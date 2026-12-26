@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ořezávání a přidávání videí v PowerPointu pomocí Aspose.Slides pro Javu
 
 V dnešní digitální době je vytváření poutavých prezentací klíčové pro upoutání pozornosti publika. Jedním z efektivních způsobů, jak toho dosáhnout, je přidání multimediálních prvků, jako jsou videa. Integrace video obsahu do prezentace však může být náročná, zejména při řešení specifických požadavků, jako je ořezávání počátečních a koncových časů. Tento tutoriál vás provede procesem používání Aspose.Slides pro Javu k bezproblémovému přidávání a ořezávání videí ve vašich prezentacích v PowerPointu.
@@ -191,11 +186,3 @@ Jste připraveni posunout své prezentační dovednosti na další úroveň? Vyz
 - [Bezplatný zkušební přístup](https://releases.aspose.com/slides/java/)
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

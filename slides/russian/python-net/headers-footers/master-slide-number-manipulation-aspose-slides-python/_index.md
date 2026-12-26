@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Эффективная нумерация слайдов в PowerPoint с использованием Aspose.Slides для Python
 
 В сегодняшней быстро меняющейся профессиональной среде презентации являются важнейшими инструментами общения. Эффективное управление номерами слайдов может значительно улучшить ясность и порядок презентации. В этом руководстве вы узнаете, как устанавливать и отображать номера слайдов с помощью Aspose.Slides для Python, гарантируя, что ваши презентации PowerPoint сохранят предполагаемую последовательность.
@@ -160,11 +155,3 @@ print(f"Presentation saved with new slide numbering at {output_path}")
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Отправьтесь в путешествие с Aspose.Slides для Python и измените свой подход к презентациям!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

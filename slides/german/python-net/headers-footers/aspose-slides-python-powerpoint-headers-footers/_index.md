@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Verwalten Sie PowerPoint-Kopf- und Fußzeilen mit Aspose.Slides in Python
 
 ## Einführung
@@ -181,11 +176,3 @@ A5: Verwenden Sie Python-Skripte, um Präsentationen programmgesteuert zu änder
 - **Support-Forum**: [Aspose Community-Unterstützung](https://forum.aspose.com/c/slides/11)
 
 Mit dieser Anleitung können Sie Präsentationselemente mit Aspose.Slides für Python effizient verwalten und mühelos professionelle Folien erstellen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

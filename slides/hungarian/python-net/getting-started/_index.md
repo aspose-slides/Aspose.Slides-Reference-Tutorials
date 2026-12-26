@@ -5,11 +5,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides – Első lépések – Oktatóanyagok Python fejlesztőknek
 
 Kezdje el az utazását ezekkel a nélkülözhetetlen Aspose.Slides oktatóanyagokkal, amelyek végigvezetik Önt a telepítésen, a licencelési konfiguráción és az első PowerPoint-dokumentumok létrehozásán Pythonban. Kezdőbarát útmutatóink bemutatják, hogyan állíthatja be fejlesztői környezetét, hogyan inicializálhatja az Aspose.Slides könyvtárat, és hogyan hajthatja végre az alapvető prezentációs műveleteket. Kövesse ezeket az oktatóanyagokat, hogy gyorsan elsajátítsa az alapokat, és felkészüljön a haladóbb PowerPoint-automatizálási feladatokra Python-alkalmazásaiban.
@@ -38,11 +33,3 @@ Tanuld meg, hogyan hozhatsz létre és szabhatsz testre prezentációkat az Aspo
 - [Aspose.Slides letöltése Python-nethez](https://releases.aspose.com/slides/python-net/)
 - [Ingyenes támogatás](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

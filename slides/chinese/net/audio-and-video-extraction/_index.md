@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 音频和视频提取
-
 
 ## 介绍：
 
@@ -39,11 +32,3 @@
 学习如何使用 Aspose.Slides for .NET 从 PowerPoint 时间轴中提取音频。包含代码示例的分步指南。
 ### [从幻灯片中提取视频](./extract-video/)
 掌握如何使用 Aspose.Slides for .NET 从 PowerPoint 幻灯片中提取视频。请遵循我们的指南和代码示例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

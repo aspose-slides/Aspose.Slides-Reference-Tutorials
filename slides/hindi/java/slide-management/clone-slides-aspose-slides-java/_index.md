@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java का उपयोग करके Java प्रस्तुतियों में स्लाइड्स को क्लोन कैसे करें
 
 ## परिचय
@@ -167,11 +162,3 @@ Aspose.Slides का उपयोग करते समय सर्वोत�
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for Java के साथ अपनी यात्रा शुरू करें और आज ही अपने प्रेजेंटेशन प्रबंधन को बेहतर बनाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

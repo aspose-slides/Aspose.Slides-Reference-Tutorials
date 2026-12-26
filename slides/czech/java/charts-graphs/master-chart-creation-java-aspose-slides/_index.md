@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí tvorby a úpravy grafů v Javě Slides s Aspose.Slides
 
 Odemkněte sílu vizualizace dat zvládnutím tvorby a přizpůsobení grafů pomocí Aspose.Slides pro Javu. Tento komplexní tutoriál vás provede vytvářením, konfigurací a ukládáním grafů v PowerPointových slidech, aby vaše data byla poutavá a přehledná.
@@ -219,11 +214,3 @@ Jste připraveni pozvednout své prezentace na vyšší úroveň? Zkuste tato ř
 
 ## Zdroje
 - [Dokumentace k Aspose.Slides](https://docs.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

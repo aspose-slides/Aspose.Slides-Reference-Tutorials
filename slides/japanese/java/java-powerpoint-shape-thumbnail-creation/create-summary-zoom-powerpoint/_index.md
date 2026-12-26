@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPointでサマリーズームを作成する
 
 ## 導入
@@ -115,11 +109,3 @@ Aspose.Slides for Java は、開発者が Java を使用してプログラム的
 臨時免許証は、 [Aspose 購入ページ](https://purchase。aspose.com/temporary-license/).
 ### Aspose.Slides for Java のその他の例やサポートはどこで見つかりますか?
 さらに多くの例やサポートについては、 [Aspose.Slides サポートフォーラム](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

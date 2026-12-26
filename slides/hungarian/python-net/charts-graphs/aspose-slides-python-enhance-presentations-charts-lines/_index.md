@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Turbózd fel PowerPoint prezentációidat: Adj hozzá diagramokat és egyéni vonalakat az Aspose.Slides segítségével
 ## Hogyan adhatunk hozzá diagramokat és egyéni vonalakat PowerPoint prezentációkhoz az Aspose.Slides for Python segítségével
 Üdvözlünk ebben az átfogó útmutatóban, amelyben bemutatjuk, hogyan alakíthatod át PowerPoint-bemutatóidat diagramok és egyéni vonalak hozzáadásával az Aspose.Slides for Python segítségével. Akár adatelemző, üzleti szakember vagy oktató vagy, a prezentációk vizuális elemekkel, például diagramokkal való kiegészítése elengedhetetlen a hatékony kommunikációhoz. Ebben az oktatóanyagban lépésről lépésre megismerheted a fürtözött oszlopdiagramok hozzáadásának és testreszabásának folyamatát további grafikus funkciókkal a diákon.
@@ -182,11 +177,3 @@ Ebben az oktatóanyagban azt tárgyaltuk, hogyan adhatsz hozzá diagramokat és 
 - **Letöltés:** Az Aspose.Slides használatának megkezdése itt: [Python kiadások](https://releases.aspose.com/slides/python-net/).
 - **Vásárlás:** Vásároljon licencet az összes funkció teljes eléréséhez a következő címen: [Aspose vásárlás](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió:** Korlátozott verzióhoz férhet hozzá vásárlás nélkül a következőn keresztül: [Ingyenes próbaoldal](https://releases.aspose.com/slides/python-net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

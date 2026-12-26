@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าสิทธิ์การเข้าถึง PDF ใน Java Slides
-
 
 ## การแนะนำการตั้งค่าสิทธิ์การเข้าถึง PDF ใน Java Slides
 
@@ -112,11 +105,3 @@ Aspose.Slides สำหรับ Java มีคุณลักษณะด้า
 ### ฉันสามารถหาทรัพยากรและเอกสารเพิ่มเติมสำหรับ Aspose.Slides สำหรับ Java ได้จากที่ใด
 
 คุณสามารถเข้าถึงเอกสารประกอบฉบับสมบูรณ์สำหรับ Aspose.Slides สำหรับ Java ได้ที่ [ที่นี่](https://reference.aspose.com/slides/java/)นอกจากนี้คุณสามารถดาวน์โหลดไลบรารีได้จาก [ที่นี่](https://releases-aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

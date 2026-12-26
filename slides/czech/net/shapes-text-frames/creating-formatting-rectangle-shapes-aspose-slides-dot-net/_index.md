@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvořit a formátovat obdélníkový tvar v PowerPointu pomocí Aspose.Slides pro .NET
 ## Zavedení
 Vytváření vizuálně poutavých prezentací může výrazně zvýšit dopad vašeho sdělení, ať už přednášíte obchodní prezentaci nebo prezentujete složitá data. Jedním ze způsobů, jak nechat své snímky vyniknout, je začlenění vlastních tvarů s přesným formátováním – například obdélníků, které upoutají pozornost svou barvou a stylem ohraničení.
@@ -131,11 +126,3 @@ Zkuste experimentovat s různými barvami a styly ohraničení a uvidíte, jak m
 - [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11)
 
 Vydejte se na cestu k automatizaci tvorby a formátování v PowerPointu s Aspose.Slides pro .NET ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

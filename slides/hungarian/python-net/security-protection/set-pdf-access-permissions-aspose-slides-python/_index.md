@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PDF hozzáférési engedélyek beállítása az Aspose.Slides használatával Pythonban
 
 A mai digitális korban a dokumentumok védelme minden eddiginél fontosabb. Akár üzleti szakember, akár szabadúszó vagy, kihívást jelenthet biztosítani, hogy az érzékeny információk bizalmasak maradjanak, miközben továbbra is biztosítod a szükséges hozzáférést. Ez az átfogó útmutató végigvezet a PowerPoint-bemutatóból az Aspose.Slides Pythonban történő használatával létrehozott PDF-dokumentum hozzáférési engedélyeinek beállításán.
@@ -167,11 +162,3 @@ Készen állsz arra, hogy ezeket a technikákat alkalmazd a projektjeidben? Pró
 - **Letöltés**: A legújabb kiadás elérhető itt: [Aspose kiadások](https://releases.aspose.com/slides/python-net/).
 - **Vásárlás és licencelés**: Tekintse meg a vásárlási lehetőségeket, vagy igényeljen ideiglenes licencet a következő címen: [Aspose vásárlás](https://purchase.aspose.com/buy) és [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/), rendre.
 - **Támogatás**További segítségért látogassa meg az Aspose támogatási fórumot.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

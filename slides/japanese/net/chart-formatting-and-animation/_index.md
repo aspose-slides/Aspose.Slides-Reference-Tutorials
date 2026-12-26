@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # グラフの書式設定とアニメーション
-
 
 ## 導入
 
@@ -43,11 +36,3 @@ Aspose.Slides for .NET を使用して、チャートのカテゴリ要素に魅
 Aspose.Slides for .NET を使用してチャートシリーズをアニメーション化する方法を学びます。魅力的なデータ視覚化でダイナミックなプレゼンテーションを作成します。
 ### [チャート内のシリーズ要素のアニメーション](./animating-series-elements/)
 Aspose.Slides for .NET を使ってチャートシリーズにアニメーションをつける方法を学びましょう。ダイナミックなビジュアルで魅力的なプレゼンテーションを作成します。コード例付きのエキスパートガイドです。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

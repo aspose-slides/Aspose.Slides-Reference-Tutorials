@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มประสิทธิภาพการนำเสนอ - จัดรูปแบบรูปทรงสี่เหลี่ยมผืนผ้าด้วย Aspose.Slides
 
 ## การแนะนำ
@@ -84,11 +78,3 @@ pres.Save(dataDir + "RectShp2_out.pptx", SaveFormat.Pptx);
 ใช่ คุณสามารถเข้าถึงการทดลองใช้ฟรีได้ [ที่นี่](https://releases-aspose.com/).
 ### คำถามที่ 5: ฉันสามารถซื้อ Aspose.Slides สำหรับ .NET ได้จากที่ใด
 คุณสามารถซื้อ Aspose.Slides สำหรับ .NET ได้ [ที่นี่](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 슬라이드의 일반 차트
-
 
 ## Java 슬라이드의 정규 차트 소개
 
@@ -248,11 +241,3 @@ pres.save(dataDir + "AsposeChart_out.pptx", SaveFormat.Pptx);
 ### 차트를 다른 파일 형식으로 저장하려면 어떻게 해야 하나요?
 
 차트를 다른 파일 형식으로 저장하려면 다음을 변경하세요. `SaveFormat` 매개변수 `pres.save()` 원하는 형식(예: PDF, PNG, JPEG)으로 변환하는 방법입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение выравнивания текста в PowerPoint с помощью Aspose.Slides Python
 
 ## Введение
@@ -229,11 +224,3 @@ pres.save(output_path, slides.export.SaveFormat.PPTX)
 - **Поддерживать:** [Форум Aspose](https://forum.aspose.com/c/slides/11)
 
 Следуя этому руководству, вы будете на пути к освоению выравнивания текста PowerPoint с помощью Aspose.Slides в Python. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

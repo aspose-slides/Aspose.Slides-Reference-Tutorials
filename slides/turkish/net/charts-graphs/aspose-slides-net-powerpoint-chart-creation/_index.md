@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET kullanarak PowerPoint'te Ana Grafik Oluşturma
 
 ## giriiş
@@ -219,11 +214,3 @@ C: Evet, Aspose.Slides kullanılarak oluşturulan grafikler Microsoft PowerPoint
 
 **S: Grafiklerimin görünümünü nasıl daha fazla özelleştirebilirim?**
 A: Renk şemaları ve veri etiketi biçimlendirmesi gibi gelişmiş özelleştirme seçenekleri için Aspose.Slides belgelerini inceleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

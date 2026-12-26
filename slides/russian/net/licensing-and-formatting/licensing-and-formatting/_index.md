@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Лицензирование в Aspose.Slides
-
 
 В мире разработки .NET Aspose.Slides — это мощная и универсальная библиотека, которая позволяет вам работать с файлами Microsoft PowerPoint программным способом. Если вам нужно создавать, изменять или конвертировать презентации PowerPoint, Aspose.Slides поможет вам. Чтобы в полной мере использовать его возможности, вам нужно понимать важность лицензирования. В этом пошаговом руководстве мы рассмотрим, как лицензировать Aspose.Slides для .NET и убедиться, что ваше приложение готово к бесперебойной работе.
 
@@ -100,11 +93,3 @@ Aspose.Slides for .NET — мощная библиотека для работы
 
 ### Какая поддержка доступна пользователям Aspose.Slides для .NET?
 Aspose предоставляет форум сообщества, где вы можете искать поддержку и общаться с другими пользователями Aspose. Вы можете получить доступ к форуму по адресу [https://forum.aspose.com/](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

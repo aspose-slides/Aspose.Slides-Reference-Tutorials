@@ -7,14 +7,7 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint SmartArt Манипуляция
-
 
 ## Введение
 
@@ -79,11 +72,3 @@
 Узнайте, как эффективно и программно удалять узлы из SmartArt в презентациях PowerPoint с помощью Aspose.Slides для Java.
 ### [Удалить узел в определенной позиции в SmartArt](./remove-node-specific-position-smartart-java/)
 Узнайте, как удалить узел в определенной позиции в SmartArt с помощью Aspose.Slides для Java. Улучшите настройку презентации без усилий.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

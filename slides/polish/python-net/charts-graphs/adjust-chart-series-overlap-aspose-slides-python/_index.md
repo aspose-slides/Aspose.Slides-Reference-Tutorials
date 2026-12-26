@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie nakładania się serii wykresów w programie PowerPoint z Aspose.Slides dla języka Python
 
 **Wstęp**
@@ -145,11 +140,3 @@ Gotowy, aby ulepszyć swoje prezentacje? Spróbuj już dziś!
 - Bezpłatna wersja próbna: [Pliki do pobrania w wersji Aspose Slides](https://releases.aspose.com/slides/python-net/)
 - Licencja tymczasowa: [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - Wsparcie: [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

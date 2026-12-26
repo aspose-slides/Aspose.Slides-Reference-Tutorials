@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تعيين اللغة في أشكال PowerPoint باستخدام Aspose.Slides Python
 ## مقدمة
 هل سئمت من ضبط إعدادات لغة النص يدويًا ضمن أشكال PowerPoint؟ سواء كنت تعمل على عروض تقديمية دولية أو تحتاج إلى تدقيق إملائي متواصل عبر لغات مختلفة، فإن أتمتة هذه العملية توفر لك الوقت وتعزز دقتها. سيوضح لك هذا الدليل الشامل كيفية ضبط لغة العرض التقديمي ونص الشكل باستخدام Aspose.Slides Python، وهي مكتبة قوية تُبسط إدارة ملفات PowerPoint برمجيًا.
@@ -137,11 +132,3 @@ text_setting_language(pres):
 - **الشراء والتجربة المجانية:** فكر في الاشتراك للحصول على الوصول الكامل أو ابدأ بفترة تجريبية مجانية من [شراء Aspose](https://purchase.aspose.com/buy).
 - **رخصة مؤقتة:** احصل على ترخيص مؤقت عبر [ترخيص Aspose المؤقت](https://purchase.aspose.com/temporary-license/).
 - **يدعم:** انضم إلى المناقشات واطلب المساعدة بشأن [منتدى أسبوزي](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

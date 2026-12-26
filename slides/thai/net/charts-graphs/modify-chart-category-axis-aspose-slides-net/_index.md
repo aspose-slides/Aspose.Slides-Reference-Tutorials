@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการปรับเปลี่ยนแกนหมวดหมู่แผนภูมิใน PowerPoint โดยใช้ Aspose.Slides .NET
 
 ## การแนะนำ
@@ -111,11 +106,3 @@ using (Presentation presentation = new Presentation(dataDir + "/ExistingChart.pp
     // บันทึกการนำเสนอที่อัปเดต
     presentation.Save(dataDir + "/ChangeChartCategoryAxis_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

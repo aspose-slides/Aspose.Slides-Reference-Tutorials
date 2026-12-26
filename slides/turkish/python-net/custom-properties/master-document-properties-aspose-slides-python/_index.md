@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python için Aspose.Slides ile Belge Özellik Yönetiminde Ustalaşma
 
 ## giriiş
@@ -161,11 +156,3 @@ A5: Ziyaret edin [Aspose forumu](https://forum.aspose.com/c/slides/11) Topluluk 
 - **Geçici Lisans:** [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 
 Aspose.Slides for Python'da ustalaşma yolculuğunuza bugün başlayın ve PowerPoint sunumlarınızı yönetme şeklinizde devrim yaratın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

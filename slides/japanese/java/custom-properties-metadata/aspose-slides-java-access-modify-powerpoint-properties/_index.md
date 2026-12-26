@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java で PowerPoint のカスタム プロパティにアクセスして変更する
 
 ## 導入
@@ -175,11 +170,3 @@ Aspose.Slides を使用する場合は、次のパフォーマンスのヒント
 - **ドキュメント**： [Aspose.Slides for Java ドキュメント](https://reference.aspose.com/slides/java/)
 - **ダウンロード**最新バージョンを入手する [Aspose.Slides リリース](https://releases.aspose.com/slides/java/)
 - **購入**ライセンスを購入する [Aspose 購入](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

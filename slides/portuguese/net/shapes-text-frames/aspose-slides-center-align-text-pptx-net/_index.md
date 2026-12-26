@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Alinhamento central de texto em PPTX usando Aspose.Slides para .NET: um guia para desenvolvedores
 
 ## Introdução
@@ -186,11 +181,3 @@ Pronto para aprimorar suas apresentações? Experimente implementar essas técni
 - **Fórum de Suporte**: [Suporte à Comunidade Aspose](https://forum.aspose.com/c/slides/11)
 
 Embarque em sua jornada para dominar apresentações de slides com o Aspose.Slides para .NET e veja sua produtividade disparar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

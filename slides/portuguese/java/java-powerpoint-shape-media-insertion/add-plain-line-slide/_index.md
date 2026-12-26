@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar linha simples ao slide
 
 ## Introdução
@@ -70,11 +64,3 @@ Com certeza! O Aspose.Slides oferece uma ampla variedade de tipos de formas, inc
 Sim, você pode adicionar texto, imagens e outros conteúdos ao slide usando a API Aspose.Slides.
 ### Existe um teste gratuito disponível para o Aspose.Slides?
 Sim, você pode baixar uma versão de avaliação gratuita do Aspose.Slides em [aqui](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

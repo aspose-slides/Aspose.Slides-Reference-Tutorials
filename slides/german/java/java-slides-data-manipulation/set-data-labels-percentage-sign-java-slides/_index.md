@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Festlegen des Prozentzeichens für Datenbeschriftungen in Java-Folien
-
 
 ## Einführung in das Festlegen von Prozentzeichen für Datenbeschriftungen in Aspose.Slides für Java
 
@@ -184,12 +177,3 @@ Ja, Sie können die Schriftgröße von Datenbeschriftungen anpassen, indem Sie d
 ### Wie kann ich dem Diagramm weitere Reihen hinzufügen?
 
 Sie können dem Diagramm zusätzliche Reihen hinzufügen, indem Sie das `add` Methode auf der `IChartSeriesCollection` Objekt.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

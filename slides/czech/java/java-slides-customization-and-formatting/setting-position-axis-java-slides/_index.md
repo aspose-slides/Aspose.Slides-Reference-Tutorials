@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení osy pozice v Javě Slides
-
 
 ## Úvod do nastavení osy pozice v Aspose.Slides pro Javu
 
@@ -108,11 +101,3 @@ if (pres != null) pres.dispose();
 ```
 
 To je pro tento tutoriál vše. Naučili jste se, jak nastavit osu pozice v grafu pomocí Aspose.Slides pro Javu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्लाइड से ऑडियो निकालें
-
 
 प्रस्तुतियों की दुनिया में, अपनी स्लाइड में ऑडियो जोड़ने से समग्र प्रभाव और जुड़ाव बढ़ सकता है। Aspose.Slides for .NET प्रस्तुतियों के साथ काम करने के लिए उपकरणों का एक शक्तिशाली सेट प्रदान करता है, और इस ट्यूटोरियल में, हम चरण-दर-चरण मार्गदर्शिका में स्लाइड से ऑडियो निकालने का तरीका जानेंगे। चाहे आप एक डेवलपर हैं जो इस प्रक्रिया को स्वचालित करना चाहते हैं या बस यह समझने में रुचि रखते हैं कि यह कैसे किया जाता है, यह ट्यूटोरियल आपको इस प्रक्रिया के बारे में बताएगा।
 
@@ -95,11 +88,3 @@ Aspose.Slides for .NET MP3 और WAV सहित विभिन्न ऑड�
 
 ### 5. मैं अतिरिक्त सहायता कहां पा सकता हूं या Aspose.Slides for .NET से संबंधित प्रश्न कहां पूछ सकता हूं?
 आप यहां जा सकते हैं [Aspose.Slides for .NET समर्थन फ़ोरम](https://forum.aspose.com/) सहायता प्राप्त करने, प्रश्न पूछने, या Aspose समुदाय के साथ अपने अनुभव साझा करने के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

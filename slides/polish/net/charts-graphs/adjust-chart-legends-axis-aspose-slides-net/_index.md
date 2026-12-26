@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dostosować legendy wykresu i wartości osi za pomocą Aspose.Slides .NET
 
 Czy chcesz poprawić atrakcyjność wizualną swoich prezentacji PowerPoint, dostosowując legendy wykresów i wartości osi? Niezależnie od tego, czy jesteś programistą, który chce tworzyć dynamiczne raporty, czy osobą, której zadaniem jest poprawa estetyki prezentacji, opanowanie tych funkcji w Aspose.Slides dla .NET może być transformacyjne. Ten samouczek przeprowadzi Cię przez korzystanie z Aspose.Slides .NET w celu dostosowania rozmiaru czcionki legendy i skonfigurowania minimalnych i maksymalnych wartości osi pionowej na wykresach.
@@ -173,11 +168,3 @@ Gotowy, aby przenieść swoje umiejętności prezentacyjne na wyższy poziom? Sp
 - [Bezpłatna wersja próbna](https://releases.aspose.com/slides/net/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

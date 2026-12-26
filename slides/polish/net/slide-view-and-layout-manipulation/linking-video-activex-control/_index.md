@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Łączenie wideo za pomocą kontrolki ActiveX w programie PowerPoint
 
 Łączenie wideo za pomocą kontrolki ActiveX w prezentacji przy użyciu Aspose.Slides dla .NET
@@ -88,11 +82,3 @@ Rozmiar połączonego filmu może mieć wpływ na ogólny rozmiar i wydajność 
 Postępując zgodnie z krokami opisanymi w tym przewodniku, możesz łatwo połączyć wideo za pomocą kontrolki ActiveX w prezentacji przy użyciu Aspose.Slides dla .NET. Ta funkcja umożliwia tworzenie angażujących i interaktywnych prezentacji, które płynnie włączają treści multimedialne.
 
 Więcej szczegółów i opcji zaawansowanych można znaleźć w [Dokumentacja Aspose.Slides dla .NET](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

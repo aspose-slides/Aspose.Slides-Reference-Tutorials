@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint-opslagbewerkingen
-
 
 ## Invoering
 
@@ -40,11 +33,3 @@ Leer hoe je PowerPoint-presentaties programmatisch in bestanden kunt opslaan met
 Leer hoe je PowerPoint-presentaties kunt opslaan in een stream met Aspose.Slides voor Java. Volg onze stapsgewijze handleiding voor naadloze integratie.
 ### [PowerPoint opslaan met wachtwoord](./save-powerpoint-with-password/)
 Leer hoe u wachtwoordbeveiliging toevoegt aan PowerPoint-presentaties met Aspose.Slides voor Java. Beveilig uw dia's eenvoudig.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wdrożyć makro Set Hyperlink Click w Aspose.Slides za pomocą Pythona: przewodnik krok po kroku
 
 ## Wstęp
@@ -162,11 +157,3 @@ A5: Aspose.Slides obsługuje szeroką gamę formatów programu PowerPoint, ale z
 - **Wsparcie:** W przypadku pytań dołącz do forum społeczności pod adresem [Forum Aspose](https://forum.aspose.com/c/slides/11).
 
 Mamy nadzieję, że ten przewodnik pomoże Ci uczynić Twoje prezentacje bardziej interaktywnymi i wydajnymi. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

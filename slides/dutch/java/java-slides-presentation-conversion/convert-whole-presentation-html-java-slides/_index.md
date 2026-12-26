@@ -7,14 +7,7 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converteer de hele presentatie naar HTML in Java Slides
-
 
 ## Inleiding tot het converteren van een hele presentatie naar HTML in Java Slides
 
@@ -125,11 +118,3 @@ Ja, Aspose.Slides voor Java ondersteunt verschillende uitvoerformaten, waaronder
 ### Kan ik specifieke dia's converteren in plaats van de hele presentatie?
 
 Ja, je kunt specifieke dia's converteren door ze in de code te selecteren voordat je de presentatie opslaat. Zo heb je zelf in de hand welke dia's naar HTML worden geconverteerd.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

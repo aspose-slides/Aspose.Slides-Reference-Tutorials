@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gráfico de mapa de árvore em slides Java
-
 
 ## Introdução ao Tree Map Chart em Slides Java
 
@@ -160,11 +153,3 @@ Sim, você pode criar vários gráficos de Mapa de Árvore em uma única apresen
 ### Como faço para salvar a apresentação com o gráfico do Mapa de Árvore?
 
 Use o `pres.save()` método para salvar a apresentação com o gráfico Tree Map no formato desejado (por exemplo, PPTX).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

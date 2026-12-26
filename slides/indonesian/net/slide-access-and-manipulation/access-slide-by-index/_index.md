@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Akses Slide berdasarkan Indeks Berurutan
-
 
 ## Pengantar Akses Slide dengan Indeks Berurutan
 
@@ -94,11 +87,3 @@ Aspose.Slides untuk .NET menawarkan berbagai fungsi, termasuk membuat presentasi
 ### Bagaimana saya dapat mempelajari lebih lanjut tentang otomatisasi PowerPoint menggunakan Aspose.Slides?
 
 Untuk mempelajari lebih lanjut tentang otomatisasi PowerPoint menggunakan Aspose.Slides, Anda dapat menjelajahi dokumentasi terperinci dan contoh kode yang tersedia di [dokumentasi](https://reference.aspose.com/slides/net/) halaman.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

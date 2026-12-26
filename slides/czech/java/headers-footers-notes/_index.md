@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Výukové programy pro záhlaví, zápatí a poznámky v PowerPointu pro Aspose.Slides v Javě
 
 Zvládněte metadata prezentací s našimi podrobnými tutoriály Aspose.Slides pro záhlaví, zápatí a poznámky v Javě. Tyto praktické průvodce ukazují, jak vytvářet profesionální prezentace konfigurací záhlaví a zápatí, správou čísel snímků a programově implementací komplexních poznámek řečníka. Každý tutoriál obsahuje funkční příklady kódu v Javě, které ukazují, jak implementovat konzistentní doplňkový obsah napříč více snímky a zajistit tak, aby vaše prezentace obsahovaly všechny potřebné kontextové informace jak pro publikum, tak pro prezentující.
@@ -47,11 +42,3 @@ Naučte se, jak efektivně spravovat záhlaví, zápatí, čísla snímků a dat
 - [Stáhněte si Aspose.Slides pro Javu](https://releases.aspose.com/slides/java/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

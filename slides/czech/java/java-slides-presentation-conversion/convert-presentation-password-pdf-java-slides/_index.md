@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod prezentace do PDF chráněného heslem v aplikaci Java Slides
-
 
 ## Úvod do převodu prezentace do PDF chráněného heslem v aplikaci Java Slides
 
@@ -81,7 +74,6 @@ if (presentation != null) presentation.dispose();
 ```
 
 Gratulujeme! Úspěšně jste převedli prezentaci do PDF souboru chráněného heslem pomocí Aspose.Slides pro Javu.
-
 
 ## Kompletní zdrojový kód pro převod prezentace do PDF chráněného heslem v Javě Slides
 
@@ -154,11 +146,3 @@ Ano, proces převodu více prezentací do PDF souborů chráněných heslem mů�
 ### Je Aspose.Slides pro Javu vhodný pro komerční použití?
 
 Ano, Aspose.Slides pro Javu je vhodný pro komerční použití. Nabízí řadu funkcí pro práci s prezentacemi PowerPoint v aplikacích Java a je v oboru široce používán.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

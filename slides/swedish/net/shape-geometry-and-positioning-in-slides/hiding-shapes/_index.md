@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dölj former i PowerPoint med Aspose.Slides .NET-handledning
 
 ## Introduktion
@@ -81,11 +75,3 @@ Utforska dokumentationen [här](https://reference.aspose.com/slides/net/) för d
 Ja, du kan få ett tillfälligt körkort [här](https://purchase.aspose.com/temporary-license/) för teständamål.
 ### Hur kan jag få community-stöd för Aspose.Slides?
 Gå med i Aspose.Slides-communityn på [forum](https://forum.aspose.com/c/slides/11) för diskussioner och hjälp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Манипуляция данными диаграмм Java Slides
 
 Вы готовы вывести слайд-презентации на основе Java на новый уровень? С Aspose.Slides для Java вы можете без усилий манипулировать данными диаграмм, создавая визуально ошеломляющие и содержательные презентации, которые увлекают вашу аудиторию. В этой статье мы рассмотрим, как Aspose.Slides позволяет разработчикам Java воплощать в жизнь диаграммы, управляемые данными.
@@ -62,11 +56,3 @@ Aspose.Slides для Java позволяет создавать интеракт
 Узнайте, как создавать потрясающие организационные диаграммы в Java Slides с помощью пошаговых руководств Aspose.Slides. Настраивайте и визуализируйте свою организационную структуру без усилий.
 ### [Круговая диаграмма в слайдах Java](./pie-chart-java-slides/)
 Узнайте, как создавать потрясающие круговые диаграммы в презентациях PowerPoint с помощью Aspose.Slides для Java. Пошаговое руководство с исходным кодом для разработчиков Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

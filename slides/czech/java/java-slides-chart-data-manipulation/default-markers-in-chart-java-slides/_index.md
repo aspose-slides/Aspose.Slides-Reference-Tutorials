@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Výchozí značky v grafu v Javě Slides
-
 
 ## Úvod do výchozích značek v grafu v Javě - Slides
 
@@ -150,11 +143,3 @@ Chcete-li upravit barvy grafu, můžete použít `IChartSeriesFormat` a `IShapeF
 ### Mohu k datovým bodům přidat popisky?
 
 Ano, k datovým bodům můžete přidat popisky pomocí `IDataPoint.getLabel()` metodu a přizpůsobit je podle potřeby.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

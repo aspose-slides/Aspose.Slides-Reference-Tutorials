@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložit PowerPoint do souboru
 
 ## Zavedení
@@ -72,11 +66,3 @@ Rozhodně! Aspose.Slides pro Javu nabízí rozsáhlou podporu pro export prezent
 Ano, do snímků můžete dynamicky přidávat animace, přechody a další vizuální efekty pomocí bohatých funkcí, které nabízí Aspose.Slides pro Javu.
 ### Kde mohu získat pomoc nebo podporu, pokud narazím na nějaké problémy s Aspose.Slides pro Javu?
 Pokud máte jakékoli dotazy nebo se při používání Aspose.Slides pro Javu setkáte s problémy, můžete vyhledat pomoc na komunitních fórech. [zde](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

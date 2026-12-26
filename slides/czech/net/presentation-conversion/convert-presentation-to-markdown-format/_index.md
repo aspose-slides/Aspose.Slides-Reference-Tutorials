@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod prezentace do formátu Markdown
-
 
 dnešní digitální době je potřeba převádět prezentace do různých formátů stále důležitější. Ať už jste student, obchodní profesionál nebo tvůrce obsahu, schopnost převádět prezentace v PowerPointu do formátu Markdown může být cennou dovedností. Markdown je lehký značkovací jazyk, který se široce používá pro formátování textových dokumentů a webového obsahu. V tomto podrobném tutoriálu vás provedeme procesem převodu prezentací do formátu Markdown pomocí Aspose.Slides pro .NET.
 
@@ -106,12 +99,3 @@ Ano, Aspose.Slides pro .NET podporuje převod do různých formátů, včetně P
 ### Q5: Kde mohu získat dočasnou licenci pro Aspose.Slides pro .NET?
 
 Dočasnou licenci pro Aspose.Slides pro .NET můžete získat na adrese [https://purchase.aspose.com/temporary-license/](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hivatkozások kinyerésének elsajátítása PowerPointban az Aspose.Slides for .NET használatával
 
 Fedezze fel azokat a technikákat, amelyekkel zökkenőmentesen kinyerheti mind a megjelenített (hamis) URL-eket, mind a PowerPoint diákba ágyazott valódi hiperhivatkozásokat az Aspose.Slides for .NET segítségével. Ez az oktatóanyag a hiperhivatkozások kinyerésének elsajátításához, a dokumentumok automatizálásának fokozásához és az adatok pontosságának javításához nyújt átfogó útmutatót.
@@ -169,11 +164,3 @@ Megtanultad, hogyan állítsd be az Aspose.Slides-t, hogyan kinyerhetsz hamis é
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
 
 Ez az oktatóanyag strukturált megközelítést kínál a PowerPoint fájlokban a hiperhivatkozások kinyerésének elsajátításához az Aspose.Slides for .NET használatával, lehetővé téve az összetett dokumentumautomatizálási feladatok hatékony kezelését.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

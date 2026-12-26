@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Slides का उपयोग करके प्रेजेंटेशन नॉर्मल व्यू स्टेट को कॉन्फ़िगर कैसे करें
 
 ## परिचय
@@ -178,11 +173,3 @@ Aspose.Slides के साथ प्रस्तुतियाँ उपयो
 - **खरीदना**: लाइसेंस खरीदने के लिए, यहां जाएं [Aspose खरीद](https://purchase.aspose.com/buy).
 - **मुफ्त परीक्षण**: एक परीक्षण के साथ शुरू करें [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/slides/java/).
 - **सहायता**: शामिल होना [Aspose सामुदायिक मंच](https://forum.aspose.com/c/slides/11) समर्थन के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

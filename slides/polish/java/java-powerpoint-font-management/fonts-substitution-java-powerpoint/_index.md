@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Podmiana czcionek w programie Java PowerPoint
 
 ## Wstęp
@@ -98,11 +92,3 @@ Aspose.Slides jest zoptymalizowany pod kątem wydajności, zapewniając sprawny 
 
 ### Czy użytkownicy Aspose.Slides mają dostęp do pomocy technicznej?
 Tak, Aspose oferuje wszechstronne wsparcie techniczne dla użytkowników Aspose. Użytkownicy Aspose mogą skorzystać ze specjalnych forów, na których udzielana jest pomoc i wskazówki dotyczące wdrażania rozwiązań oraz rozwiązywania problemów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

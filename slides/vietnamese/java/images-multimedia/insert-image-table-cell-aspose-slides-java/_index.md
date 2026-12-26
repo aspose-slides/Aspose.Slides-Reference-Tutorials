@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách chèn hình ảnh vào ô bảng bằng Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -175,11 +170,3 @@ A4: Không có giới hạn cụ thể, nhưng hãy lưu ý đến tác động 
 
 **Câu hỏi 5: Tôi có thể nhận được hỗ trợ như thế nào nếu gặp vấn đề?**
 A5: Ghé thăm [Diễn đàn hỗ trợ của Aspose](https://forum.aspose.com/) để được hỗ trợ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

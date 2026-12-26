@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o controle de tinta em exportações de PDF com Aspose.Slides para Python
 
 ## Introdução
@@ -156,11 +151,3 @@ Ao dominar o controle de tinta com o Aspose.Slides para Python, você pode aprim
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/slides/11)
 
 Experimente esses recursos e explore outras funcionalidades oferecidas pelo Aspose.Slides para Python. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

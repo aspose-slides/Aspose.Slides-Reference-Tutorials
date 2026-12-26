@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET için Aspose.Slides Kullanarak Sunulara Animasyonlu Şekiller Ekleyin
 
 ## giriiş
@@ -223,11 +218,3 @@ Artık, dizinler oluşturma, animasyonlu şekiller ekleme ve Aspose.Slides for .
 
 5. **Aspose.Slides için daha fazla kaynak veya desteği nerede bulabilirim?**
    - Ziyaret edin [Aspose topluluk forumu](https://forum.aspose.com/c/slides/11) Diğer kullanıcılarla soru sormak ve deneyimlerinizi paylaşmak için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

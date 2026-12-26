@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как сопоставить и клонировать размеры слайдов с помощью Aspose.Slides для Java
 
 ## Введение
@@ -183,11 +178,3 @@ A5: Да, Aspose.Slides поддерживает множество формат
 - **Бесплатная пробная версия**: [Попробуйте Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Временная лицензия**: [Получить временный доступ](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

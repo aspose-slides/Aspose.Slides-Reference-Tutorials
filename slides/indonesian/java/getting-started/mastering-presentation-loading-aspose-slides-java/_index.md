@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Otomatisasi PowerPoint dengan Aspose.Slides Java: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -168,11 +163,3 @@ Siap untuk mencobanya sendiri? Mulailah menerapkan langkah-langkah ini dan jelaj
 - **Uji Coba Gratis**: [Mulai di sini](https://releases.aspose.com/slides/java/)
 - **Lisensi Sementara**: [Minta Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Forum Dukungan**: [Dukungan Komunitas Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

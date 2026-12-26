@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint'te Font Ailesini Yönetin
 
 ## giriiş
@@ -74,11 +68,3 @@ Evet, Aspose.Slides farklı sistemlerde tutarlılığı sağlamak için sunumlar
 Evet, Aspose.Slides, PowerPoint sunumlarını tamamen kod aracılığıyla oluşturmak, değiştirmek ve düzenlemek için API'ler sağlar.
 ### Aspose.Slides for Java için deneme sürümü mevcut mu?
 Evet, Aspose.Slides for Java'nın ücretsiz deneme sürümünü şu adresten indirebilirsiniz: [Burada](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

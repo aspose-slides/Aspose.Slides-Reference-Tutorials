@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 在 Notes 投影片中設定頁首和頁尾
 ## 介紹
 您是否需要在簡報的所有投影片上一致地設定頁首、頁尾、投影片編號或日期和時間？使用 Aspose.Slides for .NET，這項任務變得無縫接軌。本教學將引導您使用 C# 設定主註解投影片頁首和頁尾。無論是準備商業報告還是教育材料，掌握這些功能都可以節省大量時間。
@@ -140,11 +135,3 @@ presentation.Save(dataDir + "testresult.pptx");
 - [支援論壇](https://forum.aspose.com/c/slides/11)
 
 有了這些資源，您就可以更深入地了解 Aspose.Slides for .NET 並在您的專案中充分發揮其潛力。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

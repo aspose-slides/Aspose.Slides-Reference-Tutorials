@@ -60,10 +60,6 @@ url: /zh/java/charts-graphs/create-funnel-charts-powerpoint-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 掌握在 PowerPoint 中使用 Aspose.Slides for Java 创建漏斗图表
 
 ## 介绍
@@ -369,11 +365,3 @@ try {
 - [如何使用 Aspose.Slides for Java 将图表添加到 PowerPoint：分步指南](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [如何使用 Aspose.Slides for Java 编辑 PowerPoint 图表数据：综合指南](/slides/java/charts-graphs/edit-ppt-chart-data-aspose-slides-java/)
 - [使用 Aspose.Slides for Java 为 PowerPoint 图表添加动画——分步指南](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

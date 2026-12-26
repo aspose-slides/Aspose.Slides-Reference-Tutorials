@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sor vagy oszlop eltávolítása PowerPoint táblázatból Java használatával
 
 ## Bevezetés
@@ -82,11 +76,3 @@ Részletes dokumentáció és példák találhatók a [Aspose.Slides Java dokume
 Igen, az Aspose.Slides-t széles körben használják vállalati környezetekben PowerPoint-feladatok automatizálására robusztus funkciói és teljesítménye miatt.
 ### Kipróbálhatom az Aspose.Slides-t vásárlás előtt?
 Igen, letöltheted az Aspose.Slides ingyenes próbaverzióját innen: [itt](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -42,11 +42,6 @@ url: /zh/java/charts-graphs/aspose-slides-scatter-charts-java-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 在 Java 中自定义 Aspose 散点图
 
 在本教程中，您将了解 **如何自定义图表** — 特别是散点图 — 使用强大的 Aspose.Slides for Java 库。我们将逐步演示项目设置、创建散点图、调整系列类型和标记，最后保存演示文稿。完成后，您将能够以编程方式生成专业外观的散点图，并根据品牌或报告需求定制每个视觉细节。
@@ -226,17 +221,8 @@ A: Aspose.Slides 支持动画效果。使用 `chart.getTimeline().getMainSequenc
 **测试环境：** Aspose.Slides for Java 25.4 (jdk16 classifier)  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [使用 Aspose.Slides 在 Java 中创建和自定义 PowerPoint 图表](/slides/java/charts-graphs/java-aspose-slides-powerpoint-charts-automation/)
 - [如何使用 Aspose.Slides for Java 在 PowerPoint 中创建气泡图（教程）](/slides/java/charts-graphs/create-bubble-charts-powerpoint-aspose-slides-java/)
 - [在 Aspose.Slides for Java 中创建和自定义带趋势线的图表](/slides/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

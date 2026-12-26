@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyrównanie i formatowanie tekstu w programie Java PowerPoint
 
 ## Wstęp
@@ -53,11 +47,3 @@ Dowiedz się, jak skutecznie zastępować tekst w prezentacjach PowerPoint za po
 Dowiedz się, jak wyodrębnić tekst z węzłów SmartArt w prezentacjach Java PowerPoint przy użyciu Aspose.Slides. Łatwy przewodnik krok po kroku dla programistów.
 ### [Podświetlanie tekstu za pomocą Regex w programie Java PowerPoint](./highlight-text-using-regex-java-powerpoint/)
 Dowiedz się, jak wyróżniać tekst w programie PowerPoint za pomocą wzorców regex z Aspose.Slides dla języka Java. Dynamicznie ulepszaj swoje prezentacje.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Persamaan Matematika dalam Presentasi: Panduan Lengkap Anda untuk Menggunakan Aspose.Slides Java
 
 ## Perkenalan
@@ -204,11 +199,3 @@ Siap untuk memulai? Kunjungi [Dokumentasi Aspose.Slides untuk Java](https://refe
 5. **Bagaimana saya dapat mengoptimalkan kinerja saat bekerja dengan presentasi besar?**
    
    Kelola sumber daya secara efektif dan segera buang objek yang tidak terpakai.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

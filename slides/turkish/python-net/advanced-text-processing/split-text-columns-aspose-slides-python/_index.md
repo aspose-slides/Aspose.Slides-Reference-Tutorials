@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python için Aspose.Slides Kullanarak Metni Sütunlara Bölme: Adım Adım Kılavuz
 
 PowerPoint sunumlarında metni birden fazla sütuna bölme sürecini Python için Aspose.Slides kullanarak otomatikleştirmeye yönelik bu kapsamlı kılavuza hoş geldiniz. Bu eğitim, hem deneyimli geliştiriciler hem de yeni başlayanlar için tasarlanmıştır ve metin çerçevelerini etkili bir şekilde dönüştürmek için Aspose.Slides'ı kullanmanıza rehberlik eder.
@@ -140,11 +135,3 @@ Bu çözümü uygulamaya hazır mısınız? Deneyin ve iş akışınızda yaratt
 - **Ücretsiz Deneme:** Bir değerlendirmeyle başlayın [Aspose Ücretsiz Deneme](https://releases.aspose.com/slides/python-net/)
 - **Geçici Lisans:** Lisansınızı talep edin [Burada](https://purchase.aspose.com/temporary-license/)
 - **Destek:** Topluluk tartışmalarına katılın [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

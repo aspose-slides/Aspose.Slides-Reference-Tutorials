@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java elsajátítása: PowerPoint prezentációk létrehozása és fejlesztése
 
 ## Bevezetés
@@ -177,11 +172,3 @@ Ebben az oktatóanyagban megtanultad, hogyan hozhatsz létre PowerPoint-bemutat�
 - Fedezze fel a diák létrehozásának automatizálását ismétlődő jelentésekhez vagy irányítópultokhoz.
 
 Készen állsz, hogy a prezentációs készségeidet a következő szintre emeld?
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

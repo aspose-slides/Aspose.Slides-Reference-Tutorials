@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πρόσβαση στο SmartArt στο PowerPoint χρησιμοποιώντας Java
 
 ## Εισαγωγή
@@ -92,11 +86,3 @@ if (pres != null) pres.dispose();
 Το Aspose.Slides υποστηρίζει όλους τους τύπους διατάξεων SmartArt που είναι διαθέσιμοι στο PowerPoint, συμπεριλαμβανομένων οργανογραμμάτων, λιστών, κύκλων και άλλων.
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.Slides για Java;
 Για υποστήριξη, επισκεφθείτε την [Φόρουμ Aspose.Slides](https://forum.aspose.com/c/slides/11), όπου μπορείτε να κάνετε ερωτήσεις και να λάβετε βοήθεια από την κοινότητα και τους προγραμματιστές του Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

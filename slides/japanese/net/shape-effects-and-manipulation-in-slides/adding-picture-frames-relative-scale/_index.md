@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides .NET で画像フレームを追加するチュートリアル
 
 ## 導入
@@ -72,11 +66,3 @@ Aspose.Slides は主に .NET 言語をサポートしていますが、さまざ
 訪問 [Aspose.Slides フォーラム](https://forum.aspose.com/c/slides/11) コミュニティおよび Aspose の専門家から支援を求めることができます。
 ### Aspose.Slides for .NET はどこで購入できますか?
 Aspose.Slides for .NETは以下から購入できます。 [購入ページ](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

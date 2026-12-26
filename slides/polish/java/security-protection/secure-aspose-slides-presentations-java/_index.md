@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zabezpieczyć prezentacje Aspose.Slides za pomocą ochrony przed zapisem przy użyciu Java
 
 Witamy w tym kompleksowym przewodniku dotyczącym zabezpieczania prezentacji za pomocą potężnej biblioteki Aspose.Slides w Javie! Dzisiaj zajmiemy się konfigurowaniem katalogów, tworzeniem instancji obiektów prezentacji, stosowaniem haseł zabezpieczających przed zapisem i bezpiecznym zapisywaniem prezentacji. Niezależnie od tego, czy jesteś doświadczonym programistą, czy dopiero zaczynasz, ten samouczek wyposaży Cię w niezbędne umiejętności ochrony poufnych informacji w prezentacjach.
@@ -170,11 +165,3 @@ A5: Upewnij się, że katalog istnieje i że masz uprawnienia do zapisu. Sprawd�
 - **Kup licencję**: [Kup Aspose.Slides](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna**: [Aspose.Slides Bezpłatne wersje próbne](https://releases.aspose.com/slides/java/)
 - **Licencja tymczasowa**: [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

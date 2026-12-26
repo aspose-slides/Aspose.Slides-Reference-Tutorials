@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat Bagan Kotak dan Kumis di PowerPoint Menggunakan Aspose.Slides .NET
 
 ## Perkenalan
@@ -172,11 +167,3 @@ Pastikan Anda `dataDir` jalur akurat dan dapat diakses dari konteks eksekusi apl
 - **Pembelian:** [Beli Aspose.Slides](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis:** [Dapatkan Lisensi Sementara Gratis](https://purchase.aspose.com/temporary-license/)
 - **Forum Dukungan:** [Komunitas Dukungan Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

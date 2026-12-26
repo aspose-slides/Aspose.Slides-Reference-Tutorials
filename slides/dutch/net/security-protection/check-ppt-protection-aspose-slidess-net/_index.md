@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Controleer PPT-beveiliging met Aspose.Slides voor .NET: een uitgebreide handleiding
 
 Bij het beveiligen van presentaties is het cruciaal om de beveiliging ervan te controleren. Of het nu gaat om gevoelige zakelijke gegevens of persoonlijke projecten, weten hoe u de beveiliging van PowerPoint-bestanden kunt controleren, kan essentieel zijn. Deze handleiding onderzoekt het gebruik van de Aspose.Slides voor .NET-bibliotheek om de beveiliging van presentaties te controleren. `IPresentationInfo` en meer.
@@ -160,11 +155,3 @@ A: Integreer de codefragmenten in deze handleiding waar nodig in de workflow van
 - **Steun**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Door deze functies te implementeren, verbetert u de beveiliging van uw toepassing en kunt u met een gerust hart vertrouwelijke PowerPoint-bestanden beheren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

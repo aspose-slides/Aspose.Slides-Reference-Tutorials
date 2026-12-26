@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Baumdiagramm in Java-Folien
-
 
 ## Einführung in das Tree Map-Diagramm in Java-Folien
 
@@ -160,11 +153,3 @@ Ja, Sie können mehrere TreeMap-Diagramme in einer einzigen Präsentation erstel
 ### Wie speichere ich die Präsentation mit dem Tree Map-Diagramm?
 
 Verwenden Sie die `pres.save()` Methode, um die Präsentation mit dem Tree Map-Diagramm im gewünschten Format (z. B. PPTX) zu speichern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके C# में मार्कर के साथ लाइन चार्ट कैसे बनाएं
 
 ## परिचय
@@ -165,11 +160,3 @@ pres.Save("DefaultMarkersInChart.pptx");
 - Aspose.Slides में उपलब्ध विभिन्न चार्ट प्रकारों के साथ प्रयोग करें।
 - बेहतर दृश्य प्रभाव के लिए चार्ट के स्वरूप को अनुकूलित करें।
 - अधिक उन्नत कार्यक्षमताओं के लिए Aspose.Slides पर अतिरिक्त दस्तावेज़ देखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

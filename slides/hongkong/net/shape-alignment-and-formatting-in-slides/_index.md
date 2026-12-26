@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 投影片中的形狀對齊和格式
-
 
 ## 介紹
 
@@ -52,11 +45,3 @@
 了解如何使用 Aspose.Slides for .NET 在 PowerPoint 中為圖片框左側新增拉伸偏移。帶有完整原始程式碼範例的分步指南。
 ### [取代簡報投影片中的 OLE 物件框架的圖片標題](./substituting-picture-title-ole-object-frame/)
 了解如何使用 Aspose.Slides for .NET 取代簡報投影片中 OLE 物件框的圖片標題。帶有完整原始程式碼的分步指南。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

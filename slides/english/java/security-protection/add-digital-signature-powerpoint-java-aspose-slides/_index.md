@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Add a Digital Signature to PowerPoint Presentations Using Java and Aspose.Slides
 
 In today's digital age, ensuring the authenticity and integrity of your documents is crucial. Whether you're presenting sensitive information or collaborating across teams, adding a digital signature to your PowerPoint presentations can provide that extra layer of security. This tutorial will guide you through using Aspose.Slides for Java to implement digital signatures in your PowerPoint files.
@@ -174,11 +169,3 @@ You've now learned how to add a digital signature to PowerPoint presentations us
 - **Support**: For any queries, visit the [Aspose Support Forum](https://forum.aspose.com/c/slides/11).
 
 Embrace secure document handling with Aspose.Slides and elevate your presentation game!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение форматирования текста в таблицах PowerPoint с помощью Aspose.Slides для Java
 ## Введение
 Вы когда-нибудь испытывали трудности с программным форматированием текста в таблице PowerPoint? Будь то выравнивание текста, настройка размера шрифта или установка полей, выполнение этого вручную может быть утомительным и подверженным ошибкам. Благодаря возможностям Aspose.Slides для Java вы можете автоматизировать эти задачи с точностью и легкостью.
@@ -155,11 +150,3 @@ A3: Используйте блоки try-catch для управления ис
 A4: Хотя это явно не ограничено, производительность может ухудшиться при очень больших презентациях. Оптимизируйте, обрабатывая меньшие сегменты, если необходимо.
 **В5: Как я могу внести свой вклад в улучшение Aspose.Slides?**
 A5: Присоединяйтесь [Форум Aspose](https://forum.aspose.com/c/slides/11) для обсуждения функций или сообщения об ошибках.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

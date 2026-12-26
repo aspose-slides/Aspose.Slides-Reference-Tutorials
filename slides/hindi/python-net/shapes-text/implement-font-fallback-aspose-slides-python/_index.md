@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके प्रस्तुतियों में फ़ॉन्ट फ़ॉलबैक कैसे लागू करें
 ## परिचय
 प्रस्तुतियाँ बनाते समय, यह सुनिश्चित करना महत्वपूर्ण है कि आपका पाठ विभिन्न भाषाओं और वर्ण सेटों में सही ढंग से प्रदर्शित हो। यह तब चुनौतीपूर्ण हो सकता है जब कुछ फ़ॉन्ट विशिष्ट यूनिकोड श्रेणियों का समर्थन नहीं करते हैं। **पायथन के लिए Aspose.Slides**, आप उपयोग किए गए वर्णों की परवाह किए बिना अपनी स्लाइडों की दृश्य अखंडता को बनाए रखने के लिए फ़ॉन्ट फ़ॉलबैक नियमों को प्रभावी ढंग से प्रबंधित कर सकते हैं।
@@ -106,11 +101,3 @@ Python के लिए Aspose.Slides का उपयोग करते सम
 - [मुफ्त परीक्षण](https://releases.aspose.com/slides/python-net/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

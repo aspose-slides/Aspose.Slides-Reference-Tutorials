@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создавать и настраивать круговые диаграммы в презентациях .NET с помощью Aspose.Slides
 
 ## Введение
@@ -241,11 +236,3 @@ public static void AddCustomLabelsToPieChart(IChart chart)
 Чтобы глубже изучить возможности Aspose.Slides для .NET, рассмотрите возможность изучения дополнительных функций, таких как создание других типов диаграмм или интеграция более сложных элементов дизайна в слайды.
 
 Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

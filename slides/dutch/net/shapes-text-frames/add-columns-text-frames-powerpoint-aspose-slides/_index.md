@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kolommen toevoegen aan tekstkaders in PowerPoint met Aspose.Slides voor .NET
 ## Invoering
 Het ordenen van inhoud in kolommen binnen een vorm in PowerPoint kan je presentaties aanzienlijk verbeteren. Deze tutorial begeleidt je bij het toevoegen van kolommen aan tekstkaders met Aspose.Slides voor .NET, wat zowel de esthetiek als de efficiëntie van je workflow verbetert.
@@ -130,11 +125,3 @@ Probeer deze stappen uit en experimenteer met verschillende configuraties. Verge
 - [Licenties kopen](https://purchase.aspose.com/buy)
 - [Gratis proefversie en tijdelijke licentie](https://releases.aspose.com/slides/net/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

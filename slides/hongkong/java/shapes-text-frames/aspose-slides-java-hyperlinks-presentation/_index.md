@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Slides for Java：在簡報中新增超鏈接
 
 歡迎使用綜合指南，了解如何利用 Aspose.Slides for Java 的強大功能在 PowerPoint 簡報中建立和格式化超連結。無論您是經驗豐富的開發人員還是剛剛入門，本教學都將為您提供以程式設計方式增強投影片所需的一切。
@@ -210,11 +205,3 @@ Aspose.Slides for Java 可用於各種場景：
 
 **Q：在哪裡可以找到更多使用 Aspose.Slides for Java 的範例？**
 答：訪問官方 [Aspose 文檔](https://reference.aspose.com/slides/java/) 以獲得全面的指南和程式碼範例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

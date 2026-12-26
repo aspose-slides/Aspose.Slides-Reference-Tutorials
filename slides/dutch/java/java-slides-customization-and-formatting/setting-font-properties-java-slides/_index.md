@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lettertype-eigenschappen instellen in Java-dia's
-
 
 ## Inleiding tot het instellen van lettertype-eigenschappen in Java-dia's
 
@@ -145,11 +138,3 @@ for (ISlide slide : pres.getSlides()) {
     // Hier kunt u de lettertype-eigenschappen van tekstelementen openen en aanpassen
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

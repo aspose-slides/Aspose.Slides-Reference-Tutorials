@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulacja tabelą w programie Java PowerPoint
 
 ## Wstęp
@@ -68,11 +62,3 @@ Dowiedz się, jak ustawić pierwszy wiersz jako nagłówek w tabelach programu P
 Dowiedz się, jak formatować tekst w tabelach programu PowerPoint za pomocą Aspose.Slides dla Java. Przewodnik krok po kroku z przykładami kodu dla programistów.
 ### [Tworzenie standardowych tabel w programie PowerPoint za pomocą języka Java](./create-standard-tables-powerpoint-java/)
 Dowiedz się, jak tworzyć standardowe tabele w programie PowerPoint z Javą, używając Aspose.Slides. Postępuj zgodnie z naszym szczegółowym przewodnikiem krok po kroku, aby uzyskać płynne działanie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

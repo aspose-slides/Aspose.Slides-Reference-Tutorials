@@ -5,11 +5,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python을 위한 PowerPoint OLE 개체 및 내장 콘텐츠 자습서
 
 OLE 개체 튜토리얼은 Aspose.Slides for Python을 사용하여 PowerPoint 프레젠테이션에 포함된 콘텐츠를 사용하는 방법을 보여줍니다. 이 포괄적인 가이드는 Excel 스프레드시트, Word 문서 및 기타 파일 형식을 포함된 개체로 삽입하고, 연결된 파일을 관리하고, 프로그래밍 방식으로 개체 동작을 제어하는 방법을 다룹니다. 각 튜토리얼에는 일반적인 포함 시나리오에 대한 실용적인 Python 코드 예제가 포함되어 있어 여러 소스의 콘텐츠를 원활하게 통합하는 풍부한 프레젠테이션을 제작하는 데 도움이 됩니다.
@@ -47,11 +42,3 @@ Aspose.Slides와 Python을 사용하여 PowerPoint에서 텍스트 상자 텍스
 - [Python-net용 Aspose.Slides 다운로드](https://releases.aspose.com/slides/python-net/)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

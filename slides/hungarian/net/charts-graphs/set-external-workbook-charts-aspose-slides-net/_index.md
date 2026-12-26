@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan használhatjuk az Aspose.Slides .NET-et külső munkafüzet diagram adatforrásként való beállításához?
 ## Bevezetés
 vizuálisan vonzó diagramok létrehozása a prezentációkban elengedhetetlen az adatvezérelt információk hatékony kommunikálásához. A diagramadatok és a prezentációs fájlok elkülönített kezelése nehézkes lehet. Az Aspose.Slides for .NET segítségével külső munkafüzetet csatolhat a diagramok adatforrásaként, így egyszerűsítheti a munkafolyamatot és rendszerezheti az adatait. Ez az oktatóanyag végigvezeti Önt a „Diagramadatok beállítása külső munkafüzetből” funkció megvalósításán az Aspose.Slides .NET használatával.
@@ -143,11 +138,3 @@ Javasoljuk, hogy próbálja meg alkalmazni ezeket a technikákat a projektjeiben
 - [Ingyenes próbaverzió értékeléshez](https://releases.aspose.com/slides/net/)
 - [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/14)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

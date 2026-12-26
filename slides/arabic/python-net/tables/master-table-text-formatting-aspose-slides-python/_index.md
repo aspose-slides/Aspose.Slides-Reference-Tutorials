@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تنسيق الجدول الرئيسي والنص في PowerPoint باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -240,11 +235,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/text_draw_rect_out.pptx", slides.export.SaveFor
 
 2. **هل يمكنني تنسيق النص داخل الأشكال؟**
    - نعم، يمكنك إضافة نص وتصميمه بأشكال مختلفة للتأكيد على النقاط المهمة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

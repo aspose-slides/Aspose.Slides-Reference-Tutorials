@@ -12,11 +12,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automating PowerPoint Text Frame Formatting with Aspose.Slides
 
 ## Mastering Slide Customization in Python: Extract Effective Text Frame Format Data
@@ -173,11 +168,3 @@ The library efficiently handles large presentations, but always test with your s
 - **Free Trial Access**: [Start Your Free Trial](https://releases.aspose.com/slides/python-net/)
 - **Temporary License Info**: [Get a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support Forum**: [Aspose Support Community](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

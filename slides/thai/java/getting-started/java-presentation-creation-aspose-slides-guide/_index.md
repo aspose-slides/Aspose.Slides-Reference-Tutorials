@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การสร้างงานนำเสนอ Java อย่างเชี่ยวชาญด้วย Aspose.Slides
 ## เริ่มต้นใช้งาน Aspose.Slides สำหรับ Java
 
@@ -197,11 +192,3 @@ A5: ใช่ ปรับขนาดภาพและจัดการทร
 ## ทรัพยากร
 - [เอกสารประกอบ Aspose.Slides](https://reference.aspose.com/slides/java/)
 - [ดาวน์โหลด Aspose.Slides สำหรับ Java](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

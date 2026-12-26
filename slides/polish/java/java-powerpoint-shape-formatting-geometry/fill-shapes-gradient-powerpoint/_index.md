@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wypełnianie kształtów gradientem w programie PowerPoint
 
 ## Wstęp
@@ -114,11 +108,3 @@ Punkty zatrzymania gradientu to określone punkty w gradiencie, które definiuj�
 Aby uzyskać pomoc, odwiedź stronę [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### Gdzie mogę pobrać najnowszą wersję Aspose.Slides dla Java?
 Najnowszą wersję można pobrać ze strony [Strona pobierania Aspose.Slides](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

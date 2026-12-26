@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python を使って Excel を OLE オブジェクトとして PowerPoint に埋め込む
 
 ## 導入
@@ -162,11 +157,3 @@ A5: ソース Excel ファイルを更新し、埋め込みスクリプトを再
 - **ダウンロード**： [Aspose.Slides のダウンロード](https://releases.aspose.com/slides/python-net/)
 - **ライセンスを購入**： [Aspose.Slides を購入](https://purchase.aspose.com/buy)
 - **無料トライアル**： [無料トライアルを受ける](https://releases.aspose.com/slides/python-net/#downloads)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

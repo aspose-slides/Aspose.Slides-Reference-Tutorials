@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint에서 텍스트 프레임 조작 마스터하기
 ## 소개
 PowerPoint 프레젠테이션의 텍스트 프레임을 프로그래밍 방식으로 조정하는 데 어려움을 겪어 본 적이 있으신가요? 보고서 생성 자동화든 템플릿 사용자 지정이든, 프레젠테이션을 조작하면 시간을 절약하고 효율성을 높일 수 있습니다. 이 튜토리얼에서는 **.NET용 Aspose.Slides** PowerPoint 파일을 로드하고 텍스트 프레임 속성을 원활하게 조정합니다.
@@ -120,11 +115,3 @@ Aspose.Slides를 더 자세히 살펴보고 애니메이션 효과나 슬라이�
 - **무료 체험**: [무료 체험판 시작하기](https://releases.aspose.com/slides/net/)
 - **임시 면허**: [임시 면허 취득](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 커뮤니티 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

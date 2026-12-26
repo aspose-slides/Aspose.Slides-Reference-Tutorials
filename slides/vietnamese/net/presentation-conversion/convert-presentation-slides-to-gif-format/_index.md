@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi Slide trình bày sang định dạng GIF
-
 
 ## Giới thiệu về Aspose.Slides cho .NET
 
@@ -141,11 +134,3 @@ Có, Aspose.Slides for .NET có thể được sử dụng trong cả dự án c
 ### Tôi có thể tìm thêm ví dụ về mã và tài liệu ở đâu?
 
 Bạn có thể tìm thêm các ví dụ về mã và tài liệu chi tiết về việc sử dụng Aspose.Slides cho .NET trong [tài liệu](https://reference.aspose.com).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

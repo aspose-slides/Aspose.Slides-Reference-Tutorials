@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestion des polices Java PowerPoint
 
 ## Introduction
@@ -80,11 +74,3 @@ Apprenez à remplacer les polices dans vos présentations PowerPoint Java avec A
 Apprenez à mettre en forme les blocs de texte dans vos présentations PowerPoint Java avec Aspose.Slides pour Java. Améliorez l'esthétique de vos diapositives sans effort.
 ### [Style de texte efficace dans PowerPoint Java](./effective-text-style-data-java-powerpoint/)
 Maîtrisez la manipulation du style de texte dans vos présentations PowerPoint Java avec Aspose.Slides pour Java. Personnalisez dynamiquement la mise en forme pour créer du contenu percutant.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

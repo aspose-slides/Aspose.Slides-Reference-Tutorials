@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získejte efektivní data zkosení tvaru v PowerPointu
 
 ## Zavedení
@@ -66,11 +60,3 @@ Aspose.Slides zajišťuje kompatibilitu s různými verzemi PowerPointu, což v�
 Rozhodně máte plnou kontrolu nad vlastnostmi efektu zkosení a můžete si je přizpůsobit podle svých požadavků.
 ### Kde najdu další zdroje a podporu pro Aspose.Slides?
 Můžete navštívit [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) pro jakékoli dotazy, podporu nebo další zdroje.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

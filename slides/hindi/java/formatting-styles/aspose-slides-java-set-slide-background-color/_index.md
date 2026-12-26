@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java का उपयोग करके स्लाइड पृष्ठभूमि रंग सेट करें: एक व्यापक गाइड
 
 ## परिचय
@@ -156,11 +151,3 @@ A5: हाँ, स्लाइडों पर पुनरावृत्ति
 - **सहयता मंच**: [Aspose समुदाय समर्थन](https://forum.aspose.com/c/slides/11)
 
 इन तकनीकों में महारत हासिल करके, आप शक्तिशाली प्रेजेंटेशन ऑटोमेशन और अनुकूलन के लिए Aspose.Slides Java का लाभ उठाने के अपने रास्ते पर हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

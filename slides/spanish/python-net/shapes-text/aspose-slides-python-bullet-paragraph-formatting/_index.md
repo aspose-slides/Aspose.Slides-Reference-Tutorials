@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando Aspose.Slides Python: Mejore sus diapositivas con sangría de viñetas y formato de párrafo
 
 ## Introducción
@@ -203,11 +198,3 @@ Ya dominas cómo mejorar tus presentaciones usando Aspose.Slides con sangría de
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/slides/11)
 
 ¡Embárcate hoy mismo en tu viaje hacia la creación de presentaciones impresionantes con Aspose.Slides!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

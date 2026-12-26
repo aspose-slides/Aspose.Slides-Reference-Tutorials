@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Invert Fill Color in .NET Charts with Aspose.Slides: A Developer's Guide
 ## Introduction
 Creating visually appealing presentations often requires adding charts that effectively communicate data insights. If you're developing presentations using Aspose.Slides for .NET, this guide will show you how to create a basic chart and implement an inverted fill color feature—a powerful tool for highlighting negative values in your datasets. This tutorial is designed for developers who want to enhance their presentations by leveraging the robust features of Aspose.Slides.
@@ -146,11 +141,3 @@ For further exploration, consider integrating charts into dynamic presentations 
 - **Purchase**: Buy licenses directly through [Aspose Purchase Page](https://purchase.aspose.com/buy).
 - **Free Trial and Temporary License**: Test features via the [trial page](https://releases.aspose.com/slides/net/) or get a temporary license on their [license page](https://purchase.aspose.com/temporary-license/).
 - **Support**: For assistance, visit the [Aspose Support Forum](https://forum.aspose.com/c/slides).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

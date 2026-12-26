@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Thêm âm thanh vào PowerPoint bằng Aspose.Slides cho Java
 
 ## Giới thiệu
@@ -158,11 +153,3 @@ Tối ưu hóa môi trường Java của bạn để tăng hiệu suất, đặc
 - **Giấy phép tạm thời:** [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Bây giờ, bạn đã sẵn sàng thêm chiều hướng âm thanh vào bài thuyết trình của mình. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định dạng và cập nhật bảng Java PowerPoint
-
 
 ## Giới thiệu
 
@@ -44,11 +37,3 @@ Tìm hiểu cách định dạng văn bản bên trong các cột bảng trong P
 Tìm hiểu cách định dạng văn bản bên trong các hàng bảng trong PowerPoint bằng Aspose.Slides for Java. Cải thiện bài thuyết trình của bạn với hướng dẫn từng bước của chúng tôi.
 ### [Cập nhật bảng hiện có trong PowerPoint bằng Java](./update-existing-table-powerpoint-java/)
 Tìm hiểu cách cập nhật các bảng hiện có trong PowerPoint bằng Java với Aspose.Slides. Hướng dẫn từng bước, hướng dẫn chi tiết và câu hỏi thường gặp kèm theo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

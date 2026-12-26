@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanarak PowerPoint'te Üst Simge ve Alt Simge Nasıl Eklenir
 
 ## giriiş
@@ -189,11 +184,3 @@ Sonraki adımlarda Aspose.Slides'ın diğer özelliklerini keşfetmeyi veya otom
 - **Destek**: Ek destek ve tartışmalar için topluluk forumuna katılın [Aspose Forum](https://forum.aspose.com/c/slides/11).
 
 Bu kılavuzla artık üst simge ve alt simge metin biçimlendirmesini etkili bir şekilde kullanan dinamik sunumlar oluşturmak için donanımlısınız. İyi sunumlar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

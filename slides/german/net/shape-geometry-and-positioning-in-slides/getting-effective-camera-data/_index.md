@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Effektive Kameradatenextraktion mit Aspose.Slides meistern
 
 ## Einführung
@@ -76,11 +70,3 @@ Besuchen Sie die [Aspose.Slides-Forum](https://forum.aspose.com/c/slides/11) fü
 Eine vorläufige Lizenz kann erworben werden [Hier](https://purchase.aspose.com/temporary-license/).
 ### Wo kann ich Aspose.Slides für .NET kaufen?
 Um Aspose.Slides zu kaufen, besuchen Sie die [Kaufseite](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

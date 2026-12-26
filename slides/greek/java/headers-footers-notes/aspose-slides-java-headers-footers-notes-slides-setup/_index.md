@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ρυθμίσετε κεφαλίδες και υποσέλιδα για διαφάνειες σημειώσεων σε Java με το Aspose.Slides
 
 Καλώς ορίσατε σε αυτόν τον ολοκληρωμένο οδηγό σχετικά με τη ρύθμιση κεφαλίδων και υποσέλιδων για διαφάνειες σημειώσεων χρησιμοποιώντας το Aspose.Slides για Java. Είτε προετοιμάζετε παρουσιάσεις για την ομάδα σας είτε για τους πελάτες σας, η ύπαρξη συνεπών πληροφοριών κεφαλίδας και υποσέλιδου σε όλες τις διαφάνειες μπορεί να βελτιώσει σημαντικά τον επαγγελματισμό των εγγράφων σας.
@@ -177,11 +172,3 @@ if (notesSlide != null) {
 - **Λήψη**: [Aspose.Slides για εκδόσεις Java](https://releases.aspose.com/slides/java/)
 - **Αγορά**: [Αγοράστε το Aspose.Slides](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή**: [Δοκιμάστε το Aspose.Slides δωρεάν](https://releases.aspose.com/slides/java/download)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

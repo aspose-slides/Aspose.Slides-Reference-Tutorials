@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Het beheersen van animatie-terugdraai-effecten in PowerPoint met Aspose.Slides voor .NET
 
 In de wereld van presentaties is het boeien van je publiek cruciaal. Een boeiende animatie kan een alledaagse dia omtoveren tot een meeslepende ervaring. Maar zodra een animatie is afgelopen, verdwijnt deze vaak en laat geen spoor achter. Met Aspose.Slides voor .NET kun je je animaties verbeteren door ze te laten terugspoelen, zodat je publiek dynamische content naadloos kan bekijken. Deze tutorial begeleidt je bij het beheren van het terugspoeleffect van animaties met Aspose.Slides voor .NET.
@@ -181,11 +176,3 @@ A5: Ja, Aspose.Slides ondersteunt een breed scala aan PowerPoint-functies, waaro
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Probeer deze oplossingen eens uit in uw volgende presentatieproject en zie hoe uw publiek meer dan ooit met uw content bezig is!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

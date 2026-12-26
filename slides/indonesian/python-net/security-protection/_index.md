@@ -5,11 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Keamanan dan Perlindungan PowerPoint untuk Aspose.Slides Python
 
 Pelajari cara mengamankan dokumen PowerPoint dengan tutorial keamanan Aspose.Slides yang komprehensif untuk pengembang Python. Panduan terperinci ini menunjukkan cara menerapkan perlindungan kata sandi, menerapkan tanda tangan digital, mengelola enkripsi dokumen, dan mengontrol izin penyuntingan secara terprogram. Setiap tutorial menyediakan contoh kode Python yang berfungsi untuk skenario keamanan umum, membantu Anda membangun aplikasi yang menjaga kerahasiaan dan integritas data sekaligus mendukung kolaborasi yang tepat pada konten presentasi.
@@ -53,11 +48,3 @@ Kuasai cara membuka presentasi PowerPoint yang dilindungi kata sandi menggunakan
 - [Unduh Aspose.Slides untuk Python-net](https://releases.aspose.com/slides/python-net/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ hình nền Slide với Aspose.Slides cho Python
 Mở khóa tiềm năng của các bài thuyết trình PowerPoint bằng cách tìm hiểu cách truy cập và thao tác các giá trị nền slide bằng Aspose.Slides for Python. Hướng dẫn toàn diện này hướng dẫn bạn từng bước cần thiết để triển khai hiệu quả tính năng này, đảm bảo bài thuyết trình của bạn nổi bật.
 
@@ -150,11 +145,3 @@ Bây giờ bạn đã thành thạo cách truy cập và thao tác các giá tr�
 - [Dùng thử miễn phí](https://releases.aspose.com/slides/python-net/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

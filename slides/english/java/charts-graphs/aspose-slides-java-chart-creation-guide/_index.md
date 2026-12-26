@@ -43,11 +43,6 @@ schemas:
     answer: Yes, a valid Aspose license.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Create Clustered Column Chart in Java with Aspose.Slides
 
 ## How to Create Chart in Java: Introduction
@@ -256,12 +251,3 @@ A: Load the presentation again with `new Presentation("file.pptx")`, modify the 
 - [How to create stacked column chart in Java with Aspose.Slides – A Comprehensive Guide](/slides/java/charts-graphs/aspose-slides-java-stacked-column-charts/)
 - [How to Create Chart in Java with Aspose.Slides – Mastering Chart Creation and Validation](/slides/java/charts-graphs/aspose-slides-chart-creation-validation-java/)
 - [Create & Format Charts in Java Using Aspose.Slides: A Comprehensive Guide](/slides/java/charts-graphs/create-format-charts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách áp dụng hiệu ứng vát cho hình dạng trong PowerPoint bằng Aspose.Slides và Python
 
 ## Giới thiệu
@@ -175,11 +170,3 @@ Bạn đã sẵn sàng nâng cao kỹ năng thuyết trình của mình chưa? H
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 
 Hãy bắt đầu khám phá khả năng to lớn của Aspose.Slides cho Python và nâng cao bài thuyết trình của bạn ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

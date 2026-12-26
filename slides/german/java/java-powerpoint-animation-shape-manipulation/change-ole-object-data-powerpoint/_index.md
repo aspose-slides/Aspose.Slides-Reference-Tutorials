@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ändern Sie OLE-Objektdaten in PowerPoint
 
 ## Einführung
@@ -108,11 +102,3 @@ Ja, wenn das OLE-Objekt eine Excel-Tabelle ist, benötigen Sie Aspose.Cells, um 
 Ja, Sie können eine [kostenlose Testversion](https://releases.aspose.com/) um die Funktionen von Aspose.Slides zu testen.
 ### Wo finde ich die Dokumentation für Aspose.Slides?
 Eine ausführliche Dokumentation finden Sie auf der [Aspose.Slides-Dokumentationsseite](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

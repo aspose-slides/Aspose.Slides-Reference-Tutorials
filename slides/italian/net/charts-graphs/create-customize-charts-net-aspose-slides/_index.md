@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare e personalizzare grafici nelle presentazioni .NET utilizzando Aspose.Slides per .NET
 
 ## Introduzione
@@ -190,11 +185,3 @@ Ora hai imparato a creare e personalizzare grafici nelle presentazioni .NET util
 - **Supporto:** [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Con questa guida, sarai pronto a iniziare a utilizzare Aspose.Slides per creare presentazioni professionali con grafici dinamici in .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

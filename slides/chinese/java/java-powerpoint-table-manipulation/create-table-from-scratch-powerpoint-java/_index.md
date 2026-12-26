@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PowerPoint 中从头开始创建表格
 
 ## 介绍
@@ -94,11 +88,3 @@ Aspose 提供 [免费试用](https://releases.aspose.com/) 您可以在购买许
 Aspose.Slides 与 Java SE 6 及更高版本兼容。
 ### 在哪里可以找到 Aspose.Slides 文档？
 文档可用 [这里](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

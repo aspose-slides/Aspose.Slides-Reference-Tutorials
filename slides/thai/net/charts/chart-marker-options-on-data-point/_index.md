@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เครื่องหมายภาพที่กำหนดเองในแผนภูมิเส้น PowerPoint ด้วย Aspose.Slides
 
 Aspose.Slides สำหรับ .NET มอบความสามารถที่ครอบคลุมสำหรับการสร้างการนำเสนอ PowerPoint ที่มีคุณลักษณะมากมายในโปรแกรม ตัวอย่างนี้แสดงวิธีการสร้างแผนภูมิเส้นด้วยเครื่องหมายรูปภาพที่กำหนดเอง ช่วยให้คุณปรับปรุงการแสดงภาพข้อมูลด้วยรูปภาพที่มีตราสินค้าหรือมีความหมายแทนเครื่องหมายมาตรฐาน ไลบรารีนี้มอบการควบคุมเต็มรูปแบบสำหรับองค์ประกอบแผนภูมิ ช่วยให้นักพัฒนาสามารถสร้างการนำเสนอระดับมืออาชีพด้วยความพยายามที่น้อยที่สุด
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/charts/chart-marker-options-on-data-point" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## คำแนะนำในการติดตั้ง
 
@@ -44,11 +32,3 @@ PM> Install-Package Aspose.Slides.NET
 ## แหล่งข้อมูลเพิ่มเติม
 - [เอกสาร Aspose.Slides สำหรับ .NET](https://docs.aspose.com/slides/net/)
 - [เอกสารอ้างอิง Aspose.Slides สำหรับ API ของ .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

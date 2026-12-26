@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mehrkategoriendiagramm in Java-Folien
-
 
 ## Einführung in Multi-Kategorie-Diagramme in Java-Folien mit Aspose.Slides
 
@@ -165,11 +158,3 @@ Um den Diagrammtyp zu ändern, ersetzen Sie `ChartType.ClusteredColumn` mit dem 
 ### Wie kann ich dem Diagramm einen Titel hinzufügen?
 
 Sie können dem Diagramm einen Titel hinzufügen, indem Sie das Symbol `ch.getChartTitle().getTextFrame().setText("Chart Title");` Verfahren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

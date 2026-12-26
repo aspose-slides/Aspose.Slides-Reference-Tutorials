@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo bảng trong PowerPoint bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -171,11 +166,3 @@ Xin chúc mừng! Bây giờ bạn đã biết cách tạo và tùy chỉnh bả
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 
 Hãy bắt đầu hành trình làm chủ Aspose.Slides cho .NET và đưa bài thuyết trình của bạn lên một tầm cao mới!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

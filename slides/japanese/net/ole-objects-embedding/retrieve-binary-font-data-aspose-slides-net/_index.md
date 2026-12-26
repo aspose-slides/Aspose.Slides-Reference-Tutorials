@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して PowerPoint からバイナリ フォント データを抽出する方法
 ## 導入
 PowerPointプレゼンテーションから直接フォントデータを抽出したいと思ったことはありませんか？カスタムデザインの作成やドキュメント間の一貫性の確保など、バイナリフォントデータの取得は非常に役立ちます。このチュートリアルでは、 **Aspose.Slides .NET 版** このタスクを簡単に達成します。
@@ -115,11 +110,3 @@ Aspose.Slides for .NET を使用して、PowerPoint プレゼンテーション�
 - **サポート**： [Aspose.Slides フォーラム](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET でプレゼンテーションの潜在能力を最大限に引き出す旅に出ましょう。これらのテクニックを今すぐ実装して、アプリケーションの新たな可能性を解き放ちましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

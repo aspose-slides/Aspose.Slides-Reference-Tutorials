@@ -71,10 +71,6 @@ url: /zh/java/animations-transitions/animate-charts-pptx-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PowerPoint 图表中使用 Aspose.Slides for Java 添加动画
 
 ## 介绍
@@ -310,10 +306,3 @@ try {
 - [如何使用 Aspose.Slides for Java 将图表添加到 PowerPoint：分步指南](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
 - [创建动态 PowerPoint Java – Aspose.Slides 动画类型指南](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [如何使用 Aspose.Slides for Java 将 PowerPoint 转换为 GIF：分步指南](/slides/java/export-conversion/convert-powerpoint-gif-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

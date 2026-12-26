@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εξάγετε σχήματα PowerPoint σε SVG χρησιμοποιώντας το Aspose.Slides σε Python
 
 ## Εισαγωγή
@@ -164,11 +159,3 @@ with open(output_directory + "export_shape_to_svg_out.svg", "wb") as stream:
 - [Δωρεάν δοκιμή και προσωρινή άδεια χρήσης](https://releases.aspose.com/slides/python-net/)
 
 Για περαιτέρω βοήθεια, εγγραφείτε στο [Φόρουμ Κοινότητας Aspose](https://forum.aspose.com/c/slides/11) για να συνδεθείτε με άλλους προγραμματιστές. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

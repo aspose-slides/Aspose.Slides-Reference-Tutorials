@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Aspose.Slides: Κίνηση παρουσιάσεων PowerPoint σε Python
 
 ## Εισαγωγή
@@ -173,11 +168,3 @@ def get_paragraph_effects():
 ### Επόμενα βήματα
 - Πειραματιστείτε προσθέτοντας κινούμενα σχέδια και εφέ στις διαφάνειές σας.
 - Εξερευνήστε περαιτέρω τις δυνατότητες του Aspose.Slides για να βελτιώσετε τις παρουσιάσεις σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

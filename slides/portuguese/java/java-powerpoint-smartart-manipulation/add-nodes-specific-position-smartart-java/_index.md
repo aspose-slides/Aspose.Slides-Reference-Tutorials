@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar nós em posições específicas no SmartArt usando Java
 
 ## Introdução
@@ -78,11 +72,3 @@ Sim, você pode personalizar a aparência dos nós, incluindo tamanho, cor e est
 Sim, o Aspose.Slides fornece bibliotecas para diversas linguagens de programação, incluindo .NET e Python.
 ### Existe uma versão de teste disponível para o Aspose.Slides?
 Sim, você pode baixar uma versão de teste gratuita em [aqui](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hasilkan Gambar Miniatur dari Catatan Slide Menggunakan Aspose.Slides untuk .NET
 ## Perkenalan
 Membuat konten visual dari presentasi sangat penting saat Anda membutuhkan informasi terperinci seperti catatan slide dalam bentuk gambar mini. Panduan lengkap ini akan menunjukkan cara membuat gambar mini catatan slide menggunakan Aspose.Slides for .NET, pustaka canggih yang menyederhanakan tugas manajemen presentasi.
@@ -118,11 +113,3 @@ Untuk terus meningkatkan keterampilan Anda, pelajari [Dokumentasi Aspose](https:
 - [Unduh Uji Coba Gratis](https://releases.aspose.com/slides/net/)
 - [Aplikasi Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

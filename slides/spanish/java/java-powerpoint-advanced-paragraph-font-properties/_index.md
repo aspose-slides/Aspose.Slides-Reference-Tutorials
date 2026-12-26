@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Propiedades avanzadas de párrafo y fuente de PowerPoint en Java
 
 ## Introducción
@@ -43,11 +37,3 @@ Aprenda a añadir viñetas de imagen personalizadas a las diapositivas de PowerP
 Aprende a obtener el rectángulo de la porción en PowerPoint usando Aspose.Slides para Java con este tutorial detallado paso a paso. Ideal para desarrolladores de Java.
 ### [Renderizar con fuente de reserva en PowerPoint con Java](./render-with-fallback-font-java-powerpoint/)
 Aprenda a renderizar texto con fuentes de reserva en presentaciones de PowerPoint en Java con Aspose.Slides. Siga esta guía paso a paso para una implementación fluida.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

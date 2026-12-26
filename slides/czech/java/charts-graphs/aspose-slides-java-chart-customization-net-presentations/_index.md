@@ -65,11 +65,6 @@ url: /cs/java/charts-graphs/aspose-slides-java-chart-customization-net-presentat
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ovládání přizpůsobení grafů v .NET prezentacích pomocí Aspose.Slides pro Java
 
 ## Úvod
@@ -245,17 +240,8 @@ Nyní máte kompletní, komplexní průvodce, jak **add series to chart**, vytvo
 **Testováno s:** Aspose.Slides for Java 25.4 (JDK 16)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Jak vytvořit procentuálně založené sloupcové grafy se zásobníkem v .NET pomocí Aspose.Slides](/slides/net/charts-graphs/create-stacked-column-charts-asposeslides-dotnet/)
 - [Mistrovské vytváření a manipulace sérií grafu s Aspose.Slides .NET pro efektivní vizualizaci dat](/slides/net/charts-graphs/create-manipulate-chart-series-aspose-slides-net/)
 - [Vymazání konkrétních datových bodů série grafu s Aspose.Slides .NET](/slides/net/additional-chart-features/clear-specific-chart-series-data-points-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

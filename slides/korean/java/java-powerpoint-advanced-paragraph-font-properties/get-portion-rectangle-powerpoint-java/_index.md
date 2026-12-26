@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 PowerPoint에서 부분 사각형 가져오기
 
 ## 소개
@@ -146,11 +140,3 @@ Java용 Aspose.Slides는 개발자가 PowerPoint 프레젠테이션을 프로그
 문서가 제공됩니다 [여기](https://reference.aspose.com/slides/java/).
 ### Java용 Aspose.Slides에 대한 지원은 어떻게 받을 수 있나요?
 Aspose 포럼에서 지원을 받을 수 있습니다. [여기](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

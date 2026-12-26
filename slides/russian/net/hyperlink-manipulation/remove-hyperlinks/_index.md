@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как удалить гиперссылки из слайдов с помощью Aspose.Slides .NET
-
 
 В мире профессиональных презентаций важно, чтобы ваши слайды выглядели аккуратно и опрятно. Одним из распространенных элементов, который часто загромождает слайды, являются гиперссылки. Независимо от того, имеете ли вы дело с гиперссылками на веб-сайты, документы или другие слайды в своей презентации, вы можете удалить их для более чистого и целенаправленного вида. С Aspose.Slides для .NET вы можете легко выполнить эту задачу. В этом пошаговом руководстве мы проведем вас через процесс удаления гиперссылок со слайдов с помощью Aspose.Slides для .NET.
 
@@ -92,11 +85,3 @@ presentation.Save(dataDir + "RemovedHyperlink_out.pptx", SaveFormat.Pptx);
 
 ### Доступна ли техническая поддержка для Aspose.Slides для .NET?
 Да, вы можете обратиться за технической поддержкой и пообщаться с сообществом Aspose на [Форум Aspose](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

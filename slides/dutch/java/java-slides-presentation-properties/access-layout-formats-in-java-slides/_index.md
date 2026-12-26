@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Toegang tot lay-outindelingen in Java-dia's
-
 
 ## Inleiding tot Access-indelingsindelingen in Java-dia's
 
@@ -146,11 +139,3 @@ IShape shape = layoutSlide.getShapes().get_Item(0); // Toegang tot de eerste vor
 ```
 
 Je kunt dan de `IFillFormat` En `ILineFormat` Methoden zoals getoond in de vorige antwoorden om de opvulling en lijnopmaak van de vorm te wijzigen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

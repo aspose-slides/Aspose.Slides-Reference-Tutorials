@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Penyelarasan Bentuk dalam Presentasi PowerPoint dengan Aspose.Slides untuk Java
 Membuat presentasi yang menarik secara visual sangat penting untuk komunikasi yang efektif. Salah satu tantangan umum adalah menyelaraskan bentuk secara tepat untuk memastikan slide terlihat profesional dan teratur. Tutorial ini memandu Anda menggunakan Aspose.Slides untuk Java untuk membuat dan menyelaraskan bentuk dalam presentasi PowerPoint secara efisien.
 
@@ -195,11 +190,3 @@ Dengan menguasai penyelarasan bentuk dengan Aspose.Slides untuk Java, Anda dapat
 - "Penyelarasan bentuk PowerPoint"
 - "Tutorial Java Aspose.Slides"
 - "Perpustakaan presentasi Java"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

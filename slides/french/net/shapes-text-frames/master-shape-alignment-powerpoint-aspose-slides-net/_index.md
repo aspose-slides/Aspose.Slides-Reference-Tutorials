@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser l'alignement des formes dans PowerPoint avec Aspose.Slides pour .NET
 
 ## Introduction
@@ -190,11 +185,3 @@ Prêt à améliorer vos compétences en présentation ? Mettez en œuvre ces so
 - **Essai gratuit**: Commencez par un essai gratuit disponible sur leur [Site de publication](https://releases.aspose.com/slides/net/)
 - **Permis temporaire**:Demandez un permis temporaire via le [Page de licence](https://purchase.aspose.com/temporary-license/)
 - **Soutien**:Rejoignez les discussions et demandez de l'aide au [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

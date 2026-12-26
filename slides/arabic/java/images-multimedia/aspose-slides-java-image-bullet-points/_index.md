@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إضافة نقاط الصور في Aspose.Slides لـ Java: دليل شامل
 
 ## مقدمة
@@ -221,11 +216,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/ParagraphPictureBulletsPPT_out.ppt", Sa
 - **التوثيق:** [مرجع Aspose.Slides لـ Java](https://reference.aspose.com/slides/java/)
 - **تحميل:** [أحدث الإصدارات](https://releases.aspose.com/slides/java/)
 - **شراء:** شراء ترخيص كامل [هنا](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

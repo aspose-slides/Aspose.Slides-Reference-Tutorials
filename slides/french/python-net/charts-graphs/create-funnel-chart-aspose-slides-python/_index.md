@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Créer des graphiques en entonnoir dans PowerPoint avec Aspose.Slides pour Python
 
 ## Introduction
@@ -179,11 +174,3 @@ Félicitations pour avoir créé un graphique en entonnoir avec Aspose.Slides po
 - **Licence d'achat**: [Acheter maintenant](https://purchase.aspose.com/buy)
 - **Essai gratuit**: [Commencez avec un essai gratuit](https://releases.aspose.com/slides/python-net/)
 - **Permis temporaire**: [Demander un accès temporaire](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

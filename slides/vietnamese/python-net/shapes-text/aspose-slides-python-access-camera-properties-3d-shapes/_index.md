@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách truy cập và hiển thị thuộc tính camera của hình dạng 3D bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -143,11 +138,3 @@ Sẵn sàng thử chưa? Hãy khám phá các tài nguyên bên dưới hoặc t
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 
 Với các tài nguyên này, bạn sẽ được trang bị đầy đủ để khám phá và triển khai các tính năng nâng cao bằng Aspose.Slides trong Python. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

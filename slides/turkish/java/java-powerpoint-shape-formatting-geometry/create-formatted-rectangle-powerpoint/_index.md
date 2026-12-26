@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te Biçimlendirilmiş Dikdörtgen Oluşturma
 
 ## giriiş
@@ -99,11 +93,3 @@ Aspose.Slides for Java'nın ücretsiz deneme sürümünü şu adresten indirebil
 Evet, elden çıkarmak `Presentation` nesnesi kaynakların serbest bırakılmasına ve bellek sızıntılarının önlenmesine yardımcı olur.
 ### Aspose.Slides for Java'nın belgelerini nerede bulabilirim?
 Belgeler mevcuttur [Burada](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

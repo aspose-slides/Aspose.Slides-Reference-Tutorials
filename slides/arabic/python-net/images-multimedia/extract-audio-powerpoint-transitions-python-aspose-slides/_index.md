@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استخراج الصوت من انتقالات شرائح PowerPoint باستخدام Python و Aspose.Slides
 
 ## مقدمة
@@ -174,11 +169,3 @@ Aspose.Slides هي مكتبة قوية تسمح لك بمعالجة عروض Pow
 - **يدعم:** [منتديات أسبوزي](https://forum.aspose.com/c/slides/11) 
 
 ابدأ رحلتك مع Aspose.Slides اليوم واكتشف الإمكانات الكاملة لعروض PowerPoint في Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Appliquer des effets de biseau sur les formes dans PowerPoint
 
 ## Introduction
@@ -100,11 +94,3 @@ Vous pouvez ajouter diverses formes telles que des rectangles, des ellipses, des
 Oui, Aspose.Slides pour Java vous permet d'appliquer divers effets 3D, notamment des effets de profondeur, d'éclairage et de caméra.
 ### Où puis-je obtenir de l'aide pour Aspose.Slides pour Java ?
 Vous pouvez obtenir de l'aide auprès de la communauté et de l'équipe d'assistance Aspose sur leur [forum d'assistance](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 24
 url: /java/java-powerpoint-text-font-customization/add-text-box-slide-programmatically-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Text Box on Slide Programmatically with Java
 
 ## Introduction
@@ -75,11 +69,3 @@ Visit the [Aspose.Slides documentation](https://reference.aspose.com/slides/java
 You can obtain a [temporary license](https://purchase.aspose.com/temporary-license/) from Aspose.
 ### Does Aspose.Slides support converting presentations to other formats?
 Yes, it supports various formats including PDF and images.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

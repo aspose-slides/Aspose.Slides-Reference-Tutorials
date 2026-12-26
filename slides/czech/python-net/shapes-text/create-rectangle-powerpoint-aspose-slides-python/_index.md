@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvořit a uložit jednoduchý obdélník v PowerPointu pomocí Aspose.Slides v Pythonu
 ## Zavedení
 Potřebovali jste někdy automatizovat vytváření tvarů v prezentacích v PowerPointu? Ať už připravujete prezentace pro obchodní schůzky nebo pro vzdělávací účely, přidání konzistentních designových prvků, jako jsou obdélníky, může výrazně vylepšit vizuální atraktivitu vaší prezentace. Tento tutoriál vás provede vytvořením a uložením jednoduchého obdélníkového tvaru na prvním snímku nové prezentace v PowerPointu pomocí Aspose.Slides pro Python.
@@ -117,11 +112,3 @@ Zvažte hlubší ponoření se do dokumentace k Aspose.Slides, kde najdete pokro
 - [Stáhnout zkušební verzi zdarma](https://releases.aspose.com/slides/python-net/)
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory komunity Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

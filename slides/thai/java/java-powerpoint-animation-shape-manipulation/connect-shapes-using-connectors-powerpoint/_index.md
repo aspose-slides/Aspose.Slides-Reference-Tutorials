@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เชื่อมต่อรูปทรงโดยใช้ตัวเชื่อมต่อใน PowerPoint
 
 ## การแนะนำ
@@ -90,11 +84,3 @@ Aspose.Slides สำหรับ Java รองรับรูปแบบ Power
 แน่นอน คุณสามารถเพิ่มข้อความลงในรูปร่างและตัวเชื่อมต่อได้อย่างง่ายดายด้วยโปรแกรม Aspose.Slides สำหรับ Java
 ### มีฟอรัมชุมชนหรือช่องสนับสนุนสำหรับ Aspose.Slides สำหรับผู้ใช้ Java หรือไม่
 ใช่ คุณสามารถค้นหาแหล่งข้อมูลที่มีประโยชน์ ถามคำถาม และมีส่วนร่วมกับผู้ใช้รายอื่นบนฟอรัม Aspose.Slides [ที่นี่](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

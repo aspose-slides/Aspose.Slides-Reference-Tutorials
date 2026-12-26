@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belirli Bir Pozisyonda Başka Bir Sunumun Sonunda Klon Slayt
 
 ## giriiş
@@ -83,11 +77,3 @@ Evet, Aspose.Slides for Java farklı formatlardaki sunumlar arasında (örneğin
 Büyük sunumlar için, sunumları doğru şekilde düzenleyerek ve Aspose'un büyük dosyaları yönetmeye yönelik gelişmiş özelliklerini kullanarak verimli bellek yönetimi sağlayın.
 ### Klonlanmış slaytları özelleştirebilir miyim?
 Kesinlikle. Klonlamadan sonra, ihtiyaçlarınıza uyacak şekilde Aspose.Slides for Java'nın kapsamlı API'sini kullanarak slaytları düzenleyebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

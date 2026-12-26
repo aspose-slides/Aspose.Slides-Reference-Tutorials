@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan lehet betűtípus-mappákat lekérni Pythonban az Aspose.Slides használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -144,11 +139,3 @@ Ebben az oktatóanyagban bemutattuk, hogyan lehet betűtípus-mappákat lekérni
 - **Támogatás**: [Csatlakozz az Aspose fórumhoz](https://forum.aspose.com/c/slides/11)
 
 Az útmutató követésével hatékonyan kezelheted a betűtípus-könyvtárakat az Aspose.Slides Pythonhoz való használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

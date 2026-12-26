@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép hozzáadása táblázatcellákhoz Java PowerPointban
 
 ## Bevezetés
@@ -112,11 +106,3 @@ Az Aspose.Slides számos képformátumot támogat, beleértve a JPEG, PNG, BMP �
 Hivatkozhat a [dokumentáció](https://reference.aspose.com/slides/java/) részletesebb információkért és példákért.
 ### Hogyan vásárolhatom meg az Aspose.Slides-t Java-hoz?
 Megvásárolhatod a [Aspose weboldal](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

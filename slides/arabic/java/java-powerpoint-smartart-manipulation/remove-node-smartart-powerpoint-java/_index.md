@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إزالة العقدة من SmartArt في PowerPoint باستخدام Java
 
 ## مقدمة
@@ -72,11 +66,3 @@ pres.save(dataDir + "RemoveSmartArtNode_out.pptx", SaveFormat.Pptx);
 بالتأكيد! يمكنك تنزيل نسخة تجريبية مجانية من Aspose.Slides لجافا من [هنا](https://releases.aspose.com/).
 ### أين يمكنني الحصول على الدعم لـ Aspose.Slides لـ Java؟
 لأي مساعدة فنية أو استفسارات، يمكنك زيارة [منتدى Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

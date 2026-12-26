@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 슬라이드에서 위치 축 설정
-
 
 ## Java용 Aspose.Slides에서 위치 축 설정 소개
 
@@ -108,11 +101,3 @@ if (pres != null) pres.dispose();
 ```
 
 이 튜토리얼은 여기까지입니다. Aspose.Slides for Java를 사용하여 차트에 위치 축을 설정하는 방법을 알아보았습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

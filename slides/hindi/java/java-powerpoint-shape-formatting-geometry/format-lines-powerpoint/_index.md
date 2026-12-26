@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पावरपॉइंट में लाइनों को प्रारूपित करें
 
 ## परिचय
@@ -95,11 +89,3 @@ Aspose.Slides for Java एक शक्तिशाली लाइब्रे�
 हां, आप यहां से निःशुल्क परीक्षण प्राप्त कर सकते हैं [यहाँ](https://releases.aspose.com/).
 ### मैं अधिक विस्तृत दस्तावेज कहां पा सकता हूं?
 विस्तृत दस्तावेज यहां उपलब्ध है [दस्तावेज़ पृष्ठ](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie schematów organizacyjnych przy użyciu Aspose.Slides dla .NET: kompleksowy przewodnik
 Tworzenie schematu organizacyjnego może być uciążliwe, jeśli wykonuje się je ręcznie, zwłaszcza w przypadku dużych zespołów lub złożonych struktur. **Aspose.Slides dla .NET**, możesz zautomatyzować ten proces wydajnie i dokładnie. Ten przewodnik przeprowadzi Cię przez tworzenie podstawowego schematu organizacyjnego przy użyciu Aspose.Slides dla .NET.
 
@@ -135,11 +130,3 @@ Aby uzyskać bardziej szczegółowe informacje, przejrzyj poniższe zasoby:
 - **Wsparcie:** [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Gotowy, aby to wypróbować? Zacznij od skonfigurowania środowiska i zintegrowania Aspose.Slides z kolejnym projektem, aby uzyskać płynne tworzenie schematów organizacyjnych.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

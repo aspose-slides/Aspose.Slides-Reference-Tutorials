@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Resaltado de texto de PowerPoint en Java y reglas de respaldo
-
 
 ## Introducción
 
@@ -34,11 +27,3 @@ Siguiendo estos tutoriales, estarás bien preparado para mejorar tus presentacio
 Aprenda a resaltar texto en PowerPoint con Aspose.Slides para Java. Automatice y mejore sus presentaciones fácilmente con nuestra guía detallada.
 ### [Colección de reglas de respaldo en PowerPoint de Java](./fallback-rules-collection-java-powerpoint/)
 Aprenda a administrar las reglas de reserva de fuentes en presentaciones de PowerPoint con Aspose.Slides para Java. Mejore la compatibilidad entre dispositivos fácilmente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

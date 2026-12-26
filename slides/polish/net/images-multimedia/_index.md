@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samouczki dotyczące obrazów i multimediów w programie PowerPoint dla platformy Aspose.Slides .NET
 
 Nasze samouczki dotyczące obrazów i multimediów pokazują, jak wzbogacić prezentacje PowerPoint o bogate media za pomocą Aspose.Slides w .NET. Te praktyczne przewodniki przeprowadzą Cię przez wstawianie i formatowanie obrazów, dodawanie klipów audio i wideo, tworzenie albumów obrazów i zarządzanie ustawieniami odtwarzania multimediów. Każdy samouczek zawiera szczegółowe przykłady kodu C# dla typowych scenariuszy multimedialnych, pomagając Ci tworzyć bardziej angażujące aplikacje prezentacyjne, które skutecznie łączą slajdy z elementami wizualnymi i dźwiękowymi.
@@ -131,11 +126,3 @@ Dowiedz się, jak skutecznie konwertować pliki SVG do formatu EMF za pomocą As
 - [Pobierz Aspose.Slides dla sieci](https://releases.aspose.com/slides/net/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

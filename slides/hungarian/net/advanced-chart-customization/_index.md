@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Speciális diagram testreszabás
-
 
 ## Bevezetés
 
@@ -41,11 +34,3 @@ Ismerje meg, hogyan javíthatja adatvizualizációit az Aspose.Slides for .NET s
 Tanuld meg, hogyan hozhatsz létre trendvonalakat diagramokon az Aspose.Slides for .NET segítségével. Javítsd az adatvizualizációkat lépésről lépésre útmutatással és kódpéldákkal.
 ### [Diagram entitások és formázás](./chart-entities/)
 Tanuld meg, hogyan hozhatsz létre és formázhatsz dinamikus diagramokat PowerPointban az Aspose.Slides for .NET használatával. Lépésről lépésre útmutató forráskóddal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

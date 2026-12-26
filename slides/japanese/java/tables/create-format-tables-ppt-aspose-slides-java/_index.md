@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java を使用して PowerPoint で表を作成し、書式設定する方法
 PowerPointプレゼンテーションで表を作成することは、データを明確かつ効果的に整理するために不可欠なスキルです。Aspose.Slides for Javaを使えば、このプロセスをプログラムで自動化できるため、時間を節約し、プレゼンテーション全体の一貫性を保つことができます。このステップバイステップガイドでは、Aspose.Slidesを使って表を作成し、境界線をカスタマイズし、PPTXファイルとして保存する手順を解説します。
 
@@ -167,11 +162,3 @@ Aspose.Slides for Javaを使ってPowerPointで表を作成し、書式設定す
 - **無料トライアル:** [Aspose 無料トライアルダウンロード](https://releases.aspose.com/slides/java/)
 - **一時ライセンス:** [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 - **サポートフォーラム:** [Aspose スライドのサポート](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

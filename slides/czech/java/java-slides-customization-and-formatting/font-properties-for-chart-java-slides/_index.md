@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vlastnosti písma pro graf v Javě Slides
-
 
 ## Úvod do vlastností písma pro grafy v Javě Slides
 
@@ -110,11 +103,3 @@ Ano, můžete změnit styl písma. Použijte `chart.getTextFormat().getPortionFo
 ### Jak mohu přizpůsobit vlastnosti písma pro konkrétní prvky grafu?
 
 Chcete-li přizpůsobit vlastnosti písma pro konkrétní prvky grafu, jako jsou popisky os nebo text legendy, můžete k těmto prvkům přistupovat a nastavit jejich vlastnosti písma pomocí podobných metod, jak je uvedeno výše.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

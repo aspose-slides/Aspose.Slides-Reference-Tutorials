@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SmartArt-elrendezések azonosítása és elérése PowerPointban az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -176,11 +171,3 @@ Az Aspose.Slides funkcióinak további felfedezéséhez érdemes áttanulmányoz
 - [Támogatási fórum](https://forum.aspose.com/c/slides/11)
 
 Böngészd át ezeket az anyagokat, hogy elmélyítsd az Aspose.Slides for .NET megértését és hatékonyabbá tedd az implementációdat a projektjeidben. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

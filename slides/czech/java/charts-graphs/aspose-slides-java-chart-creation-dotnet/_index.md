@@ -68,11 +68,6 @@ url: /cs/java/charts-graphs/aspose-slides-java-chart-creation-dotnet/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytvořte grafy v .NET pomocí Aspose.Slides pro Java
 
 ## Úvod
@@ -364,17 +359,8 @@ A: Ne, .NET wrapper Aspose.Slides for Java automaticky provádí konverzi typů.
 **Testováno s:** Aspose.Slides for Java 25.4  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Jak vložit grafy do .NET prezentací pomocí Aspose.Slides pro efektivní vizualizaci dat](/slides/net/charts-graphs/embed-charts-net-presentations-aspose-slides/)
 - [Jak získat typ zdroje dat grafu pomocí Aspose.Slides pro .NET – Grafy a diagramy](/slides/net/charts-graphs/retrieve-chart-data-source-aspose-slides-dotnet/)
 - [Mistrovské vytvoření a manipulace sérií grafu s Aspose.Slides .NET pro efektivní vizualizaci dat](/slides/net/charts-graphs/create-manipulate-chart-series-aspose-slides-net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

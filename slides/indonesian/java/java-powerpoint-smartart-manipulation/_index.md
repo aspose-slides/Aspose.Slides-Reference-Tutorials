@@ -7,14 +7,7 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulasi SmartArt PowerPoint Java
-
 
 ## Perkenalan
 
@@ -79,11 +72,3 @@ Kuasai pengorganisasian jenis tata letak bagan di SmartArt menggunakan Java deng
 Pelajari cara menghapus simpul dari SmartArt dalam presentasi PowerPoint menggunakan Aspose.Slides untuk Java secara efisien dan terprogram.
 ### [Hapus Node pada Posisi Tertentu di SmartArt](./remove-node-specific-position-smartart-java/)
 Pelajari cara menghapus simpul pada posisi tertentu dalam SmartArt menggunakan Aspose.Slides untuk Java. Tingkatkan kustomisasi presentasi dengan mudah.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

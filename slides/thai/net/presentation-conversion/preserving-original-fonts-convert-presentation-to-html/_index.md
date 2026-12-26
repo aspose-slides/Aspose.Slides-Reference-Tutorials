@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การอนุรักษ์แบบอักษรดั้งเดิม - แปลงงานนำเสนอเป็น HTML
-
 
 ในคู่มือฉบับสมบูรณ์นี้ เราจะแนะนำคุณเกี่ยวกับขั้นตอนการรักษาแบบอักษรดั้งเดิมเมื่อแปลงงานนำเสนอเป็น HTML โดยใช้ Aspose.Slides สำหรับ .NET เราจะให้โค้ดต้นฉบับ C# ที่จำเป็นแก่คุณและอธิบายแต่ละขั้นตอนอย่างละเอียด เมื่อสิ้นสุดบทช่วยสอนนี้ คุณจะมั่นใจได้ว่าแบบอักษรในเอกสาร HTML ที่แปลงแล้วจะยังคงตรงกับงานนำเสนอดั้งเดิม
 
@@ -106,12 +99,3 @@ Aspose.Slides สำหรับ .NET มุ่งเน้นไปที่ก
 ### คำถามที่ 5: ฉันสามารถเข้าถึงทรัพยากรและการสนับสนุนเพิ่มเติมได้จากที่ใด
 
 คุณสามารถค้นหาเอกสาร บทช่วยสอน และการสนับสนุนเพิ่มเติมได้ที่เว็บไซต์ Aspose เข้าไปที่ [เอกสาร Aspose.Slides สำหรับ .NET](https://reference.aspose.com/slides/net/) เพื่อดูข้อมูลโดยละเอียด
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

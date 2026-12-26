@@ -65,11 +65,6 @@ url: /tr/java/charts-graphs/aspose-slides-java-chart-customization-net-presentat
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java Kullanarak .NET Sunumlarında Grafik Özelleştirmeyi Ustalıkla Öğrenme
 
 ## Giriş
@@ -251,17 +246,8 @@ Artık **add series to chart** nasıl yapılır, **yığılmış sütun grafiği
 **Test Edilen Versiyon:** Aspose.Slides for Java 25.4 (JDK 16)  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [.NET'te Aspose.Slides kullanarak Yüzde Tabanlı Yığılmış Sütun Grafikler Nasıl Oluşturulur](/slides/net/charts-graphs/create-stacked-column-charts-asposeslides-dotnet/)
 - [Aspose.Slides .NET ile Ana Grafik Serisi Oluşturma ve Manipülasyonu – Etkili Veri Görselleştirme](/slides/net/charts-graphs/create-manipulate-chart-series-aspose-slides-net/)
 - [Aspose.Slides .NET ile Belirli Grafik Seri Veri Noktalarını Temizleme](/slides/net/additional-chart-features/clear-specific-chart-series-data-points-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

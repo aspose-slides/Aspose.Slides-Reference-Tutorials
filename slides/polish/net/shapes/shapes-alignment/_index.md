@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyrównywanie i grupowanie kształtów w prezentacjach programu PowerPoint
 
 Aspose.Slides for .NET zapewnia potężne możliwości tworzenia i manipulowania prezentacjami PowerPoint programowo. Ten przykład pokazuje, jak wyrównywać kształty w slajdach i pracować z pogrupowanymi kształtami w prezentacjach PowerPoint. Dowiesz się, jak pozycjonować prostokąty w określonych współrzędnych, wyrównywać je względem slajdu lub względem siebie oraz selektywnie wyrównywać kształty w grupach.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/shapes-alignment" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrukcje instalacji
 
 1. Zainstaluj Aspose.Slides dla .NET, korzystając z jednej z poniższych metod:
@@ -54,11 +43,3 @@ Aspose.Slides for .NET zapewnia potężne możliwości tworzenia i manipulowania
 
 - [Dokumentacja Aspose.Slides dla .NET](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides dla .NET API Reference](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

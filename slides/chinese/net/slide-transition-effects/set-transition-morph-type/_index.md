@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Slides 在幻灯片上设置过渡变形类型
-
 
 在动态演示领域，合适的过渡效果可以带来意想不到的效果。Aspose.Slides for .NET 帮助开发人员创建令人惊叹的 PowerPoint 演示文稿，其激动人心的功能之一就是设置过渡效果。在本分步指南中，我们将深入讲解如何使用 Aspose.Slides for .NET 在幻灯片上设置过渡变形类型。这不仅能为您的演示文稿增添专业感，还能提升整体用户体验。
 
@@ -109,13 +102,3 @@ Aspose.Slides for .NET 是一个功能强大的库，用于在 .NET 应用程序
 ### 5. 使用 Aspose.Slides for .NET 还可以应用哪些其他过渡效果？
 
 Aspose.Slides for .NET 提供多种过渡效果，包括淡入淡出、推移、擦除等。您可以浏览 [Aspose.Slides for .NET 文档页面](https://reference.aspose.com/slides/net/) 有关所有可用过渡类型的详细信息。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

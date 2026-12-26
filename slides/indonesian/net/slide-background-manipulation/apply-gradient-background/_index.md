@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Terapkan Latar Belakang Gradien ke Slide
-
 
 Dalam dunia desain presentasi, membuat slide yang memukau secara visual sangat penting untuk memikat audiens Anda. Salah satu cara untuk mencapainya adalah dengan menerapkan latar belakang gradien pada slide Anda. Aspose.Slides for .NET mempermudah tugas ini, sehingga Anda dapat membuat presentasi profesional. Dalam panduan langkah demi langkah ini, kami akan memandu Anda melalui proses penerapan latar belakang gradien pada slide menggunakan Aspose.Slides for .NET.
 
@@ -107,12 +100,3 @@ Ya, Anda dapat mengunduh versi uji coba gratis dari [Di Sini](https://releases.a
 
 ### Fitur apa lagi yang ditawarkan Aspose.Slides for .NET untuk desain presentasi?
 Aspose.Slides untuk .NET menyediakan berbagai fitur, termasuk pembuatan, pengeditan, dan manipulasi slide, pengelolaan bagan dan tabel, serta pengeksporan ke berbagai format.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

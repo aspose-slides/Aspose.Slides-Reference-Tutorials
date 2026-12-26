@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí velikosti a měřítka snímků v Aspose.Slides pro Javu
 ## Zavedení
 Máte potíže s přizpůsobením obsahu prezentace konkrétním rozměrům snímků? S Aspose.Slides pro Javu můžete snadno nastavit velikosti snímků a pomocí funkce „Přizpůsobit měřítko“ zajistit, aby se váš obsah dokonale vešel. Tato komplexní příručka vám ukáže, jak tato nastavení efektivně implementovat do vašich prezentací.
@@ -128,11 +123,3 @@ A5: Ano, pokud jste správně nakonfigurovali svůj projekt s Aspose.Slides a je
 - **Možnosti nákupu**Zvažte zakoupení licence pro nepřetržitý přístup na [Nákup Aspose](https://purchase.aspose.com/buy).
 - **Bezplatná zkušební verze a licence**Začněte s bezplatnou zkušební verzí nebo si vyžádejte dočasnou licenci prostřednictvím [Bezplatná zkušební verze Aspose](https://releases.aspose.com/slides/java/) a [Dočasná licence](https://purchase.aspose.com/temporary-license/).
 - **Podpora komunity**Zapojte se do diskusí a vyhledejte pomoc na [Fórum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

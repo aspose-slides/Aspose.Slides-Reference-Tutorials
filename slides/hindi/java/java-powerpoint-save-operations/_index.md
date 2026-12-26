@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा पावरपॉइंट सेव ऑपरेशन
-
 
 ## परिचय
 
@@ -40,11 +33,3 @@ Aspose.Slides for Java का उपयोग करके PowerPoint प्र�
 Aspose.Slides for Java का उपयोग करके PowerPoint प्रस्तुतियों को स्ट्रीम में सहेजना सीखें। सहज एकीकरण के लिए हमारे चरण-दर-चरण मार्गदर्शिका का पालन करें।
 ### [पासवर्ड के साथ पावरपॉइंट सहेजें](./save-powerpoint-with-password/)
 Aspose.Slides for Java का उपयोग करके PowerPoint प्रस्तुतियों में पासवर्ड सुरक्षा जोड़ने का तरीका जानें। अपनी स्लाइड्स को आसानी से सुरक्षित करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 슬라이드에서 부분의 위치 좌표 가져오기
-
 
 ## Java 슬라이드에서 부분의 위치 좌표를 가져오는 방법 소개
 
@@ -128,11 +121,3 @@ Java용 Aspose.Slides에 대한 설명서는 다음에서 확인할 수 있습�
 ### Aspose.Slides for Java에 대한 추가 지원이나 도움을 받으려면 어떻게 해야 하나요?
 
 Aspose 웹사이트에서 추가 지원 및 리소스를 이용하실 수 있습니다. 사용자를 위한 포럼, 문서, 프리미엄 지원 옵션이 제공됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

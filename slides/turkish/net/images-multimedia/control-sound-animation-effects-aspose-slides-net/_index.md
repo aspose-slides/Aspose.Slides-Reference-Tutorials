@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET ile PowerPoint Animasyonlarında Ses Nasıl Kontrol Edilir
 
 Animasyon efektlerinde sesi Aspose.Slides .NET kullanarak kontrol etmeye yönelik bu kapsamlı kılavuza hoş geldiniz. Animasyonlarınızı daha az etkili hale getiren üst üste binen seslerle ilgili sorun yaşadıysanız, bu eğitim tam size göre! `StopPreviousSound` özelliği slaytlar arasında kesintisiz ses geçişlerini garanti edebilir.
@@ -158,11 +153,3 @@ Bu çözümleri projelerinizde uygulamaktan çekinmeyin, geri bildirimlerinizi v
 - **Ücretsiz Deneme**: [Deneme Sürümünü İndir](https://releases.aspose.com/slides/net/)
 - **Geçici Lisans**: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

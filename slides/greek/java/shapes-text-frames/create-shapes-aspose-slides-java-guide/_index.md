@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργήστε σχήματα με το Aspose.Slides για Java: Ένας πλήρης οδηγός για σχεδιασμό προσαρμοσμένων παρουσιάσεων
 
 ## Εισαγωγή
@@ -194,11 +189,3 @@ public class SavePresentationFeature {
 1. **Εκπαιδευτικό Περιεχόμενο**Εμπλουτίστε το εκπαιδευτικό υλικό με διαγράμματα και διαγράμματα ροής.
 2. **Επιχειρηματικές Αναφορές**Δημιουργήστε ελκυστικές διαφάνειες με μοναδικά γραφήματα και οπτικοποιήσεις δεδομένων.
 3. **Δημιουργική Αφήγηση**Χρησιμοποιήστε προσαρμοσμένα σχήματα για να απεικονίσετε ιστορίες ή έννοιες δυναμικά.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

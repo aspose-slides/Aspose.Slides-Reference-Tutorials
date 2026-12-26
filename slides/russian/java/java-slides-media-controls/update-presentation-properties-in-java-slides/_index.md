@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обновление свойств презентации в слайдах Java
-
 
 ## Введение в обновление свойств презентации в Java Slides
 
@@ -120,11 +113,3 @@ Aspose.Slides для Java позволяет изменять широкий с�
 ### Как получить доступ к документации по Aspose.Slides для Java?
 
 Доступ к документации по Aspose.Slides для Java можно получить, перейдя по следующей ссылке: [Aspose.Slides для документации Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

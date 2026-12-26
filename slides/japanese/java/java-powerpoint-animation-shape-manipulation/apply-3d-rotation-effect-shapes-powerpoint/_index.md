@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPointの図形に3D回転効果を適用する
 
 ## 導入
@@ -92,11 +86,3 @@ Aspose.Slides for Java は、PowerPoint プレゼンテーションをプログ�
 訪問することができます [サポートフォーラム](https://forum.aspose.com/c/slides/11) サポートや問題についての話し合いのため。
 ### Aspose.Slides for Java を商用プロジェクトで使用できますか?
 はい、ただしライセンスを購入する必要があります。 [購入ページ](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

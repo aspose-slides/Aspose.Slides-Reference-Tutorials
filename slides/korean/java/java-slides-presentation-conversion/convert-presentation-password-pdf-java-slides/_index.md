@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slides에서 프레젠테이션을 암호로 보호된 PDF로 변환
-
 
 ## Java Slides에서 프레젠테이션을 암호로 보호된 PDF로 변환하는 방법 소개
 
@@ -81,7 +74,6 @@ if (presentation != null) presentation.dispose();
 ```
 
 축하합니다! Aspose.Slides for Java를 사용하여 프레젠테이션을 암호로 보호된 PDF로 성공적으로 변환했습니다.
-
 
 ## Java Slides에서 프레젠테이션을 암호로 보호된 PDF로 변환하기 위한 완전한 소스 코드
 
@@ -154,11 +146,3 @@ Aspose.Slides는 강력한 PDF 암호 보호 기능을 제공합니다. 하지�
 ### Aspose.Slides for Java는 상업적 사용에 적합합니까?
 
 네, Aspose.Slides for Java는 상업적 용도로 적합합니다. Java 애플리케이션에서 PowerPoint 프레젠테이션 작업을 위한 다양한 기능을 제공하며 업계에서 널리 사용되고 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Otočení textu v PowerPointu pomocí Aspose.Slides pro Javu: Komplexní průvodce
 ## Zavedení
 Chcete do svých prezentací v PowerPointu vnést kreativní nádech? Otáčení textu může vaše snímky učinit poutavějšími a vizuálně přitažlivějšími, zejména pokud potřebujete vměstnat více informací do omezeného prostoru nebo zvýraznit konkrétní části. V tomto tutoriálu vás provedeme otáčením textu v PowerPointu pomocí Aspose.Slides pro Javu.
@@ -171,11 +166,3 @@ A5: Aplikace mohou běžet na jakékoli platformě, která podporuje Javu, včet
 - **Bezplatná zkušební verze:** [Vyzkoušet nyní](https://releases.aspose.com/slides/java/)
 - **Dočasná licence:** [Žádost zde](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory:** [Podpora komunity Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg keresése és cseréje PowerPointban Java használatával
 
 ## Bevezetés
@@ -83,11 +77,3 @@ Tekintse meg az átfogó dokumentációt és példákat a következő címen: [A
 Igen, az Aspose.Slides számos PowerPoint fájlformátumot támogat, beleértve a PPT-t, a PPTX-et és másokat.
 ### Kipróbálhatom az Aspose.Slides-t Java-ban vásárlás előtt?
 Igen, letölthetsz egy ingyenes próbaverziót innen [itt](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

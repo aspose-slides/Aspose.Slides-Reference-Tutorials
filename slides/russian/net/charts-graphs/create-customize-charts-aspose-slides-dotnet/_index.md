@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создавать и настраивать диаграммы с помощью Aspose.Slides .NET: отображение процентов в виде меток
 
 ## Введение
@@ -191,11 +186,3 @@ A2: Да, его можно интегрировать в приложения A
 
 **В3: Можно ли экспортировать диаграммы, созданные с помощью Aspose.Slides, в другие форматы?**
 A3: Конечно! Вы можете экспортировать презентации, содержащие ваши индивидуальные диаграммы, в различные форматы, такие как PDF и файлы изображений, используя возможности библиотеки.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

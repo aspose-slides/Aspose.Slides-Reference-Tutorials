@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Coloración de gráficos con Aspose.Slides para .NET
-
 
 En esta guía paso a paso, le guiaremos por el proceso de agregar color a los puntos de datos de un gráfico con Aspose.Slides para .NET. Aspose.Slides es una potente biblioteca para trabajar con presentaciones de PowerPoint en aplicaciones .NET. Agregar color a los puntos de datos de un gráfico puede hacer que sus presentaciones sean visualmente más atractivas y fáciles de entender.
 
@@ -39,7 +32,6 @@ Antes de poder trabajar con Aspose.Slides para .NET, debe importar los espacios 
 using Aspose.Slides.Export;
 using Aspose.Slides;
 ```
-
 
 En este ejemplo, agregaremos color a los puntos de datos en un gráfico usando el tipo de gráfico Sunburst.
 
@@ -123,11 +115,3 @@ Añadir color a los puntos de datos de un gráfico es una forma eficaz de hacer 
 
 ### ¿Cómo puedo obtener soporte para Aspose.Slides para .NET?
    Para obtener ayuda y participar en debates, visite el sitio [Foro de Aspose.Slides](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

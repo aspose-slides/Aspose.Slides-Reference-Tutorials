@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides .NET でスライドからハイパーリンクを削除する方法
-
 
 プロフェッショナルなプレゼンテーションの世界では、スライドをすっきりと整頓することは不可欠です。スライドを乱雑にしてしまう要素の一つがハイパーリンクです。プレゼンテーション内のウェブサイト、ドキュメント、あるいは他のスライドへのハイパーリンクを扱っている場合、それらを削除することで、よりすっきりと焦点を絞った見栄えにしたいと考えるかもしれません。Aspose.Slides for .NETを使えば、この作業を簡単に実現できます。このステップバイステップガイドでは、Aspose.Slides for .NETを使ってスライドからハイパーリンクを削除する手順を詳しく説明します。
 
@@ -92,11 +85,3 @@ presentation.Save(dataDir + "RemovedHyperlink_out.pptx", SaveFormat.Pptx);
 
 ### Aspose.Slides for .NET のテクニカル サポートは受けられますか?
 はい、テクニカルサポートを求めたり、Asposeコミュニティに参加したりすることができます。 [Asposeフォーラム](https://forum。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

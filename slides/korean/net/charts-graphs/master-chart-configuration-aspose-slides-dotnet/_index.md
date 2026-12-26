@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용하여 .NET에서 차트 구성 마스터하기
 
 ## 소개
@@ -207,11 +202,3 @@ Presentation pres = new Presentation();
 - ".NET용 Aspose.Slides"
 - ".NET에서의 차트 구성"
 - "Aspose.Slides 차트 사용자 정의"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

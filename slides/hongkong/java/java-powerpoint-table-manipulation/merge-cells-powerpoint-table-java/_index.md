@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 合併 PowerPoint 表格中的儲存格
 
 ## 介紹
@@ -100,11 +94,3 @@ Aspose.Slides for Java 是一個用於以程式設計方式建立、操作和轉
 您可以找到文檔 [這裡](https://reference。aspose.com/slides/java/).
 ### 如何獲得 Aspose.Slides for Java 的支援？
 您可以從 Aspose.Slides 社區論壇獲得支持 [這裡](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

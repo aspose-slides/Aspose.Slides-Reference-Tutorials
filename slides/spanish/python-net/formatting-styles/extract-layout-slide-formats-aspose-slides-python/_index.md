@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando Aspose.Slides Python: Extraer formatos de diapositivas de PowerPoint
 
 ## Introducción
@@ -148,11 +143,3 @@ Explore más integrando Aspose.Slides con otros sistemas o mejorando sus aplicac
 - **Licencia temporal:** [Solicitar una licencia temporal](https://purchase.aspose.com/temporary-license/)
 
 Si sigue esta guía, estará bien equipado para mejorar sus presentaciones de PowerPoint a través del acceso programático y la manipulación de formatos de diapositivas de diseño.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการคุณสมบัติฟอนต์ของย่อหน้าใน Java PowerPoint
 
 ## การแนะนำ
@@ -121,11 +115,3 @@ if (presentation != null) presentation.dispose();
 ใช่ Aspose.Slides สำหรับ Java รองรับการเติมแบบไล่ระดับสำหรับข้อความ
 ### หากฉันต้องการเลิกทำการเปลี่ยนแปลงจะทำอย่างไร?
 โหลดงานนำเสนอต้นฉบับใหม่หรือเก็บสำรองข้อมูลไว้ก่อนทำการเปลี่ยนแปลง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

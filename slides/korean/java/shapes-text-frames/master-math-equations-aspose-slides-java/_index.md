@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 프레젠테이션에서 수학 방정식 마스터하기: Aspose.Slides Java 사용에 대한 완벽한 가이드
 
 ## 소개
@@ -204,11 +199,3 @@ Aspose.Slides가 제공하는 기능을 더 자세히 알아보려면 다음을 
 5. **대용량 프레젠테이션 작업 시 성능을 최적화하려면 어떻게 해야 하나요?**
    
    자원을 효과적으로 관리하고 사용하지 않는 물건은 즉시 폐기하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

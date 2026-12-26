@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل شامل لضبط خلفية الشريحة الرئيسية
-
 
 في عالم تصميم العروض التقديمية، تُحدث الخلفية الجذابة والجذابة فرقًا كبيرًا. سواءً كنت تُنشئ عرضًا تقديميًا لأغراض العمل أو التعليم أو أي غرض آخر، فإن الخلفية تلعب دورًا أساسيًا في تعزيز التأثير البصري. تُعدّ Aspose.Slides for .NET مكتبة فعّالة تُمكّنك من إدارة العروض التقديمية وتخصيصها بسلاسة. في هذا الدليل المُفصّل، سنتناول عملية ضبط خلفية الشريحة الرئيسية باستخدام Aspose.Slides for .NET. 
 
@@ -145,17 +138,6 @@ pres.Save(dataDir + "SetSlideBackgroundMaster_out.pptx", SaveFormat.Pptx);
 
 صُمم Aspose.Slides for .NET للعمل مع مختلف تنسيقات PowerPoint، بما في ذلك أحدث الإصدارات. مع ذلك، من الضروري التحقق من توافق الميزات المحددة مع إصدار PowerPoint المُراد استخدامه.
 
-
-
-
 **العنوان (الحد الأقصى 60 حرفًا):** إعداد خلفية الشريحة الرئيسية في Aspose.Slides لـ .NET
 
 حسّن تصميم عرضك التقديمي باستخدام Aspose.Slides لـ .NET. تعلّم كيفية ضبط خلفية الشريحة الرئيسية لعرض مرئي جذاب.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear un marco de zoom en PowerPoint
 
 ## Introducción
@@ -121,11 +115,3 @@ Sí, Aspose.Slides le permite personalizar varias propiedades de los marcos de z
 ¡Por supuesto! Puedes añadir imágenes personalizadas a Zoom Frames leyendo archivos de imagen y añadiéndolos a la presentación.
 ### ¿Dónde puedo encontrar más ejemplos y documentación?
 Puede encontrar documentación completa y ejemplos en [Página de documentación de Aspose.Slides para Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

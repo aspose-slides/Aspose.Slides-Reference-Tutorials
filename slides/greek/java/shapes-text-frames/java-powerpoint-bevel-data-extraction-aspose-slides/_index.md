@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τον χειρισμό PowerPoint σε Java: Εξαγωγή δεδομένων λοξοτμήσεων σχήματος με το Aspose.Slides
 
 ## Εισαγωγή
@@ -31,7 +26,6 @@
 Για να εφαρμόσετε αυτήν τη λειτουργία, θα χρειαστείτε:
 - **Aspose.Slides για Java**Μια ισχυρή βιβλιοθήκη σχεδιασμένη ειδικά για τη διαχείριση αρχείων PowerPoint. Η έκδοση που χρησιμοποιείται σε αυτό το σεμινάριο είναι `25.4` με ένα `jdk16` ταξινομητής.
   
-
 ### Απαιτήσεις Ρύθμισης Περιβάλλοντος
 
 Βεβαιωθείτε ότι έχετε κάνει τις ακόλουθες ρυθμίσεις στο μηχάνημά σας:
@@ -190,11 +184,3 @@ System.out.println("Height: " + threeDEffectiveData.getBevelTop().getHeight());
 - **Δωρεάν δοκιμή**: [Έναρξη δωρεάν δοκιμής](https://releases.aspose.com/slides/java/)
 - **Προσωρινή Άδεια**: [Αίτημα εδώ](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

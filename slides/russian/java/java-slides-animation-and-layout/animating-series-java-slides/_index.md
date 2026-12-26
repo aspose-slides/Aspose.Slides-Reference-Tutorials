@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Анимация серии слайдов на Java
-
 
 ## Введение в анимацию серий в Aspose.Slides для Java
 
@@ -133,11 +126,3 @@ finally
 ### Как настроить длительность и задержку анимации?
 
 Вы можете настроить длительность и задержку анимации, установив свойства эффектов анимации. Проверьте документацию Aspose.Slides для Java для получения подробной информации о доступных параметрах настройки.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

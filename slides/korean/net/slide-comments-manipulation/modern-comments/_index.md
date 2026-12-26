@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides를 활용한 최신 댓글 관리
-
 
 Aspose.Slides for .NET은 개발자가 PowerPoint 프레젠테이션을 프로그래밍 방식으로 작업할 수 있도록 지원하는 강력한 라이브러리입니다. 이 라이브러리가 제공하는 기능 중 하나는 최신 댓글 관리 기능으로, 프레젠테이션에 댓글을 원활하게 추가, 수정 및 관리할 수 있습니다. 이 단계별 가이드에서는 Aspose.Slides for .NET을 사용하여 최신 댓글을 관리하는 과정을 안내합니다.
 
@@ -117,11 +110,3 @@ Aspose.Slides에서 제공되는 메서드를 사용하고 주석 객체에 접�
 ### 5. Aspose.Slides for .NET을 구매하기 전에 먼저 사용해 볼 수 있나요?
 
 물론입니다! Aspose.Slides for .NET의 무료 체험판을 다음에서 이용하실 수 있습니다. [무료 체험 링크](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

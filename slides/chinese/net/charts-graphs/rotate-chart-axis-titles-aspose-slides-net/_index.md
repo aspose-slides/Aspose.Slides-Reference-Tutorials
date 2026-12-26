@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 在 PowerPoint 中旋转图表轴标题：分步指南
 ## 介绍
 创建视觉上引人入胜的演示文稿通常需要自定义图表，以便更好地传达数据故事。一个常见的挑战是调整图表轴标题的方向，尤其是在处理有限的空间或追求特定的设计美感时。本教程重点介绍如何使用 Aspose.Slides for .NET 轻松设置图表轴标题的旋转角度。
@@ -117,11 +112,3 @@ using (Presentation pres = new Presentation())
 - **免费试用**： [Aspose 免费试用](https://releases.aspose.com/slides/net/)
 - **临时执照**： [申请临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

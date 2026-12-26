@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for Java を使用して HTML にフォントを埋め込む
 
 ## 導入
@@ -66,11 +60,3 @@ pres.save(outPath + "pres.html", SaveFormat.Html, htmlOptionsEmbed);
 訪問することができます [Aspose.Slides フォーラム](https://forum.aspose.com/c/slides/11) コミュニティ サポートについては、または専門的な支援については Aspose サポートにお問い合わせください。
 ### Aspose.Slides for Java の一時ライセンスを購入できますか?
 はい、臨時免許証を取得することができます。 [購入ページ](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar PowerPoint en Stream
 
 ## Introducción
@@ -73,11 +67,3 @@ Sí, Aspose.Slides para Java admite una amplia gama de formatos de archivos de P
 Sí, puedes descargar una versión de prueba gratuita desde [sitio web](https://releases.aspose.com/).
 ### ¿Dónde puedo encontrar soporte para Aspose.Slides para Java?
 Para obtener asistencia técnica y apoyo comunitario, visite el sitio [Foro de Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

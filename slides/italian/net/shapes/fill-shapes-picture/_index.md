@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creazione di forme con riempimento di immagini affiancate in PowerPoint utilizzando Aspose.Slides
 
 Aspose.Slides per .NET offre potenti funzionalità per la creazione e la manipolazione di presentazioni PowerPoint a livello di codice. Questo esempio mostra come creare un rettangolo e riempirlo con un motivo a immagine affiancata. Il riempimento a immagine affiancata è particolarmente utile per creare sfondi con texture, filigrane o elementi decorativi all'interno delle presentazioni.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/fill-shapes-picture" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Istruzioni per l'installazione
 
 1. Installa tramite NuGet Package Manager:
@@ -42,11 +31,3 @@ Aspose.Slides per .NET offre potenti funzionalità per la creazione e la manipol
 
 - [Documentazione di Aspose.Slides per .NET](https://docs.aspose.com/slides/net/)
 - [Riferimento API Aspose.Slides per .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

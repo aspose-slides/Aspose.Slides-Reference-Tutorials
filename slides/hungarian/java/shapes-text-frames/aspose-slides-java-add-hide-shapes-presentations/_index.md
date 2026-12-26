@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java elsajátítása: Alakzatok hozzáadása és elrejtése prezentációkban
 
 Szeretnéd PowerPoint prezentációidat dinamikus alakzatok hozzáadásával vagy láthatóságuk programozott szabályozásával feldobni? Ez az oktatóanyag végigvezet az Aspose.Slides for Java használatán, amely egy robusztus könyvtár, amelyet PowerPoint fájlok egyszerű létrehozására és kezelésére terveztek. Akár automatizálod a diák létrehozását, akár a tartalom láthatóságának testreszabását végzed, ezeknek a készségeknek az elsajátítása jelentősen leegyszerűsítheti a munkafolyamatodat.
@@ -189,11 +184,3 @@ Próbáld ki ezeket a technikákat a mai projektjeidben is!
 - **Támogatás**: [Aspose Fórumok](https://forum.aspose.com/c/slides/11)
 
 Kezdj bele az Aspose.Slides Java-alapú használatának elsajátításába még ma, és alakítsd át a prezentációk tartalmának kezelését!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

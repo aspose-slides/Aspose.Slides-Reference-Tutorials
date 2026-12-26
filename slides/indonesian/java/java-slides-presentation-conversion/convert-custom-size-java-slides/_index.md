@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi dengan Ukuran Kustom di Java Slides
-
 
 ## Pengantar Konversi dengan Ukuran Kustom di Java Slides
 
@@ -145,11 +138,3 @@ Tentu saja! Anda dapat mengatur ukuran gambar khusus dengan menggunakan `setImag
 ### Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Slides untuk Java?
 
 Untuk dokumentasi terperinci dan informasi tambahan tentang Aspose.Slides untuk Java, silakan kunjungi dokumentasi: [Referensi API Aspose.Slides untuk Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

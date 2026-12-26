@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # แยกวิดีโอที่ฝังไว้จากงานนำเสนอ PowerPoint โดยใช้ Aspose.Slides สำหรับ Java
 
 ## การแนะนำ
@@ -173,11 +168,3 @@ fop.close();
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
 
 คู่มือที่ครอบคลุมนี้จะช่วยให้คุณมีความรู้ในการจัดการเนื้อหาวิดีโอที่ฝังไว้ในงานนำเสนอ PowerPoint อย่างมีประสิทธิภาพโดยใช้ Aspose.Slides สำหรับ Java ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

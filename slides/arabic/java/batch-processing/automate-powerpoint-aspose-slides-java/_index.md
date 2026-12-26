@@ -71,11 +71,6 @@ url: /ar/java/batch-processing/automate-powerpoint-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إزالة قص الصورة من PowerPoint باستخدام Aspose.Slides for Java – دليل شامل للمعالجة الدفعية
 
 ## مقدمة
@@ -352,11 +347,3 @@ IShape shape = slide.getShapes().get_Item(0);
 - [ضبط الأشكال في PowerPoint باستخدام Aspose.Slides for Java: دليل شامل](/slides/java/shapes-text-frames/adjust-shapes-ppt-aspose-slides-java/)
 - [معالجة دفعية لـ PowerPoint Java - دروس Aspose.Slides](/slides/java/batch-processing/)
 - [أتمتة استنساخ الأشكال في PowerPoint باستخدام Aspose.Slides Java: دليل شامل](/slides/java/shapes-text-frames/automate-shape-cloning-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

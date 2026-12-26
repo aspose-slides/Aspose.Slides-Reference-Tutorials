@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 슬라이드에서 머리글과 바닥글 관리
-
 
 # Aspose.Slides for .NET에서 동적 머리글 및 바닥글 만들기
 
@@ -139,11 +132,3 @@ A4: 임시면허를 취득할 수 있습니다. [여기](https://purchase.aspose
 
 ### 질문 5: Aspose.Slides for .NET에 대한 커뮤니티나 지원 포럼이 있나요?
 A5: 네, Aspose.Slides for .NET 지원 포럼을 방문하실 수 있습니다. [여기](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

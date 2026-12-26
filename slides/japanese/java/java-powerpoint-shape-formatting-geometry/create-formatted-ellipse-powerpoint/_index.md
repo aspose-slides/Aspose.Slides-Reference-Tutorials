@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPointで書式設定された楕円を作成する
 
 ## 導入
@@ -103,11 +97,3 @@ Aspose.Slides for Java は、開発者がプログラムによって PowerPoint 
 Aspose.Slides for Javaの詳細なドキュメントは以下を参照のこと。 [ドキュメントページ](https://reference。aspose.com/slides/java/).
 ### Aspose.Slides のサポートはありますか?
 はい、Asposeはサポートを提供しています [フォーラム](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

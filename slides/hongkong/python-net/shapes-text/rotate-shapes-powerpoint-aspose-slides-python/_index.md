@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 在 PowerPoint 中旋轉形狀
 
 ## 介紹
@@ -166,11 +161,3 @@ A5：設定 `shape.rotation` 到您想要的度數值，確保它在 0-360 範�
 - **支援**： [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 
 深入研究這些資源，加深您的理解並擴展您對 Aspose.Slides for Python 的技能！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

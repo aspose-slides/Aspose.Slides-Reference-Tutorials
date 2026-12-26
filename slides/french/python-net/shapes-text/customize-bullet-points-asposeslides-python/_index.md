@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment personnaliser les puces dans les présentations avec Aspose.Slides pour Python
 
 ## Introduction
@@ -208,11 +203,3 @@ A4 : Vérifiez la configuration de votre environnement Python, assurez-vous que
 
 **Q5 : Existe-t-il des limitations lors de l’utilisation d’Aspose.Slides dans un essai gratuit ?**
 A5 : L’essai gratuit peut limiter certaines fonctionnalités ; envisagez d’obtenir une licence temporaire pour bénéficier de toutes les fonctionnalités.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

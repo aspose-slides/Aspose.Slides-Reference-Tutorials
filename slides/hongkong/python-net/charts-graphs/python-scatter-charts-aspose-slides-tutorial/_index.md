@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Python 和 Aspose.Slides 在 PowerPoint 中建立和自訂散點圖
 
 創建具有視覺吸引力的簡報對於有效傳達數據驅動的見解至關重要。隨著資料視覺化的興起，使用 Aspose.Slides for Python 等工具將散點圖等動態圖表整合到簡報中變得前所未有的簡單。本教學將引導您使用 Python 在 PowerPoint 簡報中建立和自訂散佈圖。
@@ -203,11 +198,3 @@ def create_and_add_scatter_chart():
 - [Aspose 支援論壇](https://forum.aspose.com/c/slides/11)
 
 透過學習本教學課程，您可以使用 Aspose.Slides 使用 Python 建立動態且具有視覺吸引力的簡報。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

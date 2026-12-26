@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer el modo de diseño en Java Slides
-
 
 ## Introducción al modo de diseño de conjuntos en diapositivas de Java
 
@@ -103,11 +96,3 @@ Sí, puede personalizar la posición y el tamaño del gráfico dentro de la diap
 ### ¿Dónde puedo encontrar más información sobre Aspose.Slides para Java?
 
 Puede encontrar más información sobre Aspose.Slides para Java en [documentación](https://reference.aspose.com/slides/java/)Incluye referencias API detalladas y ejemplos para ayudarle a trabajar con diapositivas y gráficos de manera eficaz en Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cargar fuente externa en PowerPoint con Java
 
 ## Introducción
@@ -71,11 +65,3 @@ Sí, puedes cargar varias fuentes externas repitiendo el proceso para cada archi
 Siempre que el archivo de fuente esté en formato TrueType (.ttf) y dentro de límites de tamaño razonables, debería poder cargarlo correctamente.
 ### ¿La carga de fuentes externas afecta la compatibilidad de la presentación con diferentes versiones de PowerPoint?
 No, la presentación sigue siendo compatible entre diferentes versiones de PowerPoint siempre que las fuentes estén incorporadas o cargadas externamente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

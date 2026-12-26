@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # แปลงงานนำเสนอ PowerPoint เป็น Markdown โดยใช้ Aspose.Slides สำหรับ Java
 
 ## การแนะนำ
@@ -180,11 +175,3 @@ public class Main {
 - **ใบอนุญาตชั่วคราว:** ขอใบอนุญาตชั่วคราวเพื่อการประเมินที่ครอบคลุม
 
 เมื่อทำตามคำแนะนำนี้แล้ว คุณก็พร้อมที่จะใช้ Aspose.Slides Java เพื่อการแปลงงานนำเสนอที่มีประสิทธิภาพและหลากหลายแล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -45,11 +45,6 @@ url: /pl/java/charts-graphs/aspose-slides-java-chart-creation-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Utwórz wykres kolumnowy grupowany w Javie z Aspose.Slides
 
 ## Jak tworzyć wykres w Javie: Wprowadzenie
@@ -257,12 +252,3 @@ A: Załaduj ponownie prezentację przy użyciu `new Presentation("file.pptx")`, 
 - [Jak utworzyć wykres kolumnowy skumulowany w Javie z Aspose.Slides – Kompletny przewodnik](/slides/java/charts-graphs/aspose-slides-java-stacked-column-charts/)
 - [Jak tworzyć wykresy w Javie z Aspose.Slides – Opanowanie tworzenia wykresów i walidacji](/slides/java/charts-graphs/aspose-slides-chart-creation-validation-java/)
 - [Tworzenie i formatowanie wykresów w Javie przy użyciu Aspose.Slides: Kompletny przewodnik](/slides/java/charts-graphs/create-format-charts-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -77,10 +77,6 @@ url: /nl/java/animations-transitions/master-slide-transitions-powerpoint-aspose-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint opslaan met overgangen met Aspose.Slides voor Java
 ## Stapsgewijze handleiding
 
@@ -265,11 +261,3 @@ A: Zorg ervoor dat de dia‑index bestaat (bijv. vermijd toegang tot index 2 w
 - [Hoe overgangen instellen in PowerPoint-dia's met Aspose.Slides voor Java](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
 - [aspose slides maven - Geavanceerde dia‑animaties masteren in Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [java powerpoint bibliotheek: dia‑overgangen met Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

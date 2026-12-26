@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τη διαχείριση κεφαλίδων και υποσέλιδων PowerPoint με το Aspose.Slides για Java
 
 ## Εισαγωγή
@@ -212,11 +207,3 @@ try {
 - [Απόδειξη με έγγραφα](https://reference.aspose.com/slides/java/)
 - [Λήψη Aspose.Slides για Java](https://releases.aspose.com/slides/java/)
 - [Αγορά Άδειας Χρήσης](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

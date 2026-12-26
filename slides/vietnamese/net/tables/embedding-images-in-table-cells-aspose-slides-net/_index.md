@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách nhúng hình ảnh vào ô bảng PowerPoint bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -192,11 +187,3 @@ A: Mặc dù Aspose.Slides rất mạnh mẽ nhưng hãy lưu ý đến kích th
 - **Dùng thử miễn phí**: [Nhận bản dùng thử miễn phí Aspose Slides](https://releases.aspose.com/slides/net/)
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: Đối với bất kỳ câu hỏi hoặc vấn đề nào, hãy truy cập [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come implementare la formattazione del testo all'interno di una riga di una tabella di PowerPoint utilizzando Aspose.Slides Python
 
 ## Introduzione
@@ -180,11 +175,3 @@ Questo tutorial ha fornito una guida passo passo sulla formattazione del testo n
 - [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Porta queste risorse al livello successivo e inizia a creare presentazioni straordinarie con facilità!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

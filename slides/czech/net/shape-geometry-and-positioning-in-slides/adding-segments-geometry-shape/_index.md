@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zvládnutí vizuálů - Přidávání segmentů pomocí Aspose.Slides v .NET
 
 ## Zavedení
@@ -80,11 +74,3 @@ Navštivte [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) pro podp
 Prozkoumejte [dokumentace](https://reference.aspose.com/slides/net/) pro komplexní návody a příklady.
 ### Mohu si Aspose.Slides před zakoupením zdarma vyzkoušet?
 Ano, můžete si stáhnout bezplatnou zkušební verzi z [zde](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

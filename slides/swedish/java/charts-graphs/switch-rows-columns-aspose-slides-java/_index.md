@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man växlar rader och kolumner i ett diagram med hjälp av Aspose.Slides för Java
 
 ## Introduktion
@@ -170,11 +165,3 @@ Utforska fler funktioner i Aspose.Slides, som att lägga till animationer eller 
 - Gratis provperiod: [Prova Aspose.Slides för Java](https://releases.aspose.com/slides/java/)
 - Tillfällig licens: [Begär en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - Stöd: [Aspose-forumet](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

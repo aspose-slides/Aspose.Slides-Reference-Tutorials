@@ -7,12 +7,6 @@ weight: 11
 url: /net/printing-and-rendering-in-slides/presentation-print-preview/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Previewing Print Output of Presentations in Aspose.Slides
 
 ## Introduction
@@ -79,11 +73,3 @@ The documentation is available at [Aspose.Slides .NET Documentation](https://ref
 Visit [Temporary License](https://purchase.aspose.com/temporary-license/) to obtain a temporary license for testing purposes.
 ### Need support or have more questions?
 Visit the [Aspose.Slides Forum](https://forum.aspose.com/c/slides/11) to get assistance and connect with the community.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

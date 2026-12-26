@@ -5,11 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn về hoạt ảnh và chuyển tiếp PowerPoint cho Aspose.Slides Python
 
 Học cách tạo các bài thuyết trình động với hướng dẫn hoạt hình Aspose.Slides dành cho các nhà phát triển Python. Các hướng dẫn chi tiết này sẽ hướng dẫn bạn cách thêm hiệu ứng chuyển tiếp slide, triển khai hoạt hình phần tử, cấu hình thời gian và hiệu ứng, và tạo chuỗi tương tác theo chương trình. Mỗi hướng dẫn đều bao gồm các ví dụ mã Python thực tế minh họa cách xây dựng các bài thuyết trình hấp dẫn với các hiệu ứng hoạt hình chuyên nghiệp giúp tăng cường khả năng truyền tải nội dung và thu hút khán giả.
@@ -92,11 +87,3 @@ Tìm hiểu cách tùy chỉnh hiệu ứng hoạt hình sau khi xuất bản tr
 - [Tải xuống Aspose.Slides cho Python-net](https://releases.aspose.com/slides/python-net/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

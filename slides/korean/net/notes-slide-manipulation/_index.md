@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 노트 슬라이드 조작
 
 ## 소개
@@ -47,11 +41,3 @@ Aspose.Slides for .NET을 사용하여 노트 슬라이드의 머리글과 바�
 Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션의 특정 슬라이드에서 메모를 제거하는 방법을 알아보세요. 완전한 소스 코드가 포함된 단계별 가이드를 따라 슬라이드를 프로그래밍 방식으로 원활하게 조작해 보세요.
 ### [모든 슬라이드에서 메모 제거](./remove-notes-from-all-slides/)
 Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션의 모든 슬라이드에서 메모를 제거하는 방법을 알아보세요. 전체 소스 코드 예제와 함께 제공되는 이 단계별 가이드를 따라 하면 목표를 쉽게 달성할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

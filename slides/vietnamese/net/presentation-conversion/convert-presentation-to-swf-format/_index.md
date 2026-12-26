@@ -7,14 +7,7 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi bài thuyết trình sang định dạng SWF
-
 
 Trong thời đại kỹ thuật số ngày nay, các bài thuyết trình đa phương tiện là phương tiện truyền thông mạnh mẽ. Đôi khi, bạn có thể muốn chia sẻ các bài thuyết trình của mình theo cách năng động hơn, chẳng hạn như chuyển đổi chúng sang định dạng SWF (Shockwave Flash). Hướng dẫn này sẽ hướng dẫn bạn quy trình chuyển đổi bài thuyết trình sang định dạng SWF bằng Aspose.Slides cho .NET.
 
@@ -119,12 +112,3 @@ Có, bạn cần có một số kiến thức về lập trình C# để sử d�
 
 ### Tôi có thể nhận hỗ trợ cho Aspose.Slides cho .NET ở đâu?
 Nếu bạn có bất kỳ câu hỏi hoặc cần hỗ trợ, bạn có thể truy cập [Diễn đàn Aspose.Slides cho .NET](https://forum.aspose.com/) để được hỗ trợ và giúp đỡ từ cộng đồng.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

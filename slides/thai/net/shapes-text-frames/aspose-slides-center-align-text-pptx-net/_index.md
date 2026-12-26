@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # จัดตำแหน่งข้อความให้กึ่งกลางใน PPTX โดยใช้ Aspose.Slides สำหรับ .NET: คู่มือสำหรับนักพัฒนา
 
 ## การแนะนำ
@@ -186,11 +181,3 @@ pres.Save(outputFilePath, SaveFormat.Pptx);
 - **ฟอรั่มสนับสนุน**- [การสนับสนุนชุมชน Aspose](https://forum.aspose.com/c/slides/11)
 
 เริ่มต้นการเดินทางของคุณสู่การเชี่ยวชาญการนำเสนอแบบสไลด์ด้วย Aspose.Slides สำหรับ .NET และเฝ้าดูประสิทธิภาพการทำงานของคุณที่เพิ่มสูงขึ้น!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

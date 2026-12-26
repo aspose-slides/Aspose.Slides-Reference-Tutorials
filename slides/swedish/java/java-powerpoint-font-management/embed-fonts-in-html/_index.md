@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bädda in teckensnitt i HTML med Aspose.Slides för Java
 
 ## Introduktion
@@ -66,11 +60,3 @@ Ja, du kan ladda ner en gratis provversion från [här](https://releases.aspose.
 Du kan besöka [Aspose.Slides-forum](https://forum.aspose.com/c/slides/11) för stöd från samhället eller kontakta Aspose support för professionell hjälp.
 ### Kan jag köpa en tillfällig licens för Aspose.Slides för Java?
 Ja, du kan få en tillfällig licens från [köpsida](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

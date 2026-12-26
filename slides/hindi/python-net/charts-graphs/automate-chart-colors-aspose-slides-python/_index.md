@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides के साथ पावरपॉइंट चार्ट श्रृंखला रंगों को स्वचालित करें
 
 ## परिचय
@@ -194,11 +189,3 @@ A4: लूप पुनरावृत्ति के भीतर पूर्
 
 **प्रश्न 5: यदि मेरा चार्ट डेटा किसी बाहरी स्रोत जैसे डेटाबेस से आ रहा है तो क्या होगा?**
 A5: चार्ट में सीधे डेटा लाने और सम्मिलित करने के लिए Aspose.Slides को पायथन के डेटाबेस कनेक्टर (जैसे, SQLAlchemy, PyODBC) के साथ एकीकृत करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके पावरपॉइंट स्लाइड्स को क्लोन करें
 
 ## पायथन में Aspose.Slides के साथ एक प्रस्तुति से दूसरी प्रस्तुति में स्लाइड को क्लोन कैसे करें
@@ -157,11 +152,3 @@ with slides.Presentation("YOUR_DOCUMENT_DIRECTORY/welcome-to-powerpoint.pptx") a
 - **सहायता**: [Aspose फ़ोरम समर्थन](https://forum.aspose.com/c/slides/11)
 
 इन तकनीकों में महारत हासिल करके, आप अपनी प्रस्तुतियों को कुशलतापूर्वक और सटीकता के साथ प्रबंधित करने की क्षमता बढ़ाएँगे। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

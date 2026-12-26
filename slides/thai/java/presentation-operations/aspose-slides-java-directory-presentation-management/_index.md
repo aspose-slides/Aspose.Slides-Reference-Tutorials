@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การจัดการไดเรกทอรีและการนำเสนอด้วย Aspose.Slides Java
 
 ยินดีต้อนรับสู่คู่มือที่ครอบคลุมเกี่ยวกับการใช้ประโยชน์จากพลังของ Aspose.Slides สำหรับ Java เพื่อจัดการไดเร็กทอรีและสร้างการนำเสนอแบบไดนามิกอย่างมีประสิทธิภาพ บทช่วยสอนนี้เหมาะอย่างยิ่งหากคุณต้องการผสานรวมความสามารถในการนำเสนอขั้นสูงเข้ากับแอปพลิเคชัน Java ของคุณ
@@ -175,11 +170,3 @@ Aspose.Slides สำหรับ Java สามารถใช้งานได
 - **ดาวน์โหลด Aspose.Slides:** [ข่าวล่าสุด](https://releases.aspose.com/slides/java/)
 - **ซื้อใบอนุญาต:** [ซื้อเลย](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว:** [เริ่มทดลองใช้งานฟรี](https://releases.aspose.com/slides/java/) - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

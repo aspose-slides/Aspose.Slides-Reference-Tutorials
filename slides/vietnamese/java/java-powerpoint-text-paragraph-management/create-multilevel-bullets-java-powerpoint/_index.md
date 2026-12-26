@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Bullets đa cấp trong Java PowerPoint
 
 ## Giới thiệu
@@ -117,11 +111,3 @@ Aspose.Slides tạo ra các bài thuyết trình tương thích với Microsoft 
 Có, Aspose.Slides cung cấp API để tự động tạo, chỉnh sửa và thao tác các bản trình bày PowerPoint.
 ### Tôi có thể nhận hỗ trợ cho Aspose.Slides for Java ở đâu?
 Bạn có thể nhận được sự hỗ trợ từ cộng đồng Aspose.Slides và các chuyên gia tại [Diễn đàn Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

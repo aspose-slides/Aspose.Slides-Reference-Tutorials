@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat dan Menyesuaikan Bagan Sebar di PowerPoint Menggunakan Python dan Aspose.Slides
 
 Membuat presentasi yang menarik secara visual sangat penting untuk menyampaikan wawasan berdasarkan data secara efektif. Dengan meningkatnya visualisasi data, mengintegrasikan bagan dinamis seperti diagram sebar ke dalam presentasi Anda tidak pernah semudah ini menggunakan alat seperti Aspose.Slides untuk Python. Tutorial ini akan memandu Anda membuat dan menyesuaikan diagram sebar dalam presentasi PowerPoint dengan Python.
@@ -203,11 +198,3 @@ Dalam tutorial ini, Anda telah mempelajari cara membuat dan menyesuaikan diagram
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Dengan mengikuti tutorial ini, Anda sudah berada di jalur yang tepat untuk membuat presentasi yang dinamis dan menarik secara visual dengan Python menggunakan Aspose.Slides. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

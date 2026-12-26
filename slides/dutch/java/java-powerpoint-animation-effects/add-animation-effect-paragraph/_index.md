@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Voeg een animatie-effect toe aan een alinea met Aspose.Slides voor Java
 
 ## Invoering
@@ -89,11 +83,3 @@ Aspose.Slides ondersteunt een breed scala aan animaties, inclusief ingangs-, uit
 Ja, Aspose.Slides is ontworpen om te werken met presentaties die in verschillende versies van PowerPoint zijn gemaakt.
 ### Waar kan ik hulp krijgen als ik problemen ondervind?
 kunt de [ondersteuningsforum](https://forum.aspose.com/c/slides/11) voor hulp van de Aspose.Slides-community en het ondersteuningsteam.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

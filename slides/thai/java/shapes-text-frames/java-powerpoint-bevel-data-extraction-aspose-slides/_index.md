@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การจัดการ PowerPoint ด้วย Java: ดึงข้อมูลมุมเอียงของรูปร่างด้วย Aspose.Slides
 
 ## การแนะนำ
@@ -31,7 +26,6 @@
 ในการใช้ฟีเจอร์นี้ คุณจะต้องมี:
 - **Aspose.Slides สำหรับ Java**:ไลบรารีอันทรงพลังที่ออกแบบมาโดยเฉพาะสำหรับการจัดการไฟล์ PowerPoint เวอร์ชันที่ใช้ในบทช่วยสอนนี้คือ `25.4` ด้วย `jdk16` ตัวจำแนกประเภท
   
-
 ### ข้อกำหนดการตั้งค่าสภาพแวดล้อม
 
 ตรวจสอบให้แน่ใจว่าคุณมีการตั้งค่าต่อไปนี้บนเครื่องของคุณ:
@@ -190,11 +184,3 @@ A: แม้ว่าเอฟเฟกต์ที่ซับซ้อนห�
 - **ทดลองใช้งานฟรี**- [เริ่มทดลองใช้งานฟรี](https://releases.aspose.com/slides/java/)
 - **ใบอนุญาตชั่วคราว**- [ขอคำร้องได้ที่นี่](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

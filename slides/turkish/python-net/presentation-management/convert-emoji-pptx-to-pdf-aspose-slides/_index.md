@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanarak Emoji Destekli PowerPoint Sunumlarını PDF'ye Dönüştürün
 
 ## giriiş
@@ -147,11 +142,3 @@ Denemeye hazır mısınız? Bu çözümü bugün projelerinize uygulayın!
 - [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Daha derinlemesine bilgi ve destek için bu kaynakları keşfetmekten çekinmeyin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

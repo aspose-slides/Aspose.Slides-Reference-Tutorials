@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidávání textu se stínovými efekty v PowerPointu pomocí Aspose.Slides
 
 Aspose.Slides pro .NET poskytuje výkonné funkce pro programově vytvářet a manipulovat s prezentacemi v PowerPointu. Tento příklad ukazuje, jak vytvořit textové pole s přizpůsobenými efekty vnějších stínů, které dodají prvkům prezentace větší vizuální hloubku a profesionální styl. Úpravou parametrů, jako je poloměr rozostření, směr, vzdálenost a barva, můžete dosáhnout sofistikovaných efektů stínů, které vylepší vizuální atraktivitu vašich snímků.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/shadow-effects" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci
 
 1. Nainstalujte Aspose.Slides pro .NET pomocí jedné z následujících metod:
@@ -46,11 +35,3 @@ Aspose.Slides pro .NET poskytuje výkonné funkce pro programově vytvářet a m
 
 - [Dokumentace k Aspose.Slides pro .NET](https://docs.aspose.com/slides/net/)
 - [Referenční příručka k Aspose.Slides pro .NET API](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

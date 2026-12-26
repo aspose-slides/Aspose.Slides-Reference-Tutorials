@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में चार्ट निर्माण में महारत हासिल करें
 
 ## परिचय
@@ -32,7 +27,6 @@
 ### आवश्यक पुस्तकालय
 - **पायथन के लिए Aspose.Slides**इस ट्यूटोरियल का अनुसरण करने के लिए आपको 22.10 या बाद के संस्करण की आवश्यकता होगी।
   
-
 ### पर्यावरण सेटअप आवश्यकताएँ
 - पायथन विकास वातावरण (संस्करण 3.7+ अनुशंसित).
 - पायथन प्रोग्रामिंग की बुनियादी समझ।
@@ -112,11 +106,3 @@ cchart.chart_data.switch_row_column()
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/charts_switching_rows_and_columns_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

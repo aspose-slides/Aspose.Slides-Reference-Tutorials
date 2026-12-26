@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So aktualisieren Sie Präsentationseigenschaften mit Aspose.Slides Java
 
 ## Einführung
@@ -209,11 +204,3 @@ Beachten Sie beim Arbeiten mit Aspose.Slides die folgenden Tipps, um eine optima
 ## Abschluss
 
 Mit dieser Anleitung können Sie Präsentationseigenschaften effizient mit Aspose.Slides Java aktualisieren. Egal, ob Sie nur wenige Präsentationen verwalten oder große Stapel bearbeiten – dieses Tool optimiert den Prozess, spart Zeit und sorgt für Konsistenz in Ihren Dokumenten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

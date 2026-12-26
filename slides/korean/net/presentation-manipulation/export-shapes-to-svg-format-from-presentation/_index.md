@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 프레젠테이션에서 SVG 형식으로 모양 내보내기
-
 
 오늘날 디지털 세상에서 프레젠테이션은 정보를 효과적으로 전달하는 데 중요한 역할을 합니다. 하지만 때로는 프레젠테이션의 특정 도형을 다양한 목적에 맞게 다른 형식으로 내보내야 할 때가 있습니다. 이러한 형식 중 하나는 뛰어난 확장성과 적응성으로 유명한 SVG(Scalable Vector Graphics)입니다. 이 튜토리얼에서는 Aspose.Slides for .NET을 사용하여 프레젠테이션의 도형을 SVG 형식으로 내보내는 과정을 안내합니다.
 
@@ -91,11 +84,3 @@ SVG(Scalable Vector Graphics)는 확장성과 웹 브라우저와의 호환성�
 이제 모양을 SVG 형식으로 내보내는 방법을 배웠으니, 프레젠테이션을 더욱 돋보이게 하고 다양한 용도로 활용할 수 있도록 만들 수 있습니다. 즐거운 코딩 되세요!
 
 자세한 내용과 고급 기능은 다음을 참조하세요. [.NET API 참조용 Aspose.Slides](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать раздел Zoom в PowerPoint
-
 
 ## Введение
 В этом уроке мы углубимся в создание масштабов разделов в презентациях PowerPoint с помощью Aspose.Slides для Java. Масштабирование разделов — это мощная функция, которая позволяет вам легко перемещаться по различным разделам презентации, улучшая как организацию, так и общее взаимодействие с пользователем. Разбивая сложные презентации на легко усваиваемые разделы, вы можете эффективно донести свое сообщение и вовлечь свою аудиторию.
@@ -80,11 +73,3 @@ Aspose.Slides для Java поддерживает масштабировани�
 Да, вы можете добавлять масштабирование разделов в существующие презентации с помощью Aspose.Slides для Java, выполнив действия, аналогичные описанным в этом руководстве.
 ### Где я могу найти дополнительную поддержку или помощь по Aspose.Slides для Java?
 Для получения дополнительной поддержки или помощи вы можете посетить форум Aspose.Slides for Java. [здесь](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

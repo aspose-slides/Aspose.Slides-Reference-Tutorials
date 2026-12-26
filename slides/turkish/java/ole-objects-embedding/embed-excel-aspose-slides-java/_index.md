@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java Kullanarak Excel Dosyalarını PowerPoint Slaytlarına Gömün
 
 Günümüzün veri merkezli dünyasında, elektronik tabloları sunumlara etkili bir şekilde entegre etmek hayati önem taşır. Bu kılavuz, güçlü Aspose.Slides for Java kitaplığını kullanarak Microsoft Excel dosyalarını Nesne Bağlama ve Gömme (OLE) nesneleri olarak nasıl gömeceğinizi gösterecektir.
@@ -191,11 +186,3 @@ Bu kılavuzu takip ederek, Aspose.Slides for Java kullanarak Excel dosyalarını
 - **Ücretsiz Deneme**: Aspose.Slides'ı test etmek için ücretsiz denemeye başlayın
 - **Geçici Lisans**: Geçici lisansınızı buradan alabilirsiniz: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek**: Yardım için topluluğa katılın [Aspose Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

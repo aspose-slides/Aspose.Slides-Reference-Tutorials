@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter des colonnes dans un cadre de texte à l'aide d'Aspose.Slides pour Java
 
 ## Introduction
@@ -89,11 +83,3 @@ Oui, vous pouvez télécharger un essai gratuit [ici](https://releases.aspose.co
 Une documentation détaillée est disponible [ici](https://reference.aspose.com/slides/java/).
 ### Comment puis-je obtenir une assistance technique pour Aspose.Slides pour Java ?
 Vous pouvez demander du soutien à la communauté [ici](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

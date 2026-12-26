@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulação de hiperlinks
-
 
 ## Introdução:
 
@@ -35,11 +28,3 @@ Aprenda a adicionar hiperlinks a slides no PowerPoint usando o Aspose.Slides par
 Aprenda a gerenciar hiperlinks em apresentações com eficiência usando o Aspose.Slides para .NET. Automatize tarefas, crie menus interativos e aprimore o engajamento do usuário.
 ### [Criação de hiperlink mutável](./mutable-hyperlink/)
 Aprenda a criar hiperlinks mutáveis usando o Aspose.Slides para .NET. Guia passo a passo com código-fonte para apresentações dinâmicas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

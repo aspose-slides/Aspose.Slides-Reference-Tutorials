@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come estrarre il testo dai nodi SmartArt utilizzando Aspose.Slides per .NET
 
 ## Introduzione
@@ -157,11 +152,3 @@ Per migliorare ulteriormente la tua applicazione, valuta la possibilità di espl
 - **Supporto**: [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Seguendo questa guida, ora sei pronto per automatizzare l'estrazione del testo dai nodi SmartArt nelle presentazioni di PowerPoint utilizzando Aspose.Slides per .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

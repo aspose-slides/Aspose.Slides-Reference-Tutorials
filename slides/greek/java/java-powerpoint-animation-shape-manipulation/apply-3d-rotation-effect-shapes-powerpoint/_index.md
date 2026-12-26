@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφαρμογή εφέ περιστροφής 3D σε σχήματα στο PowerPoint
 
 ## Εισαγωγή
@@ -92,11 +86,3 @@ pres.save(dataDir + "Rotation_out.pptx", SaveFormat.Pptx);
 Μπορείτε να επισκεφθείτε το [φόρουμ υποστήριξης](https://forum.aspose.com/c/slides/11) για βοήθεια και για να συζητήσουμε τυχόν προβλήματα.
 ### Μπορώ να χρησιμοποιήσω το Aspose.Slides για Java σε εμπορικά έργα;
 Ναι, αλλά πρέπει να αγοράσετε μια άδεια χρήσης. Μπορείτε να αγοράσετε μία από το [σελίδα αγοράς](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

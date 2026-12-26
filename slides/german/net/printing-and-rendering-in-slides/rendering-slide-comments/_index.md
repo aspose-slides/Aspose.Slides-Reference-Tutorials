@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendern von Folienkommentaren in Aspose.Slides
 
 ## Einführung
@@ -94,11 +88,3 @@ A: Erkunden Sie die Dokumentation [Hier](https://reference.aspose.com/slides/net
 A: Sie können eine vorübergehende Lizenz erhalten [Hier](https://purchase.aspose.com/temporary-license/).
 ### F: Wo kann ich Hilfe und Support für Aspose.Slides erhalten?
 A: Besuchen Sie die [Aspose.Slides-Forum](https://forum.aspose.com/c/slides/11) für die Unterstützung der Gemeinschaft.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

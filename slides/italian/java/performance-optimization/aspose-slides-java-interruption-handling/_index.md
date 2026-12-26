@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la gestione dei token di interruzione con Aspose.Slides Java
 
 ## Introduzione
@@ -168,11 +163,3 @@ Esplora ulteriormente sperimentando diversi scenari di interruzione o integrando
 - **Acquistare:** [Acquista Aspose.Slides](https://purchase.aspose.com/buy)
 - **Prova gratuita:** [Inizia con Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Licenza temporanea:** [Richiedi una licenza temporanea](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

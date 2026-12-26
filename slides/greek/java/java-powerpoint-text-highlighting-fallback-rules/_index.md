@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κανόνες επισήμανσης κειμένου και εφεδρικών κανόνων PowerPoint σε Java
-
 
 ## Εισαγωγή
 
@@ -34,11 +27,3 @@
 Μάθετε πώς να επισημαίνετε κείμενο στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Java. Αυτοματοποιήστε και βελτιώστε τις παρουσιάσεις σας χωρίς κόπο με τον λεπτομερή οδηγό μας.
 ### [Συλλογή εφεδρικών κανόνων σε Java PowerPoint](./fallback-rules-collection-java-powerpoint/)
 Μάθετε πώς να διαχειρίζεστε τους εφεδρικούς κανόνες γραμματοσειράς σε παρουσιάσεις PowerPoint χρησιμοποιώντας το Aspose.Slides για Java. Βελτιώστε τη συμβατότητα σε όλες τις συσκευές χωρίς κόπο.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

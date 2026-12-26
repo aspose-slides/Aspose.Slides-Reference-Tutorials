@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Python 中的 Aspose.Slides 將 PowerPoint 投影片調整為 A4 尺寸：綜合指南
 
 ## 介紹
@@ -192,11 +187,3 @@ with slides.Presentation(input_path) as presentation:
 ## 資源
 - **文件**：查看詳細指南 [Aspose 文檔](https://reference.aspose.com/slides/python-net/)
 - **下載 Aspose.Slides**：從取得最新版本 [Aspose的網站](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

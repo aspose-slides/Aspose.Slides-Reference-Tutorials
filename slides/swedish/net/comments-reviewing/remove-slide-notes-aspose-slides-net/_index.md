@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här tar du bort anteckningar från en specifik bild med hjälp av Aspose.Slides för .NET
 
 ## Introduktion
@@ -138,11 +133,3 @@ A: Aspose.Slides erbjuder inte direkt förhandsgranskningsfunktion. Överväg at
 - **Stöd:** [Aspose-forumet](https://forum.aspose.com/c/slides/11)
 
 Ge dig ut på din resa med Aspose.Slides för .NET idag och förändra hur du hanterar PowerPoint-presentationer!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

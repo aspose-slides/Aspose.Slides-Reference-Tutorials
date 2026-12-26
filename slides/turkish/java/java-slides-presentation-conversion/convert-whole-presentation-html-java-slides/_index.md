@@ -7,14 +7,7 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Tüm Sunumu HTML'ye Dönüştürme
-
 
 ## Java Slaytlarında Tüm Sunumu HTML'ye Dönüştürmeye Giriş
 
@@ -125,11 +118,3 @@ Evet, Aspose.Slides for Java, PDF, PPTX ve resimler dahil olmak üzere çeşitli
 ### Tüm sunum yerine belirli slaytları dönüştürebilir miyim?
 
 Evet, sunumu kaydetmeden önce kodda seçerek belirli slaytları dönüştürebilirsiniz. Bu, hangi slaytların HTML'ye dönüştürüleceği üzerinde kontrol sahibi olmanızı sağlar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

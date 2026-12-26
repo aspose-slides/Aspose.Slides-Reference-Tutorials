@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So sánh Slide Master sử dụng Aspose.Slides .NET: Hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -165,11 +160,3 @@ Thử nghiệm các tính năng bổ sung do Aspose.Slides cung cấp như hợp
 - [Phiên bản dùng thử miễn phí](https://releases.aspose.com/slides/net/)
 - [Yêu cầu cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

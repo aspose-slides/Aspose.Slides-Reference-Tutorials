@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D forgatás elsajátítása prezentációkban az Aspose.Slides for .NET segítségével
 
 ## Bevezetés
@@ -68,11 +62,3 @@ Látogassa meg a [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11) a 
 Igen, szerezhet ideiglenes jogosítványt [itt](https://purchase.aspose.com/temporary-license/).
 ### Hol találok részletes dokumentációt az Aspose.Slides for .NET-hez?
 A dokumentáció elérhető [itt](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

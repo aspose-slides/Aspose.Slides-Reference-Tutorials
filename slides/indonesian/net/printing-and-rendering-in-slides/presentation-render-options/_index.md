@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opsi Render Aspose.Slides - Tingkatkan Presentasi Anda
 
 Membuat presentasi yang memukau sering kali melibatkan penyempurnaan opsi render untuk mencapai dampak visual yang diinginkan. Dalam tutorial ini, kita akan mempelajari lebih dalam tentang opsi render untuk slide presentasi menggunakan Aspose.Slides for .NET. Ikuti tutorial ini untuk menemukan cara mengoptimalkan presentasi Anda dengan langkah-langkah dan contoh terperinci.
@@ -78,11 +72,3 @@ A: Ya, jelajahi dokumentasi Aspose.Slides untuk daftar lengkap opsi tata letak.
 A: Ya, tentukan jalur file font menggunakan `AddFonts` metode dalam `FontsLoader` kelas.
 ### T: Di mana saya dapat mencari bantuan atau terhubung dengan komunitas?
 A: Kunjungi [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) untuk dukungan dan keterlibatan masyarakat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

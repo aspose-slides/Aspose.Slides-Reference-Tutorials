@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Audio bijsnijden in PowerPoint met Aspose.Slides voor Java
 
 Verbeter uw PowerPoint-presentaties door audiofragmenten efficiënt bij te snijden met Aspose.Slides voor Java. Of u nu bedrijfspresentaties of educatief materiaal maakt, naadloos audiobeheer is essentieel om de betrokkenheid van het publiek te behouden.
@@ -163,11 +158,3 @@ A: Bezoek [De website van Aspose](https://purchase.aspose.com/temporary-license/
 - **Steun:** Bezoek de [Aspose Forum](https://forum.aspose.com/c/slides/11) voor steun van de gemeenschap en de overheid.
 
 Nu je alles onder de knie hebt, kun je vol vertrouwen audioclips in PowerPoint-presentaties bijsnijden met Aspose.Slides voor Java. Veel plezier met presenteren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

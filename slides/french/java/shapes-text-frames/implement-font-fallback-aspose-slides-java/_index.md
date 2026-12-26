@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implémentation de la fonction de repli des polices dans Aspose.Slides Java
 ## Introduction
 S'assurer que votre présentation affiche les polices appropriées, surtout lorsqu'elle utilise plusieurs langues et écritures, peut s'avérer complexe. Aspose.Slides pour Java offre des solutions robustes pour gérer facilement les règles de remplacement des polices, vous aidant ainsi à préserver l'intégrité visuelle sur différents systèmes et appareils.
@@ -117,11 +112,3 @@ A5 : Pour les applications commerciales, achetez une licence auprès de [Page d'
 - **Télécharger**: Obtenez la dernière version à partir de [Communiqués de presse d'Aspose.Slides](https://releases.aspose.com/slides/java/).
 - **Achat et essai**: En savoir plus sur les options de licence sur [Page d'achat d'Aspose](https://purchase.aspose.com/buy) et commencez par un essai gratuit.
 - **Soutien**: Pour toute question, visitez le [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Дополнительные характеристики диаграммы
-
 
 ## Введение
 
@@ -40,11 +33,3 @@ Aspose.Slides для .NET предлагает множество дополни
 Узнайте, как восстановить рабочую книгу из диаграммы с помощью Aspose.Slides для .NET. Извлекайте данные диаграммы и создавайте рабочие книги Excel программным способом.
 ### [Очистить определенные точки данных серии диаграмм](./clear-specific-chart-series-data-points-data/)
 Узнайте, как очистить определенные точки данных диаграммы в Aspose.Slides для .NET. Пошаговое руководство с исходным кодом.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

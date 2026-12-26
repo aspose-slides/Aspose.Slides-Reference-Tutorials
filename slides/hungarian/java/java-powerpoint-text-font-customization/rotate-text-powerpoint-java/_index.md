@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg elforgatása PowerPointban Java használatával
 
 ## Bevezetés
@@ -83,11 +77,3 @@ Az Aspose.Slides ingyenes próbaverzióját letöltheti innen: [itt](https://rel
 Részletes dokumentációért látogasson el a következő oldalra: [Aspose.Slides Java dokumentációhoz](https://reference.aspose.com/slides/java/)A közösségtől is kaphatsz támogatást a következő címen: [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11).
 ### Hogyan szerezhetek ideiglenes licencet az Aspose.Slides-hoz?
 Ideiglenes jogosítványt igényelhetsz [itt](https://purchase.aspose.com/temporary-license/) az Aspose.Slides korlátozás nélküli értékeléséhez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

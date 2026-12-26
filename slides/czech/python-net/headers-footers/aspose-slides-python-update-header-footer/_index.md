@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizujte aktualizace záhlaví a zápatí v prezentacích pomocí Aspose.Slides pro Python
 
 ## Zavedení
@@ -157,11 +152,3 @@ Dodržováním tohoto návodu jste se naučili, jak automatizovat proces aktuali
 - **Bezplatná zkušební verze a dočasná licence:** [Získejte bezplatnou zkušební verzi nebo dočasnou licenci](https://releases.aspose.com/slides/python-net/)
 
 Prozkoumejte tyto zdroje a prohloubete si znalosti a aplikace Aspose.Slides pro Python. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

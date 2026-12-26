@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Garis Biasa ke Slide
 
 ## Perkenalan
@@ -70,11 +64,3 @@ Tentu saja! Aspose.Slides menawarkan berbagai jenis bentuk, termasuk persegi pan
 Ya, Anda dapat menambahkan teks, gambar, dan konten lainnya ke slide menggunakan Aspose.Slides API.
 ### Apakah ada uji coba gratis yang tersedia untuk Aspose.Slides?
 Ya, Anda dapat mengunduh uji coba gratis Aspose.Slides dari [Di Sini](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

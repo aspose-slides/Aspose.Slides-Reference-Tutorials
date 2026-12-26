@@ -5,11 +5,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET için PowerPoint Dışa Aktarma ve Dönüştürme Eğitimleri
 
 İhracat ve dönüştürme eğitimlerimiz, .NET'te Aspose.Slides kullanarak PowerPoint sunumlarını çeşitli çıktı biçimlerine dönüştürmek için kapsamlı rehberlik sağlar. Bu adım adım kılavuzlar, çıktı ayarları üzerinde hassas kontrolle PDF, HTML, SVG, resim biçimleri, video ve diğer belge türlerine dönüştürmeyi kapsar. Her eğitim, farklı dağıtım biçimleri arasında sunum doğruluğunu koruyan esnek ihracat işlevselliği oluşturmanıza yardımcı olan yaygın dönüştürme senaryoları için çalışan C# kod örnekleri içerir.
@@ -155,11 +150,3 @@ Aspose.Slides for .NET ile emojilerle dolu PowerPoint sunumlarınızı yüksek k
 - [Aspose.Slides'ı Net'e indirin](https://releases.aspose.com/slides/net/)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

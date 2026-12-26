@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 检索和访问幻灯片中的墨水形状属性
 
 ## 介绍
@@ -160,11 +155,3 @@ Aspose.Slides .NET 检索和操作墨水形状的能力开辟了几个实际应�
 - [免费试用版](https://releases.aspose.com/slides/net/)
 - [申请临时许可证](https://purchase.aspose.com/temporary-license/)
 - [Aspose 社区支持论坛](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

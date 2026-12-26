@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 指定演示文稿中使用的字体
 
 ## 介绍
@@ -79,11 +73,3 @@ try {
 Aspose.Slides 对自定义字体的数量没有严格的限制；但是，请考虑性能影响。
 ### 我可以在运行时动态加载字体而不将它们嵌入到我的应用程序中吗？
 是的，您可以按照本教程所示从外部来源或内存加载字体。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

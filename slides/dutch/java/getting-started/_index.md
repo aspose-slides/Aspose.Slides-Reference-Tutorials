@@ -5,11 +5,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Aan de slag-tutorials voor Java-ontwikkelaars
 
 Begin je reis met deze essentiële Aspose.Slides-tutorials die je begeleiden bij de installatie, licentieconfiguratie en het maken van je eerste PowerPoint-presentaties in Java. Onze beginnersvriendelijke handleidingen laten zien hoe je je ontwikkelomgeving instelt, de Aspose.Slides-bibliotheek initialiseert en fundamentele presentatiebewerkingen uitvoert. Volg deze tutorials om snel de basis onder de knie te krijgen en je voor te bereiden op geavanceerdere taken voor presentatieautomatisering in je Java-applicaties.
@@ -71,11 +66,3 @@ Leer hoe je het openen en bewerken van PowerPoint-presentaties in Java kunt auto
 - [Download Aspose.Slides voor Java](https://releases.aspose.com/slides/java/)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer et mettre à l'échelle des images PowerPoint avec Aspose.Slides .NET
 
 **Introduction**
@@ -31,7 +26,6 @@ Avant de commencer, assurez-vous que tout est correctement configuré :
 ### Bibliothèques et versions requises
 - **Aspose.Slides pour .NET**: La bibliothèque principale pour la manipulation de fichiers PowerPoint. Assurez-vous que la version 22.10 ou ultérieure est installée.
   
-
 ### Configuration requise pour l'environnement
 - **Environnement de développement**:Utilisez un environnement de développement .NET comme Visual Studio (2019 ou version ultérieure).
 
@@ -167,11 +161,3 @@ Nous avons expliqué comment créer et mettre à l'échelle des images de diapos
 - [Version d'essai gratuite](https://releases.aspose.com/slides/net/)
 - [Demande de permis temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

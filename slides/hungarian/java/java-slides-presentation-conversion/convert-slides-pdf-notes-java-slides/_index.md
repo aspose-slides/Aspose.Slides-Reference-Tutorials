@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diák konvertálása PDF-be a Java Slides jegyzetekkel
-
 
 ## Bevezetés a diák PDF-be konvertálásához a Jegyzetek segítségével Java nyelven
 
@@ -132,11 +125,3 @@ Természetesen! Végigjárhatod a prezentációd diáit, és klónozhatod őket 
 ### Hol találok további dokumentációt az Aspose.Slides for Java-hoz?
 
 Az Aspose.Slides Java-hoz készült részletes dokumentációját a következő oldalon találja: [Aspose.Slides Java API-referenciához](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Python 自动访问 PowerPoint 中的幻灯片
 ## 介绍
 浏览复杂的 PowerPoint 演示文稿可能颇具挑战性，尤其是在处理多张幻灯片和复杂设计时。本指南演示如何使用 **Aspose.Slides for Python**。通过利用这个强大的库，您将有效地管理演示数据。
@@ -123,11 +118,3 @@ Aspose.Slides 还与其他 Python 库无缝集成，增强了其更广泛的应�
 - **临时执照**： [获取临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/slides/11)
 立即开始使用 Aspose.Slides for Python 掌握 PowerPoint 演示文稿中的幻灯片访问！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

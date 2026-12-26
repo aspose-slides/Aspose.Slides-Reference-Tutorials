@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bekezdés téglalap alakú koordinátáinak lekérése Java diákban
-
 
 ## Bevezetés egy bekezdés derékszögű koordinátáinak lekéréséhez az Aspose.Slides Java-ban
 
@@ -120,11 +113,3 @@ További kódpéldákat és részletes dokumentációt az Aspose.Slides for Java
 ### Szükségem van licencre az Aspose.Slides Java-beli használatához?
 
 Igen, általában érvényes licencre van szükséged az Aspose.Slides for Java használatához éles környezetben. Licencet beszerezhetsz az Aspose weboldaláról. Előfordulhat azonban, hogy tesztelési és értékelési célokra próbaverziót kínálnak.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 15
 url: /java/java-powerpoint-font-management/effective-text-frame-format-data-java-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Effective Text Frame Format Data in Java PowerPoint
 
 ## Introduction
@@ -80,11 +74,3 @@ Indeed, Aspose.Slides for Java supports exporting presentations to popular forma
 Yes, you can apply animations to text frames and other elements within your PowerPoint presentations using Aspose.Slides for Java.
 ### Is technical support available for Aspose.Slides for Java?
 Yes, technical support for Aspose.Slides for Java is available through the [forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

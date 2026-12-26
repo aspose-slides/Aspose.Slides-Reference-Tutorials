@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Egyéni dimenzió bélyegképek generálása Java-ban az Aspose.Slides segítségével
 
 ## Bevezetés
@@ -171,11 +166,3 @@ V: Igen, a képarány megtartásával és a megfelelő méretek kiválasztásáv
 - **Ingyenes próbaverzió**: Tesztelje a funkciókat egy [ingyenes próba](https://releases.aspose.com/slides/java/).
 - **Ideiglenes engedély**: Jelentkezzen meghosszabbított hozzáférésért a következőn keresztül: [ideiglenes engedélyek](https://purchase.aspose.com/temporary-license/).
 - **Támogatási fórum**: Csatlakozz a beszélgetésekhez és kérj segítséget a következő témában: [Aspose fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

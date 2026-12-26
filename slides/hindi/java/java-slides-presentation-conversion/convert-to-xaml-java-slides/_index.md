@@ -7,14 +7,7 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में XAML में कनवर्ट करें
-
 
 ## परिचय जावा स्लाइड्स में XAML में कनवर्ट करें
 
@@ -169,11 +162,3 @@ XAML (एक्सटेंसिबल एप्लीकेशन मार्
 ### क्या Aspose.Slides द्वारा समर्थित कोई अन्य आउटपुट प्रारूप हैं?
 
 हां, Aspose.Slides पीडीएफ, HTML, इमेज और अन्य सहित कई तरह के आउटपुट फॉर्मेट का समर्थन करता है। आप API डॉक्यूमेंटेशन में इन विकल्पों को देख सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

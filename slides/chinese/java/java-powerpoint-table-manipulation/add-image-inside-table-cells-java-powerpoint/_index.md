@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java PowerPoint 中的表格单元格内添加图像
 
 ## 介绍
@@ -112,11 +106,3 @@ Aspose.Slides 支持各种图像格式，包括 JPEG、PNG、BMP 等。
 您可以参考 [文档](https://reference.aspose.com/slides/java/) 以获取更多详细信息和示例。
 ### 如何购买 Aspose.Slides for Java？
 您可以从 [Aspose 网站](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

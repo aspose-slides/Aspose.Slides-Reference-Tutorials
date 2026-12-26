@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как задать пользовательские параметры легенды в диаграммах PowerPoint с помощью Aspose.Slides для .NET
 
 ## Введение
@@ -178,11 +173,3 @@ presentation.Save(dataDir + "Shapes_out.pptx", SaveFormat.Pptx);
 - [Форум поддержки](https://forum.aspose.com/c/slides/11)
 
 Используя возможности Aspose.Slides для .NET, вы можете превратить ваши презентации PowerPoint в динамичные и информативные дисплеи. Начните экспериментировать сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

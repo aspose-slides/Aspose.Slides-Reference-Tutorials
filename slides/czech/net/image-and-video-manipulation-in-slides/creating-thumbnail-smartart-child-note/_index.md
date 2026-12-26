@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření miniatury pro podřízenou poznámku SmartArt v Aspose.Slides
 
 ## Zavedení
@@ -70,11 +64,3 @@ A: Ano, můžete získat dočasnou licenci od [zde](https://purchase.aspose.com/
 A: Navštivte [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) komunikovat s komunitou, klást otázky a hledat řešení.
 ### Otázka: Mohu si zakoupit Aspose.Slides pro .NET?
 A: Jistě! Prozkoumejte možnosti nákupu [zde](https://purchase.aspose.com/buy) abyste ve svých projektech plně využili potenciál Aspose.Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beheersing van PowerPoint-kopteksten en -voetteksten met Aspose.Slides voor Java
 
 ## Invoering
@@ -212,11 +207,3 @@ A: Ja, gebruik `setFooterAndChildFootersVisibility(true)` voor consistente zicht
 - [Documentatie](https://reference.aspose.com/slides/java/)
 - [Download Aspose.Slides voor Java](https://releases.aspose.com/slides/java/)
 - [Aankooplicentie](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

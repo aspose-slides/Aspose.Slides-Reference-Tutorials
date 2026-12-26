@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-diagramok Excelhez csatolása Aspose.Slides for Python segítségével
 
 ## Bevezetés
@@ -169,11 +164,3 @@ Ezzel az oktatóanyaggal megtanultad, hogyan állíthatsz be külső munkafüzet
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Az Aspose.Slides Pythonhoz való felhasználásával egyszerűsítheted a munkafolyamataidat és kiemelkedő adatvezérelt prezentációkat hozhatsz létre. Próbáld ki ezt a megoldást a következő projektedben, és nézd meg, hogyan alakítja át a prezentációs képességeidet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

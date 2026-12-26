@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Slides для Java: добавление гиперссылок в презентации
 
 Добро пожаловать в ваше полное руководство по использованию возможностей Aspose.Slides для Java для создания и форматирования гиперссылок в презентациях PowerPoint. Независимо от того, являетесь ли вы опытным разработчиком или новичком, это руководство снабдит вас всем необходимым для программного улучшения слайдов.
@@ -210,11 +205,3 @@ A: К распространенным проблемам относятся н�
 
 **В: Где я могу найти больше примеров использования Aspose.Slides для Java?**
 A: Посетите официальный сайт [Документация Aspose](https://reference.aspose.com/slides/java/) для получения подробных руководств и примеров кода.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

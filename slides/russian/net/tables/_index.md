@@ -5,29 +5,11 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 ## Введение 
  
 Таблицы в PowerPoint необходимы для представления структурированных данных в ясном и организованном виде. Они позволяют отображать информацию, такую как статистика, сравнения или подробные пункты, в визуально привлекательном формате. PowerPoint предоставляет универсальные инструменты для дизайна таблиц, которые позволяют настраивать цвета, границы и стили в соответствии с темой презентации. Независимо от того, создаете ли вы бизнес-отчеты, академические презентации или временные шкалы проектов, мастеринг таблиц может значительно улучшить ясность и воздействие ваших слайдов.  
 
 От вставки простой сетки до проектирования сложных таблиц данных, PowerPoint предлагает мощные функции для удовлетворения ваших потребностей. Вы можете легко добавлять заголовки, настраивать интервалы между ячейками, объединять ячейки и применять форматирование для улучшения читаемости. Используя эти инструменты, вы можете гарантировать, что ваши таблицы будут как информативными, так и визуально привлекательными, помогая вашей аудитории без труда усвоить ключевые идеи.
-
-{{< tutorial-card link="./add-image-inside-table-cell/" title="Добавление изображений в ячейки таблицы в PowerPoint с помощью Aspose.Slides" imgSrc="./add-image-inside-table-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./merge-cell/" title="Создание и форматирование таблиц в PowerPoint с помощью Aspose.Slides" imgSrc="./merge-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./standard-tables/" title="Создание стандартизированных таблиц в PowerPoint с помощью Aspose.Slides" imgSrc="./standard-tables/images/thumb.png" >}}
-
-{{< tutorial-card link="./table-transparency/" title="Установка прозрачности таблицы в PowerPoint с помощью Aspose.Slides" imgSrc="./table-transparency/images/thumb.png" >}}
-
-{{< tutorial-card link="./table-with-cell-borders/" title="Создание таблиц без границ в презентациях PowerPoint" imgSrc="./table-with-cell-borders/images/thumb.png" >}}
-
-{{< tutorial-card link="./vertically-align-text/" title="Создание таблиц с вертикальным текстом в презентациях PowerPoint" imgSrc="./vertically-align-text/images/thumb.png" >}}
 
 ## Больше обучающих материалов
 
@@ -104,11 +86,3 @@
 - [Загрузить Aspose.Slides для Net](https://releases.aspose.com/slides/net/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

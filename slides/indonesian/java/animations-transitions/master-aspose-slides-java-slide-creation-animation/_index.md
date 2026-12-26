@@ -61,11 +61,6 @@ url: /id/java/animations-transitions/master-aspose-slides-java-slide-creation-an
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pembuatan Slide dan Animasi dengan Aspose.Slides untuk Java
 
 ## Pendahuluan
@@ -210,12 +205,3 @@ J: Versi percobaan yang berfungsi penuh tersedia; lisensi berbayar menghapus bat
 - [Buat PowerPoint Java Beranimasi – Animasi Diagram PowerPoint dengan Aspose.Slides](/slides/java/animations-transitions/animate-powerpoint-charts-aspose-slides-java/)
 - [Buat Powerpoint Java Dinamis – Panduan Tipe Animasi Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [Menguasai Pembuatan PowerPoint dengan Aspose.Slides untuk Java: Panduan Langkah‑per‑Langkah](/slides/java/getting-started/create-powerpoint-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

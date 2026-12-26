@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenha pastas de fontes no PowerPoint usando Java
 
 ## Introdução
@@ -54,11 +48,3 @@ Sim, você pode obter licenças temporárias para fins de avaliação em [aqui](
 Você pode visitar o fórum Aspose.Slides [aqui](https://forum.aspose.com/c/slides/11) para buscar apoio da comunidade ou da equipe de suporte da Aspose.
 ### Onde posso comprar o Aspose.Slides para Java?
 Você pode comprar o Aspose.Slides para Java no site [aqui](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

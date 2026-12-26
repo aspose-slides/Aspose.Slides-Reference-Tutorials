@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menyisipkan Gambar di Sel Tabel PowerPoint Menggunakan Aspose.Slides untuk .NET
 
 ## Perkenalan
@@ -192,11 +187,3 @@ A: Walaupun Aspose.Slides hebat, perhatikan ukuran file presentasi dan sumber da
 - **Uji Coba Gratis**: [Dapatkan Uji Coba Gratis Aspose Slides](https://releases.aspose.com/slides/net/)
 - **Lisensi Sementara**: [Ajukan Permohonan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**:Untuk pertanyaan atau masalah apa pun, kunjungi [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

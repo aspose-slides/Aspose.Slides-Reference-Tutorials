@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python을 위한 PowerPoint 주석 및 메모 튜토리얼
 
 댓글 및 메모 튜토리얼에서는 Aspose.Slides for Python을 사용하여 PowerPoint 문서에 협업 기능을 구현하는 방법을 보여줍니다. 이 단계별 가이드는 발표자 노트 작성 및 서식 지정, 검토 댓글 관리, 메모 및 댓글 표시 여부 제어, 협업 도구 프로그래밍 방식 사용 방법을 다룹니다. 각 튜토리얼에는 팀 협업을 지원하는 설명 메모 및 피드백 메커니즘을 활용하여 프레젠테이션을 개선하는 방법을 보여주는 실용적인 Python 코드 예제가 포함되어 있습니다.
@@ -44,11 +39,3 @@ Python용 Aspose.Slides를 사용하여 PowerPoint 프레젠테이션의 댓글 
 - [Python-net용 Aspose.Slides 다운로드](https://releases.aspose.com/slides/python-net/)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

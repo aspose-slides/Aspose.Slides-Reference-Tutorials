@@ -7,14 +7,7 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل إلى SWF في شرائح Java
-
 
 ## مقدمة لتحويل عرض PowerPoint إلى SWF في Java باستخدام Aspose.Slides
 
@@ -132,11 +125,3 @@ finally
 ### كيف يمكنني التعامل مع الأخطاء أثناء التحويل؟
 
 يمكنك استخدام كتل try-catch لمعالجة الاستثناءات التي قد تحدث أثناء عملية التحويل. تأكد من مراجعة وثائق Aspose.Slides للحصول على توصيات محددة لمعالجة الأخطاء.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

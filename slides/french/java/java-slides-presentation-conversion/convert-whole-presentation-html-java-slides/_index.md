@@ -7,14 +7,7 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir une présentation entière en HTML dans Java Slides
-
 
 ## Introduction à la conversion d'une présentation entière en HTML dans Java Slides
 
@@ -125,11 +118,3 @@ Oui, Aspose.Slides pour Java prend en charge différents formats de sortie, nota
 ### Puis-je convertir des diapositives spécifiques au lieu de la présentation entière ?
 
 Oui, vous pouvez convertir des diapositives spécifiques en les sélectionnant dans le code avant d'enregistrer la présentation. Cela vous permet de contrôler les diapositives à convertir en HTML.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

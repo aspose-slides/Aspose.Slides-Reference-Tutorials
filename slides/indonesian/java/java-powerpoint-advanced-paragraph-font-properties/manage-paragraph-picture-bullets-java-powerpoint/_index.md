@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengelola Poin-Poin Gambar Paragraf di Java PowerPoint
 
 ## Perkenalan
@@ -112,11 +106,3 @@ Aspose.Slides untuk Java memerlukan lisensi untuk fungsionalitas penuh. Anda dap
 Ya, Anda dapat menambahkan beberapa paragraf dengan gaya poin berbeda ke satu BentukOtomatis dengan membuat dan mengonfigurasi setiap paragraf satu per satu.
 ### Di mana saya dapat menemukan lebih banyak contoh dan dukungan?
 Anda dapat menemukan lebih banyak contoh di [dokumentasi](https://reference.aspose.com/slides/java/) dan mendapatkan dukungan dari komunitas Aspose di [forum diskusi](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

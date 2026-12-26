@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint'te Satır Aralığını Yönetin
 
 ## giriiş
@@ -70,11 +64,3 @@ Ayrıntılı belgeleri inceleyebilirsiniz [Burada](https://reference.aspose.com/
 Evet, ücretsiz deneme sürümünü şu adresten indirebilirsiniz: [Burada](https://releases.aspose.com/).
 ### Aspose.Slides için teknik destek nasıl alabilirim?
 Teknik yardım için Aspose.Slides'ı ziyaret edin [destek forumu](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

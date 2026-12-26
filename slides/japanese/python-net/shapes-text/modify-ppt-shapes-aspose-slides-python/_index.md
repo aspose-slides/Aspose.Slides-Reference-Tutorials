@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python を使用して PowerPoint の図形を変更する: 包括的なガイド
 
 ## 導入
@@ -141,11 +136,3 @@ Aspose.Slides for Python で図形の調整と変更をマスターすること�
 - **サポート**： [Aspose フォーラム](https://forum.aspose.com/c/slides/11)
 
 今すぐ Aspose.Slides と Python を使用して PowerPoint プレゼンテーションをマスターする旅に出かけましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

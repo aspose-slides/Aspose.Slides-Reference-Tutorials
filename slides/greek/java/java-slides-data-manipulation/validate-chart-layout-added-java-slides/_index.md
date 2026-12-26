@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επικύρωση διάταξης γραφήματος που προστέθηκε σε διαφάνειες Java
-
 
 ## Εισαγωγή στην Επικύρωση Διάταξης Γραφήματος στο Aspose.Slides για Java
 
@@ -105,12 +98,3 @@ finally
 ### Τι γίνεται αν θέλω να τροποποιήσω άλλες ιδιότητες γραφήματος;
 
 Μπορείτε να αποκτήσετε πρόσβαση σε διάφορες ιδιότητες γραφήματος και να τις προσαρμόσετε σύμφωνα με τις απαιτήσεις σας. Εξερευνήστε την τεκμηρίωση του Aspose.Slides για αναλυτικές πληροφορίες σχετικά με τον χειρισμό γραφημάτων.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

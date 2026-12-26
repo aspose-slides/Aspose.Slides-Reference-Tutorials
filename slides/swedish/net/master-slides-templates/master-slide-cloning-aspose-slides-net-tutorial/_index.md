@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här klonar du bilder i .NET med Aspose.Slides: En komplett guide
 
 ## Introduktion
@@ -169,11 +164,3 @@ A: Modularisera din kod, använd asynkrona operationer där det är möjligt och
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/slides/11)
 
 Genom att använda Aspose.Slides för .NET kan du avsevärt förbättra dina presentationsmöjligheter och effektivisera arbetsflöden. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

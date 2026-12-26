@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία και Προσαρμογή Γραφημάτων
-
 
 ## Εισαγωγή:
 
@@ -35,11 +28,3 @@
 Μάθετε πώς να χρησιμοποιείτε το Aspose.Slides για .NET για να δημιουργείτε δυναμικές παρουσιάσεις PowerPoint με βασικά placeholders.
 ### [Διαχείριση κεφαλίδας και υποσέλιδου σε διαφάνειες](./header-footer-manager/)
 Μάθετε πώς να διαχειρίζεστε κεφαλίδες και υποσέλιδα σε διαφάνειες χρησιμοποιώντας το Aspose.Slides για .NET. Προσαρμόστε τις παρουσιάσεις σας με ευκολία και ακρίβεια.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convertir les notes de présentation PowerPoint en HTML avec Aspose.Slides .NET
 ## Introduction
 Transformer vos présentations PowerPoint et leurs notes en un format HTML facilement partageable est un jeu d'enfant avec Aspose.Slides .NET. Ce guide complet vous guidera dans le rendu de diapositives et de notes de présentation, et vous permettra de transformer facilement vos fichiers .pptx en documents HTML.
@@ -117,11 +112,3 @@ Visitez leur [documentation](https://reference.aspose.com/slides/net/) pour des 
 - **Essai gratuit**: [Commencer](https://releases.aspose.com/slides/net/)
 - **Permis temporaire**: [Demandez ici](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance**: [Aide communautaire Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

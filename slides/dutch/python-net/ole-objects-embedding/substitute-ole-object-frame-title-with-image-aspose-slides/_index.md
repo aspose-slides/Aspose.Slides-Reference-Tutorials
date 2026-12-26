@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe vervang je de titel van een OLE-objectframe door een afbeelding in PowerPoint met Aspose.Slides voor Python?
 
 Wilt u uw PowerPoint-presentaties verbeteren door dynamische content te integreren? Met Aspose.Slides voor Python kunt u moeiteloos de titel van een OLE-objectframe vervangen door een afbeelding. Deze tutorial leidt u door deze functie en laat zien hoe deze uw presentatiemogelijkheden kan transformeren.
@@ -157,11 +152,3 @@ A: Gratis proefversies kunnen gebruiksbeperkingen hebben. Overweeg een tijdelijk
 - **Gratis proefperiode**: [Gratis proefperiode starten](https://releases.aspose.com/slides/python-net/)
 - **Tijdelijke licentie**: [Tijdelijke licentie verkrijgen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

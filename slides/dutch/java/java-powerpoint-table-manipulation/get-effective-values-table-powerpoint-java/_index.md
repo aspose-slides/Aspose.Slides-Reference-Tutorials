@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Effectieve waarden van tabellen in PowerPoint verkrijgen met Java
 
 ## Invoering
@@ -69,11 +63,3 @@ Ja, u kunt een gratis proefversie downloaden van [hier](https://releases.aspose.
 Bezoek het community-ondersteuningsforum [hier](https://forum.aspose.com/c/slides/11) voor hulp.
 ### Kan ik een tijdelijke licentie voor Aspose.Slides voor Java kopen?
 Ja, u kunt een tijdelijke licentie aanschaffen [hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

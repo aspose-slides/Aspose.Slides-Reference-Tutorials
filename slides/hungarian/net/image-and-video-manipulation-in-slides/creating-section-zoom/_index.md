@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides szekció nagyítása - Emeld magasabb szintre a prezentációidat
 
 ## Bevezetés
@@ -78,11 +72,3 @@ Teljesen! Teljes mértékben szabályozhatod a metszeti zoom keret méreteit, el
 Igen, az Aspose.Slides funkcióit a következő segítségével fedezheti fel: [ingyenes próba](https://releases.aspose.com/).
 ### Hol kaphatok támogatást az Aspose.Slides-szal kapcsolatos kérdésekkel kapcsolatban?
 Bármilyen támogatásért vagy kérdésért látogassa meg a [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

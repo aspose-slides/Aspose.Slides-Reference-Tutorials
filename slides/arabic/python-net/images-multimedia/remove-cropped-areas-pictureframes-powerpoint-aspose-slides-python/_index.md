@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إزالة المناطق المقصوصة من إطارات الصور في PowerPoint باستخدام Aspose.Slides لـ Python
 
 هل تواجه صعوبة في إزالة الأجزاء المقصوصة غير المرغوب فيها من صور PowerPoint؟ يرشدك هذا البرنامج التعليمي إلى كيفية إزالة هذه الأجزاء باستخدام مكتبة Aspose.Slides للغة بايثون. باتباع هذه العملية خطوة بخطوة، ستحسّن قدرتك على معالجة الصور في شرائح PowerPoint بفعالية.
@@ -111,11 +106,3 @@ A5: استخدم أدوات تصحيح أخطاء Python وراجع وثائق A
 - [رخصة تجريبية مجانية](https://releases.aspose.com/slides/python-net/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

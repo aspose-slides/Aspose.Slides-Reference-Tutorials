@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python と Aspose.Slides を使用して PowerPoint でバブル チャートを作成し、カスタマイズする
 
 ## 導入

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドにエラーバーを追加する
-
 
 ## Aspose.Slides を使用して Java スライドにエラー バーを追加する方法の紹介
 
@@ -136,11 +129,3 @@ finally
 ### Aspose.Slides for Java の詳細情報はどこで入手できますか?
 
 参照するには [Aspose.Slides for Java ドキュメント](https://reference.aspose.com/slides/java/) ライブラリの使用に関する詳細情報。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

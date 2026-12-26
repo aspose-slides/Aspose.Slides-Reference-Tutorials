@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí automatizace PowerPointu s Aspose.Slides pro .NET: Text a tvary
 
 ## Zavedení
@@ -168,11 +163,3 @@ Zkuste tyto funkce implementovat ve svém projektu ještě dnes!
 - **Fórum podpory**: [Podpora Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 Prozkoumejte tyto zdroje, abyste si prohloubili znalosti a vylepšili své aplikace pomocí Aspose.Slides pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

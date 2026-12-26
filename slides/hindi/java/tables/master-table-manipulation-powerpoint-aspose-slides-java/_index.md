@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java के साथ PowerPoint में टेबल मैनिपुलेशन में महारत हासिल करें
 
 ## परिचय
@@ -249,11 +244,3 @@ public class SavePresentationToFile {
 - **डेटा विश्लेषण प्रस्तुतियाँ**: जटिल डेटासेट को कुशलतापूर्वक प्रदर्शित करें।
 
 इन कार्यों को स्वचालित करके, आप समय बचाते हैं और अपनी प्रस्तुतियों में एकरूपता सुनिश्चित करते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PowerPoint 中設定文字方塊的錨點
 
 ## 介紹
@@ -79,11 +73,3 @@ Aspose.Slides for Java 是一個功能強大的函式庫，可讓 Java 開發人
 是的，您可以下載免費試用版 [這裡](https://releases。aspose.com/).
 ### 在哪裡可以獲得 Aspose.Slides for Java 的支援？
 您可以造訪支援論壇 [這裡](https://forum.aspose.com/c/slides/11) 如有任何疑問或需要協助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
- 
 # Fatérkép-diagram létrehozása PowerPointban az Aspose.Slides használatával
   
 Az Aspose.Slides .NET-hez készült PowerPoint-ban könnyedén létrehozhatsz fatérkép-diagramot. Ez a hatékony API lehetővé teszi lenyűgöző vizuális prezentációk tervezését kód segítségével. Ebben az oktatóanyagban megtanulod, hogyan hozhatsz létre hierarchikus ágakkal, szárokkal és levelekkel rendelkező fatérkép-diagramot az adatok hatékony ábrázolása érdekében. Akár dinamikus jelentéseket generálsz, akár összetett adathalmazokat vizualizálsz, az Aspose.Slides egyszerűvé és hatékonnyá teszi ezt. Kövesd az alábbi lépésenkénti útmutatót a megoldás .NET-alkalmazásodban való megvalósításához.  
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/charts/tree-map-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Telepítési utasítások:  
 Az Aspose.Slides for .NET használatának megkezdéséhez kövesse az alábbi lépéseket:  
@@ -46,11 +34,3 @@ Az Aspose.Slides for .NET használatának megkezdéséhez kövesse az alábbi l�
 [Aspose.Slides .NET API-referencia](https://reference.aspose.com/slides/net/)
 
 Támogatásért és kérdésekért látogassa meg a [Aspose.Slides támogatói fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

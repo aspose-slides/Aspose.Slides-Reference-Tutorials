@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κλωνοποίηση διαφάνειας σε άλλη παρουσίαση με το Master
 
 ## Εισαγωγή
@@ -91,11 +85,3 @@ if (destPres != null) destPres.dispose();
 Μπορείτε να λάβετε προσωρινή άδεια από το [Σελίδα αγοράς Aspose](https://purchase.aspose.com/temporary-license/).
 ### Πού μπορώ να βρω περισσότερα παραδείγματα και τεκμηρίωση;  
 Επισκεφθείτε το [Aspose.Slides για τεκμηρίωση Java](https://reference.aspose.com/slides/java/) για περισσότερα παραδείγματα και λεπτομερείς πληροφορίες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

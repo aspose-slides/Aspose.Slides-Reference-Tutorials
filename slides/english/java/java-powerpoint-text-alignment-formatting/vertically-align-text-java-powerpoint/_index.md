@@ -7,12 +7,6 @@ weight: 10
 url: /java/java-powerpoint-text-alignment-formatting/vertically-align-text-java-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vertically Align Text in Java PowerPoint
 
 ## Introduction
@@ -99,11 +93,3 @@ Aspose.Slides supports generating presentations that are compatible with all maj
 Visit the [Aspose.Slides documentation](https://reference.aspose.com/slides/java/) for comprehensive guides, API references, and code samples.
 ### How can I get support for Aspose.Slides?
 For technical assistance and community support, visit the [Aspose.Slides forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

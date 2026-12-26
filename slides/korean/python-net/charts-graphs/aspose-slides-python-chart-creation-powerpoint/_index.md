@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint에서 차트 만들기 마스터하기
 
 ## 소개
@@ -32,7 +27,6 @@
 ### 필수 라이브러리
 - **Python용 Aspose.Slides**: 이 튜토리얼을 따르려면 22.10 버전 이상이 필요합니다.
   
-
 ### 환경 설정 요구 사항
 - Python 개발 환경(버전 3.7 이상 권장).
 - Python 프로그래밍에 대한 기본적인 이해.
@@ -112,11 +106,3 @@ cchart.chart_data.switch_row_column()
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/charts_switching_rows_and_columns_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

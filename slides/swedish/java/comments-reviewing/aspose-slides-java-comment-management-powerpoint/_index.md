@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra kommentarhantering i PowerPoint med Aspose.Slides Java
 
 **Lägg till och ta bort överordnade kommentarer effektivt i PowerPoint-presentationer med hjälp av Aspose.Slides Java**
@@ -191,11 +186,3 @@ Den här handledningen har guidat dig genom hur du lägger till och tar bort öv
    - Besök [Aspose-forumet](https://forum.aspose.com/c/slides/11) för communitysupport eller kontakta deras kundtjänst för mer hjälp.
 
 ## Resurser
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

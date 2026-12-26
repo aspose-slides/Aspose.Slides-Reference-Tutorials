@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Osadzanie makr VBA w programie PowerPoint za pomocą Aspose.Slides dla języka Java
 
 dzisiejszym dynamicznym środowisku biznesowym automatyzacja powtarzających się zadań może znacznie zwiększyć produktywność i zaoszczędzić czas. Jednym ze skutecznych sposobów osiągnięcia tego jest osadzanie makr Visual Basic for Applications (VBA) w slajdach programu PowerPoint przy użyciu Aspose.Slides for Java. Ten samouczek przeprowadzi Cię przez proces tworzenia obiektu prezentacji, dodawania projektów VBA, konfigurowania ich za pomocą niezbędnych odniesień i zapisywania ostatecznej prezentacji z włączonymi makrami w formacie PPTM.
@@ -108,11 +103,3 @@ import com.aspose.slides.*;
 VbaReferenceOleTypeLib stdoleReference = new VbaReferenceOleTypeLib(
         "stdole\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

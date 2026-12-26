@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να αλλάξετε γραμμές και στήλες σε ένα γράφημα χρησιμοποιώντας το Aspose.Slides για Java
 
 ## Εισαγωγή
@@ -170,11 +165,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/Test_out.pptx", SaveFormat.Pptx);
 - Δωρεάν δοκιμή: [Δοκιμάστε το Aspose.Slides για Java](https://releases.aspose.com/slides/java/)
 - Προσωρινή Άδεια: [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - Υποστήριξη: [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

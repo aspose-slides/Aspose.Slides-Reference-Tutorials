@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint mentési műveletek
-
 
 ## Bevezetés
 
@@ -40,11 +33,3 @@ Tanuld meg, hogyan menthetsz PowerPoint prezentációkat programozottan fájlokb
 Ismerd meg, hogyan menthetsz PowerPoint prezentációkat streambe az Aspose.Slides for Java segítségével. Kövesd lépésről lépésre szóló útmutatónkat a zökkenőmentes integráció érdekében.
 ### [PowerPoint mentése jelszóval](./save-powerpoint-with-password/)
 Tanuld meg, hogyan adhatsz jelszóvédelmet PowerPoint prezentációidhoz az Aspose.Slides for Java segítségével. Gondoskodj a diák biztonságáról könnyedén.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

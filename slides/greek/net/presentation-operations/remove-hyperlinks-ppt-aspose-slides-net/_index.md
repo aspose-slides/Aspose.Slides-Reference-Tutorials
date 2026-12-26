@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να αφαιρέσετε υπερσυνδέσμους από παρουσιάσεις PowerPoint χρησιμοποιώντας το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -165,11 +160,3 @@ presentation.Save(dataDir + "/RemovedHyperlink_out.pptx");
 - **Δωρεάν δοκιμή:** Ξεκινήστε με μια δωρεάν δοκιμή που είναι διαθέσιμη στο [Σελίδα λήψεων](https://releases.aspose.com/slides/net/)
 - **Προσωρινή Άδεια:** Αποκτήστε προσωρινή άδεια από [Άδειες χρήσης Aspose](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη:** Κάντε ερωτήσεις και λάβετε υποστήριξη στο [Φόρουμ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

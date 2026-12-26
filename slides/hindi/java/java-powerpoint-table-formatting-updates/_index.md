@@ -7,14 +7,7 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा पावरपॉइंट टेबल स्वरूपण और अद्यतन
-
 
 ## परिचय
 
@@ -44,11 +37,3 @@ Aspose.Slides का उपयोग करके Java PowerPoint प्रस�
 Aspose.Slides for Java का उपयोग करके PowerPoint में टेबल पंक्तियों के अंदर टेक्स्ट को फ़ॉर्मेट करना सीखें। हमारे चरण-दर-चरण गाइड के साथ अपनी प्रस्तुतियों को बेहतर बनाएँ।
 ### [जावा का उपयोग करके PowerPoint में मौजूदा तालिका को अपडेट करें](./update-existing-table-powerpoint-java/)
 Aspose.Slides के साथ Java का उपयोग करके PowerPoint में मौजूदा तालिकाओं को अपडेट करना सीखें। चरण-दर-चरण मार्गदर्शिका, विस्तृत निर्देश और FAQs शामिल हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

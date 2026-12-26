@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení invertovaného barevného grafu výplně v Java Slides
-
 
 ## Úvod do nastavení invertované výplně barev v Java Slides
 
@@ -161,11 +154,3 @@ Ano, pomocí Aspose.Slides pro Javu si můžete přizpůsobit různé aspekty vz
 ### Mohu graf uložit v různých formátech?
 
 Ano, graf můžete uložit v různých formátech pomocí Aspose.Slides pro Javu. V uvedeném příkladu kódu jsme prezentaci uložili jako soubor PPTX. Můžete použít různé `SaveFormat` možnosti uložení v jiných formátech, jako je PDF, PNG nebo SVG, v závislosti na vašich požadavcích.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

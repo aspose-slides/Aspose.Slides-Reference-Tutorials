@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea un riepilogo Zoom in PowerPoint
 
 ## Introduzione
@@ -115,11 +109,3 @@ Sì, puoi scaricare una versione di prova gratuita di Aspose.Slides per Java da 
 È possibile ottenere una licenza temporanea dal [Pagina di acquisto di Aspose](https://purchase.aspose.com/temporary-license/).
 ### Dove posso trovare altri esempi e supporto per Aspose.Slides per Java?
 Puoi trovare altri esempi e cercare supporto su [Forum di supporto di Aspose.Slides](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Настройте слайды заметок PowerPoint с помощью Aspose.Slides для Python
 
 ## Введение
@@ -193,11 +188,3 @@ create_directory_if_not_exists("YOUR_OUTPUT_DIRECTORY")
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Отправьтесь в путешествие по созданию более профессиональных и индивидуальных презентаций с Aspose.Slides для Python. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

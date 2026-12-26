@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 SmartArt 子註釋縮圖
 
 ## 介紹
@@ -78,11 +72,3 @@ ImageIO.write(bmp, "jpeg", new File(dataDir + "SmartArt_ChildNote_Thumbnail_out.
 當然！ Aspose.Slides 為創建和操作不同複雜程度的 SmartArt 圖表提供了全面的支援。
 ### Aspose.Slides 是否為開發人員提供技術支援？
 是的，Aspose.Slides 透過其 [論壇](https://forum.aspose.com/c/slides/11) 和其他管道。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء وتخصيص SmartArt في PowerPoint باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -110,11 +105,3 @@ smart.nodes[0].organization_chart_layout = slides.smartart.OrganizationChartLayo
 ```python
 # احفظ العرض التقديمي باستخدام SmartArt\presentation.save("YOUR_OUTPUT_DIRECTORY/smart_art_organization_chart_layout_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

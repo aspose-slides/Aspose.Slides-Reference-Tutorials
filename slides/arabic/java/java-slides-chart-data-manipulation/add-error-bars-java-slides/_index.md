@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة أشرطة الخطأ في شرائح Java
-
 
 ## مقدمة حول إضافة أشرطة الأخطاء في شرائح Java باستخدام Aspose.Slides
 
@@ -136,11 +129,3 @@ finally
 ### أين يمكنني العثور على مزيد من المعلومات حول Aspose.Slides لـ Java؟
 
 يمكنك الرجوع إلى [توثيق Aspose.Slides لـ Java](https://reference.aspose.com/slides/java/) لمزيد من المعلومات التفصيلية حول استخدام المكتبة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

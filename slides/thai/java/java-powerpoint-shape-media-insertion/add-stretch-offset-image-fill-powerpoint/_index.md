@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มออฟเซ็ตการยืดสำหรับการเติมรูปภาพใน PowerPoint
 
 ## การแนะนำ
@@ -72,11 +66,3 @@ Aspose.Slides สำหรับ Java สามารถจัดการรู
 ใช่ คุณสามารถใช้เอฟเฟ็กต์และการแปลงต่างๆ มากมายกับรูปภาพได้โดยใช้ Aspose.Slides สำหรับ API ที่ครอบคลุมของ Java
 ### ฉันสามารถหาทรัพยากรและการสนับสนุนเพิ่มเติมสำหรับ Aspose.Slides สำหรับ Java ได้ที่ไหน
 คุณสามารถเยี่ยมชม [เอกสาร Aspose.Slides สำหรับ Java](https://reference.aspose.com/slides/java/) สำหรับคำแนะนำโดยละเอียดและสำรวจ [ฟอรั่ม Aspose.Slides](https://forum.aspose.com/c/slides/11) เพื่อการสนับสนุนชุมชน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

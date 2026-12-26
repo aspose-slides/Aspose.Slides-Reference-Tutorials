@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanarak PowerPoint Şekillerini Değiştirme: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -141,11 +136,3 @@ Farklı şekiller ve ayarlamalar deneyerek veya bu işlevselliği daha büyük p
 - **Destek**: [Aspose Forumları](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides ve Python ile PowerPoint sunumlarında ustalaşma yolculuğunuza bugün başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

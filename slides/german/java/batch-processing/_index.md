@@ -78,10 +78,6 @@ url: /de/java/batch-processing/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PPTX in PDF konvertieren mit Java-Batchverarbeitung
 
 Wenn Sie **PPTX in PDF konvertieren** und PowerPoint‑Java‑Präsentationen im großen Stil batch‑verarbeiten müssen, sind Sie hier genau richtig. Dieses Hub sammelt praxisnahe Tutorials, die zeigen, wie Sie Massenkonvertierungen automatisieren, Folien programmgesteuert manipulieren und wiederkehrende Aufgaben planen – alles mit Aspose.Slides for Java. Egal, ob Sie einen serverseitigen Dienst, ein Desktop‑Utility oder einen Unternehmens‑Workflow erstellen, diese Anleitungen liefern den Code, den Sie benötigen, um schnell und zuverlässig zu starten.
@@ -192,11 +188,3 @@ A: Ja. Sie können über die API auf Foliennotizen und versteckte Formen zugreif
 - [PPTX in PDF konvertieren mit Aspose.Slides Java: Ein umfassender Leitfaden](/slides/java/export-conversion/convert-pptx-pdf-aspose-slides-java/)
 - [Wie man bestimmte PowerPoint‑Folien mit Aspose.Slides for Java in PDF konvertiert | Export‑ & Konvertierungs‑Leitfaden](/slides/java/export-conversion/convert-powerpoint-slides-pdf-aspose-java/)
 - [PPT mit Handout‑Layout in PDF konvertieren mit Aspose.Slides Java | Export‑ & Konvertierungs‑Leitfaden](/slides/java/export-conversion/aspose-slides-java-ppt-to-pdf-handout-layout-options/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

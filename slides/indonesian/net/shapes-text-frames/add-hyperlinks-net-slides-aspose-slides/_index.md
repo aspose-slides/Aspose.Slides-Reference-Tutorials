@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menambahkan Hyperlink ke Teks di Slide .NET Menggunakan Aspose.Slides untuk Meningkatkan Interaktivitas
 
 ## Perkenalan
@@ -153,11 +148,3 @@ J: Verifikasi URL dan pastikan formatnya benar. Periksa aksesibilitas jaringan j
 - **Mendukung:** [Bergabunglah dengan Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Panduan komprehensif ini memastikan Anda siap untuk menambahkan hyperlink secara efektif, membuat presentasi Anda lebih dinamis dan kaya sumber daya. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

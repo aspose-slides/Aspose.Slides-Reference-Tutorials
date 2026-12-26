@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser les puces PowerPoint : utiliser Aspose.Slides .NET
 
 Bienvenue dans ce guide complet sur la création et la personnalisation de puces dans PowerPoint avec Aspose.Slides pour .NET. Que vous soyez développeur automatisant la création de présentations ou que vous maîtrisiez les fonctionnalités avancées de PowerPoint, ce tutoriel est fait pour vous. Découvrez comment Aspose.Slides peut transformer votre approche de la gestion des puces dans vos diapositives.
@@ -193,12 +188,3 @@ Prêt à perfectionner vos compétences ? Expérimentez différents styles de p
    - Utiliser `para.ParagraphFormat.Bullet.Char = Convert.ToChar(yourCharacterCode);` où `yourCharacterCode` est le code Unicode de votre symbole souhaité.
 3. **Que faire si mon chemin de répertoire contient des espaces ou des caractères spéciaux ?**
    - Entourez votre chemin d'accès de guillemets, par exemple, `outputDir + "\Your Path Here\"`
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

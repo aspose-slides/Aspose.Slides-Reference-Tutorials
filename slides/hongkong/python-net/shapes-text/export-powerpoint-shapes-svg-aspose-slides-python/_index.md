@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 Python 中使用 Aspose.Slides 將 PowerPoint 形狀匯出為 SVG
 
 ## 介紹
@@ -164,11 +159,3 @@ with open(output_directory + "export_shape_to_svg_out.svg", "wb") as stream:
 - [免費試用和臨時許可證](https://releases.aspose.com/slides/python-net/)
 
 如需進一步協助，請加入 [Aspose 社群論壇](https://forum.aspose.com/c/slides/11) 與其他開發人員聯繫。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

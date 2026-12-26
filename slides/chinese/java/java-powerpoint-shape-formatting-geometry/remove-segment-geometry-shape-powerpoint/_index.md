@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PowerPoint 中从几何形状中删除线段
 
 ## 介绍
@@ -79,11 +73,3 @@ Aspose.Slides for Java 是一个强大的 API，用于以编程方式创建、�
 是的，您需要许可证才能使用全部功能。您可以购买一个 [这里](https://purchase.aspose.com/buy) 或获得临时驾照 [这里](https://purchase。aspose.com/temporary-license/).
 ### 在哪里可以找到有关 Aspose.Slides for Java 的更多文档？
 提供全面的文档 [这里](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

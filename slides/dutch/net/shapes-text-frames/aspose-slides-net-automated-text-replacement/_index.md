@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatiseer tekstvervanging in PowerPoint-dia's met Aspose.Slides voor .NET
 
 ## Invoering
@@ -185,11 +180,3 @@ Voor verdere verkenning en geavanceerde functies:
 - [Community Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Omarm de kracht van automatisering met Aspose.Slides voor .NET en transformeer vandaag nog de manier waarop u uw presentaties beheert!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

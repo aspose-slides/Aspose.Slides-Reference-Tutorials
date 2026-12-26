@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan engedélyezzük az animáció visszatekerését PowerPointban az Aspose.Slides for Python segítségével
 
 ## Aspose.Slides elsajátítása Pythonban: Animáció visszatekerésének engedélyezése PowerPoint diákon
@@ -112,11 +107,3 @@ Mentse a módosításokat egy új fájlba.
 ```python
 # Mentsd el a módosított presentation\presentation.save(YOUR_OUTPUT_DIRECTORY + "AnimationRewind-out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по комментариям и заметкам PowerPoint для Aspose.Slides Python
 
 Наши руководства по комментариям и заметкам покажут вам, как реализовать функции совместной работы в документах PowerPoint с помощью Aspose.Slides для Python. Эти пошаговые руководства охватывают создание и форматирование заметок докладчика, управление комментариями обзора, контроль видимости заметок и комментариев и программную работу с инструментами совместной работы. Каждое руководство включает практические примеры кода Python, которые демонстрируют, как улучшить ваши презентации с помощью пояснительных заметок и механизмов обратной связи для поддержки совместной работы в команде.
@@ -44,11 +39,3 @@
 - [Загрузить Aspose.Slides для Python-net](https://releases.aspose.com/slides/python-net/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

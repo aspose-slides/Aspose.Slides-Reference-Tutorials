@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SmartArt alakzatcsomópont kitöltési formátumának beállítása Java-ban
 
 ## Bevezetés
@@ -73,11 +67,3 @@ Az Aspose weboldalán kiterjedt támogatási forrásokat találsz, beleértve a 
 Abszolút! Az Aspose.Slides Java-ban számos testreszabási lehetőséget kínál, hogy a SmartArt-alakzatok megjelenését az Ön preferenciái szerint szabhassa testre.
 ### Az Aspose.Slides Java-hoz alkalmas mind a kezdő, mind a tapasztalt fejlesztők számára?
 Igen, az Aspose.Slides for Java minden képzettségi szintű fejlesztő számára megfelelő, intuitív API-kat és átfogó dokumentációt kínálva az egyszerű integráció és használat megkönnyítése érdekében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

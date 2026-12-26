@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Объединение ячеек в таблице PowerPoint с помощью Java
 
 ## Введение
@@ -100,11 +94,3 @@ Aspose.Slides для Java — это API Java для программного с
 Вы можете найти документацию [здесь](https://reference.aspose.com/slides/java/).
 ### Как я могу получить поддержку по Aspose.Slides для Java?
 Вы можете получить поддержку на форуме сообщества Aspose.Slides. [здесь](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

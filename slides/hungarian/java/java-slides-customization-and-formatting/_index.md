@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java diák testreszabása és formázása
-
 
 Ebben a cikkben a Java diák testreszabásának és formázásának világába merülünk el az Aspose.Slides for Java segítségével. Akár tapasztalt fejlesztő vagy, akár csak most ismerkedsz a Java prezentációkkal, oktatóanyagaink listája segít kiaknázni az Aspose.Slides teljes potenciálját.
 
@@ -57,11 +50,3 @@ Tanuld meg, hogyan állíthatod be a betűtípus tulajdonságait Java diákon az
 Javítsa diagramjait az Aspose.Slides Java segítségével. Tanulja meg, hogyan állíthatja be a pozíciótengelyt a Java diákon, hogyan hozhat létre lenyűgöző prezentációkat, és hogyan szabhatja testre könnyedén a diagramelrendezéseket.
 ### [Forgatási szög beállítása Java diákban](./setting-rotation-angle-java-slides/)
 Optimalizáld Java diáidat az Aspose.Slides for Java segítségével. Tanuld meg beállítani a szövegelemek elforgatási szögeit. Lépésről lépésre útmutató forráskóddal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

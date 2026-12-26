@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använda avfasningseffekter på former i PowerPoint
 
 ## Introduktion
@@ -100,11 +94,3 @@ Du kan lägga till olika former som rektanglar, ellipser, linjer och anpassade f
 Ja, Aspose.Slides för Java låter dig tillämpa olika 3D-effekter, inklusive djup, ljus och kameraeffekter.
 ### Var kan jag få support för Aspose.Slides för Java?
 Du kan få support från Aspose-communityn och supportteamet på deras [supportforum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

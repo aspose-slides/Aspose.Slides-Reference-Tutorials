@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java Kullanarak Sunum Özellikleri Nasıl Güncellenir
 
 ## giriiş
@@ -209,11 +204,3 @@ Aspose.Slides ile çalışırken, optimum performansı sağlamak için aşağıd
 ## Çözüm
 
 Bu kılavuzu izleyerek, Aspose.Slides Java kullanarak sunum özelliklerini etkili bir şekilde güncelleyebilirsiniz. Birkaç sunumu yönetiyor veya büyük gruplarla uğraşıyor olun, bu araç süreci basitleştirir, zamandan tasarruf sağlar ve belgeleriniz arasında tutarlılık sağlar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So implementieren Sie ein benutzerdefiniertes Aufzählungszeichenbild in SmartArt mit Aspose.Slides für .NET
 
 ## Einführung
@@ -167,11 +162,3 @@ Mit dieser Anleitung haben Sie erfolgreich einen SmartArt-Knoten mit einem benut
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Nutzen Sie die Leistungsfähigkeit von Aspose.Slides für .NET, um herausragende Präsentationen zu erstellen und Ihre Botschaft effektiv zu vermitteln. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

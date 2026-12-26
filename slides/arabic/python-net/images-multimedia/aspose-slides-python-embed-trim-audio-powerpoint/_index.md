@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تضمين الصوت وتقليمه في PowerPoint باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -149,11 +144,3 @@ current_pres = slides.Presentation()
   - رخصة مؤقتة: [صفحة الترخيص المؤقت](https://purchase.aspose.com/temporary-license/)
 
 ابدأ رحلتك لإنشاء عروض تقديمية ديناميكية غنية بالوسائط المتعددة باستخدام Aspose.Slides Python اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

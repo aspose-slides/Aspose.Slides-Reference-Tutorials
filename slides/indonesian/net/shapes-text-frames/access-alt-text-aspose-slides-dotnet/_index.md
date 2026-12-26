@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengakses Teks Alt dalam Bentuk Grup Menggunakan Aspose.Slides .NET: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -157,11 +152,3 @@ Berikutnya, coba terapkan teknik ini dalam proyek dunia nyata atau jelajahi fitu
 - **Uji Coba Gratis**: [Coba Aspose.Slides Gratis](https://releases.aspose.com/slides/net/)
 - **Lisensi Sementara**: [Minta Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

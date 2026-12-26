@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Het klonen van dia's in PowerPoint-presentaties onder de knie krijgen met Aspose.Slides voor Java
 
 Wilt u het dupliceren van dia's in uw PowerPoint-presentaties stroomlijnen? Deze handleiding introduceert een krachtige oplossing met Aspose.Slides voor Java, waarmee u dia's programmatisch kunt klonen en tijd kunt besparen. Ontdek hoe u dit proces efficiënt kunt automatiseren.
@@ -128,11 +123,3 @@ In deze tutorial heb je geleerd hoe je dia's in een PowerPoint-presentatie kunt 
 - Gratis proefperiode: [Begin met een gratis proefperiode](https://releases.aspose.com/slides/java/)
 - Tijdelijke licentie: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - Steun: [Aspose Community Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

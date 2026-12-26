@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilizzare caratteri personalizzati in PowerPoint con Java
 
 ## Introduzione
@@ -78,11 +72,3 @@ Assicurati di disporre delle licenze appropriate per distribuire tutti i font pe
 Aspose.Slides per Java supporta l'utilizzo di un'ampia gamma di font personalizzati e non vi è alcun limite intrinseco imposto dalla libreria.
 ### Posso incorporare font personalizzati direttamente nel file PowerPoint utilizzando Aspose.Slides per Java?
 Sì, Aspose.Slides per Java consente di incorporare font personalizzati nel file della presentazione per una distribuzione fluida.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

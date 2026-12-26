@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint-vormen en miniaturen maken
 
 ## Invoering
@@ -60,11 +54,3 @@ Leer hoe u met Aspose.Slides SmartArt-miniaturen voor onderliggende notities in 
  Leer hoe u een samenvattingszoom maakt in PowerPoint met behulp van Aspose.Slides voor Java met deze uitgebreide stapsgewijze zelfstudie.
 ### [Zoomframe maken in PowerPoint](./create-zoom-frame-powerpoint/)
 Leer hoe je boeiende Zoom Frames in PowerPoint maakt met Aspose.Slides voor Java. Volg onze handleiding om interactieve elementen aan je presentaties toe te voegen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

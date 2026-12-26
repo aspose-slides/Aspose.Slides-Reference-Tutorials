@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí správy záhlaví a zápatí v prezentacích v Pythonu s Aspose.Slides
 
 ## Zavedení
@@ -180,11 +175,3 @@ Experimentujte s dalšími funkcemi Aspose.Slides a dále si přizpůsobte své 
 ## Sekce Často kladených otázek (H2)
 1. **Jak nastavím vlastní text zápatí?**
    - Použijte `set_footer_and_child_footers_text` s požadovaným textem jako parametrem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java を使用した PowerPoint のフォント プロパティ
 
 ## 導入
@@ -89,11 +83,3 @@ Aspose.Slides for Javaを使えば、Javaを使ってPowerPointプレゼンテ�
 はい、無料試用版は以下からダウンロードできます。 [ここ](https://releases。aspose.com/).
 ### Aspose.Slides for Java の詳細なサポートやリソースはどこで見つかりますか?
 Aspose.Slidesフォーラムをご覧ください [ここ](https://forum.aspose.com/c/slides/11) サポートとドキュメント [ここ](https://reference。aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

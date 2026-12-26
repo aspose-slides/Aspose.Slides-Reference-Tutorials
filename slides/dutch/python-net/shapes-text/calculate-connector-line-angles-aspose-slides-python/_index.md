@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bereken hoeken van verbindingslijnen in PowerPoint met Aspose.Slides voor Python
 ## Invoering
 Heb je ooit de uitdaging gehad om de precieze hoeken van verbindingslijnen in een PowerPoint-presentatie te bepalen? Of je nu dia-ontwerpen automatiseert of dynamische presentaties maakt, het nauwkeurig berekenen van deze hoeken kan lastig zijn zonder de juiste tools. **Aspose.Slides voor Python**—een robuuste bibliotheek die dit proces eenvoudig vereenvoudigt.
@@ -155,11 +150,3 @@ Door deze tutorial te volgen, heb je geleerd hoe je effectief hoeken van verbind
    - In deze tutorial ligt de nadruk op lijnen en verbindingsstukken. Andere vormen vereisen mogelijk een andere aanpak.
 4. **Hoe integreer ik dit met andere systemen?**
    - Gebruik Python-bibliotheken zoals `requests` of `smtplib` om berekende gegevens te delen met externe toepassingen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

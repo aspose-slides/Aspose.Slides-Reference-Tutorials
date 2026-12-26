@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschen Sie die Text- und Schriftformatierung in Präsentationen mit Aspose.Slides für .NET
 
 Im digitalen Zeitalter ist die Erstellung optisch ansprechender Präsentationen unerlässlich – ob für Geschäftstreffen, Lehrveranstaltungen oder persönliche Projekte. Effektives Präsentationsdesign hängt oft von der Fähigkeit ab, Text in Formen wie Rechtecken oder Kreisen zu formatieren. Dieses Tutorial führt Sie durch die Verwendung von **Aspose.Slides für .NET** um Ihre Folien mit benutzerdefinierten Text- und Schriftarten aufzuwerten.
@@ -204,11 +199,3 @@ Erkunden Sie die Möglichkeiten noch weiter, indem Sie mit zusätzlichen Funktio
 - [Erwerben Sie eine Lizenz](https://purchase.aspose.com/buy)
 - [Kostenlose Testversion](https://releases.aspose.com/slides/net/)
 - [Antrag auf eine vorübergehende Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

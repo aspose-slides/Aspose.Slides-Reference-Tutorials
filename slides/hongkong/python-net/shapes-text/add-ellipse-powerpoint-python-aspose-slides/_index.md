@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 Python 中使用 Aspose.Slides 將橢圓形新增至 PowerPoint 投影片
 
 ## 介紹
@@ -136,11 +131,3 @@ def add_ellipse_to_slide():
 - **支援論壇**： [加入社區](https://forum.aspose.com/c/slides/11)
 
 立即將 Aspose.Slides 納入您的工作流程，開始增強您的簡報。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java mesterképzés PowerPoint prezentációk kezeléséhez
 
 Fedezd fel az Aspose.Slides Java-verziójának erejét a PowerPoint-bemutatók automatizálásában és kezelésében. Ez az átfogó oktatóanyag végigvezet az alapvető műveleteken, például a prezentációk betöltésén, a diaformák elérésén és az alakzatok irányának kiszámításán.
@@ -199,11 +194,3 @@ A5: Egyszerre egy diát dolgozzon fel, és gondoskodjon az olyan erőforrások m
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/slides/)
 
 Kezdje el az Aspose.Slides Java elsajátításának útját a hatékony PowerPoint-szerkesztéshez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

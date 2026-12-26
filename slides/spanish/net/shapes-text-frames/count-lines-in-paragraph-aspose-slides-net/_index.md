@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo contar líneas en párrafos usando Aspose.Slides .NET
 
 ## Introducción
@@ -161,11 +156,3 @@ Aprendiste a contar líneas en un párrafo con Aspose.Slides para .NET. Esta hab
 - [Información de prueba gratuita](https://releases.aspose.com/slides/net/)
 - [Página de licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

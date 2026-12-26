@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा पावरपॉइंट में पैराग्राफ पिक्चर बुलेट प्रबंधित करें
 
 ## परिचय
@@ -112,11 +106,3 @@ Aspose.Slides for Java को पूर्ण कार्यक्षमता 
 हां, आप प्रत्येक पैराग्राफ को अलग-अलग बनाकर और कॉन्फ़िगर करके एक ही ऑटोशेप में विभिन्न बुलेट शैलियों वाले कई पैराग्राफ जोड़ सकते हैं।
 ### मुझे और अधिक उदाहरण और समर्थन कहां मिल सकता है?
 आप अधिक उदाहरण यहां पा सकते हैं [प्रलेखन](https://reference.aspose.com/slides/java/) और Aspose समुदाय से समर्थन प्राप्त करें [मंचों](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak SmartArt Şekil Renk Stilini Değiştirin
 
 ## giriiş
@@ -71,11 +65,3 @@ Kesinlikle, bu kodu toplu işleme komut dosyalarına dahil ederek birden fazla s
 Evet, Aspose.Slides PowerPoint sürümlerinin geniş bir yelpazesini destekler ve çoğu sunum dosyasıyla uyumluluğu garanti eder.
 ### Aspose.Slides ile ilgili sorgular için desteği nereden alabilirim?
 Ziyaret edebilirsiniz [Aspose.Slides forumu](https://forum.aspose.com/c/slides/11) Topluluktan ve Aspose destek ekibinden yardım için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

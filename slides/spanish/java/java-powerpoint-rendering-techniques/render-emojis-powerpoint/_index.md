@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Representar emojis en PowerPoint
 
 ## Introducción
@@ -60,11 +54,3 @@ Sí, puedes personalizar el tamaño, la posición y otras propiedades de los emo
 Sí, Aspose.Slides para Java es compatible con todas las versiones de PowerPoint, lo que garantiza una representación perfecta de emojis en diferentes plataformas.
 ### ¿Hay una versión de prueba disponible de Aspose.Slides para Java?
 Sí, puedes descargar una versión de prueba gratuita de Aspose.Slides para Java desde [sitio web](https://releases.aspose.com/) para explorar sus características antes de comprar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

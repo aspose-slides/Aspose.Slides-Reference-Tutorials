@@ -45,10 +45,6 @@ url: /ja/java/animations-transitions/mastering-pptx-transitions-java-aspose-slid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでAspose.Slidesを使用したPPTXトランジションの変更マスター
 
 このガイドでは、**Aspose Slides Maven 依存関係の追加方法** を学び、**PPTX トランジションをプログラムで変更** する方法を紹介します。アニメーションのタイミング変更、統一されたトランジションスタイルの適用、CI/CD パイプライン向けのスライドデッキ自動化など、以下の手順で Java ベースのワークフローにおけるすべてのスライド効果を完全にコントロールできます。
@@ -269,11 +265,3 @@ A: はい。オブジェクトを速やかに破棄し、変更をバッチ化�
 - [aspose slides maven dependency: Add and Configure Charts in Presentations Using Aspose.Slides for Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [Advanced Slide Animations Aspose Slides Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [Convert PPTX to HTML5 with Animations Using Aspose.Slides in Java](/slides/java/export-conversion/convert-pptx-to-html5-animations-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

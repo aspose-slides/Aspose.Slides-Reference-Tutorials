@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanarak PowerPoint'te Basit Slayt Geçişleri Nasıl Uygulanır
 
 ## giriiş
@@ -140,11 +135,3 @@ Olası hataları yakalamak ve zarif bir şekilde ele almak için kodunuzun etraf
 - **Destek Forumu**: [Aspose Topluluk Desteği](https://forum.aspose.com/c/slides/11)
 
 Bu kapsamlı kılavuz, Aspose.Slides for Python'ı kullanmaya başlamanız ve öne çıkan sunumlar oluşturmanız için ihtiyacınız olan her şeyi sağlar. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

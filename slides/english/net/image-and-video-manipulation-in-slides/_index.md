@@ -7,14 +7,7 @@ weight: 12
 url: /net/image-and-video-manipulation-in-slides/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Image and Video Manipulation in Slides
-
 
 ## Introduction to Image and Video Manipulation in Aspose.Slides
 
@@ -34,7 +27,6 @@ Throughout this tutorial, we will delve into the intricacies of image and video 
 - Animation and Transition: Dive into the world of animations and transitions, and see how images and videos can be used to create captivating visual sequences.
 
 By the end of this tutorial, you'll have a solid foundation in using Aspose.Slides to manipulate images and videos within your presentations, elevating the visual appeal and engagement factor of your content. Whether you're a developer aiming to enhance business presentations or an educator seeking innovative ways to convey concepts, this tutorial is your gateway to unlocking the potential of multimedia in slides.
-
 
 ## Image and Video Manipulation in Slides Tutorials
 ### [Creating Thumbnail with Bounds for Shape in Aspose.Slides](./creating-thumbnail-bounds-shape/)
@@ -61,11 +53,3 @@ Learn how to enhance your presentation slides by adding embedded video frames us
 Learn how to extract embedded file data from OLE objects in PowerPoint presentations using Aspose.Slides for .NET. Follow this step-by-step guide with source code to seamlessly retrieve and process embedded data.
 ### [Filling Shapes with Gradient in Presentation Slides using Aspose.Slides](./filling-shapes-gradient/)
 Learn how to enhance your presentation slides with captivating gradients using Aspose.Slides for .NET. Follow this step-by-step guide with complete source code to fill shapes with gradients, from linear to radial, adding depth and dimension.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

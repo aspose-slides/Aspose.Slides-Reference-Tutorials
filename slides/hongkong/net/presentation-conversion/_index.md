@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 掌握簡報轉換和 PowerPoint 處理
-
 
 Aspose.Slides for .NET 為 PowerPoint 處理的各個方面提供了全面的教學。其中一個教學專注於簡報的轉換，引導使用者將簡報無縫轉換為不同的格式。本教程為開發人員提供有效處理演示轉換的知識，擴展他們產生多種輸出的能力。
 
@@ -27,7 +20,6 @@ Aspose.Slides for .NET 為 PowerPoint 處理的各個方面提供了全面的教
 
 ## PowerPoint 處理： 
 使用涵蓋一系列進階技術的 Aspose.Slides for .NET 教學來提升您的 PowerPoint 處理能力。了解如何以程式設計方式操作 PowerPoint 文件、自動執行重複性任務以及提高簡報工作流程的效率。從資料擷取到動態內容生成，這些教學課程使您能夠最大限度地發揮 PowerPoint 處理的潛力。
-
 
 ## 簡報轉換教學
 ### [使用 Notes 將簡報轉換為 TIFF 格式](./converting-presentations-to-tiff-format-with-notes/)
@@ -70,11 +62,3 @@ Aspose.Slides for .NET 為 PowerPoint 處理的各個方面提供了全面的教
 了解如何使用 Aspose.Slides for .NET 將 PowerPoint 簡報轉換為 SWF 格式。輕鬆建立動態內容！
 ### [將簡報轉換為 PDF 並更新進度](./convert-presentation-to-pdf-with-progress-update/)
 了解如何使用 Aspose.Slides for .NET 將簡報轉換為具有進度更新的 PDF。包含原始碼的分步指南。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

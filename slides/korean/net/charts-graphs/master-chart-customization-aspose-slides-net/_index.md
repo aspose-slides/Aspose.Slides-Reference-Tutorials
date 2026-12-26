@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET에서 마스터 차트 사용자 지정: 차트 요소 숨기기 및 향상
 
 ## 소개
@@ -177,11 +172,3 @@ series.Format.Line.DashStyle = LineDashStyle.Solid;
 - [지원 포럼](https://forum.aspose.com/c/slides/11)
 
 이 가이드에서는 Aspose.Slides for .NET을 사용하여 프레젠테이션의 차트를 사용자 지정하는 포괄적인 방법을 제공합니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

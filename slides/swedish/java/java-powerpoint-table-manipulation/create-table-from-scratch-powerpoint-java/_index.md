@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa en tabell från grunden i PowerPoint med Java
 
 ## Introduktion
@@ -94,11 +88,3 @@ Du kan ansöka om ett tillfälligt körkort från [plats](https://purchase.aspos
 Aspose.Slides är kompatibel med Java SE 6 och senare.
 ### Var kan jag hitta dokumentationen för Aspose.Slides?
 Dokumentationen finns tillgänglig [här](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

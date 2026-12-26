@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wyodrębnij tekst z prezentacji za pomocą Aspose.Slides dla Java: kompleksowy przewodnik
 
 ## Wstęp
@@ -197,11 +192,3 @@ A5: Ten tryb określa, czy wyodrębniony tekst zachowuje swój układ (`Arranged
 - **Pobierać**: [Aspose.Slides dla wydań Java](https://releases.aspose.com/slides/java/)
 - **Kup licencję**: [Kup Aspose.Slides](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna**: [Rozpocznij bezpłatny okres próbny](https://start.aspose.com/trial)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

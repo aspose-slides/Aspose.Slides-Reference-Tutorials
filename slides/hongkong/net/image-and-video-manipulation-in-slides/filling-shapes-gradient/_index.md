@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 在 PowerPoint 中創造令人驚嘆的漸層效果
 
 ## 介紹
@@ -81,11 +75,3 @@ pres.Save(dataDir + "EllipseShpGrad_out.pptx", SaveFormat.Pptx);
 答：尋求協助並與社群互動 [Aspose.Slides論壇](https://forum。aspose.com/c/slides/11).
 ### Q：我可以購買 Aspose.Slides for .NET 的臨時授權嗎？
 答：當然可以，你可以獲得臨時駕照 [這裡](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

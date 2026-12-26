@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET에서 선 모양을 만들고 서식을 지정하는 방법: 단계별 가이드
 
 오늘날의 디지털 세상에서 시각적으로 매력적인 프레젠테이션을 만드는 것은 매우 중요합니다. 비즈니스 전문가, 교육자, 디자이너 등 누구든 사용자 지정 서식을 적용하여 역동적인 슬라이드를 제작하면 메시지를 훨씬 더 효과적으로 전달할 수 있습니다. Aspose.Slides for .NET을 사용하면 프레젠테이션에 선 모양을 추가하고 스타일을 지정하는 작업이 훨씬 수월해집니다. 이 가이드는 이 강력한 라이브러리를 직접 사용해 볼 수 있도록 모든 단계를 안내합니다.
@@ -189,11 +184,3 @@ Aspose.Slides를 사용할 때 최적의 성능을 보장하려면:
 
 3. **대규모 프레젠테이션을 효율적으로 관리하려면 어떻게 해야 하나요?**
    - 효율적인 데이터 구조와 일괄 처리를 활용하고, 사용 후 객체를 삭제하여 성능을 최적화합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

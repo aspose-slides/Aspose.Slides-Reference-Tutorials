@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přidat digitální podpis do prezentací v PowerPointu pomocí Javy a Aspose.Slides
 
 V dnešní digitální době je zajištění autenticity a integrity vašich dokumentů klíčové. Ať už prezentujete citlivé informace nebo spolupracujete napříč týmy, přidání digitálního podpisu do vašich prezentací v PowerPointu může poskytnout další vrstvu zabezpečení. Tento tutoriál vás provede používáním Aspose.Slides pro Javu k implementaci digitálních podpisů do vašich souborů PowerPointu.
@@ -169,11 +164,3 @@ Nyní jste se naučili, jak přidat digitální podpis do prezentací v PowerPoi
 - **Podpora**V případě jakýchkoli dotazů navštivte [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11).
 
 Využijte zabezpečenou práci s dokumenty s Aspose.Slides a posuňte své prezentační dovednosti na vyšší úroveň!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

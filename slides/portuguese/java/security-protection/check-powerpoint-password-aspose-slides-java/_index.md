@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Verifique as senhas do PowerPoint usando o Aspose.Slides para Java
 
 ## Introdução
@@ -182,11 +177,3 @@ Pronto para implementar? Mergulhe no código e veja-o em ação!
 - **Apoiar:** [Fórum Aspose](https://forum.aspose.com/c/slides/11)
 
 Agora que você tem o conhecimento e os recursos, tente implementar esta solução em seus projetos Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

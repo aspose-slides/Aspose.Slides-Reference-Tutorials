@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo & Hoạt hình hóa Hình dạng PowerPoint với Aspose.Slides cho .NET: Hướng dẫn Toàn diện
 
 ## Giới thiệu
@@ -34,7 +29,6 @@ Trước khi bắt đầu, hãy đảm bảo bạn đáp ứng các yêu cầu s
 ### Yêu cầu thiết lập môi trường
 - Môi trường phát triển có cài đặt .NET (ví dụ: Visual Studio).
   
-
 ### Điều kiện tiên quyết về kiến thức
 - Hiểu biết cơ bản về C# và quen thuộc với lập trình hướng đối tượng.
 - Một số kiến thức về cách làm việc với bài thuyết trình trong PowerPoint sẽ rất có ích.
@@ -141,11 +135,3 @@ using (Presentation presentation = new Presentation())
     // Lưu bản trình bày vào đường dẫn đã chỉ định ở định dạng PPTX
     presentation.Save(dataDir + "presentation-out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

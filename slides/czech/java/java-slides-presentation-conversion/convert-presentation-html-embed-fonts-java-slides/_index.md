@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod prezentace do HTML s funkcí Vložit všechna písma v Java Slides
-
 
 ## Úvod do převodu prezentace do HTML s funkcí Vložit všechna písma v prezentaci Java
 
@@ -116,11 +109,3 @@ Ano, tato metoda funguje pro prezentace se složitým obsahem, včetně obrázk�
 ### Kde najdu další zdroje a dokumentaci k Aspose.Slides pro Javu?
 
 Komplexní dokumentaci a zdroje pro Aspose.Slides pro Javu naleznete na adrese [Aspose.Slides pro reference Java API](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

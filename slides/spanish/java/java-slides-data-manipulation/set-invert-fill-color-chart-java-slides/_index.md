@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer la tabla de colores de relleno invertido en Java Slides
-
 
 ## Introducción a la tabla de colores de relleno e inversión de conjuntos en diapositivas de Java
 
@@ -161,11 +154,3 @@ Sí, puede personalizar varios aspectos de la apariencia del gráfico, como las 
 ### ¿Puedo guardar el gráfico en diferentes formatos?
 
 Sí, puedes guardar el gráfico en diferentes formatos con Aspose.Slides para Java. En el ejemplo de código proporcionado, guardamos la presentación como un archivo PPTX. Puedes usar diferentes formatos. `SaveFormat` opciones para guardarlo en otros formatos como PDF, PNG o SVG, según sus requisitos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

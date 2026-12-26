@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie tworzenia i dostosowywania prezentacji za pomocą Aspose.Slides dla Java
 
 ## Wstęp
@@ -214,11 +209,3 @@ public class FeatureSavePresentation {
 Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak używać Aspose.Slides for Java do tworzenia i dostosowywania prezentacji PowerPoint programowo. Takie podejście nie tylko oszczędza czas, ale także zwiększa spójność dokumentów biznesowych. Poznaj więcej, zagłębiając się w inne funkcje biblioteki Aspose.Slides, takie jak dodawanie animacji lub importowanie danych ze źródeł zewnętrznych.
 
 Aby uzyskać dodatkowe zasoby, zapoznaj się z [Aspose.Slides dla dokumentacji Java](https://docs.aspose.com/slides/java/) i rozważ dołączenie do forów społecznościowych, aby nawiązać kontakt z innymi programistami.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

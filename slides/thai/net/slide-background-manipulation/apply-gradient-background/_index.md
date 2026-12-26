@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ใช้พื้นหลังแบบไล่เฉดสีกับสไลด์
-
 
 ในโลกของการออกแบบงานนำเสนอ การสร้างสไลด์ที่สวยงามนั้นถือเป็นสิ่งสำคัญในการดึงดูดผู้ชม วิธีหนึ่งที่จะทำได้คือการใช้พื้นหลังแบบไล่เฉดสีกับสไลด์ของคุณ Aspose.Slides สำหรับ .NET จะทำให้ภารกิจนี้ราบรื่น ช่วยให้คุณสามารถสร้างงานนำเสนอระดับมืออาชีพได้ ในคู่มือทีละขั้นตอนนี้ เราจะแนะนำคุณเกี่ยวกับกระบวนการใช้พื้นหลังแบบไล่เฉดสีกับสไลด์โดยใช้ Aspose.Slides สำหรับ .NET
 
@@ -107,12 +100,3 @@ pres.Save(dataDir + "ContentBG_Grad_out.pptx", SaveFormat.Pptx);
 
 ### Aspose.Slides สำหรับ .NET นำเสนอฟีเจอร์อื่นๆ อะไรอีกบ้างสำหรับการออกแบบงานนำเสนอ?
 Aspose.Slides สำหรับ .NET มีฟีเจอร์ต่างๆ มากมาย เช่น การสร้าง การแก้ไขและการจัดการสไลด์ การจัดการแผนภูมิและตาราง และการส่งออกเป็นรูปแบบต่างๆ
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,12 +6,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Liberando o poder da manipulação e conversão de apresentações
 
 Bem-vindo à coleção abrangente de tutoriais do Aspose.Slides para .NET, onde você descobrirá a arte da manipulação, conversão e processamento de apresentações em PowerPoint. Estes tutoriais servem como guia para dominar os recursos do Aspose.Slides, permitindo que você navegue facilmente por vários aspectos da criação, personalização e transformação de apresentações. Seja para automatizar tarefas do PowerPoint, converter apresentações para diferentes formatos ou aprimorar slides com multimídia, estes tutoriais fornecem instruções passo a passo para potencializar sua jornada de desenvolvimento.
@@ -22,113 +16,18 @@ Mergulhe no mundo da conversão de apresentações com o Aspose.Slides para .NET
 ## Manipulação de apresentações: revelando a magia das apresentações dinâmicas
 Liberte sua criatividade e eficiência na manipulação de apresentações com o Aspose.Slides para .NET. Explore tutoriais que o guiam pelo processo de criação, modificação e aprimoramento dinâmico de apresentações do PowerPoint por meio de programação. Do gerenciamento de layouts e conteúdo de slides à incorporação de animações e multimídia, estes tutoriais equipam você com as habilidades necessárias para criar apresentações envolventes e interativas que cativam seu público.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Dominando tabelas no PowerPoint com Aspose.Slides para .NET](./tables/)
 Aprenda a criar, formatar e gerenciar tabelas no PowerPoint com nosso guia detalhado. Aprimore suas apresentações com dados e recursos visuais organizados.
 
-{{< tutorial-card link="./tables/add-image-inside-table-cell/" title="Adicionar imagens às células da tabela no PowerPoint com Aspose.Slides" imgSrc="./tables/add-image-inside-table-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/merge-cell/" title="Crie e formate tabelas no PowerPoint com Aspose.Slides" imgSrc="./tables/merge-cell/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/standard-tables/" title="Crie tabelas padronizadas no PowerPoint com Aspose.Slides" imgSrc="./tables/standard-tables/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/table-transparency/" title="Definir transparência da tabela no PowerPoint com Aspose.Slides" imgSrc="./tables/table-transparency/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/table-with-cell-borders/" title="Criando tabelas sem bordas em apresentações do PowerPoint" imgSrc="./tables/table-with-cell-borders/images/thumb.png" >}}
-
-{{< tutorial-card link="./tables/vertically-align-text/" title="Criando tabelas com texto vertical em apresentações do PowerPoint" imgSrc="./tables/vertically-align-text/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Categorias de formas essenciais do PowerPoint](./shapes/)
 Aprenda a criar e manipular gráficos poderosos em apresentações do PowerPoint usando o Aspose.Slides para .NET. Tutoriais completos para desenvolvedores de todos os níveis.
 
-{{< tutorial-card link="./shapes/add-arrow-shaped-line/" title="Criando formas de linha personalizadas no PowerPoint com Aspose.Slides" imgSrc="./shapes/add-arrow-shaped-line/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/add-stretch-offset-for-image-fill/" title="Adicionando imagens aos slides do PowerPoint com Aspose.Slides" imgSrc="./shapes/add-stretch-offset-for-image-fill/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/animations-on-shapes/" title="Criando efeitos de texto animados no PowerPoint com Aspose.Slides" imgSrc="./shapes/animations-on-shapes/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/create-group-shape/" title="Crie formas de grupo no PowerPoint com Aspose.Slides para .NET" imgSrc="./shapes/create-group-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/create-zoom-frame/" title="Criando quadros de zoom no PowerPoint com Aspose.Slides" imgSrc="./shapes/create-zoom-frame/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/fill-shapes-gradient/" title="Criando formas de elipse com preenchimento de gradiente no PowerPoint com Aspose.Slides" imgSrc="./shapes/fill-shapes-gradient/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/fill-shapes-picture/" title="Criando formas com preenchimento de imagem em mosaico no PowerPoint usando Aspose.Slides" imgSrc="./shapes/fill-shapes-picture/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/format-lines/" title="Criando um retângulo com formatação de linha personalizada no PowerPoint" imgSrc="./shapes/format-lines/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/formatted-ellipse/" title="Criando formas elípticas no PowerPoint com Aspose.Slides" imgSrc="./shapes/formatted-ellipse/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/geometry-shape-add-segment/" title="Adicionando segmentos ao GeometryShape em apresentações do PowerPoint" imgSrc="./shapes/geometry-shape-add-segment/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/geometry-shape-remove-segment/" title="Modifique caminhos geométricos em formas do PowerPoint com Aspose.Slides" imgSrc="./shapes/geometry-shape-remove-segment/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/rotating-shapes/" title="Criando e girando formas retangulares no PowerPoint" imgSrc="./shapes/rotating-shapes/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/shapes-alignment/" title="Alinhando e agrupando formas em apresentações do PowerPoint" imgSrc="./shapes/shapes-alignment/images/thumb.png" >}}
-
-{{< tutorial-card link="./shapes/tile-picture-fill-format/" title="Crie fundos de imagens em mosaico no PowerPoint com Aspose.Slides" imgSrc="./shapes/tile-picture-fill-format/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Criação de gráficos mestres com Aspose.Slides para .NET](./charts/)
 Aprenda a criar e manipular gráficos poderosos em apresentações do PowerPoint usando o Aspose.Slides para .NET. Tutoriais completos para desenvolvedores de todos os níveis.
 
-{{< tutorial-card link="./charts/change-color-of-categories/" title="Personalize as cores dos pontos de dados do gráfico no PowerPoint com o Aspose.Slides" imgSrc="./charts/change-color-of-categories/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/chart-marker-options-on-data-point/" title="Marcadores de imagem personalizados em gráficos de linhas do PowerPoint com Aspose.Slides" imgSrc="./charts/chart-marker-options-on-data-point/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/chart-trend-lines/" title="Adicionar linhas de tendência aos gráficos do PowerPoint usando o Aspose.Slides" imgSrc="./charts/chart-trend-lines/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/existing-chart/" title="Modificando gráficos no PowerPoint com Aspose.Slides" imgSrc="./charts/existing-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/multi-category-chart/" title="Criando gráficos de colunas agrupadas com Aspose.Slides" imgSrc="./charts/multi-category-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/normal-charts/" title="Criando gráficos de colunas personalizados com Aspose.Slides para .NET" imgSrc="./charts/normal-charts/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/pie-chart/" title="Crie um gráfico de pizza no PowerPoint usando Aspose.Slides" imgSrc="./charts/pie-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/tree-map-chart/" title="Crie um gráfico de mapa de árvore no PowerPoint usando Aspose.Slides" imgSrc="./charts/tree-map-chart/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Guia completo de formatação e estilo](./text/)
 Aprenda a adicionar, formatar e estilizar texto em apresentações do PowerPoint. Domine o alinhamento de texto, fontes e efeitos para criar slides impactantes.
 
-{{< tutorial-card link="./text/add-columns-in-text-frame/" title="Criando colunas de texto no PowerPoint com Aspose.Slides para .NET" imgSrc="./text/add-columns-in-text-frame/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/animate-text-type/" title="Anime texto por letra no PowerPoint com Aspose.Slides" imgSrc="./text/animate-text-type/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/apply-inner-shadow/" title="Crie apresentações do PowerPoint com TextBox no Aspose.Slides" imgSrc="./text/apply-inner-shadow/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/apply-outer-shadow/" title="Crie texto com efeitos de sombra interna no PowerPoint no Aspose.Slides" imgSrc="./text/apply-outer-shadow/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/custom-rotation-angle-text-frame/" title="Girando títulos e rótulos de gráficos no PowerPoint com Aspose.Slides" imgSrc="./text/custom-rotation-angle-text-frame/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/end-para-graph-properties/" title="Criando apresentações do PowerPoint com texto formatado" imgSrc="./text/end-para-graph-properties/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/font-family/" title="Criando caixas de texto formatadas no PowerPoint com Aspose.Slides" imgSrc="./text/font-family/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/mutilevel-bullets/" title="Criando marcadores multinível no PowerPoint com Aspose.Slides" imgSrc="./text/mutilevel-bullets/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/paragraph-bullets/" title="Criando marcadores personalizados em apresentações do PowerPoint" imgSrc="./text/paragraph-bullets/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/paragraphs-alignment/" title="Centralizar texto em slides do PowerPoint com Aspose.Slides" imgSrc="./text/paragraphs-alignment/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/rotating-text/" title="Criando texto vertical no PowerPoint usando Aspose.Slides" imgSrc="./text/rotating-text/images/thumb.png" >}}
-
-{{< tutorial-card link="./text/shadow-effects/" title="Adicionar texto com efeitos de sombra no PowerPoint com Aspose.Slides" imgSrc="./text/shadow-effects/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Tutoriais do Aspose.Slides para .NET
 ### [Começando](./getting-started/)
 Comece sua jornada com o Aspose.Slides para .NET com nossos tutoriais introdutórios abrangentes. Aprenda a instalar, configurar o licenciamento e criar suas primeiras apresentações programaticamente. Perfeito para desenvolvedores iniciantes em automação do PowerPoint!
@@ -216,11 +115,3 @@ Trabalhe com macros VBA do PowerPoint e automatize tarefas de apresentação usa
 Gerencie propriedades e metadados de documentos no PowerPoint com o Aspose.Slides para .NET. Aprenda a ler, escrever e aproveitar metadados de apresentações para aprimorar o gerenciamento de documentos.
 ### [Processamento em lote](./batch-processing/)
 Processe múltiplos arquivos do PowerPoint com eficiência com o Aspose.Slides para .NET. Nossos tutoriais demonstram conversão em massa, fluxos de trabalho de automação e técnicas de processamento de apresentações em grande volume.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een PowerPoint-presentatie maken en opslaan met Aspose.Slides voor Python
 
 In de huidige, snelle zakelijke omgeving is het cruciaal om snel professionele presentaties te maken. Of u nu een pitch voorbereidt of een rapport samenstelt, het automatiseren van dit proces bespaart tijd en zorgt voor consistentie. Deze tutorial begeleidt u bij het gebruik van "Aspose.Slides voor Python" om een PowerPoint-presentatie met een ellipsvorm te maken en deze moeiteloos op te slaan.
@@ -147,11 +142,3 @@ Probeer extra dia's toe te voegen of integreer deze code in grotere automatiseri
 - [Koop een licentie](https://purchase.aspose.com/buy)
 - [Gratis proefversie en tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Změna stylu tvaru SmartArt v PowerPointu pomocí Javy
 
 ## Zavedení
@@ -77,11 +71,3 @@ Podporu pro Aspose.Slides pro Javu můžete získat na adrese [forum](https://fo
 Ano, dočasnou licenci pro Aspose.Slides pro Javu si můžete zakoupit od [zde](https://purchase.aspose.com/temporary-license/).
 ### Kde najdu podrobnou dokumentaci k Aspose.Slides pro Javu?
 Podrobnou dokumentaci k Aspose.Slides pro Javu naleznete zde. [zde](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

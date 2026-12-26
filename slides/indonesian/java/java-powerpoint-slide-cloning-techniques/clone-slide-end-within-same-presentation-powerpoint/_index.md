@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Klon Slide untuk Mengakhiri dalam Presentasi yang Sama
 
 ## Perkenalan
@@ -72,11 +66,3 @@ Aspose.Slides untuk Java adalah pustaka berbayar, tetapi Anda dapat mengunduhnya
 Anda bisa mendapatkan dukungan dari [Forum dukungan Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### Dapatkah saya menggunakan Aspose.Slides untuk Java untuk mengonversi presentasi ke PDF?
 Ya, Aspose.Slides untuk Java mendukung konversi presentasi ke berbagai format, termasuk PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

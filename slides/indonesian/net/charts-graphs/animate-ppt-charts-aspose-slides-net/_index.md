@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Animasikan Bagan PowerPoint Menggunakan Aspose.Slides .NET: Panduan Lengkap
 
 Hidupkan presentasi PowerPoint Anda dengan menganimasikan rangkaian bagan secara efektif menggunakan Aspose.Slides for .NET. Tutorial langkah demi langkah ini akan memandu Anda melalui proses memuat presentasi, mengakses slide-nya, dan menerapkan animasi dinamis ke titik data bagan.
@@ -172,11 +167,3 @@ Ya, aplikasi ini mendukung penggunaan pribadi dan komersial. Detail lisensi ters
 - **Beli Lisensi**: [Beli Lisensi](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis**: [Coba Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Lisensi Sementara**: [Minta Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

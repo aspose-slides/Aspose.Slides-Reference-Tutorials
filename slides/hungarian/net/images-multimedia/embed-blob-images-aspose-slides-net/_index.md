@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Blob képek beágyazása PowerPointba az Aspose.Slides .NET használatával
 
 ## Bevezetés
@@ -179,11 +174,3 @@ Próbáld ki ezt a megoldást a következő projektedben, hogy első kézből ta
 - **Dokumentáció**: [Aspose.Slides .NET dokumentáció](https://reference.aspose.com/slides/net/)
 - **Letöltés**: [Aspose.Slides .NET kiadásokhoz](https://releases.aspose.com/slides/net/)
 - **Vásárlás**: [Vásárolja meg az Aspose.Slides-t](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

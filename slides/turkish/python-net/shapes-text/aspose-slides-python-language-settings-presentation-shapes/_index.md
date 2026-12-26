@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python Kullanarak PowerPoint Şekillerinde Dil Ayarlama
 ## giriiş
 PowerPoint şekilleri içindeki metinler için dil ayarlarını manuel olarak ayarlamaktan yoruldunuz mu? Uluslararası sunumlar üzerinde çalışıyor veya farklı diller arasında tutarlı yazım denetimine ihtiyaç duyuyor olun, bu süreci otomatikleştirmek zamandan tasarruf sağlayabilir ve doğruluğu artırabilir. Bu kapsamlı kılavuz, PowerPoint dosyalarını programatik olarak yönetmeyi kolaylaştıran güçlü bir kütüphane olan Aspose.Slides Python kullanarak sunum dilini ve şekil metnini nasıl ayarlayacağınızı gösterecektir.
@@ -137,11 +132,3 @@ A5: Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/slides/python-n
 - **Satın Al & Ücretsiz Deneme:** Tam erişim için aboneliği düşünün veya ücretsiz denemeyle başlayın [Aspose Satın Alma](https://purchase.aspose.com/buy).
 - **Geçici Lisans:** Geçici bir lisans almak için: [Aspose Geçici Lisans](https://purchase.aspose.com/temporary-license/).
 - **Destek:** Tartışmalara katılın ve yardım isteyin [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

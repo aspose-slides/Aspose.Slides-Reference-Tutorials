@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení obrázku jako pozadí snímku pomocí Aspose.Slides
-
 
 Ve světě návrhu a automatizace prezentací je Aspose.Slides pro .NET výkonný a všestranný nástroj, který vývojářům umožňuje snadno manipulovat s prezentacemi v PowerPointu. Ať už vytváříte přizpůsobené sestavy, ohromující prezentace nebo automatizujete generování snímků, Aspose.Slides pro .NET je cenným přínosem. V tomto podrobném návodu vám ukážeme, jak pomocí této pozoruhodné knihovny nastavit obrázek jako pozadí snímku.
 
@@ -123,11 +116,3 @@ Aspose.Slides pro .NET je primárně určen pro prostředí Windows. Pro macOS z
 ### 5. Nabízí Aspose.Slides pro .NET zkušební verzi?
 
 Ano, bezplatnou zkušební verzi Aspose.Slides pro .NET můžete získat z webových stránek na adrese [tento odkaz](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

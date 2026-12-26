@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Μετατροπή PPTX σε TIFF σε Java: Προσαρμοσμένη μορφή pixel με το Aspose.Slides
 
 ## Εισαγωγή
@@ -169,11 +164,3 @@ presentation.save("YOUR_DOCUMENT_DIRECTORY/Tiff_With_Notes_And_Comments_Out.tiff
    - Προσαρμόστε τις ρυθμίσεις μορφής pixel ή ανάλυσης στο `TiffOptions` για μικρότερα μεγέθη αρχείων.
 4. **Πώς μπορώ να χειριστώ εξαιρέσεις κατά τη μετατροπή;**
    - Υλοποιήστε μπλοκ try-catch για αποτελεσματική διαχείριση εξαιρέσεων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

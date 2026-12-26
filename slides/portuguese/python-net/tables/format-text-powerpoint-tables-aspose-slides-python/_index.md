@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como implementar formatação de texto dentro de uma linha de tabela do PowerPoint usando Aspose.Slides Python
 
 ## Introdução
@@ -180,11 +175,3 @@ Este tutorial oferece um guia passo a passo sobre como formatar texto em linhas 
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
 
 Leve esses recursos para o próximo nível e comece a criar apresentações impressionantes com facilidade!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

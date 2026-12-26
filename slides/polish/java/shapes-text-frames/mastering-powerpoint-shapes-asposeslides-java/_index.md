@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie kształtów programu PowerPoint w języku Java z Aspose.Slides: tworzenie i łączenie kształtów w celu tworzenia dynamicznych prezentacji
 
 **Odkryj moc dynamicznych prezentacji: opanuj tworzenie kształtów i łączenie ich za pomocą Aspose.Slides dla Java**
@@ -184,11 +179,3 @@ Opanowałeś już podstawy tworzenia i łączenia kształtów w programie PowerP
 - [Bezpłatna wersja próbna](https://releases.aspose.com/slides/java/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

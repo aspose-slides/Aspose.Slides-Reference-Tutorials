@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java を使用して図形にグラデーションの塗りつぶしを適用する方法
 アイデアを売り込む場合でも、自分の作品を披露する場合でも、視覚的に魅力的なプレゼンテーションを作成することは不可欠です。PowerPointスライドをより魅力的に見せる方法の一つは、図形にグラデーションの塗りつぶしを適用することです。このチュートリアルでは、Aspose.Slides for Javaライブラリを使用して、PowerPointプレゼンテーション内の楕円に魅力的なグラデーションの塗りつぶしを適用する方法を詳しく説明します。
 
@@ -168,11 +163,3 @@ A5: 手を差し伸べる [Aspose サポートフォーラム](https://forum.asp
 - **ドキュメント:** Aspose.Slidesの機能の詳細については、 [Aspose ドキュメント](https://reference。aspose.com/slides/java/).
 - **ダウンロード：** 最新バージョンを入手するには [リリース](https://releases。aspose.com/slides/java/).
 - **ライセンスを購入:** 商用利用ライセンスを購入する [Asposeの購入ページ](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

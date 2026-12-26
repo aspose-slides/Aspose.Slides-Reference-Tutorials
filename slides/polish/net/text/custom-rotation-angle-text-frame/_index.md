@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obracanie tytułów i etykiet wykresów w programie PowerPoint za pomocą Aspose.Slides
 
 Aspose.Slides for .NET zapewnia potężne możliwości tworzenia i manipulowania prezentacjami PowerPoint programowo. Ten przykład pokazuje, jak utworzyć prezentację z wykresem kolumnowym klastrowanym, który zawiera obrócone elementy tekstowe - konkretnie, obracając zarówno tytuł wykresu, jak i etykiety danych, aby poprawić czytelność i atrakcyjność wizualną.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/custom-rotation-angle-text-frame" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrukcje instalacji
 
 1. Instalacja za pomocą Menedżera pakietów NuGet:
@@ -44,11 +33,3 @@ Aspose.Slides for .NET zapewnia potężne możliwości tworzenia i manipulowania
 
 - [Dokumentacja Aspose.Slides dla .NET](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides dla .NET API Reference](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser les puces de paragraphe en Java avec Aspose.Slides : un guide complet pour des présentations optimisées
 
 ## Introduction
@@ -179,11 +174,3 @@ Prêt à donner une nouvelle dimension à vos présentations ? Essayez ces fonc
 - [Téléchargement d'essai gratuit](https://releases.aspose.com/slides/java/)
 - [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

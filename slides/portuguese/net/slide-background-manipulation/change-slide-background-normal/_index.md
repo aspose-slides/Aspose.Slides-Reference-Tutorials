@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como alterar o plano de fundo de um slide no Aspose.Slides .NET
-
 
 No mundo do design de apresentações, criar slides atraentes e envolventes é essencial. O Aspose.Slides para .NET é uma ferramenta poderosa que permite manipular apresentações do PowerPoint programaticamente. Neste guia passo a passo, mostraremos como alterar o plano de fundo de um slide usando o Aspose.Slides para .NET. Isso pode ajudar a aprimorar o apelo visual das suas apresentações e torná-las mais impactantes. 
 
@@ -107,11 +100,3 @@ Sim, você pode experimentar o Aspose.Slides para .NET gratuitamente. Você pode
 ### 5. Como obtenho uma licença temporária para o Aspose.Slides para .NET?
 
 Se você precisar de uma licença temporária para seu projeto, você pode obtê-la em [aqui](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

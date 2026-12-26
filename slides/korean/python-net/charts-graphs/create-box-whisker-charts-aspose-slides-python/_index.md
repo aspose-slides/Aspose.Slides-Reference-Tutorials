@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides를 사용하여 Python에서 상자형 차트와 수염형 차트 만들기
 
 ## Python용 Aspose.Slides를 사용하여 상자와 수염 차트를 만드는 방법
@@ -221,11 +216,3 @@ Aspose.Slides를 Python과 통합하면 풍부하고 대화형 PowerPoint 프레
 - **데이터 입력 간소화:** 시각화 과정에서 오류를 방지하려면 차트를 생성하기 전에 데이터 세트가 깔끔하고 잘 구성되어 있는지 확인하세요.
 - **차트 사용자 정의 최적화:** Aspose.Slides의 사용자 정의 옵션을 현명하게 활용하면 과도한 요소로 프레젠테이션을 가득 채우지 않고도 차트의 가독성을 높일 수 있습니다.
 - **반복적인 작업 자동화:** Python 스크립트를 활용하여 데이터 서식 지정, 차트 생성 등의 반복적인 작업을 자동화하고, 시간을 절약하고 오류를 줄이세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

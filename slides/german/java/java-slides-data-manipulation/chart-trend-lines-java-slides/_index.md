@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagramm-Trendlinien in Java-Folien
-
 
 ## Einführung in Diagramm-Trendlinien in Java-Folien: Eine Schritt-für-Schritt-Anleitung
 
@@ -198,11 +191,3 @@ Ja, Sie können die Anzeige der Trendliniengleichung anpassen, indem Sie `setDis
 ### Wie kann ich auf weitere Ressourcen und Beispiele für Aspose.Slides für Java zugreifen?
 
 Sie können auf zusätzliche Ressourcen, Dokumentation und Beispiele für Aspose.Slides für Java zugreifen auf der [Aspose-Website](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

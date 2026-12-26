@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thay đổi văn bản trong nút SmartArt bằng Aspose.Slides cho Java
 
 Khám phá cách dễ dàng sửa đổi văn bản trong một nút cụ thể của đồ họa SmartArt trong bản trình bày PowerPoint bằng cách sử dụng **Aspose.Slides cho Java**.
@@ -173,11 +168,3 @@ Sẵn sàng bắt đầu tự động hóa việc chỉnh sửa bài thuyết tr
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Tận dụng sức mạnh của Aspose.Slides for Java để đưa kỹ năng tự động hóa PowerPoint của bạn lên một tầm cao mới!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

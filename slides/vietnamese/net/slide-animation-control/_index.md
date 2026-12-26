@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kiểm soát hoạt ảnh Slide
-
 
 ## Giới thiệu:
 
@@ -44,11 +37,3 @@ Tìm hiểu cách kiểm soát các loại hoạt ảnh trong slide PowerPoint b
 Tìm hiểu cách lặp lại hoạt ảnh trên slide bằng Aspose.Slides for .NET. Hướng dẫn từng bước này cung cấp mã nguồn và hướng dẫn rõ ràng để thêm hoạt ảnh hấp dẫn vào bản trình bày PowerPoint theo chương trình.
 ### [Quay lại hoạt ảnh trên Slide](./rewind-animation-on-slide/)
 Tìm hiểu cách tua lại hoạt ảnh trên slide PowerPoint bằng Aspose.Slides for .NET. Thực hiện theo hướng dẫn từng bước này với các ví dụ mã nguồn đầy đủ để nâng cao bài thuyết trình của bạn một cách năng động.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

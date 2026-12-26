@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Úprava dat grafu v externím sešitu v aplikaci Java Slides
-
 
 ## Úvod do úpravy dat grafu v externím sešitu v Javě (prezentace)
 
@@ -111,11 +104,3 @@ Kód můžete upravit pro zpracování různých formátů externích sešitů p
 ### Jak mohu tento proces automatizovat pro více prezentací?
 
 Můžete vytvořit smyčku pro zpracování více prezentací, načíst každou z nich, provést požadované změny a uložit upravené prezentace jednu po druhé.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

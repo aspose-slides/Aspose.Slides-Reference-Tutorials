@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar quadro de vídeo da fonte da Web no PowerPoint
 
 ## Introdução
@@ -92,11 +86,3 @@ Com certeza! O Aspose.Slides oferece diversas opções para personalizar a apar�
 O Aspose.Slides suporta uma ampla variedade de versões do PowerPoint, garantindo compatibilidade entre diferentes plataformas.
 ### Onde posso encontrar mais recursos e suporte para o Aspose.Slides?
 Você pode visitar o [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11) para assistência, documentação e suporte da comunidade.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

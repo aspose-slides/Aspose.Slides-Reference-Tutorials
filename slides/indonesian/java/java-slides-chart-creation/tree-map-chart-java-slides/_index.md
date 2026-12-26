@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bagan Peta Pohon dalam Slide Java
-
 
 ## Pengenalan Diagram Peta Pohon di Java Slides
 
@@ -160,11 +153,3 @@ Ya, Anda dapat membuat beberapa bagan Peta Pohon dalam satu presentasi dengan me
 ### Bagaimana cara menyimpan presentasi dengan bagan Peta Pohon?
 
 Gunakan `pres.save()` metode untuk menyimpan presentasi dengan bagan Peta Pohon dalam format yang diinginkan (misalnya, PPTX).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraire les données d'un fichier incorporé à partir d'un objet OLE dans PowerPoint
-
 
 ## Introduction
 En programmation Java, l'extraction de données de fichiers incorporés à partir d'objets OLE (Object Linking and Embedding) dans des présentations PowerPoint est une tâche fréquente, notamment dans les applications de gestion de documents ou d'extraction de données. Aspose.Slides pour Java offre une solution robuste pour gérer les présentations PowerPoint par programmation. Dans ce tutoriel, nous allons découvrir comment extraire des données de fichiers incorporés à partir d'objets OLE avec Aspose.Slides pour Java.
@@ -95,11 +88,3 @@ Oui, une licence valide est requise pour une utilisation commerciale d'Aspose.Sl
 Absolument, Aspose.Slides fournit des API complètes pour automatiser des tâches telles que l'extraction de données de fichiers intégrés, permettant un traitement efficace et rationalisé des documents.
 ### Où puis-je trouver une assistance ou un support supplémentaire pour Aspose.Slides ?
 Pour toute question, assistance technique ou support communautaire, vous pouvez visiter le forum Aspose.Slides ou vous référer à la documentation [Aspose.Slides](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

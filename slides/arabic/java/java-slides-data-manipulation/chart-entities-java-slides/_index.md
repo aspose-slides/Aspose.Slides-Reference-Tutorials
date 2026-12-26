@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيانات المخططات في شرائح Java
-
 
 ## مقدمة إلى كيانات المخططات في شرائح Java
 
@@ -309,11 +302,3 @@ finally
 ### هل Aspose.Slides for Java متوافق مع أحدث إصدارات Java؟
 
 نعم، يتم تحديث Aspose.Slides for Java بانتظام لدعم أحدث إصدارات Java ويوفر التوافق عبر مجموعة واسعة من بيئات Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

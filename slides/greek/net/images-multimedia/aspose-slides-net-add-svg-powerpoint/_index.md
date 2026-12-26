@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Slides .NET: Προσθήκη εικόνων SVG σε παρουσιάσεις PowerPoint
 
 ## Εισαγωγή
@@ -171,11 +166,3 @@ class ExternalResourceResolver : IExternalResourceResolver
 - **Δωρεάν δοκιμή & Προσωρινή άδεια χρήσης:** Ξεκινήστε με μια δωρεάν δοκιμαστική ή προσωρινή άδεια χρήσης από [Λήψεις Aspose](https://releases.aspose.com/slides/net/) 
 
 Με αυτές τις γνώσεις και τους πόρους που έχετε στη διάθεσή σας, είστε άρτια εξοπλισμένοι για να βελτιώσετε τις παρουσιάσεις PowerPoint σας χρησιμοποιώντας εικόνες SVG με το Aspose.Slides για .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

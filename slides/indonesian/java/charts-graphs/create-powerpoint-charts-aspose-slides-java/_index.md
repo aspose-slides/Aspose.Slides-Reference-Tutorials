@@ -114,10 +114,6 @@ url: /id/java/charts-graphs/create-powerpoint-charts-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat diagram kolom berkelompok di PowerPoint dengan Aspose.Slides untuk Java
 
 Membuat diagram kolom berkelompok dalam file PowerPoint dulu memerlukan manipulasi XML yang melelahkan atau instalasi Office lengkap. Dengan **Aspose.Slides for Java** Anda dapat menghasilkan diagram secara programatis, menyesuaikan datanya, dan mengekspor visualnya dalam hitungan detik. Tutorial ini memandu Anda melalui pembuatan presentasi, menyisipkan diagram kolom berkelompok, dan membaca rentang data yang mendasarinya sehingga Anda dapat memvalidasi atau mencatatnya nanti. Untuk informasi lebih lanjut, kunjungi [situs Aspose](https://releases.aspose.com/slides/java/).
@@ -292,10 +288,3 @@ Selamat membuat diagram dengan Aspose.Slides untuk Java!
 - [Menguasai Manipulasi PowerPoint dengan Aspose.Slides Java: Panduan Komprehensif untuk Operasi Presentasi](/slides/java/presentation-operations/aspose-slides-java-manipulate-pptx-presentations/)
 - [Menguasai Otomatisasi Slide PowerPoint dengan Aspose.Slides Java: Panduan Komprehensif untuk Pemrosesan Batch](/slides/java/batch-processing/automate-powerpoint-slides-aspose-slides-java/)
 - [Membuat Diagram Sunburst di Java Menggunakan Aspose.Slides: Panduan Komprehensif](/slides/java/charts-graphs/create-sunburst-charts-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

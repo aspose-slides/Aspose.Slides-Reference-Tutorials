@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan hozhat létre és menthet el egy egyszerű téglalapot PowerPointban az Aspose.Slides Python használatával
 ## Bevezetés
 Előfordult már, hogy automatizálta az alakzatok létrehozását PowerPoint-bemutatókban? Akár üzleti megbeszélésekre, akár oktatási célokra készít diavetítéseket, az olyan egységes tervezési elemek, mint a téglalapok, jelentősen javíthatják a bemutató vizuális megjelenését. Ez az oktatóanyag végigvezeti Önt egy egyszerű téglalap alakzat létrehozásán és mentésén egy új PowerPoint-bemutató első diáján az Aspose.Slides for Python használatával.
@@ -117,11 +112,3 @@ Megtanultad, hogyan hozhatsz létre egy egyszerű téglalapot PowerPointban az A
 - [Ingyenes próbaverzió letöltése](https://releases.aspose.com/slides/python-net/)
 - [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - [Aspose Közösségi Támogatási Fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python을 사용하여 PowerPoint를 읽기 전용으로 설정하고 슬라이드 수 계산하기
 
 ## 소개
@@ -81,11 +76,3 @@ class ReadWriteProtection:
             presentation.protection_manager.set_write_protection(self.password)
             presentation.save(f"{output_directory}/save_as_read_only_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

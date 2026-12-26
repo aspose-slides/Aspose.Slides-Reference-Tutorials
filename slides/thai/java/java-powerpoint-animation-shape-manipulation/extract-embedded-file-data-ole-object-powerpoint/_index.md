@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แยกข้อมูลไฟล์ที่ฝังไว้จากวัตถุ OLE ใน PowerPoint
-
 
 ## การแนะนำ
 ในแวดวงการเขียนโปรแกรม Java การดึงข้อมูลไฟล์ที่ฝังไว้จากอ็อบเจ็กต์ OLE (Object Linking and Embedding) ภายในงานนำเสนอ PowerPoint เป็นงานที่มักเกิดขึ้น โดยเฉพาะในแอปพลิเคชันการจัดการเอกสารหรือการแยกข้อมูล Aspose.Slides สำหรับ Java นำเสนอโซลูชันที่มีประสิทธิภาพสำหรับการจัดการงานนำเสนอ PowerPoint ด้วยโปรแกรม ในบทช่วยสอนนี้ เราจะสำรวจวิธีการดึงข้อมูลไฟล์ที่ฝังไว้จากอ็อบเจ็กต์ OLE โดยใช้ Aspose.Slides สำหรับ Java
@@ -95,11 +88,3 @@ Aspose.Slides ให้การสนับสนุนอย่างครอ
 แน่นอน Aspose.Slides มอบ API ที่ครอบคลุมสำหรับงานอัตโนมัติ เช่น การแยกข้อมูลไฟล์ที่ฝังไว้ ช่วยให้ประมวลผลเอกสารได้อย่างมีประสิทธิภาพและราบรื่น
 ### ฉันสามารถค้นหาความช่วยเหลือหรือการสนับสนุนเพิ่มเติมสำหรับ Aspose.Slides ได้จากที่ใด
 สำหรับคำถาม ความช่วยเหลือด้านเทคนิค หรือการสนับสนุนจากชุมชน คุณสามารถเยี่ยมชมฟอรัม Aspose.Slides หรือดูเอกสารประกอบ [แอสโพส สไลด์](https://reference-aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

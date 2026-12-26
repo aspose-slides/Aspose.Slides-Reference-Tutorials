@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crie tabelas PPTX em Python usando Aspose.Slides: um guia completo
 
 ## Introdução
@@ -198,11 +193,3 @@ Ao trabalhar com o Aspose.Slides, considere as seguintes dicas para otimizar o d
 ## Conclusão
 
 Agora você aprendeu a criar e personalizar tabelas PPTX usando o Aspose.Slides para Python. Esta poderosa biblioteca oferece amplo controle sobre o design das suas apresentações, permitindo automatizar tarefas complexas com eficiência.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

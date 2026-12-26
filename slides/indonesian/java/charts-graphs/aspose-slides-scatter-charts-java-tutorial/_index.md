@@ -46,11 +46,6 @@ url: /id/java/charts-graphs/aspose-slides-scatter-charts-java-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Sesuaikan Diagram Sebar Aspose di Java
 
 Dalam tutorial ini Anda akan menemukan **cara menyesuaikan diagram** — khususnya diagram sebar — menggunakan pustaka Aspose.Slides untuk Java yang kuat. Kami akan membahas penyiapan proyek, membuat diagram sebar, menyesuaikan tipe seri dan penanda, serta akhirnya menyimpan presentasi. Pada akhir tutorial, Anda akan dapat menghasilkan diagram sebar dengan tampilan profesional secara programatik dan menyesuaikan setiap detail visual agar sesuai dengan merek atau kebutuhan pelaporan Anda.
@@ -230,17 +225,8 @@ A: Aspose.Slides mendukung efek animasi. Gunakan `chart.getTimeline().getMainSeq
 **Diuji Dengan:** Aspose.Slides for Java 25.4 (jdk16 classifier)  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Buat dan Sesuaikan Diagram PowerPoint di Java Menggunakan Aspose.Slides](/slides/java/charts-graphs/java-aspose-slides-powerpoint-charts-automation/)
 - [Cara Membuat Diagram Bubble di PowerPoint Menggunakan Aspose.Slides untuk Java (Tutorial)](/slides/java/charts-graphs/create-bubble-charts-powerpoint-aspose-slides-java/)
 - [Buat dan Sesuaikan Diagram dengan Garis Tren di Aspose.Slides untuk Java](/slides/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

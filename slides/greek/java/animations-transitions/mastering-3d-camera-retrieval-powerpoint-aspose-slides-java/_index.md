@@ -55,10 +55,6 @@ url: /el/java/animations-transitions/mastering-3d-camera-retrieval-powerpoint-as
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε το πεδίο θέασης και να χειριστείτε την 3D κάμερα στο PowerPoint χρησιμοποιώντας το Aspose.Slides Java
 
 Unlock the ability to **set field of view** and **manipulate 3D camera** settings within PowerPoint through Java applications. This detailed guide explains how to extract, adjust, and reuse 3D camera properties from shapes in PowerPoint slides using Aspose.Slides for Java.
@@ -205,10 +201,3 @@ A: Use a licensed version, keep the library up‑to‑date, dispose of `Presenta
 - [How to Set Transitions in PowerPoint Slides Using Aspose.Slides for Java](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/) → Πώς να ορίσετε μεταβάσεις σε διαφάνειες PowerPoint χρησιμοποιώντας το Aspose.Slides για Java
 - [Set Slide Zoom PowerPoint with Aspose.Slides for Java – Guide](/slides/java/animations-transitions/set-zoom-levels-powerpoint-aspose-slides-java/) → Ορισμός ζουμ διαφάνειας PowerPoint με Aspose.Slides για Java – Οδηγός
 - [How to Change Slide Master View in PowerPoint Programmatically Using Aspose.Slides for Java](/slides/java/animations-transitions/set-presentation-view-type-aspose-slides-java/) → Πώς να αλλάξετε την προβολή Master Slide στο PowerPoint προγραμματιστικά χρησιμοποιώντας το Aspose.Slides για Java
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

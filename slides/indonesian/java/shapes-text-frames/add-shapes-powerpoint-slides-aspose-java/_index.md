@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat dan Menambahkan Bentuk ke Slide Menggunakan Aspose.Slides untuk Java
 
 ## Perkenalan
@@ -30,7 +25,6 @@ Untuk mengikuti tutorial ini, Anda memerlukan:
 ### Pustaka dan Ketergantungan yang Diperlukan
 - **Aspose.Slides untuk Java** versi pustaka 25.4 atau yang lebih baru.
   
-
 ### Persyaratan Pengaturan Lingkungan
 - JDK 16 terinstal di komputer Anda.
 
@@ -162,11 +156,3 @@ A5: Kunjungi [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/jav
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Sekarang setelah Anda memiliki alat dan pengetahuan, saatnya membuat presentasi dinamis Anda dengan Aspose.Slides untuk Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

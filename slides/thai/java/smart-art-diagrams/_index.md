@@ -5,11 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอน PowerPoint SmartArt และไดอะแกรมสำหรับ Aspose.Slides Java
 
 เรียนรู้การสร้าง SmartArt และไดอะแกรมด้วยบทช่วยสอน Aspose.Slides ที่ครอบคลุมสำหรับนักพัฒนา Java คำแนะนำทีละขั้นตอนเหล่านี้จะแสดงวิธีการสร้าง SmartArt ประเภทต่างๆ ปรับแต่งโหนดและการเชื่อมต่อ นำแผนผังองค์กรไปใช้ และเขียนโปรแกรมลำดับชั้นภาพที่ซับซ้อน บทช่วยสอนแต่ละบทมีตัวอย่างโค้ด Java ในทางปฏิบัติสำหรับการทำงานกับเค้าโครงไดอะแกรมต่างๆ ช่วยให้คุณสร้างงานนำเสนอที่มีความสัมพันธ์ทางภาพที่ชัดเจนและเป็นมืออาชีพ รวมถึงกระบวนการที่ช่วยเพิ่มความชัดเจนของข้อมูล
@@ -83,11 +78,3 @@
 - [ดาวน์โหลด Aspose.Slides สำหรับ Java](https://releases.aspose.com/slides/java/)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

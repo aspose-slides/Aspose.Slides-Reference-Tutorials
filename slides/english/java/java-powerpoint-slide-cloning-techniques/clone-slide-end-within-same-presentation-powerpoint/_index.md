@@ -7,12 +7,6 @@ weight: 16
 url: /java/java-powerpoint-slide-cloning-techniques/clone-slide-end-within-same-presentation-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Clone Slide to End within Same Presentation
 
 ## Introduction
@@ -72,11 +66,3 @@ Aspose.Slides for Java is a paid library, but you can download a [free trial](ht
 You can get support from the [Aspose.Slides support forum](https://forum.aspose.com/c/slides/11).
 ### Can I use Aspose.Slides for Java to convert presentations to PDF?
 Yes, Aspose.Slides for Java supports converting presentations to various formats, including PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

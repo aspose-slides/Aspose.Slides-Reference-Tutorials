@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा में सुरक्षित पावरपॉइंट प्रस्तुतियाँ: Aspose.Slides के साथ निर्देशिका प्रबंधन और पासवर्ड एन्क्रिप्शन
 
 ## परिचय
@@ -223,11 +218,3 @@ Aspose.Slides के साथ काम करते समय, इष्टत
 - [निःशुल्क परीक्षण संस्करण](https://releases.aspose.com/slides/java/)
 - [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak nastavit velikost stránky PDF pomocí Aspose.Slides v Pythonu: Průvodce pro vývojáře
 
 ## Zavedení
@@ -170,11 +165,3 @@ Jste připraveni začít exportovat své prezentace jako profesionál? Vyzkouše
 - **Dočasná licence:** [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 
 Implementujte toto řešení ještě dnes a pozvedněte své schopnosti správy prezentací!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

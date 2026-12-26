@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan módosítsuk a SmartArt elrendezéseket PowerPointban Python és Aspose.Slides használatával
 
 ## Bevezetés
@@ -155,11 +150,3 @@ A: Fedezze fel a hivatalos oldalt [Aspose dokumentáció](https://reference.aspo
 - **Ingyenes próbaverzió**: [Próbálja ki az Aspose.Slides-t ingyen](https://releases.aspose.com/slides/python-net/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Közösségi Fórum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

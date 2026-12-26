@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides .NET 掌握演示文稿中的字体替换
 
 ## 介绍
@@ -155,11 +150,3 @@ foreach (var fontSubstitution in pres.FontsManager.GetSubstitutions())
 - **支持：** [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 
 立即踏上掌握 Aspose.Slides 的旅程，彻底改变您在各个平台上处理演示文稿的方式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

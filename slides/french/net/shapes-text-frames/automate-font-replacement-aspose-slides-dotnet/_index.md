@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisez le remplacement des polices dans PowerPoint avec Aspose.Slides pour .NET
 
 ## Introduction
@@ -172,11 +167,3 @@ A5 : Absolument ! Visitez [Forum d'assistance Aspose](https://forum.aspose.com/c
 - **Essai gratuit**: Testez Aspose.Slides avec un essai de 30 jours [ici](https://releases.aspose.com/slides/net/).
 - **Permis temporaire**: Acquérir une licence temporaire pour des tests prolongés [ici](https://purchase.aspose.com/temporary-license/).
 - **Soutien**: Obtenez de l'aide de la communauté Aspose à [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

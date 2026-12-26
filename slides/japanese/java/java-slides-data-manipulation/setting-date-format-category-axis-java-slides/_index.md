@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドのカテゴリ軸の日付形式を設定する
-
 
 ## Javaスライドのカテゴリ軸の日付形式設定の概要
 
@@ -147,11 +140,3 @@ Aspose.Slides for Java を使用して、Java スライドチャートのカテ�
 ### グラフにデータポイントを追加するにはどうすればよいですか?
 
 チャートにデータポイントを追加するには、 `getDataPoints().addDataPointForLineSeries` データ シリーズにメソッドを適用し、データ値を提供します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

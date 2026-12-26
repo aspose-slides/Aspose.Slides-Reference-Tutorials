@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание миниатюр слайдов с помощью Aspose.Slides для .NET
-
 
 В мире цифровых презентаций создание привлекательных и информативных миниатюр слайдов является неотъемлемой частью привлечения внимания аудитории. Aspose.Slides для .NET — это мощная библиотека, которая позволяет вам создавать миниатюры из слайдов в ваших приложениях .NET. В этом пошаговом руководстве мы покажем вам, как добиться этого с помощью Aspose.Slides для .NET.
 
@@ -114,12 +107,3 @@ Aspose.Slides для .NET упрощает процесс создания ми�
 
 ### Как я могу получить поддержку по Aspose.Slides for .NET, если у меня возникнут проблемы или вопросы?
 Вы можете обратиться за помощью и присоединиться к обсуждениям на форуме поддержки сообщества Aspose. [здесь](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

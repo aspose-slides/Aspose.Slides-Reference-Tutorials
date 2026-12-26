@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como remover hiperlinks de slides com Aspose.Slides .NET
-
 
 No mundo das apresentações profissionais, garantir que seus slides tenham uma aparência organizada e organizada é essencial. Um elemento comum que frequentemente desorganiza os slides são os hiperlinks. Sejam hiperlinks para sites, documentos ou outros slides da sua apresentação, você pode querer removê-los para obter uma aparência mais limpa e focada. Com o Aspose.Slides para .NET, você pode realizar essa tarefa facilmente. Neste guia passo a passo, mostraremos como remover hiperlinks de slides usando o Aspose.Slides para .NET.
 
@@ -92,11 +85,3 @@ Sim, o Aspose.Slides para .NET oferece uma ampla gama de recursos, incluindo cri
 
 ### Há suporte técnico disponível para o Aspose.Slides para .NET?
 Sim, você pode buscar suporte técnico e interagir com a comunidade Aspose no [Fórum Aspose](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

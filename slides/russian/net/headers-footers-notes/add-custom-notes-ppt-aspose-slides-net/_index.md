@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Добавление пользовательских заметок к слайдам PowerPoint с помощью Aspose.Slides для .NET: подробное руководство
 ## Введение
 Улучшите свои презентации PowerPoint, легко добавляя пользовательские заметки. Независимо от того, являетесь ли вы опытным разработчиком или новичком, это руководство поможет вам встраивать персонализированные заметки с помощью Aspose.Slides для .NET.
@@ -124,11 +119,3 @@ presentation.Save(System.IO.Path.Combine(outputDir, "ModifiedPresentation.pptx")
 - [Бесплатная пробная загрузка](https://releases.aspose.com/slides/net/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

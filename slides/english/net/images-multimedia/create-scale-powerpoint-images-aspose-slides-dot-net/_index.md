@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Create and Scale PowerPoint Images Using Aspose.Slides .NET
 
 **Introduction**
@@ -36,7 +31,6 @@ Before starting, ensure you have everything set up correctly:
 ### Required Libraries and Versions
 - **Aspose.Slides for .NET**: The core library for manipulating PowerPoint files. Ensure version 22.10 or later is installed.
   
-
 ### Environment Setup Requirements
 - **Development Environment**: Use a .NET development environment like Visual Studio (2019 or later).
 
@@ -172,11 +166,3 @@ We've walked through creating and scaling slide images with Aspose.Slides .NET, 
 - [Free Trial Version](https://releases.aspose.com/slides/net/)
 - [Temporary License Application](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

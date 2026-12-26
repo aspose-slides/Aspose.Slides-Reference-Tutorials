@@ -49,10 +49,6 @@ url: /ja/java/animations-transitions/mastering-3d-camera-retrieval-powerpoint-as
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPointでAspose.Slides Javaを使用して視野角を設定し、3Dカメラを操作する方法
 
 Javaアプリケーションを通じてPowerPoint内の**set field of view**と**manipulate 3D camera**設定を可能にします。この詳細ガイドでは、Aspose.Slides for Javaを使用してPowerPointスライドのシェイプから3Dカメラのプロパティを抽出、調整、再利用する方法を説明します。
@@ -198,10 +194,3 @@ A: ライセンス版を使用し、ライブラリを最新に保ち、`Present
 - [PowerPointスライドでAspose.Slides for Javaを使用してトランジションを設定する方法](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
 - [Aspose.Slides for JavaでPowerPointのスライドズームを設定するガイド](/slides/java/animations-transitions/set-zoom-levels-powerpoint-aspose-slides-java/)
 - [Aspose.Slides for Javaを使用してPowerPointのスライドマスタビューをプログラムで変更する方法](/slides/java/animations-transitions/set-presentation-view-type-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides .NET에서 슬라이드 배경을 변경하는 방법
-
 
 프레젠테이션 디자인 분야에서는 시선을 사로잡고 매력적인 슬라이드를 만드는 것이 필수적입니다. Aspose.Slides for .NET은 파워포인트 프레젠테이션을 프로그래밍 방식으로 조작할 수 있는 강력한 도구입니다. 이 단계별 가이드에서는 Aspose.Slides for .NET을 사용하여 슬라이드 배경을 변경하는 방법을 보여줍니다. 이를 통해 프레젠테이션의 시각적 매력을 향상시키고 더욱 강렬한 인상을 남길 수 있습니다. 
 
@@ -107,11 +100,3 @@ Aspose.Slides for .NET은 최신 버전을 포함한 다양한 PowerPoint 버전
 ### 5. Aspose.Slides for .NET에 대한 임시 라이선스를 어떻게 얻을 수 있나요?
 
 프로젝트에 임시 라이센스가 필요한 경우 다음에서 라이센스를 받을 수 있습니다. [여기](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

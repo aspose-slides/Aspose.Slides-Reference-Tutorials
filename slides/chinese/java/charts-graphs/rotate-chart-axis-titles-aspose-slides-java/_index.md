@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for Java 在 PowerPoint 中旋转图表轴标题：分步指南
 ## 介绍
 还在为 PowerPoint 演示文稿中图表轴标题的方向而苦恼吗？旋转图表轴标题可以显著提升演示文稿的可读性和美感。在本教程中，我们将探索如何使用 Aspose.Slides for Java 设置图表轴标题的旋转角度，让您能够精确控制 PowerPoint 图表。
@@ -117,11 +112,3 @@ pres.save("YOUR_DOCUMENT_DIRECTORY/test.pptx", SaveFormat.Pptx);
 - [临时许可证申请](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支持论坛](https://forum.aspose.com/c/slides/11)
 希望本指南能帮助您掌握使用 Aspose.Slides for Java 在 PowerPoint 中旋转图表轴标题的技巧。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

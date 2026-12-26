@@ -46,11 +46,6 @@ url: /java/charts-graphs/aspose-slides-scatter-charts-java-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Customize Scatter Chart Aspose in Java
 
 In this tutorial you’ll discover **how to customize chart** — specifically a scatter chart — using the powerful Aspose.Slides for Java library. We’ll walk through project setup, creating a scatter chart, tweaking series types and markers, and finally saving the presentation. By the end, you’ll be able to generate professional‑looking scatter charts programmatically and tailor every visual detail to match your brand or reporting needs.
@@ -230,17 +225,8 @@ A: Aspose.Slides supports animation effects. Use `chart.getTimeline().getMainSeq
 **Tested With:** Aspose.Slides for Java 25.4 (jdk16 classifier)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [Create and Customize PowerPoint Charts in Java Using Aspose.Slides](/slides/java/charts-graphs/java-aspose-slides-powerpoint-charts-automation/)
 - [How to Create Bubble Chart in PowerPoint Using Aspose.Slides for Java (Tutorial)](/slides/java/charts-graphs/create-bubble-charts-powerpoint-aspose-slides-java/)
 - [Create and Customize Charts with Trend Lines in Aspose.Slides for Java](/slides/java/charts-graphs/create-customize-charts-trend-lines-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

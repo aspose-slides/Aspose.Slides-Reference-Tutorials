@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint에서 OLE 개체 데이터 변경
 
 ## 소개
@@ -108,11 +102,3 @@ OLE(개체 연결 및 포함) 개체를 사용하면 Excel 스프레드시트와
 네, 당신은 얻을 수 있습니다 [무료 체험](https://releases.aspose.com/) Aspose.Slides의 기능을 테스트합니다.
 ### Aspose.Slides에 대한 설명서는 어디에서 찾을 수 있나요?
 자세한 문서는 다음에서 찾을 수 있습니다. [Aspose.Slides 문서 페이지](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

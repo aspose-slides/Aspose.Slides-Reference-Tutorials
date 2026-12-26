@@ -67,11 +67,6 @@ url: /zh/java/charts-graphs/customize-chart-legends-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 Aspose.Slides for Java 中更改图例字体颜色
 
 ## 介绍
@@ -255,12 +250,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 - [提升 PowerPoint 图表：使用 Aspose.Slides for Java 进行字体和轴自定义](/slides/java/charts-graphs/enhance-powerpoint-charts-aspose-slides-java/)
 - [Aspose.Slides for Java：动态图框和字体自定义指南](/slides/java/shapes-text-frames/aspose-slides-java-dynamic-text-frames-fonts/)
 - [使用 Aspose.Slides for Java 动画 PowerPoint 图表 – 步骤指南](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

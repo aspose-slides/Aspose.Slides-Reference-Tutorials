@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان تحويل العروض التقديمية بلغة Java باستخدام Aspose.Slides
 ## مقدمة
 في بيئة اليوم الرقمية سريعة التطور، تُعدّ إدارة ملفات العروض التقديمية بكفاءة أمرًا بالغ الأهمية للشركات والأفراد على حد سواء. سواء كنت تُحوّل العروض التقديمية إلى صيغ مختلفة أو تُحسّن استخدام الموارد، فإن الأدوات المناسبة تُحدث فرقًا كبيرًا. سيُرشدك هذا الدليل الشامل خلال استخدام **Aspose.Slides لـ Java** لتهيئة كائن عرض تقديمي من ملف وحفظه بتنسيق آخر - مما يسهل سير عملك مع ضمان إدارة مثالية للموارد.
@@ -121,11 +116,3 @@ try (Presentation pres = new Presentation("YOUR_DOCUMENT_DIRECTORY/Convert_XPS.p
 - [نسخة تجريبية مجانية](https://releases.aspose.com/slides/java/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání sloupce do textových polí pomocí Aspose.Slides pro Javu
 
 ## Zavedení
@@ -90,11 +84,3 @@ Můžete získat dočasnou licenci [zde](https://purchase.aspose.com/temporary-l
 Ne, Aspose.Slides nevyžaduje instalaci Microsoft Office na počítači.
 ### Kde najdu další dokumentaci o Aspose.Slides pro Javu?
 Podrobná dokumentace je k dispozici [zde](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

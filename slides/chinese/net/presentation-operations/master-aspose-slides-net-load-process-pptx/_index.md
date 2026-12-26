@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides .NET 掌握演示文稿管理：加载、访问和计算
 
 在当今快节奏的数字世界中，高效管理 PowerPoint 演示文稿对于各行各业的专业人士至关重要。无论您是自动化报表工具的开发人员，还是简化演示文稿工作流程的商务专业人士，掌握 PPTX 文件的编程处理方法都能显著提高工作效率。本教程将指导您使用 Aspose.Slides .NET 轻松加载、访问和处理 PowerPoint 演示文稿。
@@ -211,11 +206,3 @@ class LineDirectionCalculator
 - **购买许可证：** 访问 [购买 Aspose.Slides](https://purchase.aspose.com/buy) 购买选项。
 - **免费试用和临时许可证：** 开始免费试用或获取临时许可证 [临时执照](https://purchase。aspose.com/temporary-license/).
 - **支持：** 加入社区讨论 [Aspose 论坛](https://forum.aspose.com/c/slides/11) 寻求支持和建议
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

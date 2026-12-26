@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Khám phá các thuộc tính trình bày với Aspose.Slides
-
 
 Trong thế giới truyền thông kỹ thuật số không ngừng phát triển, các bài thuyết trình hấp dẫn là điều cần thiết. Cho dù bạn là một chuyên gia dày dạn kinh nghiệm hay chỉ mới bắt đầu hành trình của mình vào các bài thuyết trình Java slide, việc nắm vững nghệ thuật về các thuộc tính thuyết trình là rất quan trọng. May mắn thay, Aspose.Slides for Java cung cấp một bộ công cụ và tính năng mạnh mẽ để làm cho các bài thuyết trình của bạn trở nên nổi bật.
 
@@ -65,11 +58,3 @@ Tìm hiểu cách kiểm tra bảo vệ bản trình bày trong các slide Java 
 Tối ưu hóa Java Slide Show của bạn với Aspose.Slides. Tạo các bài thuyết trình hấp dẫn với các cài đặt tùy chỉnh. Khám phá hướng dẫn từng bước và Câu hỏi thường gặp.
 ### [Thuộc tính được đề xuất chỉ đọc trong Java Slides](./read-only-recommended-properties-in-java-slides/)
 Tìm hiểu cách bật thuộc tính Read-Only Recommended trong bản trình bày Java PowerPoint bằng Aspose.Slides for Java. Làm theo hướng dẫn từng bước của chúng tôi với các ví dụ về mã nguồn để tăng cường bảo mật bản trình bày.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

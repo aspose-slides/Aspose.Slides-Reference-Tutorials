@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में कस्टम लाइन्स जोड़ना
-
 
 ## जावा स्लाइड्स में कस्टम लाइन्स जोड़ने का परिचय
 
@@ -116,11 +109,3 @@ shape.getLineFormat().setWidth(2); // रेखा की मोटाई 2 प�
 ### क्या एक स्लाइड में एकाधिक लाइनें जोड़ना संभव है?
 
 हां, आप इस ट्यूटोरियल में बताए गए चरणों को दोहराकर स्लाइड में कई लाइनें जोड़ सकते हैं। प्रत्येक लाइन को स्वतंत्र रूप से कस्टमाइज़ किया जा सकता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

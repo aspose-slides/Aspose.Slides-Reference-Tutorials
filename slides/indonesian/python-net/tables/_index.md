@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Manajemen Tabel PowerPoint dengan Aspose.Slides untuk Python
 
 Temukan cara memanipulasi tabel secara efisien di PowerPoint dengan tutorial Python Aspose.Slides kami yang komprehensif. Panduan langkah demi langkah ini mengajarkan Anda cara membuat tabel, menambahkan dan memformat baris dan kolom, menyesuaikan tampilan sel, menggabungkan sel, dan mengisi tabel dengan data. Setiap tutorial menyediakan contoh kode Python praktis untuk tugas manipulasi tabel umum, membantu Anda membangun aplikasi yang lebih efisien yang dapat memproses dan menyajikan data tabular secara efektif dalam presentasi PowerPoint.
@@ -80,11 +75,3 @@ Pelajari cara membuat dan mengelola tabel secara dinamis dalam presentasi PowerP
 - [Unduh Aspose.Slides untuk Python-net](https://releases.aspose.com/slides/python-net/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

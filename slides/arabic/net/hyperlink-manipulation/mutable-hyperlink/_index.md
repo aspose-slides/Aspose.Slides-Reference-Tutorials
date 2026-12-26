@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ارتباط تشعبي قابل للتغيير في Aspose.Slides لـ .NET
-
 
 في عالم تطوير البرمجيات الحديث، يُعد إنشاء عروض تقديمية ديناميكية بروابط تفاعلية أمرًا بالغ الأهمية لجذب جمهورك. يُعد Aspose.Slides for .NET أداة فعّالة تتيح لك إدارة عروض PowerPoint التقديمية وتخصيصها، بما في ذلك إنشاء روابط قابلة للتغيير. في هذا الدليل التفصيلي، سنشرح لك عملية إنشاء روابط قابلة للتغيير باستخدام Aspose.Slides for .NET. 
 
@@ -104,11 +97,3 @@ presentation.Save(dataDir + "presentation-out.pptx", SaveFormat.Pptx);
 
 ### 5. هل برنامج Aspose.Slides for .NET مناسب لإنشاء محتوى تعليمي إلكتروني تفاعلي؟
 نعم، Aspose.Slides for .NET هي أداة متعددة الاستخدامات يمكن استخدامها لإنشاء محتوى تعليمي إلكتروني تفاعلي، بما في ذلك الارتباطات التشعبية والاختبارات وعناصر الوسائط المتعددة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

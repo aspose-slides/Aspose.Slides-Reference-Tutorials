@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء مخططات الرادار في Java باستخدام Aspose.Slides
 
 ## مقدمة
@@ -199,11 +194,3 @@ for (int j = 0; j < radarChart.getChartData().getSeries().size(); j++) {
 ## خاتمة
 
 باتباع هذا الدليل، ستتعلم كيفية إنشاء مخططات الرادار وتخصيصها في جافا باستخدام Aspose.Slides. تتيح هذه المكتبة القوية تخصيصًا وتكاملًا واسعًا ضمن تطبيقاتك، مما يجعلها خيارًا ممتازًا للمطورين الذين يتطلعون إلى تحسين قدراتهم في العروض التقديمية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

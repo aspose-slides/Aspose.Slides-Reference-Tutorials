@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPointで特定のレイアウトのSmartArtにアクセスする
 
 ## 導入
@@ -102,11 +96,3 @@ Aspose.Slides は無料トライアルを提供していますが、フル機能
 サポートを受けるには [Aspose.Slides フォーラム](https://forum.aspose.com/c/slides/11) コミュニティと開発者があなたを支援します。
 ### Aspose.Slides for Java を使用して PowerPoint での SmartArt の作成を自動化することは可能ですか?
 はい、Aspose.Slides for Java は、SmartArt をプログラムで作成および操作するための包括的なツールを提供します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

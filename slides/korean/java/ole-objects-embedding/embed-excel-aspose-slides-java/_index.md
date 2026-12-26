@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides를 사용하여 PowerPoint 슬라이드에 Excel 파일 포함
 
 오늘날의 데이터 중심 세계에서는 스프레드시트를 프레젠테이션에 효과적으로 통합하는 것이 매우 중요합니다. 이 가이드에서는 강력한 Aspose.Slides for Java 라이브러리를 사용하여 Microsoft Excel 파일을 OLE(Object Linking and Embedding) 객체로 임베드하는 방법을 보여줍니다.
@@ -191,11 +186,3 @@ oof.setSubstitutePictureTitle("Caption example");
 - **무료 체험**: Aspose.Slides를 테스트하려면 무료 체험판을 시작하세요.
 - **임시 면허**: 여기에서 임시 면허를 받으세요: [임시 면허 취득](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: 도움이 필요하면 커뮤니티에 가입하세요. [Aspose 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crie gráficos de caixa e bigode em Python usando Aspose.Slides
 
 ## Como criar um gráfico de caixa e bigode usando Aspose.Slides para Python
@@ -221,11 +216,3 @@ A integração do Aspose.Slides com o Python permite a criação integrada de ap
 - **Simplifique a entrada de dados:** Certifique-se de que seus conjuntos de dados estejam limpos e bem estruturados antes de gerar gráficos para evitar erros durante a visualização.
 - **Otimize a personalização do gráfico:** Use as opções de personalização do Aspose.Slides com sabedoria para melhorar a legibilidade do gráfico sem sobrecarregar a apresentação com elementos excessivos.
 - **Automatize tarefas repetitivas:** Utilize scripts Python para automatizar tarefas repetitivas, como formatação de dados e geração de gráficos, economizando tempo e reduzindo erros.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

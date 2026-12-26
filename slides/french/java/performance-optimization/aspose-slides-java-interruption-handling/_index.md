@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la gestion des jetons d'interruption avec Aspose.Slides Java
 
 ## Introduction
@@ -168,11 +163,3 @@ Approfondissez vos connaissances en expérimentant différents scénarios d'inte
 - **Achat:** [Acheter Aspose.Slides](https://purchase.aspose.com/buy)
 - **Essai gratuit :** [Démarrer avec Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Licence temporaire :** [Demander une licence temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

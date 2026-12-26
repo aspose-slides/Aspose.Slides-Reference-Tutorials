@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zvýraznění textu pomocí regulárních výrazů v PowerPointu v Javě
 
 ## Zavedení
@@ -70,11 +64,3 @@ Můžete si prohlédnout podrobné příklady a komplexní dokumentaci [zde](htt
 Rozhodně nabízí rozsáhlé funkce pro manipulaci s textem nad rámec zvýrazňování, včetně stylingu písma, zarovnání a dalších.
 ### Mohu si před zakoupením vyzkoušet Aspose.Slides pro Javu?
 Ano, můžete začít s [bezplatná zkušební verze](https://releases.aspose.com/) aby zhodnotil jeho schopnosti.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

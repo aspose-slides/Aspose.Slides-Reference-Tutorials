@@ -46,10 +46,6 @@ url: /zh/java/animations-transitions/mastering-pptx-transitions-java-aspose-slid
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 掌握使用 Aspose.Slides 在 Java 中修改 PPTX 过渡效果
 
 在本指南中，您将了解 **如何添加 Aspose Slides Maven 依赖**，并使用它 **以编程方式修改 PPTX 过渡效果**。无论您是需要更改动画时间、应用统一的过渡样式，还是为 CI/CD 流水线自动化幻灯片，都可以通过以下步骤在基于 Java 的工作流中全面控制每个幻灯片效果。
@@ -264,11 +260,3 @@ A: 可以——请遵循最佳实践，如及时释放对象并批量更改，�
 - [aspose slides maven 依赖：使用 Aspose.Slides for Java 在演示文稿中添加和配置图表](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
 - [高级幻灯片动画 Aspose Slides Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [使用 Aspose.Slides 将 PPTX 转换为带动画的 HTML5（Java）](/slides/java/export-conversion/convert-pptx-to-html5-animations-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

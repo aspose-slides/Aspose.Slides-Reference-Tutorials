@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen Sie mehrstufige Aufzählungspunkte in PowerPoint mit Aspose.Slides für .NET
 
 ## Einführung
@@ -197,11 +192,3 @@ Sie haben erfolgreich gelernt, wie Sie mit Aspose.Slides für .NET eine PowerPoi
 - **Support-Forum:** [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 Sind Sie bereit, Ihre Präsentationen auf das nächste Level zu heben? Tauchen Sie ein in Aspose.Slides für .NET und beginnen Sie noch heute mit der Erstellung!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 SmartArt에서 글머리 기호 채우기 형식 설정
 
 ## 소개
@@ -79,11 +73,3 @@ presentation.save(dataDir + "out.pptx", SaveFormat.Pptx);
 네, Aspose.Slides의 기능을 무료 체험판으로 체험해 보실 수 있습니다. [웹사이트](https://releases.aspose.com/slides/java/) 탐험을 시작하세요.
 ### Java용 Aspose.Slides에 대한 지원은 어디에서 찾을 수 있나요?
 질문이나 도움이 필요하면 Aspose.Slides 포럼을 방문하세요. [이 링크](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

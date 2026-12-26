@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment ajouter des commentaires dans une présentation avec Aspose.Slides Java
 
 ## Introduction
@@ -255,11 +250,3 @@ try {
 ## Conclusion
 
 Ajouter des commentaires aux présentations avec Aspose.Slides Java est un moyen puissant d'améliorer la collaboration et les mécanismes de feedback. En suivant ce guide, vous disposez désormais des outils nécessaires pour gérer efficacement les commentaires de présentation. Poursuivez votre exploration des fonctionnalités d'Aspose.Slides pour optimiser vos flux de travail de présentation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

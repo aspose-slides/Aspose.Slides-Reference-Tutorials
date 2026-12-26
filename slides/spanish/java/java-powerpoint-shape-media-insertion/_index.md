@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserción de formas y medios en PowerPoint con Java
-
 
 ## Introducción
 
@@ -61,11 +54,3 @@ Aprenda a añadir un desplazamiento de estiramiento para el relleno de imágenes
 Aprenda a integrar fácilmente contenido de video en presentaciones de PowerPoint con Aspose.Slides para Java. Incorpore elementos multimedia a sus diapositivas para captar la atención de su audiencia.
 ### [Agregar fotograma de vídeo desde una fuente web en PowerPoint](./add-video-frame-web-source-powerpoint/)
 Aprenda a mejorar sus presentaciones de PowerPoint agregando cuadros de video de fuentes web usando Aspose.Slides para Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

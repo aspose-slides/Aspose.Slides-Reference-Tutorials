@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Het beheersen van na-animatie-effecten in PowerPoint met Aspose.Slides
 
 ## Invoering
@@ -95,11 +89,3 @@ Raadpleeg de documentatie [hier](https://reference.aspose.com/slides/net/) voor 
 Aspose.Slides ondersteunt verschillende formaten, waaronder PPTX, PPT, PDF en meer. Raadpleeg de documentatie voor de volledige lijst.
 ### Waar kan ik ondersteuning krijgen of vragen stellen over Aspose.Slides?
 Bezoek de [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) voor ondersteuning en interactie met de gemeenschap.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

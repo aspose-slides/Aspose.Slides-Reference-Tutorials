@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo añadir líneas con forma de flecha a las diapositivas de una presentación con Aspose.Slides
 
 ## Introducción
@@ -87,11 +81,3 @@ Explorar la documentación [aquí](https://reference.aspose.com/slides/net/) par
 Sí, puedes probar Aspose.Slides con una prueba gratuita. Descárgala. [aquí](https://releases.aspose.com/).
 ### ¿Cómo puedo obtener soporte para Aspose.Slides?
 Visita la comunidad [foro](https://forum.aspose.com/c/slides/11) Para cualquier ayuda o consulta.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

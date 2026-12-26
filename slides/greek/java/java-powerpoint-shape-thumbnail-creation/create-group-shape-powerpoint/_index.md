@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία σχήματος ομάδας στο PowerPoint
 
 ## Εισαγωγή
@@ -83,11 +77,3 @@ pres.save(dataDir + "GroupShape_out.pptx", SaveFormat.Pptx);
 Το Aspose.Slides για Java δεν επιβάλλει αυστηρούς περιορισμούς στον αριθμό των σχημάτων που μπορούν να προστεθούν σε ένα σχήμα ομάδας.
 ### Μπορώ να εφαρμόσω κινούμενα σχέδια σε ομαδοποιημένα σχήματα χρησιμοποιώντας το Aspose.Slides για Java;
 Ναι, το Aspose.Slides για Java παρέχει ολοκληρωμένη υποστήριξη για την εφαρμογή κινούμενων εικόνων σε σχήματα ομάδας, επιτρέποντας δυναμικές παρουσιάσεις.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

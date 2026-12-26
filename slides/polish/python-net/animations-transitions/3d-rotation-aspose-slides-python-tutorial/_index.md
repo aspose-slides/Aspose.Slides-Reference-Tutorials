@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementacja obrotu 3D w programie PowerPoint za pomocą Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -191,11 +186,3 @@ Gotowy do rozpoczęcia tworzenia? Wdróż te techniki w swojej następnej prezen
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Rozpocznij przygodę z tworzeniem zachwycających wizualnie prezentacji z Aspose.Slides Python już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

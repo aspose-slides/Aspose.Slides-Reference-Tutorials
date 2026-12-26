@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvořit interaktivní mapu v PowerPointu pomocí Aspose.Slides .NET
 
 ## Zavedení
@@ -158,11 +153,3 @@ Jste připraveni posunout své prezentace na další úroveň? Začněte s imple
 - **Podpora**https://forum.aspose.com/c/slides/11
 
 Začněte svou cestu k tvorbě dynamických a informativních mapových grafů s Aspose.Slides pro .NET ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

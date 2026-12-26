@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Preencher formas com cores sólidas no PowerPoint
 
 ## Introdução
@@ -93,11 +87,3 @@ Sim, o Aspose.Slides para Java permite que você abra, edite e salve apresentaç
 Sim, você pode baixar uma versão de teste gratuita do [Site Aspose](https://releases.aspose.com/).
 ### Onde posso encontrar mais documentação e suporte?
 A documentação detalhada está disponível em [Site Aspose](https://reference.aspose.com/slides/java/), e você pode buscar suporte no [Fóruns Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

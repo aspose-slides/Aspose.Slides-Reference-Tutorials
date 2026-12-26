@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Převod PowerPointu do PDF chráněného heslem pomocí Aspose.Slides v Javě: Komplexní průvodce
 
 ## Zavedení
@@ -123,11 +118,3 @@ Prozkoumejte další funkce Aspose.Slides pro Javu, jako jsou manipulace se sní
 - [Bezplatná zkušební verze](https://releases.aspose.com/slides/java/)
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

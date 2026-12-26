@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides에서 매크로 하이퍼링크를 구현하고 검색하는 방법
 
 디지털 프레젠테이션이 대세인 현대 사회에서 매크로 하이퍼링크와 같은 동적 요소를 추가하면 슬라이드를 인터랙티브 도구로 탈바꿈시킬 수 있습니다. 이 종합 가이드에서는 프레젠테이션 기능을 더욱 풍부하게 만들어 주는 강력한 라이브러리인 Aspose.Slides for Java를 사용하여 매크로 하이퍼링크 기능을 구현하고 가져오는 방법을 안내합니다.
@@ -170,11 +165,3 @@ Java용 Aspose.Slides를 사용할 때 성능을 최적화하려면 다음 사�
 - **구매 옵션**: 여기에서 구매 옵션을 살펴보세요: [Aspose 구매](https://purchase.aspose.com/buy)
 - **무료 체험판 및 임시 라이센스**: 무료 체험판을 시작하거나 임시 라이선스를 받으세요: [무료 체험판](https://releases.aspose.com/slides/java/) | [임시 면허](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: 지원을 받으려면 커뮤니티 포럼에 가입하세요: [Aspose 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

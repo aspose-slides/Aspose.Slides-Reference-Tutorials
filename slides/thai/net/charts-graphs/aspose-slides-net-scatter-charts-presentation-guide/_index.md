@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เพิ่มแผนภูมิแบบกระจายลงในงานนำเสนอโดยใช้ Aspose.Slides .NET: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -190,11 +185,3 @@ pres.Save(YOUR_DOCUMENT_DIRECTORY + "\AsposeChart_out.pptx", SaveFormat.Pptx);
 
 ## บทสรุป
 ตอนนี้คุณได้เพิ่มแผนภูมิแบบกระจายลงในงานนำเสนอของคุณสำเร็จแล้วโดยใช้ Aspose.Slides สำหรับ .NET สำรวจคุณลักษณะเพิ่มเติมและการปรับแต่งที่มีอยู่ในไลบรารีต่อไป เพื่อปรับปรุงทักษะการแสดงภาพข้อมูลของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

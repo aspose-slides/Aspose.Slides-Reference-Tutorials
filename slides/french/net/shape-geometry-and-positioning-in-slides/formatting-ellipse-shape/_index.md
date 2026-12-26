@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriel sur la mise en forme des formes elliptiques avec Aspose.Slides pour .NET
 
 ## Introduction
@@ -89,11 +83,3 @@ Visite [ce lien](https://purchase.aspose.com/temporary-license/) pour acquérir 
 Demandez l'aide de la communauté au [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### Existe-t-il une option d’achat direct pour Aspose.Slides pour .NET ?
 Oui, vous pouvez acheter la bibliothèque directement [ici](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

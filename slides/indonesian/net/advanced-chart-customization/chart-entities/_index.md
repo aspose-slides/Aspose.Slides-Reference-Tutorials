@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Bagan Menarik dengan Aspose.Slides untuk .NET
-
 
 Dalam dunia yang digerakkan oleh data saat ini, visualisasi data yang efektif adalah kunci untuk menyampaikan informasi kepada audiens Anda. Aspose.Slides for .NET adalah pustaka canggih yang memungkinkan Anda membuat presentasi dan slide yang memukau, termasuk bagan yang menarik. Dalam tutorial ini, kami akan memandu Anda melalui proses pembuatan bagan yang indah menggunakan Aspose.Slides for .NET. Kami akan menguraikan setiap contoh menjadi beberapa langkah untuk membantu Anda memahami dan menerapkan entitas dan pemformatan bagan. Jadi, mari kita mulai!
 
@@ -269,12 +262,3 @@ Jika Anda memerlukan lisensi sementara, Anda dapat memperolehnya dari [tautan in
 ### 5. Apakah ada komunitas atau forum dukungan untuk Aspose.Slides for .NET?
 
 Ya, Anda dapat menemukan komunitas dan forum dukungan Aspose.Slides [Di Sini](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

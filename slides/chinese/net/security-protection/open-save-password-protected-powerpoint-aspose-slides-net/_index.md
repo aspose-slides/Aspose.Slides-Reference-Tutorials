@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides .NET 打开和保存受密码保护的 PowerPoint
 
 ## 介绍
@@ -167,11 +162,3 @@ Aspose.Slides for .NET 功能多样，可以集成到各种业务流程中：
 - **下载**通过以下方式访问发布 [Aspose 版本](https://releases。aspose.com/slides/net/).
 - **购买**：如果您需要扩展功能和支持，请考虑购买完整许可证。
 - **免费试用**：从免费试用开始探索 Aspose.Slides 的功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

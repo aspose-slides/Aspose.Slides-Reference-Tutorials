@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách xóa một đoạn khỏi hình dạng hình học trong PowerPoint bằng Aspose.Slides cho Java
 ## Giới thiệu
 Tạo các bài thuyết trình hấp dẫn về mặt hình ảnh là điều cần thiết, cho dù bạn đang trình bày một ý tưởng hay đang thuyết trình. Nhưng điều gì sẽ xảy ra khi các hình dạng trong slide của bạn cần được điều chỉnh chính xác? Hướng dẫn này hướng dẫn bạn cách xóa các phân đoạn cụ thể khỏi các hình dạng hình học bằng Aspose.Slides for Java. Lý tưởng cho cả nhà thiết kế bài thuyết trình và nhà phát triển phần mềm, tính năng này cung cấp khả năng kiểm soát chi tiết đối với thao tác hình dạng.
@@ -124,11 +119,3 @@ A: Hoàn toàn được. Hãy mua hoặc xin giấy phép tạm thời để đ�
 - **Dùng thử miễn phí**: [Tải xuống miễn phí Aspose.Slides](https://releases.aspose.com/slides/java/)
 - **Giấy phép tạm thời**: [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

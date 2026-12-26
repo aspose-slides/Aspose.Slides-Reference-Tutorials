@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memuat, Memanipulasi, dan Menyimpan Presentasi PowerPoint Menggunakan Aspose.Slides Java
 
 Di dunia digital saat ini, membuat presentasi yang dinamis sangat penting bagi para profesional bisnis, pendidik, dan kreator konten. Mengedit file PowerPoint secara terprogram dapat menjadi hal yang sulit tanpa alat yang tepat. Panduan lengkap ini akan menunjukkan kepada Anda cara menggunakan Java Aspose.Slides untuk memuat, memanipulasi, dan menyimpan presentasi PowerPoint dengan lancar.
@@ -171,11 +166,3 @@ Pertimbangkan untuk menjelajahi fitur Aspose.Slides yang lebih canggih seperti e
 - [Uji Coba Gratis](https://releases.aspose.com/slides/java/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تعيين تخطيط منطقة الرسم البياني في PowerPoint باستخدام Aspose.Slides .NET
 
 ## مقدمة
@@ -150,11 +145,3 @@ presentation.Save(dataDir, Aspose.Slides.Export.SaveFormat.Pptx);
 - **منتدى الدعم**:التفاعل مع المجتمع والحصول على الدعم في [منتديات أسبوزي](https://forum.aspose.com/c/slides/11)
 
 مع هذا البرنامج التعليمي، أنت الآن جاهز لتحسين عروضك التقديمية باستخدام Aspose.Slides .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

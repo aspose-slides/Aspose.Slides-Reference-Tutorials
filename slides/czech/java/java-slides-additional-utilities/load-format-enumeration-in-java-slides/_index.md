@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načíst výčet formátů v Javě Slides
-
 
 ## Úvod do načítání formátu prezentace v Javě Slides
 
@@ -76,12 +69,3 @@ Podporu pro Aspose.Slides pro Javu můžete získat na fórech podpory Aspose ne
 ### Je Aspose.Slides pro Javu vhodný pro komerční projekty?
 
 Ano, Aspose.Slides pro Javu je vhodný pro komerční projekty. Nabízí robustní sadu funkcí pro práci s prezentacemi v PowerPointu v aplikacích Java a je široce používán v komerčním i podnikovém prostředí.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

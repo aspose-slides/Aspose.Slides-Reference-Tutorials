@@ -5,11 +5,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอนคุณสมบัติแบบกำหนดเองและข้อมูลเมตาของ PowerPoint สำหรับ Aspose.Slides .NET
 
 บทช่วยสอนคุณสมบัติแบบกำหนดเองของเราสาธิตวิธีการจัดการข้อมูลเมตาของเอกสารโดยใช้ Aspose.Slides ใน .NET คำแนะนำที่เป็นประโยชน์เหล่านี้จะแสดงวิธีการอ่านและเขียนคุณสมบัติเอกสารในตัว สร้างฟิลด์ข้อมูลเมตาแบบกำหนดเอง นำระบบการจัดหมวดหมู่ไปใช้ และใช้ประโยชน์จากข้อมูลเมตาสำหรับการจัดการเอกสาร บทช่วยสอนแต่ละบทประกอบด้วยตัวอย่างโค้ด C# ที่ใช้งานได้จริงสำหรับสถานการณ์ข้อมูลเมตาทั่วไป ช่วยให้คุณสร้างแอปพลิเคชันที่รักษาข้อมูลการนำเสนอที่ครอบคลุมเพื่อการจัดระเบียบและการค้นหาที่ดีขึ้น
@@ -59,11 +54,3 @@
 - [ดาวน์โหลด Aspose.Slides สำหรับ Net](https://releases.aspose.com/slides/net/)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

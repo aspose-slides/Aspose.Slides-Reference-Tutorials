@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Καθαρισμός σημείων δεδομένων σειράς γραφημάτων στο PowerPoint με το Aspose.Slides για .NET
 
 ## Εισαγωγή
@@ -153,11 +148,3 @@ pres.Save(dataDir + "/ModifiedPresentation.pptx", SaveFormat.Pptx);
 - **Δωρεάν δοκιμή**Ξεκινήστε με μια δωρεάν δοκιμή για να εξερευνήσετε τις βασικές λειτουργίες.
 - **Προσωρινή Άδεια**: Ξεκλειδώστε προσωρινά όλες τις δυνατότητες μέσω αυτού [σύνδεσμος](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη**: Γίνετε μέλος της κοινότητας και λάβετε βοήθεια σχετικά με τους [φόρουμ υποστήριξης](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

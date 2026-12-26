@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come abilitare il riavvolgimento dell'animazione in PowerPoint con Aspose.Slides per Python
 
 ## Padroneggiare Aspose.Slides per Python: abilitare il riavvolgimento dell'animazione nelle diapositive di PowerPoint
@@ -112,11 +107,3 @@ Salva le modifiche in un nuovo file.
 ```python
 # Salva la presentazione modificata\presentation.save(YOUR_OUTPUT_DIRECTORY + "AnimationRewind-out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

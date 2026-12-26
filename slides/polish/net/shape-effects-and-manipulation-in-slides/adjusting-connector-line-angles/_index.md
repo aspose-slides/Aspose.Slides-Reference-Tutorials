@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dostosuj kąty linii łączących w programie PowerPoint za pomocą Aspose.Slides
 
 ## Wstęp
@@ -95,11 +89,3 @@ Dokumentacja jest dostępna [Tutaj](https://reference.aspose.com/slides/net/).
 Możesz uzyskać tymczasową licencję [Tutaj](https://purchase.aspose.com/temporary-license/).
 ### Czy istnieje forum wsparcia dla Aspose.Slides?
 Tak, możesz odwiedzić forum wsparcia [Tutaj](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

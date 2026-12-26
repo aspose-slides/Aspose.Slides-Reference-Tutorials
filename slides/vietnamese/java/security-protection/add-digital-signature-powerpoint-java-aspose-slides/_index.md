@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thêm chữ ký số vào bài thuyết trình PowerPoint bằng Java và Aspose.Slides
 
 Trong thời đại kỹ thuật số ngày nay, việc đảm bảo tính xác thực và toàn vẹn của tài liệu là rất quan trọng. Cho dù bạn đang trình bày thông tin nhạy cảm hay cộng tác giữa các nhóm, việc thêm chữ ký số vào bài thuyết trình PowerPoint của bạn có thể cung cấp thêm lớp bảo mật. Hướng dẫn này sẽ hướng dẫn bạn sử dụng Aspose.Slides for Java để triển khai chữ ký số trong các tệp PowerPoint của bạn.
@@ -169,11 +164,3 @@ Bây giờ bạn đã biết cách thêm chữ ký số vào bản trình bày P
 - **Ủng hộ**: Đối với bất kỳ thắc mắc nào, hãy truy cập [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11).
 
 Sử dụng Aspose.Slides để xử lý tài liệu an toàn và nâng cao khả năng thuyết trình của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

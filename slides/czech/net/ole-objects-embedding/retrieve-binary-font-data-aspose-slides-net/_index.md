@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak extrahovat binární data písem z PowerPointu pomocí Aspose.Slides pro .NET
 ## Zavedení
 Potřebovali jste někdy extrahovat data písem přímo z vašich prezentací v PowerPointu? Ať už jde o vytváření vlastních návrhů nebo zajištění konzistence napříč dokumenty, načítání binárních dat písem může být neocenitelné. Tento tutoriál využívá sílu… **Aspose.Slides pro .NET** aby tohoto úkolu s lehkostí dosáhl/a.
@@ -115,11 +110,3 @@ Další kroky by mohly zahrnovat prozkoumání dalších funkcí Aspose.Slides, 
 - **Podpora**: [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 Vydejte se na cestu k plnému využití potenciálu prezentací s Aspose.Slides pro .NET. Vyzkoušejte implementovat tyto techniky ještě dnes a odemkněte nové možnosti ve svých aplikacích!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

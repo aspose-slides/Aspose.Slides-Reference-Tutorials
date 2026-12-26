@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تصدير فقرات الرياضيات إلى MathML باستخدام Aspose.Slides في Python: دليل شامل
 
 ## مقدمة
@@ -40,7 +35,6 @@
 - محرر IDE أو نصوص متوافق (على سبيل المثال، VSCode، PyCharm).
 - المعرفة الأساسية ببرمجة بايثون.
   
-
 ## إعداد Aspose.Slides لـ Python
 
 للبدء في استخدام Aspose.Slides لـ Python، اتبع الخطوات البسيطة التالية.
@@ -138,11 +132,3 @@ math_paragraph.add(
 # اكتب الناتج إلى ملف MathML
 with open("YOUR_OUTPUT_DIRECTORY/mathml.xml\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

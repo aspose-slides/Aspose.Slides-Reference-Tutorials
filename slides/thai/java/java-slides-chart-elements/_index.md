@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # องค์ประกอบแผนภูมิสไลด์ Java
-
 
 คุณพร้อมที่จะพัฒนาทักษะการนำเสนอของคุณไปอีกขั้นหรือยัง? ก้าวเข้าสู่โลกของแผนภูมิแบบไดนามิกในสไลด์ Java โดยใช้ Aspose.Slides สำหรับ Java ในคู่มือที่ครอบคลุมนี้ เราจะแนะนำคุณเกี่ยวกับทุกสิ่งที่คุณจำเป็นต้องรู้เพื่อเชี่ยวชาญองค์ประกอบแผนภูมิและทำให้การนำเสนอของคุณโดดเด่นอย่างแท้จริง
 
@@ -66,11 +59,3 @@ Aspose.Slides สำหรับ Java เป็น API ที่ทรงพล�
 สร้างแผนภูมิแผนที่อันน่าทึ่งในงานนำเสนอ PowerPoint ด้วย Aspose.Slides สำหรับ Java คำแนะนำทีละขั้นตอนและซอร์สโค้ดสำหรับนักพัฒนา Java
 ### [แผนภูมิ Sunburst ใน Java Slides](./sunburst-chart-java-slides/)
 สร้างแผนภูมิ Sunburst ที่สวยงามใน Java Slides ด้วย Aspose.Slides เรียนรู้การสร้างแผนภูมิและการจัดการข้อมูลแบบทีละขั้นตอน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

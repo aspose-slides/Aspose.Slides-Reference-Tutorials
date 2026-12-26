@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Bentuk PowerPoint di Java dengan Aspose.Slides: Membuat dan Menghubungkan Bentuk untuk Presentasi Dinamis
 
 **Membuka Kekuatan Presentasi Dinamis: Menguasai Pembuatan Bentuk dan Koneksi dengan Aspose.Slides untuk Java**
@@ -184,11 +179,3 @@ Anda kini telah menguasai dasar-dasar membuat dan menghubungkan bentuk di PowerP
 - [Uji Coba Gratis](https://releases.aspose.com/slides/java/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

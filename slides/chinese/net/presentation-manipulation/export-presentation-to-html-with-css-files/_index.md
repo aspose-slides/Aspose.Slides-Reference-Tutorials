@@ -7,14 +7,7 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 CSS 文件将演示文稿导出为 HTML
-
 
 在当今的数字时代，创建动态交互式演示文稿对于有效沟通至关重要。Aspose.Slides for .NET 使开发人员能够将演示文稿导出为包含 CSS 文件的 HTML，从而让您能够在各种平台之间无缝共享内容。在本分步教程中，我们将指导您如何使用 Aspose.Slides for .NET 实现此目的。
 
@@ -81,12 +74,3 @@ Aspose.Slides for .NET 主要用于 C#，但 Aspose 也提供 Java 和其他语�
 使用 Aspose.Slides for .NET，您可以轻松地将 PowerPoint 演示文稿转换为带有 CSS 文件的 HTML，确保为观众提供无缝的观看体验。
 
 现在，继续使用 Aspose.Slides for .NET 创建令人惊叹的 HTML 演示文稿！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

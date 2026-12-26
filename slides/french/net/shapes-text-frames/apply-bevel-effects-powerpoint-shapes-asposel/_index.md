@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Améliorez vos présentations PowerPoint avec Aspose.Slides .NET : Application d'effets de biseau aux formes
 
 ## Introduction
@@ -185,12 +180,3 @@ Dans ce tutoriel, nous avons découvert comment appliquer des effets de biseau a
 - **Essai gratuit :** Commencez par un essai gratuit sur [Essais Aspose](https://releases.aspose.com/slides/net/).
 - **Licence temporaire :** Obtenir un permis temporaire auprès de [Page de licence temporaire](https://purchase.aspose.com/temporary-license/).
 - **Forum d'assistance :** Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11) pour obtenir de l'aide.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

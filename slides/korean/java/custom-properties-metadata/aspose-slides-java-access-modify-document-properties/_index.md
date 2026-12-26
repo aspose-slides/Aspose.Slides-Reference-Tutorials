@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java를 사용하여 프레젠테이션 문서 속성에 액세스하고 수정
 
 Aspose.Slides for Java를 활용하여 프레젠테이션의 문서 속성을 효과적으로 관리하는 방법에 대한 자세한 가이드에 오신 것을 환영합니다. 이 튜토리얼은 숙련된 개발자와 초보자 모두를 위해 설계되었으며, 프로젝트에서 Aspose.Slides를 활용하는 데 필요한 기술을 제공합니다.
@@ -179,11 +174,3 @@ Aspose.Slides의 더욱 고급 기능을 살펴보거나 다른 시스템과 통
 - **지원하다:** [Aspose 포럼](https://forum.aspose.com/c/slides/11)
 
 이 가이드를 통해 Aspose.Slides for Java를 사용하여 프레젠테이션에서 문서 속성을 효과적으로 다룰 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

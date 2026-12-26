@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiunta di righe personalizzate in Java Slides
-
 
 ## Introduzione all'aggiunta di linee personalizzate in Java Slides
 
@@ -116,11 +109,3 @@ shape.getLineFormat().setWidth(2); // Imposta lo spessore della linea a 2 punti
 ### È possibile aggiungere più righe a una diapositiva?
 
 Sì, puoi aggiungere più righe a una diapositiva ripetendo i passaggi indicati in questo tutorial. Ogni riga può essere personalizzata in modo indipendente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

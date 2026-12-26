@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt hàng đầu tiên làm tiêu đề trong bảng PowerPoint bằng Java
 
 ## Giới thiệu
@@ -84,11 +78,3 @@ Có, bạn có thể dùng thử miễn phí [đây](https://releases.aspose.com
 Tài liệu chi tiết có sẵn [đây](https://reference.aspose.com/slides/java/).
 ### Tôi có thể nhận được hỗ trợ cho Aspose.Slides cho Java như thế nào?
 Bạn có thể nhận được sự hỗ trợ của cộng đồng [đây](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

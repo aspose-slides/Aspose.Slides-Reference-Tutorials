@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládněte Aspose.Slides pro Javu: Efektivní správa sekcí prezentací
 ## Zavedení
 Správa sekcí prezentací v PowerPointu může být časově náročná. Automatizace tohoto procesu pomocí Aspose.Slides pro Javu šetří čas a snižuje počet chyb. Tento tutoriál vás provede bezproblémovou správou sekcí prezentací a zvýší efektivitu vašeho pracovního postupu.
@@ -173,11 +168,3 @@ Pochopení těchto vlastností otevírá řadu praktických aplikací:
 2. **Vzdělávací materiály:** Reorganizujte obsah pro přehlednost a logický sled výukových materiálů.
 3. **Marketingové kampaně:** Vylepšete propagační prezentace restrukturalizací slajdů pro dosažení většího účinku.
 4. **Plánování akcí:** Spravujte rozsáhlé prezentace jejich rozdělením do dobře definovaných sekcí.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 在 .NET 中自訂旭日圖顏色
 
 ## 介紹
@@ -183,11 +178,3 @@ public class AddColorToDataPointsFeature
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/slides/11)
 
 透過利用 Aspose.Slides for .NET，您可以釋放資料呈現和視覺化方面的新潛力。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

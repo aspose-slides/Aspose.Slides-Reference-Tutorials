@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides ile Java Sunumlarında Grafik Oluşturma ve Yönetiminde Ustalaşma
 
 **giriiş**
@@ -200,11 +195,3 @@ C4: Verimli veri yapıları kullanın, gereksiz nesne oluşturmayı en aza indir
 
 **S5: Aspose.Slides'ın Java kullanımına ilişkin daha fazla örneği nerede bulabilirim?**
 A5: [Aspose Belgeleri](https://reference.aspose.com/slides/java) kapsamlı rehberler ve örnekler sunar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Графики трендовых линий в слайдах Java
-
 
 ## Введение в диаграммы трендовых линий в слайдах Java: пошаговое руководство
 
@@ -198,11 +191,3 @@ pres.save(dataDir + "ChartTrendLines_out.pptx", SaveFormat.Pptx);
 ### Как мне получить доступ к дополнительным ресурсам и примерам по Aspose.Slides для Java?
 
 Вы можете получить доступ к дополнительным ресурсам, документации и примерам для Aspose.Slides для Java на [Сайт Aspose](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

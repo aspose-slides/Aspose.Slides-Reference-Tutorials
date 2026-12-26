@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra diagramskapande i PowerPoint med hjälp av Aspose.Slides för Python
 
 ## Introduktion
@@ -32,7 +27,6 @@ Innan vi börjar, se till att du har följande:
 ### Obligatoriska bibliotek
 - **Aspose.Slides för Python**Du behöver version 22.10 eller senare för att följa den här handledningen.
   
-
 ### Krav för miljöinstallation
 - En Python-utvecklingsmiljö (version 3.7+ rekommenderas).
 - Grundläggande förståelse för Python-programmering.
@@ -112,11 +106,3 @@ Spara presentationen efter att du har gjort ändringar i diagrammet:
 ```python
 pres.save("YOUR_OUTPUT_DIRECTORY/charts_switching_rows_and_columns_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

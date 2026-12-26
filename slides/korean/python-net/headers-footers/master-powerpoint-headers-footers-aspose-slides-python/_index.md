@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint에서 머리글 및 바닥글 관리 마스터하기
 
 오늘날의 디지털 시대에는 전문적인 프레젠테이션을 만드는 것이 매우 중요합니다. 사업 발표를 준비하든 교육 강의를 진행하든, 적절한 머리글과 바닥글이 포함된 세련된 슬라이드는 필수적입니다. 이 튜토리얼에서는 Python용 Aspose.Slides를 사용하여 PowerPoint 노트 슬라이드의 머리글과 바닥글을 효율적으로 관리하는 방법을 안내합니다.
@@ -180,11 +175,3 @@ def manage_individual_notes_slide_header_footer():
 - **선적 서류 비치:** [Aspose.Slides Python API 참조](https://reference.aspose.com/slides/python-net/)
 - **라이브러리 다운로드:** [Aspose.Slides 다운로드](https://releases.aspose.com/slides/python-net/)
 - **라이센스 구매:** [Aspose.Slides 구매](https://purchase.aspose.com/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

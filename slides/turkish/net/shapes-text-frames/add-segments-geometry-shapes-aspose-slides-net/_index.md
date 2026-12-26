@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET'te Geometri Şekillerine Segmentler Nasıl Eklenir: Adım Adım Kılavuz
 
 ## giriiş
@@ -153,11 +148,3 @@ A5: Ziyaret [Aspose'un sürüm sayfası](https://releases.aspose.com/slides/net/
 - **Ücretsiz Deneme**: Ücretsiz denemeyle keşfetmeye başlayın [Aspose'un sürüm sayfası](https://releases.aspose.com/slides/net/).
 - **Geçici Lisans**: İsteyin [Burada](https://purchase.aspose.com/temporary-license/).
 - **Destek**: Topluluğa katılın ve yardım isteyin [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

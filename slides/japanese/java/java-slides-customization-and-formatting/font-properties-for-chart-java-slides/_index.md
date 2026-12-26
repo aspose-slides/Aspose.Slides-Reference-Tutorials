@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドのチャートのフォントプロパティ
-
 
 ## Javaスライドのチャートのフォントプロパティの紹介
 
@@ -110,11 +103,3 @@ finally
 ### 特定のグラフ要素のフォント プロパティをカスタマイズするにはどうすればよいですか?
 
 軸ラベルや凡例テキストなど、特定のグラフ要素のフォント プロパティをカスタマイズするには、それらの要素にアクセスし、上記と同様の方法を使用してフォント プロパティを設定します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

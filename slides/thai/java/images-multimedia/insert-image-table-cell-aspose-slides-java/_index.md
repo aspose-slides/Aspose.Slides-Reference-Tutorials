@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการแทรกภาพภายในเซลล์ตารางโดยใช้ Aspose.Slides สำหรับ Java
 
 ## การแนะนำ
@@ -175,11 +170,3 @@ A4: ไม่มีข้อจำกัดที่เฉพาะเจาะ�
 
 **คำถามที่ 5: ฉันจะได้รับการสนับสนุนได้อย่างไร หากประสบปัญหา?**
 A5: เยี่ยมชม [ฟอรั่มสนับสนุนของ Aspose](https://forum.aspose.com/) เพื่อขอความช่วยเหลือ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

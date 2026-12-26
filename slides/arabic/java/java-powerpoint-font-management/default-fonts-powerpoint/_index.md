@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الخطوط الافتراضية في PowerPoint مع Aspose.Slides لـ Java
 
 ## مقدمة
@@ -79,11 +73,3 @@ try {
 نعم، يمكنك استكشاف Aspose.Slides لـ Java من خلال نسخة تجريبية مجانية متاحة على [releases.aspose.com](https://releases.aspose.com/).
 ### أين يمكنني الحصول على ترخيص مؤقت لـ Aspose.Slides لـ Java؟
 يمكنك الحصول على ترخيص مؤقت لـ Aspose.Slides لـ Java من [صفحة الشراء](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

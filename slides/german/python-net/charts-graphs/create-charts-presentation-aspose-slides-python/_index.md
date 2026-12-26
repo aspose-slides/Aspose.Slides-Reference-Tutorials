@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen und formatieren Sie Diagramme in PowerPoint-Präsentationen mit Aspose.Slides für Python
 
 ## Einführung
@@ -211,11 +206,3 @@ Die Verwendung von Aspose.Slides zum Hinzufügen und Formatieren von Diagrammen 
 3. **Projektpräsentationen:** Verwenden Sie Diagramme, um den Projektfortschritt und die Ergebnisse effektiv zu veranschaulichen.
 
 Wenn Sie dieser Anleitung folgen, können Sie Aspose.Slides für Python nutzen, um wirkungsvolle Präsentationen zu erstellen, die sich von der Masse abheben.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

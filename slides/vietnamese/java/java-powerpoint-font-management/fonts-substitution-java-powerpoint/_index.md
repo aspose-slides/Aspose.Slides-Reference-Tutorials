@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay thế phông chữ trong Java PowerPoint
 
 ## Giới thiệu
@@ -98,11 +92,3 @@ Aspose.Slides được tối ưu hóa về hiệu suất, đảm bảo quy trìn
 
 ### Người dùng Aspose.Slides có được hỗ trợ kỹ thuật không?
 Có, Aspose cung cấp hỗ trợ kỹ thuật toàn diện cho người dùng Aspose.Slides thông qua diễn đàn chuyên dụng, cung cấp hỗ trợ và hướng dẫn triển khai và khắc phục sự cố.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

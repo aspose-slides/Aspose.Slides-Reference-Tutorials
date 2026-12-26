@@ -50,11 +50,6 @@ url: /sv/java/charts-graphs/aspose-slides-java-stacked-column-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose Slides Maven‑beroende: Staplad stapeldiagram i Java
 
 ## Introduktion
@@ -353,17 +348,8 @@ Genom att följa den här guiden har du lärt dig hur man **skapar ett staplat s
 **Testat med:** Aspose.Slides 25.4 (jdk16 classifier)  
 **Författare:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Hur man skapar grupperat stapeldiagram i Java med Aspose.Slides](/slides/java/charts-graphs/aspose-slides-java-clustered-column-charts/)
 - [Hur man ställer in talformat i diagramdatapunkter med Aspose.Slides för Java](/slides/java/charts-graphs/set-number-format-chart-data-points-aspose-slides-java/)
 - [Hur man lägger till och konfigurerar diagram i presentationer med Aspose.Slides för Java](/slides/java/charts-graphs/add-charts-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

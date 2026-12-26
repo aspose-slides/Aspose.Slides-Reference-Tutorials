@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till anpassad prompttext i Java PowerPoint
 
 ## Introduktion
@@ -79,11 +73,3 @@ Besök [Aspose.Slides för Java-dokumentation](https://reference.aspose.com/slid
 Du kan få en [tillfällig licens](https://purchase.aspose.com/temporary-license/) för att utvärdera alla funktioner i Aspose.Slides.
 ### Har Aspose.Slides för Java stöd för att lägga till anpassade animationer till bilder?
 Ja, Aspose.Slides tillhandahåller API:er för att hantera bildanimationer programmatiskt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

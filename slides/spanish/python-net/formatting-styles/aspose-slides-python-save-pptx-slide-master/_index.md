@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo guardar PPTX como patrón de diapositivas con Aspose.Slides para Python
 
 En el mundo de las presentaciones, la eficiencia y el control son fundamentales. Ya sea que esté preparando una propuesta comercial o una conferencia educativa, la manipulación programática de diapositivas le ahorrará tiempo y garantizará la coherencia. Este tutorial le guiará en el uso de Aspose.Slides para Python para guardar una presentación de PowerPoint en la vista Patrón de diapositivas. Ideal para desarrolladores que buscan automatizar la gestión de diapositivas.
@@ -130,11 +125,3 @@ A: Interactuar con la comunidad a través de la [Foro de Aspose](https://forum.a
 - **Licencia temporal**: [Solicitar Licencia Temporal](https://purchase.aspose.com/temporary-license/)
 
 Sumérgete en el mundo de la gestión automatizada de presentaciones con Aspose.Slides para Python y transforma tu forma de gestionar tus diapositivas. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

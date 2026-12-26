@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python で魅力的な PowerPoint ワードアートを作成する: ステップバイステップガイド
 
 今日のデジタル時代において、視覚的に魅力的なプレゼンテーションを作成することは、他者を際立たせるために不可欠です。ビジネスパーソン、教育者、クリエイティブな愛好家など、プレゼンテーションデザインをマスターすることで、メッセージの価値を高めることができます。このガイドでは、Aspose.Slides for Pythonを使用して、ダイナミックでスタイリッシュなPowerPointワードアートを作成する方法を説明します。この強力なライブラリを活用して、魅力的なテキストエフェクトを追加します。
@@ -202,11 +197,3 @@ A: はい、テキスト部分の 3D 効果を個別に設定できます。
 
 **Q: 影の効果の色を変更することは可能ですか?**
 A: もちろんです！影の色をカスタマイズするには `shadow_color。color`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

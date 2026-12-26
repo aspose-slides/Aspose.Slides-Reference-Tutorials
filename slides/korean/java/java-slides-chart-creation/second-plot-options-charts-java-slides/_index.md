@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 슬라이드 차트의 두 번째 플롯 옵션
-
 
 ## Java Slides 차트의 두 번째 플롯 옵션 소개
 
@@ -101,11 +94,3 @@ presentation.save(dataDir + "SecondPlotOptionsforCharts_out.pptx", SaveFormat.Pp
 ### 원형 차트에서 분할 위치를 어떻게 설정합니까?
 
 원형 차트에서 분할 위치를 설정하려면 다음을 사용하십시오. `setPieSplitPosition` 메서드. 값을 조정하여 원하는 위치를 지정하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

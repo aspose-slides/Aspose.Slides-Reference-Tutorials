@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách xuất hình dạng PowerPoint sang SVG bằng Aspose.Slides trong Python
 
 ## Giới thiệu
@@ -164,11 +159,3 @@ Bạn đã học thành công cách xuất hình dạng PowerPoint sang SVG bằ
 - [Dùng thử miễn phí và Giấy phép tạm thời](https://releases.aspose.com/slides/python-net/)
 
 Để được hỗ trợ thêm, hãy tham gia [Diễn đàn cộng đồng Aspose](https://forum.aspose.com/c/slides/11) để kết nối với các nhà phát triển khác. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

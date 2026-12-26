@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak osadzać i przycinać dźwięk w prezentacjach .NET za pomocą Aspose.Slides
 
 ## Wstęp
@@ -170,11 +165,3 @@ Forum społeczności Aspose jest doskonałym źródłem. Odwiedź [forum wsparci
 - **Bezpłatna wersja próbna**: [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 
 Ten kompleksowy przewodnik wyposaży Cię w wiedzę na temat integracji dźwięku z aplikacjami .NET przy użyciu Aspose.Slides. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

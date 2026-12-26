@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Creare miniature di diapositive a grandezza naturale utilizzando Aspose.Slides per Java: una guida completa
 
 ## Introduzione
@@ -184,11 +179,3 @@ Pronti a implementare queste soluzioni? Iniziate subito a creare splendide minia
 - [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Inizia subito a esplorare tutte le funzionalità di Aspose.Slides per Java e porta la gestione delle tue presentazioni a un livello superiore!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

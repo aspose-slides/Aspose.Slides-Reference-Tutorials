@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zautomatyzuj zamianę czcionek w programie PowerPoint za pomocą Aspose.Slides dla języka Python
 ## Jak zamienić czcionki w plikach PowerPoint za pomocą Aspose.Slides dla Pythona
 ### Wstęp
@@ -122,11 +117,3 @@ Wypróbuj inne funkcje Aspose.Slides, aby jeszcze bardziej udoskonalić swoje um
 - [Kup licencję](https://purchase.aspose.com/buy)
 - [Bezpłatna wersja próbna i licencja tymczasowa](https://releases.aspose.com/slides/python-net/)
 Przeglądaj te zasoby, aby pogłębić swoje zrozumienie i możliwości Aspose.Slides dla Pythona. Jeśli napotkasz problemy, [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11) jest świetnym miejscem, aby szukać pomocy. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

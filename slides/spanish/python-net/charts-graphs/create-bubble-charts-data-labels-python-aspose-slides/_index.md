@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear gráficos de burbujas con etiquetas de datos en Python usando Aspose.Slides
 ## Introducción
 La visualización de datos es esencial para transmitir información y tendencias de forma eficaz. Agregar etiquetas de datos manualmente puede ser engorroso y propenso a errores. Este tutorial muestra cómo automatizar este proceso con Aspose.Slides para Python, lo que le permite crear gráficos de burbujas con etiquetado automático de datos a partir de los valores de las celdas en sus presentaciones.
@@ -133,11 +128,3 @@ A: Aplicar a través de [página de compra](https://purchase.aspose.com/temporar
 R: Admite varios gráficos, incluidos de burbujas, de barras, de líneas y más.
 **Q5: ¿Cómo actualizo las etiquetas de datos existentes en un gráfico?**
 A: Modificar el `value_from_cell` propiedad para señalar nuevos valores de celda como se muestra arriba.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

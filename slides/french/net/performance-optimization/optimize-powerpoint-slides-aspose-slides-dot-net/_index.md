@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Optimiser les diapositives PowerPoint avec Aspose.Slides .NET
 
 ## Introduction
@@ -171,11 +166,3 @@ Essayez de mettre en œuvre ces techniques dans votre prochain projet pour voir 
 - [Forum d'assistance](https://forum.aspose.com/c/slides/11)
 
 Maintenant que vous disposez des connaissances nécessaires pour optimiser la taille des diapositives à l'aide d'Aspose.Slides .NET, allez-y et créez des présentations qui se démarquent !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

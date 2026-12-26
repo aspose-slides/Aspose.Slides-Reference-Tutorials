@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear texto con efectos de sombra interior en PowerPoint
 
 Aspose.Slides para .NET ofrece potentes funciones para crear y modificar presentaciones de PowerPoint mediante programación. Este ejemplo muestra cómo crear texto con efectos de sombra interior para lograr un estilo profesional similar al de WordArt en sus diapositivas. Los efectos de sombra interior añaden profundidad y dimensión al texto, haciéndolo destacar y mejorando el atractivo visual de sus presentaciones.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/text/apply-outer-shadow" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrucciones de instalación
 
 1. Instalar Aspose.Slides a través del Administrador de paquetes NuGet:
@@ -44,11 +33,3 @@ Aspose.Slides para .NET ofrece potentes funciones para crear y modificar present
 3. Consulte la documentación de la API:
    - [Documentación de Aspose.Slides para .NET](https://docs.aspose.com/slides/net/)
    - [Referencia de la API de Aspose.Slides para .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

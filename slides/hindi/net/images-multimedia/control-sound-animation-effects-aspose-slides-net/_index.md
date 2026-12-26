@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET के साथ PowerPoint एनिमेशन में ध्वनि को कैसे नियंत्रित करें
 
 Aspose.Slides .NET का उपयोग करके एनिमेशन प्रभावों में ध्वनि को नियंत्रित करने के बारे में इस व्यापक गाइड में आपका स्वागत है। यदि आपने कभी ओवरलैपिंग ध्वनियों से संघर्ष किया है जो आपके एनिमेशन को कम प्रभावी बनाते हैं, तो यह ट्यूटोरियल आपके लिए है! हम पता लगाएंगे कि कैसे `StopPreviousSound` यह प्रॉपर्टी स्लाइडों के बीच निर्बाध ऑडियो संक्रमण सुनिश्चित कर सकती है।
@@ -158,11 +153,3 @@ pres.Save(outPath, SaveFormat.Pptx);
 - **मुफ्त परीक्षण**: [परीक्षण संस्करण डाउनलोड करें](https://releases.aspose.com/slides/net/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

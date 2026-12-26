@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET を使用して配布資料レイアウトでプレゼンテーションを PDF にエクスポートする方法
 
 ## 導入
@@ -166,12 +161,3 @@ A5: はい、PDF出力に透かしを追加することができます。 `PdfOp
 - **サポートフォーラム**： [Aspose サポートコミュニティ](https://forum.aspose.com/c/slides/11)
 
 この包括的なガイドは、Aspose.Slides: Export PPT to PDF Handout in C# を効果的に実装するのに役立ちます。ぜひお試しいただき、その効果を実感してください。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

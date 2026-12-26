@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatiseer grafiekreekskleuren in PowerPoint met Aspose.Slides voor .NET
 
 ## Invoering
@@ -191,11 +186,3 @@ Overweeg vervolgens om de meer geavanceerde functies van Aspose.Slides te verken
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Door deze handleiding te volgen, bent u nu in staat om kleurrijke en professionele grafieken in PowerPoint-presentaties te maken met Aspose.Slides voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

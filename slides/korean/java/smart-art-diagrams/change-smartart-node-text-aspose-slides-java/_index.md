@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides를 사용하여 SmartArt 노드의 텍스트를 변경하는 방법
 
 PowerPoint 프레젠테이션에서 SmartArt 그래픽의 특정 노드 내 텍스트를 손쉽게 수정하는 방법을 알아보세요. **Java용 Aspose.Slides**.
@@ -173,11 +168,3 @@ Aspose.Slides 작업 시 성능을 최적화하려면:
 - [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for Java의 힘을 활용해 PowerPoint 자동화 기술을 새로운 차원으로 끌어올리세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

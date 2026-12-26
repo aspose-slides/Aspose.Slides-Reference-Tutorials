@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python で図形のサムネイルを作成する
 
 ## Aspose.Slides for Python を使用して図形のサムネイルを作成する方法
@@ -163,11 +158,3 @@ Aspose.Slides for Python を使って図形のサムネイルを作成する基�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 今すぐ Aspose.Slides for Python を使い始め、PowerPoint プレゼンテーションの管理における新たな効率性を実現しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

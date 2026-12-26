@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak usunąć notatki z określonego slajdu za pomocą Aspose.Slides dla .NET
 
 ## Wstęp
@@ -138,11 +133,3 @@ A: Aspose.Slides nie oferuje funkcji bezpośredniego podglądu. Rozważ wygenero
 - **Wsparcie:** [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Rozpocznij przygodę z Aspose.Slides for .NET już dziś i zmień sposób zarządzania prezentacjami PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

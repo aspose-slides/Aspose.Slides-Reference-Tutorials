@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides 掌握 .NET PowerPoint 操作
 
 ## 介紹
@@ -202,11 +197,3 @@ A1：考慮批次處理投影片並使用非同步方法來保持效能。此外
 
 **問題 3：Aspose.Slides 在 .NET 中的一些常見用例有哪些？**
 A3：常見用例包括自動產生報告、建立簡報範本、使用資料庫中的資料更新投影片以及使用 SmartArt 和其他視覺元素增強簡報。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

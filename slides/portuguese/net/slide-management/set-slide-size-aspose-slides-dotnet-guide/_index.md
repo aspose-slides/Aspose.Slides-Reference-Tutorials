@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como definir o tamanho do slide com Aspose.Slides para .NET: um guia completo
 
 ## Introdução
@@ -175,11 +170,3 @@ Explore mais com estes recursos:
 - **Download**: [Últimos lançamentos do Aspose.Slides para .NET](https://releases.aspose.com/slides/net/)
 - **Compra e Licenciamento**: [Compre ou obtenha uma licença temporária](https://purchase.aspose.com/buy)
 - **Teste grátis**: [Comece com uma avaliação gratuita](https://releases.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhập văn bản HTML vào PowerPoint bằng Java
 
 ## Giới thiệu
@@ -76,11 +70,3 @@ Aspose.Slides tự động xử lý hầu hết các định dạng HTML, bao g�
 Có, Aspose.Slides cung cấp API để xử lý hàng loạt tệp PowerPoint hiệu quả bằng Java.
 ### Tôi có thể tìm thêm ví dụ và hỗ trợ cho Aspose.Slides ở đâu?
 Ghé thăm [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/) Và [diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11) để biết ví dụ chi tiết và được hỗ trợ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

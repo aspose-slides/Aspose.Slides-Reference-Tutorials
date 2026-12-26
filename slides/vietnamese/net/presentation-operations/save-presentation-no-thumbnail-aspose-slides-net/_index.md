@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách lưu bản trình bày mà không cần tạo hình thu nhỏ mới bằng Aspose.Slides cho .NET
 
 ## Giới thiệu
@@ -155,11 +150,3 @@ Các bước tiếp theo bao gồm khám phá thêm nhiều tính năng của As
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
 
 Bằng cách khám phá các tài nguyên này, bạn có thể hiểu sâu hơn và tận dụng tối đa tiềm năng của Aspose.Slides. Chúc bạn viết code vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

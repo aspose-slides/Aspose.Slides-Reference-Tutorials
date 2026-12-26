@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # További diagramfunkciók
-
 
 ## Bevezetés
 
@@ -40,11 +33,3 @@ Tanuld meg, hogyan kinyerhetsz hatékonyan diagramadatokat az Aspose.Slides for 
 Ismerje meg, hogyan állíthat vissza munkafüzetet egy diagramból az Aspose.Slides for .NET használatával. Diagramadatok kinyerése és Excel-munkafüzetek létrehozása programozottan.
 ### [Törölje a megadott diagramsorozat-adatpontokat](./clear-specific-chart-series-data-points-data/)
 Ismerd meg, hogyan törölhetsz bizonyos diagramadatpontokat az Aspose.Slides for .NET programban. Lépésről lépésre útmutató forráskóddal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

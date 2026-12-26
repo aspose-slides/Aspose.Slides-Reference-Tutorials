@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vonal alakzat hozzáadása PowerPoint diákhoz az Aspose.Slides .NET használatával: Lépésről lépésre útmutató
 
 ## Bevezetés
@@ -116,11 +111,3 @@ Végül mentse el a bemutatót az újonnan hozzáadott alakzattal.
 ```csharp
 pres.Save(dataDir + "/LineShape1_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

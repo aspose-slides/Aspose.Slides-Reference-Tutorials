@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός προσαρμοσμένου αριθμού κουκκίδων στο Java PowerPoint
 
 ## Εισαγωγή
@@ -90,11 +84,3 @@ presentation.save(dataDir + "SetCustomBulletsNumber-slides.pptx", SaveFormat.Ppt
 Ναι, μπορείτε να κατεβάσετε μια δωρεάν δοκιμαστική έκδοση από [εδώ](https://releases.aspose.com/).
 ### Πού μπορώ να αγοράσω το Aspose.Slides;
 Μπορείτε να αγοράσετε το Aspose.Slides από [εδώ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

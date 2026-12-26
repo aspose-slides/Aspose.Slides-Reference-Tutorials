@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides for .NET 從 PowerPoint 投影片中提取音頻
 
 ## 介紹
@@ -192,11 +187,3 @@ A5：Aspose.Slides for .NET 與平台無關，但請務必檢查與特定作業�
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/slides/11)
 
 立即使用 Aspose.Slides for .NET 踏上您的音訊擷取之旅！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

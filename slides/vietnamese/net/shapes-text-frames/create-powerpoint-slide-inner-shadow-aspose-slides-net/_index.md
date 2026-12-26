@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc tạo slide PowerPoint với văn bản bóng đổ bên trong bằng Aspose.Slides .NET
 ## Giới thiệu
 Tạo các bài thuyết trình hấp dẫn về mặt thị giác là điều cần thiết, đặc biệt là khi bạn muốn các slide của mình nổi bật. Thêm các hiệu ứng văn bản tinh vi như bóng đổ bên trong có thể tăng đáng kể sức hấp dẫn về mặt thị giác của các slide của bạn. Hướng dẫn này sẽ hướng dẫn bạn cách tạo slide PowerPoint bằng Aspose.Slides cho .NET và áp dụng hiệu ứng bóng đổ bên trong ấn tượng cho văn bản của bạn.
@@ -152,11 +147,3 @@ A4: Hoàn toàn có thể. Bạn có thể tạo kịch bản cho slide và áp 
 
 **Câu hỏi 5: Làm thế nào để mua giấy phép cho các tính năng mở rộng?**
 A5: Ghé thăm [trang mua hàng](https://purchase.aspose.com/buy) để khám phá các lựa chọn cấp phép phù hợp với nhu cầu của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Klonovat snímek na konci jiné prezentace na určité pozici
 
 ## Zavedení
@@ -83,11 +77,3 @@ Ano, Aspose.Slides pro Javu podporuje klonování snímků mezi prezentacemi rů
 U rozsáhlých prezentací zajistěte efektivní správu paměti správným zlikvidováním prezentací a zvažte použití pokročilých funkcí Aspose pro práci s velkými soubory.
 ### Mohu si přizpůsobit klonované snímky?
 Rozhodně. Po klonování můžete slajdy upravovat pomocí rozsáhlého API Aspose.Slides pro Javu tak, aby vyhovovaly vašim potřebám.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementera morph-övergångar i PowerPoint-presentationer med hjälp av Aspose.Slides för Python
 
 ## Introduktion
@@ -166,11 +161,3 @@ A5: Spara presentationer regelbundet, hantera minnet effektivt och undvik att ö
 - **Supportforum**: [Stöd för Aspose-bilder](https://forum.aspose.com/c/slides/11)
 
 Med dessa resurser är du väl rustad att utforska Aspose.Slides fulla möjligheter för Python och ta dina PowerPoint-presentationer till nästa nivå. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

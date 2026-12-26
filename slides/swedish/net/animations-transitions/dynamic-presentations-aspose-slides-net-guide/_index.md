@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa engagerande presentationer med Aspose.Slides.NET: En komplett guide
 
 ## Introduktion
@@ -211,11 +206,3 @@ Redo att skapa fängslande bildspel? Börja implementera dessa tekniker idag!
 - **Stöd:** Delta i diskussioner och få hjälp med [Aspose-forumet](https://forum.aspose.com/c/slides/11).
 
 Ge dig ut på din resa för att skapa dynamiska presentationer med Aspose.Slides för .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

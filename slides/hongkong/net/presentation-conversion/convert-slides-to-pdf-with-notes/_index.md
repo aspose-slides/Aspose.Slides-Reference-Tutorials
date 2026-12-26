@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將幻燈片轉換為帶註釋的 PDF
-
 
 # 撰寫使用 Aspose.Slides for .NET 將投影片轉換為附註解的 PDF 的逐步教學指南
 
@@ -106,11 +99,3 @@ auxPresentation.Save(outPath + "PDFnotes_out.pdf", SaveFormat.Pdf, pdfOptions);
 是的，您可以購買臨時許可證 [https://purchase.aspose.com/temporary-license/](https://purchase。aspose.com/temporary-license/).
 
 總而言之，使用 Aspose.Slides for .NET，您可以輕鬆地將 PowerPoint 投影片轉換為 PDF 格式，並且註解完整。對於需要與同事和客戶分享簡報同時確保重要內容不會遺失的專業人士來說，它是一種有價值的工具。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

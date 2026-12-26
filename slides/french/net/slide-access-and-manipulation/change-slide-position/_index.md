@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajuster la position des diapositives dans la présentation avec Aspose.Slides
-
 
 Vous souhaitez réorganiser vos diapositives de présentation et vous vous demandez comment ajuster leur position avec Aspose.Slides pour .NET ? Ce guide étape par étape vous guidera pas à pas et vous permettra de bien comprendre chaque étape. Avant de commencer ce tutoriel, passons en revue les prérequis et les espaces de noms d'importation nécessaires pour commencer.
 
@@ -119,11 +112,3 @@ Oui, Aspose.Slides pour .NET fournit une large gamme de fonctionnalités pour tr
 ### 5. Puis-je essayer Aspose.Slides pour .NET avant de l'acheter ?
 
 Oui, vous pouvez explorer une version d'essai gratuite d'Aspose.Slides pour .NET sur [Essai gratuit d'Aspose.Slides pour .NET](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

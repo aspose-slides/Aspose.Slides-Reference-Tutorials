@@ -52,10 +52,6 @@ url: /vi/java/animations-transitions/advanced-slide-animations-aspose-slides-jav
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Slides Maven: làm chủ các hoạt ảnh slide nâng cao trong Java
 
 Trong thế giới thuyết trình nhanh chóng ngày nay, việc học **cách thêm hoạt ảnh** với Aspose Slides Maven mang lại cho bạn khả năng tạo ra các hiệu ứng slide bắt mắt mà không phải vật lộn với các API cấp thấp. Dù bạn đang xây dựng một bài giảng giáo dục, một bản demo sản phẩm, hay một buổi thuyết trình đầu tư quan trọng, hoạt ảnh phù hợp sẽ giữ khán giả tập trung và tăng khả năng ghi nhớ thông điệp. Hướng dẫn này sẽ chỉ cho bạn cách sử dụng **Aspose.Slides** cho Java với **Maven** để tạo, tùy chỉnh và lưu các hoạt ảnh slide nâng cao một cách nhanh chóng và đáng tin cậy.
@@ -333,10 +329,3 @@ A: The examples target Aspose.Slides 25.4 (jdk16) but earlier 24.x versions al
 - [Add animation to PowerPoint chart using Aspose.Slides for Java – A Step‑by‑Step Guide](/slides/java/animations-transitions/animate-charts-pptx-aspose-slides-java/)
 - [Add Fly Animation Powerpoint Aspose Slides Java](/slides/java/animations-transitions/add-fly-animation-powerpoint-aspose-slides-java/)
 - [Create Dynamic Powerpoint Java – Aspose.Slides Animation Types Guide](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

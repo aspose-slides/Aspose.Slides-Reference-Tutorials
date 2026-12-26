@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtener la posición actual de la etiqueta de datos del gráfico en diapositivas de Java
-
 
 ## Introducción a la obtención de la posición real de la etiqueta de datos de un gráfico en diapositivas de Java
 
@@ -165,11 +158,3 @@ Puede guardar la presentación generada utilizando el `save` método. Proporcion
 ```java
 pres.save(dataDir + "GetActualPositionOFChartDatalabel.pptx", SaveFormat.Pptx);
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

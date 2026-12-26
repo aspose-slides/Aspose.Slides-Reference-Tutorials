@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Slides Java: Thêm và ẩn hình dạng trong bài thuyết trình
 
 Bạn đang muốn cải thiện bài thuyết trình PowerPoint của mình bằng cách thêm các hình dạng động hoặc kiểm soát khả năng hiển thị của chúng theo chương trình? Hướng dẫn này sẽ hướng dẫn bạn cách sử dụng Aspose.Slides for Java, một thư viện mạnh mẽ được thiết kế để tạo và thao tác các tệp PowerPoint một cách dễ dàng. Cho dù bạn đang tự động hóa việc tạo slide hay tùy chỉnh khả năng hiển thị nội dung, việc thành thạo các kỹ năng này có thể hợp lý hóa đáng kể quy trình làm việc của bạn.
@@ -189,11 +184,3 @@ Hãy thử áp dụng những kỹ thuật này vào dự án của bạn ngay h
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
 
 Hãy bắt đầu hành trình làm chủ Aspose.Slides for Java ngay hôm nay và thay đổi cách bạn xử lý nội dung thuyết trình!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisieren Sie Diagrammreihenfarben in PowerPoint mit Aspose.Slides für .NET
 
 ## Einführung
@@ -191,11 +186,3 @@ Als Nächstes sollten Sie die erweiterten Funktionen von Aspose.Slides erkunden 
 - [Support-Forum](https://forum.aspose.com/c/slides/11)
 
 Mit dieser Anleitung sind Sie nun in der Lage, farbenfrohe und professionelle Diagramme in PowerPoint-Präsentationen mit Aspose.Slides für .NET zu erstellen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

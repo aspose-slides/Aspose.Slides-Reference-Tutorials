@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PowerPoint 中突出显示文本
 
 ## 介绍
@@ -70,11 +64,3 @@ Aspose.Slides for Java 是一个 Java API，它使开发人员能够创建、修
 Aspose.Slides for Java 支持以各种格式保存演示文稿，包括 PPTX、PPT、PDF 等。
 ### Aspose.Slides for Java 是否与 Java SE 开发工具包兼容？
 是的，Aspose.Slides for Java 与 Java SE 开发工具包兼容。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Nyílvonalak hozzáadása PowerPointban az Aspose.Slides Java használatával
 
 ## Bevezetés
@@ -178,11 +173,3 @@ Az Aspose.Slides Java számos lehetőséget kínál az automatizált prezentáci
 1. **Projektmenedzsment:** Automatikusan generálhat idővonalakat és feladatfüggőségeket irányító nyilakkal a haladás vizualizálásához.
 2. **Oktatási eszközök:** Készítsen interaktív diagramokat, amelyek világos, nyíllal jelölt útvonalakon keresztül segítenek elmagyarázni az összetett fogalmakat.
 3. **Üzleti jelentések:** A folyamatábrák és folyamattérképek testreszabható nyílvonalakkal javíthatók a jelentésekben az áttekinthetőség érdekében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

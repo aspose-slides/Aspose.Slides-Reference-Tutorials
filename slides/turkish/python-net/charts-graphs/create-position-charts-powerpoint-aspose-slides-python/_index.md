@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python ile PowerPoint'te Grafikler Oluşturma ve Konumlandırma
 
 ## giriiş
@@ -163,11 +158,3 @@ Becerilerinizi uygulamaya koymaya hazır mısınız? Bu teknikleri bir sonraki p
 - **Ücretsiz Deneme ve Geçici Lisans**: Ücretsiz deneme veya geçici lisans alarak özellikleri sınırlama olmaksızın test edin [Aspose Ücretsiz Denemeler](https://releases.aspose.com/slides/python-net/) veya [Geçici Lisanslar](https://purchase.aspose.com/temporary-license/).
 
 İyi grafikler! Sorularınız varsa, şurayı ziyaret edin: [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11) yardım için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

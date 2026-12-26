@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET'te Hisse Senedi Grafiklerinde Ustalaşma: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -187,11 +182,3 @@ Aspose.Slides .NET ile hisse senedi grafiklerinde ustalaşmak, dinamik ve içgö
 - "Aspose.Slaytlar .NET"
 - "hisse senedi grafikleri oluşturma"
 - "finansal raporlama görselleştirmesi"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

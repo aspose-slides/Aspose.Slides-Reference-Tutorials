@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen Sie formatierte Ellipsen in PowerPoint
 
 ## Einführung
@@ -103,11 +97,3 @@ Ja, Aspose.Slides ist ein kommerzielles Produkt und Sie benötigen eine Lizenz f
 Eine ausführliche Dokumentation finden Sie auf Aspose.Slides für Java [Dokumentationsseite](https://reference.aspose.com/slides/java/).
 ### Gibt es Support für Aspose.Slides?
 Ja, Aspose bietet Support über ihre [Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

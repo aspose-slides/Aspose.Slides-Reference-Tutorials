@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python で PowerPoint の図形の代替テキストにアクセスする
 
 ## 導入
@@ -164,11 +159,3 @@ def retrieve_alt_text(shapes):
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides を使用してプレゼンテーションを自動化し、強化する旅に乗り出しましょう。コミュニティに気軽に連絡してサポートを求めたり、成功事例を共有したりしてください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

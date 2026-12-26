@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển đổi bản trình bày PowerPoint sang TIFF với kích thước tùy chỉnh bằng Aspose.Slides cho Python
 
 Chuyển đổi bản trình bày PowerPoint thành hình ảnh TIFF có độ phân giải cao là điều cần thiết cho mục đích chia sẻ, lưu trữ và in ấn. Hướng dẫn này hướng dẫn bạn sử dụng Aspose.Slides for Python để chuyển đổi bản trình bày của bạn sang định dạng TIFF với kích thước tùy chỉnh. Bạn sẽ học cách quản lý chất lượng hình ảnh, bao gồm ghi chú và bình luận về bố cục và tối ưu hóa hiệu suất chuyển đổi.
@@ -105,11 +100,3 @@ Cuối cùng, lưu bài thuyết trình của bạn dưới dạng tệp TIFF:
         # Chỉ định thư mục đầu ra và tên tệp
         pres.save("YOUR_OUTPUT_DIRECTORY/convert_to_tiff_custom_size_out.tiff\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

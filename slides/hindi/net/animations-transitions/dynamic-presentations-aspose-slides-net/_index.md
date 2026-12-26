@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET के साथ गतिशील प्रस्तुतियों में महारत हासिल करना: स्लाइड निर्माण को स्वचालित करना
 ## परिचय
 क्या आप मैन्युअल रूप से कई पावरपॉइंट स्लाइड बनाने में परेशानी महसूस कर रहे हैं? **.NET के लिए Aspose.Slides** इस कार्य को कुशलतापूर्वक स्वचालित करने के लिए एक शक्तिशाली समाधान प्रदान करता है। यह ट्यूटोरियल आपको अपने .NET वातावरण में Aspose.Slides को सेट करने और C# का उपयोग करके गतिशील रूप से स्लाइड जोड़ने के बारे में मार्गदर्शन करेगा। चाहे आप एक अनुभवी डेवलपर हों या .NET के लिए नए हों, ये कौशल आपकी उत्पादकता को काफी बढ़ा सकते हैं।
@@ -165,11 +160,3 @@ Aspose.Slides का उपयोग विभिन्न परिदृश्
 - **खरीदना**: [Aspose.Slides खरीदें](https://purchase.aspose.com/buy)
 - **मुफ्त परीक्षण**: [Aspose.Slides को निःशुल्क आज़माएँ](https://releases.aspose.com/slides/net/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

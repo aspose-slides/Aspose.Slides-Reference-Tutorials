@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # أنشئ فنون Word مذهلة على PowerPoint باستخدام Aspose.Slides للغة Python: دليل خطوة بخطوة
 
 في عصرنا الرقمي، يُعدّ إنشاء عروض تقديمية جذابة بصريًا أمرًا بالغ الأهمية للتميز. سواء كنتَ محترفًا في مجال الأعمال، أو مُعلّمًا، أو مُبدعًا، فإن إتقان تصميم العروض التقديمية يُعزز رسالتك. يُوضّح هذا الدليل كيفية إنشاء فنون نصية ديناميكية وأنيقة على PowerPoint باستخدام Aspose.Slides للغة Python، مع الاستفادة من هذه المكتبة القوية لإضافة تأثيرات نصية جذابة.
@@ -202,11 +197,3 @@ def create_word_art():
 
 **س: هل من الممكن تغيير لون تأثير الظل؟**
 ج: بالتأكيد! خصّص لون الظل باستخدام `shadow_color.color`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

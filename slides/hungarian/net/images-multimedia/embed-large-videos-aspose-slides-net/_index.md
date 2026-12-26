@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan ágyazhatunk be nagyméretű videókat PowerPointba az Aspose.Slides for .NET használatával
 
 ## Bevezetés
@@ -156,11 +151,3 @@ Következő lépésként fedezzen fel további funkciókat, például a diaátme
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Lépjen be még ma az Aspose.Slides for .NET segítségével a lebilincselő, multimédiában gazdag prezentációk készítésének útjára!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

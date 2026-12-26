@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Segmenten toevoegen aan geometrische vormen in Aspose.Slides voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -153,11 +148,3 @@ A5: Bezoek [Aspose's releasepagina](https://releases.aspose.com/slides/net/) om 
 - **Gratis proefperiode**: Begin met verkennen met een gratis proefperiode op [Aspose's releasepagina](https://releases.aspose.com/slides/net/).
 - **Tijdelijke licentie**: Vraag het aan [hier](https://purchase.aspose.com/temporary-license/).
 - **Steun**: Sluit je aan bij de community en zoek hulp op [Aspose Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

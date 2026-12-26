@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odstranění nepoužívaného vzoru rozvržení v Java Slides
-
 
 ## Úvod do odstranění nepoužívaného vzoru rozvržení v Javě Slides
 
@@ -131,11 +124,3 @@ Ne, odstranění nepoužívaných předloh rozvržení neovlivní formátování
 ### Kde mohu získat přístup ke zdrojovému kódu použitému v tomto článku?
 
 Zdrojový kód použitý v tomto článku naleznete v úryvcích kódu uvedených v každém kroku. Jednoduše zkopírujte a vložte kód do svého projektu Java, abyste implementovali odstranění nepoužívaných předloh rozvržení ve svých prezentacích.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

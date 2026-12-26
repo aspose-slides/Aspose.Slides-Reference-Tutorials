@@ -73,10 +73,6 @@ url: /ja/java/animations-transitions/master-slide-transitions-powerpoint-aspose-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for Java を使用してトランジション付き PowerPoint を保存する
 ## ステップバイステップ ガイド
 
@@ -259,10 +255,3 @@ A: スライドインデックスが存在することを確認してくださ�
 - [Aspose.Slides for Java を使用した PowerPoint スライドのトランジション設定方法](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
 - [aspose slides maven - Java で高度なスライドアニメーションをマスター](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [java powerpoint ライブラリ: Aspose.Slides を使用したスライドトランジション](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

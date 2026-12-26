@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การจัดรูปแบบกรอบข้อความใน PowerPoint อัตโนมัติด้วย Aspose.Slides
 
 ## เรียนรู้การปรับแต่งสไลด์ใน Python: การแยกข้อมูลรูปแบบกรอบข้อความที่มีประสิทธิภาพ
@@ -167,11 +162,3 @@ if effective_text_frame_format:
 - **เข้าถึงการทดลองใช้ฟรี**- [เริ่มทดลองใช้งานฟรี](https://releases.aspose.com/slides/python-net/)
 - **ข้อมูลใบอนุญาตชั่วคราว**- [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มสนับสนุน**- [ชุมชนสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा पावरपॉइंट में स्मार्टआर्ट नोड से टेक्स्ट प्राप्त करें
 
 ## परिचय
@@ -74,11 +68,3 @@ Aspose.Slides for Java एक मजबूत API है जो डेवलप�
 हां, आप Java के लिए Aspose.Slides का निःशुल्क परीक्षण प्राप्त कर सकते हैं [यहाँ](https://releases.aspose.com/).
 ### मैं Java के लिए Aspose.Slides का समर्थन कहां पा सकता हूं?
 तकनीकी सहायता और सामुदायिक समर्थन के लिए, यहां जाएं [Aspose.Slides फ़ोरम](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

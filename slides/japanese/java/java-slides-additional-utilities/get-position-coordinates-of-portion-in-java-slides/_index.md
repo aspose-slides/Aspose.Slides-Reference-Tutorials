@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライド内の部分の位置座標を取得する
-
 
 ## Javaスライドで部分の位置座標を取得する方法の紹介
 
@@ -128,11 +121,3 @@ Aspose.Slides for Java のドキュメントは次の場所から入手できま
 ### Aspose.Slides for Java に関するさらなるサポートや支援を受けるにはどうすればよいですか?
 
 Aspose のウェブサイトでは、追加のサポートとリソースにアクセスできます。フォーラム、ドキュメント、プレミアムサポートオプションなど、ユーザー向けの情報も提供しています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

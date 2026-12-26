@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java PowerPoint meistern: Mit Aspose.Slides inneren Schatten auf Text anwenden
 
 ## Einführung
@@ -192,11 +187,3 @@ A: Besuchen Sie die [Aspose.Slides Dokumentation](https://reference.aspose.com/s
 - **Dokumentation**: Ausführliche Anleitungen finden Sie unter [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/java/).
 - **Herunterladen**: Holen Sie sich die neueste Version von [Veröffentlichungen](https://releases.aspose.com/slides/java/).
 - **Kaufen**: Erwerben Sie eine Lizenz direkt über [Aspose-Kaufseite](https://www.aspose.com/purchase/default.aspx).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

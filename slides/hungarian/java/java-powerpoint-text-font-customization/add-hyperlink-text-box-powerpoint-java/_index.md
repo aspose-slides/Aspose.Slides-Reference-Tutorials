@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hiperhivatkozás hozzáadása szövegdobozhoz PowerPointban Java használatával
 
 ## Bevezetés
@@ -84,11 +78,3 @@ Támogatást kaphatsz az Aspose közösségtől [itt](https://forum.aspose.com/c
 Igen, ideiglenes licencek vásárolhatók [itt](https://purchase.aspose.com/temporary-license/).
 ### Kompatibilis az Aspose.Slides más Java könyvtárakkal?
 Az Aspose.Slides jól integrálható különféle Java könyvtárakkal az átfogó PowerPoint-manipuláció érdekében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

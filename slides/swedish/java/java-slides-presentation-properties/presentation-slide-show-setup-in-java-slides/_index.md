@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurera presentationsbildspel i Java Slides
-
 
 ## Introduktion till presentationsbildspelsinställningar i Java Slides
 
@@ -154,11 +147,3 @@ För att spara den konfigurerade presentationen till en fil, använd `pres.save(
 ### Hur kan jag ytterligare anpassa inställningarna för bildspelet?
 
 Du kan utforska ytterligare bildspelsinställningar som tillhandahålls av Aspose.Slides för Java för att skräddarsy bildspelsupplevelsen efter dina behov. Se dokumentationen på [här](https://reference.aspose.com/slides/java/) för detaljerad information om tillgängliga alternativ och konfigurationer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

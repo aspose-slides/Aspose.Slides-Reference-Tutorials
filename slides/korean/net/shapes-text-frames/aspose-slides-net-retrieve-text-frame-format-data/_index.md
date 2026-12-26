@@ -6,17 +6,4 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 "# Aspose.Slides .NET 마스터하기: PowerPoint에서 효과적인 텍스트 프레임 형식 데이터 검색 및 관리\n\n## 소개\nPowerPoint 슬라이드 내에서 텍스트 프레임 속성의 추출 및 관리를 자동화하고 싶으신가요? **.NET용 Aspose.Slides** 이 작업을 간단하게 만듭니다. 이 튜토리얼에서는
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

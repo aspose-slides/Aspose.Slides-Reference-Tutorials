@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment définir la taille des diapositives avec Aspose.Slides pour .NET : guide complet
 
 ## Introduction
@@ -175,11 +170,3 @@ Explorez davantage avec ces ressources :
 - **Télécharger**: [Dernières versions d'Aspose.Slides pour .NET](https://releases.aspose.com/slides/net/)
 - **Achat et licence**: [Achetez ou obtenez un permis temporaire](https://purchase.aspose.com/buy)
 - **Essai gratuit**: [Commencez par une évaluation gratuite](https://releases.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

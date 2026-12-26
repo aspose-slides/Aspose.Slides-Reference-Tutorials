@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển đổi Slide PowerPoint sang EMF bằng Aspose.Slides cho .NET
 ## Giới thiệu
 Bạn đang muốn chuyển đổi liền mạch các slide PowerPoint sang định dạng đa năng như Enhanced Metafile (EMF) để in chất lượng cao hoặc nhúng vào các ứng dụng? Hướng dẫn này sẽ hướng dẫn bạn cách sử dụng **Aspose.Slides cho .NET** để chuyển đổi trang trình bày đầu tiên của bạn thành tệp EMF.
@@ -132,11 +127,3 @@ Hãy cân nhắc khám phá các tính năng nâng cao hơn của Aspose.Slides,
 - **Mua**: Mua giấy phép thương mại tại [Mua Aspose](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí**: Bắt đầu với bản dùng thử 30 ngày tại [Dùng thử miễn phí](https://releases.aspose.com/slides/net/)
 - **Giấy phép tạm thời**: Yêu cầu cấp giấy phép tạm thời từ [Cấp phép Aspose](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

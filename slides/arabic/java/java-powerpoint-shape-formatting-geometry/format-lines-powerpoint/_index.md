@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنسيق الخطوط في PowerPoint
 
 ## مقدمة
@@ -95,11 +89,3 @@ Aspose.Slides for Java عبارة عن مكتبة قوية تسمح للمطور
 نعم، يمكنك الحصول على نسخة تجريبية مجانية من [هنا](https://releases.aspose.com/).
 ### أين يمكنني العثور على المزيد من الوثائق التفصيلية؟
 تتوفر وثائق مفصلة على [صفحة التوثيق](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

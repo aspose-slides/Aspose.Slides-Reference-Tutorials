@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java를 사용하여 PowerPoint에서 PDF로 OLE 개체 내보내기
 
 오늘날의 디지털 시대에는 효율적인 문서 관리 및 변환이 기업과 전문가 모두에게 필수적입니다. 이 튜토리얼에서는 다음과 같은 기능을 어떻게 활용할 수 있는지 보여줍니다. **Java용 Aspose.Slides** PowerPoint(PPTX) 파일의 OLE(개체 연결 및 포함) 개체를 내장된 데이터를 보존하면서 PDF로 내보냅니다.
@@ -161,11 +156,3 @@ Aspose.Slides for Java를 사용하여 PPTX 프레젠테이션의 OLE 객체를 
 - **라이센스 구매**: 구매 옵션을 살펴보세요 [Aspose 구매](https://purchase.aspose.com/buy).
 - **무료 체험판 및 임시 라이센스**: 무료 체험판으로 시작하거나 다음을 통해 임시 라이센스를 신청하세요. [임시 라이센스 링크](https://purchase.aspose.com/temporary-license/).
 - **지원 포럼**: 추가 문의 사항은 다음을 방문하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

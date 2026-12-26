@@ -65,11 +65,6 @@ url: /ko/java/animations-transitions/master-aspose-slides-java-powerpoint-animat
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java에서 Aspose.Slides를 사용하여 PowerPoint 애니메이션 적용하기 – 프레젠테이션을 손쉽게 로드하고 애니메이션 적용
 
 ## 소개
@@ -325,17 +320,8 @@ A: 원하는 `IEffect`를 가져와서 `effect.setDuration(2.5);`와 같이 초 
 **테스트 환경:** Aspose.Slides for Java 25.4 (jdk16)  
 **작성자:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [aspose slides maven - Java에서 고급 슬라이드 애니메이션 마스터](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [Java에서 동적 PowerPoint 만들기 – Aspose.Slides 애니메이션 유형 가이드](/slides/java/animations-transitions/aspose-slides-java-animation-comparison-guide/)
 - [동적 PowerPoint 프레젠테이션을 위한 Aspose.Slides Java 마스터: 종합 가이드](/slides/java/data-integration/aspose-slides-java-dynamic-presentations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

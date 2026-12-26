@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diagrammtexte in Java mit Aspose.Slides drehen: Eine umfassende Anleitung
 
 ## Einführung
@@ -172,11 +167,3 @@ A5: Entsorgen `Presentation` Objekte ordnungsgemäß und verarbeiten Daten in kl
 - **Unterstützung**: [Aspose-Forum für Folien](https://forum.aspose.com/c/slides/11)
 
 Sind Sie bereit, Ihre Präsentationen zu transformieren? Tauchen Sie ein in Aspose.Slides und entdecken Sie neue Möglichkeiten der Datenvisualisierung!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menghapus Hyperlink dari Presentasi PowerPoint Menggunakan Aspose.Slides Java
 
 ## Perkenalan
@@ -169,11 +164,3 @@ A5: Ya, Anda dapat melakukan pengulangan melalui direktori dan menerapkan logika
 - **Forum Dukungan:** Bergabunglah dalam diskusi dan dapatkan bantuan di [Forum Aspose](https://forum.aspose.com/c/slides/11).
 
 Menerapkan Aspose.Slides untuk mengelola berkas PowerPoint dapat meningkatkan kemampuan penanganan dokumen Anda secara signifikan. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

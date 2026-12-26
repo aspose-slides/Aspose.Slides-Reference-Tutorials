@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Surligner du texte à l'aide d'expressions régulières dans Java PowerPoint
 
 ## Introduction
@@ -70,11 +64,3 @@ Vous pouvez explorer des exemples détaillés et une documentation complète [ic
 Absolument, il offre des fonctionnalités de manipulation de texte étendues au-delà de la mise en évidence, notamment le style de police, l'alignement, etc.
 ### Puis-je essayer Aspose.Slides pour Java avant de l'acheter ?
 Oui, vous pouvez commencer avec un [essai gratuit](https://releases.aspose.com/) pour évaluer ses capacités.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

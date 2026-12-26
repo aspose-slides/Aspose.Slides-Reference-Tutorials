@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как клонировать слайды в PowerPoint с помощью Aspose.Slides .NET: полное руководство
 
 ## Введение
@@ -164,11 +159,3 @@ using Aspose.Slides;
 - **Форум поддержки:** [Сообщество поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Это подробное руководство снабдит вас знаниями и инструментами для эффективного клонирования слайдов в презентациях с помощью Aspose.Slides для .NET, что повысит вашу производительность и качество презентаций.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

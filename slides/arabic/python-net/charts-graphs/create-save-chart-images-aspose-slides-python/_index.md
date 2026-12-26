@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء وحفظ صور المخططات باستخدام Aspose.Slides في Python: دليل خطوة بخطوة
 
 ## مقدمة
@@ -174,11 +169,3 @@ A5: يدعم Aspose.Slides تصدير العروض التقديمية بتنسي
 ## موارد
 - **التوثيق**: [Aspose.Slides لـ Python](https://reference.aspose.com/slides/python-net/)
 - **تحميل**: [صفحة الإصدارات](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

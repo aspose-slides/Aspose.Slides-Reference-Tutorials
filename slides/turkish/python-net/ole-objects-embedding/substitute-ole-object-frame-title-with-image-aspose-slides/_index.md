@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python Kullanarak PowerPoint'te OLE Nesne Çerçeve Başlığını Bir Görüntüyle Değiştirme
 
 Dinamik içerik entegre ederek PowerPoint sunumlarınızı geliştirmek mi istiyorsunuz? Python için Aspose.Slides ile bir OLE nesne çerçevesinin başlığını zahmetsizce bir resimle değiştirebilirsiniz. Bu eğitim, bu özellik boyunca size rehberlik edecek ve sunum yeteneklerinizi nasıl dönüştürebileceğini gösterecektir.
@@ -157,11 +152,3 @@ A: Ücretsiz denemelerde kullanım kısıtlamaları olabilir. Geliştirme sıras
 - **Ücretsiz Deneme**: [Ücretsiz Denemeye Başlayın](https://releases.aspose.com/slides/python-net/)
 - **Geçici Lisans**: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose Destek Forumu](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta l'ancoraggio della cornice di testo in PowerPoint con Java
 
 ## Introduzione
@@ -79,11 +73,3 @@ Puoi ottenere una licenza temporanea [Qui](https://purchase.aspose.com/temporary
 Sì, puoi scaricare una versione di prova gratuita [Qui](https://releases.aspose.com/).
 ### Dove posso ottenere supporto per Aspose.Slides per Java?
 Puoi visitare il forum di supporto [Qui](https://forum.aspose.com/c/slides/11) per qualsiasi domanda o assistenza.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

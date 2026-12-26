@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастер создания PowerPoint с Aspose.Slides для Java: пошаговое руководство
 
 Добро пожаловать в это всеобъемлющее руководство по созданию мощных презентаций PowerPoint с помощью Aspose.Slides для Java. Независимо от того, новичок вы или хотите улучшить свои навыки, следуйте этим шагам, чтобы создавать привлекательные слайды.
@@ -189,11 +184,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/presentation-out.pptx", SaveFormat.Pptx
 - **Поддерживать**: Присоединяйтесь к обсуждениям сообщества и получайте поддержку [Форум Aspose](https://forum.aspose.com/c/slides/11).
 
 Надеемся, это руководство было полезным. Теперь смело создавайте динамичные презентации PowerPoint с помощью Aspose.Slides для Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تنسيق الفقرات في الشرائح باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -163,11 +158,3 @@ if __name__ == "__main__":
 - **منتدى الدعم**: [دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 باستخدام Aspose.Slides لبايثون، يمكنك تحسين عروضك التقديمية بتنسيق نصي ديناميكي وجذاب بصريًا. جرّب تطبيق هذه الميزات اليوم للارتقاء بتصاميم شرائحك إلى مستوى جديد!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

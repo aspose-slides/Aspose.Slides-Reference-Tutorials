@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Bingkai Zoom di PowerPoint dengan Aspose.Slides
 
 Aspose.Slides untuk .NET memungkinkan pengembang membuat presentasi PowerPoint interaktif dengan Zoom Frames - fitur canggih yang memungkinkan pengguna menavigasi antar slide dengan gambar mini visual. Contoh ini menunjukkan cara membuat presentasi dengan beberapa slide, menyesuaikan latar belakangnya, menambahkan konten teks, dan menerapkan bingkai zoom dengan berbagai opsi pemformatan untuk meningkatkan navigasi dan daya tarik visual.
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/create-zoom-frame" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Petunjuk Instalasi
 
 1. Instal melalui Manajer Paket NuGet:
@@ -42,11 +31,3 @@ Aspose.Slides untuk .NET memungkinkan pengembang membuat presentasi PowerPoint i
 
 - [Dokumentasi Aspose.Slides untuk .NET](https://docs.aspose.com/slides/net/)
 - [Referensi API Aspose.Slides untuk .NET](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание круговых диаграмм PowerPoint с помощью Aspose.Slides для Python
 
 **Категория:** Диаграммы и графики
@@ -211,11 +206,3 @@ import aspose.pydrawing as drawing
 - «Aspose.Slides для Python»
 - «Круговая диаграмма PowerPoint»
 - «Диаграммы Python PowerPoint»
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

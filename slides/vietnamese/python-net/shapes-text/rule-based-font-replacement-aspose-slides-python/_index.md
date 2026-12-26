@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách triển khai thay thế phông chữ dựa trên quy tắc trong bài thuyết trình bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -171,11 +166,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã biết cách triển khai
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11)
 
 Sẵn sàng áp dụng các kỹ năng mới của bạn vào thực tế? Hãy bắt đầu khám phá toàn bộ tiềm năng của Aspose.Slides for Python ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

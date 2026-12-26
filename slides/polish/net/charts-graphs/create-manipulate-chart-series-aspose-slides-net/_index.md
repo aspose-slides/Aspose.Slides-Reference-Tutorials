@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie i manipulowanie seriami wykresów głównych za pomocą Aspose.Slides .NET w celu efektywnej wizualizacji danych
 
 ## Wstęp
@@ -152,11 +147,3 @@ Gotowy, aby przenieść swoje prezentacje na wyższy poziom? Spróbuj wdrożyć 
 - **Bezpłatna wersja próbna**:Zacznij od wersji próbnej [Tutaj](https://releases.aspose.com/slides/net/)
 - **Licencja tymczasowa**:Uzyskaj jeden z [Licencja tymczasowa Aspose](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia**:Dołącz do dyskusji na [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

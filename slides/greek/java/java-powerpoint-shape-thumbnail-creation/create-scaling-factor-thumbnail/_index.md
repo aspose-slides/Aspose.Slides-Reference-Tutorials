@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία μικρογραφίας συντελεστή κλιμάκωσης
 
 ## Εισαγωγή
@@ -74,11 +68,3 @@ ImageIO.write(bitmap, ".png", new File(dataDir + "Scaling Factor Thumbnail_out.p
 Μπορείτε να αγοράσετε το Aspose.Slides για Java από το [σελίδα αγοράς](https://purchase.aspose.com/buy).
 ### Χρειάζομαι προσωρινή άδεια χρήσης για τη χρήση του Aspose.Slides για Java;
 Ναι, μπορείτε να λάβετε προσωρινή άδεια από το [σελίδα προσωρινής άδειας](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

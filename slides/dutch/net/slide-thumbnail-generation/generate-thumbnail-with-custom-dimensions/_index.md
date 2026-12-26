@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Genereer miniaturen in dia's met aangepaste afmetingen
-
 
 Het maken van aangepaste miniatuurafbeeldingen van uw PowerPoint-presentaties kan een waardevolle toevoeging zijn, of u nu een interactieve applicatie bouwt, de gebruikerservaring verbetert of content optimaliseert voor verschillende platforms. In deze tutorial begeleiden we u bij het genereren van aangepaste miniatuurafbeeldingen van PowerPoint-presentaties met behulp van de Aspose.Slides voor .NET-bibliotheek. Met deze krachtige bibliotheek kunt u PowerPoint-bestanden programmatisch bewerken, converteren en verbeteren in .NET-applicaties.
 
@@ -123,11 +116,3 @@ Hoewel enige kennis van .NET-programmering nuttig is, biedt Aspose.Slides voor .
 
 ### Is er technische ondersteuning beschikbaar voor Aspose.Slides voor .NET?
 Ja, u hebt toegang tot technische ondersteuning en communityforums [hier](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implémentation de la fonction de repli des polices dans Aspose.Slides pour .NET : guide complet
 
 ## Introduction
@@ -175,11 +170,3 @@ Pour une exploration plus approfondie :
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
 
 Nous espérons que ce guide vous permettra de gérer efficacement les polices de secours dans vos applications .NET avec Aspose.Slides. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

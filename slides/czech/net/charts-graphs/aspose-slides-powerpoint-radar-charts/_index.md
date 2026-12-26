@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytváření dynamických radarových grafů v PowerPointu pomocí Aspose.Slides pro .NET
 
 ## Zavedení
@@ -222,11 +217,3 @@ A5: Ten/Ta/To [Fórum podpory Aspose](https://forum.aspose.com/c/slides/11) je v
 - **Podpora**: [Získejte pomoc na fóru](https://forum.aspose.com/c/slides/11)
 
 Prozkoumejte Aspose.Slides pro .NET a vylepšete své prezentace ohromujícími radarovými grafy a dalšími funkcemi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

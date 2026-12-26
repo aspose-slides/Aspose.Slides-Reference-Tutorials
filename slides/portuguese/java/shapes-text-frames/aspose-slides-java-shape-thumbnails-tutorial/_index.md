@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como criar miniaturas de formas no PowerPoint com Aspose.Slides para Java: um tutorial passo a passo
 
 ## Introdução
@@ -170,11 +165,3 @@ Pronto para levar seu processamento de PowerPoint para o próximo nível? Experi
 - [Comprar uma licença](https://purchase.aspose.com/buy)
 - [Licenças de teste gratuitas e temporárias](https://releases.aspose.com/slides/java/)
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Specifieke dia's naar PDF converteren in Java Slides
-
 
 ## Inleiding tot het converteren van specifieke dia's naar PDF in Java Slides
 
@@ -115,11 +108,3 @@ U kunt het uiterlijk van de geconverteerde PDF aanpassen door de inhoud van de d
 ### Waar kan ik meer voorbeelden en documentatie vinden voor Aspose.Slides voor Java?
 
 Uitgebreide documentatie en codevoorbeelden vindt u op de Aspose.Slides voor Java-documentatiepagina [hier](https://reference.aspose.com/slides/java/)Bekijk de documentatie voor meer functies en use cases.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Générer des miniatures de dimensions personnalisées en Java avec Aspose.Slides
 
 ## Introduction
@@ -171,11 +166,3 @@ R : Oui, en conservant le rapport hauteur/largeur et en choisissant des dimensio
 - **Essai gratuit**: Testez les fonctionnalités avec un [essai gratuit](https://releases.aspose.com/slides/java/).
 - **Permis temporaire**:Demandez un accès prolongé via [licences temporaires](https://purchase.aspose.com/temporary-license/).
 - **Forum d'assistance**:Rejoignez les discussions et obtenez de l'aide sur le [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

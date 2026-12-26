@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvořit prezentaci v PowerPointu pouze pro čtení pomocí Aspose.Slides v Pythonu
 
 ## Zavedení
@@ -147,11 +142,3 @@ Neváhejte a vyzkoušejte toto řešení implementovat do svých projektů ješt
 - **Podpora:** [Fórum Aspose](https://forum.aspose.com/c/slides/11)
 
 Neváhejte a prozkoumejte tyto zdroje, abyste si prohloubili znalosti a využili plný potenciál Aspose.Slides ve svých projektech. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

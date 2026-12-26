@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment intégrer et découper l'audio dans les présentations .NET avec Aspose.Slides
 
 ## Introduction
@@ -170,11 +165,3 @@ Le forum communautaire Aspose est une excellente ressource. Visitez le [forum d'
 - **Essai gratuit**: [Permis temporaire](https://purchase.aspose.com/temporary-license/)
 
 Ce guide complet vous apprend à intégrer l'audio dans vos applications .NET grâce à Aspose.Slides. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

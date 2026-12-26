@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كشف سحر استرجاع البيانات المائلة بشكل فعال في الشرائح
 
 ## مقدمة
@@ -77,11 +71,3 @@ Console.WriteLine("Height: " + threeDEffectiveData.BevelTop.Height);
 نعم، يمكنك شراء Aspose.Slides لـ .NET [هنا](https://purchase.aspose.com/buy) لإطلاق ميزاتها المتميزة للمشاريع التجارية.
 ### ماذا لو واجهت مشاكل أثناء التنفيذ؟
 اطلب المساعدة من مجتمع Aspose.Slides لـ .NET على [منتدى الدعم](https://forum.aspose.com/c/slides/11) للحصول على حلول سريعة ومفيدة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

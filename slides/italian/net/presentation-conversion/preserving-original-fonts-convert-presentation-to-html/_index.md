@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conservazione dei caratteri originali - Convertire la presentazione in HTML
-
 
 In questa guida completa, ti guideremo attraverso il processo di conservazione dei font originali durante la conversione di una presentazione in HTML utilizzando Aspose.Slides per .NET. Ti forniremo il codice sorgente C# necessario e spiegheremo ogni passaggio in dettaglio. Al termine di questo tutorial, sarai in grado di garantire che i font nel tuo documento HTML convertito rimangano fedeli alla presentazione originale.
 
@@ -106,12 +99,3 @@ Aspose.Slides per .NET si concentra principalmente sulle presentazioni PowerPoin
 ### D5: Dove posso trovare ulteriori risorse e supporto?
 
 Puoi trovare ulteriore documentazione, tutorial e supporto sul sito web di Aspose. Visita [Documentazione di Aspose.Slides per .NET](https://reference.aspose.com/slides/net/) per informazioni dettagliate.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

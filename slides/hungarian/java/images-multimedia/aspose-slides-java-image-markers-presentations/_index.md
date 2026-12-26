@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Lenyűgöző prezentációk készítése képjelölőkkel Aspose.Slides Java-ban
 
 ## Bevezetés
@@ -221,11 +216,3 @@ következő lépéseket követve vizuálisan lebilincselő prezentációkat hozh
 - "Lebilincselő prezentációk készítése"
 - "Képjelölők a diagramokban"
 - "Aspose.Slides Java-hoz"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

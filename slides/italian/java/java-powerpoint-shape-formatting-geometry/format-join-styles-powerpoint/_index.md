@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formattare gli stili di unione in PowerPoint
 
 ## Introduzione
@@ -120,11 +114,3 @@ Sì, puoi ottenere una prova gratuita da [Qui](https://releases.aspose.com/).
 Gli stili di giunzione si riferiscono alla forma degli angoli in cui due linee si incontrano. Gli stili più comuni includono "Smussato", "Smussato" e "Arrotondato".
 ### Dove posso trovare ulteriore documentazione su Aspose.Slides per Java?
 Puoi trovare la documentazione dettagliata [Qui](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

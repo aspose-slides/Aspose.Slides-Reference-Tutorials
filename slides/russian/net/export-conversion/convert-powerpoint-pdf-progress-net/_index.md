@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Конвертируйте PowerPoint в PDF в .NET с обновлениями хода выполнения с помощью Aspose.Slides
 
 ## Введение
@@ -145,11 +140,3 @@ namespace ConversionFeature
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/slides/11)
 
 Начните свой путь к мастерству преобразования презентаций с помощью Aspose.Slides и улучшите свои приложения уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

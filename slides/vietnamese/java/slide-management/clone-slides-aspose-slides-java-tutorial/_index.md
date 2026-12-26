@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách sao chép một slide trong cùng một bài thuyết trình bằng Aspose.Slides cho Java
 
 Sao chép các slide trong cùng một bài thuyết trình có thể giúp bạn tiết kiệm thời gian và công sức, đặc biệt là khi làm việc trên các bài thuyết trình lớn hoặc phức tạp. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn cách sao chép một slide bằng Aspose.Slides for Java, một cách hiệu quả để quản lý các tệp PowerPoint của bạn theo chương trình.
@@ -182,11 +177,3 @@ A: Việc sao chép thường khá đơn giản, nhưng hãy đảm bảo môi t
 - [Dùng thử miễn phí](https://releases.aspose.com/slides/java/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

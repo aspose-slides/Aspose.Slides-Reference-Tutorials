@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides for .NET 實作圖表著色
-
 
 在本逐步指南中，我們將引導您完成使用 Aspose.Slides for .NET 為圖表中的資料點新增顏色的過程。 Aspose.Slides 是一個功能強大的函式庫，用於在 .NET 應用程式中處理 PowerPoint 簡報。為圖表中的數據點添加顏色可以使您的簡報更具視覺吸引力且更易於理解。
 
@@ -39,7 +32,6 @@
 using Aspose.Slides.Export;
 using Aspose.Slides;
 ```
-
 
 在此範例中，我們將使用旭日圖類型為圖表中的資料點新增顏色。
 
@@ -123,11 +115,3 @@ pres.Save(dataDir + "AddColorToDataPoints.pptx", SaveFormat.Pptx);
 
 ### 如何獲得 Aspose.Slides for .NET 的支援？
    如需支援和討論，請訪問 [Aspose.Slides論壇](https://forum。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een cirkeldiagram in PowerPoint met Aspose.Slides
 
 Aspose.Slides voor .NET is een krachtige bibliotheek waarmee ontwikkelaars naadloos PowerPoint-presentaties kunnen maken, bewerken en manipuleren. In deze tutorial leert u hoe u een aangepast cirkeldiagram in PowerPoint maakt met Aspose.Slides voor .NET. De handleiding behandelt alles, van het initialiseren van de presentatie tot het toevoegen van datapunten, het opmaken van labels en het opslaan van de uiteindelijke presentatie. Door deze stapsgewijze handleiding te volgen, kunt u in een mum van tijd visueel aantrekkelijke PowerPoint-grafieken maken. Voor gedetailleerde documentatie,
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/charts/pie-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installatie-instructies
 Om aan de slag te gaan met Aspose.Slides voor .NET, volgt u deze stappen:
 
@@ -51,11 +40,3 @@ Om aan de slag te gaan met Aspose.Slides voor .NET, volgt u deze stappen:
 ## Bronnen
 [Aspose.Slides-documentatie](https://docs.aspose.com/slides/net/)
 [Aspose.Slides API-referentie](https://reference.aspose.com/slides/net/).
- 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

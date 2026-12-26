@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak konfigurovat textové sloupce v Aspose.Slides pro Javu: Podrobný návod
 
 ## Zavedení
@@ -217,11 +212,3 @@ Nyní, když jste se naučili, jak konfigurovat textové sloupce pomocí Aspose.
 - **Bezplatná zkušební verze:** Začněte s [Bezplatná zkušební verze Aspose](https://releases.aspose.com/slides/java/) otestovat funkce.
 - **Dočasná licence:** Získejte rozšířené možnosti testování prostřednictvím [dočasné licence](https://purchase.aspose.com/temporary-license/).
 - **Podpora:** Spojte se s komunitou nebo podporou Aspose na adrese [Fórum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

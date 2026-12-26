@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides में महारत हासिल करना: प्रस्तुतियों में चार्ट में ट्रेंड लाइन जोड़ना
 
 ## परिचय
@@ -246,11 +241,3 @@ save_presentation_with_trend_lines()
 ### निष्कर्ष
 
 इस गाइड का पालन करके, आपने सीखा है कि प्रेजेंटेशन के भीतर चार्ट में ट्रेंड लाइन बनाने और कस्टमाइज़ करने के लिए पायथन के लिए Aspose.Slides का उपयोग कैसे करें। ये तकनीकें आपके डेटा-संचालित स्लाइड्स की दृश्य अपील और विश्लेषणात्मक गहराई को काफी हद तक बढ़ा सकती हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

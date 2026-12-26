@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握使用 Aspose.Slides Java 建立和裝飾簡報
 
 建立動態簡報可能是一項艱鉅的任務，尤其是當您希望在 Java 應用程式中自動執行此過程時。幸運的是， **Aspose.Slides for Java** 提供有效的解決方案，讓您以程式設計方式建立和操作 PowerPoint 檔案。本綜合指南將引導您使用 Aspose.Slides Java 輕鬆製作演示文稿，重點介紹如何建立幻燈片和添加裝飾元素。
@@ -181,11 +176,3 @@ Aspose.Slides Java 可用於各種場景：
 - [支援論壇](https://forum.aspose.com/c/slides/11)
 
 透過本指南，您可以充分利用 Aspose.Slides Java 來滿足您的簡報自動化需求。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

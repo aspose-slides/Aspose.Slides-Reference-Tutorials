@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint Sunumlarını Geliştirin: Python için Aspose.Slides Kullanarak Sesin Açılıp Kapanmasını/Kapanmasını Ekleyin
 
 ## giriiş
@@ -208,11 +203,3 @@ C5: Gömme işleminden önce gelişmiş ses düzenlemesi için PyDub veya moviep
 - **İndirmek:** [Aspose.Slides'ı edinin](https://releases.aspose.com/slides/python-net/)
 - **Satın almak:** [Lisans satın al](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme:** [Buradan Başlayın](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 建立帶有自選圖形的 PowerPoint 投影片
 ## 介紹
 以程式設計方式建立動態簡報可以節省時間並增強專案之間的一致性。無論是自動產生報表或產生即時投影片，掌握 Java 中的投影片建立都是非常有價值的。本指南將指導您建立目錄、產生 PowerPoint 簡報、新增自選圖形、使用專案符號格式化文字以及使用 Aspose.Slides for Java 儲存您的工作。
@@ -147,11 +142,3 @@ Aspose.Slides for Java 不僅可以創建簡報；它是一個強大的工具，
 - **免費試用和臨時許可證：** [Aspose 下載](https://releases.aspose.com/slides/java/) & [臨時執照](https://purchase.aspose.com/temporary-license/)
 - **支援論壇：** [在 Aspose 論壇上提問](https://forum.aspose.com/c/slides/11)
 試驗這些技術並探索它們如何適合您的專案。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

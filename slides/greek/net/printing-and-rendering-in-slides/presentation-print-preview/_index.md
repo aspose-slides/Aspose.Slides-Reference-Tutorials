@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προεπισκόπηση εκτύπωσης παρουσιάσεων στο Aspose.Slides
 
 ## Εισαγωγή
@@ -79,11 +73,3 @@ pres.Print(printerSettings);
 Επίσκεψη [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/) για την απόκτηση προσωρινής άδειας για σκοπούς δοκιμών.
 ### Χρειάζεστε υποστήριξη ή έχετε περισσότερες ερωτήσεις;
 Επισκεφθείτε το [Φόρουμ Aspose.Slides](https://forum.aspose.com/c/slides/11) για να λάβετε βοήθεια και να συνδεθείτε με την κοινότητα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

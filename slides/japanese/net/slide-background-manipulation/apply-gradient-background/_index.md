@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # スライドにグラデーション背景を適用する
-
 
 プレゼンテーションデザインの世界では、聴衆を魅了するために、視覚的に魅力的なスライドを作成することが不可欠です。これを実現する方法の一つは、スライドにグラデーション背景を適用することです。Aspose.Slides for .NET を使えば、この作業をシームレスに実行でき、プロフェッショナルなプレゼンテーションを作成できます。このステップバイステップガイドでは、Aspose.Slides for .NET を使用してスライドにグラデーション背景を適用する手順を詳しく説明します。
 
@@ -107,12 +100,3 @@ pres.Save(dataDir + "ContentBG_Grad_out.pptx", SaveFormat.Pptx);
 
 ### Aspose.Slides for .NET はプレゼンテーション デザイン向けに他にどのような機能を提供していますか?
 Aspose.Slides for .NET は、スライドの作成、編集、操作、グラフと表の管理、さまざまな形式へのエクスポートなど、幅広い機能を提供します。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

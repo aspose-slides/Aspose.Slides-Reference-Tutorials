@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dostosowywanie kształtów w programie PowerPoint za pomocą Aspose.Slides dla języka Java
 ## Opanuj umiejętność dostosowywania programu PowerPoint!
 W dzisiejszym cyfrowym krajobrazie tworzenie efektownych prezentacji PowerPoint jest kluczowe zarówno dla profesjonalistów, jak i naukowców. Dostosowywanie kształtów, takich jak prostokąty i strzałki, może znacznie poprawić atrakcyjność wizualną slajdów. Jednak ręczne dostosowywanie tych elementów może być żmudne. Ten przewodnik nauczy Cię, jak bez wysiłku dostosowywać kształty prostokątów i strzałek w prezentacjach PowerPoint przy użyciu Aspose.Slides for Java, usprawniając proces dostosowywania w celu uzyskania profesjonalnie wyglądających rezultatów.
@@ -160,11 +155,3 @@ W tym samouczku nauczyłeś się, jak dostosowywać kształty prostokątów i st
 ### Następne kroki
 - Eksperymentuj z innymi typami kształtów i dopasowaniami.
 - Zintegruj funkcje Aspose.Slides z większymi projektami lub systemami.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

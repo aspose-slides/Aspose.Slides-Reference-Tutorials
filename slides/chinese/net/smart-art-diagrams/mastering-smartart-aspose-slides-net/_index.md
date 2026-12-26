@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides .NET 掌握 SmartArt 创建和布局更改
 
 无论您是在推销商业理念还是举办技术研讨会，创建视觉上引人入胜的演示文稿对于有效沟通都至关重要。增强幻灯片效果的一个有效方法是加入 SmartArt 图形——PowerPoint 中的一项功能，可让您轻松添加具有专业外观的图表。但是，如果您想进一步自定义这些图形，该怎么办？本教程将探讨如何使用 Aspose.Slides .NET（一个用于以编程方式操作演示文稿文件的高级库）创建和修改 SmartArt 布局。
@@ -149,11 +144,3 @@ smart.Layout = SmartArtLayoutType.BasicProcess;
 - “购买”：https://purchase.aspose.com/buy
 - **免费试用**：https://releases.aspose.com/slides/net/
 - **临时执照**：https://purchase.aspose.com/temporary-license/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

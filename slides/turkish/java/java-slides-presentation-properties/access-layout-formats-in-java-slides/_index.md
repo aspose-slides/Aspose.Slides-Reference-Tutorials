@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Erişim Düzeni Biçimleri
-
 
 ## Java Slaytlarında Access Düzen Biçimlerine Giriş
 
@@ -146,11 +139,3 @@ IShape shape = layoutSlide.getShapes().get_Item(0); // Düzen slaydındaki ilk �
 ```
 
 Daha sonra şunu kullanabilirsiniz: `IFillFormat` Ve `ILineFormat` Önceki cevaplarda gösterildiği gibi şeklin dolgu ve çizgi biçimlerini değiştirme yöntemleri.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

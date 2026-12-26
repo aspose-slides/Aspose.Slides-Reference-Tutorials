@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dia elérése egyedi azonosító alapján
-
 
 ## Bevezetés az Aspose.Slides .NET-hez használatába
 
@@ -120,11 +113,3 @@ Abszolút. Akár egy egyszerű, néhány diából álló prezentáción dolgozik
 ### Hol találok részletesebb dokumentációt és forrásokat?
 
 Átfogó dokumentációt, kódmintákat, oktatóanyagokat és egyebeket találhat az Aspose.Slides for .NET-ről a következő helyen: [dokumentáció](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

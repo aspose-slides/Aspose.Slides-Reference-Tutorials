@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में नोट्स के साथ स्लाइड्स को पीडीएफ में बदलें
-
 
 ## जावा में नोट्स के साथ स्लाइड्स को पीडीएफ में बदलने का परिचय
 
@@ -132,11 +125,3 @@ Java के लिए Aspose.Slides स्थापित करने के �
 ### मैं Aspose.Slides for Java के लिए और अधिक दस्तावेज़ कहां पा सकता हूं?
 
 आप इस साइट पर Aspose.Slides for Java के लिए विस्तृत दस्तावेज़ पा सकते हैं: [Aspose.Slides for Java API संदर्भ](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

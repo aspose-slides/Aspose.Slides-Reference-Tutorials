@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET을 사용하여 PowerPoint에서 도형 순서 변경
 ## 소개
 .NET용 Aspose.Slides를 사용하여 모양을 동적으로 재정렬하여 PowerPoint 프레젠테이션을 향상시키세요. Aspose.Slides는 프레젠테이션 파일을 프로그래밍 방식으로 관리하기 위한 강력한 라이브러리입니다.
@@ -123,11 +118,3 @@ Aspose.Slides for .NET을 사용하여 PowerPoint 슬라이드 내의 도형을 
 - **무료 체험:** [Aspose.Slides를 사용해 보세요](https://releases.aspose.com/slides/net/)
 - **임시 면허:** [임시 면허를 받으세요](https://purchase.aspose.com/temporary-license/)
 - **지원하다:** [Aspose 포럼](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

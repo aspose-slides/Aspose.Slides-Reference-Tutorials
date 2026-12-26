@@ -7,15 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bestimmte Folie in das PDF-Format konvertieren
-
-
 
 Wenn Sie bestimmte Folien aus einer PowerPoint-Präsentation mit Aspose.Slides für .NET ins PDF-Format konvertieren möchten, sind Sie hier richtig. In diesem umfassenden Tutorial führen wir Sie Schritt für Schritt durch den Prozess und erleichtern Ihnen den Weg zum Ziel.
 
@@ -90,11 +82,3 @@ Ja, Aspose.Slides für .NET erfordert eine gültige Lizenz für die kommerzielle
 Weitere Ressourcen und Dokumentation[Aspose.Slides für API-Referenz](https://reference.aspose.com/slides/net/).
 
 Nachdem Sie nun die Kunst beherrschen, bestimmte Folien mit Aspose.Slides für .NET in PDF zu konvertieren, sind Sie bereit, Ihre PowerPoint-Automatisierungsaufgaben zu optimieren. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

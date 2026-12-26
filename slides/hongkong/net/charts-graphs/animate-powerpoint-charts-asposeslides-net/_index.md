@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握使用 Aspose.Slides for .NET 製作 PowerPoint 圖表動畫：開發人員指南
 ## 介紹
 創建動態且具有視覺吸引力的簡報至關重要，尤其是在以程式設計方式為 PowerPoint 文件中的圖表製作動畫時。和 **Aspose.Slides for .NET**，您可以直接從 .NET 應用程式將動畫無縫整合到圖表類別中。本教學將指導您使用 Aspose.Slides 載入、操作、製作動畫和儲存 PowerPoint 簡報，重點放在圖表動畫上。
@@ -161,11 +156,3 @@ presentation.Save(dataDir + "/AnimatingCategoriesElements_out.pptx", SaveFormat.
 - **下載 Aspose.Slides**：從取得最新版本 [Aspose 版本](https://releases。aspose.com/slides/net/).
 - **購買許可證**：用於商業用途，請訪問 [Aspose 購買](https://purchase。aspose.com/buy).
 - **免費試用**：立即開始免費試用 [Aspose 免費試用](https://releases。aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

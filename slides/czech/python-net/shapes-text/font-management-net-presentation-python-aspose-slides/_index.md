@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Správa písem v prezentacích .NET pomocí Pythonu a Aspose.Slides
 ## Zavedení
 Chcete zvládnout správu písem ve svých prezentacích v PowerPointu v .NET pomocí Pythonu? Ať už vytváříte prezentaci od nuly, nebo vylepšujete stávající, efektivní správa písem může změnit vnímání vašeho obsahu. Tento tutoriál vás provede správou písem v prezentacích v .NET pomocí Aspose.Slides pro Python – výkonné knihovny, která zjednodušuje manipulaci se soubory PowerPointu.
@@ -142,11 +137,3 @@ Nyní jste zvládli správu písem v prezentacích .NET pomocí Aspose.Slides pr
 - **Dokumentace**: [Referenční příručka k Aspose.Slides v Pythonu](https://reference.aspose.com/slides/python-net/)
 - **Stáhnout**: [Vydání Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **Nákup**: [Koupit Aspose.Slides](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

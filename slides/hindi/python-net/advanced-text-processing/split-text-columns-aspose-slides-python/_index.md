@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके कॉलम में टेक्स्ट विभाजित करें: एक चरण-दर-चरण मार्गदर्शिका
 
 पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint प्रस्तुतियों के भीतर टेक्स्ट को कई कॉलम में विभाजित करने की प्रक्रिया को स्वचालित करने पर इस व्यापक गाइड में आपका स्वागत है। यह ट्यूटोरियल अनुभवी डेवलपर्स और नए लोगों दोनों के लिए डिज़ाइन किया गया है, जो टेक्स्ट फ़्रेम को कुशलतापूर्वक बदलने के लिए Aspose.Slides का लाभ उठाने के बारे में मार्गदर्शन करता है।
@@ -140,11 +135,3 @@ Aspose.Slides की पाठ को स्तंभों में विभ�
 - **मुफ्त परीक्षण:** मूल्यांकन से शुरू करें [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/slides/python-net/)
 - **अस्थायी लाइसेंस:** अपना लाइसेंस अनुरोध करें [यहाँ](https://purchase.aspose.com/temporary-license/)
 - **सहायता:** समुदाय चर्चा में शामिल हों [एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

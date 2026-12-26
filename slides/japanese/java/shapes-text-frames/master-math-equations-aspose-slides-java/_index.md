@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # プレゼンテーションにおける数式のマスター：Aspose.Slides Java の完全ガイド
 
 ## 導入
@@ -204,11 +199,3 @@ Aspose.Slides が提供する機能をさらに詳しく知るには:
 5. **大規模なプレゼンテーションを扱うときにパフォーマンスを最適化するにはどうすればよいですか?**
    
    リソースを効果的に管理し、使用されていないオブジェクトを速やかに廃棄します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

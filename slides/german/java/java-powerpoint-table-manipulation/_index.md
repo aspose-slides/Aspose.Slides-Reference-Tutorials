@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint-Tabellenmanipulation
 
 ## Einführung
@@ -68,11 +62,3 @@ Erfahren Sie, wie Sie mit Aspose.Slides für Java die erste Zeile als Kopfzeile 
 Erfahren Sie, wie Sie Text in PowerPoint-Tabellen mit Aspose.Slides für Java formatieren. Schritt-für-Schritt-Anleitung mit Codebeispielen für Entwickler.
 ### [Erstellen Sie Standardtabellen in PowerPoint mit Java](./create-standard-tables-powerpoint-java/)
 Erfahren Sie, wie Sie mit Aspose.Slides Standardtabellen in PowerPoint mit Java erstellen. Folgen Sie unserer detaillierten Schritt-für-Schritt-Anleitung für ein nahtloses Erlebnis.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

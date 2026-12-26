@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spreidingsdiagram in Java-dia's
-
 
 ## Inleiding tot spreidingsdiagram in Aspose.Slides voor Java
 
@@ -180,11 +173,3 @@ series.getMarker().setSymbol(MarkerStyleType.Circle);
 U kunt nog meer aanpassingsopties verkennen in de documentatie van Aspose.Slides voor Java.
 
 Vergeet niet te vervangen `"Your Document Directory"` met het daadwerkelijke pad waar u de presentatie wilt opslaan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

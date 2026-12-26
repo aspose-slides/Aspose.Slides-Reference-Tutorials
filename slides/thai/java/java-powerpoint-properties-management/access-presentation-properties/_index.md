@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเข้าถึงคุณสมบัติการนำเสนอ
 
 ## การแนะนำ
@@ -72,11 +66,3 @@ System.out.println("Name of Application: " + docProps.getNameOfApplication());
 หากมีข้อสงสัยหรือต้องการความช่วยเหลือ สามารถเข้าไปเยี่ยมชมได้ที่ [ฟอรั่ม Aspose.Slides](https://forum.aspose.com/c/slides/11)ซึ่งมีผู้เชี่ยวชาญและชุมชนพร้อมให้ความช่วยเหลือทันที
 ### ฉันสามารถรับใบอนุญาตชั่วคราวสำหรับ Aspose.Slides ได้หรือไม่
 ใช่ ใบอนุญาตชั่วคราวมีไว้สำหรับการประเมินหรือการทดสอบ คุณสามารถขอใบอนุญาตชั่วคราวได้จาก [หน้าการซื้อ](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

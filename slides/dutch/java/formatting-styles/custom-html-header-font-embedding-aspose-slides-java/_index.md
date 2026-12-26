@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aangepaste HTML-header en lettertype-insluiting in Java met Aspose.Slides
 
 ## Invoering
@@ -184,11 +179,3 @@ Als u de functies van Aspose.Slides verder wilt verkennen, kunt u de uitgebreide
    - Ja, Aspose biedt bibliotheken voor .NET, C++, PHP, Python, Android, Node.js en meer.
 4. **Wat moet ik doen als mijn lettertypen na de conversie niet correct worden weergegeven?**
    - Zorg ervoor dat de lettertypebestanden toegankelijk zijn en dat er naar behoren naar wordt verwezen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

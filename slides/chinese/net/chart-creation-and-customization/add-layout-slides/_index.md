@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将布局幻灯片添加到演示文稿
-
 
 在当今的数字时代，制作具有影响力的演示文稿是一项必备技能。结构良好、视觉效果出色的演示文稿能够有效地传达您的信息。Aspose.Slides for .NET 是一款功能强大的工具，可以帮助您快速创建令人惊叹的演示文稿。在本分步指南中，我们将探索如何使用 Aspose.Slides for .NET 为您的演示文稿添加布局幻灯片。我们将把整个过程分解为易于遵循的步骤，确保您彻底掌握相关概念。让我们开始吧！
 
@@ -112,11 +105,3 @@ Aspose.Slides for .NET 是一个 .NET 库，使开发人员能够以编程方式
 
 ### 我可以在哪里获得有关 Aspose.Slides for .NET 的支持或帮助？
 如果您有任何疑问或需要帮助，可以访问 Aspose.Slides for .NET 论坛 [Aspose 社区论坛](https://forum.aspose.com/)。社区很活跃，乐于解答用户的疑问。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

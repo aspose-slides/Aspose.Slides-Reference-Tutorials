@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dévoiler la magie de la récupération efficace des données de biseau dans les diapositives
 
 ## Introduction
@@ -77,11 +71,3 @@ Acquérir une licence temporaire auprès de [ici](https://purchase.aspose.com/te
 Oui, vous pouvez acheter Aspose.Slides pour .NET [ici](https://purchase.aspose.com/buy) pour débloquer ses fonctionnalités premium pour les projets commerciaux.
 ### Que faire si je rencontre des problèmes lors de la mise en œuvre ?
 Demandez l'aide de la communauté Aspose.Slides pour .NET sur le [forum d'assistance](https://forum.aspose.com/c/slides/11) pour des solutions rapides et utiles.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for Java 將 PowerPoint PPTX 匯出為自訂 SVG：逐步指南
 
 在當今的數位環境中，簡報通常需要超越傳統的格式。無論是用於 Web 開發還是資料視覺化，自訂 SVG 匯出都可以顯著增強視覺吸引力和功能。本指南將向您展示如何使用 Aspose.Slides for Java 將 PowerPoint 投影片匯出為 SVG 文件，並對格式進行精確控制。
@@ -173,11 +168,3 @@ public class SvgExporter {
 處理複雜的 PowerPoint 簡報時：
 - **優化資源**：有效管理資源以確保平穩運行並避免記憶體問題。
 - **高效率的編碼實踐**：編寫高效的程式碼以最大限度地減少 SVG 導出期間的處理時間和資源使用。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

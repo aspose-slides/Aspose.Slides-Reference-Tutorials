@@ -7,12 +7,6 @@ weight: 11
 url: /java/java-powerpoint-advanced-paragraph-font-properties/manage-paragraph-picture-bullets-java-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manage Paragraph Picture Bullets in Java PowerPoint
 
 ## Introduction
@@ -112,11 +106,3 @@ Aspose.Slides for Java requires a license for full functionality. You can obtain
 Yes, you can add multiple paragraphs with different bullet styles to a single AutoShape by creating and configuring each paragraph individually.
 ### Where can I find more examples and support?
 You can find more examples in the [documentation](https://reference.aspose.com/slides/java/) and get support from the Aspose community on the [forums](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Preencher formas com gradiente no PowerPoint
 
 ## Introdução
@@ -114,11 +108,3 @@ Paradas de gradiente são pontos específicos dentro de um gradiente que definem
 Para obter suporte, visite o [Fórum Aspose.Slides](https://forum.aspose.com/c/slides/11).
 ### Onde posso baixar a versão mais recente do Aspose.Slides para Java?
 Você pode baixar a versão mais recente do [Página de download do Aspose.Slides](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

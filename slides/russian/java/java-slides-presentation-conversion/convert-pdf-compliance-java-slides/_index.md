@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Соответствие формату PDF в Java Slides
-
 
 ## Введение в соответствие с форматом PDF в Java Slides
 
@@ -122,11 +115,3 @@ PDF/A-2a более функционален по сравнению с боле
 ## Где я могу найти более подробную информацию о Aspose.Slides для Java и соответствии PDF?
 
 Более подробную информацию об Aspose.Slides для Java и его функциях, включая параметры соответствия PDF, можно найти в документации по адресу [Справочник API Aspose.Slides для Java](https://reference.aspose.com/slides/java/). Кроме того, вы можете изучить примеры кода и учебные пособия, чтобы еще больше расширить свои знания о библиотеке.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

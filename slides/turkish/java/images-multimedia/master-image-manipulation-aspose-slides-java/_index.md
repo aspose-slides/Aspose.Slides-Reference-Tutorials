@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java ile Görüntü İşleme ve Sunum Kaydetmede Ustalaşma
 
 ## giriiş
@@ -213,11 +208,3 @@ Daha detaylı bilgi için:
 - **Ücretsiz Deneme:** Ücretsiz deneme sürümüyle özellikleri deneyin [Aspose Sürümleri](https://releases.aspose.com/slides/java/).
 - **Geçici Lisans:** Genişletilmiş test sürümünü şu adresten edinin: [Geçici Lisans](https://purchase.aspose.com/temporary-license/).
 - **Destek Forumu:** Aspose'un tartışmasına katılın [destek forumu](https://forum.aspose.com/) Herhangi bir sorunuz varsa.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

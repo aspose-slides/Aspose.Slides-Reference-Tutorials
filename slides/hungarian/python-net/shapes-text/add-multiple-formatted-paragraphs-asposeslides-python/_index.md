@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Több bekezdés hozzáadása és formázása PowerPointban az Aspose.Slides for Python használatával
 
 A dinamikus és vizuálisan vonzó PowerPoint-bemutatók készítése jelentősen javítható a szöveg programozott hozzáadásával és formázásával. Ez az oktatóanyag bemutatja, hogyan használhatod az Aspose.Slides Pythonhoz való használatát, amellyel több bekezdést adhatsz hozzá egyéni formázással a diákhoz, egyszerűsítheted a prezentációk létrehozását vagy az alkalmazások integrációját.
@@ -177,11 +172,3 @@ A5: Az erőforrás-gazdálkodási technikák, például a már nem szükséges o
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides dokumentáció](https://docs.aspose.com/slides/python/)
 - **GitHub példák**: Fedezz fel kódpéldákat az Aspose GitHub repository-jában.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

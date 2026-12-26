@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So legen Sie mit Aspose.Slides .NET einen Datenbereich in einem Diagramm fest
 
 ## Einführung
@@ -141,11 +136,3 @@ Bereit für die Implementierung? Testen Sie die Lösung noch heute und optimiere
 - **Support-Forum:** [Aspose.Slides-Unterstützung](https://forum.aspose.com/c/slides/11)
 
 Begeben Sie sich mit Aspose.Slides auf Ihre Reise und revolutionieren Sie die Verwaltung von PowerPoint-Präsentationen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Meningkatkan Presentasi - Format Bentuk Persegi Panjang dengan Aspose.Slides
 
 ## Perkenalan
@@ -84,11 +78,3 @@ Untuk dukungan dan diskusi, kunjungi [Forum Aspose.Slides](https://forum.aspose.
 Ya, Anda dapat mengakses uji coba gratis [Di Sini](https://releases.aspose.com/).
 ### Q5: Di mana saya dapat membeli Aspose.Slides untuk .NET?
 Anda dapat membeli Aspose.Slides untuk .NET [Di Sini](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

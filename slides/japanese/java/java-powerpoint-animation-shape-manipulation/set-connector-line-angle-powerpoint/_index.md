@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPointでコネクタラインの角度を設定する
 
 ## 導入
@@ -88,11 +82,3 @@ Aspose.Slides は、PowerPoint のほとんどの機能をサポートするよ�
 もちろんです! Aspose.Slides には、スタイル、太さ、エンドポイントなど、コネクタ ラインをカスタマイズするための幅広いオプションが用意されており、視覚的に魅力的なプレゼンテーションを作成できます。
 ### Aspose.Slides 関連のクエリのサポートはどこで受けられますか?
 訪問することができます [Aspose.Slides フォーラム](https://forum.aspose.com/c/slides/11) 開発プロセス中に発生した質問や問題のサポートを受けることができます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

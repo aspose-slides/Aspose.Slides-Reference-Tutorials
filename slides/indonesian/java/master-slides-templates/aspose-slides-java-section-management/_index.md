@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kuasai Aspose.Slides untuk Java: Manajemen Bagian Presentasi yang Efisien
 ## Perkenalan
 Mengelola bagian presentasi PowerPoint dapat memakan waktu. Mengotomatiskan proses ini menggunakan Aspose.Slides untuk Java menghemat waktu dan mengurangi kesalahan. Tutorial ini akan memandu Anda mengelola bagian presentasi dengan lancar, meningkatkan efisiensi dalam alur kerja Anda.
@@ -173,11 +168,3 @@ Memahami fitur-fitur ini membuka berbagai aplikasi praktis:
 2. **Materi Pendidikan:** Menata ulang konten agar lebih jelas dan logis dalam materi pembelajaran.
 3. **Kampanye Pemasaran:** Sempurnakan presentasi promosi dengan menata ulang slide agar berdampak.
 4. **Perencanaan Acara:** Kelola presentasi besar dengan mengelompokkannya ke dalam beberapa bagian yang terdefinisi dengan baik.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

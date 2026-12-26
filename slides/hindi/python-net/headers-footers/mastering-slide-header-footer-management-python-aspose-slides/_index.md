@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides के साथ पायथन प्रस्तुतियों में हेडर और फ़ुटर प्रबंधन में महारत हासिल करें
 
 ## परिचय
@@ -180,11 +175,3 @@ def set_child_date_time_text():
 ## FAQ अनुभाग (H2)
 1. **मैं कस्टम फ़ूटर टेक्स्ट कैसे सेट करूँ?**
    - उपयोग `set_footer_and_child_footers_text` अपने इच्छित टेक्स्ट को पैरामीटर के रूप में उपयोग करके विधि का चयन करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

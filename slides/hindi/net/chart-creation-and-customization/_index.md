@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # चार्ट निर्माण और अनुकूलन
-
 
 ## परिचय:
 
@@ -35,11 +28,3 @@ Aspose.Slides for .NET का उपयोग करके शानदार �
 बेस प्लेसहोल्डर्स के साथ गतिशील पावरपॉइंट प्रस्तुतियाँ बनाने के लिए Aspose.Slides for .NET का उपयोग करना सीखें।
 ### [स्लाइड्स में हेडर और फ़ुटर प्रबंधित करें](./header-footer-manager/)
 Aspose.Slides for .NET का उपयोग करके स्लाइड्स में हेडर और फ़ुटर को प्रबंधित करना सीखें। अपनी प्रस्तुतियों को आसानी और सटीकता से अनुकूलित करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

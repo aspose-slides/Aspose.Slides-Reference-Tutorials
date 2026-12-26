@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u ruwe tekst uit PowerPoint extraheert met Aspose.Slides .NET - Een uitgebreide handleiding
 
 ### Invoering
@@ -150,11 +145,3 @@ Probeer deze oplossing vandaag nog in uw projecten te implementeren!
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Deze uitgebreide handleiding helpt je om tekstextractie naadloos te integreren in je .NET-toepassingen met behulp van Aspose.Slides. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

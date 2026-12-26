@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 将 PPTX 转换为包含媒体的 HTML
 
 ## 介绍
@@ -170,11 +165,3 @@ VideoPlayerHtmlController controller = new VideoPlayerHtmlController(
 - [支持论坛](https://forum.aspose.com/c/slides/11)
 
 祝您转换愉快，并随意探索 Aspose.Slides for .NET 的强大功能！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

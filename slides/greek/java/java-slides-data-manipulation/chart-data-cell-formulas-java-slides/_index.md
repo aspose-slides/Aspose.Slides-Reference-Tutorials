@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Τύποι κελιών δεδομένων γραφήματος σε διαφάνειες Java
-
 
 ## Εισαγωγή στους τύπους κελιών δεδομένων γραφήματος στο Aspose.Slides για Java
 
@@ -130,11 +123,3 @@ finally
 ### Πώς μπορώ να αλλάξω τον τύπο γραφήματος;
 
 Μπορείτε να αλλάξετε τον τύπο γραφήματος χρησιμοποιώντας το `setChartType` μέθοδος στο `IChart` αντικείμενο και καθορίζοντας το επιθυμητό `ChartType`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

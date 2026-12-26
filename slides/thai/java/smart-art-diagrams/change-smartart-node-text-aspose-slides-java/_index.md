@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเปลี่ยนข้อความในโหนด SmartArt โดยใช้ Aspose.Slides สำหรับ Java
 
 ค้นพบวิธีการปรับเปลี่ยนข้อความภายในโหนดเฉพาะของกราฟิก SmartArt ในงานนำเสนอ PowerPoint ได้อย่างง่ายดายโดยใช้ **Aspose.Slides สำหรับ Java**-
@@ -173,11 +168,3 @@ presentation.save(dataDir + "/ChangeText_On_SmartArt_Node_out.pptx", SaveFormat.
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 ใช้ประโยชน์จากพลังของ Aspose.Slides สำหรับ Java เพื่อยกระดับทักษะการทำงานอัตโนมัติของ PowerPoint ของคุณสู่ระดับใหม่!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

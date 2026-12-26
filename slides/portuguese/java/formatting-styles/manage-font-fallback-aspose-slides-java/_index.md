@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gerenciar fallback de fontes em Java usando Aspose.Slides: um guia completo
 
 ## Introdução
@@ -186,11 +181,3 @@ R: Concentre-se em gerenciar a memória de forma eficiente, descartando recursos
 
 **P: Onde posso encontrar mais exemplos de uso do Aspose.Slides?**
 A: Explore o [Documentação do Aspose.Slides](https://reference.aspose.com/slides/java/) para guias abrangentes, exemplos de código e tutoriais.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

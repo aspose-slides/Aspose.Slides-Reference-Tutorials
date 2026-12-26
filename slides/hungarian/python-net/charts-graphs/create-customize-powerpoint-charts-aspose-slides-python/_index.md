@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Diagramkészítés és testreszabás elsajátítása PowerPointban az Aspose.Slides for Python segítségével
 
 ## Bevezetés
@@ -207,11 +202,3 @@ Ennek az oktatóanyagnak a követésével szilárd alapot kapsz ahhoz, hogy diag
 - "PowerPoint diagram testreszabása"
 - "diagramok létrehozása PowerPointban Python használatával"
 - "Python prezentáció fejlesztése"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

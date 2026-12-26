@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Kullanarak .NET Sunularında Pasta Grafikleri Nasıl Oluşturulur ve Özelleştirilir
 
 ## giriiş
@@ -241,11 +236,3 @@ Artık Aspose.Slides kullanarak .NET sunumlarında pasta grafikleri oluşturmay�
 Aspose.Slides for .NET'in yeteneklerini daha fazla keşfetmek için, diğer grafik türleri oluşturma veya slaytlarınıza daha karmaşık tasarım öğeleri entegre etme gibi ek özellikleri incelemeyi düşünün.
 
 Keyifli kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Optimize PowerPoint Presentations with Aspose.Slides Java
 
 ## How to Reduce File Size and Improve Performance by Removing Unused Master and Layout Slides Using Aspose.Slides for Java
@@ -178,11 +173,3 @@ As a next step, explore additional functionalities of Aspose.Slides such as slid
 - [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 
 With this comprehensive guide, you're now ready to optimize your PowerPoint presentations using Aspose.Slides in Java. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

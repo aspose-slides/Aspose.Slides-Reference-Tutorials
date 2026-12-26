@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een afbeelding in een tabelcel invoegen met Aspose.Slides voor Java
 
 ## Invoering
@@ -175,11 +170,3 @@ A4: Er is geen specifieke limiet, maar houd rekening met prestatieproblemen bij 
 
 **V5: Hoe kan ik ondersteuning krijgen als ik problemen ondervind?**
 A5: Bezoek [Aspose's Support Forum](https://forum.aspose.com/) voor hulp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

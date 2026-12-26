@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αφαίρεση τμήματος από γεωμετρικό σχήμα στο PowerPoint
 
 ## Εισαγωγή
@@ -79,11 +73,3 @@ if (pres != null) pres.dispose();
 Ναι, χρειάζεστε άδεια χρήσης για πλήρη λειτουργικότητα. Μπορείτε να αγοράσετε μία [εδώ](https://purchase.aspose.com/buy) ή να αποκτήσετε προσωρινή άδεια [εδώ](https://purchase.aspose.com/temporary-license/).
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση για το Aspose.Slides για Java;
 Διατίθεται πλήρης τεκμηρίωση [εδώ](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

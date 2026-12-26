@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando gráficos de pizza em Java com Aspose.Slides
 
 ## Introdução
@@ -181,11 +176,3 @@ Agora você domina a criação e a personalização de gráficos de pizza usando
 - **Comprar**: Adquira uma licença através de [Página de compra da Aspose](https://purchase.aspose.com/buy).
 - **Teste gratuito e licença temporária**: Comece com um teste gratuito ou solicite uma licença temporária para uso estendido.
 - **Apoiar**: Procure ajuda nos Fóruns do Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

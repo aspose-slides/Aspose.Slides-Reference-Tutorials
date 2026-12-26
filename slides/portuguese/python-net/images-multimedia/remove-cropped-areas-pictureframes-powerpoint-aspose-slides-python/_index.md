@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como remover áreas cortadas de molduras de imagem no PowerPoint usando Aspose.Slides para Python
 
 Com problemas com cortes indesejados em imagens do PowerPoint? Este tutorial mostra como remover essas áreas usando a biblioteca Aspose.Slides para Python. Seguindo este processo passo a passo, você aprimorará sua capacidade de manipular imagens em slides do PowerPoint com eficiência.
@@ -111,11 +106,3 @@ R5: Use as ferramentas de depuração do Python e consulte a documentação do A
 - [Licença de teste gratuita](https://releases.aspose.com/slides/python-net/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

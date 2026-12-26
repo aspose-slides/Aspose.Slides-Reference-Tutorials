@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottenere la conformità PDF/A e PDF/UA con Aspose.Slides
-
 
 ## Introduzione
 
@@ -135,11 +128,3 @@ Per garantire l'accessibilità nei documenti PDF/UA, è possibile utilizzare le 
 ### La conformità PDF/UA è necessaria per tutti i documenti?
 
 La conformità PDF/UA è particolarmente importante per i documenti destinati a essere accessibili agli utenti con disabilità. Tuttavia, la necessità della conformità PDF/UA dipende dai requisiti specifici del pubblico di riferimento.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

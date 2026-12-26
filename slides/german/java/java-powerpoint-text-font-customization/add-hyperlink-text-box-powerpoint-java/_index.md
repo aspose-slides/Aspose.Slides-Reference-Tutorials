@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fügen Sie mit Java einen Hyperlink zum Textfeld in PowerPoint hinzu
 
 ## Einführung
@@ -84,11 +78,3 @@ Sie können Unterstützung von der Aspose-Community erhalten [Hier](https://foru
 Ja, es sind temporäre Lizenzen zum Kauf verfügbar [Hier](https://purchase.aspose.com/temporary-license/).
 ### Ist Aspose.Slides mit anderen Java-Bibliotheken kompatibel?
 Aspose.Slides lässt sich gut in verschiedene Java-Bibliotheken für eine umfassende PowerPoint-Bearbeitung integrieren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

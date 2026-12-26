@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tekst markeren in PowerPoint met Aspose.Slides voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -139,11 +134,3 @@ A: Loop door de vormen van elke dia en pas de `HighlightText` methode indien nod
 - **Gratis proefperiode**: Probeer de functies door te downloaden van [de releasesite](https://releases.aspose.com/slides/net/).
 - **Tijdelijke licentie**: Zorg voor een tijdelijke licentie [hier](https://purchase.aspose.com/temporary-license/).
 - **Steun**: Doe mee aan discussies op [Aspose Forums](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

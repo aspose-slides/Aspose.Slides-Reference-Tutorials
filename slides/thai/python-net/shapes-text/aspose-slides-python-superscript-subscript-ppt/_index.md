@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเพิ่มตัวยกและตัวห้อยใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Python
 
 ## การแนะนำ
@@ -189,11 +184,3 @@ Aspose.Slides สามารถใช้งานได้ในสถานก
 - **สนับสนุน**:เข้าร่วมฟอรัมชุมชนเพื่อรับการสนับสนุนและการสนทนาเพิ่มเติมที่ [ฟอรั่ม Aspose](https://forum-aspose.com/c/slides/11).
 
 ด้วยคู่มือนี้ คุณจะสามารถสร้างการนำเสนอแบบไดนามิกที่ใช้ประโยชน์จากการจัดรูปแบบข้อความแบบยกกำลังและแบบลงท้ายได้อย่างมีประสิทธิภาพ นำเสนอให้สนุก!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

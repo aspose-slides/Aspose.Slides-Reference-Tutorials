@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να φορτώσετε, να χειριστείτε και να αποθηκεύσετε παρουσιάσεις PowerPoint χρησιμοποιώντας το Aspose.Slides Java
 
 Στον σημερινό ψηφιακό κόσμο, η δημιουργία δυναμικών παρουσιάσεων είναι απαραίτητη τόσο για τους επαγγελματίες του χώρου, όσο και για τους εκπαιδευτικούς και τους δημιουργούς περιεχομένου. Η επεξεργασία αρχείων PowerPoint μέσω προγραμματισμού μπορεί να είναι τρομακτική χωρίς τα κατάλληλα εργαλεία. Αυτός ο ολοκληρωμένος οδηγός θα σας δείξει πώς να χρησιμοποιείτε το Aspose.Slides Java για να φορτώνετε, να χειρίζεστε και να αποθηκεύετε παρουσιάσεις PowerPoint απρόσκοπτα.
@@ -171,11 +166,3 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/Reshape_out.pptx", SaveFormat.Pptx);
 - [Δωρεάν δοκιμή](https://releases.aspose.com/slides/java/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

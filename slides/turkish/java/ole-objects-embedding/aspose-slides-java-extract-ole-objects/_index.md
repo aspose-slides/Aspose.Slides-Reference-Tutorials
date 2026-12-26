@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java'da Ustalaşma: Sunumlardan OLE Nesne Verilerini Çıkarma
 
 Günümüzün dijital ortamında, sunumları etkin bir şekilde yönetmek, özellikle elektronik tablolar veya PowerPoint slaytlarındaki belgeler gibi gömülü nesnelerle uğraşırken çok önemlidir. Bu eğitim, bir sunum dosyasını yüklemek, içeriğine erişmek ve gömülü OLE (Nesne Bağlama ve Gömme) nesnelerinden sorunsuz bir şekilde veri çıkarmak için Aspose.Slides for Java'yı kullanmanızda size rehberlik edecektir.
@@ -173,11 +168,3 @@ Bir sonraki adım olarak, Aspose.Slides'ın ek özelliklerini keşfetmeyi veya u
 - [Ücretsiz Deneme ve Geçici Lisans](https://releases.aspose.com/slides/java/)
 
 Bu eğitim, karmaşık dosya türlerini işleme iş akışınızı kolaylaştırarak, Aspose.Slides for Java'yı kullanarak sunumlarda OLE nesnelerini yönetme bilgisini size kazandırır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

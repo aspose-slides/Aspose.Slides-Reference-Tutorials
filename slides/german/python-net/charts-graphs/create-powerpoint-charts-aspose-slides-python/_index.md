@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen und bearbeiten Sie Diagramme in PowerPoint mit Aspose.Slides für Python
 
 Das Erstellen optisch ansprechender Diagramme in einer PowerPoint-Präsentation kann die Datenpräsentation deutlich verbessern und die effektive Vermittlung komplexer Informationen erleichtern. Mit der leistungsstarken Bibliothek **Aspose.Slides für Python**können Sie die Diagrammerstellung und -bearbeitung direkt in Ihren Python-Skripten automatisieren. Dieses Tutorial führt Sie durch die Erstellung eines gruppierten Säulendiagramms, das Hinzufügen von Datenpunkten und das Anpassen von Eigenschaften wie `invert_if_negative`.
@@ -168,11 +163,3 @@ A: Besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/slides/11)
 - **Temporäre Lizenz:** [Beantragung einer temporären Lizenz](https://purchase.aspose.com/temporary-license/)
 
 Mit diesen Ressourcen und dem Wissen aus diesem Tutorial sind Sie bestens gerüstet, um mit Aspose.Slides für Python dynamische Präsentationen zu erstellen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

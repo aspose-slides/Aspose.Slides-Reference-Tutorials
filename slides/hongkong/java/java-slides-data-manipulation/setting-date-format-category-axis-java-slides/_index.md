@@ -7,14 +7,7 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 投影片中設定分類軸的日期格式
-
 
 ## Java 投影片中設定分類軸日期格式的介紹
 
@@ -147,11 +140,3 @@ public static String convertToOADate(GregorianCalendar date) throws ParseExcepti
 ### 如何為圖表添加更多數據點？
 
 若要為圖表新增更多資料點，請使用 `getDataPoints().addDataPointForLineSeries` 方法對資料系列提供資料值。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer des SmartArt et extraire des vignettes avec Aspose.Slides en Java
 
 Créer des présentations visuellement attrayantes est essentiel, qu'il s'agisse d'un rapport d'activité ou d'un diaporama pédagogique. Pour optimiser vos présentations, utilisez des graphiques SmartArt pour transmettre efficacement l'information. Ce tutoriel vous guidera dans la création d'une forme SmartArt dans une présentation et l'extraction d'une miniature de sa note enfant à l'aide d'Aspose.Slides pour Java.
@@ -166,11 +161,3 @@ Nous vous encourageons à expérimenter ces fonctionnalités et à découvrir co
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11)
 
 Expérimentez avec Aspose.Slides pour Java et libérez tout le potentiel de vos présentations !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

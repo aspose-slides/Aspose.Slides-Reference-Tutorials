@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PPTX를 슬라이드 마스터로 저장하는 방법
 
 프레젠테이션에서는 효율성과 제어가 무엇보다 중요합니다. 사업 제안서든 교육 강의든, 프로그래밍 방식으로 슬라이드를 조작할 수 있다면 시간을 절약하고 일관성을 유지할 수 있습니다. 이 튜토리얼에서는 Python용 Aspose.Slides를 사용하여 PowerPoint 프레젠테이션을 슬라이드 마스터 보기로 저장하는 방법을 안내합니다. 슬라이드 관리 프로세스를 자동화하려는 개발자에게 적합합니다.
@@ -130,11 +125,3 @@ A: 커뮤니티와 소통하세요 [Aspose 포럼](https://forum.aspose.com/c/sl
 - **임시 면허**: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 
 Python용 Aspose.Slides로 자동화된 프레젠테이션 관리의 세계로 뛰어들어 슬라이드 관리 방식을 혁신해 보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

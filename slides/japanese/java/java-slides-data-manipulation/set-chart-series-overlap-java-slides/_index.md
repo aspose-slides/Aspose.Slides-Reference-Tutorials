@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaスライドでチャートシリーズの重なりを設定する
-
 
 ## Javaスライドでチャートシリーズの重なりを設定する方法の紹介
 
@@ -118,11 +111,3 @@ Aspose.Slides for Java は、グラフの幅広いカスタマイズオプショ
 ### Aspose.Slides for Java のその他のリソースや例はどこで入手できますか?
 
 包括的なドキュメントと例については、Aspose.Slides for Java リファレンス ページをご覧ください。 [Aspose.Slides for Java API リファレンス](https://reference.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

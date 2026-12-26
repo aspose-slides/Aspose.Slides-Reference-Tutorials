@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint alakzatok exportálása SVG-be az Aspose.Slides .NET használatával: Teljes útmutató
 
 ## Bevezetés
@@ -161,11 +156,3 @@ Alkalmazd ezt a megoldást még ma a projektjeidben, hogy javítsd a grafikus ta
 - **Vásárlás és licencelés**Látogatás [Aspose vásárlás](https://purchase.aspose.com/buy) licencelési lehetőségekért.
 - **Ingyenes próbaverzió**: Kezdje egy ingyenes próbaverzióval az Aspose.Slides tesztelését [itt](https://releases.aspose.com/slides/net/).
 - **Támogatás**Csatlakozz a közösséghez, vagy tegyél fel kérdéseket a következő címen: [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

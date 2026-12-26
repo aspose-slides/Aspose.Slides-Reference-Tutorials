@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odebrání uzlu na určité pozici v okně SmartArt
 
 ## Zavedení
@@ -70,11 +64,3 @@ Ano, můžete získat dočasnou licenci od [zde](https://purchase.aspose.com/tem
 Chcete-li zakoupit Aspose.Slides pro Javu, navštivte stránku nákupu [zde](https://purchase.aspose.com/buy).
 ### Kde najdu podrobnou dokumentaci k Aspose.Slides pro Javu?
 Můžete získat přístup k komplexní dokumentaci [zde](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sao chép Slide trong cùng một bài thuyết trình
-
 
 ## Giới thiệu về Aspose.Slides cho .NET
 
@@ -113,11 +106,3 @@ Có, bạn có thể sao chép các slide giữa các bài thuyết trình khác
 ### Tôi có thể tìm thêm thông tin về Aspose.Slides cho .NET ở đâu?
 
 Để biết thêm tài liệu và ví dụ chi tiết, bạn có thể truy cập [Aspose.Slides cho tài liệu .NET](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

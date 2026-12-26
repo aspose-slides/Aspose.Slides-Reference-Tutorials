@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके PowerPoint स्लाइड टाइमलाइन से ऑडियो कैसे निकालें
 ## परिचय
 क्या आप कुशलतापूर्वक **ऑडियो निकालें** अपने पावरपॉइंट स्लाइड की टाइमलाइन से ऑडियो एक्सट्रैक्ट करना? चाहे मल्टीमीडिया कंटेंट को फिर से इस्तेमाल करना हो या स्लाइड प्रेजेंटेशन को दूसरे एप्लीकेशन में एकीकृत करना हो, ऑडियो एक्सट्रैक्ट करना अविश्वसनीय रूप से उपयोगी हो सकता है। यह ट्यूटोरियल आपको ऑडियो एक्सट्रैक्ट करने के तरीके के बारे में बताता है। **.NET के लिए Aspose.Slides** इस कार्य को पूरा करने के लिए.
@@ -128,11 +123,3 @@ Aspose.Slides की क्षमताओं को और अधिक जा�
 - **मुफ्त परीक्षण**: यहां उपलब्ध निःशुल्क परीक्षण के साथ शुरुआत करें [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/slides/net/).
 - **अस्थायी लाइसेंस**: इसका अनुरोध करें [Aspose अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/).
 - **सहायता**: अधिक सहायता के लिए, यहां जाएं [Aspose समर्थन मंच](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

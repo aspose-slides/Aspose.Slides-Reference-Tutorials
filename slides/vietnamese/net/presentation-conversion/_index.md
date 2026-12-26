@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi bài thuyết trình và xử lý PowerPoint
-
 
 Aspose.Slides for .NET cung cấp hướng dẫn toàn diện cho nhiều khía cạnh khác nhau của quá trình xử lý PowerPoint. Một hướng dẫn như vậy tập trung vào việc chuyển đổi bản trình bày, hướng dẫn người dùng chuyển đổi liền mạch các bản trình bày thành các định dạng khác nhau. Hướng dẫn này trang bị cho các nhà phát triển kiến thức để xử lý việc chuyển đổi bản trình bày một cách hiệu quả và hiệu suất, mở rộng khả năng của họ để tạo ra các đầu ra đa dạng.
 
@@ -27,7 +20,6 @@ Khám phá bí mật xuất bản trình bày hiệu quả bằng Aspose.Slides 
 
 ## Xử lý PowerPoint: 
 Nâng cao khả năng xử lý PowerPoint của bạn với hướng dẫn Aspose.Slides for .NET bao gồm nhiều kỹ thuật nâng cao. Khám phá cách thao tác các tệp PowerPoint theo chương trình, tự động hóa các tác vụ lặp đi lặp lại và nâng cao hiệu quả của quy trình trình bày của bạn. Từ trích xuất dữ liệu đến tạo nội dung động, các hướng dẫn này giúp bạn tối đa hóa tiềm năng xử lý PowerPoint.
-
 
 ## Hướng dẫn chuyển đổi bài thuyết trình
 ### [Chuyển đổi bài thuyết trình sang định dạng TIFF với ghi chú](./converting-presentations-to-tiff-format-with-notes/)
@@ -70,11 +62,3 @@ Tìm hiểu cách xuất bản trình bày sang định dạng XAML bằng Aspos
 Tìm hiểu cách chuyển đổi bản trình bày PowerPoint sang định dạng SWF bằng Aspose.Slides cho .NET. Tạo nội dung động một cách dễ dàng!
 ### [Chuyển đổi bản trình bày sang PDF với Cập nhật tiến trình](./convert-presentation-to-pdf-with-progress-update/)
 Tìm hiểu cách chuyển đổi bài thuyết trình sang PDF với các bản cập nhật tiến độ bằng Aspose.Slides cho .NET. Hướng dẫn từng bước có kèm mã nguồn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

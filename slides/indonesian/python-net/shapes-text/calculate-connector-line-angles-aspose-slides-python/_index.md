@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hitung Sudut Garis Konektor di PowerPoint Menggunakan Aspose.Slides untuk Python
 ## Perkenalan
 Pernahkah Anda menghadapi tantangan dalam menentukan sudut yang tepat dari garis penghubung dalam presentasi PowerPoint? Baik Anda mengotomatiskan desain slide atau membuat presentasi yang dinamis, menghitung sudut-sudut ini secara akurat dapat menjadi hal yang sulit tanpa alat yang tepat. Masukkan **Aspose.Slides untuk Python**—perpustakaan tangguh yang menyederhanakan proses ini dengan mudah.
@@ -155,11 +150,3 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara menghitung sudut gari
    - Tutorial ini berfokus pada garis dan konektor; bentuk lain mungkin memerlukan pendekatan yang berbeda.
 4. **Bagaimana cara mengintegrasikan ini dengan sistem lain?**
    - Gunakan pustaka Python seperti `requests` atau `smtplib` untuk berbagi data terhitung dengan aplikasi eksternal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint SmartArt och diagram handledning för Aspose.Slides .NET
 
 Bemästra SmartArt och diagramskapande med våra omfattande Aspose.Slides-handledningar för .NET-utvecklare. Dessa steg-för-steg-guider visar hur man skapar olika SmartArt-typer, anpassar noder och kopplingar, implementerar organisationsscheman och programmerar komplexa visuella hierarkier. Varje handledning ger praktiska C#-kodexempel för att arbeta med olika diagramlayouter, vilket hjälper dig att bygga presentationer med tydliga, professionella visuella relationer och processer som förbättrar informationens tydlighet.
@@ -86,11 +81,3 @@ Lär dig förbättra dina .NET-presentationer genom att manipulera SmartArt med 
 - [Ladda ner Aspose.Slides för nätet](https://releases.aspose.com/slides/net/)
 - [Gratis support](https://forum.aspose.com/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

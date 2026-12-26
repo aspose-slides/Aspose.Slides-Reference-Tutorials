@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So extrahieren Sie Diagrammachsenwerte mit Aspose.Slides für Python: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -162,11 +157,3 @@ In dieser Anleitung haben Sie gelernt, wie Sie Achsenwerte aus Diagrammen in Pow
 - **Kostenlose Testversion:** [Testen Sie Aspose kostenlos](https://releases.aspose.com/slides/python-net/)
 - **Temporäre Lizenz:** [Temporäre Lizenz beantragen](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum:** [Aspose-Unterstützung](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

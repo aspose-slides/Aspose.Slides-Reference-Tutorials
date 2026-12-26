@@ -81,10 +81,6 @@ url: /de/java/animations-transitions/aspose-slides-java-dynamic-slide-transition
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So setzen Sie Übergangseffekte in Java mit Aspose.Slides
 
 ## Einführung
@@ -300,11 +296,3 @@ Sie wissen jetzt, **wie Sie die Aspose Slides Maven‑Abhängigkeit hinzufügen*
 - [Java PowerPoint Bibliothek: Folienübergänge mit Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
 - [Erweiterte Folienanimationen Aspose Slides Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
 - [Wie man Übergänge in PowerPoint‑Folien mit Aspose.Slides für Java festlegt](/slides/java/animations-transitions/master-slide-transitions-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

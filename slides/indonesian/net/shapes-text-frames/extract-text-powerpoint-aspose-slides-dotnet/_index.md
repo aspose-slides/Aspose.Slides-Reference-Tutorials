@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengekstrak Teks Mentah dari PowerPoint Menggunakan Aspose.Slides .NET - Panduan Lengkap
 
 ### Perkenalan
@@ -150,11 +145,3 @@ Cobalah menerapkan solusi ini dalam proyek Anda hari ini!
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/slides/11)
 
 Panduan lengkap ini akan membantu Anda mengintegrasikan ekstraksi teks ke dalam aplikasi .NET Anda menggunakan Aspose.Slides. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

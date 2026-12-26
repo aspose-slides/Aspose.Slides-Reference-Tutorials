@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách trích xuất tọa độ hình chữ nhật từ văn bản trong PowerPoint bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -179,11 +174,3 @@ Hãy thử áp dụng giải pháp này vào tác vụ xử lý bài thuyết tr
 - **Tải về**: Nhận phiên bản mới nhất từ [Aspose phát hành](https://releases.aspose.com/slides/python-net/).
 - **Mua & Dùng thử miễn phí**: Truy cập nhiều tài nguyên hơn thông qua [Mua Aspose](https://purchase.aspose.com/buy) hoặc bắt đầu dùng thử miễn phí tại [Tải xuống Aspose](https://releases.aspose.com/slides/python-net/).
 - **Ủng hộ**:Tham gia cộng đồng để được hỗ trợ về [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

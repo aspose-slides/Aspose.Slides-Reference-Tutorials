@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية عرض تسميات النسبة المئوية على الرسوم البيانية باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -135,11 +130,3 @@ def save_presentation(presentation, output_directory):
     # احفظ عرضك التقديمي مع التعديلات
     presentation.save(f"{output_directory}/charts_display_percentage_as_labels_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

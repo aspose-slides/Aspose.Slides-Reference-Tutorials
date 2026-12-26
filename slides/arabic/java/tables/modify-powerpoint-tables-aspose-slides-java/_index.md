@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تعديل جداول PowerPoint بكفاءة باستخدام Aspose.Slides لـ Java
 
 ## مقدمة
@@ -180,11 +175,3 @@ Presentation presentation = new Presentation("YOUR_DOCUMENT_DIRECTORY/UpdateExis
 - **نسخة تجريبية مجانية:** ابدأ بتجربة مجانية عن طريق التنزيل من [إصدارات Aspose](https://releases.aspose.com/slides/java/).
 - **رخصة مؤقتة:** احصل على ترخيص مؤقت للوصول الكامل إلى الميزات عبر [صفحة الترخيص المؤقت](https://purchase.aspose.com/temporary-license/).
 - **يدعم:** قم بزيارة [منتدى Aspose](https://forum.aspose.com/c/slides)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

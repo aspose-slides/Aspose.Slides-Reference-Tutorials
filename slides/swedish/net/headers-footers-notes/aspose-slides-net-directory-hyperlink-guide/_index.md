@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Slides .NET: Bygga presentationer med katalog- och hyperlänkfunktionalitet
 
 ## Introduktion
@@ -175,11 +170,3 @@ Vi uppmuntrar dig att fördjupa dig i Aspose.Slides dokumentation och tillämpa 
 ## FAQ-sektion
 **1. Hur installerar jag Aspose.Slides för .NET?**
    - Du kan installera det via .NET CLI, Package Manager-konsolen eller NuGet Package Manager-gränssnittet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

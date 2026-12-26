@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo và tùy chỉnh hình dạng và khung văn bản trong .NET bằng Aspose.Slides
 
 ## Giới thiệu
@@ -140,11 +135,3 @@ Bây giờ bạn đã học cách tạo hình dạng và thêm khung văn bản 
    
 2. **Làm thế nào để lưu bài thuyết trình sau khi thực hiện thay đổi?**
    - Sử dụng `presentation.Save("filename.pptx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

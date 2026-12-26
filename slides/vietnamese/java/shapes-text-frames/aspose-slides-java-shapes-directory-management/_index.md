@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc tạo bài thuyết trình với Aspose.Slides Java: Thêm hình dạng và quản lý thư mục
 
 Chào mừng bạn đến với hướng dẫn toàn diện của bạn về cách sử dụng Aspose.Slides cho Java! Nếu bạn đang gặp khó khăn trong việc tạo bản trình bày theo chương trình hoặc quản lý thư mục hiệu quả, hướng dẫn này sẽ chỉ cho bạn cách thêm các hình dạng như hình elip vào slide trong khi vẫn đảm bảo thư mục được xử lý liền mạch. Đến cuối hướng dẫn này, bạn sẽ thành thạo cách sử dụng Aspose.Slides Java để nâng cao quy trình tạo bản trình bày của mình.
@@ -214,11 +209,3 @@ Tối ưu hóa việc sử dụng Aspose.Slides Java là điều quan trọng:
 Trong hướng dẫn này, bạn đã thành thạo cách tạo thư mục nếu chúng không tồn tại và thêm hình elip vào slide thuyết trình của bạn bằng Aspose.Slides for Java. Những kỹ năng này có thể cải thiện đáng kể cách bạn tự động hóa và quản lý các bài thuyết trình. 
 
 Các bước tiếp theo? Hãy thử tích hợp các tính năng này vào một dự án lớn hơn hoặc khám phá các khả năng nâng cao hơn của Aspose.Slides for Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

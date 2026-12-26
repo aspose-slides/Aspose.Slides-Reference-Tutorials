@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java का उपयोग करके आकृतियों में ग्रेडिएंट भरण कैसे लागू करें
 चाहे आप कोई विचार प्रस्तुत कर रहे हों या अपना काम प्रदर्शित कर रहे हों, दिखने में आकर्षक प्रस्तुतियाँ बनाना बहुत ज़रूरी है। अपनी PowerPoint स्लाइड्स को बेहतर बनाने का एक तरीका आकृतियों पर ग्रेडिएंट फिल लगाना है। इस ट्यूटोरियल में, हम इस बात पर चर्चा करेंगे कि आप PowerPoint प्रस्तुति में दीर्घवृत्त आकार पर शानदार ग्रेडिएंट फिल लगाने के लिए Aspose.Slides for Java लाइब्रेरी का उपयोग कैसे कर सकते हैं।
 
@@ -168,11 +163,3 @@ A5: के माध्यम से पहुंचें [Aspose समर्�
 - **दस्तावेज़ीकरण:** Aspose.Slides सुविधाओं के बारे में अधिक जानें [Aspose दस्तावेज़ीकरण](https://reference.aspose.com/slides/java/).
 - **डाउनलोड करना:** नवीनतम संस्करण प्राप्त करें [विज्ञप्ति](https://releases.aspose.com/slides/java/).
 - **लाइसेंस खरीदें:** व्यावसायिक उपयोग के लिए लाइसेंस खरीदें [Aspose का क्रय पृष्ठ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

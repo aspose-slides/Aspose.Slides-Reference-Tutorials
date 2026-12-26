@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ritaglia e aggiungi video in PowerPoint utilizzando Aspose.Slides per Java
 
 Nell'era digitale odierna, creare presentazioni coinvolgenti è fondamentale per catturare l'attenzione del pubblico. Un modo efficace per farlo è aggiungere elementi multimediali come i video. Tuttavia, integrare contenuti video in una presentazione può essere complicato, soprattutto quando si hanno esigenze specifiche come il taglio dei tempi di inizio e fine. Questo tutorial vi guiderà attraverso l'utilizzo di Aspose.Slides per Java per aggiungere e tagliare video nelle vostre presentazioni PowerPoint in modo semplice e intuitivo.
@@ -191,11 +186,3 @@ Pronti a portare le vostre capacità di presentazione a un livello superiore? Pr
 - [Accesso di prova gratuito](https://releases.aspose.com/slides/java/)
 - [Richiesta di licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

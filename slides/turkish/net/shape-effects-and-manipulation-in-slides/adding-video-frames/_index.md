@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides for .NET ile Video Kareleri Ekleme Eğitimi
 
 ## giriiş
@@ -75,11 +69,3 @@ Kesinlikle! Eğitimde gösterildiği gibi, oynatma modu ve ses seviyesi gibi oyn
 Evet, Aspose.Slides for .NET'in yeteneklerini deneme sürümünü indirerek keşfedebilirsiniz [Burada](https://releases.aspose.com/).
 ### S5: Aspose.Slides for .NET desteğini nerede bulabilirim?
 Herhangi bir soru veya yardım için şu adresi ziyaret edin: [Aspose.Slides Forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

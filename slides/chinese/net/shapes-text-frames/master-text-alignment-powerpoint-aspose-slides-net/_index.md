@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides for .NET 掌握 PowerPoint 表格中的文本对齐
 
 ## 介绍
@@ -178,11 +173,3 @@ presentation.Save("YOUR_OUTPUT_DIRECTORY/Vertical_Align_Text_out.pptx", SaveForm
 - **支持论坛**： [Aspose 社区帮助](https://forum.aspose.com/c/slides/11)
 
 按照本指南操作，您将能够顺利掌握使用 Aspose.Slides for .NET 在 PowerPoint 表格中对齐文本的方法。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint में अंतर्निहित गुण संशोधित करें
 
 ## परिचय
@@ -73,11 +67,3 @@ Aspose.Slides विभिन्न पावरपॉइंट प्रार�
 यद्यपि Aspose.Slides व्यापक कार्यक्षमता प्रदान करता है, फिर भी PowerPoint प्रारूप और संस्करण के आधार पर कुछ उन्नत सुविधाओं की सीमाएं हो सकती हैं।
 ### क्या Aspose.Slides के लिए तकनीकी सहायता उपलब्ध है?
 हां, आप सहायता ले सकते हैं और चर्चा में भाग ले सकते हैं। [Aspose.Slides फ़ोरम](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

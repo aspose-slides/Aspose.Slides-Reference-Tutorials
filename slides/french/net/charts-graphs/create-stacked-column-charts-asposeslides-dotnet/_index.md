@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer un graphique à colonnes empilées basé sur des pourcentages avec Aspose.Slides pour .NET
 
 ## Introduction
@@ -186,11 +181,3 @@ A2 : Il prend en charge divers graphiques tels que des graphiques à secteurs, 
 
 **Q3 : Comment démarrer avec Aspose.Slides pour .NET ?**
 A3 : Installez la bibliothèque à l'aide de NuGet ou de la CLI .NET comme décrit ci-dessus. Suivez notre documentation pour créer votre premier graphique.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

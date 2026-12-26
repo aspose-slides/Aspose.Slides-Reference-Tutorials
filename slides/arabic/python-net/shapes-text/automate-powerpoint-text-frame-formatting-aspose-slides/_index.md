@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # أتمتة تنسيق إطار نص PowerPoint باستخدام Aspose.Slides
 
 ## إتقان تخصيص الشرائح في بايثون: استخراج بيانات تنسيق إطار النص الفعالة
@@ -167,11 +162,3 @@ if effective_text_frame_format:
 - **الوصول إلى النسخة التجريبية المجانية**: [ابدأ تجربتك المجانية](https://releases.aspose.com/slides/python-net/)
 - **معلومات الترخيص المؤقت**: [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم**: [مجتمع دعم Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

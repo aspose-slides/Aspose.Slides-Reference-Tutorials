@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Contar y eliminar marcos de objetos OLE con Aspose.Slides para Python
 
 En el panorama digital actual, la gestión eficaz de presentaciones es crucial. Este tutorial te enseñará a usar... **Aspose.Slides para Python** contar y eliminar marcos OLE (vinculación e incrustación de objetos) en presentaciones de PowerPoint, optimizando tanto la calidad del contenido como el rendimiento del archivo.
@@ -149,11 +144,3 @@ Al usar Aspose.Slides para Python, puede optimizar significativamente su flujo d
 - [Descargar Aspose.Slides para Python](https://releases.aspose.com/slides/python-net/)
 - [Licencia de compra](https://purchase.aspose.com/buy)
 - [Prueba gratuita y licencia temporal](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat Bentuk Komposit di .NET Menggunakan Aspose.Slides
 ## Perkenalan
 Mendesain presentasi yang kompleks sering kali memerlukan penggabungan beberapa bentuk geometris menjadi desain yang kohesif. Dengan Aspose.Slides untuk .NET, membuat bentuk kustom komposit menjadi mudah. Pustaka yang kaya fitur ini memungkinkan Anda untuk menggabungkan berbagai jalur geometri dengan mulus, sempurna untuk membuat slide yang menarik untuk presentasi bisnis atau akademis.
@@ -131,11 +126,3 @@ Untuk informasi lebih lanjut, lihat:
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Selamat membuat kode, semoga presentasi Anda sedinamis dan semenarik ide-ide Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

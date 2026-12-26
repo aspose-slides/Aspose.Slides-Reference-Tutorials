@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytvářejte koláčové grafy v PowerPointu pomocí Aspose.Slides pro Python
 
 **Kategorie:** Grafy a tabulky
@@ -211,11 +206,3 @@ Dodržováním tohoto návodu jste se naučili, jak vytvořit koláčový graf v
 - „Aspose.Slides pro Python“
 - „PowerPointový koláčový graf“
 - „Grafy PowerPointu v Pythonu“
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

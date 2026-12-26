@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Presentatiebeheer onder de knie krijgen met Aspose.Slides voor .NET: afbeeldingen opslaan en extraheren uit PowerPoint-bestanden
 
 ## Invoering
@@ -168,11 +163,3 @@ Klaar om je nieuwe kennis in de praktijk te brengen? Experimenteer vandaag nog m
 - **Steun**: Voor extra hulp kunt u contact opnemen via de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Begin vandaag nog met Aspose.Slides en verander de manier waarop u presentaties beheert!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial: Convertir PowerPoint a PDF con actualizaciones de progreso usando Aspose.Slides para Java
 
 ## Introducción
@@ -174,11 +169,3 @@ Como próximos pasos, explore más funciones de Aspose.Slides o integre el proce
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/slides/11)
 
 ¡Con estos recursos, estará bien equipado para profundizar en Aspose.Slides para Java y explorar todo su potencial!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

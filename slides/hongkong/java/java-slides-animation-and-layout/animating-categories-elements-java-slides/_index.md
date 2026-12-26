@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 投影片中的動畫類別元素
-
 
 ## Java 投影片中動畫類別元素簡介
 
@@ -73,7 +66,6 @@ presentation.save(dataDir + "AnimatingCategoriesElements_out.pptx", SaveFormat.P
 
 最後，將修改後的簡報與動畫圖表儲存到新檔案中。代替 `"AnimatingCategoriesElements_out.pptx"` 使用您想要的輸出檔名。
 
-
 ## Java 投影片中動畫類別元素的完整原始碼
 ```java
 // 文檔目錄的路徑。
@@ -125,12 +117,3 @@ finally
 ### 如何了解更多關於 Aspose.Slides for Java 的資訊？
 
 如需全面的文檔和其他資源，請訪問 [Aspose.Slides for Java API參考](https://reference.aspose.com/slides/java/)。您還可以從 [這裡](https://releases。aspose.com/slides/java/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

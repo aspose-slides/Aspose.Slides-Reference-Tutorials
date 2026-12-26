@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utför dokumentkoppling i presentationer
 
 ## Introduktion
@@ -158,11 +152,3 @@ För stöd och hjälp kan du besöka [Aspose.Slides-forum](https://forum.aspose.
 Absolut! Du kan prova Aspose.Slides för .NET gratis från [här](https://releases.aspose.com/).
 ## Slutsats
 den här handledningen utforskade vi de spännande möjligheterna med Aspose.Slides för .NET för att utföra dokumentkoppling i presentationer. Genom att följa steg-för-steg-guiden kan du enkelt skapa dynamiska och personliga presentationer. Förbättra din .NET-utvecklingsupplevelse med Aspose.Slides för sömlös presentationsgenerering.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définition de l'angle de rotation dans les diapositives Java
-
 
 ## Introduction à la définition de l'angle de rotation dans les diapositives Java
 
@@ -108,11 +101,3 @@ Aspose.Slides pour Java propose diverses options de formatage pour les titres de
 ### Est-il possible d'animer la rotation du texte dans le titre d'un axe de graphique ?
 
 Oui, vous pouvez ajouter des effets d'animation aux éléments de texte, y compris les titres des axes de graphiques, avec Aspose.Slides pour Java. Consultez la documentation pour savoir comment ajouter des animations à vos présentations.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

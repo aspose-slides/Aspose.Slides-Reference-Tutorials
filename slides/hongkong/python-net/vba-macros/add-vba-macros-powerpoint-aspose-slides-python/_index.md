@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Slides 和 Python 將 VBA 巨集新增至 PowerPoint
 
 ## 介紹
@@ -200,11 +195,3 @@ document.save("YOUR_OUTPUT_DIRECTORY/vba_AddVBAMacros_out.pptm", slides.export.S
 - **購買**：探索許可選項 [Aspose 購買頁面](https://purchase。aspose.com/buy).
 - **免費試用**：免費試用功能 [Aspose 免費試用](https://releases。aspose.com/slides/python-net/).
 - **臨時執照**：在 Aspose 網站上申請臨時許可證。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

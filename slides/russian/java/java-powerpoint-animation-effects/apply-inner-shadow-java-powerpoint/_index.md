@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Применение внутренней тени в презентациях Java PowerPoint
 
 ## Введение
@@ -102,11 +96,3 @@ Aspose.Slides предлагает бесплатную пробную верс�
 Да, вы можете настроить различные параметры эффекта тени, такие как радиус размытия, направление, расстояние и цвет, в соответствии со своими потребностями.
 ### Где я могу найти более подробную документацию?
 Вы можете обратиться к [Документация Aspose.Slides](https://reference.aspose.com/slides/java/) для получения подробной информации и примеров.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

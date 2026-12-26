@@ -7,12 +7,6 @@ weight: 26
 url: /net/shape-effects-and-manipulation-in-slides/changing-order-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Reshaping Presentation Slides with Aspose.Slides for .NET
 
 ## Introduction
@@ -78,11 +72,3 @@ A: Yes, you can explore the features with the [free trial](https://releases.aspo
 A: Visit the [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) to get support and engage with the community.
 ### Q: How can I obtain a temporary license for Aspose.Slides for .NET?
 A: You can acquire a [temporary license](https://purchase.aspose.com/temporary-license/) for evaluation purposes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

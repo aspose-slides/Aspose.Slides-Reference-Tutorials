@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET के साथ चार्ट कैसे बनाएं और अनुकूलित करें: लेबल के रूप में प्रतिशत प्रदर्शित करें
 
 ## परिचय
@@ -191,11 +186,3 @@ A2: हाँ, इसे ASP.NET अनुप्रयोगों में ए
 
 **प्रश्न 3: क्या Aspose.Slides से बनाए गए चार्ट को अन्य प्रारूपों में निर्यात करना संभव है?**
 A3: बिल्कुल! आप लाइब्रेरी की क्षमताओं का उपयोग करके अपने अनुकूलित चार्ट वाले प्रस्तुतीकरण को पीडीएफ और छवि फ़ाइलों जैसे विभिन्न प्रारूपों में निर्यात कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

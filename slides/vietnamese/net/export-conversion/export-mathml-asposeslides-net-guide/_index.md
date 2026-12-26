@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách xuất MathML từ bài thuyết trình bằng Aspose.Slides .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -173,11 +168,3 @@ Sử dụng API Aspose.Slides trong quy trình làm việc của ứng dụng đ
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
 
 Hướng dẫn này nhằm mục đích trang bị cho bạn những kỹ năng cần thiết để xuất biểu thức toán học một cách liền mạch bằng Aspose.Slides cho .NET, nâng cao chức năng và phạm vi tiếp cận của dự án.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

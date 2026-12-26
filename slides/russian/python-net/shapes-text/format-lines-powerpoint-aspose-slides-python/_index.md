@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение форматирования строк в PowerPoint с помощью Aspose.Slides для Python: полное руководство
 
 ## Введение
@@ -209,11 +204,3 @@ class PresentationDemo:
 - **Купить лицензию**: Для получения полного набора функций рассмотрите возможность приобретения лицензии через [Покупка Aspose](https://purchase.aspose.com/buy).
 - **Бесплатная пробная версия**: Оцените с помощью временной лицензии, доступной по адресу [Временная лицензия](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать**: Получите доступ к помощи и поддержке сообщества через [Форум Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

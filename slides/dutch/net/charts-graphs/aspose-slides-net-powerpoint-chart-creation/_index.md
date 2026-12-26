@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastergrafiek maken in PowerPoint met Aspose.Slides voor .NET
 
 ## Invoering
@@ -219,11 +214,3 @@ A: Ja, diagrammen die met Aspose.Slides zijn gemaakt, zijn compatibel met versch
 
 **V: Hoe kan ik het uiterlijk van mijn grafiek verder aanpassen?**
 A: Raadpleeg de Aspose.Slides-documentatie voor geavanceerde aanpassingsopties, zoals kleurenschema's en opmaak van gegevenslabels.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

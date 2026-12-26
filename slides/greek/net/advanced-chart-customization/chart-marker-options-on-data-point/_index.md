@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρήση επιλογών δείκτη γραφήματος σε σημείο δεδομένων στο Aspose.Slides .NET
-
 
 Όταν εργάζεστε με παρουσιάσεις και οπτικοποίηση δεδομένων, το Aspose.Slides για .NET προσφέρει ένα ευρύ φάσμα ισχυρών λειτουργιών για τη δημιουργία, την προσαρμογή και τον χειρισμό γραφημάτων. Σε αυτό το σεμινάριο, θα εξερευνήσουμε πώς να χρησιμοποιήσετε τις επιλογές δεικτών γραφήματος σε σημεία δεδομένων για να βελτιώσετε τις παρουσιάσεις γραφημάτων σας. Αυτός ο οδηγός βήμα προς βήμα θα σας καθοδηγήσει στη διαδικασία, ξεκινώντας από τις προϋποθέσεις και την εισαγωγή χώρων ονομάτων, έως την ανάλυση κάθε παραδείγματος σε πολλά βήματα.
 
@@ -156,11 +149,3 @@ pres.Save(dataDir + "AsposeScatterChart.pptx", SaveFormat.Pptx);
 
 ### Υπάρχει διαθέσιμη δοκιμαστική έκδοση του Aspose.Slides για .NET;
 Ναι, μπορείτε να δοκιμάσετε το Aspose.Slides για .NET κατεβάζοντας μια δωρεάν δοκιμαστική έκδοση από το [εδώ](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

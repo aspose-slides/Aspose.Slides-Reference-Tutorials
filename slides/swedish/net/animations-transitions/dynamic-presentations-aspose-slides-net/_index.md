@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra dynamiska presentationer med Aspose.Slides .NET: Automatisera skapandet av bildspel
 ## Introduktion
 Har du svårt att skapa flera PowerPoint-bilder manuellt? **Aspose.Slides för .NET** erbjuder en kraftfull lösning för att automatisera denna uppgift effektivt. Den här handledningen guidar dig genom att konfigurera Aspose.Slides i din .NET-miljö och dynamiskt lägga till bilder med hjälp av C#. Oavsett om du är en erfaren utvecklare eller nybörjare på .NET, kan dessa färdigheter avsevärt förbättra din produktivitet.
@@ -165,11 +160,3 @@ Som nästa steg, överväg att utforska mer avancerade funktioner i Aspose.Slide
 - **Köpa**: [Köp Aspose.Slides](https://purchase.aspose.com/buy)
 - **Gratis provperiod**: [Testa Aspose.Slides gratis](https://releases.aspose.com/slides/net/)
 - **Tillfällig licens**: [Begär en tillfällig licens](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

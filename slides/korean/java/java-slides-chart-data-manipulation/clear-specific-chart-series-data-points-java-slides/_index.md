@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 슬라이드에서 특정 차트 시리즈 데이터 포인트 데이터 지우기
-
 
 ## Java 슬라이드에서 특정 차트 시리즈 데이터 포인트 데이터 지우기 소개
 
@@ -129,11 +122,3 @@ Java용 Aspose.Slides에서 차트 시리즈에서 특정 데이터 포인트를
 ### Java용 Aspose.Slides에 대한 자세한 정보는 어디에서 찾을 수 있나요?
 
 포괄적인 문서와 예제는 다음에서 찾을 수 있습니다. [Java용 Aspose.Slides 문서](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

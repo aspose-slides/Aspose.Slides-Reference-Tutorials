@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động hóa PowerPoint với Aspose.Slides .NET
 
 Làm chủ việc quản lý slide PowerPoint hiệu quả bằng thư viện Aspose.Slides mạnh mẽ trong .NET. Hướng dẫn này sẽ hướng dẫn bạn cách tự động hóa các tác vụ như mở các bài thuyết trình hiện có để lấy số lượng slide và tạo các bài thuyết trình mới từ đầu.
@@ -168,11 +163,3 @@ Trong hướng dẫn này, bạn đã học cách tự động hóa các bài th
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/slides/11)
 
 Hãy bắt đầu hành trình làm chủ khả năng tự động hóa PowerPoint với Aspose.Slides cho .NET và nâng cao năng suất của bạn ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

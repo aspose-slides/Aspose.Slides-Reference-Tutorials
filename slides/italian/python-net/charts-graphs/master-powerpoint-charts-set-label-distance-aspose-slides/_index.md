@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare i grafici di PowerPoint: impostare la distanza delle etichette degli assi delle categorie con Aspose.Slides per Python
 
 ## Introduzione
@@ -185,11 +180,3 @@ I passaggi successivi potrebbero includere l'esplorazione di altre opzioni di pe
 - [Forum di supporto](https://forum.aspose.com/c/slides/11)
 
 Sfrutta la potenza di Aspose.Slides per migliorare le tue presentazioni e non esitare a esplorare ulteriori possibilità con questo versatile strumento. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

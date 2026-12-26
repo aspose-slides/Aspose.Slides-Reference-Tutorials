@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Kullanarak .NET'te Bileşik Şekiller Oluşturma
 ## giriiş
 Karmaşık sunumlar tasarlamak genellikle birden fazla geometrik şekli tutarlı tasarımlara birleştirmeyi gerektirir. .NET için Aspose.Slides ile bileşik özel şekiller oluşturmak kolaylaşır. Bu özellik açısından zengin kitaplık, farklı geometri yollarını sorunsuz bir şekilde birleştirmenize olanak tanır ve iş veya akademik sunumlar için göz alıcı slaytlar oluşturmak için mükemmeldir.
@@ -131,11 +126,3 @@ Daha fazla bilgi için şuraya bakın:
 - **Destek**: [Aspose Forumları](https://forum.aspose.com/c/slides/11)
 
 Keyifli kodlamalar ve sunumlarınızın fikirleriniz kadar dinamik ve ilgi çekici olmasını dileriz!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-handledning för bildhantering i Aspose.Slides Python
 
 Bemästra bildmanipulation med våra detaljerade Aspose.Slides Python-handledningar. Dessa steg-för-steg-guider visar hur du skapar nya bilder, duplicerar befintliga bilder, ordnar om bilder, hanterar bildlayouter och organiserar dina PowerPoint-presentationer programmatiskt. Varje handledning innehåller exempel på fungerande Python-kod, implementeringsanteckningar och bästa praxis som hjälper dig att bygga applikationer som effektivt hanterar presentationsinnehåll med ren och lättskött kod.
@@ -65,11 +60,3 @@ Automatisera kloning av bilder i dina PowerPoint-presentationer med Aspose.Slide
 - [Ladda ner Aspose.Slides för Python-net](https://releases.aspose.com/slides/python-net/)
 - [Gratis support](https://forum.aspose.com/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

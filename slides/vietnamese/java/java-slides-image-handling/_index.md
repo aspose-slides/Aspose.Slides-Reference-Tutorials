@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý hình ảnh Java Slides bằng Aspose.Slides cho Java
-
 
 Bạn đã sẵn sàng để nâng cao các slide Java của mình bằng những hình ảnh tuyệt đẹp chưa? Trong bài viết này, chúng ta sẽ đi sâu vào thế giới xử lý hình ảnh bằng hướng dẫn Aspose.Slides for Java. Cho dù bạn là một nhà phát triển dày dạn kinh nghiệm hay chỉ mới bắt đầu hành trình của mình, hướng dẫn toàn diện này sẽ hướng dẫn bạn từng bước trong quy trình.
 
@@ -50,11 +43,3 @@ Tìm hiểu cách thêm hình ảnh SVG vào Java Slides bằng Aspose.Slides fo
 Tìm hiểu cách thêm hình ảnh SVG dựa trên vector từ các nguồn bên ngoài vào slide Java bằng Aspose.Slides. Tạo các bài thuyết trình ấn tượng với hình ảnh chất lượng cao.
 ### [Chuyển đổi đối tượng hình ảnh SVG thành nhóm hình dạng trong Java Slides](./convert-svg-image-object-into-group-of-shapes-in-java-slides/)
 Tìm hiểu cách chuyển đổi hình ảnh SVG thành một nhóm hình dạng trong Java Slides bằng Aspose.Slides cho Java. Hướng dẫn từng bước với các ví dụ về mã.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

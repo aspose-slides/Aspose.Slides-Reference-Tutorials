@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة ارتباطات تشعبية إلى النص في .NET Slides باستخدام Aspose.Slides لتحسين التفاعل
 
 ## مقدمة
@@ -153,11 +148,3 @@ presentation.Save(Path.Combine(YOUR_OUTPUT_DIRECTORY, "presentation-out.pptx"), 
 - **يدعم:** [انضم إلى منتدى Aspose](https://forum.aspose.com/c/slides/11)
 
 يضمن لك هذا الدليل الشامل تجهيزًا كاملاً لإضافة الروابط التشعبية بفعالية، مما يجعل عروضك التقديمية أكثر ديناميكيةً وتنوعًا. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come estrarre oggetti OLE da PowerPoint utilizzando Aspose.Slides per .NET
 
 ## Introduzione
@@ -185,11 +180,3 @@ Come passaggi successivi, valuta l'opportunità di esplorare altre funzionalità
 - [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11)
 
 Seguendo questa guida completa, sarai ora in grado di gestire ed estrarre in modo efficiente gli oggetti OLE dalle presentazioni PowerPoint utilizzando Aspose.Slides per .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

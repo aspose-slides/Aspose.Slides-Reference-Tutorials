@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างและปรับแต่งแผนภูมิเรดาร์ใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Python
 
 ## การแนะนำ
@@ -248,11 +243,3 @@ with Presentation() as pres:
 ### บทสรุป
 
 เมื่อทำตามคำแนะนำนี้ คุณจะได้เรียนรู้วิธีสร้าง กำหนดค่า และปรับแต่งแผนภูมิเรดาร์ใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Python ทักษะเหล่านี้จะช่วยให้คุณนำเสนอข้อมูลที่ซับซ้อนได้อย่างมีประสิทธิภาพมากขึ้น ทำให้การนำเสนอของคุณน่าสนใจและให้ข้อมูลมากขึ้น หากต้องการตัวเลือกการปรับแต่งเพิ่มเติม โปรดสำรวจ [เอกสารประกอบ Aspose.Slides](https://docs-aspose.com/slides/python/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

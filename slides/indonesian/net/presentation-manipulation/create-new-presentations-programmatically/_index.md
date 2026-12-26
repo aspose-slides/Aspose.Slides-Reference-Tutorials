@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Presentasi Baru Secara Terprogram
-
 
 Jika Anda ingin membuat presentasi secara terprogram dalam .NET, Aspose.Slides for .NET adalah alat yang ampuh untuk membantu Anda mencapai tugas ini secara efisien. Tutorial langkah demi langkah ini akan memandu Anda melalui proses pembuatan presentasi baru menggunakan kode sumber yang disediakan.
 
@@ -95,11 +88,3 @@ Sekarang, Anda dapat mulai memasukkan kode ini ke dalam proyek .NET Anda untuk m
 
 4. ### Dapatkah saya mencoba Aspose.Slides untuk .NET sebelum membeli?
    Ya, Anda dapat mengunduh uji coba gratis Aspose.Slides untuk .NET [Di Sini](https://releases.aspose.com/)Versi uji coba memiliki keterbatasan, jadi pastikan untuk memeriksa apakah versi tersebut memenuhi persyaratan Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

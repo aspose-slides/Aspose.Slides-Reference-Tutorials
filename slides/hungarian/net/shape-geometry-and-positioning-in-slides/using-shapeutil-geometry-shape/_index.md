@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geometriai alakzatok elsajátítása a ShapeUtil segítségével - Aspose.Slides .NET
 
 ## Bevezetés
@@ -96,11 +90,3 @@ Igen, megtalálod az ingyenes próbaverziót [itt](https://releases.aspose.com/)
 Látogassa meg a közösségi támogatási fórumot [itt](https://forum.aspose.com/c/slides/11).
 ### Vásárolhatok ideiglenes licencet az Aspose.Slides for .NET-hez?
 Igen, szerezhet ideiglenes jogosítványt [itt](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

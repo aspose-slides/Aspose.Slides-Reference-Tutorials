@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - .NET でのズームの概要の習得
 
 ## 導入
@@ -87,11 +81,3 @@ Aspose.Slides は、最新の .NET バージョンとの互換性を確保する
 最新バージョンでは、プレゼンテーションに追加できるセクションの数に厳密な制限はありません。
 ### Aspose.Slides の試用版はありますか?
 はい、Aspose.Slidesの機能を試すには、 [無料試用版](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

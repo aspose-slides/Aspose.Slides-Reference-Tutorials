@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi Tampilan Slide Catatan ke Format PDF
-
 
 Dalam panduan lengkap ini, kami akan memandu Anda melalui proses mengonversi Notes Slide View ke Format PDF menggunakan Aspose.Slides for .NET. Anda akan menemukan petunjuk terperinci dan cuplikan kode untuk menyelesaikan tugas ini dengan mudah.
 
@@ -86,11 +79,3 @@ Tentu saja! Aspose.Slides untuk .NET menyediakan berbagai opsi untuk menyesuaika
 Anda dapat menjelajahi tutorial dan contoh tambahan di [Dokumentasi API Aspose.Slides untuk .NET](https://reference.aspose.com/slides/net/).
 
 Sekarang setelah Anda berhasil mengonversi Tampilan Slide Notes ke Format PDF, Anda dapat menjelajahi lebih banyak fitur dan kemampuan Aspose.Slides for .NET untuk menyempurnakan tugas otomatisasi PowerPoint Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

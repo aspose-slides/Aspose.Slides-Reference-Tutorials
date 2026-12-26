@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Edytuj dane wykresu w skoroszycie zewnętrznym w slajdach Java
-
 
 ## Wprowadzenie do edycji danych wykresu w skoroszycie zewnętrznym w slajdach Java
 
@@ -111,11 +104,3 @@ Możesz dostosować kod do obsługi różnych formatów skoroszytów zewnętrzny
 ### Jak mogę zautomatyzować ten proces dla wielu prezentacji?
 
 Możesz utworzyć pętlę, aby przetwarzać wiele prezentacji, ładować każdą z nich, wprowadzać żądane zmiany i zapisywać zmodyfikowane prezentacje jedną po drugiej.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

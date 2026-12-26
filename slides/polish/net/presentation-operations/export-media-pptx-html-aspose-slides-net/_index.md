@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Eksportowanie multimediów z programu PowerPoint do formatu HTML za pomocą Aspose.Slides dla platformy .NET: kompletny przewodnik
 
 ## Wstęp
@@ -180,11 +175,3 @@ Więcej informacji i wsparcie:
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
 
 Teraz, gdy posiadasz już tę wiedzę, możesz śmiało rozpocząć eksportowanie multimediów z prezentacji PowerPoint do formatu HTML!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

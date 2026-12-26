@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulace s komentáři ke snímkům
-
 
 ## Zavedení
 
@@ -35,11 +28,3 @@ Naučte se, jak vylepšit své prezentace interaktivními prvky přidáním nad�
 Dodejte svým prezentacím hloubku a interakci s rozhraním Aspose.Slides API. Naučte se, jak snadno integrovat komentáře do snímků pomocí .NET. Zvyšte zapojení a zaujměte své publikum.
 ### [Moderní správa komentářů](./modern-comments/)
 Vylepšete spolupráci a procesy zpětné vazby pomocí moderní správy komentářů pomocí Aspose.Slides. Naučte se, jak zefektivnit komunikaci ve vašich prezentacích a maximalizovat produktivitu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

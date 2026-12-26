@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyimpan Properti di Java Slides
-
 
 ## Pengenalan Menyimpan Properti di Java Slides
 
@@ -178,11 +171,3 @@ Ini membantu mencegah kebocoran memori pada aplikasi Anda.
 ### Bagaimana saya dapat mempelajari lebih lanjut tentang Aspose.Slides untuk Java dan fitur-fiturnya?
 
 Anda dapat menjelajahi dokumentasi Aspose.Slides untuk Java di [Di Sini](https://docs.aspose.com/slides/java/) untuk informasi terperinci, tutorial, dan contoh penggunaan perpustakaan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

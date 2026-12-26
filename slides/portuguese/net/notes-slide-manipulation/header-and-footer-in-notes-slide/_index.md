@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gerenciando Cabeçalho e Rodapé em Notas com Aspose.Slides .NET
-
 
 Na era digital atual, criar apresentações envolventes e informativas é uma habilidade vital. Como parte desse processo, você pode precisar incluir cabeçalhos e rodapés em seus slides de notas para fornecer contexto e informações adicionais. O Aspose.Slides para .NET é uma ferramenta poderosa que permite gerenciar as configurações de cabeçalho e rodapé em slides de notas com facilidade. Neste guia passo a passo, exploraremos como fazer isso usando o Aspose.Slides para .NET.
 
@@ -128,11 +121,3 @@ Com certeza, o Aspose.Slides para .NET permite automatizar apresentações do Po
 
 ### Há suporte técnico disponível para usuários do Aspose.Slides para .NET?
 Sim, você pode encontrar suporte e assistência da comunidade Aspose e especialistas no site [Fórum de suporte Aspose](https://forum.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

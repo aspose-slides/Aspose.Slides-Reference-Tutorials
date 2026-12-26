@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Java 中的 Aspose.Slides 加载和更新 PowerPoint 表格
 
 ## 介绍
@@ -181,11 +176,3 @@ implementation group: 'com.aspose', name: 'aspose-slides', version: '25.4', clas
 - **下载 Aspose.Slides**：从获取最新版本 [这里](https://releases。aspose.com/slides/java/).
 - **购买和许可**：有关购买选项，请访问 [Aspose 购买](https://purchase.aspose.com/buy)获取免费试用版或临时许可证即可开始使用。
 - **支持**：需要帮助？加入讨论 [Aspose 论坛](https://forum。aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

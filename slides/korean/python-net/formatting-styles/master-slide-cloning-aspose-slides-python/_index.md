@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python을 활용한 슬라이드 복제 및 사용자 지정 마스터링
 
 Aspose.Slides for Python을 사용하여 슬라이드 크기를 설정하고 슬라이드를 복제하는 방법에 대한 완벽한 가이드에 오신 것을 환영합니다! 프레젠테이션 슬라이드를 복제할 때 일관된 슬라이드 크기를 유지하는 데 어려움을 겪었다면, 이 튜토리얼에서 그 방법을 알려드립니다. Aspose.Slides를 활용하면 복제된 슬라이드의 크기가 원본 슬라이드와 완벽하게 일치하도록 하여 모든 PowerPoint 자동화 작업에서 원활한 경험을 제공할 수 있습니다.
@@ -185,11 +180,3 @@ A5: 많은 라이브러리가 서로 잘 연동됩니다. 예를 들어, 슬라�
 - **무료 체험:** [무료 체험판 시작하기](https://releases.aspose.com/slides/python-net/)
 - **임시 면허:** [임시 면허를 받으세요](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼:** [Aspose 지원](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

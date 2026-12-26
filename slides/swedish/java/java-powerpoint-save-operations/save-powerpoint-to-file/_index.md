@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara PowerPoint till fil
 
 ## Introduktion
@@ -72,11 +66,3 @@ Absolut! Aspose.Slides för Java erbjuder omfattande stöd för att exportera pr
 Ja, du kan dynamiskt lägga till animationer, övergångar och andra visuella effekter till bilder med hjälp av de omfattande funktionerna som Aspose.Slides för Java erbjuder.
 ### Var kan jag få hjälp eller support om jag stöter på problem med Aspose.Slides för Java?
 Om du har några frågor eller stöter på problem när du använder Aspose.Slides för Java kan du söka hjälp från communityforumen. [här](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

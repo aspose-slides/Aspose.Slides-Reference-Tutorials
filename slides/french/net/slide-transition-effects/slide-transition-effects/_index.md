@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Effets de transition de diapositives dans Aspose.Slides
 
 # Effets de transition de diapositives dans Aspose.Slides
@@ -126,11 +120,3 @@ Vous avez des questions ou besoin d'aide ? Consultez le forum Aspose.Slides : 
 
 ### Existe-t-il un essai gratuit disponible pour Aspose.Slides pour .NET ?
    Oui, vous pouvez essayer Aspose.Slides pour .NET en téléchargeant une version d'essai gratuite à partir de ce lien : [Essai gratuit](https://releases.aspose.com/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

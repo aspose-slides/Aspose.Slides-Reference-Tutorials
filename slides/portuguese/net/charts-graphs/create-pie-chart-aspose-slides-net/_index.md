@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como criar e adicionar um gráfico de pizza a uma apresentação usando Aspose.Slides para .NET
 ## Introdução
 Criar apresentações atraentes geralmente envolve mais do que apenas texto; elementos visuais como gráficos podem aumentar significativamente o impacto da sua narrativa de dados. Se você deseja adicionar gráficos de pizza dinâmicos às suas apresentações do PowerPoint programaticamente, **Aspose.Slides para .NET** é uma ferramenta poderosa que torna essa tarefa simples e eficiente. Este tutorial guiará você na adição de um gráfico de pizza a um slide de apresentação e na configuração com fontes de dados externas.
@@ -130,11 +125,3 @@ Explore mais personalizando estilos de gráfico, adicionando mais tipos de gráf
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/slides/11)
 Comece a integrar o Aspose.Slides aos seus projetos hoje mesmo para aprimorar e automatizar suas apresentações do PowerPoint!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

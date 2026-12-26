@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak konwertować pojedyncze slajdy prezentacji
-
 
 ## Wprowadzenie do Aspose.Slides dla .NET
 
@@ -149,11 +142,3 @@ Tak, szczegółową dokumentację i przykłady kodu można znaleźć na stronie 
 ### Czy mogę dostosowywać układy slajdów za pomocą Aspose.Slides?
 
 Tak, możesz dostosowywać układy slajdów, dodawać kształty, obrazy i stosować animacje za pomocą Aspose.Slides for .NET, co daje Ci pełną kontrolę nad prezentacjami.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

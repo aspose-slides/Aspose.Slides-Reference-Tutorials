@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un cadre de zoom dans PowerPoint
 
 ## Introduction
@@ -121,11 +115,3 @@ Oui, Aspose.Slides vous permet de personnaliser diverses propriétés des cadres
 Absolument ! Vous pouvez ajouter des images personnalisées aux cadres Zoom en lisant les fichiers image et en les ajoutant à la présentation.
 ### Où puis-je trouver plus d'exemples et de documentation ?
 Vous trouverez une documentation complète et des exemples sur le [Page de documentation d'Aspose.Slides pour Java](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

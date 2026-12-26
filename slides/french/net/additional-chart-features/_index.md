@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fonctionnalités graphiques supplémentaires
-
 
 ## Introduction
 
@@ -40,11 +33,3 @@ Apprenez à extraire efficacement des données graphiques avec Aspose.Slides pou
 Apprenez à récupérer un classeur à partir d'un graphique avec Aspose.Slides pour .NET. Extrayez les données d'un graphique et créez des classeurs Excel par programmation.
 ### [Effacer les points de données spécifiques des séries de graphiques](./clear-specific-chart-series-data-points-data/)
 Apprenez à effacer des points de données spécifiques d'un graphique dans Aspose.Slides pour .NET. Guide étape par étape avec code source inclus.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

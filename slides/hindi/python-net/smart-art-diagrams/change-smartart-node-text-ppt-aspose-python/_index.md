@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन और Aspose.Slides का उपयोग करके PowerPoint में स्मार्टआर्ट नोड टेक्स्ट को संशोधित करें
 
 ## परिचय
@@ -133,11 +128,3 @@ Aspose.Slides के साथ काम करते समय, इन सु�
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
 
 इस समाधान को लागू करने से न केवल आपकी पावरपॉइंट प्रस्तुतियाँ बेहतर होंगी, बल्कि सामग्री अपडेट प्रक्रिया भी सरल होगी, जिससे आपका समय और प्रयास बचेगा। इसे आज ही आज़माएँ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

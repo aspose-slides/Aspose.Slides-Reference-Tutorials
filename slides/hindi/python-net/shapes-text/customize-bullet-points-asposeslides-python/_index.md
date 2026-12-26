@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके प्रस्तुतियों में बुलेट पॉइंट्स को कैसे अनुकूलित करें
 
 ## परिचय
@@ -208,11 +203,3 @@ A4: अपने पायथन पर्यावरण सेटअप को
 
 **प्रश्न 5: क्या निःशुल्क परीक्षण में Aspose.Slides का उपयोग करने में कोई सीमाएं हैं?**
 उत्तर5: निःशुल्क परीक्षण कुछ सुविधाओं को सीमित कर सकता है; पूर्ण कार्यक्षमता के लिए अस्थायी लाइसेंस प्राप्त करने पर विचार करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

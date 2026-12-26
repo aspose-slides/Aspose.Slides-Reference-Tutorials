@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET を使用して PowerPoint スライドのテキスト置換を自動化する
 
 ## 導入
@@ -185,11 +180,3 @@ Aspose.Slides for .NET を使って、PowerPoint スライド内のテキスト�
 - [コミュニティサポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET の自動化の力を活用して、プレゼンテーションの管理方法を今すぐ変革しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guide d'ajout de repères de dessin dans PowerPoint avec Aspose.Slides pour .NET
 
 ## Introduction
@@ -158,11 +153,3 @@ R : Oui, il prend en charge divers formats tels que PDF et images pour les tâch
 - **Soutien**: [Forums Aspose](https://forum.aspose.com/c/slides/11)
 
 En suivant ce guide, vous maîtriserez parfaitement l'ajout de repères de dessin dans PowerPoint avec Aspose.Slides pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizar los colores de las series de gráficos en PowerPoint con Aspose.Slides para .NET
 
 ## Introducción
@@ -191,11 +186,3 @@ A continuación, considere explorar funciones más avanzadas de Aspose.Slides o 
 - [Foro de soporte](https://forum.aspose.com/c/slides/11)
 
 Siguiendo esta guía, ya estás preparado para crear gráficos coloridos y profesionales en presentaciones de PowerPoint con Aspose.Slides para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

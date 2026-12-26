@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنسيق بيانات إطار النص الفعال في Java PowerPoint
 
 ## مقدمة
@@ -80,11 +74,3 @@ System.out.println("   Bottom: " + effectiveTextFrameFormat.getMarginBottom());
 نعم، يمكنك تطبيق الرسوم المتحركة على إطارات النص والعناصر الأخرى داخل عروض PowerPoint التقديمية باستخدام Aspose.Slides for Java.
 ### هل يتوفر الدعم الفني لـ Aspose.Slides لنظام Java؟
 نعم، يتوفر الدعم الفني لـ Aspose.Slides for Java من خلال [المنتدى](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

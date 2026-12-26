@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по пользовательским свойствам PowerPoint для Aspose.Slides Python
 
 Наши руководства по пользовательским свойствам предоставляют исчерпывающее руководство по управлению метаданными презентации с помощью Aspose.Slides в Python. Эти практические руководства показывают, как добавлять, редактировать и извлекать стандартные и пользовательские свойства документа, внедрять системы отслеживания документов и интегрировать метаданные с внешними системами. Каждое руководство включает полные примеры кода Python для распространенных сценариев управления метаданными, помогая вам создавать надежные приложения, которые сохраняют важную информацию о ваших файлах PowerPoint на протяжении всего их жизненного цикла.
@@ -50,11 +45,3 @@
 - [Загрузить Aspose.Slides для Python-net](https://releases.aspose.com/slides/python-net/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

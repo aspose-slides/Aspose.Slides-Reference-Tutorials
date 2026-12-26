@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Smazat snímek pomocí odkazu
-
 
 Jako zkušený SEO copywriter vám poskytnu komplexního průvodce, jak pomocí Aspose.Slides pro .NET odstranit snímek z prezentace v PowerPointu. V tomto podrobném návodu si celý proces rozdělíme na zvládnutelné kroky, abyste je mohli snadno sledovat. Tak pojďme na to!
 
@@ -109,11 +102,3 @@ Pokud narazíte na jakékoli problémy nebo máte dotazy, můžete vyhledat pomo
 
 ### Mohu vrátit zpět smazání snímku pomocí Aspose.Slides pro .NET?
 Jakmile je snímek odstraněn, nelze to snadno vrátit zpět. Před provedením takových změn je vhodné si pořídit zálohy prezentací.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

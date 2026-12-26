@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for .NET'te Ölçülü Lisanslamanın Uygulanması: Geliştiricinin Kılavuzu
 
 ## giriiş
@@ -169,11 +164,3 @@ Bir sonraki projenizde ölçülü lisanslamayı uygulamaya neden çalışmıyors
 - [Destek Forumu](https://forum.aspose.com/c/slides/11)
 
 Bu kapsamlı kılavuzu takip ederek, artık Aspose.Slides for .NET'te ölçülü lisanslamayı uygulamak için donanımlısınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

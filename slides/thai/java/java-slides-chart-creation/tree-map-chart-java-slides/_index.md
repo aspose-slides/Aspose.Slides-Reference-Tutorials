@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แผนภูมิแผนที่ต้นไม้ในสไลด์ Java
-
 
 ## สไลด์แนะนำแผนภูมิต้นไม้ใน Java
 
@@ -160,11 +153,3 @@ finally
 ### ฉันจะบันทึกการนำเสนอโดยใช้แผนภูมิแผนที่ต้นไม้ได้อย่างไร
 
 ใช้ `pres.save()` วิธีการบันทึกการนำเสนอด้วยแผนภูมิแผนที่ต้นไม้ในรูปแบบที่ต้องการ (เช่น PPTX)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

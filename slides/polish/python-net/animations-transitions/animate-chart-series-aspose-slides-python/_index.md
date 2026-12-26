@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak animować serie wykresów w programie PowerPoint za pomocą Aspose.Slides dla języka Python
 
 ## Wstęp
@@ -171,11 +166,3 @@ Poznaj inne funkcje Aspose.Slides, aby jeszcze bardziej dostosować swoje prezen
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/slides/11)
 
 Zacznij już dziś ulepszać swoje prezentacje dzięki Aspose.Slides dla języka Python i tchnij życie w swoje dane!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

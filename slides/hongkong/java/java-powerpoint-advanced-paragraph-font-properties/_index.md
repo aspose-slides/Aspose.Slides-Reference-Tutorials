@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint 高階段落和字型屬性
 
 ## 介紹
@@ -43,11 +37,3 @@
 透過這個詳細的逐步教學學習如何使用 Aspose.Slides for Java 在 PowerPoint 中取得部分矩形。非常適合 Java 開發人員。
 ### [在 Java PowerPoint 中使用後備字體進行渲染](./render-with-fallback-font-java-powerpoint/)
 了解如何使用 Aspose.Slides 在 Java PowerPoint 簡報中使用後備字體呈現文字。按照本逐步指南可實現無縫實施。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ใช้แบบอักษรที่กำหนดเองใน PowerPoint ด้วย Java
 
 ## การแนะนำ
@@ -78,11 +72,3 @@ FontsLoader.clearCache();
 Aspose.Slides สำหรับ Java รองรับการใช้งานแบบอักษรที่กำหนดเองหลากหลาย และไม่มีข้อจำกัดโดยธรรมชาติที่กำหนดโดยไลบรารี
 ### ฉันสามารถฝังแบบอักษรที่กำหนดเองโดยตรงลงในไฟล์ PowerPoint โดยใช้ Aspose.Slides สำหรับ Java ได้หรือไม่
 ใช่ Aspose.Slides สำหรับ Java ช่วยให้คุณฝังแบบอักษรที่กำหนดเองลงในไฟล์งานนำเสนอได้เพื่อการเผยแพร่ที่ราบรื่น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा के साथ पावरपॉइंट में टेबल पंक्ति के अंदर टेक्स्ट को फॉर्मेट करें
 
 ## परिचय
@@ -93,11 +87,3 @@ Aspose.Slides कई प्लैटफ़ॉर्म के लिए उप�
 हां, आप यहां से लाइसेंस खरीद सकते हैं [खरीद पृष्ठ](https://purchase.aspose.com/buy).
 ### Aspose.Slides for Java किस फ़ाइल स्वरूप का समर्थन करता है?
 Aspose.Slides for Java विभिन्न प्रकार के प्रारूपों का समर्थन करता है, जिसमें PPT, PPTX, ODP आदि शामिल हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

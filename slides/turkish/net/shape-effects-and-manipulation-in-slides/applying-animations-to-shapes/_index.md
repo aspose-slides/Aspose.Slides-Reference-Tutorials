@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides ile Şekil Animasyonları Kolaylaştırıldı
 
 ## giriiş
@@ -89,11 +83,3 @@ Keşfedin [belgeleme](https://reference.aspose.com/slides/net/) ve yardım istey
 Evet, lisans alabilirsiniz [Burada](https://purchase.aspose.com/buy) Aspose.Slides'ın tüm potansiyelini ortaya çıkarmak için.
 ### Satın almadan önce Aspose.Slides'ı deneyebilir miyim?
 Kesinlikle! Kullanın [ücretsiz deneme](https://releases.aspose.com/) Taahhütte bulunmadan önce Aspose.Slides'ın yeteneklerini deneyimlemek için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

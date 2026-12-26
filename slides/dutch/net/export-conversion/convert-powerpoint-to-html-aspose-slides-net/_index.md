@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beheers de conversie van PowerPoint naar HTML met ingesloten lettertypen met Aspose.Slides voor .NET
 
 ## Invoering
@@ -168,11 +163,3 @@ Klaar om deze kennis in de praktijk te brengen? Probeer deze oplossingen vandaag
 - **Steun:** [Aspose Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
 
 Transformeer uw presentatie-ervaring met Aspose.Slides .NET en lever consistente, hoogwaardige content op alle platforms. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

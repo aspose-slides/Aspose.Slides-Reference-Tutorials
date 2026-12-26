@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้ขนาดฟองแบบไดนามิกในแผนภูมิ PowerPoint ด้วย Aspose.Slides สำหรับ Python
 
 ## การแนะนำ
@@ -168,12 +163,3 @@ pres.save(
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/slides/11)
 
 ร่วมออกเดินทางของคุณด้วย Aspose.Slides สำหรับ Python และเริ่มสร้างงานนำเสนอแบบไดนามิกวันนี้!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

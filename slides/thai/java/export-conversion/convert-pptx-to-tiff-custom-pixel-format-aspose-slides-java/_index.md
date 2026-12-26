@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # แปลง PPTX เป็น TIFF ใน Java: รูปแบบพิกเซลที่กำหนดเองด้วย Aspose.Slides
 
 ## การแนะนำ
@@ -169,11 +164,3 @@ presentation.save("YOUR_DOCUMENT_DIRECTORY/Tiff_With_Notes_And_Comments_Out.tiff
    - ปรับรูปแบบพิกเซลหรือการตั้งค่าความละเอียดใน `TiffOptions` สำหรับขนาดไฟล์เล็กกว่า
 4. **ฉันจะจัดการข้อยกเว้นในระหว่างการแปลงได้อย่างไร**
    - นำบล็อก try-catch มาใช้งานเพื่อจัดการข้อยกเว้นอย่างมีประสิทธิภาพ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

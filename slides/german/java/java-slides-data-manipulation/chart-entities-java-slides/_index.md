@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagrammentitäten in Java-Folien
-
 
 ## Einführung in Diagrammentitäten in Java-Folien
 
@@ -309,11 +302,3 @@ Ja, Aspose.Slides für Java unterstützt die Erstellung von 3D-Diagrammen. Sie k
 ### Ist Aspose.Slides für Java mit den neuesten Java-Versionen kompatibel?
 
 Ja, Aspose.Slides für Java wird regelmäßig aktualisiert, um die neuesten Java-Versionen zu unterstützen und Kompatibilität mit einer Vielzahl von Java-Umgebungen zu bieten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

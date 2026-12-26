@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Заполнение фигур узорами в Aspose.Slides для Python
 
 Добро пожаловать в наше полное руководство по улучшению презентаций путем заполнения фигур узорами с помощью **Aspose.Slides для Python**! Независимо от того, являетесь ли вы опытным разработчиком или новичком в автоматизации презентаций, это руководство проведет вас через каждый шаг процесса. Узнайте, как создавать визуально привлекательные слайды без усилий.
@@ -151,11 +146,3 @@ pres.save("YOUR_OUTPUT_DIRECTORY/shapes_filltype_pattern_out.pptx", slides.expor
 - [Форум поддержки Aspose](https://forum.aspose.com/c/slides/11)
 
 Изучите эти ресурсы, чтобы углубить свое понимание Aspose.Slides для Python, и не стесняйтесь присоединяться к форумам сообщества, если вам нужна дополнительная помощь. Наслаждайтесь созданием потрясающих презентаций!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak utworzyć i zapisać prosty prostokąt w programie PowerPoint za pomocą Aspose.Slides Python
 ## Wstęp
 Czy kiedykolwiek musiałeś zautomatyzować tworzenie kształtów w prezentacjach PowerPoint? Niezależnie od tego, czy przygotowujesz pokazy slajdów na spotkania biznesowe, czy do celów edukacyjnych, dodanie spójnych elementów projektowych, takich jak prostokąty, może znacznie poprawić atrakcyjność wizualną prezentacji. Ten samouczek przeprowadzi Cię przez proces tworzenia i zapisywania prostego kształtu prostokąta na pierwszym slajdzie nowej prezentacji PowerPoint przy użyciu Aspose.Slides for Python.
@@ -117,11 +112,3 @@ Rozważ dokładniejsze zapoznanie się z dokumentacją Aspose.Slides, w której 
 - [Bezpłatna wersja próbna do pobrania](https://releases.aspose.com/slides/python-net/)
 - [Złóż wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia społeczności Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Videoframe toevoegen vanuit webbron in PowerPoint
 
 ## Invoering
@@ -92,11 +86,3 @@ Absoluut! Aspose.Slides biedt uitgebreide opties voor het aanpassen van het uite
 Aspose.Slides ondersteunt een breed scala aan PowerPoint-versies en garandeert compatibiliteit op verschillende platforms.
 ### Waar kan ik meer bronnen en ondersteuning voor Aspose.Slides vinden?
 kunt de [Aspose.Slides forum](https://forum.aspose.com/c/slides/11) voor hulp, documentatie en ondersteuning van de gemeenschap.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

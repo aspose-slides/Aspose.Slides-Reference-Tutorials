@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fyll former med enfärgad i PowerPoint
 
 ## Introduktion
@@ -93,11 +87,3 @@ Ja, Aspose.Slides för Java låter dig öppna, redigera och spara befintliga Pow
 Ja, du kan ladda ner en gratis provversion från [Asposes webbplats](https://releases.aspose.com/).
 ### Var kan jag hitta mer dokumentation och support?
 Detaljerad dokumentation finns tillgänglig på [Asposes webbplats](https://reference.aspose.com/slides/java/), och du kan söka stöd på [Aspose-forum](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

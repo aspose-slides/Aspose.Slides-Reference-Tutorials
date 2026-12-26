@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kördiagram Java diákban
-
 
 ## Bevezetés a Java-beli kördiagramok készítéséhez az Aspose.Slides használatával
 
@@ -291,11 +284,3 @@ Igen, az Aspose.Slides Java-ban különféle diagramtípusokat támogat, beleér
 ### Hogyan találok további információkat és példákat az Aspose.Slides Java-ban való használatához?
 
 További információkért, részletes dokumentációért és további példákért látogasson el a következő oldalra: [Aspose.Slides Java dokumentációhoz](https://reference.aspose.com/slides/java/)Átfogó forrásokat biztosít a könyvtár hatékony használatához.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

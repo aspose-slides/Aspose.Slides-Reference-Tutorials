@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přidávat a zobrazovat komentáře k PowerPointovým snímkům pomocí Aspose.Slides pro Python: Podrobný návod
 
 ## Zavedení
@@ -80,11 +75,3 @@ Definujte, kdo přidává komentář a kde se na snímku zobrazí:
 # Přidat autora komentáře
 author = presentation.comment_authors.add_author("Jawad\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

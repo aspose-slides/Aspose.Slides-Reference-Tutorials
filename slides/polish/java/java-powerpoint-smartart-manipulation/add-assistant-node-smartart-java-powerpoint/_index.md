@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj węzeł asystenta do SmartArt w programie Java PowerPoint
 
 ## Wstęp
@@ -78,11 +72,3 @@ Aspose.Slides obsługuje wersje programu PowerPoint od 97-2003 do najnowszej.
 Tak, możesz dostosować wygląd slajdów, korzystając z różnych właściwości i metod udostępnianych przez Aspose.Slides.
 ### Czy liczba węzłów w obiekcie SmartArt jest ograniczona?
 Grafika SmartArt w programie PowerPoint obsługuje dużą liczbę węzłów, ale zaleca się, aby zachować rozsądną liczbę węzłów w celu zapewnienia lepszej czytelności.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

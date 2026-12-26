@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Alakzatok igazításának mestere PowerPointban az Aspose.Slides Pythonhoz használatával
 
 ## Bevezetés
@@ -236,11 +231,3 @@ V: Igen, az alakzatokat függőlegesen vagy vízszintesen is igazíthatja, akár
 
 **3. kérdés: Van elérhető ingyenes verzió?**
 A: Az Aspose.Slides ingyenes próbaverziót kínál a funkcióinak felfedezéséhez. Hosszú távú használathoz ajánlott licencet vásárolni.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

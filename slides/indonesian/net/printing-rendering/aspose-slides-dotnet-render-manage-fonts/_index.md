@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menggunakan Aspose.Slides for .NET untuk Merender dan Mengelola Slide PowerPoint
 
 ## Perkenalan
@@ -175,11 +170,3 @@ Jelajahi lebih lanjut tentang Aspose.Slides:
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
 
 Jangan ragu untuk bereksperimen dan mengintegrasikan solusi ini ke dalam proyek Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

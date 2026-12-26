@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java PowerPoint에서 정규식을 사용하여 텍스트 강조 표시
 
 ## 소개
@@ -70,11 +64,3 @@ presentation.save(dataDir + "SomePresentation-out.pptx", SaveFormat.Pptx);
 물론입니다. 강조 표시 외에도 글꼴 스타일, 정렬 등 광범위한 텍스트 조작 기능을 제공합니다.
 ### 구매하기 전에 Aspose.Slides for Java를 사용해 볼 수 있나요?
 네, 다음으로 시작할 수 있습니다. [무료 체험](https://releases.aspose.com/) 그 역량을 평가하기 위해서.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

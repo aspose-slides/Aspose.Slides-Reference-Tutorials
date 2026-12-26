@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samouczek dodawania ramek do zdjęć za pomocą Aspose.Slides .NET
 
 ## Wstęp
@@ -72,11 +66,3 @@ Tak, możesz dostać [bezpłatny okres próbny](https://releases.aspose.com/) ab
 Odwiedź [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) aby zwrócić się o pomoc do społeczności i ekspertów Aspose.
 ### Gdzie mogę kupić Aspose.Slides dla platformy .NET?
 Aspose.Slides dla .NET można kupić w sklepie [strona zakupu](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

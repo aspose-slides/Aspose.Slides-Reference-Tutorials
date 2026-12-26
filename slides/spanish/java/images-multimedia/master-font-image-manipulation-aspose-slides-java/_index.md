@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando la manipulación de fuentes e imágenes en PowerPoint con Aspose.Slides para Java
 
 En la era digital actual, crear presentaciones visualmente atractivas es crucial para una comunicación eficaz. Un desafío común es gestionar fuentes no disponibles o extraer imágenes de las diapositivas de forma eficiente. Este tutorial le guía a través del reemplazo de fuentes y la extracción de imágenes mediante **Aspose.Slides para Java**, asegurando que sus presentaciones sean profesionales y pulidas.
@@ -185,11 +180,3 @@ Siguiendo esta guía, ha aprendido a reemplazar fuentes y extraer imágenes de p
 - [Descargar](https://releases.aspose.com/slides/java/)
 - [Compra](https://purchase.aspose.com/buy)
 - [Prueba gratuita](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

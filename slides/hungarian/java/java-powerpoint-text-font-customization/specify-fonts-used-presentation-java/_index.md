@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java-ban prezentációkban használt betűtípusok megadása
 
 ## Bevezetés
@@ -79,11 +73,3 @@ Igen, betűtípusokat adhatsz meg különböző szinteken, beleértve a dia, az 
 Az Aspose.Slides nem szab szigorú korlátozásokat az egyéni betűtípusok számára vonatkozóan, azonban vegye figyelembe a teljesítményre gyakorolt hatásokat.
 ### Dinamikusan betölthetek betűtípusokat futásidőben anélkül, hogy beágyaznám őket az alkalmazásomba?
 Igen, külső forrásokból vagy memóriából is betölthet betűtípusokat, ahogy az ebben az oktatóanyagban is látható.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

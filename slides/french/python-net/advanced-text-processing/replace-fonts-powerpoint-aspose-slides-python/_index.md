@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisez le remplacement des polices dans PowerPoint avec Aspose.Slides pour Python
 ## Comment remplacer les polices dans les fichiers PowerPoint avec Aspose.Slides pour Python
 ### Introduction
@@ -122,11 +117,3 @@ Essayez d’expérimenter d’autres fonctionnalités d’Aspose.Slides pour am�
 - [Acheter une licence](https://purchase.aspose.com/buy)
 - [Essai gratuit et licence temporaire](https://releases.aspose.com/slides/python-net/)
 Explorez ces ressources pour approfondir votre compréhension et vos compétences avec Aspose.Slides pour Python. En cas de problème, consultez le [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11) est un excellent endroit pour trouver de l'aide. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

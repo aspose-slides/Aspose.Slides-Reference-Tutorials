@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser les nœuds enfants personnalisés SmartArt dans PowerPoint avec Aspose.Slides pour Python
 
 Dans les environnements professionnels et éducatifs actuels, au rythme effréné, créer des graphiques visuellement attrayants et bien structurés est essentiel pour une communication efficace. Que vous soyez professionnel en entreprise ou enseignant, la maîtrise d'outils comme PowerPoint peut considérablement améliorer vos compétences en présentation. La manipulation des nœuds enfants dans les graphiques SmartArt peut être complexe et chronophage. Ce tutoriel vous guidera dans l'utilisation d'Aspose.Slides pour Python afin de simplifier ce processus et de permettre une personnalisation fluide de SmartArt.
@@ -173,11 +168,3 @@ Prêt à aller plus loin ? Essayez d'appliquer ces techniques à votre prochain
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/slides/11)
 
 Grâce à ce guide, vous maîtriserez parfaitement la manipulation SmartArt dans PowerPoint avec Aspose.Slides pour Python. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

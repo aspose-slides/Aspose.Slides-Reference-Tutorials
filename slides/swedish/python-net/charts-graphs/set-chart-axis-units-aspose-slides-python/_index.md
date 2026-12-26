@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här ställer du in axelenheter för diagram i PowerPoint med hjälp av Aspose.Slides för Python
 
 ## Introduktion
@@ -142,11 +137,3 @@ Experimentera med olika diagramtyper och konfigurationer för att ytterligare f�
 - [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Genom att använda Aspose.Slides för Python kan du förbättra dina PowerPoint-presentationer med anpassade diagramaxelenheter, vilket säkerställer att dina data är både tillgängliga och professionella. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

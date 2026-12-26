@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Impresión de presentaciones con la impresora predeterminada en Aspose.Slides
 
 ## Introducción
@@ -59,11 +53,3 @@ Explorar la documentación [aquí](https://reference.aspose.com/slides/net/) par
 Sí, puedes obtener una licencia temporal [aquí](https://purchase.aspose.com/temporary-license/) para pruebas y evaluación.
 ### ¿Cómo puedo buscar ayuda o conectarme con la comunidad Aspose.Slides?
 Visita el [Foro de Aspose.Slides](https://forum.aspose.com/c/slides/11) para hacer preguntas, compartir ideas y conectarse con otros desarrolladores.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

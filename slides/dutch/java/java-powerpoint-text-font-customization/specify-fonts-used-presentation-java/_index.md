@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Specificeer lettertypen die in presentaties worden gebruikt met Java
 
 ## Invoering
@@ -79,11 +73,3 @@ Ja, u kunt lettertypen op verschillende niveaus opgeven, waaronder dia's, vormen
 Aspose.Slides stelt geen strikte beperkingen aan het aantal aangepaste lettertypen. Houd er echter rekening mee dat dit gevolgen kan hebben voor de prestaties.
 ### Kan ik lettertypen dynamisch laden tijdens runtime zonder ze in mijn applicatie in te sluiten?
 Ja, u kunt lettertypen laden vanuit externe bronnen of het geheugen, zoals in deze tutorial wordt gedemonstreerd.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

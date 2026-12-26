@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # الوصول إلى عقد SmartArt الفرعية باستخدام Aspose.Slides لـ Java: دليل خطوة بخطوة
 
 ## مقدمة
@@ -176,11 +171,3 @@ A3: استخدم كتل try-catch حول الكود الخاص بك لإدارة
 ## موارد
 - **التوثيق**: [مرجع Aspose.Slides لـ Java](https://reference.aspose.com/slides/java/)
 - **تحميل**: [أحدث الإصدارات](https://releases.aspose.com/slides/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

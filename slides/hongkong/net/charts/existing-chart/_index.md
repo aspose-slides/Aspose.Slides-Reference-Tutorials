@@ -5,23 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 修改 PowerPoint 中的圖表
 
 Aspose.Slides for .NET 提供了強大的 API，可以透過程式設計方式建立和修改 PowerPoint 簡報。此範例示範如何透過更新圖表資料、新增系列和變更圖表類型來處理現有簡報中的圖表 - 所有這些都不需要安裝 Microsoft PowerPoint。
 
 ---
-
-{{< tutorial-widget sourcePath="slides/net/charts/existing-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## 安裝說明
 
@@ -45,11 +33,3 @@ Aspose.Slides for .NET 提供了強大的 API，可以透過程式設計方式�
 
 - [Aspose.Slides for .NET 文檔](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides for .NET API 參考](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

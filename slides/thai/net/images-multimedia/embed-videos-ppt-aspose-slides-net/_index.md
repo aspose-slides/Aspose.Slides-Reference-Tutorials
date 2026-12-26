@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการฝังวิดีโอในงานนำเสนอ PowerPoint โดยใช้ Aspose.Slides สำหรับ .NET
 
 ## การแนะนำ
@@ -184,11 +179,3 @@ A5: เยี่ยมชม [เอกสารประกอบ Aspose](https
 - **สนับสนุน**:เข้าร่วมการสนทนาหรือถามคำถามบน [ฟอรั่ม Aspose](https://forum-aspose.com/c/slides/11).
 
 เริ่มต้นการเดินทางของคุณในการสร้างระบบอัตโนมัติและปรับปรุงการนำเสนอ PowerPoint วันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

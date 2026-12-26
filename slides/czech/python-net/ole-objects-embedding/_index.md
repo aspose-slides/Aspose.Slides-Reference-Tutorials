@@ -5,11 +5,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Výukové programy pro objekty OLE v PowerPointu a vložený obsah v Aspose.Slides v Pythonu
 
 Naše tutoriály o objektech OLE ukazují, jak pracovat s vloženým obsahem v prezentacích v PowerPointu pomocí Aspose.Slides pro Python. Tyto komplexní průvodce pokrývají vkládání tabulek aplikace Excel, dokumentů aplikace Word a dalších typů souborů jako vložených objektů, správu propojených souborů a programovou správu chování objektů. Každý tutoriál obsahuje praktické příklady kódu v Pythonu pro běžné scénáře vkládání, které vám pomohou vytvářet bohaté prezentace, které bezproblémově integrují obsah z více zdrojů.
@@ -47,11 +42,3 @@ Naučte se, jak upravovat text textových polí, popisky tlačítek a obrázky v
 - [Stáhnout Aspose.Slides pro Python-net](https://releases.aspose.com/slides/python-net/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisera konfigurationen av rutnätsavstånd i PowerPoint med Aspose.Slides .NET
 
 ## Introduktion
@@ -166,11 +161,3 @@ För vidare läsning och verktyg:
 - **Supportforum:** Få tillgång till hjälp och lösningar från samhället.
 
 Den här handledningen syftar till att göra din upplevelse av att konfigurera PowerPoint-presentationer så smidig som möjligt. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

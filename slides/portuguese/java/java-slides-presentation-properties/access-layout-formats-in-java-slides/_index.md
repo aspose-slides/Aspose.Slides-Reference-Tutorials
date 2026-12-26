@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatos de layout de acesso em slides Java
-
 
 ## Introdução aos formatos de layout do Access em slides Java
 
@@ -146,11 +139,3 @@ IShape shape = layoutSlide.getShapes().get_Item(0); // Acesse a primeira forma n
 ```
 
 Você pode então usar o `IFillFormat` e `ILineFormat` métodos mostrados nas respostas anteriores para modificar os formatos de preenchimento e linha da forma.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

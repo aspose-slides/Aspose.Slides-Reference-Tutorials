@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการบีบอัดรูปภาพใน PowerPoint ด้วย Aspose.Slides Python
 ## เพิ่มประสิทธิภาพการนำเสนอ PowerPoint โดยการบีบอัดรูปภาพอย่างมีประสิทธิภาพ
 ### การแนะนำ
@@ -123,11 +118,3 @@ print("Compressed presentation size:", compressed_size)  # เป็นไบต
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/slides/11)
 
 การใช้ทรัพยากรเหล่านี้จะช่วยให้คุณเข้าใจลึกซึ้งยิ่งขึ้น และใช้ Aspose.Slides สำหรับ Python ในการจัดการการนำเสนอ PowerPoint ได้อย่างมีประสิทธิภาพ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

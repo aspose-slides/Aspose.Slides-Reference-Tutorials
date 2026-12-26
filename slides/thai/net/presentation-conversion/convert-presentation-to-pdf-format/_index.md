@@ -7,14 +7,7 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงงานนำเสนอเป็นรูปแบบ PDF
-
 
 ## บทนำสู่ Aspose.Slides สำหรับ .NET
 
@@ -115,11 +108,3 @@ presentation.Save(outputPdf, SaveFormat.Pdf, pdfOptions);
 ### มีเวอร์ชันทดลองใช้งานไหม?
 
 ใช่ คุณสามารถดาวน์โหลดเวอร์ชันทดลองใช้งานฟรีของ Aspose.Slides สำหรับ .NET ได้จาก [ที่นี่](https://products-aspose.com/slides/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

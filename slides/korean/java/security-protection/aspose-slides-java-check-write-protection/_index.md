@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 종합 가이드: Aspose.Slides Java를 사용하여 프레젠테이션 쓰기 보호 검사 구현
 
 ## 소개
@@ -171,12 +166,3 @@ Aspose.Slides를 사용할 때 다음과 같은 성능 팁을 고려하세요.
    Maven이나 Gradle 종속성으로 추가하거나, 릴리스 페이지에서 JAR 파일을 직접 다운로드할 수 있습니다.
 3. **열기 및 저장 작업에서 비밀번호 보호를 별도로 확인할 수 있나요?**  
    네, 사용하세요 `IPresentationInfo` 공개 비밀번호 및 `IProtectionManager` 저장 관련 쓰기 보호를 관리합니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat dan Menyesuaikan Bentuk & Bingkai Teks di .NET Menggunakan Aspose.Slides
 
 ## Perkenalan
@@ -140,11 +135,3 @@ Untuk lebih mengeksplorasi kemampuan Aspose.Slides, pertimbangkan untuk mempelaj
    
 2. **Bagaimana cara menyimpan presentasi setelah membuat perubahan?**
    - Gunakan `presentasi.Simpan("namafile.pptx\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

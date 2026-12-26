@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία μορφοποιημένου ορθογωνίου στο PowerPoint
 
 ## Εισαγωγή
@@ -99,11 +93,3 @@ if (pres != null) pres.dispose();
 Ναι, η απόρριψη των `Presentation` Το αντικείμενο βοηθά στην απελευθέρωση πόρων και στην αποφυγή διαρροών μνήμης.
 ### Πού μπορώ να βρω την τεκμηρίωση για το Aspose.Slides για Java;
 Η τεκμηρίωση είναι διαθέσιμη [εδώ](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

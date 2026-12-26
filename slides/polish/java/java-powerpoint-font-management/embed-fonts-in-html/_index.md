@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Osadzanie czcionek w HTML przy użyciu Aspose.Slides dla Java
 
 ## Wstęp
@@ -66,11 +60,3 @@ Tak, możesz pobrać bezpłatną wersję próbną z [Tutaj](https://releases.asp
 Możesz odwiedzić [Forum Aspose.Slides](https://forum.aspose.com/c/slides/11) Jeśli potrzebujesz wsparcia ze strony społeczności lub skontaktuj się z pomocą techniczną Aspose, aby uzyskać profesjonalną pomoc.
 ### Czy mogę kupić tymczasową licencję na Aspose.Slides dla Java?
 Tak, możesz uzyskać tymczasową licencję od [strona zakupu](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

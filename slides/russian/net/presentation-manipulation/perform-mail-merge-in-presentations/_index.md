@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Выполнение слияния писем в презентациях
 
 ## Введение
@@ -158,11 +152,3 @@ Aspose.Slides для .NET поддерживает широкий спектр �
 Конечно! Вы можете воспользоваться бесплатной пробной версией Aspose.Slides для .NET от [здесь](https://releases.aspose.com/).
 ## Заключение
 В этом руководстве мы изучили захватывающие возможности Aspose.Slides для .NET в выполнении слияния писем в презентациях. Следуя пошаговому руководству, вы сможете создавать динамичные и персонализированные презентации без усилий. Повысьте свой опыт разработки .NET с помощью Aspose.Slides для бесшовной генерации презентаций.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

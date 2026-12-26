@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java Kullanarak PowerPoint'te Geometri Şekillerinden Bir Segment Nasıl Kaldırılır
 ## giriiş
 Görsel olarak çekici sunumlar oluşturmak, bir fikir sunuyor veya bir ders veriyor olun, olmazsa olmazdır. Peki slaytlarınızdaki şekiller hassas ayarlamalara ihtiyaç duyduğunda ne olur? Bu eğitim, Aspose.Slides for Java kullanarak geometrik şekillerden belirli segmentleri kaldırma konusunda size rehberlik eder. Hem sunum tasarımcıları hem de yazılım geliştiricileri için ideal olan bu özellik, şekil düzenlemesi üzerinde ayrıntılı kontrol sunar.
@@ -124,11 +119,3 @@ A: Kesinlikle. Projelerinizde tam işlevsellik sağlamak için satın alın veya
 - **Ücretsiz Deneme**: [Aspose.Slides Ücretsiz İndirmeler](https://releases.aspose.com/slides/java/)
 - **Geçici Lisans**: [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose Forumları](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

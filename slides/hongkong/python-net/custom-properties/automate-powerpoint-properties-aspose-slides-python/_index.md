@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Python 中的 Aspose.Slides 自動化 PowerPoint 屬性：自訂屬性管理指南
 
 ## 介紹
@@ -139,11 +134,3 @@ info.write_binded_presentation(document_path)
 - **文件**：探索全面的指南和 API 參考 [Aspose 文檔](https://reference。aspose.com/slides/python-net/).
 - **下載**：從他們的 [下載頁面](https://releases。aspose.com/slides/python-net/).
 - **購買**：考慮購買許可證以獲得完整功能 [購買頁面](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

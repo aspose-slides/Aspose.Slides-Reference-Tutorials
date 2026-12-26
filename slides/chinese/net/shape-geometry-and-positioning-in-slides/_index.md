@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Slides 在幻灯片中实现形状几何和定位
-
 
 ## 介绍
 
@@ -59,11 +52,3 @@
 学习如何使用 Aspose.Slides 通过有效的斜角数据增强您的演示文稿幻灯片效果。本指南包含分步说明和示例代码。
 ### [使用 Aspose.Slides 隐藏演示文稿幻灯片中的形状](./hiding-shapes/)
 学习如何使用 Aspose.Slides for .NET 在演示文稿幻灯片中隐藏形状。包含源代码、常见问题解答和动态演示文稿最佳实践的分步指南。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

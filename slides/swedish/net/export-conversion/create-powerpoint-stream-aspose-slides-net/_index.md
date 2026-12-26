@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar och sparar en PowerPoint-presentation som en ström med hjälp av Aspose.Slides för .NET
 
 ## Introduktion
@@ -188,11 +183,3 @@ Utforska dessa resurser för mer information och stöd:
 - **Gratis provperiod**: [Kom igång med Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **Tillfällig licens**: [Begär här](https://purchase.aspose.com/temporary-license/)
 - **Supportforum**: [Ställ frågor](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

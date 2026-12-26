@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Truy cập Open Doc trong Java Slides
-
 
 ## Giới thiệu về Access Open Doc trong Java Slides
 
@@ -94,11 +87,3 @@ Có, Aspose.Slides for Java cung cấp tài liệu và ví dụ mã mở rộng 
 ### Tôi có thể liên hệ với bộ phận hỗ trợ của Aspose bằng cách nào nếu tôi có thắc mắc hoặc vấn đề?
 
 Bạn có thể liên hệ với bộ phận hỗ trợ của Aspose thông qua các kênh hỗ trợ được liệt kê trên trang web của họ. Họ cung cấp hỗ trợ chuyên dụng để giải đáp mọi thắc mắc hoặc vấn đề bạn có thể gặp phải.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

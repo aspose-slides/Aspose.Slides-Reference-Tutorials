@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء صور مصغرة بأبعاد مخصصة في Java باستخدام Aspose.Slides
 
 ## مقدمة
@@ -171,11 +166,3 @@ if (pres != null) pres.dispose();
 - **نسخة تجريبية مجانية**: اختبار الميزات مع [نسخة تجريبية مجانية](https://releases.aspose.com/slides/java/).
 - **رخصة مؤقتة**:تقدم بطلب للحصول على وصول موسع من خلال [تراخيص مؤقتة](https://purchase.aspose.com/temporary-license/).
 - **منتدى الدعم**:انضم إلى المناقشات واحصل على المساعدة بشأن [منتدى Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

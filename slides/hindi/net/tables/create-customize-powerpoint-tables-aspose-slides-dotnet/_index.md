@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Slides का उपयोग करके PowerPoint तालिकाएँ बनाएँ और अनुकूलित करें
 
 ## परिचय
@@ -127,11 +122,3 @@ cell.CellFormat.BorderRight.Width = 5;
 // प्रस्तुति को निर्दिष्ट फ़ाइल नाम और प्रारूप के साथ सहेजें.
 pres.Save("StandardTables_out.pptx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

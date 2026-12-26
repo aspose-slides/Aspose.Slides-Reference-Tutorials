@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # أتمتة إطارات نص الشريحة في بايثون: إتقان Aspose.Slides للتوافق التلقائي والتخصيص
 
 ## مقدمة
@@ -172,11 +167,3 @@ def create_and_customize_auto_shape():
 - [شراء ترخيص](https://purchase.aspose.com/buy)
 - [احصل على نسخة تجريبية مجانية](https://releases.aspose.com/slides/python-net/)
 - [الحصول على ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

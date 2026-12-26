@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحديث خصائص العرض التقديمي باستخدام Aspose.Slides Java
 
 ## مقدمة
@@ -209,11 +204,3 @@ public class InitializeAsposeSlides {
 ## خاتمة
 
 باتباع هذا الدليل، يمكنك تحديث خصائص العرض التقديمي بكفاءة باستخدام Aspose.Slides Java. سواء كنت تدير عددًا قليلًا من العروض التقديمية أو تتعامل مع دفعات كبيرة، تُبسّط هذه الأداة العملية، موفرةً الوقت وتضمن الاتساق في جميع مستنداتك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

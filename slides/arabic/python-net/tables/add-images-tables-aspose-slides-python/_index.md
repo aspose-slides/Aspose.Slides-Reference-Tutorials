@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إضافة صور إلى جداول PowerPoint باستخدام Aspose.Slides وPython
 ## مقدمة
 حسّن عروض PowerPoint التقديمية بدمج الصور داخل خلايا الجدول باستخدام Aspose.Slides للغة Python. سيرشدك هذا البرنامج التعليمي إلى كيفية إضافة صورة داخل خلية جدول في شريحة PowerPoint، مما يتيح لك إنشاء شرائح ديناميكية وجذابة بصريًا.
@@ -132,11 +127,3 @@ presentation.save('YOUR_OUTPUT_DIRECTORY/tables_add_image_to_cell_out.pptx', sli
 - **نسخة تجريبية مجانية**: [ابدأ تجربة مجانية](https://releases.aspose.com/slides/python-net/)
 - **رخصة مؤقتة**: [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم**: [دعم مجتمع Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

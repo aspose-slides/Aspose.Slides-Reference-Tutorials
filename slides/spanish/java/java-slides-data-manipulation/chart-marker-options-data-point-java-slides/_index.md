@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opciones de marcador de gráfico en puntos de datos en diapositivas de Java
-
 
 ## Introducción a las opciones de marcadores de gráficos en puntos de datos en diapositivas de Java
 
@@ -162,11 +155,3 @@ Sí, puede personalizar varios aspectos del gráfico, incluidos títulos, ejes, 
 ### ¿Dónde puedo acceder a la documentación y descargas de Aspose.Slides para Java?
 
 Puede encontrar la documentación en [aquí](https://reference.aspose.com/slides/java/) y descargar la biblioteca en [aquí](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

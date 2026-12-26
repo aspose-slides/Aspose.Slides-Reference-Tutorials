@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PowerPoint-handledning för bildhantering för Aspose.Slides Java
 
 Manipulera sidmallsbilder med våra detaljerade Aspose.Slides Java-handledningar. Dessa steg-för-steg-guider visar hur du skapar nya bilder, kopierar bilder mellan presentationer, hanterar bildlayout och sidmallsbilder och organiserar dina PowerPoint-presentationer programmatiskt. Varje handledning innehåller exempel på fungerande Java-kod, implementeringsanteckningar och bästa praxis som hjälper dig att bygga applikationer som effektivt hanterar presentationer med flera bilder med ren och lättskött kod.
@@ -86,11 +81,3 @@ Lär dig automatisera och förbättra din presentationsprocess med Aspose.Slides
 - [Ladda ner Aspose.Slides för Java](https://releases.aspose.com/slides/java/)
 - [Gratis support](https://forum.aspose.com/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

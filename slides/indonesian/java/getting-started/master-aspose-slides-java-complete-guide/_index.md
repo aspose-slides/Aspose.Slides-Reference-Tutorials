@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides untuk Java: Panduan Lengkap untuk Pembuatan Presentasi dan Manajemen Slide
 
 Selamat datang di panduan lengkap Anda tentang penggunaan **Aspose.Slides untuk Java**, pustaka canggih yang dirancang untuk menyederhanakan pembuatan dan manipulasi presentasi dalam aplikasi Java. Jika Anda pernah kesulitan mengelola slide secara terprogram atau membutuhkan solusi canggih untuk menyempurnakan fitur presentasi, tutorial ini dibuat khusus untuk Anda.
@@ -181,11 +176,3 @@ Siap membawa manajemen presentasi Anda ke tingkat berikutnya? Bereksperimenlah d
 - [Akses Uji Coba Gratis](https://releases.aspose.com/slides/java/)
 - [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

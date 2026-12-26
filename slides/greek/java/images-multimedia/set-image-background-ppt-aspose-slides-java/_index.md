@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ορίσετε μια εικόνα ως φόντο στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Java
 
 ## Εισαγωγή
@@ -161,11 +156,3 @@ pres.save(outputDir + "/ContentBG_Img_out.pptx", SaveFormat.Pptx);
 - **Υποστήριξη:** [Γίνετε μέλος του φόρουμ της κοινότητας για βοήθεια](https://forum.aspose.com/c/slides/11)
 
 Με αυτόν τον οδηγό, είστε πλέον εξοπλισμένοι για να βελτιώσετε τις παρουσιάσεις σας στο PowerPoint χρησιμοποιώντας το Aspose.Slides για Java. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

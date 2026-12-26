@@ -7,14 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Animacja i manipulacja kształtami w programie Java PowerPoint
-
 
 ## Wstęp
 
@@ -98,11 +91,3 @@ Dowiedz się, jak stosować efekty Duotone do obrazów w programie PowerPoint za
 Dowiedz się, jak osadzać klatki wideo w programie PowerPoint za pomocą Aspose.Slides dla Java dzięki temu samouczkowi krok po kroku. Ulepsz swoje prezentacje w prosty sposób.
 ### [Wyodrębnij osadzone dane pliku z obiektu OLE w programie PowerPoint](./extract-embedded-file-data-ole-object-powerpoint/)
 Dowiedz się, jak wyodrębnić osadzone dane plików z prezentacji PowerPoint przy użyciu Aspose.Slides for Java, co pozwoli Ci udoskonalić możliwości zarządzania dokumentami.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

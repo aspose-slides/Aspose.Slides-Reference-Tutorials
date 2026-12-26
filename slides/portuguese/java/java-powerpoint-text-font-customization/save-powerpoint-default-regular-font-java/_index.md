@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar PowerPoint com fonte regular padrão usando Java
 
 ## Introdução
@@ -77,11 +71,3 @@ Explore a documentação abrangente [aqui](https://reference.aspose.com/slides/j
 Sim, você pode obter suporte da comunidade [aqui](https://forum.aspose.com/c/slides/11).
 ### Posso testar o Aspose.Slides para Java gratuitamente?
 Sim, baixe uma versão de teste gratuita [aqui](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

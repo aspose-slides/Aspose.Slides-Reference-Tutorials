@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kết nối các hình dạng bằng cách sử dụng các trang kết nối trong PowerPoint
 
 ## Giới thiệu
@@ -78,11 +72,3 @@ Có, bạn có thể nhận được sự hỗ trợ từ diễn đàn cộng đ
 Có, giấy phép tạm thời có sẵn cho mục đích thử nghiệm và đánh giá. Bạn có thể xin một giấy phép [đây](https://purchase.aspose.com/temporary-license/).
 ### Tôi có thể mua giấy phép Aspose.Slides cho Java ở đâu?
 Bạn có thể mua giấy phép từ trang web Aspose [đây](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

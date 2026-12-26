@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare elenchi puntati multilivello nelle presentazioni utilizzando Aspose.Slides per Python
 
 ## Introduzione
@@ -194,11 +189,3 @@ Hai imparato a creare elenchi puntati multilivello in una presentazione utilizza
 ## Risorse
 
 - **Documentazione**Esplora guide dettagliate e riferimenti API su [Documentazione di Aspose](https://reference.aspose.com/slides/python-net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

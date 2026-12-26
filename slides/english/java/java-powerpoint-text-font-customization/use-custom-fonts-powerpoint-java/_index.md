@@ -7,12 +7,6 @@ weight: 25
 url: /java/java-powerpoint-text-font-customization/use-custom-fonts-powerpoint-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Use Custom Fonts in PowerPoint with Java
 
 ## Introduction
@@ -78,11 +72,3 @@ Ensure that you have the appropriate licenses for distributing any custom fonts 
 Aspose.Slides for Java supports the usage of a wide range of custom fonts, and there is no inherent limit imposed by the library.
 ### Can I embed custom fonts directly into the PowerPoint file using Aspose.Slides for Java?
 Yes, Aspose.Slides for Java allows you to embed custom fonts into the presentation file itself for seamless distribution.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

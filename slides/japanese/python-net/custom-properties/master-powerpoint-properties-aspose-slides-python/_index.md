@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python で Aspose.Slides を使用して PowerPoint プロパティをマスターする: 包括的なガイド
 
 ## 導入
@@ -186,11 +181,3 @@ Aspose.Slides for Python を使用する場合は、次のヒントを考慮し�
    - 使用 `pip install aspose.slides` プロジェクトに追加します。
 3. **ライセンスを購入せずに Aspose.Slides を使用できますか?**
    - はい、無料トライアルから始めることも、フルアクセスのための一時ライセンスを取得することもできます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

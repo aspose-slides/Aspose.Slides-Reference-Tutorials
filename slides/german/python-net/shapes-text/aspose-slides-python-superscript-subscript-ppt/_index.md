@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So fügen Sie mit Aspose.Slides für Python hochgestellte und tiefgestellte Zeichen in PowerPoint hinzu
 
 ## Einführung
@@ -189,11 +184,3 @@ Erwägen Sie als nächste Schritte, andere Funktionen von Aspose.Slides zu erkun
 - **Unterstützung**: Besuchen Sie das Community-Forum für zusätzliche Unterstützung und Diskussionen unter [Aspose Forum](https://forum.aspose.com/c/slides/11).
 
 Mit diesem Leitfaden sind Sie nun in der Lage, dynamische Präsentationen zu erstellen, die die Formatierung von hochgestelltem und tiefgestelltem Text effektiv nutzen. Viel Spaß beim Präsentieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

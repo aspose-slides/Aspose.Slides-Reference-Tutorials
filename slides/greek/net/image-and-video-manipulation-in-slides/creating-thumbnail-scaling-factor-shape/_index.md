@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία μικρογραφίας με συντελεστή κλιμάκωσης για σχήμα στο Aspose.Slides
 
 ## Εισαγωγή
@@ -63,11 +57,3 @@ bitmap.Save(dataDir + "Scaling Factor Thumbnail_out.png", ImageFormat.Png);
 Για οποιεσδήποτε ερωτήσεις ή βοήθεια, μη διστάσετε να επισκεφθείτε το φόρουμ υποστήριξης του Aspose.Slides [εδώ](https://forum.aspose.com/c/slides/11).
 ### Ε5: Μπορώ να αγοράσω το Aspose.Slides για .NET;
 Σίγουρα! Για να αγοράσετε το Aspose.Slides για .NET, επισκεφθείτε τη σελίδα αγοράς [εδώ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

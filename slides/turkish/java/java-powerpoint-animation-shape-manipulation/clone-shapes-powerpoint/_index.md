@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint'te Şekilleri Klonla
 
 ## giriiş
@@ -65,11 +59,3 @@ Kesinlikle, şekiller klonlanıp bir slayda eklendiğinde, özelliklerini, still
 Evet, Aspose.Slides for Java'yı kullanarak bir PowerPoint sunumundaki slaytları, metinleri, görüntüleri ve diğer öğeleri klonlayabilirsiniz.
 ### Aspose.Slides for Java için deneme sürümü mevcut mu?
 Evet, Aspose.Slides for Java'nın ücretsiz deneme sürümünü şu adresten indirebilirsiniz: [web sitesi](https://releases.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

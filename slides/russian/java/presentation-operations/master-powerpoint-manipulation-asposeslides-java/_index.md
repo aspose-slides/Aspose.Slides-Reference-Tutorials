@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение манипуляции прозрачностью таблиц PowerPoint с помощью Aspose.Slides на Java
 
 ## Введение
@@ -210,11 +205,3 @@ A5: Всегда используйте совместимую версию JDK 
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/slides/11)
 
 Погрузитесь в эти ресурсы, чтобы углубить свои знания и возможности с Aspose.Slides Java. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

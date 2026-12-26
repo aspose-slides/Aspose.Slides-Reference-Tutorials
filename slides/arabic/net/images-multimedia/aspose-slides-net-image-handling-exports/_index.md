@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان التعامل مع الصور وتصديرها في PowerPoint باستخدام Aspose.Slides .NET
 
 في عصرنا الرقمي، أصبح إعداد عروض تقديمية جذابة أكثر أهمية من أي وقت مضى. سواء كنت مطورًا تُنشئ أدوات إنشاء تقارير آلية أو فردًا يُدير عروض شرائح احترافية، فإن التعامل الفعّال مع الصور داخل ملفات PowerPoint يُحسّن سير عملك بشكل كبير. في هذا البرنامج التعليمي، سنستكشف كيفية استخدام Aspose.Slides لـ .NET لتحميل العروض التقديمية وإدارة تصدير الصور بسهولة ودقة.
@@ -208,11 +203,3 @@ using (Presentation presentation = new Presentation(pptxFile))
 
 4. **ما هي بعض المشكلات الشائعة عند العمل مع الصور في PowerPoint باستخدام Aspose.Slides؟**
    - تتضمن المشكلات الشائعة التعامل مع مجموعات الصور الفارغة، وتحسين استخدام الموارد، وضمان التوافق عبر إصدارات .NET المختلفة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

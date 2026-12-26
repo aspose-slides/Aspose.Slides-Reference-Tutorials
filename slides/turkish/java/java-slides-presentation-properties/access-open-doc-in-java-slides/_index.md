@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Slaytlarında Açık Belgeye Erişim
-
 
 ## Java Slaytlarında Access Open Doc'a Giriş
 
@@ -94,11 +87,3 @@ Evet, Aspose.Slides for Java başlamanıza yardımcı olmak için kapsamlı belg
 ### Sorularım veya sorunlarım olursa Aspose desteğiyle nasıl iletişime geçebilirim?
 
 Web sitelerinde listelenen destek kanalları aracılığıyla Aspose desteğine ulaşabilirsiniz. Karşılaşabileceğiniz herhangi bir soru veya sorunda yardımcı olmak için özel destek sunarlar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET を使用してすべてのスライドからメモを削除する方法
 
 ## 導入
@@ -173,11 +168,3 @@ presentation.Save(outputDirectory + "RemoveNotesFromAllSlides_out.pptx", SaveFor
 - **購入**商用ライセンスについては、 [Aspose 購入ページ](https://purchase。aspose.com/buy).
 - **無料トライアル**トライアルで機能を評価し始める [Aspose スライドのリリース](https://releases。aspose.com/slides/net/).
 - **一時ライセンス**無料の一時ライセンスを取得する [Aspose 一時ライセンスページ](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

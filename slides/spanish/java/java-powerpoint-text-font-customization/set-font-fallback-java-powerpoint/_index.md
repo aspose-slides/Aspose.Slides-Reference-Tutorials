@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer la reserva de fuentes en PowerPoint con Java
 
 ## Introducción
@@ -61,11 +55,3 @@ Sí, Aspose.Slides para Java es compatible con IDE de Java populares como Intell
 Sí, se pueden obtener licencias temporales para los productos Aspose en [aquí](https://purchase.aspose.com/temporary-license/).
 ### ¿Dónde puedo encontrar soporte para Aspose.Slides para Java?
 Para obtener asistencia relacionada con Aspose.Slides para Java, visite el sitio web [Foro de Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Python ile PowerPoint'te Metin Gölge Saydamlığını Ayarlayın
 
 ## giriiş
@@ -150,11 +145,3 @@ Aspose.Slides'daki diğer efektleri deneyerek veya bu işlevselliği daha büyü
 - **Geçici Lisans**: Buradan bir tane edinin: [Aspose Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 
 Bu kılavuz, Aspose.Slides for Python kullanarak PowerPoint sunumlarınızı etkili bir şekilde geliştirmenize olanak tanır. Kolayca çarpıcı görseller oluşturmanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

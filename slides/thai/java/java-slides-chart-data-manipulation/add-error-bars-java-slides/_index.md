@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มแถบข้อผิดพลาดใน Java Slides
-
 
 ## การแนะนำการเพิ่มแถบข้อผิดพลาดใน Java Slides โดยใช้ Aspose.Slides
 
@@ -136,11 +129,3 @@ finally
 ### ฉันสามารถหาข้อมูลเพิ่มเติมเกี่ยวกับ Aspose.Slides สำหรับ Java ได้ที่ไหน
 
 คุณสามารถอ้างอิงได้ที่ [เอกสาร Aspose.Slides สำหรับ Java](https://reference.aspose.com/slides/java/) เพื่อทราบข้อมูลรายละเอียดการใช้งานห้องสมุด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

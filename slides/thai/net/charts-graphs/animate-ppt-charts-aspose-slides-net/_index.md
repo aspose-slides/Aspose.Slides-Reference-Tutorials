@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างภาพเคลื่อนไหวแผนภูมิ PowerPoint โดยใช้ Aspose.Slides .NET: คู่มือที่ครอบคลุม
 
 ทำให้การนำเสนอ PowerPoint ของคุณมีชีวิตชีวาด้วยการสร้างภาพเคลื่อนไหวให้กับแผนภูมิชุดต่างๆ อย่างมีประสิทธิภาพโดยใช้ Aspose.Slides สำหรับ .NET บทช่วยสอนทีละขั้นตอนนี้จะแนะนำคุณเกี่ยวกับกระบวนการโหลดการนำเสนอ การเข้าถึงสไลด์ และการใช้ภาพเคลื่อนไหวแบบไดนามิกกับจุดข้อมูลของแผนภูมิ
@@ -172,11 +167,3 @@ Aspose นำเสนอ [ฟอรั่มสนับสนุน](https://f
 - **ซื้อใบอนุญาต**- [ซื้อใบอนุญาต](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี**- [ลองใช้ Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **ใบอนุญาตชั่วคราว**- [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

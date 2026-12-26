@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Python をマスターする: PowerPoint からレイアウトスライド形式を抽出する
 
 ## 導入
@@ -148,11 +143,3 @@ Aspose.Slides を他のシステムと統合したり、ライブラリで利用
 - **一時ライセンス:** [一時ライセンスを申請する](https://purchase.aspose.com/temporary-license/)
 
 このガイドに従うことで、プログラムによるアクセスとレイアウト スライド形式を操作することで、PowerPoint プレゼンテーションを強化できるようになります。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

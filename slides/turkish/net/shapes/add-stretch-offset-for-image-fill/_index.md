@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides ile PowerPoint Slaytlarına Resim Ekleme
 
 Aspose.Slides for .NET, PowerPoint sunumlarını programatik olarak oluşturmak ve değiştirmek için güçlü yetenekler sunar. Bu örnek, harici bir resmin nasıl yükleneceğini ve bir sunum slaydına resim çerçevesi olarak nasıl ekleneceğini gösterir - raporlar oluştururken, şablonlar oluştururken veya veri kaynaklarından dinamik olarak sunumlar oluştururken yaygın bir gerekliliktir.
@@ -19,11 +13,6 @@ Aşağıdaki kod, yeni bir sunum oluşturmaktan görseli eklemeye ve son PPTX do
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/shapes/add-stretch-offset-for-image-fill" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Kurulum Talimatları
 
 1. Aşağıdaki yöntemlerden birini kullanarak Aspose.Slides for .NET'i yükleyin:
@@ -41,11 +30,3 @@ Aşağıdaki kod, yeni bir sunum oluşturmaktan görseli eklemeye ve son PPTX do
 
 - [Aspose.Slides .NET Belgeleri için](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides for .NET API Referansı](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

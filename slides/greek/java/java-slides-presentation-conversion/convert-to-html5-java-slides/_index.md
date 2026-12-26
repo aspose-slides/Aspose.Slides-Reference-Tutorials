@@ -7,14 +7,7 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή σε HTML5 σε διαφάνειες Java
-
 
 ## Εισαγωγή στη μετατροπή παρουσίασης PowerPoint σε HTML5 σε Java χρησιμοποιώντας το Aspose.Slides
 
@@ -113,11 +106,3 @@ try {
 ### Είναι το Aspose.Slides συμβατό με τις πιο πρόσφατες εκδόσεις Java;
 
 Το Aspose.Slides ενημερώνεται τακτικά για να υποστηρίζει τις πιο πρόσφατες εκδόσεις Java, επομένως βεβαιωθείτε ότι χρησιμοποιείτε μια συμβατή έκδοση της βιβλιοθήκης.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

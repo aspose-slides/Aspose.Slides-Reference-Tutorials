@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء المخططات وتخصيصها في عروض PowerPoint باستخدام Aspose.Slides .NET
 
 ## مقدمة
@@ -165,11 +160,3 @@ A4: تتضمن المشكلات الشائعة عمليات استيراد مس�
 - **نسخة تجريبية مجانية**: [نسخة تجريبية مجانية من Aspose.Slides](https://releases.aspose.com/slides/net/)
 - **رخصة مؤقتة**: [الحصول على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

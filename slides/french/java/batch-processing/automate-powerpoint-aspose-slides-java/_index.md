@@ -72,11 +72,6 @@ url: /fr/java/batch-processing/automate-powerpoint-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Supprimer le recadrage d'image de PowerPoint avec Aspose.Slides for Java – Guide complet du traitement par lots
 
 ## Introduction
@@ -338,12 +333,3 @@ IShape shape = slide.getShapes().get_Item(0);
 - [Ajuster les formes dans PowerPoint avec Aspose.Slides for Java : Guide complet](/slides/java/shapes-text-frames/adjust-shapes-ppt-aspose-slides-java/)
 - [Traitement par lots PowerPoint Java - Tutoriels pour Aspose.Slides](/slides/java/batch-processing/)
 - [Automatiser le clonage de formes dans PowerPoint avec Aspose.Slides Java : Guide complet](/slides/java/shapes-text-frames/automate-shape-cloning-aspose-slides-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

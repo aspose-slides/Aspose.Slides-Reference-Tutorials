@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động cập nhật Header & Footer trong bài thuyết trình bằng Aspose.Slides cho Python
 
 ## Giới thiệu
@@ -157,11 +152,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tự động 
 - **Dùng thử miễn phí & Giấy phép tạm thời:** [Nhận bản dùng thử miễn phí hoặc giấy phép tạm thời](https://releases.aspose.com/slides/python-net/)
 
 Khám phá các tài nguyên này để hiểu sâu hơn và ứng dụng Aspose.Slides cho Python. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

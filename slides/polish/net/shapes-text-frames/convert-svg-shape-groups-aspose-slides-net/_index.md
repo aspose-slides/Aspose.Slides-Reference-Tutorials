@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Przekształć swoje prezentacje: konwertuj obrazy SVG na grupy kształtów za pomocą Aspose.Slides .NET
 
 ## Wstęp
@@ -30,7 +25,6 @@ Przed rozpoczęciem upewnij się, że masz zapewnione następujące rzeczy:
 ### Wymagane biblioteki i zależności
 - **Aspose.Slides dla .NET**: Ta biblioteka jest niezbędna do programowego manipulowania plikami PowerPoint. Upewnij się, że masz wersję 21.7 lub nowszą.
   
-
 ### Wymagania dotyczące konfiguracji środowiska
 - Środowisko programistyczne obsługujące język C# (np. Visual Studio).
 - Podstawowa znajomość programowania .NET.
@@ -150,11 +144,3 @@ Konwertując obrazy SVG na grupy kształtów za pomocą Aspose.Slides dla .NET, 
 - **Pobierać**:Pobierz najnowszą wersję z [Wydania Aspose](https://releases.aspose.com/slides/net/).
 - **Zakup i bezpłatna wersja próbna**Odwiedzać [Strona zakupu Aspose](https://purchase.aspose.com/buy) Aby uzyskać więcej informacji na temat nabywania licencji.
 - **Wsparcie**:Dołącz do dyskusji lub poszukaj pomocy na [Forum Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

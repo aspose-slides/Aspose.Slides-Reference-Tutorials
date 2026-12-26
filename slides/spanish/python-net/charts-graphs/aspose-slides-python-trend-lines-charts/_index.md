@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando Aspose.Slides para Python: Cómo añadir líneas de tendencia a gráficos en presentaciones
 
 ## Introducción
@@ -246,11 +241,3 @@ save_presentation_with_trend_lines()
 ### Conclusión
 
 Siguiendo esta guía, aprendiste a usar Aspose.Slides para Python para crear y personalizar líneas de tendencia en gráficos dentro de las presentaciones. Estas técnicas pueden mejorar significativamente el atractivo visual y la profundidad analítica de tus diapositivas basadas en datos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

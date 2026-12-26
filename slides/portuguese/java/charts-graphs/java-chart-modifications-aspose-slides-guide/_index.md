@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando as modificações de gráficos em Java: um guia completo para usar o Aspose.Slides para Java
 
 No mundo dinâmico da apresentação de dados, os gráficos são ferramentas indispensáveis que transmitem informações complexas em um formato de fácil assimilação. No entanto, modificar gráficos existentes em apresentações pode ser uma tarefa desafiadora sem as ferramentas certas. É aqui que **Aspose.Slides para Java** brilha, oferecendo uma maneira perfeita de carregar, modificar e salvar gráficos em suas apresentações. Neste tutorial, vamos guiá-lo pelo uso do Aspose.Slides para gerenciar dados de gráficos em arquivos do PowerPoint sem esforço.
@@ -158,11 +153,3 @@ Seguindo este guia, você aprendeu a modificar gráficos no PowerPoint usando o 
 - **Apoiar**:Para obter ajuda, visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11).
 
 Boa codificação e modificação de gráficos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

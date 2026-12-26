@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A SmartArt elrendezés módosítása PowerPointban Java használatával
 
 ## Bevezetés
@@ -68,11 +62,3 @@ Igen, az Aspose.Slides több programozási nyelven is elérhető, beleértve a .
 Természetesen létrehozhatsz SmartArt grafikákat programozottan, vagy módosíthatod a meglévőket az igényeidnek megfelelően.
 ### Van olyan közösségi fórum, ahol segítséget kérhetek az Aspose.Slides-szal kapcsolatban?
 Igen, meglátogathatod az Aspose.Slides fórumot [itt](https://forum.aspose.com/c/slides/11) kérdéseket feltenni és kapcsolatba lépni a közösséggel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

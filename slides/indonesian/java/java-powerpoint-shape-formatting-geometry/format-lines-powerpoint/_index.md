@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memformat Garis di PowerPoint
 
 ## Perkenalan
@@ -95,11 +89,3 @@ Ya, Aspose.Slides untuk Java mendukung berbagai bentuk, dan Anda dapat memformat
 Ya, Anda bisa mendapatkan uji coba gratis dari [Di Sini](https://releases.aspose.com/).
 ### Di mana saya dapat menemukan dokumentasi yang lebih rinci?
 Dokumentasi terperinci tersedia di [halaman dokumentasi](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

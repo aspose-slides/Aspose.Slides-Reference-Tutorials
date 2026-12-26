@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan állítsuk be a szövegkeretek horgonypozícióját PowerPointban az Aspose.Slides for Python használatával
 
 ## Bevezetés
@@ -148,11 +143,3 @@ Végül mentse el a prezentációt a kívánt helyre:
 ```python
 # Adja meg a kimeneti könyvtárat, és mentse el a presentation\presentation.save("A_KIMENETI_KÖNYVTÁRA/text_set_anchor_text_out.pptx\ fájlt.
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

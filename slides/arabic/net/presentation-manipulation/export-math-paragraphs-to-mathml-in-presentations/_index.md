@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير فقرات الرياضيات إلى MathML في العروض التقديمية
-
 
 في عالم العروض التقديمية الحديثة، غالبًا ما يلعب المحتوى الرياضي دورًا حاسمًا في إيصال الأفكار والبيانات المعقدة. إذا كنت تستخدم Aspose.Slides لـ .NET، فأنت محظوظ! سيرشدك هذا البرنامج التعليمي خلال عملية تصدير فقرات الرياضيات إلى MathML، مما يتيح لك دمج المحتوى الرياضي بسلاسة في عروضك التقديمية. لنبدأ إذًا بعالم MathML وAspose.Slides.
 
@@ -81,12 +74,3 @@ using (Presentation pres = new Presentation())
 نعم، يمكنك بسهولة دمج محتوى MathML في العروض التقديمية الموجودة لديك باستخدام Aspose.Slides لـ .NET.
 
 الآن بعد أن تعلمتَ كيفية تصدير فقرات الرياضيات إلى MathML باستخدام Aspose.Slides لـ .NET، أنت جاهز لإنشاء عروض تقديمية ديناميكية وجذابة بمحتوى رياضي. عرض تقديمي ممتع!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

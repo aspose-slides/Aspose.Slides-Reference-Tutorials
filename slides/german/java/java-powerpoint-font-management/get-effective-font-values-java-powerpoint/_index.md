@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erhalten Sie effektive Schriftwerte in Java PowerPoint
 
 ## Einführung
@@ -70,11 +64,3 @@ Sie können Fehlerbehandlungsmechanismen wie Try-Catch-Blöcke implementieren, u
 Ja, Aspose.Slides ermöglicht Ihnen den Zugriff auf Schriftwerte aus passwortgeschützten Präsentationen, sofern Sie die richtigen Anmeldeinformationen angeben.
 ### Gibt es Einschränkungen hinsichtlich der abrufbaren Schrifteigenschaften?
 Aspose.Slides bietet umfangreiche Funktionen zum Abrufen von Schrifteigenschaften und deckt die gängigsten Formatierungsaspekte ab. Bestimmte erweiterte oder spezielle Schriftfunktionen sind jedoch möglicherweise nicht über diese Methode zugänglich.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

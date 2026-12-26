@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET के साथ PowerPoint स्लाइड्स को बेहतर बनाएँ: पिक्चर फ्रेम जोड़ें और फ़ॉर्मेट करें
 
 ## .NET के लिए Aspose.Slides का उपयोग करके PowerPoint में पिक्चर फ़्रेम कैसे जोड़ें और फ़ॉर्मेट करें
@@ -173,11 +168,3 @@ pres.Save(dataDir + "RectPicFrameFormat_out.pptx", SaveFormat.Pptx);
 - **मुफ्त परीक्षण:** [शुरू हो जाओ](https://releases.aspose.com/slides/net/)
 - **अस्थायी लाइसेंस:** [अस्थायी लाइसेंस के लिए आवेदन करें](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच:** [Aspose समुदाय समर्थन](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

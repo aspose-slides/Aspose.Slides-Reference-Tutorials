@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحويل PPTX إلى HTML مع ملاحظات المتحدث باستخدام Aspose.Slides لـ Java: دليل شامل
 ## مقدمة
 حوّل عروض PowerPoint التقديمية إلى صفحات HTML ديناميكية وتفاعلية مع الحفاظ على ملاحظات المحاضر باستخدام Aspose.Slides لجافا. سيرشدك هذا البرنامج التعليمي إلى كيفية تحويل ملف .pptx إلى تنسيق HTML مع الاحتفاظ بالتعليقات التوضيحية أسفل كل شريحة.
@@ -110,11 +105,3 @@ A2: على الرغم من دعم تأثيرات الرسوم المتحركة �
 - **يدعم:** [منتدى مجتمع Aspose.Slides](https://forum.aspose.com/c/slides/11)
 
 مع هذا الدليل، أنت الآن جاهز لتحويل عروضك التقديمية بسلاسة مع الحفاظ على جميع الملاحظات المهمة. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beheer PowerPoint-kopteksten en -voetteksten efficiënt met Aspose.Slides .NET
 
 ## Invoering
@@ -185,11 +180,3 @@ Wij moedigen u aan om deze oplossingen in uw projecten te implementeren en event
 - [Gratis proefversie downloaden](https://releases.aspose.com/slides/net/)
 - [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

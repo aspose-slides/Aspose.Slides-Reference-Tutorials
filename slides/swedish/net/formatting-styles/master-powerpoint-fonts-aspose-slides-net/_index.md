@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra PowerPoint-teckensnitt: En omfattande guide till att ändra stycken med Aspose.Slides .NET
 
 ## Introduktion
@@ -171,11 +166,3 @@ A: Se till att de angivna teckensnitten är installerade på ditt system eller t
 - **Stöd**: [Aspose Supportforum](https://forum.aspose.com/c/slides/11)
 
 Vi hoppas att den här handledningen har varit till hjälp. Om du har några frågor eller behöver ytterligare hjälp är du välkommen att kontakta oss via supportforumet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

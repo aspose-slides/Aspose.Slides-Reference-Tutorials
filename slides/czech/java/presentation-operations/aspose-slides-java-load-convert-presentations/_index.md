@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Správa hlavních prezentací: Načítání a převod prezentací pomocí Aspose.Slides pro Javu
 
 ## Zavedení
@@ -156,11 +151,3 @@ Pro další rozšíření znalostí si prohlédněte oficiální [Dokumentace k 
 - **Fórum podpory**: [Ptejte se](https://forum.aspose.com/c/slides/11)
 
 Využijte sílu Aspose.Slides pro Javu a odemkněte nové možnosti ve správě prezentací!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

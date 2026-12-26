@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come impostare le dimensioni delle diapositive utilizzando Aspose.Slides per Python
 
 Desideri personalizzare programmaticamente le dimensioni delle diapositive delle tue presentazioni PowerPoint utilizzando Python? Questa guida completa ti guiderà nell'impostazione delle dimensioni delle diapositive nei file PowerPoint utilizzando Aspose.Slides per Python. Seguendo questo tutorial, sarai in grado di adattare il layout delle tue presentazioni alle tue esigenze.
@@ -141,11 +136,3 @@ Questo tutorial ha illustrato come impostare le dimensioni delle diapositive in 
 - [Prova gratuita e licenza temporanea](https://releases.aspose.com/slides/python-net/)
 
 Esplora queste risorse per migliorare ulteriormente le tue competenze di automazione delle presentazioni con Aspose.Slides per Python!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

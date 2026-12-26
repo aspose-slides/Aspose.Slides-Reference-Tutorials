@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πρόσβαση σε θυγατρικούς κόμβους στο SmartArt χρησιμοποιώντας Java
 
 ## Εισαγωγή
@@ -89,11 +83,3 @@ if (pres != null) pres.dispose();
 Η τεκμηρίωση είναι διαθέσιμη [εδώ](https://reference.aspose.com/slides/java/).
 ### Ποιο είναι το καλύτερο IDE για ανάπτυξη με το Aspose.Slides για Java;
 Τα IntelliJ IDEA και Eclipse είναι δημοφιλή IDE που λειτουργούν καλά με το Aspose.Slides για Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

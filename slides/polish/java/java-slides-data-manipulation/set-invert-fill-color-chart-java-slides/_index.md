@@ -7,14 +7,7 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw odwrócony wykres kolorów wypełnienia w slajdach Java
-
 
 ## Wprowadzenie do Ustaw Odwróć Wypełnienie Kolorem Wykresu w Slajdach Java
 
@@ -161,11 +154,3 @@ Tak, możesz dostosować różne aspekty wyglądu wykresu, w tym etykiety osi, t
 ### Czy mogę zapisać wykres w różnych formatach?
 
 Tak, możesz zapisać wykres w różnych formatach, używając Aspose.Slides dla Java. W podanym przykładzie kodu zapisaliśmy prezentację jako plik PPTX. Możesz użyć różnych `SaveFormat` opcje zapisu w innych formatach, takich jak PDF, PNG lub SVG, w zależności od Twoich wymagań.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

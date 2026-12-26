@@ -5,11 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอนการพิมพ์และการเรนเดอร์ PowerPoint สำหรับ Aspose.Slides .NET
 
 บทช่วยสอนการพิมพ์และการเรนเดอร์ของเรามีคำแนะนำที่ครอบคลุมสำหรับการแปลงเนื้อหา PowerPoint เป็นรูปแบบเอาต์พุตต่างๆ โดยใช้ Aspose.Slides ใน .NET คำแนะนำที่เป็นประโยชน์เหล่านี้จะแสดงวิธีการเรนเดอร์สไลด์เป็นรูปภาพ สร้างงานพิมพ์คุณภาพสูง สร้างภาพขนาดย่อ และควบคุมความละเอียดและการตั้งค่าคุณภาพในการเรนเดอร์ บทช่วยสอนแต่ละบทประกอบด้วยตัวอย่างโค้ด C# ที่สมบูรณ์สำหรับสถานการณ์การเรนเดอร์ทั่วไป ช่วยให้คุณสร้างแอปพลิเคชันที่มีประสิทธิภาพซึ่งสามารถสร้างภาพการนำเสนอได้อย่างเที่ยงตรงในสื่อเอาต์พุตต่างๆ
@@ -44,11 +39,3 @@
 - [ดาวน์โหลด Aspose.Slides สำหรับ Net](https://releases.aspose.com/slides/net/)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

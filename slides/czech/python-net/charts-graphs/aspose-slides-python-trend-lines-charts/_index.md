@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.Slides pro Python: Přidávání trendových čar do grafů v prezentacích
 
 ## Zavedení
@@ -246,11 +241,3 @@ save_presentation_with_trend_lines()
 ### Závěr
 
 Dodržováním tohoto návodu jste se naučili, jak používat Aspose.Slides pro Python k vytváření a úpravě trendových linií v grafech v prezentacích. Tyto techniky mohou výrazně zvýšit vizuální atraktivitu a analytickou hloubku vašich slidů založených na datech.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

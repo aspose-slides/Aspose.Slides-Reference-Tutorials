@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání rámečku objektu OLE v PowerPointu
 
 ## Zavedení
@@ -88,11 +82,3 @@ Rozhodně! Aspose.Slides nabízí rozsáhlé možnosti pro přizpůsobení vzhle
 Ano, můžete si stáhnout bezplatnou zkušební verzi z [zde](https://releases.aspose.com/).
 ### Kde najdu podporu pro Aspose.Slides pro Javu?
 Podporu a pomoc můžete vyhledat na fóru Aspose.Slides. [zde](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

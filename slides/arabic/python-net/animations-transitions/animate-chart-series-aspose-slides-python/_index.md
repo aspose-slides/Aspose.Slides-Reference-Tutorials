@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحريك سلسلة الرسوم البيانية في PowerPoint باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -171,11 +166,3 @@ with slides.Presentation(DOCUMENT_DIRECTORY + "charts_existing_chart.pptx") as p
 - [منتدى دعم Aspose](https://forum.aspose.com/c/slides/11)
 
 ابدأ في تحسين عروضك التقديمية اليوم باستخدام Aspose.Slides for Python وأضف الحياة إلى بياناتك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

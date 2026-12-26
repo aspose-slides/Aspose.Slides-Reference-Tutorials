@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dostęp do efektów animacji kształtu w Pythonie za pomocą Aspose.Slides
 
 ## Wstęp
@@ -155,11 +150,3 @@ Aby uzyskać więcej informacji i poznać szczegóły:
 - [Forum wsparcia](https://forum.aspose.com/c/slides/11)
 
 Po wykonaniu tego samouczka powinieneś mieć teraz solidne podstawy do pracy z animacjami prezentacji przy użyciu Aspose.Slides dla Pythona. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

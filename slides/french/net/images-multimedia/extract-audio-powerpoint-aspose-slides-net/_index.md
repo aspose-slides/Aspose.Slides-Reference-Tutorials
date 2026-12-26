@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment extraire l'audio d'une chronologie de diapositives PowerPoint avec Aspose.Slides pour .NET
 ## Introduction
 Vous cherchez à optimiser **extraire l'audio** Vous souhaitez extraire des fichiers audio de la chronologie de vos diapositives PowerPoint ? Que ce soit pour réutiliser du contenu multimédia ou intégrer des présentations à d'autres applications, l'extraction audio peut s'avérer extrêmement utile. Ce tutoriel vous guide dans son utilisation. **Aspose.Slides pour .NET** pour accomplir cette tâche.
@@ -128,11 +123,3 @@ A : Le [Forum Aspose](https://forum.aspose.com/c/slides/11) est une excellente r
 - **Essai gratuit**: Commencez par un essai gratuit disponible sur [Essai gratuit d'Aspose](https://releases.aspose.com/slides/net/).
 - **Permis temporaire**: Demandez-le à [Licence temporaire Aspose](https://purchase.aspose.com/temporary-license/).
 - **Soutien**: Pour obtenir de l'aide, visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

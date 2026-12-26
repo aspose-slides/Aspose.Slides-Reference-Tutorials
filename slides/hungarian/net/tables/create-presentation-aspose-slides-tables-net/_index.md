@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan készítsünk táblázatos PowerPoint prezentációkat az Aspose.Slides for .NET használatával?
 
 ## Bevezetés
@@ -165,11 +160,3 @@ További felfedezéshez érdemes lehet mélyebben is elmélyülni az Aspose.Slid
 - **Támogatás és fórumok**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/slides/11)
 
 Kezdje el az Aspose.Slides for .NET segítségével a prezentációk készítésének egyszerűsítését még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

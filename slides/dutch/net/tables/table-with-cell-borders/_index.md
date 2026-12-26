@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabellen zonder randen maken in PowerPoint-presentaties
 
 Aspose.Slides voor .NET is een krachtige bibliotheek waarmee ontwikkelaars programmatisch PowerPoint-presentaties kunnen maken, bewerken en converteren. Dit voorbeeld laat zien hoe u een tabel in een presentatie kunt maken en de weergave ervan kunt aanpassen door alle randen van de cellen te verwijderen.
@@ -19,11 +13,6 @@ De code creëert een nieuwe presentatie met een tabel op de eerste dia en doorlo
 
 ---
 
-{{< tutorial-widget sourcePath="slides/net/tables/table-with-cell-borders" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installatie-instructies
 
 1. Installeren via NuGet Package Manager:
@@ -46,11 +35,3 @@ De code creëert een nieuwe presentatie met een tabel op de eerste dia en doorlo
 
 - [Aspose.Slides voor .NET-documentatie](https://docs.aspose.com/slides/net/)
 - [Aspose.Slides voor .NET API-referentie](https://reference.aspose.com/slides/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

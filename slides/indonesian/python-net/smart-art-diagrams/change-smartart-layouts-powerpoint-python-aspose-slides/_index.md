@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengubah Tata Letak SmartArt di PowerPoint Menggunakan Python dan Aspose.Slides
 
 ## Perkenalan
@@ -155,11 +150,3 @@ A: Jelajahi yang resmi [Dokumentasi Aspose](https://reference.aspose.com/slides/
 - **Uji Coba Gratis**: [Coba Aspose.Slides Gratis](https://releases.aspose.com/slides/python-net/)
 - **Lisensi Sementara**: [Minta Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: [Forum Komunitas Aspose](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

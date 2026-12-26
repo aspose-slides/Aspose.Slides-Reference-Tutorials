@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Slides를 사용하여 PowerPoint에서 이미지 압축하기: 단계별 가이드
 
 ## 소개
@@ -197,11 +192,3 @@ Aspose.Slides는 다양한 기능을 제공하므로 다음과 같은 경우에 
 - "PowerPoint에서 이미지 압축"
 - "자바용 Aspose.Slides"
 - "PowerPoint 최적화 도구"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

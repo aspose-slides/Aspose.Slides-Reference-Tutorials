@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Kullanarak .NET'te Özel Grafikler Oluşturma
 ## Aspose.Slides Kullanarak .NET'te Grafikler Nasıl Oluşturulur ve Özelleştirilir
 ### giriiş
@@ -160,11 +155,3 @@ Denemeye hazır mısınız? Bugün etkili grafikler oluşturmaya başlayın!
 ### Kaynaklar
 - [Aspose Slaytları Belgeleri](https://reference.aspose.com/slides/net/)
 - [Aspose.Slides'ı indirin](https://releases.aspose.com/slides/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

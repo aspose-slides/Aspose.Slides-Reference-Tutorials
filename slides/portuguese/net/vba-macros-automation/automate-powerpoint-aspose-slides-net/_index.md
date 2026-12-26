@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatize o PowerPoint com Aspose.Slides .NET
 
 Domine o gerenciamento eficiente de slides do PowerPoint usando a poderosa biblioteca Aspose.Slides em .NET. Este tutorial guiará você pela automação de tarefas, como abrir apresentações existentes para recuperar contagens de slides e criar novas do zero.
@@ -168,11 +163,3 @@ Neste tutorial, você aprendeu a automatizar apresentações do PowerPoint com o
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/slides/11)
 
 Embarque em sua jornada para dominar a automação do PowerPoint com o Aspose.Slides para .NET e melhore sua produtividade hoje mesmo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

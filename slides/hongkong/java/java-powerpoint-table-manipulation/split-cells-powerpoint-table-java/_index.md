@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 PowerPoint 表格中拆分儲存格
 
 ## 介紹
@@ -103,11 +97,3 @@ try {
 您可以從 Aspose.Slides 論壇獲得支持 [這裡](https://forum。aspose.com/c/slides/11).
 ### 我可以獲得 Aspose.Slides for Java 的臨時授權嗎？
 是的，你可以從 [這裡](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

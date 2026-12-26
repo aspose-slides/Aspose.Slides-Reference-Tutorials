@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में केवल पढ़ने के लिए अनुशंसित गुण
-
 
 ## जावा स्लाइड्स में केवल पढ़ने के लिए अनुशंसित गुण सक्षम करने का परिचय
 
@@ -96,11 +89,3 @@ pres.getProtectionManager().setPassword("YourPassword");
 ```
 
 प्रतिस्थापित करना याद रखें `"YourPassword"` अपने इच्छित पासवर्ड के साथ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

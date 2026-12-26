@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání vlastního textu výzvy v aplikaci Java PowerPoint
 
 ## Zavedení
@@ -79,11 +73,3 @@ Navštivte [Dokumentace k Aspose.Slides pro Javu](https://reference.aspose.com/s
 Můžete získat [dočasná licence](https://purchase.aspose.com/temporary-license/) vyhodnotit všechny funkce Aspose.Slides.
 ### Podporuje Aspose.Slides pro Javu přidávání vlastních animací do snímků?
 Ano, Aspose.Slides poskytuje API pro programovou správu animací snímků.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

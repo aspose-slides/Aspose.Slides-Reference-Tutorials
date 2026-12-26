@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คุณสมบัติขั้นสูงของย่อหน้าและแบบอักษรใน Java PowerPoint
 
 ## การแนะนำ
@@ -43,11 +37,3 @@
 เรียนรู้วิธีการรับส่วนสี่เหลี่ยมผืนผ้าใน PowerPoint โดยใช้ Aspose.Slides สำหรับ Java ด้วยบทช่วยสอนแบบทีละขั้นตอนโดยละเอียดนี้ เหมาะสำหรับนักพัฒนา Java
 ### [การเรนเดอร์ด้วยฟอนต์ Fallback ใน Java PowerPoint](./render-with-fallback-font-java-powerpoint/)
 เรียนรู้วิธีแสดงข้อความด้วยแบบอักษรสำรองในงานนำเสนอ PowerPoint ในรูปแบบ Java โดยใช้ Aspose.Slides ปฏิบัติตามคำแนะนำทีละขั้นตอนนี้เพื่อการใช้งานที่ราบรื่น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

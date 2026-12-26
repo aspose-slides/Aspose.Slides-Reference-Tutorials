@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء صور مصغرة لأشكال PowerPoint - Aspose.Slides .NET
 
 ## مقدمة
@@ -65,11 +59,3 @@ bitmap.Save(dataDir + "Shape_thumbnail_out.png", ImageFormat.Png);
 أ: يوفر Aspose.Slides المرونة اللازمة لإنشاء صور مصغرة لأشكال مختلفة، بما في ذلك مربعات النص والصور والمزيد.
 ### س: هل يمكنني تخصيص حجم ودقة الصور المصغرة التي تم إنشاؤها؟
 ج: نعم، يمكنك تعديل المعلمات عند الاتصال `GetThumbnail` طريقة للتحكم في الحجم والدقة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

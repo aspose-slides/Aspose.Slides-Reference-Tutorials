@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Свойства конца абзаца в Java PowerPoint
 
 ## Введение
@@ -93,11 +87,3 @@ if (pres != null) {
 Да, вы можете добавлять анимацию и переходы к слайдам через API Aspose.Slides.
 ### Где я могу найти поддержку, если у меня возникнут проблемы или вопросы?
 Вы можете посетить [Форум Aspose.Slides](https://forum.aspose.com/c/slides/11) для поддержки и общественных обсуждений.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

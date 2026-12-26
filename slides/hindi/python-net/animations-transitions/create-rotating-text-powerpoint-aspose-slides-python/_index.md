@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides का उपयोग करके PowerPoint में घूमता हुआ टेक्स्ट बनाएं
 
 ## परिचय
@@ -163,11 +158,3 @@ A: का उपयोग करके अतिरिक्त पैराग�
 - **सहायता फ़ोरम:** [एस्पोज फोरम](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for Python की अपनी समझ और महारत को गहरा करने के लिए इन संसाधनों का लाभ उठाएँ। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

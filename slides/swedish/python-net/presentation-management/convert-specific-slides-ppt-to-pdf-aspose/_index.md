@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konvertera specifika PowerPoint-bilder till PDF med Aspose.Slides för Python: En steg-för-steg-guide
 
 ## Introduktion

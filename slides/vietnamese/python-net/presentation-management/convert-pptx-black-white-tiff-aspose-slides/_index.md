@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển đổi PowerPoint sang TIFF đen trắng bằng Aspose.Slides cho Python: Hướng dẫn đầy đủ
 ## Giới thiệu
 Bạn đang gặp khó khăn trong việc chuyển đổi các bài thuyết trình PowerPoint đầy màu sắc thành hình ảnh TIFF đen trắng? Hướng dẫn này sẽ hướng dẫn bạn cách sử dụng thư viện Aspose.Slides mạnh mẽ cho Python. Cho dù mục tiêu của bạn là tiết kiệm không gian lưu trữ hay đáp ứng các yêu cầu in ấn cụ thể, tính năng này có thể là một công cụ thay đổi cuộc chơi.
@@ -104,11 +99,3 @@ Bây giờ bạn đã thành thạo việc chuyển đổi tệp PowerPoint thà
 - **Giấy phép tạm thời:** [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ:** [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
 Bạn đã sẵn sàng bắt đầu hành trình chuyển đổi của mình chưa? Hãy triển khai giải pháp này ngay hôm nay và tận mắt chứng kiến những lợi ích!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PowerPoint 中渲染表情符號
 
 ## 介紹
@@ -60,11 +54,3 @@ Aspose.Slides for Java 支援渲染各種表情符號，包括標準 Unicode 表
 是的，Aspose.Slides for Java 與所有版本的 PowerPoint 相容，確保在不同平台上無縫呈現表情符號。
 ### Aspose.Slides for Java 有試用版嗎？
 是的，您可以從 [網站](https://releases.aspose.com/) 在購買之前探索其功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

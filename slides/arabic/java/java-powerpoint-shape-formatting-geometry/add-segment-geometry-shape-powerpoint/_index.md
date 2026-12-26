@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة مقطع إلى شكل هندسي في PowerPoint
 
 ## مقدمة
@@ -86,11 +80,3 @@ Aspose.Slides for Java هي مكتبة مدفوعة، ولكن يمكنك تنز
 يمكنك إضافة أشكال مختلفة بما في ذلك المستطيلات، والقطع الناقصة، والخطوط، وأشكال الهندسة المخصصة.
 ### كيف يمكنني الحصول على الدعم لـ Aspose.Slides لـ Java؟
 يمكنك الحصول على الدعم من [منتدى Aspose.Slides](https://forum.aspose.com/c/slides/11) حيث يمكنك طرح الأسئلة والحصول على المساعدة من المجتمع والمطورين.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

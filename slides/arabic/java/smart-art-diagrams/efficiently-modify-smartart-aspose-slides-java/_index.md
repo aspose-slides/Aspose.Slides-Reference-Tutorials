@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Slides لـ Java: تعديل SmartArt بكفاءة في عروض PowerPoint التقديمية
 
 في عالمنا المتسارع، تُعدّ العروض التقديمية أدوات أساسية لعرض الأفكار المعقدة بفعالية وجذب الجمهور. ومع ذلك، قد يُشكّل تعديل هذه العروض التقديمية برمجيًا تحديًا. مع Aspose.Slides لجافا، يُمكنك تحميل عروض PowerPoint التقديمية وتعديلها وحفظها بسهولة. سيرشدك هذا البرنامج التعليمي إلى كيفية تعديل رسومات SmartArt بكفاءة في عروضك التقديمية باستخدام Aspose.Slides.
@@ -201,11 +196,3 @@ Aspose.Slides لجافا متعدد الاستخدامات ويمكن دمجه �
 - **نسخة تجريبية مجانية**: [ابدأ تجربة مجانية](https://releases.aspose.com/slides/java/)
 - **رخصة مؤقتة**: [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتديات أسبوزي](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

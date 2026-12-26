@@ -71,11 +71,6 @@ url: /sv/java/batch-processing/automate-powerpoint-slides-aspose-slides-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mästra PowerPoint‑bildautomatisering med Aspose.Slides Java
 
 ## Introduktion
@@ -307,12 +302,3 @@ För att hålla din applikation responsiv när du hanterar stora presentationer:
 - [Batch‑processa PowerPoint Java - Handledningar för Aspose.Slides](/slides/java/batch-processing/)
 - [Skapa presentation programatiskt i Java - Automatisera PowerPoint‑övergångar med Aspose.Slides](/slides/java/animations-transitions/aspose-slides-java-presentation-automation/)
 - [Hur man lägger till diagram i PowerPoint med Aspose.Slides för Java: En steg‑för‑steg‑guide](/slides/java/charts-graphs/add-charts-powerpoint-aspose-slides-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

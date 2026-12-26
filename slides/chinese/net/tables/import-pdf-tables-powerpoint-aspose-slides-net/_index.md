@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Slides .NET 将 PDF 表格高效导入 PowerPoint
 
 ## 介绍
@@ -159,11 +154,3 @@ pres.Save(resultPath, SaveFormat.Pptx);
 - [支持论坛](https://forum.aspose.com/c/slides/11)
 
 立即开始自动将 PDF 转换为 PowerPoint，亲身体验生产力的提升！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

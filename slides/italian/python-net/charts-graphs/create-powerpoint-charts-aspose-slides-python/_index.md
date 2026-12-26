@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare e manipolare grafici in PowerPoint utilizzando Aspose.Slides per Python
 
 Creare grafici visivamente accattivanti in una presentazione PowerPoint può migliorare significativamente la presentazione dei dati, semplificando la trasmissione efficace di informazioni complesse. Grazie alla potente libreria **Aspose.Slides per Python**Puoi automatizzare la creazione e la manipolazione dei grafici direttamente all'interno dei tuoi script Python. Questo tutorial ti guiderà nella creazione di un grafico a colonne cluster, nell'aggiunta di punti dati di serie e nella personalizzazione di proprietà come `invert_if_negative`.
@@ -168,11 +163,3 @@ A: Visita il [Forum di supporto Aspose](https://forum.aspose.com/c/slides/11) pe
 - **Licenza temporanea:** [Ottieni la licenza temporanea](https://purchase.aspose.com/temporary-license/)
 
 Con queste risorse e le conoscenze acquisite in questo tutorial, sarai pronto per iniziare a creare presentazioni dinamiche utilizzando Aspose.Slides per Python. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

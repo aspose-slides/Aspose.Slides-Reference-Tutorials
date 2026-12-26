@@ -7,15 +7,7 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Možnosti ukládání snímků v Javě
-
-
 
 Ve světě dynamických prezentací se Java stala všestranným jazykem, který nabízí nepřeberné množství nástrojů a knihoven pro vylepšení vašich prezentací. Pokud jde o správu a přizpůsobení snímků, Aspose.Slides for Java vyniká jako výkonné řešení. V tomto článku se ponoříme do vzrušující oblasti možností ukládání snímků v Javě pomocí Aspose.Slides for Java.
 
@@ -54,11 +46,3 @@ Naučte se, jak nastavit předdefinované typy zobrazení v Java Slides pomocí 
 Naučte se, jak ukládat prezentace v PowerPointu v jazyce Java pouze pro čtení pomocí Aspose.Slides. Chraňte svůj obsah pomocí podrobných pokynů a příkladů kódu.
 ### [Uložení vlastností v Java Slides](./save-properties-in-java-slides/)
 Optimalizujte své prezentace v PowerPointu s Aspose.Slides pro Javu. Naučte se bez námahy nastavovat vlastnosti, zakazovat šifrování, přidávat ochranu heslem a ukládat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

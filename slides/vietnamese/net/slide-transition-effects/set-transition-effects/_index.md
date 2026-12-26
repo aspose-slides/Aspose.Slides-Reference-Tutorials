@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thiết lập hiệu ứng chuyển tiếp trên slide trong Aspose.Slides cho .NET
-
 
 Trong thế giới của các bài thuyết trình năng động và hấp dẫn, các chuyển tiếp trực quan đóng vai trò then chốt. Aspose.Slides for .NET cung cấp một nền tảng mạnh mẽ và linh hoạt để tạo các bài thuyết trình với các hiệu ứng chuyển tiếp tuyệt đẹp. Trong hướng dẫn từng bước này, chúng ta sẽ khám phá cách thiết lập hiệu ứng chuyển tiếp trên các slide bằng Aspose.Slides for .NET, biến các bài thuyết trình của bạn thành những kiệt tác hấp dẫn.
 
@@ -124,11 +117,3 @@ Bạn có thể tìm thấy tài liệu chi tiết và truy cập cộng đồng
 ### 5. Có bản dùng thử miễn phí Aspose.Slides cho .NET không?
 
 Có, bạn có thể khám phá Aspose.Slides cho .NET bằng cách tải xuống bản dùng thử miễn phí từ [đây](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

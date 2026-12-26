@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก PowerPoint ด้วยรหัสผ่าน
 
 ## การแนะนำ
@@ -75,11 +69,3 @@ Aspose.Slides รองรับรูปแบบ PowerPoint ต่างๆ �
 ใช่ คุณสามารถดาวน์โหลดรุ่นทดลองใช้งานฟรีจาก Aspose ได้ [เว็บไซต์](https://releases-aspose.com/).
 ### ฉันจะได้รับการสนับสนุนด้านเทคนิคสำหรับ Aspose.Slides ได้อย่างไร
 คุณสามารถเยี่ยมชมฟอรั่ม Aspose.Slides เพื่อขอความช่วยเหลือด้านเทคนิคจากชุมชนและเจ้าหน้าที่สนับสนุนของ Aspose ได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

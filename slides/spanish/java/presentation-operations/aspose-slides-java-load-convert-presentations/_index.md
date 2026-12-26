@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gestión de presentaciones: carga y conversión de presentaciones con Aspose.Slides para Java
 
 ## Introducción
@@ -156,11 +151,3 @@ Para ampliar aún más sus conocimientos, explore la página oficial [Documentac
 - **Foro de soporte**: [Hacer las cuestiones](https://forum.aspose.com/c/slides/11)
 
 ¡Adopte el poder de Aspose.Slides para Java y desbloquee nuevas posibilidades en la gestión de presentaciones!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحسين عروض PowerPoint: إضافة التلاشي الصوتي للداخل والخارج باستخدام Aspose.Slides لـ Python
 
 ## مقدمة
@@ -208,11 +203,3 @@ A5: استخدم Aspose.Slides جنبًا إلى جنب مع المكتبات م
 - **تحميل:** [احصل على Aspose.Slides](https://releases.aspose.com/slides/python-net/)
 - **شراء:** [شراء ترخيص](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية:** [ابدأ هنا](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

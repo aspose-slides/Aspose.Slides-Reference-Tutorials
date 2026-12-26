@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 프레젠테이션에서 미디어 파일을 HTML로 내보내기
-
 
 이 튜토리얼에서는 Aspose.Slides for .NET을 사용하여 프레젠테이션에서 미디어 파일을 HTML로 내보내는 과정을 안내합니다. Aspose.Slides는 PowerPoint 프레젠테이션을 프로그래밍 방식으로 작업할 수 있는 강력한 API입니다. 이 가이드를 마치면 프레젠테이션을 HTML 형식으로 쉽게 변환할 수 있을 것입니다. 자, 시작해 볼까요!
 
@@ -92,11 +85,3 @@ A4: Aspose 포럼에서 지원을 받고 질문을 할 수 있습니다. [여기
 A5: 라이센스를 구매할 수 있습니다. [이 링크](https://purchase.aspose.com/buy).
 
 이 튜토리얼을 완료하셨으니 이제 Aspose.Slides for .NET을 사용하여 PowerPoint 프레젠테이션의 미디어 파일을 HTML로 내보내는 방법을 익히셨을 것입니다. 멀티미디어가 풍부한 프레젠테이션을 온라인으로 공유해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

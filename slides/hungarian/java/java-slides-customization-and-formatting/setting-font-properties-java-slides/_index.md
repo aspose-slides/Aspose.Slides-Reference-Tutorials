@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűtípus-tulajdonságok beállítása Java diákban
-
 
 ## Bevezetés a betűtípus-tulajdonságok beállításába Java diákban
 
@@ -145,11 +138,3 @@ for (ISlide slide : pres.getSlides()) {
     // Itt érheti el és szabhatja testre a szöveges elemek betűtípus-tulajdonságait
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

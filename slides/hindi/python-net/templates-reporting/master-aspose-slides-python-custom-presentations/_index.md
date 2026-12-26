@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # पायथन के लिए Aspose.Slides में महारत हासिल करना: अपनी प्रस्तुति स्लाइड्स बनाएं और उन्हें अनुकूलित करें
 
 ## परिचय
@@ -183,11 +178,3 @@ def add_section_zoom_frame():
 - **डाउनलोड करना**: [Aspose स्लाइड्स रिलीज़](https://releases.aspose.com/slides/python-net/)
 - **खरीदना**: [Aspose लाइसेंस खरीदें](https://purchase.aspose.com/buy)
 - **मुफ्त परीक्षण**: [अपना नि: शुल्क परीक्षण शुरू करो](https://releases.aspose.com/slides/python-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

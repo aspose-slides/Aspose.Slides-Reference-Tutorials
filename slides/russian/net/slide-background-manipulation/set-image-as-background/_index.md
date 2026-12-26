@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установка изображения в качестве фона слайда с помощью Aspose.Slides
-
 
 В мире дизайна и автоматизации презентаций Aspose.Slides for .NET — это мощный и универсальный инструмент, позволяющий разработчикам с легкостью манипулировать презентациями PowerPoint. Создаете ли вы индивидуальные отчеты, создаете потрясающие презентации или автоматизируете генерацию слайдов, Aspose.Slides for .NET — это ценный актив. В этом пошаговом руководстве мы покажем вам, как установить изображение в качестве фона слайда с помощью этой замечательной библиотеки.
 
@@ -123,11 +116,3 @@ Aspose.Slides for .NET в первую очередь предназначен �
 ### 5. Предлагает ли Aspose.Slides для .NET пробную версию?
 
 Да, вы можете получить бесплатную пробную версию Aspose.Slides для .NET на веб-сайте по адресу [эта ссылка](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

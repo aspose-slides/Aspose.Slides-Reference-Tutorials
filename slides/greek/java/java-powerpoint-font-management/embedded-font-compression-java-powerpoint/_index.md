@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενσωματωμένη συμπίεση γραμματοσειρών σε Java PowerPoint
 
 ## Εισαγωγή
@@ -72,11 +66,3 @@ System.out.println(String.format("Result file size = %d bytes", outputFile.lengt
 Σίγουρα! Μπορείτε να ζητήσετε υποστήριξη από την κοινότητα Aspose.Slides μέσω του ειδικού [δικαστήριο](https://forum.aspose.com/c/slides/11) ή εξετάστε το ενδεχόμενο απόκτησης προσωρινής άδειας για παροχή βοήθειας κατά προτεραιότητα.
 ### Πώς μπορώ να αγοράσω μια έκδοση με άδεια χρήσης του Aspose.Slides για Java;
 Μπορείτε να αγοράσετε μια έκδοση με άδεια χρήσης του Aspose.Slides για Java από τον ιστότοπο χρησιμοποιώντας το παρεχόμενο [σύνδεσμος αγοράς](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

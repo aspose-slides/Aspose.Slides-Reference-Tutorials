@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 프레젠테이션 언어 및 모양 텍스트 설정
 
 ## 소개
@@ -77,11 +71,3 @@ pres.dispose();
 자세한 문서가 제공됩니다. [여기](https://reference.aspose.com/slides/java/).
 ### Aspose.Slides for Java에는 어떤 지원 옵션이 있나요?
 Aspose.Slides 포럼을 방문할 수 있습니다. [여기](https://forum.aspose.com/c/slides/11) 지역사회 지원을 위해.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

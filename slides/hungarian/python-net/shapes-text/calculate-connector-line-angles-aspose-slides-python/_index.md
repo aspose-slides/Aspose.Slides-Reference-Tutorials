@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Összekötő vonal szögeinek kiszámítása PowerPointban az Aspose.Slides for Python használatával
 ## Bevezetés
 Szembesült már azzal a kihívással, hogy hogyan kell pontosan meghatározni az összekötő vonalak szögeit egy PowerPoint-bemutatóban? Akár diaterveket automatizál, akár dinamikus bemutatókat hoz létre, ezeknek a szögeknek a pontos kiszámítása a megfelelő eszközök nélkül ijesztő feladat lehet. **Aspose.Slides Pythonhoz**—egy robusztus könyvtár, amely könnyedén leegyszerűsíti ezt a folyamatot.
@@ -155,11 +150,3 @@ Ezzel az oktatóanyaggal megtanultad, hogyan számíthatod ki hatékonyan az ös
    - Ez az oktatóanyag a vonalakra és összekötőkre összpontosít; más alakzatokhoz eltérő megközelítésekre lehet szükség.
 4. **Hogyan tudom ezt más rendszerekkel integrálni?**
    - Használjon Python könyvtárakat, például `requests` vagy `smtplib` számított adatok külső alkalmazásokkal való megosztására.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

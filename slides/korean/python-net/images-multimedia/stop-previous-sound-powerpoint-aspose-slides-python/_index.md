@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Python용 Aspose.Slides를 사용하여 PowerPoint 애니메이션에서 이전 사운드를 중지하는 방법
 
 ## 소개
@@ -146,11 +141,3 @@ Aspose.Slides를 사용할 때 성능을 최적화하세요.
 - **지원 포럼**: [Aspose 지원 커뮤니티](https://forum.aspose.com/c/slides/11)
 
 오늘 이 솔루션을 구현하여 PowerPoint 오디오 전환을 제어해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

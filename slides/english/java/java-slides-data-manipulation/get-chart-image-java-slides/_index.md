@@ -7,14 +7,7 @@ weight: 19
 url: /java/data-manipulation/get-chart-image-java-slides/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Chart Image in Java Slides
-
 
 ## Introduction to Get Chart Image in Java Slides
 
@@ -100,11 +93,3 @@ Yes, Aspose.Slides for Java can be used for commercial purposes. It provides lic
 ### Can I save the chart image in a different format?
 
 Certainly! You can save the chart image in various formats, such as JPEG or GIF, by specifying the appropriate file extension in the `ImageIO.write` method.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

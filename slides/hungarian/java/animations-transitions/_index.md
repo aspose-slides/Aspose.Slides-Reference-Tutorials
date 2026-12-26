@@ -67,10 +67,6 @@ url: /hu/java/animations-transitions/
 weight: 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gépelős szöveganimáció létrehozása és a nagyítási szint beállítása Java-ban
 
 Ha programozott módon szeretne figyelemfelkeltő gépelős stílusú szövegeffektusokat **és** a PowerPoint fájl nézet nagyítását szabályozni, a megfelelő útmutatóra talált. Ebben az útmutatóban bemutatjuk, hogyan teszi lehetővé az Aspose.Slides for Java, hogy betűről‑betűre animálja a szöveget, állítsa be a diára vonatkozó nagyítást, és ezeket az akciókat sima diaátmenetekkel láncolja össze – mindezt anélkül, hogy manuálisan megnyitná a PowerPointot.
@@ -215,11 +211,3 @@ A: Renderelheti az animált diát képsorozatként a `Presentation.save("output"
 - [Hogyan animáljunk szöveget betűnként Java-ban az Aspose.Slides használatával – Teljes útmutató](/slides/java/animations-transitions/animate-text-by-letter-aspose-slides-java/)
 - [Zoom szintek beállítása PowerPointban Aspose Slides Java](/slides/java/animations-transitions/set-zoom-levels-powerpoint-aspose-slides-java/)
 - [Fejlett diaanimációk Aspose Slides Java](/slides/java/animations-transitions/advanced-slide-animations-aspose-slides-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

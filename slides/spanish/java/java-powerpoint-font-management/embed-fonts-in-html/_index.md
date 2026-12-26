@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Incrustar fuentes en HTML usando Aspose.Slides para Java
 
 ## Introducción
@@ -66,11 +60,3 @@ Sí, puedes descargar una versión de prueba gratuita desde [aquí](https://rele
 Puedes visitar el [Foro de Aspose.Slides](https://forum.aspose.com/c/slides/11) para obtener apoyo comunitario o comuníquese con el soporte de Aspose para obtener asistencia profesional.
 ### ¿Puedo comprar una licencia temporal de Aspose.Slides para Java?
 Sí, usted puede adquirir una licencia temporal de la [página de compra](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

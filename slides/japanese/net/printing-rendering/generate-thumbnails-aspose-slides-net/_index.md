@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET で PowerPoint スライドの図形のサムネイルを生成する
 
 ## 導入
@@ -148,11 +143,3 @@ Aspose.Slides のさらなる機能を確認し、包括的な PowerPoint 管理
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/slides/11)
 
 Aspose.Slides for .NET をプロジェクトに導入することで、様々な可能性が広がります。ぜひお試しいただき、今すぐアプリケーションの強化を始めましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

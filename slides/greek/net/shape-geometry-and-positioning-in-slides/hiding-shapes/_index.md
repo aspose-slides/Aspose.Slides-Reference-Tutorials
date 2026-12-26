@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόκρυψη σχημάτων στο PowerPoint με το Aspose.Slides .NET Tutorial
 
 ## Εισαγωγή
@@ -81,11 +75,3 @@ pres.Save(dataDir + "Hiding_Shapes_out.pptx", SaveFormat.Pptx);
 Ναι, μπορείτε να αποκτήσετε προσωρινή άδεια [εδώ](https://purchase.aspose.com/temporary-license/) για σκοπούς δοκιμών.
 ### Πώς μπορώ να λάβω υποστήριξη από την κοινότητα για το Aspose.Slides;
 Γίνετε μέλος της κοινότητας Aspose.Slides στο [δικαστήριο](https://forum.aspose.com/c/slides/11) για συζητήσεις και βοήθεια.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

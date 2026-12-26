@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تنفيذ نص التذييل في العروض التقديمية باستخدام Aspose.Slides لـ Java
 
 في بيئة الأعمال التنافسية اليوم، يُعدّ إعداد عروض تقديمية احترافية أمرًا بالغ الأهمية. يُمكن لتذييل يحمل علامتك التجارية أن يُحسّن عرضك التقديمي من خلال توفير معلومات الاتصال أو ملاحظات الجلسة. إذا كنت تستخدم جافا لأتمتة هذه العملية مع Aspose.Slides، فإن إعداد التذييلات لم يكن أسهل من أي وقت مضى. سيرشدك هذا البرنامج التعليمي خلال تنفيذ وظيفة "تعيين نص التذييل" في Aspose.Slides لجافا.
@@ -184,11 +179,3 @@ A4: بشكل عام، قد تتطلب معالجة العروض التقديمي
 - **منتدى الدعم**: [دعم مجتمع Aspose](https://forum.aspose.com/c/slides/11)
 
 الآن وقد اكتسبتَ هذه المعرفة، لمَ لا تبدأ بإعداد تذييلات عرضك التقديمي اليوم؟ برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

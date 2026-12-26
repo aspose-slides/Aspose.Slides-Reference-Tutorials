@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Betűtípus-kezelés elsajátítása PowerPointban az Aspose.Slides Java használatával
 
 A betűtípusok hatékony kezelése kulcsfontosságú az egységes és professzionális megjelenésű prezentációk létrehozásakor, különösen akkor, ha azt szeretné, hogy a dokumentumok egységesen jelenjenek meg a különböző platformokon és eszközökön. Ez az oktatóanyag átfogó útmutatást nyújt arról, hogyan tölthet be, jeleníthet meg és ágyazhat be betűtípusokat egy PowerPoint prezentációba az Aspose.Slides for Java használatával.
@@ -180,11 +175,3 @@ Az útmutató követésével megtanultad, hogyan használhatod az Aspose.Slides 
    - A fájlméretek növekedhetnek, ezért csak a szükséges karaktereket és betűtípusokat ágyazza be.
 5. **Lehetséges automatizálni a betűtípus-kezelést több prezentációban?**
    - Igen, a kód kötegelt feldolgozást végző szkriptekbe vagy alkalmazásokba integrálásával.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

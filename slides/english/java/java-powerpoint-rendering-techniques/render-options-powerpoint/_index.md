@@ -7,12 +7,6 @@ weight: 13
 url: /java/java-powerpoint-rendering-techniques/render-options-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render Options in PowerPoint
 
 ## Introduction
@@ -83,11 +77,3 @@ Yes, you can control how animations are handled during the rendering process, in
 Certainly! Aspose.Slides allows you to set custom backgrounds for slides before rendering them.
 ### Is there a way to render slides directly to a PDF document?
 Yes, Aspose.Slides provides functionality to directly convert PowerPoint presentations to PDF files with high fidelity.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

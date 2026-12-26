@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة تأثير الرسوم المتحركة في الفقرة باستخدام Aspose.Slides لـ Java
 
 ## مقدمة
@@ -89,11 +83,3 @@ Aspose.Slides for Java عبارة عن مكتبة قوية تسمح للمطور
 نعم، تم تصميم Aspose.Slides للعمل مع العروض التقديمية التي تم إنشاؤها في إصدارات مختلفة من PowerPoint.
 ### أين يمكنني الحصول على المساعدة إذا واجهت مشاكل؟
 يمكنك زيارة [منتدى الدعم](https://forum.aspose.com/c/slides/11) للحصول على المساعدة من مجتمع Aspose.Slides وفريق الدعم.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा स्लाइड्स में प्रेजेंटेशन प्रोटेक्शन की जाँच करें
-
 
 ## जावा स्लाइड्स में प्रेजेंटेशन प्रोटेक्शन की जांच का परिचय
 
@@ -121,11 +114,3 @@ if (presentationInfo.isPasswordProtected())
 ### क्या Aspose.Slides for Java नवीनतम PowerPoint फ़ाइल स्वरूपों के साथ संगत है?
 
 हां, Java के लिए Aspose.Slides नवीनतम PowerPoint फ़ाइल स्वरूपों का समर्थन करता है, जिसमें .pptx फ़ाइलें भी शामिल हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # समय-आधारित डेटा विज़ुअलाइज़ेशन के लिए Aspose.Slides .NET में TimeUnitType का उपयोग करके चार्ट अक्ष स्केल कैसे सेट करें
 
 ## परिचय
@@ -154,11 +149,3 @@ Aspose.Slides के साथ काम करते समय इष्टत�
 - **मुफ्त परीक्षण:** [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/) 
 
 अब जब आपको Aspose.Slides for .NET में TimeUnitType का उपयोग करके चार्ट अक्ष स्केल सेट करने की ठोस समझ है, तो आगे बढ़ें और इस ज्ञान को अपनी परियोजनाओं में लागू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

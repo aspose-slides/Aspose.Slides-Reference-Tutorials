@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастер настройки шрифтов в слайдах PowerPoint с помощью Aspose.Slides для Python
 Откройте для себя силу улучшения стилей текста вашей презентации без усилий с помощью библиотеки Aspose.Slides для Python. Это всеобъемлющее руководство проведет вас через настройку свойств шрифта в фигурах, чтобы сделать ваши слайды визуально привлекательными.
 
@@ -171,11 +166,3 @@ self.pres.save("YOUR_OUTPUT_DIRECTORY/text_font_family_out.pptx", slides.export.
 ## Ресурсы
 - [Документация Aspose.Slides](https://reference.aspose.com/slides/python-net/)
 - [Загрузить Aspose.Slides для Python](https://downloads.aspose.com/slides/python)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

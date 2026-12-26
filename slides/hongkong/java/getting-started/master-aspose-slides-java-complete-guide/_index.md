@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides for Java：簡報建立與投影片管理完整指南
 
 歡迎使用綜合指南 **Aspose.Slides for Java**，一個強大的函式庫，旨在簡化 Java 應用程式中簡報的建立和操作。如果您曾經為以程式設計方式管理投影片而苦苦掙扎，或者需要一個強大的解決方案來增強簡報功能，那麼本教學就是為您量身定制的。
@@ -181,11 +176,3 @@ public class PresentationSetup {
 - [免費試用](https://releases.aspose.com/slides/java/)
 - [獲得臨時許可證](https://purchase.aspose.com/temporary-license/)
 - [支援論壇](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

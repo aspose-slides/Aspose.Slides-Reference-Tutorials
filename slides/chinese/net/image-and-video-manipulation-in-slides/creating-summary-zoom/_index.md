@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Slides - 掌握.NET中的摘要放大功能
 
 ## 介绍
@@ -87,11 +81,3 @@ Aspose.Slides 定期更新以确保与最新的 .NET 版本兼容。
 从最新版本开始，您可以添加到演示文稿中的部分数量没有严格限制。
 ### Aspose.Slides 有试用版吗？
 是的，您可以通过下载 [免费试用版](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

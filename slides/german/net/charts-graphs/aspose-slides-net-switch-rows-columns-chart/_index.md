@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zeilen und Spalten in Diagrammen mit Aspose.Slides für .NET vertauschen
 
 ## Einführung
@@ -183,11 +178,3 @@ A5: Sie können Hilfe suchen über das [Aspose Support Forum](https://forum.aspo
 - **Kauf- und Testlizenzen:** Informationen verfügbar auf [Aspose Kauf](https://purchase.aspose.com/buy) Und [Kostenlose Testversionen](https://releases.aspose.com/slides/net/).
 
 Diese umfassende Anleitung soll Ihnen dabei helfen, Zeilen und Spalten in Diagrammen mithilfe von Aspose.Slides für .NET effektiv zu wechseln und so Ihre Datenpräsentationsfunktionen zu verbessern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

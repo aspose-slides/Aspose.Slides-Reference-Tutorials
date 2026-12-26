@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ các nút con tùy chỉnh SmartArt trong PowerPoint bằng Aspose.Slides cho Python
 
 Trong môi trường kinh doanh và giáo dục phát triển nhanh như hiện nay, việc tạo ra đồ họa hấp dẫn về mặt hình ảnh và có cấu trúc tốt là điều cần thiết để giao tiếp hiệu quả. Cho dù bạn là một chuyên gia doanh nghiệp hay một nhà giáo dục, việc thành thạo các công cụ như PowerPoint có thể nâng cao đáng kể kỹ năng thuyết trình của bạn. Việc thao tác các nút con trong đồ họa SmartArt có thể rất khó khăn và tốn thời gian. Hướng dẫn này sẽ hướng dẫn bạn cách sử dụng Aspose.Slides for Python để đơn giản hóa quy trình này, cho phép tùy chỉnh SmartArt một cách liền mạch.
@@ -173,11 +168,3 @@ Sẵn sàng để tiến xa hơn nữa? Hãy thử áp dụng các kỹ thuật 
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11)
 
 Với hướng dẫn này, bạn đang trên đường thành thạo thao tác SmartArt trong PowerPoint bằng Aspose.Slides cho Python. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

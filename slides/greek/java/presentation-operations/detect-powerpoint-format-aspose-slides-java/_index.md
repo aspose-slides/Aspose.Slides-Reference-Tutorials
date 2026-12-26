@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εντοπισμός μορφών PowerPoint με το Aspose.Slides σε Java: Οδηγός για προγραμματιστές
 
 ## Εισαγωγή
@@ -176,11 +171,3 @@ var info = factoryInstance.getPresentationInfo(dataDir + "presentation.ppt");
 - [Δωρεάν δοκιμαστική έκδοση](https://releases.aspose.com/slides/java/)
 - [Αίτηση Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/slides/11)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

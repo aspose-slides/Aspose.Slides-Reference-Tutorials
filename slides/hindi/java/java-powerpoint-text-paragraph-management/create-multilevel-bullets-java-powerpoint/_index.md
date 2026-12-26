@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा पावरपॉइंट में बहुस्तरीय बुलेट बनाएं
 
 ## परिचय
@@ -117,11 +111,3 @@ Aspose.Slides ऐसी प्रस्तुतियाँ तैयार क
 हां, Aspose.Slides पावरपॉइंट प्रस्तुतियों के निर्माण, संशोधन और हेरफेर को स्वचालित करने के लिए API प्रदान करता है।
 ### मैं Aspose.Slides for Java के लिए समर्थन कहां से प्राप्त कर सकता हूं?
 आप Aspose.Slides समुदाय और विशेषज्ञों से सहायता प्राप्त कर सकते हैं [Aspose.Slides फ़ोरम](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

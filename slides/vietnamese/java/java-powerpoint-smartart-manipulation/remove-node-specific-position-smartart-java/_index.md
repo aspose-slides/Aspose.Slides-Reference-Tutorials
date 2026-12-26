@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa nút ở vị trí cụ thể trong SmartArt
 
 ## Giới thiệu
@@ -70,11 +64,3 @@ Có, bạn có thể xin giấy phép tạm thời từ [đây](https://purchase
 Để mua Aspose.Slides cho Java, hãy truy cập trang mua hàng [đây](https://purchase.aspose.com/buy).
 ### Tôi có thể tìm tài liệu chi tiết về Aspose.Slides cho Java ở đâu?
 Bạn có thể truy cập tài liệu toàn diện [đây](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

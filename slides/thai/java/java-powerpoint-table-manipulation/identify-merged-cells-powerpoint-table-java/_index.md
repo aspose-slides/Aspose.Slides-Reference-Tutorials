@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ระบุเซลล์ที่ผสานกันในตาราง PowerPoint โดยใช้ Java
 
 ## การแนะนำ
@@ -75,11 +69,3 @@ Aspose.Slides สำหรับ Java เป็นไลบรารีอัน
 เอกสารประกอบสามารถพบได้ [ที่นี่](https://reference-aspose.com/slides/java/).
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Slides สำหรับ Java ได้อย่างไร
 หากต้องการความช่วยเหลือ โปรดไปที่ฟอรัม Aspose.Slides [ที่นี่](https://forum-aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

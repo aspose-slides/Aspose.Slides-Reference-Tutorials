@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guida completa: implementazione dei controlli di protezione da scrittura delle presentazioni tramite Aspose.Slides Java
 
 ## Introduzione
@@ -171,12 +166,3 @@ Ora hai imparato come controllare la protezione da scrittura delle presentazioni
    Puoi aggiungerlo come dipendenza Maven o Gradle oppure scaricare i file JAR direttamente dalla pagina delle versioni.
 3. **Posso controllare separatamente la protezione tramite password per le azioni di apertura e di salvataggio?**  
    Sì, usa `IPresentationInfo` per password aperte e `IProtectionManager` per gestire la protezione da scrittura correlata al salvataggio.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

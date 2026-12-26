@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Téglalap alakú alakzatok létrehozása az Aspose.Slides for .NET segítségével
 
 ## Bevezetés
@@ -69,11 +63,3 @@ Látogassa meg a [Aspose.Slides fórum](https://forum.aspose.com/c/slides/11) k�
 Igen, vásárolhat ideiglenes jogosítványt [itt](https://purchase.aspose.com/temporary-license/).
 ### Hol találom az Aspose.Slides for .NET dokumentációját?
 Lásd a dokumentációt [itt](https://reference.aspose.com/slides/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

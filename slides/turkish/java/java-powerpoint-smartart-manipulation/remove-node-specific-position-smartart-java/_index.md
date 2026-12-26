@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SmartArt'ta Belirli Bir Konumdaki Düğümü Kaldır
 
 ## giriiş
@@ -70,11 +64,3 @@ Evet, geçici bir lisans alabilirsiniz. [Burada](https://purchase.aspose.com/tem
 Java için Aspose.Slides'ı satın almak için satın alma sayfasını ziyaret edin [Burada](https://purchase.aspose.com/buy).
 ### Aspose.Slides for Java için detaylı dokümanları nerede bulabilirim?
 Kapsamlı dokümantasyona erişebilirsiniz [Burada](https://reference.aspose.com/slides/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

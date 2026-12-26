@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สูตรเซลล์ข้อมูลแผนภูมิในสไลด์ Java
-
 
 ## บทนำสู่สูตรเซลล์ข้อมูลแผนภูมิใน Aspose.Slides สำหรับ Java
 
@@ -130,11 +123,3 @@ finally
 ### ฉันจะเปลี่ยนประเภทแผนภูมิได้อย่างไร?
 
 คุณสามารถเปลี่ยนประเภทแผนภูมิได้โดยใช้ `setChartType` วิธีการบน `IChart` วัตถุและระบุสิ่งที่ต้องการ `ChartType`-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

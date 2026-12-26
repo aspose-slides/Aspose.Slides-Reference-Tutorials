@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides Java में महारत हासिल करना: उन्नत प्रस्तुति और पाठ प्रबंधन तकनीकें
 
 ## परिचय
@@ -233,11 +228,3 @@ public class PresentationSetup {
    ```
 
 **पैरामीटर और विधि उद्देश्य:** The `SaveFormat` गणना प्रस्तुति को सहेजने के लिए प्रारूप को निर्दिष्ट करती है, जैसे कि PPTX या PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Slides .NET을 사용하여 핸드아웃 레이아웃의 프레젠테이션을 PDF로 내보내는 방법
 
 ## 소개
@@ -166,12 +161,3 @@ A5: 예, 추가 옵션을 사용하여 워터마크로 PDF 출력을 사용자 �
 - **지원 포럼**: [Aspose 지원 커뮤니티](https://forum.aspose.com/c/slides/11)
 
 이 종합 가이드는 Aspose.Slides: C#에서 PPT를 PDF로 내보내는 유인물을 효과적으로 구현하는 데 도움이 될 것입니다. 직접 사용해 보고 어떤 변화가 있는지 직접 확인해 보세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

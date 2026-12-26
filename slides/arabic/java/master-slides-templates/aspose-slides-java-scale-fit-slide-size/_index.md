@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان حجم الشريحة وملاءمة المقياس في Aspose.Slides لـ Java
 ## مقدمة
 هل تواجه صعوبة في ضبط محتوى العرض التقديمي ضمن أبعاد شرائح محددة؟ مع Aspose.Slides لجافا، يمكنك بسهولة ضبط أحجام الشرائح واستخدام ميزة "ملاءمة المقياس" لضمان ملاءمة محتواك تمامًا. سيوضح لك هذا الدليل الشامل كيفية تطبيق هذه الإعدادات بفعالية في عروضك التقديمية.
@@ -128,11 +123,3 @@ A4: استخدم إمكانيات العرض الخاصة بـ Aspose لإنشا
 - **خيارات الشراء**:فكر في شراء ترخيص للوصول دون انقطاع إلى [شراء Aspose](https://purchase.aspose.com/buy).
 - **النسخة التجريبية المجانية والترخيص**:ابدأ بفترة تجريبية مجانية أو اطلب ترخيصًا مؤقتًا عبر [نسخة تجريبية مجانية من Aspose](https://releases.aspose.com/slides/java/) و [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/).
 - **مجتمع الدعم**:انضم إلى المناقشات واطلب المساعدة في [منتدى أسبوزي](https://forum.aspose.com/c/slides/11).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

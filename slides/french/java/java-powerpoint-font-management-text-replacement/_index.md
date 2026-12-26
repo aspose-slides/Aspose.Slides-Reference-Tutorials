@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestion des polices et remplacement de texte dans Java PowerPoint
 
 ## Introduction
@@ -43,11 +37,3 @@ Gérez facilement les polices intégrées dans vos présentations PowerPoint Jav
 Remplacez facilement les polices de vos présentations PowerPoint grâce à Java et Aspose.Slides. Suivez notre guide détaillé pour une transition fluide des polices.
 ### [Remplacer du texte dans PowerPoint à l'aide de Java](./replace-text-powerpoint-java/)
 Apprenez à remplacer du texte dans vos présentations PowerPoint avec Aspose.Slides pour Java. Suivez ce guide étape par étape pour automatiser les mises à jour de vos présentations.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

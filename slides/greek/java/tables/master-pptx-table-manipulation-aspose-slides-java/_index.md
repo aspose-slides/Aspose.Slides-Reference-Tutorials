@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Χειρισμός κύριου πίνακα σε αρχεία PowerPoint PPTX χρησιμοποιώντας το Aspose.Slides για Java
 Απελευθερώστε τις δυνατότητες των παρουσιάσεών σας, τελειοποιώντας τον χειρισμό πινάκων σε αρχεία PowerPoint (PPTX) χρησιμοποιώντας το Aspose.Slides για Java. Αυτός ο λεπτομερής οδηγός θα σας καθοδηγήσει στη δημιουργία, την πρόσβαση και την τροποποίηση πινάκων μέσα σε ένα έγγραφο PPTX.
 
@@ -175,11 +170,3 @@ if (shp instanceof ITable) {
 - **Υποστήριξη:** https://forum.aspose.com/c/slides/11
 
 Ξεκινήστε το ταξίδι σας με το Aspose.Slides για Java σήμερα και μεταμορφώστε τον τρόπο που χειρίζεστε τα αρχεία παρουσιάσεων στα έργα σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Penguasaan Otomatisasi PowerPoint dengan Aspose.Slides Java
 
 ## Perkenalan
@@ -232,11 +227,3 @@ Cobalah menerapkan teknik-teknik ini dalam proyek nyata atau jelajahi fitur-fitu
 
 **Pertanyaan 5:** Apakah mungkin untuk mengotomatiskan transisi slide dengan Aspose.Slides Java?
 - **A:** Ya, Anda dapat mengatur dan mengotomatiskan transisi slide secara terprogram menggunakan fitur Aspose.Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
